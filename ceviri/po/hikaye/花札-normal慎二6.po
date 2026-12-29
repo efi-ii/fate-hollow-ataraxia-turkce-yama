@@ -1,0 +1,208 @@
+# Fate/hollow ataraxia - 花札-normal慎二6.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal慎二6.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HSIN6_SAD_1200  (SAD)
+#: 花札-normal慎二6.ks:9
+msgctxt "page0.0"
+msgid "「Welcome to the Delusionary Hot Spring, Onii-sama."
+msgstr "「Kuruntu Kaplıcası'na hoş geldiniz, Onii-sama."
+
+#. ses: HSIN6_SAD_1201  (SAD)
+#: 花札-normal慎二6.ks:11
+msgctxt "page0.1"
+msgid "I am Dark Sakura, the spirit of these waters.」"
+msgstr "Ben Kara Sakura, bu suların ruhuyum.」"
+
+#. ses: HSIN6_SAD_1202  (SAD)
+#: 花札-normal慎二6.ks:14
+msgctxt "page0.2"
+msgid "「Which of these two did you drop into these waters? Was it this Matou Shinji route? Or this dignity as a rival?」"
+msgstr "「Bu sulara bu ikisinden hangisini düşürdünüz? Bu Matou Shinji rotasını mı? Yoksa rakip olarak bu haysiyeti mi?」"
+
+#. ses: HSIN6_SIN_1231  (Shinji)
+#: 花札-normal慎二6.ks:18
+msgctxt "page0.3"
+msgid "「What, it's only you, Sakura? [hfwaitvoice canskip=1][se storage=se060.wav][hfsay storage=HSIN6_SIN_1232 splitpart=2]CHANGE!」"
+msgstr "「Ne, sadece sen miymişsin, Sakura? [hfwaitvoice canskip=1][se storage=se060.wav][hfsay storage=HSIN6_SIN_1232 splitpart=2]DEĞİŞTİR!」"
+
+#. ses: HSIN6_SAD_1203  (SAD)
+#: 花札-normal慎二6.ks:24
+msgctxt "page0.4"
+msgid "「kh[line len=3]... No, stay cool, cool...」"
+msgstr "「kh[line len=3]... Hayır, sakin ol, sakin...」"
+
+#. ses: HSIN6_SAD_1205  (SAD)
+#: 花札-normal慎二6.ks:28
+msgctxt "page1.0"
+msgid "「Don't get mad, don't get mad. That's right, Sakura. You're the fairy, remember? So remember: tiny, cute and humble, like a fairy... [hfwaitvoice canskip=1][wait canskip=0 time=500][hfstopquake][hffacechg chara=黒桜 face=楽 layer=0 time=200][sestop time=3000 nowait=1][fadebgm time=3000 volume=100][hfsay storage=HSIN6_SAD_1206 splitpart=2]Alright, [hfwaitvoice canskip=1][wait canskip=0 time=200][hfsigh layer=0][hfsay storage=HSIN6_SAD_1207 splitpart=3]that's right, [hfwaitvoice canskip=1][wait canskip=0 time=200][hfsay storage=HSIN6_SAD_1208 splitpart=4]cool.」"
+msgstr "「Kızma, kızma. Aynen, Sakura. Sen perisin, hatırlasana? O yüzden unutma: peri gibi minicik, sevimli ve alçakgönüllü... [hfwaitvoice canskip=1][wait canskip=0 time=500][hfstopquake][hffacechg chara=黒桜 face=楽 layer=0 time=200][sestop time=3000 nowait=1][fadebgm time=3000 volume=100][hfsay storage=HSIN6_SAD_1206 splitpart=2]Tamam, [hfwaitvoice canskip=1][wait canskip=0 time=200][hfsigh layer=0][hfsay storage=HSIN6_SAD_1207 splitpart=3]aynen öyle, [hfwaitvoice canskip=1][wait canskip=0 time=200][hfsay storage=HSIN6_SAD_1208 splitpart=4]sakin.」"
+
+#. ses: HSIN6_SAD_1209  (SAD)
+#: 花札-normal慎二6.ks:31
+msgctxt "page1.1"
+msgid "「Ahem. Let me try that again, okay?」"
+msgstr "「Öhöm. Bir daha deneyeyim, olur mu?」"
+
+#. ses: HSIN6_SAD_1210  (SAD)
+#: 花札-normal慎二6.ks:35
+msgctxt "page2.0"
+msgid "「What of these two did you drop into these waters? Was it this illicit romance with a domineering classmate? Or this affection for your adorable little sister?」"
+msgstr "「Bu sulara bu ikisinden hangisini düşürdünüz? Buyurgan bir sınıf arkadaşıyla bu yasak aşkı mı? Yoksa sevimli kız kardeşinize duyduğunuz bu sevgiyi mi?」"
+
+#. ses: HSIN6_SIN_1234  (Shinji)
+#: 花札-normal慎二6.ks:38
+msgctxt "page2.1"
+msgid "「I have no use for either of those. [hfwaitvoice canskip=1][hffacechg chara=慎二 face=哀 layer=1 time=200][hfchance layer=1][hfsay storage=HSIN6_SIN_1235 splitpart=2]You're still just as dim as ever, I see. What kind of grades did you get in Japanese class? About a D-, from the sound of it.」"
+msgstr "「İkisi de işime yaramaz. [hfwaitvoice canskip=1][hffacechg chara=慎二 face=哀 layer=1 time=200][hfchance layer=1][hfsay storage=HSIN6_SIN_1235 splitpart=2]Görüyorum ki hala eskisi kadar kalın kafalısın. Japonca dersinden kaç alıyordun? Konuşmana bakılırsa D eksi falan.」"
+
+#. ses: HSIN6_SAD_1211  (SAD)
+#: 花札-normal慎二6.ks:42
+msgctxt "page2.2"
+msgid "「kh...!」"
+msgstr "「kh...!」"
+
+#. ses: HSIN6_SAD_1213  (SAD)
+#: 花札-normal慎二6.ks:46
+msgctxt "page3.0"
+msgid "「I-I'm doing it on purpose! [hfwaitvoice canskip=1][hfangry layer=0][hfsay storage=HSIN6_SAD_1214 splitpart=2]The way I talk is part of my appeal, dammit!」"
+msgstr "「B-Bilerek yapıyorum! [hfwaitvoice canskip=1][hfangry layer=0][hfsay storage=HSIN6_SAD_1214 splitpart=2]Konuşma tarzım cazibemin bir parçası, lanet olsun!」"
+
+#. ses: HSIN6_SIN_1236  (Shinji)
+#: 花札-normal慎二6.ks:50
+msgctxt "page3.1"
+msgid "「Ah, ha, ha. Yet another futile attempt, then.」"
+msgstr "「Ah, ha, ha. Demek bir nafile çaba daha.」"
+
+#. ses: HSIN6_SIN_1237  (Shinji)
+#: 花札-normal慎二6.ks:53
+msgctxt "page3.2"
+msgid "「And by the way, you hardly seem small to me, even from here."
+msgstr "「Bu arada, buradan bile bana hiç de minik görünmüyorsun."
+
+#. ses: HSIN6_SIN_1238  (Shinji)
+#: 花札-normal慎二6.ks:55
+msgctxt "page3.3"
+msgid "I doubt there's a diet in the world that would help you shed the fat from that needlessly over-sized chest of yours.」"
+msgstr "Dünyada o gereksiz yere kocaman göğsündeki yağları eritebilecek bir diyet olduğunu hiç sanmıyorum.」"
+
+#. ses: HSIN6_SAD_1215  (SAD)
+#: 花札-normal慎二6.ks:61
+msgctxt "page3.4"
+msgid "「[line len=6], ah.」"
+msgstr "「[line len=6], ah.」"
+
+#. ses: HSIN6_RAD_1224  (Rider)
+#: 花札-normal慎二6.ks:65
+msgctxt "page3.5"
+msgid "「Sakura, calm yourself."
+msgstr "「Sakura, sakin ol."
+
+#. ses: HSIN6_RAD_1225  (Rider)
+#: 花札-normal慎二6.ks:67
+msgctxt "page3.6"
+msgid "This is merely Shinji being himself. He really doesn't mean anything bad by...」"
+msgstr "Bu sadece Shinji'nin her zamanki hali. Aslında kötü bir niyeti yok...」"
+
+#. ses: HSIN6_SIN_1239  (Shinji)
+#: 花札-normal慎二6.ks:70
+msgctxt "page3.7"
+msgid "「Oh, I didn't realize that [font italic=1]telephone pole[rf] was here, too."
+msgstr "「A, [font italic=1]telefon direğinin[rf] de burada olduğunu fark etmemişim."
+
+#. ses: HSIN6_SIN_1240  (Shinji)
+#: 花札-normal慎二6.ks:72
+msgctxt "page3.8"
+msgid "I don't recall requesting an appearance by fatty and lanky.」"
+msgstr "Şişko ile sırığın boy göstermesini istediğimi hatırlamıyorum.」"
+
+#. ses: HSIN6_SIN_1241  (Shinji)
+#: 花札-normal慎二6.ks:76
+msgctxt "page4.0"
+msgid "「Any woman who's taller than me is most definitely worthless.」"
+msgstr "「Benden uzun olan her kadın kesinlikle değersizdir.」"
+
+#. ses: HSIN6_RAD_1226  (Rider)
+#: 花札-normal慎二6.ks:82
+msgctxt "page4.1"
+msgid "「[line len=6], t-telephone pole...?」"
+msgstr "「[line len=6], t-telefon direği mi...?」"
+
+#. ses: HSIN6_SAD_1217  (SAD)
+#: 花札-normal慎二6.ks:85
+msgctxt "page4.2"
+msgid "「H-[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HSIN6_SAD_1218 splitpart=2]How could you...!"
+msgstr "「N-[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HSIN6_SAD_1218 splitpart=2]Nasıl yaparsın...!"
+
+#. ses: HSIN6_SAD_1219  (SAD)
+#: 花札-normal慎二6.ks:87
+msgctxt "page4.3"
+msgid "W-Wait, Rider, that's not what he said! He meant a Telepole! It's a Pokemon![br]"
+msgstr "B-Bekle, Rider, öyle demedi! Telepole demek istedi! O bir Pokemon![br]"
+
+#: 花札-normal慎二6.ks:88
+msgctxt "page4.4"
+msgid "A cute little round one...」"
+msgstr "Sevimli, yuvarlak, minik bir şey...」"
+
+#. ses: HSIN6_SIN_1242  (Shinji)
+#: 花札-normal慎二6.ks:91
+msgctxt "page4.5"
+msgid "「You two seem to be getting along well as always. By all means, keep that up right where you are. What I've come here for is at the end of this path. I have no business with my gloomy little sister today.」"
+msgstr "「Siz ikiniz her zamanki gibi iyi anlaşıyorsunuz. Aynen olduğunuz yerde böyle devam edin. Benim geldiğim şey bu yolun sonunda. Bugün kasvetli kız kardeşimle işim yok.」"
+
+#. ses: HSIN6_SAD_1220  (SAD)
+#: 花札-normal慎二6.ks:95
+msgctxt "page4.6"
+msgid "「Kuh... I can't believe it."
+msgstr "「Kuh... İnanamıyorum."
+
+#. ses: HSIN6_SAD_1221  (SAD)
+#: 花札-normal慎二6.ks:97
+msgctxt "page4.7"
+msgid "How can he possibly ignore the two top-ranked sexy beauties of Fuyuki like this...!?」"
+msgstr "Fuyuki'nin en seksi iki güzelini nasıl böyle görmezden gelebilir...!?」"
+
+#. ses: HSIN6_RAD_1228  (Rider)
+#: 花札-normal慎二6.ks:103
+msgctxt "page4.8"
+msgid "「Let's kill him.[wait canskip=0 time=400]　　　　　　　　　Let's kill him right now, Sakura.」"
+msgstr "「Öldürelim onu.[wait canskip=0 time=400]　　　　　　　　　Hemen şimdi öldürelim onu, Sakura.」"
+
+#. ses: HSIN6_SAD_1222  (SAD)
+#: 花札-normal慎二6.ks:106
+msgctxt "page4.9"
+msgid "「...Yes, let's. This is where my role as the fairy ends."
+msgstr "「...Evet, öldürelim. Peri rolüm burada sona eriyor."
+
+#. ses: HSIN6_SAD_1223  (SAD)
+#: 花札-normal慎二6.ks:108
+msgctxt "page4.10"
+msgid "Nii-san. Please repent your wicked deeds and spend the next hundred years or so pleading for your life!」"
+msgstr "Nii-san. Lütfen kötülüklerine tövbe et ve önümüzdeki yüz yıl kadarını canın için yalvararak geçir!」"
+
+#. ses: HSIN6_SIN_1243  (Shinji)
+#: 花札-normal慎二6.ks:112
+msgctxt "page4.11"
+msgid "「I, CAN, [ruby text=\"(Said in Engrish)\"]DRYYYYYYY!」"
+msgstr "「AI, KEN, [ruby text=\"(Bozuk İngilizceyle)\"]DRYYYYYYY!」"
+
+#. ses: HSIN6_SIN_1244  (Shinji)
+#: 花札-normal慎二6.ks:116
+msgctxt "page5.0"
+msgid "「You just don't get it, do you!? There's no way in hell I'd find my little sister moe! If you've got a problem with it, come back once you've been reborn as my stepsister----!」"
+msgstr "「Bir türlü anlamıyorsunuz, değil mi!? Kız kardeşimi moe bulmam dünyada mümkün değil! Buna bir itirazın varsa üvey kız kardeşim olarak yeniden doğunca gel----!」"
+
+#. ses: HSIN6_RAD_1229  (Rider)
+#: 花札-normal慎二6.ks:120
+msgctxt "page5.1"
+msgid "「...Um, Sakura IS your stepsister, you know...」"
+msgstr "「...Şey, Sakura zaten senin üvey kız kardeşin, biliyorsun...」"
+

@@ -1,0 +1,86 @@
+# Fate/hollow ataraxia - 真・冒頭.fcf
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 真・冒頭.fcf\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. sahne adi
+msgctxt "0.baslik"
+msgid "Game start"
+msgstr "Oyun başlangıcı"
+
+#. sahne adi
+msgctxt "1.baslik"
+msgid "Reopening"
+msgstr "Yeniden açılış"
+
+#. sahne adi
+msgctxt "2.baslik"
+msgid "Heaven’s Feel Backnight 2"
+msgstr "Heaven’s Feel Arka Gece 2"
+
+#. sahne adi
+msgctxt "3.baslik"
+msgid "Heaven’s Feel Backnight 3"
+msgstr "Heaven’s Feel Arka Gece 3"
+
+#. sahne adi
+msgctxt "4.baslik"
+msgid "Heaven’s Feel Backnight 4"
+msgstr "Heaven’s Feel Arka Gece 4"
+
+#. sahne adi
+msgctxt "5.baslik"
+msgid "Heaven’s Feel Backnight 5"
+msgstr "Heaven’s Feel Arka Gece 5"
+
+#. sahne adi
+msgctxt "6.baslik"
+msgid "Heaven’s Feel Backnight 6"
+msgstr "Heaven’s Feel Arka Gece 6"
+
+#. sahne adi
+msgctxt "8.baslik"
+msgid "prologue. Ryuudou ghost story"
+msgstr "Prolog. Ryuudou hayalet hikayesi"
+
+#. sahne adi
+msgctxt "9.baslik"
+msgid "A moment in the morning"
+msgstr "Sabahtan bir an"
+
+#. sahne adi
+msgctxt "10.baslik"
+msgid "Tohsaka returns"
+msgstr "Tohsaka dönüyor"
+
+#. sahne adi
+msgctxt "11.baslik"
+msgid "Forest"
+msgstr "Orman"
+
+#. sahne adi
+msgctxt "12.baslik"
+msgid "Heaven’s Feel Backnight 7"
+msgstr "Heaven’s Feel Arka Gece 7"
+
+#. sahne adi
+msgctxt "14.baslik"
+msgid "Flag management"
+msgstr "Bayrak yönetimi"
+
+#. sahne adi
+msgctxt "15.baslik"
+msgid "Heaven’s Feel Backnight 1"
+msgstr "Heaven’s Feel Arka Gece 1"
+
+#. sahne adi
+msgctxt "16.baslik"
+msgid "Movie 2 playback"
+msgstr "2. video oynatma"
+

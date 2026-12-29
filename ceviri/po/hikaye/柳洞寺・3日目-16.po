@@ -1,0 +1,672 @@
+# Fate/hollow ataraxia - 柳洞寺・3日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 柳洞寺・3日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 柳洞寺・3日目-16.ks:5
+msgctxt "page0.0"
+msgid "At the top of a long flight of stone steps stands the Ryuudou Temple gate."
+msgstr "Upuzun bir taş merdivenin tepesinde Ryuudou Tapınağı'nın kapısı dikiliyor."
+
+#: 柳洞寺・3日目-16.ks:6
+msgctxt "page0.1"
+msgid "The gate guard here is rather stubborn and difficult to deal with. Instead of something like lion-dogs or Niou statues..."
+msgstr "Buradaki kapı bekçisi epey inatçı ve başa çıkması zor biridir. Aslan-köpek ya da Niou heykelleri gibi şeyler yerine..."
+
+#. ses: RUY0316_SHI_012d6  (Shirou)
+#: 柳洞寺・3日目-16.ks:9
+msgctxt "page0.2"
+msgid "“Guess he's here today.”"
+msgstr "“Bugün burada demek.”"
+
+#: 柳洞寺・3日目-16.ks:10
+msgctxt "page0.3"
+msgid "The figure of Sasaki Kojirou, Assassin, comes into view. Having never gone into town, he has literally disappeared within the temple gate."
+msgstr "Sasaki Kojirou'nun, yani Assassin'in silueti görüş alanıma giriyor. Şehre hiç inmediği için tapınak kapısının içinde resmen kayboluyor."
+
+#: 柳洞寺・3日目-16.ks:14
+msgctxt "page1.0"
+msgid "An imposing character like that in broad daylight, with temple visitors around, would be rather odd."
+msgstr "Güpegündüz, etrafta tapınak ziyaretçileri varken böyle heybetli bir karakter epey tuhaf kaçardı."
+
+#: 柳洞寺・3日目-16.ks:15
+msgctxt "page1.1"
+msgid "Fortunately, no one but espers should be able to see him. Or so you'd think."
+msgstr "Neyse ki medyumlardan başkasının onu görememesi gerek. Ya da öyle sanırsın."
+
+#. ses: RUY0316_SHI_012d7  (Shirou)
+#: 柳洞寺・3日目-16.ks:20
+msgctxt "page2.0"
+msgid "Out for a casual stroll, I ended up coming all the way here. I wonder why. Despite having the day off, I bet Issei still went to school."
+msgstr "Öylesine bir gezintiye çıkmışken ta buraya kadar gelmişim. Niye acaba. Tatil olmasına rağmen Issei yine de okula gitmiştir bahse girerim."
+
+#: 柳洞寺・3日目-16.ks:21
+msgctxt "page2.1"
+msgid "Even if I go out of the way to offer him a cheerful greeting, the chances of being able to get a conversation going with Kojirou are slim."
+msgstr "Ona neşeyle selam vermek için zahmete girsem bile Kojirou'yla bir sohbet açabilme ihtimalim zayıf."
+
+#. ses: RUY0316_KOJ_012d8  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:25
+msgctxt "page2.2"
+msgid "Kojirou himself only glances towards me[line len=3]"
+msgstr "Kojirou ise bana şöyle bir göz atıyor, o kadar[line len=3]"
+
+#: 柳洞寺・3日目-16.ks:26
+msgctxt "page2.3"
+msgid "Finding no ill intent, he shifts his gaze elsewhere."
+msgstr "Kötü niyet sezmeyince bakışını başka yöne çeviriyor."
+
+#: 柳洞寺・3日目-16.ks:27
+msgctxt "page2.4"
+msgid "But, you know... After standing guard all day long, you can't help but be bored."
+msgstr "Ama yani... Bütün gün nöbet tuttuktan sonra insan sıkılmadan edemez."
+
+#: 柳洞寺・3日目-16.ks:30
+msgctxt "page3.0"
+msgid "A job where you don't do anything[line len=3]even if that's an exaggeration, I can't fathom how tiresome that must be. I feel sorry for him."
+msgstr "Hiçbir şey yapmadığın bir iş[line len=3]abartı da olsa, ne kadar yorucu olduğunu aklım almıyor. Ona acıyorum."
+
+#. ses: RUY0316_SHI_012d9  (Shirou)
+#: 柳洞寺・3日目-16.ks:34
+msgctxt "page4.0"
+msgid "“...Maybe I should bring a present or something next time...”"
+msgstr "“...Bir dahaki sefere belki bir hediye falan getirmeliyim...”"
+
+#: 柳洞寺・3日目-16.ks:35
+msgctxt "page4.1"
+msgid "He doesn't look like the kind of guy that dislikes drinking. Should I take some from the main temple building?"
+msgstr "İçkiden hoşlanmayan bir tipe benzemiyor. Ana tapınak binasından biraz alsam mı?"
+
+#. ses: RUY0316_KOJ_012da  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:42
+msgctxt "page5.0"
+msgid "Suddenly, Kojirou stands up."
+msgstr "Birden Kojirou ayağa kalkıyor."
+
+#: 柳洞寺・3日目-16.ks:43
+msgctxt "page5.1"
+msgid "Behind me, I hear somebody going up the stone steps. Out of breath, they make frequent stops along the way."
+msgstr "Arkamda birinin taş merdivenleri çıktığını duyuyorum. Nefes nefese, yolda sık sık mola veriyor."
+
+#: 柳洞寺・3日目-16.ks:46
+msgctxt "page5.2"
+msgid "Wondering who that might be, I hide behind the gate and take a peek."
+msgstr "Kim olduğunu merak ederek kapının arkasına saklanıp bir göz atıyorum."
+
+#: 柳洞寺・3日目-16.ks:47
+msgctxt "page5.3"
+msgid "Huh? Kojirou aside, there was no need for me to hide. I just followed along."
+msgstr "Ha? Kojirou bir yana, saklanmama hiç gerek yoktu. Sırf onun peşinden sürüklendim."
+
+#. ses: RUY0316_YUK_012db  (Yukika)
+#: 柳洞寺・3日目-16.ks:53
+msgctxt "page6.0"
+msgid "“*huff*, *huff*, *huff*...”"
+msgstr "“*hah*, *hah*, *hah*...”"
+
+#: 柳洞寺・3日目-16.ks:54
+msgctxt "page6.1"
+msgid "As she's having a rest just a few steps before the top, I see a familiar face. Saegusa? Is she alone?"
+msgstr "Zirveye birkaç basamak kala dinlenirken tanıdık bir yüz görüyorum. Saegusa mı? Yalnız mı?"
+
+#: 柳洞寺・3日目-16.ks:55
+msgctxt "page6.2"
+msgid "Once recovered, she slowly conquers the last bit."
+msgstr "Toparlandıktan sonra son kısmı ağır ağır fethediyor."
+
+#. ses: RUY0316_KOJ_012dc  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:65
+msgctxt "page7.0"
+msgid "The guard in question, Kojirou, gazes at Saegusa silently."
+msgstr "Söz konusu bekçi Kojirou, sessizce Saegusa'ya bakıyor."
+
+#: 柳洞寺・3日目-16.ks:66
+msgctxt "page7.1"
+msgid "Her epic ascent finally over, she looks at him uneasily, not noticing me yet."
+msgstr "Destansı tırmanışı nihayet bitince, beni henüz fark etmeden, ona tedirgin tedirgin bakıyor."
+
+#: 柳洞寺・3日目-16.ks:67
+msgctxt "page7.2"
+msgid "...But, she sees Kojirou."
+msgstr "...Ama Kojirou'yu görüyor."
+
+#: 柳洞寺・3日目-16.ks:68
+msgctxt "page7.3"
+msgid "And I do recall hearing about this somewhere."
+msgstr "Bunu bir yerde duyduğumu da hatırlıyorum."
+
+#. ses: RUY0316_YUK_012dd  (Yukika)
+#: 柳洞寺・3日目-16.ks:74
+msgctxt "page8.0"
+msgid "“...U-Umm...”"
+msgstr "“...Ş-Şey...”"
+
+#: 柳洞寺・3日目-16.ks:75
+msgctxt "page8.1"
+msgid "She speaks up, a hint of fear in her voice."
+msgstr "Sesinde bir korku kırıntısıyla söze giriyor."
+
+#: 柳洞寺・3日目-16.ks:76
+msgctxt "page8.2"
+msgid "Well, can't blame her. Not when this anachronism of a swordsman stands in front of her, and not a single TV crew or signboard in sight."
+msgstr "Eh, suçlayamam. Karşısında bu çağ dışı kılıç ustası dikilirken ve ortalıkta ne bir televizyon ekibi ne de bir tabela varken."
+
+#. ses: RUY0316_YUK_012de  (Yukika)
+#: 柳洞寺・3日目-16.ks:82
+msgctxt "page9.0"
+msgid "“Excuse me... W-Would you happen to be from the temple?”"
+msgstr "“Afedersiniz... A-Acaba tapınaktan mısınız?”"
+
+#. ses: RUY0316_KOJ_012df  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:85
+msgctxt "page9.1"
+msgid "“[line len=3]That is correct.”"
+msgstr "“[line len=3]Doğrudur.”"
+
+#. ses: RUY0316_YUK_012e0  (Yukika)
+#: 柳洞寺・3日目-16.ks:90
+msgctxt "page10.0"
+msgid "“U-Uh... Um, I'm not sure if it would be impolite of me to ask, but... [waitvoice time=6700][chgfg time=300 storage=由紀香私服01l(中) textoff=0]is there a festival going on?”"
+msgstr "“Ş-Şey... Sormam kabalık olur mu bilmiyorum ama... [waitvoice time=6700][chgfg time=300 storage=由紀香私服01l(中) textoff=0]bir festival mi var?”"
+
+#: 柳洞寺・3日目-16.ks:91
+msgctxt "page10.1"
+msgid "A very Saegusa-like straight pitch."
+msgstr "Tam Saegusa'ya yakışır dosdoğru bir atış."
+
+#: 柳洞寺・3日目-16.ks:92
+msgctxt "page10.2"
+msgid "She must be inquiring about Kojirou's antique-looking clothes."
+msgstr "Kojirou'nun antika görünümlü kıyafetini soruyor olmalı."
+
+#. ses: RUY0316_KOJ_012e1  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:98
+msgctxt "page11.0"
+msgid "“A festival[line len=3]It seems this temple does have a history behind it. [waitvoice time=5200][chgfg time=300 storage=由紀香私服01c(中) textoff=0]I recall Caster talking about it, but sadly, I do not know when.”"
+msgstr "“Festival[line len=3]Görünüşe göre bu tapınağın arkasında bir tarih var. [waitvoice time=5200][chgfg time=300 storage=由紀香私服01c(中) textoff=0]Caster'ın bundan bahsettiğini hatırlıyorum ama ne yazık ki ne zaman olduğunu bilmiyorum.”"
+
+#: 柳洞寺・3日目-16.ks:99
+msgctxt "page11.1"
+msgid "[line len=3]\"What kind of history, I wonder?\" Saegusa ponders, tilting her head to the side."
+msgstr "[line len=3]“Nasıl bir tarih acaba?” diye Saegusa başını yana eğip düşünüyor."
+
+#. ses: RUY0316_YUK_012e2  (Yukika)
+#: 柳洞寺・3日目-16.ks:104
+msgctxt "page12.0"
+msgid "“Ohh."
+msgstr "“Ooo."
+
+#. ses: RUY0316_YUK_012e3  (Yukika)
+#: 柳洞寺・3日目-16.ks:106
+msgctxt "page12.1"
+msgid "Caster-san... Kuzuki-sensei's wife... Right?”"
+msgstr "Caster-san... Kuzuki-sensei'nin eşi... Değil mi?”"
+
+#. ses: RUY0316_KOJ_012e4  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:109
+msgctxt "page12.2"
+msgid "“That's correct. Unfortunately.”"
+msgstr "“Doğrudur. Maalesef.”"
+
+#: 柳洞寺・3日目-16.ks:110
+msgctxt "page12.3"
+msgid "She seems a little offput by his blunt manner of speech."
+msgstr "Onun dobra konuşma tarzı biraz afallatmış gibi."
+
+#: 柳洞寺・3日目-16.ks:111
+msgctxt "page12.4"
+msgid "Perhaps it's about time to interrupt them. Just as I'm about to make an appearance, Saegusa's unexpectedly persistent stance stops me in my tracks. The way things are now, this is not a good time to come out."
+msgstr "Belki araya girmenin zamanı geldi. Tam ortaya çıkacakken Saegusa'nın beklenmedik derecede ısrarcı tavrı beni olduğum yerde durduruyor. Bu haliyle şimdi ortaya çıkmanın sırası değil."
+
+#. ses: RUY0316_YUK_012e5  (Yukika)
+#: 柳洞寺・3日目-16.ks:117
+msgctxt "page13.0"
+msgid "“Caster-san and Kuzuki-sensei are a really good match for each other, I think... Um, could I have your name?”"
+msgstr "“Bence Caster-san'la Kuzuki-sensei birbirlerine çok yakışıyor... Şey, adınızı öğrenebilir miyim?”"
+
+#. ses: RUY0316_KOJ_012e6  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:120
+msgctxt "page13.1"
+msgid "“Tsushida Kojirou.”"
+msgstr "“Tsushida Kojirou.”"
+
+#. ses: RUY0316_YUK_012e7  (Yukika)
+#: 柳洞寺・3日目-16.ks:123
+msgctxt "page13.2"
+msgid "“So, Kojirou-san, don't you think they are a good match?”"
+msgstr "“O zaman Kojirou-san, sizce de çok yakışmıyorlar mı?”"
+
+#: 柳洞寺・3日目-16.ks:124
+msgctxt "page13.3"
+msgid "Tsushida? Stop making up weird names."
+msgstr "Tsushida mı? Uydurma tuhaf isimler takma."
+
+#: 柳洞寺・3日目-16.ks:125
+msgctxt "page13.4"
+msgid "Did he think she might get suspicious if he called himself Sasaki Kojirou while wearing that outfit?"
+msgstr "O kılıkla kendine Sasaki Kojirou derse kız şüphelenir diye mi düşündü acaba?"
+
+#. ses: RUY0316_KOJ_012e8  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:131
+msgctxt "page14.0"
+msgid "“And what's your name?”"
+msgstr "“Peki senin adın ne?”"
+
+#. ses: RUY0316_YUK_012e9  (Yukika)
+#: 柳洞寺・3日目-16.ks:134
+msgctxt "page14.1"
+msgid "“Ah, [waitvoice time=500][chgfg time=300 storage=由紀香私服01b(中) textoff=0]my name is Saegusa Yukika.”"
+msgstr "“Ah, [waitvoice time=500][chgfg time=300 storage=由紀香私服01b(中) textoff=0]benim adım Saegusa Yukika.”"
+
+#. ses: RUY0316_KOJ_012ea  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:137
+msgctxt "page14.2"
+msgid "“Miss Yukika, watching her antics as she chases after her dear husband, with not a hint of recognition from him, used to be one of the few sources of amusement I had.[waitvoice time=9700][chgfg time=300 storage=小次郎01b(中) textoff=0] Recently, not quite as much.”"
+msgstr "“Yukika Hanım, onun sevgili kocasının peşinde koşturmasını, adamınsa bir nebze bile farkına varmamasını seyretmek, elimdeki birkaç eğlence kaynağından biriydi.[waitvoice time=9700][chgfg time=300 storage=小次郎01b(中) textoff=0] Son zamanlarda pek o kadar değil.”"
+
+#: 柳洞寺・3日目-16.ks:138
+msgctxt "page14.3"
+msgid "...You are a wicked man, Kojirou."
+msgstr "...Sen kötü bir adamsın, Kojirou."
+
+#: 柳洞寺・3日目-16.ks:139
+msgctxt "page14.4"
+msgid "However, I can sympathize. Being perpetually assigned to guard duty while Caster strolls freely around town would put anyone in a foul mood."
+msgstr "Ama anlayabiliyorum. Caster şehirde özgürce gezerken sürekli nöbete dikilmek herkesin keyfini kaçırır."
+
+#. ses: RUY0316_YUK_012eb  (Yukika)
+#: 柳洞寺・3日目-16.ks:145
+msgctxt "page15.0"
+msgid "“Is that so...”"
+msgstr "“Öyle mi...”"
+
+#. ses: RUY0316_KOJ_012ec  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:148
+msgctxt "page15.1"
+msgid "“What? That's just my perverted taste. Knowing that she's been blessed by an innocent child like you would probably make her happy.”"
+msgstr "“Ne oldu? O sadece benim çarpık zevkim. Senin gibi masum bir çocuktan hayır duası aldığını bilmek onu herhalde mutlu eder.”"
+
+#: 柳洞寺・3日目-16.ks:149
+msgctxt "page15.2"
+msgid "Muttering thus, he sits down on the stone steps."
+msgstr "Böyle mırıldanarak taş basamaklara oturuyor."
+
+#. ses: RUY0316_YUK_012ed  (Yukika)
+#: 柳洞寺・3日目-16.ks:155
+msgctxt "page16.0"
+msgid "“Innocent, am I...?”"
+msgstr "“Masum muyum ben...?”"
+
+#: 柳洞寺・3日目-16.ks:157
+msgctxt "page16.1"
+msgid "She really is, though she wouldn't notice it herself[line len=3]but despite her nervousness, she still sits down beside him."
+msgstr "Kendisi fark etmese de sahiden öyle[line len=3]ama gergin olmasına rağmen yine de yanına oturuyor."
+
+#. ses: RUY0316_YUK_012ef  (Yukika)
+#: 柳洞寺・3日目-16.ks:166
+msgctxt "page17.0"
+msgid "“Um... Kojirou-san, i-it really isn't just my imagination, is it?”"
+msgstr "“Şey... Kojirou-san, s-sahiden sadece hayalim değil, değil mi?”"
+
+#: 柳洞寺・3日目-16.ks:167
+msgctxt "page17.1"
+msgid "While saying that, Saegusa runs her hand all over Kojirou's costume. While his face may remain stone-still, he is definitely troubled."
+msgstr "Bunu söylerken Saegusa elini Kojirou'nun kostümünün her yerinde gezdiriyor. Yüzü taş gibi kıpırdamasa da kesinlikle huzursuz olmuş."
+
+#. ses: RUY0316_YUK_012f0  (Yukika)
+#: 柳洞寺・3日目-16.ks:173
+msgctxt "page18.0"
+msgid "“Maki-chan and Kane-chan both say that there isn't a samurai at the temple gate. [waitvoice time=6000][chgfg time=200 storage=由紀香私服02b(近) textoff=0][move textoff=0 time=80 path=(386,153,255)(401,147,255)(424,150,255)(438,157,255)(443,152,255) storage=由紀香私服02b(近) accel=1 spline=1]But there really is one after all.”"
+msgstr "“Maki-chan da Kane-chan da tapınak kapısında samuray falan olmadığını söylüyor. [waitvoice time=6000][chgfg time=200 storage=由紀香私服02b(近) textoff=0][move textoff=0 time=80 path=(386,153,255)(401,147,255)(424,150,255)(438,157,255)(443,152,255) storage=由紀香私服02b(近) accel=1 spline=1]Ama sonunda bir tane varmış.”"
+
+#. ses: RUY0316_KOJ_012f1  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:175
+msgctxt "page18.1"
+msgid "“[line len=3]They probably just came at the wrong time.”"
+msgstr "“[line len=3]Muhtemelen yanlış zamanda gelmişlerdir.”"
+
+#: 柳洞寺・3日目-16.ks:177
+msgctxt "page18.2"
+msgid "He mutters in bewilderment, staying beside her."
+msgstr "Kızın yanında kalarak şaşkınlıkla mırıldanıyor."
+
+#: 柳洞寺・3日目-16.ks:178
+msgctxt "page18.3"
+msgid "Befriended by a cute little puppy, even Kojirou finds it hard to be unkind."
+msgstr "Sevimli küçük bir enik tarafından arkadaş edinilince Kojirou bile kaba davranmakta zorlanıyor."
+
+#. ses: RUY0316_YUK_012f2  (Yukika)
+#: 柳洞寺・3日目-16.ks:182
+msgctxt "page19.0"
+msgid "“Really? When did you come to the temple?”"
+msgstr "“Sahi mi? Tapınağa ne zaman geldiniz?”"
+
+#. ses: RUY0316_KOJ_012f3  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:184
+msgctxt "page19.1"
+msgid "“Oh no... Just the temple gate. Watching from above, seeking out imprudent fellows amongst the visiting pilgrims, that is the duty of this gate guard you see.”"
+msgstr "“Yok yok... Sadece tapınak kapısı. Yukarıdan gözetlemek, ziyaretçi hacıların arasında haddini bilmezleri ayıklamak; gördüğün bu kapı bekçisinin görevi budur.”"
+
+#: 柳洞寺・3日目-16.ks:186
+msgctxt "page19.2"
+msgid "He isn't exactly lying, but he isn't quite telling the truth, either."
+msgstr "Tam yalan söylüyor sayılmaz ama tam doğruyu da söylemiyor."
+
+#: 柳洞寺・3日目-16.ks:187
+msgctxt "page19.3"
+msgid "Of course, he'd be reluctant to talk about Servants and so forth in the first place."
+msgstr "Zaten Hizmetkarlardan falan bahsetmeye pek yanaşmaz tabii."
+
+#. ses: RUY0316_YUK_012f4  (Yukika)
+#: 柳洞寺・3日目-16.ks:193
+msgctxt "page20.0"
+msgid "“Ah, so that's why you are dressed like a samurai? [waitvoice time=5100][chgfg time=300 storage=由紀香私服02a(中) textoff=0]And here I thought maybe you were practicing for the fall festival performance.”"
+msgstr "“Ha, demek o yüzden samuray gibi giyinmişsiniz? [waitvoice time=5100][chgfg time=300 storage=由紀香私服02a(中) textoff=0]Oysa sonbahar festivali gösterisi için prova yapıyorsunuz sanmıştım.”"
+
+#. ses: RUY0316_KOJ_012f5  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:197
+msgctxt "page20.1"
+msgid "I see. While Kojirou sits there dumbfounded, Saegusa's face is sparkling with an innocent smile."
+msgstr "Anlıyorum. Kojirou şaşkın şaşkın otururken Saegusa'nın yüzü masum bir gülümsemeyle parlıyor."
+
+#. ses: RUY0316_YUK_012f6  (Yukika)
+#: 柳洞寺・3日目-16.ks:203
+msgctxt "page21.0"
+msgid "“That's great, you really are like a samurai, Kojirou-san. Um... [waitvoice time=6600][chgfg time=300 storage=由紀香私服02c(中) textoff=0]That big sword behind your back, is it real?”"
+msgstr "“Ne güzel, gerçekten samuray gibisiniz Kojirou-san. Şey... [waitvoice time=6600][chgfg time=300 storage=由紀香私服02c(中) textoff=0]Sırtınızdaki o büyük kılıç gerçek mi?”"
+
+#. ses: RUY0316_KOJ_012f7  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:208
+msgctxt "page21.1"
+msgid "“[line len=3]It's a Bicchu-aoe blade, over five feet long.”"
+msgstr "“[line len=3]Bir buçuk metreden uzun bir Bicchu-aoe kılıcıdır.”"
+
+#. ses: RUY0316_YUK_012f8  (Yukika)
+#: 柳洞寺・3日目-16.ks:212
+msgctxt "page21.2"
+msgid "“Eek... Eeeeek...”"
+msgstr "“İyy... İyyyyy...”"
+
+#: 柳洞寺・3日目-16.ks:217
+msgctxt "page22.0"
+msgid "Hearing that it's a real sword, Saegusa leaps back."
+msgstr "Gerçek kılıç olduğunu duyunca Saegusa geriye sıçrıyor."
+
+#: 柳洞寺・3日目-16.ks:218
+msgctxt "page22.1"
+msgid "...No wonder, when you think about it. Seeing a man armed with a real sword right in front of you is a bit of a shock. Even my thickheaded self would be perturbed in that situation."
+msgstr "...Düşününce hiç şaşırtıcı değil. Gözünün önünde gerçek kılıçlı bir adam görmek biraz sarsıcıdır. Bu kalın kafalı halimle ben bile o durumda tedirgin olurdum."
+
+#. ses: RUY0316_KOJ_012f9  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:225
+msgctxt "page23.0"
+msgid "“Haha, don't be scared. I would not dare attack defenseless women and children.”"
+msgstr "“Haha, korkma. Savunmasız kadın ve çocuklara saldırmaya cüret etmem.”"
+
+#. ses: RUY0316_YUK_012fa  (Yukika)
+#: 柳洞寺・3日目-16.ks:228
+msgctxt "page23.1"
+msgid "“But is it really alright with the police?”"
+msgstr "“Ama polis açısından gerçekten sorun olmaz mı?”"
+
+#. ses: RUY0316_KOJ_012fb  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:231
+msgctxt "page23.2"
+msgid "“Temples and shrines have always had the right to protect the people. Do not worry.”"
+msgstr "“Tapınakların ve mabetlerin halkı koruma hakkı ezelden beri vardır. Kaygılanma.”"
+
+#: 柳洞寺・3日目-16.ks:232
+msgctxt "page23.3"
+msgid "What century is that from?"
+msgstr "O hangi yüzyıldan kalma?"
+
+#: 柳洞寺・3日目-16.ks:233
+msgctxt "page23.4"
+msgid "Gathering her resolve once again, Saegusa timidly goes back to sitting by his side."
+msgstr "Saegusa bir kez daha cesaretini toplayıp çekine çekine yanına oturuyor."
+
+#. ses: RUY0316_YUK_012fd  (Yukika)
+#: 柳洞寺・3日目-16.ks:243
+msgctxt "page24.0"
+msgid "The flow of the conversation is interrupted, and silence sets in. Yet there is definitely a friendly air between the two of them."
+msgstr "Sohbetin akışı kesiliyor ve sessizlik çöküyor. Yine de ikisi arasında kesinlikle dostça bir hava var."
+
+#: 柳洞寺・3日目-16.ks:244
+msgctxt "page24.1"
+msgid "As I watch from behind the gate... I suddenly feel rather embarrassed by this act of voyeurism."
+msgstr "Kapının arkasından izlerken... birden bu röntgencilikten epey utanıyorum."
+
+#. ses: RUY0316_YUK_012fe  (Yukika)
+#: 柳洞寺・3日目-16.ks:250
+msgctxt "page25.0"
+msgid "“Kojirou-san... Um...”"
+msgstr "“Kojirou-san... Şey...”"
+
+#. ses: RUY0316_KOJ_012ff  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:253
+msgctxt "page25.1"
+msgid "“What now?”"
+msgstr "“Ne oldu?”"
+
+#. ses: RUY0316_YUK_01300  (Yukika)
+#: 柳洞寺・3日目-16.ks:256
+msgctxt "page25.2"
+msgid "“If it's alright... Uh, umm...”"
+msgstr "“Mümkünse... Iı, şey...”"
+
+#: 柳洞寺・3日目-16.ks:257
+msgctxt "page25.3"
+msgid "Listening to this makes me nervous."
+msgstr "Bunu dinlemek beni geriyor."
+
+#: 柳洞寺・3日目-16.ks:258
+msgctxt "page25.4"
+msgid "I mean, Saegusa is talking to a guy out of her own will!"
+msgstr "Yani, Saegusa kendi isteğiyle bir erkekle konuşuyor!"
+
+#: 柳洞寺・3日目-16.ks:259
+msgctxt "page25.5"
+msgid "Just what is it that attracts her to Kojirou? Is it his slightly greater than average audacity? Had Makidera been here, there'd be more than a little violent uproar, no doubt."
+msgstr "Onu Kojirou'ya çeken ne acaba? Ortalamanın biraz üstündeki arsızlığı mı? Makidera burada olsaydı, hiç şüphesiz azıcıktan fazla şiddetli bir hengame kopardı."
+
+#. ses: RUY0316_YUK_01301  (Yukika)
+#: 柳洞寺・3日目-16.ks:265
+msgctxt "page26.0"
+msgid "“Next time, I thought maybe you could meet with Maki-chan and Kane-chan...”"
+msgstr "“Bir dahaki sefere belki Maki-chan ve Kane-chan'la tanışabilirsiniz diye düşünmüştüm...”"
+
+#. ses: RUY0316_KOJ_01302  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:268
+msgctxt "page26.1"
+msgid "“Are those your friends? Yeah, Kane[line len=3]I recall seeing someone by that name.”"
+msgstr "“Onlar arkadaşların mı? Ha, Kane[line len=3]o isimde birini gördüğümü hatırlıyorum.”"
+
+#: 柳洞寺・3日目-16.ks:269
+msgctxt "page26.2"
+msgid "Kojirou's nodding, but his face remains stern."
+msgstr "Kojirou başını sallıyor ama yüzü sert kalıyor."
+
+#. ses: RUY0316_YUK_01303  (Yukika)
+#: 柳洞寺・3日目-16.ks:275
+msgctxt "page27.0"
+msgid "“Really? So it turns out you already know Kane-chan?”"
+msgstr "“Sahi mi? Demek Kane-chan'ı zaten tanıyorsunuz?”"
+
+#. ses: RUY0316_KOJ_01304  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:278
+msgctxt "page27.1"
+msgid "“She would not have seen me, however. I was up above at that time."
+msgstr "“Ama o beni görmemiştir. O sırada yukarıdaydım."
+
+#. ses: RUY0316_KOJ_01305  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:281
+msgctxt "page27.2"
+msgid "But what's with all that? What has a hermit like me done to deserve this attention?”"
+msgstr "Peki bütün bunlar niye? Benim gibi bir münzevi, bu ilgiyi hak edecek ne yapmış?”"
+
+#: 柳洞寺・3日目-16.ks:285
+msgctxt "page28.0"
+msgid "He lets out a light sigh."
+msgstr "Hafifçe iç çekiyor."
+
+#: 柳洞寺・3日目-16.ks:286
+msgctxt "page28.1"
+msgid "His dramatic attitude looks nothing more than an attempt to relieve some boredom at the expense of Saegusa's naiveté."
+msgstr "Dramatik tavrı, Saegusa'nın saflığından yararlanıp biraz can sıkıntısını giderme çabasından başka bir şeye benzemiyor."
+
+#. ses: RUY0316_YUK_01306  (Yukika)
+#: 柳洞寺・3日目-16.ks:292
+msgctxt "page29.0"
+msgid "“Ah.... I-I'm sorry. That wasn't my intention... I see.”"
+msgstr "“Ah.... Ö-Özür dilerim. Niyetim o değildi... Anlıyorum.”"
+
+#: 柳洞寺・3日目-16.ks:293
+msgctxt "page29.1"
+msgid "She seems dejected."
+msgstr "Keyfi kaçmış gibi."
+
+#: 柳洞寺・3日目-16.ks:294
+msgctxt "page29.2"
+msgid "It would take someone like Makidera or Tohsaka to extract a promise as overbearing as that."
+msgstr "Böylesine dayatmacı bir sözü koparabilmek için Makidera ya da Tohsaka gibi biri lazım."
+
+#. ses: RUY0316_YUK_01307  (Yukika)
+#: 柳洞寺・3日目-16.ks:300
+msgctxt "page30.0"
+msgid "“Ummm!”"
+msgstr "“Şeyyy!”"
+
+#. ses: RUY0316_KOJ_01308  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:303
+msgctxt "page30.1"
+msgid "“Miss Yukika?”"
+msgstr "“Yukika Hanım?”"
+
+#. ses: RUY0316_YUK_01309  (Yukika)
+#: 柳洞寺・3日目-16.ks:306
+msgctxt "page30.2"
+msgid "“In that case, how about my younger brothers... Would you meet them?”"
+msgstr "“O zaman, küçük kardeşlerim... Onlarla tanışır mısınız?”"
+
+#. ses: RUY0316_KOJ_0130a  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:314
+msgctxt "page31.0"
+msgid "“Why them?”"
+msgstr "“Niye onlarla?”"
+
+#. ses: RUY0316_YUK_0130b  (Yukika)
+#: 柳洞寺・3日目-16.ks:317
+msgctxt "page31.1"
+msgid "“If they find out that there is a real samurai here, I'm sure they'll be astonished. [waitvoice time=7900][chgfg time=300 storage=由紀香私服01j(中) textoff=0]And so, if you'd promise, um...”"
+msgstr "“Burada gerçek bir samuray olduğunu öğrenirlerse eminim çok şaşıracaklar. [waitvoice time=7900][chgfg time=300 storage=由紀香私服01j(中) textoff=0]O yüzden, söz verirseniz, şey...”"
+
+#: 柳洞寺・3日目-16.ks:318
+msgctxt "page31.2"
+msgid "Having said that much, she stays silent."
+msgstr "Bu kadarını söyledikten sonra susuyor."
+
+#: 柳洞寺・3日目-16.ks:319
+msgctxt "page31.3"
+msgid "Not that it makes it any less forceful."
+msgstr "Gerçi bu, ısrarının gücünü azaltmıyor."
+
+#: 柳洞寺・3日目-16.ks:320
+msgctxt "page31.4"
+msgid "[line len=3]Hearing \"promise,\" the word causing her anxiety, a faint smile appears on Kojirou's face. There is no way Saegusa would know the weight of the promise that binds his body here."
+msgstr "[line len=3]Onu kaygılandıran o “söz” kelimesini duyunca Kojirou'nun yüzünde hafif bir gülümseme beliriyor. Saegusa'nın, onun bedenini buraya bağlayan sözün ağırlığını bilmesine imkan yok."
+
+#. ses: RUY0316_KOJ_0130c  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:326
+msgctxt "page32.0"
+msgid "“So you have little brothers, Yukika-dono?”"
+msgstr "“Demek küçük kardeşlerin var, Yukika-dono?”"
+
+#. ses: RUY0316_YUK_0130d  (Yukika)
+#: 柳洞寺・3日目-16.ks:331
+msgctxt "page32.1"
+msgid "“Yes, I am the eldest sibling.”"
+msgstr "“Evet, kardeşlerin en büyüğü benim.”"
+
+#. ses: RUY0316_KOJ_0130e  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:334
+msgctxt "page32.2"
+msgid "“I see... They ought to be kind and loving brothers, just like their big sister.”"
+msgstr "“Anlıyorum... Ablaları gibi nazik ve sevecen kardeşler olmalılar.”"
+
+#: 柳洞寺・3日目-16.ks:335
+msgctxt "page32.3"
+msgid "The praise causes Saegusa's cheeks to light up bright red in an instant."
+msgstr "Bu övgü Saegusa'nın yanaklarını bir anda kıpkırmızı yapıyor."
+
+#: 柳洞寺・3日目-16.ks:336
+msgctxt "page32.4"
+msgid "She's flustered once again."
+msgstr "Yine telaşlanıyor."
+
+#. ses: RUY0316_YUK_0130f  (Yukika)
+#: 柳洞寺・3日目-16.ks:343
+msgctxt "page33.0"
+msgid "“T-That's not it at all! [waitvoice time=1900][wm canskip=0][movefg textoff=0 opacity=0 left=404 top=220 time=300 accel=0 storage=由紀香私服01n(近)][movefg textoff=0 opacity=255 left=411 top=240 time=300 accel=0 storage=由紀香私服02h(近)]They're troublemakers that never listen to what they're told, they're gluttons, all they ever do is embarrass me, [waitvoice time=8100][wm canskip=0][wm canskip=0][movefg textoff=0 opacity=255 left=418 top=200 time=300 accel=0 storage=由紀香私服01d(近)][movefg textoff=0 opacity=0 left=459 top=199 time=300 accel=0 storage=由紀香私服02h(近)]and had I brought them along, I'm sure they would say something bad to you, too, Kojirou-san!”"
+msgstr "“H-Hiç de öyle değil! [waitvoice time=1900][wm canskip=0][movefg textoff=0 opacity=0 left=404 top=220 time=300 accel=0 storage=由紀香私服01n(近)][movefg textoff=0 opacity=255 left=411 top=240 time=300 accel=0 storage=由紀香私服02h(近)]Söylenenleri hiç dinlemeyen yaramazlar, obur yaratıklar, tek yaptıkları beni utandırmak, [waitvoice time=8100][wm canskip=0][wm canskip=0][movefg textoff=0 opacity=255 left=418 top=200 time=300 accel=0 storage=由紀香私服01d(近)][movefg textoff=0 opacity=0 left=459 top=199 time=300 accel=0 storage=由紀香私服02h(近)]onları yanımda getirseydim, eminim size de kötü bir şeyler söylerlerdi, Kojirou-san!”"
+
+#. ses: RUY0316_KOJ_01310  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:345
+msgctxt "page33.1"
+msgid "“There's no need to be anxious, Miss Yukika. I believe there's nothing wrong with recollecting the days long gone, once in a while[line len=3]right?”"
+msgstr "“Telaşlanmana gerek yok, Yukika Hanım. Arada bir çoktan geçmiş günleri anmanın hiçbir sakıncası olmadığına inanırım[line len=3]değil mi?”"
+
+#: 柳洞寺・3日目-16.ks:350
+msgctxt "page34.0"
+msgid "Nodding like that, Kojirou is getting dramatic again."
+msgstr "Böyle başını sallarken Kojirou yine dramatikleşiyor."
+
+#: 柳洞寺・3日目-16.ks:351
+msgctxt "page34.1"
+msgid "Twisted as he is, he can still weave in a glamorous quote[line len=3]or did he actually mean it? If that's the case, I have greatly underestimated Saegusa's skill."
+msgstr "Ne kadar çarpık olursa olsun, yine de şatafatlı bir söz araya sıkıştırabiliyor[line len=3]yoksa sahiden mi öyle demek istedi? Öyleyse Saegusa'nın marifetini fena halde hafife almışım."
+
+#. ses: RUY0316_YUK_01311  (Yukika)
+#: 柳洞寺・3日目-16.ks:357
+msgctxt "page35.0"
+msgid "“Really!?”"
+msgstr "“Sahi mi!?”"
+
+#. ses: RUY0316_KOJ_01312  (Assassin (Kojirou))
+#: 柳洞寺・3日目-16.ks:360
+msgctxt "page35.1"
+msgid "“Let us meet again, whenever you see fit. That said, nighttime visits are dangerous. Daytime, as the chance comes.”"
+msgstr "“Uygun gördüğün zaman yine görüşelim. Bununla birlikte, gece ziyaretleri tehlikelidir. Fırsat buldukça gündüz gel.”"
+
+#. ses: RUY0316_YUK_01313  (Yukika)
+#: 柳洞寺・3日目-16.ks:363
+msgctxt "page35.2"
+msgid "“W-Well then, I will come visit again, this time with my brothers, [waitvoice time=6000][chgfg time=300 storage=由紀香私服02b(中) textoff=0]sorry for imposing.”"
+msgstr "“P-Peki o zaman, yine geleceğim, bu sefer kardeşlerimle, [waitvoice time=6000][chgfg time=300 storage=由紀香私服02b(中) textoff=0]rahatsız ettiğim için kusura bakmayın.”"
+
+#: 柳洞寺・3日目-16.ks:364
+msgctxt "page35.3"
+msgid "She bows deeply."
+msgstr "Derin bir reverans yapıyor."
+
+#: 柳洞寺・3日目-16.ks:365
+msgctxt "page35.4"
+msgid "In the end, despite wanting to leave... Well, I guess it's alright. So I really did end up just watching them. Kojirou knew it, but it's rather rude for me to be peeking on Saegusa."
+msgstr "Sonunda, gitmek istememe rağmen... Neyse, sorun değil galiba. Demek gerçekten sadece onları izlemekle kalmışım. Kojirou biliyordu ama Saegusa'yı dikizlemem epey kabaca."
+
+#: 柳洞寺・3日目-16.ks:370
+msgctxt "page36.0"
+msgid "As quietly as possible, I take my leave."
+msgstr "Olabildiğince sessizce ayrılıyorum."
+
+#. ses: RUY0316_SHI_01314  (Shirou)
+#: 柳洞寺・3日目-16.ks:372
+msgctxt "page36.1"
+msgid "“Well then... How about I go have a look around the main grounds...”"
+msgstr "“Eh o zaman... Ana avluya bir göz atsam nasıl olur...”"
+

@@ -1,0 +1,656 @@
+# Fate/hollow ataraxia - 花札-normal臓硯6.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal臓硯6.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 花札-normal臓硯6.ks:11
+msgctxt "page0.0"
+msgid "「Hmph. I'd planned for a quick side show, yet it became one long trip indeed.」"
+msgstr "「Hmph. Kısa bir ara gösteri planlamıştım, ama sahiden upuzun bir yolculuğa döndü.」"
+
+#: 花札-normal臓硯6.ks:14
+msgctxt "page0.1"
+msgid "「So where's the hot spring?"
+msgstr "「E, kaplıca nerede?"
+
+#: 花札-normal臓硯6.ks:16
+msgctxt "page0.2"
+msgid "I cannot see anything of the kind.」"
+msgstr "Öyle bir şey göremiyorum.」"
+
+#: 花札-normal臓硯6.ks:21
+msgctxt "page0.3"
+msgid "「Oh no[line len=3]I have indeed prepared everything, waiting for this day to come, grandfather.」"
+msgstr "「Ah, hayır[line len=3]bugünün gelmesini bekleyerek her şeyi gerçekten hazırladım, büyükbaba.」"
+
+#: 花札-normal臓硯6.ks:23
+msgctxt "page0.4"
+msgid "「...(That outfit and in this place............................................... [wait canskip=0 time=200][hffacechg chara=真アサ face=哀 layer=1 time=300]I want to go back.)」"
+msgstr "「...(Bu kıyafet ve bu yer............................................... [wait canskip=0 time=200][hffacechg chara=真アサ face=哀 layer=1 time=300]Geri dönmek istiyorum.)」"
+
+#: 花札-normal臓硯6.ks:25
+msgctxt "page0.5"
+msgid "「Hm, well done with the greeting."
+msgstr "「Hm, güzel karşılama."
+
+#: 花札-normal臓硯6.ks:27
+msgctxt "page0.6"
+msgid "I had a tad much fun for my age today. I'm getting tired. Dawdle not, Sakura, and lead the way.」"
+msgstr "Bugün yaşıma göre biraz fazla eğlendim. Yoruluyorum. Oyalanma, Sakura, yol göster.」"
+
+#: 花札-normal臓硯6.ks:29
+msgctxt "page0.7"
+msgid "「Right. This way, please."
+msgstr "「Peki. Bu taraftan lütfen."
+
+#: 花札-normal臓硯6.ks:30
+msgctxt "page0.8"
+msgid "And it is just the right temperature, too.」"
+msgstr "Üstelik tam kıvamında sıcak.」"
+
+#: 花札-normal臓硯6.ks:38
+msgctxt "page0.9"
+msgid "「How is it?"
+msgstr "「Nasıl?"
+
+#: 花札-normal臓硯6.ks:39
+msgctxt "page0.10"
+msgid "Not only is it a well-boiled chili-paste hot spring...」"
+msgstr "Sadece iyice kaynatılmış acı biber salçalı bir kaplıca değil...」"
+
+#: 花札-normal臓硯6.ks:41
+msgctxt "page0.11"
+msgid "「After the bath, there is a pin-cushion back moxibustion treatment..."
+msgstr "「Banyodan sonra iğne yastığı sırt moksa tedavisi var..."
+
+#: 花札-normal臓硯6.ks:42
+msgctxt "page0.12"
+msgid "And finally, a perfect chiropractic massage to knead all your limbs like a lump of buckwheat flour.」"
+msgstr "Son olarak da bütün uzuvlarınızı karabuğday hamuru gibi yoğuracak kusursuz bir kayropraktik masaj.」"
+
+#: 花札-normal臓硯6.ks:44
+msgctxt "page0.13"
+msgid "「Ohoho."
+msgstr "「Ohoho."
+
+#: 花札-normal臓硯6.ks:45
+msgctxt "page0.14"
+msgid "Hm, hm."
+msgstr "Hm, hm."
+
+#: 花札-normal臓硯6.ks:46
+msgctxt "page0.15"
+msgid "Very elaborate of you.」"
+msgstr "Pek zahmet etmişsin.」"
+
+#: 花札-normal臓硯6.ks:48
+msgctxt "page0.16"
+msgid "「Right. Featuring, respectively, hell's cauldron, mountain of needles, and hell of repetition."
+msgstr "「Evet. Sırasıyla cehennem kazanı, iğne dağı ve tekrar cehennemi sunuluyor."
+
+#: 花札-normal臓硯6.ks:50
+msgctxt "page0.17"
+msgid "A work of craftsmanship, if I may say so myself[heart]」"
+msgstr "Kendi kendime söylemek gibi olmasın, tam bir ustalık eseri[heart]」"
+
+#: 花札-normal臓硯6.ks:52
+msgctxt "page0.18"
+msgid "「Excuse me. What is the \"hell of repetition\"?」"
+msgstr "「Affedersiniz. “Tekrar cehennemi” nedir?」"
+
+#: 花札-normal臓硯6.ks:54
+msgctxt "page0.19"
+msgid "「One of the Eight Greater Hells, it is a paradise where one is revived at the slightest breeze. They say that no matter what injuries you sustain, they will be healed the very next instant.」"
+msgstr "「Sekiz Büyük Cehennem'den biri, en ufak bir esintide dirildiğin bir cennet. Ne yara alırsan al, hemen ertesi anda iyileşirmişsin.」"
+
+#: 花札-normal臓硯6.ks:57
+msgctxt "page0.20"
+msgid "「...Oh. In other words, you are being killed endlessly."
+msgstr "「...Ha. Yani durmadan öldürülüyorsun."
+
+#: 花札-normal臓硯6.ks:58
+msgctxt "page0.21"
+msgid "Sir magus. This is bad, in a Hassan way.」"
+msgstr "Büyücü efendi. Bu iş kötü, Hassanca kötü.」"
+
+#: 花札-normal臓硯6.ks:61
+msgctxt "page0.22"
+msgid "「Oh no, most splendid, this tour of hell!"
+msgstr "「Yo, ne muhteşem, bu cehennem turu!"
+
+#: 花札-normal臓硯6.ks:63
+msgctxt "page0.23"
+msgid "This is one witty scheme Sakura's come up with, despite herself!"
+msgstr "Sakura, kendisine rağmen, pek nükteli bir düzen kurmuş!"
+
+#: 花札-normal臓硯6.ks:64
+msgctxt "page0.24"
+msgid "Enjoy it without delay, Assassin!」"
+msgstr "Vakit kaybetmeden tadını çıkar, Assassin!」"
+
+#: 花札-normal臓硯6.ks:66
+msgctxt "page0.25"
+msgid "「...(Um... Does he mean, \"kill yourself\"?)」"
+msgstr "「...(Iı... Yani “kendini öldür” mü diyor?)」"
+
+#: 花札-normal臓硯6.ks:68
+msgctxt "page0.26"
+msgid "「Well then. I take it this bubbly stuff in this crater is your imaginary scenery.」"
+msgstr "「Pekala. Anladığım kadarıyla şu kraterdeki fokurdayan şey senin hayali manzaran.」"
+
+#: 花札-normal臓硯6.ks:70
+msgctxt "page0.27"
+msgid "「The hot spring we came for, oh where could it be?"
+msgstr "「Uğruna geldiğimiz kaplıca, ah, nerede olabilir ki?"
+
+#: 花札-normal臓硯6.ks:72
+msgctxt "page0.28"
+msgid "I'd like one with peach water, if I could.」"
+msgstr "Mümkünse şeftali sulu olanı isterdim.」"
+
+#: 花札-normal臓硯6.ks:74
+msgctxt "page0.29"
+msgid "「He, hehe, ehehehehe...!」"
+msgstr "「He, hehe, ehehehehe...!」"
+
+#: 花札-normal臓硯6.ks:76
+msgctxt "page0.30"
+msgid "「That is it for playing dumb, grandfather."
+msgstr "「Saf ayağına yatmak buraya kadar, büyükbaba."
+
+#: 花札-normal臓硯6.ks:77
+msgctxt "page0.31"
+msgid "You understand it now, don't you? The trap that was in my letter.」"
+msgstr "Artık anladın, değil mi? Mektubumdaki tuzağı.」"
+
+#: 花札-normal臓硯6.ks:79
+msgctxt "page0.32"
+msgid "「Now that you've made it all the way here, I am not about to let you go."
+msgstr "「Ta buraya kadar geldiğine göre seni bırakmaya niyetim yok."
+
+#: 花札-normal臓硯6.ks:80
+msgctxt "page0.33"
+msgid "The two of you, tired after many battles, are no match for me. No one will come to your rescue here, either.」"
+msgstr "İkiniz de onca savaştan yorgunsunuz, bana denk olamazsınız. Burada kimse yardımınıza da gelmeyecek.」"
+
+#: 花札-normal臓硯6.ks:82
+msgctxt "page0.34"
+msgid "「...Again with the roundabout way."
+msgstr "「...Yine dolambaçlı yol."
+
+#: 花札-normal臓硯6.ks:83
+msgctxt "page0.35"
+msgid "Had it not been 9:1 odds from the start?」"
+msgstr "En başından beri 9'a 1 değil miydi zaten?」"
+
+#: 花札-normal臓硯6.ks:85
+msgctxt "page0.36"
+msgid "「Indeed. \"I could crush them any time, but just beating them up won't make me feel any better,\" is what she said.」"
+msgstr "「Gerçekten de. “Onları istediğim zaman ezebilirim, ama sadece dövmek içimi rahatlatmaz,” demiş.」"
+
+#: 花札-normal臓硯6.ks:88
+msgctxt "page0.37"
+msgid "「What you say!?"
+msgstr "「Ne diyorsun sen!?"
+
+#: 花札-normal臓硯6.ks:90
+msgctxt "page0.38"
+msgid "Then, are you telling me to take a bath in there!?」"
+msgstr "Yani o şeyde banyo yapmamı mı söylüyorsun!?」"
+
+#: 花札-normal臓硯6.ks:92
+msgctxt "page0.39"
+msgid "「Y-Yes, that's right."
+msgstr "「E-Evet, aynen öyle."
+
+#: 花札-normal臓硯6.ks:93
+msgctxt "page0.40"
+msgid "And should grandfather choose to resist, this forced-bathing rack will come in.」"
+msgstr "Büyükbaba direnmeyi seçerse de bu zorla banyo sehpası devreye girecek.」"
+
+#: 花札-normal臓硯6.ks:99
+msgctxt "page0.41"
+msgid "「...This one is a favorite of Sakura's."
+msgstr "「...Bu Sakura'nın gözdelerinden."
+
+#: 花札-normal臓硯6.ks:100
+msgctxt "page0.42"
+msgid "Just the other day with Shinji, it was like pushing him onto a griddle as he struggled.」"
+msgstr "Daha geçen gün Shinji'ye uyguladık, debelenirken onu kızgın saca itmek gibiydi.」"
+
+#: 花札-normal臓硯6.ks:102
+msgctxt "page0.43"
+msgid "「Hmph. Well, that may be all right."
+msgstr "「Hmph. Eh, olabilir."
+
+#: 花札-normal臓硯6.ks:103
+msgctxt "page0.44"
+msgid "I do like it hot."
+msgstr "Sıcağı severim."
+
+#: 花札-normal臓硯6.ks:104
+msgctxt "page0.45"
+msgid "Alas[line len=3]」"
+msgstr "Ne yazık ki[line len=3]」"
+
+#: 花札-normal臓硯6.ks:106
+msgctxt "page0.46"
+msgid "「All this planning, yet it is too dull with only Sakura."
+msgstr "「Bunca plan, ama sadece Sakura'yla fazla sıkıcı."
+
+#: 花札-normal臓硯6.ks:107
+msgctxt "page0.47"
+msgid "Aye, I am picky with my bath attendants.」"
+msgstr "Evet, banyo hizmetlilerim konusunda seçiciyim.」"
+
+#: 花札-normal臓硯6.ks:109
+msgctxt "page0.48"
+msgid "「Yes."
+msgstr "「Evet."
+
+#: 花札-normal臓硯6.ks:111
+msgctxt "page0.49"
+msgid "[large][fadebgm time=200 volume=0][sestop time=200 nowait=1]Switch out[rf], Sakura.」"
+msgstr "[large][fadebgm time=200 volume=0][sestop time=200 nowait=1]Değiştir[rf], Sakura.」"
+
+#: 花札-normal臓硯6.ks:114
+msgctxt "page0.50"
+msgid "「Foolish girl. Bring me at least a third-place popularity contest finalist.」"
+msgstr "「Aptal kız. Bana en azından popülerlik yarışmasında üçüncü olmuş bir finalist getir.」"
+
+#: 花札-normal臓硯6.ks:119
+msgctxt "page0.51"
+msgid "「E-Exactly what Nii-san said...!"
+msgstr "「T-Tam Nii-san'ın dediği şey...!"
+
+#: 花札-normal臓硯6.ks:122
+msgctxt "page0.52"
+msgid "T-That's it, grandfather, you are most definitely going on a tour of the Big-Eight Trauma Hot Springs...!」"
+msgstr "Y-Yeter büyükbaba, kesinlikle Büyük Sekiz Travma Kaplıcaları turuna çıkıyorsun...!」"
+
+#: 花札-normal臓硯6.ks:124
+msgctxt "page0.53"
+msgid "「...Sir, was that not over the top? An unpopular sub-heroine though your granddaughter may be, she still did well, didn't she?」"
+msgstr "「...Efendim, bu biraz fazla olmadı mı? Torununuz sevilmeyen bir yan kahraman kadın olabilir, ama yine de iyi iş çıkardı, değil mi?」"
+
+#: 花札-normal臓硯6.ks:128
+msgctxt "page0.54"
+msgid "「Wahhhn, that bony character over there is also guiltyyyy!"
+msgstr "「Vaaaay, oradaki o kemikli karakter de suçluuu!"
+
+#: 花札-normal臓硯6.ks:131
+msgctxt "page0.55"
+msgid "Rider, let's go...!」"
+msgstr "Rider, hadi...!」"
+
+#: 花札-normal臓硯6.ks:134
+msgctxt "page0.56"
+msgid "「Mmmm... My granddaughter though she may be, her personality is a troublesome one...」"
+msgstr "「Mmmm... Torunum olsa da huyu başa bela...」"
+
+#: 花札-normal臓硯6.ks:147
+msgctxt "page0.57"
+msgid "「...Now, Sakura."
+msgstr "「...Şimdi, Sakura."
+
+#: 花札-normal臓硯6.ks:148
+msgctxt "page0.58"
+msgid "Let us have a trifling little chat before this round. Listen well.」"
+msgstr "Bu turdan önce ufacık bir sohbet edelim. İyi dinle.」"
+
+#: 花札-normal臓硯6.ks:150
+msgctxt "page0.59"
+msgid "「What is it? Even if you apologize now...」"
+msgstr "「Ne var? Şimdi özür dilesen bile...」"
+
+#: 花札-normal臓硯6.ks:152
+msgctxt "page0.60"
+msgid "「Oh no. You kept a regular diary, did you not? I sent it to that Emiya brat's house.」"
+msgstr "「Yok yok. Düzenli bir günlük tutuyordun, değil mi? Onu o Emiya veledinin evine gönderdim.」"
+
+#: 花札-normal臓硯6.ks:156
+msgctxt "page0.61"
+msgid "「Wha...!?"
+msgstr "「N...!?"
+
+#: 花札-normal臓硯6.ks:161
+msgctxt "page0.62"
+msgid "W-W-W-Why would you do that, grandfatheeeeeeeer!!!!?」"
+msgstr "N-N-N-Neden öyle bir şey yaptın, büyükbabaaaaaaaa!!!!?」"
+
+#: 花札-normal臓硯6.ks:164
+msgctxt "page0.63"
+msgid "「Why, because you bottle up all your worries within yourself."
+msgstr "「Neden mi, çünkü bütün dertlerini içine atıyorsun."
+
+#: 花札-normal臓硯6.ks:165
+msgctxt "page0.64"
+msgid "You're unable to say what you want to say, and so I merely helped you out, in my own way.」"
+msgstr "Söylemek istediğini söyleyemiyorsun, ben de kendi usulümce sana yardım ettim sadece.」"
+
+#: 花札-normal臓硯6.ks:167
+msgctxt "page0.65"
+msgid "「A totally unnecessary consideration...!」"
+msgstr "「Tamamen gereksiz bir düşünceli davranış...!」"
+
+#: 花札-normal臓硯6.ks:170
+msgctxt "page0.66"
+msgid "「B-But I won't be deceived by a lie like that!"
+msgstr "「A-Ama böyle bir yalana kanmayacağım!"
+
+#: 花札-normal臓硯6.ks:172
+msgctxt "page0.67"
+msgid "I make sure to check the safe every morning!」"
+msgstr "Her sabah kasayı kontrol etmeye özen gösteriyorum!」"
+
+#: 花札-normal臓硯6.ks:174
+msgctxt "page0.68"
+msgid "「Aye. I'd assumed pillaging the safe behind your back was an impossible task.」"
+msgstr "「Evet. Arkandan kasayı yağmalamanın imkansız bir iş olduğunu varsaymıştım.」"
+
+#: 花札-normal臓硯6.ks:176
+msgctxt "page0.69"
+msgid "「And then Assassin comes and says he can duplicate it for me within a day."
+msgstr "「Sonra Assassin gelip bir gün içinde kasanın aynısını benim için yapabileceğini söylüyor."
+
+#: 花札-normal臓硯6.ks:177
+msgctxt "page0.70"
+msgid "We forged a fake, then swapped it with the real one.」"
+msgstr "Sahtesini yaptık, sonra gerçeğiyle değiştirdik.」"
+
+#: 花札-normal臓硯6.ks:179
+msgctxt "page0.71"
+msgid "「Yes. Remodeling being my field of expertise, that is.」"
+msgstr "「Evet. Yani tadilat benim uzmanlık alanım.」"
+
+#: 花札-normal臓硯6.ks:183
+msgctxt "page0.72"
+msgid "「G-GIOVANNIiiiII...!」"
+msgstr "「G-GIOVANNIiiiII...!」"
+
+#: 花札-normal臓硯6.ks:187
+msgctxt "page0.73"
+msgid "「Kuh... Together you can stand with Sakura, together you can surpass Sakura... Is that what you are saying...!?」"
+msgstr "「Kıh... Birlikte Sakura'nın yanında durabilirsiniz, birlikte Sakura'yı aşabilirsiniz... Demek istediğin bu mu...!?」"
+
+#: 花札-normal臓硯6.ks:189
+msgctxt "page0.74"
+msgid "「Sakura. We have no time to waste on this foolish old man. Let us hurry. We may be able to intercept the postman yet.」"
+msgstr "「Sakura. Bu aptal ihtiyara ayıracak vaktimiz yok. Acele edelim. Belki postacıyı yetişip yakalayabiliriz.」"
+
+#: 花札-normal臓硯6.ks:192
+msgctxt "page0.75"
+msgid "「Y-You're right...!"
+msgstr "「H-Haklısın...!"
+
+#: 花札-normal臓硯6.ks:193
+msgctxt "page0.76"
+msgid "There is some of your writing in there too, Rider! We must get it back, by any means!」"
+msgstr "Orada senin yazdığın şeyler de var, Rider! Ne pahasına olursa olsun onu geri almalıyız!」"
+
+#: 花札-normal臓硯6.ks:196
+msgctxt "page0.77"
+msgid "「Grandfather, I shall postpone our match!」"
+msgstr "「Büyükbaba, maçımızı erteliyorum!」"
+
+#: 花札-normal臓硯6.ks:199
+msgctxt "page0.78"
+msgid "「Oh, and also..."
+msgstr "「Ha, bir de..."
+
+#: 花札-normal臓硯6.ks:200
+msgctxt "page0.79"
+msgid "Um, kindly forget what happened today, please[heart]」"
+msgstr "Iı, bugün olanları unutuver lütfen[heart]」"
+
+#: 花札-normal臓硯6.ks:214
+msgctxt "page1.0"
+msgid "「Sir magus, you have won without a fight."
+msgstr "「Büyücü efendi, dövüşmeden kazandınız."
+
+#: 花札-normal臓硯6.ks:215
+msgctxt "page1.1"
+msgid "Well done, if I may say so myself.」"
+msgstr "Aferin, kendi kendime söylemek gibi olmasın.」"
+
+#: 花札-normal臓硯6.ks:217
+msgctxt "page1.2"
+msgid "「I have not lived many years together with THAT just for show. That much is nothing but a breeze.」"
+msgstr "「O ŞEYLE onca yıl boşuna yaşamadım. Bu kadarı hafif bir esintiden ibaret.」"
+
+#: 花札-normal臓硯6.ks:219
+msgctxt "page1.3"
+msgid "「Moreover, Assassin. They say keeping focus on the opening act is rude to the main performer."
+msgstr "「Üstelik, Assassin. Açılış numarasına odaklanmak asıl sanatçıya saygısızlıktır derler."
+
+#: 花札-normal臓硯6.ks:222
+msgctxt "page1.4"
+msgid "Wouldn't you agree, Tohsaka lass?」"
+msgstr "Sen de katılmaz mısın, Tohsaka kızı?」"
+
+#: 花札-normal臓硯6.ks:224
+msgctxt "page1.5"
+msgid "「As expected of Makiri's specter."
+msgstr "「Makiri'nin hortlağından da bu beklenirdi."
+
+#: 花札-normal臓硯6.ks:225
+msgctxt "page1.6"
+msgid "You've noticed us from the very beginning, haven't you?」"
+msgstr "Bizi ta en baştan fark etmişsin, değil mi?」"
+
+#: 花札-normal臓硯6.ks:228
+msgctxt "page1.7"
+msgid "「Indeed I have. I sensed it at the Edelfelt mansion."
+msgstr "「Gerçekten de öyle. Edelfelt malikanesinde sezdim."
+
+#: 花札-normal臓硯6.ks:229
+msgctxt "page1.8"
+msgid "Surely, this show been devised by the two feuding sisters...」"
+msgstr "Muhakkak bu gösteri, kavgalı iki kız kardeş tarafından tertiplenmiştir...」"
+
+#: 花札-normal臓硯6.ks:231
+msgctxt "page1.9"
+msgid "「She would no doubt attack in the midst of my battle with Sakura, then profit from our predicament!」"
+msgstr "「Sakura'yla savaşımın tam ortasında saldıracağına, sonra da içinde bulunduğumuz durumdan kazanç sağlayacağına şüphe yoktu!」"
+
+#: 花札-normal臓硯6.ks:234
+msgctxt "page1.10"
+msgid "「Oh, I see. So you played along with Sakura while knowing it all this time."
+msgstr "「Ha, anladım. Demek bunca zaman bunu bile bile Sakura'ya uydun."
+
+#: 花札-normal臓硯6.ks:235
+msgctxt "page1.11"
+msgid "Devious as ever, aren't we, old man?」"
+msgstr "Her zamanki gibi sinsisin, değil mi ihtiyar?」"
+
+#: 花札-normal臓硯6.ks:237
+msgctxt "page1.12"
+msgid "「...Well, I could say the same for you being aware of your younger sister's evil trick and doing nothing to stop it...」"
+msgstr "「...Eh, kız kardeşinin kötü numarasından haberdar olup onu durdurmak için hiçbir şey yapmayan sen için de aynısını söyleyebilirim...」"
+
+#: 花札-normal臓硯6.ks:239
+msgctxt "page1.13"
+msgid "「...(Ah. These two have matching outfits)...」"
+msgstr "「...(Ah. Bu ikisi aynı kıyafetleri giymiş)...」"
+
+#: 花札-normal臓硯6.ks:241
+msgctxt "page1.14"
+msgid "「Weren't you the one to announce the sudden appearance of a hot spring in the first place?」"
+msgstr "「Durup dururken bir kaplıcanın ortaya çıktığını en başta duyuran sen değil miydin zaten?」"
+
+#: 花札-normal臓硯6.ks:243
+msgctxt "page1.15"
+msgid "「She made all these plans never knowing that the real source was you.」"
+msgstr "「Gerçek kaynağın sen olduğunu hiç bilmeden bütün bu planları yaptı.」"
+
+#: 花札-normal臓硯6.ks:245
+msgctxt "page1.16"
+msgid "「Oho. And what makes you think that, I wonder?」"
+msgstr "「Oho. Peki bunu neye dayanarak düşünüyorsun acaba?」"
+
+#: 花札-normal臓硯6.ks:248
+msgctxt "page1.17"
+msgid "「Shinji, that puppet of yours that we were kicking around a while ago.」"
+msgstr "「Demin tekmeleyip durduğumuz o kuklan, Shinji.」"
+
+#: 花札-normal臓硯6.ks:250
+msgctxt "page1.18"
+msgid "「Kuh[line len=3][wait canskip=0 time=400][hffacechg chara=臓硯 face=喜2 layer=1 time=200][hfquake wait=0 vmax=5 hmax=5 layer=1][hfquake wait=0 vmax=5 hmax=5 layer=message1]kakakakaka!"
+msgstr "「Kıh[line len=3][wait canskip=0 time=400][hffacechg chara=臓硯 face=喜2 layer=1 time=200][hfquake wait=0 vmax=5 hmax=5 layer=1][hfquake wait=0 vmax=5 hmax=5 layer=message1]kakakakaka!"
+
+#: 花札-normal臓硯6.ks:253
+msgctxt "page1.19"
+msgid "This brilliance, this spirit, this pride that knows no turning back!」"
+msgstr "Bu parlaklık, bu ruh, geri dönüş bilmeyen bu gurur!」"
+
+#: 花札-normal臓硯6.ks:256
+msgctxt "page1.20"
+msgid "「Good heavens, you truly are a magus of Tohsaka!」"
+msgstr "「Aman tanrım, sen gerçekten bir Tohsaka büyücüsüsün!」"
+
+#: 花札-normal臓硯6.ks:258
+msgctxt "page1.21"
+msgid "[large]「Mm-hmm. The elder sister would have been better, indeed.」[rf]"
+msgstr "[large]「Hı hı. Gerçekten de abla olsaydı daha iyi olurdu.」[rf]"
+
+#: 花札-normal臓硯6.ks:261
+msgctxt "page1.22"
+msgid "「(...It's because this guy still says things like those...)」"
+msgstr "「(...Bu herif hala böyle şeyler söylediği içindir ki...)」"
+
+#: 花札-normal臓硯6.ks:263
+msgctxt "page1.23"
+msgid "「However, if you knew that much, then why did you not enter the hot spring first?"
+msgstr "「Ancak o kadarını biliyorsan neden kaplıcaya önce sen girmedin?"
+
+#: 花札-normal臓硯6.ks:264
+msgctxt "page1.24"
+msgid "Surely you had the opportunity?」"
+msgstr "Elbet fırsatın vardı?」"
+
+#: 花札-normal臓硯6.ks:266
+msgctxt "page1.25"
+msgid "「Good question. The wish-granting feature does not work unless only one contestant with a desire to enter the spring remains.」"
+msgstr "「Güzel soru. Dilek gerçekleştirme özelliği, kaplıcaya girmek isteyen tek bir yarışmacı kalmadıkça çalışmıyor.」"
+
+#: 花札-normal臓硯6.ks:268
+msgctxt "page1.26"
+msgid "「That is the mechanism by which this hot spring works. You have no choice but to defeat everybody aiming for it first, else there is no effect.」"
+msgstr "「Bu kaplıcanın işleyiş mekanizması bu. Önce onu hedefleyen herkesi yenmekten başka çaren yok, yoksa etkisi olmuyor.」"
+
+#: 花札-normal臓硯6.ks:270
+msgctxt "page1.27"
+msgid "「...Honestly. I do not know who had thought of it, but it is a truly cynical rule.」"
+msgstr "「...Gerçekten ama. Bunu kim düşündü bilmiyorum, ama hakikaten alaycı bir kural.」"
+
+#: 花札-normal臓硯6.ks:272
+msgctxt "page1.28"
+msgid "「Hoho. And if you showed up here while knowing that, that must mean we are now the last ones standing.」"
+msgstr "「Hoho. Bunu bile bile burada ortaya çıktıysan, demek ki artık ayakta kalan son bizleriz.」"
+
+#: 花札-normal臓硯6.ks:274
+msgctxt "page1.29"
+msgid "「Very well.  I shall put an end to this farce here."
+msgstr "「Pekala.　Bu maskaralığa burada bir son vereceğim."
+
+#: 花札-normal臓硯6.ks:275
+msgctxt "page1.30"
+msgid "Time to begin, ye red people.」"
+msgstr "Başlama vakti, siz kırmızı insanlar.」"
+
+#: 花札-normal臓硯6.ks:277
+msgctxt "page1.31"
+msgid "「Yes. Please be gentle.」"
+msgstr "「Evet. Lütfen nazik olun.」"
+
+#: 花札-normal臓硯6.ks:279
+msgctxt "page1.32"
+msgid "「...But, before that, uh, Hass... No, Assassin-san?」"
+msgstr "「...Ama ondan önce, ıı, Hass... Yo, Assassin-san?」"
+
+#: 花札-normal臓硯6.ks:282
+msgctxt "page2.0"
+msgid "「You've been completely silent this whole time. Don't have anything you'd like to say?」"
+msgstr "「Bunca zamandır hiç sesin çıkmadı. Söylemek istediğin bir şey yok mu?」"
+
+#: 花札-normal臓硯6.ks:284
+msgctxt "page2.1"
+msgid "「Ah, me?」"
+msgstr "「Ha, ben mi?」"
+
+#: 花札-normal臓硯6.ks:286
+msgctxt "page2.2"
+msgid "「Only one thing, perhaps."
+msgstr "「Belki sadece bir şey."
+
+#: 花札-normal臓硯6.ks:287
+msgctxt "page2.3"
+msgid "Would you happen to get along well with each other?」"
+msgstr "Acaba birbirinizle iyi geçiniyor musunuz?」"
+
+#: 花札-normal臓硯6.ks:289
+msgctxt "page2.4"
+msgid "「...That's... not a question I could easily answer in a single line...」"
+msgstr "「...Bu... tek cümleyle kolayca cevaplayabileceğim bir soru değil...」"
+
+#: 花札-normal臓硯6.ks:291
+msgctxt "page2.5"
+msgid "「Mm. Yes, it's complicated."
+msgstr "「Mm. Evet, karmaşık."
+
+#: 花札-normal臓硯6.ks:295
+msgctxt "page2.6"
+msgid "...Well. It's certainly nothing like the perfect harmony you guys have.」"
+msgstr "...Eh. Sizin o kusursuz uyumunuza hiç benzemediği kesin.」"
+
+#: 花札-normal臓硯6.ks:297
+msgctxt "page2.7"
+msgid "「Oh my."
+msgstr "「Aman."
+
+#: 花札-normal臓硯6.ks:298
+msgctxt "page2.8"
+msgid "Do we really look like that?」"
+msgstr "Biz gerçekten öyle mi görünüyoruz?」"
+
+#: 花札-normal臓硯6.ks:300
+msgctxt "page2.9"
+msgid "「Yes. Your looks are similar, and you are both balding, even."
+msgstr "「Evet. Görünüşünüz benziyor, hatta ikiniz de kelleşiyorsunuz."
+
+#: 花札-normal臓硯6.ks:302
+msgctxt "page2.10"
+msgid "As far as characters go, a spitting image, no?」"
+msgstr "Karakter bakımından da hık demiş burnundan düşmüş, değil mi?」"
+
+#: 花札-normal臓硯6.ks:304
+msgctxt "page2.11"
+msgid "「No."
+msgstr "「Hayır."
+
+#: 花札-normal臓硯6.ks:305
+msgctxt "page2.12"
+msgid "I'm not balding. I shave, actually.」"
+msgstr "Ben kelleşmiyorum. Aslında kazıyorum.」"
+
+#: 花札-normal臓硯6.ks:310
+msgctxt "page2.13"
+msgid "「Guwha!?"
+msgstr "「Guhha!?"
+
+#: 花札-normal臓硯6.ks:312
+msgctxt "page2.14"
+msgid "No way, Hassan, you cad, so that's how it is!?」"
+msgstr "Olamaz, Hassan, seni hergele, demek işin aslı buymuş!?」"
+
+#: 花札-normal臓硯6.ks:314
+msgctxt "page2.15"
+msgid "「......Did you really think I was...?」"
+msgstr "「......Sahiden benim... olduğumu mu sandın?」"
+

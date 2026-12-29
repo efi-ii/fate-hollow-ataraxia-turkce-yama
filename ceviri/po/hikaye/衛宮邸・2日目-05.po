@@ -1,0 +1,450 @@
+# Fate/hollow ataraxia - 衛宮邸・2日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・2日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・2日目-05.ks:5
+msgctxt "page0.0"
+msgid "It's not even lunch yet, and something smells great."
+msgstr "Daha öğle bile olmamış ama müthiş bir şey kokuyor."
+
+#: 衛宮邸・2日目-05.ks:6
+msgctxt "page0.1"
+msgid "...Hm, I guess someone's making something?"
+msgstr "...Hm, biri bir şeyler mi yapıyor acaba?"
+
+#. ses: EMI0205_SHI_03571  (Shirou)
+#: 衛宮邸・2日目-05.ks:8
+msgctxt "page0.2"
+msgid "“This sweet aroma... This is...”"
+msgstr "“Bu tatlı koku... Bu...”"
+
+#: 衛宮邸・2日目-05.ks:9
+msgctxt "page0.3"
+msgid "The smell of a cake or a pie being baked."
+msgstr "Pişmekte olan bir kek ya da turtanın kokusu."
+
+#: 衛宮邸・2日目-05.ks:10
+msgctxt "page0.4"
+msgid "In our house, only Sakura is good with pastry."
+msgstr "Bizim evde hamur işinden bir tek Sakura anlar."
+
+#. ses: EMI0205_SHI_03572  (Shirou)
+#: 衛宮邸・2日目-05.ks:18
+msgctxt "page1.0"
+msgid "“...Hm?”"
+msgstr "“...Hm?”"
+
+#: 衛宮邸・2日目-05.ks:24
+msgctxt "page1.1"
+msgid "I peek into the living room and kitchen, but no one's there."
+msgstr "Oturma odasına ve mutfağa göz atıyorum ama kimse yok."
+
+#: 衛宮邸・2日目-05.ks:25
+msgctxt "page1.2"
+msgid "...Does that mean that the smell is coming from Sakura's room...?"
+msgstr "...Demek ki koku Sakura'nın odasından mı geliyor...?"
+
+#. ses: EMI0205_SHI_03573  (Shirou)
+#: 衛宮邸・2日目-05.ks:32
+msgctxt "page2.0"
+msgid "“Sakura, you there?”"
+msgstr "“Sakura, orada mısın?”"
+
+#. ses: EMI0205_SAK_03574  (Sakura)
+#: 衛宮邸・2日目-05.ks:34
+msgctxt "page2.1"
+msgid "“Ah, yes, Senpai, come in?”"
+msgstr "“Ah, evet, Senpai, girsene.”"
+
+#. ses: EMI0205_SAV_03575  (Saber)
+#: 衛宮邸・2日目-05.ks:36
+msgctxt "page2.2"
+msgid "“...Is that Shirou?”"
+msgstr "“...Shirou mu o?”"
+
+#: 衛宮邸・2日目-05.ks:37
+msgctxt "page2.3"
+msgid "Oh, Saber's in Sakura's room?"
+msgstr "Ha, Saber Sakura'nın odasında mı?"
+
+#. ses: EMI0205_SHI_03576  (Shirou)
+#: 衛宮邸・2日目-05.ks:41
+msgctxt "page3.0"
+msgid "“Excuse me, the[line len=3]Ah, I knew it.”"
+msgstr "“Affedersiniz, [line len=3]Ah, biliyordum.”"
+
+#: 衛宮邸・2日目-05.ks:45
+msgctxt "page3.1"
+msgid "I enter the room and nod."
+msgstr "Odaya girip başımı sallıyorum."
+
+#: 衛宮邸・2日目-05.ks:46
+msgctxt "page3.2"
+msgid "Smells good."
+msgstr "Güzel kokuyor."
+
+#: 衛宮邸・2日目-05.ks:47
+msgctxt "page3.3"
+msgid "There's a freshly baked pie and a fork on the desk."
+msgstr "Masanın üstünde yeni pişmiş bir turta ve bir çatal duruyor."
+
+#: 衛宮邸・2日目-05.ks:49
+msgctxt "page3.4"
+msgid "The fresh butter and wheat flour duo in the pie's fragrance stimulates a pre-lunch stomach like nothing else."
+msgstr "Turtanın kokusundaki taze tereyağı ile buğday unu ikilisi, öğle öncesi mideyi hiçbir şeyin yapamayacağı kadar kışkırtıyor."
+
+#. ses: EMI0205_SAV_03577  (Saber)
+#: 衛宮邸・2日目-05.ks:56
+msgctxt "page4.0"
+msgid "“Shirou... Um, I was not trying to keep this a secret from you, Sakura just invited me, this is...”"
+msgstr "“Shirou... Şey, bunu senden sır olarak saklamaya çalışmıyordum, Sakura beni davet etti de, bu...”"
+
+#: 衛宮邸・2日目-05.ks:57
+msgctxt "page4.1"
+msgid "Saber mumbles out an excuse, feeling guilty for munching on it all by herself."
+msgstr "Saber, turtayı tek başına mideye indirmenin suçluluğuyla bir bahane mırıldanıyor."
+
+#: 衛宮邸・2日目-05.ks:58
+msgctxt "page4.2"
+msgid "Yep, I can sure see the evidence[line len=3]"
+msgstr "Evet, kanıtı gayet iyi görebiliyo[line len=3]"
+
+#. ses: EMI0205_SHI_03578  (Shirou)
+#: 衛宮邸・2日目-05.ks:62
+msgctxt "page5.0"
+msgid "“It's alright, Saber, continue eating."
+msgstr "“Sorun yok, Saber, yemeye devam et."
+
+#. ses: EMI0205_SHI_03579  (Shirou)
+#: 衛宮邸・2日目-05.ks:64
+msgctxt "page5.1"
+msgid "So, did Sakura make that pie?”"
+msgstr "Eee, o turtayı Sakura mı yaptı?”"
+
+#. ses: EMI0205_SAK_0357a  (Sakura)
+#: 衛宮邸・2日目-05.ks:68
+msgctxt "page5.2"
+msgid "“Yes. The fruit of autumn is persimmon, but you know, chestnut is also good, after all.”"
+msgstr "“Evet. Sonbaharın meyvesi Trabzon hurması ama biliyorsun, kestane de ne de olsa güzel.”"
+
+#. ses: EMI0205_SHI_0357b  (Shirou)
+#: 衛宮邸・2日目-05.ks:70
+msgctxt "page5.3"
+msgid "“Yeah, like stick[ruby text=okowa]y rice with chestnuts... So, a Marron pie?”"
+msgstr "“Evet, kestaneli yapış[ruby text=okowa]kan pirinç gibi... Demek kestaneli turta?”"
+
+#: 衛宮邸・2日目-05.ks:75
+msgctxt "page6.0"
+msgid "It's a small, neat one-person shape."
+msgstr "Küçük, derli toplu, tek kişilik bir şekli var."
+
+#: 衛宮邸・2日目-05.ks:76
+msgctxt "page6.1"
+msgid "While a whole big pie is also good, it's more elegant this way."
+msgstr "Kocaman bütün bir turta da güzeldir ama böylesi daha zarif."
+
+#. ses: EMI0205_SAK_0357c  (Sakura)
+#: 衛宮邸・2日目-05.ks:82
+msgctxt "page7.0"
+msgid "“Yes, we did our best, all the way from the pie dough.”"
+msgstr "“Evet, ta turta hamurundan başlayarak elimizden geleni yaptık.”"
+
+#. ses: EMI0205_SAV_0357d  (Saber)
+#: 衛宮邸・2日目-05.ks:86
+msgctxt "page7.1"
+msgid "“That is... Sakura looked like she really needed help, and so I was allowed to lend a hand.”"
+msgstr "“Şöyle ki... Sakura gerçekten yardıma ihtiyacı var gibi görünüyordu, ben de el uzatmama izin verildi.”"
+
+#: 衛宮邸・2日目-05.ks:87
+msgctxt "page7.2"
+msgid "Saber making pastry... Now that sure is unusual."
+msgstr "Saber hamur işi yapıyor... İşte bu gerçekten alışılmadık."
+
+#. ses: EMI0205_SAK_0357e  (Sakura)
+#: 衛宮邸・2日目-05.ks:93
+msgctxt "page8.0"
+msgid "“That's right, folded pie dough makes for a particularly great taste, but it does take quite a bit of work.”"
+msgstr "“Aynen, kat kat açılan turta hamuru tadı bir başka güzel yapar ama epey zahmetlidir.”"
+
+#. ses: EMI0205_SAV_0357f  (Saber)
+#: 衛宮邸・2日目-05.ks:97
+msgctxt "page8.1"
+msgid "“Folding it back like that several times is something that even I could do.”"
+msgstr "“O şekilde defalarca katlamak benim bile yapabileceğim bir şey.”"
+
+#: 衛宮邸・2日目-05.ks:98
+msgctxt "page8.2"
+msgid "It certainly seems like endlessly folding that pie dough is pretty laborious. Frozen dough exists for a good reason."
+msgstr "O hamuru sonsuz kere katlamak gerçekten de epey meşakkatli görünüyor. Donuk hamurun var olmasının haklı bir sebebi var."
+
+#. ses: EMI0205_SAV_03580  (Saber)
+#: 衛宮邸・2日目-05.ks:104
+msgctxt "page9.0"
+msgid "“It was very interesting work, Shirou.”"
+msgstr "“Çok ilginç bir işti, Shirou.”"
+
+#. ses: EMI0205_SAK_03581  (Sakura)
+#: 衛宮邸・2日目-05.ks:108
+msgctxt "page9.1"
+msgid "“So, my collaborator Saber got the first taste...”"
+msgstr "“O yüzden ilk tatma hakkını iş ortağım Saber aldı...”"
+
+#: 衛宮邸・2日目-05.ks:109
+msgctxt "page9.2"
+msgid "Ah, so that's why Saber was eating in Sakura's room."
+msgstr "Ha, demek Saber o yüzden Sakura'nın odasında yiyordu."
+
+#: 衛宮邸・2日目-05.ks:110
+msgctxt "page9.3"
+msgid "A sampling that became an extra snack between meals."
+msgstr "Öğün arası ekstra atıştırmaya dönüşen bir tadım."
+
+#. ses: EMI0205_SHI_03582  (Shirou)
+#: 衛宮邸・2日目-05.ks:114
+msgctxt "page10.0"
+msgid "“So it's actually the result of cooperation between the two of you. How is the taste, Saber?”"
+msgstr "“Demek aslında ikinizin ortak eseri. Tadı nasıl, Saber?”"
+
+#. ses: EMI0205_SAV_03583  (Saber)
+#: 衛宮邸・2日目-05.ks:118
+msgctxt "page10.1"
+msgid "“Yes, the sweetness of the chestnut and the texture of the dough work exceedingly well together.[waitvoice time=5698][chgfg time=300 storage=セイバー私服01b(中) textoff=0] My hat is off to Sakura's skill with pastries.”"
+msgstr "“Evet, kestanenin tatlılığı ile hamurun dokusu son derece uyumlu.[waitvoice time=5698][chgfg time=300 storage=セイバー私服01b(中) textoff=0] Sakura'nın hamur işindeki maharetine şapka çıkarıyorum.”"
+
+#. ses: EMI0205_SAK_03584  (Sakura)
+#: 衛宮邸・2日目-05.ks:122
+msgctxt "page10.2"
+msgid "“Thank you. And to you too, the dough work was worthy of a royal title.”"
+msgstr "“Teşekkür ederim. Sana da; hamur işçiliğin bir kral unvanına yaraşırdı.”"
+
+#. ses: EMI0205_SHI_03585  (Shirou)
+#: 衛宮邸・2日目-05.ks:126
+msgctxt "page11.0"
+msgid "“Is that right...?”"
+msgstr "“Öyle mi...?”"
+
+#: 衛宮邸・2日目-05.ks:127
+msgctxt "page11.1"
+msgid "How do I say it, the atmosphere between these two is unusually friendly."
+msgstr "Nasıl desem, ikisinin arasındaki hava alışılmadık derecede samimi."
+
+#: 衛宮邸・2日目-05.ks:128
+msgctxt "page11.2"
+msgid "They usually get along, but today, the sweet atmosphere is not unlike some secret girls' tea party bond."
+msgstr "Zaten genelde iyi anlaşırlar ama bugünkü tatlı atmosfer gizli bir kız çay partisi bağından farksız."
+
+#. ses: EMI0205_SAK_03586  (Sakura)
+#: 衛宮邸・2日目-05.ks:134
+msgctxt "page12.0"
+msgid "“Oh, right. Saber, how were the cakes in your country? Were there lots of unusual fruits and fillings?”"
+msgstr "“Ha, doğru. Saber, senin ülkendeki kekler nasıldı? Bir sürü alışılmadık meyve ve iç malzemesi var mıydı?”"
+
+#. ses: EMI0205_SAV_03587  (Saber)
+#: 衛宮邸・2日目-05.ks:137
+msgctxt "page12.1"
+msgid "“Ah... Unfortunately, sugar had not yet seen much use around that time. Such sweet confections had yet to be developed.”"
+msgstr "“Ah... Ne yazık ki o sıralar şeker henüz pek kullanılmıyordu. Böyle tatlı çeşitleri daha geliştirilmemişti.”"
+
+#. ses: EMI0205_SAK_03588  (Sakura)
+#: 衛宮邸・2日目-05.ks:142
+msgctxt "page13.0"
+msgid "“Ah... Is that so?”"
+msgstr "“Ah... Öyle mi?”"
+
+#. ses: EMI0205_SAV_03589  (Saber)
+#: 衛宮邸・2日目-05.ks:146
+msgctxt "page13.1"
+msgid "“For the banquets, the cooks tried their best with the skills they had...[waitvoice time=3948][chgfg time=300 storage=セイバー私服12d(中) textoff=0]...”"
+msgstr "“Şölenlerde aşçılar ellerindeki becerilerle ellerinden geleni yapardı...[waitvoice time=3948][chgfg time=300 storage=セイバー私服12d(中) textoff=0]...”"
+
+#: 衛宮邸・2日目-05.ks:150
+msgctxt "page14.0"
+msgid "When she talks about her country's food, Saber dulls in an indescribable way."
+msgstr "Ülkesinin yemeklerinden söz ederken Saber anlatılamaz bir şekilde sönükleşiyor."
+
+#: 衛宮邸・2日目-05.ks:152
+msgctxt "page14.1"
+msgid "However, England is the birthplace of afternoon tea. The rest of the cooking aside, shouldn't the snacks taste good even if they're a bit simple?"
+msgstr "Oysa İngiltere beş çayının doğduğu yer. Yemeklerin geri kalanı bir yana, atıştırmalıklar biraz sade olsa da lezzetli olmalı değil mi?"
+
+#. ses: EMI0205_SAK_0358a  (Sakura)
+#: 衛宮邸・2日目-05.ks:157
+msgctxt "page15.0"
+msgid "“Then... [waitvoice time=1158][chgfg time=300 storage=セイバー私服04e(中) textoff=0]A cake like Mitsuzuri-senpai's was the usual fare, was it not?”"
+msgstr "“O halde... [waitvoice time=1158][chgfg time=300 storage=セイバー私服04e(中) textoff=0]Mitsuzuri-senpai'ninki gibi bir kek alışılmış yiyecekti, değil mi?”"
+
+#. ses: EMI0205_SHI_0358b  (Shirou)
+#: 衛宮邸・2日目-05.ks:159
+msgctxt "page15.1"
+msgid "“What? Wait, Mitsuzuri? She bakes cakes?”"
+msgstr "“Ne? Dur, Mitsuzuri mi? O kek mi yapıyor?”"
+
+#. ses: EMI0205_SAK_0358c  (Sakura)
+#: 衛宮邸・2日目-05.ks:165
+msgctxt "page16.0"
+msgid "“Yes, I got a few from her. She's pretty good at making the kind with baking powder, didn't you know?”"
+msgstr "“Evet, bana ondan birkaç tane vermişti. Kabartma tozlu cinsten yapmakta bayağı iyi, bilmiyor muydun?”"
+
+#. ses: EMI0205_SHI_0358d  (Shirou)
+#: 衛宮邸・2日目-05.ks:167
+msgctxt "page16.1"
+msgid "“American... That's right, mass production like that is something she would sure be great at.”"
+msgstr "“Amerikan işi... Aynen, öyle seri üretimde kesinlikle harika olur.”"
+
+#: 衛宮邸・2日目-05.ks:168
+msgctxt "page16.2"
+msgid "Finding a breakthrough technique to improve a sketchy taste would certainly be Mitsuzuri-style."
+msgstr "Şaibeli bir tadı düzeltecek çığır açıcı bir teknik bulmak tam Mitsuzuri tarzı."
+
+#: 衛宮邸・2日目-05.ks:169
+msgctxt "page16.3"
+msgid "I want to see her try making okonomiyaki one of these days."
+msgstr "Bir gün onu okonomiyaki yapmayı denerken görmek istiyorum."
+
+#. ses: EMI0205_SAV_0358e  (Saber)
+#: 衛宮邸・2日目-05.ks:175
+msgctxt "page17.0"
+msgid "“The New World's cake... Quantity before quality, and who cares what the others think.”"
+msgstr "“Yeni Dünya'nın keki... Nitelikten önce nicelik, başkalarının ne düşündüğü de kimin umurunda.”"
+
+#: 衛宮邸・2日目-05.ks:176
+msgctxt "page17.1"
+msgid "With a clink, Saber puts down her fork."
+msgstr "Saber bir “tık” sesiyle çatalını bırakıyor."
+
+#: 衛宮邸・2日目-05.ks:177
+msgctxt "page17.2"
+msgid "The sampling of the marron pie seems to have promptly come to a conclusion."
+msgstr "Kestaneli turtanın tadımı anında bir sonuca ulaşmış gibi."
+
+#. ses: EMI0205_SAV_0358f  (Saber)
+#: 衛宮邸・2日目-05.ks:183
+msgctxt "page18.0"
+msgid "“This was a splendid display of skill. A sample like this will hold its ground even against La Fleur's Western confectioneries.”"
+msgstr "“Bu muhteşem bir maharet gösterisiydi. Böyle bir örnek La Fleur'ün batı tarzı pastalarıyla bile boy ölçüşür.”"
+
+#. ses: EMI0205_SHI_03590  (Shirou)
+#: 衛宮邸・2日目-05.ks:185
+msgctxt "page18.1"
+msgid "“Oh?”"
+msgstr "“Ooo?”"
+
+#: 衛宮邸・2日目-05.ks:186
+msgctxt "page18.2"
+msgid "Personally approved by the Saber, the picky gourmand herself, the pair's marron pie is set to be a big hit."
+msgstr "Seçici gurme Saber'ın bizzat onayladığı bu ikilinin kestaneli turtası büyük ses getirecek."
+
+#: 衛宮邸・2日目-05.ks:187
+msgctxt "page18.3"
+msgid "Then, one more thing..."
+msgstr "Peki, bir şey daha..."
+
+#. ses: EMI0205_SHI_03591  (Shirou)
+#: 衛宮邸・2日目-05.ks:191
+msgctxt "page19.0"
+msgid "“Hey Sakura. Is there still some left?”"
+msgstr "“Hey Sakura. Hala kalan var mı?”"
+
+#. ses: EMI0205_SAK_03592  (Sakura)
+#: 衛宮邸・2日目-05.ks:196
+msgctxt "page19.1"
+msgid "“Yes, everyone's portion is still baking, so let's have it as a dessert after lunch.”"
+msgstr "“Evet, herkesin payı hala pişiyor, o yüzden öğle yemeğinden sonra tatlı olarak yiyelim.”"
+
+#. ses: EMI0205_SHI_03593  (Shirou)
+#: 衛宮邸・2日目-05.ks:200
+msgctxt "page20.0"
+msgid "“Good. Now the dessert for lunch is decided."
+msgstr "“Güzel. Öğle yemeğinin tatlısı belli oldu."
+
+#. ses: EMI0205_SHI_03594  (Shirou)
+#: 衛宮邸・2日目-05.ks:202
+msgctxt "page20.1"
+msgid "The thing is, I can't really think of a good lunch to go with it. After all, even after udon, a marron pie is...”"
+msgstr "Mesele şu ki, yanına yakışacak iyi bir öğle yemeği pek aklıma gelmiyor. Ne de olsa udonun ardından bile kestaneli turta...”"
+
+#. ses: EMI0205_SAV_03595  (Saber)
+#: 衛宮邸・2日目-05.ks:206
+msgctxt "page20.2"
+msgid "“I do not have a problem with noodles.”"
+msgstr "“Benim erişteyle bir sorunum yok.”"
+
+#. ses: EMI0205_SAK_03596  (Sakura)
+#: 衛宮邸・2日目-05.ks:210
+msgctxt "page20.3"
+msgid "“Then pasta? We have some canned anchovies, olives and vegetables to go with it.”"
+msgstr "“O zaman makarna? Yanında koymak için konserve ançüez, zeytin ve sebzemiz var.”"
+
+#. ses: EMI0205_SHI_03597  (Shirou)
+#: 衛宮邸・2日目-05.ks:214
+msgctxt "page21.0"
+msgid "“All right, then we'll go with a light lunch."
+msgstr "“Tamam, o halde hafif bir öğle yemeği yapalım."
+
+#. ses: EMI0205_SHI_03598  (Shirou)
+#: 衛宮邸・2日目-05.ks:216
+msgctxt "page21.1"
+msgid "The masterpiece you two made cannot be truly appreciated with a full stomach.”"
+msgstr "İkinizin yaptığı bu şaheserin tadına tok karnına hakkıyla varılmaz.”"
+
+#. ses: EMI0205_SAK_03599  (Sakura)
+#: 衛宮邸・2日目-05.ks:220
+msgctxt "page21.2"
+msgid "“It's okay, Senpai, everyone has a separate stomach for sweets.”"
+msgstr "“Sorun yok, Senpai, herkesin tatlılar için ayrı bir midesi vardır.”"
+
+#: 衛宮邸・2日目-05.ks:224
+msgctxt "page22.0"
+msgid "Saber nods vehemently in agreement."
+msgstr "Saber hararetle başını sallayarak onaylıyor."
+
+#: 衛宮邸・2日目-05.ks:225
+msgctxt "page22.1"
+msgid "[line len=3]Such overwhelming persuasive power. Our females' formation is really reliable at times like these."
+msgstr "[line len=3]Ne ezici bir ikna gücü. Böyle zamanlarda kızlarımızın dizilişi gerçekten güvenilir oluyor."
+
+#. ses: EMI0205_SHI_0359a  (Shirou)
+#: 衛宮邸・2日目-05.ks:229
+msgctxt "page23.0"
+msgid "“Okay, let's not worry about making it lighter."
+msgstr "“Peki, hafifletmeye kafa yormayalım."
+
+#. ses: EMI0205_SHI_0359b  (Shirou)
+#: 衛宮邸・2日目-05.ks:231
+msgctxt "page23.1"
+msgid "Since you made the pie for all of us, I'll prepare the lunch by myself. You two can take it easy for a while.”"
+msgstr "Turtayı hepimiz için yaptığınıza göre öğle yemeğini tek başıma ben hazırlayacağım. Siz ikiniz biraz keyfinize bakın.”"
+
+#. ses: EMI0205_SAS_0359c  (SAS)
+#: 衛宮邸・2日目-05.ks:237
+msgctxt "page24.0"
+msgid "“Yes, we will accept that kind offer.”"
+msgstr "“Evet, bu nazik teklifi kabul ediyoruz.”"
+
+#: 衛宮邸・2日目-05.ks:238
+msgctxt "page24.1"
+msgid "The two respond at once in harmony with each other."
+msgstr "İkisi birbiriyle uyum içinde aynı anda cevap veriyor."
+
+#: 衛宮邸・2日目-05.ks:239
+msgctxt "page24.2"
+msgid "Nodding and smiling, I leave the room."
+msgstr "Başımı sallayıp gülümseyerek odadan çıkıyorum."
+
+#: 衛宮邸・2日目-05.ks:242
+msgctxt "page24.3"
+msgid "Well then."
+msgstr "Pekala."
+
+#: 衛宮邸・2日目-05.ks:243
+msgctxt "page24.4"
+msgid "Let's go make some extra special tasty pasta to be a worthy match for the marron pie."
+msgstr "Hadi gidip kestaneli turtaya layık bir rakip olacak ekstra lezzetli bir makarna yapalım."
+

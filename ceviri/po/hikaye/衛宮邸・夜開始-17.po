@@ -1,0 +1,27 @@
+# Fate/hollow ataraxia - 衛宮邸・夜開始-17.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜開始-17.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMING17_SHI_046a1  (Shirou)
+#: 衛宮邸・夜開始-17.ks:8
+msgctxt "page0.0"
+msgid "“[line len=3]Wait. Wasn't tomorrow[line len=3]”"
+msgstr "“[line len=3]Bir dakika. Yarın şey değil miydi[line len=3]”"
+
+#: 衛宮邸・夜開始-17.ks:10
+msgctxt "page0.1"
+msgid "Lying on my bed, I remember a certain promise."
+msgstr "Yatağımda uzanırken bir sözü hatırlıyorum."
+
+#: 衛宮邸・夜開始-17.ks:11
+msgctxt "page0.2"
+msgid "If everything goes as planned, starting tomorrow, at the Ryuudou Temple..."
+msgstr "Her şey planlandığı gibi giderse, yarından itibaren Ryuudou Tapınağı'nda..."
+

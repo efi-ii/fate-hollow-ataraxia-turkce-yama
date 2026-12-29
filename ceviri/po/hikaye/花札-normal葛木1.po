@@ -1,0 +1,197 @@
+# Fate/hollow ataraxia - 花札-normal葛木1.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal葛木1.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HKUZ1_CAS_0618  (Caster)
+#: 花札-normal葛木1.ks:10
+msgctxt "page0.0"
+msgid "「...Oh Souichirou-sama, where are you?」"
+msgstr "「...Ah Souichirou-sama, neredesiniz?」"
+
+#. ses: HKUZ1_CAS_0619  (Caster)
+#: 花札-normal葛木1.ks:13
+msgctxt "page0.1"
+msgid "「Hehe, when I'll suddenly ask him to go out with me, I wonder if he'll be surprised.」"
+msgstr "「Hehe, ona birdenbire benimle çıkmasını teklif edersem şaşırır mı acaba?」"
+
+#. ses: HKUZ1_CAS_0620  (Caster)
+#: 花札-normal葛木1.ks:16
+msgctxt "page0.2"
+msgid "「...Actually, that would surprise anyone else, but not Souichirou-sama, I bet."
+msgstr "「...Aslında başka herkes şaşırırdı ama Souichirou-sama şaşırmaz bence."
+
+#. ses: HKUZ1_CAS_0621  (Caster)
+#: 花札-normal葛木1.ks:18
+msgctxt "page0.3"
+msgid "Ah, Souichirou-...sama?」"
+msgstr "Aa, Souichirou-...sama?」"
+
+#. ses: HKUZ1_CAS_0622  (Caster)
+#: 花札-normal葛木1.ks:36
+msgctxt "page1.0"
+msgid "『Eh, what on Earth... Souichirou-sama and that good-for-nothing are glaring at each other...!?』"
+msgstr "『Ee, bu da ne... Souichirou-sama ile o işe yaramaz herif birbirlerine dik dik bakıyorlar...!?』"
+
+#. ses: HKUZ1_KUZ_0641  (Kuzuki)
+#: 花札-normal葛木1.ks:39
+msgctxt "page1.1"
+msgid "「[line len=3]Checkmate.」"
+msgstr "「[line len=3]Şah mat.」"
+
+#. ses: HKUZ1_KOJ_0610  (Assassin (Kojirou))
+#: 花札-normal葛木1.ks:42
+msgctxt "page1.2"
+msgid "「[line len=3]Hmm-hmm, it seems you have bested me yet again. I cannot seem to defeat you.」"
+msgstr "「[line len=3]Hımm, görünüşe göre beni yine yendiniz. Sizi bir türlü alt edemiyorum.」"
+
+#. ses: HKUZ1_CAS_0624  (Caster)
+#: 花札-normal葛木1.ks:45
+msgctxt "page1.3"
+msgid "「...J-[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HKUZ1_CAS_0625 splitpart=2]Just what do you think you're doing, Assassin?!」"
+msgstr "「...S-[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HKUZ1_CAS_0625 splitpart=2]Sen ne yaptığını sanıyorsun, Assassin?!」"
+
+#. ses: HKUZ1_KUZ_0642  (Kuzuki)
+#: 花札-normal葛木1.ks:48
+msgctxt "page1.4"
+msgid "「Hm? Caster, you know each other?」"
+msgstr "「Hm? Caster, tanışıyor musunuz?」"
+
+#. ses: HKUZ1_CAS_0626  (Caster)
+#: 花札-normal葛木1.ks:51
+msgctxt "page1.5"
+msgid "「Know each other...? Forget about that, just what's going on here?」"
+msgstr "「Tanışıyor muyuz...? Boşverin onu, burada neler oluyor?」"
+
+#. ses: HKUZ1_KOJ_0611  (Assassin (Kojirou))
+#: 花札-normal葛木1.ks:54
+msgctxt "page1.6"
+msgid "「It's all just as you see. Souichirou-dono and I have a relationship of this sort.」"
+msgstr "「Her şey gördüğün gibi. Souichirou-dono ile aramızda böyle bir ilişki var.」"
+
+#. ses: HKUZ1_KUZ_0643  (Kuzuki)
+#: 花札-normal葛木1.ks:57
+msgctxt "page1.7"
+msgid "「Indeed. To use one of your modern words, I would be his \"chum.\"」"
+msgstr "「Doğru. Sizin modern tabirlerinizden biriyle söylersek, ben onun “kankası” oluyorum.」"
+
+#. ses: HKUZ1_CAS_0627  (Caster)
+#: 花札-normal葛木1.ks:60
+msgctxt "page1.8"
+msgid "「...I see (I'll just have to strangle you later, then)... By the way, Souichirou-sama, shall we go on an outing today?」"
+msgstr "「...Anlıyorum (o zaman seni sonra boğazlamam gerekecek)... Bu arada Souichirou-sama, bugün bir gezintiye çıkalım mı?」"
+
+#. ses: HKUZ1_KUZ_0644  (Kuzuki)
+#: 花札-normal葛木1.ks:63
+msgctxt "page1.9"
+msgid "「Fine. Where?」"
+msgstr "「Olur. Nereye?」"
+
+#. ses: HKUZ1_CAS_0628  (Caster)
+#: 花札-normal葛木1.ks:66
+msgctxt "page1.10"
+msgid "「Yes, well, the head monk told me of an excellent hot spring recently.」"
+msgstr "「Evet, şey, başrahip geçenlerde bana harika bir kaplıcadan bahsetti.」"
+
+#. ses: HKUZ1_KOJ_0612  (Assassin (Kojirou))
+#: 花札-normal葛木1.ks:69
+msgctxt "page1.11"
+msgid "「A hot spring, you say? Those have quite an elegance about them, Souichirou-dono.」"
+msgstr "「Kaplıca mı dedin? Oldukça zarif bir havası vardır, Souichirou-dono.」"
+
+#. ses: HKUZ1_KUZ_0645  (Kuzuki)
+#: 花札-normal葛木1.ks:72
+msgctxt "page1.12"
+msgid "「Elegance... I am not sure that is something I can understand.」"
+msgstr "「Zarafet... Bunu anlayabileceğimden emin değilim.」"
+
+#. ses: HKUZ1_CAS_0629  (Caster)
+#: 花札-normal葛木1.ks:75
+msgctxt "page1.13"
+msgid "「Why, Assassin, you have an interest in hot springs, too?」"
+msgstr "「Aa, Assassin, sen de mi kaplıcalara meraklısın?」"
+
+#. ses: HKUZ1_KOJ_0613  (Assassin (Kojirou))
+#: 花札-normal葛木1.ks:78
+msgctxt "page1.14"
+msgid "「Why, it would be a sad soul indeed who had the fortune to be born in this country, yet lived unaware of the natural charm of its springwaters.」"
+msgstr "「Elbette, bu ülkede doğma talihine ermiş de kaynak sularının doğal cazibesinden habersiz yaşayan biri, gerçekten zavallı bir ruhtur.」"
+
+#. ses: HKUZ1_CAS_0630  (Caster)
+#: 花札-normal葛木1.ks:81
+msgctxt "page1.15"
+msgid "「In that case, will you be coming along, as well?」"
+msgstr "「Öyleyse sen de gelecek misin?」"
+
+#. ses: HKUZ1_KOJ_0614  (Assassin (Kojirou))
+#: 花札-normal葛木1.ks:84
+msgctxt "page1.16"
+msgid "「Oh? Well well, this is quite the curious turn of events. Unless memory has lead me false, are you not rather vehemently opposed to my intrusion on your time with your husband?」"
+msgstr "「Oh? Bak sen, ne tuhaf bir gelişme. Hafızam beni yanıltmıyorsa, kocanla geçirdiğin vakte burnumu sokmama şiddetle karşı değil miydin?」"
+
+#. ses: HKUZ1_CAS_0632  (Caster)
+#: 花札-normal葛木1.ks:87
+msgctxt "page1.17"
+msgid "「I have every right to change my mind from time to time... [hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=キャスター face=不満 layer=0 time=200][hfsay storage=HKUZ1_CAS_0633 splitpart=2]There's also the distinct possibility that we might have to fight off Saber.」"
+msgstr "「Arada bir fikrimi değiştirmeye hakkım var... [hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=キャスター face=不満 layer=0 time=200][hfsay storage=HKUZ1_CAS_0633 splitpart=2]Ayrıca Saber'ı püskürtmek zorunda kalma ihtimalimiz de var.」"
+
+#. ses: HKUZ1_KUZ_0646  (Kuzuki)
+#: 花札-normal葛木1.ks:90
+msgctxt "page1.18"
+msgid "「[line len=2]Did you say something?」"
+msgstr "「[line len=2]Bir şey mi dedin?」"
+
+#. ses: HKUZ1_CAS_0634  (Caster)
+#: 花札-normal葛木1.ks:94
+msgctxt "page1.19"
+msgid "「No, nothing.」"
+msgstr "「Hayır, hiçbir şey.」"
+
+#. ses: HKUZ1_KOJ_0615  (Assassin (Kojirou))
+#: 花札-normal葛木1.ks:97
+msgctxt "page1.20"
+msgid "「However, I shouldn't need to remind you of the fact that I am bound here, unable to move away from the temple gate.」"
+msgstr "「Ancak tapınak kapısından ayrılamayacak şekilde buraya bağlı olduğumu sana hatırlatmama gerek yok sanırım.」"
+
+#. ses: HKUZ1_CAS_0636  (Caster)
+#: 花札-normal葛木1.ks:100
+msgctxt "page1.21"
+msgid "「Oh, is that all?[hfwaitvoice canskip=1][wait canskip=0 time=400][se storage=se042.wav][hffacechg chara=キャスター face=喜 time=200][hfchance layer=0][hfsay storage=HKUZ1_CAS_0637 splitpart=2][line len=2]Presto!」"
+msgstr "「Aa, sorun bu kadarcık mı?[hfwaitvoice canskip=1][wait canskip=0 time=400][se storage=se042.wav][hffacechg chara=キャスター face=喜 time=200][hfchance layer=0][hfsay storage=HKUZ1_CAS_0637 splitpart=2][line len=2]Hop!」"
+
+#. ses: HKUZ1_KOJ_0616  (Assassin (Kojirou))
+#: 花札-normal葛木1.ks:103
+msgctxt "page1.22"
+msgid "「[line len=2]Eh?」"
+msgstr "「[line len=2]Ee?」"
+
+#. ses: HKUZ1_CAS_0638  (Caster)
+#: 花札-normal葛木1.ks:106
+msgctxt "page1.23"
+msgid "「There. You're now bound to Souichirou-sama's glasses instead. Until we return safely home, you shall guard him against all harm.」"
+msgstr "「İşte oldu. Artık Souichirou-sama'nın gözlüğüne bağlısın. Sağ salim eve dönene kadar onu her türlü tehlikeden koruyacaksın.」"
+
+#. ses: HKUZ1_KOJ_0617  (Assassin (Kojirou))
+#: 花札-normal葛木1.ks:109
+msgctxt "page1.24"
+msgid "「Guard him? Quite a violent word to associate with a relaxing trip[line len=2]」"
+msgstr "「Korumak mı? Huzurlu bir geziyle yan yana anmak için epey sert bir kelime[line len=2]」"
+
+#. ses: HKUZ1_CAS_0639  (Caster)
+#: 花札-normal葛木1.ks:112
+msgctxt "page1.25"
+msgid "「Then shall we be on our way, Souichirou-sama?」"
+msgstr "「O halde yola çıkalım mı, Souichirou-sama?」"
+
+#. ses: HKUZ1_KUZ_0647  (Kuzuki)
+#: 花札-normal葛木1.ks:115
+msgctxt "page1.26"
+msgid "「Mm-hmm.」"
+msgstr "「Hı-hı.」"
+

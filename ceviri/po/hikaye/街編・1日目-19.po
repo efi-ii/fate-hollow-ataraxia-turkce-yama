@@ -1,0 +1,697 @@
+# Fate/hollow ataraxia - 街編・1日目-19.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・1日目-19.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・1日目-19.ks:5
+msgctxt "page0.0"
+msgid "As I'm walking around with no particular goal in mind, looking for clues..."
+msgstr "Belli bir amacım olmadan ipucu arayarak dolaşırken..."
+
+#. ses: CTY0119_MIT_02512  (Ayako)
+#: 街編・1日目-19.ks:9
+msgctxt "page0.1"
+msgid "“Oh. Emiya, what a surprise. What brings you here?”"
+msgstr "“Ah. Emiya, ne sürpriz. Seni buraya hangi rüzgar attı?”"
+
+#: 街編・1日目-19.ks:11
+msgctxt "page0.2"
+msgid "I suddenly come across Mitsuzuri."
+msgstr "Birden Mitsuzuri ile karşılaşıyorum."
+
+#. ses: CTY0119_SHI_02513  (Shirou)
+#: 街編・1日目-19.ks:15
+msgctxt "page1.0"
+msgid "“What do you mean? It's not like there's something odd about taking a walk in the park."
+msgstr "“Ne demek istiyorsun? Parkta yürüyüş yapmanın tuhaf bir yanı yok ki."
+
+#. ses: CTY0119_SHI_02514  (Shirou)
+#: 街編・1日目-19.ks:17
+msgctxt "page1.1"
+msgid "Just something to pass the time. Aren't you here for a walk, too?”"
+msgstr "Sadece vakit geçiriyorum. Sen de yürüyüşe gelmedin mi?”"
+
+#. ses: CTY0119_MIT_02515  (Ayako)
+#: 街編・1日目-19.ks:22
+msgctxt "page2.0"
+msgid "“Me? I don't have that much free tim[line len=3]Ahh, that's right. You have lots of free time, eh?"
+msgstr "“Ben mi? O kadar boş vaktim yo[line len=3]Haa, doğru ya. Senin bayağı boş vaktin var, ha?"
+
+#. ses: CTY0119_MIT_02516  (Ayako)
+#: 街編・1日目-19.ks:25
+msgctxt "page2.1"
+msgid "Alright, then I have a job for you. Go see someone as a former archery club member.”"
+msgstr "Peki, o zaman sana bir işim var. Eski okçuluk kulübü üyesi olarak birini görmeye git.”"
+
+#. ses: CTY0119_SHI_02517  (Shirou)
+#: 街編・1日目-19.ks:27
+msgctxt "page2.2"
+msgid "“Eh?”"
+msgstr "“Ha?”"
+
+#. ses: CTY0119_MIT_02518  (Ayako)
+#: 街編・1日目-19.ks:39
+msgctxt "page3.0"
+msgid "“Remember Saeda-san, third-year?”"
+msgstr "“Üçüncü sınıftan Saeda-san'ı hatırlıyor musun?”"
+
+#. ses: CTY0119_SHI_02519  (Shirou)
+#: 街編・1日目-19.ks:44
+msgctxt "page3.1"
+msgid "“Kind of. A somewhat restless girl with a ponytail, right?”"
+msgstr "“Az çok. At kuyruklu, biraz yerinde duramayan kız, değil mi?”"
+
+#. ses: CTY0119_MIT_0251a  (Ayako)
+#: 街編・1日目-19.ks:48
+msgctxt "page3.2"
+msgid "“Right. She was suddenly hospitalized, and visiting her on behalf of the archery club ended up being my responsibility.”"
+msgstr "“Evet. Birdenbire hastaneye kaldırıldı, okçuluk kulübü adına onu ziyaret etmek de bana kaldı.”"
+
+#. ses: CTY0119_SHI_0251b  (Shirou)
+#: 街編・1日目-19.ks:52
+msgctxt "page4.0"
+msgid "“What's the injury?”"
+msgstr "“Yaralanması ne?”"
+
+#. ses: CTY0119_MIT_0251c  (Ayako)
+#: 街編・1日目-19.ks:55
+msgctxt "page4.1"
+msgid "“Haha. As usual, you only worry about somebody else's problems."
+msgstr "“Haha. Yine hep başkasının derdine düşüyorsun."
+
+#. ses: CTY0119_MIT_0251d  (Ayako)
+#: 街編・1日目-19.ks:57
+msgctxt "page4.2"
+msgid "Don't worry, it's nothing serious, just acute intestine inflammation.”"
+msgstr "Merak etme, ciddi bir şey değil, sadece akut bağırsak iltihabı.”"
+
+#. ses: CTY0119_MIT_0251e  (Ayako)
+#: 街編・1日目-19.ks:63
+msgctxt "page5.0"
+msgid "“And so I need to get flowers, get-well gifts and stuff[line len=3][waitvoice time=4000][chgfg textoff=0 storage=美綴02b(中) time=400]Well, the present captain Matou is busy with something, and so I volunteered as the former captain.”"
+msgstr "“O yüzden çiçek, geçmiş olsun hediyesi falan almam lazım[line len=3][waitvoice time=4000][chgfg textoff=0 storage=美綴02b(中) time=400]Eh, şimdiki kaptan Matou bir şeyle meşgul, ben de eski kaptan olarak gönüllü oldum.”"
+
+#. ses: CTY0119_MIT_0251f  (Ayako)
+#: 街編・1日目-19.ks:73
+msgctxt "page6.0"
+msgid "“Hm... Huh?”"
+msgstr "“Hm... Ha?”"
+
+#: 街編・1日目-19.ks:74
+msgctxt "page6.1"
+msgid "The florist's storefront caught me by surprise."
+msgstr "Çiçekçinin vitrini beni şaşırtıyor."
+
+#: 街編・1日目-19.ks:79
+msgctxt "page6.2"
+msgid "...Before, it was filthy[line len=3]Well, that might have been kind of rude, but it certainly didn't feel very clean."
+msgstr "...Eskiden pislik içindeydi[line len=3]Yani, bu biraz kaba olmuş olabilir ama kesinlikle pek temiz bir hissi yoktu."
+
+#: 街編・1日目-19.ks:80
+msgctxt "page6.3"
+msgid "But now, it looks like a completely different store."
+msgstr "Ama şimdi bambaşka bir dükkan gibi görünüyor."
+
+#. ses: CTY0119_RAN_02520  (Lancer)
+#: 街編・1日目-19.ks:84
+msgctxt "page7.0"
+msgid "“Welcome.”"
+msgstr "“Hoş geldiniz.”"
+
+#: 街編・1日目-19.ks:85
+msgctxt "page7.1"
+msgid "Oh, the new clerk's coming. A bit enthusiastic maybe?"
+msgstr "Ha, yeni tezgahtar geliyor. Biraz hevesli mi ne?"
+
+#: 街編・1日目-19.ks:86
+msgctxt "page7.2"
+msgid "A tall man in an apron suddenly emerges from the back[line len=4]"
+msgstr "Önlüklü uzun boylu bir adam birden arkadan çıkıyor[line len=4]"
+
+#. ses: CTY0119_SHI_02521  (Shirou)
+#: 街編・1日目-19.ks:95
+msgctxt "page7.3"
+msgid "He really looks like someone... that I... know..."
+msgstr "Tanıdığım... birine... fena benziyor."
+
+#: 街編・1日目-19.ks:99
+msgctxt "page8.0"
+msgid "Haha, no way. That guy, a florist? It's probably just a coincidence."
+msgstr "Haha, imkansız. O herif çiçekçi mi? Sadece tesadüftür herhalde."
+
+#: 街編・1日目-19.ks:100
+msgctxt "page8.1"
+msgid "But he's actually looking at me with a smile[line len=3]"
+msgstr "Ama adam bana gerçekten gülümseyerek bakıyor[line len=3]"
+
+#. ses: CTY0119_RAN_02522  (Lancer)
+#: 街編・1日目-19.ks:106
+msgctxt "page8.2"
+msgid "“Oh, it's you, kid. What's up?”"
+msgstr "“Ha, sen misin velet. N'aber?”"
+
+#: 街編・1日目-19.ks:107
+msgctxt "page8.3"
+msgid "...It's him, no doubt about it."
+msgstr "...O, hiç şüphe yok."
+
+#. ses: CTY0119_SHI_02523  (Shirou)
+#: 街編・1日目-19.ks:111
+msgctxt "page9.0"
+msgid "“Ah... Um, I mean, can I ask what you're doing?”"
+msgstr "“A... Şey, yani, ne yaptığını sorabilir miyim?”"
+
+#. ses: CTY0119_RAN_02525  (Lancer)
+#: 街編・1日目-19.ks:120
+msgctxt "page10.0"
+msgid "“Can't ya tell by just looking? Part-time, it's a part-time job. A youngster like you would know, it ain't that mysterious.”"
+msgstr "“Bakınca anlamıyon mu? Yarı zamanlı, yarı zamanlı iş işte. Senin gibi genç biri bilir, o kadar esrarengiz bir şey değil.”"
+
+#. ses: CTY0119_SHI_02526  (Shirou)
+#: 街編・1日目-19.ks:122
+msgctxt "page10.1"
+msgid "“First of all, the way that apron suits you is a mystery...”"
+msgstr "“Her şeyden önce o önlüğün sana yakışması esrarengiz...”"
+
+#. ses: CTY0119_RAN_02527  (Lancer)
+#: 街編・1日目-19.ks:128
+msgctxt "page11.0"
+msgid "“Don't say that. Can't knock on a stranger's door and expect their hospitality to include food and drink, not in this era.[waitvoice time=7300][chgfg textoff=0 time=300 storage=ランサーエプロン花屋01a(中)] Gotta pay off at least the drinking allowance, ya know.”"
+msgstr "“Öyle deme. Bu devirde bir yabancının kapısını çalıp ağırlamasında yemek içki de olsun diye bekleyemezsin.[waitvoice time=7300][chgfg textoff=0 time=300 storage=ランサーエプロン花屋01a(中)] En azından içki parasını çıkarmak lazım, anlıyon mu.”"
+
+#. ses: CTY0119_SHI_02528  (Shirou)
+#: 街編・1日目-19.ks:130
+msgctxt "page11.1"
+msgid "“...Is that right? Sounds like even you have it rough.”"
+msgstr "“...Öyle mi? Senin bile işin zormuş galiba.”"
+
+#. ses: CTY0119_RAN_02529  (Lancer)
+#: 街編・1日目-19.ks:143
+msgctxt "page12.0"
+msgid "“Yeah. But still, there's a side benefit. This place is like a lure if I put some effort into it.”"
+msgstr "“Ya. Ama yine de bir yan faydası var. Biraz emek verirsem burası yem gibi oluyor.”"
+
+#: 街編・1日目-19.ks:144
+msgctxt "page12.1"
+msgid "\"Whaddaya think,\" Lancer points to the storefront."
+msgstr "“Nasıl ama?” diye Lancer dükkanın önünü gösteriyor."
+
+#: 街編・1日目-19.ks:145
+msgctxt "page12.2"
+msgid "What's the side benefit?"
+msgstr "Yan faydası neymiş?"
+
+#. ses: CTY0119_MIT_0252a  (Ayako)
+#: 街編・1日目-19.ks:159
+msgctxt "page13.0"
+msgid "“...Do you know him, Emiya?”"
+msgstr "“...Onu tanıyor musun, Emiya?”"
+
+#. ses: CTY0119_SHI_0252b  (Shirou)
+#: 街編・1日目-19.ks:161
+msgctxt "page13.1"
+msgid "“Someone I'd rather not know as well as I do, actually.”"
+msgstr "“Aslında bu kadar iyi tanımak istemeyeceğim biri.”"
+
+#. ses: CTY0119_MIT_0252c  (Ayako)
+#: 街編・1日目-19.ks:164
+msgctxt "page13.2"
+msgid "“Hmm. You two seem rather close, though.”"
+msgstr "“Hmm. Yine de ikiniz epey yakın görünüyorsunuz.”"
+
+#. ses: CTY0119_RAN_0252d  (Lancer)
+#: 街編・1日目-19.ks:170
+msgctxt "page14.0"
+msgid "“Welcome, miss. Are you looking for a flower?”"
+msgstr "“Hoş geldiniz, hanımefendi. Çiçek mi arıyorsunuz?”"
+
+#. ses: CTY0119_MIT_0252e  (Ayako)
+#: 街編・1日目-19.ks:177
+msgctxt "page14.1"
+msgid "“Eh[line len=3]Ah, I need a bouquet for a hospital visit...[waitvoice time=3500][chgfg textoff=0 storage=美綴01a(中) pos=r time=300] Can I browse for something in my budget?”"
+msgstr "“Ha[line len=3]A, hastane ziyareti için bir buket lazım...[waitvoice time=3500][chgfg textoff=0 storage=美綴01a(中) pos=r time=300] Bütçeme uyan bir şeylere bakabilir miyim?”"
+
+#: 街編・1日目-19.ks:178
+msgctxt "page14.2"
+msgid "Mitsuzuri quickly puts up two fingers."
+msgstr "Mitsuzuri çabucak iki parmağını kaldırıyor."
+
+#: 街編・1日目-19.ks:180
+msgctxt "page14.3"
+msgid "Nodding, Lancer starts picking out flowers skillfully."
+msgstr "Lancer başını sallayıp ustalıkla çiçek seçmeye koyuluyor."
+
+#: 街編・1日目-19.ks:182
+msgctxt "page14.4"
+msgid "...He really does act[se volume=50 storage=se358.wav] like an actual florist."
+msgstr "...Gerçekten[se volume=50 storage=se358.wav] tam bir çiçekçi gibi davranıyor."
+
+#. ses: CTY0119_RAN_0252f  (Lancer)
+#: 街編・1日目-19.ks:188
+msgctxt "page15.0"
+msgid "“Flowers for a hospital visit, you say. You look like a student of Homurahara. Was it a friend of yours that this misfortune has befallen?”"
+msgstr "“Hastane ziyareti çiçeği diyorsunuz. Homurahara öğrencisine benziyorsunuz. Bu talihsizlik bir arkadaşınızın mı başına geldi?”"
+
+#. ses: CTY0119_MIT_02530  (Ayako)
+#: 街編・1日目-19.ks:191
+msgctxt "page15.1"
+msgid "“[line len=3]Um, a fellow club member. The archery club, to be exact.”"
+msgstr "“[line len=3]Şey, bir kulüp arkadaşı. Okçuluk kulübünden, yani.”"
+
+#. ses: CTY0119_RAN_02531  (Lancer)
+#: 街編・1日目-19.ks:196
+msgctxt "page15.2"
+msgid "“W-What...!?”"
+msgstr "“N-Ne...!?”"
+
+#. ses: CTY0119_RAN_02532  (Lancer)
+#: 街編・1日目-19.ks:203
+msgctxt "page16.0"
+msgid "“Guh... In this day and age, when people have no sense of duty or honor, dedication to offer a flower to a fallen compatriot is something to be admired."
+msgstr "“Guh... İnsanlarda görev duygusu da onur da kalmadığı bu devirde, düşen bir yoldaşa çiçek sunma fedakarlığı takdire şayan."
+
+#. ses: CTY0119_RAN_02533  (Lancer)
+#: 街編・1日目-19.ks:205
+msgctxt "page16.1"
+msgid "I couldn't quite get along with bow practitioners before, but sounds like you'd be just fine!”"
+msgstr "Eskiden okçularla pek anlaşamazdım ama siz tam bana göre gibisiniz!”"
+
+#. ses: CTY0119_MIT_02534  (Ayako)
+#: 街編・1日目-19.ks:212
+msgctxt "page17.0"
+msgid "It seems that this man mistakenly sees the \"archery club\" as some combat group whose members watch each others' backs in a bloody battle."
+msgstr "Görünen o ki adam “okçuluk kulübünü” üyeleri kanlı savaşta birbirinin arkasını kollayan bir çatışma birliği sanıyor."
+
+#. ses: CTY0119_RAN_02535  (Lancer)
+#: 街編・1日目-19.ks:218
+msgctxt "page18.0"
+msgid "“I'm moved. I mean, to tears. Passing away in the care of a woman like you, that guy will surely rest in peace. It's more blessing than a warrior could ever hope for!”"
+msgstr "“Duygulandım. Yani gözlerim doldu. Senin gibi bir kadının ellerinde can veren o herif huzur içinde yatacaktır. Bir savaşçının umabileceğinden büyük bir nimet!”"
+
+#. ses: CTY0119_SHI_05e94  (Shirou)
+#: 街編・1日目-19.ks:221
+msgctxt "page18.1"
+msgid "“Uh, she isn't dying. What we want isn't a floral tribute... Ahh, what the heck are you making!?”"
+msgstr "“Şey, kız ölmüyor. İstediğimiz cenaze çelengi değil... Aaa, ne halt yapıyorsun sen!?”"
+
+#: 街編・1日目-19.ks:222
+msgctxt "page18.2"
+msgid "I stop him as Lancer swiftly picks out a burial flower collection."
+msgstr "Lancer hızla bir cenaze çiçeği derlemesi seçerken onu durduruyorum."
+
+#: 街編・1日目-19.ks:223
+msgctxt "page18.3"
+msgid "...But to be honest, his bouquet did show a pretty good sense of style."
+msgstr "...Ama doğruyu söylemek gerekirse buketi epey iyi bir zevk gösteriyordu."
+
+#. ses: CTY0119_MIT_02537  (Ayako)
+#: 街編・1日目-19.ks:229
+msgctxt "page19.0"
+msgid "“A warrior...[waitvoice time=1400][chgfg storage=美綴01a(中) pos=r time=400 textoff=0] Do you happen to practice martial arts, too?”"
+msgstr "“Bir savaşçı...[waitvoice time=1400][chgfg storage=美綴01a(中) pos=r time=400 textoff=0] Siz de dövüş sanatı yapıyor musunuz yoksa?”"
+
+#. ses: CTY0119_RAN_02538  (Lancer)
+#: 街編・1日目-19.ks:232
+msgctxt "page19.1"
+msgid "“Hm? Well, more or less, be it swords, bows, or even tanks.[waitvoice time=5100][chgfg textoff=0 time=300 storage=ランサーエプロン花屋01a(中)] Spears are my specialty though.”"
+msgstr "“Hm? Yani, az çok; kılıç olsun, yay olsun, hatta tank bile.[waitvoice time=5100][chgfg textoff=0 time=300 storage=ランサーエプロン花屋01a(中)] Gerçi asıl uzmanlığım mızrak.”"
+
+#. ses: CTY0119_MIT_02539  (Ayako)
+#: 街編・1日目-19.ks:234
+msgctxt "page19.2"
+msgid "“Sojutsu? The ancient martial art?”"
+msgstr "“Sojutsu mu? Şu eski dövüş sanatı mı?”"
+
+#. ses: CTY0119_RAN_0253a  (Lancer)
+#: 街編・1日目-19.ks:238
+msgctxt "page19.3"
+msgid "\"What kind of ancient art is that supposed to be?\" his expression seems to ask."
+msgstr "“Bu nasıl eski bir sanatmış öyle?” der gibi bir ifadesi var."
+
+#. ses: CTY0119_SHI_0253b  (Shirou)
+#: 街編・1日目-19.ks:244
+msgctxt "page20.0"
+msgid "“...Um, Mitsuzuri. I think, uh, you should leave it at that."
+msgstr "“...Şey, Mitsuzuri. Bence, hani, orada bırakmalısın."
+
+#. ses: CTY0119_SHI_0253c  (Shirou)
+#: 街編・1日目-19.ks:246
+msgctxt "page20.1"
+msgid "That aside, Lancer, mind making us a get-well bouquet instead?”"
+msgstr "Onu boş ver, Lancer, bize geçmiş olsun buketi yapar mısın?”"
+
+#. ses: CTY0119_MIT_0253d  (Ayako)
+#: 街編・1日目-19.ks:249
+msgctxt "page20.2"
+msgid "“What's with that attitude, Emiya? Are you saying I shouldn't be interested in martial arts?”"
+msgstr "“Bu ne tavır, Emiya? Dövüş sanatlarıyla ilgilenmemem mi gerektiğini söylüyorsun?”"
+
+#. ses: CTY0119_RAN_0253e  (Lancer)
+#: 街編・1日目-19.ks:255
+msgctxt "page21.0"
+msgid "“Haha, this fella had a lot happen, bet he's still holding a grudge.[waitvoice time=4900][chgfg textoff=0 time=300 storage=ランサーエプロン花屋01b(中)] One persistent guy he is. You're alive now, how 'bout ya call it off?”"
+msgstr "“Haha, bu herifin başından çok iş geçmiş, eminim hala kin güdüyordur.[waitvoice time=4900][chgfg textoff=0 time=300 storage=ランサーエプロン花屋01b(中)] Ne inatçı herif. Artık hayattasın, hadi boş versene?”"
+
+#. ses: CTY0119_SHI_0253f  (Shirou)
+#: 街編・1日目-19.ks:259
+msgctxt "page21.1"
+msgid "I have a dreadful hypothesis."
+msgstr "Korkunç bir varsayımım var."
+
+#: 街編・1日目-19.ks:260
+msgctxt "page21.2"
+msgid "Lancer is the kind of guy that goes, \"It ain't no murder if no one found out\" after stabbing someone's heart."
+msgstr "Lancer, birinin kalbine mızrağı saplayıp “Kimse görmezse cinayet sayılmaz” diyecek tipte bir adam."
+
+#. ses: CTY0119_MIT_02540  (Ayako)
+#: 街編・1日目-19.ks:266
+msgctxt "page22.0"
+msgid "“Emiya. I don't know what it is, but being a sore loser isn't nice. You may have given up the bow, but please don't lose the martial artist's spirit with it."
+msgstr "“Emiya. Neyin nesi bilmiyorum ama mızıkçılık etmek hoş değil. Yayı bırakmış olabilirsin ama lütfen savaş sanatçısı ruhunu da onunla birlikte bırakma."
+
+#. ses: CTY0119_MIT_02541  (Ayako)
+#: 街編・1日目-19.ks:269
+msgctxt "page22.1"
+msgid "Sulking over something so trivial, what's with that?”"
+msgstr "Bu kadar önemsiz bir şeye surat asmak da ne?”"
+
+#: 街編・1日目-19.ks:270
+msgctxt "page22.2"
+msgid "Fool."
+msgstr "Aptal."
+
+#: 街編・1日目-19.ks:271
+msgctxt "page22.3"
+msgid "If you can brush it off with a, \"you're alive, so what's the problem,\" this world oughta be one big coliseum with fountains of blood and gore."
+msgstr "“Yaşıyorsun ya, sorun ne?” diye geçiştirebiliyorsan bu dünya kan ve vahşet fışkıran dev bir arena olsa yeridir."
+
+#. ses: CTY0119_MIT_02542  (Ayako)
+#: 街編・1日目-19.ks:277
+msgctxt "page23.0"
+msgid "“But you know, I've never met a spearman before. Actually, I practice with a naginata myself...”"
+msgstr "“Ama biliyor musunuz, daha önce hiç mızrakçıyla tanışmadım. Aslında ben de naginata ile çalışıyorum...”"
+
+#. ses: CTY0119_SHI_02543  (Shirou)
+#: 街編・1日目-19.ks:279
+msgctxt "page23.1"
+msgid "“Ah, now that you mention it, isn't that your specialty?”"
+msgstr "“Ah, sen söyleyince, asıl uzmanlığın o değil miydi?”"
+
+#. ses: CTY0119_MIT_02544  (Ayako)
+#: 街編・1日目-19.ks:282
+msgctxt "page23.2"
+msgid "“Yeah. It has a strong reputation as a kind of martial art suited for weak girls, so it's not very popular with guys.”"
+msgstr "“Evet. Güçsüz kızlara uygun bir dövüş sanatı diye sağlam bir şöhreti var, o yüzden erkekler arasında pek popüler değil.”"
+
+#. ses: CTY0119_RAN_02545  (Lancer)
+#: 街編・1日目-19.ks:288
+msgctxt "page24.0"
+msgid "“Oh. Something like a halberd, basically...[waitvoice time=4000][chgfg textoff=0 time=300 storage=ランサーエプロン花屋01b(中)] But, you know, there's no such thing as gender among warriors. It's only about whether you're fit for the job or not. And at any rate, my own spear...”"
+msgstr "“Ha. Yani bir tür teber gibi bir şey...[waitvoice time=4000][chgfg textoff=0 time=300 storage=ランサーエプロン花屋01b(中)] Ama bak, savaşçılar arasında cinsiyet diye bir şey olmaz. Mesele sadece işe uygun olup olmadığın. Neyse, benim kendi mızrağım...”"
+
+#. ses: CTY0119_SHI_02546  (Shirou)
+#: 街編・1日目-19.ks:290
+msgctxt "page24.1"
+msgid "“Hey, wait. That's...”"
+msgstr "“Hey, dur. O...”"
+
+#. ses: CTY0119_SHI_02547  (Shirou)
+#: 街編・1日目-19.ks:311
+msgctxt "page25.0"
+msgid "A two meter long spear is being easily swung around by the florist's gentle hands."
+msgstr "Çiçekçinin nazik ellerinde iki metrelik bir mızrak kolayca savruluyor."
+
+#: 街編・1日目-19.ks:319
+msgctxt "page25.1"
+msgid "As if transformed into a whip by a flick of his wrist, the spear roams freely about the shop[line len=3]"
+msgstr "Sanki bir bilek hareketiyle kırbaca dönüşmüş gibi, mızrak dükkanın içinde serbestçe geziniyor[line len=3]"
+
+#. ses: CTY0119_RAN_02548  (Lancer)
+#: 街編・1日目-19.ks:328
+msgctxt "page26.0"
+msgid "“That's right, it's been passed on to me by a certain female warrior. Too bad it's not well known in this land.”"
+msgstr "“Aynen, belli bir kadın savaşçıdan bana geçti. Yazık ki bu topraklarda pek bilinmiyor.”"
+
+#: 街編・1日目-19.ks:329
+msgctxt "page26.1"
+msgid "Not a single petal fell in the flower-filled shop, and nothing but the desired flowers were plucked out."
+msgstr "Çiçek dolu dükkanda tek bir yaprak bile düşmedi ve yalnızca istenen çiçekler koparıldı."
+
+#. ses: CTY0119_MIT_02549  (Ayako)
+#: 街編・1日目-19.ks:339
+msgctxt "page27.0"
+msgid "“...Strange stuff, wow... I mean, it sure is an unusual technique.”"
+msgstr "“...Ne acayip şey, vay... Yani, kesinlikle sıra dışı bir teknik.”"
+
+#: 街編・1日目-19.ks:340
+msgctxt "page27.1"
+msgid "An unusual guy whipping out a spear to cut some flowers, more like it."
+msgstr "Daha doğrusu, sıra dışı bir adam çiçek kesmek için mızrak çekiyor."
+
+#. ses: CTY0119_RAN_0254a  (Lancer)
+#: 街編・1日目-19.ks:346
+msgctxt "page28.0"
+msgid "“Well, young lady, perhaps you and me could be Spear Brothers?”"
+msgstr "“Eh, genç hanım, belki seninle Mızrak Kardeşi olabiliriz?”"
+
+#. ses: CTY0119_MIT_0254b  (Ayako)
+#: 街編・1日目-19.ks:349
+msgctxt "page28.1"
+msgid "“Oh, n-not at all! A skill this magnificent,[waitvoice time=5200][chgfg textoff=0 time=200 storage=美綴02c(中)] someone like me could not stand to compare.”"
+msgstr "“Ah, h-hiç de değil! Bu kadar muhteşem bir yetenekle,[waitvoice time=5200][chgfg textoff=0 time=200 storage=美綴02c(中)] benim gibi biri boy ölçüşemez.”"
+
+#. ses: CTY0119_SHI_0254c  (Shirou)
+#: 街編・1日目-19.ks:351
+msgctxt "page28.2"
+msgid "“Nah, more so than skill, it's the utter lack of common sense needed to wave around a spear inside a flower shop...”"
+msgstr "“Yok, mesele yetenekten çok, çiçekçi dükkanında mızrak savurmak için gereken sağduyudan tamamen yoksunluk...”"
+
+#: 街編・1日目-19.ks:352
+msgctxt "page28.3"
+msgid "Huh? Not you too, Mitsuzuri?"
+msgstr "Ha? Sen de mi, Mitsuzuri?"
+
+#. ses: CTY0119_MIT_0254d  (Ayako)
+#: 街編・1日目-19.ks:358
+msgctxt "page29.0"
+msgid "“Um, where did you happen to study spearmanship? I'd definitely be... ah, happy if you could spare some time to tell me about it.”"
+msgstr "“Şey, mızrak sanatını nerede öğrendiniz acaba? Vakit ayırıp bana anlatırsanız kesinlikle... a, çok sevinirim.”"
+
+#. ses: CTY0119_RAN_0254e  (Lancer)
+#: 街編・1日目-19.ks:362
+msgctxt "page29.1"
+msgid "“I have as many old stories to tell as there are flowers here, if not more[line len=3][waitvoice time=6200][se volume=80 storage=se359.wav][chgfg time=300 textoff=0 storage=ランサーエプロン花屋01g(中)]Right, all done.”"
+msgstr "“Buradaki çiçek sayısı kadar, belki daha da fazla eski hikayem var anlatacak[line len=3][waitvoice time=6200][se volume=80 storage=se359.wav][chgfg time=300 textoff=0 storage=ランサーエプロン花屋01g(中)]Tamam, hazır.”"
+
+#. ses: CTY0119_MIT_0254f  (Ayako)
+#: 街編・1日目-19.ks:365
+msgctxt "page29.2"
+msgid "“Ah...”"
+msgstr "“Ah...”"
+
+#: 街編・1日目-19.ks:366
+msgctxt "page29.3"
+msgid "Lancer hands over the finished bouquet."
+msgstr "Lancer bitmiş buketi uzatıyor."
+
+#. ses: CTY0119_MIT_02550  (Ayako)
+#: 街編・1日目-19.ks:374
+msgctxt "page30.0"
+msgid "“It's soft and tender... As if expressing its creator's feelings. And with such an amazing skill of his...”"
+msgstr "“Yumuşacık ve narin... Sanki yapanın duygularını yansıtıyor. Hem o kadar muhteşem bir yeteneğiyle...”"
+
+#: 街編・1日目-19.ks:375
+msgctxt "page30.1"
+msgid "Mitsuzuri keeps admiring the bouquet."
+msgstr "Mitsuzuri buketi hayranlıkla seyretmeye devam ediyor."
+
+#. ses: CTY0119_RAN_02551  (Lancer)
+#: 街編・1日目-19.ks:381
+msgctxt "page31.0"
+msgid "“[line len=3]Hm, it really is great.”"
+msgstr "“[line len=3]Hm, cidden harika.”"
+
+#. ses: CTY0119_MIT_02552  (Ayako)
+#: 街編・1日目-19.ks:384
+msgctxt "page31.1"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#. ses: CTY0119_RAN_02553  (Lancer)
+#: 街編・1日目-19.ks:387
+msgctxt "page31.2"
+msgid "“Flowers look their best especially in the hands of a beautiful martial artist. What a sight for sore eyes.”"
+msgstr "“Çiçekler en güzel, hele bir de güzel bir savaş sanatçısının elinde görünür. Gözlere bayram bu manzara.”"
+
+#: 街編・1日目-19.ks:390
+msgctxt "page31.3"
+msgid "Lancer laughs as he brushes off his apron."
+msgstr "Lancer önlüğünü silkeleyerek gülüyor."
+
+#. ses: CTY0119_MIT_02554  (Ayako)
+#: 街編・1日目-19.ks:394
+msgctxt "page32.0"
+msgid "“Ah...”"
+msgstr "“Ah...”"
+
+#. ses: CTY0119_RAN_02555  (Lancer)
+#: 街編・1日目-19.ks:397
+msgctxt "page32.1"
+msgid "“That ain't flattery. Just the truth.”"
+msgstr "“Yağcılık değil bu. Sırf gerçek.”"
+
+#. ses: CTY0119_MIT_02556  (Ayako)
+#: 街編・1日目-19.ks:400
+msgctxt "page32.2"
+msgid "“Aha...[waitvoice time=800][chgfg textoff=0 time=300 storage=美綴02i頬(中)] But, you know, it's all fine with me.”"
+msgstr "“Aha...[waitvoice time=800][chgfg textoff=0 time=300 storage=美綴02i頬(中)] Ama bilirsiniz, benim için hiç sorun değil.”"
+
+#: 街編・1日目-19.ks:406
+msgctxt "page33.0"
+msgid "Mitsuzuri smiles happily."
+msgstr "Mitsuzuri mutlulukla gülümsüyor."
+
+#: 街編・1日目-19.ks:407
+msgctxt "page33.1"
+msgid "I've known her since she came to Homurahara, and this is the first time I've seen her act girl-like."
+msgstr "Homurahara'ya geldiğinden beri onu tanırım ve ilk kez bir kız gibi davrandığını görüyorum."
+
+#. ses: CTY0119_RAN_02557  (Lancer)
+#: 街編・1日目-19.ks:413
+msgctxt "page34.0"
+msgid "“Well, this one's on me.”"
+msgstr "“Eh, bu da benden.”"
+
+#: 街編・1日目-19.ks:414
+msgctxt "page34.1"
+msgid "He gives the surprised Mitsuzuri one more flower."
+msgstr "Şaşkın Mitsuzuri'ye bir çiçek daha veriyor."
+
+#. ses: CTY0119_MIT_02558  (Ayako)
+#: 街編・1日目-19.ks:417
+msgctxt "page34.2"
+msgid "“Um, this is?”"
+msgstr "“Şey, bu?”"
+
+#. ses: CTY0119_RAN_02559  (Lancer)
+#: 街編・1日目-19.ks:420
+msgctxt "page34.3"
+msgid "“For you, who remembers her comrades in arms[line len=3]a amber flower, does it not suit you?”"
+msgstr "“Silah arkadaşlarını unutmayan sana[line len=3]kehribar rengi bir çiçek, sana yakışmaz mı?”"
+
+#. ses: CTY0119_MIT_0255a  (Ayako)
+#: 街編・1日目-19.ks:423
+msgctxt "page34.4"
+msgid "“Uh, um, it's not that...[waitvoice time=2600][chgfg time=300 storage=美綴02d頬(中)] I was just a little surprised.”"
+msgstr "“Ha, şey, mesele o değil...[waitvoice time=2600][chgfg time=300 storage=美綴02d頬(中)] Sadece biraz şaşırdım.”"
+
+#. ses: CTY0119_RAN_0255b  (Lancer)
+#: 街編・1日目-19.ks:429
+msgctxt "page35.0"
+msgid "“Which reminds me, I haven't asked your name. I'm... Well, just call me Lancer. That's the name I go by nowadays.”"
+msgstr "“Aklıma geldi, adını sormadım. Ben... Eh, bana sadece Lancer de. Şu aralar o adla tanınıyorum.”"
+
+#. ses: CTY0119_MIT_0255c  (Ayako)
+#: 街編・1日目-19.ks:432
+msgctxt "page35.1"
+msgid "“O-Okay. I[line len=3][waitvoice time=2200][chgfg textoff=0 storage=美綴02i頬(中) pos=r time=300]My name is...”"
+msgstr "“T-Tamam. Ben[line len=3][waitvoice time=2200][chgfg textoff=0 storage=美綴02i頬(中) pos=r time=300]Benim adım...”"
+
+#. ses: CTY0119_RAD_0255d  (Rider)
+#: 街編・1日目-19.ks:444
+msgctxt "page36.0"
+msgid "“[font italic=1]Ayako[rf]...”"
+msgstr "“[font italic=1]Ayako[rf]...”"
+
+#. ses: CTY0119_RAN_0255e  (Lancer)
+#: 街編・1日目-19.ks:457
+msgctxt "page36.1"
+msgid "“Hyowaaaaaaaaaaaaaaaa!?”"
+msgstr "“Hyovaaaaaaaaaaaaaaaaaa!?”"
+
+#. ses: CTY0119_RAN_0255f  (Lancer)
+#: 街編・1日目-19.ks:464
+msgctxt "page37.0"
+msgid "“R-Rider?”"
+msgstr "“R-Rider?”"
+
+#. ses: CTY0119_MIT_02560  (Ayako)
+#: 街編・1日目-19.ks:467
+msgctxt "page37.1"
+msgid "“What? Why are you here!?”"
+msgstr "“Ne? Senin burada ne işin var!?”"
+
+#. ses: CTY0119_RAD_02561  (Rider)
+#: 街編・1日目-19.ks:470
+msgctxt "page37.2"
+msgid "“Fufu, I work around here, actually. And so the scent of flowers and Ayako caught me[line len=3]”"
+msgstr "“Fufu, aslında buralarda çalışıyorum. Çiçek kokusu ve Ayako da dikkatimi çekti[line len=3]”"
+
+#. ses: CTY0119_MIT_02562  (Ayako)
+#: 街編・1日目-19.ks:473
+msgctxt "page37.3"
+msgid "“Ah, the flowers, right! So you came here to pick some...”"
+msgstr "“A, çiçekler ya! Demek çiçek almaya geldin...”"
+
+#. ses: CTY0119_RAD_02563  (Rider)
+#: 街編・1日目-19.ks:479
+msgctxt "page38.0"
+msgid "“Oh no, I just came out to this place to have lunch,[waitvoice time=4700][chgfg textoff=0 time=200 storage=ライダーエプロン04d(近)] and it was more for you than the flowers, Ayako.”"
+msgstr "“Yok canım, sadece öğle yemeği yemek için çıktım,[waitvoice time=4700][chgfg textoff=0 time=200 storage=ライダーエプロン04d(近)] hem de çiçeklerden çok senin için geldim, Ayako.”"
+
+#. ses: CTY0119_MIT_02564  (Ayako)
+#: 街編・1日目-19.ks:483
+msgctxt "page38.1"
+msgid "“What does your lunch have to do with me!?”"
+msgstr "“Öğle yemeğinin benimle ne ilgisi var!?”"
+
+#: 街編・1日目-19.ks:510
+msgctxt "page39.0"
+msgid "...Time for another of Rider's bad habits to show up."
+msgstr "...Rider'ın bir başka kötü huyunun ortaya çıkma vakti gelmiş."
+
+#: 街編・1日目-19.ks:511
+msgctxt "page39.1"
+msgid "Seems that she took a liking to Mitsuzuri, and is now closing in as if already on a date."
+msgstr "Anlaşılan Mitsuzuri'den hoşlanmış ve şimdiden randevudaymış gibi üstüne üstüne geliyor."
+
+#. ses: CTY0119_MIT_02565  (Ayako)
+#: 街編・1日目-19.ks:521
+msgctxt "page40.0"
+msgid "“All I want is a NORMAL love!!”"
+msgstr "“Ben sadece NORMAL bir aşk istiyorum!!”"
+
+#. ses: CTY0119_RAN_02566  (Lancer)
+#: 街編・1日目-19.ks:528
+msgctxt "page40.1"
+msgid "“What!?"
+msgstr "“Ne!?"
+
+#. ses: CTY0119_RAN_02567  (Lancer)
+#: 街編・1日目-19.ks:530
+msgctxt "page40.2"
+msgid "Hey, miss![waitvoice time=1300][shock vmax=20 time=300 count=-3] The flowers![waitvoice time=2100][shock vmax=20 time=500 count=-6] Come back!”"
+msgstr "Hey, küçük hanım![waitvoice time=1300][shock vmax=20 time=300 count=-3] Çiçekler![waitvoice time=2100][shock vmax=20 time=500 count=-6] Geri gel!”"
+
+#: 街編・1日目-19.ks:535
+msgctxt "page41.0"
+msgid "She's running away[line len=3]"
+msgstr "Kaçıyor[line len=3]"
+
+#: 街編・1日目-19.ks:536
+msgctxt "page41.1"
+msgid "Today, I learned a lot about a side of Mitsuzuri I never knew existed."
+msgstr "Bugün Mitsuzuri'nin varlığından hiç haberdar olmadığım bir yanı hakkında çok şey öğrendim."
+
+#. ses: CTY0119_SHI_02568  (Shirou)
+#: 街編・1日目-19.ks:538
+msgctxt "page41.2"
+msgid "“...So what's with dragging me along for shopping, I wonder?”"
+msgstr "“...Peki beni alışverişe peşinden sürüklemesi neyin nesi acaba?”"
+

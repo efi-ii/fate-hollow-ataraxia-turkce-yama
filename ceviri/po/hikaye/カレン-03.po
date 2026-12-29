@@ -1,0 +1,2326 @@
+# Fate/hollow ataraxia - カレン-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha カレン-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: カレン-03.ks:11
+msgctxt "page0.0"
+msgid "I start walking toward the church."
+msgstr "Kiliseye doğru yürümeye başlıyorum."
+
+#: カレン-03.ks:12
+msgctxt "page0.1"
+msgid "Of course, I don't really have any business here. I got all the information I needed last time."
+msgstr "Tabii burada gerçekten bir işim yok. İhtiyacım olan bütün bilgiyi geçen sefer almıştım."
+
+#: カレン-03.ks:13
+msgctxt "page0.2"
+msgid "It's obvious that this woman is still hiding something from me, but I don't think she'll tell me anything more than she did last time."
+msgstr "Bu kadının hala benden bir şeyler sakladığı belli, ama geçen sefer söylediğinden fazlasını söyleyeceğini sanmıyorum."
+
+#: カレン-03.ks:15
+msgctxt "page0.3"
+msgid "Her help isn't needed to resolve this incident."
+msgstr "Bu olayı çözmek için yardımına ihtiyaç yok."
+
+#. ses: KAREN03_SHI_000a3  (Shirou)
+#: カレン-03.ks:21
+msgctxt "page1.0"
+msgid "“...Really, I have no business here.”"
+msgstr "“...Cidden, burada hiç işim yok.”"
+
+#: カレン-03.ks:23
+msgctxt "page1.1"
+msgid "I place my hand on the door while grumbling."
+msgstr "Homurdanarak elimi kapıya koyuyorum."
+
+#: カレン-03.ks:24
+msgctxt "page1.2"
+msgid "There are both good premonitions and bad ones."
+msgstr "İyi önseziler de var, kötüleri de."
+
+#: カレン-03.ks:25
+msgctxt "page1.3"
+msgid "Without a doubt, this sudden urge to come here isn't going to be a good one for \"me\"."
+msgstr "Hiç şüphesiz, buraya gelmek için duyduğum bu ani istek “benim” için hayırlı olmayacak."
+
+#: カレン-03.ks:36
+msgctxt "page2.0"
+msgid "The hymn continues."
+msgstr "İlahi sürüyor."
+
+#: カレン-03.ks:37
+msgctxt "page2.1"
+msgid "I take a seat and wait for the end of a long reminiscence."
+msgstr "Bir sıraya oturup uzun bir anımsamanın sonunu bekliyorum."
+
+#: カレン-03.ks:55
+msgctxt "page3.0"
+msgid "...It's a story from not long ago."
+msgstr "...Çok da eski olmayan bir hikaye."
+
+#: カレン-03.ks:57
+msgctxt "page3.1"
+msgid "The priest that was here six months ago would rend open the hearts of people with his words and actions."
+msgstr "Altı ay önce buradaki papaz, sözleriyle ve hareketleriyle insanların yüreğini yarıp açardı."
+
+#: カレン-03.ks:58
+msgctxt "page3.2"
+msgid "His methods were indirect, and coercive."
+msgstr "Yöntemleri dolambaçlı ve zorlayıcıydı."
+
+#: カレン-03.ks:59
+msgctxt "page3.3"
+msgid "He would seize an opening to trample upon their deep wounds."
+msgstr "Derin yaralarını ezmek için bir fırsat kollardı."
+
+#: カレン-03.ks:65
+msgctxt "page4.0"
+msgid "That woman is the same as the priest."
+msgstr "O kadın da o papazla aynı."
+
+#: カレン-03.ks:66
+msgctxt "page4.1"
+msgid "Her methods differ, but this music deprives people of their affectations as well."
+msgstr "Yöntemleri farklı, ama bu müzik de insanların yapmacıklarını soyup alıyor."
+
+#: カレン-03.ks:68
+msgctxt "page4.2"
+msgid "It's somehow unsettling."
+msgstr "Bir şekilde huzursuz edici."
+
+#: カレン-03.ks:69
+msgctxt "page4.3"
+msgid "This is most likely an incredible performance, but I can't bring myself to embrace it."
+msgstr "Büyük ihtimalle inanılmaz bir icra bu, ama kendimi onu kucaklamaya ikna edemiyorum."
+
+#: カレン-03.ks:86
+msgctxt "page5.0"
+msgid "It says, \"Rest your mind,\" and \"Let yourself stop moving forward.\""
+msgstr "“Zihnini dinlendir” ve “İlerlemeyi bırak artık” diyor."
+
+#: カレン-03.ks:87
+msgctxt "page5.1"
+msgid "It says, \"Take a break.\""
+msgstr "“Bir mola ver” diyor."
+
+#: カレン-03.ks:88
+msgctxt "page5.2"
+msgid "\"If you are tired, you should rest your wings here.\""
+msgstr "“Yorulduysan, kanatlarını burada dinlendir.”"
+
+#: カレン-03.ks:90
+msgctxt "page5.3"
+msgid "...That kind of talk is irresponsible."
+msgstr "...Bu tür laflar sorumsuzca."
+
+#: カレン-03.ks:91
+msgctxt "page5.4"
+msgid "Telling someone to rest when they don't have the power to stand in the first place is like telling them to end it altogether."
+msgstr "Ayakta duracak gücü bile olmayan birine dinlen demek, her şeye son ver demekle aynı."
+
+#: カレン-03.ks:105
+msgctxt "page6.0"
+msgid "You must not stop."
+msgstr "Durmamalısın."
+
+#: カレン-03.ks:106
+msgctxt "page6.1"
+msgid "You must not seek rest."
+msgstr "Dinlenmeyi aramamalısın."
+
+#: カレン-03.ks:107
+msgctxt "page6.2"
+msgid "Once you've started, you must fill the cup to the brim."
+msgstr "Bir kez başladın mı, kadehi ağzına kadar doldurmalısın."
+
+#. ses: KAREN03_SHI_000a4  (Shirou)
+#: カレン-03.ks:133
+msgctxt "page7.0"
+msgid "“[line len=3], ah...”"
+msgstr "“[line len=3], ah...”"
+
+#: カレン-03.ks:135
+msgctxt "page7.1"
+msgid "Her performance was over before I knew it."
+msgstr "Ben farkına varmadan icrası bitti."
+
+#: カレン-03.ks:136
+msgctxt "page7.2"
+msgid "I breathe a sigh of relief once I no longer have to listen to that unbearable piece."
+msgstr "O dayanılmaz parçayı artık dinlemek zorunda olmayınca rahat bir nefes veriyorum."
+
+#. ses: KAREN03_KAR_000a5  (Caren)
+#: カレン-03.ks:142
+msgctxt "page8.0"
+msgid "And..."
+msgstr "Ve..."
+
+#: カレン-03.ks:143
+msgctxt "page8.1"
+msgid "Before I knew it, that woman was standing right in front of me."
+msgstr "Ben daha fark etmeden o kadın tam önümde duruyordu."
+
+#. ses: KAREN03_SHI_000a6  (Shirou)
+#: カレン-03.ks:149
+msgctxt "page9.0"
+msgid "“Hey. Nicely done. It was a good piece.”"
+msgstr "“Hey. Güzeldi. İyi bir parçaydı.”"
+
+#: カレン-03.ks:151
+msgctxt "page9.1"
+msgid "I lift my head and without standing, begin to applaud."
+msgstr "Başımı kaldırıyor ve ayağa kalkmadan alkışlamaya başlıyorum."
+
+#. ses: KAREN03_KAR_000a7  (Caren)
+#: カレン-03.ks:156
+msgctxt "page10.0"
+msgid "“Why, thank you. [line len=3]You... have an interest in music?”"
+msgstr "“Teşekkür ederim. [line len=3]Sen... müziğe ilgi mi duyuyorsun?”"
+
+#. ses: KAREN03_SHI_000a8  (Shirou)
+#: カレン-03.ks:158
+msgctxt "page10.1"
+msgid "“Yeah, I got into it recently."
+msgstr "“Evet, son zamanlarda merak saldım."
+
+#. ses: KAREN03_SHI_000a9  (Shirou)
+#: カレン-03.ks:160
+msgctxt "page10.2"
+msgid "If you investigated me you probably know this already, but I actually don't have a lot of hobbies. I only really started listening to organ music after I met you."
+msgstr "Beni araştırdıysan muhtemelen zaten biliyorsundur, ama aslında pek hobim yok. Org müziğini de ancak seninle tanıştıktan sonra dinlemeye başladım."
+
+#. ses: KAREN03_SHI_000aa  (Shirou)
+#: カレン-03.ks:162
+msgctxt "page10.3"
+msgid "Um, how do I put this? I guess, it just goes to show how well you play.”"
+msgstr "Şey, nasıl desem? Sanırım bu da ne kadar iyi çaldığını gösteriyor.”"
+
+#. ses: KAREN03_KAR_000ab  (Caren)
+#: カレン-03.ks:171
+msgctxt "page12.0"
+msgid "Apparently my blatant flattery paid off as Caren nods, satisfied..."
+msgstr "Görünüşe göre apaçık dalkavukluğum işe yaradı, çünkü Caren memnun memnun başını sallıyor..."
+
+#. ses: KAREN03_KAR_000ac  (Caren)
+#: カレン-03.ks:175
+msgctxt "page12.1"
+msgid "“[line len=6]Though you weren't even listening.”"
+msgstr "“[line len=6]Gerçi dinlemiyordun bile.”"
+
+#: カレン-03.ks:177
+msgctxt "page12.2"
+msgid "...and brazenly complains under her breath."
+msgstr "...ve pişkin pişkin, alçak sesle yakınıyor."
+
+#. ses: KAREN03_SHI_000ad  (Shirou)
+#: カレン-03.ks:181
+msgctxt "page13.0"
+msgid "“Geh, you noticed?”"
+msgstr "“Geh, fark ettin mi?”"
+
+#. ses: KAREN03_KAR_000ae  (Caren)
+#: カレン-03.ks:186
+msgctxt "page13.1"
+msgid "Judging by her reaction, she must find it meaningless to even answer."
+msgstr "Tepkisine bakılırsa cevap vermeyi bile anlamsız buluyor olmalı."
+
+#: カレン-03.ks:187
+msgctxt "page13.2"
+msgid "Well then. This silence is a bit awkward."
+msgstr "Eh, peki. Bu sessizlik biraz tuhaf."
+
+#. ses: KAREN03_SHI_000b0  (Shirou)
+#: カレン-03.ks:195
+msgctxt "page14.0"
+msgid "Somehow, time goes by."
+msgstr "Zaman bir şekilde geçip gidiyor."
+
+#: カレン-03.ks:196
+msgctxt "page14.1"
+msgid "I didn't care about talking with her in the first place, so I'm completely okay even with this unpleasant silence."
+msgstr "Zaten onunla konuşmayı dert etmemiştim, o yüzden bu rahatsız sessizlik bile beni hiç bozmuyor."
+
+#: カレン-03.ks:199
+msgctxt "page14.2"
+msgid "I settle into my seat and squint toward the sunrays beaming through the skylights."
+msgstr "Sırama iyice yerleşip tepe pencerelerinden süzülen güneş ışınlarına gözlerimi kısıyorum."
+
+#. ses: KAREN03_KAR_000b1  (Caren)
+#: カレン-03.ks:203
+msgctxt "page15.0"
+msgid "“......[wait canskip=0 time=1000][say storage=KAREN03_KAR_000b1]Just to confirm..."
+msgstr "“......[wait canskip=0 time=1000][say storage=KAREN03_KAR_000b1]Teyit etmek için soruyorum..."
+
+#. ses: KAREN03_KAR_000b2  (Caren)
+#: カレン-03.ks:205
+msgctxt "page15.1"
+msgid "Didn't you say that you had no further business with me?”"
+msgstr "Benimle bir işin kalmadığını söylememiş miydin?”"
+
+#. ses: KAREN03_SHI_000b3  (Shirou)
+#: カレン-03.ks:207
+msgctxt "page15.2"
+msgid "“Yeah, I did, but this is a church after all. Are you saying I can't come here unless I have business with you?”"
+msgstr "“Evet, söyledim, ama sonuçta burası bir kilise. Seninle bir işim olmazsa buraya gelemeyeceğimi mi söylüyorsun?”"
+
+#: カレン-03.ks:208
+msgctxt "page15.3"
+msgid "I immediately respond to her unspirited question."
+msgstr "Coşkusuz sorusuna hemen karşılık veriyorum."
+
+#. ses: KAREN03_KAR_000b4  (Caren)
+#: カレン-03.ks:215
+msgctxt "page16.0"
+msgid "“That's right. I cannot refuse those who have lost their way."
+msgstr "“Öyle. Yolunu kaybetmiş olanları geri çeviremem."
+
+#. ses: KAREN03_KAR_000b5  (Caren)
+#: カレン-03.ks:218
+msgctxt "page16.1"
+msgid "Then again, you are not exactly a lost lamb.”"
+msgstr "Yine de sen tam olarak kayıp bir kuzu sayılmazsın.”"
+
+#. ses: KAREN03_SHI_000b6  (Shirou)
+#: カレン-03.ks:222
+msgctxt "page17.0"
+msgid "“That's harsh. Can't really argue with it, though."
+msgstr "“Ağır oldu. Gerçi itiraz edecek bir şey de bulamıyorum."
+
+#. ses: KAREN03_SHI_000b7  (Shirou)
+#: カレン-03.ks:224
+msgctxt "page17.1"
+msgid "Yeah, I've got nothing I want to confess, so I guess I really have no business with you.”"
+msgstr "Evet, itiraf etmek istediğim bir şey yok, o yüzden sanırım gerçekten seninle bir işim yok.”"
+
+#. ses: KAREN03_KAR_000b8  (Caren)
+#: カレン-03.ks:227
+msgctxt "page17.2"
+msgid "“...Then we have nothing in common, do we.”"
+msgstr "“...Öyleyse ortak bir yanımız yok demek.”"
+
+#: カレン-03.ks:231
+msgctxt "page18.0"
+msgid "Our conversation ends on that note."
+msgstr "Konuşmamız bu notayla bitiyor."
+
+#: カレン-03.ks:232
+msgctxt "page18.1"
+msgid "The church fills with silence once again."
+msgstr "Kilise bir kez daha sessizliğe bürünüyor."
+
+#: カレン-03.ks:233
+msgctxt "page18.2"
+msgid "She ought to understand my stance here, and yet Caren stands unmoving in front of me."
+msgstr "Buradaki duruşumu anlıyor olmalı, yine de Caren önümde kıpırdamadan duruyor."
+
+#: カレン-03.ks:234
+msgctxt "page18.3"
+msgid "We haven't got any business with each other, so she could just leave me alone and go back to her room."
+msgstr "Birbirimizle bir işimiz yok, beni rahat bırakıp odasına dönebilir."
+
+#. ses: KAREN03_KAR_000b9  (Caren)
+#: カレン-03.ks:240
+msgctxt "page19.0"
+msgid "“Don't you have something else to talk about?”"
+msgstr "“Konuşacak başka bir şeyin yok mu?”"
+
+#. ses: KAREN03_SHI_000ba  (Shirou)
+#: カレン-03.ks:242
+msgctxt "page19.1"
+msgid "“Like I already said, no.”"
+msgstr "“Dediğim gibi, yok.”"
+
+#. ses: KAREN03_KAR_000bb  (Caren)
+#: カレン-03.ks:251
+msgctxt "page20.0"
+msgid "...This is annoying. If we don't talk about something, she'll be standing here like this forever."
+msgstr "...Bu can sıkıcı. Bir şeylerden konuşmazsak sonsuza kadar böyle dikilip duracak."
+
+#. ses: KAREN03_SHI_000bc  (Shirou)
+#: カレン-03.ks:253
+msgctxt "page20.1"
+msgid "“Alright. You talk, then.”"
+msgstr "“Peki. O zaman sen konuş.”"
+
+#. ses: KAREN03_KAR_000bd  (Caren)
+#: カレン-03.ks:257
+msgctxt "page20.2"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#. ses: KAREN03_SHI_000be  (Shirou)
+#: カレン-03.ks:261
+msgctxt "page21.0"
+msgid "“Don't give me that."
+msgstr "“Bana numara yapma."
+
+#. ses: KAREN03_SHI_000bf  (Shirou)
+#: カレン-03.ks:263
+msgctxt "page21.1"
+msgid "If I've got nothing to talk about, then you just have to fill that gap, right?"
+msgstr "Benim konuşacak bir şeyim yoksa, o boşluğu senin doldurman gerekir, değil mi?"
+
+#. ses: KAREN03_SHI_000c0  (Shirou)
+#: カレン-03.ks:265
+msgctxt "page21.2"
+msgid "I've got nothing to talk about, but if you talk, I'll listen.”"
+msgstr "Benim anlatacak bir şeyim yok, ama sen konuşursan dinlerim.”"
+
+#. ses: KAREN03_KAR_000c1  (Caren)
+#: カレン-03.ks:270
+msgctxt "page22.0"
+msgid "“I see. That is quite right."
+msgstr "“Anlıyorum. Gayet doğru."
+
+#. ses: KAREN03_KAR_000c2  (Caren)
+#: カレン-03.ks:273
+msgctxt "page22.1"
+msgid "But what should I talk about?”"
+msgstr "Ama ne anlatmalıyım?”"
+
+#. ses: KAREN03_SHI_000c3  (Shirou)
+#: カレン-03.ks:277
+msgctxt "page23.0"
+msgid "“Anything's fine."
+msgstr "“Ne olursa."
+
+#. ses: KAREN03_SHI_000c4  (Shirou)
+#: カレン-03.ks:279
+msgctxt "page23.1"
+msgid "When there's nothing else, things like your background or hobbies make for good topics. Sharing about yourself with others is the foundation of communication.”"
+msgstr "Başka bir şey yoksa geçmişin ya da hobilerin iyi konu olur. Kendini başkalarıyla paylaşmak iletişimin temelidir.”"
+
+#. ses: KAREN03_KAR_000c5  (Caren)
+#: カレン-03.ks:285
+msgctxt "page24.0"
+msgid "“...That's... true."
+msgstr "“...Doğru... sayılır."
+
+#. ses: KAREN03_KAR_000c6  (Caren)
+#: カレン-03.ks:287
+msgctxt "page24.1"
+msgid "But are you alright with something like that?”"
+msgstr "Ama böyle bir şey senin için sorun olmaz mı?”"
+
+#. ses: KAREN03_SHI_000c7  (Shirou)
+#: カレン-03.ks:289
+msgctxt "page24.2"
+msgid "“Sure. If you talk, I'll listen.”"
+msgstr "“Olmaz. Sen konuşursan dinlerim.”"
+
+#: カレン-03.ks:293
+msgctxt "page25.0"
+msgid "I'm not really interested, but if this woman wants to talk, I can't stop her."
+msgstr "Pek ilgimi çekmiyor, ama bu kadın konuşmak istiyorsa ona engel olamam."
+
+#: カレン-03.ks:294
+msgctxt "page25.1"
+msgid "Besides, no matter what kind of talk it is, it'll probably be entertaining as long as it's something I don't already know."
+msgstr "Hem ne tür bir konuşma olursa olsun, zaten bilmediğim bir şey olduğu sürece muhtemelen eğlenceli olur."
+
+#. ses: KAREN03_KAR_000c8  (Caren)
+#: カレン-03.ks:300
+msgctxt "page26.0"
+msgid "“...Understood."
+msgstr "“...Anlaşıldı."
+
+#. ses: KAREN03_KAR_000c9  (Caren)
+#: カレン-03.ks:302
+msgctxt "page26.1"
+msgid "I feel this is unnecessary for you to hear, but there might be something meaningful even in this.”"
+msgstr "Bunu duymanın senin için gereksiz olduğunu düşünüyorum, ama bunda bile anlamlı bir şey olabilir.”"
+
+#: カレン-03.ks:307
+msgctxt "page27.0"
+msgid "After that, Caren goes silent for a short while."
+msgstr "Bunun ardından Caren kısa bir süre susuyor."
+
+#: カレン-03.ks:308
+msgctxt "page27.1"
+msgid "Probably because she isn't used to talking about her own history."
+msgstr "Herhalde kendi geçmişinden bahsetmeye alışkın olmadığı için."
+
+#: カレン-03.ks:309
+msgctxt "page27.2"
+msgid "She seems to enter a deep meditation while trying to recall her past in silence."
+msgstr "Geçmişini sessizce hatırlamaya çalışırken derin bir meditasyona dalmış gibi görünüyor."
+
+#: カレン-03.ks:320
+msgctxt "page28.0"
+msgid "In the end, it was a predictably tedious tale."
+msgstr "Sonunda, tahmin edildiği gibi sıkıcı bir hikaye çıktı."
+
+#: カレン-03.ks:322
+msgctxt "page28.1"
+msgid "She was born in a country in Southern Europe and lost her parents soon after."
+msgstr "Güney Avrupa'da bir ülkede doğmuş ve kısa süre sonra anne babasını kaybetmiş."
+
+#: カレン-03.ks:323
+msgctxt "page28.2"
+msgid "Her father was unknown to begin with."
+msgstr "Babası zaten baştan beri bilinmiyormuş."
+
+#: カレン-03.ks:324
+msgctxt "page28.3"
+msgid "Her mother had a weak constitution and died one year after her birth."
+msgstr "Annesinin bünyesi zayıfmış ve onun doğumundan bir yıl sonra ölmüş."
+
+#: カレン-03.ks:325
+msgctxt "page28.4"
+msgid "Official records state she was killed by a robber, but in reality she seemed to have taken her own life."
+msgstr "Resmi kayıtlar bir soyguncu tarafından öldürüldüğünü yazıyor, ama gerçekte kendi canına kıymış gibi görünüyor."
+
+#: カレン-03.ks:330
+msgctxt "page29.0"
+msgid "The church treats suicide as a transgression of the Lord's teachings."
+msgstr "Kilise intiharı Efendimiz'in öğretilerine karşı bir günah sayar."
+
+#: カレン-03.ks:331
+msgctxt "page29.1"
+msgid "It's not a mortal sin, but those who have taken their own lives will never pass through the gates of heaven and will suffer eternal torment in purgatory."
+msgstr "Ölümcül bir günah değil, ama canına kıyanlar cennetin kapılarından asla geçemez ve arafta sonsuz azap çeker."
+
+#: カレン-03.ks:332
+msgctxt "page29.2"
+msgid "[line len=3]It's actually a good story."
+msgstr "[line len=3]Aslında güzel bir hikaye."
+
+#: カレン-03.ks:333
+msgctxt "page29.3"
+msgid "Her mother was a devout believer that, in the final moments of a painful life, found a purpose great enough to rebel against the Lord."
+msgstr "Annesi, ıstırap dolu hayatının son anlarında Efendimiz'e başkaldıracak kadar büyük bir amaç bulan dindar bir inananmış."
+
+#: カレン-03.ks:336
+msgctxt "page29.4"
+msgid "...However, that purpose her mother found was meaningless to a small child."
+msgstr "...Ancak annesinin bulduğu o amaç küçük bir çocuk için anlamsızdı."
+
+#: カレン-03.ks:337
+msgctxt "page29.5"
+msgid "No matter how wonderful the meaning she found was for her, it didn't change the fact that she turned against the teachings of the Lord and left her child behind."
+msgstr "Bulduğu anlam onun için ne kadar harika olursa olsun, Efendimiz'in öğretilerine sırt çevirip çocuğunu geride bıraktığı gerçeği değişmiyordu."
+
+#: カレン-03.ks:342
+msgctxt "page30.0"
+msgid "Nobody was left to care for the child."
+msgstr "Çocuğa bakacak kimse kalmamıştı."
+
+#: カレン-03.ks:343
+msgctxt "page30.1"
+msgid "Her mother had no relatives and her father didn't come forward."
+msgstr "Annesinin hiç akrabası yoktu, babası da ortaya çıkmadı."
+
+#: カレン-03.ks:344
+msgctxt "page30.2"
+msgid "The prevailing opinion among the people was that her terminally ill mother had birthed a child from an unknown man, like a harlot."
+msgstr "Halk arasında yaygın görüş, ölümcül hasta annesinin bir fahişe gibi tanımadığı bir adamdan çocuk doğurduğu yönündeydi."
+
+#: カレン-03.ks:353
+msgctxt "page31.0"
+msgid "With no relatives, the child was entrusted to the priest of a small church."
+msgstr "Akrabası olmadığı için çocuk küçük bir kilisenin papazına emanet edildi."
+
+#: カレン-03.ks:355
+msgctxt "page31.1"
+msgid "Her mother was a believer that took her own life. Her child was placed in the hands of an exemplary, devout priest, who looked with contempt upon the woman who had premarital sex with a passing stranger."
+msgstr "Annesi canına kıymış bir inanandı. Çocuğu ise, yoldan geçen bir yabancıyla evlilik öncesi ilişkiye giren o kadını küçümseyen, örnek ve dindar bir papazın eline verildi."
+
+#: カレン-03.ks:356
+msgctxt "page31.2"
+msgid "The child was entrusted to the house of God without a single piece of luggage. However, she did have one belonging."
+msgstr "Çocuk tek bir bavulu bile olmadan Tanrı'nın evine emanet edildi. Yine de sahip olduğu bir şey vardı."
+
+#: カレン-03.ks:360
+msgctxt "page32.0"
+msgid "Caren."
+msgstr "Caren."
+
+#: カレン-03.ks:361
+msgctxt "page32.1"
+msgid "Her mother had left her nothing but a name."
+msgstr "Annesi ona bir addan başka hiçbir şey bırakmamıştı."
+
+#: カレン-03.ks:362
+msgctxt "page32.2"
+msgid "The priest did not give her his family name, instead leaving it the same as the mother who committed suicide."
+msgstr "Papaz ona kendi soyadını vermedi; onun yerine, intihar eden annesinin soyadıyla bıraktı."
+
+#: カレン-03.ks:363
+msgctxt "page32.3"
+msgid "That name was Ortensia."
+msgstr "O ad Ortensia'ydı."
+
+#: カレン-03.ks:364
+msgctxt "page32.4"
+msgid "It's the name of a certain flower that blooms on rainy days."
+msgstr "Yağmurlu günlerde açan bir çiçeğin adı."
+
+#: カレン-03.ks:372
+msgctxt "page33.0"
+msgid "The girl lived with the priest for about eight years."
+msgstr "Kız papazla yaklaşık sekiz yıl yaşadı."
+
+#: カレン-03.ks:373
+msgctxt "page33.1"
+msgid "The priest was filled with love towards the Lord, but shared no love for the child he had taken in."
+msgstr "Papaz Efendimiz'e karşı sevgiyle doluydu, ama yanına aldığı çocukla hiçbir sevgi paylaşmadı."
+
+#: カレン-03.ks:374
+msgctxt "page33.2"
+msgid "He was provided funds for her upbringing, yet made her work as a servant of the church instead of sending her to school."
+msgstr "Kızın yetiştirilmesi için ona para verildi, ama o kızı okula göndermek yerine kilisenin hizmetçisi olarak çalıştırdı."
+
+#: カレン-03.ks:378
+msgctxt "page34.0"
+msgid "Just by being born, the girl had sinned."
+msgstr "Kız yalnızca doğmuş olmakla günah işlemişti."
+
+#: カレン-03.ks:379
+msgctxt "page34.1"
+msgid "She was not baptized at the time of her birth, and until baptized to welcome her into childhood, she would be given nothing of the Lord's love."
+msgstr "Doğduğunda vaftiz edilmemişti ve çocukluğa kabul edilmesi için vaftiz edilene dek Efendimiz'in sevgisinden hiçbir şey alamayacaktı."
+
+#: カレン-03.ks:380
+msgctxt "page34.2"
+msgid "The priest declared that until then, the human known as Caren could not be recognized as a child of God."
+msgstr "Papaz, o güne kadar Caren denen insanın Tanrı'nın çocuğu sayılamayacağını ilan etmişti."
+
+#: カレン-03.ks:382
+msgctxt "page34.3"
+msgid "However, it was questionable if this unusually strict priest would be generous enough to baptize an orphan at all."
+msgstr "Ancak bu alışılmadık derecede katı papazın bir yetimi vaftiz edecek kadar cömert olup olmadığı bile şüpheliydi."
+
+#: カレン-03.ks:388
+msgctxt "page35.0"
+msgid "There were two reasons why the priest did not grant her a proper education."
+msgstr "Papazın ona düzgün bir eğitim vermemesinin iki sebebi vardı."
+
+#: カレン-03.ks:389
+msgctxt "page35.1"
+msgid "In order to reduce unnecessary expenses, and to prevent her from gaining knowledge."
+msgstr "Gereksiz masrafları kısmak ve onun bilgi edinmesini önlemek."
+
+#: カレン-03.ks:390
+msgctxt "page35.2"
+msgid "Knowledge must not be given to the child of a beast."
+msgstr "Bir canavarın çocuğuna bilgi verilmemeliydi."
+
+#: カレン-03.ks:391
+msgctxt "page35.3"
+msgid "That is the first step toward wickedness and more than anything else, it would be inconvenient in various ways if she gained the capacity to think for herself."
+msgstr "Kötülüğe atılan ilk adım budur ve her şeyden öte, kendi başına düşünme yetisi kazanması türlü bakımdan sakıncalı olurdu."
+
+#: カレン-03.ks:392
+msgctxt "page35.4"
+msgid "After all, defiance and exclaiming harmful truths to the masses would affect the dignity of the house of God."
+msgstr "Ne de olsa isyan etmesi ve zararlı gerçekleri halka haykırması Tanrı'nın evinin itibarını zedelerdi."
+
+#: カレン-03.ks:396
+msgctxt "page36.0"
+msgid "To \"pray\" was all the priest permitted her to do."
+msgstr "Papazın yapmasına izin verdiği tek şey “dua etmek”ti."
+
+#: カレン-03.ks:397
+msgctxt "page36.1"
+msgid "He instructed her to give herself to God."
+msgstr "Ona kendini Tanrı'ya adamasını buyurdu."
+
+#: カレン-03.ks:404
+msgctxt "page37.0"
+msgid "This continued for eight years."
+msgstr "Bu sekiz yıl sürdü."
+
+#: カレン-03.ks:405
+msgctxt "page37.1"
+msgid "Maybe she became used to suffering, or maybe her emotions were broken from birth, like her father's."
+msgstr "Belki acı çekmeye alıştı, belki de duyguları babasınınki gibi doğuştan bozuktu."
+
+#: カレン-03.ks:406
+msgctxt "page37.2"
+msgid "The girl didn't think of her life as difficult."
+msgstr "Kız hayatını zor bulmuyordu."
+
+#: カレン-03.ks:407
+msgctxt "page37.3"
+msgid "She learned of the Lord and of man by watching the priest."
+msgstr "Efendimiz'i ve insanı papazı izleyerek öğrendi."
+
+#: カレン-03.ks:408
+msgctxt "page37.4"
+msgid "She perfected her [font italic=1]innocent[rf] prayers over those eight years."
+msgstr "O sekiz yıl boyunca [font italic=1]masum[rf] dualarını kusursuzlaştırdı."
+
+#: カレン-03.ks:416
+msgctxt "page38.0"
+msgid "And then came the year when the girl was of age to receive baptism."
+msgstr "Sonra kızın vaftiz olacak yaşa geldiği yıl geldi."
+
+#: カレン-03.ks:417
+msgctxt "page38.1"
+msgid "Stigmata appeared on her body and the priest accepted his defeat."
+msgstr "Bedeninde stigmata belirdi ve papaz yenilgiyi kabul etti."
+
+#: カレン-03.ks:418
+msgctxt "page38.2"
+msgid "He could no longer control her."
+msgstr "Artık onu denetleyemiyordu."
+
+#: カレン-03.ks:419
+msgctxt "page38.3"
+msgid "He opened the gates of the church that imprisoned her and handed her over to a much larger world."
+msgstr "Onu hapseden kilisenin kapılarını açtı ve çok daha büyük bir dünyaya teslim etti."
+
+#: カレン-03.ks:421
+msgctxt "page38.4"
+msgid "The fortress-like structure of the monastery was built deep in the forest."
+msgstr "Manastırın kaleyi andıran yapısı ormanın derinliklerine kurulmuştu."
+
+#: カレン-03.ks:422
+msgctxt "page38.5"
+msgid "She cut her connections to the outside world and earnestly continued abiding by the teachings of the Lord, in a larger prison."
+msgstr "Dış dünyayla bağlarını kopardı ve daha büyük bir hapishanede Efendimiz'in öğretilerine harfiyen uymayı sürdürdü."
+
+#: カレン-03.ks:434
+msgctxt "page39.0"
+msgid "It was a separate world."
+msgstr "Orası apayrı bir dünyaydı."
+
+#: カレン-03.ks:435
+msgctxt "page39.1"
+msgid "For the men who lived there, it embodied the very virtues of poverty, purity, and meekness that they strode for."
+msgstr "Orada yaşayan adamlar için, peşinden koştukları yoksulluk, saflık ve alçakgönüllülük erdemlerinin ta kendisiydi."
+
+#: カレン-03.ks:436
+msgctxt "page39.2"
+msgid "The monastery was a self-sufficient community consisting of devout followers and all necessities for living were made within the monastery."
+msgstr "Manastır, dindar müritlerden oluşan kendi kendine yeten bir topluluktu ve yaşamak için gereken her şey manastırın içinde üretilirdi."
+
+#: カレン-03.ks:437
+msgctxt "page39.3"
+msgid "The followers made their own food and clothing, and as a modest pleasure, a small amount of wine and cheese."
+msgstr "Müritler yiyeceklerini ve giysilerini kendileri yapar, mütevazı bir keyif olarak da azıcık şarap ve peynir üretirlerdi."
+
+#: カレン-03.ks:438
+msgctxt "page39.4"
+msgid "Detailed rules for each monastery are different, but the principles are the same."
+msgstr "Her manastırın ayrıntılı kuralları farklıdır, ama ilkeler aynıdır."
+
+#: カレン-03.ks:439
+msgctxt "page39.5"
+msgid "There was only labor for living and prayer for the Lord."
+msgstr "Yalnızca yaşamak için emek ve Efendimiz'e dua vardı."
+
+#: カレン-03.ks:443
+msgctxt "page40.0"
+msgid "Inside the high walls, there was a world of peace and harmony."
+msgstr "Yüksek duvarların içinde bir huzur ve uyum dünyası vardı."
+
+#: カレン-03.ks:444
+msgctxt "page40.1"
+msgid "To achieve a union with God, they renounced the ways of the world and formed a closed society of the \"chosen\" faithful."
+msgstr "Tanrı'yla birleşmeye erişmek için dünyanın yollarından el çekmiş ve “seçilmiş” inananlardan oluşan kapalı bir toplum kurmuşlardı."
+
+#: カレン-03.ks:445
+msgctxt "page40.2"
+msgid "...Naturally, that lifestyle requires more discipline than at a local church in every aspect."
+msgstr "...Doğal olarak bu yaşam tarzı, her bakımdan yerel bir kiliseden daha fazla disiplin gerektirir."
+
+#: カレン-03.ks:446
+msgctxt "page40.3"
+msgid "The girl was accepted by the Cistercian Order."
+msgstr "Kız Sistersiyen Tarikatı'na kabul edildi."
+
+#: カレン-03.ks:447
+msgctxt "page40.4"
+msgid "Among the monasteries, that place had a particularly long history and strict discipline where love of the Lord rivaled even the worth of a person's life."
+msgstr "Manastırlar arasında orası, Efendimiz'e duyulan sevginin bir insanın hayatının değeriyle bile yarıştığı, özellikle uzun bir geçmişe ve katı bir disipline sahipti."
+
+#: カレン-03.ks:452
+msgctxt "page41.0"
+msgid "To eat, to work, to worship, to choose."
+msgstr "Yemek, çalışmak, ibadet etmek, seçmek."
+
+#: カレン-03.ks:453
+msgctxt "page41.1"
+msgid "Even those universal rights were not extended to those not loved by the Lord."
+msgstr "Bu evrensel haklar bile Efendimiz'in sevmediklerine tanınmazdı."
+
+#: カレン-03.ks:458
+msgctxt "page42.0"
+msgid "By that standard, the girl did not even have basic human rights."
+msgstr "Bu ölçüte göre kızın temel insan hakları bile yoktu."
+
+#: カレン-03.ks:459
+msgctxt "page42.1"
+msgid "No, her very existence was unforgivable."
+msgstr "Hayır, varlığı bile affedilemezdi."
+
+#: カレン-03.ks:460
+msgctxt "page42.2"
+msgid "It was unthinkable that the venerable Cisternian Order would take an orphaned child into its ranks."
+msgstr "Saygıdeğer Sistersiyen Tarikatı'nın yetim bir çocuğu saflarına alması düşünülemezdi."
+
+#: カレン-03.ks:465
+msgctxt "page43.0"
+msgid "The girl was accepted into the monastery solely because of the stigmata that dwelled within her body."
+msgstr "Kız manastıra yalnızca bedeninde barınan stigmata yüzünden kabul edildi."
+
+#: カレン-03.ks:466
+msgctxt "page43.1"
+msgid "To spontaneously be wounded, to bleed, and to be healed."
+msgstr "Kendiliğinden yaralanmak, kanamak ve iyileşmek."
+
+#: カレン-03.ks:467
+msgctxt "page43.2"
+msgid "Knowledge of this ordeal is passed down by the faithful[line len=3]From the perspective of those believers who live on the other side, it was clear that the girl possessed an unusual power."
+msgstr "Bu çilenin bilgisi inananlar arasında aktarılır[line len=3]Öte yakada yaşayan o inananların gözünde, kızın alışılmadık bir güce sahip olduğu belliydi."
+
+#: カレン-03.ks:477
+msgctxt "page44.0"
+msgid "When it was recognized that she was an advanced spirit medium[line len=3]that she could sense the nearby drifting spirit matter, act as an intermediary and materialize it into this world through her own flesh, the girl's value skyrocketed."
+msgstr "İleri düzey bir ruh medyumu olduğu[line len=3]yakınlarda sürüklenen ruhsal maddeyi sezebildiği, aracılık yapıp onu kendi bedeni üzerinden bu dünyaya cisimlendirebildiği anlaşıldığında, kızın değeri tavan yaptı."
+
+#: カレン-03.ks:479
+msgctxt "page44.1"
+msgid "That unusual ability is not something that can be cultivated with training."
+msgstr "Bu alışılmadık yetenek eğitimle geliştirilebilecek bir şey değil."
+
+#: カレン-03.ks:480
+msgctxt "page44.2"
+msgid "An ability held from birth, it is a genetic predisposition unrelated to the will of the individual."
+msgstr "Doğuştan sahip olunan bu yetenek, kişinin iradesiyle ilgisi olmayan genetik bir yatkınlık."
+
+#: カレン-03.ks:481
+msgctxt "page44.3"
+msgid "Such a rarity having a high value is only natural."
+msgstr "Bu kadar ender bir şeyin yüksek değer taşıması doğal."
+
+#: カレン-03.ks:492
+msgctxt "page45.0"
+msgid "\"Caren Ortensia's rare talent will achieve unprecedented results in a particular ritual[line len=3]\""
+msgstr "“Caren Ortensia'nın ender yeteneği belli bir ritüelde eşi görülmemiş sonuçlar verecektir[line len=3]”"
+
+#: カレン-03.ks:497
+msgctxt "page46.0"
+msgid "In light of this report, the Holy Church entrusted the young girl to the Cistercian monastery."
+msgstr "Bu rapor ışığında Kutsal Kilise genç kızı Sistersiyen manastırına emanet etti."
+
+#: カレン-03.ks:498
+msgctxt "page46.1"
+msgid "But then again..."
+msgstr "Ama yine de..."
+
+#: カレン-03.ks:499
+msgctxt "page46.2"
+msgid "No matter how valuable she became, the Church never bestowed the Lord's love to her."
+msgstr "Ne kadar değerli hale gelirse gelsin, Kilise ona Efendimiz'in sevgisini asla bahşetmedi."
+
+#: カレン-03.ks:510
+msgctxt "page47.0"
+msgid "The girl was given a room, an education, and trained as an instrument of the Lord."
+msgstr "Kıza bir oda ve eğitim verildi, Efendimiz'in bir aleti olarak yetiştirildi."
+
+#: カレン-03.ks:511
+msgctxt "page47.1"
+msgid "She was taught to conduct herself as a perfect believer so that she would not bring shame upon the Church's name whenever she went outside."
+msgstr "Dışarı çıktığında Kilise'nin adını lekelemesin diye kusursuz bir inanan gibi davranması öğretildi."
+
+#: カレン-03.ks:512
+msgctxt "page47.2"
+msgid "As a general rule, a person who entered the monastery could not live outside of it."
+msgstr "Kural olarak, manastıra giren kimse dışında yaşayamazdı."
+
+#: カレン-03.ks:513
+msgctxt "page47.3"
+msgid "They may move to other monasteries, but being outside of a monastery altogether was not permitted."
+msgstr "Başka manastırlara geçebilirlerdi, ama manastır hayatının tamamen dışında kalmaya izin yoktu."
+
+#: カレン-03.ks:517
+msgctxt "page48.0"
+msgid "However, she was not invited to be a Cistercian Nun."
+msgstr "Yine de Sistersiyen rahibesi olmaya davet edilmedi."
+
+#: カレン-03.ks:518
+msgctxt "page48.1"
+msgid "An agent."
+msgstr "Bir ajan."
+
+#: カレン-03.ks:519
+msgctxt "page48.2"
+msgid "She was delivered only as an armament of the Church for assistance in demon exorcisms."
+msgstr "Yalnızca iblis kovma işlerinde yardımcı olacak bir Kilise silahı olarak teslim edildi."
+
+#: カレン-03.ks:521
+msgctxt "page48.3"
+msgid "A weapon is intended to be guided by the hands of man."
+msgstr "Silah, insan eliyle yönlendirilmek için vardır."
+
+#: カレン-03.ks:522
+msgctxt "page48.4"
+msgid "She was permitted to leave the monastery only when her unusual talents were required to make known the Lord's might."
+msgstr "Manastırdan ayrılmasına yalnızca Efendimiz'in kudretini göstermek için olağandışı yeteneklerine ihtiyaç duyulduğunda izin verilirdi."
+
+#: カレン-03.ks:531
+msgctxt "page49.0"
+msgid "The might of the Lord was not meant to be turned toward humanity."
+msgstr "Efendimiz'in kudreti insanlığa yöneltilmek için değildi."
+
+#: カレン-03.ks:532
+msgctxt "page49.1"
+msgid "It should be directed toward the wild ones who do not fear the Lord, the demons that threaten humanity."
+msgstr "Efendimiz'den korkmayan yabanilere, insanlığı tehdit eden iblislere yöneltilmeliydi."
+
+#: カレン-03.ks:533
+msgctxt "page49.2"
+msgid "To manifest evil, a demon has to take over a human's body."
+msgstr "Bir iblisin kötülüğünü ortaya koyabilmesi için bir insanın bedenini ele geçirmesi gerekir."
+
+#: カレン-03.ks:534
+msgctxt "page49.3"
+msgid "To cleanse this person and reveal God's love to humanity was the task given to the woman, no, to the agent using the woman."
+msgstr "Bu kişiyi arındırmak ve insanlığa Tanrı'nın sevgisini göstermek, o kadına, hayır, o kadını kullanan ajana verilen görevdi."
+
+#: カレン-03.ks:543
+msgctxt "page50.0"
+msgid "She was employed by an exorcist."
+msgstr "Bir şeytan kovucu tarafından istihdam ediliyordu."
+
+#: カレン-03.ks:544
+msgctxt "page50.1"
+msgid "A special priest, one allowed to act as a \"representative\" from the bishops of the diocese."
+msgstr "Özel bir papaz; piskoposluk bölgesinin piskoposlarının “temsilcisi” olarak hareket etmesine izin verilen biri."
+
+#: カレン-03.ks:545
+msgctxt "page50.2"
+msgid "They answer calls for aid, visiting the towns of the possessed to exorcise demons."
+msgstr "Yardım çağrılarına cevap verir, musallat olunanların kasabalarını gezip iblisleri kovarlar."
+
+#: カレン-03.ks:549
+msgctxt "page50.3"
+msgid "It was closer to fighting than praying."
+msgstr "Bu duadan çok dövüşe benziyordu."
+
+#: カレン-03.ks:551
+msgctxt "page50.4"
+msgid "Her master frequently said to himself that the work was like washing the bottom of hell's cauldron."
+msgstr "Efendisi kendi kendine sık sık bu işin cehennem kazanının dibini yıkamaya benzediğini söylerdi."
+
+#: カレン-03.ks:555
+msgctxt "page51.0"
+msgid "Exorcisms vary in severity, and the ones her master faced were the particularly intense ones."
+msgstr "Şeytan kovma işlerinin şiddeti değişir; efendisinin karşılaştıkları ise özellikle yoğun olanlardı."
+
+#: カレン-03.ks:556
+msgctxt "page51.1"
+msgid "They did not concern themselves with imposters who blamed their own mental breakdowns on demons, or with monster outbreaks."
+msgstr "Kendi ruhsal çöküntülerini iblislere yükleyen sahtekarlarla ya da canavar salgınlarıyla uğraşmazlardı."
+
+#: カレン-03.ks:557
+msgctxt "page51.2"
+msgid "Their opponents were only those who had completely \"turned\" into demons."
+msgstr "Rakipleri yalnızca tamamen iblise “dönüşmüş” olanlardı."
+
+#: カレン-03.ks:564
+msgctxt "page52.0"
+msgid "The tragedy caused by a True Demon isn't something that can be endured by the human mind."
+msgstr "Gerçek bir İblisin yol açtığı trajedi, insan zihninin kaldırabileceği bir şey değildir."
+
+#: カレン-03.ks:565
+msgctxt "page52.1"
+msgid "All towns visited by the exorcist had deviated from the world of humans."
+msgstr "Şeytan kovucunun ziyaret ettiği bütün kasabalar insanların dünyasından sapmıştı."
+
+#: カレン-03.ks:566
+msgctxt "page52.2"
+msgid "The damage inflected by a demon isn't limited to the possessed, but also spreads to the people around them."
+msgstr "Bir iblisin verdiği zarar musallat olunanla sınırlı kalmaz, çevresindeki insanlara da yayılır."
+
+#: カレン-03.ks:567
+msgctxt "page52.3"
+msgid "[line len=3]More than the possessed person, their spirits, rather than their bodies, are twisted into deformed monstrosities."
+msgstr "[line len=3]Musallat olunan kişiden bile çok, onların bedenleri değil ruhları çarpılıp biçimsiz yaratıklara dönüşür."
+
+#: カレン-03.ks:569
+msgctxt "page52.4"
+msgid "As her master would say, it wasn't far from a tour of hell."
+msgstr "Efendisinin deyişiyle, cehennem turundan pek farkı yoktu."
+
+#: カレン-03.ks:573
+msgctxt "page53.0"
+msgid "In an exorcism, the weak point that most easily succumbs to death is none other than one's human reason."
+msgstr "Bir şeytan kovma işinde ölüme en kolay yenik düşen zayıf nokta, insanın aklından başka bir şey değildir."
+
+#: カレン-03.ks:574
+msgctxt "page53.1"
+msgid "The body's ability to survive is not that important."
+msgstr "Bedenin hayatta kalma yetisi o kadar önemli değil."
+
+#: カレン-03.ks:575
+msgctxt "page53.2"
+msgid "In the first place, the extent of a human's power cannot compete with the likes of one who has \"turned\" into a demon."
+msgstr "Zaten bir insanın gücü, iblise “dönüşmüş” birininkiyle boy ölçüşemez."
+
+#: カレン-03.ks:579
+msgctxt "page54.0"
+msgid "The physical body is protected by a holy relic embodying the miracle of the Lord."
+msgstr "Fiziksel beden, Efendimiz'in mucizesini taşıyan kutsal bir emanetle korunur."
+
+#: カレン-03.ks:580
+msgctxt "page54.1"
+msgid "However, the spirit must be defended by one's own will."
+msgstr "Ruhu ise kişinin kendi iradesiyle savunması gerekir."
+
+#: カレン-03.ks:581
+msgctxt "page54.2"
+msgid "What is required in an exorcism is ironclad faith."
+msgstr "Şeytan kovmada gereken şey demirden bir inançtır."
+
+#: カレン-03.ks:584
+msgctxt "page54.3"
+msgid "In that respect, too, the woman was suited for exorcism."
+msgstr "Bu bakımdan da kadın şeytan kovmaya uygundu."
+
+#: カレン-03.ks:585
+msgctxt "page54.4"
+msgid "It is probably for the best that her emotions shifted so little."
+msgstr "Duygularının bu kadar az kıpırdaması herhalde hayırlıydı."
+
+#: カレン-03.ks:586
+msgctxt "page54.5"
+msgid "It is said that the exorcism of a True Demon is something that cannot be endured twice, but she continued to perform them indifferently."
+msgstr "Gerçek bir İblisi kovmanın insanın iki kez dayanamayacağı bir şey olduğu söylenir, ama o umursamadan yapmayı sürdürdü."
+
+#: カレン-03.ks:593
+msgctxt "page55.0"
+msgid "The woman was valued highly."
+msgstr "Kadına büyük değer veriliyordu."
+
+#: カレン-03.ks:594
+msgctxt "page55.1"
+msgid "She had the life of a nun and the role as an agent of the church."
+msgstr "Bir rahibe hayatı sürüyor ve kilisenin ajanı rolünü üstleniyordu."
+
+#: カレン-03.ks:595
+msgctxt "page55.2"
+msgid "The workload assigned to her was nothing short of backbreaking."
+msgstr "Ona verilen iş yükü düpedüz bel kırıcıydı."
+
+#: カレン-03.ks:596
+msgctxt "page55.3"
+msgid "It probably would have overcome any normal person within a month's time."
+msgstr "Sıradan bir insanı büyük ihtimalle bir ay içinde alt ederdi."
+
+#: カレン-03.ks:603
+msgctxt "page56.0"
+msgid "Although, as far as she was concerned, it was not much different from the daily work she used to do."
+msgstr "Gerçi ona göre bu, eskiden yaptığı günlük işlerden pek farklı değildi."
+
+#: カレン-03.ks:604
+msgctxt "page56.1"
+msgid "For her, who couldn't really understand things like fun, torture had become indivisible from \"work.\""
+msgstr "Eğlence gibi şeyleri pek anlayamayan biri için işkence, “iş”ten ayrılmaz hale gelmişti."
+
+#: カレン-03.ks:606
+msgctxt "page56.2"
+msgid "[line len=3]Pr[ruby text=Ora]ay a[ruby text=et]nd w[ruby text=Labora]ork."
+msgstr "[line len=3]D[ruby text=Ora]ua v[ruby text=et]e e[ruby text=Labora]mek."
+
+#: カレン-03.ks:608
+msgctxt "page56.3"
+msgid "...It's ironic."
+msgstr "...Ne ironi."
+
+#: カレン-03.ks:609
+msgctxt "page56.4"
+msgid "Those words which symbolize the monastery had come to symbolize her own life as well."
+msgstr "Manastırı simgeleyen o sözler kendi hayatını da simgeler olmuştu."
+
+#. ses: KAREN03_SHI_000ca  (Shirou)
+#: カレン-03.ks:623
+msgctxt "page57.0"
+msgid "“Hmm."
+msgstr "“Hmm."
+
+#. ses: KAREN03_SHI_000cb  (Shirou)
+#: カレン-03.ks:625
+msgctxt "page57.1"
+msgid "In short, the church handed you off to a monastery, and you found your true calling?”"
+msgstr "Kısacası kilise seni bir manastıra devretti ve sen de asıl mesleğini buldun, öyle mi?”"
+
+#. ses: KAREN03_KAR_000cd  (Caren)
+#: カレン-03.ks:633
+msgctxt "page58.0"
+msgid "Yes, it wouldn't be wrong to put it that way.”"
+msgstr "Evet, böyle söylemek yanlış olmaz.”"
+
+#: カレン-03.ks:636
+msgctxt "page59.0"
+msgid "Caren seems to pout a little as she nods."
+msgstr "Caren başını sallarken dudaklarını biraz büzmüş gibi."
+
+#: カレン-03.ks:637
+msgctxt "page59.1"
+msgid "Whoops. Was she offended that I summed it all up a bit too much?"
+msgstr "Hop. Her şeyi fazla özetlediğim için alındı mı?"
+
+#. ses: KAREN03_SHI_000ce  (Shirou)
+#: カレン-03.ks:641
+msgctxt "page60.0"
+msgid "“Ah... What is it? Did that touch a nerve?”"
+msgstr "“Ah... Ne oldu? Hassas bir yerine mi dokundum?”"
+
+#. ses: KAREN03_KAR_000cf  (Caren)
+#: カレン-03.ks:644
+msgctxt "page60.1"
+msgid "“Yes, that surprised me. It would have been better if I explained it that way from the beginning."
+msgstr "“Evet, bu beni şaşırttı. Baştan böyle anlatsaydım daha iyi olurmuş."
+
+#. ses: KAREN03_KAR_000d0  (Caren)
+#: カレン-03.ks:647
+msgctxt "page60.2"
+msgid "May I use that summarized version of yours from now on?”"
+msgstr "Bundan sonra senin o özetlenmiş versiyonunu kullanabilir miyim?”"
+
+#: カレン-03.ks:650
+msgctxt "page61.0"
+msgid "Her admiration and proposal are both sincere."
+msgstr "Hem hayranlığı hem de teklifi içten."
+
+#: カレン-03.ks:651
+msgctxt "page61.1"
+msgid "Whatever, I honestly don't get this girl at all."
+msgstr "Her neyse, bu kızı cidden hiç anlamıyorum."
+
+#. ses: KAREN03_SHI_000d1  (Shirou)
+#: カレン-03.ks:655
+msgctxt "page62.0"
+msgid "“That's fine, you're the copyright holder. If you want to use it, then by all means go ahead.”"
+msgstr "“Olur, telif hakkı sende. Kullanmak istiyorsan buyur kullan.”"
+
+#. ses: KAREN03_KAR_000d2  (Caren)
+#: カレン-03.ks:658
+msgctxt "page62.1"
+msgid "“Thank you. What you have succinctly stated is very true.”"
+msgstr "“Teşekkür ederim. Kısa ve öz söylediğin şey çok doğru.”"
+
+#. ses: KAREN03_SHI_000d3  (Shirou)
+#: カレン-03.ks:663
+msgctxt "page63.0"
+msgid "I'm not sure how to react seeing her act that pleased right after telling such a depressing story."
+msgstr "Bu kadar iç karartıcı bir hikaye anlattıktan hemen sonra bu kadar memnun davranmasını görünce nasıl tepki vereceğimi bilemiyorum."
+
+#: カレン-03.ks:664
+msgctxt "page63.1"
+msgid "...Well, somehow I just felt that way."
+msgstr "...Eh, nedense öyle hissettim işte."
+
+#: カレン-03.ks:665
+msgctxt "page63.2"
+msgid "This woman is actually pleased with having that kind of life up to now."
+msgstr "Bu kadın şimdiye kadar öyle bir hayat yaşamış olmaktan aslında memnun."
+
+#. ses: KAREN03_SHI_000d4  (Shirou)
+#: カレン-03.ks:669
+msgctxt "page64.0"
+msgid "“[line len=3]Well, that's fine. Since we've gone this far, I might as well hear the whole story."
+msgstr "“[line len=3]Eh, peki. Bu kadar ilerlemişken hikayenin tamamını da dinleyeyim bari."
+
+#. ses: KAREN03_SHI_000d5  (Shirou)
+#: カレン-03.ks:671
+msgctxt "page64.1"
+msgid "What do you do during an exorcism?”"
+msgstr "Şeytan kovma sırasında sen ne yapıyorsun?”"
+
+#: カレン-03.ks:674
+msgctxt "page64.2"
+msgid "Well, no, it's not fine."
+msgstr "Yok, peki falan değil."
+
+#: カレン-03.ks:675
+msgctxt "page64.3"
+msgid "It's not, but I want to clarify this part first."
+msgstr "Değil, ama önce bu kısmı açıklığa kavuşturmak istiyorum."
+
+#. ses: KAREN03_KAR_000d6  (Caren)
+#: カレン-03.ks:680
+msgctxt "page65.0"
+msgid "“I do not do anything."
+msgstr "“Ben hiçbir şey yapmam."
+
+#. ses: KAREN03_KAR_000d7  (Caren)
+#: カレン-03.ks:682
+msgctxt "page65.1"
+msgid "I have not been granted the rites nor sacraments to exorcise a demon. I simply accompany my master.”"
+msgstr "Bana bir iblisi kovacak ayinler de kutsamalar da bahşedilmedi. Sadece efendime eşlik ederim.”"
+
+#. ses: KAREN03_SHI_000d8  (Shirou)
+#: カレン-03.ks:686
+msgctxt "page66.0"
+msgid "“Huh? You mean you just follow him, that's all?”"
+msgstr "“Ha? Yani sadece peşinden gidiyorsun, o kadar mı?”"
+
+#: カレン-03.ks:687
+msgctxt "page66.1"
+msgid "What the hell?"
+msgstr "Bu ne be?"
+
+#: カレン-03.ks:688
+msgctxt "page66.2"
+msgid "Is this guy she's calling \"master\" a coward?"
+msgstr "“Efendi” dediği bu herif korkak mı?"
+
+#: カレン-03.ks:689
+msgctxt "page66.3"
+msgid "Don't tell me he was just afraid to go to towns where the possessed were by himself."
+msgstr "Sakın bana musallat olunanların olduğu kasabalara tek başına gitmeye korktuğunu söyleme."
+
+#. ses: KAREN03_KAR_000d9  (Caren)
+#: カレン-03.ks:695
+msgctxt "page67.0"
+msgid "“I will not ask the reason for your sudden indignation, but the conclusion you must have carelessly reached is mistaken. Those who become exorcists do not fear demons."
+msgstr "“Ani öfkenin sebebini sormayacağım, ama pek düşünmeden vardığın sonuç yanlış. Şeytan kovucu olanlar iblislerden korkmaz."
+
+#. ses: KAREN03_KAR_000da  (Caren)
+#: カレン-03.ks:698
+msgctxt "page67.1"
+msgid "The only thing to fear is the shattering of one's own mind.”"
+msgstr "Korkulacak tek şey insanın kendi zihninin parçalanmasıdır.”"
+
+#. ses: KAREN03_SHI_000db  (Shirou)
+#: カレン-03.ks:702
+msgctxt "page68.0"
+msgid "“...Hmm. That's very impressive, but in that case, he'd be perfectly fine all by himself, right? Wasn't there no need for him to bring you along?"
+msgstr "“...Hmm. Bu çok etkileyici, ama o halde tek başına gayet idare eder, değil mi? Seni yanında getirmesine gerek yoktu, öyle değil mi?"
+
+#. ses: KAREN03_SHI_000dc  (Shirou)
+#: カレン-03.ks:704
+msgctxt "page68.1"
+msgid "What about that \"masochistic pneumatic automatism diathesis\" thing you have? If you get close to demons, you'd get the same symptoms as someone who's possessed, right?"
+msgstr "Peki şu “mazoşist pnömatik otomatizm yatkınlığı” mı ne, o ne olacak? İblislere yaklaşırsan musallat olunmuş biriyle aynı belirtileri gösterirsin, değil mi?"
+
+#. ses: KAREN03_SHI_000dd  (Shirou)
+#: カレン-03.ks:706
+msgctxt "page68.2"
+msgid "In that case, you'd be a nuisance rather than an assistant. It's like jumping into a fire while covered in gasoline.”"
+msgstr "O durumda yardımcıdan çok baş belası olursun. Üstüne benzin dökülmüşken ateşe atlamak gibi.”"
+
+#. ses: KAREN03_KAR_000de  (Caren)
+#: カレン-03.ks:712
+msgctxt "page69.0"
+msgid "“That is my role.[waitvoice time=2507] To [font italic=1]take spiritual damage[rf]. That's the shortest path to identifying the demons."
+msgstr "“Benim görevim de bu.[waitvoice time=2507] [font italic=1]Ruhsal hasar almak[rf]. İblisleri tespit etmenin en kısa yolu bu."
+
+#. ses: KAREN03_KAR_000df  (Caren)
+#: カレン-03.ks:714
+msgctxt "page69.1"
+msgid "Demons are not visible to the human eye, it isn't known that someone is possessed until they transform."
+msgstr "İblisler insan gözüne görünmez, birine musallat olunduğu dönüşene kadar anlaşılmaz."
+
+#. ses: KAREN03_KAR_000e0  (Caren)
+#: カレン-03.ks:716
+msgctxt "page69.2"
+msgid "Or rather, it's that True Demons are clever, so they conceal themselves within the possessed. So as to not attract the attention of enemies until reaching maturity, they try to suppress the symptoms as much as possible.”"
+msgstr "Daha doğrusu, Gerçek İblisler kurnazdır, bu yüzden musallat olduklarının içinde gizlenirler. Olgunlaşana dek düşmanların dikkatini çekmemek için belirtileri olabildiğince bastırmaya çalışırlar.”"
+
+#. ses: KAREN03_KAR_000e1  (Caren)
+#: カレン-03.ks:721
+msgctxt "page70.0"
+msgid "“...Unfortunately, the Church has no way to exorcise a demon once fully matured. The only thing exorcists can do is find them before they are grown and exorcise them."
+msgstr "“...Ne yazık ki Kilise'nin tamamen olgunlaşmış bir iblisi kovmanın yolu yok. Şeytan kovucuların yapabileceği tek şey, onları büyümeden önce bulup kovmaktır."
+
+#. ses: KAREN03_KAR_000e2  (Caren)
+#: カレン-03.ks:723
+msgctxt "page70.1"
+msgid "Once they have become a demon, we have no choice but to incinerate them. The only ones able to do this are agents that specialize in heretic inquisition.”"
+msgstr "İblise dönüştüklerinde yakmaktan başka çaremiz kalmaz. Bunu yapabilecek olanlar da yalnızca sapkın engizisyonunda uzmanlaşmış ajanlardır.”"
+
+#. ses: KAREN03_SHI_000e3  (Shirou)
+#: カレン-03.ks:736
+msgctxt "page71.0"
+msgid "“Ah[line len=4][waitvoice time=1049][stopnoise]So that's your purpose.”"
+msgstr "“Ah[line len=4][waitvoice time=1049][stopnoise]Demek senin amacın bu.”"
+
+#: カレン-03.ks:738
+msgctxt "page71.1"
+msgid "A sudden emotion destabilizes me."
+msgstr "Ani bir duygu dengemi sarsıyor."
+
+#: カレン-03.ks:739
+msgctxt "page71.2"
+msgid "I feel just a bit disgusted."
+msgstr "Biraz tiksinti duyuyorum."
+
+#: カレン-03.ks:747
+msgctxt "page72.0"
+msgid "Demons can't be seen by humans. Only the host knows he is possessed."
+msgstr "İblisler insanlar tarafından görülemez. Musallat olunduğunu yalnızca konak bilir."
+
+#: カレン-03.ks:748
+msgctxt "page72.1"
+msgid "The first and most difficult step in an exorcism is finding the demon that conceals its true identity."
+msgstr "Şeytan kovmanın ilk ve en zor adımı, gerçek kimliğini saklayan iblisi bulmaktır."
+
+#: カレン-03.ks:749
+msgctxt "page72.2"
+msgid "Even for a skilled exorcist, identifying a demon is like walking on a tightrope at all times."
+msgstr "Usta bir şeytan kovucu için bile bir iblisi teşhis etmek, her an ip üstünde yürümek gibidir."
+
+#: カレン-03.ks:754
+msgctxt "page73.0"
+msgid "This is where she is useful."
+msgstr "İşte onun işe yaradığı yer burası."
+
+#: カレン-03.ks:755
+msgctxt "page73.1"
+msgid "She has an idiosyncrasy that responds lustfully to the surrounding demons and evil spirits, and causes the effects of the possession on its own."
+msgstr "Etrafındaki iblislere ve kötü ruhlara şehvetle karşılık veren ve musallatın etkilerini kendi kendine ortaya çıkaran bir huyu var."
+
+#: カレン-03.ks:756
+msgctxt "page73.2"
+msgid "From the Church's perspective, it's an extraordinary \"heresy.\""
+msgstr "Kilise'nin bakışından bu olağanüstü bir “sapkınlık”tır."
+
+#: カレン-03.ks:757
+msgctxt "page73.3"
+msgid "Although it would normally be a useless genetic trait that would be harmful to even let exist, there is one specific purpose for which its radical effectiveness is demonstrated."
+msgstr "Normalde var olmasına izin vermek bile zararlı olacak faydasız bir genetik özellik olsa da, köklü etkinliğinin kanıtlandığı belirli bir kullanım amacı var."
+
+#: カレン-03.ks:759
+msgctxt "page73.4"
+msgid "In short..."
+msgstr "Kısacası..."
+
+#: カレン-03.ks:761
+msgctxt "page73.5"
+msgid "This girl is a living detector that sheds blood to inform others of demons."
+msgstr "Bu kız, iblisleri başkalarına bildirmek için kan döken canlı bir dedektör."
+
+#: カレン-03.ks:771
+msgctxt "page74.0"
+msgid "It makes a tearing noise."
+msgstr "Yırtılma sesi çıkıyor."
+
+#: カレン-03.ks:774
+msgctxt "page74.1"
+msgid "It breaks her arms, crushes her legs, and rips her womb from the inside."
+msgstr "Kollarını kırıyor, bacaklarını eziyor ve rahmini içeriden parçalıyor."
+
+#: カレン-03.ks:776
+msgctxt "page74.2"
+msgid "Even if the form returns, the function does not."
+msgstr "Şekil geri gelse de işlev geri gelmiyor."
+
+#: カレン-03.ks:779
+msgctxt "page74.3"
+msgid "The sight from those dull golden eyes [move textoff=0 spread=1 mx=76 magnify=1.3 time=100 my=381 path=(76,381,255,0.8)(76,381,255,1) storage=063_血b_mono accel=0]was lost long ago."
+msgstr "O donuk altın gözlerden [move textoff=0 spread=1 mx=76 magnify=1.3 time=100 my=381 path=(76,381,255,0.8)(76,381,255,1) storage=063_血b_mono accel=0]görme yetisi çoktan yitip gitmiş."
+
+#: カレン-03.ks:781
+msgctxt "page74.4"
+msgid "This bell-like voice may not even resound in reality."
+msgstr "Bu çan gibi ses gerçekte yankılanmıyor bile olabilir."
+
+#: カレン-03.ks:787
+msgctxt "page75.0"
+msgid "...These are her true colors."
+msgstr "...İşte onun gerçek yüzü bu."
+
+#: カレン-03.ks:789
+msgctxt "page75.1"
+msgid "She is a messenger of God, who saves others by mutilating herself until death."
+msgstr "O, kendini ölesiye sakatlayarak başkalarını kurtaran bir Tanrı elçisi."
+
+#. ses: KAREN03_SHI_000e4  (Shirou)
+#: カレン-03.ks:798
+msgctxt "page76.0"
+msgid "“[line len=3]So that's why, I see.”"
+msgstr "“[line len=3]Demek bu yüzdenmiş.”"
+
+#: カレン-03.ks:800
+msgctxt "page76.1"
+msgid "Her \"true calling\" was well said."
+msgstr "“Asıl mesleği” tam yerinde bir söz olmuş."
+
+#. ses: KAREN03_SHI_000e5  (Shirou)
+#: カレン-03.ks:803
+msgctxt "page76.2"
+msgid "“No wonder you were even chosen by the Holy Shroud of Magdala.”"
+msgstr "“Magdala'nın Kutsal Kefeni'nin seni seçmesine bile şaşmamalı.”"
+
+#: カレン-03.ks:808
+msgctxt "page77.0"
+msgid "It takes some kind of reason to endure such unreasonable pain."
+msgstr "Böylesine mantıksız bir acıya katlanmak için bir tür sebep gerekir."
+
+#: カレン-03.ks:809
+msgctxt "page77.1"
+msgid "She gives unimaginable pain to herself."
+msgstr "Kendine tasavvur edilemeyecek bir acı veriyor."
+
+#: カレン-03.ks:810
+msgctxt "page77.2"
+msgid "Even if she doesn't want it, injuring herself is still a masochistic act."
+msgstr "İstemese bile, kendini yaralamak yine de mazoşist bir eylemdir."
+
+#: カレン-03.ks:812
+msgctxt "page77.3"
+msgid "...You cannot injure yourself out of hatred."
+msgstr "...İnsan nefretten kendini yaralayamaz."
+
+#: カレン-03.ks:813
+msgctxt "page77.4"
+msgid "Her deeds are not something that can be done without love, or faith."
+msgstr "Yaptıkları, sevgi ya da inanç olmadan yapılabilecek şeyler değil."
+
+#. ses: KAREN03_SHI_000e6  (Shirou)
+#: カレン-03.ks:817
+msgctxt "page78.0"
+msgid "“...Just asking, but can you refuse?"
+msgstr "“...Sadece soruyorum, reddedebiliyor musun?"
+
+#. ses: KAREN03_SHI_000e7  (Shirou)
+#: カレン-03.ks:819
+msgctxt "page78.1"
+msgid "You can't, right? You would have refused if you could.”"
+msgstr "Edemiyorsun, değil mi? Edebilseydin ederdin.”"
+
+#. ses: KAREN03_KAR_000e8  (Caren)
+#: カレン-03.ks:824
+msgctxt "page79.0"
+msgid "“That is also incorrect."
+msgstr "“Bu da yanlış."
+
+#. ses: KAREN03_KAR_000e9  (Caren)
+#: カレン-03.ks:826
+msgctxt "page79.1"
+msgid "The Church is strict, but it is not inhumane. One has the right to refuse participation in an exorcism.”"
+msgstr "Kilise katıdır ama insanlık dışı değildir. Kişinin şeytan kovmaya katılmayı reddetme hakkı vardır.”"
+
+#. ses: KAREN03_SHI_000ea  (Shirou)
+#: カレン-03.ks:828
+msgctxt "page79.2"
+msgid "“[line len=3]So why do you bother helping with the exorcisms?”"
+msgstr "“[line len=3]Peki neden şeytan kovmaya yardım etme zahmetine giriyorsun?”"
+
+#. ses: KAREN03_KAR_000eb  (Caren)
+#: カレン-03.ks:833
+msgctxt "page80.0"
+msgid "“Because there is meaning in it."
+msgstr "“Çünkü bunda bir anlam var."
+
+#. ses: KAREN03_KAR_000ec  (Caren)
+#: カレン-03.ks:835
+msgctxt "page80.1"
+msgid "Besides, neither outside nor inside are any different to me.”"
+msgstr "Hem dışarısı da içerisi de benim için farklı değil.”"
+
+#: カレン-03.ks:837
+msgctxt "page80.2"
+msgid "Going outside to perform exorcisms and being inside the monastery are no different."
+msgstr "Şeytan kovmak için dışarı çıkmak ile manastırın içinde olmak arasında fark yok."
+
+#: カレン-03.ks:838
+msgctxt "page80.3"
+msgid "...Ah, so that's it."
+msgstr "...Ah, demek öyle."
+
+#: カレン-03.ks:839
+msgctxt "page80.4"
+msgid "I had thought before that she was riddled with bandages and reeked of disinfectant, but it's no wonder."
+msgstr "Daha önce her yerinin sargılarla kaplı olduğunu ve dezenfektan koktuğunu düşünmüştüm, ama şaşılacak bir şey yokmuş."
+
+#: カレン-03.ks:840
+msgctxt "page80.5"
+msgid "A demon stings at the very heart of a human."
+msgstr "İblis, insanın ta yüreğine iğnesini batırır."
+
+#: カレン-03.ks:841
+msgctxt "page80.6"
+msgid "No matter where she goes, she can't avoid getting hurt."
+msgstr "Nereye giderse gitsin, incinmekten kaçamıyor."
+
+#. ses: KAREN03_SHI_000ed  (Shirou)
+#: カレン-03.ks:845
+msgctxt "page81.0"
+msgid "“That's total bullshit. That's no good reason to take part in exorcisms."
+msgstr "“Tam bir saçmalık bu. Bu, şeytan kovmaya katılmak için iyi bir sebep değil."
+
+#. ses: KAREN03_SHI_000ee  (Shirou)
+#: カレン-03.ks:847
+msgctxt "page81.1"
+msgid "Don't you have even one complaint?”"
+msgstr "Hiç mi şikayetin yok?”"
+
+#. ses: KAREN03_KAR_000ef  (Caren)
+#: カレン-03.ks:854
+msgctxt "page82.0"
+msgid "“I understand that I have a handicap compared to others, but that's what I was born with."
+msgstr "“Başkalarına kıyasla bir engelim olduğunu anlıyorum, ama ben böyle doğdum."
+
+#. ses: KAREN03_KAR_000f0  (Caren)
+#: カレン-03.ks:856
+msgctxt "page82.1"
+msgid "There is no point feeling bitter about it. If I was born this way, I just have to abide by my fate.”"
+msgstr "Buna küsmenin anlamı yok. Böyle doğduysam, kaderime boyun eğmem yeter.”"
+
+#. ses: KAREN03_SHI_000f1  (Shirou)
+#: カレン-03.ks:858
+msgctxt "page82.2"
+msgid "“What? Haven't you thought about curing it? If it's something like a disease, at least do something to improve your health.”"
+msgstr "“Ne? Tedavi ettirmeyi düşünmedin mi? Hastalık gibi bir şeyse, en azından sağlığını düzeltmek için bir şeyler yap.”"
+
+#. ses: KAREN03_KAR_000f2  (Caren)
+#: カレン-03.ks:863
+msgctxt "page83.0"
+msgid "“No cure has been found for it, nor do I wish for one. It is enough just to be able to pity myself over my misfortune."
+msgstr "“Bunun için bir çare bulunmadı, ben de bir çare dilemiyorum. Talihsizliğim için kendime acıyabilmek yeterli."
+
+#. ses: KAREN03_KAR_000f3  (Caren)
+#: カレン-03.ks:865
+msgctxt "page83.1"
+msgid "[line len=3]Besides, although I certainly do become injured, those are not my wounds, but rather those of someone else. It is pity I have, rather than resentment.”"
+msgstr "[line len=3]Hem, yaralandığım doğru, ama bunlar benim yaralarım değil, başkasının yaraları. İçimde kin değil, acıma var.”"
+
+#: カレン-03.ks:885
+msgctxt "page84.0"
+msgid "Holy shit."
+msgstr "Yok artık."
+
+#: カレン-03.ks:886
+msgctxt "page84.1"
+msgid "The hell is she talking about?[rf]"
+msgstr "Ne diyor bu ya?[rf]"
+
+#. ses: KAREN03_SHI_000f4  (Shirou)
+#: カレン-03.ks:893
+msgctxt "page85.0"
+msgid "“You're saying you're fine like this?”"
+msgstr "“Yani böyle iyi olduğunu mu söylüyorsun?”"
+
+#. ses: KAREN03_KAR_000f5  (Caren)
+#: カレン-03.ks:896
+msgctxt "page85.1"
+msgid "“Yes. Since I came into the world like this, it is simply the destiny I follow.”"
+msgstr "“Evet. Dünyaya böyle geldiğime göre, bu sadece izlediğim yazgı.”"
+
+#: カレン-03.ks:900
+msgctxt "page86.0"
+msgid "She said she'll take everything as it is."
+msgstr "Her şeyi olduğu gibi kabul edeceğini söyledi."
+
+#: カレン-03.ks:901
+msgctxt "page86.1"
+msgid "I can't speak for how someone else might take it."
+msgstr "Başka biri bunu nasıl karşılar, onun adına konuşamam."
+
+#: カレン-03.ks:902
+msgctxt "page86.2"
+msgid "But this kind of thing doesn't sit well with \"me\"."
+msgstr "Ama bu tür şeyler “benim” içime sinmiyor."
+
+#. ses: KAREN03_SHI_000f6  (Shirou)
+#: カレン-03.ks:906
+msgctxt "page87.0"
+msgid "“Hey, what do you want out of your life?”"
+msgstr "“Hey, hayattan ne istiyorsun?”"
+
+#. ses: KAREN03_KAR_000f7  (Caren)
+#: カレン-03.ks:909
+msgctxt "page87.1"
+msgid "“Is a meaning in life necessary?”"
+msgstr "“Hayatta bir anlam gerekli mi?”"
+
+#. ses: KAREN03_SHI_000f8  (Shirou)
+#: カレン-03.ks:913
+msgctxt "page88.0"
+msgid "“No, I wouldn't worry about something like that."
+msgstr "“Hayır, öyle bir şeyi dert etmem."
+
+#. ses: KAREN03_SHI_000f9  (Shirou)
+#: カレン-03.ks:915
+msgctxt "page88.1"
+msgid "But it's like you're living to do nothing. Things like that just piss me off, you know.”"
+msgstr "Ama sanki hiçbir şey yapmamak için yaşıyorsun. Bu tür şeyler cidden sinirimi bozuyor, biliyor musun.”"
+
+#: カレン-03.ks:920
+msgctxt "page89.0"
+msgid "Someone had complained about something like this some time or other."
+msgstr "Vaktiyle biri böyle bir şeyden yakınmıştı."
+
+#: カレン-03.ks:921
+msgctxt "page89.1"
+msgid "It was[line len=3]"
+msgstr "O[line len=3]"
+
+#: カレン-03.ks:923
+msgctxt "page89.2"
+msgid "[font color=0x999999]I don't like it when people aren't rewarded for their hard work.[rf]"
+msgstr "[font color=0x999999]İnsanların emeklerinin karşılığını alamaması hoşuma gitmiyor.[rf]"
+
+#: カレン-03.ks:925
+msgctxt "page89.3"
+msgid "When were those words said?"
+msgstr "O sözler ne zaman söylenmişti?"
+
+#: カレン-03.ks:930
+msgctxt "page90.0"
+msgid "I wouldn't call it saintly."
+msgstr "Buna azizlik demezdim."
+
+#: カレン-03.ks:931
+msgctxt "page90.1"
+msgid "After all, those imposters known as saints don't try to award results. Because it doesn't fit the equality they preach, they'd never speak of being rewarded in the end."
+msgstr "Ne de olsa aziz denen o sahtekarlar karşılık vermeye çalışmaz. Vaaz ettikleri eşitliğe uymadığı için, sonunda ödüllendirilmekten asla söz etmezler."
+
+#: カレン-03.ks:933
+msgctxt "page90.2"
+msgid "That's why these are nothing but thoughtless words."
+msgstr "Bu yüzden bunlar düşüncesizce sözlerden ibaret."
+
+#: カレン-03.ks:934
+msgctxt "page90.3"
+msgid "It's not even hypocrisy, but a questionable, naive wish."
+msgstr "İkiyüzlülük bile değil, şüpheli, saf bir dilek."
+
+#. ses: KAREN03_KAR_000fa  (Caren)
+#: カレン-03.ks:938
+msgctxt "page91.0"
+msgid "“...The atmosphere has changed again, hasn't it? Only a moment ago you were frustrated, but now it's clear that you are angry.”"
+msgstr "“...Hava yine değişti, değil mi? Az önce sadece sinirliydin, ama şimdi öfkeli olduğun belli.”"
+
+#: カレン-03.ks:940
+msgctxt "page91.1"
+msgid "Apparently she can read my expression even with her eyes closed."
+msgstr "Görünüşe göre gözleri kapalıyken bile yüz ifademi okuyabiliyor."
+
+#: カレン-03.ks:941
+msgctxt "page91.2"
+msgid "But unfortunately, that's not quite right."
+msgstr "Ama ne yazık ki pek doğru değil."
+
+#: カレン-03.ks:942
+msgctxt "page91.3"
+msgid "It's not that I got angry just now, but that I'm always in a bad mood when I'm here."
+msgstr "Mesele az önce kızmam değil, burada olduğumda hep keyfimin kaçık olması."
+
+#. ses: KAREN03_SHI_000fb  (Shirou)
+#: カレン-03.ks:946
+msgctxt "page92.0"
+msgid "“Well, whatever. I guess since that's your policy, there was no need to speak out over every little thing."
+msgstr "“Neyse, her neyse. Madem prensibin bu, her küçük şey için ses çıkarmaya gerek yokmuş."
+
+#. ses: KAREN03_SHI_000fc  (Shirou)
+#: カレン-03.ks:948
+msgctxt "page92.1"
+msgid "I don't like it, but have it your way.”"
+msgstr "Hoşuma gitmiyor ama bildiğin gibi yap.”"
+
+#. ses: KAREN03_KAR_000fd  (Caren)
+#: カレン-03.ks:953
+msgctxt "page93.0"
+msgid "“[line len=3]I see. You, Emiya Shirou, are someone who cannot be patient.”"
+msgstr "“[line len=3]Anlıyorum. Sen, Emiya Shirou, sabredemeyen birisin.”"
+
+#: カレン-03.ks:955
+msgctxt "page93.1"
+msgid "She pushes back with a blunt tone."
+msgstr "Küt bir tonla karşı koyuyor."
+
+#: カレン-03.ks:956
+msgctxt "page93.2"
+msgid "Is it her turn to be angry now, or did she just return to her usual self?"
+msgstr "Kızma sırası onda mı, yoksa sadece her zamanki haline mi döndü?"
+
+#: カレン-03.ks:957
+msgctxt "page93.3"
+msgid "She looks at me with conceited eyes appropriate for this church."
+msgstr "Bana bu kiliseye yakışan kibirli gözlerle bakıyor."
+
+#. ses: KAREN03_SHI_000fe  (Shirou)
+#: カレン-03.ks:961
+msgctxt "page94.0"
+msgid "“Um[line len=6]What was that?”"
+msgstr "“Şey[line len=6]Ne dedin?”"
+
+#. ses: KAREN03_KAR_000ff  (Caren)
+#: カレン-03.ks:964
+msgctxt "page94.1"
+msgid "“Nothing, really. I know someone very similar to you, so I just compared you with him. Although, he is someone who can be patient."
+msgstr "“Hiçbir şey. Sana çok benzeyen birini tanıyorum, o yüzden seni onunla karşılaştırdım. Gerçi o, sabredebilen biri."
+
+#. ses: KAREN03_KAR_00100  (Caren)
+#: カレン-03.ks:967
+msgctxt "page94.2"
+msgid "Although you two would not agree on anything, you do have some interesting points in common.”"
+msgstr "İkiniz hiçbir konuda anlaşamazdınız, ama ilginç ortak yanlarınız var.”"
+
+#: カレン-03.ks:970
+msgctxt "page95.0"
+msgid "She grins broadly."
+msgstr "Ağzı kulaklarında sırıtıyor."
+
+#: カレン-03.ks:971
+msgctxt "page95.1"
+msgid "I don't think it's appropriate for a substitute priest to flaunt her malicious intent."
+msgstr "Bence vekil bir papazın kötü niyetini böyle sergilemesi yakışık almıyor."
+
+#. ses: KAREN03_SHI_00101  (Shirou)
+#: カレン-03.ks:975
+msgctxt "page96.0"
+msgid "“I don't understand what you're saying."
+msgstr "“Ne dediğini anlamıyorum."
+
+#. ses: KAREN03_SHI_00102  (Shirou)
+#: カレン-03.ks:977
+msgctxt "page96.1"
+msgid "There's nothing I'd have in common with this guy you know, right?”"
+msgstr "Senin tanıdığın bu herifle benim ortak bir yanım olamaz, değil mi?”"
+
+#. ses: KAREN03_KAR_00103  (Caren)
+#: カレン-03.ks:982
+msgctxt "page97.0"
+msgid "“Everyone knows except the person themselves, isn't that how it goes?"
+msgstr "“İnsanın kendisi dışında herkes bilir, böyle olmaz mı?"
+
+#. ses: KAREN03_KAR_00104  (Caren)
+#: カレン-03.ks:984
+msgctxt "page97.1"
+msgid "Emiya Shirou is a good man who kills his own desire and cannot forgive the irrationality of the world."
+msgstr "Emiya Shirou, kendi arzusunu öldüren ve dünyanın mantıksızlığını affedemeyen iyi bir adam."
+
+#. ses: KAREN03_KAR_00105  (Caren)
+#: カレン-03.ks:986
+msgctxt "page97.2"
+msgid "Whereas the other man is a villain who embraces his own desire and ignores the injustice of the world."
+msgstr "Öteki adam ise kendi arzusunu kucaklayan ve dünyanın adaletsizliğini görmezden gelen bir kötü adam."
+
+#. ses: KAREN03_KAR_00106  (Caren)
+#: カレン-03.ks:988
+msgctxt "page97.3"
+msgid "Even though you are polar opposites, you have far too much in common."
+msgstr "Taban tabana zıt olsanız da fazlasıyla ortak yanınız var."
+
+#. ses: KAREN03_KAR_00107  (Caren)
+#: カレン-03.ks:991
+msgctxt "page97.4"
+msgid "...Hehe. Just like a demon appearing through opposing mirrors.”"
+msgstr "...Hehe. Tıpkı karşılıklı duran aynalardan beliren bir iblis gibi.”"
+
+#: カレン-03.ks:995
+msgctxt "page98.0"
+msgid "An unpleasant smile appears on her face."
+msgstr "Yüzünde nahoş bir gülümseme beliriyor."
+
+#: カレン-03.ks:996
+msgctxt "page98.1"
+msgid "...I figured out something."
+msgstr "...Bir şey çözdüm."
+
+#: カレン-03.ks:997
+msgctxt "page98.2"
+msgid "Caren has even less individuality than I do, but she gets excited at the idea of rubbing someone's weak spot the moment she discovers it."
+msgstr "Caren'ın benden bile daha az bireyselliği var, ama birinin zayıf noktasını keşfettiği anda ona dokunma fikrinden heyecanlanıyor."
+
+#: カレン-03.ks:999
+msgctxt "page98.3"
+msgid "The troubling part is how effective her nose for this stuff is."
+msgstr "Sorunlu olan, bu konudaki burnunun ne kadar iyi koku aldığı."
+
+#: カレン-03.ks:1000
+msgctxt "page98.4"
+msgid "This woman uses her unmatched senses to sniff out the scars of others."
+msgstr "Bu kadın eşsiz duyularıyla başkalarının yara izlerinin kokusunu alıyor."
+
+#. ses: KAREN03_SHI_00108  (Shirou)
+#: カレン-03.ks:1004
+msgctxt "page99.0"
+msgid "“......So, who's this \"polar opposite\" of mine?”"
+msgstr "“......Peki, benim bu “taban tabana zıt”ım kim?”"
+
+#. ses: KAREN03_KAR_00109  (Caren)
+#: カレン-03.ks:1007
+msgctxt "page99.1"
+msgid "“He is a figure from an old tale."
+msgstr "“Eski bir masaldan bir karakter."
+
+#. ses: KAREN03_KAR_0010a  (Caren)
+#: カレン-03.ks:1009
+msgctxt "page99.2"
+msgid "In a certain land, there was a sinner that shouldered the sins of everyone in the land and received punishment for them until his death."
+msgstr "Belli bir diyarda, oradaki herkesin günahlarını omuzlayan ve bunların cezasını ölene dek çeken bir günahkar varmış."
+
+#. ses: KAREN03_KAR_0010b  (Caren)
+#: カレン-03.ks:1011
+msgctxt "page99.3"
+msgid "He was a very virtuous young man, but he was chosen to be the sinner simply by chance. It was an act carried out by the will of man, but because the people did not directly choose, it might be said to be the will of heaven.”"
+msgstr "Çok erdemli bir gençmiş, ama günahkar olarak sadece şans eseri seçilmiş. Bu insan iradesiyle yapılmış bir eylemdi, ama halk doğrudan seçmediği için göğün iradesi de denebilir.”"
+
+#. ses: KAREN03_SHI_0010c  (Shirou)
+#: カレン-03.ks:1015
+msgctxt "page100.0"
+msgid "“...The will of heaven, huh? He was imprisoned and abused because of something like that? There's no doubt he'd hold a grudge against the world.”"
+msgstr "“...Göğün iradesi ha? Sırf böyle bir şey yüzünden mi hapsedilip eziyet gördü? Dünyaya kin beslediğine hiç şüphe yok.”"
+
+#. ses: KAREN03_KAR_0010d  (Caren)
+#: カレン-03.ks:1020
+msgctxt "page101.0"
+msgid "“No. The grudge he held only lasted for a few years. In the end he forgave all of mankind."
+msgstr "“Hayır. Beslediği kin yalnızca birkaç yıl sürdü. Sonunda bütün insanlığı affetti."
+
+#. ses: KAREN03_KAR_0010e  (Caren)
+#: カレン-03.ks:1022
+msgctxt "page101.1"
+msgid "He watched the world change over a long time[line len=3]Undoubtedly, he forgave them all.”"
+msgstr "Dünyanın uzun bir zaman boyunca değişmesini izledi[line len=3]Hiç şüphesiz hepsini affetti.”"
+
+#. ses: KAREN03_SHI_0010f  (Shirou)
+#: カレン-03.ks:1026
+msgctxt "page102.0"
+msgid "“[line len=3]So, his hatred didn't last long?"
+msgstr "“[line len=3]Yani nefreti uzun sürmedi mi?"
+
+#. ses: KAREN03_SHI_00110  (Shirou)
+#: カレン-03.ks:1028
+msgctxt "page102.1"
+msgid "Come on. That's just what his assailants would like to think, right?”"
+msgstr "Hadi ama. Ona kötülük edenlerin öyle düşünmek isteyeceği bir şey bu, değil mi?”"
+
+#. ses: KAREN03_KAR_00111  (Caren)
+#: カレン-03.ks:1033
+msgctxt "page103.0"
+msgid "“That's likely right. The hatred that has taken root in him can already be called eternal."
+msgstr "“Büyük ihtimalle doğru. İçine kök salan nefrete artık ebedi denebilir."
+
+#. ses: KAREN03_KAR_00112  (Caren)
+#: カレン-03.ks:1035
+msgctxt "page103.1"
+msgid "Hating humans is as natural to him as breathing is to us."
+msgstr "İnsanlardan nefret etmek onun için bizim nefes almamız kadar doğal."
+
+#. ses: KAREN03_KAR_00113  (Caren)
+#: カレン-03.ks:1037
+msgctxt "page103.2"
+msgid "That is the kind of entity he's become. That hatred is no longer an emotion, but a way of life.”"
+msgstr "Dönüştüğü varlık böyle bir şey. O nefret artık bir duygu değil, bir yaşam biçimi.”"
+
+#. ses: KAREN03_KAR_00114  (Caren)
+#: カレン-03.ks:1043
+msgctxt "page104.0"
+msgid "“Like that, he affirmed everything."
+msgstr "“O haliyle her şeyi onayladı."
+
+#. ses: KAREN03_KAR_00115  (Caren)
+#: カレン-03.ks:1045
+msgctxt "page104.1"
+msgid "\"The world deserves to be hated.\" \"There are an endless variety of humans, so whatever happens can't be irrational.\" \"Do as you like, since I will offset the irrationality with hatred.\""
+msgstr "“Dünya nefret edilmeyi hak ediyor.” “Sonsuz çeşitlilikte insan var, o yüzden ne olursa olsun mantıksız sayılmaz.” “Ne istersen yap, mantıksızlığı ben nefretle dengeleyeceğim.”"
+
+#. ses: KAREN03_KAR_00116  (Caren)
+#: カレン-03.ks:1048
+msgctxt "page104.2"
+msgid "He forgave many events and the evil desires of the masses, saying, \"Even that is fine.\"”"
+msgstr "Pek çok olayı ve kalabalığın kötü arzularını “Bu bile olur” diyerek affetti.”"
+
+#. ses: KAREN03_SHI_00117  (Shirou)
+#: カレン-03.ks:1052
+msgctxt "page105.0"
+msgid "“............That's really amazing."
+msgstr "“............Bu cidden inanılmaz."
+
+#. ses: KAREN03_SHI_00118  (Shirou)
+#: カレン-03.ks:1054
+msgctxt "page105.1"
+msgid "That's not just a good guy, that's a saint.”"
+msgstr "Bu sadece iyi bir adam değil, aziz.”"
+
+#. ses: KAREN03_KAR_00119  (Caren)
+#: カレン-03.ks:1060
+msgctxt "page106.0"
+msgid "“Not quite. Sometimes affirming everything becomes the greatest evil."
+msgstr "“Tam olarak değil. Bazen her şeyi onaylamak en büyük kötülüğe dönüşür."
+
+#. ses: KAREN03_KAR_0011a  (Caren)
+#: カレン-03.ks:1062
+msgctxt "page106.1"
+msgid "Do you not understand?"
+msgstr "Anlamıyor musun?"
+
+#. ses: KAREN03_KAR_0011b  (Caren)
+#: カレン-03.ks:1064
+msgctxt "page106.2"
+msgid "Forgiving everything is to simplify it all by reasoning that the strong are strong, and the weak are weak.”"
+msgstr "Her şeyi affetmek, güçlü güçlüdür, zayıf zayıftır diye akıl yürüterek her şeyi basitleştirmektir.”"
+
+#. ses: KAREN03_KAR_0011c  (Caren)
+#: カレン-03.ks:1069
+msgctxt "page107.0"
+msgid "“...Moreover, he praises an individual's desires."
+msgstr "“...Üstelik bireyin arzularını da över."
+
+#. ses: KAREN03_KAR_0011d  (Caren)
+#: カレン-03.ks:1071
+msgctxt "page107.1"
+msgid "He says, \"Do what you think is good for yourself.\" Having no concept of good and evil, he simply affirms all things as they are.”"
+msgstr "“Kendin için neyin iyi olduğunu düşünüyorsan onu yap” der. İyi ve kötü kavramı olmadığından her şeyi olduğu gibi onaylar.”"
+
+#: カレン-03.ks:1076
+msgctxt "page108.0"
+msgid "\"What a troublesome person,\" Caren adds."
+msgstr "“Ne baş belası biri,” diye ekliyor Caren."
+
+#: カレン-03.ks:1077
+msgctxt "page108.1"
+msgid "...That certainly is troublesome."
+msgstr "...Gerçekten baş belası."
+
+#: カレン-03.ks:1078
+msgctxt "page108.2"
+msgid "A mindset like that would end up endorsing crime."
+msgstr "Böyle bir zihniyet sonunda suçu onaylamaya varır."
+
+#. ses: KAREN03_SHI_0011e  (Shirou)
+#: カレン-03.ks:1082
+msgctxt "page109.0"
+msgid "“Isn't that guy bad? You're a representative of God, so go haul him in before it's too late.[waitvoice time=6760][chgfg time=200 storage=カレン修道服無帽04e(中)] Come on, you can use something like that red cloth. Capture was its specialty.”"
+msgstr "“O herif kötü biri değil mi? Sen Tanrı'nın temsilcisisin, iş işten geçmeden git onu derdest et.[waitvoice time=6760][chgfg time=200 storage=カレン修道服無帽04e(中)] Hadi, şu kırmızı kumaş gibi bir şey kullanabilirsin. Yakalamak onun uzmanlığıydı.”"
+
+#. ses: KAREN03_KAR_0011f  (Caren)
+#: カレン-03.ks:1087
+msgctxt "page110.0"
+msgid "“Rest assured, there is no need to capture him."
+msgstr "“İçin rahat olsun, onu yakalamaya gerek yok."
+
+#. ses: KAREN03_KAR_00120  (Caren)
+#: カレン-03.ks:1089
+msgctxt "page110.1"
+msgid "He is indeed a dreadful being, but even leaving him be is probably fine."
+msgstr "Gerçekten korkunç bir varlık, ama kendi haline bırakmak bile büyük ihtimalle sorun olmaz."
+
+#. ses: KAREN03_KAR_00121  (Caren)
+#: カレン-03.ks:1092
+msgctxt "page110.2"
+msgid "He is, fundamentally, incompetent and harmless.”"
+msgstr "Özünde beceriksiz ve zararsız.”"
+
+#. ses: KAREN03_SHI_00122  (Shirou)
+#: カレン-03.ks:1096
+msgctxt "page111.0"
+msgid "“......Didn't you just say something really cruel?”"
+msgstr "“......Az önce cidden acımasız bir şey söylemedin mi?”"
+
+#. ses: KAREN03_KAR_00123  (Caren)
+#: カレン-03.ks:1100
+msgctxt "page111.1"
+msgid "“I have simply stated the truth."
+msgstr "“Sadece gerçeği söyledim."
+
+#. ses: KAREN03_KAR_00124  (Caren)
+#: カレン-03.ks:1102
+msgctxt "page111.2"
+msgid "At any rate, because of his passive nature he is quite lazy. He doesn't have the initiative to carry out evil acts.”"
+msgstr "Her halükarda pasif yapısı yüzünden epey tembel. Kötülük yapacak girişkenliği yok.”"
+
+#. ses: KAREN03_SHI_00125  (Shirou)
+#: カレン-03.ks:1106
+msgctxt "page112.0"
+msgid "“Well, that's alright then."
+msgstr "“Eh, o zaman sorun yok."
+
+#. ses: KAREN03_SHI_00126  (Shirou)
+#: カレン-03.ks:1108
+msgctxt "page112.1"
+msgid "...So, where are this guy and I alike?”"
+msgstr "...Peki bu herifle ben nerede benziyoruz?”"
+
+#. ses: KAREN03_KAR_00127  (Caren)
+#: カレン-03.ks:1114
+msgctxt "page113.0"
+msgid "“You don't understand? Really?"
+msgstr "“Anlamıyor musun? Cidden mi?"
+
+#. ses: KAREN03_KAR_00128  (Caren)
+#: カレン-03.ks:1116
+msgctxt "page113.1"
+msgid "Despite simply being a matter of \"hating the world despite loving it\" or \"loving the world despite hating it\"?"
+msgstr "“Sevdiği halde dünyadan nefret etmek” ya da “nefret ettiği halde dünyayı sevmek” gibi basit bir mesele olduğu halde?"
+
+#. ses: KAREN03_KAR_00129  (Caren)
+#: カレン-03.ks:1119
+msgctxt "page113.2"
+msgid "You don't see that you two, despite being so fundamentally different, merely have the order reversed?”"
+msgstr "Temelden bu kadar farklı olmanıza rağmen ikinizde yalnızca sıranın ters olduğunu görmüyor musun?”"
+
+#. ses: KAREN03_SHI_0012a  (Shirou)
+#: カレン-03.ks:1126
+msgctxt "page114.0"
+msgid "\"I'm asking because I don't understand!\" Or so I was about to say, but it seemed like a waste of time."
+msgstr "“Anlamadığım için soruyorum!” diyecektim ki, zaman kaybı gibi geldi."
+
+#: カレン-03.ks:1127
+msgctxt "page114.1"
+msgid "I didn't come to talk about this sort of thing to begin with."
+msgstr "Zaten bu tür şeylerden konuşmaya gelmemiştim."
+
+#: カレン-03.ks:1128
+msgctxt "page114.2"
+msgid "I just came here on a whim, listening to her talk as she pleased."
+msgstr "Buraya sadece bir hevesle gelmiş, canı istediği gibi konuşmasını dinlemiştim."
+
+#: カレン-03.ks:1130
+msgctxt "page114.3"
+msgid "I have no obligation to rack my brains over some uncomfortable doubt like this."
+msgstr "Böyle rahatsız edici bir şüpheye kafa patlatmak gibi bir zorunluluğum yok."
+
+#. ses: KAREN03_SHI_0012b  (Shirou)
+#: カレン-03.ks:1136
+msgctxt "page115.0"
+msgid "“Question. Why did we start talking about this?”"
+msgstr "“Bir sorum var. Bu konuyu konuşmaya neden başladık?”"
+
+#: カレン-03.ks:1139
+msgctxt "page115.1"
+msgid "It's obvious now that Caren's switch has been flipped."
+msgstr "Artık Caren'ın düğmesine basıldığı belli."
+
+#: カレン-03.ks:1140
+msgctxt "page115.2"
+msgid "This contrived shift in behavior is something I've seen often with Tohsaka Rin."
+msgstr "Davranışlarındaki bu yapmacık değişimi Tohsaka Rin'de sık sık gördüm."
+
+#. ses: KAREN03_KAR_0012c  (Caren)
+#: カレン-03.ks:1148
+msgctxt "page116.0"
+msgid "“I'm surprised. You don't understand this either?"
+msgstr "“Şaşırdım. Bunu da mı anlamıyorsun?"
+
+#. ses: KAREN03_KAR_0012d  (Caren)
+#: カレン-03.ks:1150
+msgctxt "page116.1"
+msgid "You are really quite thickheaded, aren't you?”"
+msgstr "Cidden epey kalın kafalısın, değil mi?”"
+
+#. ses: KAREN03_SHI_0012e  (Shirou)
+#: カレン-03.ks:1152
+msgctxt "page116.2"
+msgid "“If you mean I'm bad at picking up on others' feelings, I agree."
+msgstr "“Başkalarının duygularını kavramakta kötü olduğumu söylüyorsan, katılıyorum."
+
+#. ses: KAREN03_SHI_0012f  (Shirou)
+#: カレン-03.ks:1154
+msgctxt "page116.3"
+msgid "So? What's your reason for pissing me off?”"
+msgstr "Eee? Sinirlerimi bozmanın sebebi ne?”"
+
+#. ses: KAREN03_KAR_00130  (Caren)
+#: カレン-03.ks:1159
+msgctxt "page117.0"
+msgid "“...Unbelievable. Very well, I will answer this one."
+msgstr "“...İnanılmaz. Pekala, bunu cevaplayacağım."
+
+#. ses: KAREN03_KAR_00131  (Caren)
+#: カレン-03.ks:1161
+msgctxt "page117.1"
+msgid "That just now was payback for selfishly examining me.”"
+msgstr "Az önceki, beni bencilce incelemenin karşılığıydı.”"
+
+#: カレン-03.ks:1165
+msgctxt "page118.0"
+msgid "Examining...?"
+msgstr "İncelemek mi...?"
+
+#: カレン-03.ks:1166
+msgctxt "page118.1"
+msgid "I haven't even tried imaging what's underneath that unfashionable robe of hers, but..."
+msgstr "O rüküş cübbesinin altında ne olduğunu hayal etmeye bile kalkışmadım ama..."
+
+#: カレン-03.ks:1168
+msgctxt "page118.2"
+msgid "[font color=0x999999]It's like you're living to do nothing.[rf]"
+msgstr "[font color=0x999999]Sanki hiçbir şey yapmamak için yaşıyorsun.[rf]"
+
+#: カレン-03.ks:1170
+msgctxt "page118.3"
+msgid "Well, I might have offended her by saying something that was a bit too on the nose."
+msgstr "Eh, biraz fazla yerine oturan bir şey söyleyerek onu gücendirmiş olabilirim."
+
+#: カレン-03.ks:1174
+msgctxt "page119.0"
+msgid "In any case, I think staying here any longer would be even more uncomfortable."
+msgstr "Her halükarda, burada biraz daha kalmak daha da rahatsız edici olacak gibi."
+
+#. ses: KAREN03_SHI_00132  (Shirou)
+#: カレン-03.ks:1176
+msgctxt "page119.1"
+msgid "“I'm going home. Go catch some random guy in the park if you want to talk so much.”"
+msgstr "“Ben eve gidiyorum. Bu kadar konuşmak istiyorsan parkta rastgele bir herif yakala.”"
+
+#: カレン-03.ks:1178
+msgctxt "page119.2"
+msgid "A simple matter of going [font italic=1]Whooosh![rf] with that red cloth of hers."
+msgstr "O kırmızı kumaşıyla [font italic=1]Vuuuş![rf] yapmak gibi basit bir mesele."
+
+#. ses: KAREN03_KAR_00133  (Caren)
+#: カレン-03.ks:1183
+msgctxt "page120.0"
+msgid "“...As I said, I cannot go outside very often."
+msgstr "“...Dediğim gibi, sık sık dışarı çıkamıyorum."
+
+#. ses: KAREN03_KAR_00134  (Caren)
+#: カレン-03.ks:1185
+msgctxt "page120.1"
+msgid "You don't have any spare time?”"
+msgstr "Hiç boş vaktin yok mu?”"
+
+#. ses: KAREN03_SHI_00135  (Shirou)
+#: カレン-03.ks:1187
+msgctxt "page120.2"
+msgid "“I did until I met you, but now I don't have time to mess around. You've given me an objective for the time being.”"
+msgstr "“Seninle tanışana kadar vardı, ama artık oyalanacak vaktim yok. Şimdilik bana bir hedef verdin.”"
+
+#: カレン-03.ks:1192
+msgctxt "page121.0"
+msgid "\"Ah,\" Caren responds in comprehension."
+msgstr "“Ah,” diye anlayışla karşılık veriyor Caren."
+
+#: カレン-03.ks:1193
+msgctxt "page121.1"
+msgid "That's right. I've figured out my path from here on."
+msgstr "Aynen öyle. Bundan sonra yürüyeceğim yolu buldum."
+
+#: カレン-03.ks:1194
+msgctxt "page121.2"
+msgid "I socialized with her because she's a valuable source of information, but I should hurry back if there are no more leads."
+msgstr "Değerli bir bilgi kaynağı olduğu için onunla muhabbet ettim, ama başka ipucu kalmadıysa hemen dönmeliyim."
+
+#. ses: KAREN03_SHI_00136  (Shirou)
+#: カレン-03.ks:1198
+msgctxt "page122.0"
+msgid "“See you. If I come by again, try to be at least a little more helpful.”"
+msgstr "“Görüşürüz. Bir daha uğrarsam, en azından biraz daha yardımcı olmaya çalış.”"
+
+#. ses: KAREN03_KAR_00137  (Caren)
+#: カレン-03.ks:1203
+msgctxt "page123.0"
+msgid "“[line len=3]I promise."
+msgstr "“[line len=3]Söz veriyorum."
+
+#. ses: KAREN03_KAR_00138  (Caren)
+#: カレン-03.ks:1205
+msgctxt "page123.1"
+msgid "If you have lost your way the next time you come, I will guide you to the correct path."
+msgstr "Bir dahaki gelişinde yolunu kaybetmiş olursan, seni doğru yola yönlendireceğim."
+
+#. ses: KAREN03_KAR_00139  (Caren)
+#: カレン-03.ks:1208
+msgctxt "page123.2"
+msgid "...In exchange, please tell me one more time."
+msgstr "...Karşılığında, lütfen bana bir kez daha söyle."
+
+#. ses: KAREN03_KAR_0013a  (Caren)
+#: カレン-03.ks:1210
+msgctxt "page123.3"
+msgid "Why do you wish to resolve this anomaly?”"
+msgstr "Bu anormalliği neden çözmek istiyorsun?”"
+
+#. ses: KAREN03_SHI_0013b  (Shirou)
+#: カレン-03.ks:1218
+msgctxt "page124.0"
+msgid "“Uh[line len=3]That's, well[line len=3]”"
+msgstr "“Şey[line len=3]O, yani[line len=3]”"
+
+#: カレン-03.ks:1220
+msgctxt "page124.1"
+msgid "......Then, why is it exactly?"
+msgstr "......Peki, tam olarak neden?"
+
+#: カレン-03.ks:1221
+msgctxt "page124.2"
+msgid "Why am I obsessed with the resolution of this anomaly?"
+msgstr "Neden bu anormalliği çözmeyi saplantı haline getirdim?"
+
+#: カレン-03.ks:1222
+msgctxt "page124.3"
+msgid "Even though after the fourth day it will be as though nothing ever happened anyway."
+msgstr "Zaten dördüncü günden sonra sanki hiçbir şey olmamış gibi olacakken."
+
+#. ses: KAREN03_SHI_0013c  (Shirou)
+#: カレン-03.ks:1226
+msgctxt "page125.0"
+msgid "“[line len=6]No, that...”"
+msgstr "“[line len=6]Hayır, o...”"
+
+#. ses: KAREN03_KAR_0013d  (Caren)
+#: カレン-03.ks:1232
+msgctxt "page125.1"
+msgid "“...It was a foolish question, wasn't it."
+msgstr "“...Aptalca bir soruydu, değil mi."
+
+#. ses: KAREN03_KAR_0013e  (Caren)
+#: カレン-03.ks:1234
+msgctxt "page125.2"
+msgid "I was the one who said you were an impatient person."
+msgstr "Sabırsız biri olduğunu söyleyen bendim."
+
+#. ses: KAREN03_KAR_0013f  (Caren)
+#: カレン-03.ks:1236
+msgctxt "page125.3"
+msgid "For Emiya Shirou, it was only natural to extend a hand to someone in need.”"
+msgstr "Emiya Shirou için ihtiyacı olan birine el uzatmak son derece doğal bir şeydi.”"
+
+#. ses: KAREN03_SHI_00140  (Shirou)
+#: カレン-03.ks:1238
+msgctxt "page125.4"
+msgid "“Ah.”"
+msgstr "“Ah.”"
+
+#: カレン-03.ks:1241
+msgctxt "page126.0"
+msgid "With a poof, all doubt vanishes."
+msgstr "Puf diye bütün şüpheler uçup gidiyor."
+
+#: カレン-03.ks:1242
+msgctxt "page126.1"
+msgid "Now that she mentions it, that's right."
+msgstr "Şimdi o söyleyince, doğru."
+
+#: カレン-03.ks:1243
+msgctxt "page126.2"
+msgid "Because it was something I didn't need to think twice about, it probably wasn't even a reason at all."
+msgstr "İki kez düşünmeme gerek olmayan bir şey olduğu için, büyük ihtimalle bir sebep bile değildi."
+
+#: カレン-03.ks:1245
+msgctxt "page126.3"
+msgid "...I can't believe it..."
+msgstr "...İnanamıyorum..."
+
+#: カレン-03.ks:1246
+msgctxt "page126.4"
+msgid "But those are the kinds of thoughts that fill this head of mine."
+msgstr "Ama bu kafamı dolduran düşünceler işte bu tür şeyler."
+
+#: カレン-03.ks:1252
+msgctxt "page127.0"
+msgid "I stand up to leave."
+msgstr "Gitmek için ayağa kalkıyorum."
+
+#: カレン-03.ks:1253
+msgctxt "page127.1"
+msgid "She looks at me as though she still has something to say."
+msgstr "Hala söyleyecek bir şeyi varmış gibi bana bakıyor."
+
+#. ses: KAREN03_KAR_00141  (Caren)
+#: カレン-03.ks:1259
+msgctxt "page128.0"
+msgid "“...Do you dislike this place so much?"
+msgstr "“...Burayı bu kadar mı sevmiyorsun?"
+
+#. ses: KAREN03_KAR_00142  (Caren)
+#: カレン-03.ks:1261
+msgctxt "page128.1"
+msgid "Or perhaps city life is more stimulating?”"
+msgstr "Yoksa şehir hayatı daha mı heyecan verici?”"
+
+#. ses: KAREN03_SHI_00143  (Shirou)
+#: カレン-03.ks:1263
+msgctxt "page128.2"
+msgid "“[line len=3]That's half right."
+msgstr "“[line len=3]Yarısı doğru."
+
+#. ses: KAREN03_SHI_00144  (Shirou)
+#: カレン-03.ks:1265
+msgctxt "page128.3"
+msgid "I hate this place, but compared to wandering around town, well, at least it has some new flavor.”"
+msgstr "Buradan nefret ediyorum, ama kasabada dolanmaya kıyasla, eh, en azından yeni bir tadı var.”"
+
+#: カレン-03.ks:1269
+msgctxt "page129.0"
+msgid "They say you'll get tired of even a feast if you don't try different foods every now and then."
+msgstr "Ara sıra farklı yemekler denemezsen ziyafetten bile bıkarsın derler."
+
+#: カレン-03.ks:1270
+msgctxt "page129.1"
+msgid "It's simply enough to have my everyday normal life to go back to."
+msgstr "Dönecek sıradan, günlük bir hayatımın olması yeterli."
+
+#: カレン-03.ks:1271
+msgctxt "page129.2"
+msgid "Things like excitement and passion can come later, when I've forgotten about them."
+msgstr "Heyecan ve tutku gibi şeyler sonra, onları unuttuğumda gelebilir."
+
+#. ses: KAREN03_SHI_00145  (Shirou)
+#: カレン-03.ks:1275
+msgctxt "page130.0"
+msgid "“That's just how it is, I can't stomach either you or this place, but I'll come again if I feel like it. See ya.”"
+msgstr "“Durum bu işte, ne seni ne de burayı hazmedebiliyorum, ama canım isterse yine gelirim. Hadi eyvallah.”"
+
+#: カレン-03.ks:1277
+msgctxt "page130.1"
+msgid "I start walking towards my daily life."
+msgstr "Günlük hayatıma doğru yürümeye başlıyorum."
+
+#. ses: KAREN03_KAR_00146  (Caren)
+#: カレン-03.ks:1281
+msgctxt "page131.0"
+msgid "“Is your everyday life fun, Emiya Shirou?”"
+msgstr "“Günlük hayatın eğlenceli mi, Emiya Shirou?”"
+
+#. ses: KAREN03_SHI_00147  (Shirou)
+#: カレン-03.ks:1283
+msgctxt "page131.1"
+msgid "“[line len=3]Who knows?"
+msgstr "“[line len=3]Kim bilir?"
+
+#. ses: KAREN03_SHI_00148  (Shirou)
+#: カレン-03.ks:1285
+msgctxt "page131.2"
+msgid "It's not so intensely fun that I need to give special thanks for it.”"
+msgstr "Özel olarak teşekkür etmemi gerektirecek kadar müthiş eğlenceli değil.”"
+
+#: カレン-03.ks:1287
+msgctxt "page131.3"
+msgid "I have to confess..."
+msgstr "İtiraf etmeliyim ki..."
+
+#: カレン-03.ks:1288
+msgctxt "page131.4"
+msgid "Rather than calling it fun, it's all so dazzling it's sometimes a little painful."
+msgstr "Eğlenceli demekten çok, her şey o kadar göz kamaştırıcı ki bazen biraz can acıtıyor."
+
+#: カレン-03.ks:1295
+msgctxt "page132.0"
+msgid "I leave that foul church behind."
+msgstr "O iğrenç kiliseyi arkamda bırakıyorum."
+
+#: カレン-03.ks:1296
+msgctxt "page132.1"
+msgid "With the organ's venom fading, I can finally think straight again."
+msgstr "Orgun zehri solup giderken nihayet yeniden düzgün düşünebiliyorum."
+
+#: カレン-03.ks:1297
+msgctxt "page132.2"
+msgid "Caren said it's only natural for Emiya Shirou to save someone."
+msgstr "Caren, Emiya Shirou'nun birini kurtarmasının son derece doğal olduğunu söyledi."
+
+#. ses: KAREN03_SHI_00149  (Shirou)
+#: カレン-03.ks:1301
+msgctxt "page133.0"
+msgid "“.........Huh?”"
+msgstr "“.........Ha?”"
+
+#: カレン-03.ks:1303
+msgctxt "page133.1"
+msgid "But still..."
+msgstr "Ama yine de..."
+
+#: カレン-03.ks:1304
+msgctxt "page133.2"
+msgid "Just who am I trying to save...?"
+msgstr "Ben tam olarak kimi kurtarmaya çalışıyorum ki...?"
+

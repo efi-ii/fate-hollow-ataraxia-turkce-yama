@@ -1,0 +1,211 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ.fcf
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ.fcf\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. sahne adi
+msgctxt "2.baslik"
+msgid "Awakening (fake)"
+msgstr "Uyanış (sahte)"
+
+#. secim basligi
+msgctxt "3.baslik"
+msgid "Saber’s room"
+msgstr "Saber’ın odası"
+
+#. secenek
+msgctxt "3.0"
+msgid "About the Holy Grail War"
+msgstr "Kutsal Kase Savaşı hakkında"
+
+#. secenek
+msgctxt "3.1"
+msgid "After dinner..."
+msgstr "Akşam yemeğinden sonra..."
+
+#. secenek
+msgctxt "3.2"
+msgid "The usual daily chat"
+msgstr "Her zamanki günlük sohbet"
+
+#. secim basligi
+msgctxt "4.baslik"
+msgid "Sakura’s room"
+msgstr "Sakura’nın odası"
+
+#. secenek
+msgctxt "4.0"
+msgid "That’s right, the letter..."
+msgstr "Doğru ya, mektup..."
+
+#. secenek
+msgctxt "4.1"
+msgid "...Was she going to talk about something?"
+msgstr "...Bir şeyden mi bahsedecekti?"
+
+#. secim basligi
+msgctxt "5.baslik"
+msgid "Rin’s room"
+msgstr "Rin’in odası"
+
+#. secenek
+msgctxt "5.0"
+msgid "Ask Tohsaka for advice"
+msgstr "Tohsaka’ya danış"
+
+#. secenek
+msgctxt "5.1"
+msgid "Ask about London"
+msgstr "Londra’yı sor"
+
+#. secenek
+msgctxt "5.2"
+msgid "...Go have a look?"
+msgstr "...Gidip bir baksam mı?"
+
+#. secenek
+msgctxt "5.3"
+msgid "...Nah, already went to the bath."
+msgstr "...Yok, banyoya zaten girdim."
+
+#. secim basligi
+msgctxt "6.baslik"
+msgid "Rider’s room"
+msgstr "Rider’ın odası"
+
+#. secenek
+msgctxt "6.0"
+msgid "About the Holy Grail War"
+msgstr "Kutsal Kase Savaşı hakkında"
+
+#. secenek
+msgctxt "6.1"
+msgid "Have a look"
+msgstr "Bir göz at"
+
+#. secenek
+msgctxt "6.2"
+msgid "Not much to ask. Let’s go for a bath."
+msgstr "Sorulacak pek bir şey yok. Banyoya gidelim."
+
+#. secim basligi
+msgctxt "7.baslik"
+msgid "Living room"
+msgstr "Oturma odası"
+
+#. secenek
+msgctxt "7.0"
+msgid "☆『Sister Crisis』☆"
+msgstr "☆『Kız Kardeş Krizi』☆"
+
+#. secenek
+msgctxt "7.1"
+msgid "(...Somehow, I smell alcohol...)|(...Oh, I feel like someone’s coming...)"
+msgstr "(...Nedense alkol kokusu alıyorum...)|(...Ah, biri geliyor gibi...)"
+
+#. secenek
+msgctxt "7.2"
+msgid "...Who was that that went into the bath?"
+msgstr "...O banyoya giren kimdi?"
+
+#. secenek
+msgctxt "7.3"
+msgid "Have a rest"
+msgstr "Biraz dinlen"
+
+#. sahne adi
+msgctxt "8.baslik"
+msgid "The future is now"
+msgstr "Gelecek şimdi"
+
+#. sahne adi
+msgctxt "9.baslik"
+msgid "Tip and chips"
+msgstr "Bahşiş ve cips"
+
+#. sahne adi
+msgctxt "10.baslik"
+msgid "Cruel teacher"
+msgstr "Acımasız öğretmen"
+
+#. sahne adi
+msgctxt "11.baslik"
+msgid "Those that give and take"
+msgstr "Verenler ve alanlar"
+
+#. sahne adi
+msgctxt "13.baslik"
+msgid "Airmail"
+msgstr "Hava postası"
+
+#. sahne adi
+msgctxt "14.baslik"
+msgid "Tohsaka’s advice"
+msgstr "Tohsaka’nın tavsiyesi"
+
+#. sahne adi
+msgctxt "15.baslik"
+msgid "In London"
+msgstr "Londra’da"
+
+#. sahne adi
+msgctxt "16.baslik"
+msgid "One last drink"
+msgstr "Son bir kadeh"
+
+#. sahne adi
+msgctxt "17.baslik"
+msgid "Emiya Massage"
+msgstr "Emiya Masajı"
+
+#. sahne adi
+msgctxt "18.baslik"
+msgid "monster"
+msgstr "canavar"
+
+#. sahne adi
+msgctxt "19.baslik"
+msgid "The things that suit Rider"
+msgstr "Rider’a yakışan şeyler"
+
+#. sahne adi
+msgctxt "20.baslik"
+msgid "Hero of the bath"
+msgstr "Banyonun kahramanı"
+
+#. sahne adi
+msgctxt "21.baslik"
+msgid "Sisters’ crisis"
+msgstr "Kız kardeşlerin krizi"
+
+#. sahne adi
+msgctxt "22.baslik"
+msgid "Choice sake - proof of the wild|Spirit - proof of the wild"
+msgstr "Seçme sake - yabanın kanıtı|İçki - yabanın kanıtı"
+
+#. sahne adi
+msgctxt "23.baslik"
+msgid "Quartet Overture"
+msgstr "Dörtlü Uvertür"
+
+#. sahne adi
+msgctxt "24.baslik"
+msgid "Stray tiger"
+msgstr "Başıboş kaplan"
+
+#. sahne adi
+msgctxt "26.baslik"
+msgid "Awakening (not yet)"
+msgstr "Uyanış (henüz değil)"
+
+#. sahne adi
+msgctxt "30.baslik"
+msgid "not,"
+msgstr "değil,"
+

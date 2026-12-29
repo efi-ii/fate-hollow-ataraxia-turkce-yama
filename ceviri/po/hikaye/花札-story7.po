@@ -1,0 +1,753 @@
+# Fate/hollow ataraxia - 花札-story7.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story7.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST7_KOT_2244  (Kotomine)
+#: 花札-story7.ks:15
+msgctxt "page0.0"
+msgid "「Pair of sevens. Rome.」"
+msgstr "「Yedili çift. Roma.」"
+
+#. ses: HST7_RAN_2274  (Lancer)
+#: 花札-story7.ks:19
+msgctxt "page0.1"
+msgid "「Rome? Bad memories, that one. 'Kay, pair of eights, mango.」"
+msgstr "「Roma mı? Onunla kötü anılarım var. Neyse, sekizli çift, mango.」"
+
+#. ses: HST7_GIL_2210  (Gilgamesh)
+#: 花札-story7.ks:23
+msgctxt "page0.2"
+msgid "「Pair of twos. Gold, I win."
+msgstr "「İkili çift. Altın, kazandım."
+
+#. ses: HST7_GIL_2212  (Gilgamesh)
+#: 花札-story7.ks:25
+msgctxt "page0.3"
+msgid "Next is a three-card. Starting from 6. Subject is the things Saber would like.」"
+msgstr "Sıradaki üçlü el. 6'dan başlıyoruz. Konu: Saber'ın hoşuna gidecek şeyler.」"
+
+#. ses: HST7_KOT_2245  (Kotomine)
+#: 花札-story7.ks:28
+msgctxt "page0.4"
+msgid "「Three nines. Bish[ruby text=\"pretty boys\"]ounen.」"
+msgstr "「Üç tane dokuzlu. Bish[ruby text=\"güzel oğlanlar\"]ounen.」"
+
+#. ses: HST7_RAN_2276  (Lancer)
+#: 花札-story7.ks:31
+msgctxt "page0.5"
+msgid "「Keh, [hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST7_RAN_2277 splitpart=2]everybody's just laying out like it's nothin'. And then it's just me who can't pass, ain't it?」"
+msgstr "「Keh, [hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST7_RAN_2277 splitpart=2]herkes de hiçbir şey yokmuş gibi döküyor kartları. Pas geçemeyen bir tek ben miyim yani?」"
+
+#. ses: HST7_RAN_2278  (Lancer)
+#: 花札-story7.ks:34
+msgctxt "page0.6"
+msgid "「[line len=3]Three jacks. So, in a complete opposite of a certain someone's interests, a simple yet decent shortsword.」"
+msgstr "「[line len=3]Üç vale. O zaman, birilerinin zevkinin tam tersi, sade ama adam akıllı bir kısa kılıç.」"
+
+#. ses: HST7_GIL_2213  (Gilgamesh)
+#: 花札-story7.ks:37
+msgctxt "page0.7"
+msgid "「Objection. Things that Saber likes should, by all means, be splendidly decorated. That one doesn't count, redo.」"
+msgstr "「İtiraz ediyorum. Saber'ın beğendiği şeyler elbette ihtişamla süslenmiş olmalı. Bu sayılmaz, baştan.」"
+
+#. ses: HST7_KOT_2246  (Kotomine)
+#: 花札-story7.ks:40
+msgctxt "page0.8"
+msgid "「No, I agree with Lancer. As far as things that Saber would like go, there is no mistake there.」"
+msgstr "「Hayır, ben Lancer'a katılıyorum. Saber'ın hoşuna gidecek şeyler söz konusuysa bunda bir yanlışlık yok.」"
+
+#. ses: HST7_GIL_2214  (Gilgamesh)
+#: 花札-story7.ks:44
+msgctxt "page0.9"
+msgid "「Ha, don't make me laugh, Kotomine. What would you know about Saber, plebeian?」"
+msgstr "「Ha, güldürme beni Kotomine. Senin gibi bir ayaktakımı Saber hakkında ne bilebilir?」"
+
+#. ses: HST7_GIL_2215  (Gilgamesh)
+#: 花札-story7.ks:47
+msgctxt "page0.10"
+msgid "「Anything to do with things or people, there's no one more knowledgeable than me. Do you even have anything to base this on?」"
+msgstr "「İş eşyalara ya da insanlara gelince benden daha bilgilisi yoktur. Buna dair bir dayanağın bile var mı?」"
+
+#. ses: HST7_KOT_2247  (Kotomine)
+#: 花札-story7.ks:50
+msgctxt "page0.11"
+msgid "「Yesterday, I offered her the evening dress that Rin had turned down. She tore it up right in front of me. Too bad, it was meant to be a genuine act of kindness.」"
+msgstr "「Dün ona Rin'in geri çevirdiği gece elbisesini sundum. Gözümün önünde paramparça etti. Yazık oldu, gerçekten iyi niyetli bir jestti.」"
+
+#. ses: HST7_GIL_2216  (Gilgamesh)
+#: 花札-story7.ks:54
+msgctxt "page0.12"
+msgid "「Hahahahahaha! You fool, as if Saber would accept random gifts!」"
+msgstr "「Hahahahahaha! Seni ahmak, sanki Saber rastgele hediyeleri kabul edermiş gibi!」"
+
+#. ses: HST7_GIL_2217  (Gilgamesh)
+#: 花札-story7.ks:58
+msgctxt "page1.0"
+msgid "「No wonder, even I get rejected at least once every day!」"
+msgstr "「Boşuna değil, ben bile her gün en az bir kez reddediliyorum!」"
+
+#. ses: HST7_GIL_2218  (Gilgamesh)
+#: 花札-story7.ks:62
+msgctxt "page1.1"
+msgid "「Very well, owing to this thrill, I shall let it pass. The basis is weak, yet I shall try choosing my gifts conservatively starting tomorrow.」"
+msgstr "「Pekala, bu eğlence hatırına göz yumuyorum. Dayanağın zayıf, yine de yarından itibaren hediyelerimi daha ölçülü seçmeyi deneyeceğim.」"
+
+#. ses: HST7_GIL_2219  (Gilgamesh)
+#: 花札-story7.ks:67
+msgctxt "page1.2"
+msgid "「Three ones, by the way. Goldmine. Anyone still going?」"
+msgstr "「Bu arada, üç tane birli. Altın madeni. Devam eden var mı?」"
+
+#. ses: HST7_KOT_2248  (Kotomine)
+#: 花札-story7.ks:70
+msgctxt "page1.3"
+msgid "「Pass.」"
+msgstr "「Pas.」"
+
+#. ses: HST7_RAN_2279  (Lancer)
+#: 花札-story7.ks:73
+msgctxt "page1.4"
+msgid "「Same on the right. No way I would. Ya already used two of the twos that'd cover it, ya bastard.」"
+msgstr "「Aynen ben de. Nasıl devam edeyim? Bunu karşılayacak ikililerin ikisini çoktan harcadın, piç herif.」"
+
+#. ses: HST7_GIL_2220  (Gilgamesh)
+#: 花札-story7.ks:76
+msgctxt "page1.5"
+msgid "「I see. Being too strong can be a problem, too."
+msgstr "「Anlıyorum. Fazla güçlü olmak da bazen sorun oluyor."
+
+#. ses: HST7_GIL_2222  (Gilgamesh)
+#: 花札-story7.ks:78
+msgctxt "page1.6"
+msgid "...Hm. No way around it, I shall grant you a chance for a strike back.」"
+msgstr "...Hm. Başka çare yok, size karşı saldırı için bir fırsat bahşedeceğim.」"
+
+#. ses: HST7_GIL_2223  (Gilgamesh)
+#: 花札-story7.ks:83
+msgctxt "page1.7"
+msgid "「Here, a three of hearts. You should be able to counter this. Subject is things that would suit Saber.」"
+msgstr "「Alın, kupa üçlü. Buna karşılık verebilmelisiniz. Konu: Saber'a yakışacak şeyler.」"
+
+#. ses: HST7_KOT_2249  (Kotomine)
+#: 花札-story7.ks:86
+msgctxt "page1.8"
+msgid "「Six of hearts. A hood with dog ears.」"
+msgstr "「Kupa altılı. Köpek kulaklı bir kapüşon.」"
+
+#. ses: HST7_RAN_2280  (Lancer)
+#: 花札-story7.ks:89
+msgctxt "page1.9"
+msgid "「(Finally, we're starting the small numbers. The bastard only has one card left... I bet it's Kotomine who's hogging the last face card...)」"
+msgstr "「(Nihayet küçük sayılara geçtik. Piçin elinde tek kart kaldı... Bahse girerim son resimli kartı elinde tutan Kotomine'dir...)」"
+
+#. ses: HST7_RAN_2282  (Lancer)
+#: 花札-story7.ks:93
+msgctxt "page1.10"
+msgid "「Damn, as if I'd let you sneak in a win like that! Eat it, a treasure ace! Um, [hfwaitvoice canskip=1][stopmove][hfchance layer=0][hfsay storage=HST7_RAN_2283 splitpart=2]dorayaki!」"
+msgstr "「Lanet olsun, öyle sinsice kazanmana izin verir miyim! Al bakalım, hazine birlisi! Şey, [hfwaitvoice canskip=1][stopmove][hfchance layer=0][hfsay storage=HST7_RAN_2283 splitpart=2]dorayaki!」"
+
+#. ses: HST7_GIL_2224  (Gilgamesh)
+#: 花札-story7.ks:96
+msgctxt "page1.11"
+msgid "「Kuh, what's with this scrap! If you're going to call it \"treasure,\" bring out the strongest card, you amateur!」"
+msgstr "「Kuh, bu da ne döküntü! Madem “hazine” diyeceksin, en güçlü kartı çıkar, seni acemi!」"
+
+#. ses: HST7_GIL_2225  (Gilgamesh)
+#: 花札-story7.ks:99
+msgctxt "page1.12"
+msgid "「Watch and learn, two of hearts, and my gilded self! Game, and moving up!」"
+msgstr "「İzle de öğren: kupa ikili, ve altın kaplama ben! Maç, yükseliyorum!」"
+
+#. ses: HST7_RAN_2284  (Lancer)
+#: 花札-story7.ks:103
+msgctxt "page1.13"
+msgid "「Say what? What the hell, don't ya know the rules of President!?」"
+msgstr "「Ne dedin? Yok artık, Başkan oyununun kurallarını bilmiyor musun!?」"
+
+#. ses: HST7_RAN_2286  (Lancer)
+#: 花札-story7.ks:107
+msgctxt "page2.0"
+msgid "「Ya can't move up on a two,[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST7_RAN_2287 splitpart=2] ya just go to the lowest rank, didn't I tell ya!?」"
+msgstr "「İkiliyle bitirip yükselemezsin,[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST7_RAN_2287 splitpart=2] doğrudan en alt sıraya düşersin, söylemedim mi sana!?」"
+
+#. ses: HST7_GIL_2226  (Gilgamesh)
+#: 花札-story7.ks:111
+msgctxt "page2.1"
+msgid "「What are you saying?"
+msgstr "「Ne diyorsun sen?"
+
+#. ses: HST7_GIL_2227  (Gilgamesh)
+#: 花札-story7.ks:113
+msgctxt "page2.2"
+msgid "I won with a two. It's not like I used the strongest card and lost.」"
+msgstr "İkiliyle kazandım. En güçlü kartı kullanıp da kaybetmiş değilim ya.」"
+
+#. ses: HST7_RAN_2288  (Lancer)
+#: 花札-story7.ks:121
+msgctxt "page2.3"
+msgid "「That's the point! You blond idiot!"
+msgstr "「Mesele de o zaten! Seni sarışın salak!"
+
+#. ses: HST7_RAN_2289  (Lancer)
+#: 花札-story7.ks:123
+msgctxt "page2.4"
+msgid "Ah, whatever, bottom of the list it is! No point in even trying, [hfwww layer=0]the scouting is all yours!」"
+msgstr "Aman, her neyse, en dibe yazıldın işte! Uğraşmaya bile değmez, [hfwww layer=0]keşif işi tamamen senin!」"
+
+#. ses: HST7_GIL_2228  (Gilgamesh)
+#: 花札-story7.ks:126
+msgctxt "page2.5"
+msgid "「...Pathetic. I don't know what village those rules came from, but not recognizing your own defeat...」"
+msgstr "「...Acınası. O kurallar hangi köyden çıktı bilmem ama kendi yenilgini kabul edememek...」"
+
+#. ses: HST7_GIL_2229  (Gilgamesh)
+#: 花札-story7.ks:130
+msgctxt "page3.0"
+msgid "「However, moving up on a two is perfectly fine in my country.」"
+msgstr "「Ne var ki benim ülkemde ikiliyle yükselmek gayet yerindedir.」"
+
+#. ses: HST7_GIL_2230  (Gilgamesh)
+#: 花札-story7.ks:133
+msgctxt "page3.1"
+msgid "「Why would it not be, in the first place? Do you have a source?」"
+msgstr "「Hem neden olmasın ki? Bir kaynağın var mı?」"
+
+#. ses: HST7_GIL_2231  (Gilgamesh)
+#: 花札-story7.ks:137
+msgctxt "page4.0"
+msgid "「Should you be able to provide an explanation, I may yet listen to you, Lancer.」"
+msgstr "「Bir açıklama sunabilirsen seni yine de dinleyebilirim, Lancer.」"
+
+#. ses: HST7_RAN_2290  (Lancer)
+#: 花札-story7.ks:140
+msgctxt "page4.1"
+msgid "「Ain't got one. It's a sudden death factor, a trap to avoid a one-sided game.」"
+msgstr "「Yok öyle bir şey. Ani ölüm unsuru bu, oyun tek taraflı olmasın diye konmuş bir tuzak.」"
+
+#. ses: HST7_RAN_2291  (Lancer)
+#: 花札-story7.ks:143
+msgctxt "page4.2"
+msgid "「Anyway, it's a rule made to prevent the top guy from getting his way.」"
+msgstr "「Kısacası, tepedeki adam kafasına göre at koşturmasın diye konmuş bir kural.」"
+
+#. ses: HST7_GIL_2232  (Gilgamesh)
+#: 花札-story7.ks:147
+msgctxt "page4.3"
+msgid "「Kotomine. This blue guy is blabbering on about a rule he himself does not understand.」"
+msgstr "「Kotomine. Bu mavi herif kendisinin bile anlamadığı bir kural hakkında geveleyip duruyor.」"
+
+#. ses: HST7_GIL_2233  (Gilgamesh)
+#: 花札-story7.ks:151
+msgctxt "page5.0"
+msgid "「His insolence surprises even me.」"
+msgstr "「Küstahlığı beni bile şaşırtıyor.」"
+
+#. ses: HST7_KOT_2250  (Kotomine)
+#: 花札-story7.ks:154
+msgctxt "page5.1"
+msgid "「Ha, ha, ha. Forgive him, Gilgamesh.」"
+msgstr "「Ha, ha, ha. Onu bağışla, Gilgamesh.」"
+
+#. ses: HST7_KOT_2251  (Kotomine)
+#: 花札-story7.ks:158
+msgctxt "page6.0"
+msgid "「He ranks the lowest out of the seven. It would be unbearable to be Lancer without picking a fight or two.」"
+msgstr "「Yedisinin arasında en alt sırada o. Bir iki kavga çıkarmadan Lancer olmak katlanılmaz bir şey olurdu.」"
+
+#. ses: HST7_RAN_2292  (Lancer)
+#: 花札-story7.ks:165
+msgctxt "page6.1"
+msgid "「I ain't just picking a fight! Talking 'bout a pretty damn clear rule here!」"
+msgstr "「Sırf kavga çıkarmıyorum! Gayet açık bir kuraldan bahsediyorum burada!」"
+
+#. ses: HST7_RAN_2293  (Lancer)
+#: 花札-story7.ks:171
+msgctxt "page6.2"
+msgid "「Hey, abide by this much, at least! Without proper rules, ain't no way ya could win against a gilded clown that monopolizes all ones, twos, and face cards!」"
+msgstr "「Hey, hiç değilse buna uyun! Düzgün kurallar olmadan bütün birlileri, ikilileri ve resimli kartları tekeline alan yaldızlı bir soytarıyı yenmenin imkanı yok!」"
+
+#. ses: HST7_KOT_2252  (Kotomine)
+#: 花札-story7.ks:174
+msgctxt "page6.3"
+msgid "「No use telling me that. I'm playing with the same kind of cards you do.」"
+msgstr "「Bunu bana söylemenin faydası yok. Ben de seninle aynı cins kartlarla oynuyorum.」"
+
+#. ses: HST7_RAN_2294  (Lancer)
+#: 花札-story7.ks:177
+msgctxt "page6.4"
+msgid "「Shut up, ya loser that never aims higher than second place!」"
+msgstr "「Kes sesini, ikincilikten yukarısını hiç hedeflemeyen ezik!」"
+
+#. ses: HST7_RAN_2295  (Lancer)
+#: 花札-story7.ks:181
+msgctxt "page7.0"
+msgid "「[hfchance layer=1][line len=3]Dammit, how about I take this chance to make it clear, once and for all?」"
+msgstr "「[hfchance layer=1][line len=3]Kahretsin, hazır fırsat bulmuşken şunu bir kere de herkese açıkça söylesem mi?」"
+
+#. ses: HST7_RAN_2296  (Lancer)
+#: 花札-story7.ks:185
+msgctxt "page7.1"
+msgid "「I wasn't summoned just to be used for yer convenience!」"
+msgstr "「Ben keyfinize hizmet edeyim diye çağrılmadım!」"
+
+#. ses: HST7_RAN_2297  (Lancer)
+#: 花札-story7.ks:189
+msgctxt "page7.2"
+msgid "「A self-proclaimed king that does nothing but throw money to the wind, eat and sleep, day after day...」"
+msgstr "「Günlerce paraları havaya saçıp yiyip içip uyumaktan başka bir şey yapmayan, kendini kral ilan etmiş bir herif...」"
+
+#. ses: HST7_RAN_2298  (Lancer)
+#: 花札-story7.ks:193
+msgctxt "page8.0"
+msgid "「A good-for-nothing priest that pushes all his duties onto someone else... I was not summoned only to be taking care of them!」"
+msgstr "「Bir de bütün görevlerini başkasının sırtına yıkan işe yaramaz bir rahip... Ben sırf bunlara bakayım diye çağrılmadım!」"
+
+#. ses: HST7_KOT_2253  (Kotomine)
+#: 花札-story7.ks:196
+msgctxt "page8.1"
+msgid "「How unexpected. I was just trying to take full advantage of every virtue of yours, in my own way.」"
+msgstr "「Hiç beklemezdim. Ben de kendimce, her bir meziyetinden sonuna kadar faydalanmaya çalışıyordum.」"
+
+#. ses: HST7_GIL_2234  (Gilgamesh)
+#: 花札-story7.ks:200
+msgctxt "page8.2"
+msgid "「Hahaha. We're enjoying it, so it's fine, isn't it?」"
+msgstr "「Hahaha. Biz keyif alıyoruz, o zaman sorun yok, değil mi?」"
+
+#. ses: HST7_RAN_2300  (Lancer)
+#: 花札-story7.ks:207
+msgctxt "page8.3"
+msgid "「Like hell it is! [hfwaitvoice canskip=1][se storage=se181.wav][hfsay storage=HST7_RAN_2301 splitpart=2]Y'all just sit there, I'll beat that attitude outta ya!」"
+msgstr "「Yok artık! [hfwaitvoice canskip=1][se storage=se181.wav][hfsay storage=HST7_RAN_2301 splitpart=2]Siz öyle oturun, o tavrınızı döve döve çıkaracağım!」"
+
+#. ses: HST7_RAN_2302  (Lancer)
+#: 花札-story7.ks:213
+msgctxt "page8.4"
+msgid "「Get this stingy card crap outta here. This is what real men play.」"
+msgstr "「Kaldırın şu cimri işi kart saçmalığını. Gerçek erkekler bunu oynar.」"
+
+#. ses: HST7_KOT_2254  (Kotomine)
+#: 花札-story7.ks:216
+msgctxt "page8.5"
+msgid "「Oho, backgammon. [line len=3]Rather fussy about that one, I am.」"
+msgstr "「Oho, tavla. [line len=3]Bu konuda pek titizimdir.」"
+
+#. ses: HST7_GIL_2235  (Gilgamesh)
+#: 花札-story7.ks:219
+msgctxt "page8.6"
+msgid "「Meh. Looks pretty dull.」"
+msgstr "「Meh. Pek sıkıcı görünüyor.」"
+
+#. ses: HST7_GIL_2236  (Gilgamesh)
+#: 花札-story7.ks:223
+msgctxt "page9.0"
+msgid "「Personally, I prefer games where you get a lot from the start. But very well, you shall inform me of the rules, peasants.」"
+msgstr "「Şahsen ben en başından bolca kazanılan oyunları tercih ederim. Pekala, bana kuralları anlatacaksınız, köylüler.」"
+
+#. ses: HST7_DIR_2187  (Illya (Dojo))
+#: 花札-story7.ks:236
+msgctxt "page10.0"
+msgid "「...Who'd have thought that following Lancer's trail would lead us here...」"
+msgstr "「...Lancer'ın izini sürmenin bizi buraya getireceği kimin aklına gelirdi...」"
+
+#. ses: HST7_DIR_2189  (Illya (Dojo))
+#: 花札-story7.ks:239
+msgctxt "page10.1"
+msgid "「Kotomine was plain suspicious from the start, but that he would have a Servant like that[line len=3][hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST7_DIR_2190 splitpart=2]What do we do, Taiga?」"
+msgstr "「Kotomine en başından belli ki şüpheliydi, ama elinde böyle bir Hizmetkar olacağını[line len=3][hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST7_DIR_2190 splitpart=2]Ne yapacağız, Taiga?」"
+
+#. ses: HST7_DTG_2311  (Taiga (Dojo))
+#: 花札-story7.ks:244
+msgctxt "page10.2"
+msgid "「What do you mean, \"what\"? We're in it now, Illya-chan...!」"
+msgstr "「Ne demek “ne yapacağız”? Artık işin içindeyiz, Illya-chan...!」"
+
+#. ses: HST7_DTG_2312  (Taiga (Dojo))
+#: 花札-story7.ks:248
+msgctxt "page11.0"
+msgid "「Eeek, I'm scared...!"
+msgstr "「İiik, korkuyorum...!"
+
+#. ses: HST7_DTG_2313  (Taiga (Dojo))
+#: 花札-story7.ks:250
+msgctxt "page11.1"
+msgid "Why are they playing President in a place like that...!?」"
+msgstr "Niye öyle bir yerde Başkan oynuyorlar ki...!?」"
+
+#. ses: HST7_DIR_2191  (Illya (Dojo))
+#: 花札-story7.ks:254
+msgctxt "page11.2"
+msgid "「Ah, is that what surprises you, teacher?」"
+msgstr "「Aa, seni şaşırtan bu mu, hocam?」"
+
+#. ses: HST7_DTG_2314  (Taiga (Dojo))
+#: 花札-story7.ks:259
+msgctxt "page11.3"
+msgid "「Sweet mother of[line len=3]S-S-S-Scary, I honestly don't think we can win.」"
+msgstr "「Aman anacığım[line len=3]Ç-Ç-Ç-Çok korkunç, açıkçası kazanabileceğimizi hiç sanmıyorum.」"
+
+#. ses: HST7_DTG_2315  (Taiga (Dojo))
+#: 花札-story7.ks:263
+msgctxt "page12.0"
+msgid "「Especially against that blond guy. One wrong step, and just thinking about it gives me the shivers.」"
+msgstr "「Özellikle de o sarışın herife karşı. Tek bir yanlış adım... Düşünmek bile tüylerimi diken diken ediyor.」"
+
+#. ses: HST7_DIR_2192  (Illya (Dojo))
+#: 花札-story7.ks:266
+msgctxt "page12.1"
+msgid "「Ah... I see, it's the first time you're fighting again a natural talent like that. Seeing as it's three against two, should we just watch for a while?」"
+msgstr "「Ah... Anlıyorum, böyle doğuştan yetenekli biriyle ilk kez dövüşeceksin. Üçe iki olduğumuza göre bir süre izlesek mi?」"
+
+#. ses: HST7_DIR_2193  (Illya (Dojo))
+#: 花札-story7.ks:269
+msgctxt "page12.2"
+msgid "「Looks as if they'll fight amongst each other if we just let them be.」"
+msgstr "「Kendi hallerine bırakırsak birbirlerine girecek gibiler.」"
+
+#. ses: HST7_DTG_2316  (Taiga (Dojo))
+#: 花札-story7.ks:272
+msgctxt "page12.3"
+msgid "「Uh. Mm, fishing the benefits out when others fight is delicious, but I still like meat more than fish.」"
+msgstr "「Ah. Mm, başkaları kavga ederken karı toplamak, hani balıkçının payını kapmak lezzetli ama ben yine de eti balığa tercih ederim.」"
+
+#. ses: HST7_DTG_2318  (Taiga (Dojo))
+#: 花札-story7.ks:275
+msgctxt "page12.4"
+msgid "「Before we start thinking about the hard stuff,[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST7_DTG_2319 splitpart=2] let's fight!」"
+msgstr "「Zor şeyleri düşünmeye başlamadan önce,[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST7_DTG_2319 splitpart=2] dövüşelim!」"
+
+#. ses: HST7_DIR_2195  (Illya (Dojo))
+#: 花札-story7.ks:278
+msgctxt "page12.5"
+msgid "「Just like I thought. [hfwaitvoice canskip=1][hfsigh layer=1][hfsay storage=HST7_DIR_2196 splitpart=2]You're really reckless.」"
+msgstr "「Tam tahmin ettiğim gibi. [hfwaitvoice canskip=1][hfsigh layer=1][hfsay storage=HST7_DIR_2196 splitpart=2]Gerçekten çok gözü karasın.」"
+
+#. ses: HST7_DTG_2320  (Taiga (Dojo))
+#: 花札-story7.ks:281
+msgctxt "page12.6"
+msgid "「Muh. Are you giving an order to retreat, as a Master? Illya-chan?」"
+msgstr "「Muh. Efendi olarak geri çekilme emri mi veriyorsun? Illya-chan?」"
+
+#. ses: HST7_DIR_2197  (Illya (Dojo))
+#: 花札-story7.ks:284
+msgctxt "page12.7"
+msgid "「No way. I have Taiga here. I'll accompany you to the depths of Hell.」"
+msgstr "「Olur mu hiç. Taiga yanımda. Sana cehennemin dibine kadar eşlik ederim.」"
+
+#. ses: HST7_DIR_2198  (Illya (Dojo))
+#: 花札-story7.ks:288
+msgctxt "page13.0"
+msgid "「We'll fight anyone, as long as you keep being an idiot.」"
+msgstr "「Sen aptal olmaya devam ettiğin sürece herkesle dövüşürüz.」"
+
+#. ses: HST7_DTG_2321  (Taiga (Dojo))
+#: 花札-story7.ks:291
+msgctxt "page13.1"
+msgid "「Uu, what a brave apprentice I have.[br]"
+msgstr "「Uu, ne yürekli bir çırağım varmış.[br]"
+
+#: 花札-story7.ks:292
+msgctxt "page13.2"
+msgid "I'm almost in love.」"
+msgstr "Neredeyse aşık olacağım.」"
+
+#. ses: HST7_DTG_2322  (Taiga (Dojo))
+#: 花札-story7.ks:295
+msgctxt "page13.3"
+msgid "「...But on the other hand, it's like, you have no ambition, Illya-chan.」"
+msgstr "「...Ama öte yandan, sanki hiç hırsın yok, Illya-chan.」"
+
+#. ses: HST7_DIR_2199  (Illya (Dojo))
+#: 花札-story7.ks:299
+msgctxt "page13.4"
+msgid "「...No, teacher, it's actually...」"
+msgstr "「...Hayır hocam, aslında...」"
+
+#. ses: HST7_DIR_2200  (Illya (Dojo))
+#: 花札-story7.ks:302
+msgctxt "page13.5"
+msgid "「Just looking at the gilded guy makes my heart flutter. I wonder if this is what they call love...?」"
+msgstr "「O yaldızlı herife bakmak bile kalbimi pırpır ettiriyor. Aşk dedikleri bu mu acaba...?」"
+
+#. ses: HST7_DIR_2201  (Illya (Dojo))
+#: 花札-story7.ks:307
+msgctxt "page13.6"
+msgid "「Gouge his heart out, kind of like that.」"
+msgstr "「Kalbini söküp çıkarmak istiyorum, öyle bir şey.」"
+
+#. ses: HST7_DTG_2323  (Taiga (Dojo))
+#: 花札-story7.ks:311
+msgctxt "page13.7"
+msgid "「That's something else. Could it be a new suspension bridge effect?」"
+msgstr "「Bu bambaşka bir şey. Yoksa yeni bir asma köprü etkisi mi bu?」"
+
+#. ses: HST7_DTG_2324  (Taiga (Dojo))
+#: 花札-story7.ks:315
+msgctxt "page13.8"
+msgid "「Uu, even if you really changed from evil to good, you were still a brutal loli from the start... This Holy Grail War is really a love-hate relationship, where romance equals killing...」"
+msgstr "「Uu, gerçekten kötülükten iyiliğe dönmüş olsan bile en başından beri acımasız bir loliydin zaten... Şu Kutsal Kase Savaşı tam bir aşk-nefret ilişkisi, sevmek öldürmek demek...」"
+
+#. ses: HST7_DTG_2325  (Taiga (Dojo))
+#: 花札-story7.ks:336
+msgctxt "page14.0"
+msgid "「Alright, this is it, you merry trio!"
+msgstr "「Pekala, buraya kadar, sizi şen üçlü!"
+
+#. ses: HST7_DTG_2326  (Taiga (Dojo))
+#: 花札-story7.ks:338
+msgctxt "page14.1"
+msgid "The last of the Holy Grail War, now hurry up and hand over the star!」"
+msgstr "Kutsal Kase Savaşı'nın sonuncuları, hadi çabuk yıldızı teslim edin!」"
+
+#. ses: HST7_RAN_2303  (Lancer)
+#: 花札-story7.ks:341
+msgctxt "page14.2"
+msgid "「...? Hey, Kotomine, what's with them? Did you take on another tasteless side job?」"
+msgstr "「...? Hey Kotomine, bunların nesi var? Yine zevksiz bir yan iş mi aldın?」"
+
+#. ses: HST7_KOT_2255  (Kotomine)
+#: 花札-story7.ks:344
+msgctxt "page14.3"
+msgid "「No, these would be our colleagues, Lancer. A girl that became a Master yesterday and her Servant.」"
+msgstr "「Hayır, bunlar meslektaşlarımız olsa gerek, Lancer. Dün Efendi olan bir kız ve Hizmetkarı.」"
+
+#. ses: HST7_KOT_2256  (Kotomine)
+#: 花札-story7.ks:347
+msgctxt "page14.4"
+msgid "「Most likely, she has decided to abandon her role as a Master, and came to ask for protection[line len=3]」"
+msgstr "「Büyük ihtimalle Efendilik görevinden vazgeçmeye karar verdi ve sığınma istemeye geldi[line len=3]」"
+
+#. ses: HST7_DIR_2202  (Illya (Dojo))
+#: 花札-story7.ks:350
+msgctxt "page14.5"
+msgid "「Unfortunately for you, it's the exact opposite, Kotomine.」"
+msgstr "「Ne yazık ki tam tersi, Kotomine.」"
+
+#. ses: HST7_DIR_2203  (Illya (Dojo))
+#: 花札-story7.ks:353
+msgctxt "page14.6"
+msgid "「We are the last remaining ones."
+msgstr "「Geriye kalan son kişiler biziz."
+
+#. ses: HST7_DIR_2204  (Illya (Dojo))
+#: 花札-story7.ks:355
+msgctxt "page14.7"
+msgid "We are not running away from anybody. We have come to defeat you, ones that were hiding until the very end.」"
+msgstr "Kimseden kaçmıyoruz. Sonuna kadar saklanan sizleri yenmeye geldik.」"
+
+#. ses: HST7_KOT_2257  (Kotomine)
+#: 花札-story7.ks:359
+msgctxt "page14.8"
+msgid "「Hey now. You should speak more plainly.」"
+msgstr "「Dur bakalım. Daha açık konuşmalısın.」"
+
+#. ses: HST7_KOT_2258  (Kotomine)
+#: 花札-story7.ks:363
+msgctxt "page15.0"
+msgid "「The way you put it, I heard it as, \"We've come here after defeating the other five teams.\"」"
+msgstr "「Senin söyleyişinden ben “Diğer beş takımı yendikten sonra buraya geldik” anlamını çıkardım.」"
+
+#. ses: HST7_KOT_2259  (Kotomine)
+#: 花札-story7.ks:366
+msgctxt "page15.1"
+msgid "「There is no way that could happen, is there?"
+msgstr "「Böyle bir şey olmasının imkanı yok, değil mi?"
+
+#. ses: HST7_KOT_2260  (Kotomine)
+#: 花札-story7.ks:368
+msgctxt "page15.2"
+msgid "I'm sorry, but would you please rephrase that?」"
+msgstr "Kusura bakma ama bunu başka türlü söyler misin?」"
+
+#. ses: HST7_DTG_2327  (Taiga (Dojo))
+#: 花札-story7.ks:372
+msgctxt "page15.3"
+msgid "「I'm saying, we have beaten all the other Masters, and you, are, the, only, ones, left.」"
+msgstr "「Diyorum ki, diğer bütün Efendileri yendik ve geriye, bir, tek, siz, kaldınız.」"
+
+#. ses: HST7_DTG_2328  (Taiga (Dojo))
+#: 花札-story7.ks:376
+msgctxt "page16.0"
+msgid "「Look. We even have all the six stars.」"
+msgstr "「Bakın. Altı yıldızın hepsi bizde.」"
+
+#. ses: HST7_RAN_2305  (Lancer)
+#: 花札-story7.ks:384
+msgctxt "page16.1"
+msgid "「Huh!? [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST7_RAN_2306 splitpart=2]What the hell, this ain't nothing like you said, Kotomine!」"
+msgstr "「Ha!? [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST7_RAN_2306 splitpart=2]Bu da ne, hiç de dediğin gibi değil Kotomine!」"
+
+#. ses: HST7_RAN_2307  (Lancer)
+#: 花札-story7.ks:388
+msgctxt "page17.0"
+msgid "「Didn't ya say that it just started, so there ain't no fighting going on!?」"
+msgstr "「Daha yeni başladı, ortada dövüş falan yok demiyor muydun!?」"
+
+#. ses: HST7_GIL_2237  (Gilgamesh)
+#: 花札-story7.ks:395
+msgctxt "page17.1"
+msgid "「Your soul's escaping...!」"
+msgstr "「Ruhun bedeninden çıkıyor...!」"
+
+#. ses: HST7_GIL_2238  (Gilgamesh)
+#: 花札-story7.ks:399
+msgctxt "page17.2"
+msgid "「Hey, come back, Kotomine."
+msgstr "「Hey, kendine gel Kotomine."
+
+#. ses: HST7_GIL_2239  (Gilgamesh)
+#: 花札-story7.ks:401
+msgctxt "page17.3"
+msgid "I know it's a shock, but that's how it ends up when you just have fun every day.」"
+msgstr "Şok olduğunu biliyorum ama her gün sadece eğlenirsen sonu böyle olur.」"
+
+#. ses: HST7_KOT_2263  (Kotomine)
+#: 花札-story7.ks:405
+msgctxt "page17.4"
+msgid "「[line len=6]Huh!?」"
+msgstr "「[line len=6]Ha!?」"
+
+#. ses: HST7_KOT_2265  (Kotomine)
+#: 花札-story7.ks:409
+msgctxt "page17.5"
+msgid "「....................[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST7_KOT_2266 splitpart=2]Heh, I see."
+msgstr "「....................[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST7_KOT_2266 splitpart=2]Heh, anlıyorum."
+
+#. ses: HST7_KOT_2267  (Kotomine)
+#: 花札-story7.ks:411
+msgctxt "page17.6"
+msgid "The fact that you have emerged victorious is well within my calculations, but to think that you have come back so soon...」"
+msgstr "Zaferle çıkmanız hesaplarımın gayet içindeydi, ama bu kadar çabuk geri döneceğinizi düşünmek...」"
+
+#. ses: HST7_KOT_2268  (Kotomine)
+#: 花札-story7.ks:414
+msgctxt "page17.7"
+msgid "「Allow me to congratulate you first, Illyasviel.[br]"
+msgstr "「Önce seni tebrik etmeme izin ver, Illyasviel.[br]"
+
+#: 花札-story7.ks:415
+msgctxt "page17.8"
+msgid "However, this development is still within my expectations.」"
+msgstr "Yine de bu gelişme hala beklentilerim dahilinde.」"
+
+#. ses: HST7_KOT_2269  (Kotomine)
+#: 花札-story7.ks:418
+msgctxt "page17.9"
+msgid "「Okay. Everything's OK. No problems."
+msgstr "「Tamam. Her şey yolunda. Sorun yok."
+
+#. ses: HST7_KOT_2270  (Kotomine)
+#: 花札-story7.ks:420
+msgctxt "page17.10"
+msgid "Well then, I shall have you show us just how far you can fight after being completely exhausted...!」"
+msgstr "O halde, tamamen bitkin düştükten sonra ne kadar dövüşebileceğinizi bize gösterin bakalım...!」"
+
+#. ses: HST7_GIL_2240  (Gilgamesh)
+#: 花札-story7.ks:423
+msgctxt "page17.11"
+msgid "「...Lancer. I don't feel like finishing our RPG session that was so suddenly interrupted.」"
+msgstr "「...Lancer. Birdenbire yarıda kesilen RPG oturumumuzu bitirmek hiç içimden gelmiyor.」"
+
+#. ses: HST7_RAN_2308  (Lancer)
+#: 花札-story7.ks:426
+msgctxt "page17.12"
+msgid "「...For the first time ever, we think alike. I don't feel like cleaning up the old attic anymore, either.」"
+msgstr "「...İlk kez aynı fikirdeyiz. Benim de o eski tavan arasını temizlemek hiç içimden gelmiyor artık.」"
+
+#. ses: HST7_GIL_2241  (Gilgamesh)
+#: 花札-story7.ks:430
+msgctxt "page17.13"
+msgid "「Hahaha. You may have just raised the dead-end flag, peasant.」"
+msgstr "「Hahaha. Az önce kötü son bayrağını dikmiş olabilirsin, köylü.」"
+
+#. ses: HST7_RAN_2309  (Lancer)
+#: 花札-story7.ks:435
+msgctxt "page17.14"
+msgid "「Ya bastard, yer supposed to do it with me!」"
+msgstr "「Seni piç, onu benimle yapman gerekiyor!」"
+
+#. ses: HST7_KOT_2271  (Kotomine)
+#: 花札-story7.ks:438
+msgctxt "page17.15"
+msgid "「What are you doing, Lancer, Archer!?"
+msgstr "「Ne yapıyorsunuz, Lancer, Archer!?"
+
+#. ses: HST7_KOT_2272  (Kotomine)
+#: 花札-story7.ks:440
+msgctxt "page17.16"
+msgid "A single Servant of an unknown nature should not be an enemy for the two of you!」"
+msgstr "Niteliği belirsiz tek bir Hizmetkar ikinize rakip bile olmamalı!」"
+
+#. ses: HST7_KOT_2273  (Kotomine)
+#: 花札-story7.ks:443
+msgctxt "page17.17"
+msgid "「Just as planned, the curtain of the Holy Grail War shall drop with our complete victory!」"
+msgstr "「Planladığım gibi, Kutsal Kase Savaşı'nın perdesi mutlak zaferimizle inecek!」"
+
+#. ses: HST7_GIL_2242  (Gilgamesh)
+#: 花札-story7.ks:446
+msgctxt "page17.18"
+msgid "「Planned what, exactly?"
+msgstr "「Tam olarak neyi planlamışsın?"
+
+#. ses: HST7_GIL_2243  (Gilgamesh)
+#: 花札-story7.ks:448
+msgctxt "page17.19"
+msgid "[line len=3]However, fixing the contract owner's blunders is my duty. I don't enjoy this, but let us join forces, peasant!」"
+msgstr "[line len=3]Yine de sözleşme sahibinin gaflarını düzeltmek benim görevim. Bundan keyif almıyorum ama güçlerimizi birleştirelim, köylü!」"
+
+#. ses: HST7_RAN_2310  (Lancer)
+#: 花札-story7.ks:452
+msgctxt "page17.20"
+msgid "「That's my line. Don't fall behind, ya prince of debauchery!」"
+msgstr "「O benim lafım. Geride kalma, sefahat prensi!」"
+
+#. ses: HST7_DIR_2205  (Illya (Dojo))
+#: 花札-story7.ks:465
+msgctxt "page17.21"
+msgid "「...! Kotomine looks kind of desperate, but the two behind him...!"
+msgstr "「...! Kotomine biraz çaresiz görünüyor ama arkasındaki ikisi...!"
+
+#. ses: HST7_DIR_2207  (Illya (Dojo))
+#: 花札-story7.ks:467
+msgctxt "page17.22"
+msgid "Watch out, Taiga...!」"
+msgstr "Dikkat et, Taiga...!」"
+
+#. ses: HST7_DTG_2330  (Taiga (Dojo))
+#: 花札-story7.ks:471
+msgctxt "page17.23"
+msgid "「I know[line len=3]It's do-it-or-die with these three...! [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=真剣3 index=4000 layer=0 time=200][hfsay storage=HST7_DTG_2331 splitpart=2]Here I go, Illya-chan, watch my back!」"
+msgstr "「Biliyorum[line len=3]Bu üçüne karşı ya hep ya hiç...! [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=真剣3 index=4000 layer=0 time=200][hfsay storage=HST7_DTG_2331 splitpart=2]Gidiyorum Illya-chan, arkamı kolla!」"
+
+#. ses: HST7_DIR_2208  (Illya (Dojo))
+#: 花札-story7.ks:475
+msgctxt "page17.24"
+msgid "「Okay, leave the support to me, Taiga!"
+msgstr "「Tamam, desteği bana bırak, Taiga!"
+
+#. ses: HST7_DIR_2209  (Illya (Dojo))
+#: 花札-story7.ks:477
+msgctxt "page17.25"
+msgid "It's alright, no matter how crippled you are, I'll make sure to keep you fighting with a Command Spell!」"
+msgstr "Merak etme, ne kadar sakat kalırsan kal, bir Komut Büyüsüyle seni dövüştürmeye devam ederim!」"
+
+#. ses: HST7_DTG_2332  (Taiga (Dojo))
+#: 花札-story7.ks:482
+msgctxt "page17.26"
+msgid "「Eeek, I can't let my guard down even from the back!?"
+msgstr "「İiik, arkamdan bile gardımı indiremiyor muyum!?"
+
+#. ses: HST7_DTG_2333  (Taiga (Dojo))
+#: 花札-story7.ks:484
+msgctxt "page17.27"
+msgid "S-So this loli was a devil all along, after all!?」"
+msgstr "D-Demek bu loli sonuçta en başından beri şeytanmış ha!?」"
+

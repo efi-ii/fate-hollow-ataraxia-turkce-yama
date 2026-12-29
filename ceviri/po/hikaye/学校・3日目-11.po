@@ -1,0 +1,548 @@
+# Fate/hollow ataraxia - 学校・3日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・3日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: SCH0311_MIN_00dfc  (MIN)
+#: 学校・3日目-11.ks:6
+msgctxt "page0.0"
+msgid "“Hey, wait. Aren't you Emiya-senpai?”"
+msgstr "“Hey, dur bir. Sen Emiya-senpai değil misin?”"
+
+#. ses: SCH0311_SHI_00dfd  (Shirou)
+#: 学校・3日目-11.ks:9
+msgctxt "page0.1"
+msgid "I look back towards the voice trying to stop me."
+msgstr "Beni durdurmaya çalışan sese doğru dönüp bakıyorum."
+
+#: 学校・3日目-11.ks:12
+msgctxt "page0.2"
+msgid "And discover an underclassman that I'm sure I've seen somewhere."
+msgstr "Ve bir yerde gördüğüme emin olduğum bir alt sınıf öğrencisiyle karşılaşıyorum."
+
+#. ses: SCH0311_SHI_00dfe  (Shirou)
+#: 学校・3日目-11.ks:16
+msgctxt "page1.0"
+msgid "“Huh? You are...”"
+msgstr "“Ha? Sen...”"
+
+#. ses: SCH0311_MIN_00dff  (MIN)
+#: 学校・3日目-11.ks:18
+msgctxt "page1.1"
+msgid "“Mitsuzuri Minori, first-year. I'm a member of the archery club, as you might know.”"
+msgstr "“Mitsuzuri Minori, birinci sınıf. Bildiğin gibi, okçuluk kulübü üyesiyim.”"
+
+#. ses: SCH0311_SHI_00e00  (Shirou)
+#: 学校・3日目-11.ks:20
+msgctxt "page1.2"
+msgid "“Ah, you're Mitsuzuri's little brother. I knew I've seen you somewhere.”"
+msgstr "“Ha, sen Mitsuzuri'nin küçük kardeşisin. Seni bir yerden gözüm ısırıyordu zaten.”"
+
+#: 学校・3日目-11.ks:23
+msgctxt "page2.0"
+msgid "Now that I think about it, I've seen him around since early spring."
+msgstr "Şimdi düşünüyorum da, onu ilkbahar başından beri etrafta görüyorum."
+
+#: 学校・3日目-11.ks:24
+msgctxt "page2.1"
+msgid "Sakura vouches that his archery skills aren't too shabby."
+msgstr "Sakura, okçuluğunun hiç fena olmadığına kefil."
+
+#: 学校・3日目-11.ks:25
+msgctxt "page2.2"
+msgid "Mitsuzuri criticizes him as \"all show\" and \"unacceptable,\" but she's the type that's harder on her family, so he might just be the club's most promising ace."
+msgstr "Mitsuzuri onu “sırf gösteriş” ve “kabul edilemez” diye eleştiriyor ama o ailesine karşı daha acımasız biri, o yüzden pekala kulübün en gelecek vaat eden ası olabilir."
+
+#. ses: SCH0311_MIN_00e01  (MIN)
+#: 学校・3日目-11.ks:31
+msgctxt "page3.0"
+msgid "“...How about you stop calling me \"Mitsuzuri's little brother\"? Out with formalities. Just \"Minori\" or \"you\" will do, Emiya-senpai.”"
+msgstr "“...Bana “Mitsuzuri'nin küçük kardeşi” demeyi bıraksan? Resmiyeti boş ver. Sadece “Minori” ya da “sen” yeter, Emiya-senpai.”"
+
+#. ses: SCH0311_SHI_00e02  (Shirou)
+#: 学校・3日目-11.ks:33
+msgctxt "page3.1"
+msgid "“Okay, so just \"Minori\"?”"
+msgstr "“Tamam, yani sadece “Minori” mi?”"
+
+#. ses: SCH0311_MIN_00e03  (MIN)
+#: 学校・3日目-11.ks:36
+msgctxt "page3.2"
+msgid "“Yes. Bet both of us could use the simplicity.”"
+msgstr "“Evet. Sadelik ikimize de iyi gelir herhalde.”"
+
+#: 学校・3日目-11.ks:37
+msgctxt "page3.3"
+msgid "I wonder if he's being impolite on purpose or because he just is."
+msgstr "Bilerek mi kabalık ediyor yoksa sırf öyle biri olduğu için mi, merak ediyorum."
+
+#: 学校・3日目-11.ks:38
+msgctxt "page3.4"
+msgid "Either way, I can't say he makes a good first impression."
+msgstr "Her halükarda iyi bir ilk izlenim bıraktığını söyleyemem."
+
+#. ses: SCH0311_SHI_00e04  (Shirou)
+#: 学校・3日目-11.ks:42
+msgctxt "page4.0"
+msgid "“So, what do you need, Minori? You stopped me for a reason, right?”"
+msgstr "“Eee, ne istiyorsun Minori? Beni bir sebeple durdurdun, değil mi?”"
+
+#. ses: SCH0311_MIN_00e05  (MIN)
+#: 学校・3日目-11.ks:45
+msgctxt "page4.1"
+msgid "“I need nothing from you. It's just that it's an eyesore to see someone who isn't even in a club wandering aimlessly around. You're still a former member of the archery club, even if you don't look like it, so I thought I'd ask what you were doing.”"
+msgstr "“Senden bir şey istediğim yok. Sadece kulübe bile üye olmayan birinin amaçsızca etrafta dolaşması göz tırmalıyor. Öyle görünmesen de hala okçuluk kulübünün eski üyesisin, o yüzden ne yaptığını sorayım dedim.”"
+
+#. ses: SCH0311_SHI_00e06  (Shirou)
+#: 学校・3日目-11.ks:49
+msgctxt "page5.0"
+msgid "“I was checking something out. Are you on the way back from the club?”"
+msgstr "“Bir şeye bakıyordum. Sen kulüpten mi dönüyorsun?”"
+
+#. ses: SCH0311_MIN_00e07  (MIN)
+#: 学校・3日目-11.ks:52
+msgctxt "page5.1"
+msgid "“Don't ask something so obvious. I came to drop off some things in the classroom after club, and now I'm heading back.”"
+msgstr "“Belli olan şeyi sorma. Kulüpten sonra sınıfa bir şeyler bırakmaya geldim, şimdi de dönüyorum.”"
+
+#. ses: SCH0311_SHI_00e08  (Shirou)
+#: 学校・3日目-11.ks:54
+msgctxt "page5.2"
+msgid "“Hmm.”"
+msgstr "“Hmm.”"
+
+#: 学校・3日目-11.ks:55
+msgctxt "page5.3"
+msgid "I see."
+msgstr "Anlıyorum."
+
+#: 学校・3日目-11.ks:56
+msgctxt "page5.4"
+msgid "But even then, this is the third-year's hallway. I don't think there are any first-year classes here."
+msgstr "Ama yine de burası üçüncü sınıfların koridoru. Burada birinci sınıfların dersliği olduğunu sanmıyorum."
+
+#. ses: SCH0311_SHI_00e0a  (Shirou)
+#: 学校・3日目-11.ks:67
+msgctxt "page6.0"
+msgid "We both keep our silence."
+msgstr "İkimiz de susuyoruz."
+
+#: 学校・3日目-11.ks:68
+msgctxt "page6.1"
+msgid "Minori seems to have something on his mind, but he's certainly not saying it."
+msgstr "Minori'nin aklında bir şey var gibi ama kesinlikle söylemiyor."
+
+#: 学校・3日目-11.ks:69
+msgctxt "page6.2"
+msgid "...Strange... He doesn't seem the type to hold back."
+msgstr "...Tuhaf... Sözünü sakınacak bir tipe benzemiyor."
+
+#. ses: SCH0311_SHI_00e0b  (Shirou)
+#: 学校・3日目-11.ks:76
+msgctxt "page7.0"
+msgid "“So, how's the archery club? What do you think of the captain, as a member?”"
+msgstr "“Eee, okçuluk kulübü nasıl? Bir üye olarak kaptan hakkında ne düşünüyorsun?”"
+
+#: 学校・3日目-11.ks:77
+msgctxt "page7.1"
+msgid "I want to hear from a first-year's perspective, not that of Mitsuzuri or Fuji-nee."
+msgstr "Mitsuzuri'nin ya da Fuji-nee'nin değil, bir birinci sınıfın gözünden duymak istiyorum."
+
+#. ses: SCH0311_MIN_00e0c  (MIN)
+#: 学校・3日目-11.ks:80
+msgctxt "page7.2"
+msgid "“I-I think Captain Matou is doing a good job."
+msgstr "“B-Bence Kaptan Matou iyi iş çıkarıyor."
+
+#. ses: SCH0311_MIN_00e0d  (MIN)
+#: 学校・3日目-11.ks:82
+msgctxt "page7.3"
+msgid "It's hard to progress when there are a lot of novices like me, but surely everyone can grasp it by next year.”"
+msgstr "Benim gibi acemi çok olunca ilerlemek zor ama seneye herkes kesin kavrar.”"
+
+#. ses: SCH0311_SHI_00e0e  (Shirou)
+#: 学校・3日目-11.ks:86
+msgctxt "page8.0"
+msgid "“I see. I was worried Sakura might be overworking herself, so hearing that from a current member is a relief.”"
+msgstr "“Anladım. Sakura kendini fazla yoruyor mu diye kaygılanıyordum, mevcut bir üyeden bunu duymak içime su serpti.”"
+
+#. ses: SCH0311_MIN_00e0f  (MIN)
+#: 学校・3日目-11.ks:89
+msgctxt "page8.1"
+msgid "“......What are you talking about, you've quit the club. She doesn't need your concern. Sounds as if you still have some lingering affection or something, ugh.”"
+msgstr "“......Ne diyorsun, sen kulübü bıraktın. Senin ilgine ihtiyacı yok. Hala gözün kalmış gibi konuşuyorsun, öf.”"
+
+#. ses: SCH0311_SHI_00e10  (Shirou)
+#: 学校・3日目-11.ks:91
+msgctxt "page8.2"
+msgid "“Mmph.”"
+msgstr "“Mmph.”"
+
+#: 学校・3日目-11.ks:92
+msgctxt "page8.3"
+msgid "He's full of hostility."
+msgstr "Düşmanlık dolu."
+
+#: 学校・3日目-11.ks:93
+msgctxt "page8.4"
+msgid "Perhaps Mitsuzuri's little brother is really upset by the fact that I quit the club."
+msgstr "Belki de Mitsuzuri'nin küçük kardeşi, kulübü bırakmama sahiden çok bozulmuştur."
+
+#. ses: SCH0311_SHI_00e11  (Shirou)
+#: 学校・3日目-11.ks:97
+msgctxt "page9.0"
+msgid "“Hey, did you come to pick a fight with me because I quit?”"
+msgstr "“Hey, kulübü bıraktım diye benimle kavga etmeye mi geldin?”"
+
+#. ses: SCH0311_MIN_00e12  (MIN)
+#: 学校・3日目-11.ks:100
+msgctxt "page9.1"
+msgid "“I don't really care. Despite having a fair bit of skill, you still quit, so you must have had a good reason."
+msgstr "“Pek umurumda değil. Epey yetenekli olduğun halde bıraktıysan iyi bir sebebin vardır."
+
+#. ses: SCH0311_MIN_00e13  (MIN)
+#: 学校・3日目-11.ks:103
+msgctxt "page9.2"
+msgid "...It's a refresher when you show up, and my sister seems to be in a better mood when you come too. So it ain't bad.”"
+msgstr "...Senin uğraman hava değişikliği oluyor, ablam da sen gelince daha keyifli oluyor gibi. Yani kötü değil.”"
+
+#. ses: SCH0311_SHI_00e14  (Shirou)
+#: 学校・3日目-11.ks:108
+msgctxt "page10.0"
+msgid "I don't get it."
+msgstr "Anlamıyorum."
+
+#: 学校・3日目-11.ks:109
+msgctxt "page10.1"
+msgid "Then why all this hostility?"
+msgstr "O zaman bunca düşmanlık neden?"
+
+#. ses: SCH0311_SHI_00e15  (Shirou)
+#: 学校・3日目-11.ks:113
+msgctxt "page11.0"
+msgid "“If that's all, then do you mind? I still have stuff to do around the school.”"
+msgstr "“Hepsi buysa izin verir misin? Okulda daha yapacaklarım var.”"
+
+#. ses: SCH0311_MIN_00e16  (MIN)
+#: 学校・3日目-11.ks:116
+msgctxt "page11.1"
+msgid "“Ah... No, wait just a second."
+msgstr "“Ah... Yok, bir saniye bekle."
+
+#. ses: SCH0311_MIN_00e17  (MIN)
+#: 学校・3日目-11.ks:118
+msgctxt "page11.2"
+msgid "I don't have any business with you. However[line len=3]"
+msgstr "Seninle bir işim yok. Ne var ki[line len=3]"
+
+#. ses: SCH0311_MIN_00e18  (MIN)
+#: 学校・3日目-11.ks:121
+msgctxt "page11.3"
+msgid "Nee-chan said that you'd know more about this."
+msgstr "Nee-chan bu konuda senin daha çok şey bildiğini söyledi."
+
+#. ses: SCH0311_MIN_00e19  (MIN)
+#: 学校・3日目-11.ks:123
+msgctxt "page11.4"
+msgid "Stuff like... um, captain's hobbies, likes... I would like for you to tell me some.”"
+msgstr "Hani... şey, kaptanın hobileri, sevdikleri... Bana bunlardan biraz anlatmanı istiyorum.”"
+
+#. ses: SCH0311_SHI_00e1a  (Shirou)
+#: 学校・3日目-11.ks:128
+msgctxt "page12.0"
+msgid "Nooow I get it... No, in this case it'd be hard not to."
+msgstr "Şiiimdi anladım... Yok, bu durumda anlamamak zor olurdu."
+
+#. ses: SCH0311_MIN_00e1b  (MIN)
+#: 学校・3日目-11.ks:131
+msgctxt "page12.1"
+msgid "“So I thought I'd ask. If you don't know, s'all good too.”"
+msgstr "“O yüzden sorayım dedim. Bilmiyorsan da sorun değil.”"
+
+#. ses: SCH0311_SHI_00e1c  (Shirou)
+#: 学校・3日目-11.ks:133
+msgctxt "page12.2"
+msgid "“Er, well, I kind of do. But what are you going to do with that? If you're going to use it for something silly, then I'll have to end this here.”"
+msgstr "“Şey, yani, biraz biliyorum. Ama onunla ne yapacaksın? Saçma bir iş için kullanacaksan burada bitirmem gerekir.”"
+
+#. ses: SCH0311_MIN_00e1d  (MIN)
+#: 学校・3日目-11.ks:139
+msgctxt "page13.0"
+msgid "“...Not that I have to tell you.”"
+msgstr "“...Sana söylemek zorunda değilim.”"
+
+#. ses: SCH0311_SHI_00e1e  (Shirou)
+#: 学校・3日目-11.ks:141
+msgctxt "page13.1"
+msgid "“Same. I don't feel like answering to you, either.”"
+msgstr "“Aynen. Benim de sana hesap vermeye niyetim yok.”"
+
+#. ses: SCH0311_MIN_00e1f  (MIN)
+#: 学校・3日目-11.ks:144
+msgctxt "page13.2"
+msgid "“...tch. Just like she said, a shrewd fella.”"
+msgstr "“...cık. Tam ablamın dediği gibi, kurnaz herif.”"
+
+#: 学校・3日目-11.ks:145
+msgctxt "page13.3"
+msgid "The boy curses me softly."
+msgstr "Oğlan bana alçak sesle sövüyor."
+
+#: 学校・3日目-11.ks:146
+msgctxt "page13.4"
+msgid "His attitude is a little stiff, but Minori seems to be a reasonable guy otherwise."
+msgstr "Tavrı biraz sert ama Minori onun dışında makul biri gibi."
+
+#. ses: SCH0311_MIN_00e20  (MIN)
+#: 学校・3日目-11.ks:152
+msgctxt "page14.0"
+msgid "“You see... The reasons are entirely personal. I won't misuse it. I'm just going to refer to it as I buy a gift.”"
+msgstr "“Bak... Sebebi tamamen kişisel. Kötüye kullanmayacağım. Sadece hediye alırken başvuracağım.”"
+
+#. ses: SCH0311_SHI_00e21  (Shirou)
+#: 学校・3日目-11.ks:154
+msgctxt "page14.1"
+msgid "“Ah, I see. In other words, you like Sakura, right?”"
+msgstr "“Ha, anladım. Yani kısacası Sakura'dan hoşlanıyorsun, değil mi?”"
+
+#. ses: SCH0311_MIN_00e22  (MIN)
+#: 学校・3日目-11.ks:160
+msgctxt "page14.2"
+msgid "“I-It's not that I like her or anything."
+msgstr "“H-Hoşlanmıyorum falan."
+
+#. ses: SCH0311_MIN_00e23  (MIN)
+#: 学校・3日目-11.ks:162
+msgctxt "page14.3"
+msgid "But the fall tournament starts soon, and I wanted to do something for the captain, since she looks so tired.”"
+msgstr "Ama sonbahar turnuvası yakında başlıyor, kaptan da çok yorgun görünüyor, onun için bir şey yapmak istedim.”"
+
+#: 学校・3日目-11.ks:166
+msgctxt "page15.0"
+msgid "He answers calmly."
+msgstr "Sakin sakin cevap veriyor."
+
+#: 学校・3日目-11.ks:167
+msgctxt "page15.1"
+msgid "Except that his burning red face is about to set me ablaze as well."
+msgstr "Tek sorun, alev alev yanan kırmızı suratının beni de tutuşturmak üzere olması."
+
+#. ses: SCH0311_SHI_00e24  (Shirou)
+#: 学校・3日目-11.ks:171
+msgctxt "page16.0"
+msgid "“Hmm. I see, I see."
+msgstr "“Hmm. Anlıyorum, anlıyorum."
+
+#. ses: SCH0311_SHI_00e25  (Shirou)
+#: 学校・3日目-11.ks:173
+msgctxt "page16.1"
+msgid "[line len=3]So, what is it about Sakura that you like?”"
+msgstr "[line len=3]Peki Sakura'nın nesinden hoşlanıyorsun?”"
+
+#. ses: SCH0311_MIN_00e26  (MIN)
+#: 学校・3日目-11.ks:176
+msgctxt "page16.2"
+msgid "“...Hey, are you even listening to me?”"
+msgstr "“...Hey, beni dinliyor musun sen?”"
+
+#. ses: SCH0311_SHI_00e27  (Shirou)
+#: 学校・3日目-11.ks:178
+msgctxt "page16.3"
+msgid "“Sure am. And that's what I'd like to hear about.”"
+msgstr "“Tabii ki. Duymak istediğim de o zaten.”"
+
+#. ses: SCH0311_MIN_00e28  (MIN)
+#: 学校・3日目-11.ks:181
+msgctxt "page16.4"
+msgid "“Sincerity, zero. I don't want to talk.”"
+msgstr "“Samimiyet, sıfır. Konuşmak istemiyorum.”"
+
+#: 学校・3日目-11.ks:182
+msgctxt "page16.5"
+msgid "\"Hmph,\" he turns his face away."
+msgstr "“Hıh,” deyip başını çeviriyor."
+
+#: 学校・3日目-11.ks:183
+msgctxt "page16.6"
+msgid "And again silence."
+msgstr "Ve yine sessizlik."
+
+#. ses: SCH0311_MIN_00e2e  (MIN)
+#: 学校・3日目-11.ks:201
+msgctxt "page17.0"
+msgid "“...........................There isn't really a reason. She's a beauty, that's all.”"
+msgstr "“...........................Aslında bir sebebi yok. Güzel bir kız, o kadar.”"
+
+#: 学校・3日目-11.ks:202
+msgctxt "page17.1"
+msgid "It seems like he gave in to the silence."
+msgstr "Anlaşılan sessizliğe dayanamayıp pes etti."
+
+#: 学校・3日目-11.ks:203
+msgctxt "page17.2"
+msgid "Yep. I'm sure Mitsuzuri loves to make fun of a character like this."
+msgstr "Evet. Eminim Mitsuzuri böyle bir karakterle dalga geçmeye bayılıyordur."
+
+#. ses: SCH0311_SHI_00e2f  (Shirou)
+#: 学校・3日目-11.ks:210
+msgctxt "page18.0"
+msgid "“A beauty, eh? That's one big compliment. Now, don't you think Mitsuzuri is beautiful too?”"
+msgstr "“Güzel, ha? Büyük bir iltifat bu. Peki sence Mitsuzuri de güzel değil mi?”"
+
+#. ses: SCH0311_MIN_00e30  (MIN)
+#: 学校・3日目-11.ks:214
+msgctxt "page18.1"
+msgid "“Wha, don't you dare compare her to my sister! My sister isn't even a girl to begin with!”"
+msgstr "“Ne, sakın onu ablamla kıyaslama! Ablam kız bile değil bir kere!”"
+
+#: 学校・3日目-11.ks:215
+msgctxt "page18.2"
+msgid "[line len=3]Oh wow."
+msgstr "[line len=3]Vay canına."
+
+#: 学校・3日目-11.ks:216
+msgctxt "page18.3"
+msgid "That's one bombshell of a statement to make while Mitsuzuri's anywhere within a kilometer-wide radius from here. This man is not to be underestimated."
+msgstr "Mitsuzuri buradan bir kilometrelik yarıçap içinde bir yerdeyken savrulacak tam bir bomba. Bu adam hafife alınacak biri değil."
+
+#. ses: SCH0311_MIN_00e32  (MIN)
+#: 学校・3日目-11.ks:223
+msgctxt "page19.0"
+msgid "“Uh, no, I misspoke... Please don't tell my sister I said that.”"
+msgstr "“Iı, yok, yanlış söyledim... Lütfen bunu dediğimi ablama söyleme.”"
+
+#. ses: SCH0311_SHI_00e33  (Shirou)
+#: 学校・3日目-11.ks:225
+msgctxt "page19.1"
+msgid "“Yeah, no need to even ask.”"
+msgstr "“Tabii, sormana bile gerek yok.”"
+
+#: 学校・3日目-11.ks:226
+msgctxt "page19.2"
+msgid "She'd shoot me to death first if I did."
+msgstr "Söylesem önce beni vurur."
+
+#: 学校・3日目-11.ks:227
+msgctxt "page19.3"
+msgid "I don't want my friend to get a criminal record, but more importantly, I value my life."
+msgstr "Arkadaşımın sabıka kaydı olsun istemiyorum, ama daha da önemlisi canıma değer veriyorum."
+
+#. ses: SCH0311_SHI_00e34  (Shirou)
+#: 学校・3日目-11.ks:231
+msgctxt "page20.0"
+msgid "“Let's get back to the main topic, Minori."
+msgstr "“Asıl konuya dönelim Minori."
+
+#. ses: SCH0311_SHI_00e35  (Shirou)
+#: 学校・3日目-11.ks:233
+msgctxt "page20.1"
+msgid "So, what about the captain do you like?”"
+msgstr "Eee, kaptanın nesinden hoşlanıyorsun?”"
+
+#. ses: SCH0311_MIN_00e36  (MIN)
+#: 学校・3日目-11.ks:236
+msgctxt "page20.2"
+msgid "“..................[waitvoice time=2000][wait canskip=0 time=1000]Um... Maybe her maturity?”"
+msgstr "“..................[waitvoice time=2000][wait canskip=0 time=1000]Şey... Belki olgunluğu?”"
+
+#. ses: SCH0311_SHI_00e37  (Shirou)
+#: 学校・3日目-11.ks:238
+msgctxt "page20.3"
+msgid "“Hmm, hmm. Anything else?”"
+msgstr "“Hmm, hmm. Başka?”"
+
+#. ses: SCH0311_MIN_00e38  (MIN)
+#: 学校・3日目-11.ks:241
+msgctxt "page20.4"
+msgid "“...Sometimes, the way that her cheeks become red when she spills some tea without others noticing. Or maybe her gentle spirit when she's having fun... I find that fascinating, albeit rare.”"
+msgstr "“...Bazen, kimse fark etmeden çayını dökünce yanaklarının kızarışı. Ya da eğlenirkenki yumuşak hali... Nadir olsa da bunu büyüleyici buluyorum.”"
+
+#. ses: SCH0311_SHI_00e39  (Shirou)
+#: 学校・3日目-11.ks:245
+msgctxt "page21.0"
+msgid "“Right, right... Okay, my turn next."
+msgstr "“Doğru, doğru... Tamam, şimdi sıra bende."
+
+#. ses: SCH0311_SHI_00e3a  (Shirou)
+#: 学校・3日目-11.ks:247
+msgctxt "page21.1"
+msgid "Sakura's current hobby is cooking, she likes obanyaki from Edomaeya, and as for the stuff she wants... Some kind of casual clothing, I guess?”"
+msgstr "Sakura'nın şu anki hobisi yemek yapmak, Edomaeya'nın obanyakisini seviyor, istediği şeye gelince... Galiba gündelik bir tür kıyafet?”"
+
+#: 学校・3日目-11.ks:248
+msgctxt "page21.2"
+msgid "I'm not too sure about the last one, but I think I heard her say something like that to Rider the other day."
+msgstr "Sonuncusundan pek emin değilim ama geçen gün Rider'a öyle bir şey dediğini duydum galiba."
+
+#. ses: SCH0311_MIN_00e3b  (MIN)
+#: 学校・3日目-11.ks:254
+msgctxt "page22.0"
+msgid "“...You... Is it okay to tell me all that?”"
+msgstr "“...Sen... Bana bunların hepsini söylemen sorun olmaz mı?”"
+
+#. ses: SCH0311_SHI_00e3c  (Shirou)
+#: 学校・3日目-11.ks:256
+msgctxt "page22.1"
+msgid "“It can't be helped. I've heard so much, it's only fair that I tell you.”"
+msgstr "“Elden bir şey gelmez. O kadar çok şey dinledim, sana anlatmam da adil olur.”"
+
+#. ses: SCH0311_SHI_00e3e  (Shirou)
+#: 学校・3日目-11.ks:262
+msgctxt "page22.2"
+msgid "The third bout of silence."
+msgstr "Üçüncü sessizlik raundu."
+
+#: 学校・3日目-11.ks:263
+msgctxt "page22.3"
+msgid "But since it doesn't look like there will be anything accomplished after this, I'll end it here."
+msgstr "Ama bundan sonra bir şey çıkacak gibi görünmediğine göre burada bitiriyorum."
+
+#. ses: SCH0311_SHI_00e3f  (Shirou)
+#: 学校・3日目-11.ks:270
+msgctxt "page23.0"
+msgid "“Alright then, good luck with the tournament.”"
+msgstr "“Pekala, turnuvada bol şans.”"
+
+#. ses: SCH0311_MIN_00e40  (MIN)
+#: 学校・3日目-11.ks:273
+msgctxt "page23.1"
+msgid "“Yeah...[waitvoice time=1300][chgfg textoff=0 time=200 storage=三法01c(中)] No, I don't need to hear that from you. I'll do my best on my own.”"
+msgstr "“Evet...[waitvoice time=1300][chgfg textoff=0 time=200 storage=三法01c(中)] Hayır, bunu senden duymama gerek yok. Kendi başıma elimden geleni yapacağım.”"
+
+#: 学校・3日目-11.ks:275
+msgctxt "page23.2"
+msgid "And Minori goes on his way."
+msgstr "Ve Minori yoluna gidiyor."
+
+#: 学校・3日目-11.ks:276
+msgctxt "page23.3"
+msgid "...Well, what do you know."
+msgstr "...Vay be, kim derdi."
+
+#: 学校・3日目-11.ks:277
+msgctxt "page23.4"
+msgid "I knew Sakura was popular, but to think that even Mitsuzuri's brother..."
+msgstr "Sakura'nın popüler olduğunu biliyordum ama Mitsuzuri'nin kardeşi bile..."
+
+#. ses: SCH0311_SHI_00e41  (Shirou)
+#: 学校・3日目-11.ks:281
+msgctxt "page24.0"
+msgid "“...Her maturity, eh...?”"
+msgstr "“...Olgunluğu, ha...?”"
+
+#: 学校・3日目-11.ks:282
+msgctxt "page24.1"
+msgid "Caught me off-guard, what can I say."
+msgstr "Gafil avlandım, ne diyeyim."
+
+#: 学校・3日目-11.ks:283
+msgctxt "page24.2"
+msgid "Maybe it's just Minori-kun, or maybe that's how the underclassmen see it... Either way, Sakura has become one fine senpai[line len=3]"
+msgstr "Belki sadece Minori-kun'dur, belki de alt sınıflar onu böyle görüyordur... Her halükarda Sakura sağlam bir senpai olmuş[line len=3]"
+

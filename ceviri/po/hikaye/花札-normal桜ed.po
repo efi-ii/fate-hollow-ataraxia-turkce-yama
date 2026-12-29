@@ -1,0 +1,89 @@
+# Fate/hollow ataraxia - 花札-normal桜ed.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal桜ed.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HSAKE_SAK_1040  (Sakura)
+#: 花札-normal桜ed.ks:9
+msgctxt "page0.0"
+msgid "「Phew, feels good...」"
+msgstr "「Ohh, ne güzel...」"
+
+#. ses: HSAKE_RAD_1028  (Rider)
+#: 花札-normal桜ed.ks:12
+msgctxt "page0.1"
+msgid "「Indeed, it does. A bigger bath is also quite a delight.」"
+msgstr "「Gerçekten öyle. Daha büyük bir banyo da hayli keyifli.」"
+
+#. ses: HSAKE_SAK_1041  (Sakura)
+#: 花札-normal桜ed.ks:15
+msgctxt "page0.2"
+msgid "「...Although next time, I'd really like to come here with Senpai.」"
+msgstr "「...Gerçi bir dahaki sefere buraya Senpai'yle gelmeyi çok isterim.」"
+
+#. ses: HSAKE_RAD_1029  (Rider)
+#: 花札-normal桜ed.ks:18
+msgctxt "page0.3"
+msgid "「Good idea. Were it an invitation from you, Sakura, I am sure Shirou would be delighted.」"
+msgstr "「İyi fikir. Davet senden gelirse, Sakura, eminim Shirou çok sevinir.」"
+
+#. ses: HSAKE_SAK_1042  (Sakura)
+#: 花札-normal桜ed.ks:21
+msgctxt "page0.4"
+msgid "「Do you think so...? I hope you're right about that.」"
+msgstr "「Öyle mi dersin...? Umarım haklısındır.」"
+
+#. ses: HSAKE_RAD_1030  (Rider)
+#: 花札-normal桜ed.ks:24
+msgctxt "page0.5"
+msgid "「Moreover[line len=2]what do you think happened to Rin after that?」"
+msgstr "「Üstelik[line len=2]sence ondan sonra Rin'e ne oldu?」"
+
+#. ses: HSAKE_SAK_1044  (Sakura)
+#: 花札-normal桜ed.ks:27
+msgctxt "page0.6"
+msgid "「I don't really know. It looks like she and Archer went off somewhere...[hfwaitvoice canskip=1][hfsigh layer=1][hfsay storage=HSAKE_SAK_1045 splitpart=2] Senpai can be pretty cruel sometimes, telling a girl she's gained weight like that.」"
+msgstr "「Pek bilmiyorum. Archer'la bir yerlere gitmişler gibi...[hfwaitvoice canskip=1][hfsigh layer=1][hfsay storage=HSAKE_SAK_1045 splitpart=2] Senpai bazen epey acımasız olabiliyor, bir kıza öyle kilo aldığını söylemek.」"
+
+#. ses: HSAKE_RAD_1031  (Rider)
+#: 花札-normal桜ed.ks:30
+msgctxt "page0.7"
+msgid "「Indeed, he is rather lacking in delicacy...」"
+msgstr "「Gerçekten de, incelikten hayli yoksun...」"
+
+#. ses: HSAKE_SAK_1047  (Sakura)
+#: 花札-normal桜ed.ks:34
+msgctxt "page0.8"
+msgid "「All right! So, I've come here in Nee-san's place. [hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=桜 face=喜 layer=1 time=200][hfsay storage=HSAKE_SAK_1048 splitpart=2]Let's just put it that way.」"
+msgstr "「Pekala! Yani ben buraya Nee-san'ın yerine geldim. [hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=桜 face=喜 layer=1 time=200][hfsay storage=HSAKE_SAK_1048 splitpart=2]Öyle diyelim bari.」"
+
+#. ses: HSAKE_RAD_1032  (Rider)
+#: 花札-normal桜ed.ks:37
+msgctxt "page0.9"
+msgid "「In Rin's place, you say? This is unexpected, after the anger you were directing towards her earlier.」"
+msgstr "「Rin'in yerine mi diyorsun? Demin ona yönelttiğin öfkeden sonra bu beklenmedik.」"
+
+#. ses: HSAKE_SAK_1049  (Sakura)
+#: 花札-normal桜ed.ks:41
+msgctxt "page0.10"
+msgid "「Well, that was then, but this is now. Fufu, it was kind of nice to have a fight with Nee-san again after all this time.」"
+msgstr "「Eh, o o zamandı, bu şimdi. Fufu, onca zaman sonra Nee-san'la yeniden kavga etmek hoştu aslında.」"
+
+#. ses: HSAKE_RAD_1033  (Rider)
+#: 花札-normal桜ed.ks:45
+msgctxt "page0.11"
+msgid "「...Your fights with Rin are a bit too over the top, Sakura. I would rather have you try to show a little more restraint[line len=2]」"
+msgstr "「...Rin'le kavgaların biraz fazla abartılı, Sakura. Biraz daha ölçülü olmaya çalışmanı tercih ederim[line len=2]」"
+
+#. ses: HSAKE_SAK_1050  (Sakura)
+#: 花札-normal桜ed.ks:48
+msgctxt "page0.12"
+msgid "「Ahaha, yeah. I'll be careful[line len=2]So then, let's enjoy ourselves a little more before we head home.」"
+msgstr "「Ahaha, evet. Dikkat ederim[line len=2]O halde eve dönmeden önce biraz daha keyfini çıkaralım.」"
+

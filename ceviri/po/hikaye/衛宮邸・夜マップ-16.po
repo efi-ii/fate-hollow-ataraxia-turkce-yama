@@ -1,0 +1,570 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMIMP16_RIN_03f4a  (Rin)
+#: 衛宮邸・夜マップ-16.ks:7
+msgctxt "page0.0"
+msgid "“Ah, Emiya-kun. Good night[line len=3]”"
+msgstr "“A, Emiya-kun. İyi geceler[line len=3]”"
+
+#. ses: EMIMP16_SHI_03f4b  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:9
+msgctxt "page0.1"
+msgid "“Good night, Tohsaka. Don't stay up too late.”"
+msgstr "“İyi geceler, Tohsaka. Çok geçe kalma.”"
+
+#. ses: EMIMP16_SHI_03f4c  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:21
+msgctxt "page1.0"
+msgid "“[line len=3]Hey, wait. What the hell was that?”"
+msgstr "“[line len=3]Hey, dur. O da neydi öyle?”"
+
+#: 衛宮邸・夜マップ-16.ks:22
+msgctxt "page1.1"
+msgid "I call out to Tohsaka, who is trying to slip by me."
+msgstr "Yanımdan sıvışmaya çalışan Tohsaka'ya sesleniyorum."
+
+#: 衛宮邸・夜マップ-16.ks:23
+msgctxt "page1.2"
+msgid "...I wouldn't normally mind if she ignores me, but something here worries me."
+msgstr "...Normalde beni görmezden gelmesi umurumda olmazdı, ama burada beni endişelendiren bir şey var."
+
+#. ses: EMIMP16_RIN_03f4d  (Rin)
+#: 衛宮邸・夜マップ-16.ks:30
+msgctxt "page2.0"
+msgid "“What is it, Emiya-kun? Is there something strange about me?”"
+msgstr "“Ne oldu, Emiya-kun? Bende bir tuhaflık mı var?”"
+
+#. ses: EMIMP16_SHI_03f4e  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:32
+msgctxt "page2.1"
+msgid "“It's not you, but what you're holding that's strange, Tohsaka."
+msgstr "“Tuhaf olan sen değilsin, elindeki şey, Tohsaka."
+
+#. ses: EMIMP16_SHI_03f4f  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:34
+msgctxt "page2.2"
+msgid "What are you hiding behind your back?”"
+msgstr "Arkanda ne saklıyorsun?”"
+
+#. ses: EMIMP16_RIN_03f50  (Rin)
+#: 衛宮邸・夜マップ-16.ks:37
+msgctxt "page2.3"
+msgid "“I don't really think this has anything to do with you, but[line len=3]here, see?”"
+msgstr "“Seninle pek bir ilgisi olduğunu sanmıyorum, ama[line len=3]al, gördün mü?”"
+
+#: 衛宮邸・夜マップ-16.ks:38
+msgctxt "page2.4"
+msgid "She displays it openly."
+msgstr "Açıkça gözümün önüne seriyor."
+
+#: 衛宮邸・夜マップ-16.ks:39
+msgctxt "page2.5"
+msgid "There can be no mistake, there is a bottle of liquor and a glass in her hands."
+msgstr "Hiç şüphe yok, elinde bir içki şişesiyle bir bardak var."
+
+#. ses: EMIMP16_SHI_03f51  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:43
+msgctxt "page3.0"
+msgid "“Are you... going to drink that?”"
+msgstr "“Sen... onu içecek misin?”"
+
+#. ses: EMIMP16_RIN_03f52  (Rin)
+#: 衛宮邸・夜マップ-16.ks:46
+msgctxt "page3.1"
+msgid "“What's it for, if not drinking? It's for a nightcap.”"
+msgstr "“İçmeyeceksem ne işe yarar? Yatmadan önce bir kadehlik.”"
+
+#. ses: EMIMP16_SHI_03f53  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:48
+msgctxt "page3.2"
+msgid "“Oh, I see. Throwing back a glass or two would certainly help you sleep better.”"
+msgstr "“Ha, anladım. Bir iki bardak devirmek uykuya dalmana kesin yardımcı olur.”"
+
+#: 衛宮邸・夜マップ-16.ks:49
+msgctxt "page3.3"
+msgid "Well, goodnight then[line len=3]somehow doesn't seem like an appropriate way to dismiss this."
+msgstr "Peki, iyi geceler o zaman[line len=3]demek, bu konuyu kapatmak için nedense pek uygun gelmiyor."
+
+#. ses: EMIMP16_RIN_03f54  (Rin)
+#: 衛宮邸・夜マップ-16.ks:55
+msgctxt "page4.0"
+msgid "“Am I imagining it, or are you making a pretty awful face right now, Emiya-kun?”"
+msgstr "“Bana mı öyle geliyor, yoksa şu an yüzünü bayağı mı buruşturuyorsun, Emiya-kun?”"
+
+#. ses: EMIMP16_SHI_03f55  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:57
+msgctxt "page4.1"
+msgid "“It's not your imagination. It's your fault."
+msgstr "“Sana öyle gelmiyor. Suç senin."
+
+#. ses: EMIMP16_SHI_03f56  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:59
+msgctxt "page4.2"
+msgid "What's this about throwing one back before bed? That sounds like something an alcoholic would say.”"
+msgstr "Yatmadan önce bir tane devirmek de ne demek? Alkolik biri söyleyecek laf bu.”"
+
+#. ses: EMIMP16_RIN_03f57  (Rin)
+#: 衛宮邸・夜マップ-16.ks:65
+msgctxt "page5.0"
+msgid "“That's quite the exaggeration."
+msgstr "“Bayağı abartıyorsun."
+
+#. ses: EMIMP16_RIN_03f58  (Rin)
+#: 衛宮邸・夜マップ-16.ks:67
+msgctxt "page5.1"
+msgid "Are you saying you never drink, Emiya? Not even when you're having trouble falling asleep?”"
+msgstr "Hiç içmediğini mi söylüyorsun, Emiya? Uykuya dalmakta zorlandığında bile mi?”"
+
+#. ses: EMIMP16_SHI_03f59  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:69
+msgctxt "page5.2"
+msgid "“At times like that, I just pull the covers up over me and lie still. I rarely ever have any problems getting to sleep that way.”"
+msgstr "“Öyle zamanlarda yorganı başıma çekip kıpırdamadan yatarım. Böyle yapınca uyumakta nadiren sorun yaşarım.”"
+
+#. ses: EMIMP16_RIN_03f5b  (Rin)
+#: 衛宮邸・夜マップ-16.ks:75
+msgctxt "page6.0"
+msgid "“...Oh, that's right. It doesn't seem like you'd be too bothered being dry all year 'round.”"
+msgstr "“...Ha, doğru. Yıl boyu ağzına damla koymamak seni pek rahatsız edecek gibi durmuyor zaten.”"
+
+#: 衛宮邸・夜マップ-16.ks:76
+msgctxt "page6.1"
+msgid "Thanks EVER so much for the admiring words, Tohsaka."
+msgstr "Bu güzel sözlerin için ÇOK teşekkürler, Tohsaka."
+
+#: 衛宮邸・夜マップ-16.ks:77
+msgctxt "page6.2"
+msgid "I can tell she's pouting, does Tohsaka really think I'm that unusual[line len=2]?"
+msgstr "Surat astığı belli. Tohsaka gerçekten o kadar tuhaf biri olduğumu mu düşünüyor[line len=2]?"
+
+#. ses: EMIMP16_RIN_03f5c  (Rin)
+#: 衛宮邸・夜マップ-16.ks:83
+msgctxt "page7.0"
+msgid "“I'm fine though. It's not like I need a drink to fall asleep every night."
+msgstr "“Ama ben iyiyim. Her gece uyumak için içkiye ihtiyacım varmış gibi değil."
+
+#. ses: EMIMP16_RIN_03f5d  (Rin)
+#: 衛宮邸・夜マップ-16.ks:86
+msgctxt "page7.1"
+msgid "When I really need to fall asleep, I can trick myself into it.”"
+msgstr "Gerçekten uyumam gerektiğinde kendimi kandırıp uyutabiliyorum.”"
+
+#. ses: EMIMP16_SHI_03f5e  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:88
+msgctxt "page7.2"
+msgid "“I see... Then, I guess it's okay. Just don't overdo it.”"
+msgstr "“Anladım... O zaman sorun yok sanırım. Sadece abartma.”"
+
+#: 衛宮邸・夜マップ-16.ks:92
+msgctxt "page8.0"
+msgid "Saying that reminds me of Fuji-nee, the household's patron saint of overdoing it when it comes to drinking."
+msgstr "Bunu söylemek bana Fuji-nee'yi, içki söz konusu olunca abartmanın bu evdeki koruyucu azizesini hatırlatıyor."
+
+#: 衛宮邸・夜マップ-16.ks:93
+msgctxt "page8.1"
+msgid "That tiger of ours can down enough booze to have an actual wild tiger staggering."
+msgstr "Bizim o kaplan, gerçek bir yabani kaplanı sendeletecek kadar içki devirebilir."
+
+#. ses: EMIMP16_RIN_03f5f  (Rin)
+#: 衛宮邸・夜マップ-16.ks:99
+msgctxt "page9.0"
+msgid "“I don't drink like Fujimura-sensei.[waitvoice time=7436][chgfg time=300 storage=凛私服04c(遠) textoff=0] My family has a saying, \"Don't get swallowed up by your drink.\"”"
+msgstr "“Ben Fujimura-sensei gibi içmem.[waitvoice time=7436][chgfg time=300 storage=凛私服04c(遠) textoff=0] Ailemizde bir söz vardır: “İçtiğin içki seni yutmasın.””"
+
+#: 衛宮邸・夜マップ-16.ks:101
+msgctxt "page9.1"
+msgid "That sure is a tavern-like saying the Tohsakas have."
+msgstr "Tohsaka'ların bu sözü de tam meyhane sözüymüş."
+
+#: 衛宮邸・夜マップ-16.ks:102
+msgctxt "page9.2"
+msgid "Most likely, it was added by the current generation."
+msgstr "Büyük ihtimalle şimdiki nesil eklemiştir."
+
+#. ses: EMIMP16_RIN_03f61  (Rin)
+#: 衛宮邸・夜マップ-16.ks:108
+msgctxt "page10.0"
+msgid "“Don't worry. I'm always careful to maintain a certain elegance."
+msgstr "“Merak etme. Her zaman belli bir zarafeti korumaya özen gösteririm."
+
+#. ses: EMIMP16_RIN_03f62  (Rin)
+#: 衛宮邸・夜マップ-16.ks:110
+msgctxt "page10.1"
+msgid "Even if it kills me, I will not permit myself to display such disgraceful acts like falling down drunk.”"
+msgstr "Ölsem de sarhoş olup yerlere yuvarlanmak gibi rezilliklere izin vermem.”"
+
+#: 衛宮邸・夜マップ-16.ks:114
+msgctxt "page11.0"
+msgid "Certainly, I can't even imagine Tohsaka drunk."
+msgstr "Gerçekten de Tohsaka'yı sarhoş hayal bile edemiyorum."
+
+#: 衛宮邸・夜マップ-16.ks:115
+msgctxt "page11.1"
+msgid "Tohsaka has to maintain her perfect honor student image. She probably drinks while being mindful of her own limits."
+msgstr "Tohsaka kusursuz örnek öğrenci imajını korumak zorunda. Muhtemelen sınırlarına dikkat ederek içiyordur."
+
+#: 衛宮邸・夜マップ-16.ks:116
+msgctxt "page11.2"
+msgid "...Well, it's also likely that she'd mistake vodka for something else and topple over."
+msgstr "...Gerçi votkayı başka bir şey sanıp devrilmesi de olmayacak iş değil."
+
+#. ses: EMIMP16_RIN_03f63  (Rin)
+#: 衛宮邸・夜マップ-16.ks:122
+msgctxt "page12.0"
+msgid "“...Sakura is the one who should be careful."
+msgstr "“...Asıl dikkat etmesi gereken Sakura."
+
+#. ses: EMIMP16_RIN_03f64  (Rin)
+#: 衛宮邸・夜マップ-16.ks:124
+msgctxt "page12.1"
+msgid "But that girl can't be compared to Fujimura-sensei and her drinking habits. Even Rider is like a bottomless pit, though she is a snake after all.”"
+msgstr "Ama o kız Fujimura-sensei ve onun içki alışkanlığıyla kıyaslanamaz. Rider bile dipsiz kuyu gibi, gerçi sonuçta yılan o.”"
+
+#. ses: EMIMP16_SHI_03f65  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:126
+msgctxt "page12.2"
+msgid "“A tiger and a snake, is my house some sort of alcoholic zoo...?”"
+msgstr "“Bir kaplan, bir yılan... Benim evim bir tür alkolik hayvanat bahçesi mi...?”"
+
+#: 衛宮邸・夜マップ-16.ks:130
+msgctxt "page13.0"
+msgid "...I wonder about Saber?"
+msgstr "...Saber nasıldır acaba?"
+
+#: 衛宮邸・夜マップ-16.ks:131
+msgctxt "page13.1"
+msgid "She doesn't seem like she'd refuse alcohol, plus she wouldn't have been able to play the part of king back in those days without drinking."
+msgstr "Alkolü geri çevirecek gibi durmuyor, hem o devirde içmeden kral rolünü oynayamazdı zaten."
+
+#. ses: EMIMP16_RIN_03f67  (Rin)
+#: 衛宮邸・夜マップ-16.ks:137
+msgctxt "page14.0"
+msgid "“...Could it be that,[waitvoice time=1235][chgfg time=300 storage=凛私服09c(遠) textoff=0] it's not that you don't drink, but rather that you can't handle drinking?”"
+msgstr "“...Yoksa,[waitvoice time=1235][chgfg time=300 storage=凛私服09c(遠) textoff=0] içmiyor değilsin de içkiyi kaldıramıyor musun?”"
+
+#. ses: EMIMP16_SHI_03f68  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:139
+msgctxt "page14.1"
+msgid "“That's not it[line len=2]I think. After all, I'm fine with things like sake in dishes and beer pork hot pot.”"
+msgstr "“O değil[line len=2]sanırım. Sonuçta yemeklerdeki sake ve biralı domuz güveci gibi şeylerle aram iyi.”"
+
+#. ses: EMIMP16_RIN_03f69  (Rin)
+#: 衛宮邸・夜マップ-16.ks:142
+msgctxt "page14.2"
+msgid "“There isn't anyone who would count that as alcohol.”"
+msgstr "“Onları alkolden sayacak kimse yok.”"
+
+#: 衛宮邸・夜マップ-16.ks:146
+msgctxt "page15.0"
+msgid "Obviously, it would be kind of weird if they did."
+msgstr "Tabii ki sayılsaydı biraz tuhaf olurdu."
+
+#: 衛宮邸・夜マップ-16.ks:147
+msgctxt "page15.1"
+msgid "...Now that I think about it, I don't recall myself having ever \"really\" drank."
+msgstr "...Şimdi düşününce, hiç “gerçekten” içtiğimi hatırlamıyorum."
+
+#. ses: EMIMP16_SHI_03f6a  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:151
+msgctxt "page16.0"
+msgid "“...Even when Fuji-nee was drinking at home, I didn't join her even when she forcibly tried to make me.”"
+msgstr "“...Fuji-nee evde içerken bile, beni zorla içirmeye kalksa da ona eşlik etmedim.”"
+
+#. ses: EMIMP16_RIN_03f6b  (Rin)
+#: 衛宮邸・夜マップ-16.ks:154
+msgctxt "page16.1"
+msgid "“That's the right call in that situation."
+msgstr "“O durumda doğru karar o."
+
+#. ses: EMIMP16_RIN_03f6c  (Rin)
+#: 衛宮邸・夜マップ-16.ks:157
+msgctxt "page16.2"
+msgid "Hmmm... That's right, you should train in this area as well.”"
+msgstr "Hmmm... Evet, bu alanda da antrenman yapman lazım.”"
+
+#. ses: EMIMP16_SHI_03f6d  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:161
+msgctxt "page17.0"
+msgid "“Hm? Train what?”"
+msgstr "“Hm? Neyin antrenmanı?”"
+
+#. ses: EMIMP16_RIN_03f6e  (Rin)
+#: 衛宮邸・夜マップ-16.ks:164
+msgctxt "page17.1"
+msgid "“Sake, alcohol. You know, over there they drink wine and beer like water. Wouldn't it be bad if we don't prepare you for it now?”"
+msgstr "“Sake, alkol. Bilirsin, orada şarapla birayı su gibi içiyorlar. Seni şimdiden hazırlamazsak kötü olmaz mı?”"
+
+#: 衛宮邸・夜マップ-16.ks:168
+msgctxt "page18.0"
+msgid "Over there... Europe?"
+msgstr "Orada... Avrupa mı?"
+
+#: 衛宮邸・夜マップ-16.ks:169
+msgctxt "page18.1"
+msgid "I've heard about that as well, but that doesn't mean we need to start practicing now."
+msgstr "Ben de duymuştum, ama bu hemen şimdi talime başlamamız gerektiği anlamına gelmez."
+
+#. ses: EMIMP16_SHI_03f6f  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:173
+msgctxt "page19.0"
+msgid "“[line len=3]Tohsaka, um, I just don't think drinking is my thing[line len=3]”"
+msgstr "“[line len=3]Tohsaka, şey, bence içki pek bana göre değil[line len=3]”"
+
+#. ses: EMIMP16_RIN_03f70  (Rin)
+#: 衛宮邸・夜マップ-16.ks:176
+msgctxt "page19.1"
+msgid "“What are you talking about? If you end up getting drunk then the only one who can look after you is me."
+msgstr "“Ne diyorsun sen? Sarhoş olursan sana bakabilecek tek kişi benim."
+
+#. ses: EMIMP16_RIN_03f71  (Rin)
+#: 衛宮邸・夜マップ-16.ks:179
+msgctxt "page19.2"
+msgid "Do you want to embarrass yourself like that?”"
+msgstr "Kendini öyle rezil etmek mi istiyorsun?”"
+
+#: 衛宮邸・夜マップ-16.ks:183
+msgctxt "page20.0"
+msgid "...It seems that Tohsaka watching over me is more likely than the other way around."
+msgstr "...Tohsaka'nın bana göz kulak olması, tersinden daha olası görünüyor."
+
+#: 衛宮邸・夜マップ-16.ks:184
+msgctxt "page20.1"
+msgid "After all, Tohsaka is holding a bottle of strong brandy and actually seems like she can handle it."
+msgstr "Sonuçta elinde sert bir brendi şişesi tutuyor ve gerçekten de kaldırabilecek gibi duruyor."
+
+#. ses: EMIMP16_SHI_03f72  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:188
+msgctxt "page21.0"
+msgid "“...Yeah. I'll try to avoid that.”"
+msgstr "“...Evet. Ondan kaçınmaya çalışacağım.”"
+
+#. ses: EMIMP16_RIN_03f73  (Rin)
+#: 衛宮邸・夜マップ-16.ks:192
+msgctxt "page21.1"
+msgid "“Getting drunk or not isn't a matter of effort. At least half of it is based on your constitution.”"
+msgstr "“Sarhoş olup olmamak çaba işi değil. En az yarısı bünyeye bağlı.”"
+
+#. ses: EMIMP16_SHI_03f74  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:194
+msgctxt "page21.2"
+msgid "“There aren't a lot of Japanese people who can really handle their liquor."
+msgstr "“İçkiyi gerçekten kaldırabilen Japon pek yok."
+
+#. ses: EMIMP16_SHI_03f75  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:196
+msgctxt "page21.3"
+msgid "...Wait a second. Wouldn't that mean there's no point in training?”"
+msgstr "...Bir saniye. O zaman antrenman yapmanın anlamı yok demek olmaz mı?”"
+
+#. ses: EMIMP16_RIN_03f76  (Rin)
+#: 衛宮邸・夜マップ-16.ks:202
+msgctxt "page22.0"
+msgid "“You build up a tolerance to this sort of thing."
+msgstr "“Bu tür şeylere tolerans kazanırsın."
+
+#. ses: EMIMP16_RIN_03f77  (Rin)
+#: 衛宮邸・夜マップ-16.ks:205
+msgctxt "page22.1"
+msgid "Also, the most dangerous part is not knowing your own limits.”"
+msgstr "Hem en tehlikeli yanı kendi sınırını bilmemek.”"
+
+#. ses: EMIMP16_SHI_03f78  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:209
+msgctxt "page23.0"
+msgid "“...Mmph.”"
+msgstr "“...Hmm.”"
+
+#: 衛宮邸・夜マップ-16.ks:210
+msgctxt "page23.1"
+msgid "She has a point. Someone who's not used to running would injure themselves if they tried to run a long distance at high speed."
+msgstr "Haklı. Koşmaya alışık olmayan biri yüksek hızda uzun mesafe koşmaya kalksa sakatlanır."
+
+#: 衛宮邸・夜マップ-16.ks:211
+msgctxt "page23.2"
+msgid "So it's even the same with alcohol. If you get caught up in the moment, you could be over your limit in no time..."
+msgstr "Demek alkolde de aynısı geçerli. O anın havasına kapılırsan göz açıp kapayıncaya kadar sınırını aşabilirsin..."
+
+#. ses: EMIMP16_RIN_03f79  (Rin)
+#: 衛宮邸・夜マップ-16.ks:217
+msgctxt "page24.0"
+msgid "“That's just how it is."
+msgstr "“İşte durum böyle."
+
+#. ses: EMIMP16_RIN_03f7a  (Rin)
+#: 衛宮邸・夜マップ-16.ks:219
+msgctxt "page24.1"
+msgid "So, stay with me for a bit, Shirou.”"
+msgstr "O yüzden biraz yanımda kal, Shirou.”"
+
+#. ses: EMIMP16_SHI_03f7b  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:221
+msgctxt "page24.2"
+msgid "“In that case... Am I drinking too?”"
+msgstr "“O zaman... ben de mi içeceğim?”"
+
+#. ses: EMIMP16_RIN_03f7c  (Rin)
+#: 衛宮邸・夜マップ-16.ks:224
+msgctxt "page24.3"
+msgid "“Yep. It's fine being my partner for a little drink, don't you think?”"
+msgstr "“Evet. Küçük bir içki için bana eşlik etsen olmaz mı sence?”"
+
+#: 衛宮邸・夜マップ-16.ks:228
+msgctxt "page25.0"
+msgid "...Should I take her up on this invitation?"
+msgstr "...Bu daveti kabul etsem mi?"
+
+#: 衛宮邸・夜マップ-16.ks:229
+msgctxt "page25.1"
+msgid "This would be my first time drinking with Tohsaka."
+msgstr "Tohsaka'yla ilk kez içki içmiş olacağım."
+
+#: 衛宮邸・夜マップ-16.ks:230
+msgctxt "page25.2"
+msgid "Until now, I never thought something like this could happen."
+msgstr "Şimdiye kadar böyle bir şeyin olabileceğini hiç düşünmemiştim."
+
+#. ses: EMIMP16_RIN_03f7d  (Rin)
+#: 衛宮邸・夜マップ-16.ks:236
+msgctxt "page26.0"
+msgid "“......What's with that distant look?”"
+msgstr "“......O dalgın bakış da neyin nesi?”"
+
+#. ses: EMIMP16_SHI_03f7e  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:238
+msgctxt "page26.1"
+msgid "“Well, in the past I always had an image of you as some flawless, high-class lady. So, seeing you drink at night, moreover, having a drink together is something that would have never crossed my mind.”"
+msgstr "“Şey, eskiden gözümde hep kusursuz, yüksek tabakadan bir hanımefendiydin. O yüzden senin gece içki içtiğini görmek, hele birlikte içmek aklımın ucundan bile geçmezdi.”"
+
+#: 衛宮邸・夜マップ-16.ks:243
+msgctxt "page27.0"
+msgid "Thinking about it now, it doesn't seem that strange."
+msgstr "Şimdi düşününce o kadar da tuhaf gelmiyor."
+
+#: 衛宮邸・夜マップ-16.ks:244
+msgctxt "page27.1"
+msgid "Suddenly, I find myself reminiscing about days long past. I don't really feel any strong attachment to them though."
+msgstr "Birden kendimi çok eski günleri yad ederken buluyorum. Gerçi onlara pek güçlü bir bağlılık hissetmiyorum."
+
+#. ses: EMIMP16_RIN_03f7f  (Rin)
+#: 衛宮邸・夜マップ-16.ks:250
+msgctxt "page28.0"
+msgid "“...You want to return to those innocent days?”"
+msgstr "“...O masum günlere dönmek mi istiyorsun?”"
+
+#. ses: EMIMP16_SHI_03f80  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:252
+msgctxt "page28.1"
+msgid "“No, nothing like that. Alright, I'll join you... Do you want any snacks?”"
+msgstr "“Yok, öyle bir şey değil. Tamam, sana katılacağım... Meze ister misin?”"
+
+#. ses: EMIMP16_RIN_03f81  (Rin)
+#: 衛宮邸・夜マップ-16.ks:256
+msgctxt "page28.2"
+msgid "“Nothing good comes from taking in calories this late. And it's just one drink.”"
+msgstr "“Bu saatte kalori almanın hiç hayrı olmaz. Hem tek bir kadeh.”"
+
+#: 衛宮邸・夜マップ-16.ks:260
+msgctxt "page29.0"
+msgid "I guess that's fine[line len=2]Eh?"
+msgstr "Sanırım sorun yok[line len=2]Ne?"
+
+#: 衛宮邸・夜マップ-16.ks:261
+msgctxt "page29.1"
+msgid "I'm a bit concerned about the origin of that bottle in Tohsaka's hand."
+msgstr "Tohsaka'nın elindeki şişenin nereden geldiği biraz kafama takıldı."
+
+#. ses: EMIMP16_SHI_03f82  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:265
+msgctxt "page30.0"
+msgid "“That brandy, isn't that one of ours?”"
+msgstr "“O brendi bizimkilerden biri değil mi?”"
+
+#. ses: EMIMP16_RIN_03f83  (Rin)
+#: 衛宮邸・夜マップ-16.ks:269
+msgctxt "page30.1"
+msgid "“Of course, isn't it more practical to drink these instead of saving them up?”"
+msgstr "“Tabii ki. Bunları biriktirip durmaktansa içmek daha mantıklı değil mi?”"
+
+#. ses: EMIMP16_SHI_03f84  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:271
+msgctxt "page30.2"
+msgid "“...Listen. You're going to need to replace that.”"
+msgstr "“...Bak. Onun yerine yenisini koyman gerekecek.”"
+
+#: 衛宮邸・夜マップ-16.ks:275
+msgctxt "page31.0"
+msgid "The Fujimura group gives us plenty of those kinds of things and the Japanese ones are useful for cooking, but the brandies and whiskies are too strong."
+msgstr "Fujimura Grubu bize bu tür şeylerden bol bol veriyor; Japon içkileri yemekte işe yarıyor ama brendiler ve viskiler fazla sert."
+
+#: 衛宮邸・夜マップ-16.ks:276
+msgctxt "page31.1"
+msgid "Sakura said that flambéing with brandy creates a nice aroma, but she was scared by the size of the flames."
+msgstr "Sakura brendiyle flambe yapınca güzel bir koku çıktığını söylemişti, ama alevlerin büyüklüğünden korkmuştu."
+
+#. ses: EMIMP16_RIN_03f85  (Rin)
+#: 衛宮邸・夜マップ-16.ks:282
+msgctxt "page32.0"
+msgid "“Fine then. Next time you come to my house you can take one from our collection, then we're even.”"
+msgstr "“Peki o zaman. Bir dahaki sefere evime geldiğinde bizim koleksiyondan bir tane al, ödeşiriz.”"
+
+#. ses: EMIMP16_SHI_03f86  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:284
+msgctxt "page32.1"
+msgid "“Just bring it straight from there next time... Okay then, I'll go get another glass.”"
+msgstr "“Bir dahaki sefere direkt oradan getir... Neyse, ben gidip bir bardak daha alayım.”"
+
+#. ses: EMIMP16_RIN_03f87  (Rin)
+#: 衛宮邸・夜マップ-16.ks:290
+msgctxt "page33.0"
+msgid "“We only need one. This isn't beer, and it's not like we have to worry about how to split it.”"
+msgstr "“Bize bir tane yeter. Bu bira değil ki, nasıl bölüşeceğiz diye dert edelim.”"
+
+#. ses: EMIMP16_SHI_03f88  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:292
+msgctxt "page33.1"
+msgid "“If you say that, we'd end up using the same glass.”"
+msgstr "“Öyle dersen aynı bardağı kullanmış oluruz.”"
+
+#: 衛宮邸・夜マップ-16.ks:293
+msgctxt "page33.2"
+msgid "We'd take turns drinking... One glass between Tohsaka and myself, that would be very[line len=3]"
+msgstr "Sırayla içeceğiz... Tohsaka'yla benim aramda tek bir bardak, bu fazlasıyla[line len=3]"
+
+#. ses: EMIMP16_RIN_03f89  (Rin)
+#: 衛宮邸・夜マップ-16.ks:299
+msgctxt "page34.0"
+msgid "“...Geez. Why can't you read the mood a little?”"
+msgstr "“...Ya. Havayı biraz okusana.”"
+
+#. ses: EMIMP16_SHI_03f8a  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:302
+msgctxt "page34.1"
+msgid "Taken completely off-guard, her words cut through me."
+msgstr "Tamamen hazırlıksız yakalandım, sözleri içime işliyor."
+
+#: 衛宮邸・夜マップ-16.ks:303
+msgctxt "page34.2"
+msgid "...Dammit, was I being that dense?"
+msgstr "...Kahretsin, o kadar mı kalın kafalıydım?"
+
+#. ses: EMIMP16_SHI_03f8b  (Shirou)
+#: 衛宮邸・夜マップ-16.ks:307
+msgctxt "page35.0"
+msgid "“...Understood. However, next time I'm preparing two glasses.”"
+msgstr "“...Anlaşıldı. Ama bir dahaki sefere iki bardak hazırlayacağım.”"
+
+#. ses: EMIMP16_RIN_03f8c  (Rin)
+#: 衛宮邸・夜マップ-16.ks:311
+msgctxt "page35.1"
+msgid "“Fine, fine. Then, shall we go to my room?”"
+msgstr "“Peki, peki. O zaman odama gidelim mi?”"
+

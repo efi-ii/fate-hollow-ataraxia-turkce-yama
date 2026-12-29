@@ -1,0 +1,329 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-10.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-10.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜マップ-10.ks:5
+msgctxt "page0.0"
+msgid "While everyone else is taking a bath,"
+msgstr "Herkes banyodayken,"
+
+#: 衛宮邸・夜マップ-10.ks:6
+msgctxt "page0.1"
+msgid "I have some light practice with Saber to help digest dinner."
+msgstr "yemeği sindirmek için Saber'la biraz hafif antrenman yapıyorum."
+
+#: 衛宮邸・夜マップ-10.ks:9
+msgctxt "page0.2"
+msgid "It's more for the sake of exercise than competition, so rather than using Archer's dual-wielding style, I have just one shinai."
+msgstr "Yarıştan çok hareket olsun diye, o yüzden Archer'ın çift silah tarzı yerine elimde tek bir shinai var."
+
+#: 衛宮邸・夜マップ-10.ks:19
+msgctxt "page0.3"
+msgid "Instead of coming at me with the usual flurry of blows, Saber starts pointing out, in a relatively gentle manner, the areas that need improvement."
+msgstr "Saber her zamanki darbe yağmuruyla üstüme çullanmak yerine, nispeten yumuşak bir tavırla geliştirmem gereken yerleri göstermeye başlıyor."
+
+#. ses: EMIMP10_SAV_03d8e  (Saber)
+#: 衛宮邸・夜マップ-10.ks:28
+msgctxt "page1.0"
+msgid "“[line len=3]Your overhead cut still leaves a huge opening."
+msgstr "“[line len=3]Yukarıdan vuruşun hala kocaman bir açık veriyor."
+
+#. ses: EMIMP10_SAV_03d8f  (Saber)
+#: 衛宮邸・夜マップ-10.ks:30
+msgctxt "page1.1"
+msgid "Try to restrain yourself until the right moment.”"
+msgstr "Doğru anı bekleyene kadar kendini tutmaya çalış.”"
+
+#: 衛宮邸・夜マップ-10.ks:34
+msgctxt "page2.0"
+msgid "Of course, \"gentle\" is a purely subjective term. My wide-open chest got smacked, and down on the floor I go."
+msgstr "Tabii “yumuşak” tamamen göreceli bir kavram. Açıkta kalan göğsüme darbeyi yedim, yere serildim."
+
+#. ses: EMIMP10_SHI_03d90  (Shirou)
+#: 衛宮邸・夜マップ-10.ks:38
+msgctxt "page3.0"
+msgid "“Ow. I'll take note[line len=2]”"
+msgstr "“Ah. Bunu aklımda tutacağım[line len=2]”"
+
+#: 衛宮邸・夜マップ-10.ks:40
+msgctxt "page3.1"
+msgid "Trying to ignore the pain, I stand up and ready my shinai once again."
+msgstr "Acıyı görmezden gelmeye çalışarak ayağa kalkıp shinaimi yeniden hazırlıyorum."
+
+#. ses: EMIMP10_SAV_03d91  (Saber)
+#: 衛宮邸・夜マップ-10.ks:43
+msgctxt "page3.2"
+msgid "“Good. You are getting sharper every day. Let us continue the same way.”"
+msgstr "“Güzel. Her geçen gün keskinleşiyorsun. Aynı şekilde devam edelim.”"
+
+#: 衛宮邸・夜マップ-10.ks:44
+msgctxt "page3.3"
+msgid "Saber seems awfully happy."
+msgstr "Saber acayip mutlu görünüyor."
+
+#. ses: EMIMP10_SHI_03d92  (Shirou)
+#: 衛宮邸・夜マップ-10.ks:48
+msgctxt "page4.0"
+msgid "“You're enjoying this, aren't you?”"
+msgstr "“Bundan keyif alıyorsun, değil mi?”"
+
+#. ses: EMIMP10_SAV_03d93  (Saber)
+#: 衛宮邸・夜マップ-10.ks:51
+msgctxt "page4.1"
+msgid "“Yes. You are definitely improving, albeit slowly. For a teacher of swordsmanship, there is no greater joy.”"
+msgstr "“Evet. Yavaş da olsa kesinlikle gelişiyorsun. Bir kılıç hocası için bundan büyük sevinç olmaz.”"
+
+#: 衛宮邸・夜マップ-10.ks:53
+msgctxt "page4.2"
+msgid "...I see."
+msgstr "...Anladım."
+
+#: 衛宮邸・夜マップ-10.ks:54
+msgctxt "page4.3"
+msgid "In front of a coach like this, any student would get motivated."
+msgstr "Böyle bir antrenörün karşısında her öğrenci gaza gelir."
+
+#. ses: EMIMP10_SHI_03d94  (Shirou)
+#: 衛宮邸・夜マップ-10.ks:58
+msgctxt "page5.0"
+msgid "“Then let's keep going a while longer."
+msgstr "“O zaman biraz daha devam edelim."
+
+#. ses: EMIMP10_SHI_03d95  (Shirou)
+#: 衛宮邸・夜マップ-10.ks:60
+msgctxt "page5.1"
+msgid "...This time, I have a secret technique. It's not really something I should show off yet, but...”[lr]　As a token of this student's sincere appreciation of his teacher, I also want to show her something good."
+msgstr "...Bu sefer gizli bir tekniğim var. Aslında henüz gösterilecek bir şey değil ama...”[lr]　Bu öğrencinin hocasına olan içten minnetinin nişanesi olarak, ona güzel bir şey de göstermek istiyorum."
+
+#. ses: EMIMP10_SAV_03d96  (Saber)
+#: 衛宮邸・夜マップ-10.ks:66
+msgctxt "page6.0"
+msgid "“...? Very well. Back to our positions, Shirou.”"
+msgstr "“...? Pekala. Yerlerimize dönelim, Shirou.”"
+
+#: 衛宮邸・夜マップ-10.ks:68
+msgctxt "page6.1"
+msgid "Saber resumes her stance."
+msgstr "Saber duruşunu alıyor."
+
+#: 衛宮邸・夜マップ-10.ks:69
+msgctxt "page6.2"
+msgid "Just like always, as soon as she sees that I'm not moving, she comes charging forward without giving me a chance to rest[line len=3]!"
+msgstr "Her zamanki gibi, kıpırdamadığımı görür görmez bana nefes aldırmadan üstüme atılıyor[line len=3]!"
+
+#. ses: EMIMP10_SHI_03d97  (Shirou)
+#: 衛宮邸・夜マップ-10.ks:88
+msgctxt "page7.0"
+msgid "“hu, Ha[line len=3]!”"
+msgstr "“hu, Ha[line len=3]!”"
+
+#: 衛宮邸・夜マップ-10.ks:89
+msgctxt "page7.1"
+msgid "But instead of parrying it from the front, I step to the side, as if weaving through[line len=3]and as we pass each other, she easily avoids the blow I aim at her head."
+msgstr "Ama darbeyi karşıdan savuşturmak yerine, aradan süzülürcesine yana adım atıyorum[line len=3]ve birbirimizin yanından geçerken, kafasına indirdiğim darbeden kolayca sıyrılıyor."
+
+#. ses: EMIMP10_SHI_03d98  (Shirou)
+#: 衛宮邸・夜マップ-10.ks:91
+msgctxt "page7.2"
+msgid "“...Aw. That was the best one so far, yet you still dodged it so easily...”"
+msgstr "“...Ah. Şimdiye kadarki en iyisi buydu, yine de ne kolay kaçtın...”"
+
+#: 衛宮邸・夜マップ-10.ks:92
+msgctxt "page7.3"
+msgid "I hang my head in shame."
+msgstr "Utançtan başımı öne eğiyorum."
+
+#. ses: EMIMP10_SAV_03d99  (Saber)
+#: 衛宮邸・夜マップ-10.ks:99
+msgctxt "page8.0"
+msgid "“......Shirou, what was that maneuver just now?”"
+msgstr "“......Shirou, az önceki o manevra neydi?”"
+
+#. ses: EMIMP10_SHI_03d9a  (Shirou)
+#: 衛宮邸・夜マップ-10.ks:101
+msgctxt "page8.1"
+msgid "“Oh, the new shinai technique?"
+msgstr "“Ha, yeni shinai tekniği mi?"
+
+#. ses: EMIMP10_SHI_03d9b  (Shirou)
+#: 衛宮邸・夜マップ-10.ks:103
+msgctxt "page8.2"
+msgid "Well, I thought I'd surprise you for once, so Ri...”"
+msgstr "Şey, bir kere de seni şaşırtayım dedim, o yüzden Ri...”"
+
+#: 衛宮邸・夜マップ-10.ks:106
+msgctxt "page8.3"
+msgid "...H-Huh?"
+msgstr "...H-Ha?"
+
+#: 衛宮邸・夜マップ-10.ks:107
+msgctxt "page8.4"
+msgid "Wait, why did I just get the feeling that she is really pissed off?"
+msgstr "Bir dakika, neden birden acayip sinirlendiğini hissettim?"
+
+#. ses: EMIMP10_SHI_03d9c  (Shirou)
+#: 衛宮邸・夜マップ-10.ks:113
+msgctxt "page9.0"
+msgid "“S-Saber...?”"
+msgstr "“S-Saber...?”"
+
+#. ses: EMIMP10_SAV_03d9d  (Saber)
+#: 衛宮邸・夜マップ-10.ks:119
+msgctxt "page9.1"
+msgid "“...Indeed, there is no need to ask where you learned it."
+msgstr "“...Doğrusu, nereden öğrendiğini sormaya gerek yok."
+
+#. ses: EMIMP10_SAV_03d9e  (Saber)
+#: 衛宮邸・夜マップ-10.ks:121
+msgctxt "page9.2"
+msgid "That footwork and attack style is definitely Rider's. Just when did you[line len=3]”"
+msgstr "O ayak hareketi ve saldırı tarzı kesinlikle Rider'ın. Sen ne zaman[line len=3]”"
+
+#. ses: EMIMP10_SHI_03d9f  (Shirou)
+#: 衛宮邸・夜マップ-10.ks:123
+msgctxt "page9.3"
+msgid "“Well, you weren't here, and so I asked her to come practice with me...”"
+msgstr "“Şey, sen burada yoktun, ben de ondan benimle antrenman yapmasını istedim...”"
+
+#: 衛宮邸・夜マップ-10.ks:124
+msgctxt "page9.4"
+msgid "But then, I'm nowhere near Rider's skill or speed, so it was more like referencing than actually imitating her."
+msgstr "Gerçi Rider'ın becerisinin de hızının da yanından geçemem, o yüzden taklitten çok örnek almak gibiydi."
+
+#. ses: EMIMP10_SAV_03da0  (Saber)
+#: 衛宮邸・夜マップ-10.ks:134
+msgctxt "page10.0"
+msgid "“I see. In other words, you have no qualms about learning from anyone, no matter who the teacher is. Is that it?"
+msgstr "“Anlıyorum. Yani hocan kim olursa olsun, herkesten öğrenmekte bir sakınca görmüyorsun. Öyle mi?"
+
+#. ses: EMIMP10_SAV_03da1  (Saber)
+#: 衛宮邸・夜マップ-10.ks:136
+msgctxt "page10.1"
+msgid "Indeed, now that I think about it, you copied Archer's technique, too, didn't you?”"
+msgstr "Sahi, şimdi düşününce, Archer'ın tekniğini de kopyalamıştın, değil mi?”"
+
+#. ses: EMIMP10_SHI_03da2  (Shirou)
+#: 衛宮邸・夜マップ-10.ks:138
+msgctxt "page10.2"
+msgid "“[line len=3]Saber?”"
+msgstr "“[line len=3]Saber?”"
+
+#. ses: EMIMP10_SAV_03da3  (Saber)
+#: 衛宮邸・夜マップ-10.ks:140
+msgctxt "page10.3"
+msgid "“You say that your magic is from Rin and your swordsmanship is from myself, but in reality, you are quite fickle."
+msgstr "“Büyün Rin'den, kılıç ustalığın benden diyorsun ama aslında pek vefasızsın."
+
+#. ses: EMIMP10_SAV_03da4  (Saber)
+#: 衛宮邸・夜マップ-10.ks:142
+msgctxt "page10.4"
+msgid "You know, I could even ignore Archer's influence, but Rider's, out of all people...”"
+msgstr "Biliyor musun, Archer'ın etkisini görmezden bile gelebilirim ama onca kişi arasından Rider'ınki...”"
+
+#. ses: EMIMP10_SHI_03da5  (Shirou)
+#: 衛宮邸・夜マップ-10.ks:146
+msgctxt "page11.0"
+msgid "“Wait a second. Saber, are you sure you haven't got the wrong idea...?”"
+msgstr "“Bir saniye. Saber, yanlış anlamadığından emin misin...?”"
+
+#. ses: EMIMP10_SAV_03da6  (Saber)
+#: 衛宮邸・夜マップ-10.ks:157
+msgctxt "page11.1"
+msgid "She's not listening!"
+msgstr "Dinlemiyor bile!"
+
+#: 衛宮邸・夜マップ-10.ks:158
+msgctxt "page11.2"
+msgid "Her movements full of vigor, Saber raises her shinai back into position."
+msgstr "Hareketleri enerji dolu, Saber shinaisini yeniden kaldırıyor."
+
+#. ses: EMIMP10_SAV_03da7  (Saber)
+#: 衛宮邸・夜マップ-10.ks:168
+msgctxt "page12.0"
+msgid "“...Very well. Come, Shirou. Feel free to use two blades, chains, or whatever you like."
+msgstr "“...Pekala. Gel bakalım Shirou. İster iki kılıç kullan, ister zincir, canın ne isterse."
+
+#. ses: EMIMP10_SAV_03da8  (Saber)
+#: 衛宮邸・夜マップ-10.ks:170
+msgctxt "page12.1"
+msgid "Tonight is a great opportunity. Let us show whose fighting style is superior, once and for all.”"
+msgstr "Bu gece büyük bir fırsat. Kimin dövüş tarzının üstün olduğunu bir kere ve sonsuza dek gösterelim.”"
+
+#. ses: EMIMP10_SHI_03da9  (Shirou)
+#: 衛宮邸・夜マップ-10.ks:172
+msgctxt "page12.2"
+msgid "“No, that's... I mean, I do realize that yours is the best[line len=3]Are you upset because I trained with Rider?”"
+msgstr "“Yok, o öyle... yani, elbette seninkinin en iyisi olduğunu biliyorum[line len=3]Rider'la antrenman yaptım diye mi bozuldun?”"
+
+#. ses: EMIMP10_SAV_03daa  (Saber)
+#: 衛宮邸・夜マップ-10.ks:179
+msgctxt "page13.0"
+msgid "“Such a trivial thing does not bother me."
+msgstr "“Böyle önemsiz bir şey beni rahatsız etmez."
+
+#. ses: EMIMP10_SAV_03dab  (Saber)
+#: 衛宮邸・夜マップ-10.ks:181
+msgctxt "page13.1"
+msgid "I just want to see the results of your studies under all these other people.”"
+msgstr "Sadece bunca insanın yanında aldığın derslerin sonucunu görmek istiyorum.”"
+
+#: 衛宮邸・夜マップ-10.ks:187
+msgctxt "page13.2"
+msgid "\"Fufufu, at this rate I may as well start watching out for Lancer's and Assassin's tendencies,\" I hear her murmur."
+msgstr "“Fufufu, bu gidişle Lancer'ın ve Assassin'in eğilimlerine de dikkat etmeye başlamam gerekecek,” diye mırıldandığını duyuyorum."
+
+#. ses: EMIMP10_SHI_03dac  (Shirou)
+#: 衛宮邸・夜マップ-10.ks:196
+msgctxt "page14.0"
+msgid "“Liar, you're all riled up!”"
+msgstr "“Yalancı, bayağı gaza gelmişsin!”"
+
+#. ses: EMIMP10_SAV_03dad  (Saber)
+#: 衛宮邸・夜マップ-10.ks:205
+msgctxt "page14.1"
+msgid "“Naturally. We are in the middle of a training session."
+msgstr "“Elbette. Antrenmanın tam ortasındayız."
+
+#. ses: EMIMP10_SAV_03dae  (Saber)
+#: 衛宮邸・夜マップ-10.ks:207
+msgctxt "page14.2"
+msgid "[line len=3]Now please prepare yourself, Shirou!”"
+msgstr "[line len=3]Şimdi lütfen hazırlan, Shirou!”"
+
+#: 衛宮邸・夜マップ-10.ks:225
+msgctxt "page15.0"
+msgid "...What I learned today:"
+msgstr "...Bugün öğrendiklerim:"
+
+#: 衛宮邸・夜マップ-10.ks:226
+msgctxt "page15.1"
+msgid "First. Saber is still extremely strong, so try not to anger her, as much as possible."
+msgstr "Birincisi. Saber hala aşırı güçlü, o yüzden mümkün olduğunca kızdırmamaya çalış."
+
+#: 衛宮邸・夜マップ-10.ks:231
+msgctxt "page16.0"
+msgid "Second."
+msgstr "İkincisi."
+
+#: 衛宮邸・夜マップ-10.ks:232
+msgctxt "page16.1"
+msgid "When it comes to swordsmanship, remain faithful to Saber no matter what the circumstances."
+msgstr "Konu kılıç ustalığıysa, şartlar ne olursa olsun Saber'a sadık kal."
+
+#: 衛宮邸・夜マップ-10.ks:237
+msgctxt "page17.0"
+msgid "And so on."
+msgstr "Vesaire."
+
+#: 衛宮邸・夜マップ-10.ks:238
+msgctxt "page17.1"
+msgid "Only now, as my consciousness is fading, do I finally realize Saber's true dreadful potential."
+msgstr "Ancak şimdi, bilincim solarken, Saber'ın asıl korkunç potansiyelini kavrıyorum."
+

@@ -1,0 +1,113 @@
+# Fate/hollow ataraxia - 衛宮邸・1日目-40.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・1日目-40.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・1日目-40.ks:5
+msgctxt "page0.0"
+msgid "For no reason whatsoever, I end up in the storehouse."
+msgstr "Hiçbir sebep yokken kendimi depoda buluyorum."
+
+#. ses: EMI0140_SHI_0356a  (Shirou)
+#: 衛宮邸・1日目-40.ks:8
+msgctxt "page0.1"
+msgid "“[line len=3]Huh? Did I forget something here...?”"
+msgstr "“[line len=3]Ha? Burada bir şey mi unutmuştum...?”"
+
+#: 衛宮邸・1日目-40.ks:10
+msgctxt "page0.2"
+msgid "I don't remember leaving anything of importance in the storehouse, but let's check it out, anyway."
+msgstr "Depoda önemli bir şey bıraktığımı hatırlamıyorum ama yine de bir bakalım."
+
+#. ses: EMI0140_SHI_0356b  (Shirou)
+#: 衛宮邸・1日目-40.ks:18
+msgctxt "page1.0"
+msgid "“[line len=3]So, what am I doing?”"
+msgstr "“[line len=3]Peki, ben ne yapıyorum?”"
+
+#: 衛宮邸・1日目-40.ks:20
+msgctxt "page1.1"
+msgid "After fumbling around with the junk and cleaning up the shelves, I finally remember my original intention."
+msgstr "Döküntülerin arasında oyalanıp rafları toparladıktan sonra nihayet asıl niyetimi hatırlıyorum."
+
+#: 衛宮邸・1日目-40.ks:21
+msgctxt "page1.2"
+msgid "Although the storehouse is overflowing with junk, there's nothing \"misplaced\" here."
+msgstr "Depo ıvır zıvırla dolup taşsa da burada “yeri şaşmış” hiçbir şey yok."
+
+#: 衛宮邸・1日目-40.ks:22
+msgctxt "page1.3"
+msgid "No, since this \"lost\" object had no clear definition in the first place, it is now destined to be forever missing."
+msgstr "Hayır, bu “kayıp” nesnenin en baştan net bir tanımı olmadığına göre, artık sonsuza dek kayıp kalmaya mahkum."
+
+#. ses: EMI0140_SHI_0356c  (Shirou)
+#: 衛宮邸・1日目-40.ks:26
+msgctxt "page2.0"
+msgid "“...But this is kind of bugging me... [waitvoice time=3982]What is it that I've left behind,[waitvoice time=5753][shock vmax=20 hmax=20 time=600 count=-3] I wonder?”"
+msgstr "“...Ama bu biraz kafama takılıyor... [waitvoice time=3982]Acaba arkamda ne bıraktım,[waitvoice time=5753][shock vmax=20 hmax=20 time=600 count=-3] merak ediyorum?”"
+
+#: 衛宮邸・1日目-40.ks:27
+msgctxt "page2.1"
+msgid "Let me try applying my fist to my forehead..."
+msgstr "Bir de yumruğumu alnıma indirmeyi deneyeyim..."
+
+#: 衛宮邸・1日目-40.ks:28
+msgctxt "page2.2"
+msgid "Sadly, the external application of force brought no flashes of insight with it, leaving nothing but pain behind."
+msgstr "Ne yazık ki dışarıdan uygulanan kuvvet hiçbir aydınlanma getirmedi, geride acıdan başka bir şey bırakmadı."
+
+#. ses: EMI0140_SHI_0356d  (Shirou)
+#: 衛宮邸・1日目-40.ks:35
+msgctxt "page3.0"
+msgid "“Oww[line len=3]”"
+msgstr "“Ahh[line len=3]”"
+
+#: 衛宮邸・1日目-40.ks:36
+msgctxt "page3.1"
+msgid "Did I bump my head on something while I was asleep?"
+msgstr "Uyurken başımı bir yere mi çarptım?"
+
+#: 衛宮邸・1日目-40.ks:37
+msgctxt "page3.2"
+msgid "I only hit it lightly, yet I feel numbingly sharp pain in my forehead."
+msgstr "Sadece hafifçe vurdum, yine de alnımda uyuşturan keskin bir acı hissediyorum."
+
+#: 衛宮邸・1日目-40.ks:38
+msgctxt "page3.3"
+msgid "Bad enough to bring up disturbing images of an arrow piercing through my skull."
+msgstr "Kafatasımı delen bir okun rahatsız edici görüntülerini aklıma getirecek kadar kötü."
+
+#. ses: EMI0140_SHI_0356e  (Shirou)
+#: 衛宮邸・1日目-40.ks:42
+msgctxt "page4.0"
+msgid "“Seeing how I've already searched for it all over, I bet it's not even in the storehouse."
+msgstr "“Her yerde arayıp durduğuma göre, bahse girerim depoda bile değildir."
+
+#. ses: EMI0140_SHI_0356f  (Shirou)
+#: 衛宮邸・1日目-40.ks:44
+msgctxt "page4.1"
+msgid "...It's not like I use it for anything but repairing broken stuff. No way I'd leave anything important in here.”"
+msgstr "...Zaten burayı bozuk şeyleri tamir etmekten başka bir şey için kullanmıyorum ki. Burada önemli bir şey bırakmış olmam imkansız.”"
+
+#: 衛宮邸・1日目-40.ks:45
+msgctxt "page4.2"
+msgid "Thus having reached consensus with myself, I leave the storehouse."
+msgstr "Böylece kendi kendimle uzlaşmaya varıp depodan çıkıyorum."
+
+#. ses: EMI0140_SHI_03570  (Shirou)
+#: 衛宮邸・1日目-40.ks:51
+msgctxt "page4.3"
+msgid "As I step outside, a strong sense of unease hits me one last time."
+msgstr "Dışarı adım atarken güçlü bir huzursuzluk hissi son bir kez üstüme çöküyor."
+
+#: 衛宮邸・1日目-40.ks:52
+msgctxt "page4.4"
+msgid "Not about the storehouse, but something about what I just said."
+msgstr "Depoyla ilgili değil, az önce söylediğim bir şeyle ilgili."
+

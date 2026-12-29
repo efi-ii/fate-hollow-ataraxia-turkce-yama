@@ -1,0 +1,4217 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-21.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-21.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜マップ-21.ks:5
+msgctxt "page0.0"
+msgid "I didn't visit anyone's room. Though, having said that, I didn't go to sleep either. Instead, I decided to pass the time leisurely in the living room."
+msgstr "Kimsenin odasına gitmedim. Gerçi öyle dedim ama uyumadım da. Onun yerine oturma odasında keyif çatarak vakit geçirmeye karar verdim."
+
+#: 衛宮邸・夜マップ-21.ks:6
+msgctxt "page0.1"
+msgid "An hour spent aimlessly gazing at the television."
+msgstr "Bir saati boş boş televizyona bakarak geçirdim."
+
+#: 衛宮邸・夜マップ-21.ks:7
+msgctxt "page0.2"
+msgid "The sliding door behind me opened lightly along with the sound of soft footsteps."
+msgstr "Arkamdaki sürgülü kapı, yumuşak ayak sesleriyle birlikte hafifçe açıldı."
+
+#. ses: EMIMP21_SAV_04158  (Saber)
+#: 衛宮邸・夜マップ-21.ks:13
+msgctxt "page1.0"
+msgid "“I went ahead and bathed first. Would you like to go next?”"
+msgstr "“Ben önce banyoya girip çıktım. Sırada sen girmek ister misin?”"
+
+#. ses: EMIMP21_SHI_04159  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:15
+msgctxt "page1.1"
+msgid "“It's okay, I'm fine with being last."
+msgstr "“Sorun değil, sona kalsam da olur."
+
+#. ses: EMIMP21_SHI_0415a  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:17
+msgctxt "page1.2"
+msgid "A TV special just started, I'll reheat it when I go in.”"
+msgstr "Özel bir program yeni başladı, girdiğimde suyu yeniden ısıtırım.”"
+
+#. ses: EMIMP21_SAV_0415b  (Saber)
+#: 衛宮邸・夜マップ-21.ks:19
+msgctxt "page1.3"
+msgid "“I see. In that case, I shall inform Sakura and the others.”"
+msgstr "“Anlıyorum. O halde Sakura ve diğerlerine haber vereyim.”"
+
+#: 衛宮邸・夜マップ-21.ks:26
+msgctxt "page2.0"
+msgid "The sliding door closed quietly."
+msgstr "Sürgülü kapı sessizce kapandı."
+
+#: 衛宮邸・夜マップ-21.ks:27
+msgctxt "page2.1"
+msgid "A refreshing citrus scent lingers."
+msgstr "Geride ferahlatıcı bir narenciye kokusu kalıyor."
+
+#: 衛宮邸・夜マップ-21.ks:28
+msgctxt "page2.2"
+msgid "I only got a brief glimpse, but the sight of Saber with her hair down is as stunning as ever."
+msgstr "Sadece kısacık bir an gördüm, ama saçlarını salmış Saber her zamanki gibi büyüleyici."
+
+#. ses: EMIMP21_SHI_0415c  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:32
+msgctxt "page3.0"
+msgid "“...That's strange, just what am I thinking? Did I drink something bad earlier?”"
+msgstr "“...Tuhaf, ben ne düşünüyorum böyle? Az önce bozuk bir şey mi içtim?”"
+
+#: 衛宮邸・夜マップ-21.ks:34
+msgctxt "page3.1"
+msgid "Maybe the leftover sake and snacks I had earlier had gone bad?"
+msgstr "Yoksa biraz önce yediğim artan sake ve mezeler mi bozulmuştu?"
+
+#. ses: EMIMP21_SHI_0415d  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:38
+msgctxt "page4.0"
+msgid "“...Mmm.”"
+msgstr "“...Mmm.”"
+
+#: 衛宮邸・夜マップ-21.ks:41
+msgctxt "page4.1"
+msgid "Dizzy from my swollen head, I lie down on the tatami mats just as the pitter-patter of a cat's feet come to a stop."
+msgstr "Kafam davul gibi, başım dönüyor; tatamiye uzanıyorum, tam o sırada pıtır pıtır kedi adımları duruyor."
+
+#: 衛宮邸・夜マップ-21.ks:42
+msgctxt "page4.2"
+msgid "As if sensing my wicked thoughts, the cat sidles up to me with scornful eyes."
+msgstr "Kedi, sanki muzır düşüncelerimi sezmiş gibi küçümseyen gözlerle yanıma sokuluyor."
+
+#. ses: EMIMP21_IRI_0415e  (Illya)
+#: 衛宮邸・夜マップ-21.ks:52
+msgctxt "page5.0"
+msgid "“Hey, Onii-chan? Let's go in together?”"
+msgstr "“Hey, Onii-chan? Birlikte girelim mi?”"
+
+#. ses: EMIMP21_SHI_0415f  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:54
+msgctxt "page5.1"
+msgid "“The toilet? I guess it can't be helped.”"
+msgstr "“Tuvalete mi? Eh, yapacak bir şey yok sanırım.”"
+
+#: 衛宮邸・夜マップ-21.ks:55
+msgctxt "page5.2"
+msgid "I lift myself up from the floor."
+msgstr "Yerden doğruluyorum."
+
+#. ses: EMIMP21_IRI_04160  (Illya)
+#: 衛宮邸・夜マップ-21.ks:60
+msgctxt "page5.3"
+msgid "“I don't want that.”"
+msgstr "“Onu istemiyorum.”"
+
+#. ses: EMIMP21_SHI_04161  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:62
+msgctxt "page5.4"
+msgid "“As I thought. It'd be troubling for me too if you agreed.”"
+msgstr "“Tahmin ettiğim gibi. Kabul etsen benim de başım ağrırdı.”"
+
+#: 衛宮邸・夜マップ-21.ks:65
+msgctxt "page6.0"
+msgid "\"Ahaha,\" I laugh out without a care."
+msgstr "“Ahaha,” diye gamsız gamsız gülüyorum."
+
+#: 衛宮邸・夜マップ-21.ks:66
+msgctxt "page6.1"
+msgid "Huhuhu, alcohol is incredible. I feel so much lighter on my feet than usual."
+msgstr "Huhuhu, alkol inanılmaz bir şey. Kendimi her zamankinden çok daha hafif hissediyorum."
+
+#. ses: EMIMP21_IRI_04162  (Illya)
+#: 衛宮邸・夜マップ-21.ks:74
+msgctxt "page7.0"
+msgid "“I'm talking about the bath, B-A-T-H. If you've got time to spare, then come in with me.”"
+msgstr "“Banyodan bahsediyorum, B-A-N-Y-O. Boş vaktin varsa gel benimle.”"
+
+#: 衛宮邸・夜マップ-21.ks:75
+msgctxt "page7.1"
+msgid "Illya tugs hard on my sleeve."
+msgstr "Illya kolumdan sertçe çekiyor."
+
+#: 衛宮邸・夜マップ-21.ks:76
+msgctxt "page7.2"
+msgid "I get up from lying on the floor."
+msgstr "Uzandığım yerden kalkıyorum."
+
+#. ses: EMIMP21_SHI_04163  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:82
+msgctxt "page8.0"
+msgid "“Alright, prepare yourself, Illya."
+msgstr "“Tamam, kendini hazırla Illya."
+
+#. ses: EMIMP21_SHI_04164  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:84
+msgctxt "page8.1"
+msgid "If you get in the bath with me, I'll make you soak up to your shoulders and count to one before getting out.”"
+msgstr "Benimle banyoya girersen omuzlarına kadar suya sokarım, bire kadar saydırır, öyle çıkarırım.”"
+
+#. ses: EMIMP21_IRI_04165  (Illya)
+#: 衛宮邸・夜マップ-21.ks:88
+msgctxt "page8.2"
+msgid "“One? Only one? I'll catch a cold then, won't I?”"
+msgstr "“Bir mi? Sadece bir mi? O zaman üşütürüm, değil mi?”"
+
+#. ses: EMIMP21_SHI_04166  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:90
+msgctxt "page8.3"
+msgid "“Well, go in by yourself then.”"
+msgstr "“O zaman tek başına gir.”"
+
+#. ses: EMIMP21_IRI_04167  (Illya)
+#: 衛宮邸・夜マップ-21.ks:96
+msgctxt "page9.0"
+msgid "“If I go in alone, I won't know how to use the Japanese badezimmer.”"
+msgstr "“Tek başıma girersem Japon badezimmer'ı nasıl kullanılır bilemem.”"
+
+#. ses: EMIMP21_SHI_04168  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:98
+msgctxt "page9.1"
+msgid "“I like you even if you don't take a bath, Illya.”"
+msgstr "“Banyo yapmasan da seni seviyorum, Illya.”"
+
+#. ses: EMIMP21_IRI_04169  (Illya)
+#: 衛宮邸・夜マップ-21.ks:102
+msgctxt "page9.2"
+msgid "“I hate you when you're like that, Onii-chan.”"
+msgstr "“Böyle olduğunda senden nefret ediyorum, Onii-chan.”"
+
+#. ses: EMIMP21_TIG_0416a  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:126
+msgctxt "page10.0"
+msgid "“Ah, hey, you two."
+msgstr "“A, hey, siz ikiniz."
+
+#. ses: EMIMP21_TIG_0416b  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:128
+msgctxt "page10.1"
+msgid "What's with that mushy field that's been surrounding you for a while now?"
+msgstr "Bir süredir etrafınızı saran bu vıcık vıcık alan da neyin nesi?"
+
+#. ses: EMIMP21_TIG_0416c  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:131
+msgctxt "page10.2"
+msgid "There is a limit even to my endurance (Anti-Petrification Saving Throw)"
+msgstr "Benim dayanıklılığımın bile bir sınırı var (Taşlaşmaya Karşı Kurtulma Zarı)"
+
+#. ses: EMIMP21_TIG_0416d  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:135
+msgctxt "page10.3"
+msgid "Hm, that's at least the third time you two have had such a conversation while being inconsiderate of your surroundings.”"
+msgstr "Hmm, siz ikiniz etrafı umursamadan böyle bir konuşmayı en az üçüncü kez yapıyorsunuz.”"
+
+#: 衛宮邸・夜マップ-21.ks:136
+msgctxt "page10.4"
+msgid "A stern teacher's pose."
+msgstr "Sert bir öğretmen duruşu."
+
+#: 衛宮邸・夜マップ-21.ks:139
+msgctxt "page11.0"
+msgid "Yet Fuji-nee was the first to gobble down the food, the first to plunge into the bath, and now she's holding a cold can of beer in her hand."
+msgstr "Oysa yemeğe ilk saldıran, banyoya ilk dalan Fuji-nee'ydi, şimdi de elinde soğuk bir kutu bira tutuyor."
+
+#: 衛宮邸・夜マップ-21.ks:140
+msgctxt "page11.1"
+msgid "Just who does she think she is?"
+msgstr "Kendini ne sanıyor bu?"
+
+#: 衛宮邸・夜マップ-21.ks:141
+msgctxt "page11.2"
+msgid "I've just finished washing dishes for six people, so I'd like it if she didn't disturb my tranquility as I leisurely enjoy the end of the day."
+msgstr "Altı kişilik bulaşığı daha yeni bitirdim, günün sonunun tadını ağır ağır çıkarırken huzurumu bozmasa iyi olur."
+
+#. ses: EMIMP21_TIG_0416e  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:147
+msgctxt "page12.0"
+msgid "“Illya-chan? I don't mind if you stay over, but take a bath on your own, okay? If you're together with someone, do it without asking for their help! Especially when it's a man[line len=3]”"
+msgstr "“Illya-chan? Kalmanda sakınca yok, ama banyonu tek başına yap, tamam mı? Biriyle birlikteysen de ondan yardım istemeden yap! Hele o kişi erkekse[line len=3]”"
+
+#. ses: EMIMP21_IRI_0416f  (Illya)
+#: 衛宮邸・夜マップ-21.ks:151
+msgctxt "page12.1"
+msgid "“Oh my, I see now."
+msgstr "“Aa, şimdi anladım."
+
+#. ses: EMIMP21_IRI_04170  (Illya)
+#: 衛宮邸・夜マップ-21.ks:153
+msgctxt "page12.2"
+msgid "You haven't taken a bath with Onii-chan before, Taiga, so you're jealous. Isn't that right, Onii-chan?”"
+msgstr "Sen Onii-chan'la hiç banyo yapmadın Taiga, o yüzden kıskanıyorsun. Öyle değil mi, Onii-chan?”"
+
+#. ses: EMIMP21_IRI_04173  (Illya)
+#: 衛宮邸・夜マップ-21.ks:168
+msgctxt "page13.0"
+msgid "“...Eh? Eh? W-Whaat...?”"
+msgstr "“...Ha? Ha? N-Neee...?”"
+
+#. ses: EMIMP21_IRI_04174  (Illya)
+#: 衛宮邸・夜マップ-21.ks:177
+msgctxt "page14.0"
+msgid "“T-Tears...? Are you crying, Shirou?"
+msgstr "“G-Gözyaşı mı...? Ağlıyor musun, Shirou?"
+
+#. ses: EMIMP21_IRI_04175  (Illya)
+#: 衛宮邸・夜マップ-21.ks:184
+msgctxt "page14.1"
+msgid "Taiga, why are you humming and messing around with the remote?”"
+msgstr "Taiga, niye mırıldanıp kumandayla oynuyorsun?”"
+
+#. ses: EMIMP21_SHI_04176  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:190
+msgctxt "page14.2"
+msgid "“......U...uu...”"
+msgstr "“......U...uu...”"
+
+#. ses: EMIMP21_TIG_04177  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:197
+msgctxt "page14.3"
+msgid "“Aaah, the carefree and harmonious scenery suddenly turned to the color of concrete.”"
+msgstr "“Aaah, o kaygısız, uyumlu manzara birden beton rengine döndü.”"
+
+#. ses: EMIMP21_IRI_04178  (Illya)
+#: 衛宮邸・夜マップ-21.ks:203
+msgctxt "page15.0"
+msgid "“...I-I'm sorry, I'm sorry, okay?"
+msgstr "“...Ö-Özür dilerim, özür dilerim, tamam mı?"
+
+#. ses: EMIMP21_IRI_04179  (Illya)
+#: 衛宮邸・夜マップ-21.ks:205
+msgctxt "page15.1"
+msgid "I accidentally stumbled across the domestic violence within Onii-chan's PTSD zone."
+msgstr "Onii-chan'ın travma bölgesindeki aile içi şiddete yanlışlıkla denk geldim."
+
+#. ses: EMIMP21_IRI_0417a  (Illya)
+#: 衛宮邸・夜マップ-21.ks:208
+msgctxt "page15.2"
+msgid "I'm really sorry, please forgive my stupid self!”"
+msgstr "Gerçekten çok özür dilerim, ne olur aptal halimi affet!”"
+
+#. ses: EMIMP21_TIG_0417b  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:220
+msgctxt "page16.0"
+msgid "“...\"Give back my sponge!\"”"
+msgstr "“...“Süngerimi geri ver!””"
+
+#. ses: EMIMP21_SHI_0417c  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:224
+msgctxt "page16.1"
+msgid "“[line len=4]Hah?”"
+msgstr "“[line len=4]Ha?”"
+
+#. ses: EMIMP21_TIG_0417d  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:228
+msgctxt "page16.2"
+msgid "“...\"Huh? You haven't taken it... Strange...\""
+msgstr "“...“Ha? Sen almadın mı... Tuhaf...”"
+
+#. ses: EMIMP21_TIG_0417e  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:230
+msgctxt "page16.3"
+msgid "...\"Uwa, uwa, uwa.\"”"
+msgstr "...“Uva, uva, uva.””"
+
+#. ses: EMIMP21_SHI_0417f  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:238
+msgctxt "page17.0"
+msgid "“Uuu...uuuu...”"
+msgstr "“Uuu...uuuu...”"
+
+#. ses: EMIMP21_IRI_04180  (Illya)
+#: 衛宮邸・夜マップ-21.ks:245
+msgctxt "page18.0"
+msgid "“......Wha..."
+msgstr "“......Ne..."
+
+#. ses: EMIMP21_IRI_04181  (Illya)
+#: 衛宮邸・夜マップ-21.ks:250
+msgctxt "page18.1"
+msgid "What did you do to Shirou, Taiga[line len=3]!?”"
+msgstr "Shirou'ya ne yaptın sen, Taiga[line len=3]!?”"
+
+#: 衛宮邸・夜マップ-21.ks:256
+msgctxt "page19.0"
+msgid "Let's get back to the main story."
+msgstr "Biz asıl hikayeye dönelim."
+
+#. ses: EMIMP21_SAV_04182  (Saber)
+#: 衛宮邸・夜マップ-21.ks:263
+msgctxt "page20.0"
+msgid "“I have cut the pears we received from Ryuudou Temple."
+msgstr "“Ryuudou Tapınağı'ndan gelen armutları doğradım."
+
+#. ses: EMIMP21_SAV_04183  (Saber)
+#: 衛宮邸・夜マップ-21.ks:267
+msgctxt "page20.1"
+msgid "Would you all like some?”"
+msgstr "Hepiniz ister misiniz?”"
+
+#. ses: EMIMP21_TIG_04184  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:271
+msgctxt "page20.2"
+msgid "“Yes, yes! Pears in beer!”"
+msgstr "“Evet, evet! Birada armut!”"
+
+#. ses: EMIMP21_RIN_04185  (Rin)
+#: 衛宮邸・夜マップ-21.ks:275
+msgctxt "page20.3"
+msgid "“Eh, really? How nice, thats quite a sophisticated gift coming from that man.”"
+msgstr "“Ha, sahi mi? Ne güzel, o adamdan gelmesine rağmen epey zarif bir hediye.”"
+
+#. ses: EMIMP21_SAV_04186  (Saber)
+#: 衛宮邸・夜マップ-21.ks:281
+msgctxt "page21.0"
+msgid "“Oh, Rin."
+msgstr "“A, Rin."
+
+#. ses: EMIMP21_SAV_04187  (Saber)
+#: 衛宮邸・夜マップ-21.ks:283
+msgctxt "page21.1"
+msgid "...I see, you had already come back. I should have known better... I shall peel more this instant.”"
+msgstr "...Anlıyorum, çoktan dönmüşsün. Bunu bilmeliydim... Hemen biraz daha soyayım.”"
+
+#. ses: EMIMP21_RIN_04188  (Rin)
+#: 衛宮邸・夜マップ-21.ks:287
+msgctxt "page21.2"
+msgid "“It's fine. Just bring the tray over here already, Saber.”"
+msgstr "“Gerek yok. Tepsiyi buraya getir artık, Saber.”"
+
+#. ses: EMIMP21_SAV_04189  (Saber)
+#: 衛宮邸・夜マップ-21.ks:291
+msgctxt "page21.3"
+msgid "“Is it really okay? But is there enough? One, two, three...”"
+msgstr "“Gerçekten sorun olmaz mı? Ama yeter mi? Bir, iki, üç...”"
+
+#. ses: EMIMP21_RIN_0418a  (Rin)
+#: 衛宮邸・夜マップ-21.ks:297
+msgctxt "page22.0"
+msgid "“How many pieces do you plan to make a single person eat?"
+msgstr "“Bir kişiye kaç dilim yedirmeyi düşünüyorsun?"
+
+#. ses: EMIMP21_RIN_0418b  (Rin)
+#: 衛宮邸・夜マップ-21.ks:300
+msgctxt "page22.1"
+msgid "Listen, I'll have two or three pieces. That should be enough for me to fully enjoy the autumn of Japan.”"
+msgstr "Bak, ben iki üç dilim yiyeceğim. Japonya'nın sonbaharının tadını doya doya çıkarmaya yeter de artar.”"
+
+#. ses: EMIMP21_SAK_0418c  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:303
+msgctxt "page22.2"
+msgid "“But didn't you say it's fine to not worry about the calories in fruits...?”"
+msgstr "“Ama meyvelerin kalorisini dert etmeye gerek yok dememiş miydin...?”"
+
+#. ses: EMIMP21_RIN_0418d  (Rin)
+#: 衛宮邸・夜マップ-21.ks:309
+msgctxt "page23.0"
+msgid "“I'm not bothered about that at all. Counting calories are the height of tastelessness in the face of Japan's \"Seasons.\"”"
+msgstr "“Onu hiç dert etmiyorum. Japonya'nın “Mevsimleri” karşısında kalori saymak zevksizliğin daniskasıdır.”"
+
+#. ses: EMIMP21_TIG_0418e  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:319
+msgctxt "page24.0"
+msgid "“Well said! All that's left is the mackerel pike!"
+msgstr "“Güzel söyledin! Geriye bir tek zargana kaldı!"
+
+#. ses: EMIMP21_TIG_0418f  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:321
+msgctxt "page24.1"
+msgid "Shirou, go bring some mackerel pike! Huh?”"
+msgstr "Shirou, git biraz zargana getir! Ha?”"
+
+#. ses: EMIMP21_SAK_04190  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:324
+msgctxt "page24.2"
+msgid "“Sensei, um, didn't you have dinner?”"
+msgstr "“Sensei, şey, akşam yemeğini yememiş miydiniz?”"
+
+#. ses: EMIMP21_SAV_04191  (Saber)
+#: 衛宮邸・夜マップ-21.ks:330
+msgctxt "page25.0"
+msgid "“Shirou, how long are you going to keep painting the walls gray?"
+msgstr "“Shirou, duvarları daha ne kadar griye boyayacaksın?"
+
+#. ses: EMIMP21_SAV_04192  (Saber)
+#: 衛宮邸・夜マップ-21.ks:332
+msgctxt "page25.1"
+msgid "Eat some pears and cheer up.”"
+msgstr "Biraz armut ye de neşelen.”"
+
+#. ses: EMIMP21_IRI_04193  (Illya)
+#: 衛宮邸・夜マップ-21.ks:342
+msgctxt "page25.2"
+msgid "“Hey, Onii-chan."
+msgstr "“Baksana, Onii-chan."
+
+#. ses: EMIMP21_IRI_04194  (Illya)
+#: 衛宮邸・夜マップ-21.ks:344
+msgctxt "page25.3"
+msgid "Saber's worried about you as well, see?”"
+msgstr "Bak, Saber da senin için endişeleniyor.”"
+
+#. ses: EMIMP21_SHI_04195  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:348
+msgctxt "page26.0"
+msgid "“...Ah, yeah. That's right. I can't keep moping around forever. It'd be a bother to everyone else as well.”"
+msgstr "“...Ha, evet. Doğru. Sonsuza dek surat asıp duramam. Herkese de rahatsızlık vermiş olurum.”"
+
+#. ses: EMIMP21_IRI_04196  (Illya)
+#: 衛宮邸・夜マップ-21.ks:352
+msgctxt "page26.1"
+msgid "“Seems like Saber's the only one worrying."
+msgstr "“Bir tek Saber endişeleniyor gibi."
+
+#. ses: EMIMP21_IRI_04197  (Illya)
+#: 衛宮邸・夜マップ-21.ks:355
+msgctxt "page26.2"
+msgid "Ah, they're already eating.[waitvoice time=2448][chgfg textoff=0 time=200 storage=イリヤ03a(近)][movefg textoff=0 opacity=0 left=446 top=0 time=300 accel=3 storage=イリヤ03a(近)] I want some too!”"
+msgstr "Aa, çoktan yemeye başlamışlar.[waitvoice time=2448][chgfg textoff=0 time=200 storage=イリヤ03a(近)][movefg textoff=0 opacity=0 left=446 top=0 time=300 accel=3 storage=イリヤ03a(近)] Ben de isterim!”"
+
+#. ses: EMIMP21_SAV_04199  (Saber)
+#: 衛宮邸・夜マップ-21.ks:369
+msgctxt "page27.0"
+msgid "“What on Earth happened (munch)?”"
+msgstr "“Ne oldu böyle (hart)?”"
+
+#. ses: EMIMP21_TIG_0419a  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:373
+msgctxt "page27.1"
+msgid "“Hohoho,[waitvoice time=1211][chgfg textoff=0 time=300 storage=藤06a(中)] pears are the best!”"
+msgstr "“Hohoho,[waitvoice time=1211][chgfg textoff=0 time=300 storage=藤06a(中)] en iyisi armut!”"
+
+#. ses: EMIMP21_RIN_0419b  (Rin)
+#: 衛宮邸・夜マップ-21.ks:383
+msgctxt "page27.2"
+msgid "“What about Rider?”"
+msgstr "“Rider ne olacak?”"
+
+#. ses: EMIMP21_SAK_0419c  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:388
+msgctxt "page27.3"
+msgid "“It seems autumn is the season of reading.[waitvoice time=1942][chgfg textoff=0 time=300 storage=桜私服03b(中)] She's been absorbed in reading all the time recently.”"
+msgstr "“Sonbahar okuma mevsimiymiş.[waitvoice time=1942][chgfg textoff=0 time=300 storage=桜私服03b(中)] Son zamanlarda kendini hep kitaplara veriyor.”"
+
+#. ses: EMIMP21_RIN_0419d  (Rin)
+#: 衛宮邸・夜マップ-21.ks:392
+msgctxt "page27.4"
+msgid "“Hmm. Still, that's also a graceful activity appropriate for autumn (chew)”"
+msgstr "“Hmm. Yine de o da sonbahara yakışan zarif bir uğraş (çiğner)”"
+
+#. ses: EMIMP21_SAV_0419e  (Saber)
+#: 衛宮邸・夜マップ-21.ks:402
+msgctxt "page27.5"
+msgid "“Yes. I shall bring her some pears later.”"
+msgstr "“Evet. Sonra ona biraz armut götürürüm.”"
+
+#: 衛宮邸・夜マップ-21.ks:407
+msgctxt "page28.0"
+msgid "Tohsaka seems to have really missed Japan. She has long exceeded the two or three pieces she announced earlier and is steadily shoveling them into her mouth."
+msgstr "Tohsaka Japonya'yı gerçekten özlemiş gibi. Daha önce ilan ettiği iki üç dilimi çoktan geçti, durmadan ağzına tıkıştırıyor."
+
+#: 衛宮邸・夜マップ-21.ks:408
+msgctxt "page28.1"
+msgid "Beside her, Saber nervously looks at the plate, checking the remaining number of slices."
+msgstr "Yanındaki Saber tedirgin tedirgin tabağa bakıyor, kalan dilimlerin sayısını kontrol ediyor."
+
+#. ses: EMIMP21_SAV_0419f  (Saber)
+#: 衛宮邸・夜マップ-21.ks:414
+msgctxt "page29.0"
+msgid "“B-By the way, Rin?"
+msgstr "“B-Bu arada Rin?"
+
+#. ses: EMIMP21_SAV_041a0  (Saber)
+#: 衛宮邸・夜マップ-21.ks:416
+msgctxt "page29.1"
+msgid "How was life in London?”"
+msgstr "Londra'da hayat nasıldı?”"
+
+#. ses: EMIMP21_TIG_041a1  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:420
+msgctxt "page29.2"
+msgid "“Oh yeah, that's right. You stayed at a dormitory over there, right?”"
+msgstr "“Ha, evet, doğru. Orada yurtta kalıyordun, değil mi?”"
+
+#. ses: EMIMP21_RIN_041a2  (Rin)
+#: 衛宮邸・夜マップ-21.ks:429
+msgctxt "page29.3"
+msgid "“...*sigh* About that, I got into some trouble and ended up having to stay in an apartment.”"
+msgstr "“...*of* O konuda başıma bir bela açıldı, sonunda bir dairede kalmak zorunda kaldım.”"
+
+#. ses: EMIMP21_TIG_041a3  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:435
+msgctxt "page30.0"
+msgid "“Eh? So you just suddenly started living on your own?[waitvoice time=2628][chgfg textoff=0 time=300 storage=藤08e(中) last=藤fd特殊02a(中)] Tohsaka-san, wasn't that dangerous?”"
+msgstr "“Ne? Yani birdenbire kendi başına yaşamaya mı başladın?[waitvoice time=2628][chgfg textoff=0 time=300 storage=藤08e(中) last=藤fd特殊02a(中)] Tohsaka-san, bu tehlikeli değil miydi?”"
+
+#. ses: EMIMP21_RIN_041a4  (Rin)
+#: 衛宮邸・夜マップ-21.ks:439
+msgctxt "page30.1"
+msgid "“Nope, not at all. I was introduced to a trustworthy apartment building owner by a companion. It was in a peaceful area as well.”"
+msgstr "“Yok, hiç de değil. Bir arkadaşım beni güvenilir bir apartman sahibiyle tanıştırdı. Huzurlu da bir semtti.”"
+
+#. ses: EMIMP21_SAV_041a5  (Saber)
+#: 衛宮邸・夜マップ-21.ks:443
+msgctxt "page30.2"
+msgid "“Then, did you get more free time after leaving the dormitories?”"
+msgstr "“Peki yurttan ayrıldıktan sonra daha çok boş vaktin oldu mu?”"
+
+#. ses: EMIMP21_RIN_041a6  (Rin)
+#: 衛宮邸・夜マップ-21.ks:449
+msgctxt "page31.0"
+msgid "“No way. Although the terms are short, there isn't any free time for students studying abroad."
+msgstr "“Ne gezer. Dönemler kısa olsa da yurt dışında okuyan öğrencilere boş vakit kalmıyor."
+
+#. ses: EMIMP21_RIN_041a7  (Rin)
+#: 衛宮邸・夜マップ-21.ks:451
+msgctxt "page31.1"
+msgid "I even had to cook for myself at the apartment too, so it was really difficult staying there.”"
+msgstr "Dairede yemeğimi bile kendim yapmak zorundaydım, o yüzden orada kalmak gerçekten zordu.”"
+
+#. ses: EMIMP21_SAV_041a8  (Saber)
+#: 衛宮邸・夜マップ-21.ks:455
+msgctxt "page31.2"
+msgid "“You cooked for yourself? Ah, I see."
+msgstr "“Kendin mi yemek yapıyordun? Ah, anlıyorum."
+
+#. ses: EMIMP21_SAV_041a9  (Saber)
+#: 衛宮邸・夜マップ-21.ks:457
+msgctxt "page31.3"
+msgid "So you saved on the cost of eating out? That is quite like you, Rin.”"
+msgstr "Demek dışarıda yemek masrafından tasarruf ediyordun? Tam sana göre, Rin.”"
+
+#. ses: EMIMP21_IRI_041aa  (Illya)
+#: 衛宮邸・夜マップ-21.ks:463
+msgctxt "page32.0"
+msgid "“Rin, what Saber wants to hear about isn't your experiences at school, but the famous local specialties in London, right?”"
+msgstr "“Rin, Saber'ın duymak istediği okuldaki anıların değil, Londra'nın meşhur yöresel yemekleri, değil mi?”"
+
+#. ses: EMIMP21_RIN_041ab  (Rin)
+#: 衛宮邸・夜マップ-21.ks:467
+msgctxt "page32.1"
+msgid "“Is that true?”"
+msgstr "“Öyle mi sahiden?”"
+
+#. ses: EMIMP21_SAV_041ac  (Saber)
+#: 衛宮邸・夜マップ-21.ks:469
+msgctxt "page32.2"
+msgid "“Uuh[line len=3][waitvoice time=1013][chgfg time=300 textoff=0 storage=セイバー私服07c汗(中)]D-Details about necessities such as food, clothing, and shelter are fundamental to learning about a land.”"
+msgstr "“Uuh[line len=3][waitvoice time=1013][chgfg time=300 textoff=0 storage=セイバー私服07c汗(中)]Y-Yiyecek, giyecek, barınak gibi temel ihtiyaçlara dair ayrıntılar, bir ülkeyi tanımanın temelidir.”"
+
+#. ses: EMIMP21_RIN_041ad  (Rin)
+#: 衛宮邸・夜マップ-21.ks:473
+msgctxt "page32.3"
+msgid "“Local specialties, huh...[waitvoice time=2271][chgfg textoff=0 time=300 storage=凛私服09c(中)]...”"
+msgstr "“Yöresel yemekler ha...[waitvoice time=2271][chgfg textoff=0 time=300 storage=凛私服09c(中)]...”"
+
+#. ses: EMIMP21_SAK_041ae  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:479
+msgctxt "page33.0"
+msgid "“But, isn't it difficult to have to do your housework when you're tired from a busy day? You should have just gone out and gotten something convenient to eat.”"
+msgstr "“Ama yoğun bir günden yorgun dönüp ev işlerini de yapmak zorunda kalmak zor değil mi? Çıkıp pratik bir şeyler yeseydin keşke.”"
+
+#. ses: EMIMP21_RIN_041af  (Rin)
+#: 衛宮邸・夜マップ-21.ks:483
+msgctxt "page33.1"
+msgid "“Of course I did that. At least at first.”"
+msgstr "“Tabii ki yaptım. En azından başta.”"
+
+#. ses: EMIMP21_SAV_041b0  (Saber)
+#: 衛宮邸・夜マップ-21.ks:488
+msgctxt "page33.2"
+msgid "“O-Oh. Please elaborate. It is fundamental, after all.”"
+msgstr "“O-Oo. Lütfen ayrıntılı anlat. Sonuçta bu temel bir konu.”"
+
+#. ses: EMIMP21_TIG_041b1  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:514
+msgctxt "page34.0"
+msgid "“Then, what about that rumor? Is it really true?”"
+msgstr "“O zaman şu söylenti ne oluyor? Sahiden doğru mu?”"
+
+#. ses: EMIMP21_SAK_041b2  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:517
+msgctxt "page34.1"
+msgid "“Ah... Oh yeah, that.”"
+msgstr "“Ah... Ha, evet, o.”"
+
+#. ses: EMIMP21_SAV_041b3  (Saber)
+#: 衛宮邸・夜マップ-21.ks:521
+msgctxt "page34.2"
+msgid "“[line len=3]Rumor? About what?”"
+msgstr "“[line len=3]Söylenti mi? Neyle ilgili?”"
+
+#. ses: EMIMP21_RIN_041b4  (Rin)
+#: 衛宮邸・夜マップ-21.ks:527
+msgctxt "page35.0"
+msgid "“Ahaha. By rumor, you mean that, right?"
+msgstr "“Ahaha. Söylenti derken şunu diyorsun, değil mi?"
+
+#. ses: EMIMP21_RIN_041b5  (Rin)
+#: 衛宮邸・夜マップ-21.ks:529
+msgctxt "page35.1"
+msgid "That \"London's food is the worst in the world\"[line len=3]”"
+msgstr "Hani “Londra'nın yemekleri dünyanın en kötüsü” lafı[line len=3]”"
+
+#. ses: EMIMP21_TIG_041b6  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:533
+msgctxt "page35.2"
+msgid "“Yeah, that one.”"
+msgstr "“Evet, o.”"
+
+#. ses: EMIMP21_SAV_041b7  (Saber)
+#: 衛宮邸・夜マップ-21.ks:537
+msgctxt "page35.3"
+msgid "“...! S-Such a disgraceful rumor...”"
+msgstr "“...! N-Ne yüz kızartıcı bir söylenti...”"
+
+#. ses: EMIMP21_RIN_041b8  (Rin)
+#: 衛宮邸・夜マップ-21.ks:541
+msgctxt "page35.4"
+msgid "“Yeah, I agree. But then, try to think about it logically.”"
+msgstr "“Evet, katılıyorum. Ama bir de mantıklı düşün.”"
+
+#. ses: EMIMP21_RIN_041b9  (Rin)
+#: 衛宮邸・夜マップ-21.ks:547
+msgctxt "page36.0"
+msgid "“London is a huge place, after all."
+msgstr "“Londra kocaman bir yer sonuçta."
+
+#. ses: EMIMP21_RIN_041ba  (Rin)
+#: 衛宮邸・夜マップ-21.ks:549
+msgctxt "page36.1"
+msgid "Generally speaking, it's one thing for the local specialties to surprise tourists with their different tastes, but it would be too strange if the food is so unpalatable that even the locals couldn't eat their everyday meals, right?"
+msgstr "Genel olarak, yöresel yemeklerin farklı tadıyla turistleri şaşırtması ayrı bir şey, ama yemeklerin yerlilerin bile günlük öğünlerini yiyemeyeceği kadar tatsız olması fazla garip olurdu, değil mi?"
+
+#. ses: EMIMP21_RIN_041bb  (Rin)
+#: 衛宮邸・夜マップ-21.ks:552
+msgctxt "page36.2"
+msgid "So naturally it should be just a rumor.”"
+msgstr "O yüzden doğal olarak sırf söylentiden ibaret olmalı.”"
+
+#. ses: EMIMP21_SAV_041bc  (Saber)
+#: 衛宮邸・夜マップ-21.ks:558
+msgctxt "page37.0"
+msgid "“I see. That makes sense.”"
+msgstr "“Anlıyorum. Mantıklı.”"
+
+#. ses: EMIMP21_TIG_041bd  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:562
+msgctxt "page37.1"
+msgid "“Hmm, so that's all?”"
+msgstr "“Hmm, hepsi bu mu?”"
+
+#. ses: EMIMP21_RIN_041be  (Rin)
+#: 衛宮邸・夜マップ-21.ks:572
+msgctxt "page38.0"
+msgid "“......That's...”"
+msgstr "“......O...”"
+
+#. ses: EMIMP21_IRI_041bf  (Illya)
+#: 衛宮邸・夜マップ-21.ks:581
+msgctxt "page38.1"
+msgid "“That's?”"
+msgstr "“O mu?”"
+
+#. ses: EMIMP21_RIN_041c0  (Rin)
+#: 衛宮邸・夜マップ-21.ks:594
+msgctxt "page39.0"
+msgid "“[line len=3]That's[se storage=se072.wav] what I HAD thought!"
+msgstr "“[line len=3]İşte[se storage=se072.wav] ben de öyle SANIYORDUM!"
+
+#. ses: EMIMP21_RIN_041c1  (Rin)
+#: 衛宮邸・夜マップ-21.ks:600
+msgctxt "page39.1"
+msgid "Until I started living in London!!”"
+msgstr "Londra'da yaşamaya başlayana kadar!!”"
+
+#: 衛宮邸・夜マップ-21.ks:604
+msgctxt "page39.2"
+msgid "[line len=3]Bam!"
+msgstr "[line len=3]Güm!"
+
+#: 衛宮邸・夜マップ-21.ks:606
+msgctxt "page39.3"
+msgid "She slams her fist down onto the table, making the plate, pears, and forks jump into the air."
+msgstr "Yumruğunu masaya öyle bir indiriyor ki tabak, armutlar ve çatallar havaya sıçrıyor."
+
+#. ses: EMIMP21_RIN_041c2  (Rin)
+#: 衛宮邸・夜マップ-21.ks:612
+msgctxt "page40.0"
+msgid "“H-[waitvoice time=869][wait canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服16a(近)]Hor,[waitvoice time=2004][wait canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服16e(近)][lquake storage=凛私服16e(近) vmax=8 hmax=8] Horri[line len=3]!!"
+msgstr "“K-[waitvoice time=869][wait canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服16a(近)]Kor,[waitvoice time=2004][wait canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服16e(近)][lquake storage=凛私服16e(近) vmax=8 hmax=8] Korku[line len=3]!!"
+
+#. ses: EMIMP21_RIN_041c3  (Rin)
+#: 衛宮邸・夜マップ-21.ks:618
+msgctxt "page40.1"
+msgid "Horrible doesn't even begin to describe it!"
+msgstr "Korkunç kelimesi bile anlatmaya yetmez!"
+
+#. ses: EMIMP21_RIN_041c4  (Rin)
+#: 衛宮邸・夜マップ-21.ks:622
+msgctxt "page40.2"
+msgid "It's the same as fuel![waitvoice time=1984][chgfg textoff=0 time=200 storage=凛私服06a(近)] Gasoline!"
+msgstr "Yakıtla aynı şey![waitvoice time=1984][chgfg textoff=0 time=200 storage=凛私服06a(近)] Benzin!"
+
+#. ses: EMIMP21_RIN_041c5  (Rin)
+#: 衛宮邸・夜マップ-21.ks:625
+msgctxt "page40.3"
+msgid "It's like whatever the stomach can digest is fine with them![waitvoice time=2229][chgfg textoff=0 time=200 storage=凛私服07b髪b(近)][chgfg textoff=0 time=300 storage=凛私服07b髪a(近)] No! Even just digesting it is too awful!"
+msgstr "Midenin sindirebileceği her şey onlar için uygunmuş gibi![waitvoice time=2229][chgfg textoff=0 time=200 storage=凛私服07b髪b(近)][chgfg textoff=0 time=300 storage=凛私服07b髪a(近)] Yok! Sindirmesi bile fazla berbat!"
+
+#. ses: EMIMP21_RIN_041c6  (Rin)
+#: 衛宮邸・夜マップ-21.ks:630
+msgctxt "page40.4"
+msgid "Those fools,[waitvoice time=1100][wait canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav] have no common sense,[waitvoice time=2625][wait canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav] in making,[waitvoice time=3713][wait canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav] everyday food,[waitvoice time=6837][wait canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav] good and tasty![waitvoice time=7818][wait canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav] None,[waitvoice time=8759][wait canskip=0 time=400][chgfg textoff=0 time=200 storage=凛私服17a頬(近)][shock vmax=40 time=300 count=-4][se storage=se082.wav] at all!!”"
+msgstr "O aptalların,[waitvoice time=1100][wait canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav] günlük yemekleri,[waitvoice time=2625][wait canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav] güzel ve lezzetli,[waitvoice time=3713][wait canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav] yapmak gibi,[waitvoice time=6837][wait canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav] bir sağduyusu,[waitvoice time=7818][wait canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav] hiç mi,[waitvoice time=8759][wait canskip=0 time=400][chgfg textoff=0 time=200 storage=凛私服17a頬(近)][shock vmax=40 time=300 count=-4][se storage=se082.wav] hiç yok!!”"
+
+#. ses: EMIMP21_SHI_041c7  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:638
+msgctxt "page41.0"
+msgid "Hmm, is that really so?"
+msgstr "Hmm, gerçekten öyle mi?"
+
+#: 衛宮邸・夜マップ-21.ks:639
+msgctxt "page41.1"
+msgid "I wouldn't think such an unskillful people exist, though."
+msgstr "Gerçi bu kadar beceriksiz bir halkın var olduğunu sanmazdım."
+
+#. ses: EMIMP21_SHI_041c8  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:646
+msgctxt "page42.0"
+msgid "“Ah, calm down, Tohsaka. Come on, didn't they have their famous fish and chips over there!?"
+msgstr "“Ah, sakin ol Tohsaka. Hadi ama, orada meşhur fish and chips'leri yok muydu!?"
+
+#. ses: EMIMP21_SHI_041c9  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:648
+msgctxt "page42.1"
+msgid "Those should be as good as a fast food hamburger...”"
+msgstr "O en azından fast food hamburger kadar iyi olmalı...”"
+
+#. ses: EMIMP21_RIN_041ca  (Rin)
+#: 衛宮邸・夜マップ-21.ks:652
+msgctxt "page42.2"
+msgid "“Emiya-kun, you're very generous...[waitvoice time=3097][chgfg textoff=0 time=200 storage=凛私服06g(中)] However...”"
+msgstr "“Emiya-kun, çok cömertsin...[waitvoice time=3097][chgfg textoff=0 time=200 storage=凛私服06g(中)] Ancak...”"
+
+#. ses: EMIMP21_RIN_041cb  (Rin)
+#: 衛宮邸・夜マップ-21.ks:660
+msgctxt "page43.0"
+msgid "“Are you telling me to eat deep-fried whitefish for breakfast, lunch, and dinner every daaay!?"
+msgstr "“Bana her güüün kahvaltıda, öğlen ve akşam yağda kızarmış beyaz balık ye mi diyorsun!?"
+
+#. ses: EMIMP21_RIN_041cc  (Rin)
+#: 衛宮邸・夜マップ-21.ks:664
+msgctxt "page43.1"
+msgid "And along with a heap of fries!?"
+msgstr "Üstüne de bir yığın patates kızartması!?"
+
+#. ses: EMIMP21_RIN_041cd  (Rin)
+#: 衛宮邸・夜マップ-21.ks:670
+msgctxt "page43.2"
+msgid "Aah geez! How am I supposed even to swallow that junk food without drinking their[se storage=se230.wav] dark beer!”[rf]"
+msgstr "Aah ya! O abur cuburu onların[se storage=se230.wav] siyah birasını içmeden nasıl yutacağım ki!”[rf]"
+
+#: 衛宮邸・夜マップ-21.ks:679
+msgctxt "page44.0"
+msgid "A severe[se storage=se044.wav] earthquake erupts inside the[se storage=se072.wav] the living room."
+msgstr "Oturma[se storage=se044.wav] odasının içinde[se storage=se072.wav] şiddetli bir deprem patlak veriyor."
+
+#: 衛宮邸・夜マップ-21.ks:681
+msgctxt "page44.1"
+msgid "And then, this red girl back from London boldly, swiftly, and forcibly snatches the beer from Fuji-nee's hand."
+msgstr "Ve sonra, Londra'dan dönen bu kızıl kız, cüretle, hızla ve zorla Fuji-nee'nin elinden birayı kapıyor."
+
+#. ses: EMIMP21_TIG_041ce  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:687
+msgctxt "page45.0"
+msgid "“Aaah! You can't,[waitvoice time=1442][shock vmax=20 time=300 count=-3] you can't do that, Tohsaka-san!"
+msgstr "“Aaah! Olmaz,[waitvoice time=1442][shock vmax=20 time=300 count=-3] bunu yapamazsın, Tohsaka-san!"
+
+#. ses: EMIMP21_TIG_041cf  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:689
+msgctxt "page45.1"
+msgid "That's my beer, so you can't drink it!”"
+msgstr "O benim biram, sen içemezsin!”"
+
+#. ses: EMIMP21_SAK_041d0  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:692
+msgctxt "page45.2"
+msgid "“Sensei, that's not the part you should have a problem with.”"
+msgstr "“Sensei, itiraz etmeniz gereken kısım o değil.”"
+
+#. ses: EMIMP21_RIN_041d1  (Rin)
+#: 衛宮邸・夜マップ-21.ks:712
+msgctxt "page46.0"
+msgid "“[line len=3]Buhaah!"
+msgstr "“[line len=3]Puhaah!"
+
+#. ses: EMIMP21_RIN_041d2  (Rin)
+#: 衛宮邸・夜マップ-21.ks:715
+msgctxt "page46.1"
+msgid "Oooh, so the legends were true...!"
+msgstr "Ooo, demek efsaneler doğruymuş...!"
+
+#. ses: EMIMP21_RIN_041d3  (Rin)
+#: 衛宮邸・夜マップ-21.ks:718
+msgctxt "page46.2"
+msgid "Just who on Earth ruined the food culture of that country to such an extent...!?”"
+msgstr "O ülkenin yemek kültürünü bu hale getiren kim Allah aşkına...!?”"
+
+#. ses: EMIMP21_SHI_041d4  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:722
+msgctxt "page47.0"
+msgid "“There aren't many people who could know the answer.”"
+msgstr "“Cevabı bilebilecek pek kimse yoktur.”"
+
+#: 衛宮邸・夜マップ-21.ks:725
+msgctxt "page47.1"
+msgid "As her killing intent spreads, Tohsaka's glaring eyes turn toward the blankly staring natural-born Englishwoman."
+msgstr "Öldürme arzusu etrafa yayılırken, Tohsaka'nın ateş saçan gözleri boş boş bakan doğuştan İngiliz hanımefendiye dönüyor."
+
+#. ses: EMIMP21_RIN_041d5  (Rin)
+#: 衛宮邸・夜マップ-21.ks:733
+msgctxt "page48.0"
+msgid "“IT WAS YOU, WASN'T IT!!?”"
+msgstr "“SENDİN, DEĞİL Mİ!!?”"
+
+#: 衛宮邸・夜マップ-21.ks:734
+msgctxt "page48.1"
+msgid "Tohsaka vents her anger on Saber."
+msgstr "Tohsaka öfkesini Saber'dan çıkarıyor."
+
+#. ses: EMIMP21_SAV_041d6  (Saber)
+#: 衛宮邸・夜マップ-21.ks:739
+msgctxt "page48.2"
+msgid "“gh!?"
+msgstr "“gh!?"
+
+#. ses: EMIMP21_SAV_041d7  (Saber)
+#: 衛宮邸・夜マップ-21.ks:743
+msgctxt "page48.3"
+msgid "I'm sorry! I'm sorry! I don't really understand, but please forgive me!”"
+msgstr "Özür dilerim! Özür dilerim! Pek anlamadım ama lütfen beni affet!”"
+
+#: 衛宮邸・夜マップ-21.ks:744
+msgctxt "page48.4"
+msgid "Saber repents for her groundless sin."
+msgstr "Saber asılsız bir günah için tövbe ediyor."
+
+#. ses: EMIMP21_SAK_041d8  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:753
+msgctxt "page49.0"
+msgid "“...Nee-san, I'm so happy you came back that way.”"
+msgstr "“...Nee-san, böyle döndüğüne o kadar sevindim ki.”"
+
+#: 衛宮邸・夜マップ-21.ks:754
+msgctxt "page49.1"
+msgid "Inexplicably, the younger sister Sakura is moved to tears."
+msgstr "Akıl sır ermez bir şekilde küçük kardeş Sakura duygulanıp gözyaşlarına boğuluyor."
+
+#. ses: EMIMP21_IRI_041d9  (Illya)
+#: 衛宮邸・夜マップ-21.ks:760
+msgctxt "page50.0"
+msgid "“Idiot. You're just reaping what you sow."
+msgstr "“Aptal. Ne ektiysen onu biçiyorsun."
+
+#. ses: EMIMP21_IRI_041da  (Illya)
+#: 衛宮邸・夜マップ-21.ks:762
+msgctxt "page50.1"
+msgid "Since you went overseas without bringing your own chef, it's only natural your stress built up.”"
+msgstr "Kendi aşçını yanında götürmeden yurt dışına gittiğine göre, stresinin birikmesi gayet doğal.”"
+
+#: 衛宮邸・夜マップ-21.ks:763
+msgctxt "page50.2"
+msgid "And thus, the young Einzbern lady nonchalantly makes a remark befitting of the rich."
+msgstr "Ve böylece genç Einzbern hanımefendisi, umursamazca tam zenginlere yakışır bir söz ediyor."
+
+#. ses: EMIMP21_SAV_041db  (Saber)
+#: 衛宮邸・夜マップ-21.ks:773
+msgctxt "page51.0"
+msgid "“Rin, please forgive me already!”"
+msgstr "“Rin, lütfen affet beni artık!”"
+
+#. ses: EMIMP21_RIN_041dc  (Rin)
+#: 衛宮邸・夜マップ-21.ks:783
+msgctxt "page51.1"
+msgid "“No I won't! If I don't get out all these thoughts about you Englishmen now, I'll be bearing this grudge into the afterworld!"
+msgstr "“Hayır, affetmem! Siz İngilizler hakkında içimdeki her şeyi şimdi dökmezsem bu kini öbür dünyaya götürürüm!"
+
+#. ses: EMIMP21_RIN_041dd  (Rin)
+#: 衛宮邸・夜マップ-21.ks:788
+msgctxt "page51.2"
+msgid "Dammit, as if it weren't already enough, this primitive stomach girl, Gigigiii[line len=3]!”"
+msgstr "Lanet olsun, yetmezmiş gibi, bu ilkel mideli kız, Gigigiii[line len=3]!”"
+
+#: 衛宮邸・夜マップ-21.ks:799
+msgctxt "page52.0"
+msgid "Transforming into a spirit of vengeance, [se storage=se072.wav]Tohsaka[se storage=se044.wav] lunges towards Saber."
+msgstr "Bir intikam ruhuna dönüşen [se storage=se072.wav]Tohsaka,[se storage=se044.wav] Saber'ın üstüne atılıyor."
+
+#: 衛宮邸・夜マップ-21.ks:800
+msgctxt "page52.1"
+msgid "However,[se storage=se123.wav] in the blink[se storage=se132.wav] of an eye,[se storage=se152.wav][se storage=se155.wav][se storage=se231.wav] her joints are twisted into a double arm lock[se storage=se232.wav] and she is held down on a floor cushion."
+msgstr "Ancak,[se storage=se123.wav] göz açıp[se storage=se132.wav] kapayıncaya kadar,[se storage=se152.wav][se storage=se155.wav][se storage=se231.wav] eklemleri çift kol kilidine sokuluyor[se storage=se232.wav] ve bir yer minderinin üstüne bastırılıyor."
+
+#: 衛宮邸・夜マップ-21.ks:801
+msgctxt "page52.2"
+msgid "The fact that she doesn't stop struggling even then is just like her."
+msgstr "Buna rağmen çırpınmayı bırakmaması da tam ona göre."
+
+#. ses: EMIMP21_TIG_041de  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:807
+msgctxt "page53.0"
+msgid "“Wow,[waitvoice time=686][wait canskip=0 time=400][shock vmax=20 time=300 count=-3][chgfg textoff=0 pos=r time=200 storage=藤fd特殊02a(中)] things sure have become lively. That's just the way it should be, yeah?”"
+msgstr "“Vay,[waitvoice time=686][wait canskip=0 time=400][shock vmax=20 time=300 count=-3][chgfg textoff=0 pos=r time=200 storage=藤fd特殊02a(中)] ortalık iyice şenlendi. Olması gereken de bu, değil mi?”"
+
+#: 衛宮邸・夜マップ-21.ks:808
+msgctxt "page53.1"
+msgid "Right now my stress is like an economic bubble about to pop."
+msgstr "Şu an stresim patlamak üzere olan bir ekonomik balon gibi."
+
+#. ses: EMIMP21_IRI_041df  (Illya)
+#: 衛宮邸・夜マップ-21.ks:814
+msgctxt "page54.0"
+msgid "“Shirou, your eyes look the ones in the large Buddha statue at the temple.”"
+msgstr "“Shirou, gözlerin tapınaktaki büyük Buda heykelininkine benziyor.”"
+
+#. ses: EMIMP21_SHI_041e0  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:816
+msgctxt "page54.1"
+msgid "“Yeah～, that's right～. Japanese cuisine is amazing, isn't it?”"
+msgstr "“Evet～, öyle～. Japon mutfağı harika, değil mi?”"
+
+#. ses: EMIMP21_IRI_041e1  (Illya)
+#: 衛宮邸・夜マップ-21.ks:820
+msgctxt "page54.2"
+msgid "“You're acting strange.”"
+msgstr "“Tuhaf davranıyorsun.”"
+
+#: 衛宮邸・夜マップ-21.ks:824
+msgctxt "page54.3"
+msgid "Illya pulled the dish of pears in front of me and then comfortably sat down between my outstretched legs with a satisfied look."
+msgstr "Illya armut tabağını önüme çekiyor, sonra da memnun bir ifadeyle uzattığım bacaklarımın arasına rahatça yerleşiyor."
+
+#. ses: EMIMP21_SHI_041e2  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:828
+msgctxt "page55.0"
+msgid "“H-Hey, Illya.”"
+msgstr "“H-Hey, Illya.”"
+
+#. ses: EMIMP21_IRI_041e3  (Illya)
+#: 衛宮邸・夜マップ-21.ks:832
+msgctxt "page55.1"
+msgid "“Onii-chan,[waitvoice time=1228][chgfg textoff=0 time=300 storage=イリヤ01f(近)] here you go. Say, \"Aaaah.\"”"
+msgstr "“Onii-chan,[waitvoice time=1228][chgfg textoff=0 time=300 storage=イリヤ01f(近)] al bakalım. “Aaaa” de.”"
+
+#. ses: EMIMP21_RIN_041e7  (Rin)
+#: 衛宮邸・夜マップ-21.ks:889
+msgctxt "page57.0"
+msgid "“Repent! Repent! Gigigiii[line len=3][waitvoice time=4882][wait canskip=0 time=500][stoplquake layer=all][chgfg textoff=0 last=凛fd特殊04b(中) time=200 storage=凛fd特殊03d頬(中)]Eh?”"
+msgstr "“Tövbe et! Tövbe et! Gigigiii[line len=3][waitvoice time=4882][wait canskip=0 time=500][stoplquake layer=all][chgfg textoff=0 last=凛fd特殊04b(中) time=200 storage=凛fd特殊03d頬(中)]Ha?”"
+
+#: 衛宮邸・夜マップ-21.ks:890
+msgctxt "page57.1"
+msgid "Suddenly, Saber is sitting formally at the table."
+msgstr "Birdenbire Saber masanın başında diz çökmüş, dimdik oturuyor."
+
+#. ses: EMIMP21_SAV_041e8  (Saber)
+#: 衛宮邸・夜マップ-21.ks:902
+msgctxt "page58.0"
+msgid "“Illyasviel, hold it right there.”"
+msgstr "“Illyasviel, orada dur bakalım.”"
+
+#. ses: EMIMP21_IRI_041e9  (Illya)
+#: 衛宮邸・夜マップ-21.ks:906
+msgctxt "page58.1"
+msgid "“Aaaah.”"
+msgstr "“Aaaa.”"
+
+#. ses: EMIMP21_SHI_041ea  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:909
+msgctxt "page58.2"
+msgid "“...Ah, aah...”"
+msgstr "“...Ah, aah...”"
+
+#: 衛宮邸・夜マップ-21.ks:910
+msgctxt "page58.3"
+msgid "Illya forcefully shoves a pear into my mouth that had stiffened halfway open."
+msgstr "Illya yarı açık kalakalan ağzıma bir armut dilimini zorla tıkıyor."
+
+#. ses: EMIMP21_IRI_041eb  (Illya)
+#: 衛宮邸・夜マップ-21.ks:917
+msgctxt "page59.0"
+msgid "“What is it, Saber?”"
+msgstr "“Ne var, Saber?”"
+
+#. ses: EMIMP21_SAV_041ec  (Saber)
+#: 衛宮邸・夜マップ-21.ks:921
+msgctxt "page59.1"
+msgid "“There is a limit to my patience (Anti-Petrification Saving Throw)”"
+msgstr "“Sabrımın da bir sınırı var (Taşlaşmaya Karşı Kurtulma Zarı)”"
+
+#: 衛宮邸・夜マップ-21.ks:922
+msgctxt "page59.2"
+msgid "That was fast!"
+msgstr "Bu çok hızlıydı!"
+
+#: 衛宮邸・夜マップ-21.ks:924
+msgctxt "page59.3"
+msgid "Sakura follows up while sipping her tea with downcast eyes."
+msgstr "Sakura gözlerini indirip çayını yudumlarken lafı devam ettiriyor."
+
+#. ses: EMIMP21_SAK_041ed  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:933
+msgctxt "page60.0"
+msgid "“...That's right. The \"certain\" ceasefire agreement we have audibly broke just now.”"
+msgstr "“...Doğru. “Malum” ateşkes anlaşmamız az önce duyulur bir sesle bozuldu.”"
+
+#. ses: EMIMP21_SAV_041ee  (Saber)
+#: 衛宮邸・夜マップ-21.ks:937
+msgctxt "page60.1"
+msgid "“Yes, with a loud crack.”"
+msgstr "“Evet, gürültülü bir çatırtıyla.”"
+
+#. ses: EMIMP21_RIN_041ef  (Rin)
+#: 衛宮邸・夜マップ-21.ks:949
+msgctxt "page60.2"
+msgid "“What's the matter? What happened?”"
+msgstr "“Ne oluyor? Ne oldu?”"
+
+#. ses: EMIMP21_IRI_041f0  (Illya)
+#: 衛宮邸・夜マップ-21.ks:955
+msgctxt "page61.0"
+msgid "“Rin, your panties are showing.”"
+msgstr "“Rin, külotun görünüyor.”"
+
+#. ses: EMIMP21_RIN_041f1  (Rin)
+#: 衛宮邸・夜マップ-21.ks:959
+msgctxt "page61.1"
+msgid "“Eh!? You're lying!”"
+msgstr "“Ne!? Yalan söylüyorsun!”"
+
+#. ses: EMIMP21_SAV_041f2  (Saber)
+#: 衛宮邸・夜マップ-21.ks:964
+msgctxt "page61.2"
+msgid "“That is not the issue!”"
+msgstr "“Mesele o değil!”"
+
+#. ses: EMIMP21_TIG_041f3  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:978
+msgctxt "page62.0"
+msgid "“Fight!”"
+msgstr "“Dövüşün!”"
+
+#: 衛宮邸・夜マップ-21.ks:982
+msgctxt "page62.1"
+msgid "Fuji-nee bangs the plate with her chopsticks."
+msgstr "Fuji-nee yemek çubuklarıyla tabağa vuruyor."
+
+#. ses: EMIMP21_TIG_041f4  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1011
+msgctxt "page62.2"
+msgid "“Cha～Chachachachararacha～cha♪”"
+msgstr "“Ça～Çaçaçaçararaça～ça♪”"
+
+#: 衛宮邸・夜マップ-21.ks:1013
+msgctxt "page62.3"
+msgid "Apparently with a few screws loose after all those beers,[stopmove][chgfg textoff=0 time=200 storage=藤fd特殊02c(中) last=藤fd特殊03_左構えb(中)] Taiga gleefully performs her own musical number."
+msgstr "Belli ki onca biradan sonra birkaç tahtası gevşemiş,[stopmove][chgfg textoff=0 time=200 storage=藤fd特殊02c(中) last=藤fd特殊03_左構えb(中)] Taiga neşeyle kendi müzikal numarasını sergiliyor."
+
+#: 衛宮邸・夜マップ-21.ks:1017
+msgctxt "page62.4"
+msgid "Still leaning her back against me, Illya keeps tossing slice after slice into my mouth."
+msgstr "Sırtını hala bana yaslamış olan Illya ağzıma dilim dilim armut atmaya devam ediyor."
+
+#. ses: EMIMP21_IRI_041f5  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1026
+msgctxt "page63.0"
+msgid "“It's not like I'm holding a grudge because I don't have my own route.”"
+msgstr "“Kendi rotam yok diye kin tutuyor falan değilim.”"
+
+#. ses: EMIMP21_IRI_041f6  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1032
+msgctxt "page64.0"
+msgid "“After all, a close physical relationship is the special privilege of a younger sister."
+msgstr "“Sonuçta yakın temas küçük kız kardeşin özel ayrıcalığıdır."
+
+#. ses: EMIMP21_IRI_041f7  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1034
+msgctxt "page64.1"
+msgid "Furthermore, this is also necessary to establish the identity of a big brother.”"
+msgstr "Hem bu, bir ağabeyin kimliğini oturtmak için de gerekli.”"
+
+#. ses: EMIMP21_SAV_041f8  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1042
+msgctxt "page65.0"
+msgid "“I-Identity...?"
+msgstr "“K-Kimlik mi...?"
+
+#. ses: EMIMP21_SAV_041f9  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1048
+msgctxt "page65.1"
+msgid "Creating such an event is an easy feat for me as well.”"
+msgstr "Böyle bir olay yaratmak benim için de kolay bir iş.”"
+
+#. ses: EMIMP21_IRI_041fa  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1053
+msgctxt "page65.2"
+msgid "“Hmmm, I wonder about that.”"
+msgstr "“Hmmm, orası şüpheli.”"
+
+#. ses: EMIMP21_IRI_041fb  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1066
+msgctxt "page66.0"
+msgid "“Then why don't you go ahead and do so?"
+msgstr "“O zaman hadi, yap da görelim."
+
+#. ses: EMIMP21_IRI_041fc  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1068
+msgctxt "page66.1"
+msgid "I don't want to be known as a narrow-minded person.”"
+msgstr "Dar kafalı biri olarak anılmak istemem.”"
+
+#: 衛宮邸・夜マップ-21.ks:1069
+msgctxt "page66.2"
+msgid "Ding!"
+msgstr "Ding!"
+
+#: 衛宮邸・夜マップ-21.ks:1070
+msgctxt "page66.3"
+msgid "Saber's wavy strand of hair locks onto me."
+msgstr "Saber'ın dalgalı saç teli bana kilitleniyor."
+
+#. ses: EMIMP21_SAV_041fd  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1076
+msgctxt "page67.0"
+msgid "“Shirou, stay still. It will be dangerous if you move.”"
+msgstr "“Shirou, kıpırdama. Hareket edersen tehlikeli olur.”"
+
+#. ses: EMIMP21_SHI_041fe  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:1078
+msgctxt "page67.1"
+msgid "“Roger.”"
+msgstr "“Anlaşıldı.”"
+
+#: 衛宮邸・夜マップ-21.ks:1080
+msgctxt "page67.2"
+msgid "Gulping, Saber shuffles along towards me bit by bit."
+msgstr "Saber yutkunarak adım adım bana doğru sokuluyor."
+
+#: 衛宮邸・夜マップ-21.ks:1091
+msgctxt "page68.0"
+msgid "Following her instructions, I remain sitting still with my legs thrown out, looking like an idiot."
+msgstr "Talimatına uyarak bacaklarımı öne uzatmış, aptal gibi hiç kımıldamadan oturmaya devam ediyorum."
+
+#: 衛宮邸・夜マップ-21.ks:1092
+msgctxt "page68.1"
+msgid "She jerkily turns her back towards me as if moving something heavy, grips the hem of her skirt and, after exerting the maximum amount of effort once more, begins to sit down."
+msgstr "Ağır bir şey taşır gibi tutuk hareketlerle sırtını bana dönüyor, eteğinin ucunu kavrıyor ve bir kez daha olanca gücünü topladıktan sonra oturmaya başlıyor."
+
+#: 衛宮邸・夜マップ-21.ks:1093
+msgctxt "page68.2"
+msgid "Saber's bottom gradually gets closer."
+msgstr "Saber'ın poposu yavaş yavaş yaklaşıyor."
+
+#. ses: EMIMP21_IRI_041ff  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1099
+msgctxt "page69.0"
+msgid "“It's a single motion that continues all the way until \"Aaaah\" at the end, you know?”"
+msgstr "“Sondaki “Aaaa”ya kadar kesintisiz süren tek bir hareket bu, biliyorsun değil mi?”"
+
+#. ses: EMIMP21_SAV_04200  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1105
+msgctxt "page69.1"
+msgid "“......kh...[waitvoice time=1573][shock vmax=20 time=300 count=-4] ah...!”"
+msgstr "“......kh...[waitvoice time=1573][shock vmax=20 time=300 count=-4] ah...!”"
+
+#: 衛宮邸・夜マップ-21.ks:1118
+msgctxt "page69.2"
+msgid "Unable to bear it any longer, Saber darts towards the opposite end of the room."
+msgstr "Daha fazla dayanamayan Saber odanın öbür ucuna fırlıyor."
+
+#: 衛宮邸・夜マップ-21.ks:1119
+msgctxt "page69.3"
+msgid "With her arms and legs spread out against the wall, she shakes her head."
+msgstr "Kollarını bacaklarını duvara yayıp başını sallıyor."
+
+#. ses: EMIMP21_SAV_04201  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1126
+msgctxt "page70.0"
+msgid "“I cannot do it! It is like being covered in vanilla sponge syrup, such a barbaric act is too much for me...!"
+msgstr "“Yapamayacağım! Vanilyalı pandispanya şerbetine bulanmak gibi bir şey bu, böyle barbarca bir davranış bana fazla...!"
+
+#. ses: EMIMP21_SAV_04202  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1130
+msgctxt "page70.1"
+msgid "Please forgive me, Shirou!”"
+msgstr "Lütfen beni affet, Shirou!”"
+
+#. ses: EMIMP21_SHI_04203  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:1132
+msgctxt "page70.2"
+msgid "“No, don't worry about it. You did your best, Saber. I'm impressed.”"
+msgstr "“Yok, dert etme. Elinden geleni yaptın, Saber. Etkilendim.”"
+
+#. ses: EMIMP21_IRI_04204  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1138
+msgctxt "page71.0"
+msgid "“Onii-chan, you're too soft.”"
+msgstr "“Onii-chan, fazla yumuşaksın.”"
+
+#. ses: EMIMP21_TIG_04205  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1143
+msgctxt "page71.1"
+msgid "“Yeah, there wasn't enough affection."
+msgstr "“Evet, yeterince sevgi yoktu."
+
+#. ses: EMIMP21_TIG_04206  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1145
+msgctxt "page71.2"
+msgid "So, who's next? Sakura-chan, do you want to take your turn?”"
+msgstr "Ee, sırada kim var? Sakura-chan, sıranı kullanmak ister misin?”"
+
+#. ses: EMIMP21_SAK_04207  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1151
+msgctxt "page72.0"
+msgid "“Yes, of course."
+msgstr "“Evet, tabii ki."
+
+#. ses: EMIMP21_SAK_04208  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1153
+msgctxt "page72.1"
+msgid "I'm not worried. After all, in terms of both setting and character, I'm clearly a younger sister.”"
+msgstr "Hiç endişem yok. Sonuçta hem kurgu hem karakter bakımından açıkça küçük kız kardeş benim.”"
+
+#: 衛宮邸・夜マップ-21.ks:1158
+msgctxt "page72.2"
+msgid "Upon saying that, Sakura quietly folds her knees and sits between my legs."
+msgstr "Sakura bunu deyip sessizce dizlerini kırıyor ve bacaklarımın arasına oturuyor."
+
+#: 衛宮邸・夜マップ-21.ks:1159
+msgctxt "page72.3"
+msgid "Turning to face me, she offers up a pear slice in one fluid motion."
+msgstr "Bana dönüp tek bir akıcı hareketle bir armut dilimi uzatıyor."
+
+#. ses: EMIMP21_SAK_04209  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1165
+msgctxt "page73.0"
+msgid "“Here you go. Aaaah.”"
+msgstr "“Al bakalım. Aaaa.”"
+
+#. ses: EMIMP21_SHI_0420a  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:1167
+msgctxt "page73.1"
+msgid "“A-Aaaah...[waitvoice time=2570][shock vmax=20 time=800 count=4] (munch munch)”"
+msgstr "“A-Aaaa...[waitvoice time=2570][shock vmax=20 time=800 count=4] (hart hart)”"
+
+#: 衛宮邸・夜マップ-21.ks:1169
+msgctxt "page73.2"
+msgid "While being watched intently by these five ladies, the pear is tasteless."
+msgstr "Bu beş hanımefendi beni dikkatle izlerken armudun hiç tadı yok."
+
+#. ses: EMIMP21_SAK_0420e  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1183
+msgctxt "page75.0"
+msgid "“How was it...[waitvoice time=1273][fadein textoff=0 time=300 rule=走る感じ(右から) storage=white][clfg][fg index=5000 pos=rc storage=桜私服08a頬(近)][movefg page=back textoff=0 opacity=255 time=600 pos=lc accel=-2 storage=桜私服08a頬(近)][fadein textoff=0 time=300 rule=走る感じ(右から) storage=いい背景 noclear=1] O-Onii-sama?”"
+msgstr "“Nasıldı...[waitvoice time=1273][fadein textoff=0 time=300 rule=走る感じ(右から) storage=white][clfg][fg index=5000 pos=rc storage=桜私服08a頬(近)][movefg page=back textoff=0 opacity=255 time=600 pos=lc accel=-2 storage=桜私服08a頬(近)][fadein textoff=0 time=300 rule=走る感じ(右から) storage=いい背景 noclear=1] O-Onii-sama?”"
+
+#. ses: EMIMP21_TIG_0420f  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1192
+msgctxt "page75.1"
+msgid "“Gugh, \"Onii-sama\"!?”"
+msgstr "“Gugh, “Onii-sama” mı!?”"
+
+#. ses: EMIMP21_SHI_04210  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:1194
+msgctxt "page75.2"
+msgid "“Ah... Well, it was, umm...”"
+msgstr "“Ah... Eh, şeydi, ııı...”"
+
+#. ses: EMIMP21_RIN_04211  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1201
+msgctxt "page76.0"
+msgid "“May I speak from an objective standpoint?”"
+msgstr "“Nesnel bir bakış açısından konuşabilir miyim?”"
+
+#. ses: EMIMP21_TIG_04212  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1205
+msgctxt "page76.1"
+msgid "“Yes, Foreign Minister Tohsaka[line len=3]”"
+msgstr "“Buyurun, Dışişleri Bakanı Tohsaka[line len=3]”"
+
+#. ses: EMIMP21_RIN_04213  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1209
+msgctxt "page76.2"
+msgid "“Frankly speaking, it was like...[waitvoice time=1500][wait canskip=false time=1000] a shoulder-massage coupon for Mother's Day.”"
+msgstr "“Açıkçası, tıpkı...[waitvoice time=1500][wait canskip=false time=1000] Anneler Günü'nde verilen omuz masajı kuponu gibiydi.”"
+
+#. ses: EMIMP21_SAK_04214  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1216
+msgctxt "page77.0"
+msgid "“Tohsaka-senpai, you're so mean...!”"
+msgstr "“Tohsaka-senpai, çok kötüsün...!”"
+
+#: 衛宮邸・夜マップ-21.ks:1217
+msgctxt "page77.1"
+msgid "Burying her face in Saber's chest, Sakura sobs in anguish."
+msgstr "Sakura yüzünü Saber'ın göğsüne gömüp acı acı hıçkırıyor."
+
+#. ses: EMIMP21_SAV_04215  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1224
+msgctxt "page78.0"
+msgid "“Rin. Return to London!”"
+msgstr "“Rin. Londra'ya geri dön!”"
+
+#. ses: EMIMP21_RIN_04216  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1231
+msgctxt "page78.1"
+msgid "“Whaaa!?”"
+msgstr "“Neee!?”"
+
+#. ses: EMIMP21_IRI_04217  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1238
+msgctxt "page79.0"
+msgid "“It seems to be clear now."
+msgstr "“Artık her şey açık."
+
+#. ses: EMIMP21_IRI_04218  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1244
+msgctxt "page79.1"
+msgid "I am the younger sister among younger sisters, the king of lions among lions, the queen... That's not it, the princess of sisters!"
+msgstr "Ben küçük kız kardeşlerin küçük kız kardeşiyim, aslanlar arasında aslanların kralı, kraliçe... Yok, o değil, kız kardeşlerin prensesiyim!"
+
+#. ses: EMIMP21_IRI_04219  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1246
+msgctxt "page79.2"
+msgid "That's why[line len=3]within the everyday description of a little sister[line len=3]I can cling to him as much as I like!”"
+msgstr "Bu yüzden[line len=3]küçük kız kardeşin gündelik tarifi içinde[line len=3]ona istediğim kadar sarılabilirim!”"
+
+#. ses: EMIMP21_IRI_0421a  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1257
+msgctxt "page80.0"
+msgid "“Right,[waitvoice time=253][se storage=se222.wav][move textoff=0 time=200 path=(97,57,255)(110,24,255)(118,11,255) storage=イリヤfd特殊03a(中) accel=-4 spline=1][se storage=se084.wav][move textoff=0 time=250 path=(12,73,255)(95,73,255)(105,73,255)(115,73,0) storage=セイバー私服09a(中) accel=-2] Onii-cha[line len=6][wait canskip=0 time=300][se storage=se155.wav][se storage=se230.wav][movefg textoff=0 opacity=255 left=108 top=457 time=300 accel=0 storage=イリヤfd特殊03a(中)][movefg textoff=0 opacity=255 time=300 pos=c accel=-2 storage=セイバー私服10b(中)]Guaah!”"
+msgstr "“Tamam,[waitvoice time=253][se storage=se222.wav][move textoff=0 time=200 path=(97,57,255)(110,24,255)(118,11,255) storage=イリヤfd特殊03a(中) accel=-4 spline=1][se storage=se084.wav][move textoff=0 time=250 path=(12,73,255)(95,73,255)(105,73,255)(115,73,0) storage=セイバー私服09a(中) accel=-2] Onii-cha[line len=6][wait canskip=0 time=300][se storage=se155.wav][se storage=se230.wav][movefg textoff=0 opacity=255 left=108 top=457 time=300 accel=0 storage=イリヤfd特殊03a(中)][movefg textoff=0 opacity=255 time=300 pos=c accel=-2 storage=セイバー私服10b(中)]Guaah!”"
+
+#: 衛宮邸・夜マップ-21.ks:1258
+msgctxt "page80.1"
+msgid "Illya was diving towards me, but was halted and pulled back mid-air."
+msgstr "Illya üstüme doğru atılıyordu, ama havada durdurulup geri çekildi."
+
+#. ses: EMIMP21_SAV_0421b  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1268
+msgctxt "page81.0"
+msgid "“I cannot overlook that, Illyasviel.”"
+msgstr "“Buna göz yumamam, Illyasviel.”"
+
+#. ses: EMIMP21_IRI_0421c  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1276
+msgctxt "page81.1"
+msgid "“*cough* *cough*[waitvoice time=1778][wm canskip=0][chgfg textoff=0 time=300 storage=イリヤ10b(中) last=イリヤ09b(中)] You just don't know when to give up, Saber."
+msgstr "“*öhö* *öhö*[waitvoice time=1778][wm canskip=0][chgfg textoff=0 time=300 storage=イリヤ10b(中) last=イリヤ09b(中)] Ne zaman vazgeçeceğini hiç bilmiyorsun, Saber."
+
+#. ses: EMIMP21_IRI_0421d  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1278
+msgctxt "page81.2"
+msgid "You don't know anything about being a younger sister, so keep quiet!”"
+msgstr "Küçük kız kardeş olmak hakkında hiçbir şey bilmiyorsun, o yüzden sus!”"
+
+#. ses: EMIMP21_SAV_0421e  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1284
+msgctxt "page82.0"
+msgid "“How rude! I do know it! I know it as well!"
+msgstr "“Ne kabalık! Bilirim! Ben de bilirim!"
+
+#. ses: EMIMP21_SAV_0421f  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1286
+msgctxt "page82.1"
+msgid "A younger sister is me. I am a younger sister.[waitvoice time=3780][chgfg textoff=0 time=300 storage=セイバー私服12a(中)] I was even once called the King of Younger Sisters!”"
+msgstr "Küçük kız kardeş benim. Ben bir küçük kız kardeşim.[waitvoice time=3780][chgfg textoff=0 time=300 storage=セイバー私服12a(中)] Bir zamanlar bana Küçük Kız Kardeşlerin Kralı bile denirdi!”"
+
+#. ses: EMIMP21_TIG_04220  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1293
+msgctxt "page83.0"
+msgid "“Shouldn't it be the \"Queen of Younger Sisters\"?”"
+msgstr "““Küçük Kız Kardeşlerin Kraliçesi” olması gerekmiyor mu?”"
+
+#. ses: EMIMP21_SHI_04221  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:1296
+msgctxt "page83.1"
+msgid "Leaving aside the whole \"King of Younger Sisters\" thing, Saber should have an older step-brother then."
+msgstr "Şu “Küçük Kız Kardeşlerin Kralı” meselesini bir yana bırakırsak, o zaman Saber'ın üvey bir ağabeyi olmalı."
+
+#: 衛宮邸・夜マップ-21.ks:1297
+msgctxt "page83.2"
+msgid "If so, then certainly, she would become a younger sister, I guess?"
+msgstr "Öyleyse kesinlikle küçük kız kardeş sayılır, herhalde?"
+
+#. ses: EMIMP21_SAK_04222  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1306
+msgctxt "page84.0"
+msgid "“Please wait...!"
+msgstr "“Lütfen bekleyin...!"
+
+#. ses: EMIMP21_SAK_04223  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1308
+msgctxt "page84.1"
+msgid "I was the very first person in this world to call Senpai \"Onii-chan\"!”"
+msgstr "Senpai'ye “Onii-chan” diyen bu dünyadaki ilk kişi bendim!”"
+
+#. ses: EMIMP21_TIG_04224  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1311
+msgctxt "page84.2"
+msgid "“Eh? Really?”"
+msgstr "“Ne? Sahi mi?”"
+
+#. ses: EMIMP21_RIN_04225  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1319
+msgctxt "page85.0"
+msgid "“Ehh...[waitvoice time=340][wait canskip=0 time=400] but...[waitvoice time=1815][wait canskip=0 time=400] then...[waitvoice time=2807][wait canskip=0 time=400] that's...”"
+msgstr "“Ee...[waitvoice time=340][wait canskip=0 time=400] ama...[waitvoice time=1815][wait canskip=0 time=400] o zaman...[waitvoice time=2807][wait canskip=0 time=400] bu...”"
+
+#. ses: EMIMP21_SAK_04226  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1330
+msgctxt "page85.1"
+msgid "“...What is it, hm? [font italic=1]Onee-chan?[rf] Did you find any inconsistency in the setting?”"
+msgstr "“...Ne oldu, hm? [font italic=1]Onee-chan?[rf] Kurguda bir tutarsızlık mı buldun?”"
+
+#. ses: EMIMP21_RIN_04227  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1337
+msgctxt "page85.2"
+msgid "“UwaAAuAugh!”"
+msgstr "“UvaaAAuAugh!”"
+
+#: 衛宮邸・夜マップ-21.ks:1339
+msgctxt "page85.3"
+msgid "Tohsaka trembles as her entire body is covered in goosebumps."
+msgstr "Tohsaka'nın her yeri tüyleri diken diken olurken titriyor."
+
+#. ses: EMIMP21_SAK_04228  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1346
+msgctxt "page86.0"
+msgid "“I can also call you \"Onee-chan,\" right, Onee-chan?”"
+msgstr "“Sana da “Onee-chan” diyebilirim, değil mi, Onee-chan?”"
+
+#. ses: EMIMP21_RIN_04229  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1354
+msgctxt "page86.1"
+msgid "“AauAuUAuAugh!”"
+msgstr "“AauAuUAuAugh!”"
+
+#. ses: EMIMP21_SAK_0422a  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1359
+msgctxt "page86.2"
+msgid "“Onee-chan, are you not feeling well?[retainhaze][waitvoice time=2789][chgfg textoff=0 time=300 storage=桜私服03a(中)] Hey, answer me, Onee-chan.”"
+msgstr "“Onee-chan, kendini iyi hissetmiyor musun?[retainhaze][waitvoice time=2789][chgfg textoff=0 time=300 storage=桜私服03a(中)] Hey, cevap ver, Onee-chan.”"
+
+#. ses: EMIMP21_RIN_0422b  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1363
+msgctxt "page86.3"
+msgid "“HyaAuAuaAAH!”"
+msgstr "“HyaAuAuaAAH!”"
+
+#: 衛宮邸・夜マップ-21.ks:1368
+msgctxt "page86.4"
+msgid "Rin wriggles away like a caterpillar, with Sakura pursuing her all the way to the end of the hallway."
+msgstr "Rin tırtıl gibi kıvrıla kıvrıla kaçıyor, Sakura da koridorun sonuna kadar onu kovalıyor."
+
+#: 衛宮邸・夜マップ-21.ks:1373
+msgctxt "page86.5"
+msgid "Sometimes,[se storage=se426.wav][se volume=70 storage=se356.wav] I get the feeling that Sakura's the scariest thing in this world[se storage=se079.wav]."
+msgstr "Bazen[se storage=se426.wav][se volume=70 storage=se356.wav] Sakura'nın bu dünyadaki en korkunç şey olduğu hissine kapılıyorum[se storage=se079.wav]."
+
+#: 衛宮邸・夜マップ-21.ks:1375
+msgctxt "page86.6"
+msgid "The second scariest is Saber's appetite."
+msgstr "İkinci en korkunç şey Saber'ın iştahı."
+
+#. ses: EMIMP21_RIN_0422c  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1382
+msgctxt "page87.0"
+msgid "“Okay, let's pull ourselves together. That's enough playing around for today!”"
+msgstr "“Tamam, kendimize gelelim. Bugünlük bu kadar oyun yeter!”"
+
+#: 衛宮邸・夜マップ-21.ks:1383
+msgctxt "page87.1"
+msgid "Fufufu."
+msgstr "Fufufu."
+
+#: 衛宮邸・夜マップ-21.ks:1384
+msgctxt "page87.2"
+msgid "Is she trying to imply that things will be different from this point onwards?"
+msgstr "Bundan sonra işlerin farklı olacağını mı ima etmeye çalışıyor?"
+
+#. ses: EMIMP21_RIN_0422d  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1390
+msgctxt "page88.0"
+msgid "“I understand how everyone feels."
+msgstr "“Herkesin ne hissettiğini anlıyorum."
+
+#. ses: EMIMP21_RIN_0422e  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1392
+msgctxt "page88.1"
+msgid "I think that each of you are unwilling to budge here, but if we just leave things dangling like this, I won't be able to sleep well either."
+msgstr "Bence hiçbiriniz bu konuda geri adım atmak istemiyorsunuz, ama işi böyle askıda bırakırsak benim de uykum kaçacak."
+
+#. ses: EMIMP21_RIN_0422f  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1395
+msgctxt "page88.2"
+msgid "Therefore[line len=3]”"
+msgstr "Bu yüzden[line len=3]”"
+
+#. ses: EMIMP21_RIN_04230  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1405
+msgctxt "page89.0"
+msgid "“Tonight, let the First \"Emiya Household King of the Younger Sisters Cup\" tournament begin!!”"
+msgstr "“Bu gece, Birinci “Emiya Hanesi Küçük Kız Kardeşlerin Kralı Kupası” turnuvası başlasın!!”"
+
+#. ses: EMIMP21_SAV_04231  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1412
+msgctxt "page90.0"
+msgid "“With pleasure.”"
+msgstr "“Memnuniyetle.”"
+
+#. ses: EMIMP21_IRI_04232  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1417
+msgctxt "page90.1"
+msgid "“Hooray!”"
+msgstr "“Yaşasın!”"
+
+#. ses: EMIMP21_TIG_04234  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1430
+msgctxt "page90.2"
+msgid "“Dengdengdengdengdenggg♪”"
+msgstr "“Dengdengdengdengdenggg♪”"
+
+#. ses: EMIMP21_SHI_04235  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:1435
+msgctxt "page91.0"
+msgid "Did I drink too much alcohol, or have I fallen asleep and am watching a (bad) dream?"
+msgstr "Fazla mı içtim, yoksa uyuyakaldım da (kötü) bir rüya mı görüyorum?"
+
+#: 衛宮邸・夜マップ-21.ks:1436
+msgctxt "page91.1"
+msgid "The expressions of all of those present in the living room are unusually tense."
+msgstr "Oturma odasındaki herkesin yüzü olağanüstü gergin."
+
+#: 衛宮邸・夜マップ-21.ks:1440
+msgctxt "page91.2"
+msgid "...Wait. What's with this disastrous scene on the table...? W-What the hell were they thinking, drinking so much!?"
+msgstr "...Dur. Masadaki bu felaket manzarası da ne...? O kadar içerken akılları neredeydi bunların!?"
+
+#. ses: EMIMP21_RIN_04236  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1448
+msgctxt "page92.0"
+msgid "“Now then!"
+msgstr "“Evet, başlıyoruz!"
+
+#. ses: EMIMP21_RIN_04237  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1450
+msgctxt "page92.1"
+msgid "I, Tohsaka Rin, will be your host. Your commentator will be the Chief of the Fujimura Sumo Federation, Fujimura Taiga-san."
+msgstr "Ben Tohsaka Rin, sunucunuz olacağım. Yorumcunuz ise Fujimura Sumo Federasyonu Başkanı Fujimura Taiga-san."
+
+#. ses: EMIMP21_RIN_04238  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1452
+msgctxt "page92.2"
+msgid "I look forward to working with you.”"
+msgstr "Sizinle çalışmayı dört gözle bekliyorum.”"
+
+#. ses: EMIMP21_TIG_04239  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1459
+msgctxt "page92.3"
+msgid "“Thank ya very much!"
+msgstr "“Çok teşekkür ederim efendim!"
+
+#. ses: EMIMP21_SHI_0423a  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:1461
+msgctxt "page92.4"
+msgid "Wait, just asking, but on this matter...”"
+msgstr "Durun, sadece soruyorum, ama bu konuda...”"
+
+#. ses: EMIMP21_RIN_0423b  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1468
+msgctxt "page93.0"
+msgid "“...Huh?”"
+msgstr "“...Ha?”"
+
+#. ses: EMIMP21_TIG_0423c  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1472
+msgctxt "page93.1"
+msgid "“How about having a traditional sumo stew?”"
+msgstr "“Geleneksel bir sumo güvecine ne dersiniz?”"
+
+#. ses: EMIMP21_RIN_0423d  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1478
+msgctxt "page94.0"
+msgid "“Ah, yeah, that's right."
+msgstr "“Ah, evet, doğru."
+
+#. ses: EMIMP21_RIN_0423e  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1481
+msgctxt "page94.1"
+msgid "Shirou, if you want to choose one of them as your ideal choice, that's fine as well. Go ahead.”"
+msgstr "Shirou, içlerinden birini ideal tercihin olarak seçmek istersen o da olur. Buyur.”"
+
+#. ses: EMIMP21_SHI_0423f  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:1483
+msgctxt "page94.2"
+msgid "“Go ahead, you say[line len=3]”"
+msgstr "““Buyur” diyorsun da[line len=3]”"
+
+#. ses: EMIMP21_SHI_04243  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:1502
+msgctxt "page95.0"
+msgid "“......I'm sorry.”"
+msgstr "“......Özür dilerim.”"
+
+#. ses: EMIMP21_RIN_04244  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1510
+msgctxt "page96.0"
+msgid "“I'm glad you understand the situation.”"
+msgstr "“Durumu anlamana sevindim.”"
+
+#. ses: EMIMP21_TIG_04245  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1517
+msgctxt "page96.1"
+msgid "“DengDengDengDengDengDengDengDeng♪ DoinkDoiiiink♪”"
+msgstr "“DengDengDengDengDengDengDengDeng♪ DoinkDoiiiink♪”"
+
+#. ses: EMIMP21_RIN_04246  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1525
+msgctxt "page97.0"
+msgid "“Then to kick things off, the first round will be, \"A Young Sister-ish Episode\"!"
+msgstr "“O halde açılışı yapalım, birinci tur “Küçük Kız Kardeşe Yakışır Bir Anı”!"
+
+#. ses: EMIMP21_RIN_04247  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1527
+msgctxt "page97.1"
+msgid "This is the proof of being a younger sister. Those who possess a warm episode from their pasts capable of touching the hearts of all Onii-chans nationwide, please go ahead!”"
+msgstr "Küçük kız kardeş olmanın kanıtı budur. Ülke çapındaki bütün Onii-chan'ların kalbine dokunabilecek sıcacık bir anısı olanlar, buyursun!”"
+
+#. ses: EMIMP21_SAV_04248  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1538
+msgctxt "page98.0"
+msgid "“Yes. I will go first.”"
+msgstr "“Evet. İlk ben başlayacağım.”"
+
+#. ses: EMIMP21_SAV_04249  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1550
+msgctxt "page99.0"
+msgid "“I had an older brother who ate and slept under the same roof with me for as long as I could remember."
+msgstr "“Kendimi bildim bileli benimle aynı çatı altında yiyip uyuyan bir ağabeyim vardı."
+
+#. ses: EMIMP21_SAV_0424a  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1552
+msgctxt "page99.1"
+msgid "His name was Kay.”"
+msgstr "Adı Kay'di.”"
+
+#. ses: EMIMP21_SAV_0424b  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1556
+msgctxt "page100.0"
+msgid "“After we grew up, I was told the truth that I was adopted and that he was my step-brother. We were raised under the same foster parents, so he was my foster brother."
+msgstr "“Büyüdükten sonra bana evlatlık olduğum ve onun üvey ağabeyim olduğu gerçeği söylendi. Aynı koruyucu ana babanın yanında büyümüştük, yani süt kardeşimdi."
+
+#. ses: EMIMP21_SAV_0424c  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1563
+msgctxt "page100.1"
+msgid "Nevertheless, I had believed that Kay was my real brother until that instant. Even though we eventually built a new relationship with each other and our respective positions had changed, my love and respect for him did not diminish at all.”"
+msgstr "Yine de o ana kadar Kay'in öz ağabeyim olduğuna inanmıştım. Sonradan aramızda yeni bir ilişki kursak ve konumlarımız değişse de ona olan sevgim ve saygım hiç azalmadı.”"
+
+#. ses: EMIMP21_TIG_0424d  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1569
+msgctxt "page101.0"
+msgid "“Hmhmm. What a beautiful brother-sister love.”"
+msgstr "“Hmhmm. Ne güzel bir abi-kardeş sevgisi.”"
+
+#. ses: EMIMP21_RIN_0424e  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1573
+msgctxt "page101.1"
+msgid "“So Saber, what kind of younger brother were you?”"
+msgstr "“Peki Saber, sen nasıl bir küçük erkek kardeştin?”"
+
+#. ses: EMIMP21_TIG_0424f  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1577
+msgctxt "page101.2"
+msgid "“Eh? Younger brother?”"
+msgstr "“Ne? Erkek kardeş mi?”"
+
+#. ses: EMIMP21_RIN_04250  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1582
+msgctxt "page101.3"
+msgid "“Sorry, I said that wrong. What kind of younger sister were you?”"
+msgstr "“Pardon, yanlış söyledim. Sen nasıl bir küçük kız kardeştin?”"
+
+#. ses: EMIMP21_SAV_04251  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1588
+msgctxt "page102.0"
+msgid "“I was my brother's attendant.”"
+msgstr "“Ağabeyimin yaveriydim.”"
+
+#. ses: EMIMP21_IRI_04252  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1592
+msgctxt "page102.1"
+msgid "“Attendant?"
+msgstr "“Yaver mi?"
+
+#. ses: EMIMP21_IRI_04253  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1594
+msgctxt "page102.2"
+msgid "No wonder you like to nag like Sella.”"
+msgstr "Sella gibi dırdır etmeyi sevmene şaşmamalı.”"
+
+#. ses: EMIMP21_SAV_04254  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1598
+msgctxt "page102.3"
+msgid "“I shall relay to Sella about the tenacity you have been made to burden."
+msgstr "“Sana yüklenen çileyi Sella'ya ileteceğim."
+
+#. ses: EMIMP21_SAV_04255  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1601
+msgctxt "page102.4"
+msgid "Anyway[line len=3]”"
+msgstr "Her neyse[line len=3]”"
+
+#. ses: EMIMP21_SAV_04256  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1605
+msgctxt "page103.0"
+msgid "“When I was still young[line len=3]"
+msgstr "“Henüz küçükken[line len=3]"
+
+#. ses: EMIMP21_SAV_04257  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1607
+msgctxt "page103.1"
+msgid "My brother and foster father were my practice partners in combat training and my teachers in educating me about the ways of a knight."
+msgstr "Ağabeyimle üvey babam dövüş talimlerinde antrenman eşim, şövalyeliğin yollarını öğretirken de hocalarımdı."
+
+#. ses: EMIMP21_SAV_04258  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1609
+msgctxt "page103.2"
+msgid "Naturally, when we went out for excursions, I rode on my brother's horse, and carried our weapons and provisions.”"
+msgstr "Doğal olarak gezintiye çıktığımızda ben ağabeyimin atına biner, silahlarımızı ve erzağımızı taşırdım.”"
+
+#. ses: EMIMP21_TIG_04259  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1615
+msgctxt "page104.0"
+msgid "“Which of you was the better swordsman?”"
+msgstr "“Hanginiz daha iyi kılıç kullanırdı?”"
+
+#. ses: EMIMP21_SAV_0425a  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1619
+msgctxt "page104.1"
+msgid "“That... would be me.”"
+msgstr "“O... ben olurdum.”"
+
+#. ses: EMIMP21_TIG_0425b  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1621
+msgctxt "page104.2"
+msgid "“Right～?"
+msgstr "“Değil mii～?"
+
+#. ses: EMIMP21_TIG_0425c  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1624
+msgctxt "page104.3"
+msgid "Thank goodness～. I can't bear the thought of there being a swordsman stronger than Saber-chan somewhere in the world.”"
+msgstr "Çok şükür～. Dünyada bir yerde Saber-chan'dan güçlü bir kılıç ustası olduğu düşüncesine katlanamam.”"
+
+#. ses: EMIMP21_IRI_0425d  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1631
+msgctxt "page105.0"
+msgid "“So, your brother wasn't that great after all. What a letdown.”"
+msgstr "“Demek ağabeyin o kadar da matah biri değilmiş. Ne hayal kırıklığı.”"
+
+#. ses: EMIMP21_SAV_0425e  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1635
+msgctxt "page105.1"
+msgid "“...But I never once defeated my brother.”"
+msgstr "“...Ama ağabeyimi bir kez bile yenemedim.”"
+
+#. ses: EMIMP21_IRI_0425f  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1639
+msgctxt "page105.2"
+msgid "“Eh? What do you mean?”"
+msgstr "“Ne? Nasıl yani?”"
+
+#. ses: EMIMP21_SAV_04260  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1646
+msgctxt "page106.0"
+msgid "“Whenever we crossed wooden swords, somehow we always ended up quarreling with each other by the end. And while I always won the battle, it always seemed as though I had lost the war."
+msgstr "“Ne zaman tahta kılıçlarımızı tokuştursak, sonunda nedense hep birbirimizle atışırdık. Dövüşü hep ben kazansam da sanki savaşı hep kaybetmiş gibi olurdum."
+
+#. ses: EMIMP21_SAV_04261  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1648
+msgctxt "page106.1"
+msgid "I could hardly unilaterally shout for joy.”"
+msgstr "Tek taraflı sevinç çığlığı atmam pek mümkün değildi.”"
+
+#. ses: EMIMP21_RIN_04262  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1654
+msgctxt "page107.0"
+msgid "“Would he say something like, \"You lost because you threw away your sheath\" or, \"Don't think you've won when you didn't even deliver a finishing blow\"?”"
+msgstr "““Kınını fırlattığın için kaybettin” ya da “Son darbeyi indirmediğine göre kazandım sanma” gibi şeyler mi derdi?”"
+
+#. ses: EMIMP21_SAV_04263  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1658
+msgctxt "page107.1"
+msgid "“Those kinds of comments were only the tip of the iceberg.”"
+msgstr "“Bu tür sözler buzdağının yalnızca görünen kısmıydı.”"
+
+#. ses: EMIMP21_RIN_04264  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1662
+msgctxt "page107.2"
+msgid "“...Hahah. Warped reasoning just on the verge of being correct, huh?”"
+msgstr "“...Hahah. Doğrunun tam kıyısındaki çarpık mantık, ha?”"
+
+#. ses: EMIMP21_SAV_04265  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1668
+msgctxt "page108.0"
+msgid "“None ever won against my brother in a battle of words."
+msgstr "“Laf savaşında ağabeyimi yenen hiç olmadı."
+
+#. ses: EMIMP21_SAV_04266  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1670
+msgctxt "page108.1"
+msgid "I knew of no other knight better than my brother when it came to arguments.”"
+msgstr "Tartışma konusunda ağabeyimden iyi bir şövalye tanımadım.”"
+
+#. ses: EMIMP21_IRI_04267  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1674
+msgctxt "page108.2"
+msgid "“Is that something amazing?”"
+msgstr "“Bu hayran olunacak bir şey mi?”"
+
+#. ses: EMIMP21_SAK_04268  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1678
+msgctxt "page108.3"
+msgid "“...Ahaha. Somehow, I feel a sense of deja vu.”"
+msgstr "“...Ahaha. Nedense bir déjà vu hissi yaşıyorum.”"
+
+#. ses: EMIMP21_RIN_04269  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1682
+msgctxt "page108.4"
+msgid "“Agreed. Did your brother have curly hair?”"
+msgstr "“Katılıyorum. Ağabeyinin saçları kıvırcık mıydı?”"
+
+#. ses: EMIMP21_TIG_0426a  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1686
+msgctxt "page108.5"
+msgid "“I see. So Saber-chan's eloquent speech is inherited from her big brother.”"
+msgstr "“Anlıyorum. Demek Saber-chan'ın güzel konuşması ağabeyinden miras.”"
+
+#. ses: EMIMP21_SAV_0426b  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1692
+msgctxt "page109.0"
+msgid "“No. My oratory skills cannot possibly be compared to my brother's."
+msgstr "“Hayır. Benim hitabet becerim ağabeyiminkiyle kıyaslanamaz bile."
+
+#. ses: EMIMP21_SAV_0426c  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1694
+msgctxt "page109.1"
+msgid "There were even exaggerated rumors about Sir Kay shocking fire dragons into flying back from whence they came.”"
+msgstr "Sir Kay'in ateş ejderhalarını bile şaşkına çevirip geldikleri yere uçurduğuna dair abartılı söylentiler vardı.”"
+
+#. ses: EMIMP21_SHI_0426d  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:1696
+msgctxt "page109.2"
+msgid "“...Yeah, that might be helpful I guess.”"
+msgstr "“...Evet, işe yarayabilir sanırım.”"
+
+#. ses: EMIMP21_SAV_0426e  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1702
+msgctxt "page110.0"
+msgid "“What are you saying, Shirou?"
+msgstr "“Ne diyorsun, Shirou?"
+
+#. ses: EMIMP21_SAV_0426f  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1704
+msgctxt "page110.1"
+msgid "Such ready wit is utterly necessary to rule a country, something which I was taught quite painfully later on."
+msgstr "Bir ülkeyi yönetmek için böyle hazır cevaplılık son derece gereklidir; bunu sonradan epey acı bir şekilde öğrendim."
+
+#. ses: EMIMP21_SAV_04270  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1706
+msgctxt "page110.2"
+msgid "He would always be the one giving me strict and frank advice.”"
+msgstr "Bana sert ve açık sözlü öğütler veren hep o olurdu.”"
+
+#. ses: EMIMP21_RIN_04271  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1712
+msgctxt "page111.0"
+msgid "“So you were no match for him, huh?”"
+msgstr "“Yani onun karşısında hiç şansın yoktu, ha?”"
+
+#. ses: EMIMP21_SAV_04272  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1715
+msgctxt "page111.1"
+msgid "“Correct."
+msgstr "“Doğru."
+
+#. ses: EMIMP21_SAV_04273  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1718
+msgctxt "page111.2"
+msgid "I was helpless when it came to managing the funds for our campaigns."
+msgstr "Seferlerimizin bütçesini yönetmek söz konusu olunca çaresizdim."
+
+#. ses: EMIMP21_SAV_04274  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1720
+msgctxt "page111.3"
+msgid "When he took charge of it, not even a single shilling was wasted."
+msgstr "O işi devraldığında tek bir şilin bile boşa harcanmazdı."
+
+#. ses: EMIMP21_SAV_04275  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1722
+msgctxt "page111.4"
+msgid "Sir Kay was the only one to whom I entrusted the rear guard with in complete faith.”"
+msgstr "Geride bıraktığım artçıyı tam bir güvenle emanet ettiğim tek kişi Sir Kay'di.”"
+
+#. ses: EMIMP21_IRI_04276  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1728
+msgctxt "page112.0"
+msgid "“So he was a foul-mouthed, stingy, and weak person.”"
+msgstr "“Yani ağzı bozuk, cimri ve güçsüz biriymiş.”"
+
+#. ses: EMIMP21_SAV_04277  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1733
+msgctxt "page112.1"
+msgid "“You are mistaken, Illyasviel."
+msgstr "“Yanılıyorsun, Illyasviel."
+
+#. ses: EMIMP21_SAV_04278  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1735
+msgctxt "page112.2"
+msgid "He was someone who possessed an eloquent way of speaking, outstanding talent in management, and an understanding of his own level of skill!”"
+msgstr "O, güzel konuşma yeteneğine, olağanüstü bir yöneticilik kabiliyetine ve kendi becerisinin seviyesini bilme erdemine sahip biriydi!”"
+
+#. ses: EMIMP21_IRI_04279  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1739
+msgctxt "page112.3"
+msgid "“You're just twisting my words.”"
+msgstr "“Sözlerimi çarpıtıyorsun.”"
+
+#. ses: EMIMP21_SAV_0427a  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1744
+msgctxt "page112.4"
+msgid "“Logic retreats in the face of accepted unreasonableness.”"
+msgstr "“Kabul görmüş mantıksızlık karşısında mantık geri çekilir.”"
+
+#: 衛宮邸・夜マップ-21.ks:1745
+msgctxt "page112.5"
+msgid "Rin whispers to Saber."
+msgstr "Rin, Saber'a fısıldıyor."
+
+#. ses: EMIMP21_RIN_0427b  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1751
+msgctxt "page113.0"
+msgid "“So, did Kay realize that you were a girl?”"
+msgstr "“Peki Kay senin kız olduğunu fark etti mi?”"
+
+#. ses: EMIMP21_SAV_0427c  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1755
+msgctxt "page113.1"
+msgid "“As you might expect. After all, we did eat and sleep under the same roof."
+msgstr "“Tahmin edebileceğin gibi. Sonuçta aynı çatı altında yiyip uyuduk."
+
+#. ses: EMIMP21_SAV_0427d  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1757
+msgctxt "page113.2"
+msgid "But because he was firmly sworn to secrecy by Merlin, he protected my secret for his entire life.”"
+msgstr "Ama Merlin ona ağzını sıkı tutacağına yemin ettirdiği için sırrımı ömrü boyunca sakladı.”"
+
+#. ses: EMIMP21_SAV_0427e  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1763
+msgctxt "page114.0"
+msgid "“There was just one time when Kay..."
+msgstr "“Yalnız bir keresinde Kay..."
+
+#. ses: EMIMP21_SAV_0427f  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1767
+msgctxt "page114.1"
+msgid "No, when my brother..."
+msgstr "Yok, ağabeyim..."
+
+#. ses: EMIMP21_SAV_04280  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1769
+msgctxt "page114.2"
+msgid "On an occasion when I was bedridden with a cold[line len=3]”"
+msgstr "Soğuk algınlığından yatağa düştüğüm bir gün[line len=3]”"
+
+#. ses: EMIMP21_RIN_04281  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1776
+msgctxt "page115.0"
+msgid "“Here...”"
+msgstr "“İşte...”"
+
+#. ses: EMIMP21_TRI_04282  (TRI)
+#: 衛宮邸・夜マップ-21.ks:1785
+msgctxt "page116.0"
+msgid "“Here comes the Nursing Event[line len=3]!”"
+msgstr "“Hasta Bakımı Olayı geliyor[line len=3]!”"
+
+#: 衛宮邸・夜マップ-21.ks:1788
+msgctxt "page116.1"
+msgid "The circle of female members tightens closer."
+msgstr "Kadın üyelerin halkası daha da daralıyor."
+
+#: 衛宮邸・夜マップ-21.ks:1789
+msgctxt "page116.2"
+msgid "What's with this feeling of alienation?"
+msgstr "Bu dışlanmışlık hissi de neyin nesi?"
+
+#. ses: EMIMP21_SAV_04283  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1796
+msgctxt "page117.0"
+msgid "“On that day, it was raining heavily outside and my foster mother had to go out, so my brother and I were alone at home.”"
+msgstr "“O gün dışarıda bardaktan boşanırcasına yağmur yağıyordu, üvey annemin de dışarı çıkması gerekti; ağabeyimle evde yalnız kaldık.”"
+
+#. ses: EMIMP21_SAK_04284  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1799
+msgctxt "page117.1"
+msgid "“And then?”"
+msgstr "“Sonra?”"
+
+#. ses: EMIMP21_RIN_04285  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1802
+msgctxt "page117.2"
+msgid "“Please continue.”"
+msgstr "“Lütfen devam et.”"
+
+#. ses: EMIMP21_IRI_04286  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1810
+msgctxt "page118.0"
+msgid "“Did he do anything indecent to you?”"
+msgstr "“Sana uygunsuz bir şey yaptı mı?”"
+
+#. ses: EMIMP21_SAV_04287  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1814
+msgctxt "page118.1"
+msgid "“Hah?”"
+msgstr "“Ha?”"
+
+#. ses: EMIMP21_SAV_04288  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1820
+msgctxt "page119.0"
+msgid "“What sort of acts are you referring to?”"
+msgstr "“Ne tür davranışlardan bahsediyorsun?”"
+
+#. ses: EMIMP21_IRI_04289  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1825
+msgctxt "page119.1"
+msgid "“U-Um... Kissing, and... stuff like that.”"
+msgstr "“Ş-Şey... Öpmek ve... öyle şeyler.”"
+
+#. ses: EMIMP21_SAV_0428a  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1829
+msgctxt "page119.2"
+msgid "“I see."
+msgstr "“Anlıyorum."
+
+#. ses: EMIMP21_SAV_0428b  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1833
+msgctxt "page119.3"
+msgid "If he heard you say that, he would surely have replied that he would rather kiss a hairy caterpillar than me.”"
+msgstr "Senin bunu söylediğini duysaydı, beni öpmektense tüylü bir tırtılı öpmeyi tercih edeceğini kesin söylerdi.”"
+
+#. ses: EMIMP21_RIN_0428c  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1837
+msgctxt "page119.4"
+msgid "“...I see. I think I know what kind of person he was.”"
+msgstr "“...Anlıyorum. Nasıl biri olduğunu çözdüm galiba.”"
+
+#. ses: EMIMP21_SAV_0428d  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1841
+msgctxt "page120.0"
+msgid "“This is what Kay told me,"
+msgstr "“Kay bana şöyle dedi,"
+
+#. ses: EMIMP21_SAV_0428e  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1843
+msgctxt "page120.1"
+msgid "\"It would be very troublesome for me if you were to die now."
+msgstr "“Şimdi ölürsen başıma büyük iş açılır."
+
+#. ses: EMIMP21_SAV_0428f  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1845
+msgctxt "page120.2"
+msgid "So hurry and get well. In return, I will do whatever you ask today.\"”"
+msgstr "O yüzden çabuk iyileş. Karşılığında bugün ne istersen yaparım.””"
+
+#. ses: EMIMP21_SAV_04290  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1851
+msgctxt "page121.0"
+msgid "“I said I did not want anything at all. But since he was very persistent, I said I wanted to see a certain dream."
+msgstr "“Hiçbir şey istemediğimi söyledim. Ama çok ısrar edince belli bir rüyayı görmek istediğimi söyledim."
+
+#. ses: EMIMP21_SAV_04291  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1853
+msgctxt "page121.1"
+msgid "I wanted to dream of a lion running across the plains[line len=3]”"
+msgstr "Ovalarda koşan bir aslanı rüyamda görmek istiyordum[line len=3]”"
+
+#. ses: EMIMP21_RIN_04292  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1857
+msgctxt "page121.2"
+msgid "“You said something unreasonable again.”"
+msgstr "“Yine akıl almaz bir şey istemişsin.”"
+
+#. ses: EMIMP21_SAV_04293  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1863
+msgctxt "page122.0"
+msgid "“But my brother just replied, \"Understood,\" and left the room.”"
+msgstr "“Ama ağabeyim sadece “Anlaşıldı” deyip odadan çıktı.”"
+
+#. ses: EMIMP21_SAV_04294  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1869
+msgctxt "page123.0"
+msgid "“The next morning, there was a handmade wood carving at my bedside."
+msgstr "“Ertesi sabah başucumda el yapımı ahşap bir oyma duruyordu."
+
+#. ses: EMIMP21_SAV_04295  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1872
+msgctxt "page123.1"
+msgid "Instead of a lion, it looked more like a cross between a dog and a cat. But I was still very happy.”"
+msgstr "Aslandan çok köpekle kedi karışımı bir şeye benziyordu. Ama yine de çok mutlu oldum.”"
+
+#. ses: EMIMP21_SAV_04296  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1876
+msgctxt "page124.0"
+msgid "“After I got well, I told my brother how much I appreciated it."
+msgstr "“İyileşince ağabeyime ne kadar minnettar olduğumu söyledim."
+
+#. ses: EMIMP21_SAV_04297  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1878
+msgctxt "page124.1"
+msgid "Thanks to him, I was able to see the dream of a lion cub running across the plains...”"
+msgstr "Onun sayesinde ovalarda koşan bir aslan yavrusunun rüyasını görebilmiştim...”"
+
+#. ses: EMIMP21_SAV_04298  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1884
+msgctxt "page125.0"
+msgid "“But my brother was very shocked when I said that."
+msgstr "“Ama bunu söyleyince ağabeyim çok sarsıldı."
+
+#. ses: EMIMP21_SAV_04299  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1886
+msgctxt "page125.1"
+msgid "I feared that I had made my brother angry out of poor consideration, but apparently he was only shocked by his own carving skill.”"
+msgstr "Düşüncesizliğimle onu kızdırdığımdan korktum, ama meğer yalnızca kendi oymacılık becerisine şaşmış.”"
+
+#. ses: EMIMP21_SAV_0429a  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1892
+msgctxt "page126.0"
+msgid "“In a sad voice he said,"
+msgstr "“Hüzünlü bir sesle dedi ki,"
+
+#. ses: EMIMP21_SAV_0429b  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1894
+msgctxt "page126.1"
+msgid "\"No way. I carved an old, dying lion that could not even kill a mouse.\"”"
+msgstr "“Yok artık. Ben bir fareyi bile öldüremeyecek, yaşlı, ölmek üzere bir aslan oymuştum.””"
+
+#. ses: EMIMP21_RIN_0429c  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1900
+msgctxt "page126.2"
+msgid "“Ahahahahaha!”"
+msgstr "“Ahahahahaha!”"
+
+#: 衛宮邸・夜マップ-21.ks:1901
+msgctxt "page126.3"
+msgid "Holding her stomach, Tohsaka collapses in laughter.[wshock canskip=0][chgfg textoff=0 mono=1 fliplr=1 color=0xBB464646 time=300 storage=イリヤ10a(中)] She's too lively."
+msgstr "Tohsaka karnını tuta tuta kahkahadan yere yığılıyor.[wshock canskip=0][chgfg textoff=0 mono=1 fliplr=1 color=0xBB464646 time=300 storage=イリヤ10a(中)] Fazla hareketli."
+
+#. ses: EMIMP21_TIG_0429d  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1907
+msgctxt "page127.0"
+msgid "“So was he was worried that the lion he carved would attack you in your dreams, Saber-chan?”"
+msgstr "“Yani oyduğu aslanın rüyanda sana saldırmasından mı endişelendi, Saber-chan?”"
+
+#. ses: EMIMP21_SAV_0429e  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1911
+msgctxt "page127.1"
+msgid "“Most likely.”"
+msgstr "“Büyük ihtimalle.”"
+
+#. ses: EMIMP21_TIG_0429f  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:1914
+msgctxt "page127.2"
+msgid "“What a cute big brother.”"
+msgstr "“Ne tatlı bir ağabey.”"
+
+#. ses: EMIMP21_RIN_042a0  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1923
+msgctxt "page128.0"
+msgid "“Hehe, how sweet."
+msgstr "“Hehe, ne şirin."
+
+#. ses: EMIMP21_RIN_042a1  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1927
+msgctxt "page128.1"
+msgid "Well, Sakura? Next time you catch a cold and become bedridden, what should I carve for you? A dying cat? Or a dying pig?”"
+msgstr "Ee, Sakura? Bir dahaki sefere üşütüp yatağa düşersen sana ne oyayım? Ölmek üzere bir kedi mi? Yoksa ölmek üzere bir domuz mu?”"
+
+#. ses: EMIMP21_SAK_042a2  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1931
+msgctxt "page128.2"
+msgid "“A dying Nee-san would be nice (whisper)”"
+msgstr "“Ölmek üzere bir Nee-san iyi olur (fısıltı)”"
+
+#. ses: EMIMP21_IRI_042a3  (Illya)
+#: 衛宮邸・夜マップ-21.ks:1937
+msgctxt "page129.0"
+msgid "“Hm-hmmm. Saber, your family couldn't buy even a single stuffed toy, could they?”"
+msgstr "“Hımm. Saber, ailen tek bir pelüş oyuncak bile alamıyordu, değil mi?”"
+
+#. ses: EMIMP21_SAV_042a4  (Saber)
+#: 衛宮邸・夜マップ-21.ks:1941
+msgctxt "page129.1"
+msgid "“No. Because we were a warrior's family that contented with honorable poverty.”"
+msgstr "“Hayır. Çünkü biz onurlu yoksullukla yetinen bir savaşçı ailesiydik.”"
+
+#. ses: EMIMP21_SAK_042a5  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1953
+msgctxt "page130.0"
+msgid "“Then, if you don't mind, I'll go next."
+msgstr "“O zaman sakıncası yoksa sırada ben varım."
+
+#. ses: EMIMP21_SAK_042a6  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1955
+msgctxt "page130.1"
+msgid "My tale is about my older brother, Matou Shinji.”"
+msgstr "Benim hikayem ağabeyim Matou Shinji hakkında.”"
+
+#. ses: EMIMP21_RIN_042a7  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1963
+msgctxt "page131.0"
+msgid "“Here we go again."
+msgstr "“Yine başlıyoruz."
+
+#. ses: EMIMP21_RIN_042a8  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1965
+msgctxt "page131.1"
+msgid "If I hear such touching stories two or three times in a single day, my heart will seriously melt.”"
+msgstr "Bir günde iki üç tane böyle dokunaklı hikaye dinlersem kalbim cidden eriyecek.”"
+
+#: 衛宮邸・夜マップ-21.ks:1967
+msgctxt "page131.2"
+msgid "Sakura gazed at Rin with a deeply puzzled expression."
+msgstr "Sakura son derece şaşkın bir ifadeyle Rin'e bakıyor."
+
+#. ses: EMIMP21_SAK_042a9  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:1973
+msgctxt "page132.0"
+msgid "“Touching stories...?”"
+msgstr "“Dokunaklı hikaye mi...?”"
+
+#. ses: EMIMP21_RIN_042aa  (Rin)
+#: 衛宮邸・夜マップ-21.ks:1982
+msgctxt "page132.1"
+msgid "“..................No, I'm sorry.”"
+msgstr "“..................Yok, özür dilerim.”"
+
+#: 衛宮邸・夜マップ-21.ks:1996
+msgctxt "page133.0"
+msgid "[line len=3]And so..."
+msgstr "[line len=3]Ve böylece..."
+
+#: 衛宮邸・夜マップ-21.ks:1997
+msgctxt "page133.1"
+msgid "The childhood story of Sakura and everyone's idol Shinji-kun sweeps through like a storm, leaving all of us numb and lifeless."
+msgstr "Sakura'nın ve herkesin gözdesi Shinji-kun'un çocukluk hikayesi fırtına gibi esip geçiyor, hepimizi uyuşmuş ve cansız bırakıyor."
+
+#: 衛宮邸・夜マップ-21.ks:1998
+msgctxt "page133.2"
+msgid "Thanks to my daily immunization to it, my wounds were comparatively light, but the others seem to have taken some heavy damage."
+msgstr "Her gün buna bağışıklık kazandığım için yaralarım nispeten hafif, ama diğerleri ağır hasar almış gibi."
+
+#. ses: EMIMP21_SAK_042ab  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2005
+msgctxt "page134.0"
+msgid "“So then, do you now understand what the path to being a true younger sister, the \"Road of the Sister,\" is?”"
+msgstr "“Ee, gerçek bir küçük kız kardeş olmanın yolunun, yani “Kardeşlik Yolu”nun ne olduğunu şimdi anladınız mı?”"
+
+#. ses: EMIMP21_RIN_042ac  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2012
+msgctxt "page135.0"
+msgid "“...This reminds me of Tokugawa Ieyasu. The tragic Takechiyo.”"
+msgstr "“...Bu bana Tokugawa Ieyasu'yu hatırlattı. Zavallı Takechiyo.”"
+
+#. ses: EMIMP21_TIG_042ad  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2016
+msgctxt "page135.1"
+msgid "“For me, it's the death march on Mount Hakkouda.”"
+msgstr "“Bana da Hakkouda Dağı'ndaki ölüm yürüyüşünü.”"
+
+#. ses: EMIMP21_SAV_042ae  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2022
+msgctxt "page136.0"
+msgid "“Sakura, I apologize."
+msgstr "“Sakura, özür dilerim."
+
+#. ses: EMIMP21_SAV_042af  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2024
+msgctxt "page136.1"
+msgid "I did not realize you had switched to stories of brutality during the Heisei period at some point.”"
+msgstr "Bir noktada Heisei döneminde yaşanan vahşet hikayelerine geçtiğini fark etmemişim.”"
+
+#. ses: EMIMP21_SAK_042b0  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2028
+msgctxt "page136.2"
+msgid "“I was giving my story as a little sister, though.”"
+msgstr "“Ama ben küçük kız kardeş hikayemi anlatıyordum.”"
+
+#. ses: EMIMP21_TIG_042b2  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2048
+msgctxt "page137.0"
+msgid "“Well then, I'm expecting a lot from your story, Illya. Tell us a refreshing tale to lighten the mood.”"
+msgstr "“O halde senin hikayenden çok şey bekliyorum, Illya. Havayı dağıtacak ferah bir hikaye anlat.”"
+
+#. ses: EMIMP21_IRI_042b3  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2060
+msgctxt "page137.1"
+msgid "“Yes, of course.”"
+msgstr "“Evet, tabii.”"
+
+#. ses: EMIMP21_IRI_042b4  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2068
+msgctxt "page138.0"
+msgid "“Since a long time ago, I had thought[waitvoice time=2301][chgfg textoff=0 time=300 storage=イリヤ06f(中) last=イリヤ03b(中)] it would be nice to have an older brother.”"
+msgstr "“Uzun zamandır hep[waitvoice time=2301][chgfg textoff=0 time=300 storage=イリヤ06f(中) last=イリヤ03b(中)] bir ağabeyim olsa güzel olur diye düşünürdüm.”"
+
+#. ses: EMIMP21_RIN_042b7  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2085
+msgctxt "page140.0"
+msgid "“...That's all?”"
+msgstr "“...Bu kadar mı?”"
+
+#. ses: EMIMP21_IRI_042b8  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2089
+msgctxt "page140.1"
+msgid "“...Y-Yeah.”"
+msgstr "“...E-Evet.”"
+
+#. ses: EMIMP21_RIN_042bb  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2106
+msgctxt "page142.0"
+msgid "“And the winner of this round is decided!”"
+msgstr "“Ve bu turun kazananı belli oldu!”"
+
+#: 衛宮邸・夜マップ-21.ks:2107
+msgctxt "page142.1"
+msgid "Waving a tray as a substitute for a military fan, Rin points at Saber."
+msgstr "Rin bir tepsiyi hakem yelpazesi niyetine sallayıp Saber'ı işaret ediyor."
+
+#. ses: EMIMP21_RIN_042bc  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2120
+msgctxt "page143.0"
+msgid "“The Dragon of the Holy Sword, Saber～～!!”"
+msgstr "“Kutsal Kılıcın Ejderi, Saber～～!!”"
+
+#: 衛宮邸・夜マップ-21.ks:2123
+msgctxt "page143.1"
+msgid "Saber bows solemnly at the plate of pears Fuji-nee holds out and receives her prize."
+msgstr "Saber, Fuji-nee'nin uzattığı armut tabağının önünde saygıyla eğilip ödülünü alıyor."
+
+#. ses: EMIMP21_SAV_042bd  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2134
+msgctxt "page144.0"
+msgid "“Shirou, how was that? I did it!”"
+msgstr "“Shirou, nasıldı? Başardım!”"
+
+#. ses: EMIMP21_SHI_042be  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:2136
+msgctxt "page144.1"
+msgid "“That's great. Congratulations, Saber.”"
+msgstr "“Harika. Tebrikler, Saber.”"
+
+#: 衛宮邸・夜マップ-21.ks:2137
+msgctxt "page144.2"
+msgid "And you've been watching too much TV, Saber."
+msgstr "Bir de sen fazla televizyon izliyorsun, Saber."
+
+#. ses: EMIMP21_TIG_042bf  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2143
+msgctxt "page145.0"
+msgid "“The clincher move just now waaas～,[waitvoice time=2233][chgfg textoff=0 time=200 storage=藤fd特殊02a(遠)] a frontal pull-down attack, it was frontal pull-down attack!”"
+msgstr "“Az önceki sonuç hamlesiii～,[waitvoice time=2233][chgfg textoff=0 time=200 storage=藤fd特殊02a(遠)] önden aşağı çekme atağıydı, önden aşağı çekme atağı!”"
+
+#. ses: EMIMP21_IRI_042c0  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2151
+msgctxt "page145.1"
+msgid "“On me!?”"
+msgstr "“Bana mı!?”"
+
+#. ses: EMIMP21_TIG_042c1  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2157
+msgctxt "page145.2"
+msgid "“Hm? Who else is a clincher move supposed to be used against besides the losers?”"
+msgstr "“Hm? Sonuç hamlesi kaybedenlerden başka kime uygulanır ki?”"
+
+#. ses: EMIMP21_RIN_042c2  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2168
+msgctxt "page145.3"
+msgid "“Illya the Loli Grail used an under-shoulder swing down attack～, an under-shoulder swing down attack～!”"
+msgstr "“Loli Kase Illya, koltuk altından savurma atağıyla yenildi～, koltuk altından savurma atağı～!”"
+
+#. ses: EMIMP21_IRI_042c3  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2172
+msgctxt "page145.4"
+msgid "“Eeeeh.”"
+msgstr "“Eeeeh.”"
+
+#. ses: EMIMP21_SAK_042c4  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2179
+msgctxt "page146.0"
+msgid "“...I'll ask just in case, but what about me?”"
+msgstr "“...Ne olur ne olmaz diye sorayım, peki ya ben?”"
+
+#. ses: EMIMP21_RIN_042c5  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2186
+msgctxt "page146.1"
+msgid "“Dark Sakura stripped naked～, naked～ and ran down the streets in the dark～!”"
+msgstr "“Karanlık Sakura çırılçıplak soyunduuu, çırılçıplak soyunup karanlıkta sokaklarda koşturuverdi～!”"
+
+#. ses: EMIMP21_SAK_042c6  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2195
+msgctxt "page146.2"
+msgid "“T-That kind of clencher move[se storage=se226.wav] doesn't exiiist[se storage=se226.wav]!”"
+msgstr "“Ö-Öyle bir sonuç hamlesi[se storage=se226.wav] yoook[se storage=se226.wav]!”"
+
+#. ses: EMIMP21_TIG_042c7  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2199
+msgctxt "page146.3"
+msgid "“Eh, it doesn't?”"
+msgstr "“Ha, yok mu?”"
+
+#. ses: EMIMP21_RIN_042c8  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2210
+msgctxt "page147.0"
+msgid "“And so, the \"Emiya Household King of the Younger Sisters Cup\" tournament..."
+msgstr "“Ve böylece “Emiya Hanesi Küçük Kız Kardeşlerin Kralı Kupası” turnuvası..."
+
+#. ses: EMIMP21_RIN_042c9  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2212
+msgctxt "page147.1"
+msgid "Now moves on to day number two!”"
+msgstr "Şimdi ikinci güne geçiyor!”"
+
+#. ses: EMIMP21_TIG_042ca  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2216
+msgctxt "page147.2"
+msgid "“Topknot!”"
+msgstr "“Topuz saç!”"
+
+#. ses: EMIMP21_SHI_042cb  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:2218
+msgctxt "page147.3"
+msgid "“...*sigh* Are you still doing sumo jokes?”"
+msgstr "“...*of* Hala sumo esprisi mi yapıyorsun?”"
+
+#. ses: EMIMP21_SAK_042cc  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2222
+msgctxt "page147.4"
+msgid "“......Dark Sakura...”"
+msgstr "“......Kara Sakura...”"
+
+#. ses: EMIMP21_RIN_042cd  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2228
+msgctxt "page148.0"
+msgid "“Okay! Let's move on with a fresh attitude, everyone."
+msgstr "“Tamam! Herkes taze bir havayla devam etsin."
+
+#. ses: EMIMP21_RIN_042ce  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2230
+msgctxt "page148.1"
+msgid "The next theme is, \"what I want to do/have done as a Younger Sister\"～!”"
+msgstr "Sıradaki konu, “Küçük Kız Kardeş Olarak Yapmak/Yaptırmak İstediğim Şey”～!”"
+
+#. ses: EMIMP21_SAV_042cf  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2243
+msgctxt "page149.0"
+msgid "“Now then, I will-[movefg textoff=0 opacity=0 left=254 top=118 time=300 accel=0 storage=セイバー私服12c(中)][se volume=50 storage=se054.wav][movefg textoff=0 opacity=255 left=264 top=56 time=500 accel=-2 storage=桜私服05b(中)][move textoff=0 time=150 path=(271,95,255)(293,129,255)(317,189,0) storage=セイバー私服01c(中) accel=0 spline=1]hyaah!”"
+msgstr "“Peki o zaman, ben-[movefg textoff=0 opacity=0 left=254 top=118 time=300 accel=0 storage=セイバー私服12c(中)][se volume=50 storage=se054.wav][movefg textoff=0 opacity=255 left=264 top=56 time=500 accel=-2 storage=桜私服05b(中)][move textoff=0 time=150 path=(271,95,255)(293,129,255)(317,189,0) storage=セイバー私服01c(中) accel=0 spline=1]hyaah!”"
+
+#: 衛宮邸・夜マップ-21.ks:2247
+msgctxt "page149.1"
+msgid "Saber, caught off-guard, begins to calmly stand up when Sakura slams her in the back of the knees and comes to the front."
+msgstr "Gafil avlanan Saber sakince ayağa kalkmaya başlarken Sakura dizlerinin arkasına bir tane indirip öne geçiyor."
+
+#. ses: EMIMP21_SAK_042d0  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2266
+msgctxt "page150.0"
+msgid "“I still can't accept the result from earlier.”"
+msgstr "“Az önceki sonucu hala kabul edemiyorum.”"
+
+#. ses: EMIMP21_SAV_042d1  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2268
+msgctxt "page150.1"
+msgid "“I-I understand, Sakura."
+msgstr "“A-Anlıyorum, Sakura."
+
+#. ses: EMIMP21_SAV_042d2  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2270
+msgctxt "page150.2"
+msgid "L-[waitvoice time=659][shock vmax=10 time=300 count=-3]Ladies first!”"
+msgstr "Ö-[waitvoice time=659][shock vmax=10 time=300 count=-3]Önce hanımlar!”"
+
+#. ses: EMIMP21_IRI_042d3  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2279
+msgctxt "page150.3"
+msgid "“Then me too! I only have one loss too!”"
+msgstr "“O zaman ben de! Benim de sadece bir yenilgim var!”"
+
+#: 衛宮邸・夜マップ-21.ks:2282
+msgctxt "page151.0"
+msgid "It was now survival of the fittest, with a deadly feud between younger sisters."
+msgstr "Artık küçük kız kardeşler arasında kan davasıyla güçlünün hayatta kaldığı bir döneme girildi."
+
+#: 衛宮邸・夜マップ-21.ks:2286
+msgctxt "page151.1"
+msgid "Saber is flustered as if struck by sorcery."
+msgstr "Saber sanki büyüye çarpılmış gibi allak bullak."
+
+#: 衛宮邸・夜マップ-21.ks:2287
+msgctxt "page151.2"
+msgid "So slamming people in the back of the knees still hadn't been invented during the feudal ages, huh?"
+msgstr "Demek derebeylik çağında insanların dizlerinin arkasına vurmak henüz icat edilmemişti, ha?"
+
+#. ses: EMIMP21_SAK_042d4  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2294
+msgctxt "page152.0"
+msgid "“If I had an older brother, I would want to[line len=3]”"
+msgstr "“Bir ağabeyim olsaydı şunu yapmak isterdim[line len=3]”"
+
+#. ses: EMIMP21_RIN_042d5  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2298
+msgctxt "page152.1"
+msgid "“You already have an older brother and an older sister (murmur)”"
+msgstr "“Zaten bir ağabeyin ve bir ablan var (mırıltı)”"
+
+#. ses: EMIMP21_SAK_042d6  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2304
+msgctxt "page153.0"
+msgid "“Tohsaka-senpai, please keep quiet."
+msgstr "“Tohsaka-senpai, lütfen sus."
+
+#. ses: EMIMP21_SAK_042d7  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2307
+msgctxt "page153.1"
+msgid "I've let go of my unpleasant past, but there is something I want to do with Onii-sama. That is[line len=3]"
+msgstr "Tatsız geçmişimi geride bıraktım, ama Onii-sama ile yapmak istediğim bir şey var. O da[line len=3]"
+
+#. ses: EMIMP21_SAK_042d8  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2310
+msgctxt "page153.2"
+msgid "To go on a short trip together in preparation for getting married soon after.”"
+msgstr "Az sonraki evliliğime hazırlık olarak birlikte kısa bir seyahate çıkmak.”"
+
+#. ses: EMIMP21_TIG_042d9  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2316
+msgctxt "page154.0"
+msgid "“Wahhhhh!"
+msgstr "“Vahhhhh!"
+
+#. ses: EMIMP21_TIG_042da  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2318
+msgctxt "page154.1"
+msgid "There's another one here who wants to break the law.”"
+msgstr "Burada yasayı çiğnemek isteyen biri daha var.”"
+
+#. ses: EMIMP21_RIN_042db  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2322
+msgctxt "page154.2"
+msgid "“Then you'd be just an animal."
+msgstr "“O zaman sen düpedüz hayvan olursun."
+
+#. ses: EMIMP21_RIN_042dc  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2325
+msgctxt "page154.3"
+msgid "Are you sure you said that correctly, Sakura?”"
+msgstr "Doğru söylediğinden emin misin, Sakura?”"
+
+#. ses: EMIMP21_SAV_042dd  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2329
+msgctxt "page154.4"
+msgid "“So, erm, before you marry another man, you want to go on a private brother-sister trip... Is that what you mean?”"
+msgstr "“Yani, eee, başka bir erkekle evlenmeden önce ağabey-kardeş baş başa bir seyahate çıkmak istiyorsun... Bunu mu demek istiyorsun?”"
+
+#. ses: EMIMP21_SAK_042de  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2335
+msgctxt "page155.0"
+msgid "“Correct, Saber-san.”"
+msgstr "“Evet, Saber-san.”"
+
+#: 衛宮邸・夜マップ-21.ks:2336
+msgctxt "page155.1"
+msgid "Sakura peers into the two small circles she made with her fingers."
+msgstr "Sakura parmaklarıyla yaptığı iki küçük halkanın içinden bakıyor."
+
+#. ses: EMIMP21_SAK_042df  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2346
+msgctxt "page156.0"
+msgid "“At the place we stay, we'll have fun just like when we were children..."
+msgstr "“Kalacağımız yerde tıpkı çocukken olduğu gibi eğleneceğiz..."
+
+#. ses: EMIMP21_SAK_042e0  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2348
+msgctxt "page156.1"
+msgid "And on the last night, while snuggling comfortably against Onii-sama's wide back, I'll whisper...”"
+msgstr "Ve son gece, Onii-sama'nın geniş sırtına rahatça sokulup fısıldayacağım...”"
+
+#. ses: EMIMP21_SAK_042e1  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2352
+msgctxt "page157.0"
+msgid "“If it meant we could stay like this... I'd wish that morning would never come...”"
+msgstr "“Böyle kalabileceksek... keşke sabah hiç olmasa...”"
+
+#. ses: EMIMP21_SAK_042e2  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2356
+msgctxt "page158.0"
+msgid "“I... don't want to get married..."
+msgstr "“Ben... evlenmek istemiyorum..."
+
+#. ses: EMIMP21_SAK_042e3  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2358
+msgctxt "page158.1"
+msgid "I want to be Onii-sama's younger sister alone, forever...”"
+msgstr "Sonsuza dek yalnızca Onii-sama'nın küçük kız kardeşi olmak istiyorum...”"
+
+#. ses: EMIMP21_TIG_042e4  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2365
+msgctxt "page159.0"
+msgid "“Uuu, how touching."
+msgstr "“Uuu, ne dokunaklı."
+
+#. ses: EMIMP21_TIG_042e5  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2368
+msgctxt "page159.1"
+msgid "Big Sis even fell to tears just now.”"
+msgstr "Büyük Abla'nın gözlerinden yaş geldi şimdi.”"
+
+#. ses: EMIMP21_RIN_042e6  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2372
+msgctxt "page159.2"
+msgid "“Fujimura-sensei, the proper term is \"moved to tears.\"”"
+msgstr "“Fujimura-sensei, doğru ifade “duygulandım”dır.”"
+
+#. ses: EMIMP21_SAK_042e7  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2378
+msgctxt "page160.0"
+msgid "“[line len=3]But then I'll gallantly walk into my wedding ceremony hand-in-hand with Onii-sama, and we'll \"graduate\" together. Ehehe.”"
+msgstr "“[line len=3]Ama sonra Onii-sama ile el ele vakur bir edayla nikah törenime yürüyeceğim ve birlikte “mezun” olacağız. Ehehe.”"
+
+#. ses: EMIMP21_TIG_042e8  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2382
+msgctxt "page160.1"
+msgid "“Such an outrageous escape from reality![waitvoice time=2750][shock vmax=10 time=300 count=-3] I'll report you!”"
+msgstr "“Ne akıl almaz bir gerçeklikten kaçış![waitvoice time=2750][shock vmax=10 time=300 count=-3] Seni şikayet edeceğim!”"
+
+#. ses: EMIMP21_IRI_042e9  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2389
+msgctxt "page161.0"
+msgid "“Eh? Really?[waitvoice time=2308][chgfg textoff=0 time=300 storage=イリヤ08h(中)] That's not allowed?”"
+msgstr "“Ne? Sahi mi?[waitvoice time=2308][chgfg textoff=0 time=300 storage=イリヤ08h(中)] Bu yasak mı?”"
+
+#. ses: EMIMP21_RIN_042ea  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2393
+msgctxt "page161.1"
+msgid "“...That would be bad. A bad end.”"
+msgstr "“...Bu kötü olurdu. Kötü son.”"
+
+#. ses: EMIMP21_SAV_042eb  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2399
+msgctxt "page162.0"
+msgid "“I understand. Although you know you will meet again, it is very difficult to part with your family members.”"
+msgstr "“Anlıyorum. Yeniden görüşeceğini bilsen de ailenden ayrılmak çok zordur.”"
+
+#. ses: EMIMP21_RIN_042ec  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2403
+msgctxt "page162.1"
+msgid "“Though it's more like she's breaking off relations in this case.”"
+msgstr "“Gerçi bu durumda daha çok bağları koparıyor gibi.”"
+
+#. ses: EMIMP21_SAK_042ed  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2408
+msgctxt "page162.2"
+msgid "“Ehehe.[chgfg textoff=0 time=300 storage=桜私服08c(近)] Hmmm～～～～♪””"
+msgstr "“Ehehe.[chgfg textoff=0 time=300 storage=桜私服08c(近)] Hmmm～～～～♪””"
+
+#. ses: EMIMP21_TIG_042ee  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2414
+msgctxt "page163.0"
+msgid "“Hmm hmm...[waitvoice time=668][shock vmax=10 time=300 count=-3][chgfg time=200 storage=藤fd特殊02b(遠) last=藤08f(遠)] T-This tune is... the all-time famous melody by Simon & Garfunkel!"
+msgstr "“Hmm hmm...[waitvoice time=668][shock vmax=10 time=300 count=-3][chgfg time=200 storage=藤fd特殊02b(遠) last=藤08f(遠)] B-Bu melodi... Simon & Garfunkel'ın o efsane şarkısı!"
+
+#. ses: EMIMP21_TIG_042ef  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2416
+msgctxt "page163.1"
+msgid "Uuu, to tell the truth, this brings back traumatic memories of my time as a student teacher, when I tried translating these lyrics on the spot and it evolved into some kind of crazy cosmic song...!”"
+msgstr "Uuu, doğrusunu söylemek gerekirse, bu bana stajyer öğretmenlik yıllarımın travmalarını hatırlatıyor; sözlerini anında çevirmeye kalkışmıştım da çılgın bir kozmik şarkıya dönüşmüştü...!”"
+
+#. ses: EMIMP21_RIN_042f0  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2425
+msgctxt "page164.0"
+msgid "“Sensei, that's way too funny."
+msgstr "“Sensei, bu çok komik."
+
+#. ses: EMIMP21_RIN_042f1  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2431
+msgctxt "page164.1"
+msgid "Well then, shall we have Illya go next?”"
+msgstr "Peki o zaman, sırada Illya olsun mu?”"
+
+#. ses: EMIMP21_IRI_042f2  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2437
+msgctxt "page165.0"
+msgid "“U-Umm,[waitvoice time=2196][chgfg textoff=0 time=200 storage=イリヤ08g(中)] I'll wait a little while longer."
+msgstr "“Ş-Şey,[waitvoice time=2196][chgfg textoff=0 time=200 storage=イリヤ08g(中)] ben biraz daha bekleyeceğim."
+
+#. ses: EMIMP21_IRI_042f3  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2440
+msgctxt "page165.1"
+msgid "Saber, you can go first.”"
+msgstr "Saber, önce sen başlayabilirsin.”"
+
+#. ses: EMIMP21_SAV_042f4  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2444
+msgctxt "page165.2"
+msgid "“I understand. Well then...”"
+msgstr "“Anlıyorum. O halde...”"
+
+#. ses: EMIMP21_SAV_042f5  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2450
+msgctxt "page166.0"
+msgid "“If I was allowed to act like a sister, I would want to...”"
+msgstr "“Kız kardeş gibi davranmama izin verilseydi, şunu isterdim...”"
+
+#. ses: EMIMP21_SAV_042f6  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2456
+msgctxt "page167.0"
+msgid "“Learn how to dance from my brother.”"
+msgstr "“Ağabeyimden dans etmeyi öğrenmek.”"
+
+#. ses: EMIMP21_TIG_042f7  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2462
+msgctxt "page167.1"
+msgid "“Dance?”"
+msgstr "“Dans mı?”"
+
+#. ses: EMIMP21_RIN_042f8  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2466
+msgctxt "page167.2"
+msgid "“You're referring to classical dance right? Ooh, so you're interested in that?”"
+msgstr "“Klasik dansı kastediyorsun, değil mi? Ooh, demek buna ilgin var?”"
+
+#. ses: EMIMP21_IRI_042f9  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2470
+msgctxt "page167.3"
+msgid "“Classical... dance?”"
+msgstr "“Klasik... dans mı?”"
+
+#: 衛宮邸・夜マップ-21.ks:2473
+msgctxt "page167.4"
+msgid "Dancing of all things..."
+msgstr "Dans da nereden çıktı..."
+
+#: 衛宮邸・夜マップ-21.ks:2474
+msgctxt "page167.5"
+msgid "Isn't that the nightmare of most young men?"
+msgstr "Genç erkeklerin çoğunun kabusu değil mi bu?"
+
+#: 衛宮邸・夜マップ-21.ks:2475
+msgctxt "page167.6"
+msgid "There's no way I could escort Saber in dancing."
+msgstr "Saber'a dansta eşlik etmem imkansız."
+
+#. ses: EMIMP21_SHI_042fa  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:2481
+msgctxt "page168.0"
+msgid "“So, you mean \"that,\" right?"
+msgstr "“Yani “o”nu diyorsun, değil mi?"
+
+#. ses: EMIMP21_SHI_042fb  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:2483
+msgctxt "page168.1"
+msgid "Dressed in satin dresses and white suits, dancing in a dazzling ballroom beneath the chandelier lights[line len=3]”"
+msgstr "Saten elbiseler ve beyaz takımlar içinde, avize ışıkları altındaki göz kamaştırıcı bir balo salonunda dans etmek[line len=3]”"
+
+#. ses: EMIMP21_TIG_042fc  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2487
+msgctxt "page168.2"
+msgid "“You have a poor imagination, Shirou. I'm embarrassed as your big sister.”"
+msgstr "“Hayal gücün zayıf, Shirou. Ablan olarak utanıyorum.”"
+
+#. ses: EMIMP21_SHI_042fd  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:2493
+msgctxt "page169.0"
+msgid "“S-Shut up. It's fine, isn't it? Guys can be into this sort of romantic stuff too. Like this[line len=3]"
+msgstr "“K-Kes sesini. Sorun ne ki? Erkekler de böyle romantik şeylere düşkün olabilir. Mesela[line len=3]"
+
+#. ses: EMIMP21_SHI_042fe  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:2496
+msgctxt "page169.1"
+msgid "My dear princess. Would you do me the honor of dancing with... me...?”"
+msgstr "Sevgili prensesim. Bu dansı... benimle... lütfeder misiniz...?”"
+
+#: 衛宮邸・夜マップ-21.ks:2499
+msgctxt "page169.2"
+msgid "I put out my hand jokingly, but it is quickly grasped."
+msgstr "Şakayla elimi uzatıyorum, ama el hemen kavranıyor."
+
+#. ses: EMIMP21_SAV_042ff  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2506
+msgctxt "page170.0"
+msgid "“Yes. With pleasure.”"
+msgstr "“Evet. Memnuniyetle.”"
+
+#: 衛宮邸・夜マップ-21.ks:2507
+msgctxt "page170.1"
+msgid "She stands up and respectfully bows."
+msgstr "Ayağa kalkıp saygıyla eğiliyor."
+
+#: 衛宮邸・夜マップ-21.ks:2508
+msgctxt "page170.2"
+msgid "Tohsaka and the others widen their eyes in amazement."
+msgstr "Tohsaka ve diğerlerinin gözleri hayretten fal taşı gibi açılıyor."
+
+#: 衛宮邸・夜マップ-21.ks:2509
+msgctxt "page170.3"
+msgid "My ears turn red hot. For a moment, my heart races as I'm immersed in the elated feeling of stepping into a real ballroom."
+msgstr "Kulaklarım alev alev kızarıyor. Gerçek bir balo salonuna adım atmışım gibi coşkuya kapılınca bir an kalbim deli gibi atıyor."
+
+#: 衛宮邸・夜マップ-21.ks:2510
+msgctxt "page170.4"
+msgid "I can almost swear I hear an orchestra in full swing."
+msgstr "Neredeyse bütün bir orkestranın çaldığını duyduğuma yemin edebilirim."
+
+#. ses: EMIMP21_SHI_04300  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:2517
+msgctxt "page171.0"
+msgid "“E-Eh, Saber?”"
+msgstr "“E-Ee, Saber?”"
+
+#: 衛宮邸・夜マップ-21.ks:2520
+msgctxt "page171.1"
+msgid "But then, Saber grips me tightly as if doing a judo arm-lock."
+msgstr "Ama sonra Saber judoda kol kilidi yapar gibi beni sımsıkı kavrıyor."
+
+#. ses: EMIMP21_SAV_04301  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2522
+msgctxt "page171.2"
+msgid "“Fufu.”"
+msgstr "“Fufu.”"
+
+#. ses: EMIMP21_SHI_04302  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:2529
+msgctxt "page171.3"
+msgid "“...W-Wait a sec!”"
+msgstr "“...B-Bir saniye!”"
+
+#: 衛宮邸・夜マップ-21.ks:2530
+msgctxt "page171.4"
+msgid "Just as I say that, I'm swung around and fall flat onto the floor."
+msgstr "Ben bunu der demez havada savrulup yere yapışıyorum."
+
+#. ses: EMIMP21_SAV_04303  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2541
+msgctxt "page172.0"
+msgid "“Is this not how you dance with a lady?”"
+msgstr "“Bir hanımefendiyle böyle dans edilmez mi?”"
+
+#: 衛宮邸・夜マップ-21.ks:2542
+msgctxt "page172.1"
+msgid "Lying on the floor, I look up at Saber."
+msgstr "Yerde yatarken Saber'a yukarı bakıyorum."
+
+#. ses: EMIMP21_SHI_04304  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:2546
+msgctxt "page173.0"
+msgid "“...Listen."
+msgstr "“...Bak."
+
+#. ses: EMIMP21_SHI_04305  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:2548
+msgctxt "page173.1"
+msgid "I imagine dancing as something like a sweet cocktail or cotton candy.”"
+msgstr "Ben dansı tatlı bir kokteyl ya da pamuk şeker gibi bir şey olarak hayal ediyorum.”"
+
+#. ses: EMIMP21_SAV_04306  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2552
+msgctxt "page173.2"
+msgid "“In my opinion, it is like thickly sliced meat and black ale.”"
+msgstr "“Bence kalın dilimlenmiş et ve siyah bira gibidir.”"
+
+#. ses: EMIMP21_RIN_04307  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2556
+msgctxt "page173.3"
+msgid "“With wooden mugs?”"
+msgstr "“Tahta maşrapalarla mı?”"
+
+#. ses: EMIMP21_SAV_04308  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2560
+msgctxt "page173.4"
+msgid "“What are you talking about? In a dance, we drink straight from the barrels!”"
+msgstr "“Ne diyorsun? Dansta doğrudan fıçıdan içilir!”"
+
+#. ses: EMIMP21_SHI_04309  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:2565
+msgctxt "page174.0"
+msgid "Um... I wonder if Saber was actually King of Vikings or something?"
+msgstr "Şey... Saber aslında Vikinglerin Kralı falan mıydı acaba?"
+
+#. ses: EMIMP21_TIG_0430a  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2572
+msgctxt "page175.0"
+msgid "“Oooh, that sounds nice, Saber-chan. It's like a festival.”"
+msgstr "“Ooo, kulağa güzel geliyor, Saber-chan. Şenlik gibi.”"
+
+#. ses: EMIMP21_SAV_0430b  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2576
+msgctxt "page175.1"
+msgid "“Exactly. You could call it boisterous merrymaking as well."
+msgstr "“Aynen öyle. Gürültülü bir eğlence de diyebilirsin."
+
+#. ses: EMIMP21_SAV_0430c  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2578
+msgctxt "page175.2"
+msgid "Shirou is probably referring to the type of dance refined among the social elites that has reached the pinnacle of art.”"
+msgstr "Shirou büyük ihtimalle yüksek sosyetede incelmiş, sanatın zirvesine ulaşmış dans türünü kastediyor.”"
+
+#. ses: EMIMP21_SAV_0430d  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2584
+msgctxt "page176.0"
+msgid "“However, where I lived, dancing belonged to the people."
+msgstr "“Oysa benim yaşadığım yerde dans halkındı."
+
+#. ses: EMIMP21_SAV_0430e  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2586
+msgctxt "page176.1"
+msgid "It was an uncouth form of amusement. Those of noble status were too self-conscious to dance.”"
+msgstr "Kaba saba bir eğlence biçimiydi. Asil mevkidekiler dans edemeyecek kadar kendilerinin farkındaydı.”"
+
+#. ses: EMIMP21_IRI_0430f  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2592
+msgctxt "page176.2"
+msgid "“Then, Saber, you can't dance at all?”"
+msgstr "“O zaman Saber, sen hiç dans edemiyor musun?”"
+
+#. ses: EMIMP21_SAV_04310  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2596
+msgctxt "page176.3"
+msgid "“I have some experience in formal dance. But in the end, it is just ceremonial.”"
+msgstr "“Resmi danstan biraz anlarım. Ama sonuçta o sadece törenseldir.”"
+
+#. ses: EMIMP21_SAV_04311  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2602
+msgctxt "page177.0"
+msgid "“If you are asking if I can dance in the fun and wild fashion of the people, I certainly can, but...”"
+msgstr "“Halkın eğlenceli ve çılgın tarzında dans edip edemeyeceğimi soruyorsan, kesinlikle ederim, ama...”"
+
+#. ses: EMIMP21_RIN_04312  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2606
+msgctxt "page177.1"
+msgid "“So it's something like a Bon Festival dance, then?"
+msgstr "“Yani Bon Festivali dansı gibi bir şey mi?"
+
+#. ses: EMIMP21_RIN_04313  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2608
+msgctxt "page177.2"
+msgid "The kind of dancing with simple moves that anyone can easily learn.”"
+msgstr "Herkesin kolayca öğrenebileceği basit hareketlerden oluşan bir dans.”"
+
+#. ses: EMIMP21_SAV_04314  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2612
+msgctxt "page177.3"
+msgid "“Bon Festival dance?”"
+msgstr "“Bon Festivali dansı mı?”"
+
+#. ses: EMIMP21_SAV_04315  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2618
+msgctxt "page178.0"
+msgid "“Aah, the one done during the summer festival, correct?"
+msgstr "“Ah, yaz şenliğinde yapılan, değil mi?"
+
+#. ses: EMIMP21_SAV_04316  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2620
+msgctxt "page178.1"
+msgid "Yes. The tempo and the intensity of the gestures differ, but it does have that similar type of harmonious atmosphere.”"
+msgstr "Evet. Temposu ve hareketlerin şiddeti farklı, ama o türden uyumlu bir havası var.”"
+
+#. ses: EMIMP21_SAV_04317  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2626
+msgctxt "page179.0"
+msgid "“Having said that, there were also magnificent dancers during the event. They charmed the girls with their impressive and lightning-fast footwork.”"
+msgstr "“Bununla birlikte, şenlikte muhteşem dansçılar da olurdu. Etkileyici ve şimşek gibi ayak oyunlarıyla kızları büyülerlerdi.”"
+
+#. ses: EMIMP21_SHI_04318  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:2628
+msgctxt "page179.1"
+msgid "“So it's like the noisy \"kya～ kya～\" atmosphere during a tennis match, right?”"
+msgstr "“Yani tenis maçındaki o gürültülü “kya～ kya～” havası gibi, değil mi?”"
+
+#. ses: EMIMP21_SAV_04319  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2634
+msgctxt "page180.0"
+msgid "“Yes, that is precisely it."
+msgstr "“Evet, tam olarak öyle."
+
+#. ses: EMIMP21_SAV_0431a  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2637
+msgctxt "page180.1"
+msgid "I think it surely would have been fun to learn how to dance personally from my skilled brother.”"
+msgstr "Becerikli ağabeyimden bizzat dans öğrenmek kesin eğlenceli olurdu bence.”"
+
+#. ses: EMIMP21_SAK_0431b  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2643
+msgctxt "page181.0"
+msgid "“I can somehow understand if I imagine it in the context of a tennis match, but it's hard to feel deeply moved by it.”"
+msgstr "“Tenis maçı bağlamında düşününce bir şekilde anlıyorum, ama beni derinden etkilemiyor.”"
+
+#. ses: EMIMP21_RIN_0431c  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2649
+msgctxt "page181.1"
+msgid "“Really? I think it's perfectly fine since it suits Saber.”"
+msgstr "“Öyle mi? Saber'a yakıştığı için bence gayet iyi.”"
+
+#. ses: EMIMP21_SHI_0431d  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:2651
+msgctxt "page181.2"
+msgid "“...Either way, dancing is impossible for me...”"
+msgstr "“...Her halükarda dans etmek benim için imkansız...”"
+
+#: 衛宮邸・夜マップ-21.ks:2653
+msgctxt "page181.3"
+msgid "Amazed, Fuji-nee crosses her arms in an exaggerated fashion."
+msgstr "Fuji-nee hayretle kollarını abartılı bir tavırla kavuşturuyor."
+
+#. ses: EMIMP21_TIG_0431e  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2659
+msgctxt "page182.0"
+msgid "“My perception of Great Britain was greatly shaken just now."
+msgstr "“Büyük Britanya algım az önce fena sarsıldı."
+
+#. ses: EMIMP21_TIG_0431f  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2661
+msgctxt "page182.1"
+msgid "I was like, what the heck? Is Saber-chan's birthplace some sort of secluded region or uninhabited haunted area?"
+msgstr "Ne oluyoruz dedim. Saber-chan'ın memleketi kuş uçmaz kervan geçmez bir bölge ya da perili ıssız bir yer mi yoksa?"
+
+#. ses: EMIMP21_TIG_04320  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2664
+msgctxt "page182.2"
+msgid "Is it some place like the Amish settlements?”"
+msgstr "Amiş köyleri gibi bir yer mi?”"
+
+#. ses: EMIMP21_SAV_04321  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2670
+msgctxt "page183.0"
+msgid "“Err...”"
+msgstr "“Eee...”"
+
+#: 衛宮邸・夜マップ-21.ks:2671
+msgctxt "page183.1"
+msgid "Saber instinctively looks to Tohsaka for help."
+msgstr "Saber içgüdüsel olarak Tohsaka'ya yardım isteyen gözlerle bakıyor."
+
+#. ses: EMIMP21_RIN_04322  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2677
+msgctxt "page184.0"
+msgid "“Something like that.[waitvoice time=1583][chgfg textoff=0 time=200 storage=凛私服06e(中)] If you ask anymore questions, scary violence-loving people in black will come and make you disappear.”"
+msgstr "“Öyle bir şey.[waitvoice time=1583][chgfg textoff=0 time=200 storage=凛私服06e(中)] Daha fazla soru sorarsanız şiddete bayılan, karalar giymiş korkunç insanlar gelip sizi ortadan kaldırır.”"
+
+#. ses: EMIMP21_TIG_04323  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2682
+msgctxt "page184.1"
+msgid "“Eeeekkk! S-S-Sorry! I don't want to deal with those guys again!”"
+msgstr "“Eeeekkk! Ö-Ö-Özür dilerim! O adamlarla bir daha uğraşmak istemiyorum!”"
+
+#. ses: EMIMP21_SAK_04324  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2685
+msgctxt "page184.2"
+msgid "“A-As expected of Fujimura-sensei. She has experience in this sort of matter.”"
+msgstr "“Y-Yine Fujimura-sensei'ye yakışır bir şey. Bu tür konularda tecrübesi var.”"
+
+#: 衛宮邸・夜マップ-21.ks:2686
+msgctxt "page184.3"
+msgid "Experience indeed."
+msgstr "Tecrübe mi, hem de nasıl."
+
+#: 衛宮邸・夜マップ-21.ks:2687
+msgctxt "page184.4"
+msgid "She's one step short of being a UMA, an \"unidentified mysterious animal,\" after all."
+msgstr "Ne de olsa UMA'ya, yani “tanımlanamayan gizemli hayvan”a bir adım uzaklıkta biri."
+
+#. ses: EMIMP21_SAV_04325  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2695
+msgctxt "page185.0"
+msgid "“Well then, sorry to keep you waiting, Illya.”"
+msgstr "“Pekala, beklettiğim için özür dilerim, Illya.”"
+
+#. ses: EMIMP21_IRI_04326  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2701
+msgctxt "page185.1"
+msgid "“It's my turn, right? Okay, I've thought about it.”"
+msgstr "“Sıra bende, değil mi? Tamam, düşündüm.”"
+
+#. ses: EMIMP21_IRI_04327  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2707
+msgctxt "page186.0"
+msgid "“I want to go[waitvoice time=1400] shopping with my brother,[waitvoice time=3537] snatching away food my brother is preparing[chgfg textoff=0 time=200 storage=イリヤ08g(中)],[waitvoice time=6800] watching television with him until late at night[line len=3]”"
+msgstr "“Ağabeyimle alışverişe[waitvoice time=1400] gitmek,[waitvoice time=3537] onun hazırladığı yemeklerden aşırmak,[chgfg textoff=0 time=200 storage=イリヤ08g(中)][waitvoice time=6800] gece geç saatlere kadar onunla televizyon izlemek istiyorum[line len=3]”"
+
+#. ses: EMIMP21_IRI_04328  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2713
+msgctxt "page187.0"
+msgid "“Taking a stroll with him in the park, asking him to help me walk my doggie,[waitvoice time=4923][chgfg textoff=0 time=200 storage=イリヤ06f(中)] getting him to come greet me with an umbrella on rainy days,[waitvoice time=8019][chgfg textoff=0 time=200 storage=イリヤ08g(中)] and also, umm...”"
+msgstr "“Onunla parkta yürüyüş yapmak, köpekçiğimi gezdirmeme yardım etmesini istemek,[waitvoice time=4923][chgfg textoff=0 time=200 storage=イリヤ06f(中)] yağmurlu günlerde elinde şemsiyeyle beni karşılamaya gelmesini sağlamak,[waitvoice time=8019][chgfg textoff=0 time=200 storage=イリヤ08g(中)] bir de, şey...”"
+
+#. ses: EMIMP21_RIN_04329  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2723
+msgctxt "page188.0"
+msgid "“......Illya.”"
+msgstr "“......Illya.”"
+
+#. ses: EMIMP21_IRI_0432a  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2728
+msgctxt "page188.1"
+msgid "“Eh?”"
+msgstr "“Ne?”"
+
+#. ses: EMIMP21_RIN_0432b  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2736
+msgctxt "page188.2"
+msgid "“Umm... Don't you do those things even now? Like almost every day?”"
+msgstr "“Şey... Sen bunları şimdi de yapmıyor musun? Neredeyse her gün?”"
+
+#. ses: EMIMP21_IRI_0432c  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2743
+msgctxt "page188.3"
+msgid "“Yeah,　are you jealous of me?”"
+msgstr "“Evet,　kıskanıyor musun?”"
+
+#: 衛宮邸・夜マップ-21.ks:2744
+msgctxt "page188.4"
+msgid "Illya puffs up her chest unabashedly."
+msgstr "Illya hiç çekinmeden göğsünü kabartıyor."
+
+#. ses: EMIMP21_RIN_0432d  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2755
+msgctxt "page189.0"
+msgid "“Fu, fufu, fufufu."
+msgstr "“Fu, fufu, fufufu."
+
+#. ses: EMIMP21_RIN_0432e  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2763
+msgctxt "page189.1"
+msgid "And the match is decided!"
+msgstr "Ve maçın sonucu belli oldu!"
+
+#. ses: EMIMP21_RIN_0432f  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2765
+msgctxt "page189.2"
+msgid "The winner is (Dark) Sakura～～”"
+msgstr "Kazanan (Kara) Sakura～～”"
+
+#: 衛宮邸・夜マップ-21.ks:2766
+msgctxt "page189.3"
+msgid "Tohsaka brandishes the tray again."
+msgstr "Tohsaka tepsiyi yine sallıyor."
+
+#. ses: EMIMP21_SAK_04330  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2778
+msgctxt "page190.0"
+msgid "“Thank you."
+msgstr "“Teşekkür ederim."
+
+#. ses: EMIMP21_SAK_04331  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2780
+msgctxt "page190.1"
+msgid "But please stop attaching \"dark\" to my name.”"
+msgstr "Ama lütfen adıma “kara” ekleyip durma.”"
+
+#. ses: EMIMP21_RIN_04332  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2788
+msgctxt "page190.2"
+msgid "“Then, (Shadow) Sakura～～”"
+msgstr "“O zaman (Gölge) Sakura～～”"
+
+#. ses: EMIMP21_SAK_04333  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2792
+msgctxt "page190.3"
+msgid "“Dark is fine.”"
+msgstr "“Kara olsun.”"
+
+#. ses: EMIMP21_RIN_04334  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2807
+msgctxt "page191.0"
+msgid "“And her clincher move is a sumo push down～, an amazing push down～”"
+msgstr "“Ve sonuç hamlesi sumo itişi～, muhteşem bir itiş～”"
+
+#. ses: EMIMP21_SAV_04335  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2811
+msgctxt "page191.1"
+msgid "“Mmph. Sakura is also quite impressive.”"
+msgstr "“Hmm. Sakura da hayli etkileyici.”"
+
+#. ses: EMIMP21_TIG_04336  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2820
+msgctxt "page192.0"
+msgid "“Now then. With the scores of both our second-rank sumo-wrestlers tying at one-one, we now enter into the final day of the tournament!”"
+msgstr "“Evet. İkinci sıradaki iki güreşçimizin puanı bire bir berabere kaldığına göre, turnuvanın son gününe geçiyoruz!”"
+
+#. ses: EMIMP21_IRI_04337  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2824
+msgctxt "page192.1"
+msgid "“...What about me?”"
+msgstr "“...Peki ya ben?”"
+
+#. ses: EMIMP21_TIG_04338  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2830
+msgctxt "page193.0"
+msgid "“Illya-chan, you can't compete with them at all."
+msgstr "“Illya-chan, sen onlarla hiç boy ölçüşemezsin."
+
+#. ses: EMIMP21_TIG_04339  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2832
+msgctxt "page193.1"
+msgid "I guess you're at the level of a young sumo wrestler that was lightly pushed down in an exhibition match in the midst of a provincial tour?”"
+msgstr "Senin seviyen, taşra turnesinin ortasındaki bir gösteri maçında hafifçe itilip düşürülen genç bir sumocununki herhalde?”"
+
+#. ses: EMIMP21_IRI_0433a  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2836
+msgctxt "page193.2"
+msgid "“I'm not a sumo wrestler!”"
+msgstr "“Ben sumo güreşçisi değilim!”"
+
+#. ses: EMIMP21_TIG_0433b  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2842
+msgctxt "page194.0"
+msgid "“I expect the gutsy spirit to hide lethal weapons in your loincloth from you as the younger female wrestler that carries the future of the Fujimura Sumo Federation.”"
+msgstr "“Fujimura Sumo Federasyonu'nun geleceğini sırtlayan genç kadın güreşçi olarak senden peştamalında ölümcül silahlar saklayacak o yürekli ruhu bekliyorum.”"
+
+#. ses: EMIMP21_IRI_0433c  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2847
+msgctxt "page194.1"
+msgid "“I already said I don't wear such things!”"
+msgstr "“Öyle şeyler giymediğimi söyledim ya!”"
+
+#. ses: EMIMP21_TIG_0433d  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2853
+msgctxt "page194.2"
+msgid "“Ehhhh!?[waitvoice time=695][movefg textoff=0 opacity=0 left=95 top=61 time=200 accel=0 storage=藤fd特殊03_左構えb(中)][move textoff=0 time=200 path=(98,61,255)(72,61,255)(96,61,255)(79,61,255) storage=藤fd特殊03_左ジャブb(中) accel=0][move textoff=0 time=800 opacity=255 base=イリヤ07d(中) cx=120 layer=&no py=372 px=600 affine=(625,383,+0.0,1,255,120,228)(608,597,-3.945,1,255,83,427)(602,596,+0.0,1,255,88,432)(605,591,-3.814,1,255,83,420)(604,599,+0.0,1,255,88,435) cy=228 mag=1 deg=+0.0 accel=0] That's enough already, just eat your sumo stew!”"
+msgstr "“Ehhhh!?[waitvoice time=695][movefg textoff=0 opacity=0 left=95 top=61 time=200 accel=0 storage=藤fd特殊03_左構えb(中)][move textoff=0 time=200 path=(98,61,255)(72,61,255)(96,61,255)(79,61,255) storage=藤fd特殊03_左ジャブb(中) accel=0][move textoff=0 time=800 opacity=255 base=イリヤ07d(中) cx=120 layer=&no py=372 px=600 affine=(625,383,+0.0,1,255,120,228)(608,597,-3.945,1,255,83,427)(602,596,+0.0,1,255,88,432)(605,591,-3.814,1,255,83,420)(604,599,+0.0,1,255,88,435) cy=228 mag=1 deg=+0.0 accel=0] Yeter artık, sumo güvecini ye işte!”"
+
+#. ses: EMIMP21_RIN_0433e  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2867
+msgctxt "page195.0"
+msgid "“[line len=3]Well then."
+msgstr "“[line len=3]Pekala."
+
+#. ses: EMIMP21_RIN_0433f  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2869
+msgctxt "page195.1"
+msgid "Each player has performed admirably and raised the heat of the battle, but the next match is the grand finale."
+msgstr "Her yarışmacı takdire şayan bir performans sergiledi ve savaşın hararetini yükseltti, ama sıradaki maç büyük final."
+
+#. ses: EMIMP21_RIN_04340  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2871
+msgctxt "page195.2"
+msgid "The last round is, \"A Younger Sister-like Signature Phrase\"～”"
+msgstr "Son tur, “Küçük Kız Kardeşe Yakışır İmza Replik”～”"
+
+#. ses: EMIMP21_TIG_04341  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2878
+msgctxt "page196.0"
+msgid "“Yeah. \"Moe\" is the most promising source of energy for the future!"
+msgstr "“Evet. “Moe” geleceğin en umut vaat eden enerji kaynağı!"
+
+#. ses: EMIMP21_TIG_04342  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:2880
+msgctxt "page196.1"
+msgid "Do your best to get the highest score on the adrenaline counter secretly implanted in the brain of the test subject!”"
+msgstr "Deneğin beynine gizlice yerleştirilmiş adrenalin sayacında en yüksek puanı almak için elinizden geleni yapın!”"
+
+#: 衛宮邸・夜マップ-21.ks:2881
+msgctxt "page196.2"
+msgid "Implanted!?"
+msgstr "Yerleştirilmiş mi!?"
+
+#. ses: EMIMP21_SAK_04343  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2888
+msgctxt "page197.0"
+msgid "“Kuh... This is difficult... A signature phrase to deliver a fatal blow to Senpai, who's three times more insensitive than the normal human...”"
+msgstr "“Kuh... Bu zor... Normal bir insandan üç kat daha duyarsız olan Senpai'ye ölümcül darbeyi indirecek bir imza replik...”"
+
+#. ses: EMIMP21_IRI_04344  (Illya)
+#: 衛宮邸・夜マップ-21.ks:2892
+msgctxt "page197.1"
+msgid "“?[waitvoice time=983][wait canskip=0 time=400][chgfg textoff=0 time=300 storage=イリヤ02a(中)] Hey, can people die from such phrases?”"
+msgstr "“?[waitvoice time=983][wait canskip=0 time=400][chgfg textoff=0 time=300 storage=イリヤ02a(中)] Hey, insan böyle repliklerden ölebilir mi?”"
+
+#. ses: EMIMP21_SAK_04345  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:2896
+msgctxt "page197.2"
+msgid "“Yes, occasionally.”"
+msgstr "“Evet, arada sırada.”"
+
+#: 衛宮邸・夜マップ-21.ks:2897
+msgctxt "page197.3"
+msgid "More importantly, you revealed your true thoughts just now, didn't you, Sakura-san...?"
+msgstr "Daha da önemlisi, az önce gerçek niyetini açık ettin, değil mi Sakura-san...?"
+
+#. ses: EMIMP21_RIN_04346  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2904
+msgctxt "page198.0"
+msgid "“As expected, it seems everybody is having trouble with this one."
+msgstr "“Beklendiği gibi, herkes bu sefer zorlanıyor gibi."
+
+#. ses: EMIMP21_RIN_04347  (Rin)
+#: 衛宮邸・夜マップ-21.ks:2907
+msgctxt "page198.1"
+msgid "But the time to think has just ended. First, let's ask... Yeah, Saber! You go first!”"
+msgstr "Ama düşünme süresi doldu. Önce... Evet, Saber! Sen başla!”"
+
+#. ses: EMIMP21_SAV_04348  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2922
+msgctxt "page199.0"
+msgid "Saber, having lost the last round, falls to one knee, deep in thought. A bead of sweat rolls down her forehead, she seems to really be agonizing over this."
+msgstr "Son turu kaybeden Saber derin düşüncelere dalmış, tek dizinin üstüne çökmüş durumda. Alnından bir ter damlası yuvarlanıyor, gerçekten bunun için kıvranıyor gibi."
+
+#: 衛宮邸・夜マップ-21.ks:2923
+msgctxt "page199.1"
+msgid "It's frightening how serious she's taking this."
+msgstr "Bu işi bu kadar ciddiye alması ürkütücü."
+
+#: 衛宮邸・夜マップ-21.ks:2933
+msgctxt "page199.2"
+msgid "Then, her eyes suddenly widen."
+msgstr "Sonra gözleri birden açılıyor."
+
+#. ses: EMIMP21_SAV_04349  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2941
+msgctxt "page200.0"
+msgid "“Using my knowledge as the King of Younger Sisters, my signature phrase would be[line len=3]”"
+msgstr "“Küçük Kız Kardeşlerin Kralı olarak bilgimi kullanırsam, imza repliğim şöyle olurdu[line len=3]”"
+
+#. ses: EMIMP21_SAV_0434a  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2954
+msgctxt "page201.0"
+msgid "“\"Onii-sama, you really are helpless.\""
+msgstr "““Onii-sama, sen gerçekten adam olmazsın.”"
+
+#. ses: EMIMP21_SAV_0434b  (Saber)
+#: 衛宮邸・夜マップ-21.ks:2961
+msgctxt "page201.1"
+msgid "[line len=3]How's that...!?”"
+msgstr "[line len=3]Nasıl ama...!?”"
+
+#. ses: EMIMP21_RIN_0434c  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3004
+msgctxt "page202.0"
+msgid "“E-Eeeekk. I can't take it anymore, I'm dyiiing!"
+msgstr "“E-Eeeekk. Dayanamıyorum artık, ölüyoruum!"
+
+#. ses: EMIMP21_RIN_0434d  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3008
+msgctxt "page202.1"
+msgid "She even forcefully created a character! W-What do you think, Chief?”"
+msgstr "Üstelik zorla bir karakter yarattı! S-Sen ne diyorsun, Başkan?”"
+
+#. ses: EMIMP21_TIG_0434e  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:3014
+msgctxt "page202.2"
+msgid "“I agree!"
+msgstr "“Katılıyorum!"
+
+#. ses: EMIMP21_TIG_0434f  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:3016
+msgctxt "page202.3"
+msgid "After assailing her brother with light disdain to pressure him, she opened up her body and slapped him down with concealed love, and then made him crawl down on the floor of the arena, all in one move."
+msgstr "Ağabeyine baskı kurmak için hafif bir küçümsemeyle saldırdıktan sonra gövdesini açıp gizli bir sevgiyle tokadı indirdi ve onu ringin zeminine süründürdü, hepsi tek hamlede."
+
+#. ses: EMIMP21_TIG_04350  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:3019
+msgctxt "page202.4"
+msgid "It's a good and firm technique.”"
+msgstr "Sağlam ve oturaklı bir teknik.”"
+
+#. ses: EMIMP21_RIN_04351  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3025
+msgctxt "page203.0"
+msgid "“I see."
+msgstr "“Anlıyorum."
+
+#. ses: EMIMP21_RIN_04352  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3028
+msgctxt "page203.1"
+msgid "Next, leaving our star performer Illya-sama for later, how about you, Sakura?”"
+msgstr "Sırada, yıldız oyuncumuz Illya-sama'yı sona bırakarak, sen ne dersin Sakura?”"
+
+#. ses: EMIMP21_SAK_04353  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3037
+msgctxt "page203.2"
+msgid "“I'm just a minor character anyway. The sashimi garnish. The commercial between baseball broadcasts. Filth. That's me, Sakura.”"
+msgstr "“Ben zaten yan karakterim. Saşimi süsü. Beyzbol yayını arasındaki reklam. Pislik. İşte ben, Sakura.”"
+
+#. ses: EMIMP21_SAK_04354  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3043
+msgctxt "page204.0"
+msgid "“As for me... I don't really care about things like the \"true sister,\" or the \"ultimate sister.\" I'm not aiming to please everyone."
+msgstr "“Bana gelince... “Gerçek kız kardeş” ya da “nihai kız kardeş” gibi şeyler pek umurumda değil. Herkesi memnun etmeyi hedeflemiyorum."
+
+#. ses: EMIMP21_SAK_04355  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3045
+msgctxt "page204.1"
+msgid "As long as I'm someone's one and only little sister.”"
+msgstr "Birinin biricik küçük kız kardeşi olayım, yeter.”"
+
+#. ses: EMIMP21_RIN_04356  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3051
+msgctxt "page204.2"
+msgid "“Like I've said, I...”"
+msgstr "“Dedim ya, ben...”"
+
+#. ses: EMIMP21_SAK_04357  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3065
+msgctxt "page204.3"
+msgid "“If only I could have my one and only Onii-sama who would make me forget everything in the past. That's why[line len=3]”"
+msgstr "“Keşke geçmişteki her şeyi bana unutturacak biricik bir Onii-sama'm olsaydı. O yüzden[line len=3]”"
+
+#. ses: EMIMP21_SAK_04358  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3080
+msgctxt "page205.0"
+msgid "“\"There's no need to cry. There's no need to be afraid. There's no need to run."
+msgstr "““Ağlamana gerek yok. Korkmana gerek yok. Kaçmana gerek yok."
+
+#. ses: EMIMP21_SAK_04359  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3085
+msgctxt "page205.1"
+msgid "I'll always be by your side.\"”"
+msgstr "Ben hep yanında olacağım.””"
+
+#. ses: EMIMP21_RIN_0435a  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3106
+msgctxt "page206.0"
+msgid "“Eeeek, that's completely different from before, eeek!"
+msgstr "“Eeeek, bu öncekinden tamamen farklı, eeek!"
+
+#. ses: EMIMP21_RIN_0435b  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3109
+msgctxt "page206.1"
+msgid "Scary! This is really scary! How is it, Chief!?”"
+msgstr "Korkunç! Bu cidden korkunç! Ne dersin, Başkan!?”"
+
+#. ses: EMIMP21_TIG_0435c  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:3115
+msgctxt "page207.0"
+msgid "“Wow, that was exciting, huh? An attack distinctive of a super-heavyweight class fighter."
+msgstr "“Vay, heyecanlıydı, ha? Süper ağır siklet bir güreşçiye özgü bir atak."
+
+#. ses: EMIMP21_TIG_0435d  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:3117
+msgctxt "page207.1"
+msgid "She grabbed the opponent's outstretched hand without running away and then flung them outside the arena.”"
+msgstr "Kaçmadan rakibin uzattığı eli kavradı ve onu ringin dışına fırlattı.”"
+
+#. ses: EMIMP21_RIN_0435e  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3122
+msgctxt "page207.2"
+msgid "“And I don't think the haiku was necessary.”"
+msgstr "“Bir de haiku'ya gerek yoktu bence.”"
+
+#. ses: EMIMP21_SAK_0435f  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3126
+msgctxt "page207.3"
+msgid "“Eheh, oops (Heart)”"
+msgstr "“Ehe, hay aksi (Kalp)”"
+
+#. ses: EMIMP21_RIN_04360  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3136
+msgctxt "page208.0"
+msgid "“...*pant* *pant*... Although I'm overwhelmed by the series of consecutive explosive incantations beyond our expectations, I will strive to fulfill my role as the host."
+msgstr "“...*hah* *hah*... Beklentilerimizi aşan bu art arda patlayıcı büyü sözleri karşısında bunalmış olsam da sunuculuk görevimi yerine getirmeye çalışacağım."
+
+#. ses: EMIMP21_RIN_04361  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3139
+msgctxt "page208.1"
+msgid "Right, then Illya, please take care of the final run.”"
+msgstr "Evet, o halde Illya, son turu sen üstlen lütfen.”"
+
+#. ses: EMIMP21_IRI_04362  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3149
+msgctxt "page208.2"
+msgid "“Final run?”"
+msgstr "“Son tur mu?”"
+
+#. ses: EMIMP21_RIN_04363  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3153
+msgctxt "page208.3"
+msgid "“The finale. The end mark. In other words, the climax.”"
+msgstr "“Final. Son nokta. Yani doruk noktası.”"
+
+#. ses: EMIMP21_IRI_04364  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3161
+msgctxt "page209.0"
+msgid "“Okay."
+msgstr "“Tamam."
+
+#. ses: EMIMP21_IRI_04365  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3163
+msgctxt "page209.1"
+msgid "What I want to tell Onii-chan is[line len=3]!”"
+msgstr "Onii-chan'a söylemek istediğim şey[line len=3]!”"
+
+#. ses: EMIMP21_IRI_04366  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3169
+msgctxt "page210.0"
+msgid "“What I want to say is...!”"
+msgstr "“Söylemek istediğim şey...!”"
+
+#. ses: EMIMP21_IRI_04367  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3180
+msgctxt "page211.0"
+msgid "“What I want to say is......!!!”"
+msgstr "“Söylemek istediğim şey......!!!”"
+
+#: 衛宮邸・夜マップ-21.ks:3181
+msgctxt "page211.1"
+msgid "She freezes, deep in thought."
+msgstr "Derin derin düşünerek donup kalıyor."
+
+#: 衛宮邸・夜マップ-21.ks:3188
+msgctxt "page211.2"
+msgid "I guess Illya is the one person here who is the weakest at giving speeches."
+msgstr "Sanırım buradakiler arasında konuşma yapmakta en zayıf olanı Illya."
+
+#: 衛宮邸・夜マップ-21.ks:3189
+msgctxt "page211.3"
+msgid "...And then the silence, which was like an overtime that would continue until early dawn the next day, was broken as someone smoothly interrupts."
+msgstr "...Ve sonra, ertesi günün şafağına kadar sürecek uzatmalar gibi olan sessizlik, birinin ustaca araya girmesiyle bozuluyor."
+
+#. ses: EMIMP21_RAD_04368  (Rider)
+#: 衛宮邸・夜マップ-21.ks:3198
+msgctxt "page212.0"
+msgid "“\"If I could choose how I was born,"
+msgstr "““Nasıl doğacağımı seçebilseydim,"
+
+#. ses: EMIMP21_RAD_04369  (Rider)
+#: 衛宮邸・夜マップ-21.ks:3200
+msgctxt "page212.1"
+msgid "I would never choose to be a younger sister.\"”"
+msgstr "küçük kız kardeş olarak doğmayı asla seçmezdim.””"
+
+#. ses: EMIMP21_RAD_0436a  (Rider)
+#: 衛宮邸・夜マップ-21.ks:3208
+msgctxt "page213.0"
+msgid "“That was the best I could do.”"
+msgstr "“Elimden gelen en iyisi buydu.”"
+
+#: 衛宮邸・夜マップ-21.ks:3213
+msgctxt "page213.1"
+msgid "Swish[line len=3]The sliding door closes, and footsteps can be heard getting further down the hall."
+msgstr "Hışş[line len=3]Sürgülü kapı kapanıyor, koridorda uzaklaşan ayak sesleri duyuluyor."
+
+#. ses: EMIMP21_RIN_0436b  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3227
+msgctxt "page214.0"
+msgid "“Eh? Was Rider here just now?”"
+msgstr "“Ha? Rider az önce burada mıydı?”"
+
+#. ses: EMIMP21_TIG_0436c  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:3235
+msgctxt "page214.1"
+msgid "“Yeah. She silently entered just now and poured herself some coffee.”"
+msgstr "“Evet. Az önce sessizce girip kendine kahve doldurdu.”"
+
+#. ses: EMIMP21_RIN_0436d  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3238
+msgctxt "page214.2"
+msgid "“...I-I didn't notice.”"
+msgstr "“...F-Fark etmedim.”"
+
+#. ses: EMIMP21_SAV_0436e  (Saber)
+#: 衛宮邸・夜マップ-21.ks:3254
+msgctxt "page215.0"
+msgid "“Ah, she got us! She took the pears!”"
+msgstr "“Ah, bizi tongaya düşürdü! Armutları aldı!”"
+
+#: 衛宮邸・夜マップ-21.ks:3255
+msgctxt "page215.1"
+msgid "Saber shouts out as if staring down an enemy country."
+msgstr "Saber düşman bir ülkeye dik dik bakar gibi haykırıyor."
+
+#. ses: EMIMP21_SHI_0436f  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:3257
+msgctxt "page215.2"
+msgid "“Well, can't we just share them?”"
+msgstr "“Eh, paylaşsak olmaz mı?”"
+
+#. ses: EMIMP21_SAV_04370  (Saber)
+#: 衛宮邸・夜マップ-21.ks:3262
+msgctxt "page215.3"
+msgid "“Who said that!? The privilege of eating the precious side dish lies with those participating in the banquet!”"
+msgstr "“Kim demiş!? O kıymetli mezeyi yeme ayrıcalığı ziyafete katılanlara aittir!”"
+
+#: 衛宮邸・夜マップ-21.ks:3264
+msgctxt "page215.4"
+msgid "Saying that, Saber empties her drink, which isn't water, in one breath."
+msgstr "Saber bunu deyip su olmayan içkisini bir dikişte bitiriyor."
+
+#. ses: EMIMP21_RIN_04371  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3277
+msgctxt "page216.0"
+msgid "“...*sigh*."
+msgstr "“...*of*."
+
+#. ses: EMIMP21_RIN_04372  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3280
+msgctxt "page216.1"
+msgid "No choice then. Illya, you've got homework until next year.”"
+msgstr "Çare yok o zaman. Illya, gelecek yıla kadar ödevin var.”"
+
+#. ses: EMIMP21_IRI_04373  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3284
+msgctxt "page216.2"
+msgid "“Next year? [waitvoice time=1436]W-[waitvoice time=1520][chgfg textoff=0 time=300 storage=イリヤ08b(中)]Wait!"
+msgstr "“Gelecek yıl mı? [waitvoice time=1436]D-[waitvoice time=1520][chgfg textoff=0 time=300 storage=イリヤ08b(中)]Dur!"
+
+#. ses: EMIMP21_IRI_04374  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3286
+msgctxt "page216.3"
+msgid "It's my turn! I'm going to say it!”"
+msgstr "Sıra bende! Söyleyeceğim!”"
+
+#. ses: EMIMP21_SHI_04375  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:3290
+msgctxt "page217.0"
+msgid "“It's fine, Illya. You don't have to be impatient.”"
+msgstr "“Sorun yok, Illya. Sabırsızlanmana gerek yok.”"
+
+#. ses: EMIMP21_IRI_04376  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3294
+msgctxt "page217.1"
+msgid "“What was that? You're way more impatient, Shirou!”"
+msgstr "“Ne dedin? Sen benden çok daha sabırsızsın, Shirou!”"
+
+#. ses: EMIMP21_RIN_04377  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3298
+msgctxt "page217.2"
+msgid "“Is that all you're going to say?”"
+msgstr "“Diyeceğin bu kadar mı?”"
+
+#. ses: EMIMP21_IRI_04378  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3302
+msgctxt "page217.3"
+msgid "“That's not it! I'm going to say my signature phrase now!"
+msgstr "“O değil! İmza repliğimi şimdi söyleyeceğim!"
+
+#. ses: EMIMP21_IRI_04379  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3304
+msgctxt "page217.4"
+msgid "H-Here I go! One, two...[line len=3]”"
+msgstr "H-Hadi bakalım! Bir, iki...[line len=3]”"
+
+#. ses: EMIMP21_IRI_0437a  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3311
+msgctxt "page218.0"
+msgid "“\"[line len=3]O-Onii-chan, I love you!"
+msgstr "““[line len=3]O-Onii-chan, seni seviyorum!"
+
+#. ses: EMIMP21_IRI_0437b  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3313
+msgctxt "page218.1"
+msgid "Even if you become a bald old man!"
+msgstr "Kel bir ihtiyar olsan bile!"
+
+#. ses: EMIMP21_IRI_0437c  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3315
+msgctxt "page218.2"
+msgid "Even if you become a lazy fatty!"
+msgstr "Tembel bir şişko olsan bile!"
+
+#. ses: EMIMP21_IRI_0437d  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3317
+msgctxt "page218.3"
+msgid "Even if you become a frail grandpa!"
+msgstr "Çelimsiz bir dede olsan bile!"
+
+#. ses: EMIMP21_IRI_0437e  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3319
+msgctxt "page218.4"
+msgid "Even after you enter your grave!"
+msgstr "Mezarına girdikten sonra bile!"
+
+#. ses: EMIMP21_IRI_0437f  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3321
+msgctxt "page218.5"
+msgid "I will always, aaallways love you the most!\"”"
+msgstr "Seni her zaman, herr zaman en çok ben seveceğim!””"
+
+#. ses: EMIMP21_RIN_04382  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3336
+msgctxt "page220.0"
+msgid "“What a frank answer yet again...”"
+msgstr "“Yine ne açık sözlü bir cevap...”"
+
+#. ses: EMIMP21_TIG_04383  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:3340
+msgctxt "page220.1"
+msgid "“A push out of the arena like a surging wave, huh? As your Onee-chan, I'm a bit worried now, Shirou.”"
+msgstr "“Kabaran dalga gibi ringden dışarı iten bir hamle, ha? Onee-chan'ın olarak şimdi biraz endişeliyim, Shirou.”"
+
+#. ses: EMIMP21_SHI_04384  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:3342
+msgctxt "page220.2"
+msgid "“Fuji-nee, what are you trying to say?”"
+msgstr "“Fuji-nee, ne demeye çalışıyorsun?”"
+
+#. ses: EMIMP21_RIN_04385  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3348
+msgctxt "page221.0"
+msgid "“Okay! Well then, Shirou. What's your final answer?”"
+msgstr "“Tamam! Ee Shirou. Son cevabın nedir?”"
+
+#. ses: EMIMP21_SHI_04386  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:3350
+msgctxt "page221.1"
+msgid "“Ehhh?”"
+msgstr "“Ehhh?”"
+
+#. ses: EMIMP21_RIN_04387  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3356
+msgctxt "page222.0"
+msgid "“Emiya-kun?"
+msgstr "“Emiya-kun?"
+
+#. ses: EMIMP21_RIN_04388  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3358
+msgctxt "page222.1"
+msgid "You've dragged things out this far, so do you really think you can just say \"Ehhh?\","
+msgstr "İşi bu kadar uzattın, gerçekten sadece “Ehhh?” diyebileceğini mi sanıyorsun,"
+
+#. ses: EMIMP21_RIN_04389  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3360
+msgctxt "page222.2"
+msgid "or \"Now, now, let's all get along with each other, okay?\","
+msgstr "ya da “Hadi hadi, herkes iyi geçinsin, tamam mı?”,"
+
+#. ses: EMIMP21_RIN_0438a  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3362
+msgctxt "page222.3"
+msgid "or \"I'm a philanthropist. Teehee.\","
+msgstr "ya da “Ben bir insanseverim. Tehe.”,"
+
+#. ses: EMIMP21_RIN_0438b  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3364
+msgctxt "page222.4"
+msgid "or other harem phrase like that and run away from the problem?”"
+msgstr "ya da buna benzer bir harem lafı edip sorundan kaçabileceğini mi?”"
+
+#. ses: EMIMP21_SHI_0438c  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:3366
+msgctxt "page222.5"
+msgid "“I have to decide?”"
+msgstr "“Karar vermek zorunda mıyım?”"
+
+#. ses: EMIMP21_RIN_0438d  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3372
+msgctxt "page223.0"
+msgid "“That's right. Decide who is the one worthy to be the Emiya sister so that I can sleep peacefully."
+msgstr "“Aynen. Emiya kız kardeşi olmaya layık olan kimmiş karar ver de ben rahat uyuyayım."
+
+#. ses: EMIMP21_RIN_0438e  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3374
+msgctxt "page223.1"
+msgid "You can even choose Rider who dropped in earlier.”"
+msgstr "İstersen az önce uğrayan Rider'ı bile seçebilirsin.”"
+
+#: 衛宮邸・夜マップ-21.ks:3377
+msgctxt "page224.0"
+msgid "W-What is this? Did we just go back to where we started?"
+msgstr "N-Ne bu şimdi? Başladığımız yere mi döndük?"
+
+#: 衛宮邸・夜マップ-21.ks:3378
+msgctxt "page224.1"
+msgid "Wait, Tohsaka, you're just having fun at my expense, aren't you?"
+msgstr "Dur, Tohsaka, sen sadece benim üstümden eğleniyorsun, değil mi?"
+
+#. ses: EMIMP21_IRI_0438f  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3390
+msgctxt "page225.0"
+msgid "As I hesitate to speak, Illya starts clenching her fists in front of me."
+msgstr "Ben konuşmakta tereddüt ederken Illya karşımda yumruklarını sıkmaya başlıyor."
+
+#: 衛宮邸・夜マップ-21.ks:3392
+msgctxt "page225.1"
+msgid "She's really getting fired up."
+msgstr "Cidden iyice gaza geliyor."
+
+#: 衛宮邸・夜マップ-21.ks:3393
+msgctxt "page225.2"
+msgid "...This is going to be difficult."
+msgstr "...Bu iş zor olacak."
+
+#. ses: EMIMP21_SAV_04390  (Saber)
+#: 衛宮邸・夜マップ-21.ks:3401
+msgctxt "page226.0"
+msgid "“..................,[waitvoice time=715][chgfg textoff=0 time=300 storage=セイバー私服08b(中)] ugh...!”"
+msgstr "“..................,[waitvoice time=715][chgfg textoff=0 time=300 storage=セイバー私服08b(中)] ugh...!”"
+
+#: 衛宮邸・夜マップ-21.ks:3409
+msgctxt "page226.1"
+msgid "With that grunt, Saber topples down to the floor."
+msgstr "Saber bu inlemeyle yere yığılıyor."
+
+#. ses: EMIMP21_TIG_04391  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:3417
+msgctxt "page227.0"
+msgid "“Saber-chan...!?”"
+msgstr "“Saber-chan...!?”"
+
+#. ses: EMIMP21_SAV_04392  (Saber)
+#: 衛宮邸・夜マップ-21.ks:3424
+msgctxt "page227.1"
+msgid "“Guh..."
+msgstr "“Guh..."
+
+#. ses: EMIMP21_SAV_04393  (Saber)
+#: 衛宮邸・夜マップ-21.ks:3426
+msgctxt "page227.2"
+msgid "To think that Illya's \"sister-force\" has grown so powerful... I've suffered an embarrassing defeat...”"
+msgstr "Illya'nın “kız kardeş gücü”nün bu kadar güçlendiğini düşünemezdim... Utanç verici bir yenilgiye uğradım...”"
+
+#. ses: EMIMP21_SAV_04394  (Saber)
+#: 衛宮邸・夜マップ-21.ks:3430
+msgctxt "page228.0"
+msgid "“gh... Sakura, you should have felt something as well...”"
+msgstr "“gh... Sakura, sen de bir şey hissetmiş olmalısın...”"
+
+#. ses: EMIMP21_SAK_04395  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3435
+msgctxt "page228.1"
+msgid "“Eh? Me too?”"
+msgstr "“Ha? Ben de mi?”"
+
+#: 衛宮邸・夜マップ-21.ks:3436
+msgctxt "page228.2"
+msgid "While collapsed on the floor, Saber looks up and stares intently at Sakura."
+msgstr "Saber yerde yığılmış halde başını kaldırıp Sakura'ya dik dik bakıyor."
+
+#. ses: EMIMP21_SAK_04397  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3444
+msgctxt "page229.0"
+msgid "“............gh...!?"
+msgstr "“............gh...!?"
+
+#. ses: EMIMP21_SAK_04398  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3446
+msgctxt "page229.1"
+msgid "U-Um, now that I think about it, the area around my sides... hurts for some reason...”"
+msgstr "Ş-Şey, şimdi düşününce, böğürlerimin oralar... nedense ağrıyor...”"
+
+#. ses: EMIMP21_SAK_04399  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3454
+msgctxt "page230.0"
+msgid "“Illya-san... What, have... you... done...?"
+msgstr "“Illya-san... Ne, ne... yaptın...?"
+
+#. ses: EMIMP21_SAK_0439a  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3456
+msgctxt "page230.1"
+msgid "Ughhhh......”"
+msgstr "Ughhhh......”"
+
+#: 衛宮邸・夜マップ-21.ks:3469
+msgctxt "page230.2"
+msgid "Sakura collapses suddenly as well, her hair spreading over the table."
+msgstr "Sakura da birdenbire yığılıyor, saçları masanın üstüne yayılıyor."
+
+#: 衛宮邸・夜マップ-21.ks:3470
+msgctxt "page230.3"
+msgid "I've become a bit worried by her expert acting."
+msgstr "Ustaca rol yapması beni biraz endişelendirdi."
+
+#. ses: EMIMP21_IRI_0439b  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3484
+msgctxt "page231.0"
+msgid "“PERFECT-VICTORY! The evil has been vanquished!"
+msgstr "“MÜKEMMEL-ZAFER! Kötülük alt edildi!"
+
+#. ses: EMIMP21_IRI_0439c  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3486
+msgctxt "page231.1"
+msgid "I won't let you have Onii-chan!"
+msgstr "Onii-chan'ı sana bırakmam!"
+
+#. ses: EMIMP21_IRI_0439d  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3494
+msgctxt "page231.2"
+msgid "[line len=3]Wheee!”"
+msgstr "[line len=3]Yaşasııın!”"
+
+#: 衛宮邸・夜マップ-21.ks:3500
+msgctxt "page231.3"
+msgid "As soon as she makes that declaration, Illya dives into my chest once more."
+msgstr "Bu ilanı yapar yapmaz Illya bir kez daha göğsüme atılıyor."
+
+#: 衛宮邸・夜マップ-21.ks:3501
+msgctxt "page231.4"
+msgid "Surveying the living room littered with corpses, she gives a satisfied smile."
+msgstr "Cesetlerle dolu oturma odasını süzüp memnun bir gülümseme takınıyor."
+
+#. ses: EMIMP21_TIG_0439e  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:3509
+msgctxt "page232.0"
+msgid "“Wow... Illya-chan, you're terrifying."
+msgstr "“Vay... Illya-chan, sen korkunçsun."
+
+#. ses: EMIMP21_TIG_0439f  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:3511
+msgctxt "page232.1"
+msgid "In a certain sense, that was a merciless and callous attack.”"
+msgstr "Bir bakıma acımasız ve gaddar bir saldırıydı bu.”"
+
+#. ses: EMIMP21_IRI_043a0  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3518
+msgctxt "page233.0"
+msgid "“As the winner, I have the right to have Onii-chan wash my body in the bath!”"
+msgstr "“Kazanan olarak, banyoda Onii-chan'a sırtımı yıkatma hakkına sahibim!”"
+
+#. ses: EMIMP21_SAV_043a1  (Saber)
+#: 衛宮邸・夜マップ-21.ks:3526
+msgctxt "page233.1"
+msgid "“That is not possible.”"
+msgstr "“Bu mümkün değil.”"
+
+#. ses: EMIMP21_SAK_043a2  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3533
+msgctxt "page233.2"
+msgid "“I won't allow it.”"
+msgstr "“Buna izin vermem.”"
+
+#: 衛宮邸・夜マップ-21.ks:3535
+msgctxt "page233.3"
+msgid "In the blink of an eye, Saber and Sakura rise to their feet."
+msgstr "Göz açıp kapayıncaya kadar Saber ile Sakura ayağa fırlıyor."
+
+#. ses: EMIMP21_IRI_043a3  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3541
+msgctxt "page234.0"
+msgid "“Just stay dead like you're supposed to, you zombies!"
+msgstr "“Olduğunuz gibi ölü kalsanıza, sizi zombiler!"
+
+#. ses: EMIMP21_IRI_043a4  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3543
+msgctxt "page234.1"
+msgid "Coming back to life is cheating!”"
+msgstr "Dirilmek hile sayılır!”"
+
+#. ses: EMIMP21_SAV_043a5  (Saber)
+#: 衛宮邸・夜マップ-21.ks:3547
+msgctxt "page234.2"
+msgid "“As if you are in any position to say that!”"
+msgstr "“Sanki bunu söyleyecek durumdasın!”"
+
+#: 衛宮邸・夜マップ-21.ks:3551
+msgctxt "page235.0"
+msgid "Hidden behind the wall of the three sisters who have started another uproar, Tohsaka is trying to hold back her laughter."
+msgstr "Yeniden bir şamata koparan üç kız kardeşin duvarı ardında Tohsaka kahkahasını tutmaya çalışıyor."
+
+#: 衛宮邸・夜マップ-21.ks:3552
+msgctxt "page235.1"
+msgid "Damn it, Tohsaka, you stupid producer!"
+msgstr "Kahretsin, Tohsaka, seni aptal yapımcı!"
+
+#. ses: EMIMP21_RIN_043a6  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3559
+msgctxt "page236.0"
+msgid "“Fufuu... I suppose you're right. You really couldn't have chosen Rider there.”"
+msgstr "“Fufuu... Sanırım haklısın. Orada Rider'ı gerçekten seçemezdin.”"
+
+#. ses: EMIMP21_SHI_043a7  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:3563
+msgctxt "page237.0"
+msgid "“Who the heck would do that? Geez... Well, Rider did go and say something like that after all, but... you know, I think if I were to be reborn myself... I'd really like to be a younger brother, I guess?”"
+msgstr "“Kim yapar ki bunu? Ya... Gerçi Rider sonunda gelip öyle bir şey söyledi, ama... bilirsin, ben yeniden doğacak olsam... küçük erkek kardeş olmayı çok isterdim sanırım?”"
+
+#. ses: EMIMP21_SHI_043ac  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:3581
+msgctxt "page239.0"
+msgid "“I think that when I look at Issei... Hey, why are you nodding, Tohsaka?”"
+msgstr "“Issei'ye bakınca böyle düşünüyorum... Hey, niye başını sallıyorsun, Tohsaka?”"
+
+#. ses: EMIMP21_RIN_043ad  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3586
+msgctxt "page239.1"
+msgid "“Hmhm. As I thought～”"
+msgstr "“Hmhm. Tahmin ettiğim gibi～”"
+
+#. ses: EMIMP21_SHI_043ae  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:3588
+msgctxt "page239.2"
+msgid "“What's that supposed to mean?”"
+msgstr "“Bu da ne demek şimdi?”"
+
+#. ses: EMIMP21_RIN_043af  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3594
+msgctxt "page240.0"
+msgid "“Haha, sorry. I've always thought that you had the feeling of a youngest child.”"
+msgstr "“Haha, pardon. Sende hep bir en küçük çocuk havası olduğunu düşünmüşümdür.”"
+
+#. ses: EMIMP21_SHI_043b0  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:3596
+msgctxt "page240.1"
+msgid "“[line len=3]Feeling? What from?”"
+msgstr "“[line len=3]Hava mı? Nereden?”"
+
+#. ses: EMIMP21_RIN_043b1  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3601
+msgctxt "page240.2"
+msgid "“The feeling that your spirit emits.”"
+msgstr "“Ruhunun yaydığı hava.”"
+
+#. ses: EMIMP21_RIN_043b2  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3607
+msgctxt "page241.0"
+msgid "“You really have the kind of feeling exclusive to a youngest child, Shirou.”"
+msgstr "“Sende cidden sadece en küçük çocuklara özgü bir hava var, Shirou.”"
+
+#: 衛宮邸・夜マップ-21.ks:3608
+msgctxt "page241.1"
+msgid "What is this cat-like girl trying to say?"
+msgstr "Bu kedi gibi kız ne demeye çalışıyor?"
+
+#: 衛宮邸・夜マップ-21.ks:3609
+msgctxt "page241.2"
+msgid "However, I wasn't afforded the time to deliberate on this matter."
+msgstr "Ne var ki bu mesele üzerinde düşünmeye vakit bulamadım."
+
+#. ses: EMIMP21_TIG_043b3  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:3617
+msgctxt "page242.0"
+msgid "“Oh, an older sister, huh?"
+msgstr "“Aa, abla mı?"
+
+#. ses: EMIMP21_TIG_043b4  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:3619
+msgctxt "page242.1"
+msgid "I can't stay quiet when it's about an \"older sister.\"”"
+msgstr "Konu “abla” olunca sessiz kalamam.”"
+
+#. ses: EMIMP21_SHI_043b5  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:3621
+msgctxt "page242.2"
+msgid "“...Ooh?"
+msgstr "“...Ooh?"
+
+#. ses: EMIMP21_SHI_043b6  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:3623
+msgctxt "page242.3"
+msgid "No, Fuji-nee, I do properly recognize you as my older sister[line len=3]”"
+msgstr "Yok Fuji-nee, seni ablam olarak gayet kabul ediyorum[line len=3]”"
+
+#. ses: EMIMP21_SAV_043b7  (Saber)
+#: 衛宮邸・夜マップ-21.ks:3631
+msgctxt "page243.0"
+msgid "“...Honestly, I did not think you had the qualities of an older brother either, Shirou.”"
+msgstr "“...Açıkçası Shirou, sende ağabeylik vasfı olduğunu da düşünmemiştim.”"
+
+#. ses: EMIMP21_SHI_043b8  (Shirou)
+#: 衛宮邸・夜マップ-21.ks:3633
+msgctxt "page243.1"
+msgid "“That's mean, Saber! Couldn't you hold back a little!?”"
+msgstr "“Bu çok acımasızca Saber! Biraz kendini tutamaz mıydın!?”"
+
+#. ses: EMIMP21_SAK_043b9  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3638
+msgctxt "page243.2"
+msgid "“That's right."
+msgstr "“Doğru."
+
+#. ses: EMIMP21_SAK_043ba  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3640
+msgctxt "page243.3"
+msgid "Even if it's impossible for me as a younger sister, but if it's about older-sister qualities[line len=3]”"
+msgstr "Küçük kız kardeş olarak benim için imkansız olsa bile, konu ablalık vasfıysa[line len=3]”"
+
+#. ses: EMIMP21_IRI_043bb  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3648
+msgctxt "page244.0"
+msgid "“Wait a minute!"
+msgstr "“Bir dakika!"
+
+#. ses: EMIMP21_IRI_043bc  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3650
+msgctxt "page244.1"
+msgid "An ordinary middle-aged woman and an older sister are as different as heaven and earth!"
+msgstr "Sıradan bir teyze ile abla arasında dağlar kadar fark var!"
+
+#. ses: EMIMP21_IRI_043bd  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3652
+msgctxt "page244.2"
+msgid "The older sister is me!”"
+msgstr "Abla benim!”"
+
+#. ses: EMIMP21_TIG_043be  (Taiga)
+#: 衛宮邸・夜マップ-21.ks:3656
+msgctxt "page244.3"
+msgid "“Illya-chan, you're far too inconsistent.”"
+msgstr "“Illya-chan, fazla tutarsızsın.”"
+
+#. ses: EMIMP21_IRI_043bf  (Illya)
+#: 衛宮邸・夜マップ-21.ks:3662
+msgctxt "page244.4"
+msgid "“Uwah! But it's true!”"
+msgstr "“Uvah! Ama doğru!”"
+
+#. ses: EMIMP21_RAD_043c0  (Rider)
+#: 衛宮邸・夜マップ-21.ks:3672
+msgctxt "page245.0"
+msgid "“This noisy argument is going to go on forever. Let me settle this once and for all.”"
+msgstr "“Bu gürültülü tartışma sonsuza dek sürecek. Meseleyi bir kereliğine ve tamamen ben çözeyim.”"
+
+#. ses: EMIMP21_SAK_043c1  (Sakura)
+#: 衛宮邸・夜マップ-21.ks:3675
+msgctxt "page245.1"
+msgid "“No way, a rebellion!?”"
+msgstr "“Olamaz, isyan mı!?”"
+
+#. ses: EMIMP21_RIN_043c2  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3679
+msgctxt "page245.2"
+msgid "“[line len=3]And now, since all the actors and actresses have assembled!”"
+msgstr "“[line len=3]Ve şimdi, bütün oyuncular toplandığına göre!”"
+
+#. ses: EMIMP21_RIN_043c3  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3692
+msgctxt "page246.0"
+msgid "“Right here and now[line len=3]!"
+msgstr "“Tam şu anda, tam burada[line len=3]!"
+
+#. ses: EMIMP21_RIN_043c4  (Rin)
+#: 衛宮邸・夜マップ-21.ks:3694
+msgctxt "page246.1"
+msgid "Let the first \"Emiya Household King of the Older Sisters Showdown\" begin!!”"
+msgstr "İlk “Emiya Hanesi Ablaların Kralı Hesaplaşması” başlasın!!”"
+
+#: 衛宮邸・夜マップ-21.ks:3702
+msgctxt "page247.0"
+msgid "Like this, the out-of-control banquet entered into an even more out-of-control second stage."
+msgstr "Böylece kontrolden çıkmış ziyafet, daha da kontrolden çıkmış ikinci perdesine geçti."
+
+#: 衛宮邸・夜マップ-21.ks:3704
+msgctxt "page247.1"
+msgid "The nights are long in autumn."
+msgstr "Sonbaharda geceler uzundur."
+
+#: 衛宮邸・夜マップ-21.ks:3705
+msgctxt "page247.2"
+msgid "...If possible, I'd really like to avoid a third stage..."
+msgstr "...Mümkünse üçüncü bir perdeden gerçekten kaçınmak isterim..."
+

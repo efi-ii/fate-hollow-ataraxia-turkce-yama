@@ -1,0 +1,720 @@
+# Fate/hollow ataraxia - 学校・1日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・1日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・1日目-09.ks:5
+msgctxt "page0.0"
+msgid "Lunch time."
+msgstr "Öğle arası."
+
+#: 学校・1日目-09.ks:6
+msgctxt "page0.1"
+msgid "Maybe I'll buy something from the cafeteria[line len=3]Then I could eat it in the student council room, or on the roof."
+msgstr "Belki kantinden bir şeyler alırım[line len=3]Sonra da öğrenci konseyi odasında ya da çatıda yerim."
+
+#. ses: SCH0109_BOY_0094d  (BOY)
+#: 学校・1日目-09.ks:10
+msgctxt "page1.0"
+msgid "“...Hey, did you see that?”"
+msgstr "“...Hey, şunu gördün mü?”"
+
+#. ses: SCH0109_BOY_0094e  (BOY)
+#: 学校・1日目-09.ks:12
+msgctxt "page1.1"
+msgid "“That was awesome. I didn't think people like that really existed.”"
+msgstr "“Müthişti. Böyle insanların gerçekten var olduğunu düşünmezdim.”"
+
+#. ses: SCH0109_BOY_0094f  (BOY)
+#: 学校・1日目-09.ks:14
+msgctxt "page1.2"
+msgid "“All the girls in our school combined might still not be a match for this one.”"
+msgstr "“Okuldaki bütün kızları bir araya getirsen yine de buna yetişemezler.”"
+
+#. ses: SCH0109_BOY_00950  (BOY)
+#: 学校・1日目-09.ks:16
+msgctxt "page1.3"
+msgid "“Who knew that beauties like these exist out there... Think she's a model? Or some kind of celebrity?”"
+msgstr "“Dışarıda böyle güzellerin olduğunu kim bilebilirdi... Manken mi dersin? Yoksa ünlü falan mı?”"
+
+#. ses: SCH0109_BOY_00951  (BOY)
+#: 学校・1日目-09.ks:18
+msgctxt "page1.4"
+msgid "“No, she's gotta be an alien. There are no people like her on Earth.”"
+msgstr "“Yok, kesin uzaylı. Dünya'da böyle insan yok.”"
+
+#. ses: SCH0109_BOY_00952  (BOY)
+#: 学校・1日目-09.ks:20
+msgctxt "page1.5"
+msgid "“...Earth, Mars, or wherever, I wanna know what someone so gorgeous is doing here at our school.”"
+msgstr "“...Dünya'ymış, Mars'mış, neyse ne; bu kadar muhteşem birinin bizim okulda ne işi var, onu merak ediyorum.”"
+
+#. ses: SCH0109_SHI_00953  (Shirou)
+#: 学校・1日目-09.ks:25
+msgctxt "page2.0"
+msgid "That's what I'm starting to hear."
+msgstr "Kulağıma bunlar çalınmaya başlıyor."
+
+#: 学校・1日目-09.ks:26
+msgctxt "page2.1"
+msgid "I wonder who it is? Model or celebrity[line len=3]But who, exactly?"
+msgstr "Acaba kim? Manken ya da ünlü[line len=3]Ama tam olarak kim?"
+
+#. ses: SCH0109_GRL_00954  (GRL)
+#: 学校・1日目-09.ks:33
+msgctxt "page3.0"
+msgid "“I wonder how long it takes to take care of all that hair.”"
+msgstr "“O kadar saça bakmak kim bilir ne kadar sürüyordur.”"
+
+#. ses: SCH0109_GRL_00955  (GRL)
+#: 学校・1日目-09.ks:35
+msgctxt "page3.1"
+msgid "“Forget the hair, don't you think she's not even of the same race? Ah, look at that physique of hers.”"
+msgstr "“Saçı boş ver, sence de bambaşka bir ırktan gibi değil mi? Ah, şu vücuduna bak.”"
+
+#. ses: SCH0109_GRL_00956  (GRL)
+#: 学校・1日目-09.ks:37
+msgctxt "page3.2"
+msgid "“Her legs and arms are so long. I feel embarrassed just passing by her.”"
+msgstr "“Kolları bacakları upuzun. Yanından geçerken bile utanıyorum.”"
+
+#. ses: SCH0109_GRL_00957  (GRL)
+#: 学校・1日目-09.ks:39
+msgctxt "page3.3"
+msgid "“And that head... She must be over 8:1 height-to-head ratio too...”"
+msgstr "“Hele o kafa... Boy-kafa oranı 8:1'den de fazladır herhalde...”"
+
+#: 学校・1日目-09.ks:45
+msgctxt "page4.0"
+msgid "Such was the girls' assessment."
+msgstr "Kızların değerlendirmesi böyleydi."
+
+#: 学校・1日目-09.ks:46
+msgctxt "page4.1"
+msgid "As I head down the hall, the talk about this mysterious person gets even louder."
+msgstr "Koridorda ilerledikçe bu gizemli kişiyle ilgili konuşmalar daha da yükseliyor."
+
+#: 学校・1日目-09.ks:52
+msgctxt "page5.0"
+msgid "From the information thus far, there's only one candidate I can think of."
+msgstr "Şimdiye kadarki bilgilere bakılırsa aklıma gelen tek bir aday var."
+
+#: 学校・1日目-09.ks:53
+msgctxt "page5.1"
+msgid "...Why is she at Homurahara?"
+msgstr "...Onun Homurahara'da ne işi var?"
+
+#. ses: SCH0109_SHI_00958  (Shirou)
+#: 学校・1日目-09.ks:60
+msgctxt "page6.0"
+msgid "“...I have a bad feeling about this.”"
+msgstr "“...İçimde kötü bir his var.”"
+
+#. ses: SCH0109_RAD_00959  (Rider)
+#: 学校・1日目-09.ks:62
+msgctxt "page6.1"
+msgid "“That is unfortunate, Shirou."
+msgstr "“Ne talihsizlik, Shirou."
+
+#. ses: SCH0109_RAD_0095a  (Rider)
+#: 学校・1日目-09.ks:64
+msgctxt "page6.2"
+msgid "Would I happen to be the source of this bad feeling?”"
+msgstr "Acaba bu kötü hissin kaynağı ben miyim?”"
+
+#: 学校・1日目-09.ks:68
+msgctxt "page7.0"
+msgid "A cool voice comes from ahead and above me."
+msgstr "İleriden, yukarıdan serin bir ses geliyor."
+
+#: 学校・1日目-09.ks:69
+msgctxt "page7.1"
+msgid "A noisy bunch of students already have me surrounded."
+msgstr "Gürültücü bir öğrenci güruhu etrafımı çoktan sarmış."
+
+#. ses: SCH0109_SHI_0095b  (Shirou)
+#: 学校・1日目-09.ks:71
+msgctxt "page7.2"
+msgid "“W-Who are you!?”"
+msgstr "“S-Sen de kimsin!?”"
+
+#: 学校・1日目-09.ks:72
+msgctxt "page7.3"
+msgid "I blurt out the first thing that comes to mind."
+msgstr "Aklıma ilk gelen şeyi ağzımdan kaçırıyorum."
+
+#. ses: SCH0109_RAD_0095c  (Rider)
+#: 学校・1日目-09.ks:78
+msgctxt "page8.0"
+msgid "“I am rather troubled by your sudden decision to feign ignorance.”"
+msgstr "“Birdenbire beni tanımazdan gelme kararınız beni bir hayli rahatsız etti.”"
+
+#: 学校・1日目-09.ks:79
+msgctxt "page8.1"
+msgid "No matter what, she keeps her calm."
+msgstr "Ne olursa olsun sükunetini koruyor."
+
+#: 学校・1日目-09.ks:80
+msgctxt "page8.2"
+msgid "A cloth-wrapped package in one hand, Rider stands there, blocking my path."
+msgstr "Elinde beze sarılı bir paketle Rider orada durmuş, yolumu kesiyor."
+
+#: 学校・1日目-09.ks:81
+msgctxt "page8.3"
+msgid "...I can't pass, and if I try to escape, her long legs would probably catch me in a few strides..."
+msgstr "...Geçemem, kaçmaya kalksam da o uzun bacaklarıyla beni muhtemelen birkaç adımda yakalar..."
+
+#. ses: SCH0109_SHI_0095d  (Shirou)
+#: 学校・1日目-09.ks:85
+msgctxt "page9.0"
+msgid "“......Sorry. It's what a normal student would do. I apologize, I really wanted to pretend I didn't know you.”"
+msgstr "“......Kusura bakma. Normal bir öğrenci böyle yapardı. Özür dilerim, seni tanımıyormuş gibi yapmayı gerçekten çok istedim.”"
+
+#. ses: SCH0109_RAD_0095e  (Rider)
+#: 学校・1日目-09.ks:88
+msgctxt "page9.1"
+msgid "“You are unkind, Shirou. I had hoped you would give me a heartfelt greeting like you always do.”"
+msgstr "“Hiç nazik değilsiniz, Shirou. Her zamanki gibi beni içtenlikle selamlayacağınızı ummuştum.”"
+
+#. ses: SCH0109_SHI_0095f  (Shirou)
+#: 学校・1日目-09.ks:92
+msgctxt "page10.0"
+msgid "“Geh.”"
+msgstr "“Öhö.”"
+
+#: 学校・1日目-09.ks:93
+msgctxt "page10.1"
+msgid "\"Ooooh!\" The audience pipes up."
+msgstr "“Ooooo!” diye seyirciden bir uğultu yükseliyor."
+
+#: 学校・1日目-09.ks:94
+msgctxt "page10.2"
+msgid "\"What is this?! Emiya has so many pretty girls around him! That blonde lady, Tohsaka-san, and even Matou's younger sister. Oh, and Ryuudou is pretty good-looking, too!\" I keep hearing all sorts of prickly remarks behind my back."
+msgstr "“Bu da ne?! Emiya'nın etrafı güzel kızlardan geçilmiyor! O sarışın hanım, Tohsaka-san, hatta Matou'nun kız kardeşi. Ha, Ryuudou da hayli yakışıklı hani!” Arkamdan her türden iğneli laf kulağıma geliyor."
+
+#: 学校・1日目-09.ks:99
+msgctxt "page11.0"
+msgid "I feel like I'm going to get crucified."
+msgstr "Çarmıha gerileceğim gibi hissediyorum."
+
+#: 学校・1日目-09.ks:100
+msgctxt "page11.1"
+msgid "The gears are creaking as they turn in my mind."
+msgstr "Kafamın içinde çarklar gıcırdayarak dönüyor."
+
+#. ses: SCH0109_SHI_00960  (Shirou)
+#: 学校・1日目-09.ks:104
+msgctxt "page12.0"
+msgid "“No, since this is a school, there are certain rules a student must follow... Anyway, Rider, what is it?”"
+msgstr "“Yok, burası okul olduğuna göre öğrencinin uyması gereken bazı kurallar var... Neyse Rider, ne oldu?”"
+
+#. ses: SCH0109_RAD_00961  (Rider)
+#: 学校・1日目-09.ks:108
+msgctxt "page12.1"
+msgid "“Right, I am here to deliver something you happened to forget.”"
+msgstr "“Doğru, unuttuğunuz bir şeyi teslim etmeye geldim.”"
+
+#: 学校・1日目-09.ks:112
+msgctxt "page13.0"
+msgid "\"Oooooh, an older wife!? Is he following in Kuzuki-sensei's footsteps?!\""
+msgstr "“Oooooo, yaşça büyük bir eş mi!? Kuzuki-sensei'nin izinden mi gidiyor?!”"
+
+#: 学校・1日目-09.ks:113
+msgctxt "page13.1"
+msgid "[line len=3]No, I realize that would be quite a sensation, but that's really not the way it is. It's more like an older sister and younger brother, if anything."
+msgstr "[line len=3]Hayır, bunun bayağı bir olay olacağının farkındayım ama işin aslı hiç de öyle değil. Olsa olsa abla-kardeş gibiyiz."
+
+#. ses: SCH0109_SHI_00962  (Shirou)
+#: 学校・1日目-09.ks:117
+msgctxt "page14.0"
+msgid "“For me? I'm pretty sure I didn't leave anything behind.”"
+msgstr "“Bana mı? Geride bir şey bırakmadığıma eminim.”"
+
+#. ses: SCH0109_RAD_00963  (Rider)
+#: 学校・1日目-09.ks:120
+msgctxt "page14.1"
+msgid "“To be precise, it is something that Sakura forgot... [waitvoice time=4300][chgfg time=300 storage=ライダー私服01e(中) textoff=0]to bring[line len=3]”"
+msgstr "“Daha doğrusu, Sakura'nın unuttuğu bir şey... [waitvoice time=4300][chgfg time=300 storage=ライダー私服01e(中) textoff=0]getirmesi[line len=3]”"
+
+#: 学校・1日目-09.ks:122
+msgctxt "page14.2"
+msgid "Rider glances briefly at her surroundings."
+msgstr "Rider etrafına kısaca bir göz atıyor."
+
+#: 学校・1日目-09.ks:123
+msgctxt "page14.3"
+msgid "Feeling the sheer pressure of her beauty, the audience takes a step back, like a receding tide."
+msgstr "Güzelliğinin ezici baskısını hisseden seyirciler, çekilen dalga gibi bir adım geri gidiyor."
+
+#: 学校・1日目-09.ks:124
+msgctxt "page14.4"
+msgid "One can hear the wind whooshing through the quiet lunchtime hallway."
+msgstr "Sessizleşen öğle arası koridorunda rüzgarın uğultusu duyuluyor."
+
+#. ses: SCH0109_RAD_00964  (Rider)
+#: 学校・1日目-09.ks:130
+msgctxt "page15.0"
+msgid "“It appears you are uncomfortable speaking here."
+msgstr "“Anlaşılan burada konuşmaktan rahatsız oluyorsunuz."
+
+#. ses: SCH0109_RAD_00965  (Rider)
+#: 学校・1日目-09.ks:132
+msgctxt "page15.1"
+msgid "Is there a place where we could go to?”"
+msgstr "Gidebileceğimiz bir yer var mı?”"
+
+#. ses: SCH0109_SHI_00966  (Shirou)
+#: 学校・1日目-09.ks:134
+msgctxt "page15.2"
+msgid "“...Let's go to the rooftop.”"
+msgstr "“...Çatıya çıkalım.”"
+
+#: 学校・1日目-09.ks:136
+msgctxt "page15.3"
+msgid "There aren't that many students that eat lunch there during this season, and it can't be any worse than being the center of attention here."
+msgstr "Bu mevsimde orada yemek yiyen pek öğrenci olmaz, hem burada ilgi odağı olmaktan beter olamaz."
+
+#: 学校・1日目-09.ks:137
+msgctxt "page15.4"
+msgid "We wade through the crowd[line len=3]"
+msgstr "Kalabalığın arasından kendimize yol açıyoruz[line len=3]"
+
+#. ses: SCH0109_SHI_00967  (Shirou)
+#: 学校・1日目-09.ks:146
+msgctxt "page16.0"
+msgid "“This should be okay."
+msgstr "“Burası iyidir."
+
+#. ses: SCH0109_SHI_00968  (Shirou)
+#: 学校・1日目-09.ks:148
+msgctxt "page16.1"
+msgid "You sure did well getting inside, Rider.”"
+msgstr "İçeri girmeyi iyi başarmışsın, Rider.”"
+
+#. ses: SCH0109_RAD_00969  (Rider)
+#: 学校・1日目-09.ks:151
+msgctxt "page16.2"
+msgid "“I experienced no difficulty infiltrating the school building.”"
+msgstr "“Okul binasına sızmakta hiçbir güçlük çekmedim.”"
+
+#: 学校・1日目-09.ks:152
+msgctxt "page16.3"
+msgid "...I have a feeling she's missing the point, but whatever."
+msgstr "...Sanırım meselenin özünü kaçırıyor ama neyse."
+
+#: 学校・1日目-09.ks:153
+msgctxt "page16.4"
+msgid "Rider is still holding on to that package."
+msgstr "Rider o paketi hala elinde tutuyor."
+
+#. ses: SCH0109_SHI_0096a  (Shirou)
+#: 学校・1日目-09.ks:157
+msgctxt "page17.0"
+msgid "“Something that Sakura left behind... So what does that have to do with me?”"
+msgstr "“Sakura'nın unuttuğu bir şey... Peki bunun benimle ne ilgisi var?”"
+
+#. ses: SCH0109_RAD_0096b  (Rider)
+#: 学校・1日目-09.ks:160
+msgctxt "page17.1"
+msgid "“Here. It is your lunch, Shirou.”"
+msgstr "“Buyurun. Öğle yemeğiniz, Shirou.”"
+
+#: 学校・1日目-09.ks:161
+msgctxt "page17.2"
+msgid "The cloth-wrapped package that Rider just gave me is, indeed, a lunchbox."
+msgstr "Rider'ın az önce bana verdiği beze sarılı paket sahiden de bir beslenme kutusu."
+
+#: 学校・1日目-09.ks:162
+msgctxt "page17.3"
+msgid "Ah... I see, that's why she was looking for me."
+msgstr "Ha... Anladım, demek beni bu yüzden arıyormuş."
+
+#. ses: SCH0109_SHI_0096c  (Shirou)
+#: 学校・1日目-09.ks:166
+msgctxt "page18.0"
+msgid "“Sakura made my portion, but forgot to give it to me?”"
+msgstr "“Sakura benim payımı yaptı ama vermeyi mi unuttu?”"
+
+#. ses: SCH0109_RAD_0096d  (Rider)
+#: 学校・1日目-09.ks:169
+msgctxt "page18.1"
+msgid "“No, she forgot both yours and her own. Therefore, I had to bring it over. I was able to locate her quickly, however...”"
+msgstr "“Hayır, hem sizinkini hem kendisininkini unutmuş. Bu yüzden benim getirmem gerekti. Kendisini çabucak buldum, ancak...”"
+
+#: 学校・1日目-09.ks:170
+msgctxt "page18.2"
+msgid "She probably found her by the archery club. Having just recently assumed the title of the club's captain, Sakura's busier than ever, and ended up forgetting[line len=3]quite unlike her."
+msgstr "Herhalde onu okçuluk kulübünün oralarda bulmuştur. Kulüp kaptanlığını daha yeni devraldığı için Sakura her zamankinden meşgul ve sonunda unutmuş[line len=3]ona hiç yakışmayan bir şey."
+
+#. ses: SCH0109_RAD_0096e  (Rider)
+#: 学校・1日目-09.ks:176
+msgctxt "page19.0"
+msgid "“Sakura said she could not leave her post, and requested that I deliver it in her stead.”"
+msgstr "“Sakura yerinden ayrılamayacağını söyledi ve onun yerine benim teslim etmemi rica etti.”"
+
+#. ses: SCH0109_SHI_0096f  (Shirou)
+#: 学校・1日目-09.ks:178
+msgctxt "page19.1"
+msgid "“I see. Thanks.”"
+msgstr "“Anladım. Sağ ol.”"
+
+#: 学校・1日目-09.ks:179
+msgctxt "page19.2"
+msgid "Being treated to a lunch made by Sakura is no small deal."
+msgstr "Sakura'nın elinden çıkma bir öğle yemeği yemek az şey değil."
+
+#: 学校・1日目-09.ks:180
+msgctxt "page19.3"
+msgid "Very grateful, I open the lid."
+msgstr "Büyük bir minnetle kapağı açıyorum."
+
+#: 学校・1日目-09.ks:181
+msgctxt "page19.4"
+msgid "A tri-colored serving of meat over rice. A sausage shaped into an octopus, and an apple made into a rabbit."
+msgstr "Pilavın üstünde üç renkli et. Ahtapot şeklinde kesilmiş bir sosis ve tavşan yapılmış bir elma."
+
+#. ses: SCH0109_RAD_00970  (Rider)
+#: 学校・1日目-09.ks:187
+msgctxt "page20.0"
+msgid "“Please direct your thanks to Sakura instead.”"
+msgstr "“Teşekkürünüzü lütfen Sakura'ya iletin.”"
+
+#. ses: SCH0109_SHI_00971  (Shirou)
+#: 学校・1日目-09.ks:189
+msgctxt "page20.1"
+msgid "“Well, you were kind enough to bring it here, Rider.”"
+msgstr "“E, sen de zahmet edip buraya kadar getirdin, Rider.”"
+
+#: 学校・1日目-09.ks:190
+msgctxt "page20.2"
+msgid "All of a sudden, she sits in front of me."
+msgstr "Birdenbire karşıma oturuyor."
+
+#: 学校・1日目-09.ks:191
+msgctxt "page20.3"
+msgid "...I thought she was going to jet back home right away, but that doesn't seem to be the case."
+msgstr "...Hemen eve döneceğini sanmıştım ama pek öyle görünmüyor."
+
+#. ses: SCH0109_SHI_00972  (Shirou)
+#: 学校・1日目-09.ks:195
+msgctxt "page21.0"
+msgid "“Rider?”"
+msgstr "“Rider?”"
+
+#. ses: SCH0109_RAD_00973  (Rider)
+#: 学校・1日目-09.ks:198
+msgctxt "page21.1"
+msgid "“Ah, I thought I would wait until you were done eating.”"
+msgstr "“Ah, yemeğinizi bitirene kadar bekleyeyim demiştim.”"
+
+#. ses: SCH0109_SHI_00974  (Shirou)
+#: 学校・1日目-09.ks:201
+msgctxt "page21.2"
+msgid "I unintentionally gulp down the whole apple at once."
+msgstr "İstemeden elmayı tek seferde yutuveriyorum."
+
+#. ses: SCH0109_RAD_00975  (Rider)
+#: 学校・1日目-09.ks:207
+msgctxt "page22.0"
+msgid "“I thought I would get yours and Sakura's empty lunchboxes after you were done. That is similar to what I have conveyed to Sakura, as well.”"
+msgstr "“Siz bitirdikten sonra hem sizin hem Sakura'nın boş kutularını alayım diye düşündüm. Sakura'ya da buna benzer bir şey söyledim.”"
+
+#. ses: SCH0109_SHI_00976  (Shirou)
+#: 学校・1日目-09.ks:209
+msgctxt "page22.1"
+msgid "“That would mean we'd have less to carry home, but[line len=3]”"
+msgstr "“Böylece eve daha az yük taşırız ama[line len=3]”"
+
+#: 学校・1日目-09.ks:212
+msgctxt "page23.0"
+msgid "Rider is right in front of me."
+msgstr "Rider tam karşımda."
+
+#: 学校・1日目-09.ks:213
+msgctxt "page23.1"
+msgid "The sight of her sitting in front of me as I hold my chopsticks creates a very oppressive air around me."
+msgstr "Ben yemek çubuklarımı tutarken onun karşımda oturması etrafımda boğucu bir hava yaratıyor."
+
+#: 学校・1日目-09.ks:214
+msgctxt "page23.2"
+msgid "It's like being watched by a teacher, making sure you don't leave behind the foods you don't like."
+msgstr "Sevmediğin yemekleri bırakmayasın diye başında bekleyen bir öğretmen tarafından gözetlenmek gibi."
+
+#. ses: SCH0109_SHI_00977  (Shirou)
+#: 学校・1日目-09.ks:218
+msgctxt "page24.0"
+msgid "“...Rider, um...”"
+msgstr "“...Rider, şey...”"
+
+#. ses: SCH0109_RAD_00978  (Rider)
+#: 学校・1日目-09.ks:221
+msgctxt "page24.1"
+msgid "“Yes? What is it?”"
+msgstr "“Evet? Ne oldu?”"
+
+#. ses: SCH0109_SHI_00979  (Shirou)
+#: 学校・1日目-09.ks:223
+msgctxt "page24.2"
+msgid "“Would you like this sausage?”"
+msgstr "“Bu sosisi ister misin?”"
+
+#: 学校・1日目-09.ks:225
+msgctxt "page24.3"
+msgid "I offer her the octopus-shaped sausage held between my chopsticks."
+msgstr "Çubuklarımın arasında tuttuğum ahtapot sosisi ona uzatıyorum."
+
+#. ses: SCH0109_RAD_0097a  (Rider)
+#: 学校・1日目-09.ks:231
+msgctxt "page25.0"
+msgid "“No, that is your lunch, Shirou.”"
+msgstr "“Hayır, o sizin öğle yemeğiniz, Shirou.”"
+
+#. ses: SCH0109_SHI_0097b  (Shirou)
+#: 学校・1日目-09.ks:233
+msgctxt "page25.1"
+msgid "“Well, yeah, but what about yours, Rider?”"
+msgstr "“Öyle de, peki seninki ne olacak, Rider?”"
+
+#. ses: SCH0109_RAD_0097c  (Rider)
+#: 学校・1日目-09.ks:236
+msgctxt "page25.2"
+msgid "“...Please do not worry about my lunch.”"
+msgstr "“...Lütfen benim öğle yemeğim için endişelenmeyin.”"
+
+#: 学校・1日目-09.ks:237
+msgctxt "page25.3"
+msgid "No matter what she says, I don't really like eating by myself."
+msgstr "Ne derse desin, tek başıma yemekten pek hoşlanmıyorum."
+
+#: 学校・1日目-09.ks:238
+msgctxt "page25.4"
+msgid "I want to share some with her, but unfortunately, there is only one pair of chopsticks."
+msgstr "Bir kısmını onunla paylaşmak istiyorum ama ne yazık ki tek bir çift çubuk var."
+
+#. ses: SCH0109_SHI_0097d  (Shirou)
+#: 学校・1日目-09.ks:246
+msgctxt "page26.0"
+msgid "“Okay then. Wait just a moment.”"
+msgstr "“Peki o zaman. Bir dakika bekle.”"
+
+#: 学校・1日目-09.ks:247
+msgctxt "page26.1"
+msgid "I close the lunchbox and run off."
+msgstr "Kutuyu kapatıp koşarak uzaklaşıyorum."
+
+#. ses: SCH0109_RAD_0097e  (Rider)
+#: 学校・1日目-09.ks:250
+msgctxt "page26.2"
+msgid "“Shirou!?”"
+msgstr "“Shirou!?”"
+
+#. ses: SCH0109_SHI_0097f  (Shirou)
+#: 学校・1日目-09.ks:252
+msgctxt "page26.3"
+msgid "“Watch my lunch there for a moment, alright[line len=3]!”"
+msgstr "“Yemeğime bir süre göz kulak ol, tamam mı[line len=3]!”"
+
+#. ses: SCH0109_SHI_00980  (Shirou)
+#: 学校・1日目-09.ks:270
+msgctxt "page27.0"
+msgid "“Hah... hah... hah... here. Ham sandwich and strawberry milk.”"
+msgstr "“Hah... hah... hah... al bakalım. Jambonlu sandviç ve çilekli süt.”"
+
+#. ses: SCH0109_RAD_00981  (Rider)
+#: 学校・1日目-09.ks:272
+msgctxt "page27.1"
+msgid "“[line len=3]What is this?”"
+msgstr "“[line len=3]Bu nedir?”"
+
+#. ses: SCH0109_SHI_00982  (Shirou)
+#: 学校・1日目-09.ks:275
+msgctxt "page27.2"
+msgid "“Your lunch.”"
+msgstr "“Öğle yemeğin.”"
+
+#: 学校・1日目-09.ks:282
+msgctxt "page28.0"
+msgid "I hand her a bag of stuff I got from the student cafeteria."
+msgstr "Öğrenci kantininden aldığım şeylerle dolu poşeti ona uzatıyorum."
+
+#. ses: SCH0109_RAD_00983  (Rider)
+#: 学校・1日目-09.ks:288
+msgctxt "page29.0"
+msgid "“No, as I have stated before, I have no need for lu...”"
+msgstr "“Hayır, daha önce de belirttiğim gibi benim öğle yeme...”"
+
+#. ses: SCH0109_SHI_00984  (Shirou)
+#: 学校・1日目-09.ks:290
+msgctxt "page29.1"
+msgid "“If you don't eat, then I can't, either."
+msgstr "“Sen yemezsen ben de yiyemem."
+
+#. ses: SCH0109_SHI_00985  (Shirou)
+#: 学校・1日目-09.ks:292
+msgctxt "page29.2"
+msgid "So, if you intend on going home with the lunchbox, give up and have some.”"
+msgstr "O yüzden kutuyu alıp eve gitmek istiyorsan pes et de bir şeyler ye.”"
+
+#: 学校・1日目-09.ks:296
+msgctxt "page30.0"
+msgid "I don't want to be blankly stared at, or have my food eyed greedily."
+msgstr "Boş boş bana bakılmasını da, yemeğime aç gözlerle bakılmasını da istemiyorum."
+
+#: 学校・1日目-09.ks:300
+msgctxt "page30.1"
+msgid "She takes the triangular sandwich from the bag with some bewilderment."
+msgstr "Biraz şaşkın, poşetten üçgen sandviçi çıkarıyor."
+
+#. ses: SCH0109_RAD_00986  (Rider)
+#: 学校・1日目-09.ks:306
+msgctxt "page31.0"
+msgid "“...You are saying some peculiar things, Shirou.”"
+msgstr "“...Tuhaf şeyler söylüyorsunuz, Shirou.”"
+
+#. ses: SCH0109_SHI_00987  (Shirou)
+#: 学校・1日目-09.ks:308
+msgctxt "page31.1"
+msgid "“Think of it as a payment for having brought the lunch here.”"
+msgstr "“Yemeği buraya getirmenin karşılığı say.”"
+
+#. ses: SCH0109_RAD_00988  (Rider)
+#: 学校・1日目-09.ks:311
+msgctxt "page31.2"
+msgid "“...Understood. Then I shall gratefully accept.”"
+msgstr "“...Anlaşıldı. O halde minnetle kabul ediyorum.”"
+
+#: 学校・1日目-09.ks:312
+msgctxt "page31.3"
+msgid "Looks like we have reached an agreement."
+msgstr "Anlaşmaya varmışız gibi görünüyor."
+
+#: 学校・1日目-09.ks:313
+msgctxt "page31.4"
+msgid "Now I can enjoy Sakura's handmade lunch in peace."
+msgstr "Artık Sakura'nın elinden çıkma yemeğin tadını huzur içinde çıkarabilirim."
+
+#: 学校・1日目-09.ks:317
+msgctxt "page32.0"
+msgid "Rider is wolfing down her sandwich."
+msgstr "Rider sandviçini silip süpürüyor."
+
+#: 学校・1日目-09.ks:318
+msgctxt "page32.1"
+msgid "...Well, maybe that's not quite the right term."
+msgstr "...Yani, belki tam olarak doğru ifade bu değil."
+
+#: 学校・1日目-09.ks:319
+msgctxt "page32.2"
+msgid "Should I say \"eating firmly\"? Or maybe \"gallantly\"?"
+msgstr "“Kararlı kararlı yiyor” mu demeli? Yoksa “yiğitçe” mi?"
+
+#: 学校・1日目-09.ks:320
+msgctxt "page32.3"
+msgid "She finishes the sandwich in five bites, but I can only say that it looked more cool than lively as she did it."
+msgstr "Sandviçi beş lokmada bitiriyor ama bunu yaparken canlıdan çok havalı göründüğünü söyleyebilirim ancak."
+
+#: 学校・1日目-09.ks:321
+msgctxt "page32.4"
+msgid "Although, I also think that she should get into the habit of chewing her food thoroughly before swallowing."
+msgstr "Gerçi yutmadan önce yemeğini iyice çiğneme alışkanlığı edinse iyi olur diye de düşünüyorum."
+
+#. ses: SCH0109_RAD_00989  (Rider)
+#: 学校・1日目-09.ks:329
+msgctxt "page33.0"
+msgid "“Shirou, your chopsticks are not moving.”"
+msgstr "“Shirou, çubuklarınız kımıldamıyor.”"
+
+#. ses: SCH0109_SHI_0098a  (Shirou)
+#: 学校・1日目-09.ks:331
+msgctxt "page33.1"
+msgid "“Ah, yeah.”"
+msgstr "“Ha, evet.”"
+
+#: 学校・1日目-09.ks:332
+msgctxt "page33.2"
+msgid "It was a really distracting meal."
+msgstr "Gerçekten dikkat dağıtıcı bir yemekti."
+
+#: 学校・1日目-09.ks:336
+msgctxt "page34.0"
+msgid "When Rider started drinking the strawberry milk, my sights could only go to the straw that she was sucking on."
+msgstr "Rider çilekli sütü içmeye başlayınca gözlerim ister istemez emdiği pipete takıldı."
+
+#. ses: SCH0109_RAD_0098b  (Rider)
+#: 学校・1日目-09.ks:339
+msgctxt "page34.1"
+msgid "“Shirou, you seem to be nervous.”"
+msgstr "“Shirou, gergin görünüyorsunuz.”"
+
+#: 学校・1日目-09.ks:340
+msgctxt "page34.2"
+msgid "I quickly shift my attention back to my lunch."
+msgstr "Dikkatimi çabucak yemeğime geri çeviriyorum."
+
+#: 学校・1日目-09.ks:341
+msgctxt "page34.3"
+msgid "It's strangely embarrassing... Maybe I should have eaten alone."
+msgstr "Tuhaf bir şekilde utandırıcı... Belki de yalnız yemeliydim."
+
+#. ses: SCH0109_RAD_0098c  (Rider)
+#: 学校・1日目-09.ks:347
+msgctxt "page35.0"
+msgid "“[line len=3]Thank you for the meal.”"
+msgstr "“[line len=3]Yemek için teşekkür ederim.”"
+
+#: 学校・1日目-09.ks:348
+msgctxt "page35.1"
+msgid "Maybe she's timed it accordingly, but she finished right as I swallowed my last bite."
+msgstr "Belki de zamanlamasını ona göre ayarladı; tam ben son lokmamı yutarken bitirdi."
+
+#. ses: SCH0109_SHI_0098d  (Shirou)
+#: 学校・1日目-09.ks:352
+msgctxt "page36.0"
+msgid "“Yeah... it was a good meal."
+msgstr "“Evet... güzel bir yemekti."
+
+#. ses: SCH0109_SHI_0098e  (Shirou)
+#: 学校・1日目-09.ks:354
+msgctxt "page36.1"
+msgid "Say \"thank you\" to Sakura for me, please.”"
+msgstr "Lütfen benim yerime Sakura'ya teşekkür et.”"
+
+#. ses: SCH0109_RAD_0098f  (Rider)
+#: 学校・1日目-09.ks:356
+msgctxt "page36.2"
+msgid "“Understood. Then I shall be off to collect Sakura's lunchbox as well.”"
+msgstr "“Anlaşıldı. O halde Sakura'nın kutusunu da toplamaya gidiyorum.”"
+
+#: 学校・1日目-09.ks:360
+msgctxt "page37.0"
+msgid "Rider strides elegantly across the rooftop."
+msgstr "Rider çatıda zarif adımlarla yürüyor."
+
+#: 学校・1日目-09.ks:361
+msgctxt "page37.1"
+msgid "[line len=3]While my gaze remains fixed on her long hair and ribbon swaying in the wind, she opens the door and looks back."
+msgstr "[line len=3]Gözlerim rüzgarda dalgalanan uzun saçlarına ve kurdelesine takılıp kalmışken kapıyı açıp dönüp bakıyor."
+
+#. ses: SCH0109_RAD_00990  (Rider)
+#: 学校・1日目-09.ks:369
+msgctxt "page38.0"
+msgid "“Thank you for your consideration for me today, Shirou.”"
+msgstr "“Bugün bana gösterdiğiniz incelik için teşekkür ederim, Shirou.”"
+
+#. ses: SCH0109_SHI_00991  (Shirou)
+#: 学校・1日目-09.ks:371
+msgctxt "page38.1"
+msgid "“Ah, it's nothing. Anytime.”"
+msgstr "“Ah, lafı bile olmaz. Her zaman.”"
+
+#: 学校・1日目-09.ks:374
+msgctxt "page38.2"
+msgid "Now then... [clfg textoff=0 rule=シャッター左から pos=all time=400]I guess I'll go back to my class as well."
+msgstr "Eh, o zaman... [clfg textoff=0 rule=シャッター左から pos=all time=400]ben de sınıfa döneyim."
+

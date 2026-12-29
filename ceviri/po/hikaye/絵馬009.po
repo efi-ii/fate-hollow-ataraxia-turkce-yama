@@ -1,0 +1,41 @@
+# Fate/hollow ataraxia - 絵馬009.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬009.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__09_ARC_0000  (Archer)
+#: 絵馬009.ks:5
+msgctxt "page0.0"
+msgid "“So, it's \"Caster.\"[br] The character designer said something like: \"I had to work hard, as she has an excessive amount of different expressions.\"”"
+msgstr "“Evet, bu “Caster”.[br] Karakter tasarımcısı şöyle bir şey demiş: “Aşırı miktarda farklı yüz ifadesi olduğu için çok uğraşmam gerekti.””"
+
+#. ses: EMA__09_RIN_0000  (Rin)
+#: 絵馬009.ks:10
+msgctxt "page1.0"
+msgid "“...She certainly does.[br]　In stark contrast to the original work.”"
+msgstr "“...Gerçekten de öyle.[br]　Orijinal eserin tam tersine.”"
+
+#. ses: EMA__09_RIN_0010  (Rin)
+#: 絵馬009.ks:14
+msgctxt "page2.0"
+msgid "“In other words[line len=3][br][chgfg time=300 storage=アーチャー神主01d(中),凛巫女服01i(中)][shock vmax=20 time=500 count=15]\"Tsun-de-re-re-re-re-re-re-re-re-re-[font italic=1]twitch[rf].\"”"
+msgstr "“Başka bir deyişle[line len=3][br][chgfg time=300 storage=アーチャー神主01d(中),凛巫女服01i(中)][shock vmax=20 time=500 count=15]“Tsun-de-re-re-re-re-re-re-re-re-re-[font italic=1]seğirme[rf].””"
+
+#. ses: EMA__09_ARC_0010  (Archer)
+#: 絵馬009.ks:20
+msgctxt "page3.0"
+msgid "“Twitch, you say?”"
+msgstr "“Seğirme mi diyorsun?”"
+
+#. ses: EMA__09_RIN_0020  (Rin)
+#: 絵馬009.ks:25
+msgctxt "page4.0"
+msgid "“Twitch, indeed.”"
+msgstr "“Seğirme, aynen.”"
+

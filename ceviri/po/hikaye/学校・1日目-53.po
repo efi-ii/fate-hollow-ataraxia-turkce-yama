@@ -1,0 +1,760 @@
+# Fate/hollow ataraxia - 学校・1日目-53.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・1日目-53.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・1日目-53.ks:5
+msgctxt "page0.0"
+msgid "What should I do for lunch?"
+msgstr "Öğle yemeğinde ne yapsam?"
+
+#: 学校・1日目-53.ks:6
+msgctxt "page0.1"
+msgid "It's been a long time since I went to the cafeteria, and I suppose I could have that B set meal where everything in it tastes like meat, but... No, I'm not that hungry."
+msgstr "Kantine gitmeyeli epey oldu; içindeki her şeyin et tadında olduğu o B menüsünü yiyebilirdim herhalde ama... Yok, o kadar aç değilim."
+
+#: 学校・1日目-53.ks:7
+msgctxt "page0.2"
+msgid "I guess I'll decide after I find someone to eat with first."
+msgstr "Önce birlikte yiyecek birini bulayım, sonra karar veririm herhalde."
+
+#: 学校・1日目-53.ks:8
+msgctxt "page0.3"
+msgid "Oh, there's Tohsaka[line len=3]"
+msgstr "Ha, Tohsaka orada[line len=3]"
+
+#. ses: SCH0153_SHI_00c06  (Shirou)
+#: 学校・1日目-53.ks:17
+msgctxt "page1.0"
+msgid "...Hey, it's lunchtime already."
+msgstr "...Hey, öğle yemeği vakti geldi bile."
+
+#: 学校・1日目-53.ks:18
+msgctxt "page1.1"
+msgid "She's still the same as I saw her in the morning, staggering through the halls barely awake."
+msgstr "Sabah gördüğüm halinden farkı yok, koridorda uyur uyanık yalpalıyor."
+
+#: 学校・1日目-53.ks:19
+msgctxt "page1.2"
+msgid "Quite unbecoming of our school's number one honor student... Wait, something about her is off."
+msgstr "Okulumuzun bir numaralı onur öğrencisine hiç yakışmıyor... Bir dakika, onda bir tuhaflık var."
+
+#. ses: SCH0153_SHI_00c07  (Shirou)
+#: 学校・1日目-53.ks:23
+msgctxt "page2.0"
+msgid "“What's wrong, Tohsaka?”"
+msgstr "“Neyin var, Tohsaka?”"
+
+#. ses: SCH0153_RIN_00c08  (Rin)
+#: 学校・1日目-53.ks:28
+msgctxt "page2.1"
+msgid "“Oh, Emiya-kun.”"
+msgstr "“Ha, Emiya-kun.”"
+
+#: 学校・1日目-53.ks:29
+msgctxt "page2.2"
+msgid "Once she hears my voice, Tohsaka is back to her usual self again."
+msgstr "Sesimi duyar duymaz Tohsaka yine her zamanki haline dönüyor."
+
+#: 学校・1日目-53.ks:30
+msgctxt "page2.3"
+msgid "Her in-school act of false modesty is the same as ever, but there's definitely something not quite right."
+msgstr "Okuldaki sahte alçakgönüllülük numarası her zamanki gibi ama kesinlikle bir şeyler yolunda değil."
+
+#. ses: SCH0153_SHI_00c09  (Shirou)
+#: 学校・1日目-53.ks:34
+msgctxt "page3.0"
+msgid "“From the look on your face, you seem pretty worn out. Are you okay?”"
+msgstr "“Yüzüne bakılırsa bayağı bitkin görünüyorsun. İyi misin?”"
+
+#. ses: SCH0153_RIN_00c0a  (Rin)
+#: 学校・1日目-53.ks:37
+msgctxt "page3.1"
+msgid "“...Comments about a girl's face should not be made so lightly, Shirou. What are you saying is wrong with me?”"
+msgstr "“...Bir kızın yüzü hakkında bu kadar kolay yorum yapılmaz, Shirou. Neyim varmış?”"
+
+#: 学校・1日目-53.ks:38
+msgctxt "page3.2"
+msgid "Well, it's pretty clear how bad her condition is."
+msgstr "Eh, durumunun ne kadar kötü olduğu gayet ortada."
+
+#: 学校・1日目-53.ks:39
+msgctxt "page3.3"
+msgid "But I can't say that."
+msgstr "Ama bunu söyleyemem."
+
+#: 学校・1日目-53.ks:40
+msgctxt "page3.4"
+msgid "And thus Tohsaka Rin changes back to her usual impeccable self. What was wrong earlier?"
+msgstr "Ve böylece Tohsaka Rin yine kusursuz her zamanki haline bürünüyor. Az önceki neydi?"
+
+#. ses: SCH0153_SHI_00c0b  (Shirou)
+#: 学校・1日目-53.ks:44
+msgctxt "page4.0"
+msgid "“Well, that's fine and all... What are you going to do for lunch?”"
+msgstr "“Eh, peki, orası öyle de... Öğle yemeğinde ne yapacaksın?”"
+
+#. ses: SCH0153_RIN_00c0c  (Rin)
+#: 学校・1日目-53.ks:47
+msgctxt "page4.1"
+msgid "“I was thinking of having it on the roof."
+msgstr "“Çatıda yerim diye düşünüyordum."
+
+#. ses: SCH0153_RIN_00c0d  (Rin)
+#: 学校・1日目-53.ks:49
+msgctxt "page4.2"
+msgid "Were you going with someone else?”"
+msgstr "Başka biriyle mi gidiyordun?”"
+
+#. ses: SCH0153_SHI_00c0e  (Shirou)
+#: 学校・1日目-53.ks:51
+msgctxt "page4.3"
+msgid "“No, let's have lunch together. Just let me buy my share and then we can go.”"
+msgstr "“Yok, birlikte yiyelim. Sadece benim payımı alayım, sonra gideriz.”"
+
+#: 学校・1日目-53.ks:54
+msgctxt "page4.4"
+msgid "Thus agreed, we part ways."
+msgstr "Böyle anlaşıp ayrılıyoruz."
+
+#: 学校・1日目-53.ks:58
+msgctxt "page5.0"
+msgid "I go to the cafeteria to buy sandwiches and bread, and two cups of tea for me and Tohsaka... It'll cool soon and she'll start complaining."
+msgstr "Sandviç ile ekmek almaya, bir de benimle Tohsaka için iki bardak çay almaya kantine gidiyorum... Yakında soğur ve söylenmeye başlar."
+
+#: 学校・1日目-53.ks:64
+msgctxt "page6.0"
+msgid "Trying my best not to keep her waiting, I hurry up."
+msgstr "Onu bekletmemek için elimden geleni yapıp acele ediyorum."
+
+#: 学校・1日目-53.ks:66
+msgctxt "page6.1"
+msgid "Going up the stairs, Tohsaka looks dizzy again. I wonder what she was doing all night[line len=3]"
+msgstr "Merdivenlerden çıkarken Tohsaka yine sersemlemiş görünüyor. Gece boyunca ne yapıyordu acaba[line len=3]"
+
+#. ses: SCH0153_RIN_00c0f  (Rin)
+#: 学校・1日目-53.ks:73
+msgctxt "page6.2"
+msgid "Before my very eyes, Tohsaka collapses."
+msgstr "Gözlerimin önünde Tohsaka yığılıveriyor."
+
+#: 学校・1日目-53.ks:74
+msgctxt "page6.3"
+msgid "Like a toy that had its batteries yanked out."
+msgstr "Pilleri sökülmüş bir oyuncak gibi."
+
+#: 学校・1日目-53.ks:78
+msgctxt "page7.0"
+msgid "I rush up to her."
+msgstr "Ona doğru koşuyorum."
+
+#: 学校・1日目-53.ks:79
+msgctxt "page7.1"
+msgid "She had fallen just as she reached the top of the stairs[line len=3]"
+msgstr "Tam merdivenlerin başına ulaştığında düşmüştü[line len=3]"
+
+#. ses: SCH0153_SHI_00c10  (Shirou)
+#: 学校・1日目-53.ks:85
+msgctxt "page8.0"
+msgid "“Tohsaka, are you okay!?”"
+msgstr "“Tohsaka, iyi misin!?”"
+
+#: 学校・1日目-53.ks:86
+msgctxt "page8.1"
+msgid "This isn't like her."
+msgstr "Bu ona hiç benzemiyor."
+
+#: 学校・1日目-53.ks:87
+msgctxt "page8.2"
+msgid "Kuh... I really should have told her to go have some rest instead."
+msgstr "Kuh... Cidden ona gidip dinlenmesini söylemeliydim."
+
+#: 学校・1日目-53.ks:88
+msgctxt "page8.3"
+msgid "As I lift up her body, I notice she has a fever."
+msgstr "Onu doğrultunca ateşi olduğunu fark ediyorum."
+
+#. ses: SCH0153_RIN_00c11  (Rin)
+#: 学校・1日目-53.ks:93
+msgctxt "page9.0"
+msgid "“Ah... nn....”"
+msgstr "“Ah... nn....”"
+
+#: 学校・1日目-53.ks:94
+msgctxt "page9.1"
+msgid "She doesn't seem to be conscious."
+msgstr "Bilinci yerinde görünmüyor."
+
+#: 学校・1日目-53.ks:95
+msgctxt "page9.2"
+msgid "I can't let her just lie here. I should carry her to the infirmary."
+msgstr "Onu burada öylece yatar bırakamam. Revire götürmeliyim."
+
+#. ses: SCH0153_SHI_00c12  (Shirou)
+#: 学校・1日目-53.ks:99
+msgctxt "page10.0"
+msgid "“I'm sorry, Tohsaka[line len=3]”"
+msgstr "“Kusura bakma, Tohsaka[line len=3]”"
+
+#: 学校・1日目-53.ks:100
+msgctxt "page10.1"
+msgid "I apologize as I lift her up."
+msgstr "Onu kaldırırken özür diliyorum."
+
+#: 学校・1日目-53.ks:103
+msgctxt "page10.2"
+msgid "I can feel the strength draining from her body, but even as she goes slack, she remains surprisingly light in my arms."
+msgstr "Bedenindeki gücün çekildiğini hissedebiliyorum ama gevşese bile kollarımda şaşırtıcı derecede hafif."
+
+#: 学校・1日目-53.ks:104
+msgctxt "page10.3"
+msgid "As she opens her eyes, she whispers."
+msgstr "Gözlerini açıp fısıldıyor."
+
+#. ses: SCH0153_RIN_00c13  (Rin)
+#: 学校・1日目-53.ks:110
+msgctxt "page11.0"
+msgid "“Sto... Idiot, you don't have to do it like... this...”"
+msgstr "“Dur... Aptal, böyle... yapman gerekmiyor...”"
+
+#. ses: SCH0153_SHI_00c14  (Shirou)
+#: 学校・1日目-53.ks:112
+msgctxt "page11.1"
+msgid "“Quit bluffing. Aren't you feeling bad?”"
+msgstr "“Blöf yapmayı bırak. Kendini kötü hissetmiyor musun?”"
+
+#. ses: SCH0153_RIN_00c15  (Rin)
+#: 学校・1日目-53.ks:115
+msgctxt "page11.2"
+msgid "“Uh... Ye... Yeah, a little...”"
+msgstr "“Ah... E... Evet, biraz...”"
+
+#: 学校・1日目-53.ks:116
+msgctxt "page11.3"
+msgid "She's lying limp in my arms."
+msgstr "Kollarımda bitkin yatıyor."
+
+#: 学校・1日目-53.ks:117
+msgctxt "page11.4"
+msgid "I'm worried about the glances I'm getting, but if I don't get Tohsaka to the infirmary quickly, her condition might worsen."
+msgstr "Üzerime çevrilen bakışlardan rahatsızım ama Tohsaka'yı çabucak revire yetiştirmezsem durumu kötüleşebilir."
+
+#. ses: SCH0153_RIN_00c16  (Rin)
+#: 学校・1日目-53.ks:123
+msgctxt "page12.0"
+msgid "“...Ah... Shirou...”"
+msgstr "“...Ah... Shirou...”"
+
+#: 学校・1日目-53.ks:132
+msgctxt "page13.0"
+msgid "After leaving Tohsaka at the infirmary, I wait outside in the corridor."
+msgstr "Tohsaka'yı revire bıraktıktan sonra dışarıda koridorda bekliyorum."
+
+#: 学校・1日目-53.ks:133
+msgctxt "page13.1"
+msgid "In my hand, I hold our uneaten lunches."
+msgstr "Elimde yiyemediğimiz öğle yemekleri."
+
+#: 学校・1日目-53.ks:134
+msgctxt "page13.2"
+msgid "Until I know how she's doing, I can't go on eating it calmly."
+msgstr "Onun durumunu öğrenene kadar oturup sakin sakin yiyemem."
+
+#: 学校・1日目-53.ks:136
+msgctxt "page13.3"
+msgid "[line len=3]Our tea has gone cold too, of course."
+msgstr "[line len=3]Çayımız da soğumuş, tabii."
+
+#. ses: SCH0153_RIN_00c17  (Rin)
+#: 学校・1日目-53.ks:143
+msgctxt "page14.0"
+msgid "“......[chgfg storage=凛制服10a(中) time=300 textoff=0]Ah.”"
+msgstr "“......[chgfg storage=凛制服10a(中) time=300 textoff=0]Ah.”"
+
+#. ses: SCH0153_SHI_00c18  (Shirou)
+#: 学校・1日目-53.ks:145
+msgctxt "page14.1"
+msgid "“Yo... Tohsaka. How are you feeling?”"
+msgstr "“Yo... Tohsaka. Kendini nasıl hissediyorsun?”"
+
+#: 学校・1日目-53.ks:146
+msgctxt "page14.2"
+msgid "Although the color hasn't completely returned to her face, she's walking more steadily now, and it doesn't look like she's in danger of falling over again."
+msgstr "Yüzünün rengi tam olarak yerine gelmemiş olsa da artık daha sağlam yürüyor, yine düşme tehlikesi var gibi de görünmüyor."
+
+#. ses: SCH0153_RIN_00c19  (Rin)
+#: 学校・1日目-53.ks:152
+msgctxt "page15.0"
+msgid "“Shirou... You haven't eaten lunch yet?”"
+msgstr "“Shirou... Hala yemek yemedin mi?”"
+
+#. ses: SCH0153_SHI_00c1a  (Shirou)
+#: 学校・1日目-53.ks:154
+msgctxt "page15.1"
+msgid "“I was waiting for you.”"
+msgstr "“Seni bekliyordum.”"
+
+#. ses: SCH0153_RIN_00c1b  (Rin)
+#: 学校・1日目-53.ks:157
+msgctxt "page15.2"
+msgid "“...I see. Let's go then.”"
+msgstr "“...Anladım. Hadi gidelim o zaman.”"
+
+#: 学校・1日目-53.ks:158
+msgctxt "page15.3"
+msgid "And with that, she starts walking away."
+msgstr "Ve böyle deyip yürümeye başlıyor."
+
+#: 学校・1日目-53.ks:164
+msgctxt "page16.0"
+msgid "Tohsaka had been in the infirmary for no more than ten minutes."
+msgstr "Tohsaka revirde on dakikadan fazla kalmadı."
+
+#: 学校・1日目-53.ks:165
+msgctxt "page16.1"
+msgid "Isn't she overdoing it? Is it really all right for her to be walking around like this?"
+msgstr "Aşırıya kaçmıyor mu? Böyle dolaşması cidden sorun değil mi?"
+
+#: 学校・1日目-53.ks:166
+msgctxt "page16.2"
+msgid "Keeping my voice down, I call out to her."
+msgstr "Sesimi alçaltarak ona sesleniyorum."
+
+#. ses: SCH0153_SHI_00c1c  (Shirou)
+#: 学校・1日目-53.ks:172
+msgctxt "page17.0"
+msgid "“If you're feeling that bad, I can carry you on my back.”"
+msgstr "“Bu kadar kötü hissediyorsan seni sırtımda taşıyabilirim.”"
+
+#. ses: SCH0153_RIN_00c1d  (Rin)
+#: 学校・1日目-53.ks:175
+msgctxt "page17.1"
+msgid "“...I can't trouble you that much, Shirou."
+msgstr "“...Sana o kadar zahmet veremem, Shirou."
+
+#. ses: SCH0153_RIN_00c1e  (Rin)
+#: 学校・1日目-53.ks:177
+msgctxt "page17.2"
+msgid "Come over here.”"
+msgstr "Gel buraya.”"
+
+#: 学校・1日目-53.ks:185
+msgctxt "page18.0"
+msgid "We go to a corner of the roof where we're unlikely to be spotted by other students."
+msgstr "Çatının diğer öğrencilerin bizi görme ihtimali düşük bir köşesine gidiyoruz."
+
+#: 学校・1日目-53.ks:186
+msgctxt "page18.1"
+msgid "Coming this far out must mean that she doesn't want anyone to overhear our discussion."
+msgstr "Bu kadar uzağa gelmesi, konuşmamıza kimsenin kulak misafiri olmasını istemediği anlamına geliyor."
+
+#. ses: SCH0153_SHI_00c1f  (Shirou)
+#: 学校・1日目-53.ks:190
+msgctxt "page19.0"
+msgid "“Tohsaka, did you catch a cold coming back from England?”"
+msgstr "“Tohsaka, İngiltere'den dönerken üşüttün mü?”"
+
+#. ses: SCH0153_SHI_00c21  (Shirou)
+#: 学校・1日目-53.ks:195
+msgctxt "page19.1"
+msgid "“You must have lost your vigilance on the way back, and your health took a turn for the worse... That's the reason why, isn't it?”"
+msgstr "“Dönüş yolunda dikkatin dağılmış olmalı, sağlığın da kötüye gitmiş... Sebebi bu, değil mi?”"
+
+#: 学校・1日目-53.ks:200
+msgctxt "page20.0"
+msgid "...No reply."
+msgstr "...Cevap yok."
+
+#: 学校・1日目-53.ks:201
+msgctxt "page20.1"
+msgid "I sit beside her and nibble at some bread. Without any conversation, it feels really uncomfortable. Oh yeah, there's the drink I bought."
+msgstr "Yanına oturup ekmeğimden kemiriyorum. Hiç konuşmayınca cidden rahatsız edici oluyor. Ha, sahi, aldığım içecek var."
+
+#. ses: SCH0153_SHI_00c22  (Shirou)
+#: 学校・1日目-53.ks:205
+msgctxt "page21.0"
+msgid "“Here. It's gone cold, so you must be less than half as thankful as you would have been if it weren't.”"
+msgstr "“Al. Soğumuş, o yüzden soğumamış olsaydı duyacağın minnetin yarısını bile duyma.”"
+
+#. ses: SCH0153_RIN_00c23  (Rin)
+#: 学校・1日目-53.ks:208
+msgctxt "page21.1"
+msgid "“......[wait canskip=0 time=400][chgfg time=300 storage=凛制服02a(近) textoff=0]Thanks.”"
+msgstr "“......[wait canskip=0 time=400][chgfg time=300 storage=凛制服02a(近) textoff=0]Sağ ol.”"
+
+#: 学校・1日目-53.ks:209
+msgctxt "page21.2"
+msgid "She thanks me meekly."
+msgstr "Uysalca teşekkür ediyor."
+
+#: 学校・1日目-53.ks:210
+msgctxt "page21.3"
+msgid "She's been so listless ever since I ran into her earlier. The lack of her usual vigor is making me feel awkward, too."
+msgstr "Daha önce karşılaştığımdan beri çok bitkin. Her zamanki canlılığının olmayışı beni de tuhaf hissettiriyor."
+
+#. ses: SCH0153_RIN_00c24  (Rin)
+#: 学校・1日目-53.ks:216
+msgctxt "page22.0"
+msgid "“...*sigh* Sorry for being a burden earlier, Emiya-kun.”"
+msgstr "“...*iç çeker* Az önce yük olduğum için kusura bakma, Emiya-kun.”"
+
+#. ses: SCH0153_SHI_00c25  (Shirou)
+#: 学校・1日目-53.ks:218
+msgctxt "page22.1"
+msgid "“Hm? Oh no, it's nothing, as long as you're alright.”"
+msgstr "“Hm? Yok canım, sorun değil, yeter ki sen iyi ol.”"
+
+#: 学校・1日目-53.ks:219
+msgctxt "page22.2"
+msgid "In fact, it's rare to get the chance to hold Tohsaka like that. A good side benefit."
+msgstr "Aslında Tohsaka'yı öyle tutma fırsatı nadir bulunur. İyi bir yan kazanç."
+
+#. ses: SCH0153_RIN_00c26  (Rin)
+#: 学校・1日目-53.ks:225
+msgctxt "page23.0"
+msgid "“It's as you say Emiya-kun, coming home to Fuyuki might have made me lower my guard. In the morning I was fine, and then I felt I was getting sick again.”"
+msgstr "“Dediğin gibi Emiya-kun, Fuyuki'ye dönünce gardımı indirmiş olabilirim. Sabah iyiydim, sonra yine hastalanıyormuşum gibi hissettim.”"
+
+#: 学校・1日目-53.ks:229
+msgctxt "page24.0"
+msgid "Tohsaka touches her arm."
+msgstr "Tohsaka koluna dokunuyor."
+
+#: 学校・1日目-53.ks:230
+msgctxt "page24.1"
+msgid "...For her arm to hurt to the point of her collapsing, it could only be a serious fracture."
+msgstr "...Kolunun yığılacak kadar ağrıması ancak ciddi bir kırık olabilir."
+
+#: 学校・1日目-53.ks:231
+msgctxt "page24.2"
+msgid "But if you think of what else is in her arm, the cause becomes clear."
+msgstr "Ama kolunda başka ne olduğunu düşününce sebep anlaşılıyor."
+
+#. ses: SCH0153_SHI_00c27  (Shirou)
+#: 学校・1日目-53.ks:235
+msgctxt "page25.0"
+msgid "“...Is it your family crest?”"
+msgstr "“...Aile mührün mü?”"
+
+#: 学校・1日目-53.ks:237
+msgctxt "page25.1"
+msgid "This is certainly something that should not be discussed in a loud voice."
+msgstr "Bu kesinlikle yüksek sesle konuşulacak bir konu değil."
+
+#: 学校・1日目-53.ks:238
+msgctxt "page25.2"
+msgid "She looks around for a moment before nodding."
+msgstr "Bir an etrafına bakıp başını sallıyor."
+
+#: 学校・1日目-53.ks:242
+msgctxt "page26.0"
+msgid "A magus' inheritance is a crystallized mystery[line len=3]In other words, lifetime achievements by the previous magi, transformed into a circuit and inherited by the descendants, the Magic Crest."
+msgstr "Bir büyücünün mirası billurlaşmış bir gizemdir[line len=3]Yani önceki büyücülerin ömür boyu başarılarının bir devreye dönüşmüş ve torunlara miras kalmış hali: Büyü Mührü."
+
+#: 学校・1日目-53.ks:243
+msgctxt "page26.1"
+msgid "I don't have one, but Tohsaka's is in the form of an ancestral mark engraved on her arm."
+msgstr "Bende yok ama Tohsaka'nınki koluna kazınmış ataların işareti şeklinde."
+
+#. ses: SCH0153_RIN_00c28  (Rin)
+#: 学校・1日目-53.ks:249
+msgctxt "page27.0"
+msgid "“To put it simply, it's like transplanting my ancestors into my arm.”"
+msgstr "“Basitçe söylemek gerekirse, atalarımı koluma nakletmek gibi.”"
+
+#. ses: SCH0153_SHI_00c29  (Shirou)
+#: 学校・1日目-53.ks:251
+msgctxt "page27.1"
+msgid "“...That's not very appealing.”"
+msgstr "“...Kulağa pek hoş gelmiyor.”"
+
+#: 学校・1日目-53.ks:252
+msgctxt "page27.2"
+msgid "Tohsaka's metaphor is in bad taste, but she gets the meaning across."
+msgstr "Tohsaka'nın benzetmesi zevksiz ama anlatmak istediğini anlatıyor."
+
+#: 学校・1日目-53.ks:253
+msgctxt "page27.3"
+msgid "In other words, it's like the magi ancestors carving their tenacity into the body of their children. This isn't a convenient tool, but rather something that reeks of a curse or a grudge."
+msgstr "Yani büyücü ataların inatçılığını çocuklarının bedenine kazıması gibi. Bu kullanışlı bir alet değil, daha çok lanet ya da kin kokan bir şey."
+
+#. ses: SCH0153_RIN_00c2a  (Rin)
+#: 学校・1日目-53.ks:259
+msgctxt "page28.0"
+msgid "“I've been growing accustomed to it over time ever since I was a child, but there are still times when it catches me off-guard...”"
+msgstr "“Çocukluğumdan beri zamanla alışıyorum ama yine de beni gafil avladığı anlar oluyor...”"
+
+#. ses: SCH0153_RIN_00c2b  (Rin)
+#: 学校・1日目-53.ks:265
+msgctxt "page29.0"
+msgid "“You being there really helped, Shirou."
+msgstr "“Orada olman cidden işime yaradı, Shirou."
+
+#. ses: SCH0153_RIN_00c2c  (Rin)
+#: 学校・1日目-53.ks:267
+msgctxt "page29.1"
+msgid "Although I didn't expect you to carry me bridal-style.”"
+msgstr "Gerçi beni gelin gibi kucaklayacağını beklemiyordum.”"
+
+#. ses: SCH0153_SHI_00c2d  (Shirou)
+#: 学校・1日目-53.ks:269
+msgctxt "page29.2"
+msgid "“...It's not like there's anything else I could have done.”"
+msgstr "“...Başka yapabileceğim bir şey de yoktu ki.”"
+
+#. ses: SCH0153_RIN_00c2e  (Rin)
+#: 学校・1日目-53.ks:274
+msgctxt "page30.0"
+msgid "“Oh, was it that disagreeable? [waitvoice time=2600][chgfg time=300 storage=凛制服05e(近) textoff=0]You know, while I was out of it, I thought to myself, \"Wow, he's actually a lot more daring than he looks...\"”"
+msgstr "“Ha, o kadar mı rahatsız oldun? [waitvoice time=2600][chgfg time=300 storage=凛制服05e(近) textoff=0]Biliyor musun, kendimde değilken içimden “Vay, göründüğünden çok daha cüretkarmış...” diye geçirdim.”"
+
+#: 学校・1日目-53.ks:275
+msgctxt "page30.1"
+msgid "Listening to Tohsaka speak, I smile wryly."
+msgstr "Tohsaka'nın konuşmasını dinlerken acı acı gülümsüyorum."
+
+#: 学校・1日目-53.ks:280
+msgctxt "page31.0"
+msgid "Even considering it was done on the spur of the moment, it was still pretty bold of me."
+msgstr "Anlık bir dürtüyle yapıldığını hesaba katsak bile yine de epey cesurcaydı."
+
+#: 学校・1日目-53.ks:281
+msgctxt "page31.1"
+msgid "After all, I did carry off Tohsaka Rin, the school's number one honor student."
+msgstr "Ne de olsa okulun bir numaralı onur öğrencisi Tohsaka Rin'i kucaklayıp götürdüm."
+
+#: 学校・1日目-53.ks:282
+msgctxt "page31.2"
+msgid "I'm more worried about what they're going to say about her than me. Nevertheless, as we're talking, the mood is getting brighter."
+msgstr "Benden çok onun hakkında ne diyeceklerinden endişeleniyorum. Yine de konuştukça hava neşeleniyor."
+
+#. ses: SCH0153_SHI_00c2f  (Shirou)
+#: 学校・1日目-53.ks:288
+msgctxt "page32.0"
+msgid "“...You've gotten a lot more energetic, is it because of the food?”"
+msgstr "“...Epey canlandın, yemekten mi?”"
+
+#. ses: SCH0153_RIN_00c30  (Rin)
+#: 学校・1日目-53.ks:291
+msgctxt "page32.1"
+msgid "“Ahaha, perhaps... [waitvoice time=2400][wait canskip=0 time=300][chgfg time=300 storage=凛制服04a(近) textoff=0]No, not really. I only need to rest a bit to get the crest under control, but it's still going to take time to go back to normal.”"
+msgstr "“Ahaha, belki... [waitvoice time=2400][wait canskip=0 time=300][chgfg time=300 storage=凛制服04a(近) textoff=0]Yok, pek sayılmaz. Mührü kontrol altına almak için biraz dinlenmem yeterli ama normale dönmek yine de zaman alacak.”"
+
+#: 学校・1日目-53.ks:295
+msgctxt "page33.0"
+msgid "That's good."
+msgstr "Güzel."
+
+#: 学校・1日目-53.ks:296
+msgctxt "page33.1"
+msgid "Her expression seems better than before, and her appetite seems to have returned as well. With the little time that is left of lunch break, Tohsaka talks to me as she wraps her lunchbox."
+msgstr "Yüz ifadesi öncekinden daha iyi, iştahı da yerine gelmiş gibi. Öğle arasının azıcık kalan vaktinde Tohsaka beslenme kutusunu sararken benimle konuşuyor."
+
+#. ses: SCH0153_RIN_00c31  (Rin)
+#: 学校・1日目-53.ks:302
+msgctxt "page34.0"
+msgid "“[line len=3]Looks like I'm in your debt now.”"
+msgstr "“[line len=3]Anlaşılan artık sana borçluyum.”"
+
+#. ses: SCH0153_SHI_00c32  (Shirou)
+#: 学校・1日目-53.ks:304
+msgctxt "page34.1"
+msgid "“Why would that be? If we're talking debts, I've got a mountain of them that I owe you. For once, I had the opportunity to partially repay you.”"
+msgstr "“Neden öyle olsun? Borçtan bahsediyorsak sana dağ kadar borcum var. Bir kez olsun bir kısmını ödeme fırsatı bulmuşum.”"
+
+#. ses: SCH0153_RIN_00c33  (Rin)
+#: 学校・1日目-53.ks:309
+msgctxt "page35.0"
+msgid "“...I demand you to let me pay you back for this."
+msgstr "“...Bunun karşılığını ödememe izin vermeni talep ediyorum."
+
+#. ses: SCH0153_RIN_00c34  (Rin)
+#: 学校・1日目-53.ks:312
+msgctxt "page35.1"
+msgid "Having you repay favors that I don't even remember you owing me is no fun.”"
+msgstr "Borçlu olduğumu bile hatırlamadığım iyiliklerin karşılığını senin ödemen hiç eğlenceli değil.”"
+
+#: 学校・1日目-53.ks:313
+msgctxt "page35.2"
+msgid "What she said just now was so very Tohsaka-like that I find myself unable to suppress a grin."
+msgstr "Az önce söylediği o kadar Tohsaka'vari ki sırıtışımı bastıramıyorum."
+
+#: 学校・1日目-53.ks:314
+msgctxt "page35.3"
+msgid "It seems like she really is back to normal."
+msgstr "Cidden normale dönmüş gibi."
+
+#. ses: SCH0153_SHI_00c35  (Shirou)
+#: 学校・1日目-53.ks:316
+msgctxt "page35.4"
+msgid "“Okay, I understand it now. Shall we have a date next time, then?”"
+msgstr "“Peki, şimdi anladım. O zaman bir dahaki sefere randevuya çıkalım mı?”"
+
+#: 学校・1日目-53.ks:317
+msgctxt "page35.5"
+msgid "I'm feeling so relaxed that it just slips out before I can stop myself."
+msgstr "Öyle rahatlamışım ki kendimi tutamadan ağzımdan çıkıveriyor."
+
+#. ses: SCH0153_RIN_00c36  (Rin)
+#: 学校・1日目-53.ks:321
+msgctxt "page35.6"
+msgid "“Sure, when do we meet?”"
+msgstr "“Olur, ne zaman buluşuyoruz?”"
+
+#. ses: SCH0153_SHI_00c37  (Shirou)
+#: 学校・1日目-53.ks:324
+msgctxt "page35.7"
+msgid "“[line len=6]Huh?”"
+msgstr "“[line len=6]Ha?”"
+
+#: 学校・1日目-53.ks:328
+msgctxt "page36.0"
+msgid "...I don't believe it."
+msgstr "...İnanamıyorum."
+
+#: 学校・1日目-53.ks:329
+msgctxt "page36.1"
+msgid "She nodded with no hesitation at all."
+msgstr "Hiç tereddüt etmeden başını salladı."
+
+#: 学校・1日目-53.ks:330
+msgctxt "page36.2"
+msgid "What a fool is man, to grasp hopelessly at stars beyond his reach!"
+msgstr "İnsanoğlu ne budala, erişemeyeceği yıldızlara umutsuzca el uzatıyor!"
+
+#. ses: SCH0153_RIN_00c38  (Rin)
+#: 学校・1日目-53.ks:336
+msgctxt "page37.0"
+msgid "“Let's see, why don't we go to Shinto? I have lots of things I wanted to buy over there.”"
+msgstr "“Bir bakalım, neden Shinto'ya gitmiyoruz? Orada almak istediğim bir sürü şey var.”"
+
+#. ses: SCH0153_SHI_00c39  (Shirou)
+#: 学校・1日目-53.ks:338
+msgctxt "page37.1"
+msgid "“Uh, that is... Is that okay, Tohsaka?”"
+msgstr "“Şey, yani... Bunun sakıncası yok mu, Tohsaka?”"
+
+#. ses: SCH0153_RIN_00c3a  (Rin)
+#: 学校・1日目-53.ks:341
+msgctxt "page37.2"
+msgid "“? Well, you wanted to go, right?"
+msgstr "“? E, gitmek istemiyor muydun?"
+
+#. ses: SCH0153_RIN_00c3b  (Rin)
+#: 学校・1日目-53.ks:343
+msgctxt "page37.3"
+msgid "On a date with me.”"
+msgstr "Benimle randevuya.”"
+
+#. ses: SCH0153_SHI_00c3c  (Shirou)
+#: 学校・1日目-53.ks:345
+msgctxt "page37.4"
+msgid "“Uh...”"
+msgstr "“Şey...”"
+
+#: 学校・1日目-53.ks:348
+msgctxt "page38.0"
+msgid "You're right, but it's impossible for me to answer this."
+msgstr "Haklısın ama buna cevap vermem imkansız."
+
+#: 学校・1日目-53.ks:349
+msgctxt "page38.1"
+msgid "Should I have asked for something much more difficult to fulfill?"
+msgstr "Yerine getirilmesi çok daha zor bir şey mi isteseydim?"
+
+#: 学校・1日目-53.ks:350
+msgctxt "page38.2"
+msgid "But I don't want to get caught up in the moment here and end up saying something weird that wrecks the mood."
+msgstr "Ama anın havasına kapılıp tuhaf bir şey söyleyerek ortamı bozmak istemiyorum."
+
+#. ses: SCH0153_RIN_00c3d  (Rin)
+#: 学校・1日目-53.ks:356
+msgctxt "page39.0"
+msgid "“Then it's decided. Let's go out on the weekend.”"
+msgstr "“O zaman anlaştık. Hafta sonu dışarı çıkalım.”"
+
+#. ses: SCH0153_SHI_00c3e  (Shirou)
+#: 学校・1日目-53.ks:358
+msgctxt "page39.1"
+msgid "“Gotcha[line len=3][waitvoice time=1300][wait canskip=0 time=1000]Ah, I guess I shouldn't tell Saber about this, right?”"
+msgstr "“Anlaşıldı[line len=3][waitvoice time=1300][wait canskip=0 time=1000]Ha, bundan Saber'a bahsetmesem iyi olur, değil mi?”"
+
+#. ses: SCH0153_RIN_00c3f  (Rin)
+#: 学校・1日目-53.ks:361
+msgctxt "page39.2"
+msgid "“...I don't mind her coming along, you know.”"
+msgstr "“...Onun da gelmesinde sakınca görmüyorum, biliyor musun.”"
+
+#: 学校・1日目-53.ks:364
+msgctxt "page40.0"
+msgid "\"Heheh,\" she laughs[line len=3]As though implying that I'd be far too cowardly to go on a date with a girl without backup."
+msgstr "“Hehe,” diye gülüyor[line len=3]Sanki yanımda destek olmadan bir kızla randevuya çıkamayacak kadar korkak olduğumu ima eder gibi."
+
+#: 学校・1日目-53.ks:365
+msgctxt "page40.1"
+msgid "Which isn't the case at all, of course. I was only trying to show I was prepared to go along with it if that's what Tohsaka wanted."
+msgstr "Tabii ki durum hiç de öyle değil. Sadece Tohsaka'nın istediği buysa buna uymaya hazır olduğumu göstermeye çalışıyordum."
+
+#. ses: SCH0153_SHI_00c40  (Shirou)
+#: 学校・1日目-53.ks:369
+msgctxt "page41.0"
+msgid "“...Of course, I'd rather have a proper one-on-one date.”"
+msgstr "“...Tabii ki doğru düzgün, baş başa bir randevuyu tercih ederim.”"
+
+#. ses: SCH0153_RIN_00c41  (Rin)
+#: 学校・1日目-53.ks:372
+msgctxt "page41.1"
+msgid "“I know that. I feel the same way.”"
+msgstr "“Biliyorum. Ben de aynı fikirdeyim.”"
+
+#: 学校・1日目-53.ks:374
+msgctxt "page41.2"
+msgid "It's starting to feel more like we're discussing an impending duel than a date... Since a date with Tohsaka is serious business, [se storage=se020.wav]it won't do to make careless mistakes."
+msgstr "Bu artık randevudan çok yaklaşan bir düelloyu konuşuyormuşuz gibi gelmeye başladı... Tohsaka ile randevu ciddi iş olduğu için [se storage=se020.wav]dikkatsizce hata yapmak olmaz."
+
+#. ses: SCH0153_SHI_00c42  (Shirou)
+#: 学校・1日目-53.ks:378
+msgctxt "page42.0"
+msgid "“...Oops, there's the first bell.”"
+msgstr "“...Ah, birinci zil çaldı.”"
+
+#. ses: SCH0153_RIN_00c43  (Rin)
+#: 学校・1日目-53.ks:381
+msgctxt "page42.1"
+msgid "“Right, it's about time...[waitvoice time=3000][wait canskip=0 time=300][chgfg time=300 storage=凛制服08b(近) textoff=0] *sigh* I wonder what the other students who saw us are going to say.”"
+msgstr "“Evet, vakit geldi...[waitvoice time=3000][wait canskip=0 time=300][chgfg time=300 storage=凛制服08b(近) textoff=0] *iç çeker* Bizi gören diğer öğrenciler acaba ne diyecek.”"
+
+#. ses: SCH0153_SHI_00c44  (Shirou)
+#: 学校・1日目-53.ks:383
+msgctxt "page42.2"
+msgid "“That's only to be expected when you're involved, Tohsaka. Actually, since I was the one who got to carry you, it'd be me that would be in for a really hard time.”"
+msgstr "“Sen işin içindeyken bu kadarı normal, Tohsaka. Aslında seni taşıyan ben olduğum için asıl zorlanacak olan benim.”"
+
+#: 学校・1日目-53.ks:385
+msgctxt "page42.3"
+msgid "...Especially from Issei."
+msgstr "...Özellikle Issei'den yana."
+
+#: 学校・1日目-53.ks:386
+msgctxt "page42.4"
+msgid "Though if I say that it was emergency first aid, I'm sure he'll understand."
+msgstr "Gerçi acil ilk yardım olduğunu söylersem anlayacağına eminim."
+
+#. ses: SCH0153_RIN_00c45  (Rin)
+#: 学校・1日目-53.ks:392
+msgctxt "page43.0"
+msgid "“That's true... Then I'll have to use this date to make it up to you."
+msgstr "“Doğru... O zaman bu randevuyu bunu telafi etmek için kullanmam gerekecek."
+
+#. ses: SCH0153_RIN_00c46  (Rin)
+#: 学校・1日目-53.ks:394
+msgctxt "page43.1"
+msgid "Let's enjoy ourselves, Emiya-kun.”"
+msgstr "Keyfimize bakalım, Emiya-kun.”"
+

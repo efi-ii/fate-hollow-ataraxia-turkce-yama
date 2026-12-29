@@ -1,0 +1,431 @@
+# Fate/hollow ataraxia - 学校・1日目-47.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・1日目-47.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・1日目-47.ks:5
+msgctxt "page0.0"
+msgid "There's still time before class begins. I'll go visit the archery club."
+msgstr "Ders başlamadan hala vakit var. Okçuluk kulübüne uğrayacağım."
+
+#: 学校・1日目-47.ks:6
+msgctxt "page0.1"
+msgid "I've worried for a while now about Sakura, wondering whether the awkwardness she had when she first became captain has diminished at all."
+msgstr "Bir süredir Sakura için endişeleniyorum; ilk kaptan olduğunda üstünde olan o tutukluk azaldı mı hiç diye merak ediyorum."
+
+#: 学校・1日目-47.ks:9
+msgctxt "page1.0"
+msgid "Right as I arrive at the entrance to the dojo, someone else walks up."
+msgstr "Tam dojonun girişine vardığımda biri daha geliyor."
+
+#: 学校・1日目-47.ks:10
+msgctxt "page1.1"
+msgid "There is no mistaking the impressive uniformed figure and those twin-tails."
+msgstr "O heybetli üniformalı silueti ve o çift kuyruklu saçları tanımamak mümkün değil."
+
+#. ses: SCH0147_RIN_00b2c  (Rin)
+#: 学校・1日目-47.ks:16
+msgctxt "page2.0"
+msgid "“Oh? Emiya-kun? You're up pointlessly early, as usual.”"
+msgstr "“Ha? Emiya-kun? Her zamanki gibi boş yere erkencisin.”"
+
+#. ses: SCH0147_SHI_00b2d  (Shirou)
+#: 学校・1日目-47.ks:18
+msgctxt "page2.1"
+msgid "“I could say the same about you, Tohsaka. Here to submit a membership application?”"
+msgstr "“Aynısını ben de senin için söyleyebilirim, Tohsaka. Üyelik başvurusu vermeye mi geldin?”"
+
+#. ses: SCH0147_RIN_00b2e  (Rin)
+#: 学校・1日目-47.ks:21
+msgctxt "page2.2"
+msgid "“You could say that. In the six months we have left before graduation, I thought, why not give rise to a spectacular new legend?”"
+msgstr "“Öyle de denebilir. Mezuniyete kalan altı ayda, neden görkemli yeni bir efsane doğurmayayım diye düşündüm.”"
+
+#: 学校・1日目-47.ks:22
+msgctxt "page2.3"
+msgid "Behind the jokes, it seems she's looking out for Sakura in her own unique way. You'd never see her out and about so early if that weren't the case."
+msgstr "Şakaların ardında, kendine has yöntemiyle Sakura'yı kolluyor gibi. Öyle olmasaydı bu kadar erkenden ortalıkta görmezdin."
+
+#. ses: SCH0147_RIN_00b2f  (Rin)
+#: 学校・1日目-47.ks:28
+msgctxt "page3.0"
+msgid "“You came to watch too, didn't you?”"
+msgstr "“Sen de izlemeye geldin, değil mi?”"
+
+#. ses: SCH0147_SHI_00b30  (Shirou)
+#: 学校・1日目-47.ks:30
+msgctxt "page3.1"
+msgid "“Of course. [waitvoice time=2100][chgfg time=300 storage=凛制服03a(中) textoff=0][line len=3]Excuse me!”"
+msgstr "“Tabii. [waitvoice time=2100][chgfg time=300 storage=凛制服03a(中) textoff=0][line len=3]Affedersiniz!”"
+
+#. ses: SCH0147_SAK_00b31  (Sakura)
+#: 学校・1日目-47.ks:39
+msgctxt "page4.0"
+msgid "“Ah, Senpai... And Tohsaka-senpai, too.”"
+msgstr "“Ah, Senpai... Tohsaka-senpai de gelmiş.”"
+
+#. ses: SCH0147_MIT_00b32  (Ayako)
+#: 学校・1日目-47.ks:42
+msgctxt "page4.1"
+msgid "“Oh, Tohsaka and Emiya? Welcome, welcome! Come on in!”"
+msgstr "“Oo, Tohsaka ile Emiya mı? Hoş geldiniz, hoş geldiniz! Buyurun içeri!”"
+
+#: 学校・1日目-47.ks:43
+msgctxt "page4.2"
+msgid "The other club members already packed up and left, so only Sakura and Mitsuzuri are inside."
+msgstr "Diğer kulüp üyeleri çoktan toparlanıp gitmiş, içeride yalnızca Sakura ile Mitsuzuri var."
+
+#: 学校・1日目-47.ks:44
+msgctxt "page4.3"
+msgid "The two of them seem to be in the midst of a conversation."
+msgstr "İkisi bir sohbetin ortasında gibi."
+
+#. ses: SCH0147_RIN_00b33  (Rin)
+#: 学校・1日目-47.ks:50
+msgctxt "page5.0"
+msgid "“Good morning, Ayako, Matou-san. Pardon my intrusion.”"
+msgstr "“Günaydın, Ayako, Matou-san. Rahatsız ettiğim için kusura bakmayın.”"
+
+#: 学校・1日目-47.ks:51
+msgctxt "page5.1"
+msgid "[line len=3]Saying that, Tohsaka wastes no time making her way inside."
+msgstr "[line len=3]Bunu söyleyen Tohsaka hiç vakit kaybetmeden içeri dalıyor."
+
+#: 学校・1日目-47.ks:52
+msgctxt "page5.2"
+msgid "It must have been quite a while since she last showed up at the archery range... Should I let her take the lead today?"
+msgstr "Okçuluk sahasında son göründüğünden bu yana epey zaman geçmiş olmalı... Bugün öncülüğü ona mı bıraksam?"
+
+#. ses: SCH0147_SAK_00b34  (Sakura)
+#: 学校・1日目-47.ks:58
+msgctxt "page6.0"
+msgid "“Senpai, shall I head back first?”"
+msgstr "“Senpai, ben önden döneyim mi?”"
+
+#. ses: SCH0147_MIT_00b35  (Ayako)
+#: 学校・1日目-47.ks:61
+msgctxt "page6.1"
+msgid "“What are you saying?"
+msgstr "“Sen ne diyorsun?"
+
+#. ses: SCH0147_MIT_00b36  (Ayako)
+#: 学校・1日目-47.ks:63
+msgctxt "page6.2"
+msgid "These two are like archery club VIPs, and they picked the perfect time to show up. All of you, stay a while!”"
+msgstr "Bu ikisi okçuluk kulübünün VIP'leri gibi, üstelik tam zamanında çıkageldiler. Hepiniz biraz kalın!”"
+
+#. ses: SCH0147_RIN_00b37  (Rin)
+#: 学校・1日目-47.ks:66
+msgctxt "page6.3"
+msgid "“What? What makes us so important, Ayako?”"
+msgstr "“Ne? Bizi bu kadar önemli yapan ne, Ayako?”"
+
+#: 学校・1日目-47.ks:67
+msgctxt "page6.4"
+msgid "We all sit down in the observer's area."
+msgstr "Hepimiz seyirci bölümüne oturuyoruz."
+
+#: 学校・1日目-47.ks:68
+msgctxt "page6.5"
+msgid "Sakura's shoulders look a little tense from the strain."
+msgstr "Sakura'nın omuzları gerginlikten biraz kasılmış görünüyor."
+
+#. ses: SCH0147_MIT_00b38  (Ayako)
+#: 学校・1日目-47.ks:74
+msgctxt "page7.0"
+msgid "“Look, I talked to Emiya about this already, but don't you have any good ideas for us? No matter which of the club members I ask, it's impossible to get a straight answer out of them.”"
+msgstr "“Bak, bunu Emiya'yla konuşmuştum ama bize iyi bir fikrin yok mu? Kulüp üyelerinden hangisine sorarsam sorayım düzgün bir cevap almak imkansız.”"
+
+#. ses: SCH0147_SAK_00b39  (Sakura)
+#: 学校・1日目-47.ks:77
+msgctxt "page7.1"
+msgid "“...Sorry to trouble you with this, Senpai.”"
+msgstr "“...Seni bununla uğraştırdığım için özür dilerim, Senpai.”"
+
+#. ses: SCH0147_RIN_00b3a  (Rin)
+#: 学校・1日目-47.ks:82
+msgctxt "page8.0"
+msgid "“That's no problem. If you need advice, I'm always happy to help you out, Matou-san.”"
+msgstr "“Sorun değil. Tavsiyeye ihtiyacın olursa sana her zaman memnuniyetle yardım ederim, Matou-san.”"
+
+#: 学校・1日目-47.ks:83
+msgctxt "page8.1"
+msgid "It may just be a part of the pose she always assumes while at school, but Tohsaka seems to be brimming with confidence. I knew it was a good idea to bring her along. Feeling relieved[line len=3]I'm suddenly drawn aside."
+msgstr "Belki okuldayken hep takındığı pozun bir parçasıdır ama Tohsaka özgüvenle dolup taşıyor gibi. Onu yanımda getirmenin iyi fikir olduğunu biliyordum. Rahatlamış hisse[line len=3]derken birden kenara çekiliyorum."
+
+#. ses: SCH0147_RIN_00b3b  (Rin)
+#: 学校・1日目-47.ks:89
+msgctxt "page9.0"
+msgid "“Hey, Shirou, any idea what's going on here?”"
+msgstr "“Hey, Shirou, burada neler döndüğüne dair bir fikrin var mı?”"
+
+#. ses: SCH0147_SHI_00b3c  (Shirou)
+#: 学校・1日目-47.ks:91
+msgctxt "page9.1"
+msgid "“...What the heck? Are you saying you don't know, even with the way you're talking about it?”"
+msgstr "“...Ne demek yani? Bu kadar ondan bahsediyormuş gibi konuşurken bilmediğini mi söylüyorsun?”"
+
+#: 学校・1日目-47.ks:93
+msgctxt "page9.2"
+msgid "I beckon her towards a corner."
+msgstr "Onu bir köşeye çağırıyorum."
+
+#: 学校・1日目-47.ks:98
+msgctxt "page10.0"
+msgid "It feels completely unnatural for me, but just this once..."
+msgstr "Bana tamamen yapmacık geliyor ama sadece bu seferlik..."
+
+#. ses: SCH0147_SHI_00b3d  (Shirou)
+#: 学校・1日目-47.ks:100
+msgctxt "page10.1"
+msgid "“The thing is, Sakura lacks the confidence necessary to show leadership in the club.”"
+msgstr "“Mesele şu: Sakura kulüpte liderlik etmek için gereken özgüvenden yoksun.”"
+
+#. ses: SCH0147_RIN_00b3e  (Rin)
+#: 学校・1日目-47.ks:103
+msgctxt "page10.2"
+msgid "“That's just like her. [waitvoice time=1600][chgfg time=300 storage=凛制服06b(近) textoff=0]But they said she's been doing very well these days.”"
+msgstr "“Tam ona göre. [waitvoice time=1600][chgfg time=300 storage=凛制服06b(近) textoff=0]Ama bu aralar gayet iyi gittiğini söylediler.”"
+
+#. ses: SCH0147_SHI_00b3f  (Shirou)
+#: 学校・1日目-47.ks:108
+msgctxt "page11.0"
+msgid "“Who did? Fuji-nee?"
+msgstr "“Kim söyledi? Fuji-nee mi?"
+
+#. ses: SCH0147_SHI_00b40  (Shirou)
+#: 学校・1日目-47.ks:110
+msgctxt "page11.1"
+msgid "The members that were there before the last big tournament can tell that the atmosphere is completely different. And although she doesn't let it show, Mitsuzuri's worried as well. Anyway you look at it, the club's unity and morale are just... lacking.”"
+msgstr "Son büyük turnuvadan önce kulüpte olan üyeler havanın tamamen farklı olduğunu görebiliyor. Belli etmese de Mitsuzuri de endişeli. Neresinden bakarsan bak, kulübün birliği ve morali... düpedüz eksik.”"
+
+#: 学校・1日目-47.ks:112
+msgctxt "page11.2"
+msgid "Even I can't help but feel pain saying this. But we can't just leave it be."
+msgstr "Bunu söylerken ben bile içimin acıdığını hissediyorum. Ama öylece bırakamayız."
+
+#: 学校・1日目-47.ks:113
+msgctxt "page11.3"
+msgid "After gazing at me bemusedly for a moment, [chgfg time=300 storage=美綴弓道着01a(遠) textoff=0]Tohsaka..."
+msgstr "Bir an bana hayretle baktıktan sonra [chgfg time=300 storage=美綴弓道着01a(遠) textoff=0]Tohsaka..."
+
+#. ses: SCH0147_RIN_00b41  (Rin)
+#: 学校・1日目-47.ks:121
+msgctxt "page12.0"
+msgid "“Do you suppose it's because she doesn't have the support of a certain ex-archer standing by her side?”"
+msgstr "“Yanında destek olan eski bir okçu olmadığı için olabilir mi sence?”"
+
+#. ses: SCH0147_SHI_00b42  (Shirou)
+#: 学校・1日目-47.ks:124
+msgctxt "page12.1"
+msgid "“...That's pretty harsh. But I'm in the same place as you are, Tohsaka. Besides, it's not like I can just lend them a hand directly. That much you should already know.”"
+msgstr "“...Bu epey ağır oldu. Ama ben de senin durumundayım, Tohsaka. Hem doğrudan el uzatabilecek halim de yok. Bunu bilmen gerekir.”"
+
+#. ses: SCH0147_RIN_00b43  (Rin)
+#: 学校・1日目-47.ks:129
+msgctxt "page13.0"
+msgid "“You have a point. She's the one who's captain, after all... Wait, that gives me a good idea. [waitvoice time=5800][chgfg time=300 storage=凛制服04a(近) textoff=0]For the sake of aiding my helpless disciple and my younger sister, I shall pitch in.”"
+msgstr "“Haklısın. Sonuçta kaptan o... Bir dakika, bu bana güzel bir fikir verdi. [waitvoice time=5800][chgfg time=300 storage=凛制服04a(近) textoff=0]Çaresiz müridim ile küçük kardeşime yardım uğruna elimi taşın altına koyacağım.”"
+
+#: 学校・1日目-47.ks:131
+msgctxt "page13.1"
+msgid "I nod vaguely, and we return to where the other two are[line len=3]"
+msgstr "Belli belirsiz başımı sallıyorum ve diğer ikisinin olduğu yere dönü[line len=3]"
+
+#. ses: SCH0147_RIN_00b44  (Rin)
+#: 学校・1日目-47.ks:137
+msgctxt "page14.0"
+msgid "“In times like this, it is best to strengthen the mutual bonds by living and eating under the same roof.”"
+msgstr "“Böyle zamanlarda en iyisi aynı çatı altında yaşayıp yemek yiyerek aradaki bağları güçlendirmektir.”"
+
+#: 学校・1日目-47.ks:138
+msgctxt "page14.1"
+msgid "[line len=3]And so she says it."
+msgstr "[line len=3]İşte böyle diyor."
+
+#. ses: SCH0147_SAK_00b45  (Sakura)
+#: 学校・1日目-47.ks:144
+msgctxt "page15.0"
+msgid "“Eating from the same pot...[waitvoice time=1400][chgfg time=300 storage=美綴弓道着01a(中) textoff=0]... is it?”"
+msgstr "“Aynı kazandan yemek yemek...[waitvoice time=1400][chgfg time=300 storage=美綴弓道着01a(中) textoff=0]... mi yani?”"
+
+#. ses: SCH0147_RIN_00b46  (Rin)
+#: 学校・1日目-47.ks:147
+msgctxt "page15.1"
+msgid "“That's right. Going together on field trips, or out to eat yakiniku, or to a sleepover training camp. If they're all taking their meals at the same table, they can't help but begin to feel a stronger sense of unity as a team.”"
+msgstr "“Aynen. Birlikte geziye çıkmak, yakiniku yemeye gitmek ya da yatılı bir kampa gitmek. Hepsi aynı sofrada yemek yerse, ister istemez takım olarak daha güçlü bir birlik duygusu hissetmeye başlarlar.”"
+
+#. ses: SCH0147_MIT_00b47  (Ayako)
+#: 学校・1日目-47.ks:150
+msgctxt "page15.2"
+msgid "“Oooh, good thinking, Tohsaka.”"
+msgstr "“Ooo, iyi düşündün, Tohsaka.”"
+
+#: 学校・1日目-47.ks:151
+msgctxt "page15.3"
+msgid "It's a pretty sudden proposal, but she got the point across."
+msgstr "Epey ani bir öneri ama meramını anlattı."
+
+#: 学校・1日目-47.ks:152
+msgctxt "page15.4"
+msgid "It's like the situation at my house. We've got quite a crowd living there, but if we didn't eat dinner all together, we wouldn't feel as close to each other as we do."
+msgstr "Benim evdeki durum gibi. Orada bayağı kalabalığız ama akşam yemeğini hep beraber yemeseydik birbirimize bu kadar yakın hissetmezdik."
+
+#. ses: SCH0147_MIT_00b48  (Ayako)
+#: 学校・1日目-47.ks:159
+msgctxt "page16.0"
+msgid "“So in that case, wouldn't a training camp be a good idea? The time for the really tough practice to start is almost here, you know.”"
+msgstr "“O halde bir antrenman kampı iyi fikir olmaz mı? Gerçekten sert çalışmaların başlayacağı zaman neredeyse geldi.”"
+
+#. ses: SCH0147_SAK_00b49  (Sakura)
+#: 学校・1日目-47.ks:163
+msgctxt "page16.1"
+msgid "“Ah...[waitvoice time=800][chgfg time=300 storage=桜弓道着01g(中) textoff=0] Yes, I see, a training camp...”"
+msgstr "“Ah...[waitvoice time=800][chgfg time=300 storage=桜弓道着01g(中) textoff=0] Evet, anlıyorum, antrenman kampı...”"
+
+#. ses: SCH0147_SHI_00b4a  (Shirou)
+#: 学校・1日目-47.ks:165
+msgctxt "page16.2"
+msgid "“If you're going to have one, I'll lend a hand too. And so will you, won't you, Tohsaka?”"
+msgstr "“Yapacaksanız ben de yardım ederim. Sen de edersin, değil mi Tohsaka?”"
+
+#: 学校・1日目-47.ks:167
+msgctxt "page16.3"
+msgid "Shouldn't the one to make the suggestion be the first to act on it? It was her idea, so shouldn't it be only natural for Tohsaka to join in?"
+msgstr "Öneriyi getiren ilk adımı atmamalı mı? Kendi fikriydi, Tohsaka'nın da katılması gayet doğal olmaz mı?"
+
+#: 学校・1日目-47.ks:168
+msgctxt "page16.4"
+msgid "[line len=3]Don't give me that weird look."
+msgstr "[line len=3]Bana öyle tuhaf tuhaf bakma."
+
+#. ses: SCH0147_RIN_00b4b  (Rin)
+#: 学校・1日目-47.ks:174
+msgctxt "page17.0"
+msgid "“Me? [waitvoice time=300][wait canskip=0 time=400][chgfg time=300 storage=凛制服02c(中) textoff=0]At a training camp?”"
+msgstr "“Ben mi? [waitvoice time=300][wait canskip=0 time=400][chgfg time=300 storage=凛制服02c(中) textoff=0]Antrenman kampında mı?”"
+
+#. ses: SCH0147_MIT_00b4c  (Ayako)
+#: 学校・1日目-47.ks:177
+msgctxt "page17.1"
+msgid "“Why not? Emiya said he'd come along, so why won't you? Just because you're not in the club doesn't mean you're not welcome to join.”"
+msgstr "“Niye olmasın? Emiya geleceğim dedi, sen niye gelmeyesin? Kulüpte olmaman katılmana engel değil.”"
+
+#. ses: SCH0147_SAK_00b4d  (Sakura)
+#: 学校・1日目-47.ks:180
+msgctxt "page17.2"
+msgid "“Ah... I'd also be grateful if Tohsaka-senpai were to join us. Very much so...”"
+msgstr "“Ah... Tohsaka-senpai de bize katılırsa ben de minnettar olurum. Hem de çok...”"
+
+#: 学校・1日目-47.ks:184
+msgctxt "page18.0"
+msgid "The vote is three against one in favor of Tohsaka's participation."
+msgstr "Tohsaka'nın katılımı için oylama üçe bir lehte."
+
+#: 学校・1日目-47.ks:185
+msgctxt "page18.1"
+msgid "Unfortunately, the person we're dealing with isn't someone who tends to be influenced by something as petty as majority rule or the prevailing opinion..."
+msgstr "Ne yazık ki karşımızdaki kişi çoğunluk kuralı ya da genel kanı gibi ufak şeylerden etkilenen biri değil..."
+
+#. ses: SCH0147_RIN_00b4e  (Rin)
+#: 学校・1日目-47.ks:191
+msgctxt "page19.0"
+msgid "“Hmph. If it had only been hiking followed by a yakiniku party, I'd gladly join in, but...”"
+msgstr "“Hıh. Sadece bir yürüyüş, ardından da yakiniku partisi olsaydı memnuniyetle katılırdım, ama...”"
+
+#. ses: SCH0147_SHI_00b4f  (Shirou)
+#: 学校・1日目-47.ks:193
+msgctxt "page19.1"
+msgid "“Who would go out of their way to invite club outsiders to a laid-back get-together like that?”"
+msgstr "“Öyle rahat bir buluşmaya kulüp dışından birini kim ne diye davet etsin ki?”"
+
+#. ses: SCH0147_RIN_00b50  (Rin)
+#: 学校・1日目-47.ks:202
+msgctxt "page20.0"
+msgid "“For heaven's sake, what...? I'm offended that you'd think I'm only in it for the meat. Yes, I'll join your little training camp, so you'd better be prepared.”"
+msgstr "“Tanrı aşkına, ne...? Sadece et için geleceğimi düşünmeni hakaret sayıyorum. Evet, küçük antrenman kampınıza katılacağım, o yüzden hazırlıklı olsanız iyi olur.”"
+
+#: 学校・1日目-47.ks:206
+msgctxt "page20.1"
+msgid "Prepared for what?"
+msgstr "Neye hazırlıklı olacağız?"
+
+#: 学校・1日目-47.ks:209
+msgctxt "page20.2"
+msgid "Although she continues hurling harsh words at Mitsuzuri, Tohsaka doesn't seem reluctant to join. Now Sakura's beaming as well."
+msgstr "Mitsuzuri'ye sert sözler savurmaya devam etse de Tohsaka katılmaya isteksiz görünmüyor. Artık Sakura'nın da yüzü ışıldıyor."
+
+#: 学校・1日目-47.ks:211
+msgctxt "page20.3"
+msgid "And with that, all those assembled confirm their participation. Mitsuzuri nods in approval."
+msgstr "Ve böylece orada toplanan herkes katılacağını onaylıyor. Mitsuzuri onaylarcasına başını sallıyor."
+
+#. ses: SCH0147_MIT_00b51  (Ayako)
+#: 学校・1日目-47.ks:217
+msgctxt "page21.0"
+msgid "“All right. So, shall we hold it at the usual place?”"
+msgstr "“Pekala. O halde her zamanki yerde mi yapalım?”"
+
+#. ses: SCH0147_SAK_00b52  (Sakura)
+#: 学校・1日目-47.ks:220
+msgctxt "page21.1"
+msgid "“Ah, yes, at the temple[line len=3]”"
+msgstr "“Ah, evet, tapınakta[line len=3]”"
+
+#. ses: SCH0147_RIN_00b53  (Rin)
+#: 学校・1日目-47.ks:223
+msgctxt "page21.2"
+msgid "“Eh? Training camp, [waitvoice time=2100][se storage=se020.wav]at the Ryuudou Temple?”"
+msgstr "“Ha? Antrenman kampı, [waitvoice time=2100][se storage=se020.wav]Ryuudou Tapınağı'nda mı?”"
+
+#: 学校・1日目-47.ks:227
+msgctxt "page22.0"
+msgid "Whoops, looks like we're out of time for today. The last chime just rang."
+msgstr "Eyvah, görünüşe göre bugünlük vaktimiz doldu. Son zil az önce çaldı."
+
+#: 学校・1日目-47.ks:228
+msgctxt "page22.1"
+msgid "The archery range is a long way off from the school building where the chime sounded from. We need to hurry back."
+msgstr "Okçuluk sahası zilin sesinin geldiği okul binasından epey uzakta. Acele edip dönmemiz lazım."
+
+#: 学校・1日目-47.ks:229
+msgctxt "page22.2"
+msgid "It's too bad that there won't be a field trip or a yakiniku party, but a special training camp isn't a bad idea at all."
+msgstr "Gezi ya da yakiniku partisi olmayacak olması yazık, ama özel bir antrenman kampı da hiç fena fikir değil."
+
+#. ses: SCH0147_RIN_00b54  (Rin)
+#: 学校・1日目-47.ks:235
+msgctxt "page23.0"
+msgid "“H-Hold on, you didn't say anything about that!”"
+msgstr "“B-Bir dakika, bundan hiç bahsetmediniz!”"
+
+#. ses: SCH0147_MIT_00b55  (Ayako)
+#: 学校・1日目-47.ks:238
+msgctxt "page23.1"
+msgid "“Yeah, yeah, all right already. We've already acknowledged your intent to join, so I know you aren't gonna try anything as shameful and underhanded as running out on us now, Tohsaka."
+msgstr "“Tamam tamam, anladık. Katılma niyetini çoktan teyit ettik, o yüzden şimdi bizi yarı yolda bırakıp kaçmak gibi utanç verici ve sinsice bir şeye kalkışmayacağını biliyorum, Tohsaka."
+
+#. ses: SCH0147_MIT_00b56  (Ayako)
+#: 学校・1日目-47.ks:240
+msgctxt "page23.2"
+msgid "Now that that's taken care of, all we have to do is run this past the student council. Guess I'll go see Ryuudou about it after Sunday's practice.”"
+msgstr "Bu da halloldu; geriye sadece öğrenci konseyine onaylatmak kalıyor. Pazar antrenmanından sonra Ryuudou'ya gidip konuşurum herhalde.”"
+
+#. ses: SCH0147_SHI_00b57  (Shirou)
+#: 学校・1日目-47.ks:243
+msgctxt "page23.3"
+msgid "“Come on, Sakura, Tohsaka. You're gonna be late unless you hurry up[line len=3]”"
+msgstr "“Hadi, Sakura, Tohsaka. Acele etmezseniz geç kalacaksı[line len=3]”"
+
+#. ses: SCH0147_SAK_00b58  (Sakura)
+#: 学校・1日目-47.ks:246
+msgctxt "page23.4"
+msgid "“Yes, Senpai!”"
+msgstr "“Tamam, Senpai!”"
+

@@ -1,0 +1,908 @@
+# Fate/hollow ataraxia - 衛宮邸・1日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・1日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・1日目-11.ks:37
+msgctxt "page0.0"
+msgid "I gaze at the pleasant blue sky."
+msgstr "Güzel mavi gökyüzünü seyrediyorum."
+
+#: 衛宮邸・1日目-11.ks:38
+msgctxt "page0.1"
+msgid "Taking a break after a meal to enjoy some tea out on the veranda is a particularly special reward."
+msgstr "Yemekten sonra verandada çay keyfi yaparak mola vermek bambaşka bir ödül."
+
+#: 衛宮邸・1日目-11.ks:39
+msgctxt "page0.2"
+msgid "It is the very ordinary nature that makes such everyday happiness the best."
+msgstr "Böylesi gündelik mutlulukları en güzel kılan da o sıradanlıkları."
+
+#. ses: EMI0111_RIN_033cf  (Rin)
+#: 衛宮邸・1日目-11.ks:43
+msgctxt "page1.0"
+msgid "“[line len=3]So I've looked it up, and there were, in fact, a Master and a Servant that matched."
+msgstr "“[line len=3]Araştırdım ve gerçekten de uyan bir Efendi ile Hizmetkar varmış."
+
+#. ses: EMI0111_RIN_033d0  (Rin)
+#: 衛宮邸・1日目-11.ks:45
+msgctxt "page1.1"
+msgid "On the fourth day of the Holy Grail War, the ones to drop out were the Einzberns'[line len=3]”"
+msgstr "Kutsal Kase Savaşı'nın dördüncü gününde elenenler Einzbern'lerin[line len=3]”"
+
+#. ses: EMI0111_RIN_033d1  (Rin)
+#: 衛宮邸・1日目-11.ks:49
+msgctxt "page2.0"
+msgid "“Hey, pay attention!"
+msgstr "“Hey, dinlesene!"
+
+#. ses: EMI0111_RIN_033d2  (Rin)
+#: 衛宮邸・1日目-11.ks:51
+msgctxt "page2.1"
+msgid "After all the trouble I went to checking on this, you'd better be listening to me!”"
+msgstr "Bunu araştırmak için onca zahmete girdikten sonra beni dinliyor olsan iyi edersin!”"
+
+#. ses: EMI0111_SHI_033d3  (Shirou)
+#: 衛宮邸・1日目-11.ks:54
+msgctxt "page2.2"
+msgid "“Huh? No, what? Tohsaka?”"
+msgstr "“Ha? Hayır, ne? Tohsaka?”"
+
+#: 衛宮邸・1日目-11.ks:57
+msgctxt "page2.3"
+msgid "I'm momentarily confused."
+msgstr "Bir an afallıyorum."
+
+#: 衛宮邸・1日目-11.ks:60
+msgctxt "page2.4"
+msgid "I look down to find Tohsaka sitting beside me."
+msgstr "Bakınca Tohsaka'nın yanımda oturduğunu görüyorum."
+
+#. ses: EMI0111_RIN_033d4  (Rin)
+#: 衛宮邸・1日目-11.ks:66
+msgctxt "page3.0"
+msgid "“It's me, all right...[waitvoice time=2649][chgfg textoff=0 time=300 storage=凛私服14b(近)] You don't mean to say that you didn't hear a word I just said, do you?”"
+msgstr "“Benim, evet...[waitvoice time=2649][chgfg textoff=0 time=300 storage=凛私服14b(近)] Sakın az önce söylediklerimin tek kelimesini bile duymadığını söyleme.”"
+
+#: 衛宮邸・1日目-11.ks:67
+msgctxt "page3.1"
+msgid "A sarcasm-free, direct-to-the-point question that is very uncharacteristic of Tohsaka."
+msgstr "Hiç alaya kaçmayan, dosdoğru bir soru; Tohsaka'ya hiç yakışmıyor."
+
+#: 衛宮邸・1日目-11.ks:68
+msgctxt "page3.2"
+msgid "The Tohsaka heir is infuriated to the point of forgetting her own family's \"always elegant\" motto."
+msgstr "Tohsaka'ların varisi o kadar öfkeli ki ailesinin “her daim zarif” düsturunu bile unutmuş."
+
+#. ses: EMI0111_SHI_033d5  (Shirou)
+#: 衛宮邸・1日目-11.ks:74
+msgctxt "page4.0"
+msgid "“[line len=3]Sorry, but I didn't."
+msgstr "“[line len=3]Kusura bakma ama duymadım."
+
+#. ses: EMI0111_SHI_033d6  (Shirou)
+#: 衛宮邸・1日目-11.ks:76
+msgctxt "page4.1"
+msgid "Actually[line len=3]what are you doing here, Tohsaka?”"
+msgstr "Aslında[line len=3]sen burada ne yapıyorsun, Tohsaka?”"
+
+#: 衛宮邸・1日目-11.ks:77
+msgctxt "page4.2"
+msgid "I'm worried that she might have just teleported here or something."
+msgstr "Buraya ışınlanmış falan olabilir diye endişeleniyorum."
+
+#: 衛宮邸・1日目-11.ks:78
+msgctxt "page4.3"
+msgid "I truly don't have any memory of Tohsaka coming out here and sitting down next to me."
+msgstr "Tohsaka'nın buraya çıkıp yanıma oturduğuna dair gerçekten hiçbir şey hatırlamıyorum."
+
+#. ses: EMI0111_RIN_033d7  (Rin)
+#: 衛宮邸・1日目-11.ks:83
+msgctxt "page5.0"
+msgid "“......[wait canskip=0 time=500][chgfg textoff=0 time=300 storage=凛私服11c(近)][say storage=EMI0111_RIN_033d7]Wait. Are you saying that you didn't even realize that I'd come home?”"
+msgstr "“......[wait canskip=0 time=500][chgfg textoff=0 time=300 storage=凛私服11c(近)][say storage=EMI0111_RIN_033d7]Dur. Yani eve döndüğümü bile fark etmediğini mi söylüyorsun?”"
+
+#. ses: EMI0111_SHI_033d8  (Shirou)
+#: 衛宮邸・1日目-11.ks:85
+msgctxt "page5.1"
+msgid "“O-[waitvoice time=512][shock vmax=25 time=300 count=-3]Of course not, I'm not that out of it. Give me some credit here."
+msgstr "“T-[waitvoice time=512][shock vmax=25 time=300 count=-3]Tabii ki hayır, o kadar da dalgın değilim. Biraz güven bana."
+
+#. ses: EMI0111_SHI_033d9  (Shirou)
+#: 衛宮邸・1日目-11.ks:87
+msgctxt "page5.2"
+msgid "I probably just didn't notice that you'd come out here to relax, and didn't realize that you were talking to me until now.”"
+msgstr "Muhtemelen dinlenmek için buraya çıktığını fark etmedim, şimdiye kadar da benimle konuştuğunu anlamadım.”"
+
+#. ses: EMI0111_RIN_033da  (Rin)
+#: 衛宮邸・1日目-11.ks:93
+msgctxt "page6.0"
+msgid "“Sounds like you were pretty out of it to me."
+msgstr "“Bana epey dalgın gibi geldi."
+
+#. ses: EMI0111_RIN_033db  (Rin)
+#: 衛宮邸・1日目-11.ks:95
+msgctxt "page6.1"
+msgid "...[chgfg textoff=0 time=200 storage=凛私服06c(近)]Oh, forget it. Either you were having some weird dream, or else you're just tired from the torment over these \"four days,\" I'd guess. I'm willing to let this go as you being tired this time.”"
+msgstr "...[chgfg textoff=0 time=200 storage=凛私服06c(近)]Of, boş ver. Ya tuhaf bir rüya görüyordun ya da bu “dört gün”ün eziyetinden yorgunsun herhalde. Bu seferlik yorgunluğuna veriyorum.”"
+
+#. ses: EMI0111_SHI_033dc  (Shirou)
+#: 衛宮邸・1日目-11.ks:98
+msgctxt "page6.2"
+msgid "“Ahh... Again, I'm sorry. I'm a bit scared now myself. And also, umm... It's not like I'm half asleep or anything, so could you stop peering at me like that?”"
+msgstr "“Ahh... Tekrar özür dilerim. Ben de biraz korktum doğrusu. Bir de, şey... Uyukluyor falan değilim, o yüzden bana öyle dikkatle bakmayı bırakır mısın?”"
+
+#. ses: EMI0111_RIN_033dd  (Rin)
+#: 衛宮邸・1日目-11.ks:105
+msgctxt "page7.0"
+msgid "“Ah. Y-Yeah, you're right, [waitvoice time=2200][chgfg textoff=0 time=300 storage=凛私服13a(近)]I'm a little too close, aren't I?”"
+msgstr "“Ah. E-Evet, haklısın, [waitvoice time=2200][chgfg textoff=0 time=300 storage=凛私服13a(近)]biraz fazla yaklaştım, değil mi?”"
+
+#: 衛宮邸・1日目-11.ks:108
+msgctxt "page7.1"
+msgid "Tohsaka leaps to her feet."
+msgstr "Tohsaka bir anda ayağa fırlıyor."
+
+#: 衛宮邸・1日目-11.ks:109
+msgctxt "page7.2"
+msgid "Until a moment ago, she was incredibly close to simply pushing me down."
+msgstr "Az öncesine kadar beni resmen yere devirmesine ramak kalmıştı."
+
+#. ses: EMI0111_RIN_033de  (Rin)
+#: 衛宮邸・1日目-11.ks:115
+msgctxt "page8.0"
+msgid "“...Alright, I'll go over it one more time."
+msgstr "“...Pekala, bir kez daha anlatacağım."
+
+#. ses: EMI0111_RIN_033df  (Rin)
+#: 衛宮邸・1日目-11.ks:117
+msgctxt "page8.1"
+msgid "Let's start by dealing with these \"four days\" of yours. For now, let's proceed with the assumption that the cause is someone's wish to the Holy Grail."
+msgstr "Önce şu senin “dört gün” meselesini ele alalım. Şimdilik sebebin birinin Kutsal Kaseden dilediği dilek olduğunu varsayarak ilerleyelim."
+
+#. ses: EMI0111_RIN_033e0  (Rin)
+#: 衛宮邸・1日目-11.ks:120
+msgctxt "page8.2"
+msgid "I believe that the clue to understanding who this \"someone\" is lies in the nature of this four-day boundary.”"
+msgstr "Bence bu “biri”nin kim olduğunu anlamanın ipucu, bu dört günlük sınırın doğasında yatıyor.”"
+
+#. ses: EMI0111_RIN_033e1  (Rin)
+#: 衛宮邸・1日目-11.ks:125
+msgctxt "page9.0"
+msgid "“At first, I thought that the Grail's power might have a limitation that allows no more than four days to be reproduced, but if that's the case, I don't see why they wouldn't repeat one day forever instead. I don't think their intention was to try and conserve the Grail's power.”"
+msgstr "“İlk başta Kasenin gücünün dört günden fazlasını yeniden üretmeye yetmeyen bir sınırı olabilir diye düşündüm; ama öyle olsa neden bunun yerine tek bir günü sonsuza dek tekrarlamasınlar, anlamıyorum. Niyetlerinin Kasenin gücünden tasarruf etmek olduğunu sanmıyorum.”"
+
+#. ses: EMI0111_SHI_033e2  (Shirou)
+#: 衛宮邸・1日目-11.ks:129
+msgctxt "page10.0"
+msgid "“You're right about that. The holder of the Grail[line len=3]the summoner would have their wish granted, and that would be it. There's no way they'd go, \"I'd better try to save some magical energy for later.\"”"
+msgstr "“Bunda haklısın. Kaseyi elinde tutanın[line len=3]yani çağıranın dileği yerine gelir, iş biter. “Biraz büyü enerjisini sonraya saklayayım” diyecek hali yok.”"
+
+#. ses: EMI0111_RIN_033e3  (Rin)
+#: 衛宮邸・1日目-11.ks:132
+msgctxt "page10.1"
+msgid "“Right. So there must be some other reason they're saving the four days like this."
+msgstr "“Evet. O halde dört günü böyle saklamalarının başka bir sebebi olmalı."
+
+#. ses: EMI0111_RIN_033e4  (Rin)
+#: 衛宮邸・1日目-11.ks:134
+msgctxt "page10.2"
+msgid "For some reason, the one contracted to the Grail can only reproduce the first four days of the Holy Grail War."
+msgstr "Nedense Kaseyle anlaşma yapan kişi yalnızca Kutsal Kase Savaşı'nın ilk dört gününü yeniden üretebiliyor."
+
+#. ses: EMI0111_RIN_033e5  (Rin)
+#: 衛宮邸・1日目-11.ks:136
+msgctxt "page10.3"
+msgid "So there you have it. The point here is that what's happening is not a new start or a restart, but a reproduction. Do you know what this means, Emiya-kun?”"
+msgstr "İşte bu. Burada mesele, olanların yeni bir başlangıç ya da baştan alma değil, bir yeniden canlandırma olması. Bunun ne demek olduğunu anlıyor musun, Emiya-kun?”"
+
+#. ses: EMI0111_SHI_033e6  (Shirou)
+#: 衛宮邸・1日目-11.ks:140
+msgctxt "page11.0"
+msgid "“...Yeah, more or less."
+msgstr "“...Evet, aşağı yukarı."
+
+#. ses: EMI0111_SHI_033e7  (Shirou)
+#: 衛宮邸・1日目-11.ks:142
+msgctxt "page11.1"
+msgid "Whoever this is, they've experienced the Holy Grail War, and are now reproducing it.”"
+msgstr "Bu kişi her kimse, Kutsal Kase Savaşı'nı yaşamış, şimdi de onu yeniden canlandırıyor.”"
+
+#. ses: EMI0111_RIN_033e8  (Rin)
+#: 衛宮邸・1日目-11.ks:147
+msgctxt "page12.0"
+msgid "“Good job. It's a self-evident truth once you realize it."
+msgstr "“Aferin. Bir kere fark edince apaçık bir gerçek."
+
+#. ses: EMI0111_RIN_033e9  (Rin)
+#: 衛宮邸・1日目-11.ks:150
+msgctxt "page12.1"
+msgid "The fact that only four days are being repeated isn't because there isn't enough power from the Holy Grail."
+msgstr "Yalnızca dört günün tekrarlanmasının sebebi Kutsal Kaseden yeterli güç gelmemesi değil."
+
+#. ses: EMI0111_RIN_033ea  (Rin)
+#: 衛宮邸・1日目-11.ks:152
+msgctxt "page12.2"
+msgid "This person [font italic=1]had experienced just those four days of the Holy Grail War[rf] to begin with."
+msgstr "Bu kişi zaten en baştan [font italic=1]Kutsal Kase Savaşı'nın yalnızca o dört gününü yaşamıştı[rf]."
+
+#. ses: EMI0111_RIN_033eb  (Rin)
+#: 衛宮邸・1日目-11.ks:154
+msgctxt "page12.3"
+msgid "Having dropped out on the fourth day, they simply do not know what happened afterwards.”"
+msgstr "Dördüncü günde elendiği için sonrasında ne olduğunu bilmiyor, o kadar.”"
+
+#. ses: EMI0111_SHI_033ec  (Shirou)
+#: 衛宮邸・1日目-11.ks:158
+msgctxt "page13.0"
+msgid "“...So \"this person\" is a Master who was eliminated on the fourth day?"
+msgstr "“...Yani “bu kişi” dördüncü günde elenen bir Efendi mi?"
+
+#. ses: EMI0111_SHI_033ed  (Shirou)
+#: 衛宮邸・1日目-11.ks:160
+msgctxt "page13.1"
+msgid "But there wasn't one.”"
+msgstr "Ama öyle biri yoktu ki.”"
+
+#. ses: EMI0111_RIN_033ee  (Rin)
+#: 衛宮邸・1日目-11.ks:165
+msgctxt "page14.0"
+msgid "“Not in our Holy Grail War, that is."
+msgstr "“Bizim Kutsal Kase Savaşımızda yoktu, evet."
+
+#. ses: EMI0111_RIN_033ef  (Rin)
+#: 衛宮邸・1日目-11.ks:167
+msgctxt "page14.1"
+msgid "So, I looked over the records of the previous Holy Grail Wars for Masters who were sent off during the fourth day...”"
+msgstr "O yüzden önceki Kutsal Kase Savaşlarının kayıtlarını, dördüncü günde saf dışı kalan Efendiler için taradım...”"
+
+#. ses: EMI0111_SHI_033f0  (Shirou)
+#: 衛宮邸・1日目-11.ks:169
+msgctxt "page14.2"
+msgid "“?? But the previous war has nothing to do with this. It's the fifth one, the one we were involved in, which is being repeated.”"
+msgstr "“?? Ama önceki savaşın bununla alakası yok ki. Tekrarlanan, bizim dahil olduğumuz beşincisi.”"
+
+#. ses: EMI0111_RIN_033f1  (Rin)
+#: 衛宮邸・1日目-11.ks:175
+msgctxt "page15.0"
+msgid "“You think so?"
+msgstr "“Öyle mi sanıyorsun?"
+
+#. ses: EMI0111_RIN_033f2  (Rin)
+#: 衛宮邸・1日目-11.ks:178
+msgctxt "page15.1"
+msgid "It might be a little different than that. Speaking figuratively, the \"four days\" are a blank script, and we are the actors."
+msgstr "Biraz farklı olabilir. Mecazi konuşursak “dört gün” boş bir senaryo, biz de oyuncularız."
+
+#. ses: EMI0111_RIN_033f3  (Rin)
+#: 衛宮邸・1日目-11.ks:180
+msgctxt "page15.2"
+msgid "Since the script is blank, the actors can improvise freely, but there is a set performance time of four days[waitvoice time=10493][line len=3]”"
+msgstr "Senaryo boş olduğundan oyuncular istedikleri gibi doğaçlama yapabilir, ama dört günlük belirlenmiş bir gösteri süresi var[waitvoice time=10493][line len=3]”"
+
+#: 衛宮邸・1日目-11.ks:184
+msgctxt "page16.0"
+msgid "Tohsaka jumps backwards."
+msgstr "Tohsaka geriye sıçrıyor."
+
+#. ses: EMI0111_SHI_033f4  (Shirou)
+#: 衛宮邸・1日目-11.ks:186
+msgctxt "page16.1"
+msgid "“Tohsaka...?”"
+msgstr "“Tohsaka...?”"
+
+#. ses: EMI0111_RIN_033f5  (Rin)
+#: 衛宮邸・1日目-11.ks:189
+msgctxt "page16.2"
+msgid "“[line len=3]The barrier is responding to something. Shirou, come with me. It seems we have an unwelcome guest outside.”"
+msgstr "“[line len=3]Sınır Alanı bir şeye tepki veriyor. Shirou, benimle gel. Dışarıda davetsiz bir misafirimiz var gibi.”"
+
+#. ses: EMI0111_SHI_033f6  (Shirou)
+#: 衛宮邸・1日目-11.ks:193
+msgctxt "page17.0"
+msgid "“...You're right, it's very soft, but I can hear the alarm going off. Wow, you noticed it before the actual alarm...”"
+msgstr "“...Haklısın, çok hafif ama alarmın çaldığını duyabiliyorum. Vay, sen asıl alarmdan önce fark ettin...”"
+
+#: 衛宮邸・1日目-11.ks:194
+msgctxt "page17.1"
+msgid "She's likely set up a similar barrier around herself as well."
+msgstr "Muhtemelen kendi çevresine de benzer bir Sınır Alanı kurmuştur."
+
+#: 衛宮邸・1日目-11.ks:196
+msgctxt "page17.2"
+msgid "Ever since leaving for London, Tohsaka's power has been steadily rising. What an ominous prospect."
+msgstr "Londra'ya gittiğinden beri Tohsaka'nın gücü durmadan artıyor. Ne ürkütücü bir ihtimal."
+
+#: 衛宮邸・1日目-11.ks:201
+msgctxt "page18.0"
+msgid "Right on Tohsaka's heels, I head outside."
+msgstr "Tohsaka'nın hemen peşinden dışarı çıkıyorum."
+
+#. ses: EMI0111_RIN_033f7  (Rin)
+#: 衛宮邸・1日目-11.ks:206
+msgctxt "page18.1"
+msgid "Without turning to face me, Tohsaka gestures behind her back for me to stay on the alert and cover her."
+msgstr "Tohsaka yüzünü bana dönmeden, arkasından tetikte durup onu kollamamı işaret ediyor."
+
+#: 衛宮邸・1日目-11.ks:208
+msgctxt "page18.2"
+msgid "I reply with a nod and ready myself for a battle."
+msgstr "Başımla onaylayıp savaşa hazırlanıyorum."
+
+#: 衛宮邸・1日目-11.ks:209
+msgctxt "page18.3"
+msgid "Facing Tohsaka now is..."
+msgstr "Şu an Tohsaka'nın karşısında duran..."
+
+#: 衛宮邸・1日目-11.ks:212
+msgctxt "page18.4"
+msgid "a woman I've never seen before. In the flesh, that is."
+msgstr "daha önce hiç görmediğim bir kadın. Yani canlı kanlı hiç görmediğim."
+
+#. ses: EMI0111_RIN_033f8  (Rin)
+#: 衛宮邸・1日目-11.ks:217
+msgctxt "page19.0"
+msgid "“Hello. What business brings you here on such a fine day, Miss Magus from the Association?”"
+msgstr "“Merhaba. Böyle güzel bir günde sizi buraya hangi iş getirdi, Birlik'ten gelen Büyücü Hanım?”"
+
+#. ses: EMI0111_BAZ_033f9  (Bazett)
+#: 衛宮邸・1日目-11.ks:220
+msgctxt "page19.1"
+msgid "“I could ask you much the same question. I believe this is the residence of Mr. Emiya Kiritsugu, which hardly explains what you might be doing here."
+msgstr "“Ben de size hemen hemen aynı şeyi sorabilirim. Burasının Bay Emiya Kiritsugu'nun evi olduğunu sanıyorum; bu da sizin burada ne aradığınızı pek açıklamıyor."
+
+#. ses: EMI0111_BAZ_033fa  (Bazett)
+#: 衛宮邸・1日目-11.ks:222
+msgctxt "page19.2"
+msgid "...I recall hearing that he had an adopted child, but[line len=3]”"
+msgstr "...Evlatlık bir çocuğu olduğunu duyduğumu hatırlıyorum ama[line len=3]”"
+
+#. ses: EMI0111_RIN_033fb  (Rin)
+#: 衛宮邸・1日目-11.ks:226
+msgctxt "page20.0"
+msgid "“Do you want something with Emiya-kun? He shouldn't have any ties to the Association yet. If you have a message for him, I would be happy to hear it as an intermediary and pass it on.”"
+msgstr "“Emiya-kun'dan bir şey mi istiyorsunuz? Onun henüz Birlik'le bir bağı olmaması gerek. Bir mesajınız varsa aracı olarak seve seve dinleyip ona iletirim.”"
+
+#: 衛宮邸・1日目-11.ks:230
+msgctxt "page21.0"
+msgid "Tohsaka's grinning, but there's a firm rejection written all over her face. In reply,"
+msgstr "Tohsaka sırıtıyor ama yüzünde kesin bir ret yazıyor. Karşılık olarak,"
+
+#. ses: EMI0111_BAZ_033fc  (Bazett)
+#: 衛宮邸・1日目-11.ks:234
+msgctxt "page21.1"
+msgid "“...I do not wish to fight you right now."
+msgstr "“...Şu an sizinle savaşmak istemiyorum."
+
+#. ses: EMI0111_BAZ_033fd  (Bazett)
+#: 衛宮邸・1日目-11.ks:236
+msgctxt "page21.2"
+msgid "I have no choice but to respond when faced with pointless vigilance. However, we are in a public place[line len=3]Silence that Magic Crest of yours at once.”"
+msgstr "Anlamsız bir teyakkuzla karşılaşınca karşılık vermekten başka çarem kalmıyor. Ancak umuma açık bir yerdeyiz[line len=3]Şu Büyü Mührünüzü derhal susturun.”"
+
+#: 衛宮邸・1日目-11.ks:238
+msgctxt "page21.3"
+msgid "The woman casually pushes back."
+msgstr "Kadın rahat bir tavırla karşı baskı yapıyor."
+
+#: 衛宮邸・1日目-11.ks:242
+msgctxt "page22.0"
+msgid "It seems like Tohsaka had activated the crest on her left arm."
+msgstr "Anlaşılan Tohsaka sol kolundaki mührü etkinleştirmiş."
+
+#: 衛宮邸・1日目-11.ks:243
+msgctxt "page22.1"
+msgid "Having her potential insurance against a surprise attack seen through so quickly makes her grow even more agitated."
+msgstr "Baskına karşı olası sigortasının bu kadar çabuk fark edilmesi onu daha da geriyor."
+
+#: 衛宮邸・1日目-11.ks:247
+msgctxt "page23.0"
+msgid "...But Tohsaka should have already realized how meaningless it is."
+msgstr "...Ama Tohsaka bunun ne kadar anlamsız olduğunu çoktan anlamış olmalı."
+
+#: 衛宮邸・1日目-11.ks:248
+msgctxt "page23.1"
+msgid "The woman standing before of us isn't looking for a fight, nor does it seem like she's planning on a surprise attack."
+msgstr "Karşımızda duran kadın kavga aramıyor, baskın planlıyor gibi de görünmüyor."
+
+#: 衛宮邸・1日目-11.ks:249
+msgctxt "page23.2"
+msgid "That's because her power as a magus is easily three times the level of Tohsaka's."
+msgstr "Çünkü bir büyücü olarak gücü Tohsaka'nınkinin rahat rahat üç katı."
+
+#: 衛宮邸・1日目-11.ks:250
+msgctxt "page23.3"
+msgid "If this woman made up her mind to fight us, she wouldn't even need a surprise attack to overpower us completely."
+msgstr "Bu kadın bizimle savaşmaya karar verseydi, bizi tamamen ezmek için baskına bile ihtiyacı olmazdı."
+
+#. ses: EMI0111_RIN_033fe  (Rin)
+#: 衛宮邸・1日目-11.ks:254
+msgctxt "page24.0"
+msgid "“...Understood. Would that mean that you have only come here today to observe?”"
+msgstr "“...Anlaşıldı. Bu, bugün buraya sadece gözlem yapmaya geldiğiniz anlamına mı geliyor?”"
+
+#. ses: EMI0111_BAZ_033ff  (Bazett)
+#: 衛宮邸・1日目-11.ks:257
+msgctxt "page24.1"
+msgid "“Correct. I have not come here to fight as a Master. [waitvoice time=5079][chgfg textoff=0 time=200 storage=バゼット右手グローブ01a(中)][line len=3]However, I must say that I am unimpressed by your carelessness. To think that you would fail to keep Saber close by simply because it is daytime...”"
+msgstr "“Doğru. Buraya bir Efendi olarak savaşmaya gelmedim. [waitvoice time=5079][chgfg textoff=0 time=200 storage=バゼット右手グローブ01a(中)][line len=3]Ancak dikkatsizliğinizden etkilenmediğimi söylemeliyim. Sırf gündüz diye Saber'ı yakınınızda tutmayı ihmal etmeniz...”"
+
+#. ses: EMI0111_RIN_03400  (Rin)
+#: 衛宮邸・1日目-11.ks:261
+msgctxt "page25.0"
+msgid "“Keep Saber close by...?”"
+msgstr "“Saber'ı yakınımızda tutmak mı...?”"
+
+#: 衛宮邸・1日目-11.ks:262
+msgctxt "page25.1"
+msgid "Tohsaka's voice sounds a touch perplexed."
+msgstr "Tohsaka'nın sesi biraz şaşkın çıkıyor."
+
+#. ses: EMI0111_BAZ_03401  (Bazett)
+#: 衛宮邸・1日目-11.ks:267
+msgctxt "page25.2"
+msgid "“...I see. Both of us are still alive, which means we haven't met each other... Meaning that this talk is best finished quickly.”"
+msgstr "“...Anlıyorum. İkimiz de hala hayattayız, demek ki birbirimizle karşılaşmadık... Demek ki bu konuşmayı bir an önce bitirmek en iyisi.”"
+
+#: 衛宮邸・1日目-11.ks:268
+msgctxt "page25.3"
+msgid "I can't make heads or tails of this monologue of hers."
+msgstr "Bu monoloğundan hiçbir şey anlamıyorum."
+
+#: 衛宮邸・1日目-11.ks:269
+msgctxt "page25.4"
+msgid "The woman's gaze is fixed on Tohsaka."
+msgstr "Kadının bakışları Tohsaka'ya sabitlenmiş."
+
+#: 衛宮邸・1日目-11.ks:276
+msgctxt "page26.0"
+msgid "...Their conversation doesn't match up."
+msgstr "...Konuşmaları birbirini tutmuyor."
+
+#: 衛宮邸・1日目-11.ks:277
+msgctxt "page26.1"
+msgid "All it will take is a mention of the date, Servants, or even the woman calling Tohsaka by name."
+msgstr "Tek gereken tarihin, Hizmetkarların lafının geçmesi, hatta kadının Tohsaka'ya adıyla hitap etmesi."
+
+#: 衛宮邸・1日目-11.ks:278
+msgctxt "page26.2"
+msgid "Neither Tohsaka nor the woman seem to notice the chasm that will make itself known the moment one of them misses a step."
+msgstr "Ne Tohsaka ne de kadın, biri adımını yanlış attığı anda kendini belli edecek uçurumun farkında gibi."
+
+#: 衛宮邸・1日目-11.ks:279
+msgctxt "page26.3"
+msgid "A balancing act precarious enough to send shivers down my spine."
+msgstr "Tüylerimi diken diken edecek kadar hassas bir denge oyunu."
+
+#: 衛宮邸・1日目-11.ks:280
+msgctxt "page26.4"
+msgid "This is a miracle on the level of walking across a bottomless pit on a tightrope."
+msgstr "Bu, dipsiz bir çukurun üstünde ip üzerinde yürümek gibi bir mucize."
+
+#: 衛宮邸・1日目-11.ks:286
+msgctxt "page27.0"
+msgid "I look on wordlessly."
+msgstr "Tek kelime etmeden seyrediyorum."
+
+#: 衛宮邸・1日目-11.ks:287
+msgctxt "page27.1"
+msgid "I don't know how many times now Tohsaka's told me not to interfere should a magus from the Association come."
+msgstr "Tohsaka bana, Birlik'ten bir büyücü gelirse karışmamamı kaç kez söyledi, artık bilmiyorum."
+
+#: 衛宮邸・1日目-11.ks:288
+msgctxt "page27.2"
+msgid "As I survey the woman standing before me, I feel dazed, or more accurately, astonished."
+msgstr "Karşımda duran kadını süzerken sersemliyorum, daha doğrusu hayrete düşüyorum."
+
+#: 衛宮邸・1日目-11.ks:297
+msgctxt "page27.3"
+msgid "The one who wasn't there, who shouldn't have existed at all, the Eighth Master."
+msgstr "Orada olmayan, hiç var olmaması gereken kişi: Sekizinci Efendi."
+
+#. ses: EMI0111_RIN_03402  (Rin)
+#: 衛宮邸・1日目-11.ks:304
+msgctxt "page28.0"
+msgid "“...What a strange conversation this is turning out to be. Have you come to hand down some judgment concerning the legacy of Emiya Kiritsugu now, after so much time has passed? He was a freelance magus. I don't recall his ever being affiliated with the Association.”"
+msgstr "“...Ne tuhaf bir konuşmaya dönüştü bu. Aradan bunca zaman geçtikten sonra Emiya Kiritsugu'nun mirası hakkında bir hüküm bildirmeye mi geldiniz? O serbest çalışan bir büyücüydü. Birlik'e bağlı olduğunu hiç hatırlamıyorum.”"
+
+#. ses: EMI0111_BAZ_03403  (Bazett)
+#: 衛宮邸・1日目-11.ks:307
+msgctxt "page28.1"
+msgid "“I have no jurisdiction over the legacy of Mr. Emiya. I am simply interested in him as the victor of the previous Holy Grail War."
+msgstr "“Bay Emiya'nın mirası üzerinde hiçbir yetkim yok. Onunla yalnızca önceki Kutsal Kase Savaşı'nın galibi olduğu için ilgileniyorum."
+
+#. ses: EMI0111_BAZ_03404  (Bazett)
+#: 衛宮邸・1日目-11.ks:310
+msgctxt "page28.2"
+msgid "Are we not the same in this respect? After all, it is in order to obtain the Holy Grail slumbering in this town that you have come to the Emiya residence like this.”"
+msgstr "Bu konuda aynı değil miyiz? Ne de olsa siz de Emiya'ların evine, bu şehirde uyuyan Kutsal Kaseyi elde etmek için böyle gelmişsiniz.”"
+
+#. ses: EMI0111_RIN_03405  (Rin)
+#: 衛宮邸・1日目-11.ks:314
+msgctxt "page29.0"
+msgid "“Eh[line len=6]?”"
+msgstr "“Ha[line len=6]?”"
+
+#: 衛宮邸・1日目-11.ks:315
+msgctxt "page29.1"
+msgid "Tohsaka's doubt turns into confidence."
+msgstr "Tohsaka'nın şüphesi kesinliğe dönüşüyor."
+
+#: 衛宮邸・1日目-11.ks:316
+msgctxt "page29.2"
+msgid "The misaligned gears have shifted back into place, and this disjointed conversation has finally started to make sense."
+msgstr "Yanlış oturan dişliler yerine oturdu ve bu kopuk konuşma sonunda anlam kazanmaya başladı."
+
+#. ses: EMI0111_RIN_03406  (Rin)
+#: 衛宮邸・1日目-11.ks:320
+msgctxt "page30.0"
+msgid "“......Wait a minute. What's this misunderstanding the Association has about the Grail?"
+msgstr "“......Bir dakika. Birlik'in Kase hakkındaki bu yanlış anlaması da ne?"
+
+#. ses: EMI0111_RIN_03407  (Rin)
+#: 衛宮邸・1日目-11.ks:322
+msgctxt "page30.1"
+msgid "The Holy Grail War is over. The ritual was a complete failure, and the cornerstone used for its summoning was destroyed."
+msgstr "Kutsal Kase Savaşı bitti. Ritüel tam bir fiyasko oldu, çağrılmasında kullanılan temel taşı da yok edildi."
+
+#. ses: EMI0111_RIN_03408  (Rin)
+#: 衛宮邸・1日目-11.ks:324
+msgctxt "page30.2"
+msgid "The fifth Holy Grail War of Fuyuki was also the last.”"
+msgstr "Fuyuki'nin beşinci Kutsal Kase Savaşı aynı zamanda sonuncusuydu.”"
+
+#: 衛宮邸・1日目-11.ks:328
+msgctxt "page31.0"
+msgid "A magnificent sense of balance."
+msgstr "Muhteşem bir denge duygusu."
+
+#: 衛宮邸・1日目-11.ks:329
+msgctxt "page31.1"
+msgid "And yet she's slipped up."
+msgstr "Yine de ayağı kaydı."
+
+#: 衛宮邸・1日目-11.ks:330
+msgctxt "page31.2"
+msgid "Of course. Tightrope walking cannot continue on forever."
+msgstr "Elbette. İpte yürümek sonsuza dek süremez."
+
+#: 衛宮邸・1日目-11.ks:331
+msgctxt "page31.3"
+msgid "It's an obvious fact, and yet this woman still came all the way here. Why?"
+msgstr "Bu apaçık bir gerçek, yine de bu kadın onca yolu gelmiş. Neden?"
+
+#. ses: EMI0111_BAZ_03409  (Bazett)
+#: 衛宮邸・1日目-11.ks:339
+msgctxt "page32.0"
+msgid "“[line len=3]Let me confirm something."
+msgstr "“[line len=3]Bir şeyi teyit edeyim."
+
+#. ses: EMI0111_BAZ_0340a  (Bazett)
+#: 衛宮邸・1日目-11.ks:341
+msgctxt "page32.1"
+msgid "Did you just say that the fifth Holy Grail War is already over?”"
+msgstr "Az önce beşinci Kutsal Kase Savaşı'nın çoktan bittiğini mi söylediniz?”"
+
+#: 衛宮邸・1日目-11.ks:346
+msgctxt "page33.0"
+msgid "[line len=3]I feel a chill."
+msgstr "[line len=3]İçim ürperiyor."
+
+#: 衛宮邸・1日目-11.ks:347
+msgctxt "page33.1"
+msgid "If she were to nod, a fist fight would occur the very next instant."
+msgstr "Başıyla onaylarsa bir sonraki anda yumruk yumruğa bir kavga patlayacak."
+
+#: 衛宮邸・1日目-11.ks:348
+msgctxt "page33.2"
+msgid "And yet, despite tremendous bloodlust emanating from the woman, Tohsaka goes ahead and nods right in front of her."
+msgstr "Yine de kadından yayılan korkunç kana susamışlığa rağmen Tohsaka tam onun gözünün önünde başını sallayıp onaylıyor."
+
+#. ses: EMI0111_RIN_0340b  (Rin)
+#: 衛宮邸・1日目-11.ks:352
+msgctxt "page34.0"
+msgid "“That's correct. It is no longer possible to summon a miracle in this city."
+msgstr "“Doğru. Bu şehirde artık bir mucize çağırmak mümkün değil."
+
+#. ses: EMI0111_RIN_0340c  (Rin)
+#: 衛宮邸・1日目-11.ks:354
+msgctxt "page34.1"
+msgid "Due to the illegal actions of the supervisor, Kotomine Kirei, dispatched by the Church to oversee the Fifth Holy Grail War, the ritual was shut down."
+msgstr "Beşinci Kutsal Kase Savaşı'nı denetlemek üzere Kilise'nin gönderdiği gözetmen Kotomine Kirei'nin yasa dışı eylemleri yüzünden ritüel durduruldu."
+
+#. ses: EMI0111_RIN_0340d  (Rin)
+#: 衛宮邸・1日目-11.ks:356
+msgctxt "page34.2"
+msgid "Not only the Association, but also the Church were forced to remove their influence from this land due to his death.”"
+msgstr "Onun ölümü yüzünden yalnız Birlik değil, Kilise de bu topraklardaki nüfuzunu çekmek zorunda kaldı.”"
+
+#. ses: EMI0111_BAZ_0340e  (Bazett)
+#: 衛宮邸・1日目-11.ks:361
+msgctxt "page34.3"
+msgid "“Kotomine[line len=3]Kirei?”"
+msgstr "“Kotomine[line len=3]Kirei mi?”"
+
+#: 衛宮邸・1日目-11.ks:366
+msgctxt "page35.0"
+msgid "Something falls."
+msgstr "Bir şey yere düşüyor."
+
+#: 衛宮邸・1日目-11.ks:367
+msgctxt "page35.1"
+msgid "Though the woman was ready to use her strength to push away even the fact of the Holy Grail War being over,"
+msgstr "Kadın, Kutsal Kase Savaşı'nın bittiği gerçeğini bile gücüyle bir kenara itmeye hazırken,"
+
+#: 衛宮邸・1日目-11.ks:369
+msgctxt "page35.2"
+msgid "at the sound of that single name,"
+msgstr "o tek ismi duyunca"
+
+#: 衛宮邸・1日目-11.ks:371
+msgctxt "page35.3"
+msgid "she lets the mask of steel fall away."
+msgstr "çelik maskesinin düşmesine izin veriyor."
+
+#. ses: EMI0111_BAZ_0340f  (Bazett)
+#: 衛宮邸・1日目-11.ks:377
+msgctxt "page36.0"
+msgid "“[delay speed=200 canskip=0]Kotomine... is [waitvoice time=3534]dead...?[delay speed=user]”"
+msgstr "“[delay speed=200 canskip=0]Kotomine... [waitvoice time=3534]öldü mü...?[delay speed=user]”"
+
+#. ses: EMI0111_RIN_03410  (Rin)
+#: 衛宮邸・1日目-11.ks:379
+msgctxt "page36.1"
+msgid "“That's right. He's been dead for half a year now. He was defeated by Emiya Shirou, the victor of the fifth Holy Grail War.”"
+msgstr "“Evet. Yarım yıldır ölü. Beşinci Kutsal Kase Savaşı'nın galibi Emiya Shirou onu yendi.”"
+
+#: 衛宮邸・1日目-11.ks:380
+msgctxt "page36.2"
+msgid "Tohsaka's eyes shift towards me."
+msgstr "Tohsaka'nın gözleri bana kayıyor."
+
+#. ses: EMI0111_BAZ_03411  (Bazett)
+#: 衛宮邸・1日目-11.ks:386
+msgctxt "page37.0"
+msgid "“Emiya Shirou[line len=3][waitvoice time=3087]I have... [waitvoice time=4682]never heard of a Master by that name. [waitvoice time=6944]No, for a winner of the fifth Holy Grail War to exist already,[waitvoice time=9500][chgfg textoff=0 time=200 storage=バゼット03腕変えグローブa(中)] there's no way[line len=3]”"
+msgstr "“Emiya Shirou[line len=3][waitvoice time=3087]O isimde bir Efendiyi... [waitvoice time=4682]hiç duymadım. [waitvoice time=6944]Hayır, beşinci Kutsal Kase Savaşı'nın çoktan bir galibi olması,[waitvoice time=9500][chgfg textoff=0 time=200 storage=バゼット03腕変えグローブa(中)] imkanı yok[line len=3]”"
+
+#: 衛宮邸・1日目-11.ks:387
+msgctxt "page37.1"
+msgid "There's no way..."
+msgstr "İmkanı yok..."
+
+#: 衛宮邸・1日目-11.ks:388
+msgctxt "page37.2"
+msgid "\"There is no way I will recognize one,\" says the burning hatred in the woman's eyes."
+msgstr "“Öyle birini tanımamın imkanı yok” diyor kadının gözlerindeki yakıcı nefret."
+
+#: 衛宮邸・1日目-11.ks:391
+msgctxt "page38.0"
+msgid "Several seconds pass."
+msgstr "Birkaç saniye geçiyor."
+
+#: 衛宮邸・1日目-11.ks:392
+msgctxt "page38.1"
+msgid "Tohsaka takes a step to forward, protecting me,"
+msgstr "Tohsaka beni koruyarak bir adım öne çıkıyor,"
+
+#. ses: EMI0111_RIN_03412  (Rin)
+#: 衛宮邸・1日目-11.ks:396
+msgctxt "page38.2"
+msgid "“Hey. Something has been bothering me all this time. I wonder if you'd mind me asking about it now."
+msgstr "“Hey. Bunca zamandır bir şey aklımı kurcalıyor. Şimdi sormamda sakınca var mı acaba?"
+
+#. ses: EMI0111_RIN_03413  (Rin)
+#: 衛宮邸・1日目-11.ks:401
+msgctxt "page38.3"
+msgid "[line len=3]What happened to that arm of yours?”"
+msgstr "[line len=3]Kolunuza ne oldu?”"
+
+#: 衛宮邸・1日目-11.ks:403
+msgctxt "page38.4"
+msgid "She asks a very odd question."
+msgstr "Çok tuhaf bir soru soruyor."
+
+#. ses: EMI0111_BAZ_03414  (Bazett)
+#: 衛宮邸・1日目-11.ks:412
+msgctxt "page39.0"
+msgid "“[line len=3]Eh?”"
+msgstr "“[line len=3]Ha?”"
+
+#: 衛宮邸・1日目-11.ks:414
+msgctxt "page39.1"
+msgid "Two surprised voices make themselves heard."
+msgstr "İki şaşkın ses duyuluyor."
+
+#: 衛宮邸・1日目-11.ks:416
+msgctxt "page39.2"
+msgid "As though suddenly remembering something, the woman reaches out her right hand to her left arm[line len=3]and everything comes falling down."
+msgstr "Kadın sanki birden bir şey hatırlamış gibi sağ elini sol koluna uzatıyor[line len=3]ve her şey tepetaklak oluyor."
+
+#. ses: EMI0111_SHI_03415  (Shirou)
+#: 衛宮邸・1日目-11.ks:421
+msgctxt "page40.0"
+msgid "“Ah.”"
+msgstr "“Ah.”"
+
+#: 衛宮邸・1日目-11.ks:422
+msgctxt "page40.1"
+msgid "I had no time to call out to her."
+msgstr "Ona seslenmeye bile vaktim olmadı."
+
+#: 衛宮邸・1日目-11.ks:423
+msgctxt "page40.2"
+msgid "The woman flees at full speed, running as though she'd just seen a ghost."
+msgstr "Kadın, hayalet görmüş gibi koşarak tüm hızıyla kaçıyor."
+
+#: 衛宮邸・1日目-11.ks:424
+msgctxt "page40.3"
+msgid "Although if you'd asked me, I'd say it was Tohsaka and I who were visited by one."
+msgstr "Gerçi bana sorarsanız, asıl hayaletin ziyaret ettiği kişiler Tohsaka'yla bendik derim."
+
+#. ses: EMI0111_RIN_03416  (Rin)
+#: 衛宮邸・1日目-11.ks:429
+msgctxt "page41.0"
+msgid "“...It seems as though the Mage's Association is short on capable members at the moment, too. I wonder if their rank-and-file management isn't quite up to speed.”"
+msgstr "“...Anlaşılan Büyücüler Birliği de şu aralar yetenekli eleman sıkıntısı çekiyor. Acaba sıradan personel yönetimi pek işinin ehli değil mi.”"
+
+#: 衛宮邸・1日目-11.ks:430
+msgctxt "page41.1"
+msgid "Either she has no desire to chase after the woman, or she doesn't dare try."
+msgstr "Ya kadının peşinden gitmeye hiç niyeti yok ya da buna cesaret edemiyor."
+
+#: 衛宮邸・1日目-11.ks:431
+msgctxt "page41.2"
+msgid "After saying a line that sounds like she read it from a script, Tohsaka turns around to face me."
+msgstr "Metinden okur gibi bir cümle söyledikten sonra Tohsaka dönüp bana bakıyor."
+
+#. ses: EMI0111_RIN_03417  (Rin)
+#: 衛宮邸・1日目-11.ks:437
+msgctxt "page42.0"
+msgid "“...Well, it looks like she won't be back any time soon."
+msgstr "“...Neyse, anlaşılan yakın zamanda geri dönmeyecek."
+
+#. ses: EMI0111_RIN_03418  (Rin)
+#: 衛宮邸・1日目-11.ks:439
+msgctxt "page42.1"
+msgid "She wasn't the most mentally stable person I've ever met, but her powers were the real deal. She could have beaten the both of us with one hand tied behind her back, so it's lucky for us that she decided to leave of her own will.”"
+msgstr "Tanıdığım en akıl sağlığı yerinde insan değildi ama gücü gerçekti. Bir eli arkasında bağlıyken bile ikimizi yenebilirdi; kendi isteğiyle gitmeye karar vermesi şansımız.”"
+
+#. ses: EMI0111_RIN_03419  (Rin)
+#: 衛宮邸・1日目-11.ks:445
+msgctxt "page43.0"
+msgid "“So, Emiya-kun, do you know her? I've never seen her before.”"
+msgstr "“Eee, Emiya-kun, onu tanıyor musun? Ben daha önce hiç görmedim.”"
+
+#. ses: EMI0111_SHI_0341a  (Shirou)
+#: 衛宮邸・1日目-11.ks:447
+msgctxt "page43.1"
+msgid "“No, neither have I.”"
+msgstr "“Hayır, ben de.”"
+
+#. ses: EMI0111_RIN_0341b  (Rin)
+#: 衛宮邸・1日目-11.ks:450
+msgctxt "page43.2"
+msgid "“Is that so. You sure did get completely disregarded."
+msgstr "“Öyle mi. Seni resmen yok saydı."
+
+#. ses: EMI0111_RIN_0341c  (Rin)
+#: 衛宮邸・1日目-11.ks:452
+msgctxt "page43.3"
+msgid "She's real sharp as a magus, and yet it seems like she completely failed to notice that you are a magus as well, Emiya-kun.”"
+msgstr "Büyücü olarak çok keskin biri, yine de senin de büyücü olduğunu hiç fark etmemiş gibi, Emiya-kun.”"
+
+#. ses: EMI0111_SHI_0341d  (Shirou)
+#: 衛宮邸・1日目-11.ks:456
+msgctxt "page44.0"
+msgid "“That's not it. Rather than ignoring me, it seemed more like she never noticed I was there at all.”"
+msgstr "“Öyle değil. Beni görmezden gelmekten çok, orada olduğumu hiç fark etmemiş gibiydi.”"
+
+#: 衛宮邸・1日目-11.ks:457
+msgctxt "page44.1"
+msgid "So she's one of those types who thinks that the vast difference in our level of ability makes me unworthy of her consideration.[shock vmax=20 time=600 count=-2] Suddenly, my training feels very inadequate."
+msgstr "Demek aramızdaki muazzam güç farkının beni dikkate değmez kıldığını düşünen tiplerden biri.[shock vmax=20 time=600 count=-2] Birden antrenmanlarım çok yetersiz geliyor."
+
+#. ses: EMI0111_RIN_0341e  (Rin)
+#: 衛宮邸・1日目-11.ks:463
+msgctxt "page45.0"
+msgid "“If so, that would be bad. I'm pretty sure she's the enemy you're looking for."
+msgstr "“Öyleyse bu kötü. Aradığın düşmanın o olduğuna epey eminim."
+
+#. ses: EMI0111_RIN_0341f  (Rin)
+#: 衛宮邸・1日目-11.ks:465
+msgctxt "page45.1"
+msgid "If you're planning on doing something about her, you'd better make sure you do it with Saber by your side.”"
+msgstr "Onunla ilgili bir şey yapmayı düşünüyorsan, Saber yanındayken yaptığından emin olsan iyi edersin.”"
+
+#: 衛宮邸・1日目-11.ks:466
+msgctxt "page45.2"
+msgid "[line len=3]And so..."
+msgstr "[line len=3]İşte böyle..."
+
+#: 衛宮邸・1日目-11.ks:467
+msgctxt "page45.3"
+msgid "Tohsaka directs a backward glance at me, her brightness of a moment ago vanishing."
+msgstr "Tohsaka omzunun üzerinden bana bakıyor; az önceki neşesi uçup gitmiş."
+
+#. ses: EMI0111_SHI_03420  (Shirou)
+#: 衛宮邸・1日目-11.ks:471
+msgctxt "page46.0"
+msgid "“I'm not sure what it is you're trying to say."
+msgstr "“Ne demeye çalıştığından pek emin değilim."
+
+#. ses: EMI0111_SHI_03421  (Shirou)
+#: 衛宮邸・1日目-11.ks:473
+msgctxt "page46.1"
+msgid "...But if it turns into a fight, I should make sure Saber is part of it, is that it?”"
+msgstr "...Ama iş kavgaya dönerse Saber'ın da işin içinde olmasını sağlamalıyım, bu mu yani?”"
+
+#. ses: EMI0111_RIN_03422  (Rin)
+#: 衛宮邸・1日目-11.ks:476
+msgctxt "page46.2"
+msgid "“Right. If she's still too much for you even then, go ask Lancer about it. He should know what we're dealing with when it comes to her.”"
+msgstr "“Evet. O zaman bile sana fazla gelirse git Lancer'a sor. Söz konusu o kadın olunca neyle karşı karşıya olduğumuzu biliyor olmalı.”"
+
+#: 衛宮邸・1日目-11.ks:478
+msgctxt "page46.3"
+msgid "This encounter."
+msgstr "Bu karşılaşma."
+
+#: 衛宮邸・1日目-11.ks:479
+msgctxt "page46.4"
+msgid "A conversation spanning only a few minutes was enough for Tohsaka to grasp the workings of the whole situation."
+msgstr "Yalnızca birkaç dakika süren bir konuşma, Tohsaka'nın bütün durumun işleyişini kavramasına yetti."
+
+#: 衛宮邸・1日目-11.ks:480
+msgctxt "page46.5"
+msgid "But that is all."
+msgstr "Ama hepsi bu."
+
+#: 衛宮邸・1日目-11.ks:481
+msgctxt "page46.6"
+msgid "She isn't about to suggest a way out of it."
+msgstr "Bundan bir çıkış yolu önerecek değil."
+
+#. ses: EMI0111_RIN_03423  (Rin)
+#: 衛宮邸・1日目-11.ks:487
+msgctxt "page47.0"
+msgid "“I'm going back inside."
+msgstr "“Ben içeri dönüyorum."
+
+#. ses: EMI0111_RIN_03424  (Rin)
+#: 衛宮邸・1日目-11.ks:489
+msgctxt "page47.1"
+msgid "...I'm not going to get involved any further in this. If you're going to try and resolve it, you'll have to do it on your own.”"
+msgstr "...Bu işe daha fazla karışmayacağım. Çözmeye çalışacaksan tek başına yapman gerekecek.”"
+
+#: 衛宮邸・1日目-11.ks:491
+msgctxt "page47.2"
+msgid "Saying so coldly over her shoulder, Tohsaka heads back indoors."
+msgstr "Omzunun üzerinden bunu soğukça söyledikten sonra Tohsaka içeri dönüyor."
+
+#. ses: EMI0111_SHI_03425  (Shirou)
+#: 衛宮邸・1日目-11.ks:498
+msgctxt "page48.0"
+msgid "“...That's my kind of woman...”"
+msgstr "“...İşte tam benim sevdiğim kadın tipi...”"
+
+#: 衛宮邸・1日目-11.ks:500
+msgctxt "page48.1"
+msgid "Those words just slipped out for some reason."
+msgstr "Bu sözler nedense ağzımdan kaçıverdi."
+
+#: 衛宮邸・1日目-11.ks:501
+msgctxt "page48.2"
+msgid "This doesn't mean that Tohsaka's abandoning me."
+msgstr "Bu, Tohsaka'nın beni yüzüstü bıraktığı anlamına gelmiyor."
+
+#: 衛宮邸・1日目-11.ks:502
+msgctxt "page48.3"
+msgid "Just the opposite. It feels like she's done all she can to give me a chance[line len=3]"
+msgstr "Tam tersi. Sanki bana bir şans vermek için elinden gelen her şeyi yaptı[line len=3]"
+

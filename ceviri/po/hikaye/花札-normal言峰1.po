@@ -1,0 +1,143 @@
+# Fate/hollow ataraxia - 花札-normal言峰1.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal言峰1.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HKOT1_GIL_0503  (Gilgamesh)
+#: 花札-normal言峰1.ks:10
+msgctxt "page0.0"
+msgid "「...Not here.」"
+msgstr "「...Burada yok.」"
+
+#. ses: HKOT1_RAN_0520  (Lancer)
+#: 花札-normal言峰1.ks:13
+msgctxt "page0.1"
+msgid "「Hah?」"
+msgstr "「Ha?」"
+
+#. ses: HKOT1_GIL_0505  (Gilgamesh)
+#: 花札-normal言峰1.ks:17
+msgctxt "page0.2"
+msgid "「Not here, not here, not here, [hfwaitvoice canskip=1][hffacechg chara=ギルガメッシュ face=哀 time=200][hfsay storage=HKOT1_GIL_0506 splitpart=2]NOT HERE, NOT HERE! [hfwaitvoice canskip=1][hffacechg chara=ギルガメッシュ face=怒2 time=200][hfangry layer=0][hfsay storage=HKOT1_GIL_0507 splitpart=3]WHY ISN'T IT HERE[line len=1]?!」"
+msgstr "「Burada yok, burada yok, burada yok, [hfwaitvoice canskip=1][hffacechg chara=ギルガメッシュ face=哀 time=200][hfsay storage=HKOT1_GIL_0506 splitpart=2]BURADA YOK, BURADA YOK! [hfwaitvoice canskip=1][hffacechg chara=ギルガメッシュ face=怒2 time=200][hfangry layer=0][hfsay storage=HKOT1_GIL_0507 splitpart=3]NEDEN BURADA YOK[line len=1]?!」"
+
+#. ses: HKOT1_RAN_0521  (Lancer)
+#: 花札-normal言峰1.ks:22
+msgctxt "page0.3"
+msgid "「Shut yer mouth! The hell are ya whining about, anyway?」"
+msgstr "「Kes sesini! Ne sızlanıp duruyorsun ulan?」"
+
+#. ses: HKOT1_GIL_0508  (Gilgamesh)
+#: 花札-normal言峰1.ks:25
+msgctxt "page0.4"
+msgid "「\"Hot Spring.\"」"
+msgstr "「“Kaplıca.”」"
+
+#. ses: HKOT1_RAN_0522  (Lancer)
+#: 花札-normal言峰1.ks:28
+msgctxt "page0.5"
+msgid "「Huh?」"
+msgstr "「He?」"
+
+#. ses: HKOT1_GIL_0509  (Gilgamesh)
+#: 花札-normal言峰1.ks:31
+msgctxt "page0.6"
+msgid "「Kotomine was saying something about this \"Hot Spring\" being the pride of this country. But when I grew curious and searched my vast store of riches for it, I found I did not possess it.」"
+msgstr "「Kotomine bu “Kaplıca”nın bu ülkenin gururu olduğundan bahsediyordu. Merak edip onu engin servet hazinemde aradığımda ise sahip olmadığımı gördüm.」"
+
+#. ses: HKOT1_RAN_0523  (Lancer)
+#: 花札-normal言峰1.ks:35
+msgctxt "page0.7"
+msgid "「[line len=2]Uh, well, I gotta say, I'd be pretty surprised if ya did.」"
+msgstr "「[line len=2]Eee, şey, açıkçası sende olsaydı epey şaşırırdım.」"
+
+#. ses: HKOT1_GIL_0510  (Gilgamesh)
+#: 花札-normal言峰1.ks:38
+msgctxt "page0.8"
+msgid "「Don't be a fool, Lancer! For I, whose treasures count amongst their number the originals of every Noble Phantasm, not to possess this country's most valuable asset, how can this be!?」"
+msgstr "「Aptallaşma, Lancer! Hazineleri arasında her Asil İmgenin aslını barındıran ben, nasıl olur da bu ülkenin en değerli varlığına sahip olmam!?」"
+
+#. ses: HKOT1_RAN_0524  (Lancer)
+#: 花札-normal言峰1.ks:41
+msgctxt "page0.9"
+msgid "「...Y'know, yer pretty slow, ain't ya? Not that it'd be the first time I noticed.」"
+msgstr "「...Biliyon mu, kafan epey ağır çalışıyor, ha? İlk kez fark ettiğimden değil.」"
+
+#. ses: HKOT1_GIL_0511  (Gilgamesh)
+#: 花札-normal言峰1.ks:44
+msgctxt "page0.10"
+msgid "「Hardly. Conversely, I dare say my intellect is so exceptional that it seems only a hair's breadth from stupidity.」"
+msgstr "「Ne münasebet. Aksine, zekam o kadar olağanüstü ki aptallıktan kıl payı ayrılıyormuş gibi görünüyor diyebilirim.」"
+
+#. ses: HKOT1_RAN_0525  (Lancer)
+#: 花札-normal言峰1.ks:48
+msgctxt "page0.11"
+msgid "「Ain't no medicine that'll cure what ya got, dumbass! Did it ever enter yer tiny mind that wherever you're from just didn't happen to have any hot springs!?」"
+msgstr "「Sendeki derde deva olacak ilaç yok, geri zekalı! Geldiğin yerde kaplıca diye bir şey olmamış olabileceği o minicik aklına hiç gelmedi mi!?」"
+
+#. ses: HKOT1_GIL_0512  (Gilgamesh)
+#: 花札-normal言峰1.ks:52
+msgctxt "page0.12"
+msgid "「I-Ignorant cur! Surely, you cannot seriously claim to know the qualities of this Hot Spring?」"
+msgstr "「C-Cahil it! Bu Kaplıca'nın niteliklerini bildiğini ciddi ciddi iddia etmiyorsundur herhalde?」"
+
+#. ses: HKOT1_RAN_0526  (Lancer)
+#: 花札-normal言峰1.ks:55
+msgctxt "page0.13"
+msgid "「...Wait, wait, wait. Are ya saying ya DON'T know what it is?」"
+msgstr "「...Dur, dur, dur. Yani ne olduğunu BİLMİYORSUN, onu mu diyorsun?」"
+
+#. ses: HKOT1_GIL_0513  (Gilgamesh)
+#: 花札-normal言峰1.ks:58
+msgctxt "page0.14"
+msgid "「Verily. I speak no lies."
+msgstr "「Elbette. Yalan söylemem."
+
+#. ses: HKOT1_GIL_0514  (Gilgamesh)
+#: 花札-normal言峰1.ks:60
+msgctxt "page0.15"
+msgid "So this Hot Spring, it is a sword, is it not? Perhaps one which calls forth boiling water with every swing?」"
+msgstr "Demek bu Kaplıca bir kılıç, değil mi? Her savuruşta kaynar su fışkırtan bir şey, belki?」"
+
+#. ses: HKOT1_RAN_0527  (Lancer)
+#: 花札-normal言峰1.ks:64
+msgctxt "page0.16"
+msgid "「How is it that ya only got the hot water part right, ya bastard!?」"
+msgstr "「Nasıl oluyor da sadece sıcak su kısmını tutturuyorsun, seni piç!?」"
+
+#. ses: HKOT1_KOT_0516  (Kotomine)
+#: 花札-normal言峰1.ks:67
+msgctxt "page0.17"
+msgid "「Hmph. Then shall we go forth to obtain it?」"
+msgstr "「Hıh. O halde onu ele geçirmeye gidelim mi?」"
+
+#. ses: HKOT1_RAN_0528  (Lancer)
+#: 花札-normal言峰1.ks:70
+msgctxt "page0.18"
+msgid "「...The hell are ya talking about? A hot spring's not something ya can just find lying around. Where are ya proposing we look for a[line len=2]」"
+msgstr "「...Ne saçmalıyon sen ya? Kaplıca öyle ortalıkta bulunacak bir şey değil. Nerede aramayı düşünüyo[line len=2]」"
+
+#. ses: HKOT1_KOT_0518  (Kotomine)
+#: 花札-normal言峰1.ks:73
+msgctxt "page0.19"
+msgid "「I recently received word that the Valhalla Hot Springs of the Einzberns have been multiplying in number for some reason... [hfwaitvoice canskip=1][hffacechg chara=言峰 face=楽 time=200][hfsay storage=HKOT1_KOT_0519 splitpart=2]If we arrive there first and claim them, nobody will be the wiser.」"
+msgstr "「Geçenlerde Einzbernlerin Valhalla Kaplıcalarının nedense sayıca arttığına dair haber aldım... [hfwaitvoice canskip=1][hffacechg chara=言峰 face=楽 time=200][hfsay storage=HKOT1_KOT_0519 splitpart=2]Oraya ilk biz varıp sahiplenirsek kimsenin ruhu duymaz.」"
+
+#. ses: HKOT1_GIL_0515  (Gilgamesh)
+#: 花札-normal言峰1.ks:77
+msgctxt "page0.20"
+msgid "「I'll claim them, I think you mean. Very well then. Kotomine, Lancer, let us go!」"
+msgstr "「Ben sahipleneceğim demek istedin herhalde. Pekala. Kotomine, Lancer, gidiyoruz!」"
+
+#. ses: HKOT1_RAN_0530  (Lancer)
+#: 花札-normal言峰1.ks:80
+msgctxt "page0.21"
+msgid "「Wha, why should I have to[line len=2][hfwaitvoice canskip=1][hffacechg chara=ランサー face=驚 time=200][hfangry layer=1][hfsay storage=HKOT1_RAN_0531 splitpart=2]Hey, LEMME GO! I got flowerbeds to water! HEY!」"
+msgstr "「Ne, ben niye gidecekmi[line len=2][hfwaitvoice canskip=1][hffacechg chara=ランサー face=驚 time=200][hfangry layer=1][hfsay storage=HKOT1_RAN_0531 splitpart=2]Hey, BIRAK BENİ! Sulayacak çiçek tarhlarım var! HEY!」"
+

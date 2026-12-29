@@ -1,0 +1,227 @@
+# Fate/hollow ataraxia - 花札-story2after.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story2after.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST2E_DTG_1647  (Taiga (Dojo))
+#: 花札-story2after.ks:9
+msgctxt "page0.0"
+msgid "「Total, 1:0! Saber-chan and Shirou defeated!」"
+msgstr "「Toplamda 1:0! Saber-chan ile Shirou yenildi!」"
+
+#. ses: HST2E_SHI_1646  (Shirou)
+#: 花札-story2after.ks:23
+msgctxt "page0.1"
+msgid "「Blargh.」"
+msgstr "「Bleargh.」"
+
+#. ses: HST2E_DIR_1614  (Illya (Dojo))
+#: 花札-story2after.ks:27
+msgctxt "page0.2"
+msgid "「...That was a surprise.[br]Taiga really did win.」"
+msgstr "「...Bu sürpriz oldu.[br]Taiga sahiden kazandı.」"
+
+#. ses: HST2E_DIR_1615  (Illya (Dojo))
+#: 花札-story2after.ks:33
+msgctxt "page1.0"
+msgid "「No, what's more surprising[line len=3]」"
+msgstr "「Hayır, daha da şaşırtıcısı[line len=3]」"
+
+#. ses: HST2E_SAV_1641  (Saber)
+#: 花札-story2after.ks:37
+msgctxt "page1.1"
+msgid "「Kuh... W-Why would such a rule, in the Holy Grail War...」"
+msgstr "「Kuh... N-Neden Kutsal Kase Savaşı'nda böyle bir kural olsun ki...」"
+
+#. ses: HST2E_DTG_1648  (Taiga (Dojo))
+#: 花札-story2after.ks:41
+msgctxt "page1.2"
+msgid "「What do you mean, \"why\"? Because it's fun that way!」"
+msgstr "「“Neden” de ne demek? Çünkü böylesi eğlenceli!」"
+
+#. ses: HST2E_DTG_1650  (Taiga (Dojo))
+#: 花札-story2after.ks:44
+msgctxt "page1.3"
+msgid "「You don't get it, Saber-chan, do you? I'm the type that only cares about having fun. Nothing else matters,[hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=藤ねえ face=怒 layer=1 time=200][hfchance layer=1][large][hfsay storage=HST2E_DTG_1651 splitpart=2] YO![rf]」"
+msgstr "「Anlamıyorsun, değil mi, Saber-chan? Ben sadece eğlenmeye bakan tiplerdenim. Başka hiçbir şeyin önemi yok,[hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=藤ねえ face=怒 layer=1 time=200][hfchance layer=1][large][hfsay storage=HST2E_DTG_1651 splitpart=2] YO![rf]」"
+
+#. ses: HST2E_SAV_1643  (Saber)
+#: 花札-story2after.ks:54
+msgctxt "page2.0"
+msgid "「...Ah, now that you say it, indeed... [hfwaitvoice canskip=1][hffacechg chara=セイバー face=哀2 layer=0 time=200][hfsay storage=HST2E_SAV_1644 splitpart=2]You are a fearsome one, Fujimura Taiga [hfwaitvoice canskip=1][hffeelblue layer=0][hfsay storage=HST2E_SAV_1645 splitpart=3](tremble)」"
+msgstr "「...Ah, sen söyleyince, sahiden de... [hfwaitvoice canskip=1][hffacechg chara=セイバー face=哀2 layer=0 time=200][hfsay storage=HST2E_SAV_1644 splitpart=2]Sen korkulacak birisin, Fujimura Taiga [hfwaitvoice canskip=1][hffeelblue layer=0][hfsay storage=HST2E_SAV_1645 splitpart=3](titreme)」"
+
+#. ses: HST2E_DIR_1617  (Illya (Dojo))
+#: 花札-story2after.ks:57
+msgctxt "page2.1"
+msgid "「Amazing... [hfwaitvoice canskip=1][hffacechg chara=ブルマイリヤ face=喜2 layer=0 time=200][hfchance layer=0][hfsay storage=HST2E_DIR_1618 splitpart=2]Absolutely amazing, Taiga!」"
+msgstr "「İnanılmaz... [hfwaitvoice canskip=1][hffacechg chara=ブルマイリヤ face=喜2 layer=0 time=200][hfchance layer=0][hfsay storage=HST2E_DIR_1618 splitpart=2]Kesinlikle inanılmaz, Taiga!」"
+
+#. ses: HST2E_DIR_1619  (Illya (Dojo))
+#: 花札-story2after.ks:61
+msgctxt "page3.0"
+msgid "「That was a Reality Marble, wasn't it!?"
+msgstr "「O bir Gerçeklik Küresiydi, değil mi!?"
+
+#. ses: HST2E_DIR_1620  (Illya (Dojo))
+#: 花札-story2after.ks:63
+msgctxt "page3.1"
+msgid "Why didn't you tell me you had such an awesome technique!」"
+msgstr "Böyle müthiş bir tekniğin olduğunu bana niye söylemedin!」"
+
+#. ses: HST2E_DTG_1652  (Taiga (Dojo))
+#: 花札-story2after.ks:66
+msgctxt "page3.2"
+msgid "「Hmm? \"Reality Marble\"? What's that?」"
+msgstr "「Hmm? “Gerçeklik Küresi” mi? O ne?」"
+
+#. ses: HST2E_DIR_1621  (Illya (Dojo))
+#: 花札-story2after.ks:69
+msgctxt "page3.3"
+msgid "「Why, it's advanced thaumaturgy, a materialization of the caster's inner world that temporarily distorts the laws of the universe.」"
+msgstr "「Niye, ileri düzey büyücülük; büyüyü yapanın iç dünyasının cisme bürünüp evrenin yasalarını geçici olarak bükmesi.」"
+
+#. ses: HST2E_DIR_1622  (Illya (Dojo))
+#: 花札-story2after.ks:73
+msgctxt "page4.0"
+msgid "「You used one just now to change the battle into a Hanafuda match.」"
+msgstr "「Az önce dövüşü hanafuda maçına çevirmek için bir tane kullandın.」"
+
+#. ses: HST2E_DTG_1653  (Taiga (Dojo))
+#: 花札-story2after.ks:76
+msgctxt "page4.1"
+msgid "「Ah, so that's what it's called. Huh. I always do it on the New Year's, too. It's pretty simple once you get used to it, you know?」"
+msgstr "「Ah, demek adı buymuş. Ha. Yılbaşında da hep yaparım. Alışınca epey basit, biliyor musun?」"
+
+#. ses: HST2E_DIR_1624  (Illya (Dojo))
+#: 花札-story2after.ks:79
+msgctxt "page4.2"
+msgid "「Really!? [hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST2E_DIR_1625 splitpart=2]Awesome!」"
+msgstr "「Sahiden mi!? [hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST2E_DIR_1625 splitpart=2]Süper!」"
+
+#. ses: HST2E_DIR_1626  (Illya (Dojo))
+#: 花札-story2after.ks:83
+msgctxt "page4.3"
+msgid "「I want one, too! I want to make my own mystic reality! And then I'd like to drag Shirou into this erotic world!」"
+msgstr "「Ben de istiyorum! Kendi mistik gerçekliğimi yapmak istiyorum! Sonra da Shirou'yu bu erotik dünyaya çekmek istiyorum!」"
+
+#. ses: HST2E_DTG_1655  (Taiga (Dojo))
+#: 花札-story2after.ks:86
+msgctxt "page4.4"
+msgid "「Wahahahaha.[line len=3][hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=真剣 layer=1 time=200][hfchance layer=1][hfsay storage=HST2E_DTG_1656 splitpart=2]Hwah!」"
+msgstr "「Vahahahaha.[line len=3][hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=真剣 layer=1 time=200][hfchance layer=1][hfsay storage=HST2E_DTG_1656 splitpart=2]Hvah!」"
+
+#. ses: HST2E_DIR_1628  (Illya (Dojo))
+#: 花札-story2after.ks:113
+msgctxt "page5.0"
+msgid "「Ouch! [hfwaitvoice canskip=1][wait canskip=0 time=300][hffacechg chara=ブルマイリヤ face=哀 layer=0 time=200][hfangry layer=0][hfsay storage=HST2E_DIR_1629 splitpart=2]W-W-What do you think you're doing, raising a hand against your Master!」"
+msgstr "「Ay! [hfwaitvoice canskip=1][wait canskip=0 time=300][hffacechg chara=ブルマイリヤ face=哀 layer=0 time=200][hfangry layer=0][hfsay storage=HST2E_DIR_1629 splitpart=2]S-S-Sen ne yaptığını sanıyorsun, Efendine el kaldırmak ha!」"
+
+#. ses: HST2E_DTG_1657  (Taiga (Dojo))
+#: 花札-story2after.ks:116
+msgctxt "page5.1"
+msgid "「Educational guidance has nothing to do with the Master-Servant relationship.」"
+msgstr "「Eğitim terbiyesinin Efendi-Hizmetkar ilişkisiyle bir ilgisi yok.」"
+
+#. ses: HST2E_DTG_1658  (Taiga (Dojo))
+#: 花札-story2after.ks:120
+msgctxt "page5.2"
+msgid "「Listen, Illya-chan. You may get away with things by being a loli buruma. But don't get too carried away, or someone'll get smacked, okay?」"
+msgstr "「Dinle, Illya-chan. Loli buruma olduğun için bazı şeyler yanına kar kalabilir. Ama fazla havaya girme, yoksa biri şaplağı yer, tamam mı?」"
+
+#. ses: HST2E_DIR_1630  (Illya (Dojo))
+#: 花札-story2after.ks:123
+msgctxt "page5.3"
+msgid "「Uu, makes me not want to ask who the target is.」"
+msgstr "「Uu, insanın hedefin kim olduğunu sorası gelmiyor.」"
+
+#. ses: HST2E_DIR_1631  (Illya (Dojo))
+#: 花札-story2after.ks:127
+msgctxt "page6.0"
+msgid "「...Feh, fine, I'll let it go for now. But more importantly, is the part about a Reality Marble being easy to use really true?」"
+msgstr "「...Peh, peki, şimdilik boş veriyorum. Ama daha önemlisi, Gerçeklik Küresinin kullanımı kolay kısmı sahiden doğru mu?」"
+
+#. ses: HST2E_DTG_1659  (Taiga (Dojo))
+#: 花札-story2after.ks:130
+msgctxt "page6.1"
+msgid "「I suppose? I just kept on swinging the shinai every day, and became able to do it somehow. Hm, yeah.」"
+msgstr "「Sanırım? Her gün shinai sallayıp durdum, bir şekilde yapabilir hale geldim. Hm, evet.」"
+
+#. ses: HST2E_DTG_1660  (Taiga (Dojo))
+#: 花札-story2after.ks:133
+msgctxt "page6.2"
+msgid "「But if you really have to know, I could think about it. Become my apprentice and I'll teach it to you, okay?」"
+msgstr "「Ama sahiden bilmen gerekiyorsa bir düşünebilirim. Çırağım ol, sana öğreteyim, tamam mı?」"
+
+#. ses: HST2E_DIR_1633  (Illya (Dojo))
+#: 花札-story2after.ks:136
+msgctxt "page6.3"
+msgid "「[line len=3]Geh. [hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST2E_DIR_1634 splitpart=2]Are you joking?」"
+msgstr "「[line len=3]Geh. [hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST2E_DIR_1634 splitpart=2]Dalga mı geçiyorsun?」"
+
+#. ses: HST2E_DIR_1635  (Illya (Dojo))
+#: 花札-story2after.ks:139
+msgctxt "page6.4"
+msgid "「...Uu, it's really tempting, but I'd prefer not to sell out my own pride like that."
+msgstr "「...Uu, gerçekten çok cazip, ama gururumu böyle satmamayı tercih ederim."
+
+#. ses: HST2E_DIR_1637  (Illya (Dojo))
+#: 花札-story2after.ks:141
+msgctxt "page6.5"
+msgid "Ah, I'll consider it.」"
+msgstr "Ah, bir düşüneceğim.」"
+
+#. ses: HST2E_DTG_1662  (Taiga (Dojo))
+#: 花札-story2after.ks:145
+msgctxt "page6.6"
+msgid "「Feh. And here I thought I might actually get a pupil worth training. [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=楽 layer=1 time=200][hfsay storage=HST2E_DTG_1663 splitpart=2]Well, if you change your mind, come bow to me anytime.」"
+msgstr "「Peh. Ben de sahiden yetiştirmeye değer bir öğrencim olacak sanmıştım. [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=楽 layer=1 time=200][hfsay storage=HST2E_DTG_1663 splitpart=2]Neyse, fikrini değiştirirsen ne zaman istersen gel önümde eğil.」"
+
+#. ses: HST2E_DTG_1664  (Taiga (Dojo))
+#: 花札-story2after.ks:148
+msgctxt "page6.7"
+msgid "「More importantly, Illya-chan, who's our next opponent?"
+msgstr "「Daha önemlisi, Illya-chan, sıradaki rakibimiz kim?"
+
+#. ses: HST2E_DTG_1665  (Taiga (Dojo))
+#: 花札-story2after.ks:150
+msgctxt "page6.8"
+msgid "We've finally bestowed heaven's wrath upon Shirou[playstop time=3000 nowait=true][line len=2]」"
+msgstr "Nihayet Shirou'nun tepesine göklerin gazabını indirdik[playstop time=3000 nowait=true][line len=2]」"
+
+#. ses: HST2E_SAD_1638  (SAD)
+#: 花札-story2after.ks:154
+msgctxt "page6.9"
+msgid "「......*snicker* *snicker*」"
+msgstr "「......*kıkır* *kıkır*」"
+
+#. ses: HST2E_SAD_1639  (SAD)
+#: 花札-story2after.ks:158
+msgctxt "page7.0"
+msgid "「There is no need to look, Fujimura-sensei."
+msgstr "「Aramanıza gerek yok, Fujimura-sensei."
+
+#. ses: HST2E_SAD_1640  (SAD)
+#: 花札-story2after.ks:160
+msgctxt "page7.1"
+msgid "If an enemy is what you desire, I shall present myself as one.」"
+msgstr "Arzuladığınız bir düşmansa, kendimi düşman olarak arz edeyim.」"
+
+#. ses: HST2E_DTG_1666  (Taiga (Dojo))
+#: 花札-story2after.ks:168
+msgctxt "page8.0"
+msgid "「Wha, this hidden yet overflowing dark pressure...!?"
+msgstr "「Ne, bu gizli ama taşıp duran karanlık baskı...!?"
+
+#. ses: HST2E_DTG_1668  (Taiga (Dojo))
+#: 花札-story2after.ks:170
+msgctxt "page8.1"
+msgid "You are[line len=3]!」"
+msgstr "Sen[line len=3]!」"
+

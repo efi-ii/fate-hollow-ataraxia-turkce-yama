@@ -1,0 +1,230 @@
+# Fate/hollow ataraxia - ランサー港-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha ランサー港-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ランサー港-06.ks:10
+msgctxt "page0.0"
+msgid "[line len=3]Well then."
+msgstr "[line len=3]Eh, pekala."
+
+#: ランサー港-06.ks:11
+msgctxt "page0.1"
+msgid "I'm not entirely sure myself how I reached this conclusion, [se volume=40 storage=se545.wav]but I feel that to defeat the enemy that I haven't seen, I need the help of others."
+msgstr "Bu sonuca nasıl vardığımdan ben de pek emin değilim, [se volume=40 storage=se545.wav]ama görmediğim düşmanı yenmek için başkalarının yardımına ihtiyacım olduğunu hissediyorum."
+
+#: ランサー港-06.ks:12
+msgctxt "page0.2"
+msgid "Archer is out of the question."
+msgstr "Archer söz konusu bile olamaz."
+
+#: ランサー港-06.ks:15
+msgctxt "page0.3"
+msgid "Caster is currently a pacifist. Assassin might as well be a statue. Rider simply doesn't care as long as she can protect Sakura."
+msgstr "Caster şu sıralar barışsever. Assassin desen bir heykelden farkı yok. Rider'ın ise Sakura'yı koruyabildiği sürece umurunda değil."
+
+#: ランサー港-06.ks:16
+msgctxt "page0.4"
+msgid "Illya is enjoying herself just sitting on the sidelines and watching. That means he is the only one left."
+msgstr "Illya kenarda oturup seyretmekten keyif alıyor. Yani geriye bir tek o kalıyor."
+
+#. ses: LANCR06_SHI_00471  (Shirou)
+#: ランサー港-06.ks:20
+msgctxt "page1.0"
+msgid "“Hey, Lancer.”"
+msgstr "“Hey, Lancer.”"
+
+#: ランサー港-06.ks:21
+msgctxt "page1.1"
+msgid "I wave and greet him."
+msgstr "El sallayıp selam veriyorum."
+
+#: ランサー港-06.ks:22
+msgctxt "page1.2"
+msgid "Complicated rhetoric doesn't work on this guy, so I get straight to the point."
+msgstr "Bu adamda lafı dolandırmak işe yaramaz, o yüzden direkt konuya giriyorum."
+
+#: ランサー港-06.ks:27
+msgctxt "page2.0"
+msgid "I explain it the best I can."
+msgstr "Elimden geldiğince açıklıyorum."
+
+#: ランサー港-06.ks:28
+msgctxt "page2.1"
+msgid "The abnormality of these four days."
+msgstr "Bu dört günün anormalliğini."
+
+#: ランサー港-06.ks:29
+msgctxt "page2.2"
+msgid "How even though we've never met, I'm vaguely aware of the eighth Master's appearance and fighting style."
+msgstr "Hiç karşılaşmamış olsak da sekizinci Efendinin görünüşünü ve dövüş tarzını belli belirsiz bildiğimi."
+
+#: ランサー港-06.ks:30
+msgctxt "page2.3"
+msgid "That the lady magus is part of the abnormality happening now."
+msgstr "O kadın büyücünün şu an yaşanan anormalliğin bir parçası olduğunu."
+
+#: ランサー港-06.ks:31
+msgctxt "page2.4"
+msgid "And since Saber and I are a poor match for her, perhaps I could borrow the support of another Servant."
+msgstr "Ve Saber ile ben ona karşı uyumsuz kaldığımıza göre, belki başka bir Hizmetkarın desteğini alabileceğimi."
+
+#. ses: LANCR06_RAN_00472  (Lancer)
+#: ランサー港-06.ks:41
+msgctxt "page3.0"
+msgid "Lancer doesn't turn around at all."
+msgstr "Lancer hiç arkasını dönmüyor."
+
+#: ランサー港-06.ks:44
+msgctxt "page3.1"
+msgid "His eyes are lazily staring at the sky, looking more and more displeased."
+msgstr "Gözleri tembel tembel gökyüzüne dikili, giderek daha da hoşnutsuz görünüyor."
+
+#. ses: LANCR06_RAN_00473  (Lancer)
+#: ランサー港-06.ks:50
+msgctxt "page4.0"
+msgid "“Let me confirm something. This woman, does she have short red hair and a business suit?”"
+msgstr "“Bir şeyi teyit edeyim. Bu kadının kısa kızıl saçları ve takım elbisesi mi var?”"
+
+#. ses: LANCR06_SHI_00474  (Shirou)
+#: ランサー港-06.ks:52
+msgctxt "page4.1"
+msgid "“? Yeah, and she wears leather gloves and punches people.”"
+msgstr "“? Evet, bir de deri eldiven giyip insanları yumrukluyor.”"
+
+#. ses: LANCR06_RAN_00475  (Lancer)
+#: ランサー港-06.ks:55
+msgctxt "page4.2"
+msgid "“Earrings?”"
+msgstr "“Küpe?”"
+
+#. ses: LANCR06_SHI_00476  (Shirou)
+#: ランサー港-06.ks:57
+msgctxt "page4.3"
+msgid "“Eh...? If I remember correctly, no earrings.”"
+msgstr "“E...? Yanlış hatırlamıyorsam küpe yok.”"
+
+#. ses: LANCR06_RAN_00477  (Lancer)
+#: ランサー港-06.ks:62
+msgctxt "page4.4"
+msgid "“Lastly, is she all in one piece?”"
+msgstr "“Son olarak, tek parça halinde mi?”"
+
+#. ses: LANCR06_SHI_00478  (Shirou)
+#: ランサー港-06.ks:64
+msgctxt "page4.5"
+msgid "“Huh...? She looks healthy, I guess, though I can't really say much about what's under the clothes.”"
+msgstr "“Ha...? Sağlıklı görünüyor herhalde, ama kıyafetinin altı hakkında pek bir şey söyleyemem.”"
+
+#: ランサー港-06.ks:68
+msgctxt "page5.0"
+msgid "And the questions stop there."
+msgstr "Ve sorular burada kesiliyor."
+
+#: ランサー港-06.ks:73
+msgctxt "page5.1"
+msgid "Lancer sighs."
+msgstr "Lancer iç çekiyor."
+
+#. ses: LANCR06_RAN_00479  (Lancer)
+#: ランサー港-06.ks:76
+msgctxt "page5.2"
+msgid "“...Harsh."
+msgstr "“...Ağır."
+
+#. ses: LANCR06_RAN_0047a  (Lancer)
+#: ランサー港-06.ks:78
+msgctxt "page5.3"
+msgid "Ain't no reason to fight after you kick the bucket.”"
+msgstr "Nalları diktikten sonra dövüşmek için bir sebep kalmaz ki.”"
+
+#: ランサー港-06.ks:80
+msgctxt "page5.4"
+msgid "He grumbles."
+msgstr "Homurdanıyor."
+
+#. ses: LANCR06_SHI_0047b  (Shirou)
+#: ランサー港-06.ks:84
+msgctxt "page6.0"
+msgid "“Lancer. I still don't know who or what she is."
+msgstr "“Lancer. Onun kim ya da ne olduğunu hala bilmiyorum."
+
+#. ses: LANCR06_SHI_0047c  (Shirou)
+#: ランサー港-06.ks:86
+msgctxt "page6.1"
+msgid "All I know is that she's an enemy."
+msgstr "Tek bildiğim bir düşman olduğu."
+
+#. ses: LANCR06_SHI_0047d  (Shirou)
+#: ランサー港-06.ks:88
+msgctxt "page6.2"
+msgid "The next time Saber and I go on patrol, I'd like to ask for your help[line len=3]”"
+msgstr "Saber'la bir daha devriyeye çıktığımızda senden yardım isteyeceğim[line len=3]”"
+
+#. ses: LANCR06_RAN_0047e  (Lancer)
+#: ランサー港-06.ks:94
+msgctxt "page7.0"
+msgid "“Sorry, but go find someone else. I'll pass.”"
+msgstr "“Kusura bakma, başkasını bul. Ben yokum.”"
+
+#: ランサー港-06.ks:96
+msgctxt "page7.1"
+msgid "Even though he says it in a relaxed tone, the refusal is final."
+msgstr "Bunu rahat bir tonda söylese de reddi kesin."
+
+#: ランサー港-06.ks:97
+msgctxt "page7.2"
+msgid "This is what makes this man really scary."
+msgstr "Bu adamı gerçekten korkutucu yapan da bu."
+
+#: ランサー港-06.ks:98
+msgctxt "page7.3"
+msgid "Only now do I realize, he can smile while wielding a lance without mercy."
+msgstr "Acımasızca mızrak sallarken gülümseyebildiğini ancak şimdi fark ediyorum."
+
+#. ses: LANCR06_SHI_0047f  (Shirou)
+#: ランサー港-06.ks:102
+msgctxt "page8.0"
+msgid "“...Do you mind me asking why?”"
+msgstr "“...Sebebini sormamın sakıncası var mı?”"
+
+#. ses: LANCR06_RAN_00480  (Lancer)
+#: ランサー港-06.ks:104
+msgctxt "page8.1"
+msgid "“It's just lack of interest. Not because I don't like you."
+msgstr "“Sadece ilgimi çekmiyor. Seni sevmediğimden değil."
+
+#. ses: LANCR06_RAN_00481  (Lancer)
+#: ランサー港-06.ks:110
+msgctxt "page8.2"
+msgid "I still owe you a favor. You want anything else, you got it, but she's an exception."
+msgstr "Sana hala bir borcum var. Başka ne istersen tamam, ama o bir istisna."
+
+#. ses: LANCR06_RAN_00482  (Lancer)
+#: ランサー港-06.ks:112
+msgctxt "page8.3"
+msgid "Even if the king gave an order, I'd still refuse.”"
+msgstr "Kral emretse bile yine reddederdim.”"
+
+#. ses: LANCR06_SHI_00483  (Shirou)
+#: ランサー港-06.ks:117
+msgctxt "page9.0"
+msgid "The way he says it, there's no room for discussion anymore."
+msgstr "Söyleyiş biçiminden artık tartışmaya yer olmadığı belli."
+
+#: ランサー港-06.ks:118
+msgctxt "page9.1"
+msgid "It's the word of a man who had never defied his lord when he was alive."
+msgstr "Sağlığında efendisine hiç karşı gelmemiş bir adamın sözü bu."
+
+#: ランサー港-06.ks:121
+msgctxt "page9.2"
+msgid "It looks like Lancer will never get involved where she's concerned."
+msgstr "Görünen o ki Lancer, söz konusu o olduğunda asla işe karışmayacak."
+

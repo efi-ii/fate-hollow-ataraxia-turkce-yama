@@ -1,0 +1,231 @@
+# Fate/hollow ataraxia - 花札-normal臓硯3.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal臓硯3.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 花札-normal臓硯3.ks:11
+msgctxt "page0.0"
+msgid "「Mm? Have we gone the wrong way?"
+msgstr "「Hm? Yanlış yoldan mı geldik?"
+
+#: 花札-normal臓硯3.ks:12
+msgctxt "page0.1"
+msgid "That's the darn Edelfelts' old lair we came to...」"
+msgstr "Vardığımız yer şu lanet Edelfeltlerin eski ini...」"
+
+#: 花札-normal臓硯3.ks:14
+msgctxt "page0.2"
+msgid "「The mansion of those magus twins?"
+msgstr "「Şu büyücü ikizlerin konağı mı?"
+
+#: 花札-normal臓硯3.ks:15
+msgctxt "page0.3"
+msgid "...Somehow, I feel an evil aura... It would seem that your granddaughter has stayed here for a few days.」"
+msgstr "...Bir şekilde uğursuz bir hava seziyorum... Görünüşe göre torununuz birkaç gün burada kalmış.」"
+
+#: 花札-normal臓硯3.ks:18
+msgctxt "page0.4"
+msgid "「Hm. Perhaps it was a sense of foreboding that brought us by this place.」"
+msgstr "「Hm. Belki de bizi buraya getiren bir önsezi duygusuydu.」"
+
+#: 花札-normal臓硯3.ks:20
+msgctxt "page0.5"
+msgid "「Well, no matter. 'Tis a miss, so on to the Ryuudou mountain, Assassin.」"
+msgstr "「Neyse, mühim değil. Burası boş çıktı, o halde Ryuudou dağına, Assassin.」"
+
+#: 花札-normal臓硯3.ks:22
+msgctxt "page0.6"
+msgid "「Of course[line len=3]After we deal with the eyesore of a lady knight over there.」"
+msgstr "「Elbette[line len=3]Şuradaki göze batan hanım şövalyenin icabına baktıktan sonra.」"
+
+#: 花札-normal臓硯3.ks:26
+msgctxt "page0.7"
+msgid "「So you have noticed."
+msgstr "「Demek fark ettin."
+
+#: 花札-normal臓硯3.ks:27
+msgctxt "page0.8"
+msgid "Aged as you may be, you are still sharp as ever, Makiri Zolgen.」"
+msgstr "Yaşlanmış olsan da hala eskisi kadar keskinsin, Makiri Zolgen.」"
+
+#: 花札-normal臓硯3.ks:30
+msgctxt "page0.9"
+msgid "「Hoho, brings out memories, that name."
+msgstr "「Hoho, o isim hatıraları canlandırıyor."
+
+#: 花札-normal臓硯3.ks:31
+msgctxt "page0.10"
+msgid "And now that you mention it, you are, indeed, of the Red Branch[line len=2]」"
+msgstr "Madem sen söyledin, sen de gerçekten Kızıl Dal'dansın[line len=2]」"
+
+#: 花札-normal臓硯3.ks:34
+msgctxt "page0.11"
+msgid "「Mm? Mmmm? Mmmmmmmm?」"
+msgstr "「Hm? Hımm? Hımmmmmmm?」"
+
+#: 花札-normal臓硯3.ks:38
+msgctxt "page0.12"
+msgid "「W-What is it, all of a sudden?"
+msgstr "「N-Ne oldu birdenbire?"
+
+#: 花札-normal臓硯3.ks:39
+msgctxt "page0.13"
+msgid "Staring at my face like that.」"
+msgstr "Yüzüme öyle dik dik bakıyorsun.」"
+
+#: 花札-normal臓硯3.ks:42
+msgctxt "page0.14"
+msgid "「Hm, I've seen you somewhere... Where was it? Feels just like yesterday...」"
+msgstr "「Hm, seni bir yerde gördüm... Neredeydi? Sanki daha dün gibi...」"
+
+#: 花札-normal臓硯3.ks:45
+msgctxt "page1.0"
+msgid "「Ho, [hfwww layer=1]young man. A hint, please.」"
+msgstr "「Ho, [hfwww layer=1]delikanlı. Bir ipucu, lütfen.」"
+
+#: 花札-normal臓硯3.ks:47
+msgctxt "page1.1"
+msgid "「...Bah, this is killin' me... The sun is still out, I'm gonna melt.」"
+msgstr "「...Püf, bu beni öldürüyor... Güneş hala tepede, eriyip gideceğim.」"
+
+#: 花札-normal臓硯3.ks:50
+msgctxt "page1.2"
+msgid "「Wait, were ya talking to me, gramps?"
+msgstr "「Dur, bana mı diyordun, dede?"
+
+#: 花札-normal臓硯3.ks:51
+msgctxt "page1.3"
+msgid "It's THAT, you know?"
+msgstr "Hani ŞU işte, biliyorsun ya?"
+
+#: 花札-normal臓硯3.ks:54
+msgctxt "page1.4"
+msgid "You're a regular at that station-front maid cafe, right?」"
+msgstr "İstasyonun önündeki hizmetçi kafesinin müdavimisin, değil mi?」"
+
+#: 花札-normal臓硯3.ks:58
+msgctxt "page1.5"
+msgid "「Ooh, right you are! I've remembered, Assassin! [hfwww layer=1]That lady knight, it's her! The klutzy maid we talked about!」"
+msgstr "「Ooh, haklısın! Hatırladım, Assassin! [hfwww layer=1]O hanım şövalye, işte o! Konuştuğumuz sakar hizmetçi!」"
+
+#: 花札-normal臓硯3.ks:61
+msgctxt "page1.6"
+msgid "「Wha...!? A-Ahhhh!"
+msgstr "「Ne...!? A-Ahhhh!"
+
+#: 花札-normal臓硯3.ks:63
+msgctxt "page1.7"
+msgid "N-Now that you mention it, you are that old fart...!」"
+msgstr "M-Madem söyledin, sen o ihtiyar moruksun...!」"
+
+#: 花札-normal臓硯3.ks:66
+msgctxt "page1.8"
+msgid "「Oh. Is this that one who, despite being an elder sister-like character, took on a maid outfit that didn't suit her in the least...」"
+msgstr "「Oh. Bu, abla tipi bir karakter olmasına rağmen kendisine hiç mi hiç yakışmayan hizmetçi kıyafeti giyen...」"
+
+#: 花札-normal臓硯3.ks:68
+msgctxt "page1.9"
+msgid "「And turned the maid cafe's pure, flowery atmosphere into that of a cosplay pub overflowing with Eros and old men in the blink of an eye? That cabaret girl?」"
+msgstr "「Ve hizmetçi kafesinin saf, çiçek gibi havasını göz açıp kapayıncaya kadar Eros ve ihtiyarlarla dolup taşan bir cosplay meyhanesine çeviren kız mı? Şu konsomatris?」"
+
+#: 花札-normal臓硯3.ks:75
+msgctxt "page2.0"
+msgid "[hfl][cm][hfu][cm]「kh[hfl]「[hfu]kh[hfl]kh[hfu]kh[hfl]...[hfu]kh[hfl]...[hfu]kh[hfl]...[hfu]kh[hfl]...[hfu]kh[hfl]...[hfu]...[hfl]...[hfu]...[hfl]...[hfu]...[hfl]...[hfu]...[hfl]...[hfu]![hfl]![hfu]」[hfl]」"
+msgstr "[hfl][cm][hfu][cm]「kh[hfl]「[hfu]kh[hfl]kh[hfu]kh[hfl]...[hfu]kh[hfl]...[hfu]kh[hfl]...[hfu]kh[hfl]...[hfu]kh[hfl]...[hfu]...[hfl]...[hfu]...[hfl]...[hfu]...[hfl]...[hfu]...[hfl]...[hfu]![hfl]![hfu]」[hfl]」"
+
+#: 花札-normal臓硯3.ks:76
+msgctxt "page2.1"
+msgid "[hfu][br]([hfl]([hfu]*[hfl]*[hfu]Sh[hfl]Sh[hfu]ak[hfl]ak[hfu]in[hfl]in[hfu]g[hfl]g[hfu] [hfl] [hfu]vi[hfl]vi[hfu]o[hfl]o[hfu]len[hfl]len[hfu]tly[hfl]tly[hfu])[hfl])"
+msgstr "[hfu][br]([hfl]([hfu]*[hfl]*[hfu]Şi[hfl]Şi[hfu]d[hfl]d[hfu]det[hfl]det[hfu]le[hfl]le[hfu] [hfl] [hfu]tit[hfl]tit[hfu]ri[hfl]ri[hfu]y[hfl]y[hfu]or[hfl]or[hfu])[hfl])"
+
+#: 花札-normal臓硯3.ks:86
+msgctxt "page2.2"
+msgid "「Aye, that was a sight worth watching!"
+msgstr "「Evet, görülmeye değer bir manzaraydı!"
+
+#: 花札-normal臓硯3.ks:87
+msgctxt "page2.3"
+msgid "She stood out like a sore thumb with all those cute lasses around!」"
+msgstr "Etraftaki onca şirin kızın arasında sırıtıp duruyordu!」"
+
+#: 花札-normal臓硯3.ks:90
+msgctxt "page2.4"
+msgid "「Like Tokyo tower, nay, Tsutenkaku!"
+msgstr "「Tokyo Kulesi gibi, yok, Tsutenkaku gibi!"
+
+#: 花札-normal臓硯3.ks:91
+msgctxt "page2.5"
+msgid "Ho, she's red all over, too!」"
+msgstr "Ho, üstelik baştan aşağı da kırmızı!」"
+
+#: 花札-normal臓硯3.ks:94
+msgctxt "page2.6"
+msgid "「[line len=3]So."
+msgstr "「[line len=3]Eee."
+
+#: 花札-normal臓硯3.ks:95
+msgctxt "page2.7"
+msgid "Perhaps no need to ask, but you got the sack, did you not?」"
+msgstr "Sormaya belki gerek yok ama kovuldun, değil mi?」"
+
+#: 花札-normal臓硯3.ks:97
+msgctxt "page2.8"
+msgid "「Yeah, came back in tears on the second day, ya know? But don't say it like that. For my Master, that was actually a pretty long[line len=3]」"
+msgstr "「Evet, ikinci gün ağlayarak geri döndü, biliyor musun? Ama öyle söyleme. Efendim için o aslında epey uzun bir[line len=3]」"
+
+#: 花札-normal臓硯3.ks:100
+msgctxt "page2.9"
+msgid "「Avenger! Brace yourself!」"
+msgstr "「Avenger! Hazır ol!」"
+
+#: 花札-normal臓硯3.ks:107
+msgctxt "page2.10"
+msgid "「*snap*!?」[rf]"
+msgstr "「*çat*!?」[rf]"
+
+#: 花札-normal臓硯3.ks:120
+msgctxt "page2.11"
+msgid "「...(Sure is tough to have a boss like that, isn't it...?)」"
+msgstr "「...(Böyle bir patronun olması gerçekten zor, değil mi...?)」"
+
+#: 花札-normal臓硯3.ks:126
+msgctxt "page2.12"
+msgid "「You there, what part of this is funny!?」"
+msgstr "「Sen oradaki, bunun neresi komik!?」"
+
+#: 花札-normal臓硯3.ks:130
+msgctxt "page2.13"
+msgid "「Uh, I'm not laughing, not at all!」"
+msgstr "「Şey, gülmüyorum, hiç de gülmüyorum!」"
+
+#: 花札-normal臓硯3.ks:132
+msgctxt "page2.14"
+msgid "「Ow, owowow... [wait canskip=0 time=400][hffacechg chara=アヴェンジャー face=喜 layer=0 time=300]Yeah, Master! That's just his mask. [hfwww layer=0]Facial discrimination is not nice, mmkay?」"
+msgstr "「Ay, ayayay... [wait canskip=0 time=400][hffacechg chara=アヴェンジャー face=喜 layer=0 time=300]Evet, Efendim! O sadece maskesi. [hfwww layer=0]Surat ayrımcılığı hoş değil, tamam mııı?」"
+
+#: 花札-normal臓硯3.ks:136
+msgctxt "page2.15"
+msgid "(Somehow, I think he and I might become great friends...!)」"
+msgstr "(Bir şekilde, onunla çok iyi arkadaş olabiliriz gibi geliyor...!)」"
+
+#: 花札-normal臓硯3.ks:140
+msgctxt "page2.16"
+msgid "「T-They insulted me first! Let's go, Avenger!」"
+msgstr "「Ö-Önce onlar bana hakaret etti! Gidelim, Avenger!」"
+
+#: 花札-normal臓硯3.ks:143
+msgctxt "page3.0"
+msgid "「Every single customer that was in that maid cafe! I'll beat their brains out till they forget the last second of it!」"
+msgstr "「O hizmetçi kafesinde bulunan her bir müşteriyi! Son saniyesine kadar unutana dek beyinlerini dağıtacağım!」"
+
+#: 花札-normal臓硯3.ks:145
+msgctxt "page3.1"
+msgid "「...Eeek. She's found another great reason to go after us.」"
+msgstr "「...Eyvah. Peşimize düşmek için harika bir sebep daha buldu.」"
+

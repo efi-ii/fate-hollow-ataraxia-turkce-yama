@@ -1,0 +1,101 @@
+# Fate/hollow ataraxia - 絵馬010.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬010.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__10_ARC_0000  (Archer)
+#: 絵馬010.ks:5
+msgctxt "page0.0"
+msgid "“The Clock Tower's female prodigy and noble magus[line len=3][br]　\"Luviagelita Edelfelt.\"”"
+msgstr "“Saat Kulesi'nin kadın dahisi ve soylu büyücüsü[line len=3][br]　“Luviagelita Edelfelt”.”"
+
+#. ses: EMA__10_RIN_0000  (Rin)
+#: 絵馬010.ks:10
+msgctxt "page1.0"
+msgid "“...Now that I say it again, that name sounds like some sort of new autumn cake.”"
+msgstr "“...Şimdi bir daha söyleyince, bu isim yeni çıkan bir sonbahar pastasının adı gibi geliyor.”"
+
+#. ses: EMA__10_ARC_0010  (Archer)
+#: 絵馬010.ks:15
+msgctxt "page2.0"
+msgid "“\"The anticipated new character. When I showed two designs to the person in charge, one with sleeves and one without, 'Use both!' was the response. And that is how the sleeve-tearing scene was born."
+msgstr "““Merakla beklenen yeni karakter. Sorumlu kişiye biri kollu biri kolsuz iki tasarım gösterdiğimde ‘İkisini de kullan!’ cevabını aldım. Kol yırtma sahnesi de böyle doğdu."
+
+#. ses: EMA__10_ARC_0020  (Archer)
+#: 絵馬010.ks:20
+msgctxt "page3.0"
+msgid "The selling point of the design was the orange hair and white boots.\"[br]　[line len=3]Is what the original designer says.”"
+msgstr "Tasarımın en iddialı yanı turuncu saçlar ve beyaz botlar.”[br]　[line len=3]Orijinal tasarımcı böyle diyor.”"
+
+#. ses: EMA__10_RIN_0010  (Rin)
+#: 絵馬010.ks:25
+msgctxt "page4.0"
+msgid "“Eh[line len=3]"
+msgstr "“Ha[line len=3]"
+
+#. ses: EMA__10_RIN_0011  (Rin)
+#: 絵馬010.ks:27
+msgctxt "page4.1"
+msgid "So that drunken rambling was the reason was I thrown around?[wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01f(中)][shock vmax=20 time=500 count=10] I mean, that's just unreasonable, come on!”"
+msgstr "Yani oradan oraya savrulmamın sebebi bu sarhoş saçmalığı mıydı?[wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01f(中)][shock vmax=20 time=500 count=10] Yani bu resmen mantıksız, yok artık!”"
+
+#. ses: EMA__10_ARC_0030  (Archer)
+#: 絵馬010.ks:33
+msgctxt "page5.0"
+msgid "“Now now, don't get so excited. Miss Luvia is[line len=3]surprisingly accomplished in pro-wrestling. That was part of her original character concept. Your fate to get thrown around will not change one bit.”"
+msgstr "“Dur dur, o kadar heyecanlanma. Bayan Luvia[line len=3]güreşte şaşırtıcı derecede ustadır. Bu, orijinal karakter konseptinin bir parçasıydı. Savrulma kaderin zerre değişmeyecek.”"
+
+#. ses: EMA__10_RIN_0020  (Rin)
+#: 絵馬010.ks:38
+msgctxt "page6.0"
+msgid "“...What are you so happy about?”"
+msgstr "“...Sen niye bu kadar mutlusun?”"
+
+#. ses: EMA__10_ARC_0040  (Archer)
+#: 絵馬010.ks:43
+msgctxt "page7.0"
+msgid "“It's just that, with her, I think it's only natural that she would eventually come to the conclusion of a \"removable sleeve dress.\"”"
+msgstr "“Sadece, onun sonunda “çıkarılabilir kollu elbise” fikrine varmasının gayet doğal olduğunu düşünüyorum.”"
+
+#. ses: EMA__10_RIN_0030  (Rin)
+#: 絵馬010.ks:48
+msgctxt "page8.0"
+msgid "“In what parallel world is that a solution[line len=3]?”"
+msgstr "“Bu hangi paralel dünyada çözüm sayılıyor ki[line len=3]?”"
+
+#. ses: EMA__10_ARC_0050  (Archer)
+#: 絵馬010.ks:53
+msgctxt "page9.0"
+msgid "“Well, in a way it could be.[br]　Actually, when looking closer, your relationship is one where hatred comes out of similarity. Friendship could be born out of all that competitive tossing about.”"
+msgstr "“Eh, bir bakıma olabilir.[br]　Aslında yakından bakınca, sizinki benzerlikten doğan bir nefret ilişkisi. Bütün o rekabetçi savurmalardan bir dostluk doğabilir.”"
+
+#. ses: EMA__10_RIN_0040  (Rin)
+#: 絵馬010.ks:58
+msgctxt "page10.0"
+msgid "“No."
+msgstr "“Hayır."
+
+#. ses: EMA__10_RIN_0041  (Rin)
+#: 絵馬010.ks:61
+msgctxt "page10.1"
+msgid "Such a hollow friendship, [shock vmax=20 time=400 count=10]I will not permit it!”"
+msgstr "Böyle içi boş bir dostluğa [shock vmax=20 time=400 count=10]izin vermeyeceğim!”"
+
+#. ses: EMA__10_ARC_0060  (Archer)
+#: 絵馬010.ks:67
+msgctxt "page11.0"
+msgid "“Some general advice to end with...[br]　Don't speak ill of someone who might one day grab, oops, I mean have your back.”"
+msgstr "“Son olarak genel bir tavsiye...[br]　Bir gün seni yakalayabilecek, pardon, yani arkanı kollayabilecek biri hakkında kötü konuşma.”"
+
+#. ses: EMA__10_RIN_0050  (Rin)
+#: 絵馬010.ks:73
+msgctxt "page12.0"
+msgid "“Noooooooooooo～～”"
+msgstr "“Hayııııııııııır～～”"
+

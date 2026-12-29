@@ -1,0 +1,556 @@
+# Fate/hollow ataraxia - 花札-story5.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story5.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST5_ZOK_1994  (Zouken)
+#: 花札-story5.ks:8
+msgctxt "page0.0"
+msgid "「[line len=3]Well then, well then."
+msgstr "「[line len=3]Vay vay, demek öyle."
+
+#. ses: HST5_ZOK_1995  (Zouken)
+#: 花札-story5.ks:10
+msgctxt "page0.1"
+msgid "The heroines that knocked out the three devils lurking in the Emiya residence, Buruma and Taiga.」"
+msgstr "Emiya evinde pusuya yatan üç iblisi nakavt eden kadın kahramanlar: Buruma ve Taiga.」"
+
+#. ses: HST5_ZOK_1996  (Zouken)
+#: 花札-story5.ks:14
+msgctxt "page1.0"
+msgid "「Three Servants remaining.」"
+msgstr "「Geriye üç Hizmetkar kaldı.」"
+
+#. ses: HST5_ZOK_1997  (Zouken)
+#: 花札-story5.ks:18
+msgctxt "page2.0"
+msgid "「To defeat Assassin, Lancer, and Berserker, Loli Buruma is now heading to the top floor of the Ryuudou Temple, the young wife's lair.」"
+msgstr "「Assassin, Lancer ve Berserker'ı yenmek için Loli Buruma şimdi Ryuudou Tapınağı'nın en üst katına, genç gelinin inine gidiyor.」"
+
+#. ses: HST5_ZOK_1998  (Zouken)
+#: 花札-story5.ks:22
+msgctxt "page3.0"
+msgid "「Hurry, Buruma. To rescue the comrade that fell to an assassin's bullet!"
+msgstr "「Acele et Buruma. Suikastçının kurşununa kurban giden yoldaşını kurtar!"
+
+#. ses: HST5_ZOK_1999  (Zouken)
+#: 花札-story5.ks:24
+msgctxt "page3.1"
+msgid "Only three hours left to sunset!"
+msgstr "Gün batımına sadece üç saat kaldı!"
+
+#. ses: HST5_ZOK_2000  (Zouken)
+#: 花札-story5.ks:26
+msgctxt "page3.2"
+msgid "Only three hours left to my life...!」"
+msgstr "Ömrümün bitmesine sadece üç saat...!」"
+
+#. ses: HST5_DTG_1960  (Taiga (Dojo))
+#: 花札-story5.ks:40
+msgctxt "page4.0"
+msgid "「...Hey, Illya-chan. There's an old man mumbling Saint S*iya out loud by the side of the road. Do you know him?」"
+msgstr "「...Hey, Illya-chan. Yol kenarında yüksek sesle Saint S*iya diye mırıldanan bir ihtiyar var. Tanıyor musun?」"
+
+#. ses: HST5_DIR_1906  (Illya (Dojo))
+#: 花札-story5.ks:44
+msgctxt "page4.1"
+msgid "「Nope. Not a micron of him.」"
+msgstr "「Yoo. Bir mikron bile tanımıyorum.」"
+
+#. ses: HST5_DIR_1907  (Illya (Dojo))
+#: 花札-story5.ks:48
+msgctxt "page4.2"
+msgid "「More importantly, our next destination is in sight! Don't let your guard down, Taiga!」"
+msgstr "「Daha da önemlisi, sıradaki hedefimiz göründü! Gardını düşürme Taiga!」"
+
+#. ses: HST5_DTG_1961  (Taiga (Dojo))
+#: 花札-story5.ks:52
+msgctxt "page4.3"
+msgid "「Leave it to me, Buruma. No matter what kind of enemy it is, I'll knock them down with my Tora-shinai!」"
+msgstr "「Bana bırak Buruma. Karşımıza nasıl bir düşman çıkarsa çıksın, Tora-shinai'mle yere sererim!」"
+
+#. ses: HST5_DTG_1962  (Taiga (Dojo))
+#: 花札-story5.ks:56
+msgctxt "page4.4"
+msgid "「Fuu-shshshsh (Note: laugh)."
+msgstr "「Fuu-şşşşş (Not: gülüyor)."
+
+#. ses: HST5_DTG_1963  (Taiga (Dojo))
+#: 花札-story5.ks:58
+msgctxt "page4.5"
+msgid "If worst comes to worst, my seventh sense would go \"bang\" and \"Elish, on\"!」"
+msgstr "İşler çok kötüye giderse yedinci hissim “güm” diye patlar ve “Elish, sür!” derim!」"
+
+#. ses: HST5_DIR_1909  (Illya (Dojo))
+#: 花札-story5.ks:61
+msgctxt "page4.6"
+msgid "「Heh, my rival sure is trustworthy...!　[hfwaitvoice canskip=1][hffacechg chara=ブルマイリヤ face=喜2 layer=1 time=200][hfwww layer=1][hfsay storage=HST5_DIR_1910 splitpart=2]　　　Alright, this is the spirit we raid those love birds with!」"
+msgstr "「Heh, rakibim de amma güven veriyor...!　[hfwaitvoice canskip=1][hffacechg chara=ブルマイリヤ face=喜2 layer=1 time=200][hfwww layer=1][hfsay storage=HST5_DIR_1910 splitpart=2]　　　Pekala, işte bu ruhla o cilveleşen kumruları basıyoruz!」"
+
+#. ses: HST5_KOJ_1891  (Assassin (Kojirou))
+#: 花札-story5.ks:75
+msgctxt "page5.0"
+msgid "「Do not be hasty, young lady. And the wild beast.」"
+msgstr "「Acele etmeyin küçük hanım. Sen de, vahşi hayvan.」"
+
+#. ses: HST5_DTG_1965  (Taiga (Dojo))
+#: 花札-story5.ks:78
+msgctxt "page5.1"
+msgid "「W-[hfwaitvoice canskip=1][wait canskip=0 time=300][hffacechg chara=藤ねえ face=真剣 layer=1 time=200][hfchance layer=1][hfsay storage=HST5_DTG_1966 splitpart=2]What are you...!」"
+msgstr "「S-[hfwaitvoice canskip=1][wait canskip=0 time=300][hffacechg chara=藤ねえ face=真剣 layer=1 time=200][hfchance layer=1][hfsay storage=HST5_DTG_1966 splitpart=2]Sen de kimsin...!」"
+
+#. ses: HST5_DIR_1911  (Illya (Dojo))
+#: 花札-story5.ks:81
+msgctxt "page5.2"
+msgid "「It can't be...!」"
+msgstr "「Olamaz...!」"
+
+#. ses: HST5_DTG_1967  (Taiga (Dojo))
+#: 花札-story5.ks:104
+msgctxt "page5.3"
+msgid "「Sasaki Go-s[ruby text=\"5-4-6\"]hi-ro!!」"
+msgstr "「Sasaki Go-ş[ruby text=\"5-4-6\"]hi-ro!!」"
+
+#. ses: HST5_DIR_1912  (Illya (Dojo))
+#: 花札-story5.ks:110
+msgctxt "page5.4"
+msgid "「That's Sasaki Goj[ruby text=\"misprint\"]iyo!!」"
+msgstr "「O Sasaki Goj[ruby text=\"baskı hatası\"]iyo olacak!!」"
+
+#. ses: HST5_KOJ_1892  (Assassin (Kojirou))
+#: 花札-story5.ks:119
+msgctxt "page5.5"
+msgid "「..................So it's all out."
+msgstr "「..................Demek her şey ortaya döküldü."
+
+#. ses: HST5_KOJ_1893  (Assassin (Kojirou))
+#: 花札-story5.ks:121
+msgctxt "page5.6"
+msgid "Fine. Listen, comedians. This gate is not one the likes of single women like you can pass.」"
+msgstr "Peki. Dinleyin komedyenler. Bu kapı sizin gibi bekar kadınların geçebileceği bir kapı değil.」"
+
+#. ses: HST5_KOJ_1894  (Assassin (Kojirou))
+#: 花札-story5.ks:125
+msgctxt "page6.0"
+msgid "「But should you have a spare moment, I shall arrange for a marriage interview.」"
+msgstr "「Ama boş bir vaktiniz olursa size görücü usulü bir tanışma ayarlayabilirim.」"
+
+#. ses: HST5_DTG_1968  (Taiga (Dojo))
+#: 花札-story5.ks:129
+msgctxt "page6.1"
+msgid "「Arrgh, that hurt, those words...!」"
+msgstr "「Arrgh, bu söz canımı yaktı...!」"
+
+#. ses: HST5_DTG_1969  (Taiga (Dojo))
+#: 花札-story5.ks:135
+msgctxt "page6.2"
+msgid "「You have said something you shouldn't have! There's no choice but to have one of us die now!」"
+msgstr "「Söylememen gereken bir şey söyledin! Artık ikimizden birinin ölmekten başka çaresi yok!」"
+
+#. ses: HST5_DIR_1913  (Illya (Dojo))
+#: 花札-story5.ks:144
+msgctxt "page7.0"
+msgid "「W-Wait, Taiga, don't be rash--!"
+msgstr "「D-Dur Taiga, aceleci davranma--!"
+
+#. ses: HST5_DIR_1914  (Illya (Dojo))
+#: 花札-story5.ks:148
+msgctxt "page7.1"
+msgid "The first rule of shonen manga is, the one that attacks first is going to lose-------!!!」"
+msgstr "Shounen mangasının birinci kuralıdır: ilk saldıran kaybeder-------!!!」"
+
+#. ses: HST5_CAS_1921  (Caster)
+#: 花札-story5.ks:182
+msgctxt "page7.2"
+msgid "「Souichirou-sama... Your tea is ready.」"
+msgstr "「Souichirou-sama... Çayınız hazır.」"
+
+#. ses: HST5_KUZ_1953  (Kuzuki)
+#: 花札-story5.ks:189
+msgctxt "page8.0"
+msgid "「[line len=6](nodding slightly)」"
+msgstr "「[line len=6](hafifçe başını sallar)」"
+
+#. ses: HST5_CAS_1922  (Caster)
+#: 花札-story5.ks:192
+msgctxt "page8.1"
+msgid "「......Is it not to your liking, after all? I received a few tips from Issei-kun, yet...」"
+msgstr "「......Yoksa damak zevkinize uymadı mı? Issei-kun'dan birkaç tüyo almıştım ama...」"
+
+#. ses: HST5_KUZ_1954  (Kuzuki)
+#: 花札-story5.ks:195
+msgctxt "page8.2"
+msgid "「...Your tea has a flavor that is yours alone. It is not something to be compared with others.」"
+msgstr "「...Senin çayının yalnız sana özgü bir tadı var. Başkalarınınkiyle kıyaslanacak bir şey değil.」"
+
+#. ses: HST5_KUZ_1956  (Kuzuki)
+#: 花札-story5.ks:198
+msgctxt "page8.3"
+msgid "「However... As far as personal tastes go, I find this temperature pleasing.」"
+msgstr "「Bununla birlikte... Şahsi zevkime gelince, bu sıcaklığı hoş buluyorum.」"
+
+#. ses: HST5_CAS_1924  (Caster)
+#: 花札-story5.ks:206
+msgctxt "page8.4"
+msgid "「(This! This is what I've been searching for! Thank you, Buddha! I hate all gods, but I love you!)」"
+msgstr "「(İşte! İşte aradığım şey buydu! Teşekkürler Buda! Bütün tanrılardan nefret ederim ama seni seviyorum!)」"
+
+#. ses: HST5_DTG_1970  (Taiga (Dojo))
+#: 花札-story5.ks:211
+msgctxt "page8.5"
+msgid "「Ukekeke, then you'd better pay with an offering!"
+msgstr "「Ukekeke, o zaman bir adak sunsan iyi edersin!"
+
+#. ses: HST5_DTG_1971  (Taiga (Dojo))
+#: 花札-story5.ks:213
+msgctxt "page8.6"
+msgid "For the time being, converting that happiness into Japanese yen, let's have a pork bowl with an egg-----!」"
+msgstr "Şimdilik o mutluluğu Japon yenine çevirip bir yumurtalı domuz etli pilav yiyelim-----!」"
+
+#. ses: HST5_CAS_1925  (Caster)
+#: 花札-story5.ks:217
+msgctxt "page8.7"
+msgid "「Cheap!」"
+msgstr "「Ne ucuz!」"
+
+#. ses: HST5_CAS_1926  (Caster)
+#: 花札-story5.ks:220
+msgctxt "page8.8"
+msgid "「I mean, what is going on...!?」"
+msgstr "「Yani, neler oluyor burada...!?」"
+
+#. ses: HST5_KOJ_1895  (Assassin (Kojirou))
+#: 花札-story5.ks:242
+msgctxt "page9.0"
+msgid "「Ah, ha, ha. Sorry, Caster, I failed.」"
+msgstr "「Ah, ha, ha. Kusura bakma Caster, başaramadım.」"
+
+#. ses: HST5_CAS_1927  (Caster)
+#: 花札-story5.ks:251
+msgctxt "page10.0"
+msgid "「So it's you, Sasakiiiii!!」"
+msgstr "「Demek sendin, Sasakiiiii!!」"
+
+#. ses: HST5_CAS_1928  (Caster)
+#: 花札-story5.ks:258
+msgctxt "page11.0"
+msgid "「Ah, the tea and the handmade (failed) chestnut cake that I made, just like my younger brother...!」"
+msgstr "「Ah, kendi ellerimle yaptığım çay ve (başarısız) kestaneli pasta, tıpkı küçük kardeşim gibi...!」"
+
+#. ses: HST5_CAS_1929  (Caster)
+#: 花札-story5.ks:265
+msgctxt "page11.1"
+msgid "「Aah, the tea and cake to Souichirou-sama, no, cover Souichirou-sama with tea and cakes[line len=3]"
+msgstr "「Aah, Souichirou-sama'ya çay ve pasta, yo, Souichirou-sama'yı çay ve pastayla kaplayıp[line len=3]"
+
+#. ses: HST5_CAS_1931  (Caster)
+#: 花札-story5.ks:268
+msgctxt "page11.2"
+msgid "[line len=3][hfsigh layer=1][hfsay storage=HST5_CAS_1931 splitpart=1]hah.」"
+msgstr "[line len=3][hfsigh layer=1][hfsay storage=HST5_CAS_1931 splitpart=1]hah.」"
+
+#. ses: HST5_KOJ_1896  (Assassin (Kojirou))
+#: 花札-story5.ks:271
+msgctxt "page11.3"
+msgid "「[line len=4]Why are you blushing?」"
+msgstr "「[line len=4]Neden kızarıyorsun?」"
+
+#. ses: HST5_DTG_1972  (Taiga (Dojo))
+#: 花札-story5.ks:276
+msgctxt "page11.4"
+msgid "「Mmm, and the yen exchange rate going up...!"
+msgstr "「Mmm, bir de yen kuru yükseliyor...!"
+
+#. ses: HST5_DTG_1974  (Taiga (Dojo))
+#: 花札-story5.ks:278
+msgctxt "page11.5"
+msgid "Hold on, pointy ears, I will not allow any more than 500 yen for a dinner!」"
+msgstr "Dur bakalım sivri kulak, akşam yemeği için 500 yenden fazlasına izin vermem!」"
+
+#. ses: HST5_CAS_1932  (Caster)
+#: 花札-story5.ks:308
+msgctxt "page12.0"
+msgid "「You're so annoying. And if it isn't the pseudo-Grail and the useless teacher.」"
+msgstr "「Ne kadar sinir bozucusunuz. Bir de baktım sahte Kase ile işe yaramaz öğretmen.」"
+
+#. ses: HST5_CAS_1933  (Caster)
+#: 花札-story5.ks:312
+msgctxt "page13.0"
+msgid "「I don't recall inviting you two.」"
+msgstr "「Sizi davet ettiğimi hatırlamıyorum.」"
+
+#. ses: HST5_DTG_1975  (Taiga (Dojo))
+#: 花札-story5.ks:315
+msgctxt "page13.1"
+msgid "「You don't, we do.」"
+msgstr "「Sen etmedin, biz ettik.」"
+
+#. ses: HST5_DTG_1977  (Taiga (Dojo))
+#: 花札-story5.ks:318
+msgctxt "page13.2"
+msgid "「...But more importantly, [hfwaitvoice canskip=1][hfwww layer=1][hfsay storage=HST5_DTG_1978 splitpart=2]what happened, Caster-san?」"
+msgstr "「...Ama daha önemlisi, [hfwaitvoice canskip=1][hfwww layer=1][hfsay storage=HST5_DTG_1978 splitpart=2]ne oldu sana Caster-san?」"
+
+#. ses: HST5_DTG_1979  (Taiga (Dojo))
+#: 花札-story5.ks:322
+msgctxt "page14.0"
+msgid "「The Holy Grail War has started, you know?"
+msgstr "「Kutsal Kase Savaşı başladı, haberin var mı?"
+
+#. ses: HST5_DTG_1980  (Taiga (Dojo))
+#: 花札-story5.ks:324
+msgctxt "page14.1"
+msgid "Aren't you going to do like you please and manipulate things from the back, as always?」"
+msgstr "Her zamanki gibi canının istediğini yapıp perde arkasından ipleri oynatmayacak mısın?」"
+
+#. ses: HST5_CAS_1934  (Caster)
+#: 花札-story5.ks:327
+msgctxt "page14.2"
+msgid "「Not really. I'm not interested.」"
+msgstr "「Pek sayılmaz. İlgilenmiyorum.」"
+
+#. ses: HST5_CAS_1935  (Caster)
+#: 花札-story5.ks:330
+msgctxt "page14.3"
+msgid "「Snatching things, tricking people, I got over that already.」"
+msgstr "「Bir şeyleri kapmak, insanları kandırmak... Ben o işleri aştım artık.」"
+
+#. ses: HST5_CAS_1936  (Caster)
+#: 花札-story5.ks:334
+msgctxt "page15.0"
+msgid "「My happiness is right here. There's no need to push it anymore, is there?」"
+msgstr "「Mutluluğum tam burada. Daha fazlasını zorlamaya gerek yok, değil mi?」"
+
+#. ses: HST5_CAS_1937  (Caster)
+#: 花札-story5.ks:337
+msgctxt "page15.1"
+msgid "「And besides, I wasn't fit for the Holy Grail War to begin with. If you want my star, I'll gladly give it to you.」"
+msgstr "「Zaten Kutsal Kase Savaşı bana hiç göre değildi. Yıldızımı istiyorsanız seve seve veririm.」"
+
+#. ses: HST5_KOJ_1897  (Assassin (Kojirou))
+#: 花札-story5.ks:341
+msgctxt "page15.2"
+msgid "「Huh.」"
+msgstr "「Hıh.」"
+
+#. ses: HST5_CAS_1938  (Caster)
+#: 花札-story5.ks:345
+msgctxt "page15.3"
+msgid "「...What could it be, Assassin? What's with that annoyingly irritating smile of yours?」"
+msgstr "「...Ne oldu Assassin? Yüzündeki o sinir bozucu, gıcık sırıtış da ne?」"
+
+#. ses: HST5_KOJ_1898  (Assassin (Kojirou))
+#: 花札-story5.ks:348
+msgctxt "page15.4"
+msgid "「Oh no, your troubles are so touching, they bring a smile to my face.」"
+msgstr "「Yo yo, dertlerin o kadar dokunaklı ki yüzüme bir tebessüm konduruyor.」"
+
+#. ses: HST5_KOJ_1899  (Assassin (Kojirou))
+#: 花札-story5.ks:351
+msgctxt "page15.5"
+msgid "「Can't teach an old dog new tricks. Above all, your own self is your own bitter enemy.」"
+msgstr "「Can çıkmadan huy çıkmaz. Her şeyden öte, insanın en azılı düşmanı kendisidir.」"
+
+#. ses: HST5_KOJ_1900  (Assassin (Kojirou))
+#: 花札-story5.ks:355
+msgctxt "page16.0"
+msgid "「[line len=3]Haha, a character that just crossed the twenty-****-year line ought to be tough to change.」"
+msgstr "「[line len=3]Haha, yirmi-**** yaş çizgisini daha yeni geçmiş bir karakterin değişmesi zor olsa gerek.」"
+
+#. ses: HST5_DTG_1982  (Taiga (Dojo))
+#: 花札-story5.ks:361
+msgctxt "page17.0"
+msgid "「Eh, [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST5_DTG_1983 splitpart=2]no way!? Caster-san is twenty-****!? Even older than Kuzuki-sensei!?」"
+msgstr "「Ne, [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST5_DTG_1983 splitpart=2]yok artık!? Caster-san yirmi-**** yaşında mı!? Kuzuki-sensei'den bile büyük mü!?」"
+
+#. ses: HST5_CAS_1939  (Caster)
+#: 花札-story5.ks:370
+msgctxt "page18.0"
+msgid "「Kyaaaa～～～![rf]」"
+msgstr "「Kyaaaa～～～![rf]」"
+
+#. ses: HST5_CAS_1940  (Caster)
+#: 花札-story5.ks:374
+msgctxt "page19.0"
+msgid "「[large]Sasaki[rf]i, don't you[large] dare[rf] mention[large] age[rf]～～～～～～～!」"
+msgstr "「[large]Sasaki[rf]i, sakın[large] bir daha[rf] yaş[large] deme[rf]～～～～～～～!」"
+
+#. ses: HST5_KOJ_1901  (Assassin (Kojirou))
+#: 花札-story5.ks:378
+msgctxt "page19.1"
+msgid "「Ha, ha, ha. Do pardon my rudeness. It was but a slip of the tongue.」"
+msgstr "「Ha, ha, ha. Kabalığımı bağışla. Sadece dilim sürçtü.」"
+
+#. ses: HST5_KOJ_1902  (Assassin (Kojirou))
+#: 花札-story5.ks:383
+msgctxt "page20.0"
+msgid "「Do not be so offended, Caster. [nolr]Souichirou does not mind it. And a wife that's older than her husband isn't actually that bad, you know?」"
+msgstr "「Bu kadar alınma Caster. [nolr]Souichirou bunu umursamıyor. Hem kocasından büyük bir eş o kadar da kötü bir şey değildir, biliyor musun?」"
+
+#. ses: HST5_DTG_1984  (Taiga (Dojo))
+#: 花札-story5.ks:391
+msgctxt "page20.1"
+msgid "「Oh, Sasaki just said something nice!"
+msgstr "「Oh, Sasaki az önce güzel bir şey söyledi!"
+
+#. ses: HST5_DTG_1986  (Taiga (Dojo))
+#: 花札-story5.ks:393
+msgctxt "page20.2"
+msgid "That's right, love knows no age, Caster-san!」"
+msgstr "Aynen öyle, aşkın yaşı olmaz Caster-san!」"
+
+#. ses: HST5_DTG_1987  (Taiga (Dojo))
+#: 花札-story5.ks:396
+msgctxt "page20.3"
+msgid "「Kuzuki-sensei is surrounded by young girls every day, but that's OK! Mature folks need to fight in a mature way!」"
+msgstr "「Kuzuki-sensei her gün genç kızlarla çevrili ama sorun yok! Olgun insanlar olgunca savaşmalı!」"
+
+#. ses: HST5_DTG_1988  (Taiga (Dojo))
+#: 花札-story5.ks:400
+msgctxt "page20.4"
+msgid "「Though at twenty-****, you still won't be a heroine!」"
+msgstr "「Gerçi yirmi-**** yaşında yine de kadın kahraman olamazsın!」"
+
+#. ses: HST5_KOJ_1903  (Assassin (Kojirou))
+#: 花札-story5.ks:403
+msgctxt "page20.5"
+msgid "「Yes. You shall endeavor to use your prized magic to make yourself look young again. You should feel proud of yourself as a witch.」"
+msgstr "「Evet. Çok övündüğün büyünü kullanıp kendini yeniden genç göstermeye gayret etmelisin. Bir cadı olarak kendinle gurur duymalısın.」"
+
+#. ses: HST5_CAS_1941  (Caster)
+#: 花札-story5.ks:408
+msgctxt "page20.6"
+msgid "「Heh. [hfquake layer=message0 wait=0 hmax=0 vmax=6]Fufufufufu.」"
+msgstr "「Heh. [hfquake layer=message0 wait=0 hmax=0 vmax=6]Fufufufufu.」"
+
+#. ses: HST5_CAS_1942  (Caster)
+#: 花札-story5.ks:417
+msgctxt "page21.0"
+msgid "「[line len=3]I have decided. I will participate in the Holy Grail War.」"
+msgstr "「[line len=3]Kararımı verdim. Kutsal Kase Savaşı'na katılacağım.」"
+
+#. ses: HST5_DTG_1990  (Taiga (Dojo))
+#: 花札-story5.ks:420
+msgctxt "page21.1"
+msgid "「Oh? [hfwaitvoice canskip=1][hfwww layer=1][hfsay storage=HST5_DTG_1991 splitpart=2]What's with this bizarre atmosphere? It's warm, yet I'm getting shivers?」"
+msgstr "「Oh? [hfwaitvoice canskip=1][hfwww layer=1][hfsay storage=HST5_DTG_1991 splitpart=2]Bu tuhaf hava da ne? Sıcak ama içim ürperip duruyor?」"
+
+#. ses: HST5_CAS_1943  (Caster)
+#: 花札-story5.ks:423
+msgctxt "page21.2"
+msgid "「I don't really have a wish. I just suddenly got a desire to have the Holy Grail.」"
+msgstr "「Aslında bir dileğim yok. Sadece birden içimde Kutsal Kaseye sahip olma isteği uyandı.」"
+
+#. ses: HST5_CAS_1944  (Caster)
+#: 花札-story5.ks:427
+msgctxt "page22.0"
+msgid "「I also suddenly felt like kicking you two all the way back to Einzbern forest.」"
+msgstr "「Bir de birden ikinizi tekmeleye tekmeleye Einzbern ormanına kadar postalayasım geldi.」"
+
+#. ses: HST5_CAS_1945  (Caster)
+#: 花札-story5.ks:430
+msgctxt "page22.1"
+msgid "「Souichirou-sama, please rest at the main building. I shall not allow anyone to disturb you.」"
+msgstr "「Souichirou-sama, lütfen ana binada dinlenin. Kimsenin sizi rahatsız etmesine izin vermeyeceğim.」"
+
+#. ses: HST5_KUZ_1958  (Kuzuki)
+#: 花札-story5.ks:433
+msgctxt "page22.2"
+msgid "「[line len=3]No, if I rest, I shall rest together with you. When it comes to the Holy Grail War, my role is clear.」"
+msgstr "「[line len=3]Hayır, dinleneceksem seninle birlikte dinlenirim. Kutsal Kase Savaşı söz konusu olduğunda üzerime düşen bellidir.」"
+
+#. ses: HST5_KUZ_1959  (Kuzuki)
+#: 花札-story5.ks:436
+msgctxt "page22.3"
+msgid "「Let's go, Caster. Though small it may be, I ought to repay this debt of tea and sweets.」"
+msgstr "「Gidelim Caster. Küçük de olsa bu çay ve tatlı borcunu ödemeliyim.」"
+
+#. ses: HST5_CAS_1946  (Caster)
+#: 花札-story5.ks:439
+msgctxt "page22.4"
+msgid "「Souichirou-sama...」"
+msgstr "「Souichirou-sama...」"
+
+#. ses: HST5_CAS_1948  (Caster)
+#: 花札-story5.ks:443
+msgctxt "page22.5"
+msgid "「Fu, fufu, [hfwaitvoice canskip=1][wm][hfwww layer=0][hfsay storage=HST5_CAS_1949 splitpart=2]fufufufufufufufu!"
+msgstr "「Fu, fufu, [hfwaitvoice canskip=1][wm][hfwww layer=0][hfsay storage=HST5_CAS_1949 splitpart=2]fufufufufufufufu!"
+
+#. ses: HST5_CAS_1950  (Caster)
+#: 花札-story5.ks:445
+msgctxt "page22.6"
+msgid "I wonder if you have prepared yourselves, you idiot combo!? Assassin, this is it!」"
+msgstr "Hazır mısınız bakalım, salak ikili!? Assassin, başlıyoruz!」"
+
+#. ses: HST5_KOJ_1904  (Assassin (Kojirou))
+#: 花札-story5.ks:448
+msgctxt "page22.7"
+msgid "「It is unfortunate. My apologies, tiger lady. I was going easy last time, but we're going all-out now.」"
+msgstr "「Ne talihsizlik. Kusuruma bakma kaplan hanım. Geçen sefer kendimi tutuyordum ama bu sefer var gücümüzle geliyoruz.」"
+
+#. ses: HST5_KOJ_1905  (Assassin (Kojirou))
+#: 花札-story5.ks:451
+msgctxt "page22.8"
+msgid "「Seeing as Caster has come back, more battles will be in store soon.」"
+msgstr "「Caster geri döndüğüne göre yakında önümüzde daha çok dövüş olacak.」"
+
+#. ses: HST5_DIR_1915  (Illya (Dojo))
+#: 花札-story5.ks:454
+msgctxt "page22.9"
+msgid "「...I see. So we were just used."
+msgstr "「...Anlıyorum. Demek sadece kullanıldık."
+
+#. ses: HST5_DIR_1916  (Illya (Dojo))
+#: 花札-story5.ks:456
+msgctxt "page22.10"
+msgid "Three against two... What should we do, Taiga? We're at a disadvantage. Perhaps rethink, reorganize[line len=3]」"
+msgstr "İkiye karşı üç... Ne yapacağız Taiga? Dezavantajlıyız. Belki yeniden düşünüp toparlanmalı[line len=3]」"
+
+#. ses: HST5_DTG_1992  (Taiga (Dojo))
+#: 花札-story5.ks:460
+msgctxt "page22.11"
+msgid "「There is no need, Illya-chan. No matter how many of them, I won't lose, and I won't let them hurt you, either.」"
+msgstr "「Gerek yok Illya-chan. Kaç kişi olurlarsa olsunlar kaybetmeyeceğim, seni incitmelerine de izin vermeyeceğim.」"
+
+#. ses: HST5_DTG_1993  (Taiga (Dojo))
+#: 花札-story5.ks:464
+msgctxt "page22.12"
+msgid "「Be cool, and trust the Servant that you yourself have chosen, Master.」"
+msgstr "「Sakin ol ve kendi seçtiğin Hizmetkara güven, Efendim.」"
+
+#. ses: HST5_DIR_1918  (Illya (Dojo))
+#: 花札-story5.ks:467
+msgctxt "page22.13"
+msgid "「Taiga[line len=3][hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST5_DIR_1919 splitpart=2]Oh no, a tear[br]"
+msgstr "「Taiga[line len=3][hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST5_DIR_1919 splitpart=2]Eyvah, gözümden[br]"
+
+#: 花札-story5.ks:468
+msgctxt "page22.14"
+msgid "in my eye.」"
+msgstr "yaş geldi.」"
+
+#. ses: HST5_DIR_1920  (Illya (Dojo))
+#: 花札-story5.ks:471
+msgctxt "page22.15"
+msgid "「Yes, this much of a handicap is just right for us! Here we go, Caster, I shall show you the ****-year difference between us...!」"
+msgstr "「Evet, bu kadar handikap tam bize göre! Hadi bakalım Caster, aramızdaki ****-yıllık farkı göstereceğim sana...!」"
+
+#. ses: HST5_CAS_1951  (Caster)
+#: 花札-story5.ks:476
+msgctxt "page22.16"
+msgid "「Kiiiiiiiii～～～～!"
+msgstr "「Kiiiiiiiii～～～～!"
+
+#. ses: HST5_CAS_1952  (Caster)
+#: 花札-story5.ks:478
+msgctxt "page22.17"
+msgid "It's got nothing to do with age～～～～!」"
+msgstr "Bunun yaşla hiçbir alakası yok～～～～!」"
+

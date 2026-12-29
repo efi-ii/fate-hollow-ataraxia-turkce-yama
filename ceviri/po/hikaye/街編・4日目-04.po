@@ -1,0 +1,4649 @@
+# Fate/hollow ataraxia - 街編・4日目-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・4日目-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: CTY0404_SHI_02d0c  (Shirou)
+#: 街編・4日目-04.ks:10
+msgctxt "page0.0"
+msgid "“Here, I bought the one you asked for. Um, \"cookie crumble blueberry rare cheesecake,\" was it?”"
+msgstr "“Al, istediğini aldım. Şey, ‘kurabiye kırıklı yaban mersinli nadir peynirli kek’ti, değil mi?”"
+
+#. ses: CTY0404_CAS_02d0d  (Caster)
+#: 街編・4日目-04.ks:18
+msgctxt "page0.1"
+msgid "“Good work. Here,[waitvoice time=1850][se volume=80 storage=se218.wav][shock vmax=10 time=400 count=4] the money.”"
+msgstr "“Aferin. Al,[waitvoice time=1850][se volume=80 storage=se218.wav][shock vmax=10 time=400 count=4] parasını.”"
+
+#: 街編・4日目-04.ks:22
+msgctxt "page0.2"
+msgid "Caster took the triangular crepe without looking back, casually handing me a 500 yen coin."
+msgstr "Caster arkasına bakmadan üçgen krepi aldı ve elime umursamazca 500 yenlik bir madeni para tutuşturdu."
+
+#. ses: CTY0404_SHI_02d0e  (Shirou)
+#: 街編・4日目-04.ks:26
+msgctxt "page1.0"
+msgid "“Um... That's not quite enough. It was 80 yen more than that.”"
+msgstr "“Şey... Bu pek yetmiyor. 80 yen daha fazlaydı.”"
+
+#. ses: CTY0404_CAS_02d0f  (Caster)
+#: 街編・4日目-04.ks:31
+msgctxt "page1.1"
+msgid "Hey."
+msgstr "Hey."
+
+#: 街編・4日目-04.ks:32
+msgctxt "page1.2"
+msgid "No good. She's not listening."
+msgstr "Boşuna. Dinlemiyor."
+
+#: 街編・4日目-04.ks:36
+msgctxt "page2.0"
+msgid "I have no choice but to just eat my own share."
+msgstr "Kendi payımı yemekten başka çarem yok."
+
+#: 街編・4日目-04.ks:37
+msgctxt "page2.1"
+msgid "Mine is the clerk's recommendation: Banana with fresh chocolate caramel cream."
+msgstr "Benimki tezgahtarın tavsiyesi: taze çikolatalı karamel kremalı muzlu."
+
+#: 街編・4日目-04.ks:44
+msgctxt "page2.2"
+msgid "[line len=3]Delicious. This is really tasty."
+msgstr "[line len=3]Nefis. Gerçekten çok lezzetli."
+
+#: 街編・4日目-04.ks:45
+msgctxt "page2.3"
+msgid "Even considering how hungry I was, it's superb."
+msgstr "Ne kadar aç olduğumu hesaba katsak bile harika."
+
+#: 街編・4日目-04.ks:46
+msgctxt "page2.4"
+msgid "Even the name is excessively long. These crepes they make nowadays sure have the taste of extravagance to them."
+msgstr "Adı bile gereğinden uzun. Bugünlerde yapılan bu kreplerde gerçekten bir lüks tadı var."
+
+#: 街編・4日目-04.ks:50
+msgctxt "page3.0"
+msgid "I only thought about it after leaving, but that food cart seems to have a good reputation. I think Sakura might have mentioned it before."
+msgstr "Çıktıktan sonra aklıma geldi ama o yemek arabasının iyi bir ünü var gibi. Galiba Sakura daha önce bahsetmişti."
+
+#: 街編・4日目-04.ks:51
+msgctxt "page3.1"
+msgid "Even though it seems abnormally high in calories, it's easy on the stomach. Sakura had better avoid it."
+msgstr "Kalorisi anormal yüksek görünse de mideyi yormuyor. Sakura'nın uzak durması hayrına olur."
+
+#. ses: CTY0404_SHI_02d10  (Shirou)
+#: 街編・4日目-04.ks:55
+msgctxt "page4.0"
+msgid "“[line len=3]Now then.”"
+msgstr "“[line len=3]Neyse.”"
+
+#: 街編・4日目-04.ks:58
+msgctxt "page4.1"
+msgid "Caster, on the other hand, stuffs her mouth greedily as if the taste is unimportant, crushes the wrapper into a ball and throws it behind her."
+msgstr "Caster ise tadı hiç önemli değilmiş gibi ağzına tıkıştırıyor, ambalajı top yapıp arkasına fırlatıyor."
+
+#. ses: CTY0404_SHI_02d11  (Shirou)
+#: 街編・4日目-04.ks:64
+msgctxt "page5.0"
+msgid "“Ughhh...”"
+msgstr "“Offf...”"
+
+#: 街編・4日目-04.ks:65
+msgctxt "page5.1"
+msgid "I let out a sigh while catching her garbage,"
+msgstr "İç çekerek çöpünü havada yakalıyorum"
+
+#: 街編・4日目-04.ks:66
+msgctxt "page5.2"
+msgid "and lovingly send it into the waste bin with an overhead shot."
+msgstr "ve sevgiyle, baş üstünden bir atışla çöp kutusuna gönderiyorum."
+
+#: 街編・4日目-04.ks:67
+msgctxt "page5.3"
+msgid "She's glued to a van parked along the street, secretly spying on two people walking together a little further away."
+msgstr "Sokağa park etmiş bir minibüse yapışmış, biraz ileride birlikte yürüyen iki kişiyi gizlice dikizliyor."
+
+#: 街編・4日目-04.ks:82
+msgctxt "page6.0"
+msgid "The first: Caster's silent husband, Kuzuki Souichirou."
+msgstr "Birincisi: Caster'ın sessiz kocası, Kuzuki Souichirou."
+
+#: 街編・4日目-04.ks:84
+msgctxt "page6.1"
+msgid "The other: My unfaithful older sister figure and teacher, Fujimura Taiga."
+msgstr "Diğeri: Benim vefasız abla bozuntum ve öğretmenim, Fujimura Taiga."
+
+#: 街編・4日目-04.ks:85
+msgctxt "page6.2"
+msgid "They're technically work associates... I guess. Yeah."
+msgstr "Teknik olarak iş arkadaşı sayılırlar... herhalde. Evet."
+
+#: 街編・4日目-04.ks:90
+msgctxt "page7.0"
+msgid "Come to think of it, while on the way to meet Issei at the temple, I was caught by this witch, forced to stand-up my appointment, and have been marching around the city like this for about an hour and a half."
+msgstr "Şimdi düşününce, Issei'yle buluşmak için tapınağa giderken bu cadıya yakalandım, randevumu ekmek zorunda kaldım ve yaklaşık bir buçuk saattir şehirde böyle tabana kuvvet dolaşıyorum."
+
+#: 街編・4日目-04.ks:91
+msgctxt "page7.1"
+msgid "Issei's probably furious right about now."
+msgstr "Issei şu sıralar kesin küplere binmiştir."
+
+#: 街編・4日目-04.ks:97
+msgctxt "page8.0"
+msgid "Before I realized it, somehow we've left Miyama city and are in the middle of Shinto."
+msgstr "Farkına bile varmadan Miyama'dan çıkıp Shinto'nun göbeğine gelmişiz."
+
+#: 街編・4日目-04.ks:116
+msgctxt "page9.0"
+msgid "We made our way across the big bridge, moving from pillar to pillar on the roadway to hide ourselves, all while being continually peppered with blaring car and truck horns."
+msgstr "Saklanmak için yoldaki direkten direğe geçerek büyük köprüyü aştık; bu arada arabalarla kamyonların korna sesleri de hiç kesilmedi."
+
+#: 街編・4日目-04.ks:117
+msgctxt "page9.1"
+msgid "If those two haven't noticed us already, I can't help but think there is some sort of magic at work."
+msgstr "Bu ikisi bizi hala fark etmediyse, işin içinde bir tür büyü olduğunu düşünmeden edemiyorum."
+
+#: 街編・4日目-04.ks:118
+msgctxt "page9.2"
+msgid "The saying, \"a young maiden is blinded by love\" seems to hold true."
+msgstr "“Genç kızın gözü aşktan kör olur” sözü doğruymuş demek."
+
+#: 街編・4日目-04.ks:124
+msgctxt "page10.0"
+msgid "......Hmm?"
+msgstr "......Hmm?"
+
+#: 街編・4日目-04.ks:125
+msgctxt "page10.1"
+msgid "Why does that feel off somehow?"
+msgstr "Bu niye kulağıma biraz tuhaf geliyor?"
+
+#: 街編・4日目-04.ks:126
+msgctxt "page10.2"
+msgid "Maybe something to do with the phrase \"young maiden\"."
+msgstr "Belki “genç kız” ifadesiyle ilgilidir."
+
+#: 街編・4日目-04.ks:131
+msgctxt "page11.0"
+msgid "Along with the target, we continue to move forward."
+msgstr "Hedefimizle birlikte ilerlemeye devam ediyoruz."
+
+#: 街編・4日目-04.ks:132
+msgctxt "page11.1"
+msgid "I poke Caster's shoulder as she's standing in the shadow of a bus-schedule sign."
+msgstr "Otobüs tarifesi tabelasının gölgesinde duran Caster'ın omzunu dürtüyorum."
+
+#. ses: CTY0404_SHI_02d12  (Shirou)
+#: 街編・4日目-04.ks:136
+msgctxt "page12.0"
+msgid "“Hey, Caster?"
+msgstr "“Hey, Caster?"
+
+#. ses: CTY0404_SHI_02d13  (Shirou)
+#: 街編・4日目-04.ks:138
+msgctxt "page12.1"
+msgid "I'm still not entirely sure what the point of this whole tracking operation is...”"
+msgstr "Bu takip operasyonunun amacının ne olduğunu hala tam anlamış değilim...”"
+
+#. ses: CTY0404_CAS_02d14  (Caster)
+#: 街編・4日目-04.ks:143
+msgctxt "page12.2"
+msgid "No response."
+msgstr "Cevap yok."
+
+#. ses: CTY0404_SHI_02d15  (Shirou)
+#: 街編・4日目-04.ks:147
+msgctxt "page13.0"
+msgid "“...Hey, Caster.”"
+msgstr "“...Hey, Caster.”"
+
+#. ses: CTY0404_CAS_02d16  (Caster)
+#: 街編・4日目-04.ks:152
+msgctxt "page13.1"
+msgid "Again, no response."
+msgstr "Yine cevap yok."
+
+#. ses: CTY0404_SHI_02d17  (Shirou)
+#: 街編・4日目-04.ks:158
+msgctxt "page14.0"
+msgid "“Hey, Cassie, come on already.”"
+msgstr "“Hadi ama Cassie, yeter artık.”"
+
+#: 街編・4日目-04.ks:165
+msgctxt "page14.1"
+msgid "The heel...! [wshock canskip=0][wait canskip=0 time=300][shock vmax=20 time=200 count=-3]Of your heel is...! [wshock canskip=0][wait canskip=0 time=300][shock vmax=20 time=200 count=-3]Is breaking...! [wshock canskip=0][wait canskip=0 time=300][shock vmax=20 time=200 count=-3]My shin...!"
+msgstr "Topuk...! [wshock canskip=0][wait canskip=0 time=300][shock vmax=20 time=200 count=-3]Senin topuğun...! [wshock canskip=0][wait canskip=0 time=300][shock vmax=20 time=200 count=-3]Kırıyor...! [wshock canskip=0][wait canskip=0 time=300][shock vmax=20 time=200 count=-3]Kaval kemiğimi...!"
+
+#. ses: CTY0404_SHI_02d18  (Shirou)
+#: 街編・4日目-04.ks:172
+msgctxt "page15.0"
+msgid "“...*gasp*... M-Ma'am?[rf]（high-pitched voice）"
+msgstr "“...*ahh*... H-Hanımefendi?[rf]（tiz bir sesle）"
+
+#. ses: CTY0404_SHI_02d19  (Shirou)
+#: 街編・4日目-04.ks:174
+msgctxt "page15.1"
+msgid "[font italic=1]Innocent bolero-jacket-wearing y-young wife?”[rf]"
+msgstr "[font italic=1]Bolero ceketli masum g-genç gelin hanım?”[rf]"
+
+#. ses: CTY0404_CAS_02d1a  (Caster)
+#: 街編・4日目-04.ks:177
+msgctxt "page15.2"
+msgid "“Oh, what is this? Were you saying something?”"
+msgstr "“Aa, ne oldu? Bir şey mi diyordun?”"
+
+#. ses: CTY0404_SHI_02d1b  (Shirou)
+#: 街編・4日目-04.ks:181
+msgctxt "page16.0"
+msgid "“Well, it's just... Could you possibly share with me one more time why I've been roped into your little stalker roleplay?”"
+msgstr "“Yani, sadece... Beni senin küçük takipçilik oyununa niye sürüklediğini bir kez daha anlatır mısın acaba?”"
+
+#. ses: CTY0404_CAS_02d1c  (Caster)
+#: 街編・4日目-04.ks:197
+msgctxt "page16.1"
+msgid "“[delay speed=180]Little?[delay speed=user]”[rf]"
+msgstr "“[delay speed=180]Küçük mü?[delay speed=user]”[rf]"
+
+#: 街編・4日目-04.ks:198
+msgctxt "page16.2"
+msgid "She grabs me by my neck and pulls me in front of her, underneath the shadow of the plaza's objet d'art. A blue flame can be seen burning in her eyes."
+msgstr "Ensemden yakalayıp beni önüne, meydandaki sanat eserinin gölgesine çekiyor. Gözlerinde mavi bir alevin yandığı görülüyor."
+
+#. ses: CTY0404_CAS_02d1d  (Caster)
+#: 街編・4日目-04.ks:204
+msgctxt "page17.0"
+msgid "“You don't have very good memory, do you? It should be obvious."
+msgstr "“Hafızan pek kuvvetli değil, ha? Gayet açık olmalı."
+
+#. ses: CTY0404_CAS_02d1e  (Caster)
+#: 街編・4日目-04.ks:207
+msgctxt "page17.1"
+msgid "I'm keeping an eye on that [font italic=1]adulteress[rf]. I must guard Souichirou-sama from any misfortune and prevent him from doing anything he may regret!”"
+msgstr "O [font italic=1]zinakar kadını[rf] göz hapsinde tutuyorum. Souichirou-sama'yı her türlü talihsizlikten korumalı, pişman olacağı bir şey yapmasını engellemeliyim!”"
+
+#: 街編・4日目-04.ks:208
+msgctxt "page17.2"
+msgid "I'm telling you, that's the part I don't understand."
+msgstr "İşte tam da orasını anlamıyorum diyorum ya."
+
+#. ses: CTY0404_SHI_02d1f  (Shirou)
+#: 街編・4日目-04.ks:218
+msgctxt "page18.0"
+msgid "“Yeah, but, you know... That's Fujimura Taiga over there, right?”"
+msgstr "“Evet ama, şey... Oradaki Fujimura Taiga, değil mi?”"
+
+#. ses: CTY0404_CAS_02d20  (Caster)
+#: 街編・4日目-04.ks:221
+msgctxt "page18.1"
+msgid "“Yes."
+msgstr "“Evet."
+
+#. ses: CTY0404_CAS_02d21  (Caster)
+#: 街編・4日目-04.ks:223
+msgctxt "page18.2"
+msgid "Why else would I have her guardian here to take her into custody?”"
+msgstr "Onu gözaltına alsın diye vasisini yanımda niye gezdireyim yoksa?”"
+
+#: 街編・4日目-04.ks:227
+msgctxt "page19.0"
+msgid "Guardian? Custody? Is Fuji-nee some kind of heinous criminal?"
+msgstr "Vasi mi? Gözaltı mı? Fuji-nee azılı bir suçlu falan mı?"
+
+#: 街編・4日目-04.ks:228
+msgctxt "page19.1"
+msgid "Well, I'm not going to disagree that I look after her."
+msgstr "Gerçi ona benim bakıp kolladığıma itiraz edecek değilim."
+
+#: 街編・4日目-04.ks:230
+msgctxt "page19.2"
+msgid "The problem lies somewhere else[line len=3]"
+msgstr "Sorun başka yerde[line len=3]"
+
+#. ses: CTY0404_SHI_02d22  (Shirou)
+#: 街編・4日目-04.ks:236
+msgctxt "page20.0"
+msgid "“Next to her, that's Kuzuki-sensei, right?”"
+msgstr "“Yanındaki de Kuzuki-sensei, değil mi?”"
+
+#. ses: CTY0404_CAS_02d23  (Caster)
+#: 街編・4日目-04.ks:239
+msgctxt "page20.1"
+msgid "“Indeed, it is Souichirou-sama.”"
+msgstr "“Gerçekten de, o Souichirou-sama.”"
+
+#. ses: CTY0404_SHI_02d24  (Shirou)
+#: 街編・4日目-04.ks:241
+msgctxt "page20.2"
+msgid "“...Uh, you mentioned something about misfortune and doing things he may regret. Meaning...?”"
+msgstr "“...Şey, talihsizlik ve pişman olacağı şeyler falan dedin. Yani...?”"
+
+#. ses: CTY0404_CAS_02d25  (Caster)
+#: 街編・4日目-04.ks:252
+msgctxt "page20.3"
+msgid "“How foolish. Obviously, I was referring to the situation that naturally occurs when a man and a woman are alone together."
+msgstr "“Ne aptallık. Elbette bir erkekle bir kadın baş başa kaldığında doğal olarak ortaya çıkan durumdan bahsediyordum."
+
+#. ses: CTY0404_CAS_02d26  (Caster)
+#: 街編・4日目-04.ks:254
+msgctxt "page20.4"
+msgid "Maybe it's too early for a boy like you to understand?”"
+msgstr "Belki senin gibi bir çocuğun anlaması için henüz erkendir?”"
+
+#. ses: CTY0404_SHI_02d27  (Shirou)
+#: 街編・4日目-04.ks:258
+msgctxt "page21.0"
+msgid "“So you're saying that[line len=3]”"
+msgstr "“Yani diyorsun ki[line len=3]”"
+
+#. ses: CTY0404_CAS_02d28  (Caster)
+#: 街編・4日目-04.ks:261
+msgctxt "page21.1"
+msgid "“Ah! Souichirou-sama's heading inside the building![waitvoice time=2920][wait canskip=0 time=500][se storage=se054.wav][chgfg textoff=0 time=300 storage=キャスター私服02i(近)] Let's go! Walk!”"
+msgstr "“Ah! Souichirou-sama binaya giriyor![waitvoice time=2920][wait canskip=0 time=500][se storage=se054.wav][chgfg textoff=0 time=300 storage=キャスター私服02i(近)] Gidelim! Yürü!”"
+
+#. ses: CTY0404_SHI_02d29  (Shirou)
+#: 街編・4日目-04.ks:267
+msgctxt "page21.2"
+msgid "“Ow ow ooow!”"
+msgstr "“Ay ay ayyy!”"
+
+#: 街編・4日目-04.ks:276
+msgctxt "page22.0"
+msgid "I'm led by the neck at a bent posture from hiding place to hiding place while stealthily following them."
+msgstr "Ensemden tutulmuş, iki büklüm halde, saklanacak yerden saklanacak yere sürüklenerek onları sinsice takip ediyoruz."
+
+#: 街編・4日目-04.ks:281
+msgctxt "page23.0"
+msgid "On the other side of the street, a kid with his family points and laughs at us."
+msgstr "Yolun karşısında ailesiyle yürüyen bir çocuk bizi parmağıyla gösterip gülüyor."
+
+#. ses: CTY0404_CAS_02d2a  (Caster)
+#: 街編・4日目-04.ks:288
+msgctxt "page23.1"
+msgid "“What do you think you are looking at, child!? I'll turn you into a pig!”"
+msgstr "“Sen neye bakıyorsun öyle, velet!? Seni domuza çeviririm!”"
+
+#: 街編・4日目-04.ks:289
+msgctxt "page23.2"
+msgid "Eeeek...!"
+msgstr "İiiik...!"
+
+#: 街編・4日目-04.ks:290
+msgctxt "page23.3"
+msgid "Don't say things like that with such a serious look on your face!!!"
+msgstr "Bu kadar ciddi bir suratla böyle şeyler söyleme!!!"
+
+#. ses: CTY0404_SHI_02d2b  (Shirou)
+#: 街編・4日目-04.ks:294
+msgctxt "page24.0"
+msgid "“Wait. Calm down, Caster."
+msgstr "“Dur. Sakin ol, Caster."
+
+#. ses: CTY0404_SHI_02d2c  (Shirou)
+#: 街編・4日目-04.ks:296
+msgctxt "page24.1"
+msgid "Listen. As far as I know, here in Fuyuki city, no, maybe even all of Western Japan, the last person you'd　ever need a \"marital investigation,\" \"household search,\" or whatever for is none other than the Miss Fujimura Taiga you see before you.”"
+msgstr "Dinle. Bildiğim kadarıyla bütün Fuyuki'de, hayır, belki de tüm Batı Japonya'da, ‘evlilik soruşturması’, ‘ev araştırması’ falan gibi bir şeye en son ihtiyaç duyacağın kişi şu karşında gördüğün Bayan Fujimura Taiga'dan başkası değil.”"
+
+#. ses: CTY0404_TIG_02d2d  (Taiga)
+#: 街編・4日目-04.ks:309
+msgctxt "page25.0"
+msgid "“[line len=3]Achoo![waitvoice time=1233][wait canskip=0 time=400][rep fliplr=0 tops=46,1 storages=葛木01a眼鏡(遠),藤08f(近) time=300 flipud=0 lefts=88,254 bg=o駅前パーク(秋)-(昼) indexes=1000,2000] Ugh...”"
+msgstr "“[line len=3]Hapşu![waitvoice time=1233][wait canskip=0 time=400][rep fliplr=0 tops=46,1 storages=葛木01a眼鏡(遠),藤08f(近) time=300 flipud=0 lefts=88,254 bg=o駅前パーク(秋)-(昼) indexes=1000,2000] Ayy...”"
+
+#. ses: CTY0404_SHI_02d2e  (Shirou)
+#: 街編・4日目-04.ks:316
+msgctxt "page26.0"
+msgid "“Even my boss's daughter at work would be more realistic than Fuji-nee.”"
+msgstr "“İşteki patronumun kızı bile Fuji-nee'den daha gerçekçi olurdu.”"
+
+#. ses: CTY0404_CAT_02d2f  (CAT)
+#: 街編・4日目-04.ks:328
+msgctxt "page27.0"
+msgid "“[line len=3]Nyachoo![waitvoice time=327][wait canskip=0 time=600][rep textoff=0 fliplr=0 storages=一成兄01b(遠),ネコ01f(近) time=300 flipud=0 poss=l,rc bg=i柳洞寺_調理場 indexes=1000,2000] Oah...”"
+msgstr "“[line len=3]Nyapşu![waitvoice time=327][wait canskip=0 time=600][rep textoff=0 fliplr=0 storages=一成兄01b(遠),ネコ01f(近) time=300 flipud=0 poss=l,rc bg=i柳洞寺_調理場 indexes=1000,2000] Aah...”"
+
+#. ses: CTY0404_REI_02d30  (Reikan)
+#: 街編・4日目-04.ks:331
+msgctxt "page27.1"
+msgid "“What's this, Neko-kun? Caught a cold? It's a good idea to drink at times like these.”"
+msgstr "“Ne o, Neko-kun? Üşüttün mü? Böyle zamanlarda içmek iyi gelir.”"
+
+#. ses: CTY0404_SHI_02d31  (Shirou)
+#: 街編・4日目-04.ks:337
+msgctxt "page28.0"
+msgid "“Huh...? That's strange. Which one was which?"
+msgstr "“He...? Tuhaf. Hangisi hangisiydi?"
+
+#. ses: CTY0404_SHI_02d32  (Shirou)
+#: 街編・4日目-04.ks:339
+msgctxt "page28.1"
+msgid "No, whatever the case is, it's just that unrealistic!”"
+msgstr "Hayır, her ne olursa olsun, bu o kadar akıl dışı!”"
+
+#: 街編・4日目-04.ks:344
+msgctxt "page29.0"
+msgid "[line len=3]But, even after my insistent explanation, Caster's eyes don't show even a trace of understanding."
+msgstr "[line len=3]Ama ısrarla anlattıktan sonra bile Caster'ın gözlerinde en ufak bir anlayış belirtisi yok."
+
+#. ses: CTY0404_CAS_02d33  (Caster)
+#: 街編・4日目-04.ks:347
+msgctxt "page29.1"
+msgid "“You're trying to insist that this tigress is harmless?"
+msgstr "“Bu dişi kaplanın zararsız olduğunu mu iddia ediyorsun?"
+
+#. ses: CTY0404_CAS_02d34  (Caster)
+#: 街編・4日目-04.ks:349
+msgctxt "page29.2"
+msgid "However![waitvoice time=741][shock vmax=15 time=200 count=-3] The fact of those two setting such an obvious tryst on display makes you not convincing in the slightest!”"
+msgstr "Ama![waitvoice time=741][shock vmax=15 time=200 count=-3] İkisinin bu kadar aleni bir buluşma sergilemesi, söylediklerini hiç mi hiç inandırıcı kılmıyor!”"
+
+#. ses: CTY0404_SHI_02d35  (Shirou)
+#: 街編・4日目-04.ks:352
+msgctxt "page29.3"
+msgid "“I'm telling you, that's[line len=3]”"
+msgstr "“Diyorum ya, o[line len=3]”"
+
+#: 街編・4日目-04.ks:356
+msgctxt "page30.0"
+msgid "...Come to think of it, what's Fuji-nee doing?"
+msgstr "...Şimdi düşündüm de, Fuji-nee ne yapıyor ki?"
+
+#: 街編・4日目-04.ks:357
+msgctxt "page30.1"
+msgid "I thought she had just wandered off early this morning."
+msgstr "Sabah erkenden bir yerlere dalıp gitti sanmıştım."
+
+#. ses: CTY0404_SHI_02d36  (Shirou)
+#: 街編・4日目-04.ks:372
+msgctxt "page31.0"
+msgid "“Well, I think it has to do with work. Preliminary inspections or something.”"
+msgstr "“Bence iş ile ilgili. Ön keşif falan.”"
+
+#. ses: CTY0404_CAS_02d37  (Caster)
+#: 街編・4日目-04.ks:375
+msgctxt "page31.1"
+msgid "“Today's supposed to be a day off for Homurahara. If he's doing extra work or overtime, Souichirou-sama tells me without fail!”"
+msgstr "“Bugün Homurahara'nın tatil günü olması lazım. Ek iş ya da mesai yapacaksa Souichirou-sama mutlaka bana söyler!”"
+
+#. ses: CTY0404_SHI_02d38  (Shirou)
+#: 街編・4日目-04.ks:379
+msgctxt "page32.0"
+msgid "“Oooh. That's a newlywed for you. How considerate.”"
+msgstr "“Ooo. Yeni evli dediğin böyle olur. Ne kadar düşünceli.”"
+
+#. ses: CTY0404_CAS_02d39  (Caster)
+#: 街編・4日目-04.ks:384
+msgctxt "page32.1"
+msgid "“Why yes, he certainly is!"
+msgstr "“Evet, kesinlikle öyle!"
+
+#. ses: CTY0404_CAS_02d3a  (Caster)
+#: 街編・4日目-04.ks:386
+msgctxt "page32.2"
+msgid "\"I'll be late. Eat without me, please,\" he would say.”"
+msgstr "‘Geç kalacağım. Lütfen beni beklemeden ye,’ der.”"
+
+#. ses: CTY0404_SHI_02d3b  (Shirou)
+#: 街編・4日目-04.ks:390
+msgctxt "page33.0"
+msgid "“Huh. In Fuji-nee's case, overtime means, \"Shirou! Pork cutlet lunchbox, with cabbage, extra-large portion, on the double!\"”"
+msgstr "“Hıh. Fuji-nee'de mesai, ‘Shirou! Domuz pirzolalı beslenme, yanında lahana, ekstra büyük porsiyon, çabuk!’ demek.”"
+
+#. ses: CTY0404_CAS_02d3c  (Caster)
+#: 街編・4日目-04.ks:393
+msgctxt "page33.1"
+msgid "“How I envy you..."
+msgstr "“Seni ne kadar kıskanıyorum..."
+
+#. ses: CTY0404_CAS_02d3d  (Caster)
+#: 街編・4日目-04.ks:395
+msgctxt "page33.2"
+msgid "I too wish I could gaze upon Souichirou-sama as he works.”"
+msgstr "Ben de Souichirou-sama'yı çalışırken seyredebilmek isterdim.”"
+
+#. ses: CTY0404_CAS_02d3e  (Caster)
+#: 街編・4日目-04.ks:401
+msgctxt "page34.0"
+msgid "“During class, does Souichirou-sama speak?”"
+msgstr "“Ders sırasında Souichirou-sama konuşur mu?”"
+
+#. ses: CTY0404_SHI_02d3f  (Shirou)
+#: 街編・4日目-04.ks:403
+msgctxt "page34.1"
+msgid "“Well, if he didn't talk then it wouldn't be much of a lecture.”"
+msgstr "“Konuşmasa ortada pek ders olmazdı.”"
+
+#. ses: CTY0404_CAS_02d40  (Caster)
+#: 街編・4日目-04.ks:406
+msgctxt "page34.2"
+msgid "“That sounds so nice...”"
+msgstr "“Kulağa ne kadar güzel geliyor...”"
+
+#. ses: CTY0404_SHI_02d41  (Shirou)
+#: 街編・4日目-04.ks:408
+msgctxt "page34.3"
+msgid "“Eh, what does?”"
+msgstr "“He, ne güzel geliyor?”"
+
+#. ses: CTY0404_CAS_02d42  (Caster)
+#: 街編・4日目-04.ks:411
+msgctxt "page34.4"
+msgid "“Listening to him in class.”"
+msgstr "“Onu derste dinlemek.”"
+
+#. ses: CTY0404_CAS_02d43  (Caster)
+#: 街編・4日目-04.ks:417
+msgctxt "page35.0"
+msgid "“It must be such a sweet and pleasant way to pass the time.”"
+msgstr "“Zaman geçirmenin ne tatlı, ne hoş bir yolu olsa gerek.”"
+
+#. ses: CTY0404_SHI_02d44  (Shirou)
+#: 街編・4日目-04.ks:419
+msgctxt "page35.1"
+msgid "“......I don't know about that."
+msgstr "“......Ondan o kadar emin değilim."
+
+#. ses: CTY0404_SHI_02d45  (Shirou)
+#: 街編・4日目-04.ks:421
+msgctxt "page35.2"
+msgid "I mean, it's an ethics class.”"
+msgstr "Yani, ahlak dersi bu.”"
+
+#: 街編・4日目-04.ks:430
+msgctxt "page36.0"
+msgid "As expected, Kuzuki-sensei doesn't seem to talk much at home."
+msgstr "Tahmin edildiği gibi Kuzuki-sensei evde de pek konuşmuyor gibi."
+
+#: 街編・4日目-04.ks:431
+msgctxt "page36.1"
+msgid "Caster doesn't seem unsatisfied, but deep down she probably wants to hear his voice more often."
+msgstr "Caster memnuniyetsiz görünmüyor ama içten içe onun sesini daha sık duymak istiyor olmalı."
+
+#. ses: CTY0404_SHI_02d46  (Shirou)
+#: 街編・4日目-04.ks:438
+msgctxt "page37.0"
+msgid "“All right. Then, treat this as a rehearsal."
+msgstr "“Peki. O zaman bunu bir prova say."
+
+#. ses: CTY0404_SHI_02d47  (Shirou)
+#: 街編・4日目-04.ks:440
+msgctxt "page37.1"
+msgid "Let's go and greet them, just like we would heading into the staff room.”"
+msgstr "Gidip selam verelim, tıpkı öğretmenler odasına girer gibi.”"
+
+#: 街編・4日目-04.ks:456
+msgctxt "page37.2"
+msgid "Then, no sooner than I start walking, my arm is pulled back."
+msgstr "Sonra, daha yürümeye başlar başlamaz kolum geri çekiliyor."
+
+#: 街編・4日目-04.ks:457
+msgctxt "page37.3"
+msgid "Turning around, I see Caster shaking her head vehemently from left to right."
+msgstr "Arkama dönünce Caster'ın başını şiddetle iki yana salladığını görüyorum."
+
+#. ses: CTY0404_CAS_02d48  (Caster)
+#: 街編・4日目-04.ks:466
+msgctxt "page38.0"
+msgid "“N-[waitvoice time=452][shock vmax=20 time=300 count=-3]No, absolutely not!”"
+msgstr "“H-[waitvoice time=452][shock vmax=20 time=300 count=-3]Hayır, kesinlikle olmaz!”"
+
+#. ses: CTY0404_SHI_02d49  (Shirou)
+#: 街編・4日目-04.ks:468
+msgctxt "page38.1"
+msgid "“Why not?”"
+msgstr "“Niye olmasın?”"
+
+#. ses: CTY0404_CAS_02d4a  (Caster)
+#: 街編・4日目-04.ks:472
+msgctxt "page38.2"
+msgid "“I-Ignorant child!"
+msgstr "“C-cahil çocuk!"
+
+#. ses: CTY0404_CAS_02d4b  (Caster)
+#: 街編・4日目-04.ks:475
+msgctxt "page38.3"
+msgid "A wife should await the return of her husband, and[line len=3]”"
+msgstr "Bir eş, kocasının dönüşünü beklemelidir ve[line len=3]”"
+
+#: 街編・4日目-04.ks:484
+msgctxt "page38.4"
+msgid "The moment Caster raises her voice, Kuzuki-sensei abruptly turns around."
+msgstr "Caster sesini yükselttiği anda Kuzuki-sensei aniden arkasını dönüyor."
+
+#. ses: CTY0404_TIG_02d4c  (Taiga)
+#: 街編・4日目-04.ks:491
+msgctxt "page39.0"
+msgid "“Ah, Sensei, do you have hay fever?"
+msgstr "“Aa, Sensei, saman nezlen mi var?"
+
+#. ses: CTY0404_TIG_02d4d  (Taiga)
+#: 街編・4日目-04.ks:494
+msgctxt "page39.1"
+msgid "I hear that's tough even in autumn these days. I don't have any problems, though.”"
+msgstr "Bu aralar sonbaharda bile zormuş diyorlar. Gerçi benim hiç sorunum yok.”"
+
+#. ses: CTY0404_KUZ_02d4e  (Kuzuki)
+#: 街編・4日目-04.ks:497
+msgctxt "page39.2"
+msgid "“No. Just for a moment, I thought I heard a familiar voice.”"
+msgstr "“Hayır. Bir an tanıdık bir ses duydum sandım.”"
+
+#. ses: CTY0404_TIG_02d4f  (Taiga)
+#: 街編・4日目-04.ks:500
+msgctxt "page39.3"
+msgid "“The more people gossip, the worse the pollen gets, you know.”"
+msgstr "“İnsanlar dedikodu yaptıkça polen artar, bilirsin.”"
+
+#. ses: CTY0404_KUZ_02d50  (Kuzuki)
+#: 街編・4日目-04.ks:502
+msgctxt "page39.4"
+msgid "“......[wait canskip=0 time=400][chgfg textoff=0 time=300 storage=葛木01a眼鏡(近)]Is that... a new urban legend?”"
+msgstr "“......[wait canskip=0 time=400][chgfg textoff=0 time=300 storage=葛木01a眼鏡(近)]Bu... yeni bir şehir efsanesi mi?”"
+
+#. ses: CTY0404_CAS_02d51  (Caster)
+#: 街編・4日目-04.ks:510
+msgctxt "page40.0"
+msgid "“Hah... hah... Too close...”"
+msgstr "“Huff... huff... Kıl payıydı...”"
+
+#. ses: CTY0404_SHI_02d52  (Shirou)
+#: 街編・4日目-04.ks:512
+msgctxt "page40.1"
+msgid "“So you really do have doubts about Kuzuki-sensei.”"
+msgstr "“Demek Kuzuki-sensei hakkında gerçekten şüphelerin var.”"
+
+#. ses: CTY0404_CAS_02d53  (Caster)
+#: 街編・4日目-04.ks:517
+msgctxt "page40.2"
+msgid "“Urk!”"
+msgstr "“Iık!”"
+
+#: 街編・4日目-04.ks:518
+msgctxt "page40.3"
+msgid "Hiding behind a shop's clothing display, Caster scowls."
+msgstr "Bir dükkanın kıyafet vitrininin arkasına saklanmış Caster kaşlarını çatıyor."
+
+#. ses: CTY0404_CAS_02d54  (Caster)
+#: 街編・4日目-04.ks:524
+msgctxt "page41.0"
+msgid "“I never said anything of the sort.”"
+msgstr "“Ben öyle bir şey söylemedim.”"
+
+#. ses: CTY0404_SHI_02d55  (Shirou)
+#: 街編・4日目-04.ks:526
+msgctxt "page41.1"
+msgid "“And so,[waitvoice time=765][wait canskip=0 time=400] you don't want your husband to know[waitvoice time=2586] that you have those doubts about him.[waitvoice time=4657][wait canskip=0 time=400] Got it.”"
+msgstr "“Yani,[waitvoice time=765][wait canskip=0 time=400] kocan, onun hakkında[waitvoice time=2586] böyle şüphelerin olduğunu bilsin istemiyorsun.[waitvoice time=4657][wait canskip=0 time=400] Anlaşıldı.”"
+
+#. ses: CTY0404_CAS_02d56  (Caster)
+#: 街編・4日目-04.ks:529
+msgctxt "page41.2"
+msgid "“......Whatever happened to you?"
+msgstr "“......Sana ne oldu böyle?"
+
+#. ses: CTY0404_CAS_02d57  (Caster)
+#: 街編・4日目-04.ks:531
+msgctxt "page41.3"
+msgid "I seem to recall you having more of a charming docility to you, boy.”"
+msgstr "Daha uysal ve sevimli olduğunu hatırlıyorum, evlat.”"
+
+#. ses: CTY0404_SHI_02d58  (Shirou)
+#: 街編・4日目-04.ks:535
+msgctxt "page42.0"
+msgid "“By which you mean gullibility?”"
+msgstr "“Yani saf olduğumu mu kastediyorsun?”"
+
+#: 街編・4日目-04.ks:540
+msgctxt "page42.1"
+msgid "That's kind of upsetting."
+msgstr "Bu biraz kırıcı."
+
+#: 街編・4日目-04.ks:541
+msgctxt "page42.2"
+msgid "They say you should take a fresh look at a man you haven't seen for even three days."
+msgstr "Üç gün görmediğin adama yeni bir gözle bakmalısın, derler."
+
+#. ses: CTY0404_SHI_02d59  (Shirou)
+#: 街編・4日目-04.ks:545
+msgctxt "page43.0"
+msgid "“I've changed."
+msgstr "“Değiştim ben."
+
+#. ses: CTY0404_SHI_02d5a  (Shirou)
+#: 街編・4日目-04.ks:547
+msgctxt "page43.1"
+msgid "My house has turned into a den of schemers. Spend enough time there, and whether you like it or not...”"
+msgstr "Evim dolapçılar yuvasına döndü. Orada yeterince vakit geçirirsen, ister istemez...”"
+
+#. ses: CTY0404_CAS_02d5b  (Caster)
+#: 街編・4日目-04.ks:550
+msgctxt "page43.2"
+msgid "“Really, what could those two be doing?"
+msgstr "“Sahiden, o ikisi ne yapıyor olabilir?"
+
+#. ses: CTY0404_CAS_02d5c  (Caster)
+#: 街編・4日目-04.ks:553
+msgctxt "page43.3"
+msgid "Ah, they're moving again.”"
+msgstr "Aa, yine hareket ediyorlar.”"
+
+#. ses: CTY0404_SHI_02d5d  (Shirou)
+#: 街編・4日目-04.ks:557
+msgctxt "page43.4"
+msgid "“Caster?”"
+msgstr "“Caster?”"
+
+#: 街編・4日目-04.ks:558
+msgctxt "page43.5"
+msgid "...She's not listening."
+msgstr "...Dinlemiyor."
+
+#: 街編・4日目-04.ks:559
+msgctxt "page43.6"
+msgid "Aaand she's gone."
+msgstr "Veee gitti."
+
+#. ses: CTY0404_SHI_02d5f  (Shirou)
+#: 街編・4日目-04.ks:574
+msgctxt "page45.0"
+msgid "“...Seriously, though, I'm getting hungry. I think it's about time I go home.”"
+msgstr "“...Cidden ama, karnım acıkıyor. Artık eve dönme vaktim geldi galiba.”"
+
+#: 街編・4日目-04.ks:581
+msgctxt "page45.1"
+msgid "Caster turns around in a flash, sinking her nails into my shoulder."
+msgstr "Caster bir anda arkasını dönüp tırnaklarını omzuma geçiriyor."
+
+#. ses: CTY0404_CAS_02d60  (Caster)
+#: 街編・4日目-04.ks:585
+msgctxt "page46.0"
+msgid "“Just hold on one moment!"
+msgstr "“Bir dakika dur bakalım!"
+
+#. ses: CTY0404_CAS_02d61  (Caster)
+#: 街編・4日目-04.ks:588
+msgctxt "page46.1"
+msgid "That \"hungry character\" act is only cute when Saber does it! For a man, it's just unsightly!”"
+msgstr "O ‘aç karakter’ numarası sadece Saber yapınca tatlı oluyor! Bir erkekte ise sadece çirkin duruyor!”"
+
+#. ses: CTY0404_SHI_02d62  (Shirou)
+#: 街編・4日目-04.ks:591
+msgctxt "page46.2"
+msgid "“Well then, good luck on the rest.”"
+msgstr "“Peki o zaman, gerisinde kolay gelsin.”"
+
+#. ses: CTY0404_CAS_02d63  (Caster)
+#: 街編・4日目-04.ks:594
+msgctxt "page46.3"
+msgid "“...ghh...!"
+msgstr "“...ghh...!"
+
+#. ses: CTY0404_CAS_02d64  (Caster)
+#: 街編・4日目-04.ks:606
+msgctxt "page46.4"
+msgid "W-Wait, wait, waiiiit[line len=3]!!”"
+msgstr "D-dur, dur, duuuur[line len=3]!!”"
+
+#: 街編・4日目-04.ks:623
+msgctxt "page47.0"
+msgid "Holding onto my leg, Caster gets pulled along, sliding across the smooth floor like a snow sled."
+msgstr "Caster bacağıma yapışmış, kar kızağı gibi pürüzsüz zeminde kayarak peşimden sürükleniyor."
+
+#: 街編・4日目-04.ks:624
+msgctxt "page47.1"
+msgid "I disregard her and walk briskly."
+msgstr "Onu umursamadan hızlı adımlarla yürüyorum."
+
+#. ses: CTY0404_SHI_02d65  (Shirou)
+#: 街編・4日目-04.ks:628
+msgctxt "page48.0"
+msgid "“It's not like I don't understand your worries, Caster."
+msgstr "“Endişelerini anlamıyor değilim, Caster."
+
+#. ses: CTY0404_SHI_02d66  (Shirou)
+#: 街編・4日目-04.ks:630
+msgctxt "page48.1"
+msgid "But it's not a good hobby, following people around like this.”"
+msgstr "Ama insanları böyle takip etmek iyi bir hobi değil.”"
+
+#. ses: CTY0404_CAS_02d67  (Caster)
+#: 街編・4日目-04.ks:634
+msgctxt "page48.2"
+msgid "“Bu... Buuut...”"
+msgstr "“Am... Amaaa...”"
+
+#. ses: CTY0404_SHI_02d68  (Shirou)
+#: 街編・4日目-04.ks:636
+msgctxt "page48.3"
+msgid "“...But?”"
+msgstr "“...Ama?”"
+
+#: 街編・4日目-04.ks:637
+msgctxt "page48.4"
+msgid "Shocked at seeing Caster sitting formally on her knees and in tears, I finally stop moving."
+msgstr "Caster'ın dizlerinin üstüne resmi bir şekilde oturmuş, gözyaşları içinde olduğunu görünce şok olup sonunda duruyorum."
+
+#. ses: CTY0404_CAS_02d69  (Caster)
+#: 街編・4日目-04.ks:641
+msgctxt "page49.0"
+msgid "“B-But if I keep following them by myself[line len=3]"
+msgstr "“A-ama onları tek başıma takip etmeye devam edersem[line len=3]"
+
+#. ses: CTY0404_CAS_02d6a  (Caster)
+#: 街編・4日目-04.ks:644
+msgctxt "page49.1"
+msgid "I would look suspicious, or maybe even like a mistress trying to have an illicit love affair with someone else's husband!”"
+msgstr "Şüpheli görünürüm, hatta başkasının kocasıyla yasak aşk yaşamaya çalışan bir metres gibi bile görünebilirim!”"
+
+#. ses: CTY0404_SHI_02d6b  (Shirou)
+#: 街編・4日目-04.ks:646
+msgctxt "page49.2"
+msgid "“You actually think that?"
+msgstr "“Sen gerçekten öyle mi düşünüyorsun?"
+
+#. ses: CTY0404_SHI_02d6c  (Shirou)
+#: 街編・4日目-04.ks:648
+msgctxt "page49.3"
+msgid "...But, come on, it's not that bad. The only risk is a bit of police questioning. Don't be embarrassed, all you have to do is come right out and say it.”"
+msgstr "...Ama hadi ya, o kadar da kötü değil. Tek risk polisin birkaç soru sorması. Utanma, yapman gereken tek şey açıkça söylemek.”"
+
+#. ses: CTY0404_CAS_02d6d  (Caster)
+#: 街編・4日目-04.ks:651
+msgctxt "page49.4"
+msgid "“...Eh?”"
+msgstr "“...He?”"
+
+#. ses: CTY0404_SHI_02d6e  (Shirou)
+#: 街編・4日目-04.ks:655
+msgctxt "page50.0"
+msgid "“\"I'm Kuzuki Medea, that man's legitimate wife!\"[line len=3]Just like that.”"
+msgstr "“‘Ben Kuzuki Medea'yım, o adamın resmi eşiyim!’[line len=3]Aynen böyle.”"
+
+#. ses: CTY0404_CAS_02d6f  (Caster)
+#: 街編・4日目-04.ks:663
+msgctxt "page50.1"
+msgid "Caster was in the midst of staggering, but she suddenly lifts her head."
+msgstr "Caster tam sendeliyorken birden başını kaldırıyor."
+
+#. ses: CTY0404_CAS_02d70  (Caster)
+#: 街編・4日目-04.ks:669
+msgctxt "page51.0"
+msgid "“......[font italic=1]E-Encore une fois.[rf]”"
+msgstr "“......[font italic=1]E-Encore une fois.[rf]”"
+
+#. ses: CTY0404_SHI_02d71  (Shirou)
+#: 街編・4日目-04.ks:671
+msgctxt "page51.1"
+msgid "“Eh... What?”"
+msgstr "“He... Ne?”"
+
+#: 街編・4日目-04.ks:672
+msgctxt "page51.2"
+msgid "French?"
+msgstr "Fransızca mı?"
+
+#. ses: CTY0404_SHI_02d72  (Shirou)
+#: 街編・4日目-04.ks:676
+msgctxt "page52.0"
+msgid "“Uuum, Kuzuki Medea?”"
+msgstr "“Şeyy, Kuzuki Medea?”"
+
+#. ses: CTY0404_CAS_02d74  (Caster)
+#: 街編・4日目-04.ks:691
+msgctxt "page53.0"
+msgid "“...[waitvoice time=212]Kuzu...[waitvoice time=914]ki... [waitvoice time=2544]Mede[waitvoice time=3294]a......”"
+msgstr "“...[waitvoice time=212]Kuzu...[waitvoice time=914]ki... [waitvoice time=2544]Mede[waitvoice time=3294]a......”"
+
+#. ses: CTY0404_CAS_02d75  (Caster)
+#: 街編・4日目-04.ks:699
+msgctxt "page54.0"
+msgid "“It... It's... so nice."
+msgstr "“Ne... Ne kadar... güzel."
+
+#. ses: CTY0404_CAS_02d76  (Caster)
+#: 街編・4日目-04.ks:703
+msgctxt "page54.1"
+msgid "Perfect. That's it. Kuzuki Medea!”"
+msgstr "Mükemmel. İşte bu. Kuzuki Medea!”"
+
+#. ses: CTY0404_CAS_02d77  (Caster)
+#: 街編・4日目-04.ks:709
+msgctxt "page55.0"
+msgid "“I must have Assassin carve that into the nameplate when I get back!”"
+msgstr "“Dönünce Assassin'e bunu kapı isimliğine kazıtmalıyım!”"
+
+#. ses: CTY0404_SHI_02d78  (Shirou)
+#: 街編・4日目-04.ks:711
+msgctxt "page55.1"
+msgid "“Hang on, you're still a freeloader there, you know.”"
+msgstr "“Dur bir, sen orada hala beleşçisin, biliyorsun.”"
+
+#: 街編・4日目-04.ks:712
+msgctxt "page55.2"
+msgid "Caster is twirling about like a spinning top, with both arms wide open."
+msgstr "Caster kollarını iki yana açmış, topaç gibi dönüyor."
+
+#. ses: CTY0404_CAS_02d79  (Caster)
+#: 街編・4日目-04.ks:726
+msgctxt "page56.0"
+msgid "“Everyooone! I aaaam!"
+msgstr "“Herkeees! Beeen!"
+
+#. ses: CTY0404_CAS_02d7a  (Caster)
+#: 街編・4日目-04.ks:728
+msgctxt "page56.1"
+msgid "Kuzuki Medeeeeea!"
+msgstr "Kuzuki Medeeeeea'yım!"
+
+#. ses: CTY0404_CAS_02d7b  (Caster)
+#: 街編・4日目-04.ks:736
+msgctxt "page56.2"
+msgid "Kuzu[line len=2]ki[line len=2]Me[line len=2]dea[line len=6]”"
+msgstr "Kuzu[line len=2]ki[line len=2]Me[line len=2]dea[line len=6]”"
+
+#. ses: CTY0404_SHI_02d7c  (Shirou)
+#: 街編・4日目-04.ks:738
+msgctxt "page56.3"
+msgid "“Hahaha, you're shining, Caster.”"
+msgstr "“Hahaha, ışıl ışılsın, Caster.”"
+
+#: 街編・4日目-04.ks:747
+msgctxt "page56.4"
+msgid "Though, you've also become a suspicious person for real now."
+msgstr "Gerçi artık sahiden şüpheli biri haline geldin."
+
+#: 街編・4日目-04.ks:749
+msgctxt "page56.5"
+msgid "...Actually, she seems to be at about her wits' end. Just one more slight poke might be all it takes for her to blow her top."
+msgstr "...Aslında sabrı tükenmek üzere gibi. Bir küçük dürtme daha yetebilir patlamasına."
+
+#. ses: CTY0404_SHI_02d7d  (Shirou)
+#: 街編・4日目-04.ks:753
+msgctxt "page57.0"
+msgid "“Huh? Where'd Fuji-nee and Kuzuki-sensei go?”"
+msgstr "“He? Fuji-nee'yle Kuzuki-sensei nereye gitti?”"
+
+#. ses: CTY0404_CAS_02d7e  (Caster)
+#: 街編・4日目-04.ks:765
+msgctxt "page57.1"
+msgid "“Kuh, that damn tigress. She gave me the slip!”"
+msgstr "“Tüh, lanet dişi kaplan. Elimden kaçtı!”"
+
+#. ses: CTY0404_SHI_02d7f  (Shirou)
+#: 街編・4日目-04.ks:767
+msgctxt "page57.2"
+msgid "“Ah, they're coming back.”"
+msgstr "“Aa, geri geliyorlar.”"
+
+#. ses: CTY0404_CAS_02d80  (Caster)
+#: 街編・4日目-04.ks:773
+msgctxt "page57.3"
+msgid "“Get down!”"
+msgstr "“Eğil!”"
+
+#: 街編・4日目-04.ks:782
+msgctxt "page58.0"
+msgid "It's kind of pathetic how accustomed I've gotten to hiding myself by this point."
+msgstr "Bu noktada saklanmaya bu kadar alışmış olmam bayağı acınası."
+
+#: 街編・4日目-04.ks:783
+msgctxt "page58.1"
+msgid "Both of them are retracing their steps, returning from the shopping mall's restaurant area."
+msgstr "İkisi de alışveriş merkezinin restoran katından geri dönüyor, geldikleri yoldan."
+
+#. ses: CTY0404_TIG_02d81  (Taiga)
+#: 街編・4日目-04.ks:789
+msgctxt "page59.0"
+msgid "“Sorry for making you walk. I hope I haven't upset you.”"
+msgstr "“Seni yürüttüğüm için kusura bakma. Umarım canını sıkmadım.”"
+
+#. ses: CTY0404_KUZ_02d82  (Kuzuki)
+#: 街編・4日目-04.ks:792
+msgctxt "page59.1"
+msgid "“Walking doesn't bother me at all.”"
+msgstr "“Yürümek beni hiç rahatsız etmez.”"
+
+#. ses: CTY0404_TIG_02d83  (Taiga)
+#: 街編・4日目-04.ks:795
+msgctxt "page59.2"
+msgid "“That's a relief. Don't worry."
+msgstr "“Oh, içim rahatladı. Merak etme."
+
+#. ses: CTY0404_TIG_02d84  (Taiga)
+#: 街編・4日目-04.ks:797
+msgctxt "page59.3"
+msgid "We'll get it right this time, for sure.”"
+msgstr "Bu sefer kesin tutturacağız.”"
+
+#: 街編・4日目-04.ks:802
+msgctxt "page60.0"
+msgid "In the end, the two of them leave the shopping mall and head off in search of their next destination."
+msgstr "Sonunda ikisi alışveriş merkezinden çıkıp bir sonraki hedeflerini aramaya koyuluyor."
+
+#: 街編・4日目-04.ks:803
+msgctxt "page60.1"
+msgid "Now that I look at them, all of the restaurants are completely crowded during the holiday lunch hour."
+msgstr "Şimdi bakınca, tatil günü öğle saatinde bütün restoranlar tıklım tıklım."
+
+#: 街編・4日目-04.ks:804
+msgctxt "page60.2"
+msgid "However, they're not so packed that they couldn't sit two more people."
+msgstr "Ama iki kişi daha oturamayacak kadar da dolu değiller."
+
+#. ses: CTY0404_SHI_02d85  (Shirou)
+#: 街編・4日目-04.ks:808
+msgctxt "page61.0"
+msgid "“They've been following this pattern for a while, haven't they."
+msgstr "“Bir süredir hep aynı şeyi yapıyorlar, değil mi?"
+
+#. ses: CTY0404_SHI_02d86  (Shirou)
+#: 街編・4日目-04.ks:810
+msgctxt "page61.1"
+msgid "Just before they get into a store, they turn and leave. It's not like any of them were closed...”"
+msgstr "Bir dükkana girecekken dönüp gidiyorlar. Kapalı olan da yok ki...”"
+
+#. ses: CTY0404_CAS_02d87  (Caster)
+#: 街編・4日目-04.ks:813
+msgctxt "page61.2"
+msgid "“......Oh?”"
+msgstr "“......Ya?”"
+
+#. ses: CTY0404_CAS_02d88  (Caster)
+#: 街編・4日目-04.ks:819
+msgctxt "page62.0"
+msgid "“Boy, is that[line len=3]”"
+msgstr "“Evlat, şu[line len=3]”"
+
+#. ses: CTY0404_SHI_02d89  (Shirou)
+#: 街編・4日目-04.ks:821
+msgctxt "page62.1"
+msgid "“I'd like to graduate from \"boy\" any time now.”"
+msgstr "“Artık ‘evlat’lıktan mezun olmak istiyorum.”"
+
+#. ses: CTY0404_CAS_02d8a  (Caster)
+#: 街編・4日目-04.ks:824
+msgctxt "page62.2"
+msgid "“In that case, junior.”"
+msgstr "“O halde delikanlı.”"
+
+#. ses: CTY0404_SHI_02d8b  (Shirou)
+#: 街編・4日目-04.ks:826
+msgctxt "page62.3"
+msgid "“\"Junior,\" huh...”"
+msgstr "“‘Delikanlı’, ha...”"
+
+#: 街編・4日目-04.ks:830
+msgctxt "page62.4"
+msgid "Caster is pointing at the exit of an Italian chain restaurant."
+msgstr "Caster bir İtalyan zincir restoranının çıkışını gösteriyor."
+
+#: 街編・4日目-04.ks:831
+msgctxt "page62.5"
+msgid "There are three girls wearing school uniforms."
+msgstr "Okul üniforması giymiş üç kız var."
+
+#. ses: CTY0404_SHI_02d8c  (Shirou)
+#: 街編・4日目-04.ks:839
+msgctxt "page63.0"
+msgid "“It's Saegusa and her friends."
+msgstr "“Saegusa ve arkadaşları."
+
+#. ses: CTY0404_SHI_02d8d  (Shirou)
+#: 街編・4日目-04.ks:841
+msgctxt "page63.1"
+msgid "Seems like they're on the way to or from club activities.”"
+msgstr "Kulüp faaliyetine gidiyor ya da oradan dönüyor gibiler.”"
+
+#: 街編・4日目-04.ks:842
+msgctxt "page63.2"
+msgid "Caster's expression becomes grim."
+msgstr "Caster'ın ifadesi sertleşiyor."
+
+#. ses: CTY0404_CAS_02d8e  (Caster)
+#: 街編・4日目-04.ks:849
+msgctxt "page64.0"
+msgid "“...As I thought, they're trying to stay out of sight."
+msgstr "“...Tahmin ettiğim gibi, göze görünmemeye çalışıyorlar."
+
+#. ses: CTY0404_CAS_02d8f  (Caster)
+#: 街編・4日目-04.ks:852
+msgctxt "page64.1"
+msgid "Ah, boy? Junior? Why are you hiding all of a sudden?"
+msgstr "Ha, evlat? Delikanlı? Niye birden saklanıyorsun?"
+
+#. ses: CTY0404_CAS_02d90  (Caster)
+#: 街編・4日目-04.ks:854
+msgctxt "page64.2"
+msgid "Finally decided to flee?”"
+msgstr "Sonunda kaçmaya mı karar verdin?”"
+
+#: 街編・4日目-04.ks:855
+msgctxt "page64.3"
+msgid "She gives me a cold look as I cling to the back of the escalator."
+msgstr "Yürüyen merdivenin arkasına yapışmışken bana buz gibi bir bakış atıyor."
+
+#. ses: CTY0404_SHI_02d91  (Shirou)
+#: 街編・4日目-04.ks:859
+msgctxt "page65.0"
+msgid "“N-No, as much as I'd like to go, I have my own circumstances. If those girls see the two of us together like this, explaining things could get complicated.”"
+msgstr "“H-hayır, ne kadar gitmek istesem de benim de kendime göre sebeplerim var. O kızlar ikimizi böyle bir arada görürse açıklamak karışabilir.”"
+
+#. ses: CTY0404_CAS_02d92  (Caster)
+#: 街編・4日目-04.ks:864
+msgctxt "page65.1"
+msgid "Caster bites her lip."
+msgstr "Caster dudağını ısırıyor."
+
+#. ses: CTY0404_CAS_02d93  (Caster)
+#: 街編・4日目-04.ks:870
+msgctxt "page66.0"
+msgid "“You men... are such...!”"
+msgstr "“Siz erkekler... hepiniz öyle...!”"
+
+#: 街編・4日目-04.ks:871
+msgctxt "page66.1"
+msgid "O-Oh, crap."
+msgstr "E-eyvah."
+
+#: 街編・4日目-04.ks:872
+msgctxt "page66.2"
+msgid "Looks like I've gone and made things complicated anyway."
+msgstr "Galiba yine de işleri karıştırdım."
+
+#: 街編・4日目-04.ks:873
+msgctxt "page66.3"
+msgid "D-Damn it. Whose fault does she think this is?"
+msgstr "K-kahretsin. Bu kimin suçu sanıyor ki?"
+
+#. ses: CTY0404_CAS_02d94  (Caster)
+#: 街編・4日目-04.ks:882
+msgctxt "page67.0"
+msgid "“Let's hurry."
+msgstr "“Acele edelim."
+
+#. ses: CTY0404_CAS_02d95  (Caster)
+#: 街編・4日目-04.ks:884
+msgctxt "page67.1"
+msgid "They can't have gone far.”"
+msgstr "Fazla uzaklaşmış olamazlar.”"
+
+#. ses: CTY0404_SHI_02d96  (Shirou)
+#: 街編・4日目-04.ks:886
+msgctxt "page67.2"
+msgid "“Let's wait a little lon[waitvoice time=1268][se storage=se215.wav][shock vmax=20 time=600 count=-8][chgfg textoff=0 pos=c time=200 storage=キャスター私服01i(中)][line len=3]Uwawa!”"
+msgstr "“Biraz daha bekl[waitvoice time=1268][se storage=se215.wav][shock vmax=20 time=600 count=-8][chgfg textoff=0 pos=c time=200 storage=キャスター私服01i(中)][line len=3]Uvaaa!”"
+
+#: 街編・4日目-04.ks:888
+msgctxt "page67.3"
+msgid "Once again, she briskly pulls me along by the scruff of my neck."
+msgstr "Yine ensemden tutup çevik çevik sürüklüyor beni."
+
+#: 街編・4日目-04.ks:889
+msgctxt "page67.4"
+msgid "I'm exposed, \"naked,\" to the public view."
+msgstr "Herkesin gözü önünde “çırılçıplak” ortada kalıyorum."
+
+#: 街編・4日目-04.ks:907
+msgctxt "page68.0"
+msgid "Behind me I feel like I can hear Makidera's “Ohoo! Tomorrow the morning newspaper's front page is mine!” and Saegusa's “Eh? What is it, Maki-chan?” and Himuro's “Hmm,” but now is not the time to worry about that..."
+msgstr "Arkamdan Makidera'nın “Ohoo! Yarın sabah gazetesinin manşeti benim!”, Saegusa'nın “He? Ne oldu, Maki-chan?” ve Himuro'nun “Hımm” dediğini duyar gibiyim ama şimdi onu dert edecek zaman değil..."
+
+#: 街編・4日目-04.ks:908
+msgctxt "page68.1"
+msgid "...Au... aaauuuuuouou...(crying)"
+msgstr "...Au... aaauuuuuouou...(ağlıyor)"
+
+#. ses: CTY0404_CAS_02d97  (Caster)
+#: 街編・4日目-04.ks:924
+msgctxt "page69.0"
+msgid "“WHERE THE HELL DID THEY GO!?”[rf]"
+msgstr "“NEREYE KAYBOLDU BUNLAR!?”[rf]"
+
+#: 街編・4日目-04.ks:931
+msgctxt "page69.1"
+msgid "Now that we've run as far as halfway around the mall, she starts yelling at the parking lot security guard."
+msgstr "Alışveriş merkezinin yarısını dolaşacak kadar koştuktan sonra otopark görevlisine bağırmaya başlıyor."
+
+#: 街編・4日目-04.ks:932
+msgctxt "page69.2"
+msgid "She really doesn't care how this looks anymore, does she."
+msgstr "Artık bunun nasıl göründüğünü hiç umursamıyor, ha."
+
+#. ses: CTY0404_SHI_02d98  (Shirou)
+#: 街編・4日目-04.ks:936
+msgctxt "page70.0"
+msgid "“Isn't that them?”"
+msgstr "“Şunlar onlar değil mi?”"
+
+#: 街編・4日目-04.ks:944
+msgctxt "page70.1"
+msgid "Right this moment, the two of them have just climbed up the log staircase of what looks like a cottage-style store, and are disappearing inside the door."
+msgstr "Tam o anda ikisi, kulübe tarzı gibi görünen bir dükkanın tomruk merdivenini yeni çıkmış, kapıdan içeri kayboluyor."
+
+#. ses: CTY0404_CAS_02d99  (Caster)
+#: 街編・4日目-04.ks:954
+msgctxt "page71.0"
+msgid "“...Isn't that... a coffee shop?”"
+msgstr "“...Orası... bir kafe değil mi?”"
+
+#. ses: CTY0404_SHI_02d9a  (Shirou)
+#: 街編・4日目-04.ks:956
+msgctxt "page71.1"
+msgid "“Seems so. Aah, what a relief."
+msgstr "“Öyle görünüyor. Oh, ne rahatlama."
+
+#. ses: CTY0404_SHI_02d9b  (Shirou)
+#: 街編・4日目-04.ks:958
+msgctxt "page71.2"
+msgid "It's not a love hotel.”"
+msgstr "Aşk oteli değil.”"
+
+#. ses: CTY0404_CAS_02d9c  (Caster)
+#: 街編・4日目-04.ks:976
+msgctxt "page72.0"
+msgid "“Now, let's go.”"
+msgstr "“Haydi, gidelim.”"
+
+#. ses: CTY0404_SHI_02d9d  (Shirou)
+#: 街編・4日目-04.ks:978
+msgctxt "page72.1"
+msgid "“Yeah, of course.”"
+msgstr "“Evet, elbette.”"
+
+#: 街編・4日目-04.ks:979
+msgctxt "page72.2"
+msgid "I value my bangs."
+msgstr "Kakülüme değer veriyorum."
+
+#: 街編・4日目-04.ks:980
+msgctxt "page72.3"
+msgid "And to tell you the truth, I value my life even more."
+msgstr "Doğruyu söylemek gerekirse canıma daha da çok değer veriyorum."
+
+#: 街編・4日目-04.ks:981
+msgctxt "page72.4"
+msgid "Gee, that mysterious blade sure is sharper than you'd expect."
+msgstr "Vay, o esrarengiz bıçak sandığından da keskinmiş."
+
+#: 街編・4日目-04.ks:993
+msgctxt "page73.0"
+msgid "With precise timing, we slip in through the shop's open door right as another customer is leaving."
+msgstr "Tam zamanlamayla, başka bir müşteri çıkarken açık kapıdan içeri süzülüyoruz."
+
+#: 街編・4日目-04.ks:997
+msgctxt "page73.1"
+msgid "The waitress attempts to greet us, but becomes completely rigid after the first syllable."
+msgstr "Garson kız bizi selamlamaya davranıyor ama ilk heceden sonra kaskatı kesiliyor."
+
+#: 街編・4日目-04.ks:998
+msgctxt "page73.2"
+msgid "It's almost as if she was stared down by Rider."
+msgstr "Sanki Rider ona dik dik bakmış gibi."
+
+#: 街編・4日目-04.ks:999
+msgctxt "page73.3"
+msgid "Behind Caster, I put my index finger to my mouth and appeal to the waitress with desperate eyes. If not for that, I'm afraid she may have mistaken us for a duo of robbers and reported us to the authorities."
+msgstr "Caster'ın arkasında işaret parmağımı dudağıma götürüp garsona çaresiz gözlerle yalvarıyorum. Yapmasam bizi soyguncu ikilisi sanıp yetkililere ihbar edecekti diye korkuyorum."
+
+#: 街編・4日目-04.ks:1003
+msgctxt "page74.0"
+msgid "[line len=3]Fortunately, that doesn't happen."
+msgstr "[line len=3]Neyse ki öyle bir şey olmuyor."
+
+#: 街編・4日目-04.ks:1004
+msgctxt "page74.1"
+msgid "[font italic=1]In any case, we're customers.[rf]"
+msgstr "[font italic=1]Her halükarda müşteriyiz.[rf]"
+
+#: 街編・4日目-04.ks:1005
+msgctxt "page74.2"
+msgid "[font italic=1]We have no intention of causing any trouble.[rf]"
+msgstr "[font italic=1]Sorun çıkarmaya niyetimiz yok.[rf]"
+
+#: 街編・4日目-04.ks:1006
+msgctxt "page74.3"
+msgid "[font italic=1]Could you please show us to the most inconspicuous seating arrangement?[rf]"
+msgstr "[font italic=1]Bizi en göze batmayan masaya alır mısınız lütfen?[rf]"
+
+#: 街編・4日目-04.ks:1007
+msgctxt "page74.4"
+msgid "[font italic=1]Please don't worry too much about this woman.[rf]"
+msgstr "[font italic=1]Bu kadın için de fazla endişelenmeyin.[rf]"
+
+#: 街編・4日目-04.ks:1008
+msgctxt "page74.5"
+msgid "I try my best to explain all this with gestures."
+msgstr "Bütün bunları el kol hareketleriyle anlatmak için elimden geleni yapıyorum."
+
+#: 街編・4日目-04.ks:1009
+msgctxt "page74.6"
+msgid "The result is that my sincerity and enthusiasm seem to reach the waitress, and she leads us to a table situated as far from other customers as possible."
+msgstr "Sonuçta samimiyetim ve hevesim garsona geçiyor gibi; bizi diğer müşterilerden olabildiğince uzak bir masaya götürüyor."
+
+#: 街編・4日目-04.ks:1013
+msgctxt "page74.7"
+msgid "...Thanks to that, she hasn't come back to take our orders."
+msgstr "...O sayede siparişimizi almaya da bir daha gelmiyor."
+
+#: 街編・4日目-04.ks:1022
+msgctxt "page75.0"
+msgid "I look around the tidy interior of the shop and see that Fuji-nee and Kuzuki-sensei are situated diagonally across the room from us, next to a window."
+msgstr "Dükkanın derli toplu içine göz gezdiriyorum; Fuji-nee'yle Kuzuki-sensei'nin salonda çaprazımızda, pencere kenarında oturduğunu görüyorum."
+
+#: 街編・4日目-04.ks:1023
+msgctxt "page75.1"
+msgid "Thanks to a thick pillar standing in the middle of the room, they haven't noticed us. I hope."
+msgstr "Salonun ortasında duran kalın sütun sayesinde bizi fark etmediler. Umarım."
+
+#: 街編・4日目-04.ks:1027
+msgctxt "page76.0"
+msgid "The ambiance is that of a true coffee shop, calm and relaxing."
+msgstr "Ortam tam bir gerçek kafe havasında, sakin ve dinlendirici."
+
+#: 街編・4日目-04.ks:1028
+msgctxt "page76.1"
+msgid "We might be able to overhear their conversation if we listen carefully. Nice positioning."
+msgstr "Dikkatle dinlersek konuşmalarına kulak misafiri olabiliriz. Güzel bir konum."
+
+#. ses: CTY0404_RAN_02d9e  (Lancer)
+#: 街編・4日目-04.ks:1032
+msgctxt "page77.0"
+msgid "“Your order?”"
+msgstr "“Siparişiniz?”"
+
+#: 街編・4日目-04.ks:1035
+msgctxt "page77.1"
+msgid "Some time after the two of us sit down, a waiter finally decides to show up at our table."
+msgstr "İkimiz oturduktan bir süre sonra nihayet bir garson masamıza gelmeye karar veriyor."
+
+#: 街編・4日目-04.ks:1039
+msgctxt "page77.2"
+msgid "I scan through the menu in a hurry."
+msgstr "Aceleyle menüyü tarıyorum."
+
+#. ses: CTY0404_CAS_02d9f  (Caster)
+#: 街編・4日目-04.ks:1049
+msgctxt "page78.0"
+msgid "“Ale.”"
+msgstr "“Ale.”"
+
+#: 街編・4日目-04.ks:1050
+msgctxt "page78.1"
+msgid "Restlessly eavesdropping on her targets' conversation, Caster rudely gives her selection with her back still turned."
+msgstr "Huzursuzca hedeflerinin konuşmasına kulak kesilen Caster, sırtı hala dönükken kabaca seçimini söylüyor."
+
+#. ses: CTY0404_RAN_02da0  (Lancer)
+#: 街編・4日目-04.ks:1052
+msgctxt "page78.2"
+msgid "“Is that going to be ginger ale?”"
+msgstr "“Zencefilli gazoz mu olacak?”"
+
+#. ses: CTY0404_CAS_02da1  (Caster)
+#: 街編・4日目-04.ks:1055
+msgctxt "page78.3"
+msgid "“Absolutely nothing with \"ginger\" in it. In that case, wine.”"
+msgstr "“İçinde ‘zencefil’ geçen hiçbir şey istemem. O halde şarap.”"
+
+#. ses: CTY0404_RAN_02da2  (Lancer)
+#: 街編・4日目-04.ks:1059
+msgctxt "page79.0"
+msgid "“I'm very sorry, ma'am. If you want to order any alcoholic beverages you will have to wait until after 5 pm.”"
+msgstr "“Çok üzgünüm, hanımefendi. Alkollü içecek sipariş etmek isterseniz saat 17.00'den sonrasını beklemeniz gerekiyor.”"
+
+#. ses: CTY0404_CAS_02da3  (Caster)
+#: 街編・4日目-04.ks:1062
+msgctxt "page79.1"
+msgid "“This shop has nothing, then? Fine, water will do.”"
+msgstr "“Bu dükkanda hiçbir şey yok demek ki? İyi, su yeter.”"
+
+#. ses: CTY0404_RAN_02da4  (Lancer)
+#: 街編・4日目-04.ks:1066
+msgctxt "page79.2"
+msgid "“This store is known for its black tea, so...”"
+msgstr "“Bu mekan siyah çayıyla meşhurdur, o yüzden...”"
+
+#: 街編・4日目-04.ks:1068
+msgctxt "page79.3"
+msgid "...The waiter's also trying hard, it seems."
+msgstr "...Garson da epey gayret ediyor gibi."
+
+#: 街編・4日目-04.ks:1072
+msgctxt "page80.0"
+msgid "As for me, I'd like out of doing battle with this menu that's devoid of explanation as soon as possible."
+msgstr "Bana gelince, açıklamadan yoksun bu menüyle savaşmaktan bir an önce kurtulmak istiyorum."
+
+#: 街編・4日目-04.ks:1073
+msgctxt "page80.1"
+msgid "I at least know what Assam and Keemun are."
+msgstr "En azından Assam ve Keemun'un ne olduğunu biliyorum."
+
+#: 街編・4日目-04.ks:1074
+msgctxt "page80.2"
+msgid "But what the heck are Nuwara Eliya and Lapsang Souchong? Local greetings? Newcomer Servants?"
+msgstr "Ama Nuwara Eliya ile Lapsang Souchong da neyin nesi? Yerel selamlaşma mı? Yeni gelen Hizmetkarlar mı?"
+
+#: 街編・4日目-04.ks:1075
+msgctxt "page80.3"
+msgid "As someone with an interest in cooking, my curiosity is piqued."
+msgstr "Yemek yapmaya ilgi duyan biri olarak merakım kabarıyor."
+
+#. ses: CTY0404_RAN_02da5  (Lancer)
+#: 街編・4日目-04.ks:1079
+msgctxt "page81.0"
+msgid "“If I may, we have an Irish-style blend which was made especially for today and[line len=3]”"
+msgstr "“Müsaade ederseniz, bugüne özel hazırlanmış İrlanda usulü bir karışımımız var ve[line len=3]”"
+
+#. ses: CTY0404_CAS_02da6  (Caster)
+#: 街編・4日目-04.ks:1082
+msgctxt "page81.1"
+msgid "“Tea is just colored water. It's all the same."
+msgstr "“Çay dediğin renkli su. Hepsi aynı."
+
+#. ses: CTY0404_CAS_02da7  (Caster)
+#: 街編・4日目-04.ks:1084
+msgctxt "page81.2"
+msgid "Would you mind just being quiet for a minute? If you want your order, that boy over there will have 2 or 3 cups of something.”"
+msgstr "Bir dakika susar mısın? Sipariş istiyorsan şuradaki çocuk bir şeyden 2 ya da 3 fincan alacak.”"
+
+#: 街編・4日目-04.ks:1086
+msgctxt "page81.3"
+msgid "Uugh, how cruel. That's too much."
+msgstr "Öff, ne acımasızca. Bu kadarı fazla."
+
+#: 街編・4日目-04.ks:1087
+msgctxt "page81.4"
+msgid "She owes tea-lovers everywhere an apology. And me, while she's at it."
+msgstr "Her yerdeki çay severlerden özür borçlu. Hazır başlamışken benden de."
+
+#. ses: CTY0404_RAN_02da8  (Lancer)
+#: 街編・4日目-04.ks:1091
+msgctxt "page82.0"
+msgid "“A word if I may, ma'am."
+msgstr "“İzin verirseniz bir şey söyleyeyim, hanımefendi."
+
+#. ses: CTY0404_RAN_02da9  (Lancer)
+#: 街編・4日目-04.ks:1093
+msgctxt "page82.1"
+msgid "Did you know that in Ireland they say that tea is thicker than blood?"
+msgstr "İrlanda'da çayın kandan koyu olduğunu söylerler, biliyor muydunuz?"
+
+#. ses: CTY0404_RAN_02daa  (Lancer)
+#: 街編・4日目-04.ks:1095
+msgctxt "page82.2"
+msgid "Oi, you.”"
+msgstr "Hey, sen.”"
+
+#: 街編・4日目-04.ks:1097
+msgctxt "page82.3"
+msgid "That's right, you tell her."
+msgstr "Aynen öyle, haddini bildir."
+
+#: 街編・4日目-04.ks:1098
+msgctxt "page82.4"
+msgid "That's the first time I've heard that saying... [shock vmax=20 time=400 count=-3]Wait, \"Oi, you\"!?"
+msgstr "Bu lafı ilk defa duyuyorum... [shock vmax=20 time=400 count=-3]Dur, “Hey, sen” mi!?"
+
+#: 街編・4日目-04.ks:1100
+msgctxt "page82.5"
+msgid "I look up from my menu in a panic and[line len=3]"
+msgstr "Panikle menüden başımı kaldırıyorum ve[line len=3]"
+
+#. ses: CTY0404_RAN_02dab  (Lancer)
+#: 街編・4日目-04.ks:1108
+msgctxt "page83.0"
+msgid "“You ain't ordering anything, but you still wanna order me around like you're a real customer, do ya? Was it this ear ignoring me? Hmmm?”"
+msgstr "“Bir şey sipariş etmiyorsun ama yine de sahici müşteri gibi beni oradan oraya koşturmak istiyorsun, ha? Beni duymazdan gelen bu kulak mıydı? Hımm?”"
+
+#. ses: CTY0404_CAS_02dac  (Caster)
+#: 街編・4日目-04.ks:1113
+msgctxt "page83.1"
+msgid "“Eek!!”"
+msgstr "“İiik!!”"
+
+#. ses: CTY0404_SHI_02dad  (Shirou)
+#: 街編・4日目-04.ks:1115
+msgctxt "page83.2"
+msgid "“L-Lancer!”"
+msgstr "“L-Lancer!”"
+
+#: 街編・4日目-04.ks:1116
+msgctxt "page83.3"
+msgid "The one holding Caster up by her ear is unmistakably Lancer!"
+msgstr "Caster'ı kulağından tutup kaldıran, hiç şüphesiz Lancer!"
+
+#. ses: CTY0404_RAN_02dae  (Lancer)
+#: 街編・4日目-04.ks:1122
+msgctxt "page84.0"
+msgid "“Yo. You guys are actually pretty smooth, aren't ya?"
+msgstr "“Selam. Siz ikiniz bayağı kurnazmışsınız ha."
+
+#. ses: CTY0404_RAN_02daf  (Lancer)
+#: 街編・4日目-04.ks:1124
+msgctxt "page84.1"
+msgid "This some kinda secret meeting behind your man's back?”"
+msgstr "Bu, kocanın arkasından yapılan gizli bir buluşma mı?”"
+
+#. ses: CTY0404_SHI_02db0  (Shirou)
+#: 街編・4日目-04.ks:1126
+msgctxt "page84.2"
+msgid "“No, that's not it.”"
+msgstr "“Hayır, öyle değil.”"
+
+#. ses: CTY0404_CAS_02db1  (Caster)
+#: 街編・4日目-04.ks:1129
+msgctxt "page84.3"
+msgid "“What a thoughtless thing to say. I-I would never!”"
+msgstr "“Ne düşüncesizce bir laf. B-ben asla!”"
+
+#. ses: CTY0404_SHI_02db2  (Shirou)
+#: 街編・4日目-04.ks:1133
+msgctxt "page85.0"
+msgid "“...Lancer. Changed jobs again?”"
+msgstr "“...Lancer. Yine iş mi değiştirdin?”"
+
+#: 街編・4日目-04.ks:1134
+msgctxt "page85.1"
+msgid "My recollection is extremely vague on this matter, but as I remember it, Lancer was working somewhere else."
+msgstr "Bu konuda hafızam son derece bulanık ama hatırladığım kadarıyla Lancer başka bir yerde çalışıyordu."
+
+#. ses: CTY0404_RAN_02db3  (Lancer)
+#: 街編・4日目-04.ks:1140
+msgctxt "page86.0"
+msgid "“Yeah, the manager at the last place begged me in tears."
+msgstr "“Evet, son yerdeki müdür gözyaşlarıyla yalvardı."
+
+#. ses: CTY0404_RAN_02db4  (Lancer)
+#: 街編・4日目-04.ks:1142
+msgctxt "page86.1"
+msgid "My home base's got the flowers and stuffed toys and stuff I got as severance pay lyin' all over the place.”"
+msgstr "Kıdem tazminatı diye aldığım çiçekler, peluşlar falan bizim üste her yere saçılmış duruyor.”"
+
+#. ses: CTY0404_SHI_02db5  (Shirou)
+#: 街編・4日目-04.ks:1144
+msgctxt "page86.2"
+msgid "“I see.”"
+msgstr "“Anlıyorum.”"
+
+#: 街編・4日目-04.ks:1145
+msgctxt "page86.3"
+msgid "Isn't that just making him clean up?"
+msgstr "Bu sadece ona temizlik yaptırmak olmuyor mu?"
+
+#. ses: CTY0404_CAS_02db6  (Caster)
+#: 街編・4日目-04.ks:1153
+msgctxt "page87.0"
+msgid "“I don't care, just get your dirty fingers off me!”"
+msgstr "“Umurumda değil, çek o pis parmaklarını üstümden!”"
+
+#. ses: CTY0404_RAN_02db7  (Lancer)
+#: 街編・4日目-04.ks:1157
+msgctxt "page87.1"
+msgid "“Whoops, my bad."
+msgstr "“Hop, pardon."
+
+#. ses: CTY0404_RAN_02db8  (Lancer)
+#: 街編・4日目-04.ks:1161
+msgctxt "page87.2"
+msgid "I wanted to try feelin' those ears, just once.”"
+msgstr "O kulaklara bir kerecik dokunmayı denemek istemiştim.”"
+
+#. ses: CTY0404_SHI_02db9  (Shirou)
+#: 街編・4日目-04.ks:1163
+msgctxt "page87.3"
+msgid "“I know what you mean, Lancer.”"
+msgstr "“Seni anlıyorum, Lancer.”"
+
+#. ses: CTY0404_RAN_02dba  (Lancer)
+#: 街編・4日目-04.ks:1166
+msgctxt "page87.4"
+msgid "“Right?”"
+msgstr "“Değil mi?”"
+
+#: 街編・4日目-04.ks:1171
+msgctxt "page88.0"
+msgid "I reach out a hand instinctively, and Caster's ears twitch."
+msgstr "İçgüdüyle elimi uzatıyorum ve Caster'ın kulakları seğiriyor."
+
+#. ses: CTY0404_SRR_02dbb  (SRR)
+#: 街編・4日目-04.ks:1176
+msgctxt "page88.1"
+msgid "““They moved!””"
+msgstr "““Kımıldadılar!””"
+
+#. ses: CTY0404_CAS_02dbc  (Caster)
+#: 街編・4日目-04.ks:1182
+msgctxt "page89.0"
+msgid "“How rude."
+msgstr "“Ne kabalık."
+
+#. ses: CTY0404_CAS_02dbd  (Caster)
+#: 街編・4日目-04.ks:1184
+msgctxt "page89.1"
+msgid "Souichirou-sama is the only one who can touch my ears!”"
+msgstr "Kulaklarıma sadece Souichirou-sama dokunabilir!”"
+
+#. ses: CTY0404_RAN_02dbe  (Lancer)
+#: 街編・4日目-04.ks:1187
+msgctxt "page89.2"
+msgid "“Ooh? He's touched them, has he?”"
+msgstr "“Ooo? Demek dokunmuş, ha?”"
+
+#. ses: CTY0404_CAS_02dbf  (Caster)
+#: 街編・4日目-04.ks:1200
+msgctxt "page89.3"
+msgid "“Shut your mouth, you stray mutt! Mongrel! Cur!"
+msgstr "“Kapa çeneni, seni sokak köpeği! İt! Enik!"
+
+#. ses: CTY0404_CAS_02dc0  (Caster)
+#: 街編・4日目-04.ks:1203
+msgctxt "page89.4"
+msgid "Dogs that can't be tamed should be chopped up and used as shark bait!”"
+msgstr "Terbiye edilemeyen köpekler doğranıp köpek balığı yemi yapılmalı!”"
+
+#. ses: CTY0404_SHI_02dc1  (Shirou)
+#: 街編・4日目-04.ks:1207
+msgctxt "page90.0"
+msgid "“They use gas chambers nowadays.”"
+msgstr "“Bugünlerde gaz odası kullanıyorlar.”"
+
+#. ses: CTY0404_CAS_02dc2  (Caster)
+#: 街編・4日目-04.ks:1210
+msgctxt "page90.1"
+msgid "“That's fine as well.”"
+msgstr "“O da olur.”"
+
+#. ses: CTY0404_RAN_02dc3  (Lancer)
+#: 街編・4日目-04.ks:1213
+msgctxt "page90.2"
+msgid "“Hahaha. That's the spirit, Miss Witch! Now ain't ya acting more like yourself?"
+msgstr "“Hahaha. İşte bu ruh, Cadı Hanım! Şimdi daha kendin gibi davranmıyor musun?"
+
+#. ses: CTY0404_RAN_02dc4  (Lancer)
+#: 街編・4日目-04.ks:1216
+msgctxt "page90.3"
+msgid "[line len=3]Now, then. You're not actually gonna tell me you came here to order water, right?”"
+msgstr "[line len=3]Peki. Buraya su sipariş etmeye geldiğinizi söylemeyeceksin, değil mi?”"
+
+#: 街編・4日目-04.ks:1221
+msgctxt "page91.0"
+msgid "Caster and I suddenly come to our senses and look at each other."
+msgstr "Caster'la birden kendimize gelip birbirimize bakıyoruz."
+
+#: 街編・4日目-04.ks:1229
+msgctxt "page91.1"
+msgid "Bringing up the menu as a shield, we quickly hide our faces behind it."
+msgstr "Menüyü kalkan gibi kaldırıp hemen yüzümüzü arkasına saklıyoruz."
+
+#. ses: CTY0404_TIG_02dc5  (Taiga)
+#: 街編・4日目-04.ks:1241
+msgctxt "page92.0"
+msgid "“Hmm? Looks like there's some noisy customers today."
+msgstr "“Hmm? Bugün gürültülü müşteriler var galiba."
+
+#. ses: CTY0404_TIG_02dc6  (Taiga)
+#: 街編・4日目-04.ks:1243
+msgctxt "page92.1"
+msgid "And after we went through all the trouble of trying to find a place that looked quiet.”"
+msgstr "Hem de sessiz görünen bir yer bulmak için o kadar uğraştıktan sonra.”"
+
+#. ses: CTY0404_TIG_02dc8  (Taiga)
+#: 街編・4日目-04.ks:1249
+msgctxt "page92.2"
+msgid "“By the way, how does that Noodleberry taste, Sensei?”"
+msgstr "“Bu arada o Nudleberi'nin tadı nasıl, Sensei?”"
+
+#. ses: CTY0404_KUZ_02dc9  (Kuzuki)
+#: 街編・4日目-04.ks:1252
+msgctxt "page92.3"
+msgid "“It's \"Nilgiri.\"”"
+msgstr "“‘Nilgiri.’”"
+
+#. ses: CTY0404_SHI_02dca  (Shirou)
+#: 街編・4日目-04.ks:1262
+msgctxt "page93.0"
+msgid "“They didn't notice us... I think?”"
+msgstr "“Bizi fark etmediler... sanırım?”"
+
+#. ses: CTY0404_CAS_02dcb  (Caster)
+#: 街編・4日目-04.ks:1265
+msgctxt "page93.1"
+msgid "“...Apparently not...”"
+msgstr "“...Görünüşe göre etmediler...”"
+
+#: 街編・4日目-04.ks:1266
+msgctxt "page93.2"
+msgid "Caster's face comes very close to mine, and I can see that she's broken into a cold sweat."
+msgstr "Caster'ın yüzü yüzüme iyice yaklaşıyor ve soğuk terler döktüğünü görüyorum."
+
+#: 街編・4日目-04.ks:1268
+msgctxt "page93.3"
+msgid "Though she has been crying and fuming for the last while, now that I look closely at her, she really is an unbelievable beauty. Would someone really leave a wife like this alone to go fooling around with another woman...?"
+msgstr "Son bir süredir ağlayıp öfkeden köpürüyor olsa da şimdi yakından bakınca gerçekten inanılmaz bir güzel. Böyle bir karısı olan biri onu yalnız bırakıp başka kadınla gönül eğlendirmeye gider mi hiç...?"
+
+#. ses: CTY0404_RAN_02dcc  (Lancer)
+#: 街編・4日目-04.ks:1274
+msgctxt "page94.0"
+msgid "“What're you two doing?"
+msgstr "“Ne yapıyorsunuz siz ikiniz?"
+
+#. ses: CTY0404_RAN_02dcd  (Lancer)
+#: 街編・4日目-04.ks:1277
+msgctxt "page94.1"
+msgid "Hm? Don't want another customer to spot you?”"
+msgstr "Hm? Başka bir müşterinin sizi görmesini istemiyor musunuz?”"
+
+#: 街編・4日目-04.ks:1278
+msgctxt "page94.2"
+msgid "Lancer smirks as he watches us."
+msgstr "Lancer bizi izlerken sırıtıyor."
+
+#. ses: CTY0404_SHI_02dce  (Shirou)
+#: 街編・4日目-04.ks:1280
+msgctxt "page94.3"
+msgid "“Actually, the truth is...”"
+msgstr "“Aslında doğrusu şu ki...”"
+
+#. ses: CTY0404_CAS_02dcf  (Caster)
+#: 街編・4日目-04.ks:1283
+msgctxt "page94.4"
+msgid "“...tch... Don't say anything you don't need to.”"
+msgstr "“...tsk... Gereksiz bir şey söyleme.”"
+
+#. ses: CTY0404_CAS_02dd0  (Caster)
+#: 街編・4日目-04.ks:1289
+msgctxt "page95.0"
+msgid "“Okay, boy. Order anything you like. We'll look suspicious otherwise.”"
+msgstr "“Tamam, evlat. İstediğin bir şeyi sipariş et. Yoksa şüpheli görünürüz.”"
+
+#. ses: CTY0404_SHI_02dd1  (Shirou)
+#: 街編・4日目-04.ks:1291
+msgctxt "page95.1"
+msgid "“This time you're going to pay for it, right?”"
+msgstr "“Bu sefer parasını sen vereceksin, değil mi?”"
+
+#. ses: CTY0404_CAS_02dd2  (Caster)
+#: 街編・4日目-04.ks:1294
+msgctxt "page95.2"
+msgid "“We'll take separate bills, obviously."
+msgstr "“Elbette hesaplar ayrı."
+
+#. ses: CTY0404_CAS_02dd3  (Caster)
+#: 街編・4日目-04.ks:1296
+msgctxt "page95.3"
+msgid "I didn't come here for a date with you, boy.”"
+msgstr "Buraya seninle randevuya gelmedim, evlat.”"
+
+#: 街編・4日目-04.ks:1297
+msgctxt "page95.4"
+msgid "Then what are you here to do?"
+msgstr "O zaman ne yapmaya geldin?"
+
+#: 街編・4日目-04.ks:1298
+msgctxt "page95.5"
+msgid "Commit a crime?"
+msgstr "Suç işlemeye mi?"
+
+#. ses: CTY0404_RAN_02dd4  (Lancer)
+#: 街編・4日目-04.ks:1304
+msgctxt "page96.0"
+msgid "“How about this?"
+msgstr "“Buna ne dersin?"
+
+#. ses: CTY0404_RAN_02dd5  (Lancer)
+#: 街編・4日目-04.ks:1306
+msgctxt "page96.1"
+msgid "It's a Kenyan and Rwandan blend. I tried it, and it's surprisingly tasty.”"
+msgstr "Kenya ve Ruanda karışımı. Denedim, şaşırtıcı derecede lezzetli.”"
+
+#. ses: CTY0404_CAS_02dd6  (Caster)
+#: 街編・4日目-04.ks:1309
+msgctxt "page96.2"
+msgid "“Fine, we'll go with that. Two of them.”"
+msgstr "“İyi, onu alalım. İki tane.”"
+
+#: 街編・4日目-04.ks:1310
+msgctxt "page96.3"
+msgid "Caster tries to shoo Lancer away."
+msgstr "Caster Lancer'ı kışkışlamaya çalışıyor."
+
+#: 街編・4日目-04.ks:1311
+msgctxt "page96.4"
+msgid "What staggering rudeness."
+msgstr "Ne akıl almaz bir kabalık."
+
+#. ses: CTY0404_RAN_02dd7  (Lancer)
+#: 街編・4日目-04.ks:1317
+msgctxt "page97.0"
+msgid "“Understood. Just one moment, please.”"
+msgstr "“Anlaşıldı. Bir dakika lütfen.”"
+
+#: 街編・4日目-04.ks:1319
+msgctxt "page97.1"
+msgid "Lancer steps back in a very well mannered fashion."
+msgstr "Lancer son derece nezaketli bir tavırla geri çekiliyor."
+
+#: 街編・4日目-04.ks:1320
+msgctxt "page97.2"
+msgid "He's acting like a genuine waiter. He's so courteous, it makes me wonder if he isn't more suited toward the service industry."
+msgstr "Gerçek bir garson gibi davranıyor. O kadar kibar ki, hizmet sektörüne daha yatkın olup olmadığını merak ettiriyor."
+
+#: 街編・4日目-04.ks:1322
+msgctxt "page97.3"
+msgid "Just as I'm about to forget that he's a Servant, the numbers on the menu bring reality crashing down on me."
+msgstr "Tam Hizmetkar olduğunu unutacakken menüdeki rakamlar gerçeği başıma yıkıyor."
+
+#: 街編・4日目-04.ks:1332
+msgctxt "page98.0"
+msgid "One, seven, circle, circle."
+msgstr "Bir, yedi, yuvarlak, yuvarlak."
+
+#: 街編・4日目-04.ks:1333
+msgctxt "page98.1"
+msgid "Huh? What? 1,700 yen?"
+msgstr "He? Ne? 1.700 yen mi?"
+
+#: 街編・4日目-04.ks:1334
+msgctxt "page98.2"
+msgid "There are beverages that are expensive enough to have commas in their prices?"
+msgstr "Fiyatında nokta olacak kadar pahalı içecekler mi varmış?"
+
+#: 街編・4日目-04.ks:1338
+msgctxt "page99.0"
+msgid "I guess they provide a whole pot, but one cup still shouldn't cost more than 500 yen."
+msgstr "Sanırım koca bir demlik veriyorlar ama yine de bir fincanı 500 yenden pahalı olmamalı."
+
+#: 街編・4日目-04.ks:1339
+msgctxt "page99.1"
+msgid "Not to mention, the bottom of the menu is filled with prices over 2,000 yen."
+msgstr "Üstelik menünün alt kısmı 2.000 yenin üstündeki fiyatlarla dolu."
+
+#: 街編・4日目-04.ks:1340
+msgctxt "page99.2"
+msgid "They drink several servings of this a day?"
+msgstr "Bundan günde birkaç fincan mı içiyorlar?"
+
+#: 街編・4日目-04.ks:1341
+msgctxt "page99.3"
+msgid "Ireland, what an amazing country!"
+msgstr "İrlanda ne muhteşem bir ülkeymiş!"
+
+#: 街編・4日目-04.ks:1342
+msgctxt "page99.4"
+msgid "That explains how cheap junk food like fish and chips became a staple in their diet."
+msgstr "Balık ekmek gibi ucuz abur cuburun nasıl temel yemekleri haline geldiği de anlaşıldı."
+
+#: 街編・4日目-04.ks:1351
+msgctxt "page100.0"
+msgid "Now then, I concentrate on listening in on the conversation at the table of the two in question."
+msgstr "Neyse, söz konusu ikilinin masasındaki konuşmaya kulak vermeye odaklanıyorum."
+
+#: 街編・4日目-04.ks:1352
+msgctxt "page100.1"
+msgid "As usual, Kuzuki-sensei isn't saying anything, while Fuji-nee is talking up a storm."
+msgstr "Her zamanki gibi Kuzuki-sensei hiçbir şey söylemiyor, Fuji-nee ise durmadan konuşuyor."
+
+#: 街編・4日目-04.ks:1353
+msgctxt "page100.2"
+msgid "Still, something seems completely out of place with her tone."
+msgstr "Yine de tonunda bir şeyler tamamen yerine oturmuyor."
+
+#: 街編・4日目-04.ks:1354
+msgctxt "page100.3"
+msgid "There's tension mixed in with her voice. Like she doesn't know how to bring up what she really wants to talk about."
+msgstr "Sesine bir gerginlik karışmış. Asıl konuşmak istediği şeyi nasıl açacağını bilemiyor gibi."
+
+#: 街編・4日目-04.ks:1363
+msgctxt "page101.0"
+msgid "Caster throws them a glance while stooping downward."
+msgstr "Caster aşağı eğilirken onlara bir bakış atıyor."
+
+#. ses: CTY0404_CAS_02dd8  (Caster)
+#: 街編・4日目-04.ks:1366
+msgctxt "page101.1"
+msgid "“Up until now, it seems like they've been avoiding places where there are students or others who may know them. Don't you agree?”"
+msgstr "“Şimdiye kadar öğrencilerin ya da onları tanıyabilecek başkalarının olduğu yerlerden kaçınmışlar gibi. Sence de öyle değil mi?”"
+
+#. ses: CTY0404_SHI_02dd9  (Shirou)
+#: 街編・4日目-04.ks:1368
+msgctxt "page101.2"
+msgid "“...I think so. Probably."
+msgstr "“...Sanırım. Muhtemelen."
+
+#. ses: CTY0404_SHI_02dda  (Shirou)
+#: 街編・4日目-04.ks:1370
+msgctxt "page101.3"
+msgid "Though with the mistakes Fuji-nee tends to make, she could have just as easily gone looking for a restaurant and ended up at a laundromat.”"
+msgstr "Gerçi Fuji-nee'nin yaptığı hataları düşününce, restoran aramaya çıkıp kendini çamaşırhanede bulması da aynı derecede mümkün.”"
+
+#. ses: CTY0404_CAS_02ddb  (Caster)
+#: 街編・4日目-04.ks:1376
+msgctxt "page102.0"
+msgid "“Is that even possible?”"
+msgstr "“Böyle bir şey mümkün mü ki?”"
+
+#. ses: CTY0404_SHI_02ddc  (Shirou)
+#: 街編・4日目-04.ks:1378
+msgctxt "page102.1"
+msgid "“Entirely possible. She could've been lured in by a \"Grand Opening Sale\" sign.”"
+msgstr "“Gayet mümkün. Bir ‘Büyük Açılış İndirimi’ tabelasına kanmış olabilir.”"
+
+#. ses: CTY0404_CAS_02ddd  (Caster)
+#: 街編・4日目-04.ks:1381
+msgctxt "page102.2"
+msgid "“That couldn't possibly be the reason...”"
+msgstr "“Sebep bu olamaz herhalde...”"
+
+#. ses: CTY0404_SHI_02dde  (Shirou)
+#: 街編・4日目-04.ks:1383
+msgctxt "page102.3"
+msgid "“If she has any deeper reasons than that, it would mean that everything I ever thought I knew about the specimen of Homo sapiens known as Fuji-nee has been wrong.”"
+msgstr "“Bundan daha derin sebepleri varsa, Fuji-nee adıyla bilinen Homo sapiens örneği hakkında bildiğimi sandığım her şey yanlışmış demektir.”"
+
+#. ses: CTY0404_CAS_02ddf  (Caster)
+#: 街編・4日目-04.ks:1389
+msgctxt "page103.0"
+msgid "“...Then, when she came out of that model shop shouting, it wasn't because the epoxy was sold out[line len=3]”"
+msgstr "“...O zaman o maket dükkanından bağırarak çıktığında, sebep epoksinin tükenmiş olması değildi[line len=3]”"
+
+#. ses: CTY0404_SHI_02de0  (Shirou)
+#: 街編・4日目-04.ks:1391
+msgctxt "page103.1"
+msgid "“Huh? They stopped by a model shop?”"
+msgstr "“He? Maket dükkanına mı uğramışlar?”"
+
+#. ses: CTY0404_CAS_02de1  (Caster)
+#: 街編・4日目-04.ks:1394
+msgctxt "page103.2"
+msgid "“That's right.”"
+msgstr "“Aynen öyle.”"
+
+#: 街編・4日目-04.ks:1395
+msgctxt "page103.3"
+msgid "Epoxy?"
+msgstr "Epoksi mi?"
+
+#. ses: CTY0404_CAS_02de2  (Caster)
+#: 街編・4日目-04.ks:1401
+msgctxt "page104.0"
+msgid "“Why is Souichirou-sama with a woman like that...?”"
+msgstr "“Souichirou-sama neden böyle bir kadınla...?”"
+
+#: 街編・4日目-04.ks:1402
+msgctxt "page104.1"
+msgid "Caster bites her nails."
+msgstr "Caster tırnaklarını kemiriyor."
+
+#. ses: CTY0404_SHI_02de3  (Shirou)
+#: 街編・4日目-04.ks:1404
+msgctxt "page104.2"
+msgid "“No, like I said, don't look too deep into it.”"
+msgstr "“Yok, dedim ya, fazla derinlemesine düşünme.”"
+
+#. ses: CTY0404_CAS_02de4  (Caster)
+#: 街編・4日目-04.ks:1407
+msgctxt "page104.3"
+msgid "“It wasn't sold out...”"
+msgstr "“Tükenmemişti...”"
+
+#: 街編・4日目-04.ks:1419
+msgctxt "page105.0"
+msgid "Even though this is such a high-class shop, I've never been so uncomfortable."
+msgstr "Bu kadar lüks bir dükkan olmasına rağmen hiç bu kadar rahatsız olmamıştım."
+
+#: 街編・4日目-04.ks:1427
+msgctxt "page105.1"
+msgid "Fuji-nee, this is all because you didn't take action early on to clear up this misunderstanding."
+msgstr "Fuji-nee, bunların hepsi bu yanlış anlaşılmayı gidermek için erkenden harekete geçmediğin için."
+
+#: 街編・4日目-04.ks:1428
+msgctxt "page105.2"
+msgid "Quickly, just start saying something teacher-ish."
+msgstr "Çabuk, hemen öğretmen gibi bir şeyler söylemeye başla."
+
+#: 街編・4日目-04.ks:1429
+msgctxt "page105.3"
+msgid "I'm depending on you. Do it!"
+msgstr "Sana güveniyorum. Yap şunu!"
+
+#: 街編・4日目-04.ks:1433
+msgctxt "page105.4"
+msgid "...Then, right next to my elbow that's resting on the table as I pray, a face appears."
+msgstr "...Derken, dua ederken masaya dayadığım dirseğimin hemen yanında bir yüz beliriyor."
+
+#. ses: CTY0404_RAN_02de6  (Lancer)
+#: 街編・4日目-04.ks:1440
+msgctxt "page106.0"
+msgid "“It'll get cold.”"
+msgstr "“Soğuyacak.”"
+
+#. ses: CTY0404_SHI_02de7  (Shirou)
+#: 街編・4日目-04.ks:1445
+msgctxt "page106.1"
+msgid "“Uugh[line len=3]L-Lancer...”"
+msgstr "“Uuh[line len=3]L-Lancer...”"
+
+#. ses: CTY0404_CAS_02de8  (Caster)
+#: 街編・4日目-04.ks:1448
+msgctxt "page106.2"
+msgid "“When did... I didn't even notice you.”"
+msgstr "“Ne zaman... Seni fark etmedim bile.”"
+
+#: 街編・4日目-04.ks:1449
+msgctxt "page106.3"
+msgid "Steam rises from the cups as Lancer sets up tea for two without so much as making a sound."
+msgstr "Lancer en ufak bir ses bile çıkarmadan iki kişilik çayı kurarken fincanlardan buhar yükseliyor."
+
+#. ses: CTY0404_RAN_02de9  (Lancer)
+#: 街編・4日目-04.ks:1455
+msgctxt "page107.0"
+msgid "“Who do you think I am?"
+msgstr "“Beni kim sanıyorsunuz?"
+
+#. ses: CTY0404_RAN_02dea  (Lancer)
+#: 街編・4日目-04.ks:1457
+msgctxt "page107.1"
+msgid "I'm the Son of the Light of Ulster. The Waiter of the King's Spear!"
+msgstr "Ben Ulster'ın Işığın Oğlu'yum. Kralın Mızrağının Garsonu!"
+
+#. ses: CTY0404_RAN_02deb  (Lancer)
+#: 街編・4日目-04.ks:1459
+msgctxt "page107.2"
+msgid "Drink up before it gets bitter.”"
+msgstr "Acılaşmadan için.”"
+
+#. ses: CTY0404_SHI_02dec  (Shirou)
+#: 街編・4日目-04.ks:1461
+msgctxt "page107.3"
+msgid "“Do you mean to tell me you brewed this?”"
+msgstr "“Bunu sen mi demledin yani?”"
+
+#. ses: CTY0404_RAN_02ded  (Lancer)
+#: 街編・4日目-04.ks:1464
+msgctxt "page107.4"
+msgid "“Like I just said, I'm the waiter."
+msgstr "“Az önce dedim ya, ben garsonum."
+
+#. ses: CTY0404_RAN_02dee  (Lancer)
+#: 街編・4日目-04.ks:1466
+msgctxt "page107.5"
+msgid "The brewing was done by that spooky old man hidin' back in the kitchen.”"
+msgstr "Demleme işini arkadaki mutfakta saklanan o ürkütücü ihtiyar yaptı.”"
+
+#: 街編・4日目-04.ks:1470
+msgctxt "page108.0"
+msgid "Lancer squats surreptitiously near the table and narrows his eyes."
+msgstr "Lancer masanın yanına gizlice çömelip gözlerini kısıyor."
+
+#. ses: CTY0404_RAN_02def  (Lancer)
+#: 街編・4日目-04.ks:1473
+msgctxt "page108.1"
+msgid "“Your targets are those customers?"
+msgstr "“Hedefiniz o müşteriler mi?"
+
+#. ses: CTY0404_RAN_02df0  (Lancer)
+#: 街編・4日目-04.ks:1475
+msgctxt "page108.2"
+msgid "That's Kuzuki, ain't it?”"
+msgstr "O Kuzuki, değil mi?”"
+
+#. ses: CTY0404_CAS_02df1  (Caster)
+#: 街編・4日目-04.ks:1478
+msgctxt "page108.3"
+msgid "“......tsk.”"
+msgstr "“......tsk.”"
+
+#: 街編・4日目-04.ks:1497
+msgctxt "page109.0"
+msgid "The atmosphere changes."
+msgstr "Hava değişiyor."
+
+#: 街編・4日目-04.ks:1498
+msgctxt "page109.1"
+msgid "Even I can feel the overpowering pressure she's aiming at the spearman without looking up from her teacup."
+msgstr "Çay fincanından başını kaldırmadan mızrakçıya yönelttiği ezici baskıyı ben bile hissediyorum."
+
+#. ses: CTY0404_RAN_02df2  (Lancer)
+#: 街編・4日目-04.ks:1508
+msgctxt "page110.0"
+msgid "“Oi, oi. Stop it.”"
+msgstr "“Hop, hop. Kes şunu.”"
+
+#: 街編・4日目-04.ks:1510
+msgctxt "page110.1"
+msgid "While acting innocent, Lancer freely pours from the pot of tea."
+msgstr "Masum numarası yaparken Lancer demlikten rahat rahat çay dolduruyor."
+
+#. ses: CTY0404_RAN_02df3  (Lancer)
+#: 街編・4日目-04.ks:1516
+msgctxt "page111.0"
+msgid "“I haven't stooped low enough to turn my spear against a customer."
+msgstr "“Mızrağımı bir müşteriye çevirecek kadar alçalmadım."
+
+#. ses: CTY0404_RAN_02df4  (Lancer)
+#: 街編・4日目-04.ks:1518
+msgctxt "page111.1"
+msgid "I'd get canned again, which I'd rather avoid if possible.”"
+msgstr "Yine kovulurum, mümkünse bunu istemem.”"
+
+#. ses: CTY0404_SHI_02df5  (Shirou)
+#: 街編・4日目-04.ks:1520
+msgctxt "page111.2"
+msgid "“You sure take your job seriously.”"
+msgstr "“İşini amma ciddiye alıyorsun.”"
+
+#. ses: CTY0404_RAN_02df6  (Lancer)
+#: 街編・4日目-04.ks:1523
+msgctxt "page111.3"
+msgid "“That I do! I'm a diligent soldier.”"
+msgstr "“Alırım tabii! Ben çalışkan bir askerim.”"
+
+#. ses: CTY0404_CAS_02df7  (Caster)
+#: 街編・4日目-04.ks:1526
+msgctxt "page111.4"
+msgid "“Wagging your tail for your employer is the only skill you have.”"
+msgstr "“Sahibine kuyruk sallamak senin tek becerin.”"
+
+#. ses: CTY0404_RAN_02df8  (Lancer)
+#: 街編・4日目-04.ks:1529
+msgctxt "page111.5"
+msgid "“Yeah, yeah.[waitvoice time=1119][wait canskip=0 time=500][chgfg textoff=0 time=300 storage=ランサーギャルソン03f(中)] Hold on, it's best if you don't mix anything in.”"
+msgstr "“Evet, evet.[waitvoice time=1119][wait canskip=0 time=500][chgfg textoff=0 time=300 storage=ランサーギャルソン03f(中)] Dur, en iyisi içine bir şey karıştırmaman.”"
+
+#: 街編・4日目-04.ks:1533
+msgctxt "page112.0"
+msgid "Keeping her stiff expression, Caster brings the cup to her lips."
+msgstr "Caster yüzündeki sert ifadeyi koruyarak fincanı dudaklarına götürüyor."
+
+#: 街編・4日目-04.ks:1535
+msgctxt "page112.1"
+msgid "Then, her expression softens in surprise. Her ears twitch again."
+msgstr "Sonra ifadesi şaşkınlıkla yumuşuyor. Kulakları yine seğiriyor."
+
+#. ses: CTY0404_CAS_02df9  (Caster)
+#: 街編・4日目-04.ks:1542
+msgctxt "page112.2"
+msgid "“...It's good.”"
+msgstr "“...Güzelmiş.”"
+
+#. ses: CTY0404_SHI_02dfa  (Shirou)
+#: 街編・4日目-04.ks:1544
+msgctxt "page112.3"
+msgid "“It's true. This is... no wonder it's so pricey.”"
+msgstr "“Gerçekten. Bu... bu kadar pahalı olmasına şaşmamalı.”"
+
+#. ses: CTY0404_RAN_02dfb  (Lancer)
+#: 街編・4日目-04.ks:1547
+msgctxt "page112.4"
+msgid "“Right? What'd I tell ya?”"
+msgstr "“Değil mi? Ben size ne demiştim?”"
+
+#: 街編・4日目-04.ks:1548
+msgctxt "page112.5"
+msgid "He gives a self-satisfied smile."
+msgstr "Kendinden memnun bir gülümseme takınıyor."
+
+#: 街編・4日目-04.ks:1553
+msgctxt "page113.0"
+msgid "The tea swirling inside the cup has a very dark copper-like color, yet is also completely transparent. There is barely even a hint of bitterness in the flavor as well."
+msgstr "Fincanda dönen çayın çok koyu, bakırı andıran bir rengi var ama aynı zamanda tamamen berrak. Tadında neredeyse hiç acılık da yok."
+
+#: 街編・4日目-04.ks:1554
+msgctxt "page113.1"
+msgid "There's even a slight sweetness. With this, it's actually better without milk. This flavor is the very essence of tea."
+msgstr "Hatta hafif bir tatlılığı var. Bununla sütsüz daha da iyi. Bu tat çayın özünün ta kendisi."
+
+#: 街編・4日目-04.ks:1556
+msgctxt "page113.2"
+msgid "The malicious aura surrounding Caster dissipates as she lets out a sigh and relaxes her shoulders."
+msgstr "Caster iç çekip omuzlarını gevşetirken etrafını saran o kötücül hava dağılıyor."
+
+#: 街編・4日目-04.ks:1557
+msgctxt "page113.3"
+msgid "The background sounds return."
+msgstr "Arka plandaki sesler geri geliyor."
+
+#. ses: CTY0404_RAN_02dfc  (Lancer)
+#: 街編・4日目-04.ks:1563
+msgctxt "page114.0"
+msgid "“By the way..."
+msgstr "“Bu arada..."
+
+#. ses: CTY0404_RAN_02dfd  (Lancer)
+#: 街編・4日目-04.ks:1565
+msgctxt "page114.1"
+msgid "It's my first time meeting your Master, but I recognize the lady he's sitting with.”"
+msgstr "Senin Efendinle ilk kez karşılaşıyorum ama yanındaki hanımı tanıyorum.”"
+
+#. ses: CTY0404_SHI_02dfe  (Shirou)
+#: 街編・4日目-04.ks:1568
+msgctxt "page114.2"
+msgid "“Eh?”"
+msgstr "“He?”"
+
+#. ses: CTY0404_RAN_02dff  (Lancer)
+#: 街編・4日目-04.ks:1571
+msgctxt "page114.3"
+msgid "“She's my fishing pal, after all."
+msgstr "“Ne de olsa balık arkadaşım."
+
+#. ses: CTY0404_RAN_02e00  (Lancer)
+#: 街編・4日目-04.ks:1573
+msgctxt "page114.4"
+msgid "She mostly just does the eatin', though.”"
+msgstr "Gerçi o daha çok yeme işiyle uğraşıyor.”"
+
+#: 街編・4日目-04.ks:1578
+msgctxt "page115.0"
+msgid "Aah, so that's why... Embarrassed, I bury my face in my hands."
+msgstr "Aah, demek o yüzden... Utanıp yüzümü ellerime gömüyorum."
+
+#. ses: CTY0404_CAS_02e01  (Caster)
+#: 街編・4日目-04.ks:1586
+msgctxt "page115.1"
+msgid "“Sounds just like her, that thieving tiger.”"
+msgstr "“Tam ondan beklenecek şey, o hırsız kaplan.”"
+
+#: 街編・4日目-04.ks:1587
+msgctxt "page115.2"
+msgid "Sorry. I'm an accomplice."
+msgstr "Affedersin. Ben de suç ortağıyım."
+
+#. ses: CTY0404_RAN_02e02  (Lancer)
+#: 街編・4日目-04.ks:1593
+msgctxt "page116.0"
+msgid "“Hey, lad. It's about time you fill me in."
+msgstr "“Hey, delikanlı. Artık bana olayı anlatma vaktin geldi."
+
+#. ses: CTY0404_RAN_02e03  (Lancer)
+#: 街編・4日目-04.ks:1595
+msgctxt "page116.1"
+msgid "What's goin' on with all this?”"
+msgstr "Burada neler dönüyor?”"
+
+#: 街編・4日目-04.ks:1602
+msgctxt "page117.0"
+msgid "I give a brief recount of running into Caster and the circumstances leading to us tailing Fuji-nee."
+msgstr "Caster'a rastlamamı ve Fuji-nee'yi takip etmemize yol açan durumu kısaca anlatıyorum."
+
+#. ses: CTY0404_RAN_02e04  (Lancer)
+#: 街編・4日目-04.ks:1606
+msgctxt "page117.1"
+msgid "“I get it now. If that's how it is, Caster's right to be worried.”"
+msgstr "“Şimdi anladım. Durum buysa Caster endişelenmekte haklı.”"
+
+#. ses: CTY0404_CAS_02e05  (Caster)
+#: 街編・4日目-04.ks:1609
+msgctxt "page117.2"
+msgid "“Your understanding is appreciated. However, that has an unpleasant persuasive power coming from you.”"
+msgstr "“Anlayışın için teşekkür ederim. Gerçi bunu senden duymak pek hoş olmayan bir ikna gücü taşıyor.”"
+
+#. ses: CTY0404_RAN_02e06  (Lancer)
+#: 街編・4日目-04.ks:1615
+msgctxt "page118.0"
+msgid "“Alright. Then, I guess I'm off to do a bit of snooping.”"
+msgstr "“Peki. O zaman ben gidip biraz burnumu sokayım.”"
+
+#. ses: CTY0404_CAS_02e07  (Caster)
+#: 街編・4日目-04.ks:1622
+msgctxt "page118.1"
+msgid "“Wai... Lancer...!”"
+msgstr "“Du... Lancer...!”"
+
+#. ses: CTY0404_RAN_02e08  (Lancer)
+#: 街編・4日目-04.ks:1630
+msgctxt "page118.2"
+msgid "“C'mon, now. The investigation service is on the house.”"
+msgstr "“Hadi ama. Araştırma hizmeti müesseseden.”"
+
+#: 街編・4日目-04.ks:1632
+msgctxt "page118.3"
+msgid "He's playing detective."
+msgstr "Dedektifçilik oynuyor."
+
+#. ses: CTY0404_RAN_02e09  (Lancer)
+#: 街編・4日目-04.ks:1646
+msgctxt "page119.0"
+msgid "“How about another serving of tea?”"
+msgstr "“Bir bardak daha çaya ne dersiniz?”"
+
+#. ses: CTY0404_TIG_02e0a  (Taiga)
+#: 街編・4日目-04.ks:1649
+msgctxt "page119.1"
+msgid "“Gimme anoth...[waitvoice time=626][chgfg textoff=0 time=300 storage=藤01c(中)] I mean, please. It was really delicious."
+msgstr "“Bir tane dah...[waitvoice time=626][chgfg textoff=0 time=300 storage=藤01c(中)] Yani, lütfen. Gerçekten çok lezzetliydi."
+
+#. ses: CTY0404_TIG_02e0b  (Taiga)
+#: 街編・4日目-04.ks:1652
+msgctxt "page119.2"
+msgid "But, are refills included?”"
+msgstr "Ama tazeleme fiyata dahil mi?”"
+
+#. ses: CTY0404_RAN_02e0c  (Lancer)
+#: 街編・4日目-04.ks:1655
+msgctxt "page119.3"
+msgid "“On this day of the week at this time, we offer refills to customers wearing stripes.”"
+msgstr "“Haftanın bu gününde bu saatte, çizgili giyen müşterilerimize tazeleme ikramımız var.”"
+
+#. ses: CTY0404_TIG_02e0d  (Taiga)
+#: 街編・4日目-04.ks:1661
+msgctxt "page120.0"
+msgid "“Eh, striped service?”"
+msgstr "“He, çizgili hizmeti mi?”"
+
+#. ses: CTY0404_RAN_02e0e  (Lancer)
+#: 街編・4日目-04.ks:1664
+msgctxt "page120.1"
+msgid "“Yes.”"
+msgstr "“Evet.”"
+
+#. ses: CTY0404_TIG_02e0f  (Taiga)
+#: 街編・4日目-04.ks:1667
+msgctxt "page120.2"
+msgid "“That's too bad. Next time, you wear stripes too, Sensei!”"
+msgstr "“Yazık oldu. Bir dahaki sefere sen de çizgili giy, Sensei!”"
+
+#. ses: CTY0404_KUZ_02e10  (Kuzuki)
+#: 街編・4日目-04.ks:1670
+msgctxt "page120.3"
+msgid "“...Indeed.”"
+msgstr "“...Gerçekten de.”"
+
+#. ses: CTY0404_CAS_02e11  (Caster)
+#: 街編・4日目-04.ks:1684
+msgctxt "page121.0"
+msgid "“Souichirou-sama, your underwear is striped!”"
+msgstr "“Souichirou-sama, iç çamaşırınız çizgili!”"
+
+#. ses: CTY0404_SHI_02e12  (Shirou)
+#: 街編・4日目-04.ks:1686
+msgctxt "page121.1"
+msgid "“Forget it. I really don't think he needs you to tell him.”"
+msgstr "“Boş ver. Bunu senden duymaya ihtiyacı olduğunu hiç sanmıyorum.”"
+
+#. ses: CTY0404_RAN_02e13  (Lancer)
+#: 街編・4日目-04.ks:1698
+msgctxt "page122.0"
+msgid "“Excuse me, but have the young wife and I met before?”"
+msgstr "“Affedersiniz ama genç eş ile daha önce tanışmış mıydık?”"
+
+#. ses: CTY0404_TIG_02e14  (Taiga)
+#: 街編・4日目-04.ks:1701
+msgctxt "page122.1"
+msgid "“Eh? W-W-Wiiife!?”"
+msgstr "“He? E-e-eşşş!?”"
+
+#. ses: CTY0404_TIG_02e15  (Taiga)
+#: 街編・4日目-04.ks:1707
+msgctxt "page123.0"
+msgid "“Th, t-that's not... uhaah, oh my.”"
+msgstr "“Ö, ö-öyle değil... uhaah, amanın.”"
+
+#. ses: CTY0404_RAN_02e16  (Lancer)
+#: 街編・4日目-04.ks:1710
+msgctxt "page123.1"
+msgid "“Oh? Did I jump to the wrong conclusion?"
+msgstr "“Ya? Yanlış sonuca mı atladım?"
+
+#. ses: CTY0404_RAN_02e17  (Lancer)
+#: 街編・4日目-04.ks:1713
+msgctxt "page123.2"
+msgid "You match each other just like a pair of teacups. I was sure you were a couple.”"
+msgstr "Bir çift çay fincanı gibi birbirinize yakışıyorsunuz. Kesin çiftsiniz sanmıştım.”"
+
+#. ses: CTY0404_TIG_02e18  (Taiga)
+#: 街編・4日目-04.ks:1716
+msgctxt "page123.3"
+msgid "“Y-You hear that!? Aw, geez, what to do?”"
+msgstr "“D-duydun mu!? Of, ne yapsam ki?”"
+
+#. ses: CTY0404_KUZ_02e19  (Kuzuki)
+#: 街編・4日目-04.ks:1719
+msgctxt "page123.4"
+msgid "“Hm.”"
+msgstr "“Hm.”"
+
+#. ses: CTY0404_CAS_02e1a  (Caster)
+#: 街編・4日目-04.ks:1753
+msgctxt "page124.0"
+msgid "“T[rf][se storage=se138.wav]Th[large]aAa[se storage=se151.wav][small]a[rf][se storage=se421.wav][se storage=se420.wav]T[rf]t[large][se storage=se420.wav]w[rf]woO[large][se storage=se411.wav]m[rf][se storage=se050.wav][se storage=se723.wav]aAAa[large][se storage=se420.wav][se storage=se421.wav]N”[rf]"
+msgstr "“O[rf][se storage=se138.wav]Ka[large]aAa[se storage=se151.wav][small]a[rf][se storage=se421.wav][se storage=se420.wav]d[rf]d[large][se storage=se420.wav]ı[rf]ııI[large][se storage=se411.wav]ı[rf][se storage=se050.wav][se storage=se723.wav]ııIı[large][se storage=se420.wav][se storage=se421.wav]N”[rf]"
+
+#. ses: CTY0404_SHI_02e1b  (Shirou)
+#: 街編・4日目-04.ks:1779
+msgctxt "page124.1"
+msgid "“The table, you're stabbing the table!"
+msgstr "“Masa, masayı bıçaklıyorsun!"
+
+#. ses: CTY0404_SHI_02e1c  (Shirou)
+#: 街編・4日目-04.ks:1781
+msgctxt "page124.2"
+msgid "Put it away! Put away that strange blade!”"
+msgstr "Kaldır onu! O garip bıçağı kaldır!”"
+
+#: 街編・4日目-04.ks:1782
+msgctxt "page124.3"
+msgid "It's a state of emergency, Fuji-nee!"
+msgstr "Acil durum, Fuji-nee!"
+
+#: 街編・4日目-04.ks:1783
+msgctxt "page124.4"
+msgid "Requesting heavy support, ASAP!"
+msgstr "Ağır destek talep ediyorum, derhal!"
+
+#: 街編・4日目-04.ks:1784
+msgctxt "page124.5"
+msgid "The table's not much more than kindling now!"
+msgstr "Masa artık çıradan farksız!"
+
+#. ses: CTY0404_TIG_02e1d  (Taiga)
+#: 街編・4日目-04.ks:1798
+msgctxt "page125.0"
+msgid "“Hey, wait, could you possibly be Mr. Aloha Shirt?”"
+msgstr "“Hey, dur, yoksa sen Aloha Gömlekli Bey misin?”"
+
+#. ses: CTY0404_RAN_02e1e  (Lancer)
+#: 街編・4日目-04.ks:1801
+msgctxt "page125.1"
+msgid "“Ah, it seems you finally noticed.”"
+msgstr "“Aa, nihayet fark ettiniz galiba.”"
+
+#. ses: CTY0404_TIG_02e1f  (Taiga)
+#: 街編・4日目-04.ks:1804
+msgctxt "page125.2"
+msgid "“Wow, you're completely different! I could barely recognize you.”"
+msgstr "“Vay, bambaşka olmuşsun! Seni zor tanıdım.”"
+
+#. ses: CTY0404_KUZ_02e20  (Kuzuki)
+#: 街編・4日目-04.ks:1807
+msgctxt "page125.3"
+msgid "“An acquaintance of yours?”"
+msgstr "“Bir tanıdığın mı?”"
+
+#. ses: CTY0404_TIG_02e21  (Taiga)
+#: 街編・4日目-04.ks:1810
+msgctxt "page125.4"
+msgid "“Yes. I'll introduce you.”"
+msgstr "“Evet. Sizi tanıştırayım.”"
+
+#. ses: CTY0404_TIG_02e22  (Taiga)
+#: 街編・4日目-04.ks:1814
+msgctxt "page126.0"
+msgid "“We often meet at the wharf, and he shares the fish that he catches with me."
+msgstr "“İskelede sık sık karşılaşıyoruz, tuttuğu balıkları benimle paylaşıyor."
+
+#. ses: CTY0404_TIG_02e23  (Taiga)
+#: 街編・4日目-04.ks:1817
+msgctxt "page126.1"
+msgid "He's an amazing fishing expert, despite the shirt!”"
+msgstr "Gömleğine rağmen inanılmaz bir balık ustası!”"
+
+#. ses: CTY0404_KUZ_02e24  (Kuzuki)
+#: 街編・4日目-04.ks:1820
+msgctxt "page126.2"
+msgid "“Ah.”"
+msgstr "“Ah.”"
+
+#. ses: CTY0404_RAN_02e25  (Lancer)
+#: 街編・4日目-04.ks:1823
+msgctxt "page126.3"
+msgid "“Hahahaha, you speak too highly of me.”"
+msgstr "“Hahahaha, beni fazla övüyorsunuz.”"
+
+#. ses: CTY0404_TIG_02e26  (Taiga)
+#: 街編・4日目-04.ks:1829
+msgctxt "page127.0"
+msgid "“It seems like you don't have any fish today.[waitvoice time=2932][chgfg textoff=0 time=300 storage=藤08a(中)] Ah, is it because you're not wearing the shirt?”"
+msgstr "“Bugün hiç balığın yok galiba.[waitvoice time=2932][chgfg textoff=0 time=300 storage=藤08a(中)] Aa, yoksa gömleği giymediğin için mi?”"
+
+#. ses: CTY0404_RAN_02e27  (Lancer)
+#: 街編・4日目-04.ks:1832
+msgctxt "page127.1"
+msgid "“That would be because I'm in the middle of my shift.[waitvoice time=1770][chgfg textoff=0 time=300 storage=ランサーギャルソン01g(中)] By the way, the shirt has nothing to do with fishing itself.”"
+msgstr "“O, mesaide olduğum için.[waitvoice time=1770][chgfg textoff=0 time=300 storage=ランサーギャルソン01g(中)] Bu arada gömleğin balık tutmayla bir ilgisi yok.”"
+
+#: 街編・4日目-04.ks:1841
+msgctxt "page128.0"
+msgid "With that, Lancer and Fuji-nee start talking about the different kinds of black porgy caught at the harbor, enthusiastically discussing different methods to gut them and drain the blood. The complexions of nearby customers turn pale in an instant."
+msgstr "Bunun üzerine Lancer'la Fuji-nee limanda yakalanan farklı karagöz türlerinden konuşmaya, bağırsaklarını temizleyip kanını akıtmanın değişik yöntemlerini hararetle tartışmaya başlıyor. Yakındaki müşterilerin beti benzi bir anda soluyor."
+
+#: 街編・4日目-04.ks:1847
+msgctxt "page129.0"
+msgid "Eventually, the young waitress we met earlier pokes Lancer in the back, and leads him back to the restaurant's interior."
+msgstr "Sonunda, daha önce karşılaştığımız genç garson kız Lancer'ı sırtından dürtüp dükkanın iç tarafına geri götürüyor."
+
+#: 街編・4日目-04.ks:1848
+msgctxt "page129.1"
+msgid "And so, we wait a few minutes."
+msgstr "Ve böylece birkaç dakika bekliyoruz."
+
+#: 街編・4日目-04.ks:1849
+msgctxt "page129.2"
+msgid "Lancer makes his way back to our table, smiling brightly."
+msgstr "Lancer yüzünde kocaman bir gülümsemeyle masamıza geri geliyor."
+
+#. ses: CTY0404_RAN_02e28  (Lancer)
+#: 街編・4日目-04.ks:1855
+msgctxt "page130.0"
+msgid "“Alright, I think I've got the gist of things now.”"
+msgstr "“Tamam, sanırım artık olayın özünü kavradım.”"
+
+#. ses: CTY0404_CAS_02e29  (Caster)
+#: 街編・4日目-04.ks:1858
+msgctxt "page130.1"
+msgid "“...Really?”"
+msgstr "“...Sahi mi?”"
+
+#. ses: CTY0404_SHI_02e2a  (Shirou)
+#: 街編・4日目-04.ks:1860
+msgctxt "page130.2"
+msgid "“It kind of looked like you were getting yelled at back there.”"
+msgstr "“Arkada azar işitiyor gibi görünüyordun.”"
+
+#. ses: CTY0404_RAN_02e2b  (Lancer)
+#: 街編・4日目-04.ks:1863
+msgctxt "page130.3"
+msgid "“Just a little.”"
+msgstr "“Birazcık.”"
+
+#. ses: CTY0404_RAN_02e2c  (Lancer)
+#: 街編・4日目-04.ks:1873
+msgctxt "page131.0"
+msgid "“Well, it's like this...”"
+msgstr "“Valla, mesele şöyle...”"
+
+#: 街編・4日目-04.ks:1875
+msgctxt "page131.1"
+msgid "Bending over again, he brings his face close to Caster's."
+msgstr "Tekrar eğilip yüzünü Caster'ınkine yaklaştırıyor."
+
+#. ses: CTY0404_RAN_02e2d  (Lancer)
+#: 街編・4日目-04.ks:1878
+msgctxt "page131.2"
+msgid "“If you be quiet and watch carefully, everything'll clear itself up.”"
+msgstr "“Sessiz olup dikkatle izlersen her şey kendiliğinden açığa çıkar.”"
+
+#. ses: CTY0404_CAS_02e2e  (Caster)
+#: 街編・4日目-04.ks:1884
+msgctxt "page132.0"
+msgid "“Obviously it will take more than that.”"
+msgstr "“Belli ki bundan fazlası gerekecek.”"
+
+#: 街編・4日目-04.ks:1885
+msgctxt "page132.1"
+msgid "She hits the tip of Lancer's nose with the menu."
+msgstr "Menüyle Lancer'ın burnunun ucuna vuruyor."
+
+#. ses: CTY0404_RAN_02e2f  (Lancer)
+#: 街編・4日目-04.ks:1888
+msgctxt "page132.2"
+msgid "“Heh, ya saw through me, huh?”"
+msgstr "“Heh, numaramı yakaladın ha?”"
+
+#. ses: CTY0404_CAS_02e30  (Caster)
+#: 街編・4日目-04.ks:1891
+msgctxt "page132.3"
+msgid "“Indeed. I know your type especially well.”"
+msgstr "“Aynen. Senin tipini çok iyi tanırım.”"
+
+#. ses: CTY0404_RAN_02e31  (Lancer)
+#: 街編・4日目-04.ks:1894
+msgctxt "page132.4"
+msgid "“Ooh? Actually, I have a good nose for sniffing out the intentions of others.”"
+msgstr "“Ooo? Aslında başkalarının niyetini koklayıp bulmada burnum iyidir.”"
+
+#. ses: CTY0404_RAN_02e32  (Lancer)
+#: 街編・4日目-04.ks:1902
+msgctxt "page133.0"
+msgid "“But to be honest, I have no flippin' clue what that weird lady is thinking!”"
+msgstr "“Ama dürüst olmak gerekirse, o garip hanımın aklından ne geçtiğine dair en ufak bir fikrim yok!”"
+
+#: 街編・4日目-04.ks:1903
+msgctxt "page133.1"
+msgid "He forcefully asserts this."
+msgstr "Bunu ısrarla vurguluyor."
+
+#. ses: CTY0404_RAN_02e33  (Lancer)
+#: 街編・4日目-04.ks:1910
+msgctxt "page134.0"
+msgid "“But Kuzuki's another matter. I think I got him figured out.”"
+msgstr "“Ama Kuzuki ayrı mesele. Onu çözdüm sanırım.”"
+
+#. ses: CTY0404_SHI_02e34  (Shirou)
+#: 街編・4日目-04.ks:1912
+msgctxt "page134.1"
+msgid "“You didn't get a single word out of him, though.”"
+msgstr "“Ağzından tek kelime alamadın ki.”"
+
+#. ses: CTY0404_RAN_02e35  (Lancer)
+#: 街編・4日目-04.ks:1915
+msgctxt "page134.2"
+msgid "“Even so.”"
+msgstr "“Yine de.”"
+
+#. ses: CTY0404_CAS_02e36  (Caster)
+#: 街編・4日目-04.ks:1918
+msgctxt "page134.3"
+msgid "“...Tell me what you found out.”"
+msgstr "“...Ne öğrendiysen söyle.”"
+
+#. ses: CTY0404_RAN_02e37  (Lancer)
+#: 街編・4日目-04.ks:1924
+msgctxt "page135.0"
+msgid "“Hm. Let's see..."
+msgstr "“Hm. Bakalım..."
+
+#. ses: CTY0404_RAN_02e38  (Lancer)
+#: 街編・4日目-04.ks:1926
+msgctxt "page135.1"
+msgid "Weeell, he's the type who's happy being used by women.”"
+msgstr "Valla, o kadınlar tarafından kullanılmaktan memnun olan tiplerden.”"
+
+#. ses: CTY0404_RAN_02e39  (Lancer)
+#: 街編・4日目-04.ks:1932
+msgctxt "page136.0"
+msgid "“He's acting too helpful, listening to selfish requests and opening his wallet too easily."
+msgstr "“Fazla yardımsever davranıyor, bencil istekleri dinliyor ve cüzdanını pek kolay açıyor."
+
+#. ses: CTY0404_RAN_02e3a  (Lancer)
+#: 街編・4日目-04.ks:1935
+msgctxt "page136.1"
+msgid "Unhappiness feels good to him. He's some kinda masochist.”"
+msgstr "Mutsuzluk ona iyi geliyor. Bir nevi mazoşist.”"
+
+#. ses: CTY0404_CAS_02e3b  (Caster)
+#: 街編・4日目-04.ks:1938
+msgctxt "page136.2"
+msgid "“[line len=3]Wha...”"
+msgstr "“[line len=3]Ne...”"
+
+#. ses: CTY0404_RAN_02e3c  (Lancer)
+#: 街編・4日目-04.ks:1944
+msgctxt "page137.0"
+msgid "“Sure, you're a man and a woman, but your relationship first and foremost is that of a Master and Servant. That's some freaky stuff.[waitvoice time=5532][chgfg textoff=0 time=300 storage=ランサーギャルソン01f(中)] Right?”"
+msgstr "“Evet, bir erkekle bir kadınsınız ama ilişkiniz her şeyden önce Efendi ile Hizmetkarınki. Baya acayip bir iş.[waitvoice time=5532][chgfg textoff=0 time=300 storage=ランサーギャルソン01f(中)] Değil mi?”"
+
+#. ses: CTY0404_SHI_02e3d  (Shirou)
+#: 街編・4日目-04.ks:1946
+msgctxt "page137.1"
+msgid "“What're you looking at me for?”"
+msgstr "“Bana niye bakıyorsun?”"
+
+#. ses: CTY0404_RAN_02e3e  (Lancer)
+#: 街編・4日目-04.ks:1949
+msgctxt "page137.2"
+msgid "“Ha ha ha...”"
+msgstr "“Ha ha ha...”"
+
+#: 街編・4日目-04.ks:1956
+msgctxt "page138.0"
+msgid "Caster bites her lip and turns away."
+msgstr "Caster dudağını ısırıp yüzünü çeviriyor."
+
+#. ses: CTY0404_CAS_02e3f  (Caster)
+#: 街編・4日目-04.ks:1959
+msgctxt "page138.1"
+msgid "“Nobody asked you...”"
+msgstr "“Kimse sana sormadı...”"
+
+#. ses: CTY0404_RAN_02e40  (Lancer)
+#: 街編・4日目-04.ks:1962
+msgctxt "page138.2"
+msgid "“Oh? Mad?”"
+msgstr "“Ya? Kızdın mı?”"
+
+#. ses: CTY0404_CAS_02e41  (Caster)
+#: 街編・4日目-04.ks:1965
+msgctxt "page138.3"
+msgid "“I am simply ashamed of myself for lending an ear to your nonsense.”"
+msgstr "“Saçmalıklarına kulak verdiğim için sadece kendimden utanıyorum.”"
+
+#. ses: CTY0404_RAN_02e42  (Lancer)
+#: 街編・4日目-04.ks:1971
+msgctxt "page139.0"
+msgid "“Harsh."
+msgstr "“Ağır oldu."
+
+#. ses: CTY0404_RAN_02e43  (Lancer)
+#: 街編・4日目-04.ks:1973
+msgctxt "page139.1"
+msgid "I'm just talkin' about that rumour I heard about you [font italic=1]playing[rf] at being a married couple at Ryuudou Temple.”"
+msgstr "Ben sadece Ryuudou Tapınağı'nda evli çift [font italic=1]oyunu[rf] oynadığınıza dair duyduğum dedikodudan bahsediyorum.”"
+
+#. ses: CTY0404_CAS_02e44  (Caster)
+#: 街編・4日目-04.ks:1978
+msgctxt "page139.2"
+msgid "“We...... tch...”"
+msgstr "“Biz...... tsk...”"
+
+#: 街編・4日目-04.ks:1987
+msgctxt "page140.0"
+msgid "She turns to him, her anger showing on her face for a brief moment."
+msgstr "Ona dönüyor, bir anlığına öfkesi yüzüne vuruyor."
+
+#: 街編・4日目-04.ks:1988
+msgctxt "page140.1"
+msgid "However, she falters, turning her face away again."
+msgstr "Ama duraklayıp yine başını çeviriyor."
+
+#: 街編・4日目-04.ks:1989
+msgctxt "page140.2"
+msgid "She was probably about to say \"We're not playing!\""
+msgstr "Muhtemelen “Biz oyun oynamıyoruz!” diyecekti."
+
+#: 街編・4日目-04.ks:1990
+msgctxt "page140.3"
+msgid "But she wasn't able to."
+msgstr "Ama diyemedi."
+
+#: 街編・4日目-04.ks:1991
+msgctxt "page140.4"
+msgid "As if he sees this, Lancer keeps going."
+msgstr "Lancer bunu görmüş gibi devam ediyor."
+
+#. ses: CTY0404_RAN_02e45  (Lancer)
+#: 街編・4日目-04.ks:1997
+msgctxt "page141.0"
+msgid "“Give it up."
+msgstr "“Vazgeç bu işten."
+
+#. ses: CTY0404_RAN_02e46  (Lancer)
+#: 街編・4日目-04.ks:1999
+msgctxt "page141.1"
+msgid "The bonds between people ain't some tangible thing. It's best not to take 'em seriously.”"
+msgstr "İnsanlar arasındaki bağlar elle tutulur bir şey değildir. En iyisi ciddiye almamak.”"
+
+#. ses: CTY0404_SHI_02e48  (Shirou)
+#: 街編・4日目-04.ks:2006
+msgctxt "page142.0"
+msgid "“Lancer, are you trying to throw the Kuzuki household into disorder?”"
+msgstr "“Lancer, Kuzuki ailesinin huzurunu mu kaçırmaya çalışıyorsun?”"
+
+#. ses: CTY0404_RAN_02e49  (Lancer)
+#: 街編・4日目-04.ks:2009
+msgctxt "page142.1"
+msgid "“Ah? Hey, now. Don't you make that face too, lad.”"
+msgstr "“Ha? Dur bakalım. Sen de o suratı yapma, delikanlı.”"
+
+#: 街編・4日目-04.ks:2010
+msgctxt "page142.2"
+msgid "Lancer scratches his head, disheveling his hair."
+msgstr "Lancer başını kaşıyıp saçını dağıtıyor."
+
+#. ses: CTY0404_RAN_02e4a  (Lancer)
+#: 街編・4日目-04.ks:2016
+msgctxt "page143.0"
+msgid "“My bad. Guess the way I put it was kinda crude."
+msgstr "“Kusura bakma. Biraz kaba bir şekilde söyledim galiba."
+
+#. ses: CTY0404_RAN_02e4b  (Lancer)
+#: 街編・4日目-04.ks:2019
+msgctxt "page143.1"
+msgid "My point is to take it easy. You don't need to get so worked up over this whole \"married couple\" thing. You'll just be tired all the time.”"
+msgstr "Demek istediğim, rahat ol. Bu ‘evli çift’ işine bu kadar takılmana gerek yok. Yoksa sürekli yorulursun.”"
+
+#. ses: CTY0404_RAN_02e4c  (Lancer)
+#: 街編・4日目-04.ks:2027
+msgctxt "page144.0"
+msgid "“You finally got some time to play around."
+msgstr "“Sonunda keyfine bakacak biraz zaman buldun."
+
+#. ses: CTY0404_RAN_02e4d  (Lancer)
+#: 街編・4日目-04.ks:2029
+msgctxt "page144.1"
+msgid "If you make the same mistake again, are you gonna be able to recover from that?”"
+msgstr "Aynı hatayı bir daha yaparsan bundan toparlanabilecek misin?”"
+
+#. ses: CTY0404_SHI_02e4e  (Shirou)
+#: 街編・4日目-04.ks:2031
+msgctxt "page144.2"
+msgid "“Lancer!”"
+msgstr "“Lancer!”"
+
+#. ses: CTY0404_RAN_02e4f  (Lancer)
+#: 街編・4日目-04.ks:2033
+msgctxt "page144.3"
+msgid "“Well, listen. Even I've been a married man. The father of a child, too."
+msgstr "“Dinleyin ama. Ben bile evlilik yaşadım. Bir çocuğun babasıydım da."
+
+#. ses: CTY0404_RAN_02e50  (Lancer)
+#: 街編・4日目-04.ks:2035
+msgctxt "page144.4"
+msgid "People have all kinds of different ways of thinking. You can learn a lot from listening to 'em.”"
+msgstr "İnsanların türlü türlü düşünce biçimi vardır. Onları dinleyerek çok şey öğrenebilirsin.”"
+
+#. ses: CTY0404_RAN_02e51  (Lancer)
+#: 街編・4日目-04.ks:2042
+msgctxt "page145.0"
+msgid "“Just for argument's sake, let's say he's having an affair."
+msgstr "“Lafın gelişi, diyelim ki seni aldatıyor."
+
+#. ses: CTY0404_RAN_02e52  (Lancer)
+#: 街編・4日目-04.ks:2044
+msgctxt "page145.1"
+msgid "Everyone makes mistakes. Somethin' gets you worked up, and you find yourself wantin' to cut loose to forget about it.”"
+msgstr "Herkes hata yapar. Bir şey canını sıkar, unutmak için kendini salmak istersin.”"
+
+#. ses: CTY0404_RAN_02e53  (Lancer)
+#: 街編・4日目-04.ks:2050
+msgctxt "page146.0"
+msgid "“If he did that[line len=3]you bein' the way you are now, you'd never forgive it."
+msgstr "“Eğer öyle yapsaydı[line len=3]sen şu halinle bunu asla affetmezdin."
+
+#. ses: CTY0404_RAN_02e54  (Lancer)
+#: 街編・4日目-04.ks:2052
+msgctxt "page146.1"
+msgid "Hell, who knows what you'd do?"
+msgstr "Hatta kim bilir neler yapardın?"
+
+#. ses: CTY0404_RAN_02e55  (Lancer)
+#: 街編・4日目-04.ks:2055
+msgctxt "page146.2"
+msgid "But would you really let go of everythin' over one mistake? That's one fragile relationship.”"
+msgstr "Ama bir hata yüzünden her şeyi gerçekten elinin tersiyle iter miydin? Böyle ilişki pek kırılgandır.”"
+
+#. ses: CTY0404_CAS_02e56  (Caster)
+#: 街編・4日目-04.ks:2061
+msgctxt "page147.0"
+msgid "“...A strong couple, then, is one who can compromise on anything?”"
+msgstr "“...O halde güçlü bir çift, her konuda taviz verebilen çifttir, öyle mi?”"
+
+#. ses: CTY0404_RAN_02e57  (Lancer)
+#: 街編・4日目-04.ks:2064
+msgctxt "page147.1"
+msgid "“Exactly. Rowan branches are real flexible, which makes them strong. Neither storms nor snow can break 'em."
+msgstr "“Aynen öyle. Üvez dalları gayet esnektir, bu yüzden de güçlüdür. Ne fırtına ne kar onları kırabilir."
+
+#. ses: CTY0404_RAN_02e58  (Lancer)
+#: 街編・4日目-04.ks:2067
+msgctxt "page147.2"
+msgid "Let's say you have a lake and build a little dam. If a little water gets through now and then, it's not gonna dry up the lake or bring the sky fallin' down on ya.”"
+msgstr "Diyelim bir gölün var ve küçük bir baraj kuruyorsun. Arada biraz su sızarsa göl kurumaz, gök de başına yıkılmaz.”"
+
+#: 街編・4日目-04.ks:2071
+msgctxt "page148.0"
+msgid "It seems Lancer is encouraging her in his own way."
+msgstr "Lancer anlaşılan kendince onu yüreklendiriyor."
+
+#: 街編・4日目-04.ks:2075
+msgctxt "page148.1"
+msgid "That said, a drawback of having three people talking while ducking low and clinging to a table is that it's impossible to create a serious atmosphere."
+msgstr "Gerçi üç kişinin eğilip masaya yapışarak konuşmasının bir dezavantajı var: ciddi bir hava yaratmak imkansız."
+
+#. ses: CTY0404_CAS_02e59  (Caster)
+#: 街編・4日目-04.ks:2083
+msgctxt "page149.0"
+msgid "“Your partner must also have to let off steam once in a while, so even if you were to have an affair, it shouldn't matter[line len=3]That seems to be your excuse.”"
+msgstr "“Eşin de arada bir stres atmalı, o yüzden kaçamak yapsan da fark etmez[line len=3]Bahanen bu galiba.”"
+
+#. ses: CTY0404_CAS_02e5a  (Caster)
+#: 街編・4日目-04.ks:2089
+msgctxt "page150.0"
+msgid "“However, even you have sacred oaths that you can never yield, do you not? Though perhaps you think those exist only between men.”"
+msgstr "“Ama senin de asla çiğneyemeyeceğin kutsal yeminlerin var, değil mi? Gerçi belki bunların sadece erkekler arasında olduğunu düşünüyorsundur.”"
+
+#. ses: CTY0404_RAN_02e5b  (Lancer)
+#: 街編・4日目-04.ks:2092
+msgctxt "page150.1"
+msgid "“Sacred oaths, eh...?[waitvoice time=1264][wait canskip=0 time=400][chgfg time=300 storage=ランサーギャルソン01d(中)] Sure, I had a few of those, the unbreakable kind and all. The thing about those, though, is that you're not meant to [font italic=1]think too hard about 'em[rf]."
+msgstr "“Kutsal yemin, ha...?[waitvoice time=1264][wait canskip=0 time=400][chgfg time=300 storage=ランサーギャルソン01d(中)] Evet, birkaç tane vardı, hem de bozulamaz cinsinden. Ama o tür şeylerin olayı, üzerlerine [font italic=1]fazla kafa yormaman[rf] gerektiği."
+
+#. ses: CTY0404_RAN_02e5c  (Lancer)
+#: 街編・4日目-04.ks:2095
+msgctxt "page150.2"
+msgid "You keep 'em, and that's it. Questions about whether they're right or wrong are best saved for your deathbed.”"
+msgstr "Tutarsın, o kadar. Doğru mu yanlış mı diye sormayı ölüm döşeğine saklamak en iyisi.”"
+
+#. ses: CTY0404_SHI_02e5d  (Shirou)
+#: 街編・4日目-04.ks:2104
+msgctxt "page151.0"
+msgid "Lancer speaks of ties that bind, which cannot be yielded to another."
+msgstr "Lancer, başkasına devredilemeyen, insanı bağlayan bağlardan bahsediyor."
+
+#: 街編・4日目-04.ks:2105
+msgctxt "page151.1"
+msgid "He's saying that these are not something to be analyzed, but something to accept and abide by in silence."
+msgstr "Bunların analiz edilecek şeyler olmadığını, sessizce kabul edilip uyulacak şeyler olduğunu söylüyor."
+
+#: 街編・4日目-04.ks:2106
+msgctxt "page151.2"
+msgid "...This is the biggest difference between this spearman and a certain bowman."
+msgstr "...Bu mızrakçıyla belli bir okçu arasındaki en büyük fark bu."
+
+#: 街編・4日目-04.ks:2107
+msgctxt "page151.3"
+msgid "Both are obliging people, but the latter points out every error in an attempt to help others improve."
+msgstr "İkisi de yardımsever insanlar; ama ikincisi başkalarının gelişmesine yardım etmek için her hatayı yüzüne vuruyor."
+
+#: 街編・4日目-04.ks:2108
+msgctxt "page151.4"
+msgid "The former approves of even the errors, and helps by covering for them without saying a word."
+msgstr "Birincisi ise hataları bile onaylıyor ve tek kelime etmeden üstünü örterek yardım ediyor."
+
+#. ses: CTY0404_CAS_02e5e  (Caster)
+#: 街編・4日目-04.ks:2115
+msgctxt "page152.0"
+msgid "“......Hmph. No matter how many I've lived before now, this is the only life I have."
+msgstr "“......Hıh. Bundan önce kaç hayat yaşamış olursam olayım, elimdeki tek hayat bu."
+
+#. ses: CTY0404_CAS_02e5f  (Caster)
+#: 街編・4日目-04.ks:2118
+msgctxt "page152.1"
+msgid "One such as yourself, who lives like a vagabond without an established Master, will probably never feel truly alive.”"
+msgstr "Senin gibi, belirli bir Efendisi olmadan serseri gibi yaşayan biri muhtemelen hiçbir zaman gerçekten yaşadığını hissetmeyecek.”"
+
+#. ses: CTY0404_RAN_02e60  (Lancer)
+#: 街編・4日目-04.ks:2121
+msgctxt "page152.2"
+msgid "“Well, maybe. Life is a cycle, after all."
+msgstr "“Eh, belki. Ne de olsa hayat bir döngü."
+
+#. ses: CTY0404_RAN_02e61  (Lancer)
+#: 街編・4日目-04.ks:2124
+msgctxt "page152.3"
+msgid "That aside[line len=3]Those two over there seem ready to start the main event.”"
+msgstr "Neyse[line len=3]Oradaki ikili asıl olaya başlamaya hazır gibi.”"
+
+#: 街編・4日目-04.ks:2129
+msgctxt "page153.0"
+msgid "Just as he says, when I take a look I can see Fuji-nee clumsily propping up her elbows on the table and locking her fingers together."
+msgstr "Dediği gibi, baktığımda Fuji-nee'nin dirseklerini beceriksizce masaya dayayıp parmaklarını kenetlediğini görüyorum."
+
+#: 街編・4日目-04.ks:2130
+msgctxt "page153.1"
+msgid "He is a sentry and scout prodigy, after all. No matter what the situation, his eyes are always alert."
+msgstr "Ne de olsa o bir gözcülük ve keşif dehası. Durum ne olursa olsun gözü hep tetikte."
+
+#. ses: CTY0404_TIG_02e62  (Taiga)
+#: 街編・4日目-04.ks:2141
+msgctxt "page154.0"
+msgid "“By the way, um, about why I brought you here."
+msgstr "“Bu arada, şey, seni niye buraya getirdiğimle ilgili."
+
+#. ses: CTY0404_TIG_02e63  (Taiga)
+#: 街編・4日目-04.ks:2143
+msgctxt "page154.1"
+msgid "I really appreciate you coming here today."
+msgstr "Bugün geldiğin için gerçekten minnettarım."
+
+#. ses: CTY0404_TIG_02e64  (Taiga)
+#: 街編・4日目-04.ks:2146
+msgctxt "page154.2"
+msgid "There's actually... something I want discuss with you, Kuzuki-sensei.”"
+msgstr "Aslında... Seninle konuşmak istediğim bir şey var, Kuzuki-sensei.”"
+
+#. ses: CTY0404_TIG_02e66  (Taiga)
+#: 街編・4日目-04.ks:2152
+msgctxt "page154.3"
+msgid "“Um, how do you feel about me, as a woman?”"
+msgstr "“Şey, bir kadın olarak beni nasıl buluyorsun?”"
+
+#. ses: CTY0404_SHI_02e68  (Shirou)
+#: 街編・4日目-04.ks:2192
+msgctxt "page155.0"
+msgid "Fu-Fuji-neeeee[line len=6]!"
+msgstr "Fu-Fuji-neeeee[line len=6]!"
+
+#. ses: CTY0404_CAS_02e69  (Caster)
+#: 街編・4日目-04.ks:2223
+msgctxt "page156.0"
+msgid "With a dull sound, Caster grips Lancer's ear fiercely."
+msgstr "Boğuk bir sesle Caster, Lancer'ın kulağını vahşice kavrıyor."
+
+#. ses: CTY0404_RAN_02e6a  (Lancer)
+#: 街編・4日目-04.ks:2230
+msgctxt "page156.1"
+msgid "Lancer looks like he's screaming, but no sound is coming out. His piercing is going to be ripped out. It's a relief I'm not sitting beside her."
+msgstr "Lancer çığlık atıyor gibi görünüyor ama sesi çıkmıyor. Küpesi kopacak. İyi ki yanında oturmuyorum."
+
+#. ses: CTY0404_TIG_02e6b  (Taiga)
+#: 街編・4日目-04.ks:2245
+msgctxt "page157.0"
+msgid "“Chahaah, I can't believe I said that."
+msgstr "“Çahaah, bunu söylediğime inanamıyorum."
+
+#. ses: CTY0404_TIG_02e6c  (Taiga)
+#: 街編・4日目-04.ks:2248
+msgctxt "page157.1"
+msgid "M-My apologies."
+msgstr "K-kusura bakma."
+
+#. ses: CTY0404_TIG_02e6d  (Taiga)
+#: 街編・4日目-04.ks:2250
+msgctxt "page157.2"
+msgid "There must've been a better way for me to say it, but you know me.”"
+msgstr "Daha iyi bir şekilde söyleyebilirdim ama beni bilirsin.”"
+
+#. ses: CTY0404_TIG_02e6f  (Taiga)
+#: 街編・4日目-04.ks:2259
+msgctxt "page158.0"
+msgid "“I'm sorry, really."
+msgstr "“Gerçekten özür dilerim."
+
+#. ses: CTY0404_TIG_02e70  (Taiga)
+#: 街編・4日目-04.ks:2261
+msgctxt "page158.1"
+msgid "It was a bit sudden, I know. But, I'd really like to hear how you honestly feel.”"
+msgstr "Biraz ani oldu, biliyorum. Ama gerçek hislerini gerçekten duymak istiyorum.”"
+
+#. ses: CTY0404_KUZ_02e71  (Kuzuki)
+#: 街編・4日目-04.ks:2264
+msgctxt "page158.2"
+msgid "“...How I feel?”"
+msgstr "“...Hislerimi mi?”"
+
+#. ses: CTY0404_TIG_02e72  (Taiga)
+#: 街編・4日目-04.ks:2267
+msgctxt "page158.3"
+msgid "“Yeah. It has to be you.”"
+msgstr "“Evet. Sen olmak zorundasın.”"
+
+#. ses: CTY0404_RAN_02e73  (Lancer)
+#: 街編・4日目-04.ks:2285
+msgctxt "page159.0"
+msgid "[font italic=1]I-I-Give! I said I give!"
+msgstr "[font italic=1]P-P-Pes! Pes dedim!"
+
+#: 街編・4日目-04.ks:2286
+msgctxt "page159.1"
+msgid "Hey, Cassie![rf]"
+msgstr "Hey, Cassie![rf]"
+
+#: 街編・4日目-04.ks:2287
+msgctxt "page159.2"
+msgid "Uwaaah, it's being torn right off."
+msgstr "Uvaaa, resmen kopuyor."
+
+#: 街編・4日目-04.ks:2288
+msgctxt "page159.3"
+msgid "Caster's eyes are wide open, but somehow my worried face and Lancer's image contorted in agony aren't in her field of vision at all."
+msgstr "Caster'ın gözleri fal taşı gibi açık ama nedense ne benim endişeli yüzüm ne de Lancer'ın acıdan çarpılmış hali görüş alanında."
+
+#: 街編・4日目-04.ks:2289
+msgctxt "page159.4"
+msgid "She's trembling all over."
+msgstr "Baştan aşağı titriyor."
+
+#. ses: CTY0404_KUZ_02e75  (Kuzuki)
+#: 街編・4日目-04.ks:2297
+msgctxt "page160.0"
+msgid "I don't quite understand. Could you please walk me through from the beginning?”"
+msgstr "Pek anlayamadım. Baştan anlatır mısın lütfen?”"
+
+#. ses: CTY0404_TIG_02e76  (Taiga)
+#: 街編・4日目-04.ks:2300
+msgctxt "page160.1"
+msgid "“Ah, aah, that's right. I'll tell you."
+msgstr "“Ah, aah, doğru. Anlatayım."
+
+#. ses: CTY0404_TIG_02e77  (Taiga)
+#: 街編・4日目-04.ks:2303
+msgctxt "page160.2"
+msgid "Geez, I keep doing that...”"
+msgstr "Of ya, hep böyle yapıyorum...”"
+
+#: 街編・4日目-04.ks:2311
+msgctxt "page161.0"
+msgid "Fuji-nee slaps her cheeks and downs her tea in one gulp."
+msgstr "Fuji-nee yanaklarına şaplak atıp çayını bir dikişte bitiriyor."
+
+#: 街編・4日目-04.ks:2312
+msgctxt "page161.1"
+msgid "That's right. I'm begging you, Fuji-nee, calm down."
+msgstr "Aynen öyle. Yalvarırım Fuji-nee, sakin ol."
+
+#: 街編・4日目-04.ks:2313
+msgctxt "page161.2"
+msgid "Lancer's ear's life hangs in the balance."
+msgstr "Lancer'ın kulağının hayatı pamuk ipliğine bağlı."
+
+#. ses: CTY0404_TIG_02e78  (Taiga)
+#: 街編・4日目-04.ks:2325
+msgctxt "page162.0"
+msgid "“The truth is, the other day, I had a consultation with a student."
+msgstr "“Aslında geçen gün bir öğrenciyle dertleştik."
+
+#. ses: CTY0404_TIG_02e79  (Taiga)
+#: 街編・4日目-04.ks:2327
+msgctxt "page162.1"
+msgid "It was a girl. Love troubles, you could say.”"
+msgstr "Bir kızdı. Aşk sorunu diyebilirsin.”"
+
+#. ses: CTY0404_TIG_02e7a  (Taiga)
+#: 街編・4日目-04.ks:2333
+msgctxt "page163.0"
+msgid "“I've had these kinds of discussions in the past before."
+msgstr "“Daha önce de bu tür konuşmalar yapmışlığım var."
+
+#. ses: CTY0404_TIG_02e7b  (Taiga)
+#: 街編・4日目-04.ks:2335
+msgctxt "page163.1"
+msgid "It's definitely not the first time.[waitvoice time=3167][chgfg textoff=0 time=300 storage=葛木02a眼鏡(中)] Though it doesn't happen regularly either."
+msgstr "Kesinlikle ilk defa değil.[waitvoice time=3167][chgfg textoff=0 time=300 storage=葛木02a眼鏡(中)] Gerçi düzenli olarak da olmuyor."
+
+#. ses: CTY0404_TIG_02e7c  (Taiga)
+#: 街編・4日目-04.ks:2338
+msgctxt "page163.2"
+msgid "Well, of course, I felt honored as a teacher that she would come to me about something like that."
+msgstr "Tabii böyle bir şey için bana gelmesi bir öğretmen olarak beni onurlandırdı."
+
+#. ses: CTY0404_TIG_02e7d  (Taiga)
+#: 街編・4日目-04.ks:2341
+msgctxt "page163.3"
+msgid "Giving it my best in my own way, I listened patiently and then thought things through with her.”"
+msgstr "Elimden gelenin en iyisini kendimce yaparak sabırla dinledim, sonra da onunla birlikte düşündüm.”"
+
+#: 街編・4日目-04.ks:2355
+msgctxt "page164.0"
+msgid "I'm a little relieved that the conversation we're hearing seems to be moving away from the worst-case scenario I was imagining."
+msgstr "Duyduğumuz konuşmanın hayal ettiğim en kötü senaryodan uzaklaşıyor gibi olması beni biraz rahatlatıyor."
+
+#: 街編・4日目-04.ks:2356
+msgctxt "page164.1"
+msgid "Caster has released her hold on Lancer's ear, and he's now squatting on the floor and clutching the side of his head."
+msgstr "Caster Lancer'ın kulağını bıraktı; o da şimdi yere çömelmiş başının yanını tutuyor."
+
+#: 街編・4日目-04.ks:2357
+msgctxt "page164.2"
+msgid "O pitiful spearman, be thankful that you still have both your ears."
+msgstr "Ey zavallı mızrakçı, hala iki kulağın da yerinde olduğuna şükret."
+
+#. ses: CTY0404_TIG_02e7e  (Taiga)
+#: 街編・4日目-04.ks:2366
+msgctxt "page165.0"
+msgid "“But, y'know..."
+msgstr "“Ama, biliyorsun..."
+
+#. ses: CTY0404_TIG_02e7f  (Taiga)
+#: 街編・4日目-04.ks:2368
+msgctxt "page165.1"
+msgid "The other times they were really thankful, so I guess I kinda got full of myself?”"
+msgstr "Diğer seferlerde çok minnettar oldular, o yüzden galiba biraz kendimi bir şey sandım?”"
+
+#. ses: CTY0404_KUZ_02e80  (Kuzuki)
+#: 街編・4日目-04.ks:2371
+msgctxt "page165.2"
+msgid "“Meaning you weren't successful.”"
+msgstr "“Yani başarılı olamadın.”"
+
+#. ses: CTY0404_TIG_02e81  (Taiga)
+#: 街編・4日目-04.ks:2374
+msgctxt "page165.3"
+msgid "“Yeeeah.”"
+msgstr "“Evvveet.”"
+
+#. ses: CTY0404_TIG_02e82  (Taiga)
+#: 街編・4日目-04.ks:2380
+msgctxt "page166.0"
+msgid "“It's not as though she went so far as to hate me, but even when I talk to her now, she no longer confides in me like before."
+msgstr "“Benden nefret edecek kadar ileri gitmiş değil ama şimdi onunla konuşsam da artık eskisi gibi bana açılmıyor."
+
+#. ses: CTY0404_TIG_02e83  (Taiga)
+#: 街編・4日目-04.ks:2382
+msgctxt "page166.1"
+msgid "Like she had lost faith in me.”"
+msgstr "Bana güvenini yitirmiş gibi.”"
+
+#. ses: CTY0404_KUZ_02e84  (Kuzuki)
+#: 街編・4日目-04.ks:2384
+msgctxt "page166.2"
+msgid "“I won't say a word of this to anyone.”"
+msgstr "“Bunun tek kelimesini bile kimseye söylemeyeceğim.”"
+
+#. ses: CTY0404_TIG_02e85  (Taiga)
+#: 街編・4日目-04.ks:2387
+msgctxt "page166.3"
+msgid "“Thank you.”"
+msgstr "“Teşekkür ederim.”"
+
+#: 街編・4日目-04.ks:2388
+msgctxt "page166.4"
+msgid "Fuji-nee is starting to tear up a little."
+msgstr "Fuji-nee'nin gözleri hafiften dolmaya başlıyor."
+
+#: 街編・4日目-04.ks:2389
+msgctxt "page166.5"
+msgid "...Something like that happened? I never knew."
+msgstr "...Böyle bir şey mi olmuş? Hiç haberim yoktu."
+
+#. ses: CTY0404_TIG_02e86  (Taiga)
+#: 街編・4日目-04.ks:2395
+msgctxt "page167.0"
+msgid "“And ever since then, something she said to me has been weighing on my mind. I thought that maybe this time, I'd be the one asking someone for help[line len=3]"
+msgstr "“O günden beri onun bana söylediği bir şey aklımdan çıkmıyor. Belki bu sefer yardım isteyen ben olurum diye düşündüm[line len=3]"
+
+#. ses: CTY0404_TIG_02e87  (Taiga)
+#: 街編・4日目-04.ks:2398
+msgctxt "page167.1"
+msgid "Well, it's pretty pathetic of me, though.”"
+msgstr "Gerçi bu epey acınası bir durum.”"
+
+#. ses: CTY0404_KUZ_02e88  (Kuzuki)
+#: 街編・4日目-04.ks:2401
+msgctxt "page167.2"
+msgid "“What were you told?”"
+msgstr "“Sana ne söyledi?”"
+
+#. ses: CTY0404_TIG_02e89  (Taiga)
+#: 街編・4日目-04.ks:2409
+msgctxt "page168.0"
+msgid "“Well, that girl said to me,"
+msgstr "“Valla, o kız bana şöyle dedi:"
+
+#. ses: CTY0404_TIG_02e8a  (Taiga)
+#: 街編・4日目-04.ks:2411
+msgctxt "page168.1"
+msgid "\"You don't have a boyfriend, and it's not like you're divorced either. There's no point in talking to you.\"”"
+msgstr "‘Senin erkek arkadaşın yok, boşanmış da sayılmazsın. Seninle konuşmanın bir anlamı yok.’”"
+
+#. ses: CTY0404_KUZ_02e8b  (Kuzuki)
+#: 街編・4日目-04.ks:2413
+msgctxt "page168.2"
+msgid "“...Meaning, you can't give good advice with poor life experience.”"
+msgstr "“...Yani, zayıf hayat tecrübesiyle iyi tavsiye veremezsin.”"
+
+#. ses: CTY0404_TIG_02e8c  (Taiga)
+#: 街編・4日目-04.ks:2416
+msgctxt "page168.3"
+msgid "“Right.”"
+msgstr "“Aynen.”"
+
+#. ses: CTY0404_RAN_02e8d  (Lancer)
+#: 街編・4日目-04.ks:2427
+msgctxt "page169.0"
+msgid "“Hmmm, hmm."
+msgstr "“Hımmm, hmm."
+
+#. ses: CTY0404_RAN_02e8e  (Lancer)
+#: 街編・4日目-04.ks:2429
+msgctxt "page169.1"
+msgid "So then she singled out Kuzuki for some dangerous adult fun."
+msgstr "Demek o yüzden tehlikeli yetişkin eğlencesi için Kuzuki'yi seçti."
+
+#. ses: CTY0404_RAN_02e8f  (Lancer)
+#: 街編・4日目-04.ks:2431
+msgctxt "page169.2"
+msgid "And now she's ready to try her hand at a steamy life of adultery.[waitvoice time=2958][wait canskip=0 time=400][chgfg time=300 storage=キャスター私服01f(近),ランサーギャルソン01a(近)] Way to go, lady.”"
+msgstr "Şimdi de ateşli bir zina hayatına el atmaya hazır.[waitvoice time=2958][wait canskip=0 time=400][chgfg time=300 storage=キャスター私服01f(近),ランサーギャルソン01a(近)] Helal olsun, hanımefendi.”"
+
+#: 街編・4日目-04.ks:2445
+msgctxt "page169.3"
+msgid "The blade of a knife suddenly appears just under the nose on Lancer's self-satisfied face."
+msgstr "Lancer'ın kendinden memnun yüzünde, burnunun hemen altında birden bir bıçak ağzı beliriyor."
+
+#. ses: CTY0404_CAS_02e90  (Caster)
+#: 街編・4日目-04.ks:2451
+msgctxt "page170.0"
+msgid "“How would you like these two nostrils to become one?”"
+msgstr "“Bu iki burun deliğinin tek olmasını ister misin?”"
+
+#. ses: CTY0404_RAN_02e91  (Lancer)
+#: 街編・4日目-04.ks:2454
+msgctxt "page170.1"
+msgid "“Hee heheheeiheaa.”"
+msgstr "“Hii heheheiihea.”"
+
+#. ses: CTY0404_TIG_02e92  (Taiga)
+#: 街編・4日目-04.ks:2462
+msgctxt "page171.0"
+msgid "“I agree that I'm really inexperienced, but, you know..."
+msgstr "“Gerçekten tecrübesiz olduğumu kabul ediyorum ama, şey..."
+
+#. ses: CTY0404_TIG_02e93  (Taiga)
+#: 街編・4日目-04.ks:2465
+msgctxt "page171.1"
+msgid "And she said something else. This one really hit home...”"
+msgstr "Bir şey daha söyledi. Bu cidden içime dokundu...”"
+
+#. ses: CTY0404_TIG_02e94  (Taiga)
+#: 街編・4日目-04.ks:2471
+msgctxt "page172.0"
+msgid "“\"Since you like everyone and everyone likes you, you wouldn't understand.\" \"No one's ever told you 'I don't really think anything about you,' right? You can't even imagine someone avoiding you, right?\"... That's what she said.”"
+msgstr "“‘Sen herkesi seviyorsun, herkes de seni seviyor, o yüzden anlayamazsın.’ ‘Kimse sana “Senin hakkında aslında hiçbir şey düşünmüyorum” demedi, değil mi? Birinin senden kaçtığını hayal bile edemezsin, değil mi?’... Böyle dedi.”"
+
+#. ses: CTY0404_TIG_02e95  (Taiga)
+#: 街編・4日目-04.ks:2477
+msgctxt "page173.0"
+msgid "“I know what it's like to like somebody, whether it's about a boy or a girl.[waitvoice time=6308][wait canskip=0 time=200][chgfg textoff=0 time=300 storage=藤01f(中)] But what she wanted to say wasn't that, but[line len=3]”"
+msgstr "“Birinden hoşlanmanın ne demek olduğunu bilirim, ister erkek ister kız olsun.[waitvoice time=6308][wait canskip=0 time=200][chgfg textoff=0 time=300 storage=藤01f(中)] Ama onun söylemek istediği bu değildi, aslında[line len=3]”"
+
+#. ses: CTY0404_KUZ_02e96  (Kuzuki)
+#: 街編・4日目-04.ks:2483
+msgctxt "page174.0"
+msgid "“If not like, then hate, or nothing at all."
+msgstr "“Hoşlanmak değilse nefret, ya da hiç."
+
+#. ses: CTY0404_KUZ_02e97  (Kuzuki)
+#: 街編・4日目-04.ks:2485
+msgctxt "page174.1"
+msgid "She was looking for a clear decision, without any middle ground.”"
+msgstr "Ortası olmayan, net bir karar arıyordu.”"
+
+#. ses: CTY0404_TIG_02e98  (Taiga)
+#: 街編・4日目-04.ks:2491
+msgctxt "page175.0"
+msgid "“Well, if you want to be blunt about it, that's right. Ahaha."
+msgstr "“Valla dümdüz söylemek istersen, doğru. Ahaha."
+
+#. ses: CTY0404_TIG_02e99  (Taiga)
+#: 街編・4日目-04.ks:2493
+msgctxt "page175.1"
+msgid "That kind of thing isn't part of my life."
+msgstr "O tür şeyler benim hayatımın parçası değil."
+
+#. ses: CTY0404_TIG_02e9a  (Taiga)
+#: 街編・4日目-04.ks:2496
+msgctxt "page175.2"
+msgid "Here in Fuyuki city, no, maybe even in all of Western Japan, I might be the last person who'd ever have anything to do with romance.”"
+msgstr "Bütün Fuyuki'de, hayır, belki de tüm Batı Japonya'da, aşkla meşkle en son işi olacak kişi ben olabilirim.”"
+
+#: 街編・4日目-04.ks:2501
+msgctxt "page175.3"
+msgid "N-No, that's... that's... not..."
+msgstr "H-hayır, o... o... öyle değil..."
+
+#. ses: CTY0404_KUZ_02e9b  (Kuzuki)
+#: 街編・4日目-04.ks:2510
+msgctxt "page176.0"
+msgid "“I can't promise that I'll be helpful.”"
+msgstr "“Yardımcı olabileceğime dair söz veremem.”"
+
+#. ses: CTY0404_TIG_02e9c  (Taiga)
+#: 街編・4日目-04.ks:2513
+msgctxt "page176.1"
+msgid "“That's it."
+msgstr "“İşte o."
+
+#. ses: CTY0404_TIG_02e9d  (Taiga)
+#: 街編・4日目-04.ks:2515
+msgctxt "page176.2"
+msgid "There are plenty of other teachers with experience dealing with romance, but for them it's, forgive me, something in the past. [waitvoice time=9270]I'm a bit uneasy about asking them for help when I'm not sure if they can,[waitvoice time=12775][chgfg textoff=0 time=300 storage=藤08e(中)] you know... relate.”"
+msgstr "Aşkla uğraşma tecrübesi olan başka bir sürü öğretmen var ama onlar için, affedersin, bu geçmişte kalmış bir şey. [waitvoice time=9270]Beni anlayabileceklerinden emin olmadan onlardan yardım istemek biraz tedirgin ediyor,[waitvoice time=12775][chgfg textoff=0 time=300 storage=藤08e(中)] bilirsin... empati yani.”"
+
+#: 街編・4日目-04.ks:2522
+msgctxt "page177.0"
+msgid "She must not have wanted them to treat her worry as something that she would get over with time."
+msgstr "Endişesini zamanla geçecek bir şey gibi görmelerini istememiş olmalı."
+
+#: 街編・4日目-04.ks:2523
+msgctxt "page177.1"
+msgid "Maybe the student who asked Fuji-nee for help felt the same way."
+msgstr "Fuji-nee'den yardım isteyen öğrenci de belki aynı şeyi hissediyordu."
+
+#: 街編・4日目-04.ks:2524
+msgctxt "page177.2"
+msgid "I think she should have some more self-confidence in that, but..."
+msgstr "Bence bu konuda kendine biraz daha güvenmeli ama..."
+
+#. ses: CTY0404_TIG_02e9e  (Taiga)
+#: 街編・4日目-04.ks:2538
+msgctxt "page178.0"
+msgid "“Kuzuki-sensei, you've only just gotten married."
+msgstr "“Kuzuki-sensei, sen daha yeni evlendin."
+
+#. ses: CTY0404_TIG_02e9f  (Taiga)
+#: 街編・4日目-04.ks:2540
+msgctxt "page178.1"
+msgid "In other words, I should mean pretty much nothing to you.”"
+msgstr "Başka bir deyişle, benim senin için pek bir şey ifade etmemem lazım.”"
+
+#: 街編・4日目-04.ks:2556
+msgctxt "page178.2"
+msgid "Caster nods strongly."
+msgstr "Caster kuvvetle başını sallıyor."
+
+#: 街編・4日目-04.ks:2557
+msgctxt "page178.3"
+msgid "Lancer is nodding his head along with her."
+msgstr "Lancer de onunla birlikte başını sallıyor."
+
+#: 街編・4日目-04.ks:2558
+msgctxt "page178.4"
+msgid "Thanks to that, he still has two nostrils."
+msgstr "O sayede hala iki burun deliği var."
+
+#. ses: CTY0404_TIG_02ea0  (Taiga)
+#: 街編・4日目-04.ks:2577
+msgctxt "page179.0"
+msgid "“So that's why, today[line len=3]"
+msgstr "“İşte bu yüzden bugün[line len=3]"
+
+#. ses: CTY0404_TIG_02ea1  (Taiga)
+#: 街編・4日目-04.ks:2580
+msgctxt "page179.1"
+msgid "I want you to tell me what is it about me, not as a teacher, but as a woman, that makes you have [font italic=1]no interest[rf] in me.”"
+msgstr "Bana, öğretmen olarak değil, kadın olarak, sende [font italic=1]ilgi uyandırmayan[rf] neyim var, onu söylemeni istiyorum.”"
+
+#. ses: CTY0404_TIG_02ea3  (Taiga)
+#: 街編・4日目-04.ks:2588
+msgctxt "page180.0"
+msgid "“I know, I'm already aware that this is a completely unreasonable request."
+msgstr "“Biliyorum, bunun tamamen mantıksız bir istek olduğunun farkındayım."
+
+#. ses: CTY0404_TIG_02ea4  (Taiga)
+#: 街編・4日目-04.ks:2591
+msgctxt "page180.1"
+msgid "But, you're the only one who seems like he would put serious thought into this."
+msgstr "Ama bunu ciddi ciddi düşünecek gibi görünen tek kişi sensin."
+
+#. ses: CTY0404_TIG_02ea5  (Taiga)
+#: 街編・4日目-04.ks:2594
+msgctxt "page180.2"
+msgid "You see, I have this idea that there's a lot of reasons behind why someone might \"not think anything\" about someone!”"
+msgstr "Bak, bence birinin birisi hakkında ‘hiçbir şey düşünmemesinin’ arkasında bir sürü sebep var!”"
+
+#. ses: CTY0404_TIG_02ea6  (Taiga)
+#: 街編・4日目-04.ks:2600
+msgctxt "page181.0"
+msgid "“Like \"she's rude,\" or \"she has no fashion sense,\" or \"she eats too much,\" or \"she eats and then just falls asleep,\" or \"she's a tiger.\"”"
+msgstr "“Mesela ‘kaba’, ‘giyim zevki yok’, ‘çok yiyor’, ‘yiyip hemen uyuyor’ ya da ‘o bir kaplan’ gibi.”"
+
+#. ses: CTY0404_TIG_02ea7  (Taiga)
+#: 街編・4日目-04.ks:2606
+msgctxt "page182.0"
+msgid "“So, phew, sorry."
+msgstr "“Yani, uff, kusura bakma."
+
+#. ses: CTY0404_TIG_02ea8  (Taiga)
+#: 街編・4日目-04.ks:2608
+msgctxt "page182.1"
+msgid "I'm just rambling endlessly on my own, aren't I. Would you like some tea?”"
+msgstr "Kendi kendime bitmek bilmez bir şekilde gevezelik ediyorum, değil mi? Çay ister misin?”"
+
+#. ses: CTY0404_KUZ_02ea9  (Kuzuki)
+#: 街編・4日目-04.ks:2611
+msgctxt "page182.2"
+msgid "“Yes.”"
+msgstr "“Evet.”"
+
+#: 街編・4日目-04.ks:2613
+msgctxt "page182.3"
+msgid "That's just Kuzuki-sensei being his quiet self[line len=3]But more importantly..."
+msgstr "Bu Kuzuki-sensei'nin her zamanki sessizliği işte[line len=3]Ama daha önemlisi..."
+
+#: 街編・4日目-04.ks:2614
+msgctxt "page182.4"
+msgid "That's a tough question indeed."
+msgstr "Gerçekten de zor bir soru."
+
+#: 街編・4日目-04.ks:2619
+msgctxt "page183.0"
+msgid "Fuji-nee calls over a waitress and orders another one of the strange teas."
+msgstr "Fuji-nee bir garson kızı çağırıp o garip çaylardan bir tane daha sipariş ediyor."
+
+#: 街編・4日目-04.ks:2625
+msgctxt "page183.1"
+msgid "When I turn my line of sight back in front of me, Caster, now free from her suspicions, is wearing an expression as clear as the autumn weather."
+msgstr "Bakışımı önüme çevirdiğimde, şüphelerinden kurtulan Caster'ın yüzünde sonbahar havası kadar berrak bir ifade görüyorum."
+
+#: 街編・4日目-04.ks:2626
+msgctxt "page183.2"
+msgid "Lancer, on the other hand, has a sober look on his face, as though trying to work through Fuji-nee's difficult problem."
+msgstr "Lancer ise ciddi bir ifadeyle, Fuji-nee'nin zor sorununu çözmeye çalışıyor gibi."
+
+#. ses: CTY0404_CAS_02eaa  (Caster)
+#: 街編・4日目-04.ks:2632
+msgctxt "page184.0"
+msgid "“Ahh, Souichirou-sama."
+msgstr "“Aah, Souichirou-sama."
+
+#. ses: CTY0404_CAS_02eab  (Caster)
+#: 街編・4日目-04.ks:2634
+msgctxt "page184.1"
+msgid "You could have just said you were going to assist a [font italic=1]colleague[rf] with her troubles. I can keep a secret. Still, that's so kind, to be looking out for a [font italic=1]coworker[rf].”"
+msgstr "[font italic=1]İş arkadaşının[rf] derdine yardım edeceğinizi söyleseydiniz yeterdi. Ben sır saklayabilirim. Yine de bir [font italic=1]meslektaşı[rf] gözetmek ne kadar ince.”"
+
+#. ses: CTY0404_RAN_02eac  (Lancer)
+#: 街編・4日目-04.ks:2637
+msgctxt "page184.2"
+msgid "“Hmm, I wonder.”"
+msgstr "“Hmm, bilemiyorum.”"
+
+#. ses: CTY0404_CAS_02ead  (Caster)
+#: 街編・4日目-04.ks:2640
+msgctxt "page184.3"
+msgid "“...What?"
+msgstr "“...Ne?"
+
+#. ses: CTY0404_CAS_02eae  (Caster)
+#: 街編・4日目-04.ks:2643
+msgctxt "page184.4"
+msgid "We have no need for a laundry pole salesman.”"
+msgstr "Çamaşır sırığı satıcısına ihtiyacımız yok.”"
+
+#. ses: CTY0404_RAN_02eaf  (Lancer)
+#: 街編・4日目-04.ks:2649
+msgctxt "page185.0"
+msgid "“Bamboo, bamboo poles for saaale ♪"
+msgstr "“Baaambu, bambu sırıııık satarııım ♪"
+
+#. ses: CTY0404_RAN_02eb0  (Lancer)
+#: 街編・4日目-04.ks:2654
+msgctxt "page185.1"
+msgid "As if! My spear ain't something you dry your underwear on!”"
+msgstr "Yok artık! Benim mızrağım don kurutulacak bir şey değil!”"
+
+#. ses: CTY0404_RAN_02eb1  (Lancer)
+#: 街編・4日目-04.ks:2660
+msgctxt "page186.0"
+msgid "“But we still can't be sure it's just about hearin' her troubles.”"
+msgstr "“Ama sırf derdini dinlemekle ilgili olduğundan hala emin olamayız.”"
+
+#. ses: CTY0404_CAS_02eb2  (Caster)
+#: 街編・4日目-04.ks:2663
+msgctxt "page186.1"
+msgid "“You mean, there's something else?”"
+msgstr "“Başka bir şey mi var demek istiyorsun?”"
+
+#. ses: CTY0404_RAN_02eb3  (Lancer)
+#: 街編・4日目-04.ks:2667
+msgctxt "page186.2"
+msgid "“Dunno. Really not a clue."
+msgstr "“Bilmem. Gerçekten hiçbir fikrim yok."
+
+#. ses: CTY0404_RAN_02eb4  (Lancer)
+#: 街編・4日目-04.ks:2669
+msgctxt "page186.3"
+msgid "Seems like a frank conversation. Who knows where it might lead...?”"
+msgstr "Açık sözlü bir konuşma gibi görünüyor. Nereye varacağını kim bilir...?”"
+
+#. ses: CTY0404_CAS_02eb5  (Caster)
+#: 街編・4日目-04.ks:2675
+msgctxt "page187.0"
+msgid "“......Hmm."
+msgstr "“......Hmm."
+
+#. ses: CTY0404_CAS_02eb6  (Caster)
+#: 街編・4日目-04.ks:2678
+msgctxt "page187.1"
+msgid "You just like riling people up, don't you. Are you sure you don't just want to say \"I told you so\" in hindsight?”"
+msgstr "İnsanları kışkırtmayı seviyorsun, değil mi? Sırf sonradan ‘ben demiştim’ demek istemediğinden emin misin?”"
+
+#. ses: CTY0404_RAN_02eb7  (Lancer)
+#: 街編・4日目-04.ks:2682
+msgctxt "page187.2"
+msgid "“Ha ha haa. Fu fu fuu.”"
+msgstr "“Ha ha haa. Fu fu fuu.”"
+
+#. ses: CTY0404_SHI_02eb8  (Shirou)
+#: 街編・4日目-04.ks:2688
+msgctxt "page188.0"
+msgid "“Haha...”"
+msgstr "“Haha...”"
+
+#: 街編・4日目-04.ks:2689
+msgctxt "page188.1"
+msgid "Anyway."
+msgstr "Neyse."
+
+#: 街編・4日目-04.ks:2690
+msgctxt "page188.2"
+msgid "There aren't a lot of men who could answer Fuji-nee's question easily."
+msgstr "Fuji-nee'nin sorusuna kolayca cevap verebilecek pek fazla erkek yoktur."
+
+#: 街編・4日目-04.ks:2699
+msgctxt "page189.0"
+msgid "Assuming they don't hate her, they'd at least hold back a bit."
+msgstr "Ondan nefret etmediklerini varsayarsak, en azından biraz çekinirler."
+
+#: 街編・4日目-04.ks:2700
+msgctxt "page189.1"
+msgid "To begin with, \"Why don't I see this simple neighbor as a romantic interest?\"[line len=3]That's just not something people normally think."
+msgstr "Zaten “Bu sıradan komşuyu neden romantik bir ilgi olarak görmüyorum?”[line len=3]insanların normalde düşündüğü bir şey değil."
+
+#: 街編・4日目-04.ks:2701
+msgctxt "page189.2"
+msgid "It's not something they're even conscious of in the first place."
+msgstr "Daha başta farkında bile olmadıkları bir şey."
+
+#: 街編・4日目-04.ks:2702
+msgctxt "page189.3"
+msgid "The girl who asked Fuji-nee for advice was making a pretty tall order, seriously."
+msgstr "Fuji-nee'den tavsiye isteyen o kız cidden epey yüksek bir şey istemiş."
+
+#: 街編・4日目-04.ks:2706
+msgctxt "page190.0"
+msgid "So, for someone to be able to answer it[line len=3]"
+msgstr "Yani birinin buna cevap verebilmesi için[line len=3]"
+
+#: 街編・4日目-04.ks:2707
+msgctxt "page190.1"
+msgid "they'd have to have a lot of life experience,"
+msgstr "bol hayat tecrübesi,"
+
+#: 街編・4日目-04.ks:2708
+msgctxt "page190.2"
+msgid "the presence of mind to look at themselves objectively,"
+msgstr "kendine nesnel bakabilecek bir soğukkanlılık,"
+
+#: 街編・4日目-04.ks:2709
+msgctxt "page190.3"
+msgid "the honesty, or maybe cruelty, to point out another person's flaws to their face... someone like that?"
+msgstr "başkasının kusurlarını yüzüne söyleyebilecek dürüstlük, belki de acımasızlık gerekir... öyle biri mi?"
+
+#: 街編・4日目-04.ks:2712
+msgctxt "page190.4"
+msgid "The only man I know who fits that description is..."
+msgstr "Bu tarife uyan tanıdığım tek erkek..."
+
+#: 街編・4日目-04.ks:2720
+msgctxt "page191.0"
+msgid "Lancer..."
+msgstr "Lancer..."
+
+#: 街編・4日目-04.ks:2724
+msgctxt "page191.1"
+msgid "Absolutely not."
+msgstr "Kesinlikle olmaz."
+
+#: 街編・4日目-04.ks:2734
+msgctxt "page192.0"
+msgid "It'd have to be Kuzuki-sensei after all... I guess."
+msgstr "Sonunda Kuzuki-sensei olmak zorunda... herhalde."
+
+#: 街編・4日目-04.ks:2735
+msgctxt "page192.1"
+msgid "Well, even still."
+msgstr "Gerçi yine de."
+
+#: 街編・4日目-04.ks:2736
+msgctxt "page192.2"
+msgid "It's normal to be anxious that the person you're talking to might hate you or not want you around."
+msgstr "Konuştuğun kişinin senden nefret ediyor ya da seni etrafında istemiyor olabileceğinden endişelenmek normal."
+
+#: 街編・4日目-04.ks:2737
+msgctxt "page192.3"
+msgid "As long as they're not extremely self-centered[line len=3]or extremely naive like a certain somebody."
+msgstr "Aşırı derecede bencil[line len=3]ya da belli bir kişi gibi aşırı saf değillerse tabii."
+
+#: 街編・4日目-04.ks:2738
+msgctxt "page192.4"
+msgid "Maybe it would end up as shock therapy for that certain someone?"
+msgstr "Belki de o belli kişi için şok terapisi olur?"
+
+#: 街編・4日目-04.ks:2746
+msgctxt "page193.0"
+msgid "Taking a sip of his fresh tea, Kuzuki-sensei sternly speaks up."
+msgstr "Taze çayından bir yudum alan Kuzuki-sensei ciddi bir tonla konuşuyor."
+
+#. ses: CTY0404_KUZ_02eb9  (Kuzuki)
+#: 街編・4日目-04.ks:2750
+msgctxt "page194.0"
+msgid "“I still have my doubts about whether I am the correct person to ask, but if you feel so strongly about it, I will try to answer.”"
+msgstr "“Sorulacak doğru kişi olup olmadığımdan hala şüpheliyim ama bu kadar ısrarlıysan cevaplamaya çalışayım.”"
+
+#. ses: CTY0404_TIG_02eba  (Taiga)
+#: 街編・4日目-04.ks:2755
+msgctxt "page194.1"
+msgid "“P-Please.”"
+msgstr "“L-lütfen.”"
+
+#. ses: CTY0404_KUZ_02ebb  (Kuzuki)
+#: 街編・4日目-04.ks:2761
+msgctxt "page195.0"
+msgid "“As you have said, I have no interest in you whatsoever.”"
+msgstr "“Dediğin gibi, sana en ufak bir ilgim yok.”"
+
+#. ses: CTY0404_TIG_02ebc  (Taiga)
+#: 街編・4日目-04.ks:2765
+msgctxt "page195.1"
+msgid "“Y-Yeah...”"
+msgstr "“E-evet...”"
+
+#: 街編・4日目-04.ks:2766
+msgctxt "page195.2"
+msgid "Caster strikes a small triumphant pose."
+msgstr "Caster küçük bir zafer pozu veriyor."
+
+#. ses: CTY0404_KUZ_02ebd  (Kuzuki)
+#: 街編・4日目-04.ks:2772
+msgctxt "page196.0"
+msgid "“I also have no feelings of desire towards you, Fujimura Taiga. Furthermore, I believe it would be impossible for me to ever see you as a target of romantic interest.”"
+msgstr "“Ayrıca sana karşı hiçbir arzu da duymuyorum, Fujimura Taiga. Dahası, seni romantik ilgi hedefi olarak görmemin imkansız olacağını düşünüyorum.”"
+
+#. ses: CTY0404_TIG_02ebe  (Taiga)
+#: 街編・4日目-04.ks:2778
+msgctxt "page196.1"
+msgid "“Y-[waitvoice time=111][wait canskip=0 time=400]Y-[waitvoice time=856][wait canskip=0 time=400]Yeeaahh...”"
+msgstr "“E-[waitvoice time=111][wait canskip=0 time=400]E-[waitvoice time=856][wait canskip=0 time=400]Evveeet...”"
+
+#: 街編・4日目-04.ks:2782
+msgctxt "page197.0"
+msgid "Fuji-nee is having a hard time, as expected."
+msgstr "Tahmin edildiği gibi Fuji-nee zor anlar yaşıyor."
+
+#: 街編・4日目-04.ks:2790
+msgctxt "page197.1"
+msgid "Beside the triumphantly beaming Caster, Lancer is shaking his head with a disgusted look on his face."
+msgstr "Zaferle ışıldayan Caster'ın yanında Lancer yüzünde iğrenmiş bir ifadeyle başını sallıyor."
+
+#. ses: CTY0404_KUZ_02ebf  (Kuzuki)
+#: 街編・4日目-04.ks:2797
+msgctxt "page198.0"
+msgid "“I would not mind socializing with you, but only as coworkers.”"
+msgstr "“Seninle görüşmekte sakınca görmem ama sadece iş arkadaşı olarak.”"
+
+#. ses: CTY0404_TIG_02ec0  (Taiga)
+#: 街編・4日目-04.ks:2801
+msgctxt "page198.1"
+msgid "“R-Right...”"
+msgstr "“P-peki...”"
+
+#: 街編・4日目-04.ks:2803
+msgctxt "page198.2"
+msgid "Fuji-nee visibly shrinks."
+msgstr "Fuji-nee gözle görülür şekilde küçülüyor."
+
+#: 街編・4日目-04.ks:2804
+msgctxt "page198.3"
+msgid "Please, please have mercy already."
+msgstr "Lütfen, lütfen artık merhamet."
+
+#: 街編・4日目-04.ks:2805
+msgctxt "page198.4"
+msgid "It hurts. Just listening hurts more than I expected."
+msgstr "Acıtıyor. Sırf dinlemek bile beklediğimden çok acıtıyor."
+
+#. ses: CTY0404_KUZ_02ec1  (Kuzuki)
+#: 街編・4日目-04.ks:2812
+msgctxt "page199.0"
+msgid "“That is how I thought.”"
+msgstr "“Öyle düşünüyordum.”"
+
+#. ses: CTY0404_TIG_02ec2  (Taiga)
+#: 街編・4日目-04.ks:2816
+msgctxt "page199.1"
+msgid "“...\"Thought\"?"
+msgstr "“...‘Düşünüyordum’ mu?"
+
+#. ses: CTY0404_TIG_02ec3  (Taiga)
+#: 街編・4日目-04.ks:2818
+msgctxt "page199.2"
+msgid "You \"thought\"?”"
+msgstr "‘Düşünüyordun’ mu?”"
+
+#: 街編・4日目-04.ks:2830
+msgctxt "page200.0"
+msgid "Lancer rises abruptly as he hears this."
+msgstr "Lancer bunu duyunca aniden doğruluyor."
+
+#: 街編・4日目-04.ks:2831
+msgctxt "page200.1"
+msgid "There is a fiery glint in his eyes."
+msgstr "Gözlerinde ateşli bir parıltı var."
+
+#: 街編・4日目-04.ks:2832
+msgctxt "page200.2"
+msgid "As I thought, he likes this kind of stuff after all."
+msgstr "Tahmin ettiğim gibi, sonuçta bu tür şeyler hoşuna gidiyor."
+
+#. ses: CTY0404_KUZ_02ec4  (Kuzuki)
+#: 街編・4日目-04.ks:2838
+msgctxt "page201.0"
+msgid "“I am not interested in people in general."
+msgstr "“Genel olarak insanlarla ilgilenmiyorum."
+
+#. ses: CTY0404_KUZ_02ec5  (Kuzuki)
+#: 街編・4日目-04.ks:2840
+msgctxt "page201.1"
+msgid "Not their joy and suffering in life, nor what others think of themselves, nor whether someone loves or hates me."
+msgstr "Ne hayattaki sevinç ve acıları, ne başkalarının kendileri hakkında ne düşündüğü, ne de birinin beni sevip sevmediği ya da nefret edip etmediği."
+
+#. ses: CTY0404_KUZ_02ec6  (Kuzuki)
+#: 街編・4日目-04.ks:2842
+msgctxt "page201.2"
+msgid "At the most, all that concerns me is whether someone is dead or not.”"
+msgstr "Beni en fazla ilgilendiren şey, birinin ölü olup olmadığıdır.”"
+
+#. ses: CTY0404_TIG_02ec7  (Taiga)
+#: 街編・4日目-04.ks:2845
+msgctxt "page201.3"
+msgid "“Eh,[wait canskip=0 time=400][shock vmax=20 time=400 count=-4][chgfg textoff=0 pos=l time=300 storage=藤02c腕b(中)] eeeh[line len=3]!?”"
+msgstr "“He,[wait canskip=0 time=400][shock vmax=20 time=400 count=-4][chgfg textoff=0 pos=l time=300 storage=藤02c腕b(中)] heee[line len=3]!?”"
+
+#: 街編・4日目-04.ks:2849
+msgctxt "page202.0"
+msgid "Fuji-nee's voice can be heard over the entire store as she leans heavily onto the table."
+msgstr "Fuji-nee masaya iyice abanırken sesi bütün dükkanda duyuluyor."
+
+#. ses: CTY0404_TIG_02ec8  (Taiga)
+#: 街編・4日目-04.ks:2853
+msgctxt "page202.1"
+msgid "“B-But, don't you have a wife?”"
+msgstr "“A-ama senin bir karın yok mu?”"
+
+#. ses: CTY0404_KUZ_02ec9  (Kuzuki)
+#: 街編・4日目-04.ks:2855
+msgctxt "page202.2"
+msgid "“Yes, I am married, but it was not a marriage of love.”"
+msgstr "“Evet, evliyim ama aşk evliliği değildi.”"
+
+#. ses: CTY0404_TIG_02eca  (Taiga)
+#: 街編・4日目-04.ks:2858
+msgctxt "page202.3"
+msgid "“Eh...? T-Then, it was a marriage interview?"
+msgstr "“He...? O-o zaman görücü usulü müydü?"
+
+#. ses: CTY0404_TIG_02ecb  (Taiga)
+#: 街編・4日目-04.ks:2860
+msgctxt "page202.4"
+msgid "Or maybe your family forced this marriage on you?”"
+msgstr "Yoksa ailen mi zorla evlendirdi seni?”"
+
+#. ses: CTY0404_KUZ_02ecc  (Kuzuki)
+#: 街編・4日目-04.ks:2863
+msgctxt "page202.5"
+msgid "“If I were to say, it was like an arranged marriage."
+msgstr "“Söylemem gerekirse, ayarlanmış bir evlilik gibiydi."
+
+#. ses: CTY0404_KUZ_02ecd  (Kuzuki)
+#: 街編・4日目-04.ks:2865
+msgctxt "page202.6"
+msgid "However, rather than being forced upon from one side, it was more accidental.”"
+msgstr "Ancak bir taraftan zorlanmaktan ziyade daha tesadüfiydi.”"
+
+#: 街編・4日目-04.ks:2877
+msgctxt "page203.0"
+msgid "I fearfully look at Caster."
+msgstr "Korkuyla Caster'a bakıyorum."
+
+#: 街編・4日目-04.ks:2878
+msgctxt "page203.1"
+msgid "Her head is tilted downwards to the point where her facial expression, concealed behind her bangs, can't be seen. Fortunately."
+msgstr "Başı, yüz ifadesi kakülünün arkasında görünmeyecek kadar öne eğik. Neyse ki."
+
+#: 街編・4日目-04.ks:2879
+msgctxt "page203.2"
+msgid "Even Lancer flinches away a little."
+msgstr "Lancer bile biraz geri çekiliyor."
+
+#. ses: CTY0404_TIG_02ece  (Taiga)
+#: 街編・4日目-04.ks:2886
+msgctxt "page204.0"
+msgid "“[chgfg textoff=0 time=200 storage=藤02c腕b(中)]Do...[waitvoice time=626][chgfg textoff=0 time=200 storage=藤02c腕c(中)] do-do-do...[waitvoice time=1660][chgfg textoff=0 time=200 storage=藤02c腕b(中)] do-do-do...[waitvoice time=2177][chgfg textoff=0 time=200 storage=藤02c腕c(中)]do...[waitvoice time=2966][chgfg textoff=0 time=200 storage=藤02c腕a(中)] dooo...”"
+msgstr "“[chgfg textoff=0 time=200 storage=藤02c腕b(中)]Na...[waitvoice time=626][chgfg textoff=0 time=200 storage=藤02c腕c(中)] na-na-na...[waitvoice time=1660][chgfg textoff=0 time=200 storage=藤02c腕b(中)] na-na-na...[waitvoice time=2177][chgfg textoff=0 time=200 storage=藤02c腕c(中)]na...[waitvoice time=2966][chgfg textoff=0 time=200 storage=藤02c腕a(中)] naaasıl...”"
+
+#: 街編・4日目-04.ks:2887
+msgctxt "page204.1"
+msgid "Fuji-nee, who sounds like she's reciting a Kenji Miyazawa poem, takes a deep breath and somehow manages to calm herself."
+msgstr "Kenji Miyazawa şiiri okur gibi ses çıkaran Fuji-nee derin bir nefes alıp bir şekilde kendini sakinleştirmeyi başarıyor."
+
+#: 街編・4日目-04.ks:2889
+msgctxt "page204.2"
+msgid "She inquires again, with a still tremulous voice."
+msgstr "Hala titreyen bir sesle tekrar soruyor."
+
+#. ses: CTY0404_TIG_02ecf  (Taiga)
+#: 街編・4日目-04.ks:2895
+msgctxt "page205.0"
+msgid "“D-Do you think you could explain?”"
+msgstr "“A-açıklayabilir misin acaba?”"
+
+#. ses: CTY0404_KUZ_02ed0  (Kuzuki)
+#: 街編・4日目-04.ks:2898
+msgctxt "page205.1"
+msgid "“Even being indifferent to other people, I am able to live.”"
+msgstr "“Başkalarına kayıtsız olsam da yaşayabiliyorum.”"
+
+#. ses: CTY0404_KUZ_02ed1  (Kuzuki)
+#: 街編・4日目-04.ks:2902
+msgctxt "page206.0"
+msgid "“In my class, I teach that the human being is a creature that cannot live alone. However, that is only within the context of modern society's system of mutual security."
+msgstr "“Derslerimde insanın yalnız yaşayamayan bir varlık olduğunu öğretirim. Ancak bu yalnızca modern toplumun karşılıklı güvenlik sistemi bağlamında geçerlidir."
+
+#. ses: CTY0404_KUZ_02ed2  (Kuzuki)
+#: 街編・4日目-04.ks:2905
+msgctxt "page206.1"
+msgid "In practice, if you look at it from an individual's standpoint, you don't need others."
+msgstr "Uygulamada, bireyin bakış açısından bakarsan başkalarına ihtiyacın yoktur."
+
+#. ses: CTY0404_KUZ_02ed3  (Kuzuki)
+#: 街編・4日目-04.ks:2907
+msgctxt "page206.2"
+msgid "They are tools, or objects. There is no need to think of others as being humans like yourself.”"
+msgstr "Onlar araçtır, ya da nesne. Başkalarını kendin gibi insan olarak düşünmeye gerek yoktur.”"
+
+#. ses: CTY0404_KUZ_02ed4  (Kuzuki)
+#: 街編・4日目-04.ks:2913
+msgctxt "page207.0"
+msgid "“For example, a solitary predator claims its own territory, mates with the most efficient partner to leave offspring, and drives the mate from its territory. In some cases, it kills the mate.”"
+msgstr "“Örneğin yalnız yaşayan bir yırtıcı kendi bölgesini sahiplenir, yavru bırakmak için en verimli eşle çiftleşir ve eşini bölgesinden kovar. Bazı durumlarda eşini öldürür.”"
+
+#. ses: CTY0404_TIG_02ed5  (Taiga)
+#: 街編・4日目-04.ks:2919
+msgctxt "page208.0"
+msgid "“Aah. I've heard that female spiders eat the male after mating...”"
+msgstr "“Aah. Dişi örümceklerin çiftleştikten sonra erkeği yediğini duymuştum...”"
+
+#. ses: CTY0404_KUZ_02ed6  (Kuzuki)
+#: 街編・4日目-04.ks:2921
+msgctxt "page208.1"
+msgid "“That is a textbook case of using the opposite sex for survival.”"
+msgstr "“Karşı cinsi hayatta kalmak için kullanmanın ders kitabı örneğidir.”"
+
+#. ses: CTY0404_KUZ_02ed7  (Kuzuki)
+#: 街編・4日目-04.ks:2927
+msgctxt "page209.0"
+msgid "“Can a relationship where both parties simply use the other to attain the most efficient result be called love?"
+msgstr "“İki tarafın da en verimli sonucu elde etmek için sadece birbirini kullandığı bir ilişkiye aşk denebilir mi?"
+
+#. ses: CTY0404_KUZ_02ed8  (Kuzuki)
+#: 街編・4日目-04.ks:2929
+msgctxt "page209.1"
+msgid "If you lose the favor of a partner you work together with, wouldn't you still be able to make a living?”"
+msgstr "Birlikte çalıştığın bir eşin gözünden düşersen, yine de geçimini sağlayamaz mısın?”"
+
+#. ses: CTY0404_TIG_02ed9  (Taiga)
+#: 街編・4日目-04.ks:2932
+msgctxt "page209.2"
+msgid "“I-I suppose so."
+msgstr "“S-sanırım öyle."
+
+#. ses: CTY0404_TIG_02eda  (Taiga)
+#: 街編・4日目-04.ks:2934
+msgctxt "page209.3"
+msgid "Considering your partner as an [font italic=1]individual[rf]... isn't always necessary. You would still be able to live.”"
+msgstr "Eşini bir [font italic=1]birey[rf] olarak düşünmek... her zaman gerekli değil. Yine de yaşayabilirsin.”"
+
+#. ses: CTY0404_KUZ_02edb  (Kuzuki)
+#: 街編・4日目-04.ks:2940
+msgctxt "page210.0"
+msgid "“Yes. If you simply want to live, you can do that on your own.”"
+msgstr "“Evet. Sadece yaşamak istiyorsan bunu tek başına da yapabilirsin.”"
+
+#. ses: CTY0404_TIG_02edc  (Taiga)
+#: 街編・4日目-04.ks:2943
+msgctxt "page210.1"
+msgid "“Yeah...”"
+msgstr "“Evet...”"
+
+#: 街編・4日目-04.ks:2955
+msgctxt "page211.0"
+msgid "I return my gaze, and am dumbfounded by what I see."
+msgstr "Bakışımı geri çeviriyorum ve gördüğüm şey karşısında donakalıyorum."
+
+#: 街編・4日目-04.ks:2956
+msgctxt "page211.1"
+msgid "Lancer is moving his finger towards the brooding Caster's bangs, all while smiling teasingly."
+msgstr "Lancer, alaycı alaycı gülümseyerek parmağını somurtan Caster'ın kakülüne doğru uzatıyor."
+
+#: 街編・4日目-04.ks:2959
+msgctxt "page211.2"
+msgid "No, no way."
+msgstr "Hayır, imkanı yok."
+
+#: 街編・4日目-04.ks:2960
+msgctxt "page211.3"
+msgid "This is beyond morbid fascination."
+msgstr "Bu artık hastalıklı bir merakın da ötesinde."
+
+#: 街編・4日目-04.ks:2961
+msgctxt "page211.4"
+msgid "Is he planning on unleashing hell here?"
+msgstr "Burada cehennemi mi salmayı planlıyor?"
+
+#: 街編・4日目-04.ks:2968
+msgctxt "page212.0"
+msgid "I lean forward to try and prevent any reckless actions. I reach out, but it's too late."
+msgstr "Herhangi bir pervasızlığı önlemeye çalışarak öne eğiliyorum. Elimi uzatıyorum ama çok geç."
+
+#: 街編・4日目-04.ks:2969
+msgctxt "page212.1"
+msgid "And in the next moment..."
+msgstr "Ve bir sonraki anda..."
+
+#: 街編・4日目-04.ks:2970
+msgctxt "page212.2"
+msgid "A fingertip slips into place and raises her bangs."
+msgstr "Bir parmak ucu yerine oturup kakülünü kaldırıyor."
+
+#: 街編・4日目-04.ks:2971
+msgctxt "page212.3"
+msgid "And what appears[line len=3]"
+msgstr "Ve ortaya çıkan[line len=3]"
+
+#: 街編・4日目-04.ks:2980
+msgctxt "page212.4"
+msgid "doesn't look upset at all."
+msgstr "hiç de üzgün görünmüyor."
+
+#: 街編・4日目-04.ks:2985
+msgctxt "page213.0"
+msgid "What appears[line len=3]is a firm set of blue eyes."
+msgstr "Ortaya çıkan[line len=3]kararlı bir çift mavi göz."
+
+#: 街編・4日目-04.ks:2986
+msgctxt "page213.1"
+msgid "It's a gentle smile full of confidence."
+msgstr "Özgüvenle dolu nazik bir gülümseme."
+
+#. ses: CTY0404_TIG_02edd  (Taiga)
+#: 街編・4日目-04.ks:2996
+msgctxt "page214.0"
+msgid "“Th[line len=3]That's no good!”"
+msgstr "“Bu[line len=3]Bu olmaz!”"
+
+#: 街編・4日目-04.ks:2997
+msgctxt "page214.1"
+msgid "Fuji-nee stands up abruptly, shaking her chair."
+msgstr "Fuji-nee sandalyesini sarsarak aniden ayağa kalkıyor."
+
+#. ses: CTY0404_TIG_02edf  (Taiga)
+#: 街編・4日目-04.ks:3003
+msgctxt "page214.2"
+msgid "“You have to cherish your wife!”"
+msgstr "“Karının kıymetini bilmelisin!”"
+
+#: 街編・4日目-04.ks:3009
+msgctxt "page214.3"
+msgid "Her face is turning red, and she flails her arms."
+msgstr "Yüzü kızarıyor, kollarını savuruyor."
+
+#: 街編・4日目-04.ks:3010
+msgctxt "page214.4"
+msgid "The tiger has appeared."
+msgstr "Kaplan ortaya çıktı."
+
+#. ses: CTY0404_TIG_02ee0  (Taiga)
+#: 街編・4日目-04.ks:3016
+msgctxt "page215.0"
+msgid "“I've never met her before[line len=3]"
+msgstr "“Onunla hiç tanışmadım[line len=3]"
+
+#. ses: CTY0404_TIG_02ee1  (Taiga)
+#: 街編・4日目-04.ks:3019
+msgctxt "page215.1"
+msgid "But I've seen the lunchbox you were eating in the staff room!”"
+msgstr "Ama öğretmenler odasında yediğin beslenmeyi gördüm!”"
+
+#. ses: CTY0404_TIG_02ee2  (Taiga)
+#: 街編・4日目-04.ks:3025
+msgctxt "page216.0"
+msgid "“It wasn't extremely well made like my Shirou does it, but, um well, if I had to say, well, it didn't look very good, or there was a real issue with its quality[line len=3]"
+msgstr "“Benim Shirou'nun yaptığı gibi aşırı iyi yapılmış değildi ama, şey, yani, söylemem gerekirse, pek güzel görünmüyordu, ya da kalitesinde ciddi bir sorun vardı[line len=3]"
+
+#. ses: CTY0404_TIG_02ee3  (Taiga)
+#: 街編・4日目-04.ks:3030
+msgctxt "page216.1"
+msgid "But, it was something she poured her heart into!"
+msgstr "Ama bütün kalbini verdiği bir şeydi!"
+
+#. ses: CTY0404_TIG_02ee4  (Taiga)
+#: 街編・4日目-04.ks:3032
+msgctxt "page216.2"
+msgid "I can tell, because I can't cook either!”"
+msgstr "Bunu anlayabiliyorum, çünkü ben de yemek yapamıyorum!”"
+
+#. ses: CTY0404_TIG_02ee5  (Taiga)
+#: 街編・4日目-04.ks:3040
+msgctxt "page217.0"
+msgid "“Ah, wait, I'm not trying to say that she's not being helpful to you!”"
+msgstr "“Aa, dur, sana faydası olmuyor demek istemiyorum!”"
+
+#. ses: CTY0404_TIG_02ee6  (Taiga)
+#: 街編・4日目-04.ks:3046
+msgctxt "page218.0"
+msgid "“Besides, I heard from Shirou!"
+msgstr "“Hem Shirou'dan duydum!"
+
+#. ses: CTY0404_TIG_02ee7  (Taiga)
+#: 街編・4日目-04.ks:3048
+msgctxt "page218.1"
+msgid "About how she's a foreigner, but she's still trying her best to get used to Japan! About how elegant and graceful you two are together[line len=3]”"
+msgstr "Yabancı olduğunu ama yine de Japonya'ya alışmak için elinden geleni yaptığını! İkiniz yan yana ne kadar zarif ve şık durduğunuzu[line len=3]”"
+
+#. ses: CTY0404_KUZ_02ee8  (Kuzuki)
+#: 街編・4日目-04.ks:3051
+msgctxt "page218.2"
+msgid "“Sensei. Please put your cup down."
+msgstr "“Sensei. Lütfen fincanını bırak."
+
+#. ses: CTY0404_KUZ_02ee9  (Kuzuki)
+#: 街編・4日目-04.ks:3053
+msgctxt "page218.3"
+msgid "If it spills, you might burn yourself.”"
+msgstr "Dökülürse kendini yakabilirsin.”"
+
+#. ses: CTY0404_TIG_02eea  (Taiga)
+#: 街編・4日目-04.ks:3056
+msgctxt "page218.4"
+msgid "“Oh, sure, sorry about th...”"
+msgstr "“Aa, tabii, kusura bak...”"
+
+#: 街編・4日目-04.ks:3060
+msgctxt "page219.0"
+msgid "Fuji-nee tilts her head in confusion."
+msgstr "Fuji-nee şaşkınlıkla başını yana eğiyor."
+
+#. ses: CTY0404_TIG_02eeb  (Taiga)
+#: 街編・4日目-04.ks:3063
+msgctxt "page219.1"
+msgid "“Eh... What the?"
+msgstr "“He... Ne oluyor?"
+
+#. ses: CTY0404_TIG_02eec  (Taiga)
+#: 街編・4日目-04.ks:3066
+msgctxt "page219.2"
+msgid "Umm, is this turning into one of those lovey dovey stories where you leave your wife and move on to me...?”"
+msgstr "Şeyy, bu, karını bırakıp bana geçtiğin o aşk meşk hikayelerinden birine mi dönüşüyor...?”"
+
+#. ses: CTY0404_KUZ_02eed  (Kuzuki)
+#: 街編・4日目-04.ks:3069
+msgctxt "page219.3"
+msgid "“No.”"
+msgstr "“Hayır.”"
+
+#. ses: CTY0404_TIG_02eee  (Taiga)
+#: 街編・4日目-04.ks:3073
+msgctxt "page219.4"
+msgid "“I'm sorry!”"
+msgstr "“Özür dilerim!”"
+
+#. ses: CTY0404_TIG_02eef  (Taiga)
+#: 街編・4日目-04.ks:3079
+msgctxt "page220.0"
+msgid "“I-Is that so? Of course it is."
+msgstr "“Ö-öyle mi? Tabii ki öyle."
+
+#. ses: CTY0404_TIG_02ef0  (Taiga)
+#: 街編・4日目-04.ks:3081
+msgctxt "page220.1"
+msgid "Geez, everything I say is so thoughtless."
+msgstr "Of ya, söylediğim her şey ne kadar düşüncesizce."
+
+#. ses: CTY0404_TIG_02ef1  (Taiga)
+#: 街編・4日目-04.ks:3084
+msgctxt "page220.2"
+msgid "But... Phew, what a relief.”"
+msgstr "Ama... Oh, içim rahatladı.”"
+
+#. ses: CTY0404_KUZ_02ef2  (Kuzuki)
+#: 街編・4日目-04.ks:3087
+msgctxt "page220.3"
+msgid "“I am the one who should be sorry."
+msgstr "“Özür dilemesi gereken benim."
+
+#. ses: CTY0404_KUZ_02ef3  (Kuzuki)
+#: 街編・4日目-04.ks:3089
+msgctxt "page220.4"
+msgid "I was unsure how to explain it. My way of speaking was too roundabout.”"
+msgstr "Nasıl anlatacağımı bilemedim. Konuşma tarzım fazla dolambaçlıydı.”"
+
+#: 街編・4日目-04.ks:3098
+msgctxt "page221.0"
+msgid "Kuzuki-sensei straightens his back, lifts his hands from his lap and clasps them on the table."
+msgstr "Kuzuki-sensei sırtını dikleştiriyor, ellerini kucağından kaldırıp masanın üstünde kenetliyor."
+
+#: 街編・4日目-04.ks:3099
+msgctxt "page221.1"
+msgid "Shining faintly on his ring finger is a silver ring."
+msgstr "Yüzük parmağında hafifçe parlayan gümüş bir yüzük var."
+
+#. ses: CTY0404_KUZ_02ef4  (Kuzuki)
+#: 街編・4日目-04.ks:3103
+msgctxt "page222.0"
+msgid "“Honestly, I don't have the words to answer your question directly.”"
+msgstr "“Dürüst olmak gerekirse, soruna doğrudan cevap verecek sözüm yok.”"
+
+#. ses: CTY0404_TIG_02ef5  (Taiga)
+#: 街編・4日目-04.ks:3105
+msgctxt "page222.1"
+msgid "“Then, what you said a moment ago...?”"
+msgstr "“O zaman az önce söylediğin...?”"
+
+#. ses: CTY0404_KUZ_02ef6  (Kuzuki)
+#: 街編・4日目-04.ks:3111
+msgctxt "page223.0"
+msgid "“That was simply what I believed in the past.”"
+msgstr "“O sadece geçmişte inandığım şeydi.”"
+
+#. ses: CTY0404_TIG_02ef7  (Taiga)
+#: 街編・4日目-04.ks:3114
+msgctxt "page223.1"
+msgid "“I-I see.”"
+msgstr "“A-anlıyorum.”"
+
+#. ses: CTY0404_KUZ_02ef8  (Kuzuki)
+#: 街編・4日目-04.ks:3120
+msgctxt "page224.0"
+msgid "“You may be experiencing anxiety over being, as your student pointed out, single."
+msgstr "“Öğrencinin dediği gibi bekar olmaktan dolayı kaygı yaşıyor olabilirsin."
+
+#. ses: CTY0404_KUZ_02ef9  (Kuzuki)
+#: 街編・4日目-04.ks:3122
+msgctxt "page224.1"
+msgid "Recognizing what you lack, you wonder whether or not you can continue as a teacher[line len=3]whether or not you can come to terms with yourself. I believe that may be what troubles you.”"
+msgstr "Eksiğini fark edip öğretmen olarak devam edip edemeyeceğini[line len=3]kendinle barışıp barışamayacağını merak ediyorsun. Seni rahatsız eden bu olabilir diye düşünüyorum.”"
+
+#. ses: CTY0404_KUZ_02efa  (Kuzuki)
+#: 街編・4日目-04.ks:3128
+msgctxt "page225.0"
+msgid "“If that is the case, I as well have anxiety."
+msgstr "“Eğer öyleyse, benim de kaygılarım var."
+
+#. ses: CTY0404_KUZ_02efb  (Kuzuki)
+#: 街編・4日目-04.ks:3130
+msgctxt "page225.1"
+msgid "What should I do as a man with a wife?"
+msgstr "Karısı olan bir erkek olarak ne yapmalıyım?"
+
+#. ses: CTY0404_KUZ_02efc  (Kuzuki)
+#: 街編・4日目-04.ks:3132
+msgctxt "page225.2"
+msgid "What are the expectations of those around me?"
+msgstr "Çevremdekilerin beklentileri neler?"
+
+#. ses: CTY0404_KUZ_02efd  (Kuzuki)
+#: 街編・4日目-04.ks:3134
+msgctxt "page225.3"
+msgid "How should I treat other women?"
+msgstr "Diğer kadınlara nasıl davranmalıyım?"
+
+#. ses: CTY0404_KUZ_02efe  (Kuzuki)
+#: 街編・4日目-04.ks:3136
+msgctxt "page225.4"
+msgid "These matters are not clear to me.”"
+msgstr "Bu meseleler bana net değil.”"
+
+#. ses: CTY0404_KUZ_02eff  (Kuzuki)
+#: 街編・4日目-04.ks:3150
+msgctxt "page226.0"
+msgid "“The reason why I began thinking of such matters was for no other reason than meeting my wife."
+msgstr "“Böyle meseleleri düşünmeye başlamamın sebebi karımla tanışmamdan başka bir şey değil."
+
+#. ses: CTY0404_KUZ_02f00  (Kuzuki)
+#: 街編・4日目-04.ks:3152
+msgctxt "page226.1"
+msgid "We have no past with each other."
+msgstr "Birbirimizle bir geçmişimiz yok."
+
+#. ses: CTY0404_KUZ_02f01  (Kuzuki)
+#: 街編・4日目-04.ks:3154
+msgctxt "page226.2"
+msgid "From the beginning, we simply existed in the form of spouses.”"
+msgstr "En baştan sadece eş biçiminde var olduk.”"
+
+#. ses: CTY0404_KUZ_02f02  (Kuzuki)
+#: 街編・4日目-04.ks:3158
+msgctxt "page227.0"
+msgid "“There is an expression, \"to start with the form.\" This is it exactly."
+msgstr "“‘Biçimle başlamak’ diye bir söz vardır. Tam olarak budur."
+
+#. ses: CTY0404_KUZ_02f03  (Kuzuki)
+#: 街編・4日目-04.ks:3160
+msgctxt "page227.1"
+msgid "Thinking back now, I was saved by that form. I was hollow inside, with nothing to support me.”"
+msgstr "Şimdi geriye dönüp bakınca, o biçim beni kurtardı. İçim bomboştu, beni ayakta tutacak hiçbir şey yoktu.”"
+
+#. ses: CTY0404_TIG_02f04  (Taiga)
+#: 街編・4日目-04.ks:3168
+msgctxt "page228.0"
+msgid "“But you love your wife now, right?”"
+msgstr "“Ama artık karını seviyorsun, değil mi?”"
+
+#. ses: CTY0404_TIG_02f06  (Taiga)
+#: 街編・4日目-04.ks:3173
+msgctxt "page228.1"
+msgid "“A-Are you really not going to answer that?”"
+msgstr "“B-buna cevap vermeyecek misin gerçekten?”"
+
+#. ses: CTY0404_KUZ_02f07  (Kuzuki)
+#: 街編・4日目-04.ks:3179
+msgctxt "page229.0"
+msgid "“...I'm sorry."
+msgstr "“...Üzgünüm."
+
+#. ses: CTY0404_KUZ_02f08  (Kuzuki)
+#: 街編・4日目-04.ks:3181
+msgctxt "page229.1"
+msgid "I do not understand my own feelings. Or rather, it is that I try not to have faith in them."
+msgstr "Kendi hislerimi anlamıyorum. Daha doğrusu, onlara güvenmemeye çalışıyorum."
+
+#. ses: CTY0404_KUZ_02f09  (Kuzuki)
+#: 街編・4日目-04.ks:3183
+msgctxt "page229.2"
+msgid "That is... something I should not do. For this reason, it is not possible for me to speak clearly of my own opinions.”"
+msgstr "Bu... yapmamam gereken bir şey. Bu yüzden kendi görüşlerimi açıkça dile getirmem mümkün değil.”"
+
+#. ses: CTY0404_TIG_02f0a  (Taiga)
+#: 街編・4日目-04.ks:3188
+msgctxt "page230.0"
+msgid "“Huh? So it's no good to have faith in yourself?”"
+msgstr "“He? Yani kendine güvenmek iyi değil mi?”"
+
+#. ses: CTY0404_KUZ_02f0b  (Kuzuki)
+#: 街編・4日目-04.ks:3190
+msgctxt "page230.1"
+msgid "“No, don't worry, it is just one of my few beliefs."
+msgstr "“Hayır, endişelenme, bu sadece benim birkaç inancımdan biri."
+
+#. ses: CTY0404_KUZ_02f0c  (Kuzuki)
+#: 街編・4日目-04.ks:3192
+msgctxt "page230.2"
+msgid "...Well, I cannot definitively express this in words because of that rule, but[line len=3]”"
+msgstr "...Yani, o kural yüzünden bunu kesin sözlerle ifade edemem ama[line len=3]”"
+
+#: 街編・4日目-04.ks:3193
+msgctxt "page230.3"
+msgid "\"Ahem,\" Kuzuki-sensei coughs softly."
+msgstr "Kuzuki-sensei “öhöm” diye hafifçe öksürüyor."
+
+#. ses: CTY0404_KUZ_02f0d  (Kuzuki)
+#: 街編・4日目-04.ks:3199
+msgctxt "page231.0"
+msgid "“...Feelings are foolish and idle things."
+msgstr "“...Hisler aptalca ve boş şeylerdir."
+
+#. ses: CTY0404_KUZ_02f0e  (Kuzuki)
+#: 街編・4日目-04.ks:3201
+msgctxt "page231.1"
+msgid "Right now, you may feel strongly about something, but to have those feelings wither by the next day would not be unusual.”"
+msgstr "Şu an bir şeye güçlü hisler besleyebilirsin ama o hislerin ertesi güne solması olağan dışı olmaz.”"
+
+#. ses: CTY0404_KUZ_02f0f  (Kuzuki)
+#: 街編・4日目-04.ks:3207
+msgctxt "page232.0"
+msgid "“As such, perhaps there are also feelings that one can only become aware of within the constant repetition of days."
+msgstr "“O yüzden belki de insanın ancak günlerin sürekli tekrarı içinde farkına varabileceği hisler de vardır."
+
+#. ses: CTY0404_KUZ_02f10  (Kuzuki)
+#: 街編・4日目-04.ks:3209
+msgctxt "page232.1"
+msgid "Perhaps there are things that can develop, not by clinging to a fleeting moment of passion[line len=3]but by living in close proximity to another."
+msgstr "Belki bazı şeyler anlık bir tutkuya tutunarak değil[line len=3]bir başkasıyla yakın yaşayarak gelişebilir."
+
+#. ses: CTY0404_KUZ_02f11  (Kuzuki)
+#: 街編・4日目-04.ks:3211
+msgctxt "page232.2"
+msgid "Perhaps someday, even my hollowness will change. Yes, that is what I believed.”"
+msgstr "Belki bir gün benim boşluğum bile değişir. Evet, inandığım buydu.”"
+
+#. ses: CTY0404_KUZ_02f12  (Kuzuki)
+#: 街編・4日目-04.ks:3220
+msgctxt "page233.0"
+msgid "“It might even be called a weakness."
+msgstr "“Buna zayıflık bile denebilir."
+
+#. ses: CTY0404_KUZ_02f13  (Kuzuki)
+#: 街編・4日目-04.ks:3222
+msgctxt "page233.1"
+msgid "If one has nothing to protect, nothing to lose, then one cannot be defeated."
+msgstr "İnsanın koruyacağı, kaybedeceği hiçbir şeyi yoksa yenilemez."
+
+#. ses: CTY0404_KUZ_02f14  (Kuzuki)
+#: 街編・4日目-04.ks:3226
+msgctxt "page233.2"
+msgid "However, that is merely being alive, and nothing else[line len=3]"
+msgstr "Ancak bu yalnızca hayatta olmaktır, başka bir şey değil[line len=3]"
+
+#. ses: CTY0404_KUZ_02f15  (Kuzuki)
+#: 街編・4日目-04.ks:3228
+msgctxt "page233.3"
+msgid "it is akin to being dead.”"
+msgstr "ölü olmaktan farkı yoktur.”"
+
+#. ses: CTY0404_KUZ_02f16  (Kuzuki)
+#: 街編・4日目-04.ks:3234
+msgctxt "page234.0"
+msgid "“Even if I do not say it, my wife and I are a couple."
+msgstr "“Ben söylemesem de karım ve ben bir çiftiz."
+
+#. ses: CTY0404_KUZ_02f17  (Kuzuki)
+#: 街編・4日目-04.ks:3236
+msgctxt "page234.1"
+msgid "I am not a capable person, so maintaining the form of a couple requires all my effort.”"
+msgstr "Becerikli bir insan değilim, o yüzden çift biçimini korumak bütün çabamı gerektiriyor.”"
+
+#. ses: CTY0404_KUZ_02f18  (Kuzuki)
+#: 街編・4日目-04.ks:3241
+msgctxt "page235.0"
+msgid "“I am not talkative, so I most likely look like a calm person, but I still feel anxiety in front of my students just as you do."
+msgstr "“Konuşkan değilim, o yüzden büyük ihtimalle sakin biri gibi görünürüm ama ben de tıpkı senin gibi öğrencilerimin önünde kaygı duyuyorum."
+
+#. ses: CTY0404_KUZ_02f19  (Kuzuki)
+#: 街編・4日目-04.ks:3243
+msgctxt "page235.1"
+msgid "However, to understand one's own imperfections and to continue to work one's hardest is nothing to be ashamed of[line len=3]”"
+msgstr "Ancak kendi kusurlarını anlamak ve elinden gelenin en iyisini yapmaya devam etmek utanılacak bir şey değildir[line len=3]”"
+
+#. ses: CTY0404_TIG_02f1a  (Taiga)
+#: 街編・4日目-04.ks:3248
+msgctxt "page236.0"
+msgid "“Yup. So it's a \"fight\" until the day I become a splendid teacher?”"
+msgstr "“Evet. Yani mükemmel bir öğretmen olacağım güne kadar ‘gayret’ mi?”"
+
+#. ses: CTY0404_KUZ_02f1b  (Kuzuki)
+#: 街編・4日目-04.ks:3251
+msgctxt "page236.1"
+msgid "“...Well, I suppose this does also apply to martial arts..."
+msgstr "“...Eh, sanırım bu dövüş sanatlarına da uyar..."
+
+#. ses: CTY0404_KUZ_02f1c  (Kuzuki)
+#: 街編・4日目-04.ks:3253
+msgctxt "page236.2"
+msgid "Perhaps in this short life, the path to teaching others will be an endless road."
+msgstr "Belki bu kısa hayatta başkalarına öğretme yolu sonsuz bir yol olacaktır."
+
+#. ses: CTY0404_KUZ_02f1d  (Kuzuki)
+#: 街編・4日目-04.ks:3255
+msgctxt "page236.3"
+msgid "I think that it is a reliable attitude to continue devoting oneself tirelessly to study without losing one's head in pride.”"
+msgstr "Gurura kapılıp aklını yitirmeden yorulmak bilmeden kendini çalışmaya adamayı sürdürmek bence güvenilir bir tavırdır.”"
+
+#. ses: CTY0404_KUZ_02f1e  (Kuzuki)
+#: 街編・4日目-04.ks:3261
+msgctxt "page237.0"
+msgid "“That is all of the story that I am able to tell you, Fujimura-sensei."
+msgstr "“Sana anlatabileceğim hikayenin tamamı bu, Fujimura-sensei."
+
+#. ses: CTY0404_KUZ_02f1f  (Kuzuki)
+#: 街編・4日目-04.ks:3263
+msgctxt "page237.1"
+msgid "It is an unpleasant tale, but if this helps you overcome your feelings of inferiority, I am satisfied.”"
+msgstr "Hoş bir hikaye değil ama bu aşağılık duygunu aşmana yardımcı olursa memnun olurum.”"
+
+#: 街編・4日目-04.ks:3269
+msgctxt "page238.0"
+msgid "As he says this, Kuzuki-sensei lightly bows to Fuji-nee."
+msgstr "Bunu söylerken Kuzuki-sensei Fuji-nee'ye hafifçe eğiliyor."
+
+#: 街編・4日目-04.ks:3270
+msgctxt "page238.1"
+msgid "Fuji-nee's eyes begin to fill with tears."
+msgstr "Fuji-nee'nin gözleri dolmaya başlıyor."
+
+#. ses: CTY0404_TIG_02f20  (Taiga)
+#: 街編・4日目-04.ks:3277
+msgctxt "page239.0"
+msgid "“Y-You're so refined! I want to get married![waitvoice time=3611][chgfg textoff=0 time=300 storage=藤08d頬(中)] Aaaah, um, er...”"
+msgstr "“S-sen ne kadar ince bir adamsın! Evlenmek istiyorum![waitvoice time=3611][chgfg textoff=0 time=300 storage=藤08d頬(中)] Aaaah, şey, yani...”"
+
+#. ses: CTY0404_TIG_02f21  (Taiga)
+#: 街編・4日目-04.ks:3283
+msgctxt "page240.0"
+msgid "“Thank you very much."
+msgstr "“Çok teşekkür ederim."
+
+#. ses: CTY0404_TIG_02f22  (Taiga)
+#: 街編・4日目-04.ks:3285
+msgctxt "page240.1"
+msgid "You gave me an amazing energy boost!"
+msgstr "Bana harika bir enerji verdin!"
+
+#. ses: CTY0404_TIG_02f23  (Taiga)
+#: 街編・4日目-04.ks:3288
+msgctxt "page240.2"
+msgid "And I'll be rooting for you, too!”"
+msgstr "Ben de senin için tezahürat edeceğim!”"
+
+#: 街編・4日目-04.ks:3299
+msgctxt "page240.3"
+msgid "Fuji-nee suddenly bows deeply, banging her head and arms on the table."
+msgstr "Fuji-nee aniden derin bir reverans yapıp başını ve kollarını masaya çarpıyor."
+
+#. ses: CTY0404_RAN_02f24  (Lancer)
+#: 街編・4日目-04.ks:3311
+msgctxt "page241.0"
+msgid "“That lady sure is a riot.”"
+msgstr "“O hanım tam bir alem.”"
+
+#: 街編・4日目-04.ks:3312
+msgctxt "page241.1"
+msgid "Lancer laughs without a care in the world."
+msgstr "Lancer hiçbir derdi yokmuş gibi gülüyor."
+
+#. ses: CTY0404_CAS_02f25  (Caster)
+#: 街編・4日目-04.ks:3315
+msgctxt "page241.2"
+msgid "“She can be a \"riot\" somewhere far away from Souichirou-sama.”"
+msgstr "“‘Alemliğini’ Souichirou-sama'dan çok uzak bir yerde yapsın.”"
+
+#: 街編・4日目-04.ks:3316
+msgctxt "page241.3"
+msgid "This one is laughing as well, but she's most likely seething with rage inside."
+msgstr "O da gülüyor ama büyük ihtimalle içi öfkeden fokur fokur."
+
+#. ses: CTY0404_RAN_02f26  (Lancer)
+#: 街編・4日目-04.ks:3323
+msgctxt "page242.0"
+msgid "“Hah hah hah. Well, he's an honest man after all. I knew from the start.”"
+msgstr "“Hah hah hah. Eh, ne de olsa dürüst bir adammış. Ben en baştan biliyordum.”"
+
+#. ses: CTY0404_CAS_02f27  (Caster)
+#: 街編・4日目-04.ks:3325
+msgctxt "page242.1"
+msgid "“...Lancer. Your \"Luck\" ranking has just been updated from E to F-.”"
+msgstr "“...Lancer. ‘Şans’ derecen az önce E'den F-'ye güncellendi.”"
+
+#. ses: CTY0404_RAN_02f28  (Lancer)
+#: 街編・4日目-04.ks:3328
+msgctxt "page242.2"
+msgid "“What? Don't be foolish. Hah hah hah.”"
+msgstr "“Ne? Saçmalama. Hah hah hah.”"
+
+#. ses: CTY0404_CAS_02f29  (Caster)
+#: 街編・4日目-04.ks:3331
+msgctxt "page242.3"
+msgid "“You're paying for the tea. Since you were such a bother (whisper)”"
+msgstr "“Çayın parasını sen veriyorsun. Ne kadar ayak bağı oldun. (fısıltı)”"
+
+#. ses: CTY0404_RAN_02f2a  (Lancer)
+#: 街編・4日目-04.ks:3333
+msgctxt "page242.4"
+msgid "“Ha ha hah...[waitvoice time=1533][wait canskip=0 time=400][chgfg time=300 storage=ランサーギャルソン01i(近)][shock vmax=20 time=300 count=-3] What?”"
+msgstr "“Ha ha hah...[waitvoice time=1533][wait canskip=0 time=400][chgfg time=300 storage=ランサーギャルソン01i(近)][shock vmax=20 time=300 count=-3] Ne?”"
+
+#: 街編・4日目-04.ks:3338
+msgctxt "page243.0"
+msgid "So as not to be noticed, we slip out from the front entrance."
+msgstr "Fark edilmemek için ön kapıdan sıvışıyoruz."
+
+#: 街編・4日目-04.ks:3340
+msgctxt "page243.1"
+msgid "[line len=3]But as that was impossible,[se storage=se529.wav] we stealthily creep across the floor, towards the washrooms,[se storage=se025.wav][se storage=se145.wav] and tumble out from a narrow window, thus putting an end to our surveillance mission."
+msgstr "[line len=3]Ama bu imkansız olduğundan,[se storage=se529.wav] yerde sinsice tuvaletlere doğru sürünüyor,[se storage=se025.wav][se storage=se145.wav] dar bir pencereden yuvarlanarak dışarı çıkıyor ve böylece gözetleme görevimize son veriyoruz."
+
+#. ses: CTY0404_CAS_02f2b  (Caster)
+#: 街編・4日目-04.ks:3352
+msgctxt "page244.0"
+msgid "“Looks like I caused some trouble for you as well.”"
+msgstr "“Sana da epey zahmet verdim galiba.”"
+
+#: 街編・4日目-04.ks:3353
+msgctxt "page244.1"
+msgid "I smile bitterly while dusting off my pants."
+msgstr "Pantolonumun tozunu silkelerken acı acı gülümsüyorum."
+
+#. ses: CTY0404_SHI_02f2c  (Shirou)
+#: 街編・4日目-04.ks:3355
+msgctxt "page244.2"
+msgid "“No kidding.”"
+msgstr "“Orası kesin.”"
+
+#. ses: CTY0404_SHI_02f2d  (Shirou)
+#: 街編・4日目-04.ks:3362
+msgctxt "page245.0"
+msgid "“I was happy to see Fuji-nee acting like a teacher, though.”"
+msgstr "“Yine de Fuji-nee'nin öğretmen gibi davrandığını görmek hoşuma gitti.”"
+
+#. ses: CTY0404_CAS_02f2e  (Caster)
+#: 街編・4日目-04.ks:3365
+msgctxt "page245.1"
+msgid "“That was \"acting like a teacher\"?[waitvoice time=1535][wait canskip=0 time=200][chgfg textoff=0 time=300 storage=キャスター私服01g4(中)] She seems like quite a handful.”"
+msgstr "“Bu mu ‘öğretmen gibi davranmak’?[waitvoice time=1535][wait canskip=0 time=200][chgfg textoff=0 time=300 storage=キャスター私服01g4(中)] Epey baş belası birine benziyor.”"
+
+#: 街編・4日目-04.ks:3366
+msgctxt "page245.2"
+msgid "Caster shrugs, but she really does look content."
+msgstr "Caster omuz silkiyor ama gerçekten memnun görünüyor."
+
+#. ses: CTY0404_CAS_02f2f  (Caster)
+#: 街編・4日目-04.ks:3372
+msgctxt "page246.0"
+msgid "“Be sure to serve her the largest dinner possible to fatten her up.”"
+msgstr "“Onu semirtmek için mümkün olan en büyük akşam yemeğini vermeyi unutma.”"
+
+#. ses: CTY0404_SHI_02f30  (Shirou)
+#: 街編・4日目-04.ks:3374
+msgctxt "page246.1"
+msgid "“I will. And you too, don't be so mean to Issei... Issei...?”"
+msgstr "“Veririm. Sen de Issei'ye o kadar kötü davranma... Issei...?”"
+
+#. ses: CTY0404_CAS_02f31  (Caster)
+#: 街編・4日目-04.ks:3377
+msgctxt "page246.2"
+msgid "“I can't guarantee anything. I am a witch, after all."
+msgstr "“Hiçbir garanti veremem. Ne de olsa ben bir cadıyım."
+
+#. ses: CTY0404_CAS_02f32  (Caster)
+#: 街編・4日目-04.ks:3379
+msgctxt "page246.3"
+msgid "...What's wrong? Your eyes are bulging.”"
+msgstr "...Ne oldu? Gözlerin yuvalarından fırlamış.”"
+
+#. ses: CTY0404_SHI_02f33  (Shirou)
+#: 街編・4日目-04.ks:3384
+msgctxt "page247.0"
+msgid "“Oh crap......"
+msgstr "“Eyvah......"
+
+#. ses: CTY0404_SHI_02f34  (Shirou)
+#: 街編・4日目-04.ks:3386
+msgctxt "page247.1"
+msgid "I completely forgot about Issei......”"
+msgstr "Issei'yi tamamen unutmuşum......”"
+
+#. ses: CTY0404_CAS_02f35  (Caster)
+#: 街編・4日目-04.ks:3388
+msgctxt "page247.2"
+msgid "“You had an appointment? Oh, well. I'll help smooth things over for you.”"
+msgstr "“Randevun mu vardı? Neyse. Ortalığı yatıştırmana yardım ederim.”"
+
+#. ses: CTY0404_SHI_02f36  (Shirou)
+#: 街編・4日目-04.ks:3391
+msgctxt "page247.3"
+msgid "“Ack... S-Sorry...”"
+msgstr "“Iık... K-kusura bakma...”"
+
+#: 街編・4日目-04.ks:3392
+msgctxt "page247.4"
+msgid "T-The shame. All the debt she owes has instantly gone back to zero."
+msgstr "N-ne utanç. Bana olan bütün borcu anında sıfırlandı."
+
+#: 街編・4日目-04.ks:3402
+msgctxt "page248.0"
+msgid "After I see Caster off, I recall the image of Lancer as a waiter."
+msgstr "Caster'ı uğurladıktan sonra Lancer'ın garson hali aklıma geliyor."
+
+#: 街編・4日目-04.ks:3403
+msgctxt "page248.1"
+msgid "I had the impression that he was going to have some trouble at his part-time job early on, but somehow I get the feeling that this one could last a while."
+msgstr "Yarı zamanlı işinde daha en baştan sorun çıkaracağını sanmıştım ama nedense bu sefer epey sürebilecekmiş gibi geliyor."
+

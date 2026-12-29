@@ -1,0 +1,629 @@
+# Fate/hollow ataraxia - 衛宮邸・3日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・3日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMI0316_SHI_03902  (Shirou)
+#: 衛宮邸・3日目-16.ks:7
+msgctxt "page0.0"
+msgid "“Hm?”"
+msgstr "“Hm?”"
+
+#: 衛宮邸・3日目-16.ks:8
+msgctxt "page0.1"
+msgid "Huh? The doorbell? We aren't expecting any guests... Could it be mail delivery or perhaps the newspaper solicitor?"
+msgstr "Ha? Kapı zili mi? Misafir beklemiyorduk... Posta mı acaba, yoksa gazete aboneliği satan biri mi?"
+
+#: 衛宮邸・3日目-16.ks:15
+msgctxt "page1.0"
+msgid "I get up and head towards the door."
+msgstr "Kalkıp kapıya doğru yürüyorum."
+
+#: 衛宮邸・3日目-16.ks:18
+msgctxt "page1.1"
+msgid "...I can hear a conversation."
+msgstr "...Bir konuşma duyuluyor."
+
+#: 衛宮邸・3日目-16.ks:19
+msgctxt "page1.2"
+msgid "I guess someone was nearby and went to greet the visitor before me."
+msgstr "Galiba yakınlarda biri varmış da ziyaretçiyi benden önce karşılamaya gitmiş."
+
+#. ses: EMI0316_RAD_03903  (Rider)
+#: 衛宮邸・3日目-16.ks:26
+msgctxt "page2.0"
+msgid "“Welcome. Have you come to see Sakura or Shirou?”"
+msgstr "“Hoş geldin. Sakura'yı mı, yoksa Shirou'yu mu görmeye geldin?”"
+
+#: 衛宮邸・3日目-16.ks:27
+msgctxt "page2.1"
+msgid "I can hear Rider's voice from around the corner."
+msgstr "Köşenin ardından Rider'ın sesi geliyor."
+
+#: 衛宮邸・3日目-16.ks:28
+msgctxt "page2.2"
+msgid "Her polite greeting puts me at ease."
+msgstr "Kibar karşılaması içimi rahatlatıyor."
+
+#: 衛宮邸・3日目-16.ks:29
+msgctxt "page2.3"
+msgid "But the visitor's voice seems somehow unsettled."
+msgstr "Ama ziyaretçinin sesi nedense tedirgin."
+
+#. ses: EMI0316_MIT_03904  (Ayako)
+#: 衛宮邸・3日目-16.ks:33
+msgctxt "page3.0"
+msgid "“Uh... R-Rider-san?”"
+msgstr "“Şey... R-Rider-san?”"
+
+#. ses: EMI0316_RAD_03905  (Rider)
+#: 衛宮邸・3日目-16.ks:35
+msgctxt "page3.1"
+msgid "“Yes. Have you been well? It has been a while since we have met outside the archery club, Ayako.”"
+msgstr "“Evet. İyi misin? Okçuluk kulübü dışında görüşmeyeli epey oldu, Ayako.”"
+
+#: 衛宮邸・3日目-16.ks:36
+msgctxt "page3.2"
+msgid "So the visitor is Mitsuzuri."
+msgstr "Demek ziyaretçi Mitsuzuri."
+
+#: 衛宮邸・3日目-16.ks:37
+msgctxt "page3.3"
+msgid "Sakura is here. She probably has some archery club business to take care of, so I suppose it's not odd for her to come here."
+msgstr "Sakura burada. Herhalde onun halletmesi gereken bir kulüp işi vardır, o yüzden buraya gelmesi garip değil sanırım."
+
+#. ses: EMI0316_MIT_03906  (Ayako)
+#: 衛宮邸・3日目-16.ks:44
+msgctxt "page4.0"
+msgid "“Oh no, Rider-san, you're, um... as beautiful as always."
+msgstr "“Aman, yok, Rider-san, siz, şey... her zamanki gibi çok güzelsiniz."
+
+#. ses: EMI0316_MIT_03907  (Ayako)
+#: 衛宮邸・3日目-16.ks:46
+msgctxt "page4.1"
+msgid "Aha. Hahaha, ha...”"
+msgstr "Aha. Hahaha, ha...”"
+
+#. ses: EMI0316_RAD_03908  (Rider)
+#: 衛宮邸・3日目-16.ks:50
+msgctxt "page4.2"
+msgid "“Thank you. But you are beautiful yourself, too. Awe-inspiring, I should say."
+msgstr "“Teşekkür ederim. Ama sen de güzelsin. Hayranlık uyandırıcı demeliyim."
+
+#. ses: EMI0316_RAD_03909  (Rider)
+#: 衛宮邸・3日目-16.ks:52
+msgctxt "page4.3"
+msgid "Not just your lovely features, but your figure, and even your androgynous looks. I cannot help but watch in fascination.”"
+msgstr "Sadece güzel yüzün değil, fiziğin, hatta erkeksi havan da. Büyülenmiş gibi seyretmeden edemiyorum.”"
+
+#. ses: EMI0316_MIT_0390a  (Ayako)
+#: 衛宮邸・3日目-16.ks:56
+msgctxt "page4.4"
+msgid "“Eh? [waitvoice time=389][wait canskip=false time=300][chgfg storage=美綴私服02e(遠) pos=r time=300 textoff=0]Ah, h-how embarrassing...”"
+msgstr "“Ha? [waitvoice time=389][wait canskip=false time=300][chgfg storage=美綴私服02e(遠) pos=r time=300 textoff=0]Ay, n-ne utandırıcı...”"
+
+#: 衛宮邸・3日目-16.ks:61
+msgctxt "page5.0"
+msgid "...Something is definitely off here."
+msgstr "...Burada kesinlikle bir tuhaflık var."
+
+#: 衛宮邸・3日目-16.ks:62
+msgctxt "page5.1"
+msgid "No, the only one off is Rider. Her usual stern appearance has been replaced with a smile so sickeningly sweet it sends shivers down my spine."
+msgstr "Yok, tuhaf olan sadece Rider. Her zamanki sert halinin yerini omurgamdan aşağı ürpertiler gönderecek kadar mide bulandırıcı tatlı bir gülümseme almış."
+
+#. ses: EMI0316_SHI_0390b  (Shirou)
+#: 衛宮邸・3日目-16.ks:69
+msgctxt "page6.0"
+msgid "“...She's like a snake staring down a mouse.”"
+msgstr "“...Fareyi gözüne kestirmiş bir yılan gibi.”"
+
+#: 衛宮邸・3日目-16.ks:70
+msgctxt "page6.1"
+msgid "Being a skilled martial artist, Mitsuzuri probably feels the danger in the air by sheer instinct."
+msgstr "Usta bir dövüşçü olan Mitsuzuri herhalde havadaki tehlikeyi sırf içgüdüsüyle seziyordur."
+
+#: 衛宮邸・3日目-16.ks:71
+msgctxt "page6.2"
+msgid "I've been told she doesn't like Rider very much, so this must be a pretty desperate situation for her..."
+msgstr "Rider'dan pek hoşlanmadığını duymuştum, yani bu onun için epey umutsuz bir durum olmalı..."
+
+#. ses: EMI0316_RAD_0390c  (Rider)
+#: 衛宮邸・3日目-16.ks:78
+msgctxt "page7.0"
+msgid "“So, what brings you here today?”"
+msgstr "“Eee, seni bugün buraya ne getirdi?”"
+
+#. ses: EMI0316_MIT_0390d  (Ayako)
+#: 衛宮邸・3日目-16.ks:82
+msgctxt "page7.1"
+msgid "“Ah...[waitvoice time=680][chgfg time=200 storage=美綴私服02e(遠) textoff=0] Um, I have some business with Matou, so...”"
+msgstr "“Ah...[waitvoice time=680][chgfg time=200 storage=美綴私服02e(遠) textoff=0] Şey, Matou'yla bir işim var da...”"
+
+#. ses: EMI0316_RAD_0390e  (Rider)
+#: 衛宮邸・3日目-16.ks:88
+msgctxt "page7.2"
+msgid "“[movefg opacity=255 time=600 pos=rc accel=-2 storage=ライダー私服01d(遠) textoff=0][move time=180 path=(517,160,255)(574,132,255)(607,155,255)(617,132,255) storage=美綴私服02e(遠) accel=-2 spline=1 textoff=0]Ah, about the archery club?"
+msgstr "“[movefg opacity=255 time=600 pos=rc accel=-2 storage=ライダー私服01d(遠) textoff=0][move time=180 path=(517,160,255)(574,132,255)(607,155,255)(617,132,255) storage=美綴私服02e(遠) accel=-2 spline=1 textoff=0]Ha, okçuluk kulübüyle mi ilgili?"
+
+#. ses: EMI0316_RAD_0390f  (Rider)
+#: 衛宮邸・3日目-16.ks:90
+msgctxt "page7.3"
+msgid "...You really care a lot for your juniors. I must express my thanks in Sakura's stead, or my conscience would not forgive me.”"
+msgstr "...Kouhai'lerini gerçekten çok önemsiyorsun. Sakura adına sana teşekkür etmeliyim, yoksa vicdanım beni affetmez.”"
+
+#: 衛宮邸・3日目-16.ks:91
+msgctxt "page7.4"
+msgid "\"Hehehe,\" she laughs weirdly as she forces Mitsuzuri against the wall."
+msgstr "“Hehehe,” diye tuhaf tuhaf gülerek Mitsuzuri'yi duvara sıkıştırıyor."
+
+#. ses: EMI0316_SHI_03910  (Shirou)
+#: 衛宮邸・3日目-16.ks:96
+msgctxt "page8.0"
+msgid "She just enjoys teasing Mitsuzuri... is what I want to think, but Rider's real motive is still lost on me."
+msgstr "Mitsuzuri'ye takılmaktan zevk alıyor... diye düşünmek istiyorum ama Rider'ın asıl niyeti hala benim için bir muamma."
+
+#: 衛宮邸・3日目-16.ks:97
+msgctxt "page8.1"
+msgid "Being an advocate of the Sakura Supremacy Doctrine, Rider may well be simply thanking her."
+msgstr "Sakura Üstünlüğü Doktrini'nin savunucusu olan Rider belki de sadece ona teşekkür ediyordur."
+
+#. ses: EMI0316_MIT_03911  (Ayako)
+#: 衛宮邸・3日目-16.ks:103
+msgctxt "page9.0"
+msgid "“N-No, you needn't... I mean, I'm doing this because I like it, so you don't need to concern yourself...”"
+msgstr "“Y-Yok, gerek yok... Yani bunu sevdiğim için yapıyorum, dert etmenize gerek yok...”"
+
+#. ses: EMI0316_RAD_03912  (Rider)
+#: 衛宮邸・3日目-16.ks:107
+msgctxt "page9.1"
+msgid "“That is magnificent. I am also doing this because I like it, so please do not hesitate to accept.”"
+msgstr "“Ne muhteşem. Ben de bunu sevdiğim için yapıyorum, o yüzden çekinmeden kabul et lütfen.”"
+
+#. ses: EMI0316_RAD_03913  (Rider)
+#: 衛宮邸・3日目-16.ks:112
+msgctxt "page10.0"
+msgid "“Incidentally, Ayako, do you have a balanced diet nowadays?"
+msgstr "“Bu arada Ayako, bugünlerde dengeli besleniyor musun?"
+
+#. ses: EMI0316_RAD_03914  (Rider)
+#: 衛宮邸・3日目-16.ks:114
+msgctxt "page10.1"
+msgid "It seems you aren't having much meat, but you still need to get some fat into your blood. Taste aside, it won't do if your food doesn't have much substance.”"
+msgstr "Pek et yemiyorsun gibi ama kanına yine de biraz yağ karışması lazım. Tadı bir yana, yemeğinde pek öz yoksa olmaz.”"
+
+#. ses: EMI0316_SHI_03915  (Shirou)
+#: 衛宮邸・3日目-16.ks:119
+msgctxt "page11.0"
+msgid "...Wait a moment."
+msgstr "...Bir dakika."
+
+#: 衛宮邸・3日目-16.ks:121
+msgctxt "page11.1"
+msgid "Rider has just blurted out something very wrong."
+msgstr "Rider az önce ağzından çok yanlış bir şey kaçırdı."
+
+#. ses: EMI0316_MIT_03916  (Ayako)
+#: 衛宮邸・3日目-16.ks:127
+msgctxt "page12.0"
+msgid "“B-B-B-Blood!? What are you talking about, Rider-san!? W-Why are you bringing that up all of a sudden...!?”"
+msgstr "“K-K-K-Kan mı!? Neden bahsediyorsunuz Rider-san!? N-Niye birden bunu açtınız...!?”"
+
+#. ses: EMI0316_RAD_03917  (Rider)
+#: 衛宮邸・3日目-16.ks:131
+msgctxt "page12.1"
+msgid "“It was just an example."
+msgstr "“Sadece bir örnekti."
+
+#. ses: EMI0316_RAD_03918  (Rider)
+#: 衛宮邸・3日目-16.ks:133
+msgctxt "page12.2"
+msgid "It should not matter much which example[line len=3]Right, I shall explain this in greater detail in my room.”"
+msgstr "Hangi örnek olduğu pek önemli değil[line len=3]Evet, bunu odamda daha ayrıntılı anlatayım.”"
+
+#. ses: EMI0316_MIT_03919  (Ayako)
+#: 衛宮邸・3日目-16.ks:137
+msgctxt "page13.0"
+msgid "“Ah... No, that's..."
+msgstr "“Ah... Yok, o..."
+
+#. ses: EMI0316_MIT_0391a  (Ayako)
+#: 衛宮邸・3日目-16.ks:140
+msgctxt "page13.1"
+msgid "No, Emiya, Matou, I know you guys are watching! HELP!”"
+msgstr "Olmaz, Emiya, Matou, izlediğinizi biliyorum! İMDAT!”"
+
+#: 衛宮邸・3日目-16.ks:145
+msgctxt "page14.0"
+msgid "*flinch*"
+msgstr "*irkilme*"
+
+#: 衛宮邸・3日目-16.ks:146
+msgctxt "page14.1"
+msgid "N-No, she must be just guessing."
+msgstr "Y-Yok, sadece tahmin yürütüyor olmalı."
+
+#: 衛宮邸・3日目-16.ks:147
+msgctxt "page14.2"
+msgid "Because I know Sakura is definitely not here."
+msgstr "Çünkü Sakura'nın burada kesinlikle olmadığını biliyorum."
+
+#. ses: EMI0316_SAK_0391b  (Sakura)
+#: 衛宮邸・3日目-16.ks:153
+msgctxt "page15.0"
+msgid "“Really, as expected of you, Senpai. I've been discovered.”"
+msgstr "“Cidden, senden de bu beklenirdi Senpai. Yakalandım.”"
+
+#. ses: EMI0316_SHI_0391c  (Shirou)
+#: 衛宮邸・3日目-16.ks:158
+msgctxt "page15.1"
+msgid "“Waaah!?”"
+msgstr "“Vaaah!?”"
+
+#: 衛宮邸・3日目-16.ks:159
+msgctxt "page15.2"
+msgid "W-When did Sakura get here!?"
+msgstr "S-Sakura ne ara geldi buraya!?"
+
+#: 衛宮邸・3日目-16.ks:160
+msgctxt "page15.3"
+msgid "I was so focused on Mitsuzuri's misfortune, I hadn't realized it myself."
+msgstr "Mitsuzuri'nin talihsizliğine öyle odaklanmıştım ki ben bile fark etmedim."
+
+#. ses: EMI0316_MIT_0391d  (Ayako)
+#: 衛宮邸・3日目-16.ks:167
+msgctxt "page16.0"
+msgid "“You guys led on Rider-san then just sat back and watched! What nerve! And you aren't even Tohsaka, either!”"
+msgstr "“Rider-san'ı kışkırtıp sonra da oturup seyrettiniz! Ne cüret! Üstelik Tohsaka bile değilsiniz!”"
+
+#. ses: EMI0316_SHI_0391e  (Shirou)
+#: 衛宮邸・3日目-16.ks:169
+msgctxt "page16.1"
+msgid "“Eh, it wasn't planned.”"
+msgstr "“Ya, planlı bir şey değildi.”"
+
+#. ses: EMI0316_SAK_0391f  (Sakura)
+#: 衛宮邸・3日目-16.ks:177
+msgctxt "page16.2"
+msgid "“It was a coincidence, Mitsuzuri-senpai.”"
+msgstr "“Tesadüftü, Mitsuzuri-senpai.”"
+
+#. ses: EMI0316_RAD_03920  (Rider)
+#: 衛宮邸・3日目-16.ks:183
+msgctxt "page17.0"
+msgid "“Ah. Time is already up.”"
+msgstr "“Ah. Süre doldu.”"
+
+#: 衛宮邸・3日目-16.ks:185
+msgctxt "page17.1"
+msgid "And with a swish, Rider takes the back seat, just as Sakura arrives on the scene."
+msgstr "Ve tam Sakura sahneye çıkarken Rider vın diye geri çekiliyor."
+
+#: 衛宮邸・3日目-16.ks:186
+msgctxt "page17.2"
+msgid "What brilliant skill."
+msgstr "Ne parlak bir hüner."
+
+#. ses: EMI0316_SHI_03921  (Shirou)
+#: 衛宮邸・3日目-16.ks:190
+msgctxt "page18.0"
+msgid "“Don't feel down, Rider. [waitvoice time=1846][chgfg time=300 storage=美綴私服02c(中) textoff=0]You can always meet Mitsuzuri at the archery club.”"
+msgstr "“Moralini bozma Rider. [waitvoice time=1846][chgfg time=300 storage=美綴私服02c(中) textoff=0]Mitsuzuri'yle okçuluk kulübünde her zaman görüşebilirsin.”"
+
+#. ses: EMI0316_SAK_03922  (Sakura)
+#: 衛宮邸・3日目-16.ks:196
+msgctxt "page19.0"
+msgid "“Right, you can be good friends with Mitsuzuri-senpai in no time, so do your best, Rider.”"
+msgstr "“Evet, Mitsuzuri-senpai'yle hemencecik iyi arkadaş olabilirsin, o yüzden elinden geleni yap Rider.”"
+
+#. ses: EMI0316_RAD_03923  (Rider)
+#: 衛宮邸・3日目-16.ks:200
+msgctxt "page19.1"
+msgid "“That is true, although it seems the bitter memories of the past still remain.[waitvoice time=8760][wait canskip=false time=300][chgfg time=300 storage=ライダー私服01a(中) textoff=0] It is best not to rush things, however, so I shall bid farewell."
+msgstr "“Doğru, gerçi geçmişin acı hatıraları hala duruyor gibi.[waitvoice time=8760][wait canskip=false time=300][chgfg time=300 storage=ライダー私服01a(中) textoff=0] Yine de acele etmemek en iyisi, o yüzden ben vedalaşayım."
+
+#. ses: EMI0316_RAD_03924  (Rider)
+#: 衛宮邸・3日目-16.ks:202
+msgctxt "page19.2"
+msgid "Please take care of Sakura, Ayako.”"
+msgstr "Sakura'ya iyi bak, Ayako.”"
+
+#: 衛宮邸・3日目-16.ks:204
+msgctxt "page19.3"
+msgid "And so Rider steps out of the entranceway."
+msgstr "Böylece Rider giriş holünden çıkıyor."
+
+#. ses: EMI0316_MIT_03925  (Ayako)
+#: 衛宮邸・3日目-16.ks:210
+msgctxt "page20.0"
+msgid "“...Phew, to think that Rider-san would be here... That was close.”"
+msgstr "“...Oh, Rider-san'ın burada olacağını düşünememiştim... Ucuz atlattım.”"
+
+#. ses: EMI0316_SAK_03926  (Sakura)
+#: 衛宮邸・3日目-16.ks:214
+msgctxt "page20.1"
+msgid "“Oh, a little late, but welcome, Senpai.”"
+msgstr "“Ah, biraz geç oldu ama hoş geldin, Senpai.”"
+
+#. ses: EMI0316_SHI_03927  (Shirou)
+#: 衛宮邸・3日目-16.ks:216
+msgctxt "page20.2"
+msgid "“Hey, Mitsuzuri. Come on in. We should go sit down, at least.”"
+msgstr "“Hey Mitsuzuri. Buyur içeri. Hiç değilse gidip oturalım.”"
+
+#. ses: EMI0316_MIT_03928  (Ayako)
+#: 衛宮邸・3日目-16.ks:222
+msgctxt "page21.0"
+msgid "“Sure, sounds good.”"
+msgstr "“Olur, iyi fikir.”"
+
+#. ses: EMI0316_SAK_03929  (Sakura)
+#: 衛宮邸・3日目-16.ks:226
+msgctxt "page21.1"
+msgid "“Ah, [waitvoice time=305][movefg opacity=255 time=600 pos=l accel=-2 storage=桜私服04b(中) textoff=0]I'll go make some tea.”"
+msgstr "“Ah, [waitvoice time=305][movefg opacity=255 time=600 pos=l accel=-2 storage=桜私服04b(中) textoff=0]ben gidip çay yapayım.”"
+
+#. ses: EMI0316_SHI_0392a  (Shirou)
+#: 衛宮邸・3日目-16.ks:228
+msgctxt "page21.2"
+msgid "“Eh...? Alright, please do, Sakura.”"
+msgstr "“Ha...? Tamam, rica ederim Sakura.”"
+
+#. ses: EMI0316_MIT_0392b  (Ayako)
+#: 衛宮邸・3日目-16.ks:237
+msgctxt "page22.0"
+msgid "“......Oh?”"
+msgstr "“......Oo?”"
+
+#. ses: EMI0316_SHI_0392c  (Shirou)
+#: 衛宮邸・3日目-16.ks:239
+msgctxt "page22.1"
+msgid "“What?”"
+msgstr "“Ne?”"
+
+#. ses: EMI0316_MIT_0392d  (Ayako)
+#: 衛宮邸・3日目-16.ks:243
+msgctxt "page22.2"
+msgid "“Matou... She's like your dear wife, living elsewhere but visiting often.”"
+msgstr "“Matou... Başka yerde oturup sık sık gelen nikahlı karın gibi.”"
+
+#: 衛宮邸・3日目-16.ks:244
+msgctxt "page22.3"
+msgid "[line len=3]I'm having trouble coming up with a reply to that comment."
+msgstr "[line len=3]Bu yoruma verecek bir cevap bulmakta zorlanıyorum."
+
+#: 衛宮邸・3日目-16.ks:245
+msgctxt "page22.4"
+msgid "Ugh... Is this revenge for Rider?"
+msgstr "Ugh... Rider'ın intikamı mı bu?"
+
+#. ses: EMI0316_SHI_0392e  (Shirou)
+#: 衛宮邸・3日目-16.ks:254
+msgctxt "page23.0"
+msgid "“Stop it. Sakura isn't the only one staying here. There's Rider and Saber too...”"
+msgstr "“Kes şunu. Burada kalan bir tek Sakura değil. Rider ve Saber de var...”"
+
+#. ses: EMI0316_MIT_0392f  (Ayako)
+#: 衛宮邸・3日目-16.ks:260
+msgctxt "page24.0"
+msgid "“And also Tohsaka and Fujimura-sensei, right? What a ruckus.[waitvoice time=4517][chgfg storage=美綴私服01b(中) time=300 textoff=0] But Matou seems happy, so it's alright, being your wife or whatever.”"
+msgstr "“Bir de Tohsaka'yla Fujimura-sensei, değil mi? Ne curcuna ama.[waitvoice time=4517][chgfg storage=美綴私服01b(中) time=300 textoff=0] Ama Matou mutlu görünüyor, o yüzden sorun yok; karın olmuş ya da ne olmuşsa.”"
+
+#. ses: EMI0316_SHI_03930  (Shirou)
+#: 衛宮邸・3日目-16.ks:262
+msgctxt "page24.1"
+msgid "“Ugh...”"
+msgstr "“Ugh...”"
+
+#: 衛宮邸・3日目-16.ks:263
+msgctxt "page24.2"
+msgid "There's logic... Yet there isn't."
+msgstr "Mantığı var... Ama yok da."
+
+#. ses: EMI0316_MIT_03931  (Ayako)
+#: 衛宮邸・3日目-16.ks:269
+msgctxt "page25.0"
+msgid "“Love strengthens one... Oh well... I guess I should find a significant other, too.”"
+msgstr "“Aşk insanı güçlendiriyor... Neyse... Sanırım ben de bir sevgili bulmalıyım.”"
+
+#. ses: EMI0316_SHI_03932  (Shirou)
+#: 衛宮邸・3日目-16.ks:271
+msgctxt "page25.1"
+msgid "“Yeah... You still don't have one, do you...? After that incident.”"
+msgstr "“Evet... Senin hala yok, değil mi...? O olaydan beri.”"
+
+#. ses: EMI0316_MIT_03933  (Ayako)
+#: 衛宮邸・3日目-16.ks:275
+msgctxt "page25.2"
+msgid "“That's not it, of course. It's going to be that time of the year, and I can't distance myself from guys because of it. Everyone will soon be busy thinking about their future, you know?”"
+msgstr "“Mesele o değil tabii. O mevsim yaklaşıyor ve bu yüzden erkeklerden uzak duramam. Herkes birazdan geleceğini düşünmekle meşgul olacak, biliyorsun.”"
+
+#: 衛宮邸・3日目-16.ks:279
+msgctxt "page26.0"
+msgid "Is she referring to what happened around April?"
+msgstr "Nisan civarında olanlardan mı söz ediyor?"
+
+#: 衛宮邸・3日目-16.ks:280
+msgctxt "page26.1"
+msgid "...Perhaps I miss those days, or maybe they're just hard to forget... Like a nightmare. Who could have thought they were doing all that behind my back[line len=3]?"
+msgstr "...Belki de o günleri özlüyorum, ya da sadece unutmak zor... Bir kabus gibi. Arkamdan böyle şeyler çevirdiklerini kim tahmin edebilirdi ki[line len=3]?"
+
+#. ses: EMI0316_MIT_03934  (Ayako)
+#: 衛宮邸・3日目-16.ks:289
+msgctxt "page27.0"
+msgid "“I'm telling you over and over, that was a no-game. And most importantly, how can you just accept Tohsaka's claim in a situation like that?”"
+msgstr "“Sana tekrar tekrar söylüyorum, o el sayılmaz. Hem en önemlisi, böyle bir durumda Tohsaka'nın iddiasını nasıl öylece kabul edebilirsin?”"
+
+#. ses: EMI0316_SHI_03935  (Shirou)
+#: 衛宮邸・3日目-16.ks:291
+msgctxt "page27.1"
+msgid "“That said, I think your methods were quite harsh, too.”"
+msgstr "“Ben de diyorum ki senin yöntemlerin de epey sertti.”"
+
+#. ses: EMI0316_MIT_03936  (Ayako)
+#: 衛宮邸・3日目-16.ks:297
+msgctxt "page28.0"
+msgid "“Even you did it without realizing Tohsaka's plan."
+msgstr "“Sen bile Tohsaka'nın planını fark etmeden yaptın."
+
+#. ses: EMI0316_MIT_03937  (Ayako)
+#: 衛宮邸・3日目-16.ks:300
+msgctxt "page28.1"
+msgid "Really... I can't tell whether you're cold as a robot or just stiff as a tree stump. I never thought the idea of true friendship was lost so completely on you.”"
+msgstr "Cidden... Robot gibi soğuk musun yoksa kütük gibi kaskatı mı, anlayamıyorum. Gerçek dostluk kavramının sana bu kadar uzak olduğunu hiç düşünmemiştim.”"
+
+#. ses: EMI0316_SAK_03938  (Sakura)
+#: 衛宮邸・3日目-16.ks:306
+msgctxt "page28.2"
+msgid "“Ah, what could you be talking about,[waitvoice time=2682][chgfg time=300 storage=美綴私服02a(中) textoff=0] Senpai?”"
+msgstr "“Ah, neden bahsediyor olabilirsin ki[waitvoice time=2682][chgfg time=300 storage=美綴私服02a(中) textoff=0], Senpai?”"
+
+#. ses: EMI0316_MIT_03939  (Ayako)
+#: 衛宮邸・3日目-16.ks:322
+msgctxt "page29.0"
+msgid "“Ahaha, oh no... It's a story about a past defeat. Sorry, Matou, but just look the other way on this one, please.”"
+msgstr "“Ahaha, eyvah... Geçmişte bir yenilginin hikayesi. Kusura bakma Matou, ama bunu görmezden gel lütfen.”"
+
+#. ses: EMI0316_SHI_0393a  (Shirou)
+#: 衛宮邸・3日目-16.ks:324
+msgctxt "page29.1"
+msgid "“Yeah, a game where Tohsaka took all the winnings.”"
+msgstr "“Evet, Tohsaka'nın bütün kazancı götürdüğü bir oyun.”"
+
+#. ses: EMI0316_SAK_0393b  (Sakura)
+#: 衛宮邸・3日目-16.ks:328
+msgctxt "page29.2"
+msgid "“Oh...? Was it Mahjong or something like that?”"
+msgstr "“Ha...? Mahjong falan mıydı?”"
+
+#: 衛宮邸・3日目-16.ks:329
+msgctxt "page29.3"
+msgid "I'll be thankful if she thinks it was only that."
+msgstr "Sadece o kadarını sanırsa minnettar olurum."
+
+#: 衛宮邸・3日目-16.ks:330
+msgctxt "page29.4"
+msgid "It was pathetic and embarrassing in so many ways that it's not an easy story to tell others."
+msgstr "O kadar çok açıdan acınası ve utandırıcıydı ki başkalarına anlatmak kolay bir hikaye değil."
+
+#. ses: EMI0316_MIT_0393c  (Ayako)
+#: 衛宮邸・3日目-16.ks:336
+msgctxt "page30.0"
+msgid "“Anyways! Thank you for the tea, Matou!”"
+msgstr "“Her neyse! Çay için sağ ol, Matou!”"
+
+#. ses: EMI0316_SAK_0393d  (Sakura)
+#: 衛宮邸・3日目-16.ks:340
+msgctxt "page30.1"
+msgid "“Here, please take your time.”"
+msgstr "“Buyur, rahatına bak.”"
+
+#. ses: EMI0316_SHI_0393e  (Shirou)
+#: 衛宮邸・3日目-16.ks:342
+msgctxt "page30.2"
+msgid "“Umm, at times like these... Would you like some bubuzuke...?”"
+msgstr "“Iıı, böyle zamanlarda... Biraz bubuzuke ister misin...?”"
+
+#. ses: EMI0316_MIT_0393f  (Ayako)
+#: 衛宮邸・3日目-16.ks:348
+msgctxt "page31.0"
+msgid "“You are totally out of it, Emiya. That's not a phrase of welcome, but a complaint to get one kicked out, geez.”"
+msgstr "“Sen tamamen kopmuşsun Emiya. O hoş geldin demek değil, insanı kovdurmak için söylenen bir sitem lafı, of ya.”"
+
+#. ses: EMI0316_SAK_03940  (Sakura)
+#: 衛宮邸・3日目-16.ks:352
+msgctxt "page31.1"
+msgid "“But salmon soaked in apricot tea is just right for the atmosphere.”"
+msgstr "“Ama kayısı çayına batırılmış somon bu havaya tam uyar.”"
+
+#. ses: EMI0316_SHI_03941  (Shirou)
+#: 衛宮邸・3日目-16.ks:354
+msgctxt "page31.2"
+msgid "“Mmm... Maybe not in tea, but tuna broth, [waitvoice time=3448][chgfg time=300 storage=桜私服09a(中) textoff=0]like so.”"
+msgstr "“Mmm... Belki çaya değil de orkinos suyuna, [waitvoice time=3448][chgfg time=300 storage=桜私服09a(中) textoff=0]şöyle.”"
+
+#: 衛宮邸・3日目-16.ks:359
+msgctxt "page32.0"
+msgid "Sakura unintentionally sidetracks into the topic of cooking, so I take advantage of it."
+msgstr "Sakura farkında olmadan yemek konusuna sapıyor, ben de bundan yararlanıyorum."
+
+#: 衛宮邸・3日目-16.ks:360
+msgctxt "page32.1"
+msgid "And all Mitsuzuri has to say, looking at us with a sigh,"
+msgstr "Mitsuzuri'nin ise bize bakıp iç çekerek tek diyebildiği,"
+
+#. ses: EMI0316_MIT_03942  (Ayako)
+#: 衛宮邸・3日目-16.ks:366
+msgctxt "page33.0"
+msgid "“Oh my. You really are such a charming sweetheart couple. Well done, guys.”"
+msgstr "“Vay vay. Siz gerçekten ne şirin bir sevgili çiftisiniz. Aferin size.”"
+
+#. ses: EMI0316_SAK_03943  (Sakura)
+#: 衛宮邸・3日目-16.ks:370
+msgctxt "page33.1"
+msgid "“W-[waitvoice time=829][shock vmax=20 time=300 count=-3]What are you saying, Mitsuzuri-senpai!? Who, who a-am I a couple with!?”"
+msgstr "“N-[waitvoice time=829][shock vmax=20 time=300 count=-3]Ne diyorsun sen Mitsuzuri-senpai!? Ben, ben k-kiminle çift oluyormuşum!?”"
+
+#. ses: EMI0316_MIT_03944  (Ayako)
+#: 衛宮邸・3日目-16.ks:376
+msgctxt "page34.0"
+msgid "“Don't be shy, don't be shy. You're so cute, Matou.”"
+msgstr "“Utanma, utanma. Ne tatlısın Matou.”"
+
+#. ses: EMI0316_SAK_03945  (Sakura)
+#: 衛宮邸・3日目-16.ks:380
+msgctxt "page34.1"
+msgid "“And Senpai, stop laughing!”"
+msgstr "“Ve Senpai, gülmeyi kes!”"
+
+#. ses: EMI0316_SHI_03946  (Shirou)
+#: 衛宮邸・3日目-16.ks:382
+msgctxt "page34.2"
+msgid "“What do you mean? I'm not laughing, see? I'm just as flustered here!”"
+msgstr "“Ne demek? Gülmüyorum ki, gördün mü? Ben de en az senin kadar utandım!”"
+
+#: 衛宮邸・3日目-16.ks:384
+msgctxt "page34.3"
+msgid "It's nothing to brag about, but my hand holding the teacup is shaking."
+msgstr "Övünülecek bir şey değil ama çay fincanını tutan elim titriyor."
+
+#. ses: EMI0316_MIT_03947  (Ayako)
+#: 衛宮邸・3日目-16.ks:390
+msgctxt "page35.0"
+msgid "“See? This is why it's a no-game. Really... If it's Matou that Emiya is destined to have a happy-ever-after with,[waitvoice time=6914][chgfg time=300 storage=桜私服10e頬(中) textoff=0] then I guess Tohsaka is like the demon with gold tempting him.”"
+msgstr "“Gördün mü? İşte bu yüzden o el sayılmaz. Cidden... Emiya'nın sonsuza dek mutlu yaşayacağı kişi Matou'ysa[waitvoice time=6914][chgfg time=300 storage=桜私服10e頬(中) textoff=0] o zaman Tohsaka da onu altınla baştan çıkaran iblis gibi bir şey herhalde.”"
+
+#. ses: EMI0316_SHI_03948  (Shirou)
+#: 衛宮邸・3日目-16.ks:392
+msgctxt "page35.1"
+msgid "“Direct your whining toward Tohsaka herself... And didn't you have something to talk about with Sakura, Mitsuzuri?”"
+msgstr "“Sızlanmalarını Tohsaka'nın kendisine yönelt... Hem senin Sakura'yla konuşacağın bir şey yok muydu Mitsuzuri?”"
+
+#. ses: EMI0316_MIT_03949  (Ayako)
+#: 衛宮邸・3日目-16.ks:398
+msgctxt "page36.0"
+msgid "“Right, right. I got so caught up teasing you, I almost forgot. Matou, about this upcoming tournament...”"
+msgstr "“Ha, doğru. Sana takılmaya öyle daldım ki az kalsın unutuyordum. Matou, yaklaşan turnuva hakkında...”"
+
+#. ses: EMI0316_SAK_0394a  (Sakura)
+#: 衛宮邸・3日目-16.ks:402
+msgctxt "page36.1"
+msgid "“Yes, Mitsuzuri-senpai.”"
+msgstr "“Evet, Mitsuzuri-senpai.”"
+
+#: 衛宮邸・3日目-16.ks:403
+msgctxt "page36.2"
+msgid "[line len=3]The nonchalant atmosphere disappears, and a serious conversation ensues."
+msgstr "[line len=3]O umursamaz hava kayboluyor ve ciddi bir konuşma başlıyor."
+
+#: 衛宮邸・3日目-16.ks:404
+msgctxt "page36.3"
+msgid "Alright then, I'll try to listen without being a bother."
+msgstr "Peki o zaman, rahatsız etmeden dinlemeye çalışayım."
+

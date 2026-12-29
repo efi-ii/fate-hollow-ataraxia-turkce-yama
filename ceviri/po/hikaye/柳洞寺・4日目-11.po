@@ -1,0 +1,491 @@
+# Fate/hollow ataraxia - 柳洞寺・4日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 柳洞寺・4日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 柳洞寺・4日目-11.ks:9
+msgctxt "page0.0"
+msgid "I'm finally at the Ryuudou Temple gate."
+msgstr "Nihayet Ryuudou Tapınağı'nın kapısındayım."
+
+#: 柳洞寺・4日目-11.ks:10
+msgctxt "page0.1"
+msgid "And at the top of the long flight of stone steps[line len=3]"
+msgstr "Ve uzun taş merdivenin tepesinde[line len=3]"
+
+#. ses: RUY0411_SHI_013e7  (Shirou)
+#: 柳洞寺・4日目-11.ks:14
+msgctxt "page0.2"
+msgid "“......G-Good morning.”"
+msgstr "“......G-Günaydın.”"
+
+#: 柳洞寺・4日目-11.ks:18
+msgctxt "page1.0"
+msgid "Below the gate, somebody is busy sweeping."
+msgstr "Kapının altında biri harıl harıl süpürge sallıyor."
+
+#: 柳洞寺・4日目-11.ks:19
+msgctxt "page1.1"
+msgid "It wouldn't be so weird if it were one of the temple monks, but that's actually Caster, of all people."
+msgstr "Tapınak keşişlerinden biri olsa o kadar garip olmazdı ama bu, onca kişi arasından, Caster."
+
+#: 柳洞寺・4日目-11.ks:20
+msgctxt "page1.2"
+msgid "Her hood down over her face... This is rather suspicious. What's up with someone like her suddenly coming out in broad daylight just to sweep the steps?"
+msgstr "Kukuletası yüzüne inmiş... Bu hayli şüpheli. Onun gibi birinin sırf merdiven süpürmek için güpegündüz ortaya çıkmasının sebebi ne?"
+
+#. ses: RUY0411_CAS_013e8  (Caster)
+#: 柳洞寺・4日目-11.ks:29
+msgctxt "page2.0"
+msgid "“Oh my, if it isn't the boy. What brings you here today?”"
+msgstr "“Aman, bu bizim çocuk değil mi. Seni bugün buraya hangi rüzgar attı?”"
+
+#. ses: RUY0411_SHI_013e9  (Shirou)
+#: 柳洞寺・4日目-11.ks:31
+msgctxt "page2.1"
+msgid "“...So, even you get dragged into cleaning.”"
+msgstr "“...Demek seni bile temizliğe sürüklüyorlar.”"
+
+#: 柳洞寺・4日目-11.ks:32
+msgctxt "page2.2"
+msgid "It kind of caught me by surprise."
+msgstr "Beni biraz hazırlıksız yakaladı."
+
+#: 柳洞寺・4日目-11.ks:33
+msgctxt "page2.3"
+msgid "...Well, perhaps it shouldn't have. As one of the residents, she should clean something, after all."
+msgstr "...Gerçi belki de yakalamamalıydı. Ne de olsa burada yaşayanlardan biri olarak bir şeyleri temizlemesi gerekir."
+
+#. ses: RUY0411_CAS_013ea  (Caster)
+#: 柳洞寺・4日目-11.ks:39
+msgctxt "page3.0"
+msgid "“Yes, I thought I'd tidy up the place a bit. Is there a problem?”"
+msgstr "“Evet, ortalığı biraz toparlayayım dedim. Bir sorun mu var?”"
+
+#. ses: RUY0411_SHI_013eb  (Shirou)
+#: 柳洞寺・4日目-11.ks:41
+msgctxt "page3.1"
+msgid "“While in that outfit... Um, is that all right?”"
+msgstr "“Bu kıyafetle mi... Şey, sorun olmuyor mu?”"
+
+#: 柳洞寺・4日目-11.ks:42
+msgctxt "page3.2"
+msgid "Other stuff[line len=3]like her plain clothes she wears into town."
+msgstr "Diğerleri[line len=3]kasabaya inerken giydiği sade giysiler gibi."
+
+#: 柳洞寺・4日目-11.ks:43
+msgctxt "page3.3"
+msgid "I mean, those won't seem out of place, and it would look like some random parishioner busy with sweeping."
+msgstr "Yani onlar göze batmaz, süpürgeyle meşgul rastgele bir cemaat üyesi gibi görünür."
+
+#. ses: RUY0411_CAS_013ec  (Caster)
+#: 柳洞寺・4日目-11.ks:49
+msgctxt "page4.0"
+msgid "“What's your point?”"
+msgstr "“Ne demek istiyorsun?”"
+
+#. ses: RUY0411_SHI_013ed  (Shirou)
+#: 柳洞寺・4日目-11.ks:51
+msgctxt "page4.1"
+msgid "“Oh, nothing... Right, isn't there a gate keeper? Why not ask him to sweep?”"
+msgstr "“Ha, hiç... Doğru, bir kapı bekçisi yok mu? Süpürmeyi ona yaptırsana.”"
+
+#: 柳洞寺・4日目-11.ks:52
+msgctxt "page4.2"
+msgid "Isn't Assassin Sasaki Kojirou always standing by the temple gate?"
+msgstr "Assassin Sasaki Kojirou hep tapınak kapısının yanında durmuyor mu?"
+
+#. ses: RUY0411_CAS_013ee  (Caster)
+#: 柳洞寺・4日目-11.ks:58
+msgctxt "page5.0"
+msgid "“......Haah.”"
+msgstr "“......Haah.”"
+
+#: 柳洞寺・4日目-11.ks:59
+msgctxt "page5.1"
+msgid "She lets out a theatrical sigh, as if to underscore the point."
+msgstr "Sözünü vurgulamak istercesine tiyatral bir iç çekiyor."
+
+#. ses: RUY0411_CAS_013ef  (Caster)
+#: 柳洞寺・4日目-11.ks:65
+msgctxt "page6.0"
+msgid "“If only that man had a shred of gallantry, I wouldn't have to go through all this trouble.”"
+msgstr "“O adamda bir gıdım centilmenlik olsaydı, bu kadar zahmete girmek zorunda kalmazdım.”"
+
+#. ses: RUY0411_SHI_013f0  (Shirou)
+#: 柳洞寺・4日目-11.ks:67
+msgctxt "page6.1"
+msgid "“It seems like he has free time though.”"
+msgstr "“Boş vakti var gibi görünüyor ama.”"
+
+#. ses: RUY0411_CAS_013f1  (Caster)
+#: 柳洞寺・4日目-11.ks:70
+msgctxt "page6.2"
+msgid "“Yes, he does. I have told him many times already, at least go sweep the grounds if you have nothing to do.”"
+msgstr "“Evet, var. Ona kaç kere söyledim, yapacak bir şeyin yoksa bari git avluyu süpür diye.”"
+
+#. ses: RUY0411_CAS_013f2  (Caster)
+#: 柳洞寺・4日目-11.ks:76
+msgctxt "page7.0"
+msgid "“Good-for-nothing sponger, his only skill is his mouth."
+msgstr "“İşe yaramaz asalak, tek marifeti çenesi."
+
+#. ses: RUY0411_CAS_013f3  (Caster)
+#: 柳洞寺・4日目-11.ks:78
+msgctxt "page7.1"
+msgid "\"It's too bad I'm only a spirit with no real body of my own. I would not object if you gave me an order, but would that not be contrary to your style? Adopting physical form and sweeping requires magical energy. Compare that to the amount of magical energy spent when the Master herself is holding the broom. Which is greater? Need I say more?\""
+msgstr "“Ne yazık ki gerçek bir bedeni olmayan bir ruhum sadece. Bana emir verirsen itiraz etmem ama bu senin tarzına aykırı olmaz mı? Maddi bir beden alıp süpürmek büyü enerjisi ister. Bunu, süpürgeyi bizzat Efendinin tutması halinde harcanan büyü enerjisiyle karşılaştır. Hangisi fazla? Daha anlatayım mı?”"
+
+#. ses: RUY0411_CAS_013f4  (Caster)
+#: 柳洞寺・4日目-11.ks:80
+msgctxt "page7.2"
+msgid "That's the crap he keeps telling me! What do you think of that, boy!?”"
+msgstr "İşte bana sürekli anlattığı saçmalık bu! Buna ne diyorsun, çocuk!?”"
+
+#. ses: RUY0411_SHI_013f5  (Shirou)
+#: 柳洞寺・4日目-11.ks:85
+msgctxt "page8.0"
+msgid "Seems like having minions can be tiring, too."
+msgstr "Uşak sahibi olmak da yorucu olabiliyormuş."
+
+#: 柳洞寺・4日目-11.ks:86
+msgctxt "page8.1"
+msgid "On top of that, Assassin's logic is impenetrable."
+msgstr "Üstüne üstlük Assassin'in mantığı çürütülemez."
+
+#: 柳洞寺・4日目-11.ks:87
+msgctxt "page8.2"
+msgid "Nevermind her looks, underneath those robes is a true old-fashioned magus that would make Tohsaka look like a lowly amateur in comparison."
+msgstr "Görünüşünü boş ver, o cüppenin altında, yanında Tohsaka'nın acemi bir amatör gibi kalacağı, gerçek, eski usul bir büyücü var."
+
+#: 柳洞寺・4日目-11.ks:88
+msgctxt "page8.3"
+msgid "Ever frugal, she wouldn't use magical energy frivolously. Truly, it's far too inefficient to make Servants materialize and do grunt work."
+msgstr "Her zaman tutumlu olduğundan büyü enerjisini boş yere harcamaz. Hizmetkarları cisimleştirip ayak işi yaptırmak gerçekten fazla verimsiz."
+
+#. ses: RUY0411_CAS_013f6  (Caster)
+#: 柳洞寺・4日目-11.ks:94
+msgctxt "page9.0"
+msgid "“...Haah. Perhaps I should have summoned a youngster's spirit, perceptive and obedient."
+msgstr "“...Haah. Belki de anlayışlı ve uslu bir gencin ruhunu çağırmalıydım."
+
+#. ses: RUY0411_CAS_013f7  (Caster)
+#: 柳洞寺・4日目-11.ks:96
+msgctxt "page9.1"
+msgid "Just like you, boy[line len=3]”"
+msgstr "Tıpkı senin gibi, çocuk[line len=3]”"
+
+#: 柳洞寺・4日目-11.ks:98
+msgctxt "page9.2"
+msgid "Caster looks me over from head to toe."
+msgstr "Caster beni baştan aşağı süzüyor."
+
+#: 柳洞寺・4日目-11.ks:99
+msgctxt "page9.3"
+msgid "...Whoa, my body temperature dropped for a moment just now."
+msgstr "...Vay, az önce vücut ısım bir anlığına düştü."
+
+#. ses: RUY0411_CAS_013f8  (Caster)
+#: 柳洞寺・4日目-11.ks:105
+msgctxt "page10.0"
+msgid "“Wouldn't it be great to have a young guy who can cook, clean, and do laundry as a familiar...?”"
+msgstr "“Yemek yapan, temizlik yapan, çamaşır yıkayan genç bir adamın yoldaş olarak yanında olması harika olmaz mıydı...?”"
+
+#. ses: RUY0411_SHI_013f9  (Shirou)
+#: 柳洞寺・4日目-11.ks:107
+msgctxt "page10.1"
+msgid "“...Umm... Thanks.”"
+msgstr "“...Şey... Sağ ol.”"
+
+#: 柳洞寺・4日目-11.ks:108
+msgctxt "page10.2"
+msgid "Is she praising me, or is she making fun of the fact that I'm useless as a magus? I think it's a bit of both."
+msgstr "Beni övüyor mu, yoksa bir büyücü olarak işe yaramazlığımla dalga mı geçiyor? Bence ikisinden de biraz."
+
+#: 柳洞寺・4日目-11.ks:109
+msgctxt "page10.3"
+msgid "Caster suddenly looks up at the gate with an unpleasant expression."
+msgstr "Caster birden yüzünde tatsız bir ifadeyle kapıya bakıyor."
+
+#. ses: RUY0411_CAS_013fa  (Caster)
+#: 柳洞寺・4日目-11.ks:115
+msgctxt "page11.0"
+msgid "“You listening, Assassin?”"
+msgstr "“Duyuyor musun, Assassin?”"
+
+#. ses: RUY0411_KOJ_013fb  (Assassin (Kojirou))
+#: 柳洞寺・4日目-11.ks:117
+msgctxt "page11.1"
+msgid "“[line len=3]Mmhmm.”"
+msgstr "“[line len=3]Hı hı.”"
+
+#: 柳洞寺・4日目-11.ks:118
+msgctxt "page11.2"
+msgid "He's nowhere in sight, only his voice is present."
+msgstr "Kendisi görünürde yok, sadece sesi var."
+
+#. ses: RUY0411_CAS_013fc  (Caster)
+#: 柳洞寺・4日目-11.ks:124
+msgctxt "page12.0"
+msgid "“That's you we're talking about. You, the good-for-nothing idler that sleeps all day long, is far less useful than even this boy right here, get my drift?”"
+msgstr "“Senden bahsediyoruz. Sen, bütün gün uyuyan işe yaramaz aylak, şuradaki çocuktan bile çok daha faydasızsın, anlatabildim mi?”"
+
+#. ses: RUY0411_KOJ_013fd  (Assassin (Kojirou))
+#: 柳洞寺・4日目-11.ks:126
+msgctxt "page12.1"
+msgid "“Splendid. Indeed, a swordsman is not one whose services should be needed. Rather, the true samurai should be farming the fields, raising wheat. There is no arguing the fact that this boy is more useful than me.”"
+msgstr "“Fevkalade. Gerçekten de kılıç ustası, hizmetine ihtiyaç duyulmaması gereken biridir. Asıl samuray tarlayı sürmeli, buğday yetiştirmelidir. Bu çocuğun benden daha faydalı olduğu su götürmez.”"
+
+#: 柳洞寺・4日目-11.ks:127
+msgctxt "page12.2"
+msgid "Kojirou's tone is as carefree as always, even as Caster's starting to lose it. It's hard to tell if those two are really a Master and Servant."
+msgstr "Caster kendini kaybetmeye başlarken bile Kojirou'nun sesi her zamanki gibi kaygısız. Bu ikisi gerçekten Efendi ve Hizmetkar mı, söylemek zor."
+
+#. ses: RUY0411_KOJ_013fe  (Assassin (Kojirou))
+#: 柳洞寺・4日目-11.ks:131
+msgctxt "page13.0"
+msgid "“Or, perhaps you would like to use a Command Spell?”"
+msgstr "“Yoksa bir Komut Büyüsü kullanmak mı istersin?”"
+
+#. ses: RUY0411_CAS_013ff  (Caster)
+#: 柳洞寺・4日目-11.ks:134
+msgctxt "page13.1"
+msgid "“Kuh[line len=3]”"
+msgstr "“Kuh[line len=3]”"
+
+#. ses: RUY0411_KOJ_01400  (Assassin (Kojirou))
+#: 柳洞寺・4日目-11.ks:136
+msgctxt "page13.2"
+msgid "“Haha, now that's a nice expression. It's been a while since I've seen such a look on that face of yours[line len=3]You have become too happy and relaxed lately, and I find it rather uninteresting.”"
+msgstr "“Haha, işte bu güzel bir ifade. O yüzünde böyle bir bakış görmeyeli epey olmuştu[line len=3]Son zamanlarda fazla mutlu ve rahat oldun, bunu da hayli sıkıcı buluyorum.”"
+
+#: 柳洞寺・4日目-11.ks:137
+msgctxt "page13.3"
+msgid "...Kojirou continues to tease her."
+msgstr "...Kojirou onu kızdırmaya devam ediyor."
+
+#: 柳洞寺・4日目-11.ks:138
+msgctxt "page13.4"
+msgid "I did think that his words always had thorns in them, but he's taking it to a whole new level with Caster."
+msgstr "Sözlerinde hep bir diken olduğunu düşünürdüm ama Caster'a karşı işi bambaşka bir seviyeye taşıyor."
+
+#. ses: RUY0411_CAS_01401  (Caster)
+#: 柳洞寺・4日目-11.ks:144
+msgctxt "page14.0"
+msgid "“Hmph, that's all right, just keep doing your job as a doorman. The original idea was to demote you to a janitor if you don't do your work properly.”"
+msgstr "“Hımph, pekala, sen kapıcılık işini yapmaya devam et. İşini düzgün yapmazsan seni hademeliğe indirmek en baştaki fikrimdi.”"
+
+#. ses: RUY0411_KOJ_01402  (Assassin (Kojirou))
+#: 柳洞寺・4日目-11.ks:146
+msgctxt "page14.1"
+msgid "“Hahaha. Right, I will devote my whole self to this duty.”"
+msgstr "“Hahaha. Peki, kendimi tümüyle bu göreve adayacağım.”"
+
+#: 柳洞寺・4日目-11.ks:147
+msgctxt "page14.2"
+msgid "Kojirou's voice stops."
+msgstr "Kojirou'nun sesi kesiliyor."
+
+#: 柳洞寺・4日目-11.ks:148
+msgctxt "page14.3"
+msgid "...It's hard to interject when they're fighting."
+msgstr "...Onlar kavga ederken araya girmek zor."
+
+#. ses: RUY0411_CAS_01403  (Caster)
+#: 柳洞寺・4日目-11.ks:156
+msgctxt "page15.0"
+msgid "“Just like that, boy. Do you understand now?”"
+msgstr "“İşte böyle, çocuk. Şimdi anladın mı?”"
+
+#. ses: RUY0411_SHI_01404  (Shirou)
+#: 柳洞寺・4日目-11.ks:158
+msgctxt "page15.1"
+msgid "“Clear as day... Do you need a hand?”"
+msgstr "“Gün gibi ortada... Yardım ister misin?”"
+
+#: 柳洞寺・4日目-11.ks:162
+msgctxt "page15.2"
+msgid "It kind of bothers me, so I asked."
+msgstr "İçime oturdu, o yüzden sordum."
+
+#: 柳洞寺・4日目-11.ks:163
+msgctxt "page15.3"
+msgid "Did I just say something entirely unexpected?"
+msgstr "Az önce hiç beklenmedik bir şey mi söyledim?"
+
+#. ses: RUY0411_CAS_01405  (Caster)
+#: 柳洞寺・4日目-11.ks:169
+msgctxt "page16.0"
+msgid "“...I had a hunch for a while now, boy. You really can't tell what's going on around you, can you? Say you do help me. Now Saber, who's already treating me like a sworn enemy, will be boiling with rage, no?”"
+msgstr "“...Bir süredir içime doğuyordu zaten, çocuk. Gerçekten etrafında neler olduğunu anlayamıyorsun, değil mi? Diyelim bana yardım ettin. O zaman bana zaten can düşmanı gibi davranan Saber öfkeden köpürür, değil mi?”"
+
+#. ses: RUY0411_SHI_01406  (Shirou)
+#: 柳洞寺・4日目-11.ks:171
+msgctxt "page16.1"
+msgid "“Saber won't get mad if I just help with sweeping. Sweeping the stairs all the way to the bottom would be quite tedious, right? So...”"
+msgstr "“Sadece süpürmeye yardım edersem Saber kızmaz. Merdiveni ta aşağıya kadar süpürmek hayli sıkıcı olmalı, değil mi? O yüzden...”"
+
+#: 柳洞寺・4日目-11.ks:172
+msgctxt "page16.2"
+msgid "\"Do you need help?\" I ask."
+msgstr "“Yardım lazım mı?” diye soruyorum."
+
+#: 柳洞寺・4日目-11.ks:174
+msgctxt "page16.3"
+msgid "It's not like I have anything else to do, and a bit of help isn't enough to invoke heaven's wrath upon me."
+msgstr "Zaten yapacak başka bir işim yok, hem azıcık yardım göklerin gazabını üstüme çekmeye yetmez."
+
+#: 柳洞寺・4日目-11.ks:179
+msgctxt "page17.0"
+msgid "Caster sighs again."
+msgstr "Caster yine iç çekiyor."
+
+#. ses: RUY0411_CAS_01407  (Caster)
+#: 柳洞寺・4日目-11.ks:182
+msgctxt "page17.1"
+msgid "“...That lass sure found herself a handy apprentice.”"
+msgstr "“...O kız kendine sahiden eli işe yatkın bir çırak bulmuş.”"
+
+#. ses: RUY0411_SHI_01408  (Shirou)
+#: 柳洞寺・4日目-11.ks:184
+msgctxt "page17.2"
+msgid "“That lass... Tohsaka? She sure orders me around.”"
+msgstr "“O kız... Tohsaka mı? Bana emir yağdırdığı kesin.”"
+
+#. ses: RUY0411_CAS_01409  (Caster)
+#: 柳洞寺・4日目-11.ks:190
+msgctxt "page18.0"
+msgid "“Ah, it'd be best if I refuse."
+msgstr "“Ah, en iyisi reddedeyim."
+
+#. ses: RUY0411_CAS_0140a  (Caster)
+#: 柳洞寺・4日目-11.ks:192
+msgctxt "page18.1"
+msgid "Should Issei find us going at it together, we're bound to have another quarrel.”"
+msgstr "Issei bizi birlikte iş yaparken yakalarsa yine kavga çıkar.”"
+
+#. ses: RUY0411_SHI_0140b  (Shirou)
+#: 柳洞寺・4日目-11.ks:194
+msgctxt "page18.2"
+msgid "“I see, too bad.”"
+msgstr "“Anlıyorum, yazık.”"
+
+#. ses: RUY0411_CAS_0140c  (Caster)
+#: 柳洞寺・4日目-11.ks:199
+msgctxt "page19.0"
+msgid "“It just can't be helped if it's you, boy. Now had it been Souichirou-sama, it would be a completely different story.”"
+msgstr "“Sen olunca elden bir şey gelmiyor, çocuk. Souichirou-sama olsaydı bambaşka bir hikaye olurdu.”"
+
+#: 柳洞寺・4日目-11.ks:200
+msgctxt "page19.1"
+msgid "Kuzuki-sensei with a broom[line len=3]sweeping silently without a word. Somehow, it's really easy to imagine."
+msgstr "Elinde süpürgeyle Kuzuki-sensei[line len=3]tek kelime etmeden sessizce süpürüyor. Nedense hayal etmesi çok kolay."
+
+#: 柳洞寺・4日目-11.ks:201
+msgctxt "page19.2"
+msgid "And with Caster by his side. A wife doing her husband's bidding, a classic scene."
+msgstr "Yanında da Caster. Kocasının sözünden çıkmayan bir eş, klasik bir manzara."
+
+#. ses: RUY0411_KOJ_0140d  (Assassin (Kojirou))
+#: 柳洞寺・4日目-11.ks:205
+msgctxt "page20.0"
+msgid "“[line len=3]Heh.”"
+msgstr "“[line len=3]Heh.”"
+
+#: 柳洞寺・4日目-11.ks:206
+msgctxt "page20.1"
+msgid "Sarcastic laughter emerges from the top of the gate."
+msgstr "Kapının tepesinden alaycı bir gülüş geliyor."
+
+#. ses: RUY0411_CAS_0140e  (Caster)
+#: 柳洞寺・4日目-11.ks:212
+msgctxt "page21.0"
+msgid "“Just what are you laughing at, Assassin!?”"
+msgstr "“Neye gülüyorsun sen, Assassin!?”"
+
+#. ses: RUY0411_KOJ_0140f  (Assassin (Kojirou))
+#: 柳洞寺・4日目-11.ks:214
+msgctxt "page21.1"
+msgid "“That, exactly that. Souichirou-sama this, Souichirou-sama that, the way you're enamored with the man almost makes me sick. Good thing I have a bucket handy.”"
+msgstr "“Buna, tam buna. Souichirou-sama şöyle, Souichirou-sama böyle, o adama bu kadar vurulman midemi bulandırıyor neredeyse. Neyse ki yanımda bir kova var.”"
+
+#. ses: RUY0411_CAS_01410  (Caster)
+#: 柳洞寺・4日目-11.ks:217
+msgctxt "page21.2"
+msgid "“Balderdash[line len=3]A-And what's this about being enamored? I will not let you insult Souichirou-sama in this manner!”"
+msgstr "“Saçmalama[line len=3]H-Hem bu vurulmak da ne demek? Souichirou-sama'ya bu şekilde hakaret etmene izin vermem!”"
+
+#. ses: RUY0411_KOJ_01411  (Assassin (Kojirou))
+#: 柳洞寺・4日目-11.ks:219
+msgctxt "page21.3"
+msgid "“Oh dear, excuse me for being a hooligan who doesn't know how to serve his Master properly."
+msgstr "“Aman, Efendisine düzgün hizmet etmeyi bilmeyen bir külhanbeyi olduğum için kusuruma bakma."
+
+#. ses: RUY0411_KOJ_01412  (Assassin (Kojirou))
+#: 柳洞寺・4日目-11.ks:221
+msgctxt "page21.4"
+msgid "I haven't the slightest clue on how to treat the Master of my Master.”"
+msgstr "Efendimin Efendisine nasıl davranılacağı hakkında en ufak bir fikrim yok.”"
+
+#. ses: RUY0411_CAS_01413  (Caster)
+#: 柳洞寺・4日目-11.ks:227
+msgctxt "page22.0"
+msgid "“Get down here, Assassin. I have a few things to tell you this time.”"
+msgstr "“İn aşağı, Assassin. Bu sefer sana söyleyecek birkaç sözüm var.”"
+
+#. ses: RUY0411_KOJ_01414  (Assassin (Kojirou))
+#: 柳洞寺・4日目-11.ks:229
+msgctxt "page22.1"
+msgid "“Oh, that's fine with me, but your sweeping is about to stall there, correct?”"
+msgstr "“Ha, benim için hava hoş ama süpürme işin orada aksayacak, değil mi?”"
+
+#. ses: RUY0411_CAS_01415  (Caster)
+#: 柳洞寺・4日目-11.ks:232
+msgctxt "page22.2"
+msgid "“I will leave the part in front of the gate to you. Time is precious and I'm very busy. I still need to mop the floor in the main temple.”"
+msgstr "“Kapının önündeki kısmı sana bırakıyorum. Vakit kıymetli, işim başımdan aşkın. Daha ana tapınağın yerlerini paspaslayacağım.”"
+
+#. ses: RUY0411_KOJ_01416  (Assassin (Kojirou))
+#: 柳洞寺・4日目-11.ks:234
+msgctxt "page22.3"
+msgid "“[line len=3]Today's the cleaning day, is it?”"
+msgstr "“[line len=3]Bugün temizlik günü mü?”"
+
+#: 柳洞寺・4日目-11.ks:238
+msgctxt "page23.0"
+msgid "Mopping the main temple floor has got to be a pretty big task."
+msgstr "Ana tapınağın yerlerini paspaslamak hayli büyük bir iş olmalı."
+
+#: 柳洞寺・4日目-11.ks:239
+msgctxt "page23.1"
+msgid "I'll make sure to catch Issei and suggest that we tackle it together."
+msgstr "Issei'yi yakalayıp birlikte halletmeyi teklif edeceğim."
+
+#. ses: RUY0411_CAS_01417  (Caster)
+#: 柳洞寺・4日目-11.ks:246
+msgctxt "page24.0"
+msgid "“GET YOUR ASS DOWN HERE!”"
+msgstr "“ÇABUK AŞAĞI İN BAKALIM!”"
+
+#. ses: RUY0411_KOJ_01418  (Assassin (Kojirou))
+#: 柳洞寺・4日目-11.ks:248
+msgctxt "page24.1"
+msgid "“Don't be hasty...”"
+msgstr "“Acele etme...”"
+
+#: 柳洞寺・4日目-11.ks:252
+msgctxt "page25.0"
+msgid "Looks like I'm not needed here."
+msgstr "Görünüşe göre burada bana ihtiyaç yok."
+
+#: 柳洞寺・4日目-11.ks:253
+msgctxt "page25.1"
+msgid "With a light nod, I pass through the gate and step onto the temple grounds."
+msgstr "Hafifçe başımı sallayıp kapıdan geçiyor ve tapınak avlusuna adım atıyorum."
+

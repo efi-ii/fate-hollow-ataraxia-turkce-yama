@@ -1,0 +1,439 @@
+# Fate/hollow ataraxia - 街編・4日目-31.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・4日目-31.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: CTY0431_SHI_03152  (Shirou)
+#: 街編・4日目-31.ks:7
+msgctxt "page0.0"
+msgid "“Oh?”"
+msgstr "“Oo?”"
+
+#: 街編・4日目-31.ks:8
+msgctxt "page0.1"
+msgid "Nobody's there at the corner of the pier."
+msgstr "İskelenin köşesinde kimse yok."
+
+#: 街編・4日目-31.ks:9
+msgctxt "page0.2"
+msgid "I'm pretty sure this was Shinji's spot..."
+msgstr "Burasının Shinji'nin yeri olduğundan eminim..."
+
+#. ses: CTY0431_SHI_03153  (Shirou)
+#: 街編・4日目-31.ks:25
+msgctxt "page0.3"
+msgid "“Huh, the weather...”"
+msgstr "“Ha, hava...”"
+
+#: 街編・4日目-31.ks:26
+msgctxt "page0.4"
+msgid "What's up with that?"
+msgstr "Bu da nesi?"
+
+#: 街編・4日目-31.ks:27
+msgctxt "page0.5"
+msgid "The weather was so nice just now, yet the sky is suddenly getting covered in dark clouds."
+msgstr "Daha az önce hava çok güzeldi ama gökyüzü birden kara bulutlarla kaplanıyor."
+
+#. ses: CTY0431_SHI_03154  (Shirou)
+#: 街編・4日目-31.ks:33
+msgctxt "page1.0"
+msgid "“...Looks like there might be a typhoon coming..."
+msgstr "“...Tayfun geliyor olabilir gibi..."
+
+#. ses: CTY0431_SHI_03155  (Shirou)
+#: 街編・4日目-31.ks:35
+msgctxt "page1.1"
+msgid "I've got to get back before the rain starts[line len=3]”"
+msgstr "Yağmur başlamadan dönmeliyim[line len=3]”"
+
+#: 街編・4日目-31.ks:36
+msgctxt "page1.2"
+msgid "......No."
+msgstr "......Yok."
+
+#: 街編・4日目-31.ks:37
+msgctxt "page1.3"
+msgid "I can't turn back now. If there really is a storm coming, I should warn him."
+msgstr "Şimdi geri dönemem. Gerçekten fırtına geliyorsa onu uyarmalıyım."
+
+#. ses: CTY0431_SHI_03156  (Shirou)
+#: 街編・4日目-31.ks:43
+msgctxt "page2.0"
+msgid "“Heeey, Shinjiii, you theeere!?"
+msgstr "“Hooop, Shinjiii, orada mısııın!?"
+
+#. ses: CTY0431_SHI_03157  (Shirou)
+#: 街編・4日目-31.ks:45
+msgctxt "page2.1"
+msgid "Rain is comiiing, and wind is getting wooorse! Let's go back before you get swallowed up by waves and join the seaweed cluuub!”"
+msgstr "Yağmur geliyooor, rüzgar da azıyooor! Dalgalar seni yutup yosun kulübüne katılmadan dönelim!”"
+
+#: 街編・4日目-31.ks:47
+msgctxt "page2.2"
+msgid "And so, the wind has gotten beyond just strong."
+msgstr "Derken rüzgar, sert olmanın da ötesine geçti."
+
+#: 街編・4日目-31.ks:48
+msgctxt "page2.3"
+msgid "...No matter how you look at it, this is not natural."
+msgstr "...Nereden bakarsan bak, bu doğal değil."
+
+#: 街編・4日目-31.ks:49
+msgctxt "page2.4"
+msgid "The moment I'm at the harbor, a big storm comes, pretty much a cataclysm[line len=3]"
+msgstr "Limana geldiğim an büyük bir fırtına çıkıyor, düpedüz bir afet[line len=3]"
+
+#. ses: CTY0431_SHI_03158  (Shirou)
+#: 街編・4日目-31.ks:63
+msgctxt "page3.0"
+msgid "“...!? What, the card is glowing...!?”"
+msgstr "“...!? Ne, kart parlıyor...!?”"
+
+#. ozel konumlu metin / gecmis ekrani metni
+#: 街編・4日目-31.ks:98
+msgctxt "page4.m0"
+msgid "---The time has come. Let us begin the battle of the king who challenged the stars."
+msgstr "---Vakit geldi. Yıldızlara meydan okuyan kralın savaşını başlatalım."
+
+#. ozel konumlu metin / gecmis ekrani metni
+#: 街編・4日目-31.ks:99
+msgctxt "page4.m1"
+msgid "You are Gobacchinen, the strongest of heroes."
+msgstr "Sen kahramanların en güçlüsü Gobacchinen'sin."
+
+#. ozel konumlu metin / gecmis ekrani metni
+#: 街編・4日目-31.ks:100
+msgctxt "page4.m2"
+msgid "You have come to the cave where Payapaya, the Fire Dragon that plans to overthrow the kingdom, lives."
+msgstr "Krallığı devirmeyi planlayan Ateş Ejderhası Payapaya'nın yaşadığı mağaraya geldin."
+
+#. ozel konumlu metin / gecmis ekrani metni
+#: 街編・4日目-31.ks:101
+msgctxt "page4.m3"
+msgid "However, because of the Game Continuation Curse, your equipment and stats have been reset!"
+msgstr "Ancak Oyuna Devam Laneti yüzünden ekipmanın ve istatistiklerin sıfırlandı!"
+
+#. ozel konumlu metin / gecmis ekrani metni
+#: 街編・4日目-31.ks:102
+msgctxt "page4.m4"
+msgid "Sadly, your destiny won't wait."
+msgstr "Ne yazık ki kaderin seni beklemiyor."
+
+#. ozel konumlu metin / gecmis ekrani metni
+#: 街編・4日目-31.ks:103
+msgctxt "page4.m5"
+msgid "Lord Goblin Peyang the Third, the one you thought to have defeated in the past, has appeared before your grief-stricken self...!"
+msgstr "Geçmişte yendiğini sandığın Goblin Lord Peyang III, kederle yıkılmış benliğinin karşısına dikildi...!"
+
+#. ozel konumlu metin / gecmis ekrani metni
+#: 街編・4日目-31.ks:104
+msgctxt "page4.m6"
+msgid "To fight, go to 14. To go back, proceed to 14."
+msgstr "Savaşmak için 14'e git. Geri dönmek için 14'e ilerle."
+
+#. ses: CTY0431_SHI_03159  (Shirou)
+#: 街編・4日目-31.ks:108
+msgctxt "page4.0"
+msgid "“[line len=6], [fadebgm time=100 volume=30][se storage=se564.wav]wha...”"
+msgstr "“[line len=6], [fadebgm time=100 volume=30][se storage=se564.wav]ne...”"
+
+#: 街編・4日目-31.ks:109
+msgctxt "page4.1"
+msgid "Something is speaking directly to inside my mind."
+msgstr "Bir şey doğrudan zihnimin içine konuşuyor."
+
+#: 街編・4日目-31.ks:110
+msgctxt "page4.2"
+msgid "The language's too ancient, and I can't make out any of it, but..."
+msgstr "Dil o kadar eski ki hiçbir şey anlayamıyorum ama..."
+
+#. ses: CTY0431_SHI_0315a  (Shirou)
+#: 街編・4日目-31.ks:130
+msgctxt "page5.0"
+msgid "“W-What is this...!? This card is from an officially recognized Mage's Association card game, and somehow, today's the final battle, the winner of which can do what he pleases with the whole world...!!!!?”"
+msgstr "“N-Ne bu...!? Bu kart, Büyücüler Birliği'nin resmen tanıdığı bir kart oyunundanmış ve bugün nedense son savaş; kazanan bütün dünyayla istediğini yapabiliyormuş...!!!!?”"
+
+#: 街編・4日目-31.ks:132
+msgctxt "page5.1"
+msgid "Well, I caught the gist of it, anyway."
+msgstr "Neyse, ana fikri kaptım."
+
+#. ses: CTY0431_SIN_0315b  (Shinji)
+#: 街編・4日目-31.ks:144
+msgctxt "page6.0"
+msgid "“Ha, ha, ha! Uhyou-kekakakokokokiikii!"
+msgstr "“Ha, ha, ha! Uhyou-kekakakokokokiikii!"
+
+#. ses: CTY0431_SIN_0315c  (Shinji)
+#: 街編・4日目-31.ks:146
+msgctxt "page6.1"
+msgid "Precisely, chosen Red Player! And I waited, oh how I waited for you, my fated duellist!”"
+msgstr "Aynen öyle, seçilmiş Kırmızı Oyuncu! Seni, kaderimdeki düellocumu nasıl da bekledim, ah nasıl da bekledim!”"
+
+#. ses: CTY0431_SHI_0315d  (Shirou)
+#: 街編・4日目-31.ks:169
+msgctxt "page7.0"
+msgid "“Who the hell are you[line len=3]!?”"
+msgstr "“Sen de kimsin yahu[line len=3]!?”"
+
+#: 街編・4日目-31.ks:173
+msgctxt "page8.0"
+msgid "I can't even open my eyes in this storm."
+msgstr "Bu fırtınada gözümü bile açamıyorum."
+
+#: 街編・4日目-31.ks:174
+msgctxt "page8.1"
+msgid "Having suddenly appeared out of some far corner of the harbor, the mysterious character lets out hysterical laughter not unlike that of a crazed drug addict."
+msgstr "Limanın uzak bir köşesinden aniden ortaya çıkan gizemli karakter, kafayı yemiş bir uyuşturucu bağımlısınınkini andıran isterik bir kahkaha savuruyor."
+
+#. ses: CTY0431_SIN_0315e  (Shinji)
+#: 街編・4日目-31.ks:180
+msgctxt "page9.0"
+msgid "“Hahahahahaha!"
+msgstr "“Hahahahahaha!"
+
+#. ses: CTY0431_SIN_0315f  (Shinji)
+#: 街編・4日目-31.ks:182
+msgctxt "page9.1"
+msgid "Who am I, you ask? Who am I? WHO AM I!?"
+msgstr "Ben kim miyim diyorsun? Ben kim miyim? BEN KİMİM!?"
+
+#. ses: CTY0431_SIN_03160  (Shinji)
+#: 街編・4日目-31.ks:184
+msgctxt "page9.2"
+msgid "Can't you tell, no, you can't recognize the gorgeous me! It's great, so great it's disgusting!"
+msgstr "Anlayamıyor musun, yok, muhteşem beni tanıyamıyorsun! Harika, o kadar harika ki mide bulandırıcı!"
+
+#. ses: CTY0431_SIN_03161  (Shinji)
+#: 街編・4日目-31.ks:187
+msgctxt "page9.3"
+msgid "Look, look, Emiya, the great evil god of darkness, the embodiment of your worst nightmares, I'm overflowing with so much of that kinda stuff I don't know what to do with it!”"
+msgstr "Bak, bak Emiya, karanlığın büyük kötü tanrısı, en kötü kabuslarının vücut bulmuş hali; bu tür şeylerle öyle dolup taşıyorum ki ne yapacağımı bilemiyorum!”"
+
+#: 街編・4日目-31.ks:212
+msgctxt "page10.0"
+msgid "A flash of lightning among the fierce winds, [se storage=se608.wav]and the raging blue waves."
+msgstr "Sert rüzgarların arasında bir şimşek çakıyor, [se storage=se608.wav]mavi dalgalar kuduruyor."
+
+#: 街編・4日目-31.ks:213
+msgctxt "page10.1"
+msgid "And now the high-pitched cry of the seagulls."
+msgstr "Üstüne bir de martıların tiz çığlığı."
+
+#: 街編・4日目-31.ks:214
+msgctxt "page10.2"
+msgid "You could say this spectacle is the end of the world, in more ways than one, and by no means a minor development."
+msgstr "Bu manzaraya birden fazla anlamda dünyanın sonu denebilir, hiç de küçük bir gelişme sayılmaz."
+
+#: 街編・4日目-31.ks:215
+msgctxt "page10.3"
+msgid "Kuh... Totally out of the blue, [se storage=se544.wav]is this the armageddon that will shake the stars themselves!!!!?"
+msgstr "Kuh... Hiç yoktan, [se storage=se544.wav]yıldızları bile sarsacak armagedon bu mu!!!!?"
+
+#. ses: CTY0431_SHI_03162  (Shirou)
+#: 街編・4日目-31.ks:222
+msgctxt "page11.0"
+msgid "“I-It can't be, are you[line len=3][se storage=se023.wav][waitvoice time=2473]Matou, [waitvoice time=2481][wait canskip=0 time=500][se storage=se023.wav]Shinji...!!!?"
+msgstr "“O-Olamaz, sen[line len=3][se storage=se023.wav][waitvoice time=2473]Matou, [waitvoice time=2481][wait canskip=0 time=500][se storage=se023.wav]Shinji...!!!?"
+
+#. ses: CTY0431_SHI_03163  (Shirou)
+#: 街編・4日目-31.ks:224
+msgctxt "page11.1"
+msgid "No way, you should have been dead!”"
+msgstr "İmkansız, ölmüş olman gerekirdi!”"
+
+#. ses: CTY0431_SIN_03164  (Shinji)
+#: 街編・4日目-31.ks:227
+msgctxt "page11.2"
+msgid "“But I'm not!"
+msgstr "“Ama ölmedim!"
+
+#. ses: CTY0431_SIN_03165  (Shinji)
+#: 街編・4日目-31.ks:229
+msgctxt "page11.3"
+msgid "No, characterization-wise, I'm pretty much dead, [waitvoice time=3904][se storage=se545.wav]and that's why I've been resurrected from hell, Emiya the Hero!"
+msgstr "Yok, karakter olarak bayağı ölmüş sayılırım, [waitvoice time=3904][se storage=se545.wav]işte bu yüzden cehennemden dirildim, Kahraman Emiya!"
+
+#. ses: CTY0431_SIN_03166  (Shinji)
+#: 街編・4日目-31.ks:232
+msgctxt "page11.4"
+msgid "Kukuku, I've been resurrected by the anger of all the oppressed souls. Hm, I bet you can't wait to see it, the new power boiling within me.”"
+msgstr "Kukuku, ezilen tüm ruhların öfkesiyle dirildim. Hm, bahse girerim görmek için sabırsızlanıyorsun, içimde kaynayan yeni gücü.”"
+
+#: 街編・4日目-31.ks:240
+msgctxt "page12.0"
+msgid "A swirl of magical energy that reminds me of Saber."
+msgstr "Bana Saber'ı hatırlatan bir Büyü Enerjisi girdabı."
+
+#: 街編・4日目-31.ks:241
+msgctxt "page12.1"
+msgid "J-Just what kind of a powerup did he...!!!?"
+msgstr "T-Tam olarak nasıl bir güç artışı yaşadı bu...!!!?"
+
+#. ses: CTY0431_SHI_03167  (Shirou)
+#: 街編・4日目-31.ks:265
+msgctxt "page13.0"
+msgid "“Wait a moment, [waitvoice time=267][wait canskip=0 time=500][se storage=se564.wav][shock vmax=20 time=400 count=5]you haven't changed one bit!”"
+msgstr "“Dur bir dakika, [waitvoice time=267][wait canskip=0 time=500][se storage=se564.wav][shock vmax=20 time=400 count=5]zerre kadar değişmemişsin!”"
+
+#. ses: CTY0431_SIN_03168  (Shinji)
+#: 街編・4日目-31.ks:276
+msgctxt "page13.1"
+msgid "“Hehehe, I understand how you feel, but don't be so surprised."
+msgstr "“Hehehe, nasıl hissettiğini anlıyorum ama o kadar şaşırma."
+
+#. ses: CTY0431_SIN_03169  (Shinji)
+#: 街編・4日目-31.ks:278
+msgctxt "page13.2"
+msgid "That's right, [waitvoice time=1646][se storage=se023.wav]the me until now was not really me!"
+msgstr "Aynen öyle, [waitvoice time=1646][se storage=se023.wav]şimdiye kadarki ben aslında ben değildim!"
+
+#. ses: CTY0431_SIN_0316a  (Shinji)
+#: 街編・4日目-31.ks:280
+msgctxt "page13.3"
+msgid "Um, the me of the past has been like a seedless watermelon, so to speak, and now, you could say I'm a seedless melon!"
+msgstr "Şey, geçmişteki ben, deyim yerindeyse çekirdeksiz karpuz gibiydim, şimdiyse çekirdeksiz kavun olduğum söylenebilir!"
+
+#. ses: CTY0431_SIN_0316b  (Shinji)
+#: 街編・4日目-31.ks:283
+msgctxt "page13.4"
+msgid "No, you could say I was a caterpillar waiting to grow wings and fly, and now I'm a cast-off pupa!”"
+msgstr "Yok, kanatlanıp uçmayı bekleyen bir tırtıldım, şimdiyse atılmış bir kozayım diyebilirsin!”"
+
+#. ses: CTY0431_SHI_0316c  (Shirou)
+#: 街編・4日目-31.ks:291
+msgctxt "page14.0"
+msgid "All empty inside, in other words."
+msgstr "Yani içi bomboş."
+
+#: 街編・4日目-31.ks:292
+msgctxt "page14.1"
+msgid "And I wish he'd listen to my retorts."
+msgstr "Ve lafımı dinlese ne güzel olur."
+
+#. ses: CTY0431_SHI_0316d  (Shirou)
+#: 街編・4日目-31.ks:298
+msgctxt "page15.0"
+msgid "“Oh well."
+msgstr "“Neyse."
+
+#. ses: CTY0431_SHI_0316e  (Shirou)
+#: 街編・4日目-31.ks:300
+msgctxt "page15.1"
+msgid "Anyway, we are the warriors chosen by the cards, right!? [waitvoice time=4400]Destined rivals, right!? [waitvoice time=6502][se storage=se023.wav]I'm fighting for the sake of everyone, and you're fighting to destroy the whole world, right!?”"
+msgstr "Her neyse, biz kartların seçtiği savaşçılarız, değil mi!? [waitvoice time=4400]Kaderleri çizilmiş rakipler, değil mi!? [waitvoice time=6502][se storage=se023.wav]Ben herkes için savaşıyorum, sen de bütün dünyayı yok etmek için savaşıyorsun, değil mi!?”"
+
+#. ses: CTY0431_SIN_0316f  (Shinji)
+#: 街編・4日目-31.ks:305
+msgctxt "page16.0"
+msgid "“Nice reaction! You catch on quick, Emiya! I bet you love this kind of stuff!”"
+msgstr "“Güzel tepki! Çabuk kavrıyorsun, Emiya! Bu tür şeylere bayılırsın sen!”"
+
+#. ses: CTY0431_SHI_03170  (Shirou)
+#: 街編・4日目-31.ks:309
+msgctxt "page16.1"
+msgid "“Yeah! It's rather hopeless, but winning, losing, crying, bluffing,[se storage=se545.wav] and getting cancelled after 10 episodes, that's the sort of thing I like!"
+msgstr "“Evet! Epey umutsuz ama kazanmak, kaybetmek, ağlamak, blöf yapmak[se storage=se545.wav] ve 10 bölümden sonra yayından kaldırılmak, sevdiğim işler bunlar!"
+
+#. ses: CTY0431_SHI_03171  (Shirou)
+#: 街編・4日目-31.ks:311
+msgctxt "page16.2"
+msgid "And so here I go, Shinji...!"
+msgstr "O halde işte geliyorum, Shinji...!"
+
+#. ses: CTY0431_SHI_03172  (Shirou)
+#: 街編・4日目-31.ks:313
+msgctxt "page16.3"
+msgid "You're the one I can never forgiiive!”"
+msgstr "Asla affedemeyeceğim kişi sensiiin!”"
+
+#. ses: CTY0431_SIN_03173  (Shinji)
+#: 街編・4日目-31.ks:319
+msgctxt "page17.0"
+msgid "“Kuh[line len=3]the protagonist sure can howl."
+msgstr "“Kuh[line len=3]başrol de ne güzel ulurmuş."
+
+#. ses: CTY0431_SIN_03174  (Shinji)
+#: 街編・4日目-31.ks:321
+msgctxt "page17.1"
+msgid "But today, I am the stronger one. Today, you shall know the power of your reawakened rival...!"
+msgstr "Ama bugün güçlü olan benim. Bugün yeniden uyanan rakibinin gücünü tanıyacaksın...!"
+
+#. ses: CTY0431_SIN_03175  (Shinji)
+#: 街編・4日目-31.ks:324
+msgctxt "page17.2"
+msgid "Here I come, Emiya!"
+msgstr "İşte geliyorum, Emiya!"
+
+#. ses: CTY0431_SIN_03176  (Shinji)
+#: 街編・4日目-31.ks:326
+msgctxt "page17.3"
+msgid "Turn this card over and it's the end of my t[ruby text=\"  life\"]urn...!”"
+msgstr "Bu kartı çevir de t[ruby text=\"  hayatım\"]urum bitsin...!”"
+
+#. ses: CTY0431_SHI_03178  (Shirou)
+#: 街編・4日目-31.ks:383
+msgctxt "page19.0"
+msgid "The storm is over."
+msgstr "Fırtına dindi."
+
+#: 街編・4日目-31.ks:385
+msgctxt "page19.1"
+msgid "That whirlwind of[se volume=70 storage=se545.wav] some unknown enthusiasm is gone too, and the two of us have calmed down to the point it's kind of uncomfortable."
+msgstr "O ne idüğü belirsiz coşku[se volume=70 storage=se545.wav] kasırgası da gitti, ikimiz de neredeyse rahatsız edici derecede sakinleştik."
+
+#. ses: CTY0431_SIN_03179  (Shinji)
+#: 街編・4日目-31.ks:391
+msgctxt "page20.0"
+msgid "“Well, I'll be off to my usual spot.”"
+msgstr "“Eh, ben her zamanki yerime gidiyorum.”"
+
+#: 街編・4日目-31.ks:393
+msgctxt "page20.1"
+msgid "\"Yeah,\" I nod in response."
+msgstr "“Peki,” diye başımı sallıyorum."
+
+#: 街編・4日目-31.ks:394
+msgctxt "page20.2"
+msgid "There are times when a man must not be talked to."
+msgstr "Bir adamla konuşulmaması gereken anlar vardır."
+
+#. ses: CTY0431_SIN_0317a  (Shinji)
+#: 街編・4日目-31.ks:403
+msgctxt "page21.0"
+msgid "“Here, you can have this. Please feel free to have fun in the Special section whenever you like.”"
+msgstr "“Al, bunu alabilirsin. Lütfen Özel bölümde istediğin zaman keyfine bak.”"
+
+#: 街編・4日目-31.ks:409
+msgctxt "page21.1"
+msgid "He cheerfully relocates to the other end of the pier."
+msgstr "Neşeyle iskelenin öbür ucuna taşınıyor."
+
+#: 街編・4日目-31.ks:410
+msgctxt "page21.2"
+msgid "Ah, he covered himself with a cardboard box."
+msgstr "Ah, üstünü bir karton kutuyla örttü."
+
+#. ses: CTY0431_SHI_0317b  (Shirou)
+#: 街編・4日目-31.ks:418
+msgctxt "page22.0"
+msgid "“.....................[se volume=60 storage=se544.wav]...I guess I should go back too.”"
+msgstr "“.....................[se volume=60 storage=se544.wav]...Sanırım ben de dönsem iyi olur.”"
+
+#: 街編・4日目-31.ks:419
+msgctxt "page22.1"
+msgid "Purging the last 30 minutes from my memory, I leave the harbor behind."
+msgstr "Son 30 dakikayı hafızamdan silerek limanı ardımda bırakıyorum."
+
+#: 街編・4日目-31.ks:424
+msgctxt "page23.0"
+msgid "Destruction of the earth by Shinji-OH thus narrowly averted, his greatest performance and the tale of the hero that battled against him will be forgotten, having never been told even once. The End."
+msgstr "Dünyanın Shinji-OH tarafından yok edilmesi böylece kıl payı önlendi; onun en büyük performansı ve ona karşı savaşan kahramanın hikayesi, bir kez bile anlatılmadan unutulup gidecek. Son."
+

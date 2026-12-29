@@ -1,0 +1,1992 @@
+# Fate/hollow ataraxia - 魔境編-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 魔境編-15.ks:5
+msgctxt "page0.0"
+msgid "I head towards the castle's parlor."
+msgstr "Şatonun oturma salonuna doğru gidiyorum."
+
+#: 魔境編-15.ks:6
+msgctxt "page0.1"
+msgid "The ceiling here is very high. While Tohsaka's and Sakura's mansions are very impressive, this is on a whole new level."
+msgstr "Buranın tavanı çok yüksek. Tohsaka'nın ve Sakura'nın malikaneleri çok etkileyici olsa da bu bambaşka bir seviye."
+
+#. ses: MAKYO15_SHI_04ddb  (Shirou)
+#: 魔境編-15.ks:16
+msgctxt "page1.0"
+msgid "“...Wow.”"
+msgstr "“...Vay.”"
+
+#: 魔境編-15.ks:17
+msgctxt "page1.1"
+msgid "Pushing open the heavy door, I can't help but exclaim in awe."
+msgstr "Ağır kapıyı itip açarken hayranlıkla bağırmadan edemiyorum."
+
+#: 魔境編-15.ks:21
+msgctxt "page1.2"
+msgid "It's magnificent. Hallways, rooms, everything here is done with grandeur."
+msgstr "Muhteşem. Koridorlar, odalar, buradaki her şey görkemle yapılmış."
+
+#: 魔境編-15.ks:25
+msgctxt "page2.0"
+msgid "It looks like you could have a gorgeous dinner party here."
+msgstr "Burada şahane bir akşam yemeği daveti verilebilir gibi görünüyor."
+
+#: 魔境編-15.ks:26
+msgctxt "page2.1"
+msgid "This is a branch castle used only for the Holy Grail War, and I bet magi aren't the most social bunch. What a waste."
+msgstr "Burası sadece Kutsal Kase Savaşı için kullanılan bir yan şato ve eminim büyücüler pek sosyal bir güruh değildir. Ne büyük israf."
+
+#. ses: MAKYO15_SHI_04ddc  (Shirou)
+#: 魔境編-15.ks:30
+msgctxt "page3.0"
+msgid "“[line len=3]Ah, that's right.”"
+msgstr "“[line len=3]Ha, doğru ya.”"
+
+#: 魔境編-15.ks:31
+msgctxt "page3.1"
+msgid "The moment I see the brilliantly shining chandelier, I remember."
+msgstr "Pırıl pırıl parlayan avizeyi görür görmez hatırlıyorum."
+
+#: 魔境編-15.ks:32
+msgctxt "page3.2"
+msgid "Sakura did mention wanting to have a meal someplace extravagant."
+msgstr "Sakura görkemli bir yerde yemek yemek istediğinden bahsetmişti."
+
+#: 魔境編-15.ks:33
+msgctxt "page3.3"
+msgid "This castle would do nicely for that."
+msgstr "Bu şato bunun için gayet uygun."
+
+#. ses: MAKYO15_SHI_04ddd  (Shirou)
+#: 魔境編-15.ks:40
+msgctxt "page4.0"
+msgid "“...In that case...”"
+msgstr "“...O zaman...”"
+
+#: 魔境編-15.ks:41
+msgctxt "page4.1"
+msgid "First, I have to consult the mistress of the castle."
+msgstr "Önce şatonun hanımına danışmam gerek."
+
+#. ses: MAKYO15_SHI_04dde  (Shirou)
+#: 魔境編-15.ks:47
+msgctxt "page5.0"
+msgid "“...How exactly should I do this? \"Hey, mind lending me your dining room\" or something?”"
+msgstr "“...Bunu tam olarak nasıl yapsam? “Hey, yemek salonunu ödünç verir misin?” gibi bir şey mi desem?”"
+
+#: 魔境編-15.ks:48
+msgctxt "page5.1"
+msgid "The goal is dinner with Sakura."
+msgstr "Hedef, Sakura'yla akşam yemeği."
+
+#: 魔境編-15.ks:49
+msgctxt "page5.2"
+msgid "...Now then. For some reason, Illya's nice to Sakura, but will it really be that easy to get her approval...?"
+msgstr "...Peki. Nedense Illya Sakura'ya karşı iyi, ama onayını almak gerçekten bu kadar kolay olacak mı...?"
+
+#. ses: MAKYO15_SHI_04ddf  (Shirou)
+#: 魔境編-15.ks:62
+msgctxt "page6.0"
+msgid "“Illya, are you there?”"
+msgstr "“Illya, orada mısın?”"
+
+#. ses: MAKYO15_IRI_04de0  (Illya)
+#: 魔境編-15.ks:64
+msgctxt "page6.1"
+msgid "“Shirou? It's alright, come in.”"
+msgstr "“Shirou? Tamam, gel içeri.”"
+
+#: 魔境編-15.ks:71
+msgctxt "page7.0"
+msgid "Worrying about how to broach the subject, I enter the room."
+msgstr "Konuyu nasıl açacağımı dert ederek odaya giriyorum."
+
+#. ses: MAKYO15_IRI_04de1  (Illya)
+#: 魔境編-15.ks:75
+msgctxt "page7.1"
+msgid "“What's wrong, Shirou? Couldn't find the washroom or something?”"
+msgstr "“Ne oldu, Shirou? Lavaboyu bulamadın falan mı?”"
+
+#. ses: MAKYO15_SHI_04de2  (Shirou)
+#: 魔境編-15.ks:77
+msgctxt "page7.2"
+msgid "“I sort of remember where it is... Wait, that's not what this is about, Illya.”"
+msgstr "“Yerini az çok hatırlıyorum... Dur, mesele bu değil, Illya.”"
+
+#. ses: MAKYO15_IRI_04de3  (Illya)
+#: 魔境編-15.ks:82
+msgctxt "page8.0"
+msgid "“Okay, what's up, Shirou?”"
+msgstr "“Peki, ne var, Shirou?”"
+
+#. ses: MAKYO15_SHI_04de4  (Shirou)
+#: 魔境編-15.ks:84
+msgctxt "page8.1"
+msgid "“Um, that is... I know this is kind of impolite to ask, but...”"
+msgstr "“Iı, şey... Bunu sormak biraz kabalık, biliyorum, ama...”"
+
+#: 魔境編-15.ks:89
+msgctxt "page9.0"
+msgid "...Cutting straight to the point isn't particularly tactful."
+msgstr "...Doğrudan konuya girmek pek ince bir davranış sayılmaz."
+
+#: 魔境編-15.ks:90
+msgctxt "page9.1"
+msgid "Well, getting right down to business is better than lying to her."
+msgstr "Ama ona yalan söylemektense lafı hemen açmak daha iyi."
+
+#. ses: MAKYO15_IRI_04de5  (Illya)
+#: 魔境編-15.ks:96
+msgctxt "page10.0"
+msgid "“It's okay. I know you have bad manners already.”"
+msgstr "“Sorun değil. Görgüsüz olduğunu zaten biliyorum.”"
+
+#. ses: MAKYO15_SHI_04de6  (Shirou)
+#: 魔境編-15.ks:98
+msgctxt "page10.1"
+msgid "“......You saying that helps a lot. So, this is a castle, right?”"
+msgstr "“......Bunu söylemen çok işime yarıyor. Yani, burası bir şato, değil mi?”"
+
+#. ses: MAKYO15_IRI_04de7  (Illya)
+#: 魔境編-15.ks:103
+msgctxt "page11.0"
+msgid "“Yes. What about it?”"
+msgstr "“Evet. Ne olmuş?”"
+
+#. ses: MAKYO15_SHI_04de8  (Shirou)
+#: 魔境編-15.ks:105
+msgctxt "page11.1"
+msgid "“Ah. This is rather sudden, but I want to have dinner here, just for two, if possible.”"
+msgstr "“Ah. Biraz ani olacak, ama mümkünse burada baş başa bir akşam yemeği yemek istiyorum.”"
+
+#. ses: MAKYO15_SHI_04dea  (Shirou)
+#: 魔境編-15.ks:164
+msgctxt "page12.0"
+msgid "“With Sakura, that is.”"
+msgstr "“Yani Sakura'yla.”"
+
+#: 魔境編-15.ks:171
+msgctxt "page13.0"
+msgid "Sudden mood change."
+msgstr "Havası bir anda değişiyor."
+
+#: 魔境編-15.ks:172
+msgctxt "page13.1"
+msgid "\"Please don't mind me anymore,\" she seems to be saying while looking like a stricken bunny."
+msgstr "Vurulmuş bir tavşan gibi bakarken sanki “Lütfen artık beni umursama,” diyor."
+
+#. ses: MAKYO15_IRI_04deb  (Illya)
+#: 魔境編-15.ks:181
+msgctxt "page14.0"
+msgid "“Hmm...[waitvoice time=1600][wm canskip=0] A castle date with Sakura? Why?”"
+msgstr "“Hmm...[waitvoice time=1600][wm canskip=0] Sakura'yla şato randevusu mu? Neden?”"
+
+#. ses: MAKYO15_SHI_04dec  (Shirou)
+#: 魔境編-15.ks:183
+msgctxt "page14.1"
+msgid "“Date...? ...A date, huh? I guess you would call that a date. Well, that's kind of vague, but if that's alright...”"
+msgstr "“Randevu mu...? ...Randevu, ha? Sanırım buna randevu denir. Eh, biraz muğlak, ama sakıncası yoksa...”"
+
+#. ses: MAKYO15_IRI_04ded  (Illya)
+#: 魔境編-15.ks:191
+msgctxt "page15.0"
+msgid "“It doesn't matter."
+msgstr "“Fark etmez."
+
+#. ses: MAKYO15_IRI_04dee  (Illya)
+#: 魔境編-15.ks:193
+msgctxt "page15.1"
+msgid "Go sit over there, Shirou.”"
+msgstr "Git şuraya otur, Shirou.”"
+
+#: 魔境編-15.ks:194
+msgctxt "page15.2"
+msgid "Totally outmatched, I accept my defeat and do as I'm told."
+msgstr "Tamamen ezilmiş halde yenilgiyi kabul edip söyleneni yapıyorum."
+
+#. ses: MAKYO15_SHI_04def  (Shirou)
+#: 魔境編-15.ks:201
+msgctxt "page16.0"
+msgid "“I made a little promise with Sakura."
+msgstr "“Sakura'ya küçük bir söz vermiştim."
+
+#. ses: MAKYO15_SHI_04df0  (Shirou)
+#: 魔境編-15.ks:203
+msgctxt "page16.1"
+msgid "One day, we'd dress up and eat dinner someplace extravagant. Thinking about it, you know, this place qualifies better than anywhere else...”"
+msgstr "Bir gün güzelce giyinip görkemli bir yerde akşam yemeği yiyecektik. Düşününce, biliyorsun, burası başka her yerden daha çok uyuyor...”"
+
+#. ses: MAKYO15_IRI_04df1  (Illya)
+#: 魔境編-15.ks:206
+msgctxt "page16.2"
+msgid "“Really? This is only a villa, so it's fairly modest.”"
+msgstr "“Sahiden mi? Burası sadece bir yazlık, epey mütevazı.”"
+
+#: 魔境編-15.ks:207
+msgctxt "page16.3"
+msgid "...Guh."
+msgstr "...Gık."
+
+#: 魔境編-15.ks:208
+msgctxt "page16.4"
+msgid "If this is modest, I wonder where my house would rank."
+msgstr "Burası mütevazıysa benim evim nereye girer acaba."
+
+#. ses: MAKYO15_SHI_04df2  (Shirou)
+#: 魔境編-15.ks:212
+msgctxt "page17.0"
+msgid "“No, this is plenty extravagant. In fact, I bet this is the most extravagant castle in Japan, much less Fuyuki.”"
+msgstr "“Yok, gayet görkemli. Hatta bahse girerim, Fuyuki'yi bırak, Japonya'daki en görkemli şato burasıdır.”"
+
+#: 魔境編-15.ks:214
+msgctxt "page17.1"
+msgid "I say that without flattery."
+msgstr "Bunu yaltaklanmadan söylüyorum."
+
+#: 魔境編-15.ks:215
+msgctxt "page17.2"
+msgid "Indifferent towards my praise of her castle, Illya starts pondering something."
+msgstr "Şatosuna dair övgüme aldırmayan Illya bir şeyler düşünmeye başlıyor."
+
+#. ses: MAKYO15_IRI_04df3  (Illya)
+#: 魔境編-15.ks:221
+msgctxt "page18.0"
+msgid "“I see. Sakura, huh...[waitvoice time=4300][chgfg storage=イリヤ11a(中) time=300 textoff=0] The place is fine, but what are you going to do about the clothes?”"
+msgstr "“Anlıyorum. Sakura, ha...[waitvoice time=4300][chgfg storage=イリヤ11a(中) time=300 textoff=0] Mekan tamam, ama kıyafet işini ne yapacaksın?”"
+
+#. ses: MAKYO15_SHI_04df4  (Shirou)
+#: 魔境編-15.ks:223
+msgctxt "page18.1"
+msgid "“Ah. I have no idea, actually.”"
+msgstr "“Ah. Aslında hiç fikrim yok.”"
+
+#: 魔境編-15.ks:224
+msgctxt "page18.2"
+msgid "As long as the place is set up, it's okay if I just consult with Sakura over what to wear, right?"
+msgstr "Mekan ayarlandığı sürece ne giyeceği konusunda Sakura'yla konuşmam yeter, değil mi?"
+
+#. ses: MAKYO15_IRI_04df5  (Illya)
+#: 魔境編-15.ks:230
+msgctxt "page19.0"
+msgid "“......[waitvoice time=200][chgfg storage=イリヤ01c(中) time=200 textoff=0][say name=イリヤ]In other words, you just thought of that.”"
+msgstr "“......[waitvoice time=200][chgfg storage=イリヤ01c(中) time=200 textoff=0][say name=イリヤ]Yani bunu daha şimdi düşündün.”"
+
+#. ses: MAKYO15_SHI_04df6  (Shirou)
+#: 魔境編-15.ks:232
+msgctxt "page19.1"
+msgid "“I hate to admit it, but yeah. Sorry to trouble you.”"
+msgstr "“Kabul etmek istemiyorum, ama evet. Zahmet verdiğim için kusura bakma.”"
+
+#. ses: MAKYO15_IRI_04df7  (Illya)
+#: 魔境編-15.ks:235
+msgctxt "page19.2"
+msgid "“Yeah, that's definitely Shirou-like.[waitvoice time=4600][chgfg storage=イリヤ11c(中) time=200 textoff=0] Hmm, dressing up Sakura, huh?”"
+msgstr "“Evet, bu kesinlikle tam Shirou'luk.[waitvoice time=4600][chgfg storage=イリヤ11c(中) time=200 textoff=0] Hmm, Sakura'yı süslemek, ha?”"
+
+#: 魔境編-15.ks:239
+msgctxt "page20.0"
+msgid "Her arms folded behind her back, she's lost in thought."
+msgstr "Kollarını arkasında kavuşturmuş, düşüncelere dalmış."
+
+#. ses: MAKYO15_IRI_04df8  (Illya)
+#: 魔境編-15.ks:245
+msgctxt "page21.0"
+msgid "“Yeah, you two I'd have to do that for.”"
+msgstr "“Evet, siz ikiniz için bunu yapmam gerekecek.”"
+
+#. ses: MAKYO15_SHI_04df9  (Shirou)
+#: 魔境編-15.ks:247
+msgctxt "page21.1"
+msgid "“......Meaning?”"
+msgstr "“......Yani?”"
+
+#. ses: MAKYO15_IRI_04dfa  (Illya)
+#: 魔境編-15.ks:252
+msgctxt "page22.0"
+msgid "“If this was a date with Rin, it'd be out of the question."
+msgstr "“Bu Rin'le randevu olsaydı lafı bile edilemezdi."
+
+#. ses: MAKYO15_IRI_04dfb  (Illya)
+#: 魔境編-15.ks:255
+msgctxt "page22.1"
+msgid "Well, if it's Sakura, I'll go along with it."
+msgstr "Eh, Sakura'ysa, varım."
+
+#. ses: MAKYO15_IRI_04dfc  (Illya)
+#: 魔境編-15.ks:258
+msgctxt "page22.2"
+msgid "Alsooo...”"
+msgstr "Ayrııııca...”"
+
+#. ses: MAKYO15_IRI_04dfd  (Illya)
+#: 魔境編-15.ks:264
+msgctxt "page23.0"
+msgid "“After all, Sakura's the one I have to support,[waitvoice time=4000][chgfg time=300 storage=イリヤ11a(中) textoff=0] and you are the one I need to look after, Shirou."
+msgstr "“Ne de olsa arkasında durmam gereken kişi Sakura,[waitvoice time=4000][chgfg time=300 storage=イリヤ11a(中) textoff=0] göz kulak olmam gereken de sensin, Shirou."
+
+#. ses: MAKYO15_IRI_04dfe  (Illya)
+#: 魔境編-15.ks:266
+msgctxt "page23.1"
+msgid "Isn't that right, Onii-chan?”"
+msgstr "Öyle değil mi, Onii-chan?”"
+
+#. ses: MAKYO15_SHI_04dff  (Shirou)
+#: 魔境編-15.ks:271
+msgctxt "page24.0"
+msgid "Uugh, what a useless brother I am."
+msgstr "Ööf, ne işe yaramaz bir ağabeyim."
+
+#: 魔境編-15.ks:272
+msgctxt "page24.1"
+msgid "Still, there's no one else I can ask."
+msgstr "Yine de başka isteyebileceğim kimse yok."
+
+#: 魔境編-15.ks:273
+msgctxt "page24.2"
+msgid "Having stoically endured the \"worthless older brother\" branding, I'm now expected to ask the splendid little sister for a favor."
+msgstr "“Ne işe yaramaz ağabey” damgasına metanetle katlandıktan sonra şimdi de bu muhteşem küçük kız kardeşten bir iyilik istemem bekleniyor."
+
+#. ses: MAKYO15_SHI_04e00  (Shirou)
+#: 魔境編-15.ks:277
+msgctxt "page25.0"
+msgid "“So, is that an \"OK\"?”"
+msgstr "“Yani bu bir “OK” mi?”"
+
+#. ses: MAKYO15_IRI_04e01  (Illya)
+#: 魔境編-15.ks:280
+msgctxt "page25.1"
+msgid "“Yeah, so let's have a dinner party tonight."
+msgstr "“Evet, bu akşam bir yemek daveti verelim."
+
+#. ses: MAKYO15_IRI_04e02  (Illya)
+#: 魔境編-15.ks:282
+msgctxt "page25.2"
+msgid "We should have lots of fancy clothing stored somewhere, I'll let you borrow them.”"
+msgstr "Bir yerlerde bir sürü şık kıyafet olmalı, onları sana ödünç veririm.”"
+
+#. ses: MAKYO15_SHI_04e03  (Shirou)
+#: 魔境編-15.ks:284
+msgctxt "page25.3"
+msgid "“Really!?”"
+msgstr "“Sahi mi!?”"
+
+#: 魔境編-15.ks:287
+msgctxt "page26.0"
+msgid "Suddenly, everything's looking up."
+msgstr "Birden her şey yoluna giriyor."
+
+#: 魔境編-15.ks:288
+msgctxt "page26.1"
+msgid "Indeed, why wouldn't they have dresses in a castle? Meaning, the clothes part is taken care of."
+msgstr "Gerçekten de, bir şatoda neden elbise olmasın? Demek ki kıyafet işi de halloldu."
+
+#: 魔境編-15.ks:293
+msgctxt "page27.0"
+msgid "Thank you, Illya[line len=3]I'm so happy I want to give you a big hug, right now."
+msgstr "Teşekkür ederim, Illya[line len=3]o kadar mutluyum ki şu an sana sımsıkı sarılmak istiyorum."
+
+#: 魔境編-15.ks:294
+msgctxt "page27.1"
+msgid "...For some reason, Illya seems to be suppressing a strange giggle."
+msgstr "...Nedense Illya tuhaf bir kıkırdamayı bastırıyor gibi."
+
+#. ses: MAKYO15_SHI_04e04  (Shirou)
+#: 魔境編-15.ks:300
+msgctxt "page28.0"
+msgid "“...Did I do anything weird?”"
+msgstr "“...Tuhaf bir şey mi yaptım?”"
+
+#. ses: MAKYO15_IRI_04e05  (Illya)
+#: 魔境編-15.ks:303
+msgctxt "page28.1"
+msgid "“Hehe. What, you haven't noticed yet?”"
+msgstr "“Hehe. Ne, hala fark etmedin mi?”"
+
+#. ses: MAKYO15_SHI_04e06  (Shirou)
+#: 魔境編-15.ks:305
+msgctxt "page28.2"
+msgid "“What is it?”"
+msgstr "“Ne oldu?”"
+
+#: 魔境編-15.ks:307
+msgctxt "page28.3"
+msgid "Illya circles around while surveying me."
+msgstr "Illya beni süze süze etrafımda dolanıyor."
+
+#: 魔境編-15.ks:308
+msgctxt "page28.4"
+msgid "...I have a bad feeling about that smile."
+msgstr "...O gülümsemeyle ilgili içimde kötü bir his var."
+
+#. ses: MAKYO15_IRI_04e07  (Illya)
+#: 魔境編-15.ks:314
+msgctxt "page29.0"
+msgid "“Shirou? Do you plan on coming to the dinner party at our castle wearing that?”"
+msgstr "“Shirou? Şatomuzdaki akşam yemeği davetine bu kılıkla mı gelmeyi düşünüyorsun?”"
+
+#. ses: MAKYO15_SHI_04e08  (Shirou)
+#: 魔境編-15.ks:317
+msgctxt "page29.1"
+msgid "These clothes will be fine for dinner[line len=2]no, I better check and make sure."
+msgstr "Bu kıyafet yemek için gayet iyi[line len=2]yok, bir bakıp emin olayım."
+
+#: 魔境編-15.ks:318
+msgctxt "page29.2"
+msgid "Sweatshirt, jeans and sneakers..."
+msgstr "Sweatshirt, kot pantolon ve spor ayakkabı..."
+
+#. ses: MAKYO15_SHI_04e09  (Shirou)
+#: 魔境編-15.ks:322
+msgctxt "page30.0"
+msgid "“Wait, wouldn't it be bad if I don't change!?”"
+msgstr "“Dur, üstümü değiştirmezsem kötü olmaz mı!?”"
+
+#. ses: MAKYO15_IRI_04e0a  (Illya)
+#: 魔境編-15.ks:326
+msgctxt "page30.1"
+msgid "“It's too late to act surprised. There's no point in Sakura dressing up if you're wearing that, right?”"
+msgstr "“Şaşırmış gibi yapmak için çok geç. Sen bunu giyerken Sakura'nın süslenmesinin bir anlamı yok, değil mi?”"
+
+#. ses: MAKYO15_SHI_04e0b  (Shirou)
+#: 魔境編-15.ks:330
+msgctxt "page31.0"
+msgid "“I get it, but still...”"
+msgstr "“Anlıyorum, ama yine de...”"
+
+#: 魔境編-15.ks:331
+msgctxt "page31.1"
+msgid "I don't have a suit in the first place."
+msgstr "Zaten bir takım elbisem yok."
+
+#: 魔境編-15.ks:332
+msgctxt "page31.2"
+msgid "Would it be better if I wore the Homurahara uniform? That's somewhat better as an outfit."
+msgstr "Homurahara üniformasını mı giysem daha iyi olur? Kıyafet olarak biraz daha iyi."
+
+#. ses: MAKYO15_IRI_04e0c  (Illya)
+#: 魔境編-15.ks:338
+msgctxt "page32.0"
+msgid "“Hey, Shirou? Just like you were going to dress Sakura up, what I actually agreed to[waitvoice time=6500][chgfg time=200 storage=イリヤ01f(近) textoff=0] was seeing you try a few outfits on, you know?”"
+msgstr "“Hey, Shirou? Tıpkı senin Sakura'yı süslemek istemen gibi, benim asıl kabul ettiğim şey[waitvoice time=6500][chgfg time=200 storage=イリヤ01f(近) textoff=0] senin birkaç kıyafet denemeni görmekti, biliyor musun?”"
+
+#: 魔境編-15.ks:341
+msgctxt "page33.0"
+msgid "Illya giggles cheerfully."
+msgstr "Illya neşeyle kıkırdıyor."
+
+#: 魔境編-15.ks:342
+msgctxt "page33.1"
+msgid "I feel like she wants to put my consciousness into some strange doll for her to play with... Did I dig my own grave, by chance?"
+msgstr "Sanki bilincimi tuhaf bir bebeğe koyup onunla oynamak istiyor gibi hissediyorum... Yoksa kendi mezarımı mı kazdım?"
+
+#. ses: MAKYO15_IRI_04e0d  (Illya)
+#: 魔境編-15.ks:348
+msgctxt "page34.0"
+msgid "“Shirou? I won't ask you to come dressed for an imperial dinner, but it's not good to completely ignore manners.”"
+msgstr "“Shirou? Senden bir imparatorluk yemeğine gider gibi giyinip gelmeni istemeyeceğim, ama görgüyü tamamen yok saymak da iyi değil.”"
+
+#. ses: MAKYO15_SHI_04e0e  (Shirou)
+#: 魔境編-15.ks:350
+msgctxt "page34.1"
+msgid "“It is a dinner at a castle after all, so I...”"
+msgstr "“Sonuçta şatoda bir akşam yemeği, o yüzden ben...”"
+
+#. ses: MAKYO15_IRI_04e0f  (Illya)
+#: 魔境編-15.ks:355
+msgctxt "page35.0"
+msgid "“Besides, I'm sure Sakura wants to see you dressed up as well... [chgfg time=300 storage=イリヤ01c(近) textoff=0]Okay, it's decided. Sella! Liz!”"
+msgstr "“Hem eminim Sakura da seni süslenmiş görmek istiyordur... [chgfg time=300 storage=イリヤ01c(近) textoff=0]Tamam, karar verildi. Sella! Liz!”"
+
+#: 魔境編-15.ks:376
+msgctxt "page36.0"
+msgid "She only has to clap her hands once for the maids to appear."
+msgstr "Hizmetçilerin ortaya çıkması için ellerini bir kez çırpması yetiyor."
+
+#: 魔境編-15.ks:377
+msgctxt "page36.1"
+msgid "Are they ninjas or something? That's how fast they came."
+msgstr "Ninja mı bunlar? O kadar hızlı geldiler."
+
+#. ses: MAKYO15_SER_04e10  (Sella)
+#: 魔境編-15.ks:384
+msgctxt "page37.0"
+msgid "“How may I be of service, Milady?”"
+msgstr "“Nasıl hizmet edebilirim, Hanımım?”"
+
+#. ses: MAKYO15_IRI_04e11  (Illya)
+#: 魔境編-15.ks:387
+msgctxt "page37.1"
+msgid "“Prepare a tuxedo for Shirou. One with a black tie, white collared shirt and leather shoes."
+msgstr "“Shirou için bir smokin hazırla. Siyah papyonlu, beyaz yakalı gömlekli ve deri ayakkabılı olsun."
+
+#. ses: MAKYO15_IRI_04e12  (Illya)
+#: 魔境編-15.ks:389
+msgctxt "page37.2"
+msgid "When you finish, prepare a dress for Sakura, and make preparations for tonight's dinner.”"
+msgstr "Bitirince Sakura için bir elbise hazırla ve bu akşamki yemeğin hazırlıklarını yap.”"
+
+#. ses: MAKYO15_SER_04e13  (Sella)
+#: 魔境編-15.ks:394
+msgctxt "page38.0"
+msgid "“As you wish, Milady.”"
+msgstr "“Emredersiniz, Hanımım.”"
+
+#. ses: MAKYO15_RIZ_04e14  (Leysritt)
+#: 魔境編-15.ks:401
+msgctxt "page38.1"
+msgid "“...Illya, this, too much...?”"
+msgstr "“...Illya, bu, fazla değil mi...?”"
+
+#. ses: MAKYO15_IRI_04e15  (Illya)
+#: 魔境編-15.ks:404
+msgctxt "page38.2"
+msgid "“Right, Shirou may resist, but dress him forcibly, if necessary.”"
+msgstr "“Evet, Shirou direnebilir, ama gerekirse zorla giydirin.”"
+
+#: 魔境編-15.ks:409
+msgctxt "page39.0"
+msgid "Right in front of my eyes, the preparations proceed without a hitch."
+msgstr "Gözümün önünde hazırlıklar tıkır tıkır ilerliyor."
+
+#: 魔境編-15.ks:410
+msgctxt "page39.1"
+msgid "To think I'd get stuck wearing a tuxedo..."
+msgstr "Smokin giymek zorunda kalacağım kimin aklına gelirdi..."
+
+#: 魔境編-15.ks:411
+msgctxt "page39.2"
+msgid "Not only do they have fancy dresses on hand, but even tuxedos for men... That's the Einzberns for you. Wait, this isn't the time to be impressed."
+msgstr "Ellerinde yalnız şık elbiseler değil, erkekler için smokin bile var... Einzbernler işte. Dur, etkilenmenin sırası değil."
+
+#. ses: MAKYO15_SER_04e16  (Sella)
+#: 魔境編-15.ks:418
+msgctxt "page40.0"
+msgid "“...First, we need to take Emiya-sama's measurements. Leysritt!”"
+msgstr "“...Önce Emiya-sama'nın ölçülerini almamız gerek. Leysritt!”"
+
+#. ses: MAKYO15_RIZ_04e17  (Leysritt)
+#: 魔境編-15.ks:421
+msgctxt "page40.1"
+msgid "“...Got it, Sella.”"
+msgstr "“...Anladım, Sella.”"
+
+#: 魔境編-15.ks:447
+msgctxt "page41.0"
+msgid "I don't know where in that dress Liz was carrying the measuring tape she just produced."
+msgstr "Liz az önce çıkardığı mezurayı o elbisenin neresinde taşıyordu, bilmiyorum."
+
+#: 魔境編-15.ks:448
+msgctxt "page41.1"
+msgid "Tape in hand, Sella measures me like I'm an eyesore of an obstacle to be overcome."
+msgstr "Elinde mezura, Sella beni aşılması gereken göz tırmalayıcı bir engelmişim gibi ölçüyor."
+
+#. ses: MAKYO15_SHI_04e18  (Shirou)
+#: 魔境編-15.ks:452
+msgctxt "page42.0"
+msgid "“...Are you sure I'm fit for this, Illya?”"
+msgstr "“...Bunun altından kalkabileceğime emin misin, Illya?”"
+
+#. ses: MAKYO15_IRI_04e19  (Illya)
+#: 魔境編-15.ks:456
+msgctxt "page42.1"
+msgid "“Just surrender and accept it. You want to see Sakura in a dress, don't you?[waitvoice time=6000][chgfg time=300 storage=リズ01c(近) textoff=0] This is the Law of Equivalent Exchange.”"
+msgstr "“Teslim ol ve kabullen. Sakura'yı elbiseyle görmek istiyorsun, değil mi?[waitvoice time=6000][chgfg time=300 storage=リズ01c(近) textoff=0] Bu Eşdeğer Takas Yasası.”"
+
+#: 魔境編-15.ks:461
+msgctxt "page43.0"
+msgid "That was quite a magus-like statement."
+msgstr "Epey büyücüce bir laftı."
+
+#: 魔境編-15.ks:462
+msgctxt "page43.1"
+msgid "...Though thinking about it, wearing a tuxedo is pretty cheap in comparison..."
+msgstr "...Gerçi düşününce, smokin giymek kıyasla çok ucuz bir bedel..."
+
+#. ses: MAKYO15_SHI_04e1a  (Shirou)
+#: 魔境編-15.ks:466
+msgctxt "page44.0"
+msgid "“Right, I need to go tell Sakura about this.”"
+msgstr "“Doğru, gidip bunu Sakura'ya söylemem lazım.”"
+
+#. ses: MAKYO15_IRI_04e1b  (Illya)
+#: 魔境編-15.ks:470
+msgctxt "page44.1"
+msgid "“You don't need to worry, I'll send Sakura a written invitation. You'll get one too, of course.”"
+msgstr "“Dert etmene gerek yok, Sakura'ya yazılı bir davetiye gönderirim. Sana da gelecek tabii.”"
+
+#: 魔境編-15.ks:475
+msgctxt "page45.0"
+msgid "A written invitation... This is the real deal."
+msgstr "Yazılı davetiye... Bu işin ciddisi."
+
+#: 魔境編-15.ks:476
+msgctxt "page45.1"
+msgid "A real dinner party would involve delivering these invites in advance, but I could never imagine getting involved in something like that."
+msgstr "Gerçek bir davette bu davetiyeler önceden gönderilirdi, ama öyle bir şeye karışacağımı hayal bile edemezdim."
+
+#. ses: MAKYO15_SHI_04e1c  (Shirou)
+#: 魔境編-15.ks:480
+msgctxt "page46.0"
+msgid "“Sorry for all the trouble.”"
+msgstr "“Bütün bu zahmet için özür dilerim.”"
+
+#. ses: MAKYO15_IRI_04e1d  (Illya)
+#: 魔境編-15.ks:484
+msgctxt "page46.1"
+msgid "“It's fine. It's for the sake of you two, after all.[waitvoice time=3800][chgfg time=200 storage=イリヤ06b(遠) textoff=0] Hehehe.”"
+msgstr "“Sorun değil. Sonuçta ikiniz için.[waitvoice time=3800][chgfg time=200 storage=イリヤ06b(遠) textoff=0] Hehehe.”"
+
+#: 魔境編-15.ks:486
+msgctxt "page46.2"
+msgid "She's really enjoying planning this."
+msgstr "Bunu planlamaktan gerçekten keyif alıyor."
+
+#: 魔境編-15.ks:487
+msgctxt "page46.3"
+msgid "Liz and Sella seem to be wasting no time preparing the outfit, so I have to prepare for the worst."
+msgstr "Liz ve Sella kıyafeti hazırlamakta hiç vakit kaybetmiyor gibi, o yüzden kendimi en kötüsüne hazırlamalıyım."
+
+#. ses: MAKYO15_SER_04e1e  (Sella)
+#: 魔境編-15.ks:497
+msgctxt "page47.0"
+msgid "“Emiya-sama,[waitvoice time=1200][chgfg time=300 storage=リズ01c(近) textoff=0] the clothing has been prepared. Please come this way.”"
+msgstr "“Emiya-sama,[waitvoice time=1200][chgfg time=300 storage=リズ01c(近) textoff=0] kıyafetiniz hazır. Lütfen bu taraftan buyurun.”"
+
+#. ses: MAKYO15_SHI_04e1f  (Shirou)
+#: 魔境編-15.ks:499
+msgctxt "page47.1"
+msgid "“Yeah... Illya, I'm sure you'll laugh after seeing me in these fancy clothes.”"
+msgstr "“Evet... Illya, eminim beni bu şık kıyafetlerle görünce güleceksin.”"
+
+#. ses: MAKYO15_IRI_04e22  (Illya)
+#: 魔境編-15.ks:502
+msgctxt "page47.2"
+msgid "“I wonder about that. I'm looking forward to it.”"
+msgstr "“Bilmem ki. Sabırsızlıkla bekliyorum.”"
+
+#. ses: MAKYO15_SHI_04e23  (Shirou)
+#: 魔境編-15.ks:511
+msgctxt "page48.0"
+msgid "“*sigh*...”"
+msgstr "“*of*...”"
+
+#: 魔境編-15.ks:513
+msgctxt "page48.1"
+msgid "It's tiring to wear something you're not used to."
+msgstr "Alışık olmadığın bir şey giymek yorucu."
+
+#: 魔境編-15.ks:514
+msgctxt "page48.2"
+msgid "I feel like I'm constantly being strangled in this collared shirt and bow tie."
+msgstr "Bu yakalı gömlek ve papyonla sürekli boğuluyormuşum gibi hissediyorum."
+
+#: 魔境編-15.ks:522
+msgctxt "page49.0"
+msgid "I look into the mirror in front of me."
+msgstr "Önümdeki aynaya bakıyorum."
+
+#: 魔境編-15.ks:523
+msgctxt "page49.1"
+msgid "Seeing myself in a black tuxedo is really uncomfortable. I've never even worn a suit, and this ceremonial outfit is way past that."
+msgstr "Kendimi siyah smokinle görmek gerçekten rahatsız edici. Daha takım elbise bile giymedim, bu tören kıyafeti ise onun çok ötesinde."
+
+#. ses: MAKYO15_SHI_04e24  (Shirou)
+#: 魔境編-15.ks:528
+msgctxt "page50.0"
+msgid "Besides, there's the problem of Sakura's dress."
+msgstr "Üstelik bir de Sakura'nın elbisesi meselesi var."
+
+#: 魔境編-15.ks:529
+msgctxt "page50.1"
+msgid "I haven't even had a peek at it."
+msgstr "Ona şöyle bir göz bile atamadım."
+
+#: 魔境編-15.ks:530
+msgctxt "page50.2"
+msgid "When I went to Sakura's room, Illya stopped me and just said, \"Look forward to when you see her.\""
+msgstr "Sakura'nın odasına gittiğimde Illya beni durdurup sadece “Onu gördüğün anı bekle,” dedi."
+
+#: 魔境編-15.ks:533
+msgctxt "page51.0"
+msgid "With that, I'm waiting in the lobby for Sakura to finish getting ready[line len=3]"
+msgstr "Bunun üzerine lobide Sakura'nın hazırlanmasını bekliyorum[line len=3]"
+
+#: 魔境編-15.ks:538
+msgctxt "page51.1"
+msgid "Soon, the promised time comes."
+msgstr "Çok geçmeden kararlaştırılan an geliyor."
+
+#. ses: MAKYO15_IRI_04e25  (Illya)
+#: 魔境編-15.ks:544
+msgctxt "page52.0"
+msgid "“[line len=2]Ehehe, it suits you well, Shirou.”"
+msgstr "“[line len=2]Ehehe, sana yakışmış, Shirou.”"
+
+#. ses: MAKYO15_SHI_04e26  (Shirou)
+#: 魔境編-15.ks:546
+msgctxt "page52.1"
+msgid "“[shock vmax=20 time=300 count=-3]...!? Oh, it's just you, Illya."
+msgstr "“[shock vmax=20 time=300 count=-3]...!? Ha, senmişsin, Illya."
+
+#. ses: MAKYO15_SHI_04e27  (Shirou)
+#: 魔境編-15.ks:548
+msgctxt "page52.2"
+msgid "Are you not dressing up?”"
+msgstr "Sen süslenmeyecek misin?”"
+
+#. ses: MAKYO15_IRI_04e28  (Illya)
+#: 魔境編-15.ks:551
+msgctxt "page52.3"
+msgid "“I'm not part of high society yet, this is semi-formal."
+msgstr "“Daha yüksek sosyeteden sayılmam, bu yarı resmi."
+
+#. ses: MAKYO15_IRI_04e29  (Illya)
+#: 魔境編-15.ks:554
+msgctxt "page52.4"
+msgid "But look at you, aren't you just perfect now?”"
+msgstr "Ama sana bir bak, şimdi tam mükemmel olmadın mı?”"
+
+#: 魔境編-15.ks:558
+msgctxt "page53.0"
+msgid "I don't have a clue."
+msgstr "Hiçbir fikrim yok."
+
+#: 魔境編-15.ks:559
+msgctxt "page53.1"
+msgid "I can't really judge whether or not this tuxedo looks any good."
+msgstr "Bu smokin iyi duruyor mu durmuyor mu, gerçekten karar veremiyorum."
+
+#. ses: MAKYO15_SHI_04e2a  (Shirou)
+#: 魔境編-15.ks:563
+msgctxt "page54.0"
+msgid "“I have no idea. This is my first time doing something like this.”"
+msgstr "“Hiç bilmiyorum. Böyle bir şeyi ilk defa yapıyorum.”"
+
+#. ses: MAKYO15_IRI_04e2b  (Illya)
+#: 魔境編-15.ks:566
+msgctxt "page54.1"
+msgid "“Really? This look isn't like the normal you, but it's interesting in its own way."
+msgstr "“Sahiden mi? Bu hal her zamanki sana benzemiyor, ama kendi çapında ilginç."
+
+#. ses: MAKYO15_IRI_04e2c  (Illya)
+#: 魔境編-15.ks:570
+msgctxt "page54.2"
+msgid "After that... It should be the princess' debut.”"
+msgstr "Bundan sonra... Sıra prensesin ilk sahneye çıkışında.”"
+
+#: 魔境編-15.ks:574
+msgctxt "page55.0"
+msgid "Princess[line len=3]does she mean Sakura?"
+msgstr "Prenses[line len=3]Sakura'yı mı kastediyor?"
+
+#: 魔境編-15.ks:575
+msgctxt "page55.1"
+msgid "I turn my attention to the grand staircase. The preparations were being made on the upper floor, so I expect her to come down that way."
+msgstr "Büyük merdivene dikkat kesiliyorum. Hazırlıklar üst katta yapılıyordu, o yüzden oradan inmesini bekliyorum."
+
+#. ses: MAKYO15_IRI_04e2e  (Illya)
+#: 魔境編-15.ks:584
+msgctxt "page56.0"
+msgid "I'm holding my breath waiting, but Sakura's not coming."
+msgstr "Nefesimi tutmuş bekliyorum, ama Sakura gelmiyor."
+
+#: 魔境編-15.ks:585
+msgctxt "page56.1"
+msgid "Maybe she got lost... as if."
+msgstr "Belki kaybolmuştur... yok canım."
+
+#: 魔境編-15.ks:586
+msgctxt "page56.2"
+msgid "Apparently tired of waiting, Illya calls out."
+msgstr "Beklemekten sıkılmış olacak, Illya sesleniyor."
+
+#. ses: MAKYO15_IRI_04e2f  (Illya)
+#: 魔境編-15.ks:592
+msgctxt "page57.0"
+msgid "“Sakura? What's wrong?”"
+msgstr "“Sakura? Ne oldu?”"
+
+#. ses: MAKYO15_SAK_04e30  (Sakura)
+#: 魔境編-15.ks:594
+msgctxt "page57.1"
+msgid "“U-Um, Senpai's right there, isn't he?”"
+msgstr "“Iı, Senpai orada, değil mi?”"
+
+#: 魔境編-15.ks:595
+msgctxt "page57.2"
+msgid "Only her voice reaches me."
+msgstr "Bana yalnızca sesi ulaşıyor."
+
+#: 魔境編-15.ks:596
+msgctxt "page57.3"
+msgid "I'm glad she's actually there, but I do wonder why she won't show herself."
+msgstr "Gerçekten orada olmasına sevindim, ama neden ortaya çıkmadığını merak ediyorum."
+
+#. ses: MAKYO15_IRI_04e31  (Illya)
+#: 魔境編-15.ks:602
+msgctxt "page58.0"
+msgid "“He's here. And in a tuxedo too.”"
+msgstr "“Burada. Üstelik smokinli.”"
+
+#. ses: MAKYO15_SAK_04e32  (Sakura)
+#: 魔境編-15.ks:604
+msgctxt "page58.1"
+msgid "“Ah... I-Is that right?"
+msgstr "“Ah... Ö-Öyle mi?"
+
+#. ses: MAKYO15_SAK_04e33  (Sakura)
+#: 魔境編-15.ks:606
+msgctxt "page58.2"
+msgid "B-But I... I don't look good in this, so, that is...”"
+msgstr "A-Ama bu bende... iyi durmadı, o yüzden, şey...”"
+
+#. ses: MAKYO15_IRI_04e34  (Illya)
+#: 魔境編-15.ks:609
+msgctxt "page58.3"
+msgid "“Hm～m... Could it be that you are embarrassed even after coming this far, Sakura?”"
+msgstr "“Hm～m... Yoksa buraya kadar geldikten sonra utanıyor musun, Sakura?”"
+
+#: 魔境編-15.ks:613
+msgctxt "page59.0"
+msgid "...Look at that, Sakura's embarrassed, too."
+msgstr "...Bak sen, Sakura da utanıyormuş."
+
+#: 魔境編-15.ks:614
+msgctxt "page59.1"
+msgid "Getting invited to a fancy dress up dinner party out of the blue, I bet she'd be just as shy as I am, if not more."
+msgstr "Durup dururken şık bir kıyafet davetine çağrılınca, eminim benim kadar, belki daha da fazla çekiniyordur."
+
+#. ses: MAKYO15_IRI_04e35  (Illya)
+#: 魔境編-15.ks:620
+msgctxt "page60.0"
+msgid "“Hehe～.[waitvoice time=1500][chgfg time=300 storage=イリヤ01c(中) textoff=0] And you were so into it just a little while ago, saying how glad Senpai would be to see you in that dress, weren't you?”"
+msgstr "“Hehe～.[waitvoice time=1500][chgfg time=300 storage=イリヤ01c(中) textoff=0] Daha biraz önce nasıl hevesliydin, Senpai'nin seni o elbiseyle görünce ne kadar sevineceğini söylüyordun, değil mi?”"
+
+#. ses: MAKYO15_SAK_04e36  (Sakura)
+#: 魔境編-15.ks:622
+msgctxt "page60.1"
+msgid "“I-Illya-san! B-But Senpai...”"
+msgstr "“I-Illya-san! A-Ama Senpai...”"
+
+#. ses: MAKYO15_SHI_04e37  (Shirou)
+#: 魔境編-15.ks:626
+msgctxt "page61.0"
+msgid "“Well, this outfit doesn't really suit me either, so it's all good. Besides, you wouldn't look bad in anything.”"
+msgstr "“Eh, bu kıyafet de bana pek yakışmadı, o yüzden sorun yok. Hem sana ne giysen yakışır.”"
+
+#: 魔境編-15.ks:627
+msgctxt "page61.1"
+msgid "Certainly not any worse than me in a tuxedo."
+msgstr "En azından smokinli benden daha kötü olamaz."
+
+#. ses: MAKYO15_SAK_04e38  (Sakura)
+#: 魔境編-15.ks:631
+msgctxt "page62.0"
+msgid "“...Senpai, um, could you please not laugh?”"
+msgstr "“...Senpai, şey, lütfen gülme, olur mu?”"
+
+#. ses: MAKYO15_SHI_04e39  (Shirou)
+#: 魔境編-15.ks:633
+msgctxt "page62.1"
+msgid "“You too, don't laugh when you see me.”"
+msgstr "“Sen de beni görünce gülme.”"
+
+#. ses: MAKYO15_IRI_04e3a  (Illya)
+#: 魔境編-15.ks:636
+msgctxt "page62.2"
+msgid "“Geez, you two are making me mad... Don't worry, Sakura. That's the best evening dress in the house. If Shirou laughs, I'll make sure to give him an appropriate punishment.”"
+msgstr "“Off, ikiniz de beni kızdırıyorsunuz... Merak etme, Sakura. Evdeki en güzel gece elbisesi o. Shirou gülerse ona uygun cezayı ben veririm.”"
+
+#: 魔境編-15.ks:642
+msgctxt "page63.0"
+msgid "She whispers to me that the reverse is also true."
+msgstr "Tersinin de geçerli olduğunu kulağıma fısıldıyor."
+
+#: 魔境編-15.ks:643
+msgctxt "page63.1"
+msgid "...It can't be helped if I'm laughed at, so I whisper to her to be gentle."
+msgstr "...Bana gülünürse yapacak bir şey yok, o yüzden ona insaflı ol diye fısıldıyorum."
+
+#. ses: MAKYO15_SAK_04e3b  (Sakura)
+#: 魔境編-15.ks:649
+msgctxt "page64.0"
+msgid "“...Right. Then, Senpai...”"
+msgstr "“...Peki. O zaman, Senpai...”"
+
+#: 魔境編-15.ks:651
+msgctxt "page64.1"
+msgid "I hear the rustling of a dress."
+msgstr "Bir elbisenin hışırtısını duyuyorum."
+
+#: 魔境編-15.ks:652
+msgctxt "page64.2"
+msgid "Sakura appears above the hall."
+msgstr "Sakura salonun üstünde beliriyor."
+
+#. ses: MAKYO15_SAK_04e3c  (Sakura)
+#: 魔境編-15.ks:670
+msgctxt "page65.0"
+msgid "Like the picture of a lady straight out of a movie."
+msgstr "Filmden fırlamış bir hanımefendinin resmi gibi."
+
+#: 魔境編-15.ks:671
+msgctxt "page65.1"
+msgid "A dress with a large amount of exposure around the shoulders."
+msgstr "Omuzları hayli açık bir elbise."
+
+#: 魔境編-15.ks:672
+msgctxt "page65.2"
+msgid "Pearls and hair ornaments to accentuate her white skin."
+msgstr "Beyaz tenini vurgulayan inciler ve saç süsleri."
+
+#: 魔境編-15.ks:673
+msgctxt "page65.3"
+msgid "Lips made up with rouge."
+msgstr "Rujla boyanmış dudaklar."
+
+#: 魔境編-15.ks:674
+msgctxt "page65.4"
+msgid "And above all, the very fact of witnessing Sakura's first dress appearance is blinding."
+msgstr "Ve her şeyden önemlisi, Sakura'nın ilk kez elbiseyle görünüşüne tanık olmanın kendisi göz kamaştırıcı."
+
+#. ses: MAKYO15_SHI_04e3d  (Shirou)
+#: 魔境編-15.ks:681
+msgctxt "page66.0"
+msgid "We both look over each other and have no words to say."
+msgstr "İkimiz de birbirimize bakıyoruz ve söyleyecek söz bulamıyoruz."
+
+#: 魔境編-15.ks:682
+msgctxt "page66.1"
+msgid "Sakura's just standing still."
+msgstr "Sakura öylece kıpırdamadan duruyor."
+
+#. ses: MAKYO15_IRI_04e3e  (Illya)
+#: 魔境編-15.ks:688
+msgctxt "page67.0"
+msgid "“Hey, Shirou.[waitvoice time=1700][shock vmax=10 time=500 count=-3] Get it together and escort her, or do you plan on making a girl feel embarrassed?”"
+msgstr "“Hey, Shirou.[waitvoice time=1700][shock vmax=10 time=500 count=-3] Kendine gel de ona eşlik et, yoksa bir kızı utandırmayı mı planlıyorsun?”"
+
+#: 魔境編-15.ks:689
+msgctxt "page67.1"
+msgid "An elbow pokes me in the back."
+msgstr "Sırtıma bir dirsek dürtüyor."
+
+#. ses: MAKYO15_SHI_04e3f  (Shirou)
+#: 魔境編-15.ks:693
+msgctxt "page68.0"
+msgid "“Ah[line len=3]Yeah, I'll do that.”"
+msgstr "“Ah[line len=3]Evet, öyle yapayım.”"
+
+#: 魔境編-15.ks:694
+msgctxt "page68.1"
+msgid "Thus prompted, I move forward."
+msgstr "Böyle dürtülünce ilerliyorum."
+
+#: 魔境編-15.ks:698
+msgctxt "page68.2"
+msgid "Calming my breathing a little, I ascend the stairs."
+msgstr "Nefesimi biraz yatıştırıp merdivenleri çıkıyorum."
+
+#: 魔境編-15.ks:699
+msgctxt "page68.3"
+msgid "Seeing Sakura like that, what should I say?"
+msgstr "Sakura'yı böyle görünce ne demeliyim?"
+
+#. ses: MAKYO15_SHI_04e40  (Shirou)
+#: 魔境編-15.ks:706
+msgctxt "page69.0"
+msgid "“Yeah, it... suits you well, Sakura.”"
+msgstr "“Evet, sana... çok yakışmış, Sakura.”"
+
+#. ses: MAKYO15_SAK_04e41  (Sakura)
+#: 魔境編-15.ks:709
+msgctxt "page69.1"
+msgid "“Um, you too, Senpai... It's my first time seeing you dressed so sharply.”"
+msgstr "“Iı, sen de, Senpai... Seni ilk defa bu kadar şık görüyorum.”"
+
+#. ses: MAKYO15_SHI_04e42  (Shirou)
+#: 魔境編-15.ks:713
+msgctxt "page70.0"
+msgid "“I-Is that so...? Yeah, I guess it is."
+msgstr "“Ö-Öyle mi...? Evet, sanırım öyle."
+
+#. ses: MAKYO15_SHI_04e43  (Shirou)
+#: 魔境編-15.ks:715
+msgctxt "page70.1"
+msgid "I don't even own a suit, after all.”"
+msgstr "Sonuçta bir takım elbisem bile yok.”"
+
+#: 魔境編-15.ks:716
+msgctxt "page70.2"
+msgid "Having never cared about it until now, I do feel a tinge of regret."
+msgstr "Şimdiye kadar hiç umursamamış olsam da içimde hafif bir pişmanlık hissediyorum."
+
+#: 魔境編-15.ks:717
+msgctxt "page70.3"
+msgid "It's not just her outfit, but Sakura even smells different."
+msgstr "Sadece kıyafeti değil, Sakura'nın kokusu bile farklı."
+
+#: 魔境編-15.ks:718
+msgctxt "page70.4"
+msgid "Taking a breath[line len=2]I notice that it isn't the usual perfume she's wearing."
+msgstr "Bir nefes alınca[line len=2]her zamanki parfümü sürmediğini fark ediyorum."
+
+#. ses: MAKYO15_SHI_04e44  (Shirou)
+#: 魔境編-15.ks:722
+msgctxt "page71.0"
+msgid "“This doesn't suit me at all. If Tohsaka sees me, she'll laugh.”"
+msgstr "“Bu bana hiç yakışmadı. Tohsaka görse güler.”"
+
+#. ses: MAKYO15_SAK_04e45  (Sakura)
+#: 魔境編-15.ks:725
+msgctxt "page71.1"
+msgid "“That's not true. The way Nee-san is, because this is your best, she'd freeze up rather than laugh, even if you tell her to."
+msgstr "“Öyle değil. Nee-san'ı bilirsin, bu senin en şık halin olduğu için gülmesini söylesen bile gülemez, donup kalır."
+
+#. ses: MAKYO15_SAK_04e46  (Sakura)
+#: 魔境編-15.ks:727
+msgctxt "page71.2"
+msgid "...Um. I-I also feel the same."
+msgstr "...Iı. B-Ben de aynı şekilde hissediyorum."
+
+#. ses: MAKYO15_SAK_04e47  (Sakura)
+#: 魔境編-15.ks:729
+msgctxt "page71.3"
+msgid "Senpai, looking at you makes me feel immensely happy.”"
+msgstr "Senpai, sana bakmak beni müthiş mutlu ediyor.”"
+
+#: 魔境編-15.ks:732
+msgctxt "page72.0"
+msgid "Sakura looks down as her cheeks turn red."
+msgstr "Sakura yanakları kızararak başını eğiyor."
+
+#. ses: MAKYO15_SHI_04e48  (Shirou)
+#: 魔境編-15.ks:734
+msgctxt "page72.1"
+msgid "“? Why would it make you happy?”"
+msgstr "“? Seni neden mutlu etsin ki?”"
+
+#: 魔境編-15.ks:735
+msgctxt "page72.2"
+msgid "That is, if someone should be happy, that's gotta be me."
+msgstr "Yani biri mutlu olacaksa o ben olmalıyım."
+
+#. ses: MAKYO15_SAK_04e49  (Sakura)
+#: 魔境編-15.ks:740
+msgctxt "page73.0"
+msgid "“Because... Um, you look like you became a prince on a white horse, Senpai."
+msgstr "“Çünkü... Iı, beyaz atlı prense dönmüş gibisin, Senpai."
+
+#. ses: MAKYO15_SAK_04e4a  (Sakura)
+#: 魔境編-15.ks:742
+msgctxt "page73.1"
+msgid "I always yearned for a dashing man to come for me.”"
+msgstr "Hep yakışıklı bir adamın beni almaya gelmesini hayal ederdim.”"
+
+#: 魔境編-15.ks:750
+msgctxt "page74.0"
+msgid "Still anxious, Sakura extends her hand timidly."
+msgstr "Hala tedirgin olan Sakura çekingence elini uzatıyor."
+
+#: 魔境編-15.ks:751
+msgctxt "page74.1"
+msgid "Her fingers, covered in a silk glove, touch my arm."
+msgstr "İpek eldivenle kaplı parmakları koluma değiyor."
+
+#. ses: MAKYO15_SAK_04e4b  (Sakura)
+#: 魔境編-15.ks:759
+msgctxt "page75.0"
+msgid "“Um... Your arm... May I, Senpai?”"
+msgstr "“Iı... Kolun... Girebilir miyim, Senpai?”"
+
+#. ses: MAKYO15_SHI_04e4c  (Shirou)
+#: 魔境編-15.ks:761
+msgctxt "page75.1"
+msgid "“Of course... But I still can't believe we're really doing this.”"
+msgstr "“Tabii... Ama gerçekten bunu yaptığımıza hala inanamıyorum.”"
+
+#: 魔境編-15.ks:772
+msgctxt "page75.2"
+msgid "Sakura is next to me, her arm entwined with mine."
+msgstr "Sakura kolunu koluma dolamış, yanımda duruyor."
+
+#: 魔境編-15.ks:773
+msgctxt "page75.3"
+msgid "We're in the main hall of the Einzbern castle, with Sakura in a dress, it's just like a[line len=3]"
+msgstr "Einzbern şatosunun ana salonundayız, Sakura elbiseli, tıpkı bir[line len=3]"
+
+#. ses: MAKYO15_SHI_04e4d  (Shirou)
+#: 魔境編-15.ks:777
+msgctxt "page76.0"
+msgid "“There's just no way that this is happening in Japan.”"
+msgstr "“Bunun Japonya'da yaşanıyor olması mümkün değil.”"
+
+#. ses: MAKYO15_SAK_04e4e  (Sakura)
+#: 魔境編-15.ks:779
+msgctxt "page76.1"
+msgid "“I know... It's as if we're in a fairy tale."
+msgstr "“Biliyorum... Sanki bir masalın içindeyiz."
+
+#. ses: MAKYO15_SAK_04e4f  (Sakura)
+#: 魔境編-15.ks:781
+msgctxt "page76.2"
+msgid "Ever since I was a little girl, I thought it'd be so lovely to go to a ball in a beautiful castle.”"
+msgstr "Küçüklüğümden beri güzel bir şatoda baloya gitmenin ne hoş olacağını düşünürdüm.”"
+
+#. ses: MAKYO15_SHI_04e50  (Shirou)
+#: 魔境編-15.ks:783
+msgctxt "page76.3"
+msgid "“And like a fairy tale, we even have a real witch here.”"
+msgstr "“Üstelik masaldaki gibi, gerçek bir cadımız bile var.”"
+
+#. ses: MAKYO15_IRI_04e51  (Illya)
+#: 魔境編-15.ks:789
+msgctxt "page77.0"
+msgid "“Hehe～, the evil witch you two are teasing is Rin. I'm helping you out, so I'm the good witch.”"
+msgstr "“Hehe～, ikinizin laf attığı kötü cadı Rin. Ben size yardım ediyorum, o yüzden iyi cadıyım.”"
+
+#: 魔境編-15.ks:790
+msgctxt "page77.1"
+msgid "Illya speaks with pride."
+msgstr "Illya gururla konuşuyor."
+
+#: 魔境編-15.ks:791
+msgctxt "page77.2"
+msgid "With Sakura one step ahead of me, I escort her down the stairs."
+msgstr "Sakura benden bir adım önde, merdivenlerden inerken ona eşlik ediyorum."
+
+#: 魔境編-15.ks:792
+msgctxt "page77.3"
+msgid "The hem of Sakura's dress is quite long, and just brushes up against the floor."
+msgstr "Sakura'nın elbisesinin eteği epey uzun, yere hafifçe sürtünüyor."
+
+#. ses: MAKYO15_IRI_04e52  (Illya)
+#: 魔境編-15.ks:798
+msgctxt "page78.0"
+msgid "“Mm... I was getting a little worried, but you two look pretty good.[waitvoice time=5300][chgfg time=300 storage=イリヤ01f(遠) textoff=0] Sweet and innocent, not bad at all.”"
+msgstr "“Mm... Biraz endişelenmeye başlamıştım, ama ikiniz de epey iyi duruyorsunuz.[waitvoice time=5300][chgfg time=300 storage=イリヤ01f(遠) textoff=0] Tatlı ve masum, hiç fena değil.”"
+
+#. ses: MAKYO15_SAK_04e53  (Sakura)
+#: 魔境編-15.ks:802
+msgctxt "page78.1"
+msgid "“Tha... Thank you, Illya-san.”"
+msgstr "“Teşek... Teşekkür ederim, Illya-san.”"
+
+#. ses: MAKYO15_SHI_04e54  (Shirou)
+#: 魔境編-15.ks:806
+msgctxt "page79.0"
+msgid "“Sorry about all the trouble.”"
+msgstr "“Bunca zahmet için kusura bakma.”"
+
+#. ses: MAKYO15_IRI_04e55  (Illya)
+#: 魔境編-15.ks:808
+msgctxt "page79.1"
+msgid "“Yes yes, you can tell me all that later."
+msgstr "“Evet evet, bunları sonra anlatırsın."
+
+#. ses: MAKYO15_IRI_04e56  (Illya)
+#: 魔境編-15.ks:810
+msgctxt "page79.2"
+msgid "Dinner is ready, so come this way.”"
+msgstr "Akşam yemeği hazır, bu taraftan gelin.”"
+
+#: 魔境編-15.ks:816
+msgctxt "page80.0"
+msgid "Playing the hostess' role, Illya bows and leads us on."
+msgstr "Ev sahibesi rolünü üstlenen Illya reverans yapıp bize yol gösteriyor."
+
+#: 魔境編-15.ks:817
+msgctxt "page80.1"
+msgid "My arm is linked with Sakura's the entire way."
+msgstr "Yol boyunca kolum Sakura'nınkine bağlı."
+
+#: 魔境編-15.ks:818
+msgctxt "page80.2"
+msgid "I may be anxious, but I can also feel Sakura's racing heartbeat through my arm. This isn't the time to be flustered."
+msgstr "Tedirgin olabilirim, ama kolumda Sakura'nın hızla çarpan kalbini de hissediyorum. Elimi ayağıma dolaştırmanın sırası değil."
+
+#: 魔境編-15.ks:825
+msgctxt "page81.0"
+msgid "There's silverware already on the table."
+msgstr "Masada çatal bıçaklar hazır."
+
+#: 魔境編-15.ks:826
+msgctxt "page81.1"
+msgid "Illya's seat, as the castle mistress, is at the head of the table, while Sakura and I are facing each other on opposite sides of the middle. If there were more guests lined up here, this would be quite a sight."
+msgstr "Şatonun hanımı olarak Illya'nın yeri masanın başında, Sakura'yla ben ise ortada karşılıklı oturuyoruz. Burada daha fazla misafir dizilmiş olsaydı manzara görülmeye değer olurdu."
+
+#. ses: MAKYO15_SHI_04e57  (Shirou)
+#: 魔境編-15.ks:835
+msgctxt "page82.0"
+msgid "“......Aah.”"
+msgstr "“......Aah.”"
+
+#: 魔境編-15.ks:836
+msgctxt "page82.1"
+msgid "And then, gallantly serving us are Sella and Liz."
+msgstr "Ve sonra, Sella ve Liz bize kibarca servis yapıyor."
+
+#: 魔境編-15.ks:839
+msgctxt "page82.2"
+msgid "The moment I realize that this marks the beginning of a formal dinner, I'm unable to calm down."
+msgstr "Bunun resmi bir akşam yemeğinin başlangıcı olduğunu fark ettiğim an sakinleşemez oluyorum."
+
+#: 魔境編-15.ks:845
+msgctxt "page83.0"
+msgid "Looking at her, Sakura's just as awkward."
+msgstr "Ona bakıyorum, Sakura da aynı derecede tutuk."
+
+#. ses: MAKYO15_SAK_04e58  (Sakura)
+#: 魔境編-15.ks:851
+msgctxt "page84.0"
+msgid "“Ahaha. Senpai, I really can't calm down.”"
+msgstr "“Ahaha. Senpai, gerçekten sakinleşemiyorum.”"
+
+#. ses: MAKYO15_SHI_04e59  (Shirou)
+#: 魔境編-15.ks:853
+msgctxt "page84.1"
+msgid "“...Neither can I. It'd be easier if someone had taught me table manners.”"
+msgstr "“...Ben de. Keşke biri bana sofra adabı öğretmiş olsaydı.”"
+
+#. ses: MAKYO15_IRI_04e5a  (Illya)
+#: 魔境編-15.ks:859
+msgctxt "page85.0"
+msgid "“It's fine, I won't tell you to put green peas on your fork, or to peel an orange with a knife and fork.”"
+msgstr "“Sorun değil, sana bezelyeyi çatalın üstüne koy ya da portakalı çatal bıçakla soy demeyeceğim.”"
+
+#: 魔境編-15.ks:862
+msgctxt "page85.1"
+msgid "Illya giggles while picking up a glass."
+msgstr "Illya bir kadeh alırken kıkırdıyor."
+
+#: 魔境編-15.ks:863
+msgctxt "page85.2"
+msgid "In our glasses as well, Sella and Liz pour us an aperitif. This really is a genuine dinner."
+msgstr "Sella ve Liz bizim kadehlerimize de aperitif dolduruyor. Bu gerçekten sahici bir akşam yemeği."
+
+#. ses: MAKYO15_IRI_04e5b  (Illya)
+#: 魔境編-15.ks:869
+msgctxt "page86.0"
+msgid "“Now then, I'd like to thank you for coming to my dinner party,[waitvoice time=5000][chgfg storage=イリヤ06e(中) pos=l time=300 textoff=0] Shirou and Sakura."
+msgstr "“Şimdi, davetime geldiğiniz için size teşekkür etmek isterim,[waitvoice time=5000][chgfg storage=イリヤ06e(中) pos=l time=300 textoff=0] Shirou ve Sakura."
+
+#. ses: MAKYO15_IRI_04e5c  (Illya)
+#: 魔境編-15.ks:871
+msgctxt "page86.1"
+msgid "Moreover, it's great that the clothes I picked out suit you so well.”"
+msgstr "Ayrıca seçtiğim kıyafetlerin size bu kadar yakışması harika.”"
+
+#. ses: MAKYO15_SAK_04e5d  (Sakura)
+#: 魔境編-15.ks:873
+msgctxt "page86.2"
+msgid "“That's very kind of you.”"
+msgstr "“Çok naziksiniz.”"
+
+#. ses: MAKYO15_IRI_04e5e  (Illya)
+#: 魔境編-15.ks:879
+msgctxt "page87.0"
+msgid "“I can't extend proper hospitality to you today, but do make yourselves feel at home."
+msgstr "“Bugün size layığıyla ağırlama sunamıyorum, ama kendi evinizdeymiş gibi rahat edin."
+
+#. ses: MAKYO15_IRI_04e5f  (Illya)
+#: 魔境編-15.ks:882
+msgctxt "page87.1"
+msgid "Okay, next is Shirou's turn.”"
+msgstr "Tamam, sıra Shirou'da.”"
+
+#: 魔境編-15.ks:887
+msgctxt "page88.0"
+msgid "These turns are like a card game."
+msgstr "Bu sıra işi kart oyunu gibi."
+
+#: 魔境編-15.ks:888
+msgctxt "page88.1"
+msgid "...Eh? I have to prepare a speech before a dinner like this? Isn't that usually for the guest of honor?"
+msgstr "...Ha? Böyle bir yemekten önce konuşma hazırlamam mı gerekiyor? Bu genelde onur konuğunun işi değil mi?"
+
+#. ses: MAKYO15_SHI_04e60  (Shirou)
+#: 魔境編-15.ks:892
+msgctxt "page89.0"
+msgid "“Ah[line len=3]Well...”"
+msgstr "“Ah[line len=3]Şey...”"
+
+#: 魔境編-15.ks:896
+msgctxt "page89.1"
+msgid "My head is totally blank."
+msgstr "Kafam bomboş."
+
+#: 魔境編-15.ks:897
+msgctxt "page89.2"
+msgid "For the time being I take my glass in my hand, meaninglessly swirling the white liquid inside."
+msgstr "Şimdilik kadehi elime alıp içindeki beyaz sıvıyı anlamsızca çalkalıyorum."
+
+#. ses: MAKYO15_SHI_04e61  (Shirou)
+#: 魔境編-15.ks:904
+msgctxt "page90.0"
+msgid "“That is[line len=2]Thank you for granting my entirely unreasonable request and letting us use this splendid place."
+msgstr "“Yani[line len=2]Tamamen mantıksız isteğimi kabul edip bu muhteşem yeri kullanmamıza izin verdiğin için teşekkür ederim."
+
+#. ses: MAKYO15_SHI_04e62  (Shirou)
+#: 魔境編-15.ks:906
+msgctxt "page90.1"
+msgid "I'd like to return this favor someday, Illya. And Sakura... Um, well, are you enjoying it?”"
+msgstr "Bir gün bu iyiliğinin karşılığını ödemek isterim, Illya. Ve Sakura... Iı, eh, keyfin yerinde mi?”"
+
+#: 魔境編-15.ks:908
+msgctxt "page90.2"
+msgid "This is about all I can think of."
+msgstr "Aklıma gelen aşağı yukarı bu."
+
+#. ses: MAKYO15_SAK_04e63  (Sakura)
+#: 魔境編-15.ks:916
+msgctxt "page91.0"
+msgid "“Ah... I'm happy! Very happy! This dress is beautiful,[waitvoice time=6100][chgfg time=200 storage=桜fd特殊03j頬(中) textoff=0] Senpai looks great, and having dinner in this splendid castle is, to me...[chgfg time=300 storage=桜fd特殊03k(中) textoff=0] ooh......”"
+msgstr "“Ah... Mutluyum! Çok mutluyum! Bu elbise çok güzel,[waitvoice time=6100][chgfg time=200 storage=桜fd特殊03j頬(中) textoff=0] Senpai harika görünüyor ve bu muhteşem şatoda akşam yemeği yemek, benim için...[chgfg time=300 storage=桜fd特殊03k(中) textoff=0] ooh......”"
+
+#. ses: MAKYO15_SAK_04e64  (Sakura)
+#: 魔境編-15.ks:928
+msgctxt "page92.0"
+msgid "“...Mm,[waitvoice time=700][wait canskip=0 time=400] ah,[waitvoice time=2300][wait canskip=0 time=200] I shouldn't cry, but I'm so happy...[waitvoice time=6000][wm canskip=0][wm canskip=0][chgfg time=500 storage=桜fd特殊03d頬(近)] Thank you, Senpai, Illya-san."
+msgstr "“...Mm,[waitvoice time=700][wait canskip=0 time=400] ah,[waitvoice time=2300][wait canskip=0 time=200] ağlamamalıyım, ama o kadar mutluyum ki...[waitvoice time=6000][wm canskip=0][wm canskip=0][chgfg time=500 storage=桜fd特殊03d頬(近)] Teşekkür ederim, Senpai, Illya-san."
+
+#. ses: MAKYO15_SAK_04e65  (Sakura)
+#: 魔境編-15.ks:930
+msgctxt "page92.1"
+msgid "I'm just happy to be here, that's all.”"
+msgstr "Sadece burada olmaktan mutluyum, o kadar.”"
+
+#. ses: MAKYO15_IRI_04e66  (Illya)
+#: 魔境編-15.ks:933
+msgctxt "page92.2"
+msgid "“Thank you, Sakura. There isn't much else I can help you with, but I am glad that you enjoy it."
+msgstr "“Teşekkür ederim, Sakura. Sana yardım edebileceğim pek başka bir şey yok, ama keyif almana sevindim."
+
+#. ses: MAKYO15_IRI_04e67  (Illya)
+#: 魔境編-15.ks:935
+msgctxt "page92.3"
+msgid "Then[line len=3]cheers.”"
+msgstr "O zaman[line len=3]şerefe.”"
+
+#: 魔境編-15.ks:946
+msgctxt "page93.0"
+msgid "The dinner begins."
+msgstr "Akşam yemeği başlıyor."
+
+#: 魔境編-15.ks:947
+msgctxt "page93.1"
+msgid "One refined dish comes after another, accompanied by flavorful wine."
+msgstr "Lezzetli şarapla birlikte birbiri ardına ince yemekler geliyor."
+
+#: 魔境編-15.ks:948
+msgctxt "page93.2"
+msgid "Illya looks on in a satisfied way while Sella and Liz respectfully serve the table."
+msgstr "Sella ve Liz saygıyla servis yaparken Illya memnun bir şekilde izliyor."
+
+#: 魔境編-15.ks:951
+msgctxt "page93.3"
+msgid "Sakura is shy and reserved."
+msgstr "Sakura utangaç ve çekingen."
+
+#: 魔境編-15.ks:952
+msgctxt "page93.4"
+msgid "On the verge of tears, she looks to be modestly soaking in plain happiness."
+msgstr "Gözyaşlarının eşiğinde, sade bir mutluluğun tadını alçakgönüllüce çıkarıyor gibi."
+
+#. ses: MAKYO15_SAK_04e68  (Sakura)
+#: 魔境編-15.ks:967
+msgctxt "page94.0"
+msgid "“Phew... That was delicious, that's the cooking of Illya-san's house for you.”"
+msgstr "“Ohh... Nefisti, Illya-san'ın evinin yemeği bu işte.”"
+
+#: 魔境編-15.ks:969
+msgctxt "page94.1"
+msgid "Following dinner."
+msgstr "Akşam yemeğinden sonra."
+
+#: 魔境編-15.ks:970
+msgctxt "page94.2"
+msgid "After we finished dessert, I ended up escorting Sakura back here."
+msgstr "Tatlıyı bitirdikten sonra Sakura'ya buraya kadar eşlik ettim."
+
+#. ses: MAKYO15_SHI_04e69  (Shirou)
+#: 魔境編-15.ks:974
+msgctxt "page95.0"
+msgid "“I was surprised, too. To think Liz and Sella were that good at cooking.”"
+msgstr "“Ben de şaşırdım. Liz'le Sella'nın bu kadar iyi yemek yaptığını kim bilirdi.”"
+
+#. ses: MAKYO15_SAK_04e6a  (Sakura)
+#: 魔境編-15.ks:977
+msgctxt "page95.1"
+msgid "“Sella did it? Isn't there a chef? I wonder if there's any way I could learn traditional French cuisine here... hmm.”"
+msgstr "“Sella mı yaptı? Şef yok mu? Burada geleneksel Fransız mutfağını öğrenmemin bir yolu var mıdır acaba... hmm.”"
+
+#: 魔境編-15.ks:981
+msgctxt "page96.0"
+msgid "Suddenly, the topic switches to cooking."
+msgstr "Konu birden yemek pişirmeye kayıyor."
+
+#: 魔境編-15.ks:982
+msgctxt "page96.1"
+msgid "...How pathetic."
+msgstr "...Ne acınası."
+
+#: 魔境編-15.ks:983
+msgctxt "page96.2"
+msgid "Once in a lifetime, Sakura is dressed up and alone with me in this garden, yet I can't find anything better for us to talk about."
+msgstr "Sakura hayatta bir kez süslenmiş, bu bahçede benimle baş başa, ama ben konuşacak daha iyi bir şey bulamıyorum."
+
+#. ses: MAKYO15_SHI_04e6b  (Shirou)
+#: 魔境編-15.ks:987
+msgctxt "page97.0"
+msgid "“[line len=3]Sakura.”"
+msgstr "“[line len=3]Sakura.”"
+
+#. ses: MAKYO15_SAK_04e6c  (Sakura)
+#: 魔境編-15.ks:990
+msgctxt "page97.1"
+msgid "“Senpai? Today, you granted my wish, right?”"
+msgstr "“Senpai? Bugün dileğimi gerçekleştirdin, değil mi?”"
+
+#: 魔境編-15.ks:991
+msgctxt "page97.2"
+msgid "Just as I was about to open my mouth, she says that."
+msgstr "Tam ağzımı açacakken bunu söylüyor."
+
+#. ses: MAKYO15_SHI_04e6d  (Shirou)
+#: 魔境編-15.ks:995
+msgctxt "page98.0"
+msgid "“...I suppose so. For some reason, I just remembered it, and Illya agreed to help me."
+msgstr "“...Sanırım öyle. Nedense birden aklıma geldi, Illya da bana yardım etmeyi kabul etti."
+
+#. ses: MAKYO15_SHI_04e6e  (Shirou)
+#: 魔境編-15.ks:997
+msgctxt "page98.1"
+msgid "The result was much more than I expected though.”"
+msgstr "Gerçi sonuç beklediğimden çok fazla oldu.”"
+
+#. ses: MAKYO15_SAK_04e6f  (Sakura)
+#: 魔境編-15.ks:1002
+msgctxt "page99.0"
+msgid "“Right. Back then, I was just speaking my mind without thinking about it, but you really remembered.”"
+msgstr "“Evet. O zaman hiç düşünmeden içimden geçeni söylemiştim, ama gerçekten hatırlamışsın.”"
+
+#: 魔境編-15.ks:1006
+msgctxt "page100.0"
+msgid "That's the talk we had on the way home one day."
+msgstr "Bu, bir gün eve dönerken ettiğimiz sohbet."
+
+#: 魔境編-15.ks:1007
+msgctxt "page100.1"
+msgid "Walking home with Sakura after eating some sweets, holding onto that secret, I wanted to grant her that little wish."
+msgstr "Sakura'yla tatlı yedikten sonra eve yürürken, o sırrı içimde tutup o küçük dileğini gerçekleştirmek istemiştim."
+
+#. ses: MAKYO15_SAK_04e70  (Sakura)
+#: 魔境編-15.ks:1013
+msgctxt "page101.0"
+msgid "“They really caught me by surprise."
+msgstr "“Beni gerçekten hazırlıksız yakaladılar."
+
+#. ses: MAKYO15_SAK_04e71  (Sakura)
+#: 魔境編-15.ks:1015
+msgctxt "page101.1"
+msgid "Illya-san and her maids coming, preparing the dress while I was still recovering, and then inviting me to a dinner party.”"
+msgstr "Illya-san'la hizmetçilerinin gelmesi, ben daha toparlanırken elbiseyi hazırlamaları, sonra da beni yemek davetine çağırmaları.”"
+
+#. ses: MAKYO15_SHI_04e72  (Shirou)
+#: 魔境編-15.ks:1019
+msgctxt "page102.0"
+msgid "“Ah... That would definitely be surprising. Sorry, I should have given some warning.”"
+msgstr "“Ah... Bu kesinlikle şaşırtıcı olmuştur. Kusura bakma, önceden haber vermeliydim.”"
+
+#. ses: MAKYO15_SAK_04e73  (Sakura)
+#: 魔境編-15.ks:1022
+msgctxt "page102.1"
+msgid "“Hehe. At first, I wondered what was going on, but when I found out I'd be together with Senpai... That's when I knew what this is all about.”"
+msgstr "“Hehe. Başta neler oluyor diye merak ettim, ama Senpai'yle birlikte olacağımı öğrenince... İşte o an her şeyin ne için olduğunu anladım.”"
+
+#: 魔境編-15.ks:1026
+msgctxt "page103.0"
+msgid "A very sudden turn of events."
+msgstr "Olaylar çok ani gelişti."
+
+#: 魔境編-15.ks:1027
+msgctxt "page103.1"
+msgid "Though were it not for Illya's decisiveness, I doubt it would have happened."
+msgstr "Gerçi Illya'nın kararlılığı olmasa bunun olacağını sanmıyorum."
+
+#. ses: MAKYO15_SHI_04e74  (Shirou)
+#: 魔境編-15.ks:1031
+msgctxt "page104.0"
+msgid "“Oh, but I had a pretty hard time, too. It didn't occur to me that I'd have to dress up as well."
+msgstr "“Ah, ama ben de epey zorlandım. Benim de süslenmem gerekeceği aklıma gelmemişti."
+
+#. ses: MAKYO15_SHI_04e75  (Shirou)
+#: 魔境編-15.ks:1033
+msgctxt "page104.1"
+msgid "Ah geez, this too[line len=2]Well, whatever.”"
+msgstr "Ah be, bu da[line len=2]Neyse, boş ver.”"
+
+#: 魔境編-15.ks:1034
+msgctxt "page104.2"
+msgid "During the dinner, I had to restrain myself from loosening that tie."
+msgstr "Yemek boyunca o papyonu gevşetmemek için kendimi zor tuttum."
+
+#: 魔境編-15.ks:1035
+msgctxt "page104.3"
+msgid "If Sakura's still dressed up, then the wish isn't over yet."
+msgstr "Sakura hala süslüyse dilek daha bitmemiş demektir."
+
+#. ses: MAKYO15_SHI_04e76  (Shirou)
+#: 魔境編-15.ks:1039
+msgctxt "page105.0"
+msgid "“It's a good thing I asked Illya. I wouldn't have been able to keep that promise by myself.”"
+msgstr "“İyi ki Illya'ya sordum. O sözü tek başıma tutamazdım.”"
+
+#. ses: MAKYO15_SAK_04e77  (Sakura)
+#: 魔境編-15.ks:1042
+msgctxt "page105.1"
+msgid "“...That's true. I couldn't dream of being able to wear a dress like this, either.”"
+msgstr "“...Doğru. Ben de böyle bir elbise giyebileceğimi hayal bile edemezdim.”"
+
+#: 魔境編-15.ks:1047
+msgctxt "page106.0"
+msgid "Holding the hem of her dress, Sakura spins around."
+msgstr "Sakura elbisesinin eteğini tutup kendi etrafında dönüyor."
+
+#: 魔境編-15.ks:1049
+msgctxt "page106.1"
+msgid "A cherry blossom dancing in the moonlit garden."
+msgstr "Ay ışığındaki bahçede dans eden bir kiraz çiçeği."
+
+#. ses: MAKYO15_SAK_04e78  (Sakura)
+#: 魔境編-15.ks:1055
+msgctxt "page107.0"
+msgid "“It really is just like a fairy tale."
+msgstr "“Gerçekten tıpkı bir masal gibi."
+
+#. ses: MAKYO15_SAK_04e79  (Sakura)
+#: 魔境編-15.ks:1057
+msgctxt "page107.1"
+msgid "Wearing this dress, being invited to a dinner party at a castle, Senpai coming for me, and then having a late-night talk in this garden.”"
+msgstr "Bu elbiseyi giymek, bir şatodaki yemek davetine çağrılmak, Senpai'nin beni almaya gelmesi ve sonra bu bahçede gece vakti sohbet etmek.”"
+
+#. ses: MAKYO15_SHI_04e7a  (Shirou)
+#: 魔境編-15.ks:1059
+msgctxt "page107.2"
+msgid "“...Yeah. It's a little much.”"
+msgstr "“...Evet. Biraz fazla.”"
+
+#. ses: MAKYO15_SAK_04e7b  (Sakura)
+#: 魔境編-15.ks:1064
+msgctxt "page108.0"
+msgid "“Hehe. Maybe Illya-san really is a great witch, using some kind of wonderful sorcery.”"
+msgstr "“Hehe. Belki de Illya-san gerçekten büyük bir cadıdır, harika bir büyü yapıyordur.”"
+
+#: 魔境編-15.ks:1068
+msgctxt "page109.0"
+msgid "That's a good way of putting it."
+msgstr "Bunu güzel ifade etti."
+
+#: 魔境編-15.ks:1069
+msgctxt "page109.1"
+msgid "However, the way a fairy tale like this usually goes, everything needs to go back to normal."
+msgstr "Ama böyle masalların gidişatında genelde her şeyin eski haline dönmesi gerekir."
+
+#. ses: MAKYO15_SAK_04e7c  (Sakura)
+#: 魔境編-15.ks:1075
+msgctxt "page110.0"
+msgid "“So if it was sorcery... it would have to end sometime, wouldn't it?”"
+msgstr "“Yani bu büyüyse... bir gün bitmesi gerekmez mi?”"
+
+#. ses: MAKYO15_SHI_04e7d  (Shirou)
+#: 魔境編-15.ks:1077
+msgctxt "page110.1"
+msgid "“Yeah. The clock strikes twelve and it disappears.”"
+msgstr "“Evet. Saat on ikiyi vurur ve kaybolur.”"
+
+#. ses: MAKYO15_SAK_04e7e  (Sakura)
+#: 魔境編-15.ks:1080
+msgctxt "page110.2"
+msgid "“Then I'll leave a glass slipper on the staircase, and Senpai will take it and search for me."
+msgstr "“O zaman merdivene camdan bir ayakkabı bırakırım, Senpai de onu alıp beni arar."
+
+#. ses: MAKYO15_SAK_04e7f  (Sakura)
+#: 魔境編-15.ks:1083
+msgctxt "page110.3"
+msgid "But no matter what, the dressed up me won't come back.”"
+msgstr "Ama ne olursa olsun süslenmiş ben geri gelmeyecek.”"
+
+#. ses: MAKYO15_SHI_04e80  (Shirou)
+#: 魔境編-15.ks:1087
+msgctxt "page111.0"
+msgid "“...Well, why is that?”"
+msgstr "“...Peki, neden?”"
+
+#. ses: MAKYO15_SAK_04e81  (Sakura)
+#: 魔境編-15.ks:1090
+msgctxt "page111.1"
+msgid "“That way[line len=3]it'll be a beautiful memory."
+msgstr "“Böylece[line len=3]güzel bir anı olarak kalır."
+
+#. ses: MAKYO15_SAK_04e82  (Sakura)
+#: 魔境編-15.ks:1092
+msgctxt "page111.2"
+msgid "Besides, more than dressing up and being with you...[chgfg time=300 storage=桜fd特殊03j(中) textoff=0] I want to be together with you, Senpai, as my normal self, all the time.”"
+msgstr "Hem süslenip seninle olmaktan çok...[chgfg time=300 storage=桜fd特殊03j(中) textoff=0] sıradan halimle hep seninle birlikte olmak istiyorum, Senpai.”"
+
+#. ses: MAKYO15_SHI_04e83  (Shirou)
+#: 魔境編-15.ks:1097
+msgctxt "page112.0"
+msgid "...That wish, no matter how small, was the real one."
+msgstr "...Ne kadar küçük olursa olsun, asıl dilek buydu."
+
+#: 魔境編-15.ks:1098
+msgctxt "page112.1"
+msgid "There is no fairy tale princess."
+msgstr "Masal prensesi diye bir şey yok."
+
+#: 魔境編-15.ks:1099
+msgctxt "page112.2"
+msgid "How short-sighted of me. It was never anything that could be thrown together so quickly to begin with."
+msgstr "Ne kadar dar görüşlüymüşüm. Zaten en başından bu kadar çabuk uydurulabilecek bir şey değildi."
+
+#: 魔境編-15.ks:1106
+msgctxt "page113.0"
+msgid "Without choosing to, our bodies touch."
+msgstr "Bilerek yapmadan bedenlerimiz birbirine değiyor."
+
+#: 魔境編-15.ks:1107
+msgctxt "page113.1"
+msgid "Feeling her slender body against mine, I smell the fragrance of Sakura's hair. Our fingers entwine, all by themselves."
+msgstr "Narin bedenini kendiminkine yaslanmış hissederken Sakura'nın saçlarının kokusunu alıyorum. Parmaklarımız kendiliğinden kenetleniyor."
+
+#. ses: MAKYO15_SAK_04e84  (Sakura)
+#: 魔境編-15.ks:1113
+msgctxt "page114.0"
+msgid "“......Senpai."
+msgstr "“......Senpai."
+
+#. ses: MAKYO15_SAK_04e85  (Sakura)
+#: 魔境編-15.ks:1115
+msgctxt "page114.1"
+msgid "I'm the me you've always known, even now.”"
+msgstr "Ben şu an bile hep tanıdığın benim.”"
+
+#. ses: MAKYO15_SHI_04e86  (Shirou)
+#: 魔境編-15.ks:1117
+msgctxt "page114.2"
+msgid "“That's true. Sakura is Sakura."
+msgstr "“Doğru. Sakura Sakura'dır."
+
+#. ses: MAKYO15_SHI_04e87  (Shirou)
+#: 魔境編-15.ks:1119
+msgctxt "page114.3"
+msgid "...Sorry. I got distracted by your dress and had a stupid misunderstanding because of that.”"
+msgstr "...Kusura bakma. Elbisene dalıp gittim ve o yüzden aptalca bir yanılgıya düştüm.”"
+
+#. ses: MAKYO15_SAK_04e88  (Sakura)
+#: 魔境編-15.ks:1124
+msgctxt "page115.0"
+msgid "“Ah[line len=3]Yes...!”"
+msgstr "“Ah[line len=3]Evet...!”"
+
+#: 魔境編-15.ks:1125
+msgctxt "page115.1"
+msgid "She raises her voice in agreement."
+msgstr "Onayla sesini yükseltiyor."
+
+#: 魔境編-15.ks:1126
+msgctxt "page115.2"
+msgid "There is no princess Sakura."
+msgstr "Prenses Sakura diye biri yok."
+
+#: 魔境編-15.ks:1127
+msgctxt "page115.3"
+msgid "She may look like a princess before my eyes, but it's the same Sakura as always."
+msgstr "Gözümde prenses gibi görünebilir, ama her zamanki Sakura bu."
+
+#: 魔境編-15.ks:1128
+msgctxt "page115.4"
+msgid "She had avoided making that mistake from the very start."
+msgstr "O hataya en baştan beri düşmemişti."
+
+#. ses: MAKYO15_SAK_04e89  (Sakura)
+#: 魔境編-15.ks:1134
+msgctxt "page116.0"
+msgid "“......Senpai, is it okay?”"
+msgstr "“......Senpai, olur mu?”"
+
+#. ses: MAKYO15_SHI_04e8a  (Shirou)
+#: 魔境編-15.ks:1136
+msgctxt "page116.1"
+msgid "“What do you mean?”"
+msgstr "“Ne demek istiyorsun?”"
+
+#. ses: MAKYO15_SAK_04e8b  (Sakura)
+#: 魔境編-15.ks:1139
+msgctxt "page116.2"
+msgid "“To always be close to you[line len=3]will you let me do that?”"
+msgstr "“Hep yanında olmak[line len=3]bunu yapmama izin verir misin?”"
+
+#. ses: MAKYO15_SAK_04e8c  (Sakura)
+#: 魔境編-15.ks:1145
+msgctxt "page117.0"
+msgid "“The Matou Sakura who wants to be near you isn't a princess."
+msgstr "“Yanında olmak isteyen Matou Sakura bir prenses değil."
+
+#. ses: MAKYO15_SAK_04e8d  (Sakura)
+#: 魔境編-15.ks:1147
+msgctxt "page117.1"
+msgid "She's a plain, shy, clumsy girl who doesn't say what's on her mind."
+msgstr "Düz, utangaç, sakar, aklından geçeni söylemeyen bir kız."
+
+#. ses: MAKYO15_SAK_04e8e  (Sakura)
+#: 魔境編-15.ks:1150
+msgctxt "page117.2"
+msgid "Is that still fine with you, Senpai?”"
+msgstr "Buna rağmen olur mu, Senpai?”"
+
+#: 魔境編-15.ks:1154
+msgctxt "page118.0"
+msgid "Of course."
+msgstr "Elbette."
+
+#: 魔境編-15.ks:1155
+msgctxt "page118.1"
+msgid "For as long as it is fresh in your mind, as long as the wish is there, these days will not end."
+msgstr "Aklında tazeliğini koruduğu sürece, dilek orada olduğu sürece bu günler bitmeyecek."
+
+#. ses: MAKYO15_SAK_04e8f  (Sakura)
+#: 魔境編-15.ks:1161
+msgctxt "page119.0"
+msgid "“She's also jealous of Saber-san's beauty, and a bit sad seeing how well Nee-san and Rider get along with you. Is that still alright?”"
+msgstr "“Üstelik Saber-san'ın güzelliğini kıskanıyor, Nee-san'la Rider'ın seninle ne kadar iyi anlaştığını görünce biraz üzülüyor. Buna rağmen olur mu?”"
+
+#. ses: MAKYO15_SHI_04e90  (Shirou)
+#: 魔境編-15.ks:1163
+msgctxt "page119.1"
+msgid "“Yeah, I'm fine with that."
+msgstr "“Evet, bunlar benim için sorun değil."
+
+#. ses: MAKYO15_SHI_04e91  (Shirou)
+#: 魔境編-15.ks:1165
+msgctxt "page119.2"
+msgid "You're human, so you've got a lot on your mind."
+msgstr "Sonuçta insansın, aklında bir sürü şey olur."
+
+#. ses: MAKYO15_SHI_04e92  (Shirou)
+#: 魔境編-15.ks:1167
+msgctxt "page119.3"
+msgid "That's the Sakura I like, the one I want you to be.”"
+msgstr "Benim sevdiğim Sakura bu, olmanı istediğim kişi de bu.”"
+
+#. ses: MAKYO15_SAK_04e93  (Sakura)
+#: 魔境編-15.ks:1173
+msgctxt "page120.0"
+msgid "“......Senpai.”"
+msgstr "“......Senpai.”"
+
+#: 魔境編-15.ks:1174
+msgctxt "page120.1"
+msgid "With an intoxicating whisper, her eyes become moist."
+msgstr "Sarhoş edici bir fısıltıyla gözleri nemleniyor."
+
+#. ses: MAKYO15_SHI_04e94  (Shirou)
+#: 魔境編-15.ks:1176
+msgctxt "page120.2"
+msgid "“Ah, what is it[line len=3]?”"
+msgstr "“Ah, ne oldu[line len=3]?”"
+
+#: 魔境編-15.ks:1177
+msgctxt "page120.3"
+msgid "My chest hurts."
+msgstr "Göğsüm sızlıyor."
+
+#: 魔境編-15.ks:1178
+msgctxt "page120.4"
+msgid "If you look at me with those eyes, my face will burn up."
+msgstr "Bana o gözlerle bakarsan yüzüm yanıp kül olacak."
+
+#. ses: MAKYO15_SHI_04e95  (Shirou)
+#: 魔境編-15.ks:1182
+msgctxt "page121.0"
+msgid "“W-Well, that's how it is, so let's take care of each other from now on... Crap, that's not like me at all."
+msgstr "“Y-Yani işte böyle, bundan sonra birbirimize iyi bakalım... Kahretsin, bu hiç bana göre değil."
+
+#. ses: MAKYO15_SHI_04e96  (Shirou)
+#: 魔境編-15.ks:1184
+msgctxt "page121.1"
+msgid "That aperitif is making me saying some pretty embarrassing stuff. Aren't I acting strange?”"
+msgstr "O aperitif bana epey utanç verici şeyler söyletiyor. Tuhaf davranmıyor muyum?”"
+
+#. ses: MAKYO15_SAK_04e97  (Sakura)
+#: 魔境編-15.ks:1189
+msgctxt "page122.0"
+msgid "“No, definitely not!"
+msgstr "“Hayır, kesinlikle değil!"
+
+#. ses: MAKYO15_SAK_04e98  (Sakura)
+#: 魔境編-15.ks:1191
+msgctxt "page122.1"
+msgid "Yes, I think you are fine the way you are, Senpai!”"
+msgstr "Evet, bence olduğun gibi iyisin, Senpai!”"
+
+#: 魔境編-15.ks:1192
+msgctxt "page122.2"
+msgid "An energetic response."
+msgstr "Coşkulu bir karşılık."
+
+#: 魔境編-15.ks:1193
+msgctxt "page122.3"
+msgid "...Well, that's a relief."
+msgstr "...Eh, içim rahatladı."
+
+#. ses: MAKYO15_SAK_04e99  (Sakura)
+#: 魔境編-15.ks:1199
+msgctxt "page123.0"
+msgid "“Also, there's another good thing, I'll keep that a secret."
+msgstr "“Ayrıca iyi bir şey daha var, onu sır olarak saklayacağım."
+
+#. ses: MAKYO15_SAK_04e9a  (Sakura)
+#: 魔境編-15.ks:1201
+msgctxt "page123.1"
+msgid "What you just said so clearly, will be my very own secret.”"
+msgstr "Az önce bu kadar açık söylediğin şey benim kendi sırrım olacak.”"
+
+#: 魔境編-15.ks:1205
+msgctxt "page124.0"
+msgid "Sakura is bashful."
+msgstr "Sakura mahcup."
+
+#: 魔境編-15.ks:1206
+msgctxt "page124.1"
+msgid "That secret probably has no value to anyone else."
+msgstr "O sırrın başka kimse için bir değeri yoktur herhalde."
+
+#. ses: MAKYO15_SHI_04e9b  (Shirou)
+#: 魔境編-15.ks:1210
+msgctxt "page125.0"
+msgid "“Alright. Then, from here on I'll be in your debt.”"
+msgstr "“Peki. O halde bundan sonra sana emanetim.”"
+
+#. ses: MAKYO15_SAK_04e9c  (Sakura)
+#: 魔境編-15.ks:1213
+msgctxt "page125.1"
+msgid "“No, no, I'm in debt to you."
+msgstr "“Hayır, hayır, ben sana borçluyum."
+
+#. ses: MAKYO15_SAK_04e9d  (Sakura)
+#: 魔境編-15.ks:1215
+msgctxt "page125.2"
+msgid "Really, thank you for today.”"
+msgstr "Gerçekten, bugün için teşekkür ederim.”"
+
+#: 魔境編-15.ks:1216
+msgctxt "page125.3"
+msgid "She bows timidly."
+msgstr "Çekingence eğiliyor."
+
+#: 魔境編-15.ks:1217
+msgctxt "page125.4"
+msgid "Always the same no matter what, that's what gives us peace of mind more than anything else."
+msgstr "Ne olursa olsun hep aynı; bize her şeyden çok huzur veren de bu."
+
+#. ses: MAKYO15_SHI_04e9e  (Shirou)
+#: 魔境編-15.ks:1221
+msgctxt "page126.0"
+msgid "“So. I really need to thank Illya after this.”"
+msgstr "“Bak. Bundan sonra Illya'ya gerçekten teşekkür etmem lazım.”"
+
+#. ses: MAKYO15_SAK_04e9f  (Sakura)
+#: 魔境編-15.ks:1224
+msgctxt "page126.1"
+msgid "“Shall we have a feast for Illya-san at our place? We can have her wear a long-sleeved kimono, she'll definitely look cute.”"
+msgstr "“Illya-san'a bizim evde bir ziyafet verelim mi? Uzun kollu bir kimono giydirebiliriz, kesin çok sevimli olur.”"
+
+#. ses: MAKYO15_SHI_04ea0  (Shirou)
+#: 魔境編-15.ks:1226
+msgctxt "page126.2"
+msgid "“There should be some formal children's kimonos at Fuji-nee's house... That's a good idea. This time, it'll be Illya's turn to be surprised.”"
+msgstr "“Fuji-nee'nin evinde resmi çocuk kimonoları olmalı... İyi fikir. Bu sefer şaşırma sırası Illya'da olacak.”"
+
+#: 魔境編-15.ks:1231
+msgctxt "page127.0"
+msgid "We leave the garden as we talk."
+msgstr "Konuşa konuşa bahçeden çıkıyoruz."
+
+#: 魔境編-15.ks:1232
+msgctxt "page127.1"
+msgid "Our fingers are intertwined the whole time."
+msgstr "Parmaklarımız yol boyunca kenetli."
+
+#: 魔境編-15.ks:1233
+msgctxt "page127.2"
+msgid "We maintain that gentle connection even as we pass through the door to the lobby."
+msgstr "Lobinin kapısından geçerken bile o nazik bağı koruyoruz."
+
+#. ses: MAKYO15_SHI_04ea1  (Shirou)
+#: 魔境編-15.ks:1241
+msgctxt "page128.0"
+msgid "“Now then, let's stay here tonight. I'll see you to your room.”"
+msgstr "“Hadi, bu gece burada kalalım. Seni odana kadar bırakayım.”"
+
+#. ses: MAKYO15_SAK_04ea2  (Sakura)
+#: 魔境編-15.ks:1244
+msgctxt "page128.1"
+msgid "“Ah... It's fine. As I thought, it was Illya-san's sorcery that let us meet like this. We'll part here, and come morning, I'll turn back to the normal Matou Sakura.”"
+msgstr "“Ah... Gerek yok. Düşündüğüm gibi, bizi böyle buluşturan Illya-san'ın büyüsüydü. Burada ayrılalım, sabah olunca ben de sıradan Matou Sakura'ya döneyim.”"
+
+#. ses: MAKYO15_SHI_04ea3  (Shirou)
+#: 魔境編-15.ks:1248
+msgctxt "page129.0"
+msgid "“...I see. Yeah, that's for the best."
+msgstr "“...Anlıyorum. Evet, en iyisi bu."
+
+#. ses: MAKYO15_SHI_04ea4  (Shirou)
+#: 魔境編-15.ks:1250
+msgctxt "page129.1"
+msgid "In the morning, I'll revert to my normal self."
+msgstr "Sabah ben de eski halime döneceğim."
+
+#. ses: MAKYO15_SHI_04ea5  (Shirou)
+#: 魔境編-15.ks:1252
+msgctxt "page129.2"
+msgid "Good night, Sakura.”"
+msgstr "İyi geceler, Sakura.”"
+
+#. ses: MAKYO15_SAK_04ea6  (Sakura)
+#: 魔境編-15.ks:1255
+msgctxt "page129.3"
+msgid "“Good night, Senpai.”"
+msgstr "“İyi geceler, Senpai.”"
+
+#: 魔境編-15.ks:1260
+msgctxt "page130.0"
+msgid "We separate with a light bow to each other."
+msgstr "Birbirimize hafifçe eğilip ayrılıyoruz."
+
+#: 魔境編-15.ks:1261
+msgctxt "page130.1"
+msgid "The night as dazzling as her dress comes to an end."
+msgstr "Elbisesi kadar göz kamaştırıcı olan gece sona eriyor."
+
+#. ses: MAKYO15_SHI_04ea7  (Shirou)
+#: 魔境編-15.ks:1264
+msgctxt "page130.2"
+msgid "Carving this burning feeling into my heart, I head towards my room to face the coming morning."
+msgstr "Bu yakıcı duyguyu kalbime kazıyarak, gelecek sabahı karşılamak üzere odama doğru gidiyorum."
+
+#: 魔境編-15.ks:1265
+msgctxt "page130.3"
+msgid "So as to never forget, I blink several times, as if imprinting that image of a beautiful cherry blossom into my eyes."
+msgstr "Asla unutmamak için, o güzel kiraz çiçeği görüntüsünü gözlerime basar gibi birkaç kez göz kırpıyorum."
+

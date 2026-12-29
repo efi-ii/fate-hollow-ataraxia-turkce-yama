@@ -1,0 +1,779 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-19.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-19.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMIMP19_SHI_03ffd  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:6
+msgctxt "page0.0"
+msgid "“Hm?”"
+msgstr "“Hm?”"
+
+#: 衛宮邸・夜マップ-19.ks:7
+msgctxt "page0.1"
+msgid "As I passed by Rider's room, I heard voices from inside."
+msgstr "Rider'ın odasının önünden geçerken içeriden sesler duydum."
+
+#. ses: EMIMP19_SAK_03ffe  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:11
+msgctxt "page1.0"
+msgid "“......maybe so, then how about this one?”"
+msgstr "“......belki öyledir, peki ya bu?”"
+
+#. ses: EMIMP19_RAD_03fff  (Rider)
+#: 衛宮邸・夜マップ-19.ks:13
+msgctxt "page1.1"
+msgid "“But...”"
+msgstr "“Ama...”"
+
+#: 衛宮邸・夜マップ-19.ks:15
+msgctxt "page1.2"
+msgid "Inside it's Rider and... Sakura?"
+msgstr "İçeride Rider ve... Sakura mı?"
+
+#: 衛宮邸・夜マップ-19.ks:16
+msgctxt "page1.3"
+msgid "It's not strange to see them in one another's rooms, given how friendly their Master and Servant relationship is, but something is different about the enthusiasm in this conversation."
+msgstr "Efendi ve Hizmetkar ilişkilerinin ne kadar samimi olduğu düşünülürse birbirlerinin odasında görmek tuhaf değil, ama bu sohbetteki heyecanda farklı bir şey var."
+
+#. ses: EMIMP19_RAD_04000  (Rider)
+#: 衛宮邸・夜マップ-19.ks:20
+msgctxt "page2.0"
+msgid "“......perhaps, but I...”"
+msgstr "“......olabilir, ama ben...”"
+
+#. ses: EMIMP19_SAK_04001  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:22
+msgctxt "page2.1"
+msgid "“Really now, Rider, how can you still be saying that when you're...”"
+msgstr "“Ama Rider, sen böyleyken bunu nasıl hala söyleyebiliyorsun...”"
+
+#: 衛宮邸・夜マップ-19.ks:24
+msgctxt "page2.2"
+msgid "From what I've seen, Rider is usually the more assertive of the two, while Sakura is more passive."
+msgstr "Gördüğüm kadarıyla genelde Rider daha atak olan, Sakura ise daha edilgen olandır."
+
+#: 衛宮邸・夜マップ-19.ks:25
+msgctxt "page2.3"
+msgid "But now, Sakura's more eager, while Rider sounds hesitant."
+msgstr "Ama şimdi Sakura daha hevesli, Rider'ın sesi ise tereddütlü."
+
+#. ses: EMIMP19_RAD_04002  (Rider)
+#: 衛宮邸・夜マップ-19.ks:29
+msgctxt "page3.0"
+msgid "“...Oh. Is that Shirou out there?”"
+msgstr "“...A. Dışarıdaki Shirou mu?”"
+
+#: 衛宮邸・夜マップ-19.ks:33
+msgctxt "page3.1"
+msgid "As expected of Rider, this thin sliding door may as well not even be here."
+msgstr "Rider'dan da bu beklenirdi; bu ince sürgülü kapı olmasa da olurmuş."
+
+#: 衛宮邸・夜マップ-19.ks:34
+msgctxt "page3.2"
+msgid "Her voice was unusually stiff and formal, maybe she's feeling a bit self-conscious with Sakura there?"
+msgstr "Sesi alışılmadık derecede gergin ve resmiydi; Sakura yanındayken biraz utanıyor olabilir mi?"
+
+#. ses: EMIMP19_SHI_04003  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:38
+msgctxt "page4.0"
+msgid "“Yeah. my bad, I heard the two of you talking as I passed by, but didn't mean to eavesdrop. Sorry, I'll be on my way now.”"
+msgstr "“Evet. Kusura bakma, geçerken ikinizin konuştuğunu duydum, ama gizlice dinlemek istememiştim. Pardon, ben gidiyorum.”"
+
+#. ses: EMIMP19_SAK_04004  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:40
+msgctxt "page4.1"
+msgid "“Ah, perfect timing! Please come in too, Senpai!”"
+msgstr "“Ah, tam zamanında! Lütfen sen de gel Senpai!”"
+
+#. ses: EMIMP19_RAD_04005  (Rider)
+#: 衛宮邸・夜マップ-19.ks:42
+msgctxt "page4.2"
+msgid "“[line len=3]Sakura!?”"
+msgstr "“[line len=3]Sakura!?”"
+
+#: 衛宮邸・夜マップ-19.ks:43
+msgctxt "page4.3"
+msgid "Sakura calls me into the room."
+msgstr "Sakura beni odaya çağırıyor."
+
+#: 衛宮邸・夜マップ-19.ks:44
+msgctxt "page4.4"
+msgid "...Strangely, Rider seems to be very troubled."
+msgstr "...İşin tuhafı, Rider çok sıkıntılı görünüyor."
+
+#. ses: EMIMP19_SHI_04006  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:48
+msgctxt "page5.0"
+msgid "“? Is it really okay for me to come in?”"
+msgstr "“? İçeri girmem gerçekten sorun olmaz mı?”"
+
+#. ses: EMIMP19_RAD_04007  (Rider)
+#: 衛宮邸・夜マップ-19.ks:50
+msgctxt "page5.1"
+msgid "“Sakura, um, this is...”"
+msgstr "“Sakura, şey, bu...”"
+
+#. ses: EMIMP19_SAK_04008  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:52
+msgctxt "page5.2"
+msgid "“I'm sure Senpai will agree with me, so it's fine, right, Rider?”"
+msgstr "“Senpai'nin bana katılacağına eminim, o yüzden sorun yok, değil mi Rider?”"
+
+#: 衛宮邸・夜マップ-19.ks:53
+msgctxt "page5.3"
+msgid "In response, I hear a sigh that is strangely filled with resignation."
+msgstr "Karşılık olarak tuhaf bir teslimiyetle dolu bir iç çekiş duyuyorum."
+
+#: 衛宮邸・夜マップ-19.ks:54
+msgctxt "page5.4"
+msgid "...I feel like it would be bad to intrude, but turning down the invitation would be even worse."
+msgstr "...Araya girmek kötü olur gibi geliyor, ama daveti geri çevirmek daha da beter."
+
+#. ses: EMIMP19_SHI_04009  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:58
+msgctxt "page6.0"
+msgid "“...Hm. Then should I make us some tea?”"
+msgstr "“...Hm. O zaman bize çay yapayım mı?”"
+
+#. ses: EMIMP19_RAD_0400a  (Rider)
+#: 衛宮邸・夜マップ-19.ks:60
+msgctxt "page6.1"
+msgid "“No, that will not be necessary. The sentiment alone is enough.”"
+msgstr "“Hayır, gerek yok. Niyetiniz yeter.”"
+
+#. ses: EMIMP19_SAK_0400b  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:62
+msgctxt "page6.2"
+msgid "“Then I'll go make the tea, Senpai.”"
+msgstr "“O zaman çayı ben yaparım Senpai.”"
+
+#: 衛宮邸・夜マップ-19.ks:68
+msgctxt "page7.0"
+msgid "The door slides open and Sakura steps out."
+msgstr "Kapı kayarak açılıyor ve Sakura dışarı çıkıyor."
+
+#: 衛宮邸・夜マップ-19.ks:69
+msgctxt "page7.1"
+msgid "She's smiling brightly, in sharp contrast to Rider who is wearing a grim expression inside the room."
+msgstr "Yüzünde ışıl ışıl bir gülümseme var; içeride asık bir suratla oturan Rider'la tam bir tezat."
+
+#. ses: EMIMP19_SAK_0400c  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:75
+msgctxt "page8.0"
+msgid "“Black tea will be fine, right?”"
+msgstr "“Siyah çay olur, değil mi?”"
+
+#. ses: EMIMP19_SHI_0400d  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:77
+msgctxt "page8.1"
+msgid "“In that case, there should be some tea cakes in the usual place. Please bring those too.”"
+msgstr "“O halde her zamanki yerde çay keki olacaktı. Onları da getir lütfen.”"
+
+#: 衛宮邸・夜マップ-19.ks:81
+msgctxt "page9.0"
+msgid "After nodding, Sakura disappears down the hall."
+msgstr "Sakura başını sallayıp koridorda gözden kayboluyor."
+
+#: 衛宮邸・夜マップ-19.ks:82
+msgctxt "page9.1"
+msgid "...Now then, sure enough I'm still worried about whether or not waiting in Rider's room is a good idea."
+msgstr "...Gelgelelim, Rider'ın odasında beklemek iyi bir fikir mi, yine de emin değilim."
+
+#. ses: EMIMP19_SHI_0400e  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:88
+msgctxt "page10.0"
+msgid "“...Is it alright if I come in, Rider?”"
+msgstr "“...Girmemde sakınca var mı Rider?”"
+
+#: 衛宮邸・夜マップ-19.ks:90
+msgctxt "page10.1"
+msgid "Rider nods."
+msgstr "Rider başını sallıyor."
+
+#: 衛宮邸・夜マップ-19.ks:91
+msgctxt "page10.2"
+msgid "A gloomy welcome... Something seems off. It's strange to see Rider look so troubled after speaking with Sakura."
+msgstr "Kasvetli bir karşılama... Bir tuhaflık var. Rider'ın Sakura'yla konuştuktan sonra bu kadar sıkıntılı görünmesi garip."
+
+#: 衛宮邸・夜マップ-19.ks:98
+msgctxt "page11.0"
+msgid "The reason for that soon becomes apparent as I enter the room."
+msgstr "Odaya girer girmez sebebi anlaşılıyor."
+
+#: 衛宮邸・夜マップ-19.ks:99
+msgctxt "page11.1"
+msgid "There are fashion magazines spread open around the cushions that Rider and Sakura were sitting on."
+msgstr "Rider'la Sakura'nın oturduğu minderlerin etrafında açık halde moda dergileri saçılmış."
+
+#: 衛宮邸・夜マップ-19.ks:100
+msgctxt "page11.2"
+msgid "Rider is seated in the center of them. Like a toad surrounded by mirrors, she looks like she hasn't slept a wink all night... That was a terrible analogy."
+msgstr "Rider tam ortalarında oturuyor. Aynalarla çevrili bir kurbağa gibi, bütün gece gözünü kırpmamış hali var... Berbat bir benzetme oldu."
+
+#. ses: EMIMP19_SHI_0400f  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:104
+msgctxt "page12.0"
+msgid "“Is something wrong with these?”"
+msgstr "“Bunlarda bir sorun mu var?”"
+
+#: 衛宮邸・夜マップ-19.ks:105
+msgctxt "page12.1"
+msgid "I pick one up. The model was a beauty, but frankly speaking, the Rider in front of me was better in terms of raw material."
+msgstr "Birini elime alıyorum. Manken güzelmiş, ama açıkçası önümdeki Rider ham malzeme olarak daha iyi."
+
+#: 衛宮邸・夜マップ-19.ks:106
+msgctxt "page12.2"
+msgid "However, the purpose of this kind of magazine is probably to look at the clothes instead of the models themselves."
+msgstr "Gerçi bu tür dergilerin amacı mankenlere değil, kıyafetlere bakmak olsa gerek."
+
+#. ses: EMIMP19_RAD_04010  (Rider)
+#: 衛宮邸・夜マップ-19.ks:112
+msgctxt "page13.0"
+msgid "“This is troubling, Shirou.”"
+msgstr "“Bu başımı ağrıtıyor Shirou.”"
+
+#. ses: EMIMP19_SHI_04011  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:114
+msgctxt "page13.1"
+msgid "“......It's rare for you to be troubled by Sakura, Rider.”"
+msgstr "“......Sakura'nın seni zora sokması pek görülmüş şey değil Rider.”"
+
+#. ses: EMIMP19_RAD_04012  (Rider)
+#: 衛宮邸・夜マップ-19.ks:118
+msgctxt "page13.2"
+msgid "“Sakura was just trying to get me to... No... I would not say it is a big deal, but...”"
+msgstr "“Sakura sadece beni şeye zorlamaya çalışıyordu... Yok... Büyütülecek bir şey olduğunu söyleyemem, ama...”"
+
+#: 衛宮邸・夜マップ-19.ks:122
+msgctxt "page14.0"
+msgid "Rider replies evasively, but somehow I'm able to piece together what happened."
+msgstr "Rider kaçamak cevap veriyor, ama olanları bir şekilde parça parça birleştirebiliyorum."
+
+#: 衛宮邸・夜マップ-19.ks:123
+msgctxt "page14.1"
+msgid "It was Sakura, not Rider, who brought these magazines. So, it's only natural to assume things would turn out like this."
+msgstr "Bu dergileri getiren Rider değil, Sakura. Yani işlerin bu noktaya geleceğini düşünmek gayet doğal."
+
+#. ses: EMIMP19_SHI_04013  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:127
+msgctxt "page15.0"
+msgid "“Sakura was...”"
+msgstr "“Sakura şey mi...”"
+
+#. ses: EMIMP19_RAD_04014  (Rider)
+#: 衛宮邸・夜マップ-19.ks:131
+msgctxt "page15.1"
+msgid "“[line len=3]Yeah.”"
+msgstr "“[line len=3]Evet.”"
+
+#: 衛宮邸・夜マップ-19.ks:135
+msgctxt "page16.0"
+msgid "I understand what she's trying to say."
+msgstr "Ne demeye çalıştığını anlıyorum."
+
+#: 衛宮邸・夜マップ-19.ks:136
+msgctxt "page16.1"
+msgid "Sakura brought those magazines and catalogs and probably started asking which outfits suited Rider."
+msgstr "Sakura o dergi ve katalogları getirmiş, herhalde hangi kıyafetin Rider'a yakışacağını sormaya başlamış."
+
+#: 衛宮邸・夜マップ-19.ks:137
+msgctxt "page16.2"
+msgid "Of course, she was also looking for which suited herself just as much."
+msgstr "Tabii kendine neyin yakışacağına da bir o kadar bakıyordu."
+
+#: 衛宮邸・夜マップ-19.ks:139
+msgctxt "page16.3"
+msgid "But, before long, Sakura's main objective shifted to Rider."
+msgstr "Ama çok geçmeden Sakura'nın asıl hedefi Rider'a kaymış."
+
+#. ses: EMIMP19_SAK_04015  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:149
+msgctxt "page17.0"
+msgid "“That's right. Rider would look nice if she dressed a bit more lady-like.”"
+msgstr "“Aynen öyle. Rider biraz daha hanım hanım giyinse çok hoş görünür.”"
+
+#: 衛宮邸・夜マップ-19.ks:151
+msgctxt "page17.1"
+msgid "...Sakura returned at that moment."
+msgstr "...Sakura tam o sırada döndü."
+
+#: 衛宮邸・夜マップ-19.ks:152
+msgctxt "page17.2"
+msgid "She hands out the teacups, but Rider sinks into silence like usual."
+msgstr "Fincanları dağıtıyor, ama Rider her zamanki gibi sessizliğe gömülüyor."
+
+#. ses: EMIMP19_SAK_04016  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:158
+msgctxt "page18.0"
+msgid "“Don't you think so too, Senpai?”"
+msgstr "“Sen de öyle düşünmüyor musun Senpai?”"
+
+#. ses: EMIMP19_SHI_04017  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:160
+msgctxt "page18.1"
+msgid "“...Well, it's not that I haven't thought about it.”"
+msgstr "“...Eh, hiç aklımdan geçmedi değil.”"
+
+#: 衛宮邸・夜マップ-19.ks:161
+msgctxt "page18.2"
+msgid "Sakura is concerned about how Rider dresses."
+msgstr "Sakura, Rider'ın nasıl giyindiğini dert ediyor."
+
+#: 衛宮邸・夜マップ-19.ks:162
+msgctxt "page18.3"
+msgid "I can certainly see why."
+msgstr "Nedenini gayet iyi anlıyorum."
+
+#: 衛宮邸・夜マップ-19.ks:167
+msgctxt "page19.0"
+msgid "She may look nice dressed in jeans, but certainly I can't help but think what a waste it is when she has such a nice figure."
+msgstr "Kot pantolonla da hoş görünebilir, ama böyle güzel bir endamı varken ne israf diye düşünmeden edemiyorum."
+
+#: 衛宮邸・夜マップ-19.ks:168
+msgctxt "page19.1"
+msgid "The feeling I get from her is a little different than from Sakura, whose charms are enough to even overwhelm me at times. Rider's style is also different from those of the tidy Saber and grand Tohsaka."
+msgstr "Ondan aldığım his, cazibesi zaman zaman beni bile ezip geçen Sakura'dan biraz farklı. Rider'ın tarzı, derli toplu Saber'dan ve görkemli Tohsaka'dan da ayrı."
+
+#. ses: EMIMP19_SAK_04018  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:174
+msgctxt "page20.0"
+msgid "“That's why, I think wearing cuter clothes like this would suit her.”"
+msgstr "“İşte bu yüzden, bence böyle daha sevimli kıyafetler ona yakışır.”"
+
+#: 衛宮邸・夜マップ-19.ks:178
+msgctxt "page21.0"
+msgid "Saying that, Sakura holds out a magazine in front of me."
+msgstr "Sakura bunu söyleyip önüme bir dergi uzatıyor."
+
+#: 衛宮邸・夜マップ-19.ks:182
+msgctxt "page21.1"
+msgid "...The page shows a skirt wearing figure that makes me think, \"Yeah, this model is cute.\""
+msgstr "...Sayfada etek giymiş biri var, “Evet, bu manken sevimli,” dedirtiyor insana."
+
+#: 衛宮邸・夜マップ-19.ks:187
+msgctxt "page22.0"
+msgid "I visualize Rider wearing this..."
+msgstr "Rider'ı bunu giyerken gözümde canlandırıyorum..."
+
+#. ses: EMIMP19_SHI_04019  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:193
+msgctxt "page22.1"
+msgid "The person in front of me that's being dressed inside my head clearly looks troubled."
+msgstr "Kafamın içinde giydirilen karşımdaki kişi gayet açık biçimde sıkıntılı görünüyor."
+
+#: 衛宮邸・夜マップ-19.ks:198
+msgctxt "page23.0"
+msgid "I imagine Rider in this kind of outfit, but at the same time an image of a bewildered Rider being forced into wearing something that doesn't belong on her floats into my mind."
+msgstr "Rider'ı bu tarz bir kıyafetle hayal ediyorum, ama aynı anda üzerinde hiç durmayan bir şeyi giymeye zorlanan şaşkın bir Rider görüntüsü de zihnime süzülüyor."
+
+#. ses: EMIMP19_SAK_0401a  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:203
+msgctxt "page24.0"
+msgid "“But, Rider doesn't seem one bit interested. Senpai, what do you think?”"
+msgstr "“Ama Rider hiç mi hiç ilgili görünmüyor. Senpai, sen ne düşünüyorsun?”"
+
+#: 衛宮邸・夜マップ-19.ks:205
+msgctxt "page24.1"
+msgid "I think I understand their conversation from earlier now."
+msgstr "Demin konuştuklarını artık anladım galiba."
+
+#: 衛宮邸・夜マップ-19.ks:206
+msgctxt "page24.2"
+msgid "If Rider is this unmotivated, then that talk was probably going nowhere fast."
+msgstr "Rider bu kadar isteksizse o konuşma herhalde bir yere varmıyordu."
+
+#. ses: EMIMP19_SHI_0401b  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:210
+msgctxt "page25.0"
+msgid "“...I see.”"
+msgstr "“...Anlıyorum.”"
+
+#: 衛宮邸・夜マップ-19.ks:211
+msgctxt "page25.1"
+msgid "I also understand why Sakura invited me in to help support her."
+msgstr "Sakura'nın beni neden destek olayım diye içeri çağırdığını da anlıyorum."
+
+#: 衛宮邸・夜マップ-19.ks:212
+msgctxt "page25.2"
+msgid "I understand, but..."
+msgstr "Anlıyorum, ama..."
+
+#. ses: EMIMP19_SHI_0401c  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:214
+msgctxt "page25.3"
+msgid "“Even if you ask me what I think...”"
+msgstr "“Ne düşündüğümü sorsan da...”"
+
+#. ses: EMIMP19_SAK_0401d  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:220
+msgctxt "page26.0"
+msgid "“But it looks so fun when Nee-san dresses up Saber-san in all those outfits.”"
+msgstr "“Ama Nee-san, Saber-san'a o kıyafetleri giydirirken çok eğlenceli görünüyor.”"
+
+#. ses: EMIMP19_RAD_0401e  (Rider)
+#: 衛宮邸・夜マップ-19.ks:224
+msgctxt "page26.1"
+msgid "“That is because she is cute, unlike me.”"
+msgstr "“Bunun sebebi onun sevimli olması, benim aksime.”"
+
+#: 衛宮邸・夜マップ-19.ks:228
+msgctxt "page27.0"
+msgid "Rider replies sullenly."
+msgstr "Rider somurtarak cevap veriyor."
+
+#: 衛宮邸・夜マップ-19.ks:230
+msgctxt "page27.1"
+msgid "...\"Cute, unlike me.\" Sakura and I exchange glances just at hearing the tone of those words."
+msgstr "...“Benim aksime, sevimli.” Sırf bu sözlerin tonunu duyunca Sakura'yla göz göze geliyoruz."
+
+#. ses: EMIMP19_SHI_0401f  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:234
+msgctxt "page28.0"
+msgid "“Sure, Saber is cute, but aren't you beautiful as well?”"
+msgstr "“Tabii Saber sevimli, ama sen de güzel değil misin?”"
+
+#. ses: EMIMP19_SAK_04020  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:239
+msgctxt "page28.1"
+msgid "“I think Saber-san would look good in this kind of outfit... but something like that doesn't really suit Rider, I suppose.”"
+msgstr "“Bence Saber-san'a bu tarz bir kıyafet yakışır... ama böyle bir şey Rider'a pek uymuyor sanırım.”"
+
+#: 衛宮邸・夜マップ-19.ks:244
+msgctxt "page29.0"
+msgid "Sakura shows us a page with a one-piece dress adorned with many frills and ribbons."
+msgstr "Sakura bize bol fırfır ve kurdeleyle süslü tek parça bir elbisenin olduğu sayfayı gösteriyor."
+
+#: 衛宮邸・夜マップ-19.ks:245
+msgctxt "page29.1"
+msgid "It would look good on Saber, but... it really doesn't suit someone like Rider."
+msgstr "Saber'da güzel durur, ama... Rider gibi birine hiç uymuyor."
+
+#. ses: EMIMP19_SHI_04021  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:253
+msgctxt "page30.0"
+msgid "“......That's true. But wouldn't this look good on her?”"
+msgstr "“......Doğru. Ama bu ona yakışmaz mı?”"
+
+#. ses: EMIMP19_SAK_04022  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:257
+msgctxt "page30.1"
+msgid "“Ah, you're right.[waitvoice time=2331][chgfg time=300 storage=桜私服06b(中) textoff=0] That's so nice, it's kinda cool...”"
+msgstr "“Ah, haklısın.[waitvoice time=2331][chgfg time=300 storage=桜私服06b(中) textoff=0] Ne güzelmiş, bayağı havalı...”"
+
+#: 衛宮邸・夜マップ-19.ks:259
+msgctxt "page30.2"
+msgid "Sakura gazes blissfully at a formal black suit displayed on the same page."
+msgstr "Sakura aynı sayfada sergilenen resmi siyah takıma hayran hayran bakıyor."
+
+#: 衛宮邸・夜マップ-19.ks:260
+msgctxt "page30.3"
+msgid "Because Rider is tall and has such well defined limbs, a smart outfit like this really stands out."
+msgstr "Rider uzun boylu ve kolları bacakları çok biçimli olduğundan böyle şık bir kıyafet gerçekten göz alıyor."
+
+#. ses: EMIMP19_SAK_04023  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:266
+msgctxt "page31.0"
+msgid "“If I were to wear this, I would surely look like I was attending a job interview.”"
+msgstr "“Ben bunu giysem kesin iş görüşmesine gidiyor gibi görünürdüm.”"
+
+#. ses: EMIMP19_SHI_04024  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:268
+msgctxt "page31.1"
+msgid "“If Rider wore it, she'd look like the skillful secretary of a company director, yeah.”"
+msgstr "“Rider giyse şirket müdürünün becerikli sekreteri gibi görünür, evet.”"
+
+#: 衛宮邸・夜マップ-19.ks:270
+msgctxt "page31.2"
+msgid "Rider is obviously embarrassed."
+msgstr "Rider'ın utandığı belli."
+
+#: 衛宮邸・夜マップ-19.ks:271
+msgctxt "page31.3"
+msgid "As if nearing her limit, she speaks softly while sipping her tea."
+msgstr "Sınırına yaklaşmış gibi, çayını yudumlarken alçak sesle konuşuyor."
+
+#. ses: EMIMP19_RAD_04025  (Rider)
+#: 衛宮邸・夜マップ-19.ks:277
+msgctxt "page32.0"
+msgid "“I am not cute, I cannot do anything about being this tall...”"
+msgstr "“Ben sevimli değilim, bu kadar uzun olmama da bir şey yapamam...”"
+
+#: 衛宮邸・夜マップ-19.ks:282
+msgctxt "page33.0"
+msgid "......Looks like Rider is really sensitive about that."
+msgstr "......Görünüşe göre Rider bu konuda fena halde hassas."
+
+#: 衛宮邸・夜マップ-19.ks:283
+msgctxt "page33.1"
+msgid "It's true she really is taller than the average woman, but I don't think that's enough to declare herself ugly."
+msgstr "Gerçekten ortalama bir kadından uzun, ama bunun kendini çirkin ilan etmeye yettiğini sanmıyorum."
+
+#. ses: EMIMP19_SAK_04026  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:289
+msgctxt "page34.0"
+msgid "“That's not true, right, Senpai? Rider's cute, isn't she?”"
+msgstr "“Öyle bir şey yok, değil mi Senpai? Rider sevimli, değil mi?”"
+
+#. ses: EMIMP19_SHI_04027  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:291
+msgctxt "page34.1"
+msgid "“...Beautiful, cute, you could say either. In any case, there's no way you can't say she's cute.”"
+msgstr "“...Güzel, sevimli, ikisi de denebilir. Her halükarda sevimli değil demek mümkün değil.”"
+
+#. ses: EMIMP19_RAD_04028  (Rider)
+#: 衛宮邸・夜マップ-19.ks:295
+msgctxt "page34.2"
+msgid "“A huge woman like me? Since ancient times, tall and strong women have never been called cute.”"
+msgstr "“Benim gibi koca bir kadın mı? Eski çağlardan beri uzun ve güçlü kadınlara sevimli denmemiştir.”"
+
+#: 衛宮邸・夜マップ-19.ks:300
+msgctxt "page35.0"
+msgid "Rider keeps stubbornly denying her cuteness."
+msgstr "Rider sevimliliğini inatla inkar etmeyi sürdürüyor."
+
+#: 衛宮邸・夜マップ-19.ks:301
+msgctxt "page35.1"
+msgid "...But, I also think that stubborn way she acts just makes her cute all the more."
+msgstr "...Ama bence o inatçı hali onu daha da sevimli yapıyor."
+
+#: 衛宮邸・夜マップ-19.ks:303
+msgctxt "page35.2"
+msgid "I'm starting to understand why Sakura had been encouraging Rider to try new types of clothes."
+msgstr "Sakura'nın Rider'ı neden yeni tarz kıyafetler denemeye teşvik ettiğini anlamaya başlıyorum."
+
+#. ses: EMIMP19_SAK_04029  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:309
+msgctxt "page36.0"
+msgid "“......Is that so? I think it would really look good on you though...”"
+msgstr "“......Öyle mi? Bence sana gerçekten çok yakışır ama...”"
+
+#. ses: EMIMP19_RAD_0402a  (Rider)
+#: 衛宮邸・夜マップ-19.ks:313
+msgctxt "page36.1"
+msgid "“In the first place, I am fine as long as the size of my clothing fits. You do not have to fuss over this so much, Sakura.”"
+msgstr "“Her şeyden önce, giysilerimin bedeni uyduğu sürece benim için sorun yok. Bu kadar üstünde durmana gerek yok Sakura.”"
+
+#: 衛宮邸・夜マップ-19.ks:317
+msgctxt "page37.0"
+msgid "With this, the conversation is concluded, or so it would seem that Rider was trying to communicate."
+msgstr "Rider, konunun burada kapandığını anlatmaya çalışıyor gibi."
+
+#: 衛宮邸・夜マップ-19.ks:318
+msgctxt "page37.1"
+msgid "However, both Sakura and I feel like bullying her a little longer, or at least somehow I feel that way."
+msgstr "Gelgelelim hem Sakura'nın hem benim canım onunla biraz daha uğraşmak istiyor, ya da en azından bana öyle geliyor."
+
+#: 衛宮邸・夜マップ-19.ks:323
+msgctxt "page38.0"
+msgid "[line len=3][wait canskip=false time=500][monocro target=all time=400][chgfg time=300 storage=桜私服03d(中) textoff=0][wait canskip=false time=500]Eye contact successful."
+msgstr "[line len=3][wait canskip=false time=500][monocro target=all time=400][chgfg time=300 storage=桜私服03d(中) textoff=0][wait canskip=false time=500]Göz teması başarılı."
+
+#. ses: EMIMP19_SAK_0402b  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:330
+msgctxt "page39.0"
+msgid "“Hey, Senpai? How about coming along with us the next time we go shopping for Rider's Western-style clothes?”"
+msgstr "“Baksana Senpai? Bir dahaki sefer Rider'a Batı tarzı kıyafet almaya giderken sen de gelmez misin?”"
+
+#. ses: EMIMP19_SHI_0402c  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:332
+msgctxt "page39.1"
+msgid "“Yeah. If you're fine with me, I'd be delighted.”"
+msgstr "“Olur. Benim için sorun yoksa seve seve gelirim.”"
+
+#. ses: EMIMP19_RAD_0402d  (Rider)
+#: 衛宮邸・夜マップ-19.ks:336
+msgctxt "page39.2"
+msgid "“Wha[line len=3]”"
+msgstr "“Ne[line len=3]”"
+
+#: 衛宮邸・夜マップ-19.ks:338
+msgctxt "page39.3"
+msgid "Rider gazes in shock as the two of us casually reach an agreement."
+msgstr "İkimizin öyle kolayca anlaşmasını Rider şaşkınlıkla izliyor."
+
+#: 衛宮邸・夜マップ-19.ks:339
+msgctxt "page39.4"
+msgid "While Rider is stunned into silence, Sakura and I keep talking."
+msgstr "Rider dona kalmışken Sakura'yla konuşmaya devam ediyoruz."
+
+#. ses: EMIMP19_SHI_0402e  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:343
+msgctxt "page40.0"
+msgid "“Where should we go though? I'm not really familiar with this sort of thing.”"
+msgstr "“Peki nereye gidelim? Ben bu tür şeylere pek aşina değilim.”"
+
+#. ses: EMIMP19_SAK_0402f  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:347
+msgctxt "page40.1"
+msgid "“Ah, there's many choices at the Verde in Shinto, let's go there. And this year's winter clothing is already out, so I'd like to pick up some other things as well.”"
+msgstr "“Ah, Shinto'daki Verde'de çok seçenek var, oraya gidelim. Hem bu yılın kışlıkları çıktı bile, başka birkaç şey de almak istiyorum.”"
+
+#. ses: EMIMP19_RAD_04030  (Rider)
+#: 衛宮邸・夜マップ-19.ks:351
+msgctxt "page40.2"
+msgid "“No, that's, um, I...”"
+msgstr "“Hayır, bu, şey, ben...”"
+
+#. ses: EMIMP19_SAK_04031  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:357
+msgctxt "page41.0"
+msgid "“Naturally, since Rider's the main star here, we'll find a cute outfit that Senpai approves of."
+msgstr "“Tabii ki, başrol Rider olduğuna göre Senpai'nin de onaylayacağı sevimli bir kıyafet bulacağız."
+
+#. ses: EMIMP19_SAK_04032  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:359
+msgctxt "page41.1"
+msgid "Rider would like that too,[waitvoice time=1671][chgfg time=300 storage=桜私服03b(中) textoff=0] [font italic=1]right?”[rf]"
+msgstr "Rider da bunu ister,[waitvoice time=1671][chgfg time=300 storage=桜私服03b(中) textoff=0] [font italic=1]değil mi?”[rf]"
+
+#: 衛宮邸・夜マップ-19.ks:364
+msgctxt "page42.0"
+msgid "\"[font italic=1]Right?\"[rf] Rider winces at Sakura's emphasis on that last word, looking as though being cornered in a match."
+msgstr "“[font italic=1]Değil mi?”[rf] Sakura'nın o son söze yaptığı vurguyla Rider irkiliyor, sanki bir maçta köşeye sıkışmış gibi."
+
+#: 衛宮邸・夜マップ-19.ks:366
+msgctxt "page42.1"
+msgid "And then, she looks at me pleadingly[line len=2]"
+msgstr "Sonra da yalvaran gözlerle bana bakıyor[line len=2]"
+
+#. ses: EMIMP19_SHI_04033  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:370
+msgctxt "page43.0"
+msgid "“Isn't that fine every now and then? Let's go shopping, the three of us.”"
+msgstr "“Arada bir olsa ne var? Üçümüz alışverişe gidelim.”"
+
+#. ses: EMIMP19_RAD_04034  (Rider)
+#: 衛宮邸・夜マップ-19.ks:375
+msgctxt "page43.1"
+msgid "Checkmate."
+msgstr "Şah mat."
+
+#: 衛宮邸・夜マップ-19.ks:376
+msgctxt "page43.2"
+msgid "If it's just Rider and I, she would refuse immediately. But since Sakura's involved as well, she can't refuse."
+msgstr "Yalnız Rider'la ben olsaydık hemen reddederdi. Ama işin içinde Sakura da olunca reddedemiyor."
+
+#. ses: EMIMP19_RAD_04035  (Rider)
+#: 衛宮邸・夜マップ-19.ks:382
+msgctxt "page44.0"
+msgid "“...If both of you say that, then it cannot be helped. Though I am inexperienced, please allow me to accompany you.”"
+msgstr "“...İkiniz de öyle diyorsanız yapacak bir şey yok. Tecrübesiz olsam da size eşlik etmeme izin verin.”"
+
+#. ses: EMIMP19_SAK_04036  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:386
+msgctxt "page44.1"
+msgid "“Yay! Senpai, let's all go together next time!”"
+msgstr "“Yaşasın! Senpai, bir dahaki sefere hep birlikte gidelim!”"
+
+#: 衛宮邸・夜マップ-19.ks:390
+msgctxt "page45.0"
+msgid "Sakura is overjoyed, while Rider seems to have resigned herself to her fate."
+msgstr "Sakura sevinçten uçuyor, Rider ise kaderine boyun eğmiş gibi."
+
+#: 衛宮邸・夜マップ-19.ks:391
+msgctxt "page45.1"
+msgid "In any case, it looks like I've made a promise to go out with Sakura and Rider."
+msgstr "Her neyse, Sakura ve Rider'la dışarı çıkmaya söz vermiş görünüyorum."
+
+#: 衛宮邸・夜マップ-19.ks:395
+msgctxt "page46.0"
+msgid "...Sorry, Rider."
+msgstr "...Kusura bakma Rider."
+
+#: 衛宮邸・夜マップ-19.ks:397
+msgctxt "page46.1"
+msgid "But, I want to do this because Sakura is in such high spirits, so it doesn't really feel like I'm forcing Rider to do something unpleasant."
+msgstr "Ama bunu Sakura bu kadar keyifli olduğu için yapmak istiyorum, o yüzden Rider'ı hoşuna gitmeyen bir şeye zorluyormuşum gibi gelmiyor."
+
+#. ses: EMIMP19_SHI_04037  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:401
+msgctxt "page47.0"
+msgid "“Wow, but I have a heavy responsibility...[waitvoice time=4200][chgfg time=300 storage=桜私服07c(中) textoff=0] I have to choose something cute that will suit Rider.”"
+msgstr "“Vay, ama büyük bir sorumluluk altındayım...[waitvoice time=4200][chgfg time=300 storage=桜私服07c(中) textoff=0] Rider'a yakışacak sevimli bir şey seçmem lazım.”"
+
+#. ses: EMIMP19_SAK_04038  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:405
+msgctxt "page47.1"
+msgid "“It's all right. Rider will look good in anything. I'm even envious of her.”"
+msgstr "“Merak etme. Rider'a ne giydirsen yakışır. Ona imreniyorum bile.”"
+
+#. ses: EMIMP19_RAD_04039  (Rider)
+#: 衛宮邸・夜マップ-19.ks:411
+msgctxt "page48.0"
+msgid "“...You may say that, Sakura, but aren't you far more attractive? I guarantee that."
+msgstr "“...Öyle diyorsun Sakura, ama sen benden çok daha çekici değil misin? Buna kefilim."
+
+#. ses: EMIMP19_RAD_0403a  (Rider)
+#: 衛宮邸・夜マップ-19.ks:413
+msgctxt "page48.1"
+msgid "I have no doubt Shirou thinks that way as well.”"
+msgstr "Shirou'nun da böyle düşündüğünden hiç kuşkum yok.”"
+
+#. ses: EMIMP19_SHI_0403b  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:415
+msgctxt "page48.2"
+msgid "“Eh......??”"
+msgstr "“E......??”"
+
+#: 衛宮邸・夜マップ-19.ks:419
+msgctxt "page49.0"
+msgid "Sakura is thrown off by Rider's words."
+msgstr "Sakura, Rider'ın sözleriyle afallıyor."
+
+#: 衛宮邸・夜マップ-19.ks:420
+msgctxt "page49.1"
+msgid "[line len=2]Isn't changing the topic like that foul play? It seems like Sakura is angry with me."
+msgstr "[line len=2]Konuyu böyle değiştirmek faul değil mi? Sakura bana kızmış gibi."
+
+#. ses: EMIMP19_SAK_0403c  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:426
+msgctxt "page50.0"
+msgid "“I-It's not anything like that, right, Senpai!?”"
+msgstr "“Ö-Öyle bir şey yok, değil mi Senpai!?”"
+
+#. ses: EMIMP19_SHI_0403d  (Shirou)
+#: 衛宮邸・夜マップ-19.ks:428
+msgctxt "page50.1"
+msgid "“N-No that's not it, I mean, you are... um...”"
+msgstr "“H-Hayır, öyle değil, yani, sen... şey...”"
+
+#. ses: EMIMP19_RAD_0403e  (Rider)
+#: 衛宮邸・夜マップ-19.ks:432
+msgctxt "page50.2"
+msgid "“Fuhuhu......”"
+msgstr "“Fuhuhu......”"
+
+#: 衛宮邸・夜マップ-19.ks:433
+msgctxt "page50.3"
+msgid "Rider was toyed with until the last minute, but it seems she's recovered a bit of her mood now."
+msgstr "Rider son dakikaya kadar oyuncak edildi, ama şimdi keyfi biraz yerine gelmiş gibi."
+
+#: 衛宮邸・夜マップ-19.ks:434
+msgctxt "page50.4"
+msgid "Picking out clothes for Rider, huh...?"
+msgstr "Rider için kıyafet seçmek, ha...?"
+
+#: 衛宮邸・夜マップ-19.ks:435
+msgctxt "page50.5"
+msgid "I'm not really cut out for that kind of thing, but I am interested in the results."
+msgstr "Bu tür işlere pek yatkın değilim, ama sonucu merak ediyorum."
+
+#. ses: EMIMP19_RAD_0403f  (Rider)
+#: 衛宮邸・夜マップ-19.ks:441
+msgctxt "page51.0"
+msgid "“Well then, let us drink the tea Sakura put so much effort into before it cools down.”"
+msgstr "“O halde Sakura'nın onca emek verdiği çayı soğumadan içelim.”"
+
+#. ses: EMIMP19_SAK_04040  (Sakura)
+#: 衛宮邸・夜マップ-19.ks:445
+msgctxt "page51.1"
+msgid "“G-Geez, the two of you...”"
+msgstr "“Y-Yani, ikiniz de ama...”"
+

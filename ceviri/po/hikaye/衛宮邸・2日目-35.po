@@ -1,0 +1,444 @@
+# Fate/hollow ataraxia - 衛宮邸・2日目-35.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・2日目-35.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・2日目-35.ks:4
+msgctxt "page0.0"
+msgid "As I was passing through the living room to start the usual lunch preparations, I noticed Saber, engrossed in reading, quite unusual for her."
+msgstr "Her zamanki öğle yemeği hazırlığına başlamak için salondan geçerken Saber'ı, hiç adeti olmadığı üzere, okumaya dalmış halde gördüm."
+
+#. ses: EMI0235_SAV_03700  (Saber)
+#: 衛宮邸・2日目-35.ks:12
+msgctxt "page1.0"
+msgid "Having not noticed my presence just yet, she's leaning forward, her cat-like eyes wide open, staring intently at something on top of the table."
+msgstr "Varlığımı henüz fark etmemiş; öne doğru eğilmiş, kedi gibi gözlerini kocaman açmış, masanın üstündeki bir şeye dikkatle bakıyor."
+
+#: 衛宮邸・2日目-35.ks:13
+msgctxt "page1.1"
+msgid "While I sure am interested in the contents of that magazine now, I wouldn't want to interrupt. I'll just go straight to the kitch[line len=3]"
+msgstr "O derginin içinde ne olduğunu merak ettim doğrusu ama bölmek istemem. Doğruca mutfağa gide[line len=3]"
+
+#. ses: EMI0235_SAV_03701  (Saber)
+#: 衛宮邸・2日目-35.ks:19
+msgctxt "page2.0"
+msgid "“Shirou, great timing.”"
+msgstr "“Shirou, tam zamanında geldin.”"
+
+#. ses: EMI0235_SHI_03702  (Shirou)
+#: 衛宮邸・2日目-35.ks:24
+msgctxt "page2.1"
+msgid "“F-For what?”"
+msgstr "“N-Neye?”"
+
+#: 衛宮邸・2日目-35.ks:25
+msgctxt "page2.2"
+msgid "As I turn around, Saber finally peels her eyes off the page."
+msgstr "Arkamı döndüğümde Saber nihayet gözlerini sayfadan ayırıyor."
+
+#: 衛宮邸・2日目-35.ks:26
+msgctxt "page2.3"
+msgid "The thing she presents in front of her chest is a large magazine with a colorful banner headline. That's a bit of a surprise. I imagined Saber would be interested in more serious magazines."
+msgstr "Göğsünün önünde tuttuğu şey, renkli manşeti olan koca bir dergi. Bu biraz şaşırttı. Saber'ın daha ciddi dergilerle ilgileneceğini sanırdım."
+
+#. ses: EMI0235_SAV_03703  (Saber)
+#: 衛宮邸・2日目-35.ks:32
+msgctxt "page3.0"
+msgid "“Shirou, what kind of taste does this \"foie gras\" have?”"
+msgstr "“Shirou, bu “foie gras”nın tadı nasıldır?”"
+
+#. ses: EMI0235_SHI_03704  (Shirou)
+#: 衛宮邸・2日目-35.ks:34
+msgctxt "page3.1"
+msgid "“...Foie gras?”"
+msgstr "“...Foie gras mı?”"
+
+#. ses: EMI0235_SAV_03705  (Saber)
+#: 衛宮邸・2日目-35.ks:40
+msgctxt "page4.0"
+msgid "“Yes, that.[waitvoice time=1544][chgfg time=300 storage=セイバー私服13b(中) textoff=0] Also, [waitvoice time=3459]what about caviar,[waitvoice time=3993] truffles,[waitvoice time=4921] shark fin,[waitvoice time=5935] bird's nest soup,[waitvoice time=7011] Matsutake mushrooms, [waitvoice time=8356]splendid alfonsino, [waitvoice time=9359]spine lobster, [waitvoice time=10217]Jinhua ham, [waitvoice time=11178]Peking duck, [waitvoice time=12337]guinea fowl, [waitvoice time=13403]puffer fish, [waitvoice time=14194]soft-shelled turtle, [waitvoice time=15233]wasanbon sugar, [waitvoice time=16181]Yubari melon, [waitvoice time=17276]Matsuzaka beef[line len=5]"
+msgstr "“Evet, o.[waitvoice time=1544][chgfg time=300 storage=セイバー私服13b(中) textoff=0] Ayrıca [waitvoice time=3459]havyar,[waitvoice time=3993] trüf mantarı,[waitvoice time=4921] köpekbalığı yüzgeci,[waitvoice time=5935] kuş yuvası çorbası,[waitvoice time=7011] matsutake mantarı, [waitvoice time=8356]nefis alfonsino balığı, [waitvoice time=9359]dikenli ıstakoz, [waitvoice time=10217]Jinhua jambonu, [waitvoice time=11178]Pekin ördeği, [waitvoice time=12337]beç tavuğu, [waitvoice time=13403]balon balığı, [waitvoice time=14194]yumuşak kabuklu kaplumbağa, [waitvoice time=15233]wasanbon şekeri, [waitvoice time=16181]Yubari kavunu, [waitvoice time=17276]Matsuzaka sığır eti[line len=5]"
+
+#. ses: EMI0235_SHI_03706  (Shirou)
+#: 衛宮邸・2日目-35.ks:42
+msgctxt "page4.1"
+msgid "“H-Hold on. What on Earth are you talking about?”"
+msgstr "“D-Dur bir. Sen neden bahsediyorsun Allah aşkına?”"
+
+#: 衛宮邸・2日目-35.ks:44
+msgctxt "page4.2"
+msgid "Saber's eyes were so serious, I unconsciously got scared and interrupted her."
+msgstr "Saber'ın gözleri o kadar ciddiydi ki istemeden ürküp sözünü kestim."
+
+#. ses: EMI0235_SHI_03707  (Shirou)
+#: 衛宮邸・2日目-35.ks:48
+msgctxt "page5.0"
+msgid "“Why are you suddenly so interested in those things?”"
+msgstr "“Niye birden böyle şeylere merak saldın?”"
+
+#. ses: EMI0235_SAV_03708  (Saber)
+#: 衛宮邸・2日目-35.ks:54
+msgctxt "page5.1"
+msgid "“This.”"
+msgstr "“Bundan.”"
+
+#: 衛宮邸・2日目-35.ks:55
+msgctxt "page5.2"
+msgid "And so, Saber turns the cover of the book she's holding towards me."
+msgstr "Saber elindeki kitabın kapağını bana doğru çeviriyor."
+
+#: 衛宮邸・2日目-35.ks:56
+msgctxt "page5.3"
+msgid "\"High class foods you have to try once\"...?"
+msgstr "“Hayatta bir kez mutlaka tatmanız gereken lüks yiyecekler”...?"
+
+#. ses: EMI0235_SHI_03709  (Shirou)
+#: 衛宮邸・2日目-35.ks:60
+msgctxt "page6.0"
+msgid "“What is this book?”"
+msgstr "“Bu kitap da ne?”"
+
+#: 衛宮邸・2日目-35.ks:62
+msgctxt "page6.1"
+msgid "I don't recall buying this book. Come to think of it, there's no reason for me to have it, either."
+msgstr "Bu kitabı aldığımı hatırlamıyorum. Düşününce, bende olması için bir sebep de yok."
+
+#: 衛宮邸・2日目-35.ks:63
+msgctxt "page6.2"
+msgid "Sakura has a collection of recipe books that I'll never be able to match, but this is more like a guide book."
+msgstr "Sakura'nın asla yetişemeyeceğim bir yemek kitabı koleksiyonu var ama bu daha çok bir rehber kitabı gibi."
+
+#. ses: EMI0235_SAV_0370a  (Saber)
+#: 衛宮邸・2日目-35.ks:69
+msgctxt "page7.0"
+msgid "“Taiga left it here some time ago.”"
+msgstr "“Taiga bunu bir süre önce burada bırakmıştı.”"
+
+#: 衛宮邸・2日目-35.ks:71
+msgctxt "page7.1"
+msgid "Now I understand. I can see the underlying motive."
+msgstr "Şimdi anlaşıldı. Arkasındaki niyeti görebiliyorum."
+
+#: 衛宮邸・2日目-35.ks:74
+msgctxt "page8.0"
+msgid "She probably thought that by leaving it here in the living room, Sakura or I would look it over and say, \"Okay, let's have Matsutake mushrooms for dinner tonight.\""
+msgstr "Muhtemelen salonda bırakırsa Sakura ya da ben göz atıp “Tamam, bu akşam yemekte matsutake mantarı yiyelim,” deriz diye düşündü."
+
+#: 衛宮邸・2日目-35.ks:75
+msgctxt "page8.1"
+msgid "[line len=3]And judging by the shine in Saber's eyes, Fuji-nee's plan is already about 50% successful."
+msgstr "[line len=3]Saber'ın gözlerindeki parıltıya bakılırsa Fuji-nee'nin planı şimdiden yüzde 50 kadar başarılı olmuş."
+
+#. ses: EMI0235_SHI_0370b  (Shirou)
+#: 衛宮邸・2日目-35.ks:77
+msgctxt "page8.2"
+msgid "“...So, you're saying you're interested in this.”"
+msgstr "“...Yani bunlarla ilgilendiğini söylüyorsun.”"
+
+#. ses: EMI0235_SAV_0370c  (Saber)
+#: 衛宮邸・2日目-35.ks:83
+msgctxt "page9.0"
+msgid "“Yes. These are all ingredients I would like to taste. I am certain they would be delicious.”"
+msgstr "“Evet. Bunların hepsi tatmak istediğim malzemeler. Eminim hepsi nefistir.”"
+
+#: 衛宮邸・2日目-35.ks:84
+msgctxt "page9.1"
+msgid "Saber visualizes the high class ingredients she's yet to try."
+msgstr "Saber henüz tatmadığı lüks malzemeleri gözünde canlandırıyor."
+
+#: 衛宮邸・2日目-35.ks:85
+msgctxt "page9.2"
+msgid "But with the normal person's access to high quality goods, I doubt I can rise to the culinary standard of a high-ranking person."
+msgstr "Ama sıradan bir insanın kaliteli malzemelere erişimiyle, yüksek mevkideki birinin damak ölçüsüne yetişebileceğimden şüpheliyim."
+
+#. ses: EMI0235_SHI_0370d  (Shirou)
+#: 衛宮邸・2日目-35.ks:89
+msgctxt "page10.0"
+msgid "“Didn't you live in a castle as a king? That's very luxurious[line len=3]”"
+msgstr "“Sen kralken şatoda yaşamıyor muydun? Orası epey lüks olmalı[line len=3]”"
+
+#: 衛宮邸・2日目-35.ks:91
+msgctxt "page10.1"
+msgid "Crap. It wasn't like that, what a gaffe."
+msgstr "Eyvah. Öyle bir şey değildi, ne pot kırdım."
+
+#: 衛宮邸・2日目-35.ks:92
+msgctxt "page10.2"
+msgid "Certainly, Saber lived a courtly life. However, at that time, there were no pompous royal feasts or formal table manners, for that matter."
+msgstr "Gerçi Saber saray hayatı yaşadı. Ama o devirde ne tantanalı kraliyet ziyafetleri vardı ne de resmi sofra adabı."
+
+#: 衛宮邸・2日目-35.ks:93
+msgctxt "page10.3"
+msgid "To begin with, the French brought high class food with them... What century are we talking about here?"
+msgstr "Hem lüks yemekleri Fransızlar getirmişti... Hangi yüzyıldan bahsediyoruz biz?"
+
+#. ses: EMI0235_SAV_0370e  (Saber)
+#: 衛宮邸・2日目-35.ks:99
+msgctxt "page11.0"
+msgid "“...Shirou, I believe I told you before."
+msgstr "“...Shirou, bunu sana daha önce anlattığımı sanıyorum."
+
+#. ses: EMI0235_SAV_0370f  (Saber)
+#: 衛宮邸・2日目-35.ks:101
+msgctxt "page11.1"
+msgid "In my time,[waitvoice time=2304][chgfg time=300 storage=セイバー私服20b(中) textoff=0] there were no plates, the meat was merely cooked and thrown onto the table, [waitvoice time=6706]and you shaved it off with a knife[line len=3]”"
+msgstr "Benim zamanımda[waitvoice time=2304][chgfg time=300 storage=セイバー私服20b(中) textoff=0] tabak yoktu, et sadece pişirilip masaya atılır, [waitvoice time=6706]sen de bıçakla dilim dilim keserdin[line len=3]”"
+
+#. ses: EMI0235_SHI_03710  (Shirou)
+#: 衛宮邸・2日目-35.ks:105
+msgctxt "page12.0"
+msgid "“Sorry, Saber.[waitvoice time=1014][chgfg time=300 storage=セイバー私服20a(中) textoff=0] That was my bad[line len=3]"
+msgstr "“Kusura bakma, Saber.[waitvoice time=1014][chgfg time=300 storage=セイバー私服20a(中) textoff=0] Benim hatam[line len=3]"
+
+#. ses: EMI0235_SHI_03711  (Shirou)
+#: 衛宮邸・2日目-35.ks:107
+msgctxt "page12.1"
+msgid "While I do want to say that you can have whatever you like to eat as an apology[line len=3]”"
+msgstr "Özür olarak canın ne istiyorsa yiyebilirsin demek istiyorum ama[line len=3]”"
+
+#: 衛宮邸・2日目-35.ks:109
+msgctxt "page12.2"
+msgid "Indeed, with our household's finances, saying \"Alright, how about we go eat there?\" with that menu is an impossible dream."
+msgstr "Gerçekten de evimizin bütçesiyle o menüye bakıp “Hadi, oraya gidip yiyelim,” demek imkansız bir hayal."
+
+#. ses: EMI0235_SHI_03712  (Shirou)
+#: 衛宮邸・2日目-35.ks:113
+msgctxt "page13.0"
+msgid "“[line len=3]It's a stretch, but if it's for you alone, I'll manage it somehow.”"
+msgstr "“[line len=3]Zor olacak ama sadece senin için olursa bir şekilde hallederim.”"
+
+#. ses: EMI0235_SAV_03713  (Saber)
+#: 衛宮邸・2日目-35.ks:117
+msgctxt "page13.1"
+msgid "“Me alone,[waitvoice time=620] you say?”"
+msgstr "“Sadece benim için mi,[waitvoice time=620] diyorsun?”"
+
+#. ses: EMI0235_SHI_03714  (Shirou)
+#: 衛宮邸・2日目-35.ks:121
+msgctxt "page14.0"
+msgid "“Yes, that's the limit."
+msgstr "“Evet, sınır bu."
+
+#. ses: EMI0235_SHI_03715  (Shirou)
+#: 衛宮邸・2日目-35.ks:123
+msgctxt "page14.1"
+msgid "Apart from that, if Tohsaka lends me a hand with an investment of a jewel or something, maybe I can take everyone out to a fancy place in Shinto[line len=3]”"
+msgstr "Onun dışında, Tohsaka bir mücevher falan yatırıp bana el uzatırsa belki herkesi Shinto'da şık bir yere götürebilirim[line len=3]”"
+
+#. ses: EMI0235_SAV_03716  (Saber)
+#: 衛宮邸・2日目-35.ks:129
+msgctxt "page15.0"
+msgid "“...Knowing Rin, that kind of a fictional scene is hardly imaginable.”"
+msgstr "“...Rin'i tanıdığıma göre, böyle hayali bir sahneyi gözümde canlandırmak bile güç.”"
+
+#: 衛宮邸・2日目-35.ks:130
+msgctxt "page15.1"
+msgid "I agree completely."
+msgstr "Tamamen katılıyorum."
+
+#: 衛宮邸・2日目-35.ks:131
+msgctxt "page15.2"
+msgid "She is distinctively cheap, stingy, and a born miser. I don't want to hear her complaining[line len=3]Besides, I simply can't imagine Tohsaka being that lavish."
+msgstr "Herkesten ayrı bir cimriliği var, pinti, doğuştan eli sıkı. Sonra söylenmesini dinlemek istemiyorum[line len=3]Zaten Tohsaka'nın o kadar cömert olduğunu hayal bile edemiyorum."
+
+#. ses: EMI0235_SHI_03717  (Shirou)
+#: 衛宮邸・2日目-35.ks:135
+msgctxt "page16.0"
+msgid "“Yeah. I do want to take you to a rich celebrity-like place someday, but until then, you'll have to put up with the food that I make.”"
+msgstr "“Evet. Bir gün seni zengin ünlülerin gittiği türden bir yere götürmek isterim ama o zamana kadar benim yaptığım yemeklere katlanacaksın.”"
+
+#. ses: EMI0235_SAV_03718  (Saber)
+#: 衛宮邸・2日目-35.ks:141
+msgctxt "page17.0"
+msgid "“What are you saying, Shirou?[waitvoice time=2413][chgfg time=300 storage=セイバー私服05c(中) textoff=0] I am very satisfied with the food in this house. I have never considered myself to be patiently enduring it.”"
+msgstr "“Ne diyorsun sen Shirou?[waitvoice time=2413][chgfg time=300 storage=セイバー私服05c(中) textoff=0] Bu evin yemeklerinden son derece memnunum. Onlara sabırla katlandığımı hiçbir zaman düşünmedim.”"
+
+#: 衛宮邸・2日目-35.ks:146
+msgctxt "page18.0"
+msgid "She says such a wonderful thing with a straight face."
+msgstr "Bu kadar güzel bir şeyi yüzü hiç kıpırdamadan söylüyor."
+
+#: 衛宮邸・2日目-35.ks:147
+msgctxt "page18.1"
+msgid "If you say it like that, my fighting spirit will be boosted even for just the lunch preparations."
+msgstr "Böyle söylersen sırf öğle yemeği hazırlığı için bile savaşma azmim kabarır."
+
+#. ses: EMI0235_SAV_03719  (Saber)
+#: 衛宮邸・2日目-35.ks:152
+msgctxt "page19.0"
+msgid "“Therefore... I believe that, some day, you will personally harvest high-class ingredients. You will make a splendid meal, which you will use to decorate this dining table.”"
+msgstr "“Bu yüzden... Bir gün lüks malzemeleri bizzat kendin toplayacağına inanıyorum. Muhteşem bir yemek yapacak ve bu sofrayı onunla süsleyeceksin.”"
+
+#. ses: EMI0235_SHI_0371a  (Shirou)
+#: 衛宮邸・2日目-35.ks:154
+msgctxt "page19.1"
+msgid "“[line len=3]Eh?”"
+msgstr "“[line len=3]Ha?”"
+
+#. ses: EMI0235_SAV_0371b  (Saber)
+#: 衛宮邸・2日目-35.ks:157
+msgctxt "page19.2"
+msgid "“Because I believe in you.”"
+msgstr "“Çünkü sana inanıyorum.”"
+
+#: 衛宮邸・2日目-35.ks:160
+msgctxt "page20.0"
+msgid "W-What do you believe in?"
+msgstr "N-Neye inanıyorsun?"
+
+#: 衛宮邸・2日目-35.ks:163
+msgctxt "page20.1"
+msgid "Saber throws out a reckless word of belief."
+msgstr "Saber pervasızca bir inanç sözü savuruyor."
+
+#: 衛宮邸・2日目-35.ks:164
+msgctxt "page20.2"
+msgid "She flips through the magazine in her hand, and finally opens the page she was after."
+msgstr "Elindeki dergiyi karıştırıyor ve sonunda aradığı sayfayı açıyor."
+
+#. ses: EMI0235_SAV_0371c  (Saber)
+#: 衛宮邸・2日目-35.ks:169
+msgctxt "page21.0"
+msgid "“Yes. Goose. Foie Quack. How about we start from the matter of feeding and caring for the goose itself?”"
+msgstr "“Evet. Kaz. Foie Vak. Kazın beslenmesi ve bakımı meselesinden başlayalım, ne dersin?”"
+
+#. ses: EMI0235_SHI_0371d  (Shirou)
+#: 衛宮邸・2日目-35.ks:171
+msgctxt "page21.1"
+msgid "“\"Quack\"? Hold on a minute, Saber.”"
+msgstr "““Vak” mı? Dur bir dakika, Saber.”"
+
+#. ses: EMI0235_SAV_0371e  (Saber)
+#: 衛宮邸・2日目-35.ks:176
+msgctxt "page22.0"
+msgid "“If a goose is too much trouble, a pig is another choice. As far as feeding livestock goes, pigs are ideal."
+msgstr "“Kaz fazla zahmetliyse domuz da bir seçenek. Hayvan beslemek söz konusu olunca domuz idealdir."
+
+#. ses: EMI0235_SAV_0371f  (Saber)
+#: 衛宮邸・2日目-35.ks:179
+msgctxt "page22.1"
+msgid "Moreover, did you know, Shirou? According to this book, only sows can find truffles underground."
+msgstr "Hem biliyor muydun, Shirou? Bu kitaba göre yer altındaki trüfleri yalnızca dişi domuzlar bulabiliyormuş."
+
+#. ses: EMI0235_SAV_03720  (Saber)
+#: 衛宮邸・2日目-35.ks:181
+msgctxt "page22.2"
+msgid "Of course, there are different varieties of ham, so we will have to choose the breed.”"
+msgstr "Elbette farklı jambon çeşitleri var, o yüzden cinsini de seçmemiz gerekecek.”"
+
+#. ses: EMI0235_SHI_03721  (Shirou)
+#: 衛宮邸・2日目-35.ks:185
+msgctxt "page23.0"
+msgid "“Give me that. I'll make sure to smack its rightful ow[ruby text=idiot]ner with it!”"
+msgstr "“Ver şunu. Asıl sah[ruby text=salak]ibinin kafasına indirmezsem!”"
+
+#: 衛宮邸・2日目-35.ks:189
+msgctxt "page24.0"
+msgid "In one smooth motion, she stands up and quickly evades my hand."
+msgstr "Tek bir akıcı hareketle ayağa kalkıyor ve elimden çabucak sıyrılıyor."
+
+#: 衛宮邸・2日目-35.ks:190
+msgctxt "page24.1"
+msgid "Nimbly walking through the corridor, she puts on the slippers and goes out to the yard."
+msgstr "Koridorda çevik adımlarla yürüyüp terliklerini giyiyor ve bahçeye çıkıyor."
+
+#. ses: EMI0235_SHI_03722  (Shirou)
+#: 衛宮邸・2日目-35.ks:192
+msgctxt "page24.2"
+msgid "“Heeey!”"
+msgstr "“Heeey!”"
+
+#. ses: EMI0235_SHI_03723  (Shirou)
+#: 衛宮邸・2日目-35.ks:197
+msgctxt "page25.0"
+msgid "“Saber, it's dangerous to walk without looking down[line len=3]”"
+msgstr "“Saber, önüne bakmadan yürümek tehlikeli[line len=3]”"
+
+#. ses: EMI0235_SAV_03724  (Saber)
+#: 衛宮邸・2日目-35.ks:202
+msgctxt "page26.0"
+msgid "“You finally noticed, Shirou."
+msgstr "“Sonunda fark ettin, Shirou."
+
+#. ses: EMI0235_SAV_03725  (Saber)
+#: 衛宮邸・2日目-35.ks:204
+msgctxt "page26.1"
+msgid "Compared to my faraway cas[ruby text=\"Camelot\"]tle, the Emiya residence is missing something[line len=3][waitvoice time=4934][se storage=se089.wav][movefg opacity=0 left=200 time=80 accel=-1 storage=セイバー私服01a(中) textoff=0][wait canskip=false time=120][fg opacity=0 left=0 top=74 time=10 storage=セイバー私服09a(近) textoff=0][movefg opacity=255 left=200 top=74 time=300 accel=-2 storage=セイバー私服09a(近) textoff=0][se storage=se092.wav][wait canskip=true time=300]That is, a vegetable garden and livestock hut! Fortunately, there is plenty of space here in the yard...”"
+msgstr "Uzaklardaki ka[ruby text=\"Camelot\"]lemle kıyaslayınca Emiya konağında bir şey eksik[line len=3][waitvoice time=4934][se storage=se089.wav][movefg opacity=0 left=200 time=80 accel=-1 storage=セイバー私服01a(中) textoff=0][wait canskip=false time=120][fg opacity=0 left=0 top=74 time=10 storage=セイバー私服09a(近) textoff=0][movefg opacity=255 left=200 top=74 time=300 accel=-2 storage=セイバー私服09a(近) textoff=0][se storage=se092.wav][wait canskip=true time=300]Yani bir sebze bahçesi ve ahır! Neyse ki bahçede bol bol yer var...”"
+
+#. ses: EMI0235_SAV_03726  (Saber)
+#: 衛宮邸・2日目-35.ks:209
+msgctxt "page27.0"
+msgid "“Oh... Could it be that Kiritsugu anticipated this, and thus secured an appropriate site!?”"
+msgstr "“Ah... Yoksa Kiritsugu bunu önceden sezip uygun bir arazi mi ayırdı!?”"
+
+#. ses: EMI0235_SHI_03727  (Shirou)
+#: 衛宮邸・2日目-35.ks:213
+msgctxt "page28.0"
+msgid "“Nope. Dad wouldn't have had such particular foresight."
+msgstr "“Yok. Babamın o kadar ayrıntılı bir öngörüsü olmazdı."
+
+#. ses: EMI0235_SHI_03728  (Shirou)
+#: 衛宮邸・2日目-35.ks:215
+msgctxt "page28.1"
+msgid "Well, if you really want to try, I can give you some space for a decent-sized kitchen garden."
+msgstr "Cidden denemek istiyorsan sana makul büyüklükte bir mutfak bahçesi için yer ayırabilirim."
+
+#. ses: EMI0235_SHI_03729  (Shirou)
+#: 衛宮邸・2日目-35.ks:217
+msgctxt "page28.2"
+msgid "But we won't be raising a sow, goose or a turtle. Just that tigress alone is enough!”"
+msgstr "Ama dişi domuz, kaz ya da kaplumbağa beslemeyeceğiz. Bir tane dişi kaplan yeter de artar!”"
+
+#. ses: EMI0235_SAV_0372a  (Saber)
+#: 衛宮邸・2日目-35.ks:222
+msgctxt "page29.0"
+msgid "“Tiger, hmm..."
+msgstr "“Kaplan, hmm..."
+
+#. ses: EMI0235_SAV_0372b  (Saber)
+#: 衛宮邸・2日目-35.ks:224
+msgctxt "page29.1"
+msgid "Highly valued since ancient times, tiger meat is said to be to horse meat what \"sakura\" is to \"bamboo.\" I wonder what it tastes like... hmmm... Butter...?”"
+msgstr "Kaplan eti eski çağlardan beri pek kıymetli sayılır; at etine “sakura” denmesi neyse, “bambu”nun karşısındaki karşılığı da oymuş derler. Tadı nasıldır acaba... hmmm... Tereyağlı mı...?”"
+
+#: 衛宮邸・2日目-35.ks:228
+msgctxt "page30.0"
+msgid "This entranced Saber, standing in the middle of the yard, seems to have a convenient filter in her ears for my voice."
+msgstr "Bahçenin ortasında kendinden geçmiş duran bu Saber'ın kulaklarında sesime karşı pek kullanışlı bir filtre var galiba."
+
+#. ses: EMI0235_SHI_0372c  (Shirou)
+#: 衛宮邸・2日目-35.ks:231
+msgctxt "page30.1"
+msgid "“Earth to the Kiiing～, come baaack～, Your Majesty～”"
+msgstr "“Dünyadan Kraaaal～'a, geri döööön～, Majesteleriii～”"
+
+#. ses: EMI0235_SAV_0372d  (Saber)
+#: 衛宮邸・2日目-35.ks:236
+msgctxt "page31.0"
+msgid "“Even if a garden is impossible, I will not give up just yet. After all, Fuyuki city is a natural treasure trove."
+msgstr "“Bahçe imkansız olsa bile henüz vazgeçmeyeceğim. Sonuçta Fuyuki şehri doğal bir hazine."
+
+#. ses: EMI0235_SAV_0372e  (Saber)
+#: 衛宮邸・2日目-35.ks:238
+msgctxt "page31.1"
+msgid "Mountain vegetables, forests, an abundance of seafood. A fertile land truly blessed by God. Ah... The dream continues.”"
+msgstr "Dağ otları, ormanlar, bol deniz ürünü. Gerçekten Tanrı'nın kutsadığı verimli bir toprak. Ah... Hayal devam ediyor.”"
+
+#. ses: EMI0235_SHI_0372f  (Shirou)
+#: 衛宮邸・2日目-35.ks:242
+msgctxt "page32.0"
+msgid "“Before that, wipe the drool off your face, Saber.”"
+msgstr "“Ondan önce ağzının suyunu sil, Saber.”"
+
+#: 衛宮邸・2日目-35.ks:244
+msgctxt "page32.1"
+msgid "With the demonic book clutched tightly to her chest, Saber looks up to the clear autumn sky and sees the faraway Food Kingdom."
+msgstr "Saber, o şeytani kitabı göğsüne sımsıkı bastırmış, berrak sonbahar göğüne bakıp uzaklardaki Yiyecek Krallığı'nı görüyor."
+

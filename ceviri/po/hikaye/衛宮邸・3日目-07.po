@@ -1,0 +1,765 @@
+# Fate/hollow ataraxia - 衛宮邸・3日目-07.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・3日目-07.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・3日目-07.ks:6
+msgctxt "page0.0"
+msgid "[line len=3]Let's go talk to Sakura about lunch."
+msgstr "[line len=3]Gidip Sakura'yla öğle yemeğini konuşalım."
+
+#: 衛宮邸・3日目-07.ks:8
+msgctxt "page0.1"
+msgid "It's a big household. It's much easier to get it rolling with two people."
+msgstr "Kalabalık bir ev. İki kişiyle işe koyulmak çok daha kolay."
+
+#: 衛宮邸・3日目-07.ks:14
+msgctxt "page1.0"
+msgid "Normally, Sakura lives at the Matou residence, but she stays here for weekends and holidays."
+msgstr "Sakura normalde Matou konağında yaşar ama hafta sonları ve tatillerde burada kalır."
+
+#: 衛宮邸・3日目-07.ks:15
+msgctxt "page1.1"
+msgid "Rider and Saber prefer the Japanese-style rooms in the main wing, while Sakura and Tohsaka took a liking to the detached Western rooms."
+msgstr "Rider ve Saber ana binadaki Japon tarzı odaları tercih ediyor, Sakura'yla Tohsaka ise müstakil Batı tarzı odaları sevdi."
+
+#: 衛宮邸・3日目-07.ks:16
+msgctxt "page1.2"
+msgid "Add to this Fuji-nee and Illya, who come over for meals, and you could say that the Emiya residence has experienced explosive population growth."
+msgstr "Buna bir de yemeğe gelen Fuji-nee'yle Illya'yı ekleyince Emiya hanesinde bir nüfus patlaması yaşandığını söyleyebiliriz."
+
+#. ses: EMI0307_SHI_03844  (Shirou)
+#: 衛宮邸・3日目-07.ks:25
+msgctxt "page2.0"
+msgid "“Are you there, Sakura?”"
+msgstr "“Orada mısın, Sakura?”"
+
+#. ses: EMI0307_SAK_03845  (Sakura)
+#: 衛宮邸・3日目-07.ks:27
+msgctxt "page2.1"
+msgid "“Huh? Ah, Senpai!?"
+msgstr "“Ha? Ah, Senpai!?"
+
+#. ses: EMI0307_SAK_03846  (Sakura)
+#: 衛宮邸・3日目-07.ks:29
+msgctxt "page2.2"
+msgid "Just a moment. Ah no, it's okay, right!”"
+msgstr "Bir saniye. Ah yok, sorun yok, tamam!”"
+
+#: 衛宮邸・3日目-07.ks:33
+msgctxt "page3.0"
+msgid "...So is it okay or not? The reply isn't at all clear."
+msgstr "...Peki sorun var mı yok mu? Cevap hiç de net değil."
+
+#: 衛宮邸・3日目-07.ks:34
+msgctxt "page3.1"
+msgid "Does this \"okay\" mean \"yes, come in,\"[se storage=se288.wav] or maybe \"okay, hold on\"[se storage=se406.wav]...?"
+msgstr "Bu “tamam” “evet, gel içeri” [se storage=se288.wav]mi demek, yoksa “tamam, bekle” [se storage=se406.wav]mi...?"
+
+#: 衛宮邸・3日目-07.ks:35
+msgctxt "page3.2"
+msgid "If I bothered her at a wrong time, wouldn't it be better to come back later...?"
+msgstr "Onu uygunsuz bir zamanda rahatsız ettiysem sonra gelmek daha iyi olmaz mı...?"
+
+#. ses: EMI0307_SHI_03847  (Shirou)
+#: 衛宮邸・3日目-07.ks:39
+msgctxt "page4.0"
+msgid "“Hey, if you're busy, it can wait...”"
+msgstr "“Hey, meşgulsen bekleyebilirim...”"
+
+#. ses: EMI0307_SAK_03848  (Sakura)
+#: 衛宮邸・3日目-07.ks:41
+msgctxt "page4.1"
+msgid "“No, no! Okay, come in!”"
+msgstr "“Hayır, hayır! Tamam, gel!”"
+
+#. ses: EMI0307_SHI_03849  (Shirou)
+#: 衛宮邸・3日目-07.ks:43
+msgctxt "page4.2"
+msgid "“? ...Alright, I'm coming in...”"
+msgstr "“? ...Peki, giriyorum...”"
+
+#. ses: EMI0307_SAK_0384a  (Sakura)
+#: 衛宮邸・3日目-07.ks:53
+msgctxt "page5.0"
+msgid "“S-Sorry to keep you waiting!"
+msgstr "“B-Beklettiğim için kusura bakma!"
+
+#. ses: EMI0307_SAK_0384b  (Sakura)
+#: 衛宮邸・3日目-07.ks:55
+msgctxt "page5.1"
+msgid "Um... So what is it, Senpai?”"
+msgstr "Şey... Ne oldu, Senpai?”"
+
+#. ses: EMI0307_SHI_0384c  (Shirou)
+#: 衛宮邸・3日目-07.ks:59
+msgctxt "page6.0"
+msgid "“Ah. I came for, uh, some advice regarding lunch."
+msgstr "“Ah. Şey, öğle yemeğiyle ilgili fikir almaya geldim."
+
+#. ses: EMI0307_SHI_0384d  (Shirou)
+#: 衛宮邸・3日目-07.ks:61
+msgctxt "page6.1"
+msgid "It's a bit early, but I thought we could get it done stress-free if we started ahead of time.”"
+msgstr "Biraz erken ama önceden başlarsak stressiz hallederiz diye düşündüm.”"
+
+#. ses: EMI0307_SAK_0384e  (Sakura)
+#: 衛宮邸・3日目-07.ks:65
+msgctxt "page6.2"
+msgid "“Ah...[waitvoice time=57][wait canskip=false time=400][chgfg storage=桜私服10e(中) time=200 textoff=0][wait canskip=false time=200][chgfg time=200 storage=桜私服10b頬(中) textoff=0] T[waitvoice time=2043]-that is...[waitvoice time=3428] Thank you very much.”"
+msgstr "“Ah...[waitvoice time=57][wait canskip=false time=400][chgfg storage=桜私服10e(中) time=200 textoff=0][wait canskip=false time=200][chgfg time=200 storage=桜私服10b頬(中) textoff=0] Ç[waitvoice time=2043]-çok...[waitvoice time=3428] teşekkür ederim.”"
+
+#. ses: EMI0307_SHI_0384f  (Shirou)
+#: 衛宮邸・3日目-07.ks:67
+msgctxt "page6.3"
+msgid "“Uh... Well, it's not something you should be thanking me for, but...”"
+msgstr "“Şey... Teşekkür etmen gereken bir şey de değil ama...”"
+
+#: 衛宮邸・3日目-07.ks:70
+msgctxt "page7.0"
+msgid "Her shyness is contagious."
+msgstr "Utangaçlığı bulaşıcı."
+
+#: 衛宮邸・3日目-07.ks:71
+msgctxt "page7.1"
+msgid "...How embarrassing. Even though I should have gotten used to it by now, it still feels awkward when the two of us are alone."
+msgstr "...Ne utanç verici. Artık alışmış olmam gerekirken ikimiz baş başa kalınca hala tuhaf oluyor."
+
+#. ses: EMI0307_SAK_03850  (Sakura)
+#: 衛宮邸・3日目-07.ks:77
+msgctxt "page8.0"
+msgid "“...Right. Well then, please be my guest, Senpai.”"
+msgstr "“...Doğru. O halde buyur, Senpai.”"
+
+#. ses: EMI0307_SHI_03851  (Shirou)
+#: 衛宮邸・3日目-07.ks:79
+msgctxt "page8.1"
+msgid "“...Sorry, it looks like you were kind of busy...”"
+msgstr "“...Kusura bakma, meşguldün galiba...”"
+
+#. ses: EMI0307_SAK_03852  (Sakura)
+#: 衛宮邸・3日目-07.ks:85
+msgctxt "page9.0"
+msgid "“Ahaha. That's not it, I just dozed off again."
+msgstr "“Ahaha. Öyle değil, sadece yine dalıp uyumuşum."
+
+#. ses: EMI0307_SAK_03853  (Sakura)
+#: 衛宮邸・3日目-07.ks:87
+msgctxt "page9.1"
+msgid "But thanks to you, I finally woke up and will stop idling around!"
+msgstr "Ama senin sayende sonunda uyandım, miskinliği bırakacağım!"
+
+#. ses: EMI0307_SAK_03854  (Sakura)
+#: 衛宮邸・3日目-07.ks:90
+msgctxt "page9.2"
+msgid "...Um, so that's what the thanks was for... How about that...?”"
+msgstr "...Şey, yani teşekkürüm onun içindi... Nasıl ama...?”"
+
+#. ses: EMI0307_SHI_03855  (Shirou)
+#: 衛宮邸・3日目-07.ks:92
+msgctxt "page9.3"
+msgid "“Ah, I see. In that case, let's go on.”"
+msgstr "“Ha, anladım. Madem öyle, devam edelim.”"
+
+#: 衛宮邸・3日目-07.ks:96
+msgctxt "page10.0"
+msgid "If she puts it like that, there's no reason to refuse."
+msgstr "Böyle söyleyince reddetmek için bir sebep yok."
+
+#: 衛宮邸・3日目-07.ks:97
+msgctxt "page10.1"
+msgid "I sit down, smelling the barely noticeable sweet fragrance in the air."
+msgstr "Oturunca havada belli belirsiz tatlı bir koku alıyorum."
+
+#: 衛宮邸・3日目-07.ks:98
+msgctxt "page10.2"
+msgid "Oh...? Is this a perfume or herb of some kind?"
+msgstr "Aa...? Bu bir tür parfüm ya da bitki mi?"
+
+#. ses: EMI0307_SAK_03856  (Sakura)
+#: 衛宮邸・3日目-07.ks:104
+msgctxt "page11.0"
+msgid "“Ah... I guess I overdid it a bit?”"
+msgstr "“Ah... Biraz abarttım galiba?”"
+
+#. ses: EMI0307_SHI_03857  (Shirou)
+#: 衛宮邸・3日目-07.ks:106
+msgctxt "page11.1"
+msgid "“Huh? Not really, both the heater and air conditioner are...”"
+msgstr "“Ha? Pek sayılmaz, hem ısıtıcı hem klima...”"
+
+#. ses: EMI0307_SAK_03858  (Sakura)
+#: 衛宮邸・3日目-07.ks:112
+msgctxt "page12.0"
+msgid "“I mean, you noticed the perfume too, Senpai[line len=3][waitvoice time=4214][chgfg storage=桜私服02e頬(中) time=300 textoff=0]I just used some fragrance.”"
+msgstr "“Yani, parfümü de fark ettin Senpai[line len=3][waitvoice time=4214][chgfg storage=桜私服02e頬(中) time=300 textoff=0]Biraz koku sürdüm sadece.”"
+
+#: 衛宮邸・3日目-07.ks:116
+msgctxt "page13.0"
+msgid "So it was perfume, after all."
+msgstr "Demek parfümmüş."
+
+#: 衛宮邸・3日目-07.ks:117
+msgctxt "page13.1"
+msgid "[line len=3]I can't make out the brand, but it certainly does smell nice. I see, so even Sakura..."
+msgstr "[line len=3]Markasını çıkaramıyorum ama gerçekten güzel kokuyor. Demek Sakura bile..."
+
+#. ses: EMI0307_SAK_03859  (Sakura)
+#: 衛宮邸・3日目-07.ks:123
+msgctxt "page14.0"
+msgid "“Um... I thought maybe I should try a little bit, after all.”"
+msgstr "“Şey... Belki ben de bir denesem diye düşündüm.”"
+
+#. ses: EMI0307_SHI_0385a  (Shirou)
+#: 衛宮邸・3日目-07.ks:125
+msgctxt "page14.1"
+msgid "“Well, you know... I think it suits you.”"
+msgstr "“Yani, bilirsin... Bence sana yakışmış.”"
+
+#: 衛宮邸・3日目-07.ks:126
+msgctxt "page14.2"
+msgid "Actually, the only one who uses perfume in our house would be[line len=3][chgfg time=300 storage=桜私服02b頬(中) textoff=0]Tohsaka, I guess. Seems like she's quite fussy about it, too."
+msgstr "Aslında bizim evde parfüm kullanan tek kişi herhalde[line len=3][chgfg time=300 storage=桜私服02b頬(中) textoff=0]Tohsaka'dır. Bu konuda da bayağı titiz gibi."
+
+#. ses: EMI0307_SHI_0385b  (Shirou)
+#: 衛宮邸・3日目-07.ks:130
+msgctxt "page15.0"
+msgid "“Tohsaka uses it to hide the smell of all sorts of weird chemicals, but it's not like you would need that.”"
+msgstr "“Tohsaka onu türlü türlü tuhaf kimyasalın kokusunu bastırmak için kullanıyor, senin buna ihtiyacın yok ki.”"
+
+#. ses: EMI0307_SAK_0385c  (Sakura)
+#: 衛宮邸・3日目-07.ks:134
+msgctxt "page15.1"
+msgid "“I just learn by watching."
+msgstr "“Ben sadece bakarak öğreniyorum."
+
+#. ses: EMI0307_SAK_0385d  (Sakura)
+#: 衛宮邸・3日目-07.ks:136
+msgctxt "page15.2"
+msgid "Nee-san's got a lot going on. She's really busy, actually.”"
+msgstr "Nee-san'ın başında bir sürü iş var. Aslında gerçekten çok meşgul.”"
+
+#: 衛宮邸・3日目-07.ks:137
+msgctxt "page15.3"
+msgid "Really...? Do sisters teach each other about makeup, too?"
+msgstr "Gerçekten mi...? Kız kardeşler birbirine makyajı da mı öğretir?"
+
+#: 衛宮邸・3日目-07.ks:138
+msgctxt "page15.4"
+msgid "Good to know they're getting along well."
+msgstr "İyi geçindiklerini bilmek güzel."
+
+#. ses: EMI0307_SHI_0385e  (Shirou)
+#: 衛宮邸・3日目-07.ks:142
+msgctxt "page16.0"
+msgid "“I see. I doubt I can help you with that though. You and Tohsaka are both great at it, if you ask me.”"
+msgstr "“Anladım. Gerçi bu konuda sana yardım edebileceğimi sanmıyorum. Bana sorarsan hem sen hem Tohsaka bu işte harikasınız.”"
+
+#. ses: EMI0307_SAK_0385f  (Sakura)
+#: 衛宮邸・3日目-07.ks:146
+msgctxt "page16.1"
+msgid "“Oh? But some men use cologne too. Isn't it lovely?”"
+msgstr "“Ya? Ama bazı erkekler de kolonya sürüyor. Güzel değil mi?”"
+
+#. ses: EMI0307_SHI_03860  (Shirou)
+#: 衛宮邸・3日目-07.ks:148
+msgctxt "page16.2"
+msgid "“Ugh... If I wore any, Saber and Mitsuzuri would probably say it was too effeminate, and get mad at me.”"
+msgstr "“Of... Ben sürsem herhalde Saber'la Mitsuzuri fazla kadınsı der, bana kızar.”"
+
+#. ses: EMI0307_SAK_03861  (Sakura)
+#: 衛宮邸・3日目-07.ks:153
+msgctxt "page17.0"
+msgid "“Mitsuzuri-senpai sure would be mad, wouldn't she? She idolizes you, you know."
+msgstr "“Mitsuzuri-senpai kesin kızar, değil mi? Sana hayran, biliyorsun."
+
+#. ses: EMI0307_SAK_03862  (Sakura)
+#: 衛宮邸・3日目-07.ks:156
+msgctxt "page17.1"
+msgid "But I still think it would suit you."
+msgstr "Ama bence yine de sana yakışır."
+
+#. ses: EMI0307_SAK_03863  (Sakura)
+#: 衛宮邸・3日目-07.ks:158
+msgctxt "page17.2"
+msgid "...I also wanted to give Rider some of her own, but she doesn't care much for it either...”"
+msgstr "...Rider'a da kendine ait bir parfüm vermek istemiştim ama o da pek umursamıyor...”"
+
+#. ses: EMI0307_SHI_03864  (Shirou)
+#: 衛宮邸・3日目-07.ks:162
+msgctxt "page18.0"
+msgid "“It's really troublesome... but...”"
+msgstr "“Gerçekten uğraştırıcı... ama...”"
+
+#: 衛宮邸・3日目-07.ks:163
+msgctxt "page18.1"
+msgid "Inside Sakura's room, I couldn't help but thinking back."
+msgstr "Sakura'nın odasındayken aklım ister istemez geçmişe gitti."
+
+#: 衛宮邸・3日目-07.ks:164
+msgctxt "page18.2"
+msgid "Once I started chatting with Sakura, I thought about everyone staying here."
+msgstr "Sakura'yla sohbete dalınca burada kalan herkesi düşündüm."
+
+#. ses: EMI0307_SHI_03865  (Shirou)
+#: 衛宮邸・3日目-07.ks:168
+msgctxt "page19.0"
+msgid "“...We just keep getting new residents.”"
+msgstr "“...Sürekli yeni sakinler ediniyoruz.”"
+
+#. ses: EMI0307_SAK_03866  (Sakura)
+#: 衛宮邸・3日目-07.ks:172
+msgctxt "page19.1"
+msgid "“Yes, that's right... Each time I came by for a visit, I thought about how nice it is to have such a lively atmosphere, but I never thought it'd grow this much.”"
+msgstr "“Evet, doğru... Her ziyarete geldiğimde böyle cıvıl cıvıl bir ortam olmasının ne güzel olduğunu düşünürdüm ama bu kadar büyüyeceğini hiç tahmin etmezdim.”"
+
+#: 衛宮邸・3日目-07.ks:176
+msgctxt "page20.0"
+msgid "Sakura lets out a laugh."
+msgstr "Sakura bir kahkaha atıyor."
+
+#: 衛宮邸・3日目-07.ks:177
+msgctxt "page20.1"
+msgid "...That's right, only Sakura and Fuji-nee know what the Emiya household looked like before."
+msgstr "...Doğru, Emiya hanesinin eskiden nasıl olduğunu sadece Sakura'yla Fuji-nee biliyor."
+
+#: 衛宮邸・3日目-07.ks:178
+msgctxt "page20.2"
+msgid "So much has changed, and so quickly[line len=3]should it be considered admirable or shocking?"
+msgstr "Çok şey, çok çabuk değişti[line len=3]buna takdire şayan mı demeli, yoksa şaşılacak mı?"
+
+#. ses: EMI0307_SHI_03867  (Shirou)
+#: 衛宮邸・3日目-07.ks:182
+msgctxt "page21.0"
+msgid "“Someone would leave and the house would be empty again, just like that.”"
+msgstr "“Birileri gider, ev yine öylece boşalıverir.”"
+
+#: 衛宮邸・3日目-07.ks:184
+msgctxt "page21.1"
+msgid "I nod in agreement."
+msgstr "Onaylarcasına başımı sallıyorum."
+
+#: 衛宮邸・3日目-07.ks:185
+msgctxt "page21.2"
+msgid "Fuji-nee comes and goes, but doesn't live here. Sakura, too, was here for the mornings and evenings, yet never had lunch with everyone like this."
+msgstr "Fuji-nee gelip gider ama burada yaşamaz. Sakura da sabah ve akşamları burada olurdu ama herkesle böyle öğle yemeği hiç yemezdi."
+
+#: 衛宮邸・3日目-07.ks:186
+msgctxt "page21.3"
+msgid "For a long time, I was the sole inhabitant here."
+msgstr "Uzun süre bu evin tek sakini bendim."
+
+#: 衛宮邸・3日目-07.ks:187
+msgctxt "page21.4"
+msgid "I didn't consider myself lonely, but looking back now..."
+msgstr "Kendimi yalnız saymıyordum ama şimdi geriye bakınca..."
+
+#. ses: EMI0307_SAK_03868  (Sakura)
+#: 衛宮邸・3日目-07.ks:193
+msgctxt "page22.0"
+msgid "“Right, hearing that you were the only one staying in such a huge residence was quite a big surprise at first.”"
+msgstr "“Evet, bu kadar büyük bir konakta tek başına kaldığını duymak başta beni epey şaşırtmıştı.”"
+
+#: 衛宮邸・3日目-07.ks:194
+msgctxt "page22.1"
+msgid "...It's been over two years since."
+msgstr "...Üstünden iki yıldan fazla geçti."
+
+#: 衛宮邸・3日目-07.ks:195
+msgctxt "page22.2"
+msgid "Back then, Sakura was a diligent girl that never smiled. With a brooding face, she came over and told me she wanted to help out[line len=3]"
+msgstr "O zamanlar Sakura hiç gülmeyen, çalışkan bir kızdı. Asık bir suratla gelip yardım etmek istediğini söylemişti[line len=3]"
+
+#. ses: EMI0307_SHI_03869  (Shirou)
+#: 衛宮邸・3日目-07.ks:199
+msgctxt "page23.0"
+msgid "“...Is that so? But your house isn't exactly small, either.”"
+msgstr "“...Öyle mi? Ama senin evin de pek küçük sayılmaz.”"
+
+#. ses: EMI0307_SAK_0386a  (Sakura)
+#: 衛宮邸・3日目-07.ks:203
+msgctxt "page23.1"
+msgid "“No, they are both large, but in different ways."
+msgstr "“Hayır, ikisi de büyük ama farklı şekillerde."
+
+#. ses: EMI0307_SAK_0386b  (Sakura)
+#: 衛宮邸・3日目-07.ks:205
+msgctxt "page23.2"
+msgid "The Matou house was never a friendly place. Yet every room here is warm, pleading to be filled.”"
+msgstr "Matou evi hiç sıcak bir yer olmadı. Buradaki her oda ise sıcak, doldurulmak için yalvarıyor.”"
+
+#. ses: EMI0307_SAK_0386c  (Sakura)
+#: 衛宮邸・3日目-07.ks:211
+msgctxt "page24.0"
+msgid "“Same with Rider. She is calm and content over here, and even Saber-san should feel the same way.”"
+msgstr "“Rider için de öyle. Burada sakin ve huzurlu; Saber-san bile aynı şeyi hissediyordur.”"
+
+#. ses: EMI0307_SHI_0386d  (Shirou)
+#: 衛宮邸・3日目-07.ks:215
+msgctxt "page25.0"
+msgid "“Is that... so?"
+msgstr "“Öyle... mi?"
+
+#. ses: EMI0307_SHI_0386e  (Shirou)
+#: 衛宮邸・3日目-07.ks:217
+msgctxt "page25.1"
+msgid "I have the feeling it's become a hostel, but with everyone splitting the chores, I guess it saves some effort.”"
+msgstr "Ben pansiyona döndü gibi hissediyorum ama herkes işleri paylaştığı için biraz emekten tasarruf ediliyor herhalde.”"
+
+#. ses: EMI0307_SAK_0386f  (Sakura)
+#: 衛宮邸・3日目-07.ks:221
+msgctxt "page25.2"
+msgid "“Back in the day, cleaning was quite a chore, wasn't it, Senpai?”"
+msgstr "“Eskiden temizlik bayağı işti, değil mi Senpai?”"
+
+#: 衛宮邸・3日目-07.ks:225
+msgctxt "page26.0"
+msgid "Laughing, Sakura recalls the past."
+msgstr "Sakura gülerek geçmişi anıyor."
+
+#: 衛宮邸・3日目-07.ks:226
+msgctxt "page26.1"
+msgid "...There are a lot of vacant rooms even now, but nothing like the empty warehouse we used to have."
+msgstr "...Şimdi bile boş oda çok, ama eskiden bizde olan o boş ambar havasıyla ilgisi yok."
+
+#: 衛宮邸・3日目-07.ks:227
+msgctxt "page26.2"
+msgid "A building without people in it deteriorates all too quickly."
+msgstr "İnsansız bir bina çok çabuk harap olur."
+
+#: 衛宮邸・3日目-07.ks:228
+msgctxt "page26.3"
+msgid "Cleaning out the entire house used to be one huge task."
+msgstr "Bütün evi temizlemek eskiden koca bir işti."
+
+#. ses: EMI0307_SHI_03870  (Shirou)
+#: 衛宮邸・3日目-07.ks:232
+msgctxt "page27.0"
+msgid "“...Yeah. The year-end cleaning doesn't sound so bad this time.”"
+msgstr "“...Evet. Yıl sonu temizliği bu sefer o kadar da kötü görünmüyor.”"
+
+#. ses: EMI0307_SAK_03871  (Sakura)
+#: 衛宮邸・3日目-07.ks:236
+msgctxt "page27.1"
+msgid "“Rider's really good at it, don't you think?"
+msgstr "“Rider bu işte gerçekten iyi, sence de öyle değil mi?"
+
+#. ses: EMI0307_SAK_03872  (Sakura)
+#: 衛宮邸・3日目-07.ks:238
+msgctxt "page27.2"
+msgid "The house is in good hands, and it will be done before you know it!”"
+msgstr "Ev emin ellerde, daha ne olduğunu anlamadan biter!”"
+
+#: 衛宮邸・3日目-07.ks:239
+msgctxt "page27.3"
+msgid "Sakura puffs up with pride."
+msgstr "Sakura gururla göğsünü kabartıyor."
+
+#: 衛宮邸・3日目-07.ks:240
+msgctxt "page27.4"
+msgid "Rider likes to keep things neat and orderly, and what's more, has the brute strength for it. That's what she meant, probably[line len=3]"
+msgstr "Rider her şeyi derli toplu tutmayı sever, üstelik bunun için gereken kaba kuvvete de sahip. Herhalde onu kastetti[line len=3]"
+
+#. ses: EMI0307_SHI_03873  (Shirou)
+#: 衛宮邸・3日目-07.ks:244
+msgctxt "page28.0"
+msgid "“But...”"
+msgstr "“Ama...”"
+
+#. ses: EMI0307_SAK_03874  (Sakura)
+#: 衛宮邸・3日目-07.ks:248
+msgctxt "page28.1"
+msgid "“Yes?”"
+msgstr "“Evet?”"
+
+#. ses: EMI0307_SHI_03875  (Shirou)
+#: 衛宮邸・3日目-07.ks:250
+msgctxt "page28.2"
+msgid "“Don't you miss the peace and quiet we used to have, from time to time?”"
+msgstr "“Eskiden sahip olduğumuz o sakinliği ara sıra özlemiyor musun?”"
+
+#: 衛宮邸・3日目-07.ks:255
+msgctxt "page29.0"
+msgid "The question just slipped out, somehow."
+msgstr "Soru nasıl olduysa ağzımdan kaçıverdi."
+
+#: 衛宮邸・3日目-07.ks:256
+msgctxt "page29.1"
+msgid "For no other reason than just having thought about it on the spot."
+msgstr "O an aklıma gelmesinden başka bir sebebi yok."
+
+#. ses: EMI0307_SAK_03876  (Sakura)
+#: 衛宮邸・3日目-07.ks:262
+msgctxt "page30.0"
+msgid "“...It's kind of a pity that we can't be alone together, I think.”"
+msgstr "“...Bence baş başa kalamamamız biraz yazık.”"
+
+#. ses: EMI0307_SHI_03877  (Shirou)
+#: 衛宮邸・3日目-07.ks:267
+msgctxt "page31.0"
+msgid "That's right."
+msgstr "Doğru."
+
+#: 衛宮邸・3日目-07.ks:268
+msgctxt "page31.1"
+msgid "In the mornings, before Fuji-nee arrived, it was just the two of us, with Sakura often coming to the shed to wake me up."
+msgstr "Sabahları Fuji-nee gelmeden önce yalnız ikimiz olurduk; Sakura sık sık beni uyandırmaya depoya gelirdi."
+
+#: 衛宮邸・3日目-07.ks:269
+msgctxt "page31.2"
+msgid "\"Kind of a pity\"[line len=3]does that mean she actually wants it to be just the two of us?"
+msgstr "“Biraz yazık”[line len=3]yani aslında sadece ikimiz olmamızı mı istiyor?"
+
+#. ses: EMI0307_SHI_03878  (Shirou)
+#: 衛宮邸・3日目-07.ks:275
+msgctxt "page32.0"
+msgid "“...I-I see.”"
+msgstr "“...A-Anlıyorum.”"
+
+#: 衛宮邸・3日目-07.ks:276
+msgctxt "page32.1"
+msgid "I suddenly become flustered."
+msgstr "Birden telaşa kapılıyorum."
+
+#. ses: EMI0307_SAK_03879  (Sakura)
+#: 衛宮邸・3日目-07.ks:280
+msgctxt "page32.2"
+msgid "She may have been like a younger sister in the past, but now that she's all grown up, the older brother's role has become quite complicated..."
+msgstr "Eskiden küçük bir kız kardeş gibiydi ama artık büyüdüğü için ağabeylik rolü epey karmaşıklaştı..."
+
+#. ses: EMI0307_SHI_0387a  (Shirou)
+#: 衛宮邸・3日目-07.ks:304
+msgctxt "page33.0"
+msgid "“...............Mm.”"
+msgstr "“...............Mm.”"
+
+#: 衛宮邸・3日目-07.ks:305
+msgctxt "page33.1"
+msgid "I end up staring at the bed, trying to look away."
+msgstr "Gözlerimi kaçırmaya çalışırken yatağa dalıp gidiyorum."
+
+#. ses: EMI0307_SAK_0387b  (Sakura)
+#: 衛宮邸・3日目-07.ks:312
+msgctxt "page34.0"
+msgid "“B-But you know, Senpai! It's better when it's lively, after all! And we can cook a lot, too.”"
+msgstr "“A-Ama biliyor musun, Senpai! Ne de olsa cıvıl cıvıl olunca daha güzel! Bir sürü de yemek yapabiliyoruz.”"
+
+#. ses: EMI0307_SHI_0387c  (Shirou)
+#: 衛宮邸・3日目-07.ks:314
+msgctxt "page34.1"
+msgid "“Y-[waitvoice time=541][shock vmax=15 time=300 count=-3]Yeah, you're right!”"
+msgstr "“E-[waitvoice time=541][shock vmax=15 time=300 count=-3]Evet, haklısın!”"
+
+#. ses: EMI0307_SAK_0387d  (Sakura)
+#: 衛宮邸・3日目-07.ks:321
+msgctxt "page35.0"
+msgid "“Getting your turn for the bath is a bit difficult, and there's a lot of laundry to do, but it's all fine, really!”"
+msgstr "“Banyo sırası gelmesi biraz zor, yıkanacak çamaşır da çok ama hiç sorun değil, gerçekten!”"
+
+#. ses: EMI0307_SHI_0387e  (Shirou)
+#: 衛宮邸・3日目-07.ks:323
+msgctxt "page35.1"
+msgid "“Yeah, that too, let's take care of it[waitvoice time=2277][shock vmax=15 time=300 count=-3] together!”"
+msgstr "“Evet, onu da[waitvoice time=2277][shock vmax=15 time=300 count=-3] birlikte halledelim!”"
+
+#: 衛宮邸・3日目-07.ks:329
+msgctxt "page36.0"
+msgid "Mutual agreement is reached with much excitement."
+msgstr "Büyük bir heyecanla karşılıklı anlaşmaya varılıyor."
+
+#: 衛宮邸・3日目-07.ks:330
+msgctxt "page36.1"
+msgid "Sakura seems to be putting on airs to hide her quickened pulse, just the same as me... I guess?"
+msgstr "Sakura hızlanan nabzını gizlemek için havalara giriyor gibi, tıpkı benim gibi... herhalde?"
+
+#. ses: EMI0307_SAK_0387f  (Sakura)
+#: 衛宮邸・3日目-07.ks:336
+msgctxt "page37.0"
+msgid "“......Um."
+msgstr "“......Şey."
+
+#. ses: EMI0307_SAK_03880  (Sakura)
+#: 衛宮邸・3日目-07.ks:338
+msgctxt "page37.1"
+msgid "Senpai, do you miss the quiet old days?”"
+msgstr "Senpai, o sessiz eski günleri özlüyor musun?”"
+
+#. ses: EMI0307_SHI_03881  (Shirou)
+#: 衛宮邸・3日目-07.ks:340
+msgctxt "page37.2"
+msgid "“Ah[line len=3][waitvoice time=494][wait canskip=0 time=600]No, I don't think so."
+msgstr "“Ah[line len=3][waitvoice time=494][wait canskip=0 time=600]Hayır, sanmıyorum."
+
+#. ses: EMI0307_SHI_03882  (Shirou)
+#: 衛宮邸・3日目-07.ks:342
+msgctxt "page37.3"
+msgid "What's gone is gone, and now is now. There's plenty of good and bad about both, I think.”"
+msgstr "Geçen geçti, şimdi de şimdi. Bence ikisinin de iyi ve kötü yanları var.”"
+
+#: 衛宮邸・3日目-07.ks:344
+msgctxt "page37.4"
+msgid "No, that isn't right either."
+msgstr "Yok, bu da doğru değil."
+
+#: 衛宮邸・3日目-07.ks:345
+msgctxt "page37.5"
+msgid "There aren't really any bad things about the present."
+msgstr "Şimdiki durumun pek de kötü bir yanı yok."
+
+#. ses: EMI0307_SAK_03883  (Sakura)
+#: 衛宮邸・3日目-07.ks:351
+msgctxt "page38.0"
+msgid "“Yes, I agree... Really, I wouldn't mind if it was even busier than now.”"
+msgstr "“Evet, katılıyorum... Doğrusu, şimdikinden daha kalabalık olsa da aldırmam.”"
+
+#. ses: EMI0307_SHI_03884  (Shirou)
+#: 衛宮邸・3日目-07.ks:353
+msgctxt "page38.1"
+msgid "“Haha. Just who would the newcomer be, I wonder...?”"
+msgstr "“Haha. Yeni gelen kim olurdu acaba...?”"
+
+#: 衛宮邸・3日目-07.ks:354
+msgctxt "page38.2"
+msgid "Maybe Issei? Although I don't picture him coming down from the mountain and rolling in."
+msgstr "Belki Issei? Gerçi onun dağdan inip buraya damladığını hayal edemiyorum."
+
+#: 衛宮邸・3日目-07.ks:355
+msgctxt "page38.3"
+msgid "[line len=3]But you never know, even Tohsaka started coming over recently."
+msgstr "[line len=3]Ama hiç belli olmaz, Tohsaka bile son zamanlarda gelmeye başladı."
+
+#. ses: EMI0307_SAK_03885  (Sakura)
+#: 衛宮邸・3日目-07.ks:361
+msgctxt "page39.0"
+msgid "“Who knows, maybe Illya-chan and Fujimura-sensei will move here?”"
+msgstr "“Kim bilir, belki Illya-chan'la Fujimura-sensei buraya taşınır?”"
+
+#. ses: EMI0307_SHI_03886  (Shirou)
+#: 衛宮邸・3日目-07.ks:363
+msgctxt "page39.1"
+msgid "“Ugh... Illya would be problematic.”"
+msgstr "“Of... Illya sorun olur.”"
+
+#: 衛宮邸・3日目-07.ks:364
+msgctxt "page39.2"
+msgid "Those maids will also come if she does, so we'll be up by three. Just about full capacity."
+msgstr "O gelirse hizmetçiler de gelir, yani üç kişi artarız. Neredeyse tam kapasite."
+
+#: 衛宮邸・3日目-07.ks:369
+msgctxt "page40.0"
+msgid "And then, something hits me."
+msgstr "Derken aklıma bir şey dank ediyor."
+
+#. ses: EMI0307_SHI_03887  (Shirou)
+#: 衛宮邸・3日目-07.ks:371
+msgctxt "page40.1"
+msgid "“But, either way, Sakura...”"
+msgstr "“Ama her halükarda, Sakura...”"
+
+#. ses: EMI0307_SAK_03888  (Sakura)
+#: 衛宮邸・3日目-07.ks:375
+msgctxt "page40.2"
+msgid "“Yes?”"
+msgstr "“Evet?”"
+
+#. ses: EMI0307_SHI_03889  (Shirou)
+#: 衛宮邸・3日目-07.ks:383
+msgctxt "page41.0"
+msgid "“Whether we gain or lose more mouths, the kitchen team's duties are still the same, and expectations are high. Let's make sure we meet them.”"
+msgstr "“Boğaz sayısı artsa da azalsa da mutfak ekibinin görevi aynı ve beklentiler yüksek. Bunları karşılayalım.”"
+
+#: 衛宮邸・3日目-07.ks:386
+msgctxt "page41.1"
+msgid "The population growth failed to bring in reinforcements for the cooking ranks."
+msgstr "Nüfus artışı aşçı saflarına takviye getirmeyi başaramadı."
+
+#: 衛宮邸・3日目-07.ks:387
+msgctxt "page41.2"
+msgid "No, perhaps there were too many cooks in the first place."
+msgstr "Yok, belki de baştan fazla aşçı vardı."
+
+#. ses: EMI0307_SAK_0388a  (Sakura)
+#: 衛宮邸・3日目-07.ks:393
+msgctxt "page42.0"
+msgid "“Right, I guess we do have a reputation to uphold.”"
+msgstr "“Doğru, korumamız gereken bir şöhretimiz var galiba.”"
+
+#. ses: EMI0307_SHI_0388b  (Shirou)
+#: 衛宮邸・3日目-07.ks:395
+msgctxt "page42.1"
+msgid "“And fall is when appetites grow, too.”"
+msgstr "“Hem sonbahar iştahın arttığı mevsim.”"
+
+#. ses: EMI0307_SAK_0388c  (Sakura)
+#: 衛宮邸・3日目-07.ks:401
+msgctxt "page43.0"
+msgid "“...That it is."
+msgstr "“...Öyle."
+
+#. ses: EMI0307_SAK_0388d  (Sakura)
+#: 衛宮邸・3日目-07.ks:403
+msgctxt "page43.1"
+msgid "I still have a lot to learn from you, Senpai.”"
+msgstr "Senden hala öğreneceğim çok şey var, Senpai.”"
+
+#: 衛宮邸・3日目-07.ks:405
+msgctxt "page43.2"
+msgid "As we were talking, my stomach started growling."
+msgstr "Konuşurken karnım guruldamaya başladı."
+
+#: 衛宮邸・3日目-07.ks:406
+msgctxt "page43.3"
+msgid "Sounds about time."
+msgstr "Vakti gelmiş gibi."
+
+#. ses: EMI0307_SHI_0388e  (Shirou)
+#: 衛宮邸・3日目-07.ks:410
+msgctxt "page44.0"
+msgid "“Sakura. What should we do for lunch?”"
+msgstr "“Sakura. Öğle yemeğine ne yapalım?”"
+
+#. ses: EMI0307_SAK_0388f  (Sakura)
+#: 衛宮邸・3日目-07.ks:414
+msgctxt "page44.1"
+msgid "“Let's decide once we get to the kitchen."
+msgstr "“Mutfağa varınca karar veririz."
+
+#. ses: EMI0307_SAK_03890  (Sakura)
+#: 衛宮邸・3日目-07.ks:416
+msgctxt "page44.2"
+msgid "Because no dish is a challenge for the two of us.”"
+msgstr "Ne de olsa ikimiz bir olunca hiçbir yemek zor gelmez.”"
+
+#. ses: EMI0307_SHI_03891  (Shirou)
+#: 衛宮邸・3日目-07.ks:418
+msgctxt "page44.3"
+msgid "“I-Is that so?"
+msgstr "“Ö-Öyle mi?"
+
+#. ses: EMI0307_SHI_03892  (Shirou)
+#: 衛宮邸・3日目-07.ks:420
+msgctxt "page44.4"
+msgid "Then I'll go find out who'll be joining us for lunch.”"
+msgstr "O zaman ben gidip öğle yemeğine kimler katılacak bir bakayım.”"
+
+#: 衛宮邸・3日目-07.ks:425
+msgctxt "page45.0"
+msgid "I stand up and leave the room together with Sakura."
+msgstr "Kalkıp Sakura'yla birlikte odadan çıkıyorum."
+
+#: 衛宮邸・3日目-07.ks:427
+msgctxt "page45.1"
+msgid "There isn't much to add. Just an ordinary morning."
+msgstr "Eklenecek pek bir şey yok. Sıradan bir sabah."
+
+#: 衛宮邸・3日目-07.ks:428
+msgctxt "page45.2"
+msgid "Easygoing and calm, nothing out of the ordinary, one warm day is rolling past."
+msgstr "Rahat ve sakin, olağandışı hiçbir şeyin olmadığı, sıcacık bir gün daha geçip gidiyor."
+

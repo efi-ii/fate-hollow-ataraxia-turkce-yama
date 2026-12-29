@@ -1,0 +1,461 @@
+# Fate/hollow ataraxia - 花札-storyed2.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-storyed2.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HSTE2_DIR_2555  (Illya (Dojo))
+#: 花札-storyed2.ks:18
+msgctxt "page0.0"
+msgid "「*huff*, *huff*, *huff*... I won, but... Taiga, just now[line len=3]」"
+msgstr "「*hah*, *hah*, *hah*... Kazandım ama... Taiga, az önce[line len=3]」"
+
+#. ses: HSTE2_DTG_2624  (Taiga (Dojo))
+#: 花札-storyed2.ks:23
+msgctxt "page0.1"
+msgid "「Heh[line len=3]Here comes the merciless finishing blow... You've become strong, Illya-chan[line len=3]」"
+msgstr "「Heh[line len=3]Geliyor işte acımasız son darbe... Güçlenmişsin Illya-chan[line len=3]」"
+
+#. ses: HSTE2_DIR_2556  (Illya (Dojo))
+#: 花札-storyed2.ks:37
+msgctxt "page0.2"
+msgid "「Like I thought...! Put yourself together, Taiga! Why'd you go easy on me...!?」"
+msgstr "「Tahmin ettiğim gibi...! Kendine gel Taiga! Neden bana karşı kendini tuttun...!?」"
+
+#. ses: HSTE2_DIR_2557  (Illya (Dojo))
+#: 花札-storyed2.ks:41
+msgctxt "page1.0"
+msgid "「The Taiga I know couldn't possibly die like this!」"
+msgstr "「Benim tanıdığım Taiga böyle ölemez!」"
+
+#. ses: HSTE2_DIR_2558  (Illya (Dojo))
+#: 花札-storyed2.ks:45
+msgctxt "page1.1"
+msgid "「I mean, whatever happens, she won't die! Even fighting for your life against black insects, it's Taiga's wit that would win in the end, so why...!?」"
+msgstr "「Yani ne olursa olsun ölmez o! Kara böceklere karşı canı pahasına savaşsa bile sonunda Taiga'nın zekası kazanır, öyleyse neden...!?」"
+
+#. ses: HSTE2_DTG_2626  (Taiga (Dojo))
+#: 花札-storyed2.ks:48
+msgctxt "page1.2"
+msgid "「Uu, too great for me... [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=まったく2 layer=0 time=200][hfsay storage=HSTE2_DTG_2627 splitpart=2]But, you know, Illya-chan, you really fought well.」"
+msgstr "「Uu, benim için fazla güçlüsün... [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=まったく2 layer=0 time=200][hfsay storage=HSTE2_DTG_2627 splitpart=2]Ama biliyor musun Illya-chan, gerçekten iyi dövüştün.」"
+
+#. ses: HSTE2_DTG_2628  (Taiga (Dojo))
+#: 花札-storyed2.ks:51
+msgctxt "page1.3"
+msgid "「...You don't need my help any more.」"
+msgstr "「...Artık yardımıma ihtiyacın yok.」"
+
+#. ses: HSTE2_DTG_2629  (Taiga (Dojo))
+#: 花札-storyed2.ks:54
+msgctxt "page1.4"
+msgid "「Once the Holy Grail War is over, the Servants vanish. So, before that happens, as your teacher, I wanted to become the cornerstone of your growth to adulthood[line len=3]」"
+msgstr "「Kutsal Kase Savaşı bitince Hizmetkarlar yok olur. O yüzden bu olmadan önce, hocan olarak senin yetişkinliğe büyümenin temel taşı olmak istedim[line len=3]」"
+
+#. ses: HSTE2_DIR_2560  (Illya (Dojo))
+#: 花札-storyed2.ks:57
+msgctxt "page1.5"
+msgid "「No...! [hfwaitvoice canskip=1][hfwww layer=1][hfsay storage=HSTE2_DIR_2561 splitpart=2]That's not how Taiga is, she's not supposed to be that cool kind of character!」"
+msgstr "「Hayır...! [hfwaitvoice canskip=1][hfwww layer=1][hfsay storage=HSTE2_DIR_2561 splitpart=2]Taiga böyle değildir, öyle havalı bir karakter olmaması lazım!」"
+
+#. ses: HSTE2_DIR_2563  (Illya (Dojo))
+#: 花札-storyed2.ks:60
+msgctxt "page1.6"
+msgid "「And also, [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HSTE2_DIR_2564 splitpart=2]it's hard and I don't really get it!"
+msgstr "「Ayrıca, [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HSTE2_DIR_2564 splitpart=2]çok zor, pek de anlamıyorum!"
+
+#. ses: HSTE2_DIR_2566  (Illya (Dojo))
+#: 花札-storyed2.ks:62
+msgctxt "page1.7"
+msgid "Are you saying you basically gave me XP points to level up?」"
+msgstr "Yani bana resmen seviye atlamam için XP puanı mı verdiğini söylüyorsun?」"
+
+#. ses: HSTE2_DTG_2630  (Taiga (Dojo))
+#: 花札-storyed2.ks:66
+msgctxt "page1.8"
+msgid "「...Fufufu, reality that has no dreams or hopes, fufufu...」"
+msgstr "「...Fufufu, hayalsiz umutsuz gerçekler, fufufu...」"
+
+#. ses: HSTE2_DTG_2631  (Taiga (Dojo))
+#: 花札-storyed2.ks:69
+msgctxt "page1.9"
+msgid "「But that's all fine, Illya-chan."
+msgstr "「Ama sorun değil Illya-chan."
+
+#. ses: HSTE2_DTG_2632  (Taiga (Dojo))
+#: 花札-storyed2.ks:71
+msgctxt "page1.10"
+msgid "Well, in short, become my dream, YO...」"
+msgstr "Kısacası, hayalim ol, YO...」"
+
+#. ses: HSTE2_DIR_2568  (Illya (Dojo))
+#: 花札-storyed2.ks:74
+msgctxt "page1.11"
+msgid "「Sounds like all sorts of a pain,[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HSTE2_DIR_2569 splitpart=2] so I absolutely won't!"
+msgstr "「Kulağa her bakımdan baş belası gibi geliyor,[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HSTE2_DIR_2569 splitpart=2] o yüzden kesinlikle olmaz!"
+
+#. ses: HSTE2_DIR_2571  (Illya (Dojo))
+#: 花札-storyed2.ks:76
+msgctxt "page1.12"
+msgid "I mean, I don't get it at all!」"
+msgstr "Yani hiçbir şey anlamıyorum!」"
+
+#. ses: HSTE2_DTG_2634  (Taiga (Dojo))
+#: 花札-storyed2.ks:79
+msgctxt "page1.13"
+msgid "「Heh[line len=3][hfwaitvoice canskip=1][hffeelblue layer=0][hfsay storage=HSTE2_DTG_2635 splitpart=2]blargh.」"
+msgstr "「Heh[line len=3][hfwaitvoice canskip=1][hffeelblue layer=0][hfsay storage=HSTE2_DTG_2635 splitpart=2]böğğ.」"
+
+#. ses: HSTE2_DIR_2572  (Illya (Dojo))
+#: 花札-storyed2.ks:85
+msgctxt "page1.14"
+msgid "「TAIGAAAAA...!」[rf]"
+msgstr "「TAIGAAAAA...!」[rf]"
+
+#. ses: HSTE2_DIR_2573  (Illya (Dojo))
+#: 花札-storyed2.ks:130
+msgctxt "page1.15"
+msgid "「The stars are moving by themselves... Is that the Holy Grail...?」"
+msgstr "「Yıldızlar kendi kendine hareket ediyor... Yoksa bu Kutsal Kase mi...?」"
+
+#. ses: HSTE2_STG_2610  (STG)
+#: 花札-storyed2.ks:135
+msgctxt "page1.16"
+msgid "「You did well to come here, traveler from another world. Under the circling stars, I shall grant you one wish.」"
+msgstr "「Buraya gelmekle iyi ettin, öte dünyadan gelen yolcu. Dönen yıldızların altında sana bir dilek bağışlayacağım.」"
+
+#. ses: HSTE2_DIR_2574  (Illya (Dojo))
+#: 花札-storyed2.ks:138
+msgctxt "page1.17"
+msgid "「Wish...? My wish...?」"
+msgstr "「Dilek mi...? Benim dileğim...?」"
+
+#. ses: HSTE2_DIR_2575  (Illya (Dojo))
+#: 花札-storyed2.ks:142
+msgctxt "page1.18"
+msgid "「That's right, the whole world could be buru...!」"
+msgstr "「Tabii ya, bütün dünya buru... olabilir...!」"
+
+#. ses: HSTE2_DIR_2576  (Illya (Dojo))
+#: 花札-storyed2.ks:146
+msgctxt "page1.19"
+msgid "「...No, I don't care about that. If you really are a god, then here's my wish. Bring Taiga back to life.」"
+msgstr "「...Yo, o umurumda değil. Gerçekten bir tanrıysan işte dileğim: Taiga'yı hayata döndür.」"
+
+#. ses: HSTE2_STG_2612  (STG)
+#: 花札-storyed2.ks:149
+msgctxt "page1.20"
+msgid "「...How noble. [hfwaitvoice canskip=1][hfwww layer=0][hfsay storage=HSTE2_STG_2613 splitpart=2]You could make a new heroine and scenario instead, you know?」"
+msgstr "「...Ne asil. [hfwaitvoice canskip=1][hfwww layer=0][hfsay storage=HSTE2_STG_2613 splitpart=2]Onun yerine yeni bir kadın kahraman ve senaryo yaptırabilirsin, biliyor musun?」"
+
+#. ses: HSTE2_DIR_2577  (Illya (Dojo))
+#: 花札-storyed2.ks:152
+msgctxt "page1.21"
+msgid "「It's a pity, but I have no choice... Besides, an official-sounding wish like that already belongs to this world's Illya.」"
+msgstr "「Yazık ama başka seçeneğim yok... Hem öyle resmi kulağa gelen bir dilek zaten bu dünyanın Illya'sına ait.」"
+
+#. ses: HSTE2_DIR_2578  (Illya (Dojo))
+#: 花札-storyed2.ks:155
+msgctxt "page1.22"
+msgid "「I am this strange Servant's Master. Caring for her is my duty.」"
+msgstr "「Bu tuhaf Hizmetkarın Efendisi benim. Ona bakmak benim görevim.」"
+
+#. ses: HSTE2_STG_2614  (STG)
+#: 花札-storyed2.ks:158
+msgctxt "page1.23"
+msgid "「...Are you sure you are fine with that?」"
+msgstr "「...Buna razı olduğundan emin misin?」"
+
+#. ses: HSTE2_STG_2615  (STG)
+#: 花札-storyed2.ks:162
+msgctxt "page2.0"
+msgid "「At this rate, you and Taiga are both going to end up with some unknown character attributes.」"
+msgstr "「Bu gidişle sen de Taiga da bilinmeyen birtakım karakter özellikleriyle kalacaksınız.」"
+
+#. ses: HSTE2_STG_2616  (STG)
+#: 花札-storyed2.ks:166
+msgctxt "page3.0"
+msgid "「An unknown role in an unknown world is all you will get, do you realize that?」"
+msgstr "「Eline geçecek tek şey bilinmeyen bir dünyada bilinmeyen bir rol olacak, bunun farkında mısın?」"
+
+#. ses: HSTE2_STG_2617  (STG)
+#: 花札-storyed2.ks:169
+msgctxt "page3.1"
+msgid "「To put it bluntly, it will be painful.」"
+msgstr "「Açık konuşayım, canın yanacak.」"
+
+#. ses: HSTE2_DIR_2579  (Illya (Dojo))
+#: 花札-storyed2.ks:173
+msgctxt "page3.2"
+msgid "「...Indeed. I've come to realize my future, one way or another.」"
+msgstr "「...Gerçekten de. Öyle ya da böyle geleceğimi kavradım.」"
+
+#. ses: HSTE2_DIR_2580  (Illya (Dojo))
+#: 花札-storyed2.ks:176
+msgctxt "page3.3"
+msgid "「Me and Taiga are going to do a lot, learn about everything, then learn to rise above the plot axis.」"
+msgstr "「Taiga'yla pek çok şey yapacağız, her şeyi öğreneceğiz, sonra da olay örgüsü ekseninin üstüne çıkmayı öğreneceğiz.」"
+
+#. ses: HSTE2_DIR_2581  (Illya (Dojo))
+#: 花札-storyed2.ks:179
+msgctxt "page3.4"
+msgid "「Um, so we'll wander around all sorts of worlds, and become sort of like ghosts, I guess?」"
+msgstr "「Yani, her türlü dünyada dolaşıp bir nevi hayalet gibi olacağız herhalde?」"
+
+#. ses: HSTE2_STG_2618  (STG)
+#: 花札-storyed2.ks:183
+msgctxt "page3.5"
+msgid "「That's right. People call that \"working behind the scenes.\"」"
+msgstr "「Doğru. İnsanlar buna “perde arkasında çalışmak” der.」"
+
+#. ses: HSTE2_DIR_2582  (Illya (Dojo))
+#: 花札-storyed2.ks:186
+msgctxt "page3.6"
+msgid "「Yep. But that also means anything goes, right? You can't stay anywhere, but in exchange, you can go wherever you like.」"
+msgstr "「Aynen. Ama bu aynı zamanda her şeyin serbest olduğu anlamına geliyor, değil mi? Hiçbir yerde kalamayız ama karşılığında canımız nereye isterse gidebiliriz.」"
+
+#. ses: HSTE2_DIR_2583  (Illya (Dojo))
+#: 花札-storyed2.ks:189
+msgctxt "page3.7"
+msgid "「It might get lonely if you're just by yourself, but a noisy idiot by my side won't let me get bored. Isn't that close enough to happiness?」"
+msgstr "「Tek başına olsan yalnız kalabilirsin ama yanındaki gürültücü salak sıkılmana izin vermez. Bu da mutluluğa yeterince yakın değil mi?」"
+
+#. ses: HSTE2_STG_2619  (STG)
+#: 花札-storyed2.ks:192
+msgctxt "page3.8"
+msgid "「I see... In that case, there is nothing more for me to say."
+msgstr "「Anlıyorum... O halde söyleyeceğim başka bir şey yok."
+
+#. ses: HSTE2_STG_2621  (STG)
+#: 花札-storyed2.ks:194
+msgctxt "page3.9"
+msgid "Come alive, Servant. Wield that power of yours to create chaos once more.」"
+msgstr "Canlan, Hizmetkar. O gücünü kaos yaratmak için bir kez daha kullan.」"
+
+#. ses: HSTE2_STG_2622  (STG)
+#: 花札-storyed2.ks:223
+msgctxt "page3.10"
+msgid "「Farewell. Should fate permit it, we shall meet in another hundred years.」"
+msgstr "「Elveda. Kader izin verirse bir yüz yıl sonra yine karşılaşırız.」"
+
+#. ses: HSTE2_DTG_2636  (Taiga (Dojo))
+#: 花札-storyed2.ks:236
+msgctxt "page3.11"
+msgid "「...Mm...」"
+msgstr "「...Mm...」"
+
+#. ses: HSTE2_DIR_2585  (Illya (Dojo))
+#: 花札-storyed2.ks:241
+msgctxt "page3.12"
+msgid "「Taiga! [hfwaitvoice canskip=1][hffacechg chara=ブルマイリヤ face=感動 layer=1 left=7 top=397 time=200][hfsay storage=HSTE2_DIR_2586 splitpart=2]Thank goodness, you've come to!」"
+msgstr "「Taiga! [hfwaitvoice canskip=1][hffacechg chara=ブルマイリヤ face=感動 layer=1 left=7 top=397 time=200][hfsay storage=HSTE2_DIR_2586 splitpart=2]Çok şükür, kendine geldin!」"
+
+#. ses: HSTE2_DTG_2637  (Taiga (Dojo))
+#: 花札-storyed2.ks:260
+msgctxt "page4.0"
+msgid "「Blergh!? A cataclysm of the next generation!?」"
+msgstr "「Böğğ!? Yeni neslin felaketi mi!?」"
+
+#. ses: HSTE2_DTG_2638  (Taiga (Dojo))
+#: 花札-storyed2.ks:264
+msgctxt "page5.0"
+msgid "「[hfwww layer=0]I open my eyes only to find Buruma driving an elbow into my stomach with all her might!?」"
+msgstr "「[hfwww layer=0]Gözümü bir açıyorum, Buruma var gücüyle karnıma dirsek geçiriyor!?」"
+
+#. ses: HSTE2_DIR_2587  (Illya (Dojo))
+#: 花札-storyed2.ks:270
+msgctxt "page5.1"
+msgid "「Ah, sorry. I stumbled and fell, my elbow pointing out by accident.」"
+msgstr "「Ah, pardon. Tökezleyip düştüm, dirseğim de kazara dışarıda kalmış.」"
+
+#. ses: HSTE2_DTG_2642  (Taiga (Dojo))
+#: 花札-storyed2.ks:280
+msgctxt "page6.0"
+msgid "「...That was on purpose. I'm 100% sure[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HSTE2_DTG_2643 splitpart=2] you did that on purpose.」"
+msgstr "「...Onu bilerek yaptın. Yüzde yüz eminim,[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HSTE2_DTG_2643 splitpart=2] bilerek yaptın.」"
+
+#. ses: HSTE2_DIR_2588  (Illya (Dojo))
+#: 花札-storyed2.ks:284
+msgctxt "page6.1"
+msgid "「Well, one egoistic Servant needed to be punished.」"
+msgstr "「Eh, bencil bir Hizmetkarın cezalandırılması gerekiyordu.」"
+
+#. ses: HSTE2_DIR_2589  (Illya (Dojo))
+#: 花札-storyed2.ks:287
+msgctxt "page6.2"
+msgid "「I've got a lot I could say, but we'll consider this to be debt repayment, flesh futon-san.」"
+msgstr "「Söyleyecek çok şeyim var ama bunu borç ödemesi sayalım, Et Futon-san.」"
+
+#. ses: HSTE2_DTG_2644  (Taiga (Dojo))
+#: 花札-storyed2.ks:290
+msgctxt "page6.3"
+msgid "「Muh. I feel like this has happened before."
+msgstr "「Muh. Sanki bu daha önce de olmuş gibi."
+
+#. ses: HSTE2_DTG_2645  (Taiga (Dojo))
+#: 花札-storyed2.ks:292
+msgctxt "page6.4"
+msgid "But since I'm happy, I'll spare you the Bear Claw.」"
+msgstr "Ama keyfim yerinde olduğu için Ayı Pençesini yapmayacağım.」"
+
+#. ses: HSTE2_DTG_2646  (Taiga (Dojo))
+#: 花札-storyed2.ks:295
+msgctxt "page6.5"
+msgid "「Futons need to be futon-like, embrace Illya-chan gently and let her watch the beautiful starry sky.」"
+msgstr "「Futonlar futon gibi olmalı, Illya-chan'ı nazikçe sarıp güzel yıldızlı göğü seyrettirmeli.」"
+
+#. ses: HSTE2_DIR_2590  (Illya (Dojo))
+#: 花札-storyed2.ks:303
+msgctxt "page7.0"
+msgid "「Yep. The sky's so big, isn't it?"
+msgstr "「Aynen. Gökyüzü ne kadar büyük, değil mi?"
+
+#. ses: HSTE2_DIR_2591  (Illya (Dojo))
+#: 花札-storyed2.ks:305
+msgctxt "page7.1"
+msgid "Feels like it's going to swallow us right up if we keep lying like this.」"
+msgstr "Böyle yatmaya devam edersek bizi yutuverecekmiş gibi.」"
+
+#. ses: HSTE2_DTG_2647  (Taiga (Dojo))
+#: 花札-storyed2.ks:309
+msgctxt "page7.2"
+msgid "「Mmm. So does that mean it's scary?」"
+msgstr "「Mmm. Yani korkutucu mu demek oluyor?」"
+
+#. ses: HSTE2_DIR_2592  (Illya (Dojo))
+#: 花札-storyed2.ks:312
+msgctxt "page7.3"
+msgid "「Not at all."
+msgstr "「Hiç de değil."
+
+#. ses: HSTE2_DIR_2593  (Illya (Dojo))
+#: 花札-storyed2.ks:314
+msgctxt "page7.4"
+msgid "We may have lost the stars we collected, but there's still plenty of them up there.」"
+msgstr "Topladığımız yıldızları kaybetmiş olabiliriz ama yukarıda daha bir sürü var.」"
+
+#. ses: HSTE2_DIR_2594  (Illya (Dojo))
+#: 花札-storyed2.ks:317
+msgctxt "page7.5"
+msgid "「As long as this sky is above us, our Holy Grail War won't end.」"
+msgstr "「Bu gök üstümüzde durdukça bizim Kutsal Kase Savaşımız bitmeyecek.」"
+
+#. ses: HSTE2_DTG_2648  (Taiga (Dojo))
+#: 花札-storyed2.ks:320
+msgctxt "page7.6"
+msgid "「...I see. Okay, so where are we going next?"
+msgstr "「...Anlıyorum. Peki, sırada nereye gidiyoruz?"
+
+#. ses: HSTE2_DTG_2649  (Taiga (Dojo))
+#: 花札-storyed2.ks:322
+msgctxt "page7.7"
+msgid "If the Holy Grail War is going to continue, then I'll have to protect you, Illya-chan.」"
+msgstr "Kutsal Kase Savaşı devam edecekse seni korumam gerekecek Illya-chan.」"
+
+#. ses: HSTE2_DTG_2650  (Taiga (Dojo))
+#: 花札-storyed2.ks:325
+msgctxt "page7.8"
+msgid "「As a Servant and teacher, I'll stay by your side for as long as you let me.」"
+msgstr "「Hizmetkarın ve hocan olarak, izin verdiğin sürece yanında kalacağım.」"
+
+#. ses: HSTE2_DIR_2595  (Illya (Dojo))
+#: 花札-storyed2.ks:328
+msgctxt "page7.9"
+msgid "「Thanks, Taiga."
+msgstr "「Teşekkürler Taiga."
+
+#. ses: HSTE2_DIR_2596  (Illya (Dojo))
+#: 花札-storyed2.ks:330
+msgctxt "page7.10"
+msgid "Next up is the Atlantic. We'll look for the first star that went flying off.」"
+msgstr "Sıradaki durak Atlantik. Uçup giden ilk yıldızı arayacağız.」"
+
+#. ses: HSTE2_DIR_2597  (Illya (Dojo))
+#: 花札-storyed2.ks:339
+msgctxt "page8.0"
+msgid "「But that's for tomorrow."
+msgstr "「Ama o yarının işi."
+
+#. ses: HSTE2_DIR_2598  (Illya (Dojo))
+#: 花札-storyed2.ks:341
+msgctxt "page8.1"
+msgid "Tonight, let's just gaze into the sky.」"
+msgstr "Bu gece sadece gökyüzüne bakalım.」"
+
+#. ses: HSTE2_DTG_2651  (Taiga (Dojo))
+#: 花札-storyed2.ks:346
+msgctxt "page8.2"
+msgid "「Okay. I see, the Atlantic. First just this town, and now we're battling all across the globe. The wrapper sure got big all of a sudden.」"
+msgstr "「Tamam. Demek Atlantik. Önce sadece bu kasabaydı, şimdi dünyanın her yerinde savaşıyoruz. İşin çapı birden büyüdü valla.」"
+
+#. ses: HSTE2_DIR_2599  (Illya (Dojo))
+#: 花札-storyed2.ks:349
+msgctxt "page8.3"
+msgid "「Oh my. Are you afraid, Taiga?」"
+msgstr "「Vay canına. Korkuyor musun Taiga?」"
+
+#. ses: HSTE2_DTG_2652  (Taiga (Dojo))
+#: 花札-storyed2.ks:354
+msgctxt "page8.4"
+msgid "「Wahahaha, shivers are shivers, but I'm trembling with excitement! Alright, time to conquer the world!」"
+msgstr "「Wahahaha, titreme titremedir ama heyecandan titriyorum! Pekala, dünyayı fethetme vakti!」"
+
+#. ses: HSTE2_DIR_2600  (Illya (Dojo))
+#: 花札-storyed2.ks:358
+msgctxt "page8.5"
+msgid "「Yeah, that's the spirit, Taiga!"
+msgstr "「Evet, işte bu ruh Taiga!"
+
+#. ses: HSTE2_DIR_2602  (Illya (Dojo))
+#: 花札-storyed2.ks:360
+msgctxt "page8.6"
+msgid "Our fight's not over yet!」"
+msgstr "Mücadelemiz daha bitmedi!」"
+
+#. ses: HSTE2_DIR_2603  (Illya (Dojo))
+#: 花札-storyed2.ks:370
+msgctxt "page9.0"
+msgid "And that's how this Holy Grail War ended for us."
+msgstr "Ve bu Kutsal Kase Savaşı bizim için böyle sona erdi."
+
+#. ses: HSTE2_DIR_2604  (Illya (Dojo))
+#: 花札-storyed2.ks:374
+msgctxt "page10.0"
+msgid "Together with Taiga, we keep going around the world, merry, friendly, and no goal in mind."
+msgstr "Taiga'yla birlikte neşeli, dostça ve hiçbir amacımız olmadan dünyayı dolaşmaya devam ediyoruz."
+
+#. ses: HSTE2_DIR_2605  (Illya (Dojo))
+#: 花札-storyed2.ks:380
+msgctxt "page10.1"
+msgid "But even that has to come to an end."
+msgstr "Ama bunun bile bir sonu gelecek."
+
+#. ses: HSTE2_DIR_2606  (Illya (Dojo))
+#: 花札-storyed2.ks:382
+msgctxt "page10.2"
+msgid "As we travel aimlessly, one day, we'll find our place in this world."
+msgstr "Amaçsızca dolaşırken bir gün bu dünyada yerimizi bulacağız."
+
+#. ses: HSTE2_DIR_2607  (Illya (Dojo))
+#: 花札-storyed2.ks:386
+msgctxt "page11.0"
+msgid "We may have no roles outside the backstage, but then, we decided to lend a hand to those tumbling off the main stage[line len=3]"
+msgstr "Perde arkası dışında bir rolümüz olmayabilir ama biz de ana sahneden yuvarlananlara el uzatmaya karar verdik[line len=3]"
+
+#. ses: HSTE2_DIR_2608  (Illya (Dojo))
+#: 花札-storyed2.ks:392
+msgctxt "page11.1"
+msgid "And that's our story."
+msgstr "İşte bu bizim hikayemiz."
+
+#. ses: HSTE2_DIR_2609  (Illya (Dojo))
+#: 花札-storyed2.ks:396
+msgctxt "page12.0"
+msgid "The story of a duo that ended up opening a strange dojo in a strange place, at the end of a long struggle[line len=3]☆"
+msgstr "Uzun bir mücadelenin sonunda tuhaf bir yerde tuhaf bir dojo açan bir ikilinin hikayesi[line len=3]☆"
+

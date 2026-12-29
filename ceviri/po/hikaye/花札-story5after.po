@@ -1,0 +1,239 @@
+# Fate/hollow ataraxia - 花札-story5after.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story5after.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST5E_DTG_2033  (Taiga (Dojo))
+#: 花札-story5after.ks:9
+msgctxt "page0.0"
+msgid "「What a haul! Caster and Assassin, taken prisoner!」"
+msgstr "「Ne ganimet ama! Caster'la Assassin esir alındı!」"
+
+#. ses: HST5E_CAS_2016  (Caster)
+#: 花札-story5after.ks:23
+msgctxt "page0.1"
+msgid "「We lost... All three of us lost...」"
+msgstr "「Kaybettik... Üçümüz de kaybettik...」"
+
+#. ses: HST5E_CAS_2017  (Caster)
+#: 花札-story5after.ks:27
+msgctxt "page1.0"
+msgid "「My deepest apologies, Master... Assassin's incompetence resulted in this disgrace[line len=3]」"
+msgstr "「En derin özürlerimi sunarım, Efendim... Assassin'in beceriksizliği bu rezalete yol açtı[line len=3]」"
+
+#. ses: HST5E_KOJ_2001  (Assassin (Kojirou))
+#: 花札-story5after.ks:31
+msgctxt "page1.1"
+msgid "「Why me?」"
+msgstr "「Niye ben?」"
+
+#. ses: HST5E_KUZ_2026  (Kuzuki)
+#: 花札-story5after.ks:34
+msgctxt "page1.2"
+msgid "「No, it is my mistake... All I have been doing is refining a trifling art, unaware of the existence of a game such as this.」"
+msgstr "「Hayır, hata bende... Böyle bir oyunun varlığından habersiz, bugüne dek önemsiz bir sanatı inceltmekle uğraşmışım.」"
+
+#. ses: HST5E_CAS_2018  (Caster)
+#: 花札-story5after.ks:38
+msgctxt "page1.3"
+msgid "「Eh... Souichirou-sama, was this your first time playing Hanafuda?」"
+msgstr "「Ee... Souichirou-sama, bu Hanafudayı ilk oynayışınız mıydı?」"
+
+#. ses: HST5E_KUZ_2027  (Kuzuki)
+#: 花札-story5after.ks:41
+msgctxt "page1.4"
+msgid "「That's right. I'm sorry, Caster. Today's defeat is my responsibility.」"
+msgstr "「Evet. Üzgünüm, Caster. Bugünkü yenilgi benim sorumluluğum.」"
+
+#. ses: HST5E_CAS_2019  (Caster)
+#: 花札-story5after.ks:44
+msgctxt "page1.5"
+msgid "「N-No, since I was not entirely familiar with it either, it wasn't unexpected for us to lose.」"
+msgstr "「H-Hayır, ben de oyuna tam olarak aşina olmadığımdan kaybetmemiz beklenmedik bir şey değildi.」"
+
+#. ses: HST5E_CAS_2020  (Caster)
+#: 花札-story5after.ks:47
+msgctxt "page1.6"
+msgid "「...Well, it's no excuse for a certain freeloader, who boasted to be a veteran in these sort of games.」"
+msgstr "「...Gerçi bu tür oyunlarda kurt olmakla övünen bir asalak için bu mazeret sayılmaz.」"
+
+#. ses: HST5E_KOJ_2002  (Assassin (Kojirou))
+#: 花札-story5after.ks:50
+msgctxt "page1.7"
+msgid "「That is rather harsh. However, Hanafuda is said to have a luck-based nature. You and I are both well below average in this regard.」"
+msgstr "「Bu biraz ağır oldu. Ancak Hanafudanın şansa dayalı bir doğası olduğu söylenir. Sen de ben de bu konuda ortalamanın epey altındayız.」"
+
+#. ses: HST5E_KUZ_2028  (Kuzuki)
+#: 花札-story5after.ks:53
+msgctxt "page1.8"
+msgid "「Oh no, the cure to this inconsistency is time.」"
+msgstr "「Yo, bu tutarsızlığın ilacı zamandır.」"
+
+#. ses: HST5E_KUZ_2029  (Kuzuki)
+#: 花札-story5after.ks:57
+msgctxt "page2.0"
+msgid "「I have changed my mind, as well. We shall tackle these games with a renewed vigor.」"
+msgstr "「Ben de fikrimi değiştirdim. Bu oyunlara yenilenmiş bir şevkle girişeceğiz.」"
+
+#. ses: HST5E_KUZ_2030  (Kuzuki)
+#: 花札-story5after.ks:60
+msgctxt "page2.1"
+msgid "「Medea. For the time being, we will go buy a game that we can practice amongst ourselves.」"
+msgstr "「Medea. Şimdilik gidip aramızda alıştırma yapabileceğimiz bir oyun alacağız.」"
+
+#. ses: HST5E_CAS_2022  (Caster)
+#: 花札-story5after.ks:64
+msgctxt "page2.2"
+msgid "「Y-Yes! [hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=キャスター face=照 time=200][hfsay storage=HST5E_CAS_2023 splitpart=2]If that's what my Master desires, I will gladly...!」"
+msgstr "「E-Evet! [hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=キャスター face=照 time=200][hfsay storage=HST5E_CAS_2023 splitpart=2]Efendim böyle arzu ediyorsa seve seve...!」"
+
+#. ses: HST5E_KUZ_2031  (Kuzuki)
+#: 花札-story5after.ks:67
+msgctxt "page2.3"
+msgid "「In that case, Fujimura-sensei, we shall take our leave."
+msgstr "「Öyleyse Fujimura-sensei, biz müsaadenizi isteyelim."
+
+#. ses: HST5E_KUZ_2032  (Kuzuki)
+#: 花札-story5after.ks:69
+msgctxt "page2.4"
+msgid "Today was a good lesson to us. I will have to reciprocate for it some other time.」"
+msgstr "Bugün bizim için iyi bir ders oldu. Başka bir zaman karşılığını vermem gerekecek.」"
+
+#. ses: HST5E_DTG_2034  (Taiga (Dojo))
+#: 花札-story5after.ks:72
+msgctxt "page2.5"
+msgid "「Eh? Ummm, huh?」"
+msgstr "「Ee? Hımm, ha?」"
+
+#. ses: HST5E_CAS_2024  (Caster)
+#: 花札-story5after.ks:76
+msgctxt "page2.6"
+msgid "「I will say my thanks to you as well."
+msgstr "「Ben de sana teşekkür edeyim."
+
+#. ses: HST5E_CAS_2025  (Caster)
+#: 花札-story5after.ks:78
+msgctxt "page2.7"
+msgid "Sorry for calling you an idiot combo back there～」"
+msgstr "Az önce size aptal ikili dediğim için kusura bakma～」"
+
+#. ses: HST5E_DTG_2035  (Taiga (Dojo))
+#: 花札-story5after.ks:92
+msgctxt "page2.8"
+msgid "「Ah. It's, uh, really vexing, somehow.」"
+msgstr "「Ah. Şey, nedense çok sinir bozucu.」"
+
+#. ses: HST5E_KOJ_2003  (Assassin (Kojirou))
+#: 花札-story5after.ks:96
+msgctxt "page2.9"
+msgid "「Ha, ha, ha. Well, you never know how things can turn out!」"
+msgstr "「Ha, ha, ha. İşlerin nasıl döneceği hiç belli olmuyor!」"
+
+#. ses: HST5E_KOJ_2004  (Assassin (Kojirou))
+#: 花札-story5after.ks:99
+msgctxt "page2.10"
+msgid "「It seems that woman, no matter what way she loses, manages to see good fortune in it. What kind of a warped star was she born under, I wonder?」"
+msgstr "「Görünüşe göre o kadın nasıl kaybederse kaybetsin bunda bir hayır bulmayı beceriyor. Nasıl yamuk bir yıldız altında doğmuş acaba?」"
+
+#. ses: HST5E_DTG_2036  (Taiga (Dojo))
+#: 花札-story5after.ks:102
+msgctxt "page2.11"
+msgid "「Ha, ha, ha, that's not it."
+msgstr "「Ha, ha, ha, öyle değil."
+
+#. ses: HST5E_DTG_2037  (Taiga (Dojo))
+#: 花札-story5after.ks:104
+msgctxt "page2.12"
+msgid "In the end, we were just entertaining you, weren't we?」"
+msgstr "Sonuçta biz sadece sizi eğlendirdik, değil mi?」"
+
+#. ses: HST5E_KOJ_2005  (Assassin (Kojirou))
+#: 花札-story5after.ks:107
+msgctxt "page2.13"
+msgid "「Do forgive me. There is little to amuse myself with these days, and seeing real opponents jump in all of a sudden, I got carried away.」"
+msgstr "「Kusuruma bakın. Şu günlerde kendimi oyalayacak pek bir şey yok, birdenbire gerçek rakiplerin dalıverdiğini görünce kendimi kaptırdım.」"
+
+#. ses: HST5E_KOJ_2006  (Assassin (Kojirou))
+#: 花札-story5after.ks:110
+msgctxt "page2.14"
+msgid "「Oh, but I have really enjoyed myself, tiger lady, Lady Loli von Buruma.」"
+msgstr "「Ama gerçekten eğlendim, kaplan hanım, Bayan Loli von Buruma.」"
+
+#. ses: HST5E_DIR_2009  (Illya (Dojo))
+#: 花札-story5after.ks:115
+msgctxt "page2.15"
+msgid "「Hey, you don't have to say it weird like that.」"
+msgstr "「Hey, öyle tuhaf tuhaf söylemek zorunda değilsin.」"
+
+#. ses: HST5E_KOJ_2007  (Assassin (Kojirou))
+#: 花札-story5after.ks:118
+msgctxt "page2.16"
+msgid "「Then, I shall be leaving as well. Only Berserker and Lancer are remaining, aren't they?」"
+msgstr "「O halde ben de gideyim. Geriye sadece Berserker'la Lancer kaldı, değil mi?」"
+
+#. ses: HST5E_KOJ_2008  (Assassin (Kojirou))
+#: 花札-story5after.ks:121
+msgctxt "page2.17"
+msgid "「According to what I've heard, Berserker is located in the forest on the outskirts of the city. You ought to defeat him easily along the way.」"
+msgstr "「Duyduğuma göre Berserker şehrin dışındaki ormandaymış. Yol üstünde onu kolayca yenersiniz.」"
+
+#. ses: HST5E_DTG_2038  (Taiga (Dojo))
+#: 花札-story5after.ks:126
+msgctxt "page2.18"
+msgid "「...Mm. I'm not entirely satisfied, but we did get the star.」"
+msgstr "「...Mm. Tam tatmin olmadım ama yıldızı aldık sonuçta.」"
+
+#. ses: HST5E_DTG_2039  (Taiga (Dojo))
+#: 花札-story5after.ks:129
+msgctxt "page2.19"
+msgid "「Speaking of the forest, it's pretty close by. Should we go after Berserker next, Illya-chan?」"
+msgstr "「Orman demişken, epey yakın. Sıradaki Berserker olsun mu, Illya-chan?」"
+
+#. ses: HST5E_DIR_2010  (Illya (Dojo))
+#: 花札-story5after.ks:132
+msgctxt "page2.20"
+msgid "「Eh...? Ah, but Berserker is pretty tough, so shouldn't we leave him for last?」"
+msgstr "「Ee...? Ah, ama Berserker epey çetin, onu sona bıraksak daha iyi olmaz mı?」"
+
+#. ses: HST5E_DIR_2011  (Illya (Dojo))
+#: 花札-story5after.ks:136
+msgctxt "page3.0"
+msgid "「I mean, maybe let Lancer defeat him.」"
+msgstr "「Yani belki Lancer yensin onu.」"
+
+#. ses: HST5E_DTG_2040  (Taiga (Dojo))
+#: 花札-story5after.ks:139
+msgctxt "page3.1"
+msgid "「Why? It's so close, let's go for Berserker. Or do you have a reason not to fight him?」"
+msgstr "「Niye? Bu kadar yakın, hadi Berserker'a gidelim. Yoksa onunla dövüşmemek için bir sebebin mi var?」"
+
+#. ses: HST5E_DIR_2012  (Illya (Dojo))
+#: 花札-story5after.ks:143
+msgctxt "page3.2"
+msgid "「...Not really... Alright, if you insist, then we shall."
+msgstr "「...Pek sayılmaz... Peki, ısrar ediyorsan gidelim."
+
+#. ses: HST5E_DIR_2014  (Illya (Dojo))
+#: 花札-story5after.ks:145
+msgctxt "page3.3"
+msgid "...[hfsigh layer=1][hfsay storage=HST5E_DIR_2014 splitpart=1]*sigh*」"
+msgstr "...[hfsigh layer=1][hfsay storage=HST5E_DIR_2014 splitpart=1]*of*」"
+
+#. ses: HST5E_DTG_2041  (Taiga (Dojo))
+#: 花札-story5after.ks:149
+msgctxt "page3.4"
+msgid "「Alriiight, it's decided! Only two stars left, let us go with our spirits high!」"
+msgstr "「Tamaaam, karar verildi! Sadece iki yıldız kaldı, keyfimiz yerinde yola çıkalım!」"
+
+#. ses: HST5E_DIR_2015  (Illya (Dojo))
+#: 花札-story5after.ks:152
+msgctxt "page3.5"
+msgid "「...Berserker, is it...? I guess there's no escaping it, is there...」"
+msgstr "「...Berserker ha...? Sanırım ondan kaçış yok, değil mi...」"
+

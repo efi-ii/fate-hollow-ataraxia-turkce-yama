@@ -1,0 +1,157 @@
+# Fate/hollow ataraxia - 学校・4日目-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・4日目-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・4日目-06.ks:8
+msgctxt "page0.0"
+msgid "I'm idly passing the time in the student council room."
+msgstr "Öğrenci konseyi odasında boş boş vakit geçiriyorum."
+
+#. ses: SCH0406_ISE_00f39  (Issei)
+#: 学校・4日目-06.ks:16
+msgctxt "page1.0"
+msgid "“...Hmm. Maybe capture the bishop with gold general at 8b."
+msgstr "“...Hımm. Belki 8b'deki altın generalle fili alırım."
+
+#. ses: SCH0406_ISE_00f3a  (Issei)
+#: 学校・4日目-06.ks:18
+msgctxt "page1.1"
+msgid "No, that's still two extra moves...?”"
+msgstr "Hayır, yine de iki hamle fazla mı oluyor...?”"
+
+#: 学校・4日目-06.ks:20
+msgctxt "page1.2"
+msgid "Issei doesn't seem to have much to do, so he's solving shogi puzzles in old magazines."
+msgstr "Issei'in pek işi yok gibi, o yüzden eski dergilerdeki shogi bulmacalarını çözüyor."
+
+#: 学校・4日目-06.ks:24
+msgctxt "page2.0"
+msgid "It would be great if we had a board and pieces, but there is nothing like that in the student council room. Since it would set a bad example for other students, any items used for amusement are not to be brought in... That's Issei's own policy."
+msgstr "Bir tahta ile taşlar olsaydı harika olurdu ama öğrenci konseyi odasında öyle şeyler yok. Diğer öğrencilere kötü örnek olacağı için eğlence amaçlı hiçbir eşya içeri getirilemez... Bu, Issei'in kendi koyduğu kural."
+
+#: 学校・4日目-06.ks:25
+msgctxt "page2.1"
+msgid "Not to be left behind, I'm also enjoying the Fujimura Taiga Blast from the Past crossword puzzle that the newspaper club had published. But with the subject being what it is, it's more like hardship than entertainment."
+msgstr "Ben de geri kalmamak için okul gazetesi kulübünün yayımladığı Geçmişten Fujimura Taiga Bombaları bulmacasını çözmekle meşgulüm. Ama konu malum olduğu için eğlenceden çok eziyet gibi."
+
+#. ses: SCH0406_ISE_00f3b  (Issei)
+#: 学校・4日目-06.ks:31
+msgctxt "page3.0"
+msgid "“Hmph, why can't this knight do anything, he's such an eyesore...[waitvoice time=5700][chgfg time=300 storage=一成01d(中)] Hey Emiya, get me some tea! Hot enough to make my brain tingle, please.”"
+msgstr "“Hıh, bu at neden hiçbir işe yaramıyor, göz kanatıyor...[waitvoice time=5700][chgfg time=300 storage=一成01d(中)] Hey Emiya, bana çay getir! Beynimi karıncalandıracak kadar sıcak olsun lütfen.”"
+
+#. ses: SCH0406_SHI_00f3c  (Shirou)
+#: 学校・4日目-06.ks:33
+msgctxt "page3.1"
+msgid "“Alright. Ah, there's still youkan left, want me to slice some?”"
+msgstr "“Tamam. Ha, biraz youkan kalmış, keseyim mi?”"
+
+#. ses: SCH0406_ISE_00f3d  (Issei)
+#: 学校・4日目-06.ks:36
+msgctxt "page3.2"
+msgid "“Hm. A tempting offer, but I'll hold off on that until the three o'clock break. Snacking between meals is not proper.”"
+msgstr "“Hm. Cazip bir teklif ama onu saat üçteki molaya saklayacağım. Öğün aralarında atıştırmak adaba sığmaz.”"
+
+#: 学校・4日目-06.ks:41
+msgctxt "page4.0"
+msgid "Seems like it's not a break he's having now."
+msgstr "Demek şu anda yaptığı mola sayılmıyor."
+
+#: 学校・4日目-06.ks:42
+msgctxt "page4.1"
+msgid "There's half an hour left until three o'clock."
+msgstr "Saat üçe yarım saat var."
+
+#: 学校・4日目-06.ks:43
+msgctxt "page4.2"
+msgid "I don't know if that's his self-imposed quota, but he seems to be intent on solving three questions from the Compilation of Advanced Shogi Problems by then."
+msgstr "Kendine koyduğu kota bu mu bilmiyorum ama o vakte kadar İleri Shogi Problemleri Derlemesi'nden üç soru çözmeye kararlı gibi."
+
+#. ses: SCH0406_SHI_00f3f  (Shirou)
+#: 学校・4日目-06.ks:51
+msgctxt "page5.0"
+msgid "We immerse ourselves in our respective ways of killing time."
+msgstr "İkimiz de kendi vakit öldürme yöntemimize dalıyoruz."
+
+#: 学校・4日目-06.ks:52
+msgctxt "page5.1"
+msgid "With the chime of the four o'clock bell, Issei nods and locks the safe."
+msgstr "Saat dörtteki zil çalınca Issei başını sallayıp kasayı kilitliyor."
+
+#. ses: SCH0406_SHI_00f40  (Shirou)
+#: 学校・4日目-06.ks:66
+msgctxt "page6.0"
+msgid "“? Hey Issei, what was that?”"
+msgstr "“? Hey Issei, o neydi?”"
+
+#. ses: SCH0406_ISE_00f41  (Issei)
+#: 学校・4日目-06.ks:69
+msgctxt "page6.1"
+msgid "“This? It's a report saying what clubs will be presenting what at the cultural festival. It's separated by each class and each club.”"
+msgstr "“Bu mu? Kültür festivalinde hangi kulüplerin ne sunacağını bildiren rapor. Her sınıfa ve her kulübe göre ayrılmış.”"
+
+#. ses: SCH0406_SHI_00f42  (Shirou)
+#: 学校・4日目-06.ks:71
+msgctxt "page6.2"
+msgid "“I see... But, why do you keep it in a safe? To avoid theft?”"
+msgstr "“Anladım... Ama neden kasada saklıyorsun? Çalınmasın diye mi?”"
+
+#. ses: SCH0406_ISE_00f43  (Issei)
+#: 学校・4日目-06.ks:77
+msgctxt "page7.0"
+msgid "“Something like that. You see, the deadline for the reports was today at four. From now on, no matter what the excuse is, we can't accept them."
+msgstr "“Öyle de denebilir. Rapor teslimi için son süre bugün saat dörttü. Bundan sonra mazeret ne olursa olsun kabul edemeyiz."
+
+#. ses: SCH0406_ISE_00f44  (Issei)
+#: 学校・4日目-06.ks:80
+msgctxt "page7.1"
+msgid "Therefore, a class or club without a presentation decided at this point in time will not be allowed to participate in the cultural festival.”"
+msgstr "Dolayısıyla şu ana kadar sunumuna karar vermemiş bir sınıf ya da kulüp kültür festivaline katılamayacak.”"
+
+#. ses: SCH0406_SHI_00f45  (Shirou)
+#: 学校・4日目-06.ks:82
+msgctxt "page7.2"
+msgid "“Wow. I didn't know the cutoff was at four today.”"
+msgstr "“Vay. Son sürenin bugün saat dörtte olduğunu bilmiyordum.”"
+
+#. ses: SCH0406_ISE_00f46  (Issei)
+#: 学校・4日目-06.ks:88
+msgctxt "page8.0"
+msgid "“Yes. That's the only reason I was here in the student council room on a day off."
+msgstr "“Evet. Tatil gününde öğrenci konseyi odasında bulunmamın tek sebebi buydu."
+
+#. ses: SCH0406_ISE_00f47  (Issei)
+#: 学校・4日目-06.ks:91
+msgctxt "page8.1"
+msgid "Well, that's that. Thus my work is done for the day. Want to go eat something at the cafe in Shinto on the way back?”"
+msgstr "Neyse, bu da bitti. Böylece bugünlük işim tamam. Dönüşte Shinto'daki kafede bir şeyler yemeye gidelim mi?”"
+
+#: 学校・4日目-06.ks:96
+msgctxt "page9.0"
+msgid "Issei happily gets ready to go home."
+msgstr "Issei neşeyle eve gitmeye hazırlanıyor."
+
+#. ses: SCH0406_SHI_00f48  (Shirou)
+#: 学校・4日目-06.ks:98
+msgctxt "page9.1"
+msgid "“Obanyaki again? You sure like that stuff.”"
+msgstr "“Yine mi obanyaki? O şeye gerçekten bayılıyorsun.”"
+
+#: 学校・4日目-06.ks:99
+msgctxt "page9.2"
+msgid "Naturally, so do I. I leave my seat without a further prompt."
+msgstr "Doğal olarak ben de. Başka bir teşvik beklemeden yerimden kalkıyorum."
+
+#. ses: SCH0406_SHI_00f49  (Shirou)
+#: 学校・4日目-06.ks:105
+msgctxt "page10.0"
+msgid "Those reports for the cultural festival, though... Which club was it that hasn't decided what to do, I wonder...?"
+msgstr "Yalnız, kültür festivali raporları... Ne yapacağına karar vermemiş hangi kulüptü acaba...?"
+

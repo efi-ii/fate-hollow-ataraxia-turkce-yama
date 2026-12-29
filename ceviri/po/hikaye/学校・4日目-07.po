@@ -1,0 +1,866 @@
+# Fate/hollow ataraxia - 学校・4日目-07.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・4日目-07.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・4日目-07.ks:5
+msgctxt "page0.0"
+msgid "I'm idly passing the time in the student council room."
+msgstr "Öğrenci konseyi odasında boş boş vakit geçiriyorum."
+
+#. ses: SCH0407_ISE_00f4a  (Issei)
+#: 学校・4日目-07.ks:13
+msgctxt "page1.0"
+msgid "“...Hmm. Maybe capture the bishop with gold general at 8b."
+msgstr "“...Hımm. Belki 8b'deki altın generalle fili alırım."
+
+#. ses: SCH0407_ISE_00f4b  (Issei)
+#: 学校・4日目-07.ks:15
+msgctxt "page1.1"
+msgid "No, that's still two extra moves...?”"
+msgstr "Hayır, yine de iki hamle fazla mı oluyor...?”"
+
+#: 学校・4日目-07.ks:17
+msgctxt "page1.2"
+msgid "Issei doesn't seem to have much to do, so he's solving shogi puzzles in old magazines."
+msgstr "Issei'in pek işi yok gibi, o yüzden eski dergilerdeki shogi bulmacalarını çözüyor."
+
+#: 学校・4日目-07.ks:21
+msgctxt "page2.0"
+msgid "It would be great if we had a board and pieces, but there is nothing like that in the student council room. Since it would set a bad example for other students, any items used for amusement are not to be brought in... That's Issei's own policy."
+msgstr "Bir tahta ile taşlar olsaydı harika olurdu ama öğrenci konseyi odasında öyle şeyler yok. Diğer öğrencilere kötü örnek olacağı için eğlence amaçlı hiçbir eşya içeri getirilemez... Bu, Issei'in kendi koyduğu kural."
+
+#: 学校・4日目-07.ks:22
+msgctxt "page2.1"
+msgid "Not to be left behind, I'm also enjoying the Fujimura Taiga Blast from the Past crossword puzzle that the newspaper club had published. But with the subject being what it is, it's more like hardship than entertainment."
+msgstr "Ben de geri kalmamak için okul gazetesi kulübünün yayımladığı Geçmişten Fujimura Taiga Bombaları bulmacasını çözmekle meşgulüm. Ama konu malum olduğu için eğlenceden çok eziyet gibi."
+
+#. ses: SCH0407_ISE_00f4c  (Issei)
+#: 学校・4日目-07.ks:28
+msgctxt "page3.0"
+msgid "“Hmph, why can't this knight do anything, he's such an eyesore...[waitvoice time=6100][chgfg textoff=0 time=300 storage=一成02a(中)] Hey Emiya, get me some tea! Hot enough to make my brain tingle, please.”"
+msgstr "“Hıh, bu at neden hiçbir işe yaramıyor, göz kanatıyor...[waitvoice time=6100][chgfg textoff=0 time=300 storage=一成02a(中)] Hey Emiya, bana çay getir! Beynimi karıncalandıracak kadar sıcak olsun lütfen.”"
+
+#. ses: SCH0407_SHI_00f4d  (Shirou)
+#: 学校・4日目-07.ks:30
+msgctxt "page3.1"
+msgid "“Alright. Ah, there's still youkan left, want me to slice some?”"
+msgstr "“Tamam. Ha, biraz youkan kalmış, keseyim mi?”"
+
+#. ses: SCH0407_ISE_00f4e  (Issei)
+#: 学校・4日目-07.ks:33
+msgctxt "page3.2"
+msgid "“Hm. A tempting offer, but I'll hold off on that until the three o'clock break. Snacking between meals is not proper.”"
+msgstr "“Hm. Cazip bir teklif ama onu saat üçteki molaya saklayacağım. Öğün aralarında atıştırmak adaba sığmaz.”"
+
+#: 学校・4日目-07.ks:38
+msgctxt "page4.0"
+msgid "Seems like it's not a break he's having now."
+msgstr "Demek şu anda yaptığı mola sayılmıyor."
+
+#: 学校・4日目-07.ks:39
+msgctxt "page4.1"
+msgid "There's half an hour left until three o'clock."
+msgstr "Saat üçe yarım saat var."
+
+#: 学校・4日目-07.ks:40
+msgctxt "page4.2"
+msgid "I don't know if that's his self-imposed quota, but he seems to be intent on solving three questions from the Compilation of Advanced Shogi Problems by then."
+msgstr "Kendine koyduğu kota bu mu bilmiyorum ama o vakte kadar İleri Shogi Problemleri Derlemesi'nden üç soru çözmeye kararlı gibi."
+
+#: 学校・4日目-07.ks:45
+msgctxt "page5.0"
+msgid "I get up to go fix the tea."
+msgstr "Çay demlemek için kalkıyorum."
+
+#. ses: SCH0407_SHI_00f4f  (Shirou)
+#: 学校・4日目-07.ks:49
+msgctxt "page5.1"
+msgid "“Huh? Issei, someone's here.”"
+msgstr "“Ha? Issei, biri geldi.”"
+
+#. ses: -  (Issei)
+#: 学校・4日目-07.ks:53
+msgctxt "page6.0"
+msgid "Issei frowns, but quickly conceals the old magazine beneath the table in a single smooth motion."
+msgstr "Issei kaşlarını çatıyor ama eski dergiyi tek bir akıcı hareketle hemen masanın altına saklıyor."
+
+#. ses: SCH0407_SAK_00f50  (Sakura)
+#: 学校・4日目-07.ks:58
+msgctxt "page6.1"
+msgid "“Please excuse me. I'm Matou Sakura from Class 2-B[line len=3][waitvoice time=4400][wait canskip=0 time=400][chgfg textoff=0 time=300 storage=桜制服10b(中)]Oh, Senpai!”"
+msgstr "“Affedersiniz. Ben 2-B sınıfından Matou Sakura[line len=3][waitvoice time=4400][wait canskip=0 time=400][chgfg textoff=0 time=300 storage=桜制服10b(中)]Ah, Senpai!”"
+
+#. ses: SCH0407_MIT_00f51  (Ayako)
+#: 学校・4日目-07.ks:64
+msgctxt "page7.0"
+msgid "“What's up? Pardon the intrusion, Mr. President...[waitvoice time=2900][wm canskip=0][chgfg textoff=0 time=300 storage=美綴02a(中)] Hey, what's Emiya doing here?”"
+msgstr "“N'aber? Rahatsız ettiğim için kusura bakmayın, Sayın Başkan...[waitvoice time=2900][wm canskip=0][chgfg textoff=0 time=300 storage=美綴02a(中)] Hey, Emiya'nın burada ne işi var?”"
+
+#: 学校・4日目-07.ks:65
+msgctxt "page7.1"
+msgid "Our pair of visitors is one I know well."
+msgstr "İki ziyaretçimizi de gayet iyi tanıyorum."
+
+#: 学校・4日目-07.ks:66
+msgctxt "page7.2"
+msgid "Whenever you see them together at school, it must mean something related to the archery club is going on."
+msgstr "Okulda onları ne zaman birlikte görseniz, okçuluk kulübüyle ilgili bir şeyler dönüyor demektir."
+
+#. ses: SCH0407_SHI_00f52  (Shirou)
+#: 学校・4日目-07.ks:70
+msgctxt "page8.0"
+msgid "“Yo. Don't mind me, I'm just killing time in here. I can leave if you've got something important to discuss.”"
+msgstr "“Selam. Bana aldırmayın, burada sadece vakit öldürüyorum. Konuşacak önemli bir şeyiniz varsa giderim.”"
+
+#. ses: SCH0407_MIT_00f53  (Ayako)
+#: 学校・4日目-07.ks:76
+msgctxt "page9.0"
+msgid "“No, you can stay. It's not like you have no relation to the club, Emiya."
+msgstr "“Yok, kalabilirsin. Kulüple hiç ilgin yok denemez ya, Emiya."
+
+#. ses: SCH0407_MIT_00f54  (Ayako)
+#: 学校・4日目-07.ks:78
+msgctxt "page9.1"
+msgid "But didn't I see you heading for the tea over there?[waitvoice time=2800][chgfg textoff=0 time=300 storage=美綴01b(中)] Fix some for me and Matou while you're at it, okay?”"
+msgstr "Ama demin seni çaya doğru giderken görmedim mi?[waitvoice time=2800][chgfg textoff=0 time=300 storage=美綴01b(中)] Madem oradasın, bana ve Matou'ya da koy, olur mu?”"
+
+#. ses: SCH0407_SAK_00f55  (Sakura)
+#: 学校・4日目-07.ks:82
+msgctxt "page9.2"
+msgid "“M-Mitsuzuri-senpai! We'll be leaving as soon as we're finished here, so don't mind me, Senpai!”"
+msgstr "“M-Mitsuzuri-senpai! İşimiz biter bitmez gideceğiz, o yüzden bana aldırma, Senpai!”"
+
+#: 学校・4日目-07.ks:83
+msgctxt "page9.3"
+msgid "She threw my \"don't mind me\" right back..."
+msgstr "“Bana aldırmayın” lafımı aynen bana geri yapıştırdı..."
+
+#: 学校・4日目-07.ks:84
+msgctxt "page9.4"
+msgid "Though hey, it's not like the four of us get to have tea together every day, so I'll put on enough for everyone."
+msgstr "Gerçi dördümüz her gün birlikte çay içmiyoruz, o yüzden herkese yetecek kadar koyayım."
+
+#. ses: SCH0407_ISE_00f56  (Issei)
+#: 学校・4日目-07.ks:90
+msgctxt "page10.0"
+msgid "“It would appear you did not come here with your sights set on the teacakes then. What is your business with the student council today, Mitsuzuri Ayako?”"
+msgstr "“Demek çay yanındaki tatlılara göz dikip gelmediniz. Bugün öğrenci konseyinden ne istiyorsunuz, Mitsuzuri Ayako?”"
+
+#: 学校・4日目-07.ks:91
+msgctxt "page10.1"
+msgid "He's just slipped into his persona of the mighty student council president who's on bad terms with the athletic clubs."
+msgstr "Spor kulüpleriyle arası kötü olan kudretli öğrenci konseyi başkanı kimliğine büründü bile."
+
+#. ses: SCH0407_MIT_00f57  (Ayako)
+#: 学校・4日目-07.ks:97
+msgctxt "page11.0"
+msgid "“Ah, yeah. First of all, here are all the forms for the archery club. We made it in time, right?”"
+msgstr "“Ha, evet. Öncelikle, okçuluk kulübünün bütün formları burada. Yetiştirdik, değil mi?”"
+
+#. ses: SCH0407_ISE_00f58  (Issei)
+#: 学校・4日目-07.ks:100
+msgctxt "page11.1"
+msgid "“Yes, there is still some time until four o'clock."
+msgstr "“Evet, saat dörde daha vakit var."
+
+#. ses: SCH0407_ISE_00f59  (Issei)
+#: 学校・4日目-07.ks:103
+msgctxt "page11.2"
+msgid "Let me see... Oh, a play, is it? Not a genre known for high rates of acceptance, but neither is it grounds for instant refusal. Details shall be subject to a closer inspection at a later date.”"
+msgstr "Bakalım... Ah, bir tiyatro oyunu mu? Kabul oranı yüksek bir tür sayılmaz ama doğrudan reddetmek için de sebep değil. Ayrıntılar ileride yakından incelenecek.”"
+
+#. ses: SCH0407_MIT_00f5a  (Ayako)
+#: 学校・4日目-07.ks:109
+msgctxt "page12.0"
+msgid "“Okay. Then let me get to the matter at hand.”"
+msgstr "“Tamam. O zaman asıl meseleye geleyim.”"
+
+#. ses: SCH0407_ISE_00f5b  (Issei)
+#: 学校・4日目-07.ks:112
+msgctxt "page12.1"
+msgid "“What matter would that be?”"
+msgstr "“Neymiş o mesele?”"
+
+#. ses: SCH0407_MIT_00f5c  (Ayako)
+#: 学校・4日目-07.ks:118
+msgctxt "page13.0"
+msgid "“Well, there's just a few things I wanted to confirm."
+msgstr "“Şöyle ki, teyit etmek istediğim birkaç şey var."
+
+#. ses: SCH0407_MIT_00f5d  (Ayako)
+#: 学校・4日目-07.ks:120
+msgctxt "page13.1"
+msgid "I hadn't planned to say anything about it, but I figured I'd better run it by the student council after all.”"
+msgstr "Bu konuda bir şey söylemeyi düşünmüyordum ama yine de öğrenci konseyine bir danışsam iyi olur dedim.”"
+
+#. ses: SCH0407_ISE_00f5e  (Issei)
+#: 学校・4日目-07.ks:126
+msgctxt "page14.0"
+msgid "“Something to run by us? What weird new scheme have you devised this time, Captain Mitsuzuri?”"
+msgstr "“Bize danışacağınız bir şey mi? Bu sefer ne gibi tuhaf bir plan kurdunuz, Kaptan Mitsuzuri?”"
+
+#. ses: SCH0407_MIT_00f5f  (Ayako)
+#: 学校・4日目-07.ks:132
+msgctxt "page15.0"
+msgid "“That's former captain. Matou-san here is the captain now."
+msgstr "“Eski kaptan. Artık kaptan burada duran Matou-san."
+
+#. ses: SCH0407_MIT_00f60  (Ayako)
+#: 学校・4日目-07.ks:135
+msgctxt "page15.1"
+msgid "This is a new order for the archery club, so it'd be nice if you'd revise your opinion of us accordingly. Our new captain is very kind and has a strong sense of duty to her juniors in the club.”"
+msgstr "Okçuluk kulübünde yeni bir düzen var, bu yüzden bizim hakkımızdaki görüşünü de ona göre gözden geçirirsen iyi olur. Yeni kaptanımız çok nazik biri, kulüpteki kouhai'lerine karşı da sorumluluk duygusu çok güçlü.”"
+
+#: 学校・4日目-07.ks:138
+msgctxt "page15.2"
+msgid "Mitsuzuri says, seizing control of the conversation."
+msgstr "Mitsuzuri konuşmanın dümenini ele alarak böyle diyor."
+
+#. ses: SCH0407_ISE_00f61  (Issei)
+#: 学校・4日目-07.ks:144
+msgctxt "page16.0"
+msgid "“I see. With Matou-san at the helm, it would be quite possible for the archery club to turn over a new leaf."
+msgstr "“Anlıyorum. Matou-san başta olunca okçuluk kulübünün yeni bir sayfa açması pekala mümkün olabilir."
+
+#. ses: SCH0407_ISE_00f62  (Issei)
+#: 学校・4日目-07.ks:147
+msgctxt "page16.1"
+msgid "However, I must confess I am curious as to what brings you here. The period for new captains to come offer their greetings has long since passed, and you couldn't be thinking of asking for an increase in the club's funds or to change out your academic adviser after all this time, now could you?”"
+msgstr "Yine de buraya neden geldiğinizi merak ettiğimi itiraf etmeliyim. Yeni kaptanların selam vermeye geleceği dönem çoktan geçti; üstelik bunca zaman sonra kulüp bütçesinin artırılmasını ya da danışman öğretmeninizin değiştirilmesini isteyecek değilsiniz herhalde?”"
+
+#. ses: SCH0407_SAK_00f63  (Sakura)
+#: 学校・4日目-07.ks:150
+msgctxt "page16.2"
+msgid "“N-No, it's nothing like that."
+msgstr "“H-Hayır, öyle bir şey değil."
+
+#. ses: SCH0407_SAK_00f64  (Sakura)
+#: 学校・4日目-07.ks:152
+msgctxt "page16.3"
+msgid "I believe this year's budget has been thoroughly reviewed and is entirely appropriate.”"
+msgstr "Bu yılın bütçesinin titizlikle gözden geçirildiğine ve gayet uygun olduğuna inanıyorum.”"
+
+#. ses: SCH0407_ISE_00f65  (Issei)
+#: 学校・4日目-07.ks:158
+msgctxt "page17.0"
+msgid "“In that case, what other problem could there be? If memory serves, there is, of course, the autumn tournament, but that shouldn't require any special measures be taken, should it?"
+msgstr "“O halde başka ne sorun olabilir? Yanlış hatırlamıyorsam bir de sonbahar turnuvası var tabii, ama onun için özel bir tedbir gerekmez, değil mi?"
+
+#. ses: SCH0407_ISE_00f66  (Issei)
+#: 学校・4日目-07.ks:160
+msgctxt "page17.1"
+msgid "Ah, now that I mention it, I do seem to have difficulty recalling the archery club's achievements this year. Albeit with the number of them being \"zero,\" remembering the number may not be particularly useful, either.”"
+msgstr "Ah, şimdi aklıma geldi, okçuluk kulübünün bu yılki başarılarını hatırlamakta zorlanıyorum. Gerçi sayıları “sıfır” olunca, o sayıyı hatırlamanın da pek faydası yok.”"
+
+#: 学校・4日目-07.ks:162
+msgctxt "page17.2"
+msgid "Issei has transitioned to full-on student council mode."
+msgstr "Issei tam öğrenci konseyi moduna geçti."
+
+#: 学校・4日目-07.ks:163
+msgctxt "page17.3"
+msgid "Once he gets like this, his usual tolerant self goes into hibernation, and he transforms into the merciless Council President From Hell."
+msgstr "Bu hale geldiğinde o her zamanki hoşgörülü hali kış uykusuna yatar ve acımasız Cehennem Konsey Başkanı'na dönüşür."
+
+#. ses: SCH0407_SHI_00f67  (Shirou)
+#: 学校・4日目-07.ks:167
+msgctxt "page18.0"
+msgid "“O honored student council president, I beseech you to look kindly upon this poor and meager club. Their dismal ability to stay organized befalling the new structure is a cruel fate which cannot be avoided.”"
+msgstr "“Ey muhterem öğrenci konseyi başkanı, bu zavallı ve cılız kulübe merhametle bakmanız için yalvarıyorum. Yeni yapılanmayla birlikte düzen tutturamamaları, kaçınılması imkansız, acımasız bir kaderdir.”"
+
+#. ses: SCH0407_ISE_00f68  (Issei)
+#: 学校・4日目-07.ks:173
+msgctxt "page19.0"
+msgid "“Emiya, please don't interrupt."
+msgstr "“Emiya, lütfen araya girme."
+
+#. ses: SCH0407_ISE_00f69  (Issei)
+#: 学校・4日目-07.ks:176
+msgctxt "page19.1"
+msgid "So what business is it that brings you here, Matou-san? Before you ask, I am unable to increase the allotted time for club activities neither before nor after classes. \"Cherish thy studies first and foremost\" is the motto of our student council.”"
+msgstr "Peki sizi buraya getiren iş nedir, Matou-san? Sormadan söyleyeyim, ne ders öncesi ne ders sonrası kulüp faaliyetleri için ayrılan süreyi artırabilirim. “Her şeyden önce derslerine değer ver,” öğrenci konseyimizin düsturudur.”"
+
+#. ses: SCH0407_ISE_00f6a  (Issei)
+#: 学校・4日目-07.ks:182
+msgctxt "page20.0"
+msgid "“Well, there are exceptions to that."
+msgstr "“Gerçi bunun istisnaları da var."
+
+#. ses: SCH0407_ISE_00f6b  (Issei)
+#: 学校・4日目-07.ks:184
+msgctxt "page20.1"
+msgid "If the archery club members' grades show a significant decline at the end of the semester, we may be forced to reduce your practice time instead.”"
+msgstr "Okçuluk kulübü üyelerinin notlarında dönem sonunda belirgin bir düşüş görülürse, tam tersine antrenman sürenizi kısmak zorunda kalabiliriz.”"
+
+#: 学校・4日目-07.ks:187
+msgctxt "page20.2"
+msgid "Issei grins widely as he pronounces this death sentence."
+msgstr "Issei bu idam fermanını okurken ağzı kulaklarına varıyor."
+
+#: 学校・4日目-07.ks:188
+msgctxt "page20.3"
+msgid "In front of us stands one of the demons of Homurahara. For the first time, I feel I've gotten a glimpse of the reason why he and Tohsaka are always at each other's throats."
+msgstr "Karşımızda Homurahara'nın iblislerinden biri duruyor. Tohsaka ile neden sürekli birbirlerinin boğazına sarıldıklarını ilk kez biraz olsun anladığımı hissediyorum."
+
+#. ses: SCH0407_MIT_00f6c  (Ayako)
+#: 学校・4日目-07.ks:195
+msgctxt "page21.0"
+msgid "“Hang on a second. Sure, schoolwork is a student's foremost duty and all, but what you're talking about is stuff that occurs during school hours."
+msgstr "“Bir dakika. Tamam, ders çalışmak bir öğrencinin başlıca görevi falan, ama sen okul saatleri içinde olan şeylerden bahsediyorsun."
+
+#. ses: SCH0407_MIT_00f6d  (Ayako)
+#: 学校・4日目-07.ks:197
+msgctxt "page21.1"
+msgid "Don't tell me you're planning to interfere with our free time outside school as well."
+msgstr "Sakın okul dışındaki boş zamanımıza da karışmayı planladığını söyleme."
+
+#. ses: SCH0407_MIT_00f6e  (Ayako)
+#: 学校・4日目-07.ks:199
+msgctxt "page21.2"
+msgid "That would be a total negation of student independence. There's no way we can mature and grow in an environment where we're bound hand and foot by academic restrictions and have even our private time regulated.”"
+msgstr "Bu öğrenci özerkliğinin tamamen reddi olur. Akademik kısıtlamalarla elimiz kolumuz bağlanmış, özel zamanımız bile düzenlenen bir ortamda olgunlaşıp büyümemize imkan yok.”"
+
+#. ses: SCH0407_ISE_00f6f  (Issei)
+#: 学校・4日目-07.ks:205
+msgctxt "page22.0"
+msgid "“Hmph. While this issue is moot, it is indeed a valid point. How you choose to spend your days off is your own business."
+msgstr "“Hıh. Bu mesele tartışmaya gerek bırakmasa da haklı bir nokta. İzin günlerinizi nasıl geçireceğiniz sizin bileceğiniz iş."
+
+#. ses: SCH0407_ISE_00f70  (Issei)
+#: 学校・4日目-07.ks:207
+msgctxt "page22.1"
+msgid "However, I fail to see what you're getting at.”"
+msgstr "Ancak varmak istediğiniz yeri anlayamıyorum.”"
+
+#. ses: SCH0407_SAK_00f71  (Sakura)
+#: 学校・4日目-07.ks:213
+msgctxt "page23.0"
+msgid "“Y-Yes, what I wanted to say is, we'd like to use our free time to conduct a training camp in order to increase teamwork and unity as a club."
+msgstr "“E-Evet, demek istediğim şu: Kulüp olarak takım çalışmasını ve birliği artırmak için boş zamanımızda bir antrenman kampı yapmak istiyoruz."
+
+#. ses: SCH0407_SAK_00f72  (Sakura)
+#: 学校・4日目-07.ks:216
+msgctxt "page23.1"
+msgid "It would be a weekend mini-camp, spanning two days and one night.”"
+msgstr "İki gün bir gecelik bir hafta sonu mini kampı olacak.”"
+
+#. ses: SCH0407_ISE_00f73  (Issei)
+#: 学校・4日目-07.ks:222
+msgctxt "page24.0"
+msgid "“Oh. So you came to ask for permission."
+msgstr "“Ha. Demek izin istemeye geldiniz."
+
+#. ses: SCH0407_ISE_00f74  (Issei)
+#: 学校・4日目-07.ks:225
+msgctxt "page24.1"
+msgid "...But it's not mine to give. That area is subject to teacher supervision. You'd be better off taking your request to the staff room.”"
+msgstr "...Ama bunu ben veremem. O alan öğretmen denetimine tabi. Talebinizi öğretmenler odasına götürseniz daha iyi olur.”"
+
+#. ses: SCH0407_MIT_00f75  (Ayako)
+#: 学校・4日目-07.ks:231
+msgctxt "page25.0"
+msgid "“We already know what Fujimura-sensei's answer will be."
+msgstr "“Fujimura-sensei'nin cevabının ne olacağını biliyoruz zaten."
+
+#. ses: SCH0407_MIT_00f76  (Ayako)
+#: 学校・4日目-07.ks:234
+msgctxt "page25.1"
+msgid "Our problem is lack of experience and where to hold it. There's no place with lodgings we could reserve on such short notice.”"
+msgstr "Sorunumuz tecrübe eksikliği ve kampın nerede yapılacağı. Bu kadar kısa sürede ayırtabileceğimiz konaklamalı bir yer yok.”"
+
+#. ses: SCH0407_ISE_00f77  (Issei)
+#: 学校・4日目-07.ks:240
+msgctxt "page26.0"
+msgid "“Indeed."
+msgstr "“Gerçekten de."
+
+#. ses: SCH0407_ISE_00f78  (Issei)
+#: 学校・4日目-07.ks:243
+msgctxt "page26.1"
+msgid "Incidentally, there's no coverage for lodging expenses without a prior budget either.”"
+msgstr "Bu arada, önceden bütçe ayrılmadan konaklama masrafları da karşılanmaz.”"
+
+#. ses: SCH0407_SAK_00f79  (Sakura)
+#: 学校・4日目-07.ks:249
+msgctxt "page27.0"
+msgid "“T-That's just it!"
+msgstr "“İ-İşte tam da bu!"
+
+#. ses: SCH0407_SAK_00f7a  (Sakura)
+#: 学校・4日目-07.ks:252
+msgctxt "page27.1"
+msgid "Um, ah, I mean... We'd heard that the Ryuudou Temple often lends the use of its common rooms out to Homurahara students, and[line len=3]”"
+msgstr "Şey, ah, yani... Ryuudou Tapınağı'nın Homurahara öğrencilerine ortak odalarını sık sık kullandırdığını duymuştuk ve[line len=3]”"
+
+#. ses: SCH0407_ISE_00f7b  (Issei)
+#: 学校・4日目-07.ks:258
+msgctxt "page28.0"
+msgid "“I'm very sorry."
+msgstr "“Çok üzgünüm."
+
+#. ses: SCH0407_ISE_00f7c  (Issei)
+#: 学校・4日目-07.ks:260
+msgctxt "page28.1"
+msgid "Matou-san, the practice you speak of was abolished just yesterday night.”"
+msgstr "Matou-san, sözünü ettiğiniz uygulama daha dün gece kaldırıldı.”"
+
+#. ses: SCH0407_SHI_00f7d  (Shirou)
+#: 学校・4日目-07.ks:262
+msgctxt "page28.2"
+msgid "“Issei. I know for a fact that your father said that anyone should be allowed to stay there as long as they want in exchange for some voluntary labor. The hill behind the main building must be a total wreck by now.”"
+msgstr "“Issei. Babanın, biraz gönüllü işçilik karşılığında herkesin orada istediği kadar kalabilmesi gerektiğini söylediğini kesin olarak biliyorum. Ana binanın arkasındaki tepe artık tam bir harabe olmuştur.”"
+
+#: 学校・4日目-07.ks:263
+msgctxt "page28.3"
+msgid "Lying isn't good, I chide Issei."
+msgstr "Yalan söylemek iyi değil, diye Issei'i azarlıyorum."
+
+#. ses: SCH0407_MIT_00f7e  (Ayako)
+#: 学校・4日目-07.ks:271
+msgctxt "page29.0"
+msgid "“And so, Mr. Student Council President, we were hoping you'd ask permission from the Ryuudou Temple for us."
+msgstr "“Demem o ki, Sayın Öğrenci Konseyi Başkanı, bizim adımıza Ryuudou Tapınağı'ndan izin istemeni umuyorduk."
+
+#. ses: SCH0407_MIT_00f7f  (Ayako)
+#: 学校・4日目-07.ks:273
+msgctxt "page29.1"
+msgid "Besides, as the student council president, how can you turn away students in need?”"
+msgstr "Hem öğrenci konseyi başkanı olarak, muhtaç öğrencileri nasıl geri çevirebilirsin?”"
+
+#. ses: SCH0407_ISE_00f80  (Issei)
+#: 学校・4日目-07.ks:279
+msgctxt "page30.0"
+msgid "“Nonsense. Personal sentiment has no place in official matters such as these. It doesn't matter whether they're fellow students or comrades in arms. If I have judged it to be inappropriate, then I must refuse."
+msgstr "“Saçmalık. Bu tür resmi işlerde kişisel duygulara yer yoktur. İster okul arkadaşı olsun ister silah arkadaşı, fark etmez. Uygunsuz olduğuna hükmettiysem reddetmek zorundayım."
+
+#. ses: SCH0407_ISE_00f81  (Issei)
+#: 学校・4日目-07.ks:282
+msgctxt "page30.1"
+msgid "...Well, I did hear that the archery club wasn't running smoothly. [waitvoice time=7100][chgfg textoff=0 time=300 storage=一成02b(中)]Still, while perfecting your skills in the span of one or two days may be challenging, an improvement in team unity is feasible.”"
+msgstr "...Okçuluk kulübünde işlerin yolunda gitmediğini duymuştum. [waitvoice time=7100][chgfg textoff=0 time=300 storage=一成02b(中)]Yine de bir iki günde becerilerinizi geliştirmek zor olsa da takım birliğini artırmak mümkün.”"
+
+#. ses: SCH0407_SAK_00f82  (Sakura)
+#: 学校・4日目-07.ks:291
+msgctxt "page31.0"
+msgid "“That's right! That's what we need right now, mutual understanding! To get the team members to really open up to each other, to talk late into the night and find out who likes who!”"
+msgstr "“Aynen öyle! Şu an ihtiyacımız olan bu, karşılıklı anlayış! Takım üyelerinin birbirine içini gerçekten açması, gece geç saatlere kadar sohbet edip kimin kimden hoşlandığını öğrenmesi!”"
+
+#: 学校・4日目-07.ks:294
+msgctxt "page31.1"
+msgid "Sakura becomes quite forceful all of a sudden."
+msgstr "Sakura birden epey heyecanlanıyor."
+
+#: 学校・4日目-07.ks:295
+msgctxt "page31.2"
+msgid "As the new captain, she seems to have a lot to worry about, but I have a feeling she may be getting a little off-course."
+msgstr "Yeni kaptan olarak kafaya takacağı çok şey var gibi ama rotadan biraz sapıyor olabileceğini hissediyorum."
+
+#. ses: SCH0407_ISE_00f83  (Issei)
+#: 学校・4日目-07.ks:301
+msgctxt "page32.0"
+msgid "“However, Matou-san."
+msgstr "“Ancak, Matou-san."
+
+#. ses: SCH0407_ISE_00f84  (Issei)
+#: 学校・4日目-07.ks:303
+msgctxt "page32.1"
+msgid "This is much too sudden. Moreover, I believe not even Mitsuzuri-san has experienced what you're asking for more than twice."
+msgstr "Bu çok ani oldu. Üstelik bildiğim kadarıyla Mitsuzuri-san bile istediğiniz şeyi iki defadan fazla yaşamadı."
+
+#. ses: SCH0407_ISE_00f85  (Issei)
+#: 学校・4日目-07.ks:305
+msgctxt "page32.2"
+msgid "Placing the responsibility for a training camp in the hands of someone so inexperienced would be[line len=3]”"
+msgstr "Bir antrenman kampının sorumluluğunu bu kadar tecrübesiz birine yüklemek[line len=3]”"
+
+#. ses: SCH0407_MIT_00f86  (Ayako)
+#: 学校・4日目-07.ks:311
+msgctxt "page33.0"
+msgid "“Yes, that's exactly the problem, Mr. Student Council President."
+msgstr "“Evet, sorun tam da bu, Sayın Öğrenci Konseyi Başkanı."
+
+#. ses: SCH0407_MIT_00f87  (Ayako)
+#: 学校・4日目-07.ks:313
+msgctxt "page33.1"
+msgid "So how about Sakura, Emiya over there, and I come and conduct our own three-person training camp at the Ryuudou Temple beforehand?”"
+msgstr "O halde Sakura, şuradaki Emiya ve ben gelip Ryuudou Tapınağı'nda önceden üç kişilik kendi antrenman kampımızı yapsak, nasıl olur?”"
+
+#: 学校・4日目-07.ks:316
+msgctxt "page33.2"
+msgid "Ahh... I see, she did mention something like that before."
+msgstr "Haa... Anlıyorum, daha önce böyle bir şeyden bahsetmişti."
+
+#. ses: SCH0407_MIT_00f88  (Ayako)
+#: 学校・4日目-07.ks:322
+msgctxt "page34.0"
+msgid "“Think of it as a practice run. If you're still feeling unsure about it, then you can also attend. I think if we use that time to get a feel for it, we can hold the official camp the following week."
+msgstr "“Bunu bir prova gibi düşün. Hala emin değilsen sen de katılabilirsin. Bence o süreyi işi kavramak için kullanırsak resmi kampı ertesi hafta yapabiliriz."
+
+#. ses: SCH0407_MIT_00f89  (Ayako)
+#: 学校・4日目-07.ks:325
+msgctxt "page34.1"
+msgid "So, what do you say? Are you happy with just me, Sakura and Emiya staying at the temple?"
+msgstr "Eee, ne diyorsun? Tapınakta sadece ben, Sakura ve Emiya'nın kalmasına razı mısın?"
+
+#. ses: SCH0407_MIT_00f8a  (Ayako)
+#: 学校・4日目-07.ks:328
+msgctxt "page34.2"
+msgid "Ah, Emiya is a guy, so we'll need separate rooms, of course. There are male students in the archery club too, so let's consider it a simulation.”"
+msgstr "Ha, Emiya erkek, o yüzden tabii ki ayrı odalar gerekecek. Okçuluk kulübünde erkek öğrenciler de var, yani bunu bir simülasyon sayalım.”"
+
+#. ses: SCH0407_SHI_00f8b  (Shirou)
+#: 学校・4日目-07.ks:334
+msgctxt "page35.0"
+msgid "“Ah... Hang on a moment. Mitsuzuri, um...”"
+msgstr "“Ah... Bir dakika. Mitsuzuri, şey...”"
+
+#: 学校・4日目-07.ks:335
+msgctxt "page35.1"
+msgid "Wasn't there supposed to be one more person in attendance? A person who's a natural enemy of Issei's, at that...?"
+msgstr "Bir kişi daha katılacaktı, değil mi? Üstelik Issei'in doğal düşmanı olan biri...?"
+
+#. ses: SCH0407_ISE_00f8c  (Issei)
+#: 学校・4日目-07.ks:347
+msgctxt "page35.2"
+msgid "“Hmm. I suppose it's out of my hands. I shall approve it.”"
+msgstr "“Hımm. Sanırım elimden bir şey gelmiyor. Onaylayacağım.”"
+
+#. ses: SCH0407_SHI_00f8d  (Shirou)
+#: 学校・4日目-07.ks:351
+msgctxt "page35.3"
+msgid "“Ahh!?”"
+msgstr "“Haa!?”"
+
+#: 学校・4日目-07.ks:353
+msgctxt "page35.4"
+msgid "Issei nods thoughtfully."
+msgstr "Issei düşünceli düşünceli başını sallıyor."
+
+#: 学校・4日目-07.ks:354
+msgctxt "page35.5"
+msgid "His attitude sure changed quickly."
+msgstr "Tavrı ne çabuk değişti."
+
+#. ses: SCH0407_SAK_00f8e  (Sakura)
+#: 学校・4日目-07.ks:362
+msgctxt "page36.0"
+msgid "“R-Really!? So, um, does that mean we can go as soon as we're prepared?!”"
+msgstr "“C-Cidden mi!? Yani, şey, hazır olur olmaz gidebilir miyiz?!”"
+
+#. ses: SCH0407_ISE_00f8f  (Issei)
+#: 学校・4日目-07.ks:368
+msgctxt "page37.0"
+msgid "“It wouldn't trouble me. I will speak with my father."
+msgstr "“Benim için sorun olmaz. Babamla konuşacağım."
+
+#. ses: SCH0407_ISE_00f90  (Issei)
+#: 学校・4日目-07.ks:370
+msgctxt "page37.1"
+msgid "Just to confirm, the only people coming will be the three of you, Matou-san, Mitsuzuri-san and Emiya, correct?”"
+msgstr "Teyit etmek için soruyorum, gelecek olanlar sadece siz üçünüz, yani Matou-san, Mitsuzuri-san ve Emiya, doğru mu?”"
+
+#. ses: SCH0407_MIT_00f91  (Ayako)
+#: 学校・4日目-07.ks:376
+msgctxt "page38.0"
+msgid "“Yes. We might have another person coming along to help out though. Would it be a problem if one or two others show up?”"
+msgstr "“Evet. Gerçi yardım için bizimle bir kişi daha gelebilir. Bir iki kişi daha gelirse sorun olur mu?”"
+
+#. ses: SCH0407_ISE_00f92  (Issei)
+#: 学校・4日目-07.ks:380
+msgctxt "page38.1"
+msgid "“Of course not. I shall reserve a room for twenty in preparation for the actual event.”"
+msgstr "“Tabii ki hayır. Asıl etkinliğe hazırlık olarak yirmi kişilik bir oda ayırtacağım.”"
+
+#: 学校・4日目-07.ks:387
+msgctxt "page39.0"
+msgid "The three of them are all smiles over a job well done."
+msgstr "İşi başarıyla bitirmiş olmanın keyfiyle üçünün de yüzü gülüyor."
+
+#: 学校・4日目-07.ks:388
+msgctxt "page39.1"
+msgid "There's only one participant left out."
+msgstr "Dışarıda kalan tek bir katılımcı var."
+
+#: 学校・4日目-07.ks:389
+msgctxt "page39.2"
+msgid "When suddenly..."
+msgstr "Derken birden..."
+
+#. ses: SCH0407_MAK_00f93  (Makidera)
+#: 学校・4日目-07.ks:419
+msgctxt "page39.3"
+msgid "“Wait a seconddddddddddd!!!”[rf]"
+msgstr "“Bir saniyeeeeeeeeeee!!!”[rf]"
+
+#: 学校・4日目-07.ks:425
+msgctxt "page40.0"
+msgid "As if to give a voice to my thoughts on this matter, a savior appears..."
+msgstr "Bu konudaki düşüncelerime tercüman olmak istercesine bir kurtarıcı beliriyor..."
+
+#. ses: SCH0407_MAK_00f94  (Makidera)
+#: 学校・4日目-07.ks:442
+msgctxt "page40.1"
+msgid "“STOP, ENJOY LIFE! A training camp just for the archery club may be fine with you, but not with this Black Panther of Homurahara!”"
+msgstr "“DUR VE HAYATIN TADINI ÇIKAR! Sadece okçuluk kulübüne antrenman kampı sana göre olabilir ama Homurahara'nın Kara Panteri'ne göre değil!”"
+
+#: 学校・4日目-07.ks:444
+msgctxt "page40.2"
+msgid "...Or not."
+msgstr "...Ya da belirmiyor."
+
+#. ses: SCH0407_SAK_00f95  (Sakura)
+#: 学校・4日目-07.ks:452
+msgctxt "page41.0"
+msgid "“Makidera-senpai...?”"
+msgstr "“Makidera-senpai...?”"
+
+#. ses: SCH0407_ISE_00f96  (Issei)
+#: 学校・4日目-07.ks:455
+msgctxt "page41.1"
+msgid "“Makidera...?”"
+msgstr "“Makidera...?”"
+
+#. ses: SCH0407_MIT_00f97  (Ayako)
+#: 学校・4日目-07.ks:458
+msgctxt "page41.2"
+msgid "“Makidiot...?”"
+msgstr "“Makiaptal...?”"
+
+#: 学校・4日目-07.ks:460
+msgctxt "page41.3"
+msgid "Confronted with this intruder, we show what I'm sure is quite a wide range of startled reactions."
+msgstr "Bu davetsiz misafir karşısında eminim epey geniş bir yelpazede şaşkınlık tepkisi veriyoruz."
+
+#. ses: SCH0407_MAK_00f98  (Makidera)
+#: 学校・4日目-07.ks:480
+msgctxt "page42.0"
+msgid "“Wahahaha, that's right!"
+msgstr "“Vahahaha, aynen öyle!"
+
+#. ses: SCH0407_MAK_00f99  (Makidera)
+#: 学校・4日目-07.ks:483
+msgctxt "page42.1"
+msgid "A respectful \"Makidera-senpai,\" [waitvoice time=2200][wait canskip=0 time=400]a familiar \"Makidera,\" [waitvoice time=4400][wait canskip=0 time=400]and, finally, an affectionate \"Makidiot,\"[waitvoice time=8700][chgfg textoff=0 time=300 storage=蒔寺制服04e(近)] all referring to none other than the track and field clubs's ace,[waitvoice time=9700][se storage=se106.wav][shock vmax=15 time=500 count=5] Makidera Kaede!"
+msgstr "Saygılı bir “Makidera-senpai,” [waitvoice time=2200][wait canskip=0 time=400]samimi bir “Makidera,” [waitvoice time=4400][wait canskip=0 time=400]ve son olarak sevgi dolu bir “Makiaptal,”[waitvoice time=8700][chgfg textoff=0 time=300 storage=蒔寺制服04e(近)] hepsi atletizm kulübünün yıldızından başkasına işaret etmiyor:[waitvoice time=9700][se storage=se106.wav][shock vmax=15 time=500 count=5] Makidera Kaede!"
+
+#. ses: SCH0407_MAK_00f9a  (Makidera)
+#: 学校・4日目-07.ks:504
+msgctxt "page42.2"
+msgid "Hey, hold on, wasn't there a really weird one mixed in, Emiyaaaaaaaaa!?”"
+msgstr "Hey, bir dakika, araya bayağı tuhaf bir tanesi karışmadı mı, Emiyaaaaaaaaa!?”"
+
+#. ses: SCH0407_SHI_00f9b  (Shirou)
+#: 学校・4日目-07.ks:515
+msgctxt "page43.0"
+msgid "“Gah, owwwww, that hurt, dammit! Hey you, your aim's way off! Go after the one cackling over there!”"
+msgstr "“Gah, ayyyyy, acıdı be! Hey sen, nişanın fena sapmış! Şurada kıkırdayanın peşine düşsene!”"
+
+#. ses: SCH0407_MAK_00f9c  (Makidera)
+#: 学校・4日目-07.ks:520
+msgctxt "page43.1"
+msgid "“Meh. You're sturdy enough, it's not like a few little kicks will bother you.”"
+msgstr "“Meh. Sen sağlamsın, birkaç küçük tekme sana bir şey yapmaz.”"
+
+#: 学校・4日目-07.ks:524
+msgctxt "page44.0"
+msgid "Clucking in disapproval, the Wild Beast of Homurahara #2 draws back her foot again. What the heck brought this on?"
+msgstr "Onaylamaz bir şekilde dilini şaklatan Homurahara'nın 2 Numaralı Vahşi Canavarı ayağını yine geri çekiyor. Bunu başımıza ne açtı böyle?"
+
+#: 学校・4日目-07.ks:525
+msgctxt "page44.1"
+msgid "By the way, while the window glass may have appeared to shatter when she made her entrance, it's still in one piece."
+msgstr "Bu arada, o girerken pencerenin camı tuzla buz olmuş gibi görünse de hala tek parça."
+
+#. ses: SCH0407_ISE_00f9d  (Issei)
+#: 学校・4日目-07.ks:531
+msgctxt "page45.0"
+msgid "“I have several issues with your current conduct, Makidera, but for now, let me simply ask why you've come here. No, actually, that's all I want to hear.”"
+msgstr "“Şu anki davranışınla ilgili birkaç itirazım var, Makidera, ama şimdilik sadece neden geldiğini sorayım. Hayır, aslında duymak istediğim tek şey bu.”"
+
+#: 学校・4日目-07.ks:532
+msgctxt "page45.1"
+msgid "Well said, Issei."
+msgstr "İyi dedin, Issei."
+
+#: 学校・4日目-07.ks:533
+msgctxt "page45.2"
+msgid "Allow Makidera to continue on unchecked, and everything we'd just finally agreed on will end up coming to naught."
+msgstr "Makidera'nın başıboş devam etmesine izin verirsek az önce nihayet anlaştığımız her şey suya düşecek."
+
+#. ses: SCH0407_MAK_00f9e  (Makidera)
+#: 学校・4日目-07.ks:539
+msgctxt "page46.0"
+msgid "“The reason I'm here? You shouldn't even need to ask."
+msgstr "“Niye burada mıyım? Sormana bile gerek yok."
+
+#. ses: SCH0407_MAK_00f9f  (Makidera)
+#: 学校・4日目-07.ks:542
+msgctxt "page46.1"
+msgid "I've already heard, President. The archery club will be holding a training camp, isn't that right? But that's completely unfair when you've refused every other sports club's request to hold camps of their own ever since you assumed office. I can't overlook the archery club being allowed to have one all of a sudden.”"
+msgstr "Duydum bile, Başkan. Okçuluk kulübü antrenman kampı yapacakmış, doğru mu? Ama göreve geldiğinden beri diğer bütün spor kulüplerinin kendi kamplarını yapma talebini reddettiğin için bu tam bir haksızlık. Okçuluk kulübüne birden izin verilmesine göz yumamam.”"
+
+#: 学校・4日目-07.ks:543
+msgctxt "page46.2"
+msgid "I'm honestly surprised. Makidera can actually produce a serious reply."
+msgstr "Açıkçası şaşırdım. Makidera ciddi bir cevap verebiliyormuş."
+
+#. ses: SCH0407_MIT_00fa0  (Ayako)
+#: 学校・4日目-07.ks:552
+msgctxt "page47.0"
+msgid "“Oh, so you came to rain on our parade, Makidera? Can't forgive the archery club for getting one over on you?”"
+msgstr "“Ya, demek keyfimizi kaçırmaya geldin, Makidera? Okçuluk kulübünün sizi geçmesini affedemiyorsun, ha?”"
+
+#. ses: SCH0407_MAK_00fa1  (Makidera)
+#: 学校・4日目-07.ks:558
+msgctxt "page48.0"
+msgid "“No duh. In the time that our team has existed, do you know how badly we've wanted to hold a training camp?[waitvoice time=5500][chgfg textoff=0 time=300 storage=蒔寺制服01d(近)] So let's join up.[waitvoice time=7400][chgfg textoff=0 time=300 storage=蒔寺制服03c(近)] We want to have that camp, the sooner the better, and before the archery club does, at any cost!"
+msgstr "“Yok artık. Takımımız kurulduğundan beri bir antrenman kampı yapmayı ne kadar çok istedik, biliyor musun?[waitvoice time=5500][chgfg textoff=0 time=300 storage=蒔寺制服01d(近)] O yüzden birleşelim.[waitvoice time=7400][chgfg textoff=0 time=300 storage=蒔寺制服03c(近)] O kampı istiyoruz, ne kadar erken olursa o kadar iyi, hem de ne pahasına olursa olsun okçuluk kulübünden önce!"
+
+#. ses: SCH0407_MAK_00fa2  (Makidera)
+#: 学校・4日目-07.ks:561
+msgctxt "page48.1"
+msgid "And that is because...[waitvoice time=1000][wait canskip=0 time=400] Yes,[waitvoice time=1900][wait canskip=0 time=400] because[line len=3]!”"
+msgstr "Bunun sebebi de...[waitvoice time=1000][wait canskip=0 time=400] Evet,[waitvoice time=1900][wait canskip=0 time=400] çünkü[line len=3]!”"
+
+#. ses: SCH0407_SAK_00fa3  (Sakura)
+#: 学校・4日目-07.ks:566
+msgctxt "page48.2"
+msgid "“Ah, I know! Um, because you are the fastest among all women! Is that right!?”"
+msgstr "“Ah, biliyorum! Şey, çünkü sen bütün kadınların en hızlısısın! Öyle değil mi!?”"
+
+#. ses: SCH0407_MAK_00fa4  (Makidera)
+#: 学校・4日目-07.ks:574
+msgctxt "page49.0"
+msgid "“H-Hey, what do you think you're doing, stealing my catchphrase?!"
+msgstr "“H-Hey, ne yapıyorsun sen, sloganımı çalıyorsun?!"
+
+#. ses: SCH0407_MAK_00fa5  (Makidera)
+#: 学校・4日目-07.ks:577
+msgctxt "page49.1"
+msgid "Curse you, Mitsuzuri! I see your teachings run deep in the archery club's ranks!”"
+msgstr "Lanet olsun sana, Mitsuzuri! Öğretilerinin okçuluk kulübünün saflarına iyice işlediğini görüyorum!”"
+
+#: 学校・4日目-07.ks:589
+msgctxt "page49.2"
+msgid "Spiteful[wait canskip=0 time=400][movefg textoff=0 opacity=255 left=0 top=0 time=100 accel=0 storage=white][wm canskip=0][se storage=se073.wav][movefg textoff=0 opacity=0 left=0 top=0 time=200 accel=0 storage=white][wm canskip=0][shock vmax=20 time=600 count=7] and boisterous, Makidera rages about the room.[wait canskip=0 time=600][movefg textoff=0 opacity=255 left=0 top=0 time=100 accel=0 storage=white][wm canskip=0][se storage=se075.wav][movefg textoff=0 opacity=0 left=0 top=0 time=200 accel=0 storage=white][wm canskip=0][shock vmax=20 time=800 count=9] Meanwhile, Sakura looks on warmly."
+msgstr "Kindar[wait canskip=0 time=400][movefg textoff=0 opacity=255 left=0 top=0 time=100 accel=0 storage=white][wm canskip=0][se storage=se073.wav][movefg textoff=0 opacity=0 left=0 top=0 time=200 accel=0 storage=white][wm canskip=0][shock vmax=20 time=600 count=7] ve şamatacı Makidera odada deli gibi dönüp duruyor.[wait canskip=0 time=600][movefg textoff=0 opacity=255 left=0 top=0 time=100 accel=0 storage=white][wm canskip=0][se storage=se075.wav][movefg textoff=0 opacity=0 left=0 top=0 time=200 accel=0 storage=white][wm canskip=0][shock vmax=20 time=800 count=9] Sakura ise sıcak bir ifadeyle onu izliyor."
+
+#: 学校・4日目-07.ks:590
+msgctxt "page49.3"
+msgid "Come to think of it, Sakura is more than used to being around wild creatures like this by now!"
+msgstr "Düşününce, Sakura artık böyle vahşi yaratıkların arasında olmaya fazlasıyla alışmış!"
+
+#. ses: SCH0407_ISE_00fa6  (Issei)
+#: 学校・4日目-07.ks:605
+msgctxt "page50.0"
+msgid "“...For goodness' sake."
+msgstr "“...Hey Allah'ım."
+
+#. ses: SCH0407_ISE_00fa7  (Issei)
+#: 学校・4日目-07.ks:607
+msgctxt "page50.1"
+msgid "In that case, Makidera, why don't you participate in the preliminary camp with Matou-san and the others? If the track team agrees to the same conditions, I have no issue with it.”"
+msgstr "O halde Makidera, neden Matou-san ve diğerleriyle hazırlık kampına katılmıyorsun? Atletizm takımı aynı koşulları kabul ederse benim için sorun yok.”"
+
+#. ses: SCH0407_MAK_00fa8  (Makidera)
+#: 学校・4日目-07.ks:612
+msgctxt "page50.2"
+msgid "“Muh... Does that mean it would turn into a joint training camp for both teams?”"
+msgstr "“Muh... Yani iki takımın ortak antrenman kampına mı dönüşecek?”"
+
+#. ses: SCH0407_MIT_00fa9  (Ayako)
+#: 学校・4日目-07.ks:623
+msgctxt "page51.0"
+msgid "“Sure does. But no way are we letting you come by yourself."
+msgstr "“Aynen öyle. Ama tek başına gelmene asla izin vermeyiz."
+
+#. ses: SCH0407_MIT_00faa  (Ayako)
+#: 学校・4日目-07.ks:625
+msgctxt "page51.1"
+msgid "We don't even know if the rest of the track team even wants to have a training camp in the first place. We can't approve your participation without the agreement of the current captain and at least half the members of the team."
+msgstr "Atletizm takımının geri kalanı antrenman kampı istiyor mu, onu bile bilmiyoruz. Şimdiki kaptanın ve takım üyelerinin en az yarısının onayı olmadan katılımını kabul edemeyiz."
+
+#. ses: SCH0407_MIT_00fab  (Ayako)
+#: 学校・4日目-07.ks:628
+msgctxt "page51.2"
+msgid "Will you be able to persuade them all, Makidera?”"
+msgstr "Hepsini ikna edebilecek misin, Makidera?”"
+
+#. ses: SCH0407_MAK_00fac  (Makidera)
+#: 学校・4日目-07.ks:635
+msgctxt "page52.0"
+msgid "“H-Hmph, no worries there!"
+msgstr "“H-Hıh, o konuda hiç endişen olmasın!"
+
+#. ses: SCH0407_MAK_00fad  (Makidera)
+#: 学校・4日目-07.ks:637
+msgctxt "page52.1"
+msgid "I'm sure I can get Himuro or Yukicchi to go along with it!”"
+msgstr "Himuro'yu ya da Yukicchi'yi razı edeceğime eminim!”"
+
+#: 学校・4日目-07.ks:640
+msgctxt "page52.2"
+msgid "Ah, so that's it. She doesn't have anyone else in the club to go to with her, does she?"
+msgstr "Ha, demek mesele bu. Kulüpte yanında götürebileceği başka kimsesi yok, değil mi?"
+
+#. ses: SCH0407_MAK_00fae  (Makidera)
+#: 学校・4日目-07.ks:646
+msgctxt "page53.0"
+msgid "“Alriiight, now that we're agreed, time to strike while the iron is hot."
+msgstr "“Pekaaalaa, madem anlaştık, demiri tavında dövmenin zamanı."
+
+#. ses: SCH0407_MAK_00faf  (Makidera)
+#: 学校・4日目-07.ks:648
+msgctxt "page53.1"
+msgid "We'll make our preparations right away, so the rest of you'd better hurry![waitvoice time=3000][chgfg time=300 storage=蒔寺制服02c(遠)][se storage=se452.wav][move spread=1 mx=93 magnify=1.5 time=400 my=155 path=(93,155,255,2)(93,155,0,1) storage=白光b accel=0][wait canskip=0 time=100][move spread=1 mx=57 magnify=1.5 time=500 my=209 path=(57,209,255,2)(57,209,0,1) storage=白光d accel=0][wait canskip=0 time=100][move spread=1 mx=208 magnify=1.3 time=400 my=181 path=(208,181,255,2)(208,181,0,1) storage=白光c accel=0][wait canskip=0 time=100][move spread=1 mx=215 magnify=1.3 time=500 my=247 path=(215,247,255,2)(215,247,0,1) storage=白光e accel=0][wait canskip=0 time=100] Yaaaay, the holiday weekend will be training camp tiiiiime!”"
+msgstr "Hemen hazırlıklara başlıyoruz, siz de acele etseniz iyi olur![waitvoice time=3000][chgfg time=300 storage=蒔寺制服02c(遠)][se storage=se452.wav][move spread=1 mx=93 magnify=1.5 time=400 my=155 path=(93,155,255,2)(93,155,0,1) storage=白光b accel=0][wait canskip=0 time=100][move spread=1 mx=57 magnify=1.5 time=500 my=209 path=(57,209,255,2)(57,209,0,1) storage=白光d accel=0][wait canskip=0 time=100][move spread=1 mx=208 magnify=1.3 time=400 my=181 path=(208,181,255,2)(208,181,0,1) storage=白光c accel=0][wait canskip=0 time=100][move spread=1 mx=215 magnify=1.3 time=500 my=247 path=(215,247,255,2)(215,247,0,1) storage=白光e accel=0][wait canskip=0 time=100] Yaşasııın, tatil hafta sonu antrenman kampı zamanııııı!”"
+
+#: 学校・4日目-07.ks:663
+msgctxt "page53.2"
+msgid "With a yodel of triumph, Makidera disappears out the window."
+msgstr "Zafer çığlığı atan Makidera pencereden dışarı kayboluyor."
+
+#: 学校・4日目-07.ks:664
+msgctxt "page53.3"
+msgid "...To sum it all up, joining in the preliminary training camp will be the four of us, the three girls from the track team... and that's it, right?"
+msgstr "...Özetle, hazırlık antrenman kampına biz dördümüz, atletizm takımından üç kız katılacak... hepsi bu, değil mi?"
+
+#. ses: SCH0407_SHI_00fb0  (Shirou)
+#: 学校・4日目-07.ks:668
+msgctxt "page54.0"
+msgid "“By the way, who wants some tea? I put on enough for four.”"
+msgstr "“Bu arada, çay isteyen var mı? Dört kişilik koydum.”"
+
+#: 学校・4日目-07.ks:670
+msgctxt "page54.1"
+msgid "After composing myself, I gather up four teacups and set them down on the table, followed by some sliced youkan."
+msgstr "Kendimi toparladıktan sonra dört çay fincanı alıp masaya koyuyorum, ardından dilimlenmiş youkan geliyor."
+
+#. ses: SCH0407_MIT_00fb1  (Ayako)
+#: 学校・4日目-07.ks:674
+msgctxt "page54.2"
+msgid "“...I'll have some. But wow, you really are quite a considerate guy. This isn't the first time I've thought so, either.”"
+msgstr "“...Ben alırım. Ama vay, cidden çok düşünceli bir adamsın. Bunu ilk kez de düşünmüyorum.”"
+
+#: 学校・4日目-07.ks:679
+msgctxt "page55.0"
+msgid "Sighing, Mitsuzuri pulls out a chair."
+msgstr "Mitsuzuri iç çekerek bir sandalye çekiyor."
+
+#: 学校・4日目-07.ks:680
+msgctxt "page55.1"
+msgid "It's just a few minutes to three."
+msgstr "Saat üçe birkaç dakika var."
+
+#: 学校・4日目-07.ks:681
+msgctxt "page55.2"
+msgid "Somehow or other, we've managed to arrive at our break time."
+msgstr "Bir şekilde mola vaktimize kadar gelmeyi başardık."
+

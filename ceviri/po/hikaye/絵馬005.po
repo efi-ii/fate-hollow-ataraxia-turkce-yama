@@ -1,0 +1,47 @@
+# Fate/hollow ataraxia - 絵馬005.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬005.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__05_RIN_0000  (Rin)
+#: 絵馬005.ks:5
+msgctxt "page0.0"
+msgid "“Rider's eternally youthful older sisters.[br]　The eldest daughter, \"Stheno\" and the second daughter, \"Euryale.\"”"
+msgstr "“Rider'ın ebediyen genç ablaları.[br]　En büyük kız “Stheno” ve ikinci kız “Euryale”.”"
+
+#. ses: EMA__05_ARC_0000  (Archer)
+#: 絵馬005.ks:10
+msgctxt "page1.0"
+msgid "“...Incidentally, is there any way to tell these two apart?”"
+msgstr "“...Bu arada, bu ikisini ayırt etmenin bir yolu var mı?”"
+
+#. ses: EMA__05_RIN_0010  (Rin)
+#: 絵馬005.ks:15
+msgctxt "page2.0"
+msgid "“The only differences are their names and personalities.[br]　Aside from those, not even a strand of hair nor single cell is different.[br][chgfg time=300 storage=凛巫女服01g2(中)]　Of course, even their love for the third daughter, Rider, is identical as well.”"
+msgstr "“Tek farkları isimleri ve karakterleri.[br]　Bunların dışında tek bir saç teli, tek bir hücre bile farklı değil.[br][chgfg time=300 storage=凛巫女服01g2(中)]　Tabii üçüncü kardeş Rider'a duydukları sevgi de tıpatıp aynı.”"
+
+#. ses: EMA__05_ARC_0010  (Archer)
+#: 絵馬005.ks:21
+msgctxt "page3.0"
+msgid "“Rider... That poor girl.”"
+msgstr "“Rider... Zavallı kız.”"
+
+#. ses: EMA__05_RIN_0020  (Rin)
+#: 絵馬005.ks:28
+msgctxt "page4.0"
+msgid "“Eh? Why's that? Aren't her big sisters just adorable?”"
+msgstr "“Ha? Niye ki? Ablaları pek sevimli değil mi?”"
+
+#. ses: EMA__05_ARC_0020  (Archer)
+#: 絵馬005.ks:33
+msgctxt "page5.0"
+msgid "“...Poor girl.”"
+msgstr "“...Zavallı kız.”"
+

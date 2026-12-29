@@ -1,0 +1,561 @@
+# Fate/hollow ataraxia - 夜編1-08.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編1-08.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編1-08.ks:9
+msgctxt "page0.0"
+msgid "The moment I decided to go outside, I began to feel sick."
+msgstr "Dışarı çıkmaya karar verdiğim anda midem bulanmaya başladı."
+
+#: 夜編1-08.ks:10
+msgctxt "page0.1"
+msgid "Is it a premonition, or fear of something I already know?"
+msgstr "Bu bir önsezi mi, yoksa zaten bildiğim bir şeyin korkusu mu?"
+
+#: 夜編1-08.ks:11
+msgctxt "page0.2"
+msgid "It's time to go, yet this fear is slowly creeping in on me."
+msgstr "Gitme vakti geldi, ama bu korku yavaş yavaş üzerime çöküyor."
+
+#. ses: NGH0108_SHI_00761  (Shirou)
+#: 夜編1-08.ks:14
+msgctxt "page0.3"
+msgid "“[line len=3]Now then, I have to see what's going on in town.”"
+msgstr "“[line len=3]Pekala, kasabada neler olduğuna bakmam gerek."
+
+#: 夜編1-08.ks:16
+msgctxt "page0.4"
+msgid "Struggling to stay on my feet, I reach for the door handle."
+msgstr "Ayakta durmaya zorlanırken elimi kapı koluna uzatıyorum."
+
+#: 夜編1-08.ks:26
+msgctxt "page1.0"
+msgid "...One last time."
+msgstr "...Son bir kez."
+
+#: 夜編1-08.ks:27
+msgctxt "page1.1"
+msgid "Looking back just once, I make sure the image of the room as I leave it stays firmly in my mind."
+msgstr "Bir kez daha arkama bakıp, odayı bıraktığım haliyle zihnime iyice kazıyorum."
+
+#: 夜編1-08.ks:42
+msgctxt "page2.0"
+msgid "It was a freezing cold night."
+msgstr "Buz gibi bir geceydi."
+
+#: 夜編1-08.ks:43
+msgctxt "page2.1"
+msgid "The moment I went outside, it felt like I had been thrown into a different world."
+msgstr "Dışarı adım attığım anda, sanki başka bir dünyaya fırlatılmış gibi hissettim."
+
+#: 夜編1-08.ks:44
+msgctxt "page2.2"
+msgid "The house was the only source of definite reality, while the rest of Fuyuki was an unsteady illusion."
+msgstr "Kesin olan tek gerçeklik evdi; Fuyuki'nin geri kalanı ise titrek bir yanılsamaydı."
+
+#: 夜編1-08.ks:60
+msgctxt "page3.0"
+msgid "\"YOU, GO AWAY[wait canskip=0 time=400][se volume=60 storage=se620.wav] YOU, GO AWAY[wait canskip=0 time=300] YOU, GO AWAY!\"[rf]"
+msgstr "“SEN, DEFOL[wait canskip=0 time=400][se volume=60 storage=se620.wav] SEN, DEFOL[wait canskip=0 time=300] SEN, DEFOL!”[rf]"
+
+#: 夜編1-08.ks:66
+msgctxt "page4.0"
+msgid "I could hear the panting of wild beasts in the mist."
+msgstr "Sisin içinde vahşi hayvanların soluk soluğa solumalarını duyabiliyordum."
+
+#: 夜編1-08.ks:67
+msgctxt "page4.1"
+msgid "...There isn't a single sign of human presence in town. I don't know who is behind it, but whoever it is, he is finally making his move."
+msgstr "...Kasabada insan varlığına dair tek bir iz bile yok. Arkasında kim var bilmiyorum, ama her kimse sonunda harekete geçiyor."
+
+#: 夜編1-08.ks:83
+msgctxt "page5.0"
+msgid "\"KILL YOU[wait canskip=0 time=400][se volume=60 storage=se623.wav] KILL YOU[wait canskip=0 time=300] KILL YOU!\"[rf]"
+msgstr "“SENİ ÖLDÜRECEĞİM[wait canskip=0 time=400][se volume=60 storage=se623.wav] SENİ ÖLDÜRECEĞİM[wait canskip=0 time=300] ÖLDÜRECEĞİM!”[rf]"
+
+#. ses: NGH0108_SHI_00762  (Shirou)
+#: 夜編1-08.ks:90
+msgctxt "page6.0"
+msgid "“There's not a single human... This is just like a...”"
+msgstr "“Tek bir insan bile yok... Burası sanki...”"
+
+#: 夜編1-08.ks:92
+msgctxt "page6.1"
+msgid "A world where everything is extinct."
+msgstr "Her şeyin soyunun tükendiği bir dünya."
+
+#: 夜編1-08.ks:93
+msgctxt "page6.2"
+msgid "The house before me is in shambles."
+msgstr "Önümdeki ev harabeye dönmüş."
+
+#: 夜編1-08.ks:100
+msgctxt "page6.3"
+msgid "A broken door."
+msgstr "Kırık bir kapı."
+
+#: 夜編1-08.ks:105
+msgctxt "page6.4"
+msgid "Shattered windows."
+msgstr "Paramparça pencereler."
+
+#: 夜編1-08.ks:112
+msgctxt "page6.5"
+msgid "A yard smeared with blood."
+msgstr "Kana bulanmış bir avlu."
+
+#: 夜編1-08.ks:115
+msgctxt "page6.6"
+msgid "Should I look inside,"
+msgstr "İçeriye bakarsam,"
+
+#: 夜編1-08.ks:116
+msgctxt "page6.7"
+msgid "I will find the scene of a dissection."
+msgstr "bir teşrih sahnesiyle karşılaşacağım."
+
+#: 夜編1-08.ks:124
+msgctxt "page7.0"
+msgid "This is all very strange."
+msgstr "Bütün bunlar çok tuhaf."
+
+#: 夜編1-08.ks:125
+msgctxt "page7.1"
+msgid "Especially the fact that there's not a single piece of flesh to be found anywhere."
+msgstr "Özellikle de hiçbir yerde tek bir et parçasının bile bulunmaması."
+
+#: 夜編1-08.ks:126
+msgctxt "page7.2"
+msgid "Yet the course of events that transpired here is painfully clear."
+msgstr "Yine de burada yaşananların seyri acı verecek kadar açık."
+
+#. ses: NGH0108_SHI_00763  (Shirou)
+#: 夜編1-08.ks:131
+msgctxt "page7.3"
+msgid "Emotions I've never experienced before excite my brain."
+msgstr "Daha önce hiç tatmadığım duygular beynimi kamçılıyor."
+
+#: 夜編1-08.ks:132
+msgctxt "page7.4"
+msgid "Anger and hatred mix together in just the right proportions."
+msgstr "Öfke ve nefret tam kıvamında birbirine karışıyor."
+
+#: 夜編1-08.ks:137
+msgctxt "page7.5"
+msgid "I hate this mass murderer that I haven't even seen yet."
+msgstr "Henüz görmediğim bu toplu katilden nefret ediyorum."
+
+#: 夜編1-08.ks:157
+msgctxt "page8.0"
+msgid "\"CAN'T SEE[wait canskip=0 time=400] CAN'T SEE[wait canskip=0 time=300] I CAN'T SEE ANYTHING!\"[rf]"
+msgstr "“GÖREMİYORUM[wait canskip=0 time=400] GÖREMİYORUM[wait canskip=0 time=300] HİÇBİR ŞEY GÖREMİYORUM!”[rf]"
+
+#. ses: NGH0108_SHI_00764  (Shirou)
+#: 夜編1-08.ks:163
+msgctxt "page9.0"
+msgid "“...Who are you? What the hell are you...!?”"
+msgstr "“...Sen kimsin? Sen de neyin nesisin...!?”"
+
+#: 夜編1-08.ks:168
+msgctxt "page9.1"
+msgid "I trace the reverberating panting."
+msgstr "Yankılanan solumaların izini sürüyorum."
+
+#: 夜編1-08.ks:169
+msgctxt "page9.2"
+msgid "The soundless howling is directed at me."
+msgstr "Sessiz uluma bana yöneliyor."
+
+#: 夜編1-08.ks:171
+msgctxt "page9.3"
+msgid "A barrage coming from every direction. Hostility and pleading, hatred and envy."
+msgstr "Her yönden gelen bir yaylım ateşi. Düşmanlık ve yakarış, nefret ve kıskançlık."
+
+#: 夜編1-08.ks:172
+msgctxt "page9.4"
+msgid "I feel sick down to my stomach."
+msgstr "Midemin dibine kadar bulanıyor."
+
+#: 夜編1-08.ks:184
+msgctxt "page10.0"
+msgid "\"HATE YOU[wait canskip=0 time=100] HATE YOU[wait canskip=0 time=100] HATE YOU[wait canskip=0 time=100] HATE YOU!\"[rf]"
+msgstr "“NEFRET EDİYORUM[wait canskip=0 time=100] NEFRET EDİYORUM[wait canskip=0 time=100] NEFRET EDİYORUM[wait canskip=0 time=100] SENDEN NEFRET EDİYORUM!”[rf]"
+
+#: 夜編1-08.ks:207
+msgctxt "page11.0"
+msgid "The howling changes into roaring."
+msgstr "Uluma kükremeye dönüşüyor."
+
+#: 夜編1-08.ks:215
+msgctxt "page11.1"
+msgid "It's hard to believe, yet there is no doubt. The source of the howling is crouching in front of me."
+msgstr "İnanması güç, ama hiç şüphe yok. Ulumanın kaynağı önümde çömelmiş duruyor."
+
+#. ses: NGH0108_SHI_00765  (Shirou)
+#: 夜編1-08.ks:219
+msgctxt "page12.0"
+msgid "“What the[line len=3][font italic=1]This thing[rf]...”"
+msgstr "“Bu da ne[line len=3][font italic=1]Bu şey[rf]...”"
+
+#: 夜編1-08.ks:232
+msgctxt "page12.1"
+msgid "I know I've seen it before, yet my memory fails me."
+msgstr "Onu daha önce gördüğümü biliyorum, ama hafızam beni yarı yolda bırakıyor."
+
+#: 夜編1-08.ks:233
+msgctxt "page12.2"
+msgid "Just a little more. The moment the clock strikes midnight, somebody will tell me and I'll remember..."
+msgstr "Birazcık daha. Saat gece yarısını vurduğu anda biri bana söyleyecek ve hatırlayacağım..."
+
+#. ses: NGH0108_WRC_00766  (WRC)
+#: 夜編1-08.ks:246
+msgctxt "page13.0"
+msgid "The thing howls again,[stopnoise] making a screeching sound."
+msgstr "Şey yine uluyor,[stopnoise] tiz bir ciyaklama çıkarıyor."
+
+#: 夜編1-08.ks:247
+msgctxt "page13.1"
+msgid "A frequency outside of my hearing range.[noise opacity=100] A howl, for sure, but in a voice that no human could hear."
+msgstr "İşitme aralığımın dışında bir frekans.[noise opacity=100] Kesinlikle bir uluma, ama hiçbir insanın duyamayacağı bir sesle."
+
+#: 夜編1-08.ks:274
+msgctxt "page14.0"
+msgid "\"[line len=3]DO YOU THINK[wait canskip=0 time=200] ONLY YOU WILL BE SAVED!?\"[rf]"
+msgstr "“[line len=3]YALNIZCA SENİN Mİ[wait canskip=0 time=200] KURTULACAĞINI SANIYORSUN!?”[rf]"
+
+#: 夜編1-08.ks:279
+msgctxt "page15.0"
+msgid "The beast raises its head."
+msgstr "Canavar başını kaldırıyor."
+
+#: 夜編1-08.ks:284
+msgctxt "page15.1"
+msgid "Its eyes lock onto me, and it comes crawling towards me, its claws screeching against the ground."
+msgstr "Gözleri bana kenetleniyor ve pençeleri yeri gıcırdatarak sürüne sürüne üzerime geliyor."
+
+#. ses: NGH0108_SHI_00767  (Shirou)
+#: 夜編1-08.ks:296
+msgctxt "page16.0"
+msgid "“kh[line len=3]!”"
+msgstr "“kh[line len=3]!”"
+
+#: 夜編1-08.ks:306
+msgctxt "page16.1"
+msgid "I jump backwards to avoid it."
+msgstr "Kaçınmak için geriye sıçrıyorum."
+
+#: 夜編1-08.ks:319
+msgctxt "page16.2"
+msgid "A wild swipe of the beast's claws."
+msgstr "Canavarın pençelerinden savurgan bir hamle."
+
+#: 夜編1-08.ks:320
+msgctxt "page16.3"
+msgid "If I get hit by that guillotine of a claw, I'm as good as dead."
+msgstr "O giyotin gibi pençeden bir darbe alırsam işim biter."
+
+#: 夜編1-08.ks:321
+msgctxt "page16.4"
+msgid "I'm better than I was back then, though."
+msgstr "Yine de o zamanki halimden daha iyiyim."
+
+#: 夜編1-08.ks:322
+msgctxt "page16.5"
+msgid "This is mere child's play compared to the beating Saber bestows upon me."
+msgstr "Saber'ın bana attığı dayağın yanında bu çocuk oyuncağı."
+
+#: 夜編1-08.ks:332
+msgctxt "page17.0"
+msgid "Even with no chance of hitting me,[se storage=se095.wav] the beast is relentless."
+msgstr "Beni vurma ihtimali hiç olmasa da,[se storage=se095.wav] canavar yılmıyor."
+
+#: 夜編1-08.ks:337
+msgctxt "page17.1"
+msgid "Its arms,[se storage=se614.wav] swinging more violently with every blow, make it seem like there is no end to its vitality..."
+msgstr "Kolları,[se storage=se614.wav] her darbede daha da hırçınca savruluyor; canlılığının sonu yokmuş gibi..."
+
+#: 夜編1-08.ks:344
+msgctxt "page17.2"
+msgid "\"ONLY YOU, ONLY YOU, ONLY YOU...!\"[rf]"
+msgstr "“YALNIZCA SEN, YALNIZCA SEN, YALNIZCA SEN...!”[rf]"
+
+#: 夜編1-08.ks:350
+msgctxt "page17.3"
+msgid "The stream of undulations it showered me with[se storage=se612.wav] only added to this darkness."
+msgstr "Üzerime yağdırdığı o dalgalanma seli,[se storage=se612.wav] bu karanlığı daha da koyulaştırmaktan başka işe yaramadı."
+
+#. ses: NGH0108_SHI_00768  (Shirou)
+#: 夜編1-08.ks:378
+msgctxt "page18.0"
+msgid "“Ha[line len=3]Crap. I shouldn't have...”"
+msgstr "“Ha[line len=3]Kahretsin. Keşke yapmasaydım...”"
+
+#: 夜編1-08.ks:379
+msgctxt "page18.1"
+msgid "I could have let it keep going, but I counterattacked out of fear. I moved sideways to dodge the claws and kicked its wide-open side with all my might..."
+msgstr "Kendi haline bırakabilirdim, ama korkudan karşı saldırıya geçtim. Pençelerinden kaçmak için yana çekildim ve açıkta kalan böğrüne var gücümle bir tekme savurdum..."
+
+#: 夜編1-08.ks:384
+msgctxt "page18.2"
+msgid "...I knew it. It wasn't that much of a threat."
+msgstr "...Biliyordum. O kadar da büyük bir tehdit değilmiş."
+
+#: 夜編1-08.ks:385
+msgctxt "page18.3"
+msgid "The unidentified beast coughs painfully on its fours, unable to get up."
+msgstr "Kimliği belirsiz canavar dört ayak üstünde acı acı öksürüyor, kalkamıyor."
+
+#: 夜編1-08.ks:404
+msgctxt "page19.0"
+msgid "\"......GR...ANT.\"[rf]"
+msgstr "“......BA...ĞIŞLA.”[rf]"
+
+#. ses: NGH0108_SHI_00769  (Shirou)
+#: 夜編1-08.ks:410
+msgctxt "page20.0"
+msgid "“Hey, if you can understand what I'm saying, answer me. Are you the one that did this to Fuyuki?”"
+msgstr "“Hey, dediklerimi anlıyorsan cevap ver. Fuyuki'yi bu hale sen mi getirdin?”"
+
+#: 夜編1-08.ks:412
+msgctxt "page20.1"
+msgid "But that can't be right."
+msgstr "Ama bu doğru olamaz."
+
+#: 夜編1-08.ks:413
+msgctxt "page20.2"
+msgid "Should they happen to meet this creature, most people would be dead without as much as fight."
+msgstr "Bu yaratıkla karşılaşacak olsalar, çoğu insan daha dövüşemeden ölürdü."
+
+#: 夜編1-08.ks:414
+msgctxt "page20.3"
+msgid "But that's limited only to small areas."
+msgstr "Ama bu yalnızca küçük alanlarla sınırlı."
+
+#: 夜編1-08.ks:415
+msgctxt "page20.4"
+msgid "This thing can't empty out the whole town in just one hour."
+msgstr "Bu şey bütün kasabayı yalnızca bir saatte boşaltamaz."
+
+#: 夜編1-08.ks:427
+msgctxt "page21.0"
+msgid "\"......GR...ANT.\"[rf]"
+msgstr "“......BA...ĞIŞLA.”[rf]"
+
+#. ses: NGH0108_SHI_0076a  (Shirou)
+#: 夜編1-08.ks:435
+msgctxt "page22.0"
+msgid "“...You don't get it, do you? I ain't asking you that. What I want to know is what the hell...”"
+msgstr "“...Anlamıyorsun, değil mi? Sana onu sormuyorum. Bilmek istediğim, sen ne tür bir...”"
+
+#: 夜編1-08.ks:437
+msgctxt "page22.1"
+msgid "\"...are you?\" I was going to finish."
+msgstr "“...şeysin?” diye bitirecektim."
+
+#. ses: NGH0108_SHI_0076b  (Shirou)
+#: 夜編1-08.ks:441
+msgctxt "page22.2"
+msgid "“[line len=3]Huh?”"
+msgstr "“[line len=3]Ha?”"
+
+#: 夜編1-08.ks:443
+msgctxt "page22.3"
+msgid "I realize that my surroundings are now flooded with these beasts."
+msgstr "Etrafımın artık bu canavarlarla dolup taştığını fark ediyorum."
+
+#: 夜編1-08.ks:470
+msgctxt "page24.0"
+msgid "A choir of resentment sings in unity."
+msgstr "Bir kin korosu hep bir ağızdan şarkı söylüyor."
+
+#: 夜編1-08.ks:471
+msgctxt "page24.1"
+msgid "The whole park is crawling with them."
+msgstr "Bütün park onlarla kaynıyor."
+
+#: 夜編1-08.ks:472
+msgctxt "page24.2"
+msgid "...Dammit. With this many,[se storage=se624.wav] 20 minutes, let alone an hour should be more than enough to clean up the town."
+msgstr "...Kahretsin. Bu kadar çoğuyla,[se storage=se624.wav] kasabayı temizlemek için bir saat bir yana, 20 dakika bile fazlasıyla yeter."
+
+#: 夜編1-08.ks:492
+msgctxt "page26.0"
+msgid "...The tsunami steadily closes in on me."
+msgstr "...Dev dalga ağır ağır üzerime kapanıyor."
+
+#: 夜編1-08.ks:497
+msgctxt "page26.1"
+msgid "It reminds me of ants swarming over a corpse, or a person thrown into the Buddhist hell's mountain of needles."
+msgstr "Bir cesedin üstüne üşüşen karıncaları, ya da Budist cehenneminin iğneler dağına atılmış birini hatırlatıyor."
+
+#. ses: NGH0108_SHI_0076c  (Shirou)
+#: 夜編1-08.ks:499
+msgctxt "page26.2"
+msgid "“......kh.”"
+msgstr "“......kh.”"
+
+#: 夜編1-08.ks:500
+msgctxt "page26.3"
+msgid "Those claws will tear me limb from limb."
+msgstr "O pençeler beni parça parça edecek."
+
+#: 夜編1-08.ks:501
+msgctxt "page26.4"
+msgid "My body, eyeballs, skull... Everything will be skewered."
+msgstr "Bedenim, göz yuvarlarım, kafatasım... Her şey şişe geçirilecek."
+
+#: 夜編1-08.ks:507
+msgctxt "page26.5"
+msgid "I start praying."
+msgstr "Dua etmeye başlıyorum."
+
+#: 夜編1-08.ks:508
+msgctxt "page26.6"
+msgid "Even though[se storage=se625.wav] what's about to come is inevitable."
+msgstr "Gelecek olan şey[se storage=se625.wav] kaçınılmaz olsa da."
+
+#: 夜編1-08.ks:533
+msgctxt "page27.0"
+msgid "\"...GR...ANT!\"[rf]"
+msgstr "“...BA...ĞIŞLA!”[rf]"
+
+#: 夜編1-08.ks:539
+msgctxt "page28.0"
+msgid "Oh, shut the hell up. If you're going to kill me, just do it."
+msgstr "Of, kes sesini be. Beni öldüreceksen öldür gitsin."
+
+#: 夜編1-08.ks:540
+msgctxt "page28.1"
+msgid "Repeating yourselves[se storage=se629.wav] like idiots...[se storage=se624.wav] if you have something to say, just spit i[line len=3]"
+msgstr "Aptal gibi[se storage=se629.wav] aynı şeyi tekrarlayıp duruyorsunuz...[se storage=se624.wav] söyleyecek bir şeyiniz varsa dökülün artı[line len=3]"
+
+#. ses: NGH0108_KAR_0076d  (Caren)
+#: 夜編1-08.ks:552
+msgctxt "page29.0"
+msgid "“Don't you understand?"
+msgstr "“Anlamıyor musun?"
+
+#. ses: NGH0108_KAR_0076e  (Caren)
+#: 夜編1-08.ks:554
+msgctxt "page29.1"
+msgid "They're asking you to \"grant our wish.\"”"
+msgstr "Senden “dileğimizi yerine getir” diye istiyorlar.”"
+
+#. ses: NGH0108_SHI_0076f  (Shirou)
+#: 夜編1-08.ks:572
+msgctxt "page30.0"
+msgid "Reflexively, I raise my head."
+msgstr "İçgüdüsel olarak başımı kaldırıyorum."
+
+#: 夜編1-08.ks:586
+msgctxt "page30.1"
+msgid "A beautiful voice, resounding with silver tones."
+msgstr "Gümüş tınılarla yankılanan güzel bir ses."
+
+#: 夜編1-08.ks:601
+msgctxt "page30.2"
+msgid "Right in the middle of a world buried in beasts,"
+msgstr "Canavarlara gömülmüş bir dünyanın tam ortasında,"
+
+#: 夜編1-08.ks:613
+msgctxt "page30.3"
+msgid "was the start of it all."
+msgstr "her şeyin başlangıcı oydu."
+
+#. ses: NGH0108_SHI_00770  (Shirou)
+#: 夜編1-08.ks:617
+msgctxt "page31.0"
+msgid "“[line len=3]You...”"
+msgstr "“[line len=3]Sen...”"
+
+#: 夜編1-08.ks:621
+msgctxt "page31.1"
+msgid "I know her. I know this woman."
+msgstr "Onu tanıyorum. Bu kadını tanıyorum."
+
+#: 夜編1-08.ks:622
+msgctxt "page31.2"
+msgid "But that would be an hour later."
+msgstr "Ama o, bir saat sonra olacaktı."
+
+#: 夜編1-08.ks:624
+msgctxt "page31.3"
+msgid "There is just no consistency to this."
+msgstr "Bunda hiçbir tutarlılık yok."
+
+#: 夜編1-08.ks:626
+msgctxt "page31.4"
+msgid "It's frustrating. I have all the pieces to the puzzle, but..."
+msgstr "Sinir bozucu. Yapbozun bütün parçaları elimde, ama..."
+
+#. ses: NGH0108_KAR_00771  (Caren)
+#: 夜編1-08.ks:637
+msgctxt "page32.0"
+msgid "“But you failed."
+msgstr "“Ama başaramadın."
+
+#. ses: NGH0108_KAR_00772  (Caren)
+#: 夜編1-08.ks:639
+msgctxt "page32.1"
+msgid "It looks like you came here too early.”"
+msgstr "Görünüşe göre buraya fazla erken geldin.”"
+
+#: 夜編1-08.ks:643
+msgctxt "page32.2"
+msgid "The horde of beasts is approaching."
+msgstr "Canavar sürüsü yaklaşıyor."
+
+#: 夜編1-08.ks:644
+msgctxt "page32.3"
+msgid "There is no escape. Death is upon me."
+msgstr "Kaçış yok. Ölüm üzerimde."
+
+#: 夜編1-08.ks:645
+msgctxt "page32.4"
+msgid "Oh well[line len=3]Even if I do manage to run away, the same thing will happen again."
+msgstr "Neyse[line len=3]Kaçmayı başarsam bile aynı şey yine olacak."
+
+#. ses: NGH0108_KAR_00773  (Caren)
+#: 夜編1-08.ks:653
+msgctxt "page33.0"
+msgid "“Be gone, sinner."
+msgstr "“Defol, günahkar."
+
+#. ses: NGH0108_KAR_00774  (Caren)
+#: 夜編1-08.ks:655
+msgctxt "page33.1"
+msgid "There is no place left for you to stay.”"
+msgstr "Senin kalabileceğin bir yer kalmadı.”"
+
+#: 夜編1-08.ks:659
+msgctxt "page33.2"
+msgid "A prayer-like ultimatum."
+msgstr "Dua gibi bir son ihtar."
+
+#: 夜編1-08.ks:660
+msgctxt "page33.3"
+msgid "Her eyelids finally close, and Emiya Shirou is taken apart by the gospel-singing chorus of beasts."
+msgstr "Göz kapakları nihayet kapanıyor ve Emiya Shirou, ilahi söyleyen canavar korosu tarafından parçalara ayrılıyor."
+
+#: 夜編1-08.ks:727
+msgctxt "page34.0"
+msgid "...The cluster of malice continues to spread."
+msgstr "...Kötülük yumağı yayılmayı sürdürüyor."
+
+#: 夜編1-08.ks:728
+msgctxt "page34.1"
+msgid "On the night of October 11..."
+msgstr "11 Ekim gecesi..."
+
+#: 夜編1-08.ks:729
+msgctxt "page34.2"
+msgid "Fuyuki met its end by a mountain of piled up corpses."
+msgstr "Fuyuki, üst üste yığılmış cesetlerden bir dağla sona erdi."
+

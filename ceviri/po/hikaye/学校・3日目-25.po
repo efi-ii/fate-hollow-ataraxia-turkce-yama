@@ -1,0 +1,215 @@
+# Fate/hollow ataraxia - 学校・3日目-25.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・3日目-25.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・3日目-25.ks:5
+msgctxt "page0.0"
+msgid "I'm at the archery range on a holiday."
+msgstr "Tatil günü okçuluk sahasındayım."
+
+#: 学校・3日目-25.ks:6
+msgctxt "page0.1"
+msgid "As it's not restricted to just our school, at times there are local kyudo practitioners using it as well."
+msgstr "Saha sadece bizim okula ait olmadığı için zaman zaman yöredeki kyudo meraklıları da kullanıyor."
+
+#: 学校・3日目-25.ks:7
+msgctxt "page0.2"
+msgid "It's the only range within the city, after all."
+msgstr "Sonuçta şehirdeki tek okçuluk sahası."
+
+#. ses: SCH0325_SHI_00e42  (Shirou)
+#: 学校・3日目-25.ks:13
+msgctxt "page1.0"
+msgid "“Excuse me.”"
+msgstr "“Afedersiniz.”"
+
+#. ses: SCH0325_SAK_00e43  (Sakura)
+#: 学校・3日目-25.ks:15
+msgctxt "page1.1"
+msgid "“Hello, Senpai.”"
+msgstr "“Merhaba, Senpai.”"
+
+#. ses: SCH0325_MIT_00e44  (Ayako)
+#: 学校・3日目-25.ks:17
+msgctxt "page1.2"
+msgid "“Hey, Emiya. Did you finally give up and decide to come back?”"
+msgstr "“Hey, Emiya. Sonunda pes edip geri dönmeye mi karar verdin?”"
+
+#: 学校・3日目-25.ks:23
+msgctxt "page2.0"
+msgid "Sakura and Mitsuzuri are at the dojo."
+msgstr "Sakura ile Mitsuzuri dojodalar."
+
+#: 学校・3日目-25.ks:25
+msgctxt "page2.1"
+msgid "They're both in their school uniforms. I guess practice hasn't started yet."
+msgstr "İkisi de okul üniformalı. Antrenman henüz başlamamış galiba."
+
+#. ses: SCH0325_SHI_00e45  (Shirou)
+#: 学校・3日目-25.ks:29
+msgctxt "page3.0"
+msgid "“No, sorry, I'm empty-handed. What are you two doing here?”"
+msgstr "“Yok, kusura bakma, elim boş geldim. Siz ikiniz burada ne yapıyorsunuz?”"
+
+#. ses: SCH0325_MIT_00e46  (Ayako)
+#: 学校・3日目-25.ks:31
+msgctxt "page3.1"
+msgid "“Eh? Oh, we were just having a little chat, since club activities begin in the afternoon. Such as the archery club's event for the cultural festival.”"
+msgstr "“Ha? Kulüp faaliyetleri öğleden sonra başlıyor, biraz sohbet ediyorduk. Okçuluk kulübünün kültür festivalindeki etkinliği gibi şeyleri.”"
+
+#: 学校・3日目-25.ks:33
+msgctxt "page3.2"
+msgid "Yeah, now that she mentions it, I have heard a few things about that."
+msgstr "Evet, şimdi söyleyince, ben de o konuda bir iki şey duymuştum."
+
+#: 学校・3日目-25.ks:35
+msgctxt "page3.3"
+msgid "Something about how the club's program for the festival isn't decided yet, and how they can't quite muster up the sense of unity for that kind of teamwork-related activity."
+msgstr "Kulübün festival programı daha belli değilmiş, o tür ekip işi isteyen bir faaliyet için de gereken birlik ruhunu bir türlü toparlayamıyorlarmış gibi bir şey."
+
+#. ses: SCH0325_SAK_00e47  (Sakura)
+#: 学校・3日目-25.ks:39
+msgctxt "page4.0"
+msgid "“Please come in, Senpai. There are a few things we could use your advice on.”"
+msgstr "“Lütfen içeri gelin, Senpai. Tavsiyenize ihtiyacımız olan birkaç konu var.”"
+
+#. ses: SCH0325_SHI_00e48  (Shirou)
+#: 学校・3日目-25.ks:41
+msgctxt "page4.1"
+msgid "“Oh? Okay then. Pardon my intrusion.”"
+msgstr "“Öyle mi? Tamam o zaman. Müsaadenizle.”"
+
+#. ses: SCH0325_SHI_00e49  (Shirou)
+#: 学校・3日目-25.ks:48
+msgctxt "page5.0"
+msgid "“Well then. It looks like Sakura, as the new captain, must take up the flag.”"
+msgstr "“Eh o zaman. Görünüşe göre yeni kaptan olarak Sakura'nın bayrağı eline alması gerekiyor.”"
+
+#. ses: SCH0325_SAK_00e4a  (Sakura)
+#: 学校・3日目-25.ks:50
+msgctxt "page5.1"
+msgid "“Yes, so I thought about that...”"
+msgstr "“Evet, ben de onu düşünüyordum...”"
+
+#. ses: SCH0325_MIT_00e4b  (Ayako)
+#: 学校・3日目-25.ks:54
+msgctxt "page6.0"
+msgid "“There's not much opposition within the club, but going through the whole process sure is tough.”"
+msgstr "“Kulüp içinde pek itiraz yok ama bütün süreci yürütmek gerçekten zor.”"
+
+#: 学校・3日目-25.ks:56
+msgctxt "page6.1"
+msgid "Mitsuzuri sighs."
+msgstr "Mitsuzuri iç çekiyor."
+
+#: 学校・3日目-25.ks:58
+msgctxt "page6.2"
+msgid "The archery club is by no means a small group."
+msgstr "Okçuluk kulübü hiç de küçük bir grup değil."
+
+#: 学校・3日目-25.ks:59
+msgctxt "page6.3"
+msgid "In the past, there were troublemakers like Shinji and me, and surely that's still true for the current underclassmen."
+msgstr "Eskiden Shinji'yle benim gibi sorun çıkaranlar vardı; şimdiki alt sınıflar için de bu kesin geçerlidir."
+
+#. ses: SCH0325_SAK_00e4c  (Sakura)
+#: 学校・3日目-25.ks:62
+msgctxt "page6.4"
+msgid "“Yes... And I was wondering if it's something I can really put together...”"
+msgstr "“Evet... Bunu gerçekten derleyip toparlayabilir miyim diye merak ediyordum...”"
+
+#. ses: SCH0325_MIT_00e4d  (Ayako)
+#: 学校・3日目-25.ks:64
+msgctxt "page6.5"
+msgid "“If you can't do it, then no one else can."
+msgstr "“Sen yapamazsan kimse yapamaz."
+
+#. ses: SCH0325_MIT_00e4e  (Ayako)
+#: 学校・3日目-25.ks:66
+msgctxt "page6.6"
+msgid "Neither of us here can tell you what to do... But, still... hmm.”"
+msgstr "İkimiz de sana ne yapman gerektiğini söyleyemeyiz... Ama yine de... hmm.”"
+
+#: 学校・3日目-25.ks:71
+msgctxt "page7.0"
+msgid "Mitsuzuri tries to encourage her, but trails off. The cultural festival is a fun thing to do, after all. No point in forcing anyone."
+msgstr "Mitsuzuri onu yüreklendirmeye çalışıyor ama cümlesi yarım kalıyor. Kültür festivali sonuçta eğlenmek için. Kimseyi zorlamanın anlamı yok."
+
+#: 学校・3日目-25.ks:72
+msgctxt "page7.1"
+msgid "But first of all..."
+msgstr "Ama her şeyden önce..."
+
+#. ses: SCH0325_SHI_00e4f  (Shirou)
+#: 学校・3日目-25.ks:76
+msgctxt "page8.0"
+msgid "“Have you decided what you want to do at all?”"
+msgstr "“Ne yapmak istediğinize hiç karar verdiniz mi?”"
+
+#. ses: SCH0325_MIT_00e50  (Ayako)
+#: 学校・3日目-25.ks:79
+msgctxt "page8.1"
+msgid "“Nope. There's a bigger problem to be resolved first. The club's team spirit... Or rather, Matou's self-confidence."
+msgstr "“Yok. Önce çözülmesi gereken daha büyük bir sorun var. Kulübün takım ruhu... Daha doğrusu Matou'nun özgüveni."
+
+#. ses: SCH0325_MIT_00e51  (Ayako)
+#: 学校・3日目-25.ks:81
+msgctxt "page8.2"
+msgid "Matou has become a great archery club captain, but as a festival leader, she totally lacks any kind of experience...”"
+msgstr "Matou harika bir okçuluk kulübü kaptanı oldu ama festival lideri olarak hiçbir deneyimi yok...”"
+
+#. ses: SCH0325_SAK_00e52  (Sakura)
+#: 学校・3日目-25.ks:86
+msgctxt "page9.0"
+msgid "“...I'm ashamed to admit it... but the only times I remember everyone being noisy together were at Senpai's house...”"
+msgstr "“...İtiraf etmekten utanıyorum ama... herkesin bir arada şamata yaptığı zamanlardan hatırladıklarım yalnızca Senpai'ın evindekiler...”"
+
+#: 学校・3日目-25.ks:87
+msgctxt "page9.1"
+msgid "Sakura looks on dejectedly."
+msgstr "Sakura süklüm püklüm bakıyor."
+
+#: 学校・3日目-25.ks:88
+msgctxt "page9.2"
+msgid "...Yeah, she doesn't really seem like the type who's ever cut loose and run wild... er, pot, meet kettle."
+msgstr "...Evet, sahiden hiç kendini salıp çılgınlık yapmış bir tipe benzemiyor... şey, gerçi bunu söyleyecek en son kişi benim ya."
+
+#: 学校・3日目-25.ks:92
+msgctxt "page10.0"
+msgid "\"Hmmmmmm.\" The three of us are lost deep in thought."
+msgstr "“Hmmmmmm.” Üçümüz derin düşüncelere dalıyoruz."
+
+#: 学校・3日目-25.ks:93
+msgctxt "page10.1"
+msgid "The silence is broken up only by the painful ticking of the clock."
+msgstr "Sessizliği yalnızca saatin acı verici tik takları bozuyor."
+
+#. ses: SCH0325_MIT_00e53  (Ayako)
+#: 学校・3日目-25.ks:96
+msgctxt "page10.2"
+msgid "“Well, if you have a good idea in mind, please tell us, Emiya."
+msgstr "“Neyse, aklında iyi bir fikir varsa lütfen bize söyle, Emiya."
+
+#. ses: SCH0325_MIT_00e54  (Ayako)
+#: 学校・3日目-25.ks:98
+msgctxt "page10.3"
+msgid "We still have time.”"
+msgstr "Daha vaktimiz var.”"
+
+#: 学校・3日目-25.ks:100
+msgctxt "page10.4"
+msgid "And so the morning concludes with a dark atmosphere."
+msgstr "Ve böylece sabah karanlık bir havayla son buluyor."
+
+#: 学校・3日目-25.ks:101
+msgctxt "page10.5"
+msgid "Overcoming Sakura's weakness... Hmm..."
+msgstr "Sakura'nın zayıf noktasını aşmak... Hmm..."
+

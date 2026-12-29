@@ -1,0 +1,83 @@
+# Fate/hollow ataraxia - 絵馬039.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬039.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__39_RIN_0000  (Rin)
+#: 絵馬039.ks:5
+msgctxt "page0.0"
+msgid "“Fuyuki City's critically acclaimed movie posters.[br][chgfg time=300 storage=凛巫女服01e(中)]　Why go to all this effort...”"
+msgstr "“Fuyuki şehrinin eleştirmenlerden tam not almış film afişleri.[br][chgfg time=300 storage=凛巫女服01e(中)]　Niye bu kadar zahmete girmişler ki...”"
+
+#. ses: EMA__39_SAV_0000  (Saber)
+#: 絵馬039.ks:10
+msgctxt "page1.0"
+msgid "“I give this movie two thumbs down.”"
+msgstr "“Bu filme iki başparmağım da aşağıda.”"
+
+#. ses: EMA__39_RIN_0010  (Rin)
+#: 絵馬039.ks:15
+msgctxt "page2.0"
+msgid "“Roger?”"
+msgstr "“Roger mı?”"
+
+#. ses: EMA__39_RIN_0020  (Rin)
+#: 絵馬039.ks:22
+msgctxt "page3.0"
+msgid "“This is another movie playing in Fuyuki City...[br][wait canskip=0 time=400][chgfg time=400 storage=凛巫女服02e(中)]　Or at least let's say that.”"
+msgstr "“Bu, Fuyuki şehrinde gösterimde olan bir başka film...[br][wait canskip=0 time=400][chgfg time=400 storage=凛巫女服02e(中)]　Ya da en azından öyle diyelim.”"
+
+#. ses: EMA__39_RIN_0030  (Rin)
+#: 絵馬039.ks:27
+msgctxt "page4.0"
+msgid "“The first appearance was a nightmare April Fools prank.[br][wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01c(中)]　The puffed-up staff even had leaflets made up for Summer Comiket.”"
+msgstr "“İlk ortaya çıkışı kabus gibi bir 1 Nisan şakasıydı.[br][wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01c(中)]　Havaya giren ekip Yaz Comiket'i için el broşürü bile bastırmıştı.”"
+
+#. ses: EMA__39_SAV_0010  (Saber)
+#: 絵馬039.ks:32
+msgctxt "page5.0"
+msgid "“In the leaflet, Keito Koume-sensei, who was responsible for some of the visuals, said \"I don't really understand, but I'm glad I got to draw a cat-eared girl.\"”"
+msgstr "“Broşürde, görsellerin bir kısmından sorumlu Keito Koume-sensei “Pek anlamıyorum, ama kedi kulaklı bir kız çizebildiğime sevindim” demişti.”"
+
+#. ses: EMA__39_RIN_0040  (Rin)
+#: 絵馬039.ks:38
+msgctxt "page6.0"
+msgid "“He's being decieved.[wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01i(中)] That's the creature called Neko Arc. It's not a cat or eared or a loli.”"
+msgstr "“Onu kandırıyorlar.[wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01i(中)] O, Neko Arc denen yaratık. Ne kedi, ne kulaklı, ne de loli.”"
+
+#. ses: EMA__39_SAV_0020  (Saber)
+#: 絵馬039.ks:43
+msgctxt "page7.0"
+msgid "“Hmhm...[br]　Perhaps I will have to challenge it someday.”"
+msgstr "“Hımhım...[br]　Belki bir gün ona meydan okumam gerekecek.”"
+
+#. ses: EMA__39_SAV_0030  (Saber)
+#: 絵馬039.ks:51
+msgctxt "page8.0"
+msgid "“There was a film like this, too?[br][move textoff=0 spread=1 mx=317 magnify=1 time=200 my=76 path=(323,67,255,1.361)(317,76,255,1) storage=はてなb accel=-2][wm canskip=0]　...Zero?”"
+msgstr "“Böyle bir film de mi varmış?[br][move textoff=0 spread=1 mx=317 magnify=1 time=200 my=76 path=(323,67,255,1.361)(317,76,255,1) storage=はてなb accel=-2][wm canskip=0]　...Zero?”"
+
+#. ses: EMA__39_RIN_0050  (Rin)
+#: 絵馬039.ks:59
+msgctxt "page9.0"
+msgid "“Actually, doesn't it seem like a teaser for something?”"
+msgstr "“Aslında bir şeyin tanıtım fragmanı gibi durmuyor mu?”"
+
+#. ses: EMA__39_SAV_0040  (Saber)
+#: 絵馬039.ks:65
+msgctxt "page10.0"
+msgid "“They all look quite fun.[br]Rin, how about we go to the theater some time?”"
+msgstr "“Hepsi epey eğlenceli görünüyor.[br]Rin, bir ara sinemaya gitsek nasıl olur?”"
+
+#. ses: EMA__39_RIN_0060  (Rin)
+#: 絵馬039.ks:70
+msgctxt "page11.0"
+msgid "“Oh, good idea.[br]　Why not treat ourselves to a date, just the two of us?”"
+msgstr "“Aa, güzel fikir.[br]　Neden kendimizi ikimizin baş başa bir randevusuyla şımartmayalım?”"
+

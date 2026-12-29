@@ -1,0 +1,41 @@
+# Fate/hollow ataraxia - 絵馬003.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬003.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__03_RIN_0000  (Rin)
+#: 絵馬003.ks:5
+msgctxt "page0.0"
+msgid "“The eighth Master,[br]　\"Bazett Fraga McRemitz.\"”"
+msgstr "“Sekizinci Efendi,[br]　“Bazett Fraga McRemitz.””"
+
+#. ses: EMA__03_RIN_0010  (Rin)
+#: 絵馬003.ks:10
+msgctxt "page1.0"
+msgid "“She definitely has that gallant look. A beauty in men's clothing.”"
+msgstr "“Kesinlikle o yiğit görünüş onda var. Erkek kıyafetli bir güzel.”"
+
+#. ses: EMA__03_ARC_0000  (Archer)
+#: 絵馬003.ks:15
+msgctxt "page2.0"
+msgid "“Right? But there are some parts of her that are more captivating than yours.”"
+msgstr "“Değil mi? Ama onun bazı yanları seninkilerden daha cezbedici.”"
+
+#. ses: EMA__03_RIN_0020  (Rin)
+#: 絵馬003.ks:20
+msgctxt "page3.0"
+msgid "“Parts...?"
+msgstr "“Yanları mı...?"
+
+#. ses: EMA__03_RIN_0021  (Rin)
+#: 絵馬003.ks:23
+msgctxt "page3.1"
+msgid "A Master should be judged by her hard work, talent, and cunning.[wait canskip=0 time=400] Not her body parts!”"
+msgstr "Bir Efendi çalışkanlığına, yeteneğine ve kurnazlığına göre değerlendirilmeli.[wait canskip=0 time=400] Vücudunun şurasına burasına göre değil!”"
+

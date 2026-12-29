@@ -1,0 +1,3611 @@
+# Fate/hollow ataraxia - おみくじデータ.txt
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha おみくじデータ.txt\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Should come true"
+msgid "Wish$Should come true"
+msgstr "Dilek$Gerçekleşmeli"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$『Guaranteed』"
+msgid "Wish$『Guaranteed』"
+msgstr "Dilek$『Garantili』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Not granted"
+msgid "Wish$Not granted"
+msgstr "Dilek$Kabul olmayacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Complacence is the 『enemy』"
+msgid "Wish$Complacence is the 『enemy』"
+msgstr "Dilek$Rehavet 『düşmandır』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Be prudent"
+msgid "Wish$Be prudent"
+msgstr "Dilek$Temkinli ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Trust no one"
+msgid "Wish$Trust no one"
+msgstr "Dilek$Kimseye güvenme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Above your station"
+msgid "Wish$Above your station"
+msgstr "Dilek$Haddini aşıyor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Pray with all your heart"
+msgid "Wish$Pray with all your heart"
+msgstr "Dilek$Tüm kalbinle dua et"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Take your time"
+msgid "Wish$Take your time"
+msgstr "Dilek$Acele etme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Enjoy life"
+msgid "Wish$Enjoy life"
+msgstr "Dilek$Hayatın tadını çıkar"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$It's dangerous to go alone"
+msgid "Wish$It's dangerous to go alone"
+msgstr "Dilek$Tek başına gitmek tehlikeli"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Prepare to help people"
+msgid "Wish$Prepare to help people"
+msgstr "Dilek$İnsanlara yardıma hazır ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Pursue not the Second Vow"
+msgid "Wish$Pursue not the Second Vow"
+msgstr "Dilek$İkinci Yemin'in peşine düşme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$『As you』 believe"
+msgid "Wish$『As you』 believe"
+msgstr "Dilek$『İnandığın gibi』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Depends on your effort"
+msgid "Wish$Depends on your effort"
+msgstr "Dilek$Çabana bağlı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Will come with patience"
+msgid "Wish$Will come with patience"
+msgstr "Dilek$Sabırla gelecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Just give up"
+msgid "Wish$Just give up"
+msgstr "Dilek$Vazgeç artık"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Not for 『your』 sake"
+msgid "Wish$Not for 『your』 sake"
+msgstr "Dilek$『Senin』 iyiliğine değil"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$It is unlucky to aim too high"
+msgid "Wish$It is unlucky to aim too high"
+msgstr "Dilek$Gözü yükseğe dikmek uğursuzdur"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Granting"
+msgid "Wish$Granting"
+msgstr "Dilek$Kabul oluyor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$If there is a ray of hope..."
+msgid "Wish$If there is a ray of hope..."
+msgstr "Dilek$Bir umut ışığı varsa..."
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Hope is a good thing"
+msgid "Wish$Hope is a good thing"
+msgstr "Dilek$Umut güzel şeydir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Life is 『desire』"
+msgid "Wish$Life is 『desire』"
+msgstr "Dilek$Hayat 『arzudur』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Now make a wish"
+msgid "Wish$Now make a wish"
+msgstr "Dilek$Şimdi bir dilek tut"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Reluctant to agree"
+msgid "Wish$Reluctant to agree"
+msgstr "Dilek$Gönülsüz bir onay"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$Stop trying"
+msgid "Wish$Stop trying"
+msgstr "Dilek$Uğraşmayı bırak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Wish$You have emotional 『baggage』"
+msgid "Wish$You have emotional 『baggage』"
+msgstr "Dilek$Duygusal 『yüklerin』 var"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Good"
+msgid "Fortune$Good"
+msgstr "Talih$İyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$So-so"
+msgid "Fortune$So-so"
+msgstr "Talih$Şöyle böyle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Problematic"
+msgid "Fortune$Problematic"
+msgstr "Talih$Sorunlu"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Bad"
+msgid "Fortune$Bad"
+msgstr "Talih$Kötü"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Missed opportunity"
+msgid "Fortune$Missed opportunity"
+msgstr "Talih$Kaçan fırsat"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Good land"
+msgid "Fortune$Good land"
+msgstr "Talih$İyi toprak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$On time"
+msgid "Fortune$On time"
+msgstr "Talih$Vaktinde"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Out of the blue"
+msgid "Fortune$Out of the blue"
+msgstr "Talih$Durup dururken"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Life is unpredictable"
+msgid "Fortune$Life is unpredictable"
+msgstr "Talih$Hayat bilinmez"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Your 『fate』 is at an end"
+msgid "Fortune$Your 『fate』 is at an end"
+msgstr "Talih$『Kaderin』 sonuna geldi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$『Precarious』 situation"
+msgid "Fortune$『Precarious』 situation"
+msgstr "Talih$『Kıl payı』 bir durum"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Obey the 『oracle』"
+msgid "Fortune$Obey the 『oracle』"
+msgstr "Talih$『Kehanete』 uy"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Karmic 『retribution』"
+msgid "Fortune$Karmic 『retribution』"
+msgstr "Talih$Karmik 『ceza』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$『All』 things come to those who wait"
+msgid "Fortune$『All』 things come to those who wait"
+msgstr "Talih$Sabreden 『her』 şeye kavuşur"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Every cloud has a 『silver lining』"
+msgid "Fortune$Every cloud has a 『silver lining』"
+msgstr "Talih$Her karanlığın 『aydınlığı』 vardır"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Destiny"
+msgid "Fortune$Destiny"
+msgstr "Talih$Kader"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Lucky"
+msgid "Fortune$Lucky"
+msgstr "Talih$Şanslı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Unlimited"
+msgid "Fortune$Unlimited"
+msgstr "Talih$Sınırsız"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$My 『turn』"
+msgid "Fortune$My 『turn』"
+msgstr "Talih$Benim 『sıram』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Fortune$Somehow good"
+msgid "Fortune$Somehow good"
+msgstr "Talih$Bir şekilde iyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Try not to act blindly"
+msgid "Course$Try not to act blindly"
+msgstr "Gidişat$Körü körüne davranma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Seize the day"
+msgid "Course$Seize the day"
+msgstr "Gidişat$Günü yakala"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Share your lot with another"
+msgid "Course$Share your lot with another"
+msgstr "Gidişat$Nasibini başkasıyla paylaş"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Forward without hesitation"
+msgid "Course$Forward without hesitation"
+msgstr "Gidişat$Duraksamadan ileri"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Proceed straight ahead"
+msgid "Course$Proceed straight ahead"
+msgstr "Gidişat$Dosdoğru ilerle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Take the hard road"
+msgid "Course$Take the hard road"
+msgstr "Gidişat$Zor yolu seç"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Beware of hubris"
+msgid "Course$Beware of hubris"
+msgstr "Gidişat$Kibirden sakın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Make up your mind and proceed"
+msgid "Course$Make up your mind and proceed"
+msgstr "Gidişat$Kararını ver ve ilerle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Flee"
+msgid "Course$Flee"
+msgstr "Gidişat$Kaç"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Run away!"
+msgid "Course$Run away!"
+msgstr "Gidişat$Tabanları yağla!"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Forward, tank!"
+msgid "Course$Forward, tank!"
+msgstr "Gidişat$İleri, tank!"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Halt"
+msgid "Course$Halt"
+msgstr "Gidişat$Dur"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Proceed to 『fourteen』"
+msgid "Course$Proceed to 『fourteen』"
+msgstr "Gidişat$『On dörde』 ilerle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Spin around and 『charge』"
+msgid "Course$Spin around and 『charge』"
+msgstr "Gidişat$Dön dön ve 『hücum et』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Begin the situation"
+msgid "Course$Begin the situation"
+msgstr "Gidişat$Operasyonu başlat"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$Ilya Route"
+msgid "Course$Ilya Route"
+msgstr "Gidişat$Illya Rotası"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Course$To Fuji-nee Route"
+msgid "Course$To Fuji-nee Route"
+msgstr "Gidişat$Fuji-nee Rotasına"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Head east"
+msgid "Direction$Head east"
+msgstr "Yön$Doğuya git"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Head west"
+msgid "Direction$Head west"
+msgstr "Yön$Batıya git"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Head south"
+msgid "Direction$Head south"
+msgstr "Yön$Güneye git"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Head north"
+msgid "Direction$Head north"
+msgstr "Yön$Kuzeye git"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Center: At home"
+msgid "Direction$Center: At home"
+msgstr "Yön$Merkez: Evde"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$East is always 『lucky』"
+msgid "Direction$East is always 『lucky』"
+msgstr "Yön$Doğu her zaman 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$West is always 『lucky』"
+msgid "Direction$West is always 『lucky』"
+msgstr "Yön$Batı her zaman 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$South is always 『lucky』"
+msgid "Direction$South is always 『lucky』"
+msgstr "Yön$Güney her zaman 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$North is always 『lucky』"
+msgid "Direction$North is always 『lucky』"
+msgstr "Yön$Kuzey her zaman 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Southeast is 『lucky』"
+msgid "Direction$Southeast is 『lucky』"
+msgstr "Yön$Güneydoğu 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Southwest is 『lucky』"
+msgid "Direction$Southwest is 『lucky』"
+msgstr "Yön$Güneybatı 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Northeast is 『lucky』"
+msgid "Direction$Northeast is 『lucky』"
+msgstr "Yön$Kuzeydoğu 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$You and the sky are 『unlucky』"
+msgid "Direction$You and the sky are 『unlucky』"
+msgstr "Yön$Sen ve gökyüzü 『uğursuz』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$East"
+msgid "Direction$East"
+msgstr "Yön$Doğu"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$West"
+msgid "Direction$West"
+msgstr "Yön$Batı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$South"
+msgid "Direction$South"
+msgstr "Yön$Güney"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$North"
+msgid "Direction$North"
+msgstr "Yön$Kuzey"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Center: On the bridge"
+msgid "Direction$Center: On the bridge"
+msgstr "Yön$Merkez: Köprüde"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Center: The park"
+msgid "Direction$Center: The park"
+msgstr "Yön$Merkez: Park"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Northwest: Forest on the outskirts"
+msgid "Direction$Northwest: Forest on the outskirts"
+msgstr "Yön$Kuzeybatı: Kenar mahalledeki orman"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Southwest: Haunted house"
+msgid "Direction$Southwest: Haunted house"
+msgstr "Yön$Güneybatı: Perili Konak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Uptown: The roof is 『lucky』"
+msgid "Direction$Uptown: The roof is 『lucky』"
+msgstr "Yön$Yukarı mahalle: Çatı 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Uptown: Up the stone steps"
+msgid "Direction$Uptown: Up the stone steps"
+msgstr "Yön$Yukarı mahalle: Taş basamakların tepesi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Uptown: Up the hill"
+msgid "Direction$Uptown: Up the hill"
+msgstr "Yön$Yukarı mahalle: Yokuşun tepesi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$A dark place: The storehouse is 『lucky』"
+msgid "Direction$A dark place: The storehouse is 『lucky』"
+msgstr "Yön$Karanlık bir yer: Depo 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$West: London"
+msgid "Direction$West: London"
+msgstr "Yön$Batı: Londra"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$West: Great Britain"
+msgid "Direction$West: Great Britain"
+msgstr "Yön$Batı: Büyük Britanya"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Lucky Ireland"
+msgid "Direction$Lucky Ireland"
+msgstr "Yön$Uğurlu İrlanda"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Lucky Finland"
+msgid "Direction$Lucky Finland"
+msgstr "Yön$Uğurlu Finlandiya"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Germany"
+msgid "Direction$Germany"
+msgstr "Yön$Almanya"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Down the River Rhine"
+msgid "Direction$Down the River Rhine"
+msgstr "Yön$Ren Nehri aşağısı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Greece"
+msgid "Direction$Greece"
+msgstr "Yön$Yunanistan"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$The Vatican: Unlucky"
+msgid "Direction$The Vatican: Unlucky"
+msgstr "Yön$Vatikan: Uğursuz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Ganryū-jima, Kanmon Straits"
+msgid "Direction$Ganryū-jima, Kanmon Straits"
+msgstr "Yön$Ganryū-jima, Kanmon Boğazı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$As far as Babylon"
+msgid "Direction$As far as Babylon"
+msgstr "Yön$Babil'e kadar"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Akihabara 『Worldly Desire』 Group"
+msgid "Direction$Akihabara 『Worldly Desire』 Group"
+msgstr "Yön$Akihabara 『Dünyevi Arzu』 Grubu"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$If you want to see the ocean"
+msgid "Direction$If you want to see the ocean"
+msgstr "Yön$Deniz görmek istersen"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Find 『Saga』"
+msgid "Direction$Find 『Saga』"
+msgstr "Yön$『Saga』yı bul"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$『SAGA』 Saga"
+msgid "Direction$『SAGA』 Saga"
+msgstr "Yön$『SAGA』 Saga"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Chiba 『Shiga』 Saga"
+msgid "Direction$Chiba 『Shiga』 Saga"
+msgstr "Yön$Chiba 『Shiga』 Saga"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$『Oidemase』 Kyoto"
+msgid "Direction$『Oidemase』 Kyoto"
+msgstr "Yön$『Oidemase』 Kyoto"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$『Nagasaki』 is raining today, too"
+msgid "Direction$『Nagasaki』 is raining today, too"
+msgstr "Yön$『Nagasaki』de bugün de yağmur var"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Saitama, the Land of 『Colors』"
+msgid "Direction$Saitama, the Land of 『Colors』"
+msgstr "Yön$『Renkler』 Diyarı Saitama"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$『Heart』 and Body for Kōriyama"
+msgid "Direction$『Heart』 and Body for Kōriyama"
+msgstr "Yön$Kōriyama için 『yürek』 ve beden"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Brilliant 『Kagawa』"
+msgid "Direction$Brilliant 『Kagawa』"
+msgstr "Yön$Pırıl pırıl 『Kagawa』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$This 『Izu』"
+msgid "Direction$This 『Izu』"
+msgstr "Yön$İşte 『Izu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$I 『♥』 Osaka"
+msgid "Direction$I 『♥』 Osaka"
+msgstr "Yön$Osaka'yı 『♥』 seviyorum"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Northward, northward!"
+msgid "Direction$Northward, northward!"
+msgstr "Yön$Kuzeye, hep kuzeye!"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Fresh 『Yamanashi』"
+msgid "Direction$Fresh 『Yamanashi』"
+msgstr "Yön$Taptaze 『Yamanashi』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Beautiful 『Fukushima』"
+msgid "Direction$Beautiful 『Fukushima』"
+msgstr "Yön$Güzel 『Fukushima』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$Work hard, 『Kobe』"
+msgid "Direction$Work hard, 『Kobe』"
+msgstr "Yön$Çok çalış, 『Kobe』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Direction$『Fight』, Chiba"
+msgid "Direction$『Fight』, Chiba"
+msgstr "Yön$『Haydi』 Chiba"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Will appear"
+msgid "Soul Mate$Will appear"
+msgstr "Ruh Eşi$Ortaya çıkacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Coming soon"
+msgid "Soul Mate$Coming soon"
+msgstr "Ruh Eşi$Yakında geliyor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Will appear. 『Happy』 outlook"
+msgid "Soul Mate$Will appear. 『Happy』 outlook"
+msgstr "Ruh Eşi$Ortaya çıkacak. 『Mutlu』 bir görünüm"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Taking their time, but they're coming"
+msgid "Soul Mate$Taking their time, but they're coming"
+msgstr "Ruh Eşi$Ağırdan alıyor ama geliyor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Will appear, but not anytime soon"
+msgid "Soul Mate$Will appear, but not anytime soon"
+msgstr "Ruh Eşi$Çıkacak ama yakında değil"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Not for a while"
+msgid "Soul Mate$Not for a while"
+msgstr "Ruh Eşi$Bir süre daha değil"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Will not appear"
+msgid "Soul Mate$Will not appear"
+msgstr "Ruh Eşi$Ortaya çıkmayacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Is here now"
+msgid "Soul Mate$Is here now"
+msgstr "Ruh Eşi$Şimdi burada"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Tardy, tardy"
+msgid "Soul Mate$Tardy, tardy"
+msgstr "Ruh Eşi$Geç kaldın, geç"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Sorry, did I keep you?"
+msgid "Soul Mate$Sorry, did I keep you?"
+msgstr "Ruh Eşi$Pardon, beklettim mi?"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Just appeared"
+msgid "Soul Mate$Just appeared"
+msgstr "Ruh Eşi$Az önce belirdi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Delayed again"
+msgid "Soul Mate$Delayed again"
+msgstr "Ruh Eşi$Yine gecikti"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$It's normal to wait a couple of hours"
+msgid "Soul Mate$It's normal to wait a couple of hours"
+msgstr "Ruh Eşi$Birkaç saat beklemek normaldir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Hey, sorry to keep you waiting"
+msgid "Soul Mate$Hey, sorry to keep you waiting"
+msgstr "Ruh Eşi$Selam, beklettiğim için kusura bakma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$No use in just waiting"
+msgid "Soul Mate$No use in just waiting"
+msgstr "Ruh Eşi$Öylece beklemek boşuna"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Forget about them"
+msgid "Soul Mate$Forget about them"
+msgstr "Ruh Eşi$Unut gitsin"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Soul Mate$Now, make a wish"
+msgid "Soul Mate$Now, make a wish"
+msgstr "Ruh Eşi$Şimdi bir dilek tut"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tidings$Will reach you"
+msgid "Tidings$Will reach you"
+msgstr "Haber$Sana ulaşacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tidings$Somewhere close to home"
+msgid "Tidings$Somewhere close to home"
+msgstr "Haber$Eve yakın bir yerde"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tidings$Relax and wait"
+msgid "Tidings$Relax and wait"
+msgstr "Haber$Rahatla ve bekle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tidings$Won't reach you"
+msgid "Tidings$Won't reach you"
+msgstr "Haber$Ulaşmayacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$You will happen upon a 『Good』 person"
+msgid "Meeting$You will happen upon a 『Good』 person"
+msgstr "Karşılaşma$『İyi』 birine rastlayacaksın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$Somewhere close to home"
+msgid "Meeting$Somewhere close to home"
+msgstr "Karşılaşma$Eve yakın bir yerde"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$You've forgotten when"
+msgid "Meeting$You've forgotten when"
+msgstr "Karşılaşma$Ne zaman olduğunu unuttun"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$Not at present time"
+msgid "Meeting$Not at present time"
+msgstr "Karşılaşma$Şimdilik değil"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$You will pass them by"
+msgid "Meeting$You will pass them by"
+msgstr "Karşılaşma$Yanından geçip gideceksin"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$Wait for the right time"
+msgid "Meeting$Wait for the right time"
+msgstr "Karşılaşma$Doğru zamanı bekle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$Even if they get close, you'll miss them"
+msgid "Meeting$Even if they get close, you'll miss them"
+msgstr "Karşılaşma$Yaklaşsa da kaçıracaksın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$A connection to water is 『lucky』"
+msgid "Meeting$A connection to water is 『lucky』"
+msgstr "Karşılaşma$Suyla bağ 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$A connection to earth is 『lucky』"
+msgid "Meeting$A connection to earth is 『lucky』"
+msgstr "Karşılaşma$Toprakla bağ 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$An uninvited guest"
+msgid "Meeting$An uninvited guest"
+msgstr "Karşılaşma$Davetsiz misafir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$An unlucky beginning"
+msgid "Meeting$An unlucky beginning"
+msgstr "Karşılaşma$Uğursuz bir başlangıç"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$Right behind you"
+msgid "Meeting$Right behind you"
+msgstr "Karşılaşma$Tam arkanda"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$On the beach at 『sunrise』"
+msgid "Meeting$On the beach at 『sunrise』"
+msgstr "Karşılaşma$『Gün doğumunda』 kumsalda"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$A full train: 『lucky』"
+msgid "Meeting$A full train: 『lucky』"
+msgstr "Karşılaşma$Tıklım tıklım tren: 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$Staggered work commute: 『lucky』"
+msgid "Meeting$Staggered work commute: 『lucky』"
+msgstr "Karşılaşma$Kaydırmalı mesai: 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$『Last train』 on the Sobu Line: Unlucky"
+msgid "Meeting$『Last train』 on the Sobu Line: Unlucky"
+msgstr "Karşılaşma$Sobu hattı 『son tren』: Uğursuz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$Reunion with a 『childhood』 friend"
+msgid "Meeting$Reunion with a 『childhood』 friend"
+msgstr "Karşılaşma$『Çocukluk』 arkadaşıyla buluşma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$Probably a 『stalker』"
+msgid "Meeting$Probably a 『stalker』"
+msgstr "Karşılaşma$Büyük ihtimalle 『sapık takipçi』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$A destined 『meeting』"
+msgid "Meeting$A destined 『meeting』"
+msgstr "Karşılaşma$Kaderde yazılı bir 『buluşma』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$Who are you again?"
+msgid "Meeting$Who are you again?"
+msgstr "Karşılaşma$Sen kimdin ya?"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$Went home already"
+msgid "Meeting$Went home already"
+msgstr "Karşılaşma$Çoktan eve gitti"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$Under the tree of 『legend』"
+msgid "Meeting$Under the tree of 『legend』"
+msgstr "Karşılaşma$『Efsane』 ağacının altında"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$Under the suicide tree"
+msgid "Meeting$Under the suicide tree"
+msgstr "Karşılaşma$İntihar ağacının altında"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Meeting$A heart-throbbing figure"
+msgid "Meeting$A heart-throbbing figure"
+msgstr "Karşılaşma$Yürek hoplatan biri"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$Will turn up"
+msgid "Lost Item$Will turn up"
+msgstr "Kayıp Eşya$Bulunacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$Won't turn up"
+msgid "Lost Item$Won't turn up"
+msgstr "Kayıp Eşya$Bulunmayacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$Will absolutely appear"
+msgid "Lost Item$Will absolutely appear"
+msgstr "Kayıp Eşya$Kesinlikle çıkacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$Will appear nearby"
+msgid "Lost Item$Will appear nearby"
+msgstr "Kayıp Eşya$Yakınlarda çıkacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$Will appear, but be useless"
+msgid "Lost Item$Will appear, but be useless"
+msgstr "Kayıp Eşya$Çıkacak ama işe yaramayacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$Will appear too late"
+msgid "Lost Item$Will appear too late"
+msgstr "Kayıp Eşya$Çok geç çıkacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$Will be hard to find"
+msgid "Lost Item$Will be hard to find"
+msgstr "Kayıp Eşya$Bulmak zor olacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$Difficult to know"
+msgid "Lost Item$Difficult to know"
+msgstr "Kayıp Eşya$Bilmek güç"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$Didn't have it to begin with"
+msgid "Lost Item$Didn't have it to begin with"
+msgstr "Kayıp Eşya$Zaten sende yoktu"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$BANG"
+msgid "Lost Item$BANG"
+msgstr "Kayıp Eşya$GÜM"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$I want to forget"
+msgid "Lost Item$I want to forget"
+msgstr "Kayıp Eşya$Unutmak istiyorum"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$A dog buried it"
+msgid "Lost Item$A dog buried it"
+msgstr "Kayıp Eşya$Köpek gömmüş"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$Was the storehouse found?"
+msgid "Lost Item$Was the storehouse found?"
+msgstr "Kayıp Eşya$Depoya baktın mı?"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$Buy a new one: 『lucky』"
+msgid "Lost Item$Buy a new one: 『lucky』"
+msgstr "Kayıp Eşya$Yenisini al: 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$Will turn up after you buy a new one"
+msgid "Lost Item$Will turn up after you buy a new one"
+msgstr "Kayıp Eşya$Yenisini alınca çıkacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$To the police box"
+msgid "Lost Item$To the police box"
+msgstr "Kayıp Eşya$Polis kulübesine"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$What is it?"
+msgid "Lost Item$What is it?"
+msgstr "Kayıp Eşya$Neydi o?"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$You sold it"
+msgid "Lost Item$You sold it"
+msgstr "Kayıp Eşya$Sen sattın onu"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lost Item$Check your twelve o'clock"
+msgid "Lost Item$Check your twelve o'clock"
+msgstr "Kayıp Eşya$Saat on iki yönüne bak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Travel$Good"
+msgid "Travel$Good"
+msgstr "Yolculuk$İyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Travel$Good. 『Happiness』 awaits"
+msgid "Travel$Good. 『Happiness』 awaits"
+msgstr "Yolculuk$İyi. 『Mutluluk』 seni bekliyor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Travel$Extremely good"
+msgid "Travel$Extremely good"
+msgstr "Yolculuk$Son derece iyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Travel$No trouble"
+msgid "Travel$No trouble"
+msgstr "Yolculuk$Sorun yok"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Travel$Be careful"
+msgid "Travel$Be careful"
+msgstr "Yolculuk$Dikkatli ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Travel$You should extend the trip"
+msgid "Travel$You should extend the trip"
+msgstr "Yolculuk$Geziyi uzatmalısın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Travel$『Lucky』 in any case"
+msgid "Travel$『Lucky』 in any case"
+msgstr "Yolculuk$Her halükarda 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Travel$『Lucky』, but don't rush it"
+msgid "Travel$『Lucky』, but don't rush it"
+msgstr "Yolculuk$『Uğurlu』, ama acele etme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Travel$『Lucky』. Don't be reckless"
+msgid "Travel$『Lucky』. Don't be reckless"
+msgstr "Yolculuk$『Uğurlu』. Gözü karalık etme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Travel$Beware of thieves"
+msgid "Travel$Beware of thieves"
+msgstr "Yolculuk$Hırsızlardan sakın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Travel$Don't have too much 『sex』"
+msgid "Travel$Don't have too much 『sex』"
+msgstr "Yolculuk$Fazla 『sevişme』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Travel$Sea travel is 『lucky』"
+msgid "Travel$Sea travel is 『lucky』"
+msgstr "Yolculuk$Deniz yolculuğu 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Travel$Air travel is 『lucky』"
+msgid "Travel$Air travel is 『lucky』"
+msgstr "Yolculuk$Hava yolculuğu 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Travel$Reluctant to agree"
+msgid "Travel$Reluctant to agree"
+msgstr "Yolculuk$Gönülsüz bir onay"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Journey$Good"
+msgid "Journey$Good"
+msgstr "Seyahat$İyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Journey$Bad"
+msgid "Journey$Bad"
+msgstr "Seyahat$Kötü"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Will recover"
+msgid "Illness$Will recover"
+msgstr "Hastalık$İyileşecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Will definitely 『recover』"
+msgid "Illness$Will definitely 『recover』"
+msgstr "Hastalık$Kesinlikle 『iyileşecek』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Not as bad as you think"
+msgid "Illness$Not as bad as you think"
+msgstr "Hastalık$Sandığın kadar kötü değil"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$On the road to 『recovery』"
+msgid "Illness$On the road to 『recovery』"
+msgstr "Hastalık$『İyileşme』 yolunda"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Will recover, with patience"
+msgid "Illness$Will recover, with patience"
+msgstr "Hastalık$Sabırla iyileşecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Neglect is dangerous"
+msgid "Illness$Neglect is dangerous"
+msgstr "Hastalık$İhmal tehlikelidir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Textbook recovery"
+msgid "Illness$Textbook recovery"
+msgstr "Hastalık$Ders kitaplık iyileşme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Going mad"
+msgid "Illness$Going mad"
+msgstr "Hastalık$Deliriyorsun"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Do not be consumed by 『lust』"
+msgid "Illness$Do not be consumed by 『lust』"
+msgstr "Hastalık$『Şehvete』 kapılma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$『Recovery』 will be long coming"
+msgid "Illness$『Recovery』 will be long coming"
+msgstr "Hastalık$『İyileşme』 uzun sürecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Find a good doctor"
+msgid "Illness$Find a good doctor"
+msgstr "Hastalık$İyi bir doktor bul"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Somewhat prolonged"
+msgid "Illness$Somewhat prolonged"
+msgstr "Hastalık$Biraz uzayacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Prolonged"
+msgid "Illness$Prolonged"
+msgstr "Hastalık$Uzayacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Choose an experienced doctor"
+msgid "Illness$Choose an experienced doctor"
+msgstr "Hastalık$Deneyimli doktor seç"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Prolonged, but no problems"
+msgid "Illness$Prolonged, but no problems"
+msgstr "Hastalık$Uzar ama sorun yok"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Should last a while"
+msgid "Illness$Should last a while"
+msgstr "Hastalık$Bir süre sürer"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Prolonged, but will heal"
+msgid "Illness$Prolonged, but will heal"
+msgstr "Hastalık$Uzar ama geçer"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Serious"
+msgid "Illness$Serious"
+msgstr "Hastalık$Ciddi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Relax first"
+msgid "Illness$Relax first"
+msgstr "Hastalık$Önce bir rahatla"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Not good"
+msgid "Illness$Not good"
+msgstr "Hastalık$İyi değil"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Dangerous if wealthy"
+msgid "Illness$Dangerous if wealthy"
+msgstr "Hastalık$Zenginsen tehlikeli"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Mild if poor"
+msgid "Illness$Mild if poor"
+msgstr "Hastalık$Fakirsen hafif"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Avoid late treatment"
+msgid "Illness$Avoid late treatment"
+msgstr "Hastalık$Tedaviyi geciktirme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Depends on your outlook"
+msgid "Illness$Depends on your outlook"
+msgstr "Hastalık$Bakış açına bağlı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Illness$Disease draws near"
+msgid "Illness$Disease draws near"
+msgstr "Hastalık$Hastalık yaklaşıyor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Life & Death$High likelihood of life"
+msgid "Life & Death$High likelihood of life"
+msgstr "Yaşam & Ölüm$Yaşama ihtimali yüksek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Life & Death$Will live if poor"
+msgid "Life & Death$Will live if poor"
+msgstr "Yaşam & Ölüm$Fakirsen yaşarsın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Life & Death$At risk if rich"
+msgid "Life & Death$At risk if rich"
+msgstr "Yaşam & Ölüm$Zenginsen tehlikede"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Life & Death$Short but sweet"
+msgid "Life & Death$Short but sweet"
+msgstr "Yaşam & Ölüm$Kısa ama tatlı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Life & Death$『Live』 on"
+msgid "Life & Death$『Live』 on"
+msgstr "Yaşam & Ölüm$『Yaşamaya』 devam"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Life & Death$Fight to the 『death』"
+msgid "Life & Death$Fight to the 『death』"
+msgstr "Yaşam & Ölüm$『Ölümüne』 savaş"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Life & Death$Blow your brains out"
+msgid "Life & Death$Blow your brains out"
+msgstr "Yaşam & Ölüm$Beynini dağıt"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Life & Death$I'll kill you slowly"
+msgid "Life & Death$I'll kill you slowly"
+msgstr "Yaşam & Ölüm$Seni yavaş yavaş öldüreceğim"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Life & Death$Still Alive"
+msgid "Life & Death$Still Alive"
+msgstr "Yaşam & Ölüm$Still Alive"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Life & Death$Is that 『junk』?"
+msgid "Life & Death$Is that 『junk』?"
+msgstr "Yaşam & Ölüm$O 『hurda』 mı?"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Life & Death$Zombies are people too"
+msgid "Life & Death$Zombies are people too"
+msgstr "Yaşam & Ölüm$Zombiler de insandır"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Easy birth: 『Boy』"
+msgid "Childbirth$Easy birth: 『Boy』"
+msgstr "Doğum$Kolay doğum: 『Erkek』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Blessed with a 『Boy』"
+msgid "Childbirth$Blessed with a 『Boy』"
+msgstr "Doğum$『Erkek』 evlatla kutsanacaksın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Easy birth: 『Girl』"
+msgid "Childbirth$Easy birth: 『Girl』"
+msgstr "Doğum$Kolay doğum: 『Kız』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Blessed with a 『girl』"
+msgid "Childbirth$Blessed with a 『girl』"
+msgstr "Doğum$『Kız』 evlatla kutsanacaksın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Easy birth, relax"
+msgid "Childbirth$Easy birth, relax"
+msgstr "Doğum$Kolay doğum, rahat ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$A little delayed"
+msgid "Childbirth$A little delayed"
+msgstr "Doğum$Biraz gecikecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Something to be worried about"
+msgid "Childbirth$Something to be worried about"
+msgstr "Doğum$Kaygı verecek bir şey var"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Always keep a charm nearby"
+msgid "Childbirth$Always keep a charm nearby"
+msgstr "Doğum$Yanında hep bir muska olsun"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Be careful after birth"
+msgid "Childbirth$Be careful after birth"
+msgstr "Doğum$Doğum sonrası dikkat"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Don't raise the boy wrong"
+msgid "Childbirth$Don't raise the boy wrong"
+msgstr "Doğum$Oğlunu yanlış yetiştirme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Don't raise the 『girl』 wrong"
+msgid "Childbirth$Don't raise the 『girl』 wrong"
+msgstr "Doğum$『Kızını』 yanlış yetiştirme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Beware of September"
+msgid "Childbirth$Beware of September"
+msgstr "Doğum$Eylülden sakın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Robust child"
+msgid "Childbirth$Robust child"
+msgstr "Doğum$Gürbüz çocuk"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Take care of the mother"
+msgid "Childbirth$Take care of the mother"
+msgstr "Doğum$Anneye iyi bak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Take care in the naming"
+msgid "Childbirth$Take care in the naming"
+msgstr "Doğum$İsim koyarken dikkat"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Healthy mother and child"
+msgid "Childbirth$Healthy mother and child"
+msgstr "Doğum$Anne ve çocuk sağlıklı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Just pop it out already"
+msgid "Childbirth$Just pop it out already"
+msgstr "Doğum$Doğur artık şunu"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Might be your imagination"
+msgid "Childbirth$Might be your imagination"
+msgstr "Doğum$Belki de sana öyle geliyor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$I've given birth to a monkey"
+msgid "Childbirth$I've given birth to a monkey"
+msgstr "Doğum$Bir maymun doğurdum"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Hope for 『twins』"
+msgid "Childbirth$Hope for 『twins』"
+msgstr "Doğum$『İkiz』 umudu"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Irregular"
+msgid "Childbirth$Irregular"
+msgstr "Doğum$Düzensiz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$★『★』 Explosive 『★』 Birth 『★』★"
+msgid "Childbirth$★『★』 Explosive 『★』 Birth 『★』★"
+msgstr "Doğum$★『★』 Patlayıcı 『★』 Doğum 『★』★"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$Is it yours?"
+msgid "Childbirth$Is it yours?"
+msgstr "Doğum$Senden mi?"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Childbirth$From which comes 『love』"
+msgid "Childbirth$From which comes 『love』"
+msgstr "Doğum$『Aşk』 oradan doğar"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Household$『Harmony』"
+msgid "Household$『Harmony』"
+msgstr "Hane$『Uyum』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Household$Troubles await"
+msgid "Household$Troubles await"
+msgstr "Hane$Sorunlar kapıda"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Household$New changes cause unrest"
+msgid "Household$New changes cause unrest"
+msgstr "Hane$Yeni değişim huzursuzluk getirir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Household$Fortune depends on the marriage"
+msgid "Household$Fortune depends on the marriage"
+msgstr "Hane$Talih evliliğe bağlı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Household$Depends on parent-child 『bonds』"
+msgid "Household$Depends on parent-child 『bonds』"
+msgstr "Hane$Ana-evlat 『bağına』 bağlı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Household$Like a boat on the open ocean"
+msgid "Household$Like a boat on the open ocean"
+msgstr "Hane$Açık denizde kayık gibi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Household$A broken bone heals stronger"
+msgid "Household$A broken bone heals stronger"
+msgstr "Hane$Kırılan kemik daha sağlam kaynar"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Household$Unchanging 『tranquility』"
+msgid "Household$Unchanging 『tranquility』"
+msgstr "Hane$Değişmeyen 『huzur』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Household$Bonds will deepen"
+msgid "Household$Bonds will deepen"
+msgstr "Hane$Bağlar güçlenecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Household$Will collapse like a sand castle"
+msgid "Household$Will collapse like a sand castle"
+msgstr "Hane$Kumdan kale gibi yıkılacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Household$See you in court"
+msgid "Household$See you in court"
+msgstr "Hane$Mahkemede görüşürüz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Aid$A lot to lose"
+msgid "Aid$A lot to lose"
+msgstr "Yardım$Kaybedeceğin çok şey var"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Aid$Is its own reward"
+msgid "Aid$Is its own reward"
+msgstr "Yardım$Ödülü kendisidir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Aid$Helping others is 『lucky』"
+msgid "Aid$Helping others is 『lucky』"
+msgstr "Yardım$Başkasına yardım 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Aid$Set off an explosion"
+msgid "Aid$Set off an explosion"
+msgstr "Yardım$Bir patlama başlat"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Aid$Inspiring others is 『lucky』"
+msgid "Aid$Inspiring others is 『lucky』"
+msgstr "Yardım$Başkasına ilham vermek 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Aid$Encouragement brings 『happiness』"
+msgid "Aid$Encouragement brings 『happiness』"
+msgstr "Yardım$Cesaret vermek 『mutluluk』 getirir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Aid$Master"
+msgid "Aid$Master"
+msgstr "Yardım$Efendi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Aid$All for nothing"
+msgid "Aid$All for nothing"
+msgstr "Yardım$Hepsi boşuna"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Abstain"
+msgid "Food & Drink$Abstain"
+msgstr "Yiyecek & İçecek$Perhiz et"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Don't drink too much"
+msgid "Food & Drink$Don't drink too much"
+msgstr "Yiyecek & İçecek$Fazla içme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Avoid spoiled goods"
+msgid "Food & Drink$Avoid spoiled goods"
+msgstr "Yiyecek & İçecek$Bozulmuşlardan uzak dur"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Seconds: 『Lucky』"
+msgid "Food & Drink$Seconds: 『Lucky』"
+msgstr "Yiyecek & İçecek$İkinci tabak: 『Uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Free food: 『Lucky』"
+msgid "Food & Drink$Free food: 『Lucky』"
+msgstr "Yiyecek & İçecek$Bedava yemek: 『Uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Gluttony is unlucky"
+msgid "Food & Drink$Gluttony is unlucky"
+msgstr "Yiyecek & İçecek$Oburluk uğursuzdur"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Convenience store food is enough"
+msgid "Food & Drink$Convenience store food is enough"
+msgstr "Yiyecek & İçecek$Market yemeği yeter"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Udon Day"
+msgid "Food & Drink$Udon Day"
+msgstr "Yiyecek & İçecek$Udon Günü"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Soba Day"
+msgid "Food & Drink$Soba Day"
+msgstr "Yiyecek & İçecek$Soba Günü"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Eat salted pasta, too"
+msgid "Food & Drink$Eat salted pasta, too"
+msgstr "Yiyecek & İçecek$Tuzlu makarna da ye"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Wheat noodles are 『elegant』"
+msgid "Food & Drink$Wheat noodles are 『elegant』"
+msgstr "Yiyecek & İçecek$Buğday eriştesi 『zariftir』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Raised on milk, huh?"
+msgid "Food & Drink$Raised on milk, huh?"
+msgstr "Yiyecek & İçecek$Sütle büyümüşsün, ha?"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$O『kono』miyaki bowl"
+msgid "Food & Drink$O『kono』miyaki bowl"
+msgstr "Yiyecek & İçecek$O『kono』miyaki kasesi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$...It was crude."
+msgid "Food & Drink$...It was crude."
+msgstr "Yiyecek & İçecek$...Kabaca yapılmış."
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Handmade lunchbox: 『Very Lucky』"
+msgid "Food & Drink$Handmade lunchbox: 『Very Lucky』"
+msgstr "Yiyecek & İçecek$El yapımı bento: 『Çok Uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Dora『ya』ki"
+msgid "Food & Drink$Dora『ya』ki"
+msgstr "Yiyecek & İçecek$Dora『ya』ki"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Oban-『ya』ki"
+msgid "Food & Drink$Oban-『ya』ki"
+msgstr "Yiyecek & İçecek$Oban-『ya』ki"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Infinite mandarins"
+msgid "Food & Drink$Infinite mandarins"
+msgstr "Yiyecek & İçecek$Sınırsız mandalina"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$『Mapo Hell』"
+msgid "Food & Drink$『Mapo Hell』"
+msgstr "Yiyecek & İçecek$『Mapo Cehennemi』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Tiger butter～"
+msgid "Food & Drink$Tiger butter～"
+msgstr "Yiyecek & İçecek$Kaplan tereyağı～"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Multiplying wakame"
+msgid "Food & Drink$Multiplying wakame"
+msgstr "Yiyecek & İçecek$Çoğalan wakame"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Crim『son』 Raf『flesia』 cake"
+msgid "Food & Drink$Crim『son』 Raf『flesia』 cake"
+msgstr "Yiyecek & İçecek$Kı『zıl』 Raf『flesia』 pastası"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Curry: 『mild』"
+msgid "Food & Drink$Curry: 『mild』"
+msgstr "Yiyecek & İçecek$Köri: 『az acılı』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Curry: 『medium』"
+msgid "Food & Drink$Curry: 『medium』"
+msgstr "Yiyecek & İçecek$Köri: 『orta acılı』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Curry: 『hot』"
+msgid "Food & Drink$Curry: 『hot』"
+msgstr "Yiyecek & İçecek$Köri: 『acılı』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Curry: 『super hot』"
+msgid "Food & Drink$Curry: 『super hot』"
+msgstr "Yiyecek & İçecek$Köri: 『çok acılı』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Curry: 『ultra hot』"
+msgid "Food & Drink$Curry: 『ultra hot』"
+msgstr "Yiyecek & İçecek$Köri: 『aşırı acılı』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Curry bread♪"
+msgid "Food & Drink$Curry bread♪"
+msgstr "Yiyecek & İçecek$Körili çörek♪"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Large serving"
+msgid "Food & Drink$Large serving"
+msgstr "Yiyecek & İçecek$Büyük porsiyon"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Millennial serving"
+msgid "Food & Drink$Millennial serving"
+msgstr "Yiyecek & İçecek$Bin yıllık porsiyon"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$『Galactic』 serving"
+msgid "Food & Drink$『Galactic』 serving"
+msgstr "Yiyecek & İçecek$『Galaktik』 porsiyon"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$『Cosmic』 serving"
+msgid "Food & Drink$『Cosmic』 serving"
+msgstr "Yiyecek & İçecek$『Kozmik』 porsiyon"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$『Big Bang serving』"
+msgid "Food & Drink$『Big Bang serving』"
+msgstr "Yiyecek & İçecek$『Big Bang porsiyonu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$『Female』 body sushi"
+msgid "Food & Drink$『Female』 body sushi"
+msgstr "Yiyecek & İçecek$『Kadın』 bedeninde suşi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Tsuke『men』: Lucky"
+msgid "Food & Drink$Tsuke『men』: Lucky"
+msgstr "Yiyecek & İçecek$Tsuke『men』: Uğurlu"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Deep-fried cod and potatoes"
+msgid "Food & Drink$Deep-fried cod and potatoes"
+msgstr "Yiyecek & İçecek$Kızarmış morina ve patates"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Quench your thirst"
+msgid "Food & Drink$Quench your thirst"
+msgstr "Yiyecek & İçecek$Susuzluğunu gider"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$It's like bathing"
+msgid "Food & Drink$It's like bathing"
+msgstr "Yiyecek & İçecek$Banyo yapmak gibi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$All you can eat"
+msgid "Food & Drink$All you can eat"
+msgstr "Yiyecek & İçecek$Açık büfe"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$Get hammered 『drunk』"
+msgid "Food & Drink$Get hammered 『drunk』"
+msgstr "Yiyecek & İçecek$Kör kütük 『sarhoş』 ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Food & Drink$『MAX』 Coffee"
+msgid "Food & Drink$『MAX』 Coffee"
+msgstr "Yiyecek & İçecek$『MAX』 Coffee"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business$Good. Medium profit"
+msgid "Business$Good. Medium profit"
+msgstr "Ticaret$İyi. Orta kar"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business$Reasonable profit"
+msgid "Business$Reasonable profit"
+msgstr "Ticaret$Makul kar"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business$Small profit but long-term"
+msgid "Business$Small profit but long-term"
+msgstr "Ticaret$Az ama uzun vadeli kar"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business$TSE First Section listed"
+msgid "Business$TSE First Section listed"
+msgstr "Ticaret$Tokyo Borsası Birinci Pazar'da"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business$Risk of bankruptcy"
+msgid "Business$Risk of bankruptcy"
+msgstr "Ticaret$İflas riski"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business$Will lose clients"
+msgid "Business$Will lose clients"
+msgstr "Ticaret$Müşteri kaybedeceksin"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business$『Great prosperity』"
+msgid "Business$『Great prosperity』"
+msgstr "Ticaret$『Büyük refah』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business$『Top-shelf sake』"
+msgid "Business$『Top-shelf sake』"
+msgstr "Ticaret$『Birinci sınıf sake』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business$Flood of complaints"
+msgid "Business$Flood of complaints"
+msgstr "Ticaret$Şikayet yağmuru"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business Practice$Unprofitable"
+msgid "Business Practice$Unprofitable"
+msgstr "İş Yürütme$Karsız"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business Practice$Good at first, then bad"
+msgid "Business Practice$Good at first, then bad"
+msgstr "İş Yürütme$Başta iyi, sonra kötü"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business Practice$Bad at first, then good"
+msgid "Business Practice$Bad at first, then good"
+msgstr "İş Yürütme$Başta kötü, sonra iyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business Practice$Will be a tough sell"
+msgid "Business Practice$Will be a tough sell"
+msgstr "İş Yürütme$Satması zor olacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business Practice$Popular and profitable"
+msgid "Business Practice$Popular and profitable"
+msgstr "İş Yürütme$Popüler ve karlı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business Practice$『Lucky』 if related to water"
+msgid "Business Practice$『Lucky』 if related to water"
+msgstr "İş Yürütme$Suyla ilgiliyse 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Business Practice$『Lucky』 if related to land"
+msgid "Business Practice$『Lucky』 if related to land"
+msgstr "İş Yürütme$Toprakla ilgiliyse 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Sales$Rushing would be a loss"
+msgid "Sales$Rushing would be a loss"
+msgstr "Satış$Acele etmek zarar ettirir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Sales$Middling"
+msgid "Sales$Middling"
+msgstr "Satış$Vasat"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Sales$『Excellent』"
+msgid "Sales$『Excellent』"
+msgstr "Satış$『Mükemmel』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Sales$Poor"
+msgid "Sales$Poor"
+msgstr "Satış$Zayıf"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Sales$Wait"
+msgid "Sales$Wait"
+msgstr "Satış$Bekle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Market$Do nothing and wait for profit"
+msgid "Market$Do nothing and wait for profit"
+msgstr "Piyasa$Hiçbir şey yapma, karı bekle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Market$Will turn up in the thousands"
+msgid "Market$Will turn up in the thousands"
+msgstr "Piyasa$Binlerce çıkacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Market$From heaven to 『hell』"
+msgid "Market$From heaven to 『hell』"
+msgstr "Piyasa$Cennetten 『cehenneme』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Market$Opportunities in the coming storm"
+msgid "Market$Opportunities in the coming storm"
+msgstr "Piyasa$Yaklaşan fırtınada fırsatlar"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$『Lucky』 if you pull things together"
+msgid "Enterprise$『Lucky』 if you pull things together"
+msgstr "Girişim$Toparlarsan 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Nothing but thrift"
+msgid "Enterprise$Nothing but thrift"
+msgstr "Girişim$Tek çare tutumluluk"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Time to make a stand"
+msgid "Enterprise$Time to make a stand"
+msgstr "Girişim$Direnme vakti"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Stick with your old clients"
+msgid "Enterprise$Stick with your old clients"
+msgstr "Girişim$Eski müşterilerini bırakma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Go forth boldly"
+msgid "Enterprise$Go forth boldly"
+msgstr "Girişim$Cesurca ilerle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Be daring yet subtle"
+msgid "Enterprise$Be daring yet subtle"
+msgstr "Girişim$Hem cüretkar hem ince ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Deal with honesty"
+msgid "Enterprise$Deal with honesty"
+msgstr "Girişim$Dürüstçe iş yap"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Somewhat difficult"
+msgid "Enterprise$Somewhat difficult"
+msgstr "Girişim$Biraz zor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$One thing at a time"
+msgid "Enterprise$One thing at a time"
+msgstr "Girişim$Her şeyin sırası var"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Succeed with the help of family"
+msgid "Enterprise$Succeed with the help of family"
+msgstr "Girişim$Ailenin yardımıyla başar"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Strive to serve the world"
+msgid "Enterprise$Strive to serve the world"
+msgstr "Girişim$Dünyaya hizmet için çabala"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Listen to advice"
+msgid "Enterprise$Listen to advice"
+msgstr "Girişim$Öğütlere kulak ver"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Don't only pursue profit"
+msgid "Enterprise$Don't only pursue profit"
+msgstr "Girişim$Sırf kar peşinde koşma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Unprepared"
+msgid "Enterprise$Unprepared"
+msgstr "Girişim$Hazırlıksız"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Analyze, then deal"
+msgid "Enterprise$Analyze, then deal"
+msgstr "Girişim$Önce incele, sonra anlaş"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Complete your preparations"
+msgid "Enterprise$Complete your preparations"
+msgstr "Girişim$Hazırlığını tamamla"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Unexpected failure"
+msgid "Enterprise$Unexpected failure"
+msgstr "Girişim$Beklenmedik başarısızlık"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Stand on your effort"
+msgid "Enterprise$Stand on your effort"
+msgstr "Girişim$Emeğine güven"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Be generous to your partners"
+msgid "Enterprise$Be generous to your partners"
+msgstr "Girişim$Ortaklarına cömert ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Be prudent of risk"
+msgid "Enterprise$Be prudent of risk"
+msgstr "Girişim$Riske karşı temkinli ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$It's a bust～"
+msgid "Enterprise$It's a bust～"
+msgstr "Girişim$Battı gitti～"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Enterprise$Are you done yet?"
+msgid "Enterprise$Are you done yet?"
+msgstr "Girişim$Daha bitmedi mi?"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Tongue twisters: good"
+msgid "Tool$Tongue twisters: good"
+msgstr "Eşya$Tekerlemeler: iyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Stationary: good"
+msgid "Tool$Stationary: good"
+msgstr "Eşya$Kırtasiye: iyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Kotatsu & 『hi』bachi: good"
+msgid "Tool$Kotatsu & 『hi』bachi: good"
+msgstr "Eşya$Kotatsu & 『hi』bachi: iyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Body weight scale: Unlucky"
+msgid "Tool$Body weight scale: Unlucky"
+msgstr "Eşya$Tartı: Uğursuz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Cat 『pajamas』: 『Lucky』"
+msgid "Tool$Cat 『pajamas』: 『Lucky』"
+msgstr "Eşya$Kedi 『pijaması』: 『Uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Pendant: 『Lucky』"
+msgid "Tool$Pendant: 『Lucky』"
+msgstr "Eşya$Kolye: 『Uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Spectacles: 『Very lucky』"
+msgid "Tool$Spectacles: 『Very lucky』"
+msgstr "Eşya$Gözlük: 『Çok uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Thrown gauntlet: Unlucky"
+msgid "Tool$Thrown gauntlet: Unlucky"
+msgstr "Eşya$Fırlatılan eldiven: Uğursuz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Epoxy putty"
+msgid "Tool$Epoxy putty"
+msgstr "Eşya$Epoksi macun"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Plush toy"
+msgid "Tool$Plush toy"
+msgstr "Eşya$Peluş oyuncak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Wind chimes are 『lucky』"
+msgid "Tool$Wind chimes are 『lucky』"
+msgstr "Eşya$Rüzgar çanı 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Foreign-made bra"
+msgid "Tool$Foreign-made bra"
+msgstr "Eşya$Yabancı malı sutyen"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$『Bloomers』"
+msgid "Tool$『Bloomers』"
+msgstr "Eşya$『Bloomer』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Tora-Shinai"
+msgid "Tool$Tora-Shinai"
+msgstr "Eşya$Tora-Shinai"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Monohoshizao"
+msgid "Tool$Monohoshizao"
+msgstr "Eşya$Monohoshizao"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Maid outfit: 『Lucky』"
+msgid "Tool$Maid outfit: 『Lucky』"
+msgstr "Eşya$Hizmetçi kıyafeti: 『Uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$『Full plate』"
+msgid "Tool$『Full plate』"
+msgstr "Eşya$『Tam zırh』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$Javelin: Unlucky"
+msgid "Tool$Javelin: Unlucky"
+msgstr "Eşya$Cirit: Uğursuz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Tool$crystal 『crystal』 crystal"
+msgid "Tool$crystal 『crystal』 crystal"
+msgstr "Eşya$kristal 『kristal』 kristal"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$Clear blue"
+msgid "Lucky Color$Clear blue"
+msgstr "Uğurlu Renk$Berrak mavi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$Brilliant 『red』"
+msgid "Lucky Color$Brilliant 『red』"
+msgstr "Uğurlu Renk$Parlak 『kızıl』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$Forced 『cherry』-pink"
+msgid "Lucky Color$Forced 『cherry』-pink"
+msgstr "Uğurlu Renk$Zoraki 『kiraz』 pembesi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$Premeditated silver"
+msgid "Lucky Color$Premeditated silver"
+msgstr "Uğurlu Renk$Taammüden gümüş"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$Tiger stripes"
+msgid "Lucky Color$Tiger stripes"
+msgstr "Uğurlu Renk$Kaplan çizgileri"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$Unassuming black"
+msgid "Lucky Color$Unassuming black"
+msgstr "Uğurlu Renk$Gösterişsiz siyah"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$Presumptuous shade of 『red』"
+msgid "Lucky Color$Presumptuous shade of 『red』"
+msgstr "Uğurlu Renk$Küstah bir 『kızıl』 tonu"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$Blunt blue"
+msgid "Lucky Color$Blunt blue"
+msgstr "Uğurlu Renk$Lafını sakınmayan mavi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$『Madam』-like purple"
+msgid "Lucky Color$『Madam』-like purple"
+msgstr "Uğurlu Renk$『Madam』 moru"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$Superhuman pewter"
+msgid "Lucky Color$Superhuman pewter"
+msgstr "Uğurlu Renk$İnsanüstü kurşuni"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$Gaudy ultramarine"
+msgid "Lucky Color$Gaudy ultramarine"
+msgstr "Uğurlu Renk$Cırtlak lacivert"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$Mastermind-like black"
+msgid "Lucky Color$Mastermind-like black"
+msgstr "Uğurlu Renk$Elebaşı siyahı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$『Goldy』 gold"
+msgid "Lucky Color$『Goldy』 gold"
+msgstr "Uğurlu Renk$『Altın Çocuk』 altını"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$Unfriendly gray"
+msgid "Lucky Color$Unfriendly gray"
+msgstr "Uğurlu Renk$Soğuk gri"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$Powerful orange"
+msgid "Lucky Color$Powerful orange"
+msgstr "Uğurlu Renk$Güçlü turuncu"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Lucky Color$Employed colorlessness"
+msgid "Lucky Color$Employed colorlessness"
+msgstr "Uğurlu Renk$İşe alınmış renksizlik"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Gradual improvement"
+msgid "Financial Prospects$Gradual improvement"
+msgstr "Para Durumu$Kademeli iyileşme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Wait for a golden opportunity"
+msgid "Financial Prospects$Wait for a golden opportunity"
+msgstr "Para Durumu$Altın fırsatı bekle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Use only what you have"
+msgid "Financial Prospects$Use only what you have"
+msgstr "Para Durumu$Yalnız elindekini kullan"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Spend according to plan"
+msgid "Financial Prospects$Spend according to plan"
+msgstr "Para Durumu$Planlı harca"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Give 『&』 take"
+msgid "Financial Prospects$Give 『&』 take"
+msgstr "Para Durumu$Ver 『&』 al"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Yield not to temptation"
+msgid "Financial Prospects$Yield not to temptation"
+msgstr "Para Durumu$Ayartıya kapılma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Secure your funds"
+msgid "Financial Prospects$Secure your funds"
+msgstr "Para Durumu$Paranı güvene al"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Avoid large purchases"
+msgid "Financial Prospects$Avoid large purchases"
+msgstr "Para Durumu$Büyük alışverişten kaçın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Non liquid assets"
+msgid "Financial Prospects$Non liquid assets"
+msgstr "Para Durumu$Likit olmayan varlıklar"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Overcome hostile intentions"
+msgid "Financial Prospects$Overcome hostile intentions"
+msgstr "Para Durumu$Düşmanca niyetleri aş"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$The 『first』 business is 『lucky』"
+msgid "Financial Prospects$The 『first』 business is 『lucky』"
+msgstr "Para Durumu$『İlk』 iş 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Remodeling is 『lucky』"
+msgid "Financial Prospects$Remodeling is 『lucky』"
+msgstr "Para Durumu$Tadilat 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Choose superior products"
+msgid "Financial Prospects$Choose superior products"
+msgstr "Para Durumu$Üstün ürünleri seç"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Economizing is everything"
+msgid "Financial Prospects$Economizing is everything"
+msgstr "Para Durumu$Tutumluluk her şeydir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$There is value in free items"
+msgid "Financial Prospects$There is value in free items"
+msgstr "Para Durumu$Bedavada da değer var"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$『Rare』 products bring 『fortune』"
+msgid "Financial Prospects$『Rare』 products bring 『fortune』"
+msgstr "Para Durumu$『Nadir』 ürün 『talih』 getirir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Harmony invites profit"
+msgid "Financial Prospects$Harmony invites profit"
+msgstr "Para Durumu$Uyum kar getirir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Don't forget 『gratitude』"
+msgid "Financial Prospects$Don't forget 『gratitude』"
+msgstr "Para Durumu$『Minneti』 unutma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Wait for a turn in fortunes"
+msgid "Financial Prospects$Wait for a turn in fortunes"
+msgstr "Para Durumu$Talihin dönmesini bekle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Two people are fine"
+msgid "Financial Prospects$Two people are fine"
+msgstr "Para Durumu$İki kişi iyidir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Financial Prospects$Will lose important product"
+msgid "Financial Prospects$Will lose important product"
+msgstr "Para Durumu$Önemli ürün kaybedeceksin"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Debt$Harmful"
+msgid "Debt$Harmful"
+msgstr "Borç$Zararlı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Debt$Unlucky"
+msgid "Debt$Unlucky"
+msgstr "Borç$Uğursuz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Debt$『Opportunity』"
+msgid "Debt$『Opportunity』"
+msgstr "Borç$『Fırsat』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Debt$Good"
+msgid "Debt$Good"
+msgstr "Borç$İyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Gambling$Remember 『thyself』"
+msgid "Gambling$Remember 『thyself』"
+msgstr "Kumar$『Kendini』 bil"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Gambling$Beginner's 『luck』"
+msgid "Gambling$Beginner's 『luck』"
+msgstr "Kumar$Acemi 『şansı』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Gambling$Avoid it"
+msgid "Gambling$Avoid it"
+msgstr "Kumar$Uzak dur"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Gambling$Unlucky"
+msgid "Gambling$Unlucky"
+msgstr "Kumar$Uğursuz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Gambling$East South West North White Green 『Red』"
+msgid "Gambling$East South West North White Green 『Red』"
+msgstr "Kumar$Doğu Güney Batı Kuzey Beyaz Yeşil 『Kızıl』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Gambling$Sorry, that was a 『win』 by discard"
+msgid "Gambling$Sorry, that was a 『win』 by discard"
+msgstr "Kumar$Pardon, attığın taşla 『kazandım』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Gambling$『Heavenly Hand』"
+msgid "Gambling$『Heavenly Hand』"
+msgstr "Kumar$『Göksel El』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Gambling$『Hell』 fished hand"
+msgid "Gambling$『Hell』 fished hand"
+msgstr "Kumar$『Cehennemden』 avlanan el"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Gambling$Mixing... mixing tiles..."
+msgid "Gambling$Mixing... mixing tiles..."
+msgstr "Kumar$Karıştır... taşları karıştır..."
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Reward for hard work"
+msgid "Employment$Reward for hard work"
+msgstr "İş$Emeğinin ödülü"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Your wish all depends on your effort"
+msgid "Employment$Your wish all depends on your effort"
+msgstr "İş$Dileğin tamamen çabana bağlı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Involving water, 『lucky』"
+msgid "Employment$Involving water, 『lucky』"
+msgstr "İş$Su işleri 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Involving earth, 『lucky』"
+msgid "Employment$Involving earth, 『lucky』"
+msgstr "İş$Toprak işleri 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Do not become 『ecstatic』"
+msgid "Employment$Do not become 『ecstatic』"
+msgstr "İş$『Kendinden geçme』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Unclear outlook"
+msgid "Employment$Unclear outlook"
+msgstr "İş$Belirsiz görünüm"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Expectations will come true"
+msgid "Employment$Expectations will come true"
+msgstr "İş$Beklentiler gerçekleşecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Won't work out"
+msgid "Employment$Won't work out"
+msgstr "İş$Yürümeyecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Something to be gained from quitting"
+msgid "Employment$Something to be gained from quitting"
+msgstr "İş$İstifadan kazancın olacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Many unfortunate events"
+msgid "Employment$Many unfortunate events"
+msgstr "İş$Pek çok talihsiz olay"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Change is coming"
+msgid "Employment$Change is coming"
+msgstr "İş$Değişim kapıda"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$You'll gain a good boss"
+msgid "Employment$You'll gain a good boss"
+msgstr "İş$İyi bir patronun olacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Slow, but will work out"
+msgid "Employment$Slow, but will work out"
+msgstr "İş$Yavaş ama olacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Take it slow"
+msgid "Employment$Take it slow"
+msgstr "İş$Ağırdan al"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Stay faithful for 『good luck』"
+msgid "Employment$Stay faithful for 『good luck』"
+msgstr "İş$『Şans』 için sadık kal"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$Discretion is 『lucky』"
+msgid "Employment$Discretion is 『lucky』"
+msgstr "İş$Ağzı sıkılık 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employment$You'll fail if you do"
+msgid "Employment$You'll fail if you do"
+msgstr "İş$Yaparsan başaramazsın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employee$Unlucky"
+msgid "Employee$Unlucky"
+msgstr "Çalışan$Uğursuz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employee$Good"
+msgid "Employee$Good"
+msgstr "Çalışan$İyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employee$『Lucky』"
+msgid "Employee$『Lucky』"
+msgstr "Çalışan$『Uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employee$『Lucky』 if related to water"
+msgid "Employee$『Lucky』 if related to water"
+msgstr "Çalışan$Suyla ilgiliyse 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Employee$『Lucky』 if related to land"
+msgid "Employee$『Lucky』 if related to land"
+msgstr "Çalışan$Toprakla ilgiliyse 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Unlucky to depend on others"
+msgid "Work$Unlucky to depend on others"
+msgstr "Çalışma$Başkasına bel bağlamak uğursuz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Don't postpone"
+msgid "Work$Don't postpone"
+msgstr "Çalışma$Erteleme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Be careful at first"
+msgid "Work$Be careful at first"
+msgstr "Çalışma$Başta dikkatli ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Reflect and build on mistakes"
+msgid "Work$Reflect and build on mistakes"
+msgstr "Çalışma$Hatalarından ders çıkar"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Disgrace is a springboard to success"
+msgid "Work$Disgrace is a springboard to success"
+msgstr "Çalışma$Rezillik başarının basamağıdır"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Believe in yourself"
+msgid "Work$Believe in yourself"
+msgstr "Çalışma$Kendine inan"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Others will count on you"
+msgid "Work$Others will count on you"
+msgstr "Çalışma$Herkes sana güvenecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$At your own pace"
+msgid "Work$At your own pace"
+msgstr "Çalışma$Kendi temponda"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Plan several months ahead"
+msgid "Work$Plan several months ahead"
+msgstr "Çalışma$Aylar öncesinden planla"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Bad no matter what you do"
+msgid "Work$Bad no matter what you do"
+msgstr "Çalışma$Ne yapsan kötü"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$『Lucky』 if you do everything asked of you"
+msgid "Work$『Lucky』 if you do everything asked of you"
+msgstr "Çalışma$Her isteneni yaparsan 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Procrastination is prohibited"
+msgid "Work$Procrastination is prohibited"
+msgstr "Çalışma$Ertelemek yasak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$『Lucky』 time to restart a suspended project"
+msgid "Work$『Lucky』 time to restart a suspended project"
+msgstr "Çalışma$Askıdaki işe dönmenin 『uğurlu』 vakti"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Not to be trusted lightly"
+msgid "Work$Not to be trusted lightly"
+msgstr "Çalışma$Kolay kolay güvenilmez"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$You'll get along with many people"
+msgid "Work$You'll get along with many people"
+msgstr "Çalışma$Pek çok kişiyle anlaşacaksın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Only your failures will stand out"
+msgid "Work$Only your failures will stand out"
+msgstr "Çalışma$Sadece hataların göze batacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Won't go well"
+msgid "Work$Won't go well"
+msgstr "Çalışma$İyi gitmeyecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Harmony over persuasion"
+msgid "Work$Harmony over persuasion"
+msgstr "Çalışma$İknadan önce uyum"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Take on a coordinating role"
+msgid "Work$Take on a coordinating role"
+msgstr "Çalışma$Koordinatör rolünü üstlen"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Relax and think"
+msgid "Work$Relax and think"
+msgstr "Çalışma$Rahatla ve düşün"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Flashy conduct is unlucky"
+msgid "Work$Flashy conduct is unlucky"
+msgstr "Çalışma$Gösterişli davranış uğursuz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Thoughtfulness is essential"
+msgid "Work$Thoughtfulness is essential"
+msgstr "Çalışma$Düşüncelilik şart"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Understand the other side"
+msgid "Work$Understand the other side"
+msgstr "Çalışma$Karşı tarafı anla"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Prepare the environment"
+msgid "Work$Prepare the environment"
+msgstr "Çalışma$Ortamı hazırla"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$『Lucky』 if you settle things"
+msgid "Work$『Lucky』 if you settle things"
+msgstr "Çalışma$İşleri bağlarsan 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$『Morning』 greetings are 『lucky』"
+msgid "Work$『Morning』 greetings are 『lucky』"
+msgstr "Çalışma$『Sabah』 selamı 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Always be kind"
+msgid "Work$Always be kind"
+msgstr "Çalışma$Daima nazik ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Nothing but fruitless effort"
+msgid "Work$Nothing but fruitless effort"
+msgstr "Çalışma$Boşa emekten başka şey yok"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$You will lose your 『passion』"
+msgid "Work$You will lose your 『passion』"
+msgstr "Çalışma$『Tutkunu』 yitireceksin"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$You'll make a mistake right away"
+msgid "Work$You'll make a mistake right away"
+msgstr "Çalışma$Hemen bir hata yapacaksın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$You'll be confused by the atmosphere"
+msgid "Work$You'll be confused by the atmosphere"
+msgstr "Çalışma$Havadan kafan karışacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$You are hated"
+msgid "Work$You are hated"
+msgstr "Çalışma$Senden nefret ediliyor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Verbal 『gaffe』"
+msgid "Work$Verbal 『gaffe』"
+msgstr "Çalışma$Sözlü 『gaf』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Work$Don't want to"
+msgid "Work$Don't want to"
+msgstr "Çalışma$Canım istemiyor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$Unilateral action is unlucky"
+msgid "Conflict$Unilateral action is unlucky"
+msgstr "Çatışma$Tek taraflı hareket uğursuz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$Better to say nothing"
+msgid "Conflict$Better to say nothing"
+msgstr "Çatışma$Hiçbir şey söylemesen daha iyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$『Win』"
+msgid "Conflict$『Win』"
+msgstr "Çatışma$『Zafer』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$Lose"
+msgid "Conflict$Lose"
+msgstr "Çatışma$Yenilgi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$Be discreet"
+msgid "Conflict$Be discreet"
+msgstr "Çatışma$Ağzı sıkı ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$Loss will bear profit"
+msgid "Conflict$Loss will bear profit"
+msgstr "Çatışma$Kayıp kara dönüşecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$Kamakura now"
+msgid "Conflict$Kamakura now"
+msgstr "Çatışma$Şimdi Kamakura vakti"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$Spectacular reversal of 『fortunes』"
+msgid "Conflict$Spectacular reversal of 『fortunes』"
+msgstr "Çatışma$『Talihin』 muhteşem dönüşü"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$Find a compromise"
+msgid "Conflict$Find a compromise"
+msgstr "Çatışma$Bir uzlaşma bul"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$No victory"
+msgid "Conflict$No victory"
+msgstr "Çatışma$Zafer yok"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$Verbally abuse them"
+msgid "Conflict$Verbally abuse them"
+msgstr "Çatışma$Ağzına geleni söyle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$You can make up"
+msgid "Conflict$You can make up"
+msgstr "Çatışma$Barışabilirsiniz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$You can rest when you're dead"
+msgid "Conflict$You can rest when you're dead"
+msgstr "Çatışma$Ölünce dinlenirsin"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$Needless emotional 『fire』"
+msgid "Conflict$Needless emotional 『fire』"
+msgstr "Çatışma$Gereksiz duygusal 『ateş』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$Death won't be in vain"
+msgid "Conflict$Death won't be in vain"
+msgstr "Çatışma$Ölüm boşa gitmeyecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$Better than peace"
+msgid "Conflict$Better than peace"
+msgstr "Çatışma$Barıştan iyidir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$Sir, yes sir"
+msgid "Conflict$Sir, yes sir"
+msgstr "Çatışma$Emredersiniz komutanım"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$You 『love』 war"
+msgid "Conflict$You 『love』 war"
+msgstr "Çatışma$Savaşı 『seviyorsun』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$Then it's 『war』"
+msgid "Conflict$Then it's 『war』"
+msgstr "Çatışma$O halde 『savaş』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$You won't win an aerial battle"
+msgid "Conflict$You won't win an aerial battle"
+msgstr "Çatışma$Hava muharebesini kazanamazsın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Conflict$The battlefield is 『hell』"
+msgid "Conflict$The battlefield is 『hell』"
+msgstr "Çatışma$Savaş meydanı 『cehennemdir』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Competition$Less speed, more destruction"
+msgid "Competition$Less speed, more destruction"
+msgstr "Rekabet$Daha az hız, daha çok yıkım"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Competition$First to act 『wins for sure』"
+msgid "Competition$First to act 『wins for sure』"
+msgstr "Rekabet$İlk davranan 『kesin kazanır』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Competition$Search and 『destroy』"
+msgid "Competition$Search and 『destroy』"
+msgstr "Rekabet$Ara ve 『yok et』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Competition$What a loser"
+msgid "Competition$What a loser"
+msgstr "Rekabet$Ne ezik"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Competition$You'll be killed by me"
+msgid "Competition$You'll be killed by me"
+msgstr "Rekabet$Elimden öleceksin"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Competition$Don't think. Feel"
+msgid "Competition$Don't think. Feel"
+msgstr "Rekabet$Düşünme. Hisset"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Competition$Lose when it counts"
+msgid "Competition$Lose when it counts"
+msgstr "Rekabet$Kritik anda kaybet"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Competition$Feels good～"
+msgid "Competition$Feels good～"
+msgstr "Rekabet$Ne iyi hissettiriyor～"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Competition$□ Button is unlucky"
+msgid "Competition$□ Button is unlucky"
+msgstr "Rekabet$□ Düğmesi uğursuz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$『Win』"
+msgid "Litigation$『Win』"
+msgstr "Dava$『Zafer』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$『Opportunity』"
+msgid "Litigation$『Opportunity』"
+msgstr "Dava$『Fırsat』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$Lose"
+msgid "Litigation$Lose"
+msgstr "Dava$Yenilgi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$Win after a long fight"
+msgid "Litigation$Win after a long fight"
+msgstr "Dava$Uzun mücadele sonunda kazan"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$Settlement is 『lucky』"
+msgid "Litigation$Settlement is 『lucky』"
+msgstr "Dava$Uzlaşma 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$The poor have a fighting chance"
+msgid "Litigation$The poor have a fighting chance"
+msgstr "Dava$Fakirin de şansı var"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$The wealthy will be at risk later"
+msgid "Litigation$The wealthy will be at risk later"
+msgstr "Dava$Zengin sonradan tehlikede"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$Not as you expected"
+msgid "Litigation$Not as you expected"
+msgstr "Dava$Beklediğin gibi değil"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$Cry "
+msgid "Litigation$Cry "
+msgstr "Dava$Ağla "
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$That's a lie!"
+msgid "Litigation$That's a lie!"
+msgstr "Dava$Yalan bu!"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$「『Victory』」"
+msgid "Litigation$「『Victory』」"
+msgstr "Dava$「『Zafer』」"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$『Objection』!"
+msgid "Litigation$『Objection』!"
+msgstr "Dava$『İtiraz』!"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$Silently"
+msgid "Litigation$Silently"
+msgstr "Dava$Sessizce"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$You are the 『criminal』"
+msgid "Litigation$You are the 『criminal』"
+msgstr "Dava$『Suçlu』 sensin"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$Genuine tears are 『lucky』"
+msgid "Litigation$Genuine tears are 『lucky』"
+msgstr "Dava$Sahici gözyaşı 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Litigation$Psychiatric examination is 『lucky』"
+msgid "Litigation$Psychiatric examination is 『lucky』"
+msgstr "Dava$Psikiyatri muayenesi 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Construction$Proceed with consideration"
+msgid "Construction$Proceed with consideration"
+msgstr "İnşaat$Özenle ilerle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Construction$Don't skimp on the foundation"
+msgid "Construction$Don't skimp on the foundation"
+msgstr "İnşaat$Temelden kısma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Construction$Pay attention to drainage"
+msgid "Construction$Pay attention to drainage"
+msgstr "İnşaat$Drenaja dikkat et"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Construction$Pay attention to ventilation"
+msgid "Construction$Pay attention to ventilation"
+msgstr "İnşaat$Havalandırmaya dikkat et"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Construction$Visiting the site is 『lucky』"
+msgid "Construction$Visiting the site is 『lucky』"
+msgstr "İnşaat$Şantiyeyi ziyaret 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Construction$Lighting is crucial"
+msgid "Construction$Lighting is crucial"
+msgstr "İnşaat$Aydınlatma çok önemli"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Construction$Consider the cleanup"
+msgid "Construction$Consider the cleanup"
+msgstr "İnşaat$Temizliği de hesaba kat"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Construction$Remodel after deliberation"
+msgid "Construction$Remodel after deliberation"
+msgstr "İnşaat$İyice düşünüp tadilat yap"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Construction$Building a living room is 『lucky』"
+msgid "Construction$Building a living room is 『lucky』"
+msgstr "İnşaat$Oturma odası yapmak 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Construction$Research is important"
+msgid "Construction$Research is important"
+msgstr "İnşaat$Araştırma önemlidir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Construction$Remember to survey the geology"
+msgid "Construction$Remember to survey the geology"
+msgstr "İnşaat$Zemin etüdünü unutma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$『Opportunity』 Pick a day"
+msgid "Moving$『Opportunity』 Pick a day"
+msgstr "Taşınma$『Fırsat』 Bir gün seç"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Don't rush"
+msgid "Moving$Don't rush"
+msgstr "Taşınma$Acele etme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Fairly well"
+msgid "Moving$Fairly well"
+msgstr "Taşınma$Epey iyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$No obstacles: 『lucky』"
+msgid "Moving$No obstacles: 『lucky』"
+msgstr "Taşınma$Engel yok: 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$『Good』. Hurry"
+msgid "Moving$『Good』. Hurry"
+msgstr "Taşınma$『İyi』. Çabuk ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Far away is 『lucky』"
+msgid "Moving$Far away is 『lucky』"
+msgstr "Taşınma$Uzaklar 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Dangerous to annoy others"
+msgid "Moving$Dangerous to annoy others"
+msgstr "Taşınma$Başkasını kızdırmak tehlikeli"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Any time of day is fine"
+msgid "Moving$Any time of day is fine"
+msgstr "Taşınma$Günün her saati olur"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Just when you finally had a rapport"
+msgid "Moving$Just when you finally had a rapport"
+msgstr "Taşınma$Tam da uyum sağlamışken"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Unexpected 『discovery』"
+msgid "Moving$Unexpected 『discovery』"
+msgstr "Taşınma$Beklenmedik 『keşif』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Unforeseen problems"
+msgid "Moving$Unforeseen problems"
+msgstr "Taşınma$Öngörülemeyen sorunlar"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$It would be fortuitous to hurry"
+msgid "Moving$It would be fortuitous to hurry"
+msgstr "Taşınma$Acele etmek hayırlı olur"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$You'll find a good home"
+msgid "Moving$You'll find a good home"
+msgstr "Taşınma$İyi bir ev bulacaksın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Good place to the east"
+msgid "Moving$Good place to the east"
+msgstr "Taşınma$Doğuda iyi bir yer"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Good place to the west"
+msgid "Moving$Good place to the west"
+msgstr "Taşınma$Batıda iyi bir yer"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Good place to the south"
+msgid "Moving$Good place to the south"
+msgstr "Taşınma$Güneyde iyi bir yer"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Good place to the north"
+msgid "Moving$Good place to the north"
+msgstr "Taşınma$Kuzeyde iyi bir yer"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$From south to west is best"
+msgid "Moving$From south to west is best"
+msgstr "Taşınma$En iyisi güneyden batıya"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$From north to west is best"
+msgid "Moving$From north to west is best"
+msgstr "Taşınma$En iyisi kuzeyden batıya"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$From south to east is best"
+msgid "Moving$From south to east is best"
+msgstr "Taşınma$En iyisi güneyden doğuya"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$From north to east is best"
+msgid "Moving$From north to east is best"
+msgstr "Taşınma$En iyisi kuzeyden doğuya"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Better not to"
+msgid "Moving$Better not to"
+msgstr "Taşınma$Yapmasan daha iyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Haste will cause problems"
+msgid "Moving$Haste will cause problems"
+msgstr "Taşınma$Acele sorun çıkarır"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Anywhere is 『lucky』"
+msgid "Moving$Anywhere is 『lucky』"
+msgstr "Taşınma$Her yer 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Wait until the fortunate time"
+msgid "Moving$Wait until the fortunate time"
+msgstr "Taşınma$Uğurlu vakti bekle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "Moving$Lucky after now"
+msgid "Moving$Lucky after now"
+msgstr "Taşınma$Bundan sonrası uğurlu"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Give it everything you have"
+msgid "School$Give it everything you have"
+msgstr "Okul$Var gücünle çalış"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Start praying"
+msgid "School$Start praying"
+msgstr "Okul$Dua etmeye başla"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$『Accepted』"
+msgid "School$『Accepted』"
+msgstr "Okul$『Kazandın』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Lucky if you try"
+msgid "School$Lucky if you try"
+msgstr "Okul$Denersen şanslısın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Consult your betters"
+msgid "School$Consult your betters"
+msgstr "Okul$Büyüklerine danış"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$It'll be hard, but give it your all"
+msgid "School$It'll be hard, but give it your all"
+msgstr "Okul$Zor olacak ama elinden geleni yap"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Go all out and you'll succeed"
+msgid "School$Go all out and you'll succeed"
+msgstr "Okul$Var gücünle yüklenirsen başarırsın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Unprepared"
+msgid "School$Unprepared"
+msgstr "Okul$Hazırlıksız"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Work hard until the end"
+msgid "School$Work hard until the end"
+msgstr "Okul$Sonuna kadar sıkı çalış"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Weak at Japanese and math"
+msgid "School$Weak at Japanese and math"
+msgstr "Okul$Japonca ve matematik zayıf"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Only with great effort, etc."
+msgid "School$Only with great effort, etc."
+msgstr "Okul$Ancak büyük çabayla falan filan"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$You need to review"
+msgid "School$You need to review"
+msgstr "Okul$Tekrar etmen gerek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$You'll unexpectedly fail"
+msgid "School$You'll unexpectedly fail"
+msgstr "Okul$Beklenmedik şekilde kalacaksın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Discard your sloppiness"
+msgid "School$Discard your sloppiness"
+msgstr "Okul$Baştan savmalığı bırak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$\"Good enough\" isn't good enough"
+msgid "School$\"Good enough\" isn't good enough"
+msgstr "Okul$“İdare eder” yetmez"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Effort will save you"
+msgid "School$Effort will save you"
+msgstr "Okul$Çaba seni kurtaracak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Not skilled enough"
+msgid "School$Not skilled enough"
+msgstr "Okul$Yeterince becerikli değil"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Improve your study skills"
+msgid "School$Improve your study skills"
+msgstr "Okul$Ders çalışma becerini geliştir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Don't guess on tests"
+msgid "School$Don't guess on tests"
+msgstr "Okul$Sınavda atma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Shut up and learn"
+msgid "School$Shut up and learn"
+msgstr "Okul$Sus da öğren"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Complacence becomes conceit"
+msgid "School$Complacence becomes conceit"
+msgstr "Okul$Rehavet kibre dönüşür"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$You will taste hardship"
+msgid "School$You will taste hardship"
+msgstr "Okul$Zorluk tadacaksın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$『Pass』"
+msgid "School$『Pass』"
+msgstr "Okul$『Geçtin』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Hard work will be rewarded"
+msgid "School$Hard work will be rewarded"
+msgstr "Okul$Sıkı çalışma ödüllendirilecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Don't put yourself down"
+msgid "School$Don't put yourself down"
+msgstr "Okul$Kendini küçümseme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Pay attention the second time around"
+msgid "School$Pay attention the second time around"
+msgstr "Okul$İkinci seferde dikkat et"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Don't take the easy way out"
+msgid "School$Don't take the easy way out"
+msgstr "Okul$Kolaya kaçma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Saved by hard work"
+msgid "School$Saved by hard work"
+msgstr "Okul$Sıkı çalışmayla kurtulursun"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Your English is unskilled"
+msgid "School$Your English is unskilled"
+msgstr "Okul$İngilizcen zayıf"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Ask your seniors for help"
+msgid "School$Ask your seniors for help"
+msgstr "Okul$Üst sınıflardan yardım iste"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Conquer your weaknesses"
+msgid "School$Conquer your weaknesses"
+msgstr "Okul$Zayıflıklarını yen"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Great progress in science"
+msgid "School$Great progress in science"
+msgstr "Okul$Fen dersinde büyük ilerleme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Repeat for good 『luck』"
+msgid "School$Repeat for good 『luck』"
+msgstr "Okul$『Şans』 için tekrar et"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Apply yourself"
+msgid "School$Apply yourself"
+msgstr "Okul$Kendini ver"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Work on your language skills"
+msgid "School$Work on your language skills"
+msgstr "Okul$Dil becerini geliştir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Your field of expertise is 『lucky』"
+msgid "School$Your field of expertise is 『lucky』"
+msgstr "Okul$Uzmanlık alanın 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Have fun learning"
+msgid "School$Have fun learning"
+msgstr "Okul$Eğlenerek öğren"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Review from the basics"
+msgid "School$Review from the basics"
+msgstr "Okul$Temelden tekrar et"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Read aloud for a bit of luck"
+msgid "School$Read aloud for a bit of luck"
+msgstr "Okul$Biraz şans için sesli oku"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Last minute cramming is unlucky"
+msgid "School$Last minute cramming is unlucky"
+msgstr "Okul$Son dakika ineklemesi uğursuz"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Concentrate for 『luck』"
+msgid "School$Concentrate for 『luck』"
+msgstr "Okul$『Şans』 için odaklan"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Small gains will add up"
+msgid "School$Small gains will add up"
+msgstr "Okul$Küçük kazanımlar birikir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Good habits are important"
+msgid "School$Good habits are important"
+msgstr "Okul$İyi alışkanlıklar önemli"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Don't push yourself too far"
+msgid "School$Don't push yourself too far"
+msgstr "Okul$Kendini fazla zorlama"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$『Lucky』 if you achieve your goals"
+msgid "School$『Lucky』 if you achieve your goals"
+msgstr "Okul$Hedeflerine ulaşırsan 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "School$Don't rely on others"
+msgid "School$Don't rely on others"
+msgstr "Okul$Başkasına bel bağlama"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Relax"
+msgid "『Romance』$Relax"
+msgstr "『Aşk』$Rahatla"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Don't rely on good luck charms"
+msgid "『Romance』$Don't rely on good luck charms"
+msgstr "『Aşk』$Uğur muskalarına bel bağlama"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$As you thought, no progress"
+msgid "『Romance』$As you thought, no progress"
+msgstr "『Aşk』$Tahmin ettiğin gibi, ilerleme yok"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$A 『lucky Confession』"
+msgid "『Romance』$A 『lucky Confession』"
+msgstr "『Aşk』$『Uğurlu bir İtiraf』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Alcohol is dangerous"
+msgid "『Romance』$Alcohol is dangerous"
+msgstr "『Aşk』$Alkol tehlikelidir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$A chance meeting"
+msgid "『Romance』$A chance meeting"
+msgstr "『Aşk』$Tesadüfi bir karşılaşma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Find allies"
+msgid "『Romance』$Find allies"
+msgstr "『Aşk』$Müttefik bul"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Games are 『lucky』"
+msgid "『Romance』$Games are 『lucky』"
+msgstr "『Aşk』$Oyunlar 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Take some time to listen"
+msgid "『Romance』$Take some time to listen"
+msgstr "『Aşk』$Biraz dinlemeye vakit ayır"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Deal with it calmly"
+msgid "『Romance』$Deal with it calmly"
+msgstr "『Aşk』$Sakince ele al"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Meeting in person is 『lucky』"
+msgid "『Romance』$Meeting in person is 『lucky』"
+msgstr "『Aşk』$Yüz yüze görüşmek 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Show a clear attitude"
+msgid "『Romance』$Show a clear attitude"
+msgstr "『Aşk』$Net bir tavır göster"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Your past is a problem"
+msgid "『Romance』$Your past is a problem"
+msgstr "『Aşk』$Geçmişin sorun"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Same-sex friends are blessings"
+msgid "『Romance』$Same-sex friends are blessings"
+msgstr "『Aşk』$Hemcins dostlar nimettir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$It's 『good』 to play around sometimes"
+msgid "『Romance』$It's 『good』 to play around sometimes"
+msgstr "『Aşk』$Arada eğlenmek 『iyidir』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Beware of thieves"
+msgid "『Romance』$Beware of thieves"
+msgstr "『Aşk』$Hırsızlardan sakın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Learn to forgive"
+msgid "『Romance』$Learn to forgive"
+msgstr "『Aşk』$Affetmeyi öğren"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Don't expect too much"
+msgid "『Romance』$Don't expect too much"
+msgstr "『Aşk』$Fazla bekleme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Change your hairstyle"
+msgid "『Romance』$Change your hairstyle"
+msgstr "『Aşk』$Saç stilini değiştir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Surprisingly more reliable than most"
+msgid "『Romance』$Surprisingly more reliable than most"
+msgstr "『Aşk』$Şaşırtıcı derecede güvenilir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$It's okay to be selfish"
+msgid "『Romance』$It's okay to be selfish"
+msgstr "『Aşk』$Bencil olmak da olur"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Honesty over pretense"
+msgid "『Romance』$Honesty over pretense"
+msgstr "『Aşk』$Yapmacıklık yerine dürüstlük"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$The 『gorgeous』 one is 『lucky』"
+msgid "『Romance』$The 『gorgeous』 one is 『lucky』"
+msgstr "『Aşk』$『Muhteşem』 olan 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Many voices from all over"
+msgid "『Romance』$Many voices from all over"
+msgstr "『Aşk』$Her yandan bir sürü ses"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Express your gratitude"
+msgid "『Romance』$Express your gratitude"
+msgstr "『Aşk』$Minnetini dile getir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Group dates are nice"
+msgid "『Romance』$Group dates are nice"
+msgstr "『Aşk』$Grup buluşmaları güzeldir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Have empathy"
+msgid "『Romance』$Have empathy"
+msgstr "『Aşk』$Empati kur"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Don't push yourself. Act naturally"
+msgid "『Romance』$Don't push yourself. Act naturally"
+msgstr "『Aşk』$Zorlama. Doğal davran"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Snap judgments create their own luck"
+msgid "『Romance』$Snap judgments create their own luck"
+msgstr "『Aşk』$Ani kararlar kendi şansını yaratır"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Keep an eye on your surroundings"
+msgid "『Romance』$Keep an eye on your surroundings"
+msgstr "『Aşk』$Çevrene göz kulak ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Accept the gift"
+msgid "『Romance』$Accept the gift"
+msgstr "『Aşk』$Hediyeyi kabul et"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Beware of declarations"
+msgid "『Romance』$Beware of declarations"
+msgstr "『Aşk』$İlanlardan sakın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Contact will heal"
+msgid "『Romance』$Contact will heal"
+msgstr "『Aşk』$Temas şifa verir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Be moderate in pointing out faults"
+msgid "『Romance』$Be moderate in pointing out faults"
+msgstr "『Aşk』$Kusur bulmada ölçülü ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Cook an easy meal"
+msgid "『Romance』$Cook an easy meal"
+msgstr "『Aşk』$Kolay bir yemek pişir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Search your true feelings"
+msgid "『Romance』$Search your true feelings"
+msgstr "『Aşk』$Gerçek duygularını ara"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Unrequited love will progress"
+msgid "『Romance』$Unrequited love will progress"
+msgstr "『Aşk』$Karşılıksız aşk ilerleyecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Don't think, act"
+msgid "『Romance』$Don't think, act"
+msgstr "『Aşk』$Düşünme, harekete geç"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Be very considerate"
+msgid "『Romance』$Be very considerate"
+msgstr "『Aşk』$Çok düşünceli ol"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Movies are 『lucky』"
+msgid "『Romance』$Movies are 『lucky』"
+msgstr "『Aşk』$Filmler 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$You have a rival"
+msgid "『Romance』$You have a rival"
+msgstr "『Aşk』$Bir rakibin var"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Just give up"
+msgid "『Romance』$Just give up"
+msgstr "『Aşk』$Vazgeç artık"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$No hope"
+msgid "『Romance』$No hope"
+msgstr "『Aşk』$Umut yok"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Evil intentions will become clear"
+msgid "『Romance』$Evil intentions will become clear"
+msgstr "『Aşk』$Kötü niyetler ortaya çıkacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Beautiful 『love』 will be realized"
+msgid "『Romance』$Beautiful 『love』 will be realized"
+msgstr "『Aşk』$Güzel bir 『aşk』 gerçekleşecek"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Clothes are a 『lucky』 gift"
+msgid "『Romance』$Clothes are a 『lucky』 gift"
+msgstr "『Aşk』$Kıyafet 『uğurlu』 bir hediye"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Wai- wha- no!"
+msgid "『Romance』$Wai- wha- no!"
+msgstr "『Aşk』$Dur- ne- hayır!"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Ahaha, ufufu"
+msgid "『Romance』$Ahaha, ufufu"
+msgstr "『Aşk』$Ahaha, ufufu"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$『Hooooooo!!!』"
+msgid "『Romance』$『Hooooooo!!!』"
+msgstr "『Aşk』$『Hooooooo!!!』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$『Lo』ve 『your』self『☆』"
+msgid "『Romance』$『Lo』ve 『your』self『☆』"
+msgstr "『Aşk』$『Kendini』 『sev』『☆』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Reconsider your 『sister』"
+msgid "『Romance』$Reconsider your 『sister』"
+msgstr "『Aşk』$『Kız kardeşini』 yeniden düşün"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Romance』$Love 『flag』 is tripped"
+msgid "『Romance』$Love 『flag』 is tripped"
+msgstr "『Aşk』$Aşk 『bayrağı』 kalktı"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Marriage』$All right"
+msgid "『Marriage』$All right"
+msgstr "『Evlilik』$Tamamdır"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Marriage』$Problems, but Good"
+msgid "『Marriage』$Problems, but Good"
+msgstr "『Evlilik』$Sorunlu ama İyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Marriage』$Good"
+msgid "『Marriage』$Good"
+msgstr "『Evlilik』$İyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Marriage』$Difficult"
+msgid "『Marriage』$Difficult"
+msgstr "『Evlilik』$Zor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Marriage』$Take responsibility"
+msgid "『Marriage』$Take responsibility"
+msgstr "『Evlilik』$Sorumluluk al"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Marriage』$『Good』 karma, start a new 『chapter』"
+msgid "『Marriage』$『Good』 karma, start a new 『chapter』"
+msgstr "『Evlilik』$『İyi』 karma, yeni bir 『sayfa』 aç"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Marriage』$Risk of adultery"
+msgid "『Marriage』$Risk of adultery"
+msgstr "『Evlilik』$Zina riski"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Marriage』$Proceed with decorum"
+msgid "『Marriage』$Proceed with decorum"
+msgstr "『Evlilik』$Edebinle ilerle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Marriage』$Difficult to continue"
+msgid "『Marriage』$Difficult to continue"
+msgstr "『Evlilik』$Sürdürmesi zor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Marriage』$Keep a low profile for 『luck』"
+msgid "『Marriage』$Keep a low profile for 『luck』"
+msgstr "『Evlilik』$『Şans』 için göze batma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Marriage』$Just ignore gender"
+msgid "『Marriage』$Just ignore gender"
+msgstr "『Evlilik』$Cinsiyeti boş ver"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Wait a while"
+msgid "『Engagement』$Wait a while"
+msgstr "『Nişan』$Biraz bekle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Blessed by the God of 『Fortune』"
+msgid "『Engagement』$Blessed by the God of 『Fortune』"
+msgstr "『Nişan』$『Talih』 Tanrısı seni kutsuyor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Will lose when you hesitate"
+msgid "『Engagement』$Will lose when you hesitate"
+msgstr "『Nişan』$Tereddüt edersen kaybedersin"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Try to rely on others: 『Lucky』"
+msgid "『Engagement』$Try to rely on others: 『Lucky』"
+msgstr "『Nişan』$Başkasına güvenmeyi dene: 『Uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Be sure, don't hesitate"
+msgid "『Engagement』$Be sure, don't hesitate"
+msgstr "『Nişan』$Emin ol, tereddüt etme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$You will erase your doubts and form a true bond"
+msgid "『Engagement』$You will erase your doubts and form a true bond"
+msgstr "『Nişan』$Şüphelerini silip gerçek bir bağ kuracaksın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Time to pay the piper"
+msgid "『Engagement』$Time to pay the piper"
+msgstr "『Nişan』$Bedel ödeme vakti"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Meet directly, don't trust rumors"
+msgid "『Engagement』$Meet directly, don't trust rumors"
+msgstr "『Nişan』$Yüz yüze görüş, dedikoduya inanma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Calculation will fail"
+msgid "『Engagement』$Calculation will fail"
+msgstr "『Nişan』$Hesap tutmayacak"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Reflect and ask parents"
+msgid "『Engagement』$Reflect and ask parents"
+msgstr "『Nişan』$Düşün ve ailene sor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Avoid troublesome friends"
+msgid "『Engagement』$Avoid troublesome friends"
+msgstr "『Nişan』$Baş belası arkadaşlardan uzak dur"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$You have someone you truly long for"
+msgid "『Engagement』$You have someone you truly long for"
+msgstr "『Nişan』$Gerçekten özlediğin biri var"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$To a realistic partner"
+msgid "『Engagement』$To a realistic partner"
+msgstr "『Nişan』$Gerçekçi bir eşe"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Do not be confused by vanity"
+msgid "『Engagement』$Do not be confused by vanity"
+msgstr "『Nişan』$Gösterişe aldanma"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Know thyself"
+msgid "『Engagement』$Know thyself"
+msgstr "『Nişan』$Kendini bil"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Close to you"
+msgid "『Engagement』$Close to you"
+msgstr "『Nişan』$Sana yakın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Gained from adversity"
+msgid "『Engagement』$Gained from adversity"
+msgstr "『Nişan』$Sıkıntıdan kazanılan"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Become stronger for a good match"
+msgid "『Engagement』$Become stronger for a good match"
+msgstr "『Nişan』$İyi bir kısmet için güçlen"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$It's better to wait"
+msgid "『Engagement』$It's better to wait"
+msgstr "『Nişan』$Beklemek daha iyi"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Will lose good match"
+msgid "『Engagement』$Will lose good match"
+msgstr "『Nişan』$İyi bir kısmeti kaçıracaksın"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Don't rush, wait for your time"
+msgid "『Engagement』$Don't rush, wait for your time"
+msgstr "『Nişan』$Acele etme, vaktini bekle"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$You are too conceited"
+msgid "『Engagement』$You are too conceited"
+msgstr "『Nişan』$Fazla kibirlisin"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Respect your partner"
+msgid "『Engagement』$Respect your partner"
+msgstr "『Nişan』$Eşine saygı göster"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Good match in your hometown"
+msgid "『Engagement』$Good match in your hometown"
+msgstr "『Nişan』$Memleketinde iyi bir kısmet var"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Prepare with a good heart"
+msgid "『Engagement』$Prepare with a good heart"
+msgstr "『Nişan』$İyi kalple hazırlan"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Don't lose your cool"
+msgid "『Engagement』$Don't lose your cool"
+msgstr "『Nişan』$Soğukkanlılığını kaybetme"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Ask your seniors"
+msgid "『Engagement』$Ask your seniors"
+msgstr "『Nişan』$Büyüklerine sor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Pay attention to their words"
+msgid "『Engagement』$Pay attention to their words"
+msgstr "『Nişan』$Sözlerine dikkat et"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$More lucky to wait calmly"
+msgid "『Engagement』$More lucky to wait calmly"
+msgstr "『Nişan』$Sakince beklemek daha uğurlu"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$『Opportunity』"
+msgid "『Engagement』$『Opportunity』"
+msgstr "『Nişan』$『Fırsat』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$I'm afraid it might break"
+msgid "『Engagement』$I'm afraid it might break"
+msgstr "『Nişan』$Korkarım bozulabilir"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Elf ears are 『lucky』"
+msgid "『Engagement』$Elf ears are 『lucky』"
+msgstr "『Nişan』$Elf kulakları 『uğurlu』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$To a 『wonderful』 boy"
+msgid "『Engagement』$To a 『wonderful』 boy"
+msgstr "『Nişan』$『Harika』 bir çocuğa"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Let me think"
+msgid "『Engagement』$Let me think"
+msgstr "『Nişan』$Bir düşüneyim"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$An 『evil』 god rises"
+msgid "『Engagement』$An 『evil』 god rises"
+msgstr "『Nişan』$『Kötü』 bir tanrı yükseliyor"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Gross... cute?"
+msgid "『Engagement』$Gross... cute?"
+msgstr "『Nişan』$İğrenç... tatlı mı?"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Find someone else"
+msgid "『Engagement』$Find someone else"
+msgstr "『Nişan』$Başka birini bul"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$『Springtime』 is best"
+msgid "『Engagement』$『Springtime』 is best"
+msgstr "『Nişan』$En iyisi 『bahar』"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$Autumn is best"
+msgid "『Engagement』$Autumn is best"
+msgstr "『Nişan』$En iyisi sonbahar"
+
+#. fal: baslik$metin  ($ isaretini koruyun)
+msgctxt "『Engagement』$The rainy season is best"
+msgid "『Engagement』$The rainy season is best"
+msgstr "『Nişan』$En iyisi yağmur mevsimi"
+

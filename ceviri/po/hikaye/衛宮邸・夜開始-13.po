@@ -1,0 +1,2910 @@
+# Fate/hollow ataraxia - 衛宮邸・夜開始-13.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜開始-13.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜開始-13.ks:20
+msgctxt "page0.0"
+msgid "A spider's thread hangs down to the lowest level of Hell."
+msgstr "Cehennemin en alt katına bir örümcek ipi sarkıyor."
+
+#: 衛宮邸・夜開始-13.ks:21
+msgctxt "page0.1"
+msgid "Urged on by the evil omen hanging from the sky, corpses crawl out and overflow from a hole in the underworld."
+msgstr "Gökte asılı uğursuz alametin kışkırttığı cesetler, yeraltı dünyasındaki bir delikten sürünerek çıkıp taşıyor."
+
+#: 衛宮邸・夜開始-13.ks:31
+msgctxt "page0.2"
+msgid "Tonight is the appointed time."
+msgstr "Bu gece belirlenen vakit."
+
+#: 衛宮邸・夜開始-13.ks:39
+msgctxt "page0.3"
+msgid "The end of the fourth night, one that returns this battle to its beginning."
+msgstr "Dördüncü gecenin sonu, bu savaşı başlangıcına döndüren gece."
+
+#: 衛宮邸・夜開始-13.ks:58
+msgctxt "page1.0"
+msgid "“HurRy HurRy HurRy HurRy[line len=3]”[rf]"
+msgstr "“AcELe AcELe AcELe AcELe[line len=3]”[rf]"
+
+#: 衛宮邸・夜開始-13.ks:64
+msgctxt "page2.0"
+msgid "They are like ants swarming around honey."
+msgstr "Balın etrafına üşüşen karıncalar gibiler."
+
+#: 衛宮邸・夜開始-13.ks:65
+msgctxt "page2.1"
+msgid "The corpses are reborn from the pit to bring down their own self, the one seeking to break free from the endless cycle of death and rebirth."
+msgstr "Cesetler, bitmek bilmeyen ölüm ve yeniden doğuş döngüsünden kurtulmaya çalışan kendi benliklerini devirmek için çukurdan yeniden doğuyor."
+
+#: 衛宮邸・夜開始-13.ks:84
+msgctxt "page3.0"
+msgid "“Don't let hiM escaPe　Don't let hiM escaPe　Don't let hiM escaPe　Don't let hiM escaPe[line len=3]”[rf]"
+msgstr "“KaçmasINa iZin vERmeyiN　KaçmasINa iZin vERmeyiN　KaçmasINa iZin vERmeyiN　KaçmasINa iZin vERmeyiN[line len=3]”[rf]"
+
+#: 衛宮邸・夜開始-13.ks:90
+msgctxt "page4.0"
+msgid "There is no night beyond this one."
+msgstr "Bunun ötesinde gece yok."
+
+#: 衛宮邸・夜開始-13.ks:92
+msgctxt "page4.1"
+msgid "The corpses multiply infinitely and cover the streets without end."
+msgstr "Cesetler sonsuzca çoğalıp sokakları sonu gelmeksizin kaplıyor."
+
+#: 衛宮邸・夜開始-13.ks:105
+msgctxt "page5.0"
+msgid "“[dash textoff=0 mx=0 opacity=255 layer=base irot=-0.0 cx=400 imag=3.1 time=200 cy=525 mag=2.7 my=11 storage=44＠残骸(最多) rot=-0.0 accel=3]DesTRoY[wdash canskip=0][wait canskip=0 time=100] [dash textoff=0 mx=0 opacity=255 layer=base irot=-0.0 cx=400 imag=2.6 time=200 cy=525 mag=2.1 my=11 storage=44＠残骸(最多) rot=-0.0 accel=3]DesTRoY[wdash canskip=0][wait canskip=0 time=100] [dash mx=0 textoff=0 opacity=255 layer=base irot=-0.0 cx=396 imag=4.1 time=200 cy=142 mag=3.3 my=-50 storage=44＠残骸(最多) rot=-0.0 accel=3]DesTRoY[wdash canskip=0] [wait canskip=0 time=100][dash textoff=0 mx=0 opacity=255 layer=base irot=-0.0 cx=400 imag=3.5 time=100 cy=7 mag=1 my=0 storage=44＠残骸(最多) rot=-0.0 accel=3]ANNihiLaTE[line len=3]!” [wdash canskip=0][rf]"
+msgstr "“[dash textoff=0 mx=0 opacity=255 layer=base irot=-0.0 cx=400 imag=3.1 time=200 cy=525 mag=2.7 my=11 storage=44＠残骸(最多) rot=-0.0 accel=3]YoK eDiN[wdash canskip=0][wait canskip=0 time=100] [dash textoff=0 mx=0 opacity=255 layer=base irot=-0.0 cx=400 imag=2.6 time=200 cy=525 mag=2.1 my=11 storage=44＠残骸(最多) rot=-0.0 accel=3]YoK eDiN[wdash canskip=0][wait canskip=0 time=100] [dash mx=0 textoff=0 opacity=255 layer=base irot=-0.0 cx=396 imag=4.1 time=200 cy=142 mag=3.3 my=-50 storage=44＠残骸(最多) rot=-0.0 accel=3]YoK eDiN[wdash canskip=0] [wait canskip=0 time=100][dash textoff=0 mx=0 opacity=255 layer=base irot=-0.0 cx=400 imag=3.5 time=100 cy=7 mag=1 my=0 storage=44＠残骸(最多) rot=-0.0 accel=3]KÖKünÜ kAZıyıN[line len=3]!” [wdash canskip=0][rf]"
+
+#: 衛宮邸・夜開始-13.ks:110
+msgctxt "page6.0"
+msgid "This is Pandemonium itself."
+msgstr "Burası Pandemonium'un ta kendisi."
+
+#: 衛宮邸・夜開始-13.ks:111
+msgctxt "page6.1"
+msgid "A hell bearing the will to \"kill a human\", to kill itself, manifested to fill the night[line len=3]"
+msgstr "Geceyi doldurmak için tezahür etmiş, “insan öldürme”, kendini öldürme iradesini taşıyan bir cehennem[line len=3]"
+
+#. ses: EMING13_RIN_04533  (Rin)
+#: 衛宮邸・夜開始-13.ks:183
+msgctxt "page7.0"
+msgid "“[line len=3]Whoa. They sure are something. I wonder if they're not afraid of, you know, [font italic=1]that[rf].”"
+msgstr "“[line len=3]Vay canına. Sahiden bir şeylermiş bunlar. Acaba, hani, [font italic=1]onu[rf] hiç korkmuyorlar mı?”"
+
+#: 衛宮邸・夜開始-13.ks:185
+msgctxt "page7.1"
+msgid "Far above in the skies."
+msgstr "Göklerin çok yukarısında."
+
+#: 衛宮邸・夜開始-13.ks:186
+msgctxt "page7.2"
+msgid "She raises her eyes to the stairs of over two thousand meters in height and mutters indifferently."
+msgstr "İki bin metreyi aşan yükseklikteki merdivenlere gözlerini kaldırıp umursamazca mırıldanıyor."
+
+#. ses: EMING13_RIN_04534  (Rin)
+#: 衛宮邸・夜開始-13.ks:195
+msgctxt "page8.0"
+msgid "“...It's all pure nonsense."
+msgstr "“...Hepsi düpedüz saçmalık."
+
+#. ses: EMING13_RIN_04535  (Rin)
+#: 衛宮邸・夜開始-13.ks:197
+msgctxt "page8.1"
+msgid "But if you're willing to go that far with your feminine tastes, then I suppose it would be more uncouth to complain.”"
+msgstr "Ama kadınsı zevkinle bu kadar ileri gitmeye razıysan, sanırım şikayet etmek daha da kabalık olurdu.”"
+
+#: 衛宮邸・夜開始-13.ks:199
+msgctxt "page8.2"
+msgid "She shrugs her shoulders in resignation."
+msgstr "Teslim olmuşçasına omuzlarını silkiyor."
+
+#: 衛宮邸・夜開始-13.ks:200
+msgctxt "page8.3"
+msgid "It's a primitive and theatrical spectacle, but this stairway is definitely impressive."
+msgstr "İlkel ve teatral bir gösteri, ama bu merdiven kesinlikle etkileyici."
+
+#: 衛宮邸・夜開始-13.ks:204
+msgctxt "page9.0"
+msgid "A bridge of light bisects the sky."
+msgstr "Işıktan bir köprü göğü ikiye bölüyor."
+
+#: 衛宮邸・夜開始-13.ks:205
+msgctxt "page9.1"
+msgid "A protagonist and a princess walk the translucent stairs, hand in hand."
+msgstr "Bir kahraman ile bir prenses el ele yarı saydam merdivenlerde yürüyor."
+
+#: 衛宮邸・夜開始-13.ks:206
+msgctxt "page9.2"
+msgid "She looks up at this scene, one that can no longer even be found in fairy tales nowadays."
+msgstr "Günümüzde artık peri masallarında bile bulunamayacak bu sahneye yukarı bakıyor."
+
+#: 衛宮邸・夜開始-13.ks:207
+msgctxt "page9.3"
+msgid "Despite how hopeless the situation is on the ground, she can't help but break into a smile."
+msgstr "Yerdeki durum ne kadar ümitsiz olursa olsun, gülümsemeden edemiyor."
+
+#. ses: EMING13_RIN_04536  (Rin)
+#: 衛宮邸・夜開始-13.ks:218
+msgctxt "page10.0"
+msgid "“[line len=3]At any rate. There's a bit too many, aren't there?”"
+msgstr "“[line len=3]Neyse. Biraz fazla çoklar, değil mi?”"
+
+#: 衛宮邸・夜開始-13.ks:220
+msgctxt "page10.1"
+msgid "Holding the fort from atop the bridge's support arch, she returns her gaze to the surface."
+msgstr "Köprünün destek kemerinin tepesinden kaleyi tutarken, bakışlarını yüzeye çeviriyor."
+
+#: 衛宮邸・夜開始-13.ks:224
+msgctxt "page10.2"
+msgid "Miyama is sinking into darkness."
+msgstr "Miyama karanlığa batıyor."
+
+#: 衛宮邸・夜開始-13.ks:225
+msgctxt "page10.3"
+msgid "Welcoming the end of the fourth day, the town undergoes rapid transformation."
+msgstr "Dördüncü günün sonunu karşılayan kasaba hızla dönüşüme uğruyor."
+
+#: 衛宮邸・夜開始-13.ks:233
+msgctxt "page11.0"
+msgid "Lights fade, people vanish, and the liveliness of the town freezes in place."
+msgstr "Işıklar sönüyor, insanlar kayboluyor, kasabanın canlılığı yerinde donuyor."
+
+#: 衛宮邸・夜開始-13.ks:234
+msgctxt "page11.1"
+msgid "At this place, this moment..."
+msgstr "Bu yerde, bu anda..."
+
+#: 衛宮邸・夜開始-13.ks:235
+msgctxt "page11.2"
+msgid "The only ones who exist are those who participated in the Holy Grail War."
+msgstr "Yalnızca Kutsal Kase Savaşına katılmış olanlar var."
+
+#: 衛宮邸・夜開始-13.ks:237
+msgctxt "page11.3"
+msgid "The day and night which had never mingled until now interchange, and those who could never cross paths, do."
+msgstr "Şimdiye dek hiç karışmamış gündüz ile gece yer değiştiriyor ve yolları asla kesişemeyecekler kesişiyor."
+
+#: 衛宮邸・夜開始-13.ks:242
+msgctxt "page11.4"
+msgid "The adjoining plane of reality and fantasy, truth and untruth."
+msgstr "Gerçeklik ile fantezinin, hakikat ile yalanın bitişik düzlemi."
+
+#: 衛宮邸・夜開始-13.ks:243
+msgctxt "page11.5"
+msgid "This mere hour is precisely the borderline that separates the fourth day from the fifth[line len=3]"
+msgstr "İşte bu kısacık saat, dördüncü günü beşinciden ayıran sınır çizgisi[line len=3]"
+
+#. ses: EMING13_RIN_04537  (Rin)
+#: 衛宮邸・夜開始-13.ks:250
+msgctxt "page12.0"
+msgid "“[line len=3]I knew that already."
+msgstr "“[line len=3]Bunu zaten biliyordum."
+
+#. ses: EMING13_RIN_04538  (Rin)
+#: 衛宮邸・夜開始-13.ks:252
+msgctxt "page12.1"
+msgid "But this was not something I had predicted.”"
+msgstr "Ama bu, öngördüğüm bir şey değildi.”"
+
+#: 衛宮邸・夜開始-13.ks:258
+msgctxt "page12.2"
+msgid "\"They\" had completely covered the whole of Miyama in under an hour."
+msgstr "“Onlar” bir saatten kısa sürede Miyama'nın tamamını büsbütün kaplamıştı."
+
+#: 衛宮邸・夜開始-13.ks:259
+msgctxt "page12.3"
+msgid "...For humans, infinity is a metaphor."
+msgstr "...İnsanlar için sonsuzluk bir metafordur."
+
+#: 衛宮邸・夜開始-13.ks:260
+msgctxt "page12.4"
+msgid "No matter how many, no matter how much you exceed the bounds of human deduction, all things have a limit."
+msgstr "Ne kadar çok olursa olsun, insan çıkarımının sınırlarını ne kadar aşarsan aş, her şeyin bir sınırı vardır."
+
+#: 衛宮邸・夜開始-13.ks:261
+msgctxt "page12.5"
+msgid "Infinity is nothing more than a word brought forth by the limits of our cognition."
+msgstr "Sonsuzluk, idrakimizin sınırlarının ortaya çıkardığı bir sözcükten ibaret."
+
+#: 衛宮邸・夜開始-13.ks:262
+msgctxt "page12.6"
+msgid "But[line len=3]the \"things\" before her eyes differ from that kind of an \"incalculable\" concept."
+msgstr "Ama[line len=3]gözlerinin önündeki “şeyler”, o tür bir “hesaplanamaz” kavramdan farklı."
+
+#: 衛宮邸・夜開始-13.ks:267
+msgctxt "page13.0"
+msgid "\"They\" are truly \"infinite.\""
+msgstr "“Onlar” gerçekten “sonsuz.”"
+
+#: 衛宮邸・夜開始-13.ks:268
+msgctxt "page13.1"
+msgid "A limitless propagating chain."
+msgstr "Sınırsızca çoğalan bir zincir."
+
+#: 衛宮邸・夜開始-13.ks:269
+msgctxt "page13.2"
+msgid "A final legion that became a conclusion at its beginning."
+msgstr "Başlangıcında bir sonuca dönüşmüş son bir lejyon."
+
+#: 衛宮邸・夜開始-13.ks:270
+msgctxt "page13.3"
+msgid "A circuit of death with no breaker to annihilate itself, stoppable by none."
+msgstr "Kendini yok edecek hiçbir sigortası olmayan, kimsenin durduramayacağı bir ölüm devresi."
+
+#: 衛宮邸・夜開始-13.ks:271
+msgctxt "page13.4"
+msgid "A twisted ecosystem at its end wholly covers the ground[line len=3]"
+msgstr "Sonunda çarpık bir ekosistem yeri büsbütün kaplıyor[line len=3]"
+
+#. ses: EMING13_RIN_04539  (Rin)
+#: 衛宮邸・夜開始-13.ks:278
+msgctxt "page14.0"
+msgid "“Five hundred, six hundred... No, even what's visible has already exceeded a thousand[line len=3]”"
+msgstr "“Beş yüz, altı yüz... Yo, görünenler bile çoktan bini aşmış[line len=3]”"
+
+#: 衛宮邸・夜開始-13.ks:281
+msgctxt "page14.1"
+msgid "All the Mystic Codes she has mustered together, and the feeling of jewels grasped tightly in both of her hands, no longer feel the slightest bit dependable."
+msgstr "Toplayabildiği tüm Mistik Kodlar ve iki elinde sımsıkı tuttuğu mücevherlerin hissi artık zerre güven vermiyor."
+
+#: 衛宮邸・夜開始-13.ks:282
+msgctxt "page14.2"
+msgid "These could not delay them for even just a few minutes."
+msgstr "Bunlar onları birkaç dakika bile oyalayamazdı."
+
+#: 衛宮邸・夜開始-13.ks:283
+msgctxt "page14.3"
+msgid "Surely \"they\" will collapse the bridge in the blink of an eye, shroud the tower rising over Shinto, and voraciously bring down the spider's thread."
+msgstr "“Onlar” köprüyü göz açıp kapayıncaya kadar yıkacak, Shinto üzerinde yükselen kuleyi kaplayacak ve örümcek ipini açgözlülükle aşağı indirecekler."
+
+#. ses: EMING13_RIN_0453a  (Rin)
+#: 衛宮邸・夜開始-13.ks:290
+msgctxt "page15.0"
+msgid "“Kh[line len=6]”"
+msgstr "“Kh[line len=6]”"
+
+#: 衛宮邸・夜開始-13.ks:292
+msgctxt "page15.1"
+msgid "With the end before her eyes, she grits her teeth."
+msgstr "Son gözlerinin önündeyken dişlerini sıkıyor."
+
+#: 衛宮邸・夜開始-13.ks:298
+msgctxt "page15.2"
+msgid "If the earth is hell, and the sky is the land of fairy tales, then the support arch she stands on is their boundary."
+msgstr "Yer cehennemse ve gök peri masallarının diyarıysa, üzerinde durduğu destek kemeri ikisinin sınırı."
+
+#: 衛宮邸・夜開始-13.ks:299
+msgctxt "page15.3"
+msgid "Placing herself at the crossroads, she gazes at the distant sea."
+msgstr "Kendini yol ayrımına koyarak uzaktaki denize bakıyor."
+
+#: 衛宮邸・夜開始-13.ks:304
+msgctxt "page16.0"
+msgid "Above, there is a vapor trail cutting straight across the skies."
+msgstr "Yukarıda, göğü dümdüz kesen bir buhar izi var."
+
+#: 衛宮邸・夜開始-13.ks:305
+msgctxt "page16.1"
+msgid "Below, there is an endless swarm of poisonous moths."
+msgstr "Aşağıda, sonsuz bir zehirli güve sürüsü."
+
+#: 衛宮邸・夜開始-13.ks:306
+msgctxt "page16.2"
+msgid "As for where she should place herself, well[line len=3]"
+msgstr "Kendini nereye konumlandırması gerektiğine gelince[line len=3]"
+
+#. ses: EMING13_RIN_0453b  (Rin)
+#: 衛宮邸・夜開始-13.ks:313
+msgctxt "page17.0"
+msgid "“There is no question."
+msgstr "“Soru yok."
+
+#. ses: EMING13_RIN_0453c  (Rin)
+#: 衛宮邸・夜開始-13.ks:315
+msgctxt "page17.1"
+msgid "I am a Tohsaka magus, the supervisor of this town.”"
+msgstr "Ben bu kasabanın gözetmeni olan bir Tohsaka büyücüsüyüm.”"
+
+#: 衛宮邸・夜開始-13.ks:318
+msgctxt "page17.2"
+msgid "She clenches the jewels in both of her hands."
+msgstr "İki elindeki mücevherleri sıkıyor."
+
+#: 衛宮邸・夜開始-13.ks:319
+msgctxt "page17.3"
+msgid "No more looking up to the sky from now on."
+msgstr "Artık göğe bakmak yok."
+
+#: 衛宮邸・夜開始-13.ks:320
+msgctxt "page17.4"
+msgid "She will fulfill the role she has assumed for herself and continue to protect the border."
+msgstr "Üstlendiği rolü yerine getirecek ve sınırı korumayı sürdürecek."
+
+#: 衛宮邸・夜開始-13.ks:321
+msgctxt "page17.5"
+msgid "However[line len=3]"
+msgstr "Ne var ki[line len=3]"
+
+#. ses: EMING13_RIN_0453d  (Rin)
+#: 衛宮邸・夜開始-13.ks:333
+msgctxt "page18.0"
+msgid "“Hah[line len=6], gh, fu[line len=3]”"
+msgstr "“Hah[line len=6], gh, fu[line len=3]”"
+
+#: 衛宮邸・夜開始-13.ks:335
+msgctxt "page18.1"
+msgid "She has trouble controlling her breathing."
+msgstr "Soluğunu denetlemekte zorlanıyor."
+
+#: 衛宮邸・夜開始-13.ks:336
+msgctxt "page18.2"
+msgid "The more she gazes at the surface, the more her gritted teeth creak."
+msgstr "Yüzeye baktıkça sıktığı dişleri daha çok gıcırdıyor."
+
+#: 衛宮邸・夜開始-13.ks:337
+msgctxt "page18.3"
+msgid "Her stiffened legs lack their usual lightness, and her shoulders are numbed by an unfamiliar pressure."
+msgstr "Kaskatı bacaklarında her zamanki hafiflik yok, omuzları alışık olmadığı bir baskıyla uyuşmuş."
+
+#. ses: EMING13_RIN_0453e  (Rin)
+#: 衛宮邸・夜開始-13.ks:348
+msgctxt "page19.0"
+msgid "“[line len=3], kh[line len=3]!”"
+msgstr "“[line len=3], kh[line len=3]!”"
+
+#: 衛宮邸・夜開始-13.ks:350
+msgctxt "page19.1"
+msgid "The corpses march on."
+msgstr "Cesetler ilerliyor."
+
+#: 衛宮邸・夜開始-13.ks:352
+msgctxt "page19.2"
+msgid "They will penetrate the boundary."
+msgstr "Sınırı delip geçecekler."
+
+#: 衛宮邸・夜開始-13.ks:354
+msgctxt "page19.3"
+msgid "Before that happens, she will mow down the first wave."
+msgstr "Bu olmadan önce ilk dalgayı biçecek."
+
+#: 衛宮邸・夜開始-13.ks:357
+msgctxt "page19.4"
+msgid "But she's trembling, unable to take this first step."
+msgstr "Ama titriyor, o ilk adımı atamıyor."
+
+#. ses: EMING13_RIN_0453f  (Rin)
+#: 衛宮邸・夜開始-13.ks:366
+msgctxt "page20.0"
+msgid "“...Tch, aah dammit, this is so pathetic[line len=3]!”"
+msgstr "“...Tsk, aah lanet olsun, bu çok acınası[line len=3]!”"
+
+#: 衛宮邸・夜開始-13.ks:368
+msgctxt "page20.1"
+msgid "Whack, goes her tightened fist against her forehead."
+msgstr "Sıkılı yumruğu alnına şak diye iniyor."
+
+#: 衛宮邸・夜開始-13.ks:369
+msgctxt "page20.2"
+msgid "She acknowledged being up against the odds from the start."
+msgstr "Koşulların aleyhine olduğunu en başından kabul etmişti."
+
+#: 衛宮邸・夜開始-13.ks:370
+msgctxt "page20.3"
+msgid "Having taken a stand here, she has no choice but to fight until exhaustion."
+msgstr "Burada direnmeye karar verdiğine göre, bitkin düşene dek savaşmaktan başka çaresi yok."
+
+#. ses: EMING13_RIN_04540  (Rin)
+#: 衛宮邸・夜開始-13.ks:374
+msgctxt "page21.0"
+msgid "“[line len=6], An[ruby text=\"  Begin\"]fang.”"
+msgstr "“[line len=6], An[ruby text=\"  Başla\"]fang.”"
+
+#: 衛宮邸・夜開始-13.ks:376
+msgctxt "page21.1"
+msgid "Moving her wooden legs, she takes the first step towards the swarm below."
+msgstr "Tahta gibi bacaklarını oynatıp aşağıdaki sürüye doğru ilk adımı atıyor."
+
+#: 衛宮邸・夜開始-13.ks:377
+msgctxt "page21.2"
+msgid "There will be no retreat."
+msgstr "Geri çekilmek yok."
+
+#: 衛宮邸・夜開始-13.ks:378
+msgctxt "page21.3"
+msgid "One more step, and she will be leaping towards her death..."
+msgstr "Bir adım daha atacak ve ölümüne doğru sıçrayacak..."
+
+#. ses: EMING13_ARC_04541  (Archer)
+#: 衛宮邸・夜開始-13.ks:388
+msgctxt "page22.0"
+msgid "“[line len=3]Hmm. It's good that you're so enthusiastic, but shouldn't you let your shoulders relax a little?"
+msgstr "“[line len=3]Hmm. Bu kadar hevesli olman güzel, ama omuzlarını biraz gevşetsen olmaz mı?"
+
+#. ses: EMING13_ARC_04542  (Archer)
+#: 衛宮邸・夜開始-13.ks:390
+msgctxt "page22.1"
+msgid "Oh, but it really is like you. Massacre them all or not fight at all, that is.”"
+msgstr "Ah, ama sahiden tam sana göre. Ya hepsini katledersin ya da hiç dövüşmezsin, yani.”"
+
+#. ses: EMING13_RIN_04543  (Rin)
+#: 衛宮邸・夜開始-13.ks:395
+msgctxt "page23.0"
+msgid "“...Huh?”"
+msgstr "“...Ha?”"
+
+#: 衛宮邸・夜開始-13.ks:397
+msgctxt "page23.1"
+msgid "The all-too-familiar voice ruined her departure completely."
+msgstr "Fazlasıyla tanıdık ses, kalkışını büsbütün mahvetti."
+
+#. ses: EMING13_RIN_04544  (Rin)
+#: 衛宮邸・夜開始-13.ks:401
+msgctxt "page24.0"
+msgid "“[line len=4][wait canskip=false time=1000]Hey, wait."
+msgstr "“[line len=4][wait canskip=false time=1000]Hey, dur bir dakika."
+
+#. ses: EMING13_RIN_04545  (Rin)
+#: 衛宮邸・夜開始-13.ks:403
+msgctxt "page24.1"
+msgid "Massacre? What do you mean that's \"like me\"?"
+msgstr "Katliam mı? Bunun “tam bana göre” olması da ne demek?"
+
+#. ses: EMING13_RIN_04546  (Rin)
+#: 衛宮邸・夜開始-13.ks:405
+msgctxt "page24.2"
+msgid "It may not look it, but I was known as a deeply compassionate honor student in London.”"
+msgstr "Öyle görünmeyebilir ama Londra'da derin şefkatli bir onur öğrencisi olarak tanınırdım.”"
+
+#: 衛宮邸・夜開始-13.ks:408
+msgctxt "page24.3"
+msgid "She loosens up a little."
+msgstr "Biraz gevşiyor."
+
+#: 衛宮邸・夜開始-13.ks:409
+msgctxt "page24.4"
+msgid "She stops herself, and retorts without looking back."
+msgstr "Kendini durdurup arkasına bakmadan cevabı yapıştırıyor."
+
+#. ses: EMING13_ARC_04547  (Archer)
+#: 衛宮邸・夜開始-13.ks:413
+msgctxt "page25.0"
+msgid "“Well, I meant it exactly the way I said it."
+msgstr "“Yani, tam söylediğim gibi demek istedim."
+
+#. ses: EMING13_ARC_04548  (Archer)
+#: 衛宮邸・夜開始-13.ks:415
+msgctxt "page25.1"
+msgid "If it's a race, you will try to come out a lap ahead. If it's a fight, you will hit them so hard they will never dare face you again. Now, does compassion come in before or after that?”"
+msgstr "Yarışsa, bir tur farkla önde bitirmeye çalışırsın. Dövüşse, onlara bir daha karşına çıkmaya cesaret edemeyecekleri kadar sert vurursun. Peki, şefkat bunun öncesine mi geliyor, sonrasına mı?”"
+
+#. ses: EMING13_RIN_04549  (Rin)
+#: 衛宮邸・夜開始-13.ks:417
+msgctxt "page25.2"
+msgid "“[line len=3]Ugh.”"
+msgstr "“[line len=3]Ih.”"
+
+#: 衛宮邸・夜開始-13.ks:419
+msgctxt "page25.3"
+msgid "It's regrettable, but that is exactly how it is."
+msgstr "Ne yazık ki, tam da böyle."
+
+#: 衛宮邸・夜開始-13.ks:420
+msgctxt "page25.4"
+msgid "Her policy is to do the job thoroughly, all the way."
+msgstr "Politikası işi baştan sona eksiksiz yapmaktır."
+
+#: 衛宮邸・夜開始-13.ks:421
+msgctxt "page25.5"
+msgid "It was never her style to go for defensive strategies like considering how long she can hold out, or how to protect a boundary field."
+msgstr "Ne kadar dayanabileceğini ya da bir sınır alanını nasıl koruyacağını hesaplamak gibi savunmacı stratejilere gitmek hiçbir zaman onun tarzı olmadı."
+
+#. ses: EMING13_RIN_0454a  (Rin)
+#: 衛宮邸・夜開始-13.ks:433
+msgctxt "page26.0"
+msgid "“...I see, so I just need to exterminate them all."
+msgstr "“...Anlıyorum, yani hepsini imha etmem yeterli."
+
+#. ses: EMING13_RIN_0454b  (Rin)
+#: 衛宮邸・夜開始-13.ks:435
+msgctxt "page26.1"
+msgid "This is no border. It's a frontline."
+msgstr "Burası sınır değil. Cephe hattı."
+
+#. ses: EMING13_RIN_0454c  (Rin)
+#: 衛宮邸・夜開始-13.ks:437
+msgctxt "page26.2"
+msgid "...I screwed up. A mistake like that was sure adding some extra weight on my shoulders.”"
+msgstr "...Batırdım. Böyle bir hata omuzlarıma fazladan yük bindiriyordu.”"
+
+#: 衛宮邸・夜開始-13.ks:439
+msgctxt "page26.3"
+msgid "She rotates her shoulders casually."
+msgstr "Omuzlarını rahatça çeviriyor."
+
+#: 衛宮邸・夜開始-13.ks:440
+msgctxt "page26.4"
+msgid "It's like a baseball game. All the bases are loaded with none out in the 9th inning, and the batting order is from the second player: if you allow even one point, say bye-bye to your trophy."
+msgstr "Beyzbol maçı gibi. 9. devrede hiç oyuncu elenmemiş, bütün kaleler dolu ve vuruş sırası ikinci oyuncudan: tek bir sayıya bile izin verirseniz kupaya elveda dersiniz."
+
+#: 衛宮邸・夜開始-13.ks:441
+msgctxt "page26.5"
+msgid "The pitcher had been giving undivided attention towards protecting the team, but her spirits are brought up high again, ready to throw one right past the batter."
+msgstr "Atıcı takımı korumaya bütün dikkatini vermişti, ama morali yeniden yükselmiş, topu vurucunun yanından geçirivermeye hazır."
+
+#. ses: EMING13_RIN_0454d  (Rin)
+#: 衛宮邸・夜開始-13.ks:448
+msgctxt "page27.0"
+msgid "“But still, there may be too many."
+msgstr "“Ama yine de fazla çok olabilirler."
+
+#. ses: EMING13_RIN_0454e  (Rin)
+#: 衛宮邸・夜開始-13.ks:450
+msgctxt "page27.1"
+msgid "I don't intend to lose, but there's always a chance[line len=3]Alright! When push comes to shove, I'll sink the bridge and them with it!”"
+msgstr "Kaybetmeye niyetim yok, ama her zaman bir ihtimal var[line len=3]Tamam! İş zora binerse, köprüyü onlarla birlikte batırırım!”"
+
+#. ses: EMING13_ARC_0454f  (Archer)
+#: 衛宮邸・夜開始-13.ks:452
+msgctxt "page27.2"
+msgid "“...Wait, wait, it's great that you returned to normal, but that's overdoing it."
+msgstr "“...Dur, dur, kendine gelmen harika, ama bu aşırıya kaçmak."
+
+#. ses: EMING13_ARC_04550  (Archer)
+#: 衛宮邸・夜開始-13.ks:454
+msgctxt "page27.3"
+msgid "If you destroy the bridge, they will be harder to control. They are simple beasts. If the bridge falls, they will just cross the river themselves and pour into Shinto. But as long as the bridge is here, they will naively believe there is no other path.”"
+msgstr "Köprüyü yıkarsan onları kontrol etmek daha zor olur. Onlar basit yaratıklar. Köprü yıkılırsa nehri kendileri geçip Shinto'ya dökülürler. Ama köprü burada durdukça, saf saf başka yol olmadığına inanırlar.”"
+
+#. ses: EMING13_RIN_04551  (Rin)
+#: 衛宮邸・夜開始-13.ks:460
+msgctxt "page28.0"
+msgid "“Ugh... I-I knew that already! I'm just saying it to make things more interesting. Sheesh.”"
+msgstr "“Ih... B-Bunu zaten biliyordum! Sırf ortalığı daha eğlenceli yapmak için söylüyorum. Of ya.”"
+
+#: 衛宮邸・夜開始-13.ks:462
+msgctxt "page28.1"
+msgid "She clicks her tongue in dissatisfaction."
+msgstr "Hoşnutsuzca dilini şaklatıyor."
+
+#: 衛宮邸・夜開始-13.ks:463
+msgctxt "page28.2"
+msgid "It's as if she wants to say that destroying one or two bridges would make for a nice view."
+msgstr "Sanki bir iki köprü yıkmanın güzel bir manzara olacağını söylemek istiyor."
+
+#. ses: EMING13_ARC_04552  (Archer)
+#: 衛宮邸・夜開始-13.ks:467
+msgctxt "page29.0"
+msgid "“Really now... That's the \"go all the way\" side of you."
+msgstr "“Sahiden mi... İşte o “sonuna kadar git” yanın."
+
+#. ses: EMING13_ARC_04553  (Archer)
+#: 衛宮邸・夜開始-13.ks:469
+msgctxt "page29.1"
+msgid "Haven't you picked up any ladylike manners during these six months at all?”"
+msgstr "Bu altı ayda hiç hanımefendi tavrı edinmedin mi?”"
+
+#. ses: EMING13_RIN_04554  (Rin)
+#: 衛宮邸・夜開始-13.ks:471
+msgctxt "page29.2"
+msgid "“This is who I am since I was born. What about you? Your habit of talking too much can't be cured, can it?”"
+msgstr "“Ben doğduğumdan beri böyleyim. Ya sen? Çok konuşma huyunun çaresi yok, değil mi?”"
+
+#. ses: EMING13_ARC_04555  (Archer)
+#: 衛宮邸・夜開始-13.ks:473
+msgctxt "page29.3"
+msgid "“Mine depends on who I am with. For the time being, I am contracted to a Master who occasionally needs to be advised.”"
+msgstr "“Benimki kimle olduğuma bağlı. Şimdilik ara sıra öğüt verilmesi gereken bir Efendiye sözleşmeliyim.”"
+
+#. ses: EMING13_RIN_04556  (Rin)
+#: 衛宮邸・夜開始-13.ks:475
+msgctxt "page29.4"
+msgid "“What a coincidence. I also happen to know someone who likes finding faults with others a little too much.”"
+msgstr "“Ne tesadüf. Ben de başkalarında kusur bulmayı biraz fazla seven birini tanıyorum.”"
+
+#: 衛宮邸・夜開始-13.ks:479
+msgctxt "page30.0"
+msgid "She breaks out into a smile at this pointless exchange."
+msgstr "Bu boş atışmaya gülümsemeden edemiyor."
+
+#: 衛宮邸・夜開始-13.ks:487
+msgctxt "page30.1"
+msgid "In the middle of the bridge, directly underneath them, the corpses march on."
+msgstr "Köprünün ortasında, tam altlarında, cesetler ilerliyor."
+
+#: 衛宮邸・夜開始-13.ks:488
+msgctxt "page30.2"
+msgid "This is the last opportunity to start the battle."
+msgstr "Savaşı başlatmak için son fırsat bu."
+
+#. ses: EMING13_RIN_04557  (Rin)
+#: 衛宮邸・夜開始-13.ks:503
+msgctxt "page31.0"
+msgid "“[line len=3]Okay. Are you with me, Archer?”"
+msgstr "“[line len=3]Peki. Yanımda mısın, Archer?”"
+
+#. ses: EMING13_ARC_04558  (Archer)
+#: 衛宮邸・夜開始-13.ks:511
+msgctxt "page31.1"
+msgid "“Yes. A Servant is one who follows his Master."
+msgstr "“Evet. Hizmetkar, Efendisinin peşinden gidendir."
+
+#. ses: EMING13_ARC_04559  (Archer)
+#: 衛宮邸・夜開始-13.ks:513
+msgctxt "page31.2"
+msgid "Since this is the end[line len=3]”"
+msgstr "Madem bu son[line len=3]”"
+
+#. ses: EMING13_ARC_0455a  (Archer)
+#: 衛宮邸・夜開始-13.ks:528
+msgctxt "page31.3"
+msgid "“[line len=3]Finally, I can fight without holding back.”"
+msgstr "“[line len=3]Nihayet kendimi tutmadan savaşabilirim.”"
+
+#: 衛宮邸・夜開始-13.ks:530
+msgctxt "page31.4"
+msgid "The red cloak appears."
+msgstr "Kızıl pelerin ortaya çıkıyor."
+
+#: 衛宮邸・夜開始-13.ks:531
+msgctxt "page31.5"
+msgid "As a symbol of fighting for her, the bowman displays this holy shroud."
+msgstr "Onun için savaşmanın simgesi olarak okçu, bu kutsal kefeni sergiliyor."
+
+#: 衛宮邸・夜開始-13.ks:537
+msgctxt "page32.0"
+msgid "Needless to say, there is a deeper significance to the armament."
+msgstr "Söylemeye gerek yok, bu teçhizatın daha derin bir anlamı var."
+
+#: 衛宮邸・夜開始-13.ks:538
+msgctxt "page32.1"
+msgid "This red symbol is used only on proper battlegrounds when there is a master worth serving."
+msgstr "Bu kızıl simge yalnızca hizmet etmeye değer bir efendi olduğunda, gerçek savaş meydanlarında kullanılır."
+
+#: 衛宮邸・夜開始-13.ks:539
+msgctxt "page32.2"
+msgid "Nostalgia that ought to have been forgotten long ago burns in his chest once more."
+msgstr "Çoktan unutulmuş olması gereken bir özlem, göğsünde bir kez daha yanıyor."
+
+#: 衛宮邸・夜開始-13.ks:541
+msgctxt "page32.3"
+msgid "For just one moment..."
+msgstr "Sırf bir anlığına..."
+
+#: 衛宮邸・夜開始-13.ks:542
+msgctxt "page32.4"
+msgid "For a moment that will last until the break of dawn, he is back to the self that used to stay at her side."
+msgstr "Şafak sökene dek sürecek bir anlığına, eskiden onun yanında duran benliğine geri dönüyor."
+
+#. ses: EMING13_RIN_0455b  (Rin)
+#: 衛宮邸・夜開始-13.ks:554
+msgctxt "page33.0"
+msgid "“...Idiot. You fuss over the silliest things. You're either way too principled, or just pretentious.”"
+msgstr "“...Salak. En saçma şeylere kafayı takıyorsun. Ya fazlasıyla ilkelisin ya da sadece gösterişçi.”"
+
+#. ses: EMING13_ARC_0455c  (Archer)
+#: 衛宮邸・夜開始-13.ks:557
+msgctxt "page33.1"
+msgid "“What? As far as being principled goes, I'm still behind you."
+msgstr "“Ne? İlkelilik konusunda hala senin gerindeyim."
+
+#. ses: EMING13_ARC_0455d  (Archer)
+#: 衛宮邸・夜開始-13.ks:559
+msgctxt "page33.2"
+msgid "After all, we're wagering our lives against I'm not sure whom, for I'm not exactly sure what reason."
+msgstr "Ne de olsa kime karşı olduğunu pek bilmediğim, ne sebeple olduğundan pek emin olmadığım bir şeye hayatlarımızı koyuyoruz."
+
+#. ses: EMING13_ARC_0455e  (Archer)
+#: 衛宮邸・夜開始-13.ks:561
+msgctxt "page33.3"
+msgid "[line len=3]Geez, it has nothing to do with us whatsoever. I value your generosity, but this is why you can't readily give out favors.”"
+msgstr "[line len=3]Cidden, bizimle hiçbir ilgisi yok. Cömertliğine değer veriyorum, ama işte bu yüzden öyle kolayca iyilik dağıtamazsın.”"
+
+#. ses: EMING13_RIN_0455f  (Rin)
+#: 衛宮邸・夜開始-13.ks:563
+msgctxt "page33.4"
+msgid "“Haha. Yeah, I guess that right hook is really going to cost me.”"
+msgstr "“Haha. Evet, galiba o sağ kroşe bana gerçekten pahalıya patlayacak.”"
+
+#: 衛宮邸・夜開始-13.ks:576
+msgctxt "page34.0"
+msgid "She focuses on the enemy."
+msgstr "Düşmana odaklanıyor."
+
+#: 衛宮邸・夜開始-13.ks:577
+msgctxt "page34.1"
+msgid "Her Magic Crest spins up halfway to full capacity, setting her magic to half the maximum power."
+msgstr "Büyü Mührü tam kapasiteye giden yolun yarısına kadar hızlanarak büyüsünü azami gücün yarısına ayarlıyor."
+
+#: 衛宮邸・夜開始-13.ks:578
+msgctxt "page34.2"
+msgid "There's a long way to go, after all."
+msgstr "Ne de olsa daha çok yol var."
+
+#: 衛宮邸・夜開始-13.ks:579
+msgctxt "page34.3"
+msgid "She has no choice but to fight on the bridge to the bitter end, right until this rainbow hanging in the sky vanishes."
+msgstr "Göğe asılı bu gökkuşağı kaybolana dek, köprüde sonuna kadar savaşmaktan başka seçeneği yok."
+
+#. ses: EMING13_ARC_04560  (Archer)
+#: 衛宮邸・夜開始-13.ks:583
+msgctxt "page35.0"
+msgid "“[line len=3]I'll leave the first strike to you. After you stop the vanguard of the group, I will go down to the bridge."
+msgstr "“[line len=3]İlk darbeyi sana bırakıyorum. Sen grubun öncülerini durdurduktan sonra köprüye ineceğim."
+
+#. ses: EMING13_ARC_04561  (Archer)
+#: 衛宮邸・夜開始-13.ks:585
+msgctxt "page35.1"
+msgid "It'll be a war of attrition after that. Keep making holes in them from here, and I will mow down the ones that escape."
+msgstr "Ondan sonrası bir yıpratma savaşı olacak. Sen buradan onlarda delikler açmaya devam et, kaçanları ben biçerim."
+
+#. ses: EMING13_ARC_04562  (Archer)
+#: 衛宮邸・夜開始-13.ks:587
+msgctxt "page35.2"
+msgid "Any questions, Rin?”"
+msgstr "Sorun var mı, Rin?”"
+
+#. ses: EMING13_RIN_04563  (Rin)
+#: 衛宮邸・夜開始-13.ks:589
+msgctxt "page35.3"
+msgid "“No objections from me. I'm sure there'll be a few that manage to get through the two-fold attack, but let's just ignore them."
+msgstr "“Benden itiraz yok. İki yönlü saldırıdan sıyrılmayı başaran birkaç tane olacağından eminim, ama onları görmezden gelelim."
+
+#. ses: EMING13_RIN_04564  (Rin)
+#: 衛宮邸・夜開始-13.ks:591
+msgctxt "page35.4"
+msgid "Our duty is to exterminate the army. We'll think about the small fry after taking care of the enemy in front of us.”"
+msgstr "Görevimiz orduyu imha etmek. Ufak tefekleri önümüzdeki düşmanın icabına baktıktan sonra düşünürüz.”"
+
+#: 衛宮邸・夜開始-13.ks:597
+msgctxt "page36.0"
+msgid "There's no telling how many corpses will break through this formation."
+msgstr "Kaç cesedin bu dizilişi yarıp geçeceği belli değil."
+
+#: 衛宮邸・夜開始-13.ks:598
+msgctxt "page36.1"
+msgid "And there will probably be some that will swim across the river and head into Shinto on their own."
+msgstr "Muhtemelen nehri kendi başlarına yüzerek geçip Shinto'ya gidenler de olacak."
+
+#: 衛宮邸・夜開始-13.ks:600
+msgctxt "page36.2"
+msgid "But those are still less than one in a thousand."
+msgstr "Ama yine de onlar binde birden az."
+
+#: 衛宮邸・夜開始-13.ks:601
+msgctxt "page36.3"
+msgid "The outliers will have to be taken care of by those who walk the sky."
+msgstr "Sürüden ayrılanların icabına gökyüzünde yürüyenlerin bakması gerekecek."
+
+#. ses: EMING13_RIN_04565  (Rin)
+#: 衛宮邸・夜開始-13.ks:612
+msgctxt "page37.0"
+msgid "“...Well, speaking of meddlers, we aren't alone, either. Let's leave the minor details to them.”"
+msgstr "“...Eh, her işe burnunu sokanlardan bahsetmişken, yalnız da değiliz. Ufak ayrıntıları onlara bırakalım.”"
+
+#: 衛宮邸・夜開始-13.ks:623
+msgctxt "page37.1"
+msgid "Her crest is filling with light."
+msgstr "Mührü ışıkla doluyor."
+
+#: 衛宮邸・夜開始-13.ks:624
+msgctxt "page37.2"
+msgid "Nimbly, she releases the magical energy and magecraft stored in the gems in the shortest time possible."
+msgstr "Mücevherlerde depolanan büyü enerjisini ve büyücülüğü mümkün olan en kısa sürede çevikçe salıyor."
+
+#. ses: EMING13_RIN_04566  (Rin)
+#: 衛宮邸・夜開始-13.ks:637
+msgctxt "page38.0"
+msgid "“[line len=6]An[ruby text=\"  Begin\"]fang.”"
+msgstr "“[line len=6]An[ruby text=\"  Başla\"]fang.”"
+
+#: 衛宮邸・夜開始-13.ks:652
+msgctxt "page38.1"
+msgid "A huge flower blossoms from the dark-stained ground."
+msgstr "Karanlığa boyanmış yerden devasa bir çiçek açıyor."
+
+#: 衛宮邸・夜開始-13.ks:653
+msgctxt "page38.2"
+msgid "The magic blaze lifts the curtains on the battle. Turning into a star on Earth, it illuminates a path to the sky[line len=3]"
+msgstr "Büyü alevi savaşın perdesini açıyor. Yeryüzünde bir yıldıza dönüşerek gökyüzüne giden bir yolu aydınlatıyor[line len=3]"
+
+#: 衛宮邸・夜開始-13.ks:686
+msgctxt "page39.0"
+msgid "The serpent's fangs pulverize the corpses."
+msgstr "Yılanın dişleri cesetleri un ufak ediyor."
+
+#: 衛宮邸・夜開始-13.ks:687
+msgctxt "page39.1"
+msgid "The forehead, the throat, the heart and the spine."
+msgstr "Alın, boğaz, kalp ve omurga."
+
+#: 衛宮邸・夜開始-13.ks:688
+msgctxt "page39.2"
+msgid "It is an iron fist that strikes at each of these spots with precision and lightning speed."
+msgstr "Bu noktaların her birine kusursuz bir isabet ve yıldırım hızıyla inen demir bir yumruk."
+
+#: 衛宮邸・夜開始-13.ks:689
+msgctxt "page39.3"
+msgid "If this is a swarm of the dead, then standing in its way is the embodiment of a fierce god."
+msgstr "Bu bir ölü sürüsüyse, yoluna dikilen de azgın bir tanrının cisimleşmiş hali."
+
+#: 衛宮邸・夜開始-13.ks:690
+msgctxt "page39.4"
+msgid "The dead that crawled out of Kageyama shall meet death once more, and be driven back to Hell...!"
+msgstr "Kageyama'dan sürünerek çıkan ölüler bir kez daha ölümle tanışacak ve Cehenneme geri sürülecek...!"
+
+#: 衛宮邸・夜開始-13.ks:708
+msgctxt "page40.0"
+msgid "Three fatal strikes in the span of one breath."
+msgstr "Tek bir nefeslik sürede üç ölümcül darbe."
+
+#: 衛宮邸・夜開始-13.ks:709
+msgctxt "page40.1"
+msgid "Reinforced through magic, his fists turned into iron clubs which crush the faces of the dead."
+msgstr "Büyüyle güçlendirilmiş yumrukları demir sopalara dönüşüp ölülerin yüzlerini eziyor."
+
+#: 衛宮邸・夜開始-13.ks:720
+msgctxt "page40.2"
+msgid "But those are just superficial wounds."
+msgstr "Ama bunlar yüzeysel yaralardan ibaret."
+
+#: 衛宮邸・夜開始-13.ks:721
+msgctxt "page40.3"
+msgid "In spite of losing their faces and their intestines, their fierce claws don't stop coming."
+msgstr "Yüzlerini ve bağırsaklarını yitirmelerine rağmen vahşi pençeleri gelmeye devam ediyor."
+
+#: 衛宮邸・夜開始-13.ks:722
+msgctxt "page40.4"
+msgid "They were dead to begin with, and what powers them is not the heart and mind, but rather, plain malice."
+msgstr "En baştan ölüydüler; onları yürüten kalp ve akıl değil, düpedüz kin."
+
+#: 衛宮邸・夜開始-13.ks:723
+msgctxt "page40.5"
+msgid "Their mad rampage to fulfill the curse will only end when their bodies are wholly annihilated[line len=3]!"
+msgstr "Laneti yerine getirmek için sürdürdükleri çılgın saldırı ancak bedenleri tümüyle yok edildiğinde sona erecek[line len=3]!"
+
+#. ses: EMING13_KUZ_04567  (Kuzuki)
+#: 衛宮邸・夜開始-13.ks:777
+msgctxt "page41.0"
+msgid "“[line len=3]Assassin.”"
+msgstr "“[line len=3]Assassin.”"
+
+#. ses: EMING13_KOJ_04568  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:779
+msgctxt "page41.1"
+msgid "“What? Do not mention it, Souichirou. Our enemies flinch not when struck, die not when slain. We are both in a rather poor situation.”"
+msgstr "“Ne? Lafı bile olmaz, Souichirou. Düşmanlarımız vurulunca irkilmiyor, doğranınca ölmüyor. İkimiz de epey kötü bir durumdayız.”"
+
+#: 衛宮邸・夜開始-13.ks:792
+msgctxt "page41.2"
+msgid "A light-hearted tone, completely out of place for this battleground."
+msgstr "Bu savaş meydanıyla hiç bağdaşmayan, neşeli bir ses."
+
+#: 衛宮邸・夜開始-13.ks:793
+msgctxt "page41.3"
+msgid "Moonlight reflecting off the five-foot-long sword in his hands, the samurai steps into the swarm of the dead."
+msgstr "Ellerindeki beş ayaklık kılıçtan ay ışığı yansırken samuray ölü sürüsünün içine adım atıyor."
+
+#: 衛宮邸・夜開始-13.ks:800
+msgctxt "page41.4"
+msgid "The tip of his sword dances in the air."
+msgstr "Kılıcının ucu havada dans ediyor."
+
+#: 衛宮邸・夜開始-13.ks:801
+msgctxt "page41.5"
+msgid "The corpses likely realize they have been sliced only after they fall to the ground."
+msgstr "Cesetler doğrandıklarını herhalde ancak yere düştükten sonra fark ediyor."
+
+#. ses: EMING13_KOJ_04569  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:809
+msgctxt "page42.0"
+msgid "“Hm. Indeed, one cannot move after having all four limbs chopped off."
+msgstr "“Hm. Gerçekten de dört uzvu kesilince insan kımıldayamaz."
+
+#. ses: EMING13_KOJ_0456a  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:811
+msgctxt "page42.1"
+msgid "Souichirou, it may be difficult, but let us aim for the limbs instead of the head. It may be against your policy of delivering only deathblows, but that shall be plenty for these wooden puppets...!”"
+msgstr "Souichirou, zor olabilir, ama kafa yerine uzuvları hedefleyelim. Yalnızca ölümcül darbeler indirme politikana aykırı olabilir, ama bu tahta kuklalar için fazlasıyla yeterli olur...!”"
+
+#. ses: EMING13_KUZ_0456b  (Kuzuki)
+#: 衛宮邸・夜開始-13.ks:832
+msgctxt "page43.0"
+msgid "Flowers and grass."
+msgstr "Çiçekler ve çimenler."
+
+#: 衛宮邸・夜開始-13.ks:833
+msgctxt "page43.1"
+msgid "Their ways are different, but words are not required between two masters of their arts."
+msgstr "Yolları farklı, ama sanatlarının iki ustası arasında söze gerek yok."
+
+#: 衛宮邸・夜開始-13.ks:853
+msgctxt "page43.2"
+msgid "Intersecting,[move textoff=0 spread=1 mx=400 magnify=1.6 time=300 my=300 path=(400,300,255,1.4)(400,300,128,1.2)(400,300,0,1) storage=z未定008 accel=0] the fists and blade engage the enemies and overwhelmed them."
+msgstr "Kesişerek,[move textoff=0 spread=1 mx=400 magnify=1.6 time=300 my=300 path=(400,300,255,1.4)(400,300,128,1.2)(400,300,0,1) storage=z未定008 accel=0] yumruklar ve kılıç düşmanlarla çarpışıp onları ezdi."
+
+#: 衛宮邸・夜開始-13.ks:854
+msgctxt "page43.3"
+msgid "Their backs against each other, sprinting through the battlefield, these two gods of death continue to overwhelm the dead...!"
+msgstr "Sırt sırta, savaş meydanında koşuşan bu iki ölüm tanrısı ölüleri ezmeyi sürdürüyor...!"
+
+#. ses: EMING13_KOJ_0456c  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:864
+msgctxt "page44.0"
+msgid "“But how come you changed your mind, Souichirou? You were overlooking them until yesterday, so why did you step out to stop them this evening?"
+msgstr "“Ama nasıl oldu da fikrini değiştirdin, Souichirou? Düne kadar onlara göz yumuyordun, neden bu akşam onları durdurmaya çıktın?"
+
+#. ses: EMING13_KOJ_0456d  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:866
+msgctxt "page44.1"
+msgid "Oh, has this plague happened because that witch of yours lost control?”"
+msgstr "Yoksa bu salgın, o cadın kontrolü kaybettiği için mi çıktı?”"
+
+#. ses: EMING13_KUZ_0456e  (Kuzuki)
+#: 衛宮邸・夜開始-13.ks:874
+msgctxt "page44.2"
+msgid "“[line len=3]No idea. If you're tired, go to sleep, Assassin."
+msgstr "“[line len=3]Bilmiyorum. Yorulduysan git uyu, Assassin."
+
+#. ses: EMING13_KUZ_0456f  (Kuzuki)
+#: 衛宮邸・夜開始-13.ks:876
+msgctxt "page44.3"
+msgid "These ghosts will disappear if you sleep. They won't harm anyone who is deep in their dreams.”"
+msgstr "Uyursan bu hayaletler kaybolur. Rüyalarının derinliklerinde olan kimseye zarar vermezler.”"
+
+#: 衛宮邸・夜開始-13.ks:885
+msgctxt "page45.0"
+msgid "Therefore, he had overlooked these shadows roaming the streets at night until today."
+msgstr "Bu yüzden bugüne dek geceleri sokaklarda dolaşan bu gölgelere göz yummuştu."
+
+#: 衛宮邸・夜開始-13.ks:892
+msgctxt "page45.1"
+msgid "But that still makes no sense."
+msgstr "Ama yine de bu bir anlam ifade etmiyor."
+
+#: 衛宮邸・夜開始-13.ks:893
+msgctxt "page45.2"
+msgid "If what he says is true, then all he has to do is simply sleep tonight as always."
+msgstr "Söylediği doğruysa, tek yapması gereken bu gece her zamanki gibi uyumak."
+
+#: 衛宮邸・夜開始-13.ks:894
+msgctxt "page45.3"
+msgid "No matter what their number is, there's no changing the fact that they won't harm humans in bed."
+msgstr "Sayıları ne olursa olsun, yataktaki insanlara zarar vermeyecekleri gerçeği değişmiyor."
+
+#. ses: EMING13_KOJ_04570  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:904
+msgctxt "page46.0"
+msgid "“Oh? So why should you be bothering with this?"
+msgstr "“Ya? O halde neden bununla uğraşıyorsun?"
+
+#. ses: EMING13_KOJ_04571  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:906
+msgctxt "page46.1"
+msgid "I do not know whether you should continue on or go back, but you can still return to your everyday life by sleeping quietly at home.”"
+msgstr "Devam mı etmelisin yoksa geri mi dönmelisin bilmiyorum, ama evde sessizce uyuyarak gündelik hayatına hala dönebilirsin.”"
+
+#. ses: EMING13_KUZ_04572  (Kuzuki)
+#: 衛宮邸・夜開始-13.ks:912
+msgctxt "page46.2"
+msgid "“You're right. But this battle is her wish. I have no choice but to grant it.”"
+msgstr "“Haklısın. Ama bu savaş onun dileği. Onu yerine getirmekten başka seçeneğim yok.”"
+
+#. ses: EMING13_KOJ_04573  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:920
+msgctxt "page47.0"
+msgid "Assassin's long sword drops ever so slightly."
+msgstr "Assassin'in uzun kılıcı azıcık aşağı düşüyor."
+
+#: 衛宮邸・夜開始-13.ks:921
+msgctxt "page47.1"
+msgid "The samurai looks stunned, as if taken by surprise."
+msgstr "Samuray, sanki hazırlıksız yakalanmış gibi şaşkın görünüyor."
+
+#. ses: EMING13_KOJ_04574  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:926
+msgctxt "page48.0"
+msgid "“I see, I see, that is certainly true!"
+msgstr "“Anlıyorum, anlıyorum, bu kesinlikle doğru!"
+
+#. ses: EMING13_KOJ_04575  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:928
+msgctxt "page48.1"
+msgid "Haha, I thought she would never be able to depend on you, but looks like you've changed your mind a little, Caster!"
+msgstr "Haha, sana hiçbir zaman yaslanamayacağını düşünmüştüm, ama görünüşe göre fikrini biraz değiştirmişsin, Caster!"
+
+#. ses: EMING13_KOJ_04576  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:930
+msgctxt "page48.2"
+msgid "Oh dear, you're rather sweet, aren't you...”"
+msgstr "Vay canına, epey tatlısın, değil mi...”"
+
+#. ses: EMING13_CAS_04577  (Caster)
+#: 衛宮邸・夜開始-13.ks:937
+msgctxt "page48.3"
+msgid "“Shush! Quiet, you blockhead[line len=3]!”"
+msgstr "“Şşş! Sus, kalın kafalı[line len=3]!”"
+
+#: 衛宮邸・夜開始-13.ks:1024
+msgctxt "page49.0"
+msgid "Arrows of light rain down from the sky."
+msgstr "Gökten ışık okları yağıyor."
+
+#: 衛宮邸・夜開始-13.ks:1026
+msgctxt "page49.1"
+msgid "The witch's hammer turns into a squall and washes the dark away."
+msgstr "Cadının çekici bir sağanağa dönüşüp karanlığı yıkayıp götürüyor."
+
+#. ses: EMING13_KOJ_04578  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:1043
+msgctxt "page50.0"
+msgid "“Oh, looks like some external medicine is what the doctor ordered for these creatures, after all."
+msgstr "“Ooo, galiba bu yaratıklar için doktorun yazdığı ilaç sonunda haricen uygulanan bir şeymiş."
+
+#. ses: EMING13_KOJ_04579  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:1045
+msgctxt "page50.1"
+msgid "Caster, time to show off your specialty! Looks like the wolf in sheep's clothing is no longer feigning innocence tonight!”"
+msgstr "Caster, uzmanlığını gösterme vakti! Görünen o ki koyun postundaki kurt bu gece artık masum numarası yapmıyor!”"
+
+#. ses: EMING13_CAS_0457a  (Caster)
+#: 衛宮邸・夜開始-13.ks:1047
+msgctxt "page50.2"
+msgid "“That's enough, Assassin. Your role is to provide backup for your Master. If you can't do even that, then I shall turn you to ash along with the small fry.”"
+msgstr "“Yeter, Assassin. Senin rolün Efendine destek olmak. Bunu bile yapamıyorsan, seni de ufak tefeklerle birlikte küle çevireceğim.”"
+
+#. ses: EMING13_KOJ_0457b  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:1068
+msgctxt "page51.0"
+msgid "“Haha, do not be angry. It is your desire that I fight alongside Souichirou, is it not? Same as yourself, my Master's delight is my source of joy. If you are happy, then I as well am happy."
+msgstr "“Haha, kızma. Souichirou'nun yanında savaşmamı arzulayan sensin, değil mi? Senin gibi, benim Efendimin sevinci benim neşemin kaynağı. Sen mutluysan ben de mutluyum."
+
+#. ses: EMING13_KOJ_0457c  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:1071
+msgctxt "page51.1"
+msgid "That being the case, I may as well act without restraint. Any man would do the same, wouldn't you agree, Souichirou? Seems you are putting a bit more force into your punches than usual, are you not?”"
+msgstr "Hal böyleyken, bari kendimi tutmadan hareket edeyim. Her erkek aynısını yapardı, sen de katılmaz mısın, Souichirou? Yumruklarına her zamankinden biraz daha fazla güç katıyorsun gibi, haksız mıyım?”"
+
+#. ses: EMING13_KUZ_0457d  (Kuzuki)
+#: 衛宮邸・夜開始-13.ks:1076
+msgctxt "page51.2"
+msgid "“...Sorry. I am not about to hold back, not in front of my spouse."
+msgstr "“...Üzgünüm. Kendimi tutacak değilim, eşimin önünde değil."
+
+#. ses: EMING13_KUZ_0457e  (Kuzuki)
+#: 衛宮邸・夜開始-13.ks:1078
+msgctxt "page51.3"
+msgid "[line len=3]I'll have to trouble you, Caster.”"
+msgstr "[line len=3]Seni yormak zorundayım, Caster.”"
+
+#. ses: EMING13_CAK_0457f  (CAK)
+#: 衛宮邸・夜開始-13.ks:1088
+msgctxt "page52.0"
+msgid "Both of them are bewildered."
+msgstr "İkisi de şaşkına dönüyor."
+
+#: 衛宮邸・夜開始-13.ks:1089
+msgctxt "page52.1"
+msgid "Those that know him would surely realize just how unusual it is to hear such a remark."
+msgstr "Onu tanıyanlar, böyle bir söz duymanın ne kadar olağandışı olduğunu elbette anlardı."
+
+#. ses: EMING13_KUZ_04580  (Kuzuki)
+#: 衛宮邸・夜開始-13.ks:1099
+msgctxt "page53.0"
+msgid "“Caster, reinforcements are coming."
+msgstr "“Caster, takviye geliyor."
+
+#. ses: EMING13_KUZ_04581  (Kuzuki)
+#: 衛宮邸・夜開始-13.ks:1101
+msgctxt "page53.1"
+msgid "Whether you are protecting Ryuudou Temple or going to stop the culprit, looks like we do not have time to talk much."
+msgstr "İster Ryuudou Tapınağını koru, ister suçluyu durdurmaya git, pek konuşacak vaktimiz yok gibi görünüyor."
+
+#. ses: EMING13_KUZ_04582  (Kuzuki)
+#: 衛宮邸・夜開始-13.ks:1103
+msgctxt "page53.2"
+msgid "I'll leave the coordinating to you. I'll fight as you wish...[waitvoice time=5502][wait canskip=false time=600] Such an opportunity probably won't come again.”"
+msgstr "Koordinasyonu sana bırakıyorum. İstediğin gibi dövüşeceğim...[waitvoice time=5502][wait canskip=false time=600] Böyle bir fırsat muhtemelen bir daha çıkmaz.”"
+
+#. ses: EMING13_CAS_04583  (Caster)
+#: 衛宮邸・夜開始-13.ks:1105
+msgctxt "page53.3"
+msgid "“[line len=3]Souichirou-sama[line len=3]”"
+msgstr "“[line len=3]Souichirou-sama[line len=3]”"
+
+#: 衛宮邸・夜開始-13.ks:1116
+msgctxt "page54.0"
+msgid "\"That's why you should have no regrets.\" Is that what he wanted to say?"
+msgstr "“O yüzden hiçbir pişmanlığın olmasın.” Söylemek istediği bu muydu?"
+
+#: 衛宮邸・夜開始-13.ks:1117
+msgctxt "page54.1"
+msgid "Kuzuki Souichiro embraces her will."
+msgstr "Kuzuki Souichirou onun iradesini kucaklıyor."
+
+#: 衛宮邸・夜開始-13.ks:1125
+msgctxt "page54.2"
+msgid "The witch accepts the end of the days, albeit with much regret in her heart."
+msgstr "Cadı, yüreğinde çok pişmanlık olsa da, günlerin sonunu kabulleniyor."
+
+#. ses: EMING13_CAS_04584  (Caster)
+#: 衛宮邸・夜開始-13.ks:1135
+msgctxt "page55.0"
+msgid "“...Yes, I understand, Master."
+msgstr "“...Evet, anlıyorum, Efendim."
+
+#. ses: EMING13_CAS_04585  (Caster)
+#: 衛宮邸・夜開始-13.ks:1137
+msgctxt "page55.1"
+msgid "From now on, I will strive towards my desire without hesitation.”"
+msgstr "Bundan böyle arzuma hiç tereddüt etmeden doğru koşacağım.”"
+
+#: 衛宮邸・夜開始-13.ks:1139
+msgctxt "page55.2"
+msgid "The bells on her staff ring out."
+msgstr "Asasındaki çanlar çınlıyor."
+
+#: 衛宮邸・夜開始-13.ks:1140
+msgctxt "page55.3"
+msgid "The magus from the Age of Gods starts weaving an even more mysterious spell."
+msgstr "Tanrılar Çağından gelen büyücü, daha da gizemli bir büyü örmeye başlıyor."
+
+#. ses: EMING13_KOJ_04586  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:1150
+msgctxt "page56.0"
+msgid "“So, Caster. What are you going to do?"
+msgstr "“Eee, Caster. Ne yapacaksın?"
+
+#. ses: EMING13_KOJ_04587  (Assassin (Kojirou))
+#: 衛宮邸・夜開始-13.ks:1153
+msgctxt "page56.1"
+msgid "I'm tired of keeping this up. How about we go smash the very foundations?”"
+msgstr "Bunu sürdürmekten yoruldum. Gidip temellerini parçalayalım, ne dersin?”"
+
+#. ses: EMING13_CAS_04588  (Caster)
+#: 衛宮邸・夜開始-13.ks:1155
+msgctxt "page56.2"
+msgid "“Hmph, that's not something for one who can't venture outside to say, Assassin."
+msgstr "“Hıh, dışarı çıkamayan birinin söyleyeceği şey değil bu, Assassin."
+
+#. ses: EMING13_CAS_04589  (Caster)
+#: 衛宮邸・夜開始-13.ks:1157
+msgctxt "page56.3"
+msgid "We are not obligated to help to such an extent in the first place. As for me, I am content with simply protecting this place, only helping the shameless trash that barges into people's homes with mud on their feet realize their standing.”"
+msgstr "Zaten en başta bu kadarına yardım etme yükümlülüğümüz yok. Bana gelince, sırf burayı korumakla yetiniyorum; yalnızca ayakları çamurlu halde insanların evine dalan utanmaz pisliğe haddini bildireceğim.”"
+
+#: 衛宮邸・夜開始-13.ks:1163
+msgctxt "page57.0"
+msgid "A black shadow keeps spreading."
+msgstr "Kara bir gölge yayılmayı sürdürüyor."
+
+#: 衛宮邸・夜開始-13.ks:1164
+msgctxt "page57.1"
+msgid "Born behind the mountain, many of them descend the mountain towards Miyama. Some of the corpses, pushed by the horde, pour even into Ryuudou Temple."
+msgstr "Dağın arkasında doğup birçoğu dağdan aşağı, Miyama'ya iniyor. Sürünün ittiği cesetlerin bir kısmı Ryuudou Tapınağına bile akıyor."
+
+#: 衛宮邸・夜開始-13.ks:1165
+msgctxt "page57.2"
+msgid "Nobody hates that more than Caster."
+msgstr "Bundan en çok nefret eden Caster."
+
+#: 衛宮邸・夜開始-13.ks:1166
+msgctxt "page57.3"
+msgid "Had she wanted to just protect herself, all she had to do was to seal her Master and herself in the temple."
+msgstr "Yalnızca kendini korumak isteseydi, Efendisiyle kendisini tapınağa mühürlemesi yeterdi."
+
+#: 衛宮邸・夜開始-13.ks:1167
+msgctxt "page57.4"
+msgid "A boundary field to ward off the bodies would have been sufficient for just the two of them."
+msgstr "Sadece ikisi için cesetleri savuşturacak bir sınır alanı yeterli olurdu."
+
+#: 衛宮邸・夜開始-13.ks:1172
+msgctxt "page58.0"
+msgid "However[line len=3]on some unknown whim, she did something completely illogical."
+msgstr "Ne var ki[line len=3]bilinmez bir hevesle, büsbütün mantıksız bir şey yaptı."
+
+#: 衛宮邸・夜開始-13.ks:1173
+msgctxt "page58.1"
+msgid "On their way to Miyama, these black stains had detoured into Ryuudou Temple by chance."
+msgstr "Miyama'ya giderken bu kara lekeler tesadüfen Ryuudou Tapınağına sapmıştı."
+
+#: 衛宮邸・夜開始-13.ks:1174
+msgctxt "page58.2"
+msgid "Caster burned all of them to ashes, not sparing a single one."
+msgstr "Caster hepsini tek birini bile bırakmadan küle çevirdi."
+
+#: 衛宮邸・夜開始-13.ks:1175
+msgctxt "page58.3"
+msgid "As a result, having sensed an obstacle in their path, they began concentrating on the temple."
+msgstr "Bunun sonucunda, yollarında bir engel sezince tapınağa yoğunlaşmaya başladılar."
+
+#. ses: EMING13_CAS_0458a  (Caster)
+#: 衛宮邸・夜開始-13.ks:1185
+msgctxt "page59.0"
+msgid "“What do you expect? I don't care about what's going on down there, but anyone who crosses the threshold of my home becomes my enemy."
+msgstr "“Ne bekliyorsun? Aşağıda ne olup bittiği umurumda değil, ama evimin eşiğini geçen herkes düşmanım olur."
+
+#. ses: EMING13_CAS_0458b  (Caster)
+#: 衛宮邸・夜開始-13.ks:1205
+msgctxt "page59.1"
+msgid "[line len=3]Yes, I will burn you to ashes, Avenger."
+msgstr "[line len=3]Evet, seni küle çevireceğim, Avenger."
+
+#. ses: EMING13_CAS_0458c  (Caster)
+#: 衛宮邸・夜開始-13.ks:1208
+msgctxt "page59.2"
+msgid "It seems that's what you wished for, and besides[line len=3]”"
+msgstr "Görünüşe göre dilediğin de buymuş, üstelik[line len=3]”"
+
+#: 衛宮邸・夜開始-13.ks:1210
+msgctxt "page59.3"
+msgid "A Divine Aria spreads along the empty sky."
+msgstr "Boş göğe bir İlahi Arya yayılıyor."
+
+#: 衛宮邸・夜開始-13.ks:1211
+msgctxt "page59.4"
+msgid "Not only is it more than enough to protect the whole of Ryuudou Temple, it is a spell well capable of punching a hole in the very foundation they came from..."
+msgstr "Yalnızca Ryuudou Tapınağının tamamını korumaya fazlasıyla yetmekle kalmıyor, geldikleri temelin ta kendisinde bir delik açabilecek güçte bir büyü bu..."
+
+#. ses: EMING13_CAS_0458d  (Caster)
+#: 衛宮邸・夜開始-13.ks:1223
+msgctxt "page60.0"
+msgid "“[line len=3]To be honest,"
+msgstr "“[line len=3]Açıkçası,"
+
+#. ses: EMING13_CAS_0458e  (Caster)
+#: 衛宮邸・夜開始-13.ks:1225
+msgctxt "page60.1"
+msgid "I would have liked to continue for a little longer, so I'm taking my anger out on you. Now feel my wrath[line len=3]!”"
+msgstr "biraz daha devam etmek isterdim, o yüzden hıncımı senden çıkarıyorum. Şimdi gazabımı tat[line len=3]!”"
+
+#: 衛宮邸・夜開始-13.ks:1265
+msgctxt "page61.0"
+msgid "The witch protecting Ryuudou Temple burns away the corpses heading for the town."
+msgstr "Ryuudou Tapınağını koruyan cadı, kasabaya giden cesetleri yakıp kül ediyor."
+
+#: 衛宮邸・夜開始-13.ks:1266
+msgctxt "page61.1"
+msgid "Even if their numbers are unlimited, the annihilated ones will not come back immediately."
+msgstr "Sayıları sınırsız olsa da yok edilenler hemen geri gelmeyecek."
+
+#: 衛宮邸・夜開始-13.ks:1267
+msgctxt "page61.2"
+msgid "Like a burst of divine punishment, the sorcery continues tearing the pandemonium apart."
+msgstr "İlahi bir ceza patlaması gibi, büyücülük pandemonium'u parçalamayı sürdürüyor."
+
+#: 衛宮邸・夜開始-13.ks:1272
+msgctxt "page62.0"
+msgid "...But the outpouring black stain still does not stop."
+msgstr "...Ama fışkıran kara leke yine de durmuyor."
+
+#: 衛宮邸・夜開始-13.ks:1273
+msgctxt "page62.1"
+msgid "The corpses seemingly cover half the earth."
+msgstr "Cesetler yeryüzünün yarısını kaplıyor gibi."
+
+#: 衛宮邸・夜開始-13.ks:1274
+msgctxt "page62.2"
+msgid "This place will be protected, no matter what. And the bridge shall greet the start of a new day undefeated as well."
+msgstr "Burası ne olursa olsun korunacak. Köprü de yeni bir günün başlangıcını yenilmeden karşılayacak."
+
+#. ses: EMING13_CAS_0458f  (Caster)
+#: 衛宮邸・夜開始-13.ks:1284
+msgctxt "page63.0"
+msgid "“...The situation at Miyama is looking rather grim, though."
+msgstr "“...Yine de Miyama'daki durum epey kötü görünüyor."
+
+#. ses: EMING13_CAS_04590  (Caster)
+#: 衛宮邸・夜開始-13.ks:1286
+msgctxt "page63.1"
+msgid "Those kids worked hard, but looks like this is it for them[line len=3]”"
+msgstr "O çocuklar çok çalıştı, ama görünüşe göre onlar için bu son[line len=3]”"
+
+#: 衛宮邸・夜開始-13.ks:1288
+msgctxt "page63.2"
+msgid "Heaving a sigh of pity or maybe compassion, the witch looks down at the town below."
+msgstr "Belki acıma, belki de merhametle bir iç çekip aşağıdaki kasabaya bakıyor cadı."
+
+#: 衛宮邸・夜開始-13.ks:1289
+msgctxt "page63.3"
+msgid "...She is looking at the northern part of Miyama. Like the eye of a needle, a tiny clearing remains around a traditional residence standing there."
+msgstr "...Miyama'nın kuzey kısmına bakıyor. Orada duran geleneksel bir evin çevresinde, bir iğne deliği gibi küçücük bir açıklık kalmış."
+
+#: 衛宮邸・夜開始-13.ks:1345
+msgctxt "page64.0"
+msgid "The wave of corpses is trying to swallow the Emiya residence whole."
+msgstr "Ceset dalgası Emiya malikanesini bütünüyle yutmaya çalışıyor."
+
+#: 衛宮邸・夜開始-13.ks:1346
+msgctxt "page64.1"
+msgid "Even one such as Servant Rider cannot repel this onslaught on her own."
+msgstr "Hizmetkar Rider gibi biri bile bu saldırıyı tek başına püskürtemez."
+
+#: 衛宮邸・夜開始-13.ks:1347
+msgctxt "page64.2"
+msgid "Had it been only a single wave, she could have used her Noble Phantasm to sweep them away, or petrify them with her Mystic Eyes."
+msgstr "Tek bir dalga olsaydı, Asil İmgesiyle hepsini süpürür ya da Mistik Gözleriyle taşa çevirebilirdi."
+
+#: 衛宮邸・夜開始-13.ks:1348
+msgctxt "page64.3"
+msgid "But this enemy is unlimited."
+msgstr "Ama bu düşmanın sınırı yok."
+
+#: 衛宮邸・夜開始-13.ks:1349
+msgctxt "page64.4"
+msgid "Employing her Noble Phantasm or Mystic Eyes consumes large amounts of magical energy."
+msgstr "Asil İmgesini ya da Mistik Gözlerini kullanmak bol miktarda büyü enerjisi tüketiyor."
+
+#: 衛宮邸・夜開始-13.ks:1350
+msgctxt "page64.5"
+msgid "She may hold the upper hand for a while, but as her reserves run dry, she will become unable to offer barely any resistance at all."
+msgstr "Bir süre üstünlük elinde olabilir, ama rezervleri kuruyunca neredeyse hiç direnç gösteremeyecek."
+
+#. ses: EMING13_SAK_04591  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1354
+msgctxt "page65.0"
+msgid "“Rider, behind you...!”"
+msgstr "“Rider, arkanda...!”"
+
+#: 衛宮邸・夜開始-13.ks:1365
+msgctxt "page65.1"
+msgid "Rider's hair flows, reacting to her Master's voice."
+msgstr "Rider'ın saçları, Efendisinin sesine tepki vererek dalgalanıyor."
+
+#: 衛宮邸・夜開始-13.ks:1385
+msgctxt "page66.0"
+msgid "Her blade and the claws clash."
+msgstr "Bıçağı ile pençeler çarpışıyor."
+
+#: 衛宮邸・夜開始-13.ks:1386
+msgctxt "page66.1"
+msgid "She has nowhere to escape after leaping to the back."
+msgstr "Geriye sıçradıktan sonra kaçacak hiçbir yeri yok."
+
+#: 衛宮邸・夜開始-13.ks:1387
+msgctxt "page66.2"
+msgid "The corpses, having invaded over the stone walls, attack Rider as if competing for an achievement."
+msgstr "Taş duvarların üzerinden istila eden cesetler, sanki başarı yarışına girmişçesine Rider'a saldırıyor."
+
+#: 衛宮邸・夜開始-13.ks:1388
+msgctxt "page66.3"
+msgid "With her speed, she can slip through one or two of these claws easily."
+msgstr "Sahip olduğu hızla bu pençelerin bir ikisinden kolayca sıyrılabilir."
+
+#: 衛宮邸・夜開始-13.ks:1389
+msgctxt "page66.4"
+msgid "But these claws surround Rider like a dense forest of spears[line len=3]!"
+msgstr "Ama bu pençeler Rider'ı mızraklardan oluşan sık bir orman gibi sarıyor[line len=3]!"
+
+#. ses: EMING13_RAD_04592  (Rider)
+#: 衛宮邸・夜開始-13.ks:1446
+msgctxt "page67.0"
+msgid "“Sakura...!?”"
+msgstr "“Sakura...!?”"
+
+#: 衛宮邸・夜開始-13.ks:1488
+msgctxt "page67.1"
+msgid "The previously unstoppable Rider abruptly comes to a halt."
+msgstr "Az önce durdurulamaz olan Rider aniden duruyor."
+
+#: 衛宮邸・夜開始-13.ks:1489
+msgctxt "page67.2"
+msgid "The magic being employed now is by her Master, Matou Sakura."
+msgstr "Şu an kullanılan büyü, Efendisi Matou Sakura'ya ait."
+
+#: 衛宮邸・夜開始-13.ks:1490
+msgctxt "page67.3"
+msgid "Even Sakura is still a magus, and using magic once or twice shouldn't warrant any surprise."
+msgstr "Sakura da sonuçta bir büyücü, bir iki kez büyü kullanmasında şaşılacak bir şey olmamalı."
+
+#: 衛宮邸・夜開始-13.ks:1491
+msgctxt "page67.4"
+msgid "However[line len=3]the kind performed just now was the one that Matou Sakura detests the most."
+msgstr "Ne var ki[line len=3]az önce yaptığı tür, Matou Sakura'nın en çok nefret ettiği türdendi."
+
+#: 衛宮邸・夜開始-13.ks:1492
+msgctxt "page67.5"
+msgid "Was it not taboo for her to draw on her innermost, dark self, baring her dark side akin to a blade?"
+msgstr "En derindeki karanlık benliğinden beslenmek, karanlık yanını bir bıçak gibi ortaya sermek onun için tabu değil miydi?"
+
+#. ses: EMING13_RAD_04593  (Rider)
+#: 衛宮邸・夜開始-13.ks:1500
+msgctxt "page68.0"
+msgid "“You must not! It is still to early for you to use magic that weaponizes pure magical energy...! I shall intercept them, so please maintain the field inside the house!”"
+msgstr "“Yapma! Saf büyü enerjisini silaha dönüştüren büyüyü kullanman için henüz çok erken...! Onları ben karşılarım, sen evin içindeki alanı koru lütfen!”"
+
+#: 衛宮邸・夜開始-13.ks:1510
+msgctxt "page68.1"
+msgid "The anxious voice makes for another fatal opening."
+msgstr "Kaygılı ses bir başka ölümcül açık veriyor."
+
+#: 衛宮邸・夜開始-13.ks:1511
+msgctxt "page68.2"
+msgid "The swarm of the dead pounce on the still Servant."
+msgstr "Ölü sürüsü hareketsiz duran Hizmetkarın üstüne atılıyor."
+
+#. ses: EMING13_SAK_04594  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1515
+msgctxt "page69.0"
+msgid "“Es fl[ruby text=\"My voice forms a prayer\"]ustert[line len=3]Mein Nagel[ruby text=\"My fingers scrape the earth\"] reist Hauser.”"
+msgstr "“Es fl[ruby text=\"Sesim bir dua olur\"]ustert[line len=3]Mein Nagel[ruby text=\"Parmaklarım toprağı tırmalar\"] reist Hauser.”"
+
+#: 衛宮邸・夜開始-13.ks:1539
+msgctxt "page69.1"
+msgid "A vast shadow skewers the intruders as if they were mere fog, capturing and swallowing them to the world below."
+msgstr "Kocaman bir gölge istilacıları sis gibi delip geçiyor, onları yakalayıp aşağıdaki dünyaya yutuyor."
+
+#: 衛宮邸・夜開始-13.ks:1540
+msgctxt "page69.2"
+msgid "That is the side of her she should have possessed as a magus."
+msgstr "Bu, onun bir büyücü olarak sahip olması gereken yanıydı."
+
+#: 衛宮邸・夜開始-13.ks:1541
+msgctxt "page69.3"
+msgid "The vortex of darkness has no trouble sweeping the dead back to where they came from, the underworld. To be able to bind opponents with invisible uncertainties, that is the special trait of the imaginary number magic."
+msgstr "Karanlığın girdabı ölüleri geldikleri yere, yeraltı dünyasına süpürmekte hiç zorlanmıyor. Rakipleri görünmez belirsizliklerle bağlayabilmek, sanal sayı büyüsünün özel niteliği bu."
+
+#. ses: EMING13_RAD_04595  (Rider)
+#: 衛宮邸・夜開始-13.ks:1553
+msgctxt "page70.0"
+msgid "“Sakura...!”"
+msgstr "“Sakura...!”"
+
+#. ses: EMING13_SAK_04596  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1555
+msgctxt "page70.1"
+msgid "“I'm fine, I can handle this much...!"
+msgstr "“İyiyim, bu kadarıyla baş edebilirim...!"
+
+#. ses: EMING13_SAK_04597  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1557
+msgctxt "page70.2"
+msgid "Don't worry, Rider. I have worked hard for the past six months...!”"
+msgstr "Merak etme, Rider. Bu altı ay boyunca çok çalıştım...!”"
+
+#: 衛宮邸・夜開始-13.ks:1569
+msgctxt "page70.3"
+msgid "Straining her voice as if trying to encourage herself, she manages to keep her trembling legs and a body about to rip apart from the magic's recoil in check."
+msgstr "Kendini yüreklendirmek ister gibi sesini zorlayarak, titreyen bacaklarını ve büyünün geri tepmesinden parçalanmak üzere olan bedenini dizginlemeyi başarıyor."
+
+#. ses: EMING13_RAD_04598  (Rider)
+#: 衛宮邸・夜開始-13.ks:1584
+msgctxt "page71.0"
+msgid "Does she respect her Master's decision and continue defending this place? Or does she take Sakura and flee elsewhere?"
+msgstr "Efendisinin kararına saygı duyup burayı savunmayı sürdürsün mü? Yoksa Sakura'yı alıp başka bir yere mi kaçsın?"
+
+#: 衛宮邸・夜開始-13.ks:1586
+msgctxt "page71.1"
+msgid "There's still time to escape."
+msgstr "Kaçmak için hala zaman var."
+
+#: 衛宮邸・夜開始-13.ks:1587
+msgctxt "page71.2"
+msgid "With her Noble Phantasm, Rider can carry Matou Sakura to Shinto in the blink of an eye."
+msgstr "Rider, Asil İmgesiyle Matou Sakura'yı göz açıp kapayıncaya kadar Shinto'ya taşıyabilir."
+
+#: 衛宮邸・夜開始-13.ks:1588
+msgctxt "page71.3"
+msgid "In spite of that[line len=3]"
+msgstr "Buna rağmen[line len=3]"
+
+#. ses: EMING13_SAK_04599  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1605
+msgctxt "page72.0"
+msgid "“Rider, concentrate on protecting the outer walls. I'll take care of the ones that break through...!”"
+msgstr "“Rider, dış duvarları korumaya odaklan. İçeri sızanların icabına ben bakarım...!”"
+
+#: 衛宮邸・夜開始-13.ks:1616
+msgctxt "page72.1"
+msgid "She retains her faith in Sakura, who is now holding her ground desperately against the enemy, and turns to her own battlefield."
+msgstr "Artık düşmana karşı umutsuzca mevzisini savunan Sakura'ya inancını koruyor ve kendi savaş meydanına dönüyor."
+
+#: 衛宮邸・夜開始-13.ks:1624
+msgctxt "page73.0"
+msgid "Originally, Matou Sakura does not have the foundation to perform magic on her own."
+msgstr "Aslında Matou Sakura'nın büyüyü kendi başına yapabilecek temeli yok."
+
+#: 衛宮邸・夜開始-13.ks:1625
+msgctxt "page73.1"
+msgid "By forcing her own darkness, her magic circuits that can emit nothing but her shadow, to the surface, she is able to function as a magus temporarily."
+msgstr "Kendi karanlığını, gölgesinden başka bir şey yayamayan büyü devrelerini zorla yüzeye çıkararak geçici olarak bir büyücü gibi iş görebiliyor."
+
+#: 衛宮邸・夜開始-13.ks:1626
+msgctxt "page73.2"
+msgid "By doing that, she is crushing the human side of her."
+msgstr "Bunu yaparak içindeki insan yanını eziyor."
+
+#: 衛宮邸・夜開始-13.ks:1627
+msgctxt "page73.3"
+msgid "In that state, she may well be swallowed by her \"dark side\" if her heart wavers even a little."
+msgstr "Bu haldeyken, yüreği azıcık sendelese bile “karanlık yanı” onu pekala yutabilir."
+
+#: 衛宮邸・夜開始-13.ks:1628
+msgctxt "page73.4"
+msgid "Ashamed and fearful of that more than anything, she grits her teeth and continues on."
+msgstr "Bundan her şeyden çok utanıp korkarak dişlerini sıkıyor ve devam ediyor."
+
+#. ses: EMING13_SAK_0459a  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1639
+msgctxt "page74.0"
+msgid "“Es fl[ruby text=\"My voice forms a prayer\"]ustert[line len=3]Mein Nagel[ruby text=\"My fingers scrape the earth\"] reist Hauser.”"
+msgstr "“Es fl[ruby text=\"Sesim bir dua olur\"]ustert[line len=3]Mein Nagel[ruby text=\"Parmaklarım toprağı tırmalar\"] reist Hauser.”"
+
+#: 衛宮邸・夜開始-13.ks:1646
+msgctxt "page74.1"
+msgid "[line len=3]Thinking about it, this conflict could have been avoided. No, it should have been avoided to begin with."
+msgstr "[line len=3]Düşününce, bu çatışmadan kaçınılabilirdi. Yo, en başta kaçınılmalıydı."
+
+#: 衛宮邸・夜開始-13.ks:1648
+msgctxt "page74.2"
+msgid "The remains of a Servant envelop the town."
+msgstr "Bir Hizmetkarın kalıntıları kasabayı sarmalıyor."
+
+#: 衛宮邸・夜開始-13.ks:1649
+msgctxt "page74.3"
+msgid "Night after night, these things were bursting out and overwhelming the place. Rider sensed that immediately."
+msgstr "Gecelerden gecelere bu şeyler fışkırıp burayı eziyordu. Rider bunu anında sezmişti."
+
+#: 衛宮邸・夜開始-13.ks:1650
+msgctxt "page74.4"
+msgid "But she did not put up a fight."
+msgstr "Ama direnmedi."
+
+#: 衛宮邸・夜開始-13.ks:1651
+msgctxt "page74.5"
+msgid "They would simply pass those who are asleep."
+msgstr "Uyuyanların yanından geçip giderlerdi."
+
+#: 衛宮邸・夜開始-13.ks:1652
+msgctxt "page74.6"
+msgid "Indulge in sleep as usual, and they will disappear by the time morning rolls around."
+msgstr "Her zamanki gibi uykuya dal, sabah olduğunda kaybolurlar."
+
+#. ses: EMING13_SAK_0459b  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1661
+msgctxt "page75.0"
+msgid "“Sat[ruby text=\"My will is absolute\"]z[line len=3]Mein Blut wide[ruby text=\"My shadow shall wield the sword\"]rsteht Invasionen......!”"
+msgstr "“Sat[ruby text=\"İradem mutlaktır\"]z[line len=3]Mein Blut wide[ruby text=\"Gölgem kılıcı kuşanacak\"]rsteht Invasionen......!”"
+
+#: 衛宮邸・夜開始-13.ks:1663
+msgctxt "page75.1"
+msgid "Every time she repeats her aria, she languishes more and more in pain."
+msgstr "Aryasını her tekrarlayışında acı içinde daha da eriyor."
+
+#: 衛宮邸・夜開始-13.ks:1664
+msgctxt "page75.2"
+msgid "She spits out words as if they were blood..."
+msgstr "Sözcükleri kan gibi tükürüyor..."
+
+#: 衛宮邸・夜開始-13.ks:1668
+msgctxt "page75.3"
+msgid "[line len=3]I won't lose[line len=3]"
+msgstr "[line len=3]Kaybetmeyeceğim[line len=3]"
+
+#: 衛宮邸・夜開始-13.ks:1673
+msgctxt "page75.4"
+msgid "A frail but powerful voice."
+msgstr "Narin ama güçlü bir ses."
+
+#. ses: EMING13_SAK_0459c  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1677
+msgctxt "page76.0"
+msgid "“...I, I won't lose here...!”"
+msgstr "“...Ben, ben burada kaybetmeyeceğim...!”"
+
+#: 衛宮邸・夜開始-13.ks:1683
+msgctxt "page76.1"
+msgid "On this night."
+msgstr "Bu gecede."
+
+#: 衛宮邸・夜開始-13.ks:1685
+msgctxt "page76.2"
+msgid "Before they realized, Rider and Sakura were alone in the Emiya residence to greet the midnight end."
+msgstr "Farkına varmadan, Rider ve Sakura gece yarısı sonunu karşılamak için Emiya malikanesinde yalnız kalmışlardı."
+
+#: 衛宮邸・夜開始-13.ks:1686
+msgctxt "page76.3"
+msgid "The ones who advance forward and the ones who defend. Saying nothing, they headed to their respective posts, leaving only Sakura behind."
+msgstr "İleri atılanlar ve savunanlar. Hiçbir şey söylemeden, Sakura'yı geride yalnız bırakıp kendi yerlerine gitmişlerdi."
+
+#: 衛宮邸・夜開始-13.ks:1690
+msgctxt "page76.4"
+msgid "[line len=3]I won't lose[line len=3]"
+msgstr "[line len=3]Kaybetmeyeceğim[line len=3]"
+
+#: 衛宮邸・夜開始-13.ks:1695
+msgctxt "page76.5"
+msgid "The despair Sakura felt when she realized it was excruciating."
+msgstr "Sakura bunu fark ettiğinde hissettiği çaresizlik dayanılmazdı."
+
+#: 衛宮邸・夜開始-13.ks:1696
+msgctxt "page76.6"
+msgid "She was alone again."
+msgstr "Yine yalnız kalmıştı."
+
+#: 衛宮邸・夜開始-13.ks:1697
+msgctxt "page76.7"
+msgid "Having been left on the sidelines, away from danger, she was dejected at the thought of being the only one under protection."
+msgstr "Tehlikeden uzakta, kenarda bırakılınca, korunan tek kişinin kendisi olduğunu düşünüp kahroldu."
+
+#. ses: EMING13_SAK_0459d  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1704
+msgctxt "page77.0"
+msgid "“Kh, ha, haaa, ha[line len=3]I'm not done yet...!”"
+msgstr "“Kh, ha, haaa, ha[line len=3]Daha işim bitmedi...!”"
+
+#: 衛宮邸・夜開始-13.ks:1712
+msgctxt "page77.1"
+msgid "Thus, she made her choice."
+msgstr "Böylece seçimini yaptı."
+
+#: 衛宮邸・夜開始-13.ks:1713
+msgctxt "page77.2"
+msgid "To stay back here and fight."
+msgstr "Burada, geride kalıp savaşmak."
+
+#: 衛宮邸・夜開始-13.ks:1714
+msgctxt "page77.3"
+msgid "To protect the home of someone precious,"
+msgstr "Değerli birinin evini korumak,"
+
+#. ses: EMING13_SAK_0459e  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1722
+msgctxt "page77.4"
+msgid "“[line len=3]That's right. I wasn't left behind."
+msgstr "“[line len=3]Doğru. Geride bırakılmadım."
+
+#. ses: EMING13_SAK_0459f  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1724
+msgctxt "page77.5"
+msgid "I was entrusted with this place[line len=3]!”"
+msgstr "Bu yer bana emanet edildi[line len=3]!”"
+
+#: 衛宮邸・夜開始-13.ks:1726
+msgctxt "page77.6"
+msgid "Even if she can't, she will still try to protect it to the bitter end."
+msgstr "Yapamasa bile, yine de sonuna kadar onu korumaya çalışacak."
+
+#: 衛宮邸・夜開始-13.ks:1727
+msgctxt "page77.7"
+msgid "How could Rider possibly pluck off this tiny emotion out of care for her Master[line len=3]!?"
+msgstr "Rider, Efendisine olan şefkatiyle bu minicik duyguyu nasıl söküp atabilirdi ki[line len=3]!?"
+
+#. ses: EMING13_RAD_045a0  (Rider)
+#: 衛宮邸・夜開始-13.ks:1733
+msgctxt "page78.0"
+msgid "“[line len=3]Well, we were, as a matter of fact, left behind.”"
+msgstr "“[line len=3]Yani, aslına bakılırsa, geride bırakıldık.”"
+
+#. ses: EMING13_SAK_045a1  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1736
+msgctxt "page78.1"
+msgid "“Nooo! I forbid you to utter such disheartening words!"
+msgstr "“Hayır! Böyle moral bozucu sözler söylemeni yasaklıyorum!"
+
+#. ses: EMING13_SAK_045a2  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1738
+msgctxt "page78.2"
+msgid "Look, Rider! The storeroom! Many of them are going there...!”"
+msgstr "Bak, Rider! Depo! Birçoğu oraya gidiyor...!”"
+
+#: 衛宮邸・夜開始-13.ks:1753
+msgctxt "page79.0"
+msgid "The purple serpent slithers swiftly up the wall."
+msgstr "Mor yılan duvarda hızla süzülüp yukarı çıkıyor."
+
+#: 衛宮邸・夜開始-13.ks:1754
+msgctxt "page79.1"
+msgid "Rider intercepts the avalanche of attacking creatures."
+msgstr "Rider saldıran yaratıkların çığını karşılıyor."
+
+#: 衛宮邸・夜開始-13.ks:1766
+msgctxt "page79.2"
+msgid "The black flame protects her back."
+msgstr "Kara alev sırtını koruyor."
+
+#: 衛宮邸・夜開始-13.ks:1767
+msgctxt "page79.3"
+msgid "As the only magus remaining here, the girl that was left behind confronts the swarming corpses."
+msgstr "Burada kalan tek büyücü olarak, geride bırakılan kız üşüşen cesetlerin karşısına çıkıyor."
+
+#: 衛宮邸・夜開始-13.ks:1784
+msgctxt "page80.0"
+msgid "Their trivial defenses would probably last for another hour."
+msgstr "Önemsiz savunmaları muhtemelen bir saat daha dayanır."
+
+#: 衛宮邸・夜開始-13.ks:1785
+msgctxt "page80.1"
+msgid "Only one hour."
+msgstr "Yalnızca bir saat."
+
+#: 衛宮邸・夜開始-13.ks:1786
+msgctxt "page80.2"
+msgid "This is but a drop in the bucket that will have no influence on the big picture."
+msgstr "Bu, büyük resme hiçbir etkisi olmayacak bir damladan ibaret."
+
+#: 衛宮邸・夜開始-13.ks:1787
+msgctxt "page80.3"
+msgid "Sooner or later, the girl's determination will be swallowed by darkness."
+msgstr "Er ya da geç kızın kararlılığını karanlık yutacak."
+
+#: 衛宮邸・夜開始-13.ks:1792
+msgctxt "page80.4"
+msgid "Unfortunately, these corpses lack any kind of intellect."
+msgstr "Ne yazık ki bu cesetlerde hiçbir türden zeka yok."
+
+#: 衛宮邸・夜開始-13.ks:1793
+msgctxt "page80.5"
+msgid "If they could think, they would surely sneer at such desperate defense. They would realize there's nothing to be gained here, and would concentrate on the frontline instead."
+msgstr "Düşünebilselerdi böylesine umutsuz bir savunmaya elbette dudak bükerlerdi. Burada kazanılacak bir şey olmadığını anlar, dikkatlerini cephe hattına verirlerdi."
+
+#. ses: EMING13_SAK_045a3  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1823
+msgctxt "page81.0"
+msgid "“Ha[line len=3]Aaaah, ah...!”"
+msgstr "“Ha[line len=3]Aaaah, ah...!”"
+
+#: 衛宮邸・夜開始-13.ks:1825
+msgctxt "page81.1"
+msgid "Though she still has more than half of her strength and magical energy left, the girl is gradually forced into a corner."
+msgstr "Gücünün ve büyü enerjisinin yarısından fazlası hala dursa da, kız yavaş yavaş köşeye sıkışıyor."
+
+#: 衛宮邸・夜開始-13.ks:1826
+msgctxt "page81.2"
+msgid "Which is no surprise."
+msgstr "Bu hiç şaşırtıcı değil."
+
+#: 衛宮邸・夜開始-13.ks:1827
+msgctxt "page81.3"
+msgid "These overwhelming numbers come from an infinite sea of malice."
+msgstr "Bu ezici sayılar sonsuz bir kin denizinden geliyor."
+
+#: 衛宮邸・夜開始-13.ks:1828
+msgctxt "page81.4"
+msgid "Her mind would snap before her strength fades. That is the obvious conclusion."
+msgstr "Gücü tükenmeden aklı kopacaktı. Apaçık sonuç bu."
+
+#: 衛宮邸・夜開始-13.ks:1845
+msgctxt "page82.0"
+msgid "...She feels as if under a pouring rain."
+msgstr "...Sanki sağanak yağmurun altındaymış gibi hissediyor."
+
+#: 衛宮邸・夜開始-13.ks:1846
+msgctxt "page82.1"
+msgid "Mixed in with the hail of sneers and killing intent, she begins to hear the sound of the unavoidable end, though she is unsure whether it is thunder or tremors."
+msgstr "Dudak bükmeler ve öldürme arzusunun dolusu arasında, gök gürültüsü mü yoksa sarsıntı mı olduğunu bilmese de, kaçınılmaz sonun sesini duymaya başlıyor."
+
+#: 衛宮邸・夜開始-13.ks:1847
+msgctxt "page82.2"
+msgid "Not satisfied with the mere swarm of the dead, a battering ram hits her with the force of a runaway train."
+msgstr "Yalnızca ölü sürüsüyle yetinmeyen bir koçbaşı, kontrolden çıkmış bir trenin gücüyle ona çarpıyor."
+
+#. ses: EMING13_SAK_045a4  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1857
+msgctxt "page83.0"
+msgid "“Aah, ah[line len=3]Ri...der[line len=3]”"
+msgstr "“Aah, ah[line len=3]Ri...der[line len=3]”"
+
+#: 衛宮邸・夜開始-13.ks:1866
+msgctxt "page83.1"
+msgid "Her purple lips form the word \"run.\""
+msgstr "Morarmış dudakları “kaç” sözcüğünü biçimlendiriyor."
+
+#: 衛宮邸・夜開始-13.ks:1867
+msgctxt "page83.2"
+msgid "With this, cremation follows the bitter fight."
+msgstr "Bununla birlikte, zorlu dövüşü ölü yakma töreni izleyecek."
+
+#: 衛宮邸・夜開始-13.ks:1868
+msgctxt "page83.3"
+msgid "All that's left is to pray that her foolish determination would not be swayed by the shrieks on her deathbed."
+msgstr "Geriye yalnızca, ahmakça kararlılığının ölüm döşeğindeki çığlıklarla sarsılmaması için dua etmek kalıyor."
+
+#: 衛宮邸・夜開始-13.ks:1870
+msgctxt "page83.4"
+msgid "And then..."
+msgstr "Ve sonra..."
+
+#. ses: EMING13_SAK_045a5  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1878
+msgctxt "page84.0"
+msgid "“Huh... This, sound...?”"
+msgstr "“Ha... Bu, ses...?”"
+
+#: 衛宮邸・夜開始-13.ks:1879
+msgctxt "page84.1"
+msgid "And then,"
+msgstr "Ve sonra,"
+
+#. ses: EMING13_IRI_045a6  (Illya)
+#: 衛宮邸・夜開始-13.ks:1882
+msgctxt "page84.2"
+msgid "“L[ruby text=Charge!]os[line len=3]Go and smash them, Berserker!”"
+msgstr "“L[ruby text=Hücum!]os[line len=3]Git ve ez onları, Berserker!”"
+
+#: 衛宮邸・夜開始-13.ks:1885
+msgctxt "page84.3"
+msgid "As a new lead enters the stage, foolishness changes into reassurance."
+msgstr "Sahneye yeni bir başrol girince, ahmaklık güvene dönüşüyor."
+
+#. ses: EMING13_IRI_045a7  (Illya)
+#: 衛宮邸・夜開始-13.ks:1948
+msgctxt "page85.0"
+msgid "“Los Los Los[line len=3]!”"
+msgstr "“Los Los Los[line len=3]!”"
+
+#: 衛宮邸・夜開始-13.ks:1959
+msgctxt "page85.1"
+msgid "A violent, devastating force."
+msgstr "Şiddetli, yıkıcı bir güç."
+
+#: 衛宮邸・夜開始-13.ks:1960
+msgctxt "page85.2"
+msgid "The little girl and the giant mow down obstacles to their hearts' content. With each swipe, corpses fly in the sky, and the Emiya residence loses more of its walls."
+msgstr "Küçük kız ile dev, gönüllerince engelleri biçiyor. Her savuruşta cesetler havaya uçuyor, Emiya malikanesi de duvarlarının bir parçasını daha yitiriyor."
+
+#. ses: EMING13_RAD_045a8  (Rider)
+#: 衛宮邸・夜開始-13.ks:1974
+msgctxt "page86.0"
+msgid "“Ber[line len=3]”"
+msgstr "“Ber[line len=3]”"
+
+#: 衛宮邸・夜開始-13.ks:1976
+msgctxt "page86.1"
+msgid "It is hardly surprising that Rider is at a loss for words."
+msgstr "Rider'ın söyleyecek söz bulamaması hiç şaşırtıcı değil."
+
+#: 衛宮邸・夜開始-13.ks:1977
+msgctxt "page86.2"
+msgid "They no longer seem to be allies."
+msgstr "Artık müttefik gibi görünmüyorlar."
+
+#: 衛宮邸・夜開始-13.ks:1978
+msgctxt "page86.3"
+msgid "The girl and the giant are here just to cause destruction."
+msgstr "Kız ile dev buraya yalnızca yıkım getirmeye gelmiş."
+
+#. ses: EMING13_SAK_045a9  (Sakura)
+#: 衛宮邸・夜開始-13.ks:1993
+msgctxt "page87.0"
+msgid "“I-Illya-san...!? W-Why are you here!?”"
+msgstr "“I-Illya-san...!? N-Neden buradasın!?”"
+
+#. ses: EMING13_IRI_045aa  (Illya)
+#: 衛宮邸・夜開始-13.ks:2000
+msgctxt "page87.1"
+msgid "“Why? I couldn't stand to watch, so I decided to drop by."
+msgstr "“Neden mi? Seyretmeye dayanamadım, ben de uğramaya karar verdim."
+
+#. ses: EMING13_IRI_045ab  (Illya)
+#: 衛宮邸・夜開始-13.ks:2002
+msgctxt "page87.2"
+msgid "I've got no plans to side with anyone, but it's unfair if things continue this way, that's why.”"
+msgstr "Kimsenin tarafını tutmaya niyetim yok, ama işler böyle sürerse haksızlık olur, o yüzden.”"
+
+#: 衛宮邸・夜開始-13.ks:2004
+msgctxt "page87.3"
+msgid "A charming smile."
+msgstr "Sevimli bir gülümseme."
+
+#: 衛宮邸・夜開始-13.ks:2005
+msgctxt "page87.4"
+msgid "Even now, as corpses are being pulverized around her, the little girl looks as if in the middle of a ballroom."
+msgstr "Şimdi bile, etrafında cesetler un ufak edilirken, küçük kız sanki bir balo salonunun ortasındaymış gibi görünüyor."
+
+#. ses: EMING13_SAK_045ac  (Sakura)
+#: 衛宮邸・夜開始-13.ks:2009
+msgctxt "page88.0"
+msgid "“U-Unfair...? Illya-san, do you know who the enemy is...!?”"
+msgstr "“H-Haksızlık mı...? Illya-san, düşmanın kim olduğunu biliyor musun...!?”"
+
+#. ses: EMING13_IRI_045ad  (Illya)
+#: 衛宮邸・夜開始-13.ks:2022
+msgctxt "page88.1"
+msgid "“Nope, no way I'd bother with all those details."
+msgstr "“Hayır, o kadar ayrıntıyla uğraşacak değilim."
+
+#. ses: EMING13_IRI_045ae  (Illya)
+#: 衛宮邸・夜開始-13.ks:2024
+msgctxt "page88.2"
+msgid "I'm referring to you and Rin. Everything you've been saying is just so stupid."
+msgstr "Sen ve Rin'i kastediyorum. Söylediklerinin hepsi öyle aptalca ki."
+
+#. ses: EMING13_IRI_045af  (Illya)
+#: 衛宮邸・夜開始-13.ks:2026
+msgctxt "page88.3"
+msgid "Defending this place to the end, was it? That's just no good, Sakura, tsk tsk. That's why you can't win over Rin.”"
+msgstr "Burayı sonuna kadar savunmak, öyle mi? Bu hiç olmaz, Sakura, cık cık. İşte bu yüzden Rin'i yenemiyorsun.”"
+
+#. ses: EMING13_SAK_045b0  (Sakura)
+#: 衛宮邸・夜開始-13.ks:2033
+msgctxt "page89.0"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: 衛宮邸・夜開始-13.ks:2035
+msgctxt "page89.1"
+msgid "Her words [se volume=60 storage=se736.wav]make Matou Sakura's mind go blank."
+msgstr "Sözleri [se volume=60 storage=se736.wav]Matou Sakura'nın zihnini bomboş bırakıyor."
+
+#: 衛宮邸・夜開始-13.ks:2036
+msgctxt "page89.2"
+msgid "Dumbstruck, her eyes are nothing but tiny dots, and yet[line len=3]her spirit that had been about to break lifts up its head once more."
+msgstr "Ağzı açık kalmış, gözleri minicik noktalardan ibaret, yine de[line len=3]kırılmak üzere olan ruhu bir kez daha başını kaldırıyor."
+
+#. ses: EMING13_SAK_045b1  (Sakura)
+#: 衛宮邸・夜開始-13.ks:2040
+msgctxt "page90.0"
+msgid "“I-Illya-san, what do you mean by...”"
+msgstr "“I-Illya-san, ne demek istiyorsun...”"
+
+#. ses: EMING13_IRI_045b2  (Illya)
+#: 衛宮邸・夜開始-13.ks:2079
+msgctxt "page90.1"
+msgid "“As long as you are on defense, you can't possibly win."
+msgstr "“Savunmada kaldığın sürece kazanman imkansız."
+
+#. ses: EMING13_IRI_045b3  (Illya)
+#: 衛宮邸・夜開始-13.ks:2081
+msgctxt "page90.2"
+msgid "Hey, did you know that Rin moved to the frontline promptly and has been using the best spot all by herself?"
+msgstr "Hey, Rin'in hemen cephe hattına geçip en iyi yeri tek başına kullandığını biliyor muydun?"
+
+#. ses: EMING13_IRI_045b4  (Illya)
+#: 衛宮邸・夜開始-13.ks:2083
+msgctxt "page90.3"
+msgid "Instead of fruitlessly sticking to someplace like here, she chose a more exciting and high-scoring position. That's all.”"
+msgstr "Böyle bir yere boş yere yapışıp kalmak yerine, daha heyecanlı ve çok puan getiren bir konum seçti. Hepsi bu.”"
+
+#. ses: EMING13_SAK_045b5  (Sakura)
+#: 衛宮邸・夜開始-13.ks:2092
+msgctxt "page91.0"
+msgid "“U-Umm... Isn't that also the most dangerous, rather than high-scoring...”"
+msgstr "“Ş-Şey... O aynı zamanda, çok puan getirenden ziyade en tehlikelisi değil mi...”"
+
+#. ses: EMING13_IRI_045b6  (Illya)
+#: 衛宮邸・夜開始-13.ks:2094
+msgctxt "page91.1"
+msgid "“It's the same thing. But in the end, Rin's still only defending and not attacking, too. Don't you think that's a little dull?"
+msgstr "“Aynı şey. Ama sonuçta Rin de yalnızca savunuyor, saldırmıyor. Bu biraz sıkıcı değil mi sence?"
+
+#. ses: EMING13_IRI_045b7  (Illya)
+#: 衛宮邸・夜開始-13.ks:2096
+msgctxt "page91.2"
+msgid "Since we know where their stronghold is, it's way faster if we crush them there instead, and more importantly[line len=3]”"
+msgstr "Onların kalesinin nerede olduğunu bildiğimize göre, onları orada ezmek çok daha hızlı, daha da önemlisi[line len=3]”"
+
+#. ses: EMING13_SAK_045b8  (Sakura)
+#: 衛宮邸・夜開始-13.ks:2117
+msgctxt "page91.3"
+msgid "“...Erm... I-It's an even higher scoring spot than Nee-san's?”"
+msgstr "“...Şey... O-Ablamınkinden bile daha çok puan getiren bir yer mi?”"
+
+#. ses: EMING13_IRI_045b9  (Illya)
+#: 衛宮邸・夜開始-13.ks:2126
+msgctxt "page92.0"
+msgid "“Exactly."
+msgstr "“Aynen öyle."
+
+#. ses: EMING13_IRI_045ba  (Illya)
+#: 衛宮邸・夜開始-13.ks:2128
+msgctxt "page92.1"
+msgid "I'm going. I don't know if I can make it there, but I can't just leave it to Rin alone."
+msgstr "Ben gidiyorum. Oraya varabilir miyim bilmiyorum, ama her şeyi Rin'e bırakamam."
+
+#. ses: EMING13_IRI_045bb  (Illya)
+#: 衛宮邸・夜開始-13.ks:2132
+msgctxt "page92.2"
+msgid "What will you do, Sakura? Will you come with us?”"
+msgstr "Sen ne yapacaksın, Sakura? Bizimle gelir misin?”"
+
+#. ses: EMING13_SAK_045bc  (Sakura)
+#: 衛宮邸・夜開始-13.ks:2141
+msgctxt "page93.0"
+msgid "A wordless reply."
+msgstr "Sözsüz bir cevap."
+
+#: 衛宮邸・夜開始-13.ks:2142
+msgctxt "page93.1"
+msgid "After hesitating, she gulps and looks back at the little girl."
+msgstr "Tereddüt ettikten sonra yutkunup küçük kıza bakıyor."
+
+#. ses: EMING13_IRI_045bd  (Illya)
+#: 衛宮邸・夜開始-13.ks:2149
+msgctxt "page93.2"
+msgid "“Well then, we're off."
+msgstr "“Peki, gidiyoruz."
+
+#. ses: EMING13_IRI_045be  (Illya)
+#: 衛宮邸・夜開始-13.ks:2156
+msgctxt "page93.3"
+msgid "Let's go, Berserker! This is our only chance to shine!"
+msgstr "Gidelim, Berserker! Bu bizim parlayacağımız tek fırsat!"
+
+#. ses: EMING13_IRI_045bf  (Illya)
+#: 衛宮邸・夜開始-13.ks:2158
+msgctxt "page93.4"
+msgid "Don't hold back! Destroy anything standing in your way! Show them your strength!”"
+msgstr "Kendini tutma! Yoluna dikilen her şeyi yok et! Gücünü göster onlara!”"
+
+#: 衛宮邸・夜開始-13.ks:2186
+msgctxt "page94.0"
+msgid "The runaway train picks up speed again."
+msgstr "Kontrolden çıkmış tren yeniden hız kazanıyor."
+
+#: 衛宮邸・夜開始-13.ks:2187
+msgctxt "page94.1"
+msgid "Following her guide, the giant plunges into the black snowy field."
+msgstr "Kılavuzunun peşinden dev, kara karlı tarlaya dalıyor."
+
+#: 衛宮邸・夜開始-13.ks:2196
+msgctxt "page95.0"
+msgid "The destination is its source."
+msgstr "Hedef, onun kaynağı."
+
+#: 衛宮邸・夜開始-13.ks:2197
+msgctxt "page95.1"
+msgid "They head towards the overflowing graveyard, without knowing whether they will arrive there or not."
+msgstr "Oraya varıp varamayacaklarını bilmeden, taşan mezarlığa doğru yöneliyorlar."
+
+#: 衛宮邸・夜開始-13.ks:2202
+msgctxt "page95.2"
+msgid "...Even if they cannot achieve their goal..."
+msgstr "...Amaçlarına ulaşamasalar bile..."
+
+#: 衛宮邸・夜開始-13.ks:2203
+msgctxt "page95.3"
+msgid "The impact of their actions is no longer but a drop, it is a ripple that will now sway the big picture."
+msgstr "Eylemlerinin etkisi artık bir damla değil, büyük resmi şimdi sarsacak bir dalga."
+
+#: 衛宮邸・夜開始-13.ks:2214
+msgctxt "page96.0"
+msgid "The interlude continues."
+msgstr "Ara oyun sürüyor."
+
+#: 衛宮邸・夜開始-13.ks:2216
+msgctxt "page96.1"
+msgid "A few lights glow in the dark."
+msgstr "Karanlıkta birkaç ışık parlıyor."
+
+#: 衛宮邸・夜開始-13.ks:2217
+msgctxt "page96.2"
+msgid "A resistance so small as to be immeasurable, they take upon themselves to stop the dark horde."
+msgstr "Ölçülemeyecek kadar küçük bir direniş; kara sürüyü durdurma işini üstleniyorlar."
+
+#: 衛宮邸・夜開始-13.ks:2218
+msgctxt "page96.3"
+msgid "In the end, it's nothing more than putting a band-aid on an open wound."
+msgstr "Sonunda, açık bir yaraya yara bandı yapıştırmaktan başka bir şey değil."
+
+#: 衛宮邸・夜開始-13.ks:2223
+msgctxt "page97.0"
+msgid "The wound will not close."
+msgstr "Yara kapanmayacak."
+
+#: 衛宮邸・夜開始-13.ks:2224
+msgctxt "page97.1"
+msgid "Despite all their efforts, they cannot stop the end from coming."
+msgstr "Tüm çabalarına rağmen sonun gelmesini engelleyemiyorlar."
+
+#: 衛宮邸・夜開始-13.ks:2230
+msgctxt "page98.0"
+msgid "No matter how desperately the bridge is being defended, there is no way to prevent the corpses from landing in Shinto."
+msgstr "Köprü ne kadar umutsuzca savunulursa savunulsun, cesetlerin Shinto'ya çıkmasını önlemenin yolu yok."
+
+#: 衛宮邸・夜開始-13.ks:2231
+msgctxt "page98.1"
+msgid "It has been one hour since the manifestation of the pandemonium."
+msgstr "Pandemonium tezahür edeli bir saat oldu."
+
+#: 衛宮邸・夜開始-13.ks:2238
+msgctxt "page98.2"
+msgid "The creatures that penetrated their defenses scatter away like black dots and begin to roam around Shinto."
+msgstr "Savunmalarını delip geçen yaratıklar kara noktalar gibi dağılıp Shinto'da dolaşmaya başlıyor."
+
+#: 衛宮邸・夜開始-13.ks:2244
+msgctxt "page99.0"
+msgid "The best of their efforts are still insufficient."
+msgstr "Ellerinden gelenin en iyisi bile hala yetersiz."
+
+#: 衛宮邸・夜開始-13.ks:2245
+msgctxt "page99.1"
+msgid "That is the steep price for the peace and tranquility of everyday life."
+msgstr "Gündelik hayatın huzur ve sükunetinin ağır bedeli bu."
+
+#: 衛宮邸・夜開始-13.ks:2254
+msgctxt "page99.2"
+msgid "Thus, there is but a single way left."
+msgstr "Böylece geriye tek bir yol kalıyor."
+
+#: 衛宮邸・夜開始-13.ks:2255
+msgctxt "page99.3"
+msgid "For the few teams of Masters and Servants keeping the advancing corpses in check..."
+msgstr "İlerleyen cesetleri zapt eden birkaç Efendi ve Hizmetkar ekibi için..."
+
+#: 衛宮邸・夜開始-13.ks:2256
+msgctxt "page99.4"
+msgid "Without the strength to fight against the entirety of the creatures, they'll have no chance to greet the new dawn."
+msgstr "Yaratıkların tamamıyla savaşacak güçleri olmadan yeni şafağı karşılama şansları olmayacak."
+
+#: 衛宮邸・夜開始-13.ks:2261
+msgctxt "page100.0"
+msgid "...That is too much to ask for."
+msgstr "...Bu, istenemeyecek kadar çok şey."
+
+#: 衛宮邸・夜開始-13.ks:2262
+msgctxt "page100.1"
+msgid "On this night, when almost everyone is asleep, where could such a savior be found?"
+msgstr "Neredeyse herkesin uyuduğu bu gecede, böyle bir kurtarıcı nerede bulunabilir ki?"
+
+#: 衛宮邸・夜開始-13.ks:2263
+msgctxt "page100.2"
+msgid "The loud choir of corpses sing of victory."
+msgstr "Cesetlerin gürültülü korosu zafer şarkısı söylüyor."
+
+#: 衛宮邸・夜開始-13.ks:2271
+msgctxt "page100.3"
+msgid "\"BaCk tO the sTArt.\""
+msgstr "“BaŞLanGıCA dÖn.”"
+
+#: 衛宮邸・夜開始-13.ks:2272
+msgctxt "page100.4"
+msgid "Smiling, they rush towards the moon altar, the path winding all the way to the moon."
+msgstr "Gülümseyerek ay sunağına, aya kadar dolanan yola doğru atılıyorlar."
+
+#: 衛宮邸・夜開始-13.ks:2273
+msgctxt "page100.5"
+msgid "But..."
+msgstr "Ama..."
+
+#. ses: EMING13_GIL_045c1  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2294
+msgctxt "page101.0"
+msgid "“[line len=3]Stop."
+msgstr "“[line len=3]Durun."
+
+#. ses: EMING13_GIL_045c2  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2296
+msgctxt "page101.1"
+msgid "Can't you be a little quieter at this hour?"
+msgstr "Bu saatte biraz daha sessiz olamaz mısınız?"
+
+#. ses: EMING13_GIL_045c3  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2298
+msgctxt "page101.2"
+msgid "Kids need their sleep, and they won't be getting any with all this racket.”"
+msgstr "Çocukların uykuya ihtiyacı var, bu gürültü patırtıyla hiç uyuyamayacaklar.”"
+
+#: 衛宮邸・夜開始-13.ks:2303
+msgctxt "page102.0"
+msgid "An impossible force exists here."
+msgstr "Burada imkansız bir güç var."
+
+#: 衛宮邸・夜開始-13.ks:2304
+msgctxt "page102.1"
+msgid "Entering Shinto, the corpses head towards the tower."
+msgstr "Shinto'ya giren cesetler kuleye doğru yöneliyor."
+
+#: 衛宮邸・夜開始-13.ks:2305
+msgctxt "page102.2"
+msgid "They couldn't possibly know."
+msgstr "Bilmeleri mümkün değildi."
+
+#: 衛宮邸・夜開始-13.ks:2306
+msgctxt "page102.3"
+msgid "If the creatures that envelop the city are like a big wave, then he is like a typhoon."
+msgstr "Şehri saran yaratıklar büyük bir dalga gibiyse, o bir tayfun gibi."
+
+#: 衛宮邸・夜開始-13.ks:2307
+msgctxt "page102.4"
+msgid "An incarnation of savagery itself, it would blow away anyone of a lesser will."
+msgstr "Vahşetin ta kendisinin cisimleşmesi; daha zayıf iradeli herkesi savurup götürürdü."
+
+#: 衛宮邸・夜開始-13.ks:2323
+msgctxt "page103.0"
+msgid "That boy is enveloped in a peculiar scent."
+msgstr "O çocuğu tuhaf bir koku sarıyor."
+
+#: 衛宮邸・夜開始-13.ks:2324
+msgctxt "page103.1"
+msgid "Silver ash is at his feet."
+msgstr "Ayaklarında gümüşi kül var."
+
+#: 衛宮邸・夜開始-13.ks:2325
+msgctxt "page103.2"
+msgid "The swirling aroma enshrouds the young man and the enemy like smoke."
+msgstr "Dönen rayiha genç adamı ve düşmanı duman gibi sarmalıyor."
+
+#. ses: EMING13_GIL_045c4  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2329
+msgctxt "page104.0"
+msgid "“Hey. I won't ask what you are or where you come from, but good evening."
+msgstr "“Hey. Ne olduğunuzu ya da nereden geldiğinizi sormayacağım, ama iyi akşamlar."
+
+#. ses: EMING13_GIL_045c5  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2331
+msgctxt "page104.1"
+msgid "Seeing such numbers come out at this hour, I wonder if there's a big festival or something going on.”"
+msgstr "Bu saatte bu kadar çok sayıda çıktığınızı görünce, büyük bir festival falan mı var acaba diye merak ediyorum.”"
+
+#: 衛宮邸・夜開始-13.ks:2333
+msgctxt "page104.2"
+msgid "The boy stays exceedingly calm."
+msgstr "Çocuk son derece sakin."
+
+#: 衛宮邸・夜開始-13.ks:2334
+msgctxt "page104.3"
+msgid "In spite of the outpouring of creatures from the underworld rushing towards him, there is not a trace of timidity in him."
+msgstr "Yeraltı dünyasından kendisine doğru akın eden yaratıkların taşkınına rağmen, onda zerre kadar çekingenlik yok."
+
+#: 衛宮邸・夜開始-13.ks:2335
+msgctxt "page104.4"
+msgid "Instead, his innocent visage, resembling that of an angel[line len=3]"
+msgstr "Aksine, bir meleğinkine benzeyen masum yüzü[line len=3]"
+
+#. ses: EMING13_GIL_045c6  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2339
+msgctxt "page105.0"
+msgid "“Well, I'm not interested in whatever's going on."
+msgstr "“Neyse, olup bitenlerle ilgilenmiyorum."
+
+#. ses: EMING13_GIL_045c7  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2341
+msgctxt "page105.1"
+msgid "So, you guys are all leaders? Yeah... You all look as if mass-produced from the same cast."
+msgstr "Demek hepiniz lidersiniz, ha? Evet... Hepiniz aynı kalıptan seri üretilmiş gibisiniz."
+
+#. ses: EMING13_GIL_045c8  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2343
+msgctxt "page105.2"
+msgid "...Hmm, this is difficult. Leaders are supposed to take responsibility for these things, right? Meaning the whole lot of you need to be fired for the failures of the entire swarm[line len=3]”"
+msgstr "...Hmm, bu zor. Liderlerin bu tür şeylerin sorumluluğunu üstlenmesi gerekir, değil mi? Yani koca sürünün başarısızlıkları yüzünden hepinizin kovulması gerekiyor[line len=3]”"
+
+#: 衛宮邸・夜開始-13.ks:2350
+msgctxt "page105.3"
+msgid "Some sort of ecological shift appears to take place."
+msgstr "Bir tür ekolojik değişim gerçekleşiyor gibi."
+
+#: 衛宮邸・夜開始-13.ks:2351
+msgctxt "page105.4"
+msgid "Having nothing but a simple objective in mind, the creatures are rapidly unifying around him."
+msgstr "Akıllarında yalnızca basit bir amaç olan yaratıklar, hızla onun etrafında birleşiyor."
+
+#: 衛宮邸・夜開始-13.ks:2355
+msgctxt "page106.0"
+msgid "First and foremost, for their one common goal."
+msgstr "Her şeyden önce, tek ortak hedefleri için."
+
+#: 衛宮邸・夜開始-13.ks:2356
+msgctxt "page106.1"
+msgid "Their instincts tell them that in order to take over the tower up ahead, they need to concentrate the violence here."
+msgstr "İçgüdüleri onlara, ilerideki kuleyi ele geçirmek için şiddeti burada yoğunlaştırmaları gerektiğini söylüyor."
+
+#: 衛宮邸・夜開始-13.ks:2357
+msgctxt "page106.2"
+msgid "And second[line len=3]"
+msgstr "İkinci olarak[line len=3]"
+
+#. ses: EMING13_GIL_045c9  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2365
+msgctxt "page107.0"
+msgid "“[line len=3]If all of you are leaders, then it can't be helped."
+msgstr "“[line len=3]Hepiniz lidersiniz, o halde yapacak bir şey yok."
+
+#. ses: EMING13_GIL_045ca  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2367
+msgctxt "page107.1"
+msgid "It's a pain, but [waitvoice time=2094][noise monocro=1 type=ltSubtractive opacity=220]I shall hold every one of you responsible.”"
+msgstr "Zahmetli ama [waitvoice time=2094][noise monocro=1 type=ltSubtractive opacity=220]her birinizi tek tek sorumlu tutacağım.”"
+
+#: 衛宮邸・夜開始-13.ks:2371
+msgctxt "page107.2"
+msgid "And second, for the first time since their inception, they have begun to feel terrified of the enemy in front of them."
+msgstr "Ve ikinci olarak, ortaya çıktıklarından beri ilk kez, önlerindeki düşmandan dehşete düşmeye başladılar."
+
+#: 衛宮邸・夜開始-13.ks:2377
+msgctxt "page108.0"
+msgid "The corpses stir amongst themselves."
+msgstr "Cesetler kendi aralarında kaynaşıyor."
+
+#: 衛宮邸・夜開始-13.ks:2378
+msgctxt "page108.1"
+msgid "Yet more of them gather around the boy, encircling him ever so tightly."
+msgstr "Daha da fazlası çocuğun etrafında toplanıp onu giderek sıkıca sarıyor."
+
+#: 衛宮邸・夜開始-13.ks:2379
+msgctxt "page108.2"
+msgid "The central park is filled to the brim with corpses."
+msgstr "Merkez park ağzına kadar cesetlerle dolu."
+
+#: 衛宮邸・夜開始-13.ks:2380
+msgctxt "page108.3"
+msgid "The wasteland which was the last battleground of the Holy Grail War ten years ago turns into hell once more."
+msgstr "On yıl önce Kutsal Kase Savaşının son muharebe alanı olan ıssız arazi bir kez daha cehenneme dönüyor."
+
+#. ses: EMING13_GIL_045cb  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2389
+msgctxt "page109.0"
+msgid "“...Hmm. I guess where there's one roach, there's bound to be more... Our counterfeit crafter and his Master are doing well, but they're just not a very good match for the enemy."
+msgstr "“...Hmm. Sanırım bir hamam böceği olan yerde daha fazlası da olur... Bizim taklitçi zanaatkar ile Efendisi iyi iş çıkarıyor, ama düşmana pek uygun değiller."
+
+#. ses: EMING13_GIL_045cc  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2392
+msgctxt "page109.1"
+msgid "Good grief[line len=3]You guys are no army, you're a disease."
+msgstr "Aman aman[line len=3]Siz ordu falan değilsiniz, siz bir hastalıksınız."
+
+#. ses: EMING13_GIL_045cd  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2394
+msgctxt "page109.2"
+msgid "Multiplying endlessly even if just one of you remains. Why, that's what I abhor the most.”"
+msgstr "Yalnızca biriniz bile kalsa sonsuzca çoğalıyorsunuz. İşte en çok tiksindiğim şey bu.”"
+
+#: 衛宮邸・夜開始-13.ks:2405
+msgctxt "page110.0"
+msgid "The swarm accumulates into a mountain, striving to crush the boy from all sides."
+msgstr "Sürü bir dağ gibi birikiyor, çocuğu her yandan ezmeye çalışıyor."
+
+#: 衛宮邸・夜開始-13.ks:2406
+msgctxt "page110.1"
+msgid "Once they swallow him, that will be the end of it."
+msgstr "Onu bir yutarlarsa iş biter."
+
+#: 衛宮邸・夜開始-13.ks:2407
+msgctxt "page110.2"
+msgid "This unidentified being is still only a minor obstacle to them."
+msgstr "Bu tanımlanamayan varlık onlar için hala küçük bir engelden ibaret."
+
+#: 衛宮邸・夜開始-13.ks:2408
+msgctxt "page110.3"
+msgid "They are the side of the invaders. That role will not change."
+msgstr "İstilacı taraf onlar. Bu rol değişmeyecek."
+
+#: 衛宮邸・夜開始-13.ks:2412
+msgctxt "page111.0"
+msgid "Still, if it's an invasion, shouldn't occupying the tower be their final goal?"
+msgstr "Yine de, bu bir istilaysa, nihai hedefleri kuleyi işgal etmek olmamalı mı?"
+
+#: 衛宮邸・夜開始-13.ks:2413
+msgctxt "page111.1"
+msgid "The situation in Shinto is completely different from Miyama."
+msgstr "Shinto'daki durum Miyama'dakinden tümüyle farklı."
+
+#: 衛宮邸・夜開始-13.ks:2414
+msgctxt "page111.2"
+msgid "While there were well over a thousand corpses to reach Shinto, it's still a relatively small number."
+msgstr "Shinto'ya binin epey üstünde ceset ulaşmış olsa da, bu yine de görece küçük bir sayı."
+
+#: 衛宮邸・夜開始-13.ks:2416
+msgctxt "page111.3"
+msgid "In which case, shouldn't they be heading straight towards the tower, and not[line len=3]?"
+msgstr "O halde doğruca kuleye gitmeleri gerekmez miydi, [line len=3] değil?"
+
+#. ses: EMING13_GIL_045ce  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2423
+msgctxt "page112.0"
+msgid "“You don't know what you came here for?"
+msgstr "“Buraya ne için geldiğinizi bilmiyor musunuz?"
+
+#. ses: EMING13_GIL_045cf  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2425
+msgctxt "page112.1"
+msgid "Uh-huh, hardly surprising for a bunch of bugs. You sure get lured out easily by the mere smell of some incense. It's way too much of a luxury for the likes of you, but since we're putting all manners aside tonight, there's no need for me to hold back."
+msgstr "Hı-hı, bir avuç böcek için hiç şaşırtıcı değil. Bir parça tütsü kokusuyla öyle kolay tuzağa düşüyorsunuz ki. Sizin gibiler için fazlasıyla lüks, ama bu gece nezaketi bir kenara koyduğumuza göre kendimi tutmama gerek yok."
+
+#. ses: EMING13_GIL_045d0  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2428
+msgctxt "page112.2"
+msgid "...Yeah,"
+msgstr "...Evet,"
+
+#. ses: EMING13_GIL_045d1  (Gilgamesh)
+#: 衛宮邸・夜開始-13.ks:2430
+msgctxt "page112.3"
+msgid "seeing as you lot are singing praises to Hell already[line len=3]”"
+msgstr "madem çoktan Cehenneme övgüler yağdırıyorsunuz[line len=3]”"
+
+#: 衛宮邸・夜開始-13.ks:2434
+msgctxt "page113.0"
+msgid "A wicked grin spreads across his face."
+msgstr "Yüzüne uğursuz bir sırıtış yayılıyor."
+
+#: 衛宮邸・夜開始-13.ks:2435
+msgctxt "page113.1"
+msgid "Elation and derision mix together."
+msgstr "Coşku ile alay birbirine karışıyor."
+
+#: 衛宮邸・夜開始-13.ks:2454
+msgctxt "page113.2"
+msgid "A mountain of corpses towers overhead."
+msgstr "Tepede bir ceset dağı yükseliyor."
+
+#: 衛宮邸・夜開始-13.ks:2460
+msgctxt "page113.3"
+msgid "Judgement is passed, there and then."
+msgstr "Hüküm orada, o anda veriliyor."
+
+#: 衛宮邸・夜開始-13.ks:2470
+msgctxt "page114.0"
+msgid "Like the passing of a squall, the invaders turn into endless scatter shot and rush towards him, tearing him to pieces..."
+msgstr "Bir sağanağın geçişi gibi, istilacılar sonsuz saçma tanelerine dönüşüp ona doğru atılıyor, onu paramparça ediyorlar..."
+
+#. ses: EMING13_GL2_045d2  (?)
+#: 衛宮邸・夜開始-13.ks:2523
+msgctxt "page114.1"
+msgid "“[line len=3]That was a worthy curtain-raiser.[waitvoice time=771][wait canskip=0 time=800][clfg][fg left=0 index=1000 top=-400 storage=fd37_h1000][stopquake][movefg textoff=0 page=back opacity=255 left=0 top=0 time=12000 accel=0 storage=fd37_h1000][noise page=back monocro=0 type=ltDodge opacity=60][noise_back][transex textoff=0 time=400] A desperate burst of worthless desire[line len=3]!”"
+msgstr "“[line len=3]Bu layık bir açılış gösterisiydi.[waitvoice time=771][wait canskip=0 time=800][clfg][fg left=0 index=1000 top=-400 storage=fd37_h1000][stopquake][movefg textoff=0 page=back opacity=255 left=0 top=0 time=12000 accel=0 storage=fd37_h1000][noise page=back monocro=0 type=ltDodge opacity=60][noise_back][transex textoff=0 time=400] Değersiz bir arzunun umutsuz patlaması[line len=3]!”"
+
+#: 衛宮邸・夜開始-13.ks:2525
+msgctxt "page114.2"
+msgid "It is all to weed out the sin."
+msgstr "Hepsi günahı ayıklamak için."
+
+#: 衛宮邸・夜開始-13.ks:2526
+msgctxt "page114.3"
+msgid "A storm even greater than the dark invaders, the Golden Annihilator has descended[line len=3]!"
+msgstr "Kara istilacılardan bile büyük bir fırtına, Altın İmhacı indi[line len=3]!"
+
+#: 衛宮邸・夜開始-13.ks:2569
+msgctxt "page115.0"
+msgid "All forms of calamity that deny life, no, deny existence itself, gather in a rowdy mass before the King."
+msgstr "Hayatı, yo, varlığın kendisini inkar eden her türden felaket, Kralın önünde gürültülü bir yığın halinde toplanıyor."
+
+#: 衛宮邸・夜開始-13.ks:2570
+msgctxt "page115.1"
+msgid "Overwhelming Truth befalls the corpses screaming hell."
+msgstr "Ezici Hakikat, cehennem diye çığlık atan cesetlerin üzerine çöküyor."
+
+#. ses: EMING13_GL2_045d3  (?)
+#: 衛宮邸・夜開始-13.ks:2581
+msgctxt "page116.0"
+msgid "“[line len=3]It's showtime, Ea."
+msgstr "“[line len=3]Gösteri vakti, Ea."
+
+#. ses: EMING13_GL2_045d4  (?)
+#: 衛宮邸・夜開始-13.ks:2583
+msgctxt "page116.1"
+msgid "An ugly job it may be for you, but this, too, is the duty of a forerunner."
+msgstr "Senin için çirkin bir iş olabilir, ama bu da bir öncünün görevi."
+
+#. ses: EMING13_GL2_045d5  (?)
+#: 衛宮邸・夜開始-13.ks:2585
+msgctxt "page116.2"
+msgid "As one who knows the Truth, bestow unto them this lesson...!”"
+msgstr "Hakikati bilen biri olarak, onlara bu dersi bahşet...!”"
+
+#: 衛宮邸・夜開始-13.ks:2617
+msgctxt "page117.0"
+msgid "Obeying its master, the Sword of Rupture roars to life."
+msgstr "Efendisine itaat eden Yarılma Kılıcı kükreyerek canlanıyor."
+
+#: 衛宮邸・夜開始-13.ks:2618
+msgctxt "page117.1"
+msgid "This itself is the origin of all lands of the dead, the first memory of life."
+msgstr "Bu, bütün ölüler diyarlarının kaynağının, hayatın ilk hatırasının ta kendisi."
+
+#: 衛宮邸・夜開始-13.ks:2619
+msgctxt "page117.2"
+msgid "If they scream hell, then it creates hell."
+msgstr "Cehennem diye bağırırlarsa, o cehennemi yaratır."
+
+#: 衛宮邸・夜開始-13.ks:2620
+msgctxt "page117.3"
+msgid "Before heaven and earth split, this land was made from lava and gas, a hell of both scorching heat and intense cold."
+msgstr "Gök ile yer ayrılmadan önce bu toprak lav ve gazdan oluşmuştu; hem kavurucu sıcağın hem de keskin soğuğun cehennemi."
+
+#: 衛宮邸・夜開始-13.ks:2621
+msgctxt "page117.4"
+msgid "This savagery was never recorded in the history that was passed on, but it was written in the genes unseen."
+msgstr "Bu vahşet aktarılagelen tarihe hiç kaydedilmedi, ama görünmeksizin genlere yazılmıştı."
+
+#: 衛宮邸・夜開始-13.ks:2623
+msgctxt "page117.5"
+msgid "...That's right."
+msgstr "...Doğru."
+
+#: 衛宮邸・夜開始-13.ks:2624
+msgctxt "page117.6"
+msgid "Hell is where all life is not tolerated, the original form of this magnanimous planet[line len=3]!"
+msgstr "Cehennem, hiçbir hayata göz yumulmayan yer, bu yüce gönüllü gezegenin asıl biçimi[line len=3]!"
+
+#. ses: EMING13_GL2_045d6  (?)
+#: 衛宮邸・夜開始-13.ks:2652
+msgctxt "page118.0"
+msgid "“I am opening the path to the underworld. Scream all you want, corpses."
+msgstr "“Yeraltı dünyasına giden yolu açıyorum. İstediğiniz kadar çığlık atın, cesetler."
+
+#. ses: EMING13_GL2_045d7  (?)
+#: 衛宮邸・夜開始-13.ks:2654
+msgctxt "page118.1"
+msgid "Fear not, I won't keep you bored. This whim of mine is a once in a lifetime occasion after all. [waitvoice time=5518][wait canskip=false time=1000]I shall not skimp or hold back my treasures. Wager your lives and endure until the break of dawn...!”"
+msgstr "Korkmayın, sıkılmanıza izin vermeyeceğim. Ne de olsa bu hevesim ömürde bir kez yaşanacak bir fırsat. [waitvoice time=5518][wait canskip=false time=1000]Hazinelerimden ne kısacak ne de esirgeyeceğim. Hayatlarınızı ortaya koyun ve şafak sökene dek dayanın...!”"
+
+#: 衛宮邸・夜開始-13.ks:2661
+msgctxt "page119.0"
+msgid "The eye of the storm isn't a center of windless tranquility, but a rift leading to Hell itself."
+msgstr "Fırtınanın gözü rüzgarsız bir sükunet merkezi değil, Cehennemin ta kendisine açılan bir yarık."
+
+#: 衛宮邸・夜開始-13.ks:2662
+msgctxt "page119.1"
+msgid "The corpses that had set foot in this realm, plummet back into the nothingness from which they came."
+msgstr "Bu diyara ayak basan cesetler, geldikleri hiçliğe geri yuvarlanıyor."
+
+#: 衛宮邸・夜開始-13.ks:2675
+msgctxt "page120.0"
+msgid "How could one expect the likes of the wails of the damned to stand up to the Truth born by the King of Heroes himself?"
+msgstr "Lanetlilerin iniltilerinin, Kahramanlar Kralı'nın kendisinin doğurduğu Hakikat karşısında durabileceğini kim bekleyebilir?"
+
+#: 衛宮邸・夜開始-13.ks:2680
+msgctxt "page120.1"
+msgid "The great army of corpses that had formed at Shinto is thus destroyed."
+msgstr "Shinto'da oluşan devasa ceset ordusu böylece yok ediliyor."
+
+#: 衛宮邸・夜開始-13.ks:2681
+msgctxt "page120.2"
+msgid "This cannot be called a battle. It is the wrath of nature itself."
+msgstr "Buna muharebe denemez. Bu doğanın gazabının ta kendisi."
+
+#: 衛宮邸・夜開始-13.ks:2696
+msgctxt "page121.0"
+msgid "The distant thunder is without end, and the storm continues opening the path to the underworld."
+msgstr "Uzaktaki gök gürültüsünün sonu yok, fırtına da yeraltı dünyasına giden yolu açmayı sürdürüyor."
+
+#: 衛宮邸・夜開始-13.ks:2697
+msgctxt "page121.1"
+msgid "The swarm that landed in Shinto is mopped up by a one-man army."
+msgstr "Shinto'ya inen sürü tek kişilik bir ordu tarafından süpürülüp temizleniyor."
+
+#: 衛宮邸・夜開始-13.ks:2703
+msgctxt "page122.0"
+msgid "...It's a shame this Servant never planned to destroy those creatures from the start."
+msgstr "...Ne yazık ki bu Hizmetkarın o yaratıkları en baştan yok etme niyeti hiç olmadı."
+
+#: 衛宮邸・夜開始-13.ks:2704
+msgctxt "page122.1"
+msgid "He attacks the swarm, but he shows not one bit of interest in the small fry scuttling towards the tower."
+msgstr "Sürüye saldırıyor, ama kuleye doğru seğirten ufak tefeklere en ufak bir ilgi göstermiyor."
+
+#: 衛宮邸・夜開始-13.ks:2705
+msgctxt "page122.2"
+msgid "This one-man army's objective is not to defend the tower, but rather to exterminate the irritating and noisy pests."
+msgstr "Bu tek kişilik ordunun amacı kuleyi savunmak değil, daha ziyade can sıkıcı ve gürültücü haşereleri imha etmek."
+
+#: 衛宮邸・夜開始-13.ks:2706
+msgctxt "page122.3"
+msgid "He pays no attention to the lucky ones, creatures that beat the one-in-thousands odds to escape the raging storm and head downtown."
+msgstr "Binlerde bir ihtimali yenip azgın fırtınadan kurtulan ve şehir merkezine doğru giden şanslı yaratıklara hiç aldırmıyor."
+
+#: 衛宮邸・夜開始-13.ks:2710
+msgctxt "page123.0"
+msgid "...And, as you might expect, these lucky enemies are still innumerable."
+msgstr "...Ve tahmin edebileceğiniz gibi, bu şanslı düşmanlar hala sayısız."
+
+#: 衛宮邸・夜開始-13.ks:2711
+msgctxt "page123.1"
+msgid "If even one of them manages to reach the tower, the corpses' will be permitted to exist. That is their greatest weapon."
+msgstr "İçlerinden yalnızca biri kuleye ulaşmayı başarırsa, cesetlerin var olmasına izin verilecek. En büyük silahları bu."
+
+#: 衛宮邸・夜開始-13.ks:2722
+msgctxt "page124.0"
+msgid "[line len=3]Thus ends the interlude."
+msgstr "[line len=3]Böylece ara oyun sona eriyor."
+
+#: 衛宮邸・夜開始-13.ks:2724
+msgctxt "page124.1"
+msgid "The innumerable army whose overwhelming force should have guaranteed an unquestionable victory finally breaks down to single units. Nevertheless, they are finally at their destination, the stairs leading to the moon."
+msgstr "Ezici gücü tartışmasız bir zaferi garantilemesi gereken sayısız ordu sonunda tek tek birimlere ayrışıyor. Yine de nihayet hedeflerindeler: aya uzanan merdivenlerde."
+
+#: 衛宮邸・夜開始-13.ks:2725
+msgctxt "page124.2"
+msgid "One last move."
+msgstr "Son bir hamle."
+
+#: 衛宮邸・夜開始-13.ks:2726
+msgctxt "page124.3"
+msgid "All they have to do is to reach out and crawl up the wall. With that, everything will be brought to completion."
+msgstr "Tek yapmaları gereken uzanıp duvara tırmanmak. Bununla her şey tamamlanacak."
+
+#: 衛宮邸・夜開始-13.ks:2736
+msgctxt "page125.0"
+msgid "\"HuRry hurRy hurRy huRry[line len=3]!\"[rf]"
+msgstr "“AcELe aceLe aceLe acELe[line len=3]!”[rf]"
+
+#: 衛宮邸・夜開始-13.ks:2738
+msgctxt "page125.1"
+msgid "Rushing along the midnight streets, they struggle to keep the tower in their view. Looking at its peak, happiness starts spreading across their resentment-filled hearts."
+msgstr "Gece yarısı sokaklarında koşuşturarak kuleyi gözden kaçırmamaya çabalıyorlar. Tepesine bakınca, kin dolu yüreklerine mutluluk yayılmaya başlıyor."
+
+#: 衛宮邸・夜開始-13.ks:2739
+msgctxt "page125.2"
+msgid "That is the joy of definite victory."
+msgstr "Kesin zaferin sevinci bu."
+
+#: 衛宮邸・夜開始-13.ks:2740
+msgctxt "page125.3"
+msgid "The relief of surviving to the end."
+msgstr "Sona kadar hayatta kalmanın rahatlığı."
+
+#: 衛宮邸・夜開始-13.ks:2741
+msgctxt "page125.4"
+msgid "It doesn't matter how long or how far the traitor advances."
+msgstr "Hainin ne kadar uzağa ilerlediği fark etmez."
+
+#: 衛宮邸・夜開始-13.ks:2742
+msgctxt "page125.5"
+msgid "Once they are here, the creatures will climb the steps, and welcome the new corpse."
+msgstr "Buraya vardıkları anda yaratıklar basamakları tırmanacak ve yeni cesedi karşılayacak."
+
+#. ses: EMING13_WRC_045d8  (WRC)
+#: 衛宮邸・夜開始-13.ks:2755
+msgctxt "page126.0"
+msgid "...However."
+msgstr "...Ne var ki."
+
+#: 衛宮邸・夜開始-13.ks:2756
+msgctxt "page126.1"
+msgid "The thousands of creatures that have penetrated all defenses in their path tilt their heads in confusion."
+msgstr "Yollarındaki bütün savunmaları delip geçen binlerce yaratık şaşkınlıkla başlarını yana eğiyor."
+
+#: 衛宮邸・夜開始-13.ks:2757
+msgctxt "page126.2"
+msgid "They have already arrived."
+msgstr "Çoktan vardılar."
+
+#: 衛宮邸・夜開始-13.ks:2758
+msgctxt "page126.3"
+msgid "By now, their malice should have already bathed the tower in crimson red."
+msgstr "Şimdiye kadar kinlerinin kuleyi kıpkızıl kana bulamış olması gerekirdi."
+
+#: 衛宮邸・夜開始-13.ks:2759
+msgctxt "page126.4"
+msgid "Yet it remains solid black, as it has always been."
+msgstr "Yine de her zaman olduğu gibi kapkara duruyor."
+
+#: 衛宮邸・夜開始-13.ks:2760
+msgctxt "page126.5"
+msgid "The only red is crawling on the ground, scattered around the tower."
+msgstr "Tek kızıllık, kulenin etrafına dağılmış halde yerde sürünüyor."
+
+#. ses: EMING13_WRC_045d9  (WRC)
+#: 衛宮邸・夜開始-13.ks:2774
+msgctxt "page127.0"
+msgid "The stampeding corpses stop."
+msgstr "İzdiham halindeki cesetler duruyor."
+
+#: 衛宮邸・夜開始-13.ks:2775
+msgctxt "page127.1"
+msgid "A silent whirlwind envelopes the tower. There is no entry but the front door."
+msgstr "Kuleyi sessiz bir kasırga sarıyor. Ön kapıdan başka giriş yok."
+
+#: 衛宮邸・夜開始-13.ks:2800
+msgctxt "page127.2"
+msgid "The swarm stands completely still in front of its majesty."
+msgstr "Sürü onun heybeti karşısında büsbütün hareketsiz duruyor."
+
+#: 衛宮邸・夜開始-13.ks:2810
+msgctxt "page128.0"
+msgid "O numerous corpses, look yonder and prepare thyselves."
+msgstr "Ey sayısız cesetler, ötede bakın ve kendinizi hazırlayın."
+
+#: 衛宮邸・夜開始-13.ks:2811
+msgctxt "page128.1"
+msgid "Thou bears witness to the beauty of a dazzling sword."
+msgstr "Gözleriniz göz kamaştıran bir kılıcın güzelliğine tanık oluyor."
+
+#: 衛宮邸・夜開始-13.ks:2812
+msgctxt "page128.2"
+msgid "The embodiment of an untainted ideal, wrapped in an armor of azure and silver."
+msgstr "Gök mavisi ve gümüş bir zırha bürünmüş, lekesiz bir idealin cisimleşmesi."
+
+#: 衛宮邸・夜開始-13.ks:2816
+msgctxt "page128.3"
+msgid "[line len=3]Here,"
+msgstr "[line len=3]İşte burada,"
+
+#: 衛宮邸・夜開始-13.ks:2833
+msgctxt "page128.4"
+msgid "the true guardian stands, the absolute final defense."
+msgstr "hakiki muhafız, mutlak son savunma duruyor."
+
+#: 衛宮邸・夜開始-13.ks:2842
+msgctxt "page129.0"
+msgid "Enveloping this tower in an invisible shield is the wind of mystery, the sheath of her holy sword."
+msgstr "Bu kuleyi görünmez bir kalkanla saran, gizemin rüzgarı, kutsal kılıcının kını."
+
+#: 衛宮邸・夜開始-13.ks:2844
+msgctxt "page129.1"
+msgid "The soldiers that made it start squeaking in excitement."
+msgstr "Buraya varan askerler heyecanla cırlamaya başlıyor."
+
+#: 衛宮邸・夜開始-13.ks:2845
+msgctxt "page129.2"
+msgid "There's only one way they have left. No. Actually, from the very beginning, there's been no other way for these creatures."
+msgstr "Geriye yalnızca tek bir yolları kaldı. Yo. Aslında bu yaratıklar için en baştan beri başka yol yoktu."
+
+#: 衛宮邸・夜開始-13.ks:2850
+msgctxt "page130.0"
+msgid "The corpses are now a swarm. They move onto the obstacle ahead of them."
+msgstr "Cesetler artık bir sürü. Önlerindeki engele doğru hareket ediyorlar."
+
+#: 衛宮邸・夜開始-13.ks:2851
+msgctxt "page130.1"
+msgid "Instinct tells them there's nothing but defeat waiting for them, but aggression is what defines them."
+msgstr "İçgüdüleri onları yenilgiden başka bir şeyin beklemediğini söylüyor, ama onları tanımlayan şey saldırganlık."
+
+#. ses: EMING13_SAV_045da  (Saber)
+#: 衛宮邸・夜開始-13.ks:2856
+msgctxt "page130.2"
+msgid "“[line len=3]I have not the slightest interest in what you are, fiends.”"
+msgstr "“[line len=3]Sizin ne olduğunuzla zerre ilgilenmiyorum, iblisler.”"
+
+#: 衛宮邸・夜開始-13.ks:2858
+msgctxt "page130.3"
+msgid "The knight does not move."
+msgstr "Şövalye kımıldamıyor."
+
+#: 衛宮邸・夜開始-13.ks:2859
+msgctxt "page130.4"
+msgid "There is not a trace of impurity in her shining sword."
+msgstr "Parlayan kılıcında zerre leke yok."
+
+#: 衛宮邸・夜開始-13.ks:2860
+msgctxt "page130.5"
+msgid "It is not the heavens her gaze is directed to, but to the corpses in front of her."
+msgstr "Bakışlarını yönelttiği yer gökler değil, önündeki cesetler."
+
+#. ses: EMING13_SAV_045db  (Saber)
+#: 衛宮邸・夜開始-13.ks:2873
+msgctxt "page131.0"
+msgid "“I will not order you to leave."
+msgstr "“Size gidin diye emretmeyeceğim."
+
+#. ses: EMING13_SAV_045dc  (Saber)
+#: 衛宮邸・夜開始-13.ks:2875
+msgctxt "page131.1"
+msgid "This is where I embrace the wish of my Master and fulfill it according to my conviction."
+msgstr "Efendimin dileğini burada kucaklıyor ve inancıma göre yerine getiriyorum."
+
+#. ses: EMING13_SAV_045dd  (Saber)
+#: 衛宮邸・夜開始-13.ks:2877
+msgctxt "page131.2"
+msgid "If you resent this wish, then our stance is clear.”"
+msgstr "Bu dileğe içerliyorsanız, o halde duruşumuz bellidir.”"
+
+#: 衛宮邸・夜開始-13.ks:2883
+msgctxt "page132.0"
+msgid "Her flowing voice is fierce, yet calm."
+msgstr "Akıcı sesi sert ama sakin."
+
+#: 衛宮邸・夜開始-13.ks:2884
+msgctxt "page132.1"
+msgid "No one can possibly know just how much emotion was put into those words."
+msgstr "O sözlere ne kadar duygu yüklendiğini kimse bilemez."
+
+#: 衛宮邸・夜開始-13.ks:2887
+msgctxt "page132.2"
+msgid "[line len=3]Just like how he did not bid farewell to her,"
+msgstr "[line len=3]Tıpkı onun ona veda etmediği gibi,"
+
+#: 衛宮邸・夜開始-13.ks:2888
+msgctxt "page132.3"
+msgid "she keeps it concealed in her heart."
+msgstr "o da bunu kalbinde saklı tutuyor."
+
+#. ses: EMING13_SAV_045de  (Saber)
+#: 衛宮邸・夜開始-13.ks:2903
+msgctxt "page133.0"
+msgid "“...These steps are only for those who honor the future. I am unworthy of stepping unto them myself. Neither are the fiends before me."
+msgstr "“...Bu basamaklar yalnızca geleceğe saygı duyanlar içindir. Ben de onlara ayak basmaya layık değilim. Karşımdaki iblisler de değil."
+
+#. ses: EMING13_SAV_045df  (Saber)
+#: 衛宮邸・夜開始-13.ks:2905
+msgctxt "page133.1"
+msgid "Should you fail to accept that in your arrogance[line len=3]”"
+msgstr "Kibriniz yüzünden bunu kabul edemiyorsanız[line len=3]”"
+
+#: 衛宮邸・夜開始-13.ks:2930
+msgctxt "page134.0"
+msgid "...No room for hesitation."
+msgstr "...Tereddüde yer yok."
+
+#: 衛宮邸・夜開始-13.ks:2931
+msgctxt "page134.1"
+msgid "He is not the only one lowering the curtain."
+msgstr "Perdeyi indiren tek kişi o değil."
+
+#: 衛宮邸・夜開始-13.ks:2932
+msgctxt "page134.2"
+msgid "Everyone who gathered and fought on this night..."
+msgstr "Bu gece toplanıp savaşan herkes..."
+
+#: 衛宮邸・夜開始-13.ks:2933
+msgctxt "page134.3"
+msgid "For the sake of the future they wish for, they discard this illusion[line len=3]"
+msgstr "Diledikleri gelecek uğruna bu yanılsamayı bir kenara atıyor[line len=3]"
+
+#. ses: EMING13_SAV_045e0  (Saber)
+#: 衛宮邸・夜開始-13.ks:2956
+msgctxt "page135.0"
+msgid "“Come now, show your desperation."
+msgstr "“Haydi, gösterin umutsuzluğunuzu."
+
+#. ses: EMING13_SAV_045e1  (Saber)
+#: 衛宮邸・夜開始-13.ks:2958
+msgctxt "page135.1"
+msgid "This blade of mine shall respond to your pitiful challenge[line len=3]!”"
+msgstr "Benim bu kılıcım acınası meydan okumanıza karşılık verecek[line len=3]!”"
+
+#: 衛宮邸・夜開始-13.ks:3081
+msgctxt "page136.0"
+msgid "The golden light drives back the encroaching black pollution."
+msgstr "Altın ışık, sokulan kara kirliliği geri püskürtüyor."
+
+#: 衛宮邸・夜開始-13.ks:3082
+msgctxt "page136.1"
+msgid "Those who walk the sky may never know of the stars glittering on Earth."
+msgstr "Gökyüzünde yürüyenler, Yeryüzünde ışıldayan yıldızları asla bilmeyebilir."
+
+#: 衛宮邸・夜開始-13.ks:3096
+msgctxt "page137.0"
+msgid "With this, the interlude comes to an end."
+msgstr "Bununla birlikte ara oyun sona eriyor."
+
+#: 衛宮邸・夜開始-13.ks:3098
+msgctxt "page137.1"
+msgid "Albeit quivering dark red still looms over the town, bright sunrays will surely dispel the darkness in the end."
+msgstr "Titreşen koyu kızıllık hala kasabanın üzerine çökse de, parlak güneş ışınları sonunda karanlığı kesinlikle dağıtacak."
+
+#: 衛宮邸・夜開始-13.ks:3117
+msgctxt "page138.0"
+msgid "There are no more stargazers left among those fighting on the ground."
+msgstr "Yerde savaşanlar arasında artık yıldız seyreden kalmadı."
+
+#: 衛宮邸・夜開始-13.ks:3118
+msgctxt "page138.1"
+msgid "Their wills, meetings, and partings will all end on this night."
+msgstr "İradeleri, karşılaşmaları ve vedaları bu gece hepsi sona erecek."
+
+#: 衛宮邸・夜開始-13.ks:3131
+msgctxt "page139.0"
+msgid "...And now."
+msgstr "...Ve şimdi."
+
+#: 衛宮邸・夜開始-13.ks:3132
+msgctxt "page139.1"
+msgid "One whose heart has long since fulfilled its role watches over the sluggish end of the reproduction that took place in this boundary field."
+msgstr "Kalbi çoktan görevini yerine getirmiş biri, bu sınır alanında gerçekleşen yeniden üretimin ağır aksak sonunu seyrediyor."
+
+#: 衛宮邸・夜開始-13.ks:3137
+msgctxt "page140.0"
+msgid "There is nothing left to say."
+msgstr "Söylenecek hiçbir şey kalmadı."
+
+#: 衛宮邸・夜開始-13.ks:3138
+msgctxt "page140.1"
+msgid "A shining upside-down comet shoots towards the outside."
+msgstr "Parlayan, baş aşağı bir kuyruklu yıldız dışarıya doğru fırlıyor."
+
+#: 衛宮邸・夜開始-13.ks:3139
+msgctxt "page140.2"
+msgid "He sees off the spider's thread, unreliable and frail, yet which managed to reach all the way to the very end[line len=3]"
+msgstr "Güvenilmez ve narin, yine de en sona kadar ulaşmayı başaran örümcek ipini uğurluyor[line len=3]"
+
+#: 衛宮邸・夜開始-13.ks:3147
+msgctxt "page140.3"
+msgid "Dawn approaches."
+msgstr "Şafak yaklaşıyor."
+
+#: 衛宮邸・夜開始-13.ks:3148
+msgctxt "page140.4"
+msgid "Like that, the path continues even now."
+msgstr "İşte böyle, yol şimdi bile devam ediyor."
+

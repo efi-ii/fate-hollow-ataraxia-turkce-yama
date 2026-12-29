@@ -1,0 +1,1851 @@
+# Fate/hollow ataraxia - 街編・2日目-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・2日目-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・2日目-15.ks:13
+msgctxt "page0.0"
+msgid "A day had passed."
+msgstr "Bir gün geçmişti."
+
+#: 街編・2日目-15.ks:14
+msgctxt "page0.1"
+msgid "For us, it had only been about an hour, but to the rest of the world, the sun had come and gone."
+msgstr "Bizim için sadece bir saat kadar olmuştu ama dünyanın geri kalanı için güneş doğup batmıştı."
+
+#. ses: CTY0215_RIN_027b2  (Rin)
+#: 街編・2日目-15.ks:20
+msgctxt "page1.0"
+msgid "“Hey, I'm getting a little tired.”"
+msgstr "“Hey, biraz yorulmaya başladım.”"
+
+#. ses: CTY0215_SHI_027b3  (Shirou)
+#: 街編・2日目-15.ks:22
+msgctxt "page1.1"
+msgid "“...Yeah, same here.”"
+msgstr "“...Evet, ben de.”"
+
+#: 街編・2日目-15.ks:24
+msgctxt "page1.2"
+msgid "I speak without meeting her eyes."
+msgstr "Gözlerine bakmadan konuşuyorum."
+
+#: 街編・2日目-15.ks:25
+msgctxt "page1.3"
+msgid "I'm getting a bit claustrophobic trapped in this place, but I've been feeling awkward being stuck this close to Tohsaka for a while now."
+msgstr "Bu yerde kapalı kalmak beni biraz sıkıştırıyor ama bir süredir Tohsaka ile bu kadar dip dibe olmaktan da tuhaf hissediyorum."
+
+#. ses: CTY0215_SHI_027b5  (Shirou)
+#: 街編・2日目-15.ks:35
+msgctxt "page2.0"
+msgid "Well, I wouldn't mind staying like this forever, but cramped spaces aren't too healthy for the mind and body."
+msgstr "Eh, sonsuza dek böyle kalmaya itirazım olmazdı ama daracık yerler zihin ve beden sağlığına pek iyi gelmiyor."
+
+#: 街編・2日目-15.ks:36
+msgctxt "page2.1"
+msgid "I should start seriously thinking of a way out[line len=3]"
+msgstr "Ciddi ciddi bir çıkış yolu düşünmeye başlamalıyım[line len=3]"
+
+#. ses: CTY0215_RIN_027b6  (Rin)
+#: 街編・2日目-15.ks:42
+msgctxt "page3.0"
+msgid "“[line len=3]That's right. We can't stay like this forever."
+msgstr "“[line len=3]Doğru. Sonsuza dek böyle kalamayız."
+
+#. ses: CTY0215_RIN_027b7  (Rin)
+#: 街編・2日目-15.ks:45
+msgctxt "page3.1"
+msgid "We should do something instead of just waiting for help.”"
+msgstr "Yardım beklemekle yetinmeyip bir şeyler yapmalıyız.”"
+
+#. ses: CTY0215_SHI_027b8  (Shirou)
+#: 街編・2日目-15.ks:47
+msgctxt "page3.2"
+msgid "“...Tohsaka.”"
+msgstr "“...Tohsaka.”"
+
+#: 街編・2日目-15.ks:49
+msgctxt "page3.3"
+msgid "She was even quicker to act than I was determined to."
+msgstr "Benim karar vermeme kalmadan harekete geçti bile."
+
+#: 街編・2日目-15.ks:50
+msgctxt "page3.4"
+msgid "I don't know why, but she's getting more fired up than I am."
+msgstr "Nedenini bilmiyorum ama benden daha çok gaza geliyor."
+
+#. ses: CTY0215_RIN_027b9  (Rin)
+#: 街編・2日目-15.ks:57
+msgctxt "page4.0"
+msgid "“Okay? This is a box full of mysteries. The only thing that we can be sure of is that the lid is physically connected to the outside. This is simply an absolute law."
+msgstr "“Tamam mı? Bu gizemlerle dolu bir kutu. Emin olabileceğimiz tek şey, kapağın dışarıyla fiziksel olarak bağlantılı olduğu. Bu düpedüz mutlak bir yasa."
+
+#. ses: CTY0215_RIN_027ba  (Rin)
+#: 街編・2日目-15.ks:60
+msgctxt "page4.1"
+msgid "In that case[line len=3]”"
+msgstr "O halde[line len=3]”"
+
+#. ses: CTY0215_SHI_027bb  (Shirou)
+#: 街編・2日目-15.ks:62
+msgctxt "page4.2"
+msgid "“...Before thinking of anything complicated, we should try brute force?"
+msgstr "“...Karmaşık şeyler düşünmeden önce kaba kuvveti mi denesek?"
+
+#. ses: CTY0215_SHI_027bc  (Shirou)
+#: 街編・2日目-15.ks:64
+msgctxt "page4.3"
+msgid "That could work. The lid's right above us, so the two of us should be able to push it open.”"
+msgstr "İşe yarayabilir. Kapak tam tepemizde, ikimiz itip açabiliriz.”"
+
+#: 街編・2日目-15.ks:70
+msgctxt "page5.0"
+msgid "With that decided, we take immediate action."
+msgstr "Buna karar verince hemen harekete geçiyoruz."
+
+#: 街編・2日目-15.ks:72
+msgctxt "page5.1"
+msgid "As though feeling a cushion to check its firmness, [se storage=se041.wav]we delicately place our hands against the inside of the lid."
+msgstr "Bir minderin sertliğini yoklar gibi [se storage=se041.wav]ellerimizi nazikçe kapağın iç tarafına dayıyoruz."
+
+#. ses: CTY0215_RIN_027bd  (Rin)
+#: 街編・2日目-15.ks:79
+msgctxt "page6.0"
+msgid "“Three, two, one...”"
+msgstr "“Üç, iki, bir...”"
+
+#. ses: CTY0215_SHI_027be  (Shirou)
+#: 街編・2日目-15.ks:84
+msgctxt "page6.1"
+msgid "“Puuush!”[rf]"
+msgstr "“İiiit!”[rf]"
+
+#: 街編・2日目-15.ks:90
+msgctxt "page7.0"
+msgid "Grunting, I try to stand up[line len=3]straight[line len=3]"
+msgstr "Homurdanarak ayağa kalkmaya çalışıyorum[line len=3]dimdik[line len=3]"
+
+#: 街編・2日目-15.ks:91
+msgctxt "page7.1"
+msgid "Damn, it won't budge...!"
+msgstr "Kahretsin, kımıldamıyor...!"
+
+#. ses: CTY0215_RIN_027bf  (Rin)
+#: 街編・2日目-15.ks:99
+msgctxt "page8.0"
+msgid "“...That's the great master's chest for you.”"
+msgstr "“...Büyük ustanın sandığı işte.”"
+
+#. ses: CTY0215_SHI_027c0  (Shirou)
+#: 街編・2日目-15.ks:102
+msgctxt "page8.1"
+msgid "“Stop admiring it, Tohsaka[line len=3]That's it!”"
+msgstr "“Hayran olmayı bırak, Tohsaka[line len=3]Buldum!”"
+
+#: 街編・2日目-15.ks:104
+msgctxt "page8.2"
+msgid "I pick up the stick from earlier."
+msgstr "Az önceki sopayı alıyorum."
+
+#: 街編・2日目-15.ks:105
+msgctxt "page8.3"
+msgid "If I can just wedge open a small gap under the lid, maybe I can pry it open[line len=3]"
+msgstr "Kapağın altında küçük bir aralık açabilirsem belki kaldıraçla açabilirim[line len=3]"
+
+#. ses: CTY0215_RIN_027c1  (Rin)
+#: 街編・2日目-15.ks:116
+msgctxt "page9.0"
+msgid "“...Forget about the stick, Shirou.”"
+msgstr "“...Sopayı boş ver, Shirou.”"
+
+#. ses: CTY0215_SHI_027c2  (Shirou)
+#: 街編・2日目-15.ks:118
+msgctxt "page9.1"
+msgid "“Ugh... Then how about this!?”"
+msgstr "“Ööf... O zaman buna ne dersin!?”"
+
+#: 街編・2日目-15.ks:124
+msgctxt "page10.0"
+msgid "I turn upside-down [se storage=se288.wav]within the chest."
+msgstr "Sandığın içinde [se storage=se288.wav]tepetaklak dönüyorum."
+
+#: 街編・2日目-15.ks:125
+msgctxt "page10.1"
+msgid "If my arms can't do it, I'll use my legs, which have three times their power, and my back, which is five times as strong!"
+msgstr "Kollarım yapamıyorsa üç kat güçlü bacaklarımı ve beş kat güçlü sırtımı kullanırım!"
+
+#: 街編・2日目-15.ks:126
+msgctxt "page10.2"
+msgid "And if that doesn't work, I'll just reinforce my legs and try again!"
+msgstr "O da işe yaramazsa bacaklarımı güçlendirip yeniden denerim!"
+
+#: 街編・2日目-15.ks:128
+msgctxt "page10.3"
+msgid "But, before that."
+msgstr "Ama ondan önce."
+
+#. ses: CTY0215_RIN_027c3  (Rin)
+#: 街編・2日目-15.ks:135
+msgctxt "page11.0"
+msgid "“W-Where are you touching, what're you, kya!”"
+msgstr "“N-Nerene dokunuyorsun sen, ne yapıyorsun, kya!”"
+
+#: 街編・2日目-15.ks:137
+msgctxt "page11.1"
+msgid "I'm struck by an absurdly strong blow."
+msgstr "Saçma derecede güçlü bir darbe yiyorum."
+
+#: 街編・2日目-15.ks:138
+msgctxt "page11.2"
+msgid "As I was moving, [se storage=se226.wav]my arm hit Tohsaka's breast, [se volume=50 storage=se163.wav]and my head came into contact with her butt."
+msgstr "Hareket ederken [se storage=se226.wav]kolum Tohsaka'nın göğsüne çarpmış, [se volume=50 storage=se163.wav]başım da kalçasına değmiş."
+
+#: 街編・2日目-15.ks:140
+msgctxt "page11.3"
+msgid "It may have looked like I was peeping at her from underneath, but still... ow!"
+msgstr "Alttan onu dikizliyormuşum gibi görünmüş olabilir ama yine de... ah!"
+
+#. ses: CTY0215_SHI_027c4  (Shirou)
+#: 街編・2日目-15.ks:157
+msgctxt "page12.0"
+msgid "“Tohsaka, could you raise your leg a[line len=3]”"
+msgstr "“Tohsaka, bacağını biraz kaldırabilir mi[line len=3]”"
+
+#. ses: CTY0215_RIN_027c5  (Rin)
+#: 街編・2日目-15.ks:160
+msgctxt "page12.1"
+msgid "“Like hell I will---!"
+msgstr "“Rüyanda görürsün[line]!"
+
+#. ses: CTY0215_RIN_027c6  (Rin)
+#: 街編・2日目-15.ks:162
+msgctxt "page12.2"
+msgid "You weirdo! Pervert! [waitvoice time=2300][se storage=se230.wav]Oaf! [waitvoice time=3300][se storage=se229.wav]Water fountain! [se storage=se265.wav]Careless apron!”"
+msgstr "Manyak! Sapık! [waitvoice time=2300][se storage=se230.wav]Hödük! [waitvoice time=3300][se storage=se229.wav]Fıskiye! [se storage=se265.wav]Dikkatsiz önlük!”"
+
+#: 街編・2日目-15.ks:169
+msgctxt "page13.0"
+msgid "That last bit [se storage=se149.wav]was just gibberish."
+msgstr "O son kısım [se storage=se149.wav]tamamen saçmalamaydı."
+
+#: 街編・2日目-15.ks:170
+msgctxt "page13.1"
+msgid "Gah, the attacks are [se storage=se151.wav]becoming more accurate, argh, she's aiming for a KO, guah, I [se storage=se528.wav]taste blood...!"
+msgstr "Off, saldırılar [se storage=se151.wav]gitgide isabetli oluyor, ah, nakavt peşinde, guah, ağzıma [se storage=se528.wav]kan tadı geliyor...!"
+
+#. ses: CTY0215_SHI_027c7  (Shirou)
+#: 街編・2日目-15.ks:176
+msgctxt "page14.0"
+msgid "“I get it, I get it. So stop, will you stop already!?”"
+msgstr "“Anladım, anladım. Yeter artık, dur, keser misin artık!?”"
+
+#: 街編・2日目-15.ks:177
+msgctxt "page14.1"
+msgid "I return to my original posture."
+msgstr "İlk pozisyonuma dönüyorum."
+
+#: 街編・2日目-15.ks:178
+msgctxt "page14.2"
+msgid "If Tohsaka had kept hitting me like that,[se storage=se231.wav] at least my soul would have escaped this box."
+msgstr "Tohsaka öyle vurmaya devam etseydi,[se storage=se231.wav] en azından ruhum bu sandıktan kurtulurdu."
+
+#: 街編・2日目-15.ks:186
+msgctxt "page15.0"
+msgid "\"Fuuu, Fuuu,\" Tohsaka pants like a scared cat."
+msgstr "Tohsaka ürkmüş kedi gibi “Fuuu, Fuuu” diye soluyor."
+
+#: 街編・2日目-15.ks:187
+msgctxt "page15.1"
+msgid "...This is bad. This close up, I can feel the warmth of her breath on me."
+msgstr "...Bu kötü oldu. Bu kadar yakınken nefesinin sıcaklığını üstümde hissediyorum."
+
+#. ses: CTY0215_RIN_027c8  (Rin)
+#: 街編・2日目-15.ks:194
+msgctxt "page16.0"
+msgid "“...I freaked out when you started touching me everywhere.”"
+msgstr "“...Her yanımı ellemeye başlayınca ödüm koptu.”"
+
+#. ses: CTY0215_SHI_027c9  (Shirou)
+#: 街編・2日目-15.ks:196
+msgctxt "page16.1"
+msgid "“Sorry, I didn't mean it... Tohsaka, your glasses?”"
+msgstr "“Kusura bakma, isteyerek olmadı... Tohsaka, gözlüklerin?”"
+
+#: 街編・2日目-15.ks:198
+msgctxt "page16.2"
+msgid "She was flailing around, so of course they fell off."
+msgstr "Debelenip duruyordu, tabii ki düştüler."
+
+#: 街編・2日目-15.ks:200
+msgctxt "page16.3"
+msgid "As an apology, I move to pick up the fallen spectacles[line len=3]"
+msgstr "Özür olarak düşen gözlüğü almaya uzanıyorum[line len=3]"
+
+#. ses: CTY0215_RIN_027ca  (Rin)
+#: 街編・2日目-15.ks:206
+msgctxt "page17.0"
+msgid "“This... eh?”"
+msgstr "“Bu... ha?”"
+
+#: 街編・2日目-15.ks:208
+msgctxt "page17.1"
+msgid "I feel a smooth body of resin."
+msgstr "Elime reçineden pürüzsüz bir gövde geliyor."
+
+#: 街編・2日目-15.ks:210
+msgctxt "page17.2"
+msgid "It flips open with my finger, the light from the LCD illuminates the chest[line len=3]"
+msgstr "Parmağımla açılıveriyor, LCD ekranın ışığı sandığı aydınlatıyor[line len=3]"
+
+#. ses: CTY0215_SHI_027cb  (Shirou)
+#: 街編・2日目-15.ks:217
+msgctxt "page18.0"
+msgid "“Isn't this a phone?”"
+msgstr "“Bu telefon değil mi?”"
+
+#. ses: CTY0215_SHI_027cd  (Shirou)
+#: 街編・2日目-15.ks:226
+msgctxt "page19.0"
+msgid "“It's yours, right?"
+msgstr "“Senin, değil mi?"
+
+#. ses: CTY0215_SHI_027ce  (Shirou)
+#: 街編・2日目-15.ks:228
+msgctxt "page19.1"
+msgid "What the, we should have just called for help earlier.”"
+msgstr "Ne yani, en başta yardım çağırsaydık ya.”"
+
+#. ses: CTY0215_RIN_027cf  (Rin)
+#: 街編・2日目-15.ks:231
+msgctxt "page19.2"
+msgid "“...I guess so.”"
+msgstr "“...Öyle herhalde.”"
+
+#: 街編・2日目-15.ks:242
+msgctxt "page19.3"
+msgid "Taking the phone, Tohsaka fiddles with the cover for a bit[line len=3]"
+msgstr "Telefonu alan Tohsaka bir süre kapağıyla oynuyor[line len=3]"
+
+#. ses: CTY0215_RIN_027d0  (Rin)
+#: 街編・2日目-15.ks:248
+msgctxt "page20.0"
+msgid "“You call, Emiya-kun.”"
+msgstr "“Sen ara, Emiya-kun.”"
+
+#. ses: CTY0215_SHI_027d1  (Shirou)
+#: 街編・2日目-15.ks:250
+msgctxt "page20.1"
+msgid "“Huh? Uh, are you sure that's okay?”"
+msgstr "“Ha? Şey, bunun sorun olmadığına emin misin?”"
+
+#: 街編・2日目-15.ks:252
+msgctxt "page20.2"
+msgid "I don't know what girls put in their phones, and peeping at her contacts and stuff would be bad manners."
+msgstr "Kızların telefonlarına ne koyduğunu bilmiyorum; rehberine falan bakmak da görgüsüzlük olur."
+
+#. ses: CTY0215_RIN_027d2  (Rin)
+#: 街編・2日目-15.ks:259
+msgctxt "page21.0"
+msgid "“Look, it's your fault we're stuck here, so you do it.”"
+msgstr "“Bak, burada sıkışmamız senin suçun, o yüzden sen yap.”"
+
+#. ses: CTY0215_SHI_027d3  (Shirou)
+#: 街編・2日目-15.ks:261
+msgctxt "page21.1"
+msgid "“Okay, I'll do it.”"
+msgstr "“Peki, ben yapayım.”"
+
+#: 街編・2日目-15.ks:264
+msgctxt "page21.2"
+msgid "Worried it might be packed full of other guys' names, [se storage=se261.wav]I open the address book."
+msgstr "Başka erkeklerin adlarıyla dolu olabilir diye endişelenerek [se storage=se261.wav]rehberi açıyorum."
+
+#: 街編・2日目-15.ks:268
+msgctxt "page22.0"
+msgid "However, there are no men, women, or associates of any kind in there."
+msgstr "Ne var ki içinde ne erkek ne kadın ne de herhangi bir tanıdık var."
+
+#: 街編・2日目-15.ks:269
+msgctxt "page22.1"
+msgid "Not even a single phone number has been recorded in this address book."
+msgstr "Bu rehbere tek bir telefon numarası bile kaydedilmemiş."
+
+#. ses: CTY0215_SHI_027d5  (Shirou)
+#: 街編・2日目-15.ks:276
+msgctxt "page23.0"
+msgid "“Tohsaka, could it be that you... don't know how to use this?”"
+msgstr "“Tohsaka, yoksa sen... bunu kullanmayı bilmiyor musun?”"
+
+#. ses: CTY0215_RIN_027d6  (Rin)
+#: 街編・2日目-15.ks:283
+msgctxt "page23.1"
+msgid "It seems I was right on the mark. I won't rub it in."
+msgstr "Görünen o ki tam on ikiden vurmuşum. Yüzüne vurmayacağım."
+
+#: 街編・2日目-15.ks:284
+msgctxt "page23.2"
+msgid "That's so like her... Oh, the battery's lasted well."
+msgstr "Tam ona göre... Ha, pil iyi dayanmış."
+
+#. ses: CTY0215_SHI_027d7  (Shirou)
+#: 街編・2日目-15.ks:290
+msgctxt "page24.0"
+msgid "“Hmm... 110 and 119 are probably no good.”"
+msgstr "“Hmm... 110 ve 119 herhalde işe yaramaz.”"
+
+#: 街編・2日目-15.ks:291
+msgctxt "page24.1"
+msgid "Letting the public authorities into a magus' workshop isn't a good idea."
+msgstr "Bir büyücünün atölyesine resmi makamları sokmak iyi fikir değil."
+
+#: 街編・2日目-15.ks:292
+msgctxt "page24.2"
+msgid "In that case, I could call Mitsuzuri since she's heading this way... Wait, I don't know her number."
+msgstr "Bu durumda buraya doğru geliyor diye Mitsuzuri'yi arayabilirim... Dur, numarasını bilmiyorum."
+
+#: 街編・2日目-15.ks:299
+msgctxt "page25.0"
+msgid "Come on, remember phone numbers... My house, Fuji-nee's Fujimura Group, and there's Homurahara, Ryuudou Temple, the Matou residence... No, Homurahara and Ryuudou Temple are out."
+msgstr "Hadi, numaraları hatırla... Benim ev, Fuji-nee'nin Fujimura Grubu, sonra Homurahara, Ryuudou Tapınağı, Matou konağı... Yok, Homurahara ile Ryuudou Tapınağı olmaz."
+
+#: 街編・2日目-15.ks:300
+msgctxt "page25.1"
+msgid "With the way things are, we can only request assistance from another magus."
+msgstr "Durum böyleyken yardımı ancak başka bir büyücüden isteyebiliriz."
+
+#. ses: CTY0215_SHI_027d8  (Shirou)
+#: 街編・2日目-15.ks:308
+msgctxt "page26.0"
+msgid "“I wonder if we'll get any signal in here."
+msgstr "“Burada çeker mi acaba."
+
+#. ses: CTY0215_SHI_027d9  (Shirou)
+#: 街編・2日目-15.ks:310
+msgctxt "page26.1"
+msgid "For now, I'll take a chance on calling home. That's definitely the best way.”"
+msgstr "Şimdilik şansımı evi arayarak deneyeceğim. En iyisi kesinlikle bu.”"
+
+#: 街編・2日目-15.ks:314
+msgctxt "page26.2"
+msgid "Saber, Rider,[fadebgm time=1000 volume=40][seloop storage=se537.wav] Sakura, anyone who might easily grasp the situation."
+msgstr "Saber, Rider,[fadebgm time=1000 volume=40][seloop storage=se537.wav] Sakura, durumu kolayca kavrayabilecek kim varsa."
+
+#. ses: CTY0215_TIG_027da  (Taiga)
+#: 街編・2日目-15.ks:327
+msgctxt "page27.0"
+msgid "《Helloooo～, this is the Emiya household～》"
+msgstr "《Aloooo～, Emiya evi～》"
+
+#. ses: CTY0215_SHI_027db  (Shirou)
+#: 街編・2日目-15.ks:329
+msgctxt "page27.1"
+msgid "“Fuji-nee?”"
+msgstr "“Fuji-nee?”"
+
+#: 街編・2日目-15.ks:331
+msgctxt "page27.2"
+msgid "But of course, the one that picked up the phone turned out to be the hardest one to explain things to."
+msgstr "Ama tabii ki telefonu açan, olayı anlatması en zor kişi çıktı."
+
+#. ses: CTY0215_TIG_027dc  (Taiga)
+#: 街編・2日目-15.ks:337
+msgctxt "page28.0"
+msgid "《Oh? What's wrong, Shirou?》"
+msgstr "《Ha? Ne oldu, Shirou?》"
+
+#. ses: CTY0215_SHI_027dd  (Shirou)
+#: 街編・2日目-15.ks:339
+msgctxt "page28.1"
+msgid "“Is Saber or Sakura at home right now?”"
+msgstr "“Saber ya da Sakura şu an evde mi?”"
+
+#. ses: CTY0215_TIG_027de  (Taiga)
+#: 街編・2日目-15.ks:341
+msgctxt "page28.2"
+msgid "《They're out right now～. Rider-san and Sakura-chan went out too.》"
+msgstr "《Şu an dışarıdalar～. Rider-san ile Sakura-chan de çıktı.》"
+
+#. ses: CTY0215_SHI_027df  (Shirou)
+#: 街編・2日目-15.ks:343
+msgctxt "page28.3"
+msgid "“Ack... Is Illya not there either?”"
+msgstr "“Ahh... Illya da mı yok?”"
+
+#. ses: CTY0215_TIG_027e0  (Taiga)
+#: 街編・2日目-15.ks:347
+msgctxt "page29.0"
+msgid "《Now that you mention it, I haven't seen Illya-chan around～"
+msgstr "《Sen söyleyince, Illya-chan'i da görmedim～"
+
+#. ses: CTY0215_TIG_027e1  (Taiga)
+#: 街編・2日目-15.ks:349
+msgctxt "page29.1"
+msgid "So, what's up, Shirou?》"
+msgstr "Ee, ne oldu, Shirou?》"
+
+#. ses: CTY0215_SHI_027e2  (Shirou)
+#: 街編・2日目-15.ks:351
+msgctxt "page29.2"
+msgid "“......Mmph.”"
+msgstr "“......Hmpf.”"
+
+#: 街編・2日目-15.ks:352
+msgctxt "page29.3"
+msgid "The phone's battery won't last forever."
+msgstr "Telefonun pili sonsuza dek dayanmaz."
+
+#: 街編・2日目-15.ks:353
+msgctxt "page29.4"
+msgid "Since I don't know when the call will drop, I've got no choice but to somehow get Fuji-nee to help us."
+msgstr "Aramanın ne zaman kesileceğini bilemediğim için Fuji-nee'ye bir şekilde yardım ettirmekten başka çarem yok."
+
+#. ses: CTY0215_SHI_027e3  (Shirou)
+#: 街編・2日目-15.ks:357
+msgctxt "page30.0"
+msgid "“Um... Okay, Fuji-nee, I need you to calm down and listen to me."
+msgstr "“Şey... Peki, Fuji-nee, sakin olup beni dinlemeni istiyorum."
+
+#. ses: CTY0215_TIG_027e4  (Taiga)
+#: 街編・2日目-15.ks:359
+msgctxt "page30.1"
+msgid "《Hm? Is it about lunch?》"
+msgstr "《Hm? Öğle yemeğiyle mi ilgili?》"
+
+#. ses: CTY0215_SHI_027e5  (Shirou)
+#: 街編・2日目-15.ks:362
+msgctxt "page30.2"
+msgid "“Right now, we're in some trouble at Tohsaka's house, eh... Hellooo?”"
+msgstr "“Şu an Tohsaka'nın evinde başımız biraz dertte, şey... Alooo?”"
+
+#: 街編・2日目-15.ks:365
+msgctxt "page30.3"
+msgid "Damn it, is the signal too weak? It cut out at an important part."
+msgstr "Kahretsin, sinyal çok mu zayıf? Tam önemli yerde kesildi."
+
+#. ses: CTY0215_SHI_027e6  (Shirou)
+#: 街編・2日目-15.ks:369
+msgctxt "page31.0"
+msgid "“HELLOOOO! Anyway, we're in some trouble. Could you come help... Fuji-nee? Hello?”"
+msgstr "“ALOOOOO! Neyse, başımız biraz dertte. Gelip yardım edebilir misin... Fuji-nee? Alo?”"
+
+#. ses: CTY0215_TIG_027e7  (Taiga)
+#: 街編・2日目-15.ks:372
+msgctxt "page31.1"
+msgid "《Eh, together with Tohsaka-san? Hey, hey, what is this now, Shirou!? Didn't you say you would go to Europe ALONE!?》"
+msgstr "《Ha, Tohsaka-san ile birlikte mi? Hey hey, bu da neyin nesi şimdi, Shirou!? Avrupa'ya TEK BAŞINA gideceğini söylememiş miydin!?》"
+
+#. ses: CTY0215_SHI_027e8  (Shirou)
+#: 街編・2日目-15.ks:374
+msgctxt "page31.2"
+msgid "“Hah?”"
+msgstr "“Ha?”"
+
+#: 街編・2日目-15.ks:375
+msgctxt "page31.3"
+msgid "What did Fuji-nee just say?"
+msgstr "Fuji-nee az önce ne dedi?"
+
+#. ses: CTY0215_TIG_027e9  (Taiga)
+#: 街編・2日目-15.ks:381
+msgctxt "page32.0"
+msgid "《Come on, your big sis is saying that kinda thing is no good, forbidden, absolutely NOT!"
+msgstr "《Hadi ama, ablan diyor ki bu tür şeyler olmaz, yasak, kesinlikle HAYIR!"
+
+#. ses: CTY0215_TIG_027ea  (Taiga)
+#: 街編・2日目-15.ks:383
+msgctxt "page32.1"
+msgid "It is way too early for you to be traveling with her alone!"
+msgstr "Onunla baş başa yolculuğa çıkman için daha çok erken!"
+
+#. ses: CTY0215_TIG_027eb  (Taiga)
+#: 街編・2日目-15.ks:387
+msgctxt "page32.2"
+msgid "Even if a man and woman are cleanly and properly together, it's always, always, again and again, no good!》"
+msgstr "Bir erkekle bir kadın tertemiz ve terbiyeli bir şekilde birlikte olsa bile bu her zaman, her zaman, tekrar tekrar, olmaz!》"
+
+#. ses: CTY0215_SHI_027ec  (Shirou)
+#: 街編・2日目-15.ks:390
+msgctxt "page32.3"
+msgid "“W-What the heck are you talking about!?"
+msgstr "“S-Sen ne saçmalıyorsun be!?"
+
+#. ses: CTY0215_SHI_027ed  (Shirou)
+#: 街編・2日目-15.ks:392
+msgctxt "page32.4"
+msgid "That's why I said to calm down...[waitvoice time=1000][wait canskip=0 time=500][sestop storage=se669.wav time=100 nowait=1][se storage=se047.wav][chgfg textoff=0 time=200 storage=携帯電話01a] What the,[waitvoice time=2400][fg textoff=0 left=373 index=4000 top=95 time=300 storage=携帯電話01i] Ahhh!”"
+msgstr "O yüzden sakin ol dedim ya...[waitvoice time=1000][wait canskip=0 time=500][sestop storage=se669.wav time=100 nowait=1][se storage=se047.wav][chgfg textoff=0 time=200 storage=携帯電話01a] Ne oluyor,[waitvoice time=2400][fg textoff=0 left=373 index=4000 top=95 time=300 storage=携帯電話01i] Ahhh!”"
+
+#: 街編・2日目-15.ks:396
+msgctxt "page33.0"
+msgid "[line len=3]Disconnected."
+msgstr "[line len=3]Bağlantı koptu."
+
+#: 街編・2日目-15.ks:398
+msgctxt "page33.1"
+msgid "I didn't even have a chance to ask for help... On top of that, something in there completely didn't add up."
+msgstr "Yardım istemeye bile fırsatım olmadı... Üstüne üstlük, orada bir şeyler hiç mi hiç tutmuyordu."
+
+#. ses: CTY0215_SHI_027ee  (Shirou)
+#: 街編・2日目-15.ks:407
+msgctxt "page34.0"
+msgid "“Calling my house was no good."
+msgstr "“Evi aramak işe yaramadı."
+
+#. ses: CTY0215_SHI_027ef  (Shirou)
+#: 街編・2日目-15.ks:409
+msgctxt "page34.1"
+msgid "Fuji-nee was being weird, but to have Saber and Sakura out too...”"
+msgstr "Fuji-nee tuhaf davranıyordu ama Saber ile Sakura'nın da dışarıda olması...”"
+
+#. ses: CTY0215_RIN_027f0  (Rin)
+#: 街編・2日目-15.ks:415
+msgctxt "page34.2"
+msgid "“...Maybe...[waitvoice time=2200][chgfg textoff=0 storage=凛私服02a(近) time=300] No, it's nothing."
+msgstr "“...Belki...[waitvoice time=2200][chgfg textoff=0 storage=凛私服02a(近) time=300] Yok, bir şey değil."
+
+#. ses: CTY0215_RIN_027f1  (Rin)
+#: 街編・2日目-15.ks:417
+msgctxt "page34.3"
+msgid "Is there anywhere else we'd be likely to get in touch with them?”"
+msgstr "Onlara ulaşabileceğimiz başka bir yer var mı?”"
+
+#. ses: CTY0215_SHI_027f2  (Shirou)
+#: 街編・2日目-15.ks:426
+msgctxt "page35.0"
+msgid "“If Illya is out, she might be at the Fujimura Group. Old man Raiga likes to dote on her.”"
+msgstr "“Illya dışarıdaysa Fujimura Grubu'nda olabilir. İhtiyar Raiga onu şımartmayı sever.”"
+
+#. ses: CTY0215_SHI_027f3  (Shirou)
+#: 街編・2日目-15.ks:445
+msgctxt "page36.0"
+msgid "“Hello? Is this the Fujimura Group?"
+msgstr "“Alo? Fujimura Grubu mu?"
+
+#. ses: CTY0215_SHI_027f4  (Shirou)
+#: 街編・2日目-15.ks:447
+msgctxt "page36.1"
+msgid "This is Emiya. Thank you for always helping me out, but I[line len=3]”"
+msgstr "Ben Emiya. Bana her zaman yardım ettiğiniz için teşekkür ederim, ama ben[line len=3]”"
+
+#. ses: CTY0215_LVI_027f5  (Luvia)
+#: 街編・2日目-15.ks:456
+msgctxt "page37.0"
+msgid "《...More than one hour and twenty minutes later than scheduled."
+msgstr "《...Planlanandan bir saat yirmi dakikadan fazla geç."
+
+#. ses: CTY0215_LVI_027f6  (Luvia)
+#: 街編・2日目-15.ks:458
+msgctxt "page37.1"
+msgid "Honestly, you sure took your time to contact me, didn't you, Shero?"
+msgstr "Doğrusu, benimle iletişime geçmekte hiç acele etmedin, değil mi Shero?"
+
+#. ses: CTY0215_LVI_027f7  (Luvia)
+#: 街編・2日目-15.ks:460
+msgctxt "page37.2"
+msgid "Knowing you, I bet you have also picked up some new troubles?》"
+msgstr "Seni tanıdığım kadarıyla, eminim yeni belalar da edinmişsindir?》"
+
+#. ses: CTY0215_SHI_027f8  (Shirou)
+#: 街編・2日目-15.ks:462
+msgctxt "page37.3"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: 街編・2日目-15.ks:467
+msgctxt "page38.0"
+msgid "An unfamiliar-sounding voice comes from the speaker."
+msgstr "Hoparlörden tanımadığım bir ses geliyor."
+
+#: 街編・2日目-15.ks:468
+msgctxt "page38.1"
+msgid "Needlessly formal and yet fluent Japanese that wouldn't irritate a listener."
+msgstr "Gereksiz yere resmi ama dinleyeni rahatsız etmeyecek kadar akıcı bir Japonca."
+
+#: 街編・2日目-15.ks:469
+msgctxt "page38.2"
+msgid "...Somehow, it's a bit like Saber's voice, pure and clear."
+msgstr "...Bir şekilde Saber'ın sesine benziyor, duru ve berrak."
+
+#. ses: CTY0215_SHI_027f9  (Shirou)
+#: 街編・2日目-15.ks:473
+msgctxt "page39.0"
+msgid "“Ahh, no... This is Emiya, but am I speaking with the Fujimura Group?”"
+msgstr "“Ah, hayır... Ben Emiya, ama Fujimura Grubu ile mi görüşüyorum?”"
+
+#. ses: CTY0215_LVI_027fa  (Luvia)
+#: 街編・2日目-15.ks:476
+msgctxt "page39.1"
+msgid "《...Mister Emiya."
+msgstr "《...Bay Emiya."
+
+#. ses: CTY0215_LVI_027fb  (Luvia)
+#: 街編・2日目-15.ks:478
+msgctxt "page39.2"
+msgid "I am not some immature girl who has yet to grow up."
+msgstr "Ben henüz büyümemiş toy bir kız değilim."
+
+#. ses: CTY0215_LVI_027fc  (Luvia)
+#: 街編・2日目-15.ks:480
+msgctxt "page39.3"
+msgid "Your total lack of tension sometimes makes me want to shoot out the windows. Do you think you're being charming now?》"
+msgstr "Zerre kadar gerginlik duymaman bazen camları kurşunlayasımı getiriyor. Şu anda sevimli olduğunu mu sanıyorsun?》"
+
+#. ses: CTY0215_SHI_027fd  (Shirou)
+#: 街編・2日目-15.ks:482
+msgctxt "page39.4"
+msgid "“Eh[line len=3]no, that is, um, pardon me.”"
+msgstr "“Ha[line len=3]hayır, yani, şey, affedersiniz.”"
+
+#: 街編・2日目-15.ks:487
+msgctxt "page40.0"
+msgid "For some reason I'm humbling myself."
+msgstr "Nedense alttan alıyorum."
+
+#: 街編・2日目-15.ks:488
+msgctxt "page40.1"
+msgid "The mysterious character on the other end of the phone takes an audibly deep breath for added effect."
+msgstr "Hattın öbür ucundaki esrarengiz kişi etkiyi artırmak için duyulur biçimde derin bir nefes alıyor."
+
+#. ses: CTY0215_SHI_027fe  (Shirou)
+#: 街編・2日目-15.ks:492
+msgctxt "page41.0"
+msgid "“By the way, is this the Fujimura Group[line len=3]”"
+msgstr "“Bu arada, burası Fujimura Grubu mu[line len=3]”"
+
+#. ses: CTY0215_LVI_027ff  (Luvia)
+#: 街編・2日目-15.ks:495
+msgctxt "page41.1"
+msgid "《Stop shouting on about that sort of thing. No, it most certainly is not."
+msgstr "《Böyle şeyleri bağırıp durmayı bırak. Hayır, kesinlikle değil."
+
+#. ses: CTY0215_LVI_02800  (Luvia)
+#: 街編・2日目-15.ks:497
+msgctxt "page41.2"
+msgid "That place is already enemy territory, as we cannot be sure that other magi haven't already set their sights on it. Surely, even you understand that much, at least?》"
+msgstr "Orası çoktan düşman bölgesi; başka büyücülerin gözünü oraya dikmediğinden emin olamayız. En azından bu kadarını sen bile anlıyorsundur herhalde?》"
+
+#. ses: CTY0215_SHI_02801  (Shirou)
+#: 街編・2日目-15.ks:504
+msgctxt "page42.0"
+msgid "Crap."
+msgstr "Kahretsin."
+
+#: 街編・2日目-15.ks:505
+msgctxt "page42.1"
+msgid "Somehow, it feels like I'm stepping on a huge landmine."
+msgstr "Nedense koca bir mayına basıyormuşum gibi hissediyorum."
+
+#. ses: CTY0215_LVI_02802  (Luvia)
+#: 街編・2日目-15.ks:511
+msgctxt "page43.0"
+msgid "《Well then, shall we try this again, Shero?"
+msgstr "《Eh, o halde bir daha deneyelim mi, Shero?"
+
+#. ses: CTY0215_LVI_02803  (Luvia)
+#: 街編・2日目-15.ks:513
+msgctxt "page43.1"
+msgid "Just who exactly do you believe you are reporting to?》"
+msgstr "Tam olarak kime rapor verdiğini sanıyorsun?》"
+
+#: 街編・2日目-15.ks:514
+msgctxt "page43.2"
+msgid "Who she is? And so, the person I don't know asks me for their name."
+msgstr "Kim mi olduğu? Yani tanımadığım biri bana kendi adını soruyor."
+
+#. ses: CTY0215_SHI_02804  (Shirou)
+#: 街編・2日目-15.ks:516
+msgctxt "page43.3"
+msgid "“T-That's[line len=3]eh, eeeh, [small]um...[rf]”"
+msgstr "“Ş-Şey[line len=3]şey, eee, [small]hani...[rf]”"
+
+#. ses: CTY0215_LVI_02805  (Luvia)
+#: 街編・2日目-15.ks:522
+msgctxt "page44.0"
+msgid "《Correct, it's Edelfelt."
+msgstr "《Doğru, Edelfelt."
+
+#. ses: CTY0215_LVI_02806  (Luvia)
+#: 街編・2日目-15.ks:526
+msgctxt "page44.1"
+msgid "...Good grief, please get a hold of yourself."
+msgstr "...Aman yarabbi, lütfen kendine gel."
+
+#. ses: CTY0215_LVI_02807  (Luvia)
+#: 街編・2日目-15.ks:528
+msgctxt "page44.2"
+msgid "You're participating as my representative in \"Fem's Banquet.\" I'm not saying you should score a crushing victory, but at least come back with the same amount of money you started with."
+msgstr "“Fem'in Ziyafeti”ne benim temsilcim olarak katılıyorsun. Ezici bir zafer kazan demiyorum ama en azından başladığın parayla geri dön."
+
+#. ses: CTY0215_LVI_02808  (Luvia)
+#: 街編・2日目-15.ks:530
+msgctxt "page44.3"
+msgid "[line len=3]Do you think I will permit even one euro of wasteful expenditures?》"
+msgstr "[line len=3]Bir avroluk bile boşa harcamaya izin vereceğimi mi sanıyorsun?》"
+
+#: 街編・2日目-15.ks:532
+msgctxt "page44.4"
+msgid "...No, doesn't look like you would, but even if you say that..."
+msgstr "...Hayır, öyle görünmüyor ama öyle deseniz bile..."
+
+#. ses: CTY0215_RIN_02809  (Rin)
+#: 街編・2日目-15.ks:537
+msgctxt "page45.0"
+msgid "“Switch places with me for a bit."
+msgstr "“Bir dakika yer değiştirelim."
+
+#. ses: CTY0215_RIN_0280a  (Rin)
+#: 街編・2日目-15.ks:541
+msgctxt "page45.1"
+msgid "Hello? I can't believe it, but is that self-important voice Luvia?”"
+msgstr "Alo? İnanamıyorum ama o kendini beğenmiş ses Luvia mı?”"
+
+#. ses: CTY0215_LVI_0280b  (Luvia)
+#: 街編・2日目-15.ks:545
+msgctxt "page45.2"
+msgid "《Wha... Such barbarous speech! Is this Miss Tohsaka!?"
+msgstr "《Ne... Bu ne barbarca bir konuşma! Bu Bayan Tohsaka mı!?"
+
+#. ses: CTY0215_LVI_0280c  (Luvia)
+#: 街編・2日目-15.ks:548
+msgctxt "page45.3"
+msgid "W-Why are you with Shero!?"
+msgstr "N-Neden Shero'nun yanındasın!?"
+
+#. ses: CTY0215_LVI_0280d  (Luvia)
+#: 街編・2日目-15.ks:551
+msgctxt "page45.4"
+msgid "Didn't you choose Las Vegas because you weren't interested in Monaco!?》"
+msgstr "Monako'yla ilgilenmediğin için Las Vegas'ı seçmemiş miydin!?》"
+
+#. ses: CTY0215_RIN_0280e  (Rin)
+#: 街編・2日目-15.ks:557
+msgctxt "page46.0"
+msgid "“......[waitvoice time=600][wait canskip=0 time=300][chgfg textoff=0 time=300 storage=凛私服04b(近)]I have no idea what you're on about, but if I had to choose, then Vegas for sure."
+msgstr "“......[waitvoice time=600][wait canskip=0 time=300][chgfg textoff=0 time=300 storage=凛私服04b(近)]Neden bahsettiğin hakkında hiçbir fikrim yok ama seçmem gerekse kesinlikle Vegas."
+
+#. ses: CTY0215_RIN_0280f  (Rin)
+#: 街編・2日目-15.ks:560
+msgctxt "page46.1"
+msgid "You're talking about gambling, right? If you're trying to make money, rather than some upscale Western European casino, the businesslike American ones seem better.”"
+msgstr "Kumardan bahsediyorsun, değil mi? Para kazanmaya çalışıyorsan, Batı Avrupa'nın lüks bir kumarhanesinden çok Amerikalıların iş mantığıyla işleyenleri daha iyi gibi.”"
+
+#. ses: CTY0215_LVI_02810  (Luvia)
+#: 街編・2日目-15.ks:566
+msgctxt "page47.0"
+msgid "《So, looks like you've revealed your true colors, Miss Tohsaka."
+msgstr "《Demek gerçek yüzünü gösterdin, Bayan Tohsaka."
+
+#. ses: CTY0215_LVI_02811  (Luvia)
+#: 街編・2日目-15.ks:569
+msgctxt "page47.1"
+msgid "So much for your \"grace.\" You are a savage after all, no matter how much you pretend otherwise. No matter of attire will hide your low birth."
+msgstr "“Zarafetine” bak. Ne kadar aksini taslarsan taslı, sonuçta bir vahşisin. Hiçbir kılık kıyafet alt tabakadan geldiğini gizleyemez."
+
+#. ses: CTY0215_LVI_02812  (Luvia)
+#: 街編・2日目-15.ks:572
+msgctxt "page47.2"
+msgid "Such a lady is unsuited to have servants and the like."
+msgstr "Böyle bir hanım, hizmetçi falan sahibi olmaya uygun değildir."
+
+#. ses: CTY0215_LVI_02813  (Luvia)
+#: 街編・2日目-15.ks:574
+msgctxt "page47.3"
+msgid "If you desire a familiar, let's see, I could give you a lizard from my garden, so promptly dismiss the servant you have now.》"
+msgstr "Bir yoldaş istiyorsan, bir bakayım, bahçemden sana bir kertenkele verebilirim, o yüzden şu anki hizmetçini derhal kov.》"
+
+#. ses: CTY0215_RIN_02814  (Rin)
+#: 街編・2日目-15.ks:579
+msgctxt "page48.0"
+msgid "“Now you've totally lost me, but... your Japanese is pretty good."
+msgstr "“Artık beni tamamen kaybettin ama... Japoncan epey iyi."
+
+#. ses: CTY0215_RIN_02815  (Rin)
+#: 街編・2日目-15.ks:582
+msgctxt "page48.1"
+msgid "You have no more interest in Japanese culture than you would for bread scraps, and now this... What a curious turn of events.”"
+msgstr "Japon kültürüne ekmek kırıntısına duyacağın kadar bile ilgin yoktu, şimdi bu... Ne ilginç bir gelişme.”"
+
+#. ses: CTY0215_LVI_02816  (Luvia)
+#: 街編・2日目-15.ks:588
+msgctxt "page49.0"
+msgid "《A-A lady may take up whatever pursuits she fancies! There is no deeper meaning to speak of...!"
+msgstr "《B-Bir hanım canının istediği her uğraşa girişebilir! Bunun daha derin bir anlamı falan yok...!"
+
+#. ses: CTY0215_LVI_02817  (Luvia)
+#: 街編・2日目-15.ks:591
+msgctxt "page49.1"
+msgid "...Honestly, even bringing up such a conversation from two years ago."
+msgstr "...Doğrusu, iki yıl önceki bir konuşmayı bile açıyorsun."
+
+#. ses: CTY0215_LVI_02818  (Luvia)
+#: 街編・2日目-15.ks:593
+msgctxt "page49.2"
+msgid "Well, I suppose if there is one thing to praise you for, it's the tenacity to maintain your spiteful nature over all this time.》"
+msgstr "Eh, seni övecek tek bir şey varsa, o da bunca zaman kinci tabiatını korumakta gösterdiğin azim.》"
+
+#: 街編・2日目-15.ks:598
+msgctxt "page50.0"
+msgid "The two of them continue their prickly argument back and forth."
+msgstr "İkisi iğneli tartışmalarını karşılıklı sürdürüyor."
+
+#: 街編・2日目-15.ks:599
+msgctxt "page50.1"
+msgid "It's got nothing to do with me, but why do I have a bad feeling about all this?"
+msgstr "Benimle hiçbir ilgisi yok ama neden bütün bunlarla ilgili içimde kötü bir his var?"
+
+#. ses: CTY0215_LVI_02819  (Luvia)
+#: 街編・2日目-15.ks:606
+msgctxt "page51.0"
+msgid "《So. Why are you and Shero... I mean, Mister Emiya, with each other?"
+msgstr "《Ee. Sen ve Shero... yani Bay Emiya, neden birliktesiniz?"
+
+#. ses: CTY0215_LVI_0281a  (Luvia)
+#: 街編・2日目-15.ks:608
+msgctxt "page51.1"
+msgid "...I find this most displeasing.》"
+msgstr "...Bu son derece canımı sıkıyor.》"
+
+#. ses: CTY0215_RIN_0281b  (Rin)
+#: 街編・2日目-15.ks:614
+msgctxt "page52.0"
+msgid "“That's my line, Luviagelita."
+msgstr "“Onu ben sorayım, Luviagelita."
+
+#. ses: CTY0215_RIN_0281c  (Rin)
+#: 街編・2日目-15.ks:616
+msgctxt "page52.1"
+msgid "How do you know Emiya-kun? It wasn't me who introduced you, was it?"
+msgstr "Emiya-kun'u nereden tanıyorsun? Seni tanıştıran ben değildim, değil mi?"
+
+#. ses: CTY0215_RIN_0281d  (Rin)
+#: 街編・2日目-15.ks:618
+msgctxt "page52.2"
+msgid "......Also, what kind of pet name is \"Shero\"?”"
+msgstr "......Bir de “Shero” ne biçim bir takma ad öyle?”"
+
+#: 街編・2日目-15.ks:622
+msgctxt "page53.0"
+msgid "A moment of silence."
+msgstr "Bir anlık sessizlik."
+
+#: 街編・2日目-15.ks:624
+msgctxt "page53.1"
+msgid "The unidentified speaker gasps as if she were having a heart attack, and..."
+msgstr "Kimliği belirsiz konuşmacı kalp krizi geçiriyormuş gibi soluğunu tutuyor ve..."
+
+#. ses: CTY0215_LVI_0281e  (Luvia)
+#: 街編・2日目-15.ks:630
+msgctxt "page54.0"
+msgid "《Y-Y-Y-You! You're still bringing that up!?"
+msgstr "《S-S-S-Sen! Hala onu mu açıyorsun!?"
+
+#. ses: CTY0215_LVI_0281f  (Luvia)
+#: 街編・2日目-15.ks:632
+msgctxt "page54.1"
+msgid "How cruel of you, Miss Tohsaka...! Even though we both agreed to forget that...!"
+msgstr "Ne kadar zalimsin, Bayan Tohsaka...! İkimiz de bunu unutmakta anlaşmışken...!"
+
+#. ses: CTY0215_LVI_02820  (Luvia)
+#: 街編・2日目-15.ks:634
+msgctxt "page54.2"
+msgid "Yes, I admit I bore you no ill will, but if I was ever in error, it was when we joined hands and jumped off the Tower of London. It was inevitable that I would end up with a nickname like \"Mary of July\"...!》"
+msgstr "Evet, sana karşı bir kötü niyetim olmadığını kabul ediyorum ama bir hatam olduysa, o da el ele tutuşup Londra Kulesi'nden atladığımız andı. “Temmuzun Mary'si” gibi bir takma adla kalmam kaçınılmazdı...!》"
+
+#. ses: CTY0215_LVI_02821  (Luvia)
+#: 街編・2日目-15.ks:640
+msgctxt "page55.0"
+msgid "《Enough already, if I could turn back time, I would!"
+msgstr "《Yeter artık, zamanı geri alabilseydim alırdım!"
+
+#. ses: CTY0215_LVI_02822  (Luvia)
+#: 街編・2日目-15.ks:642
+msgctxt "page55.1"
+msgid "How could someone like you be entrusted with that beloved chronicle of do-or-die memories! I'm so[waitvoice time=7800][chgfg textoff=0 time=200 storage=携帯電話01c][lquake storage=携帯電話01c vmax=8 hmax=8] stupid, stupid,[waitvoice time=8900][se volume=60 storage=se326.wav] stupid, stupid!》"
+msgstr "Senin gibi birine o ölüm kalım anılarının sevgili vakayinamesi nasıl emanet edilebilir! Ne kadar[waitvoice time=7800][chgfg textoff=0 time=200 storage=携帯電話01c][lquake storage=携帯電話01c vmax=8 hmax=8] aptalım, aptalım,[waitvoice time=8900][se volume=60 storage=se326.wav] aptalım, aptalım!》"
+
+#. ses: CTY0215_SHI_02823  (Shirou)
+#: 街編・2日目-15.ks:647
+msgctxt "page56.0"
+msgid "Several loud bangs come from the other side of the phone."
+msgstr "Telefonun öbür ucundan birkaç gürültülü patlama geliyor."
+
+#: 街編・2日目-15.ks:648
+msgctxt "page56.1"
+msgid "They sound like gunshots, but I know they're Gandr."
+msgstr "Silah sesine benziyor ama Gandr olduklarını biliyorum."
+
+#: 街編・2日目-15.ks:649
+msgctxt "page56.2"
+msgid "No doubt about it. Whoever this is, she's clearly experienced."
+msgstr "Hiç şüphe yok. Bu her kimse, besbelli tecrübeli biri."
+
+#. ses: CTY0215_LVI_02824  (Luvia)
+#: 街編・2日目-15.ks:656
+msgctxt "page57.0"
+msgid "《Very well, Miss Tohsaka. If this is your intention, I accept your challenge...!"
+msgstr "《Peki, Bayan Tohsaka. Niyetin buysa meydan okumanı kabul ediyorum...!"
+
+#. ses: CTY0215_LVI_02825  (Luvia)
+#: 街編・2日目-15.ks:659
+msgctxt "page57.1"
+msgid "I had intended to stand by until the casino owner appeared, but I'm heading over there now![waitvoice time=6500][chgfg textoff=0 time=200 storage=携帯電話01e] Don't bother Mister Emiya by saying anything unreasonable!"
+msgstr "Kumarhane sahibi ortaya çıkana kadar beklemeyi düşünüyordum ama şimdi oraya gidiyorum![waitvoice time=6500][chgfg textoff=0 time=200 storage=携帯電話01e] Mantıksız bir şeyler söyleyip Bay Emiya'yı rahatsız etme!"
+
+#. ses: CTY0215_LVI_02826  (Luvia)
+#: 街編・2日目-15.ks:662
+msgctxt "page57.2"
+msgid "Oh, and because you were called Poppins of July, our reputation at the university is even, right?》"
+msgstr "Ha, bir de sana Temmuzun Poppins'i dendiğine göre üniversitedeki itibarımız berabere, değil mi?》"
+
+#: 街編・2日目-15.ks:667
+msgctxt "page58.0"
+msgid "Disconnected."
+msgstr "Bağlantı koptu."
+
+#: 街編・2日目-15.ks:669
+msgctxt "page58.1"
+msgid "Who was that just now?"
+msgstr "O da kimdi öyle?"
+
+#: 街編・2日目-15.ks:670
+msgctxt "page58.2"
+msgid "Tohsaka seemed to know her, but I don't remember anyone like that."
+msgstr "Tohsaka onu tanıyor gibiydi ama ben öyle birini hatırlamıyorum."
+
+#: 街編・2日目-15.ks:671
+msgctxt "page58.3"
+msgid "And why was she at the Fujimura Group's place?"
+msgstr "Hem neden Fujimura Grubu'nun evindeydi?"
+
+#. ses: CTY0215_RIN_02827  (Rin)
+#: 街編・2日目-15.ks:679
+msgctxt "page59.0"
+msgid "“......Hmm. Bit by bit, I'm starting to get it.”"
+msgstr "“......Hmm. Yavaş yavaş anlamaya başlıyorum.”"
+
+#. ses: CTY0215_SHI_02828  (Shirou)
+#: 街編・2日目-15.ks:681
+msgctxt "page59.1"
+msgid "“Tohsaka. It's great that you understand, but now there's only one person left that we can call for help.”"
+msgstr "“Tohsaka. Anlaman harika ama artık yardım için arayabileceğimiz tek bir kişi kaldı.”"
+
+#: 街編・2日目-15.ks:683
+msgctxt "page59.2"
+msgid "Next is Sakura's house. Even if Sakura's not in, Shinji might be. We might have a winner here."
+msgstr "Sırada Sakura'nın evi. Sakura evde olmasa bile Shinji olabilir. Bu sefer tutturabiliriz."
+
+#. ses: CTY0215_SHI_02829  (Shirou)
+#: 街編・2日目-15.ks:705
+msgctxt "page60.0"
+msgid "“Hello? Is this the Matou residence?”"
+msgstr "“Alo? Matou konağı mı?”"
+
+#. ses: CTY0215_RN2_0282a  (?)
+#: 街編・2日目-15.ks:707
+msgctxt "page60.1"
+msgid "《Oh? Isn't this Shirou?》"
+msgstr "《Ha? Bu Shirou değil mi?》"
+
+#: 街編・2日目-15.ks:709
+msgctxt "page60.2"
+msgid "......Eh? [shock vmax=10 time=300 count=-2]Eeeeh? [wait canskip=0 time=500][shock vmax=25 time=600 count=-6]Eeeehhh!?"
+msgstr "......Ha? [shock vmax=10 time=300 count=-2]Haaa? [wait canskip=0 time=500][shock vmax=25 time=600 count=-6]Haaaaa!?"
+
+#: 街編・2日目-15.ks:711
+msgctxt "page60.3"
+msgid "This voice... There's no mistake, it's Tohsaka Rin herself."
+msgstr "Bu ses... Hiç şüphe yok, Tohsaka Rin'in ta kendisi."
+
+#: 街編・2日目-15.ks:713
+msgctxt "page60.4"
+msgid "But the person in question is right next to me, clinging to me awkwardly."
+msgstr "Ama söz konusu kişi tam yanımda, tuhaf bir şekilde bana yapışmış duruyor."
+
+#. ses: CTY0215_RN2_0282b  (?)
+#: 街編・2日目-15.ks:717
+msgctxt "page61.0"
+msgid "《What is it this time?"
+msgstr "《Bu sefer ne oldu?"
+
+#. ses: CTY0215_RN2_0282c  (?)
+#: 街編・2日目-15.ks:719
+msgctxt "page61.1"
+msgid "It's been a little while since we last met, are you calling because you miss me, I wonder?》"
+msgstr "Son görüşmemizin üstünden biraz zaman geçti; acaba beni özlediğin için mi arıyorsun?》"
+
+#. ses: CTY0215_SHI_0282d  (Shirou)
+#: 街編・2日目-15.ks:721
+msgctxt "page61.2"
+msgid "“Eh, ah, uh, that is, ah, what?”"
+msgstr "“Ha, ah, şey, yani, ah, ne?”"
+
+#: 街編・2日目-15.ks:723
+msgctxt "page61.3"
+msgid "This is way more of a mystery than the previous calls."
+msgstr "Bu, önceki aramalardan çok daha büyük bir gizem."
+
+#. ses: CTY0215_RN2_0282e  (?)
+#: 街編・2日目-15.ks:729
+msgctxt "page62.0"
+msgid "《Hehe[line len=3]Aww, you're so cute, Emiya-kun [heart]"
+msgstr "《Hehe[line len=3]Ayy, ne kadar tatlısın, Emiya-kun [heart]"
+
+#. ses: CTY0215_RN2_0282f  (?)
+#: 街編・2日目-15.ks:731
+msgctxt "page62.1"
+msgid "To tell the truth, I was so worried about what you were doing, Emiya-kun, that I couldn't sleep～》"
+msgstr "Doğruyu söylemek gerekirse, ne yapıyorsun diye o kadar merak ettim ki uyuyamadım, Emiya-kun～》"
+
+#: 街編・2日目-15.ks:734
+msgctxt "page62.2"
+msgid "...It was definitely Tohsaka's voice coming over the phone, but something about it was inconceivable."
+msgstr "...Telefondan gelen kesinlikle Tohsaka'nın sesiydi ama onda akıl almaz bir şey vardı."
+
+#: 街編・2日目-15.ks:735
+msgctxt "page62.3"
+msgid "As though it were... lovestruck."
+msgstr "Sanki... sevdalanmış gibi."
+
+#: 街編・2日目-15.ks:736
+msgctxt "page62.4"
+msgid "It reminded me of lovers who shamelessly embrace each other in public."
+msgstr "Ortalık yerde utanmadan sarmaş dolaş olan aşıkları hatırlattı bana."
+
+#. ses: CTY0215_SHI_02830  (Shirou)
+#: 街編・2日目-15.ks:740
+msgctxt "page63.0"
+msgid "“Um, hello...?"
+msgstr "“Şey, alo...?"
+
+#. ses: CTY0215_SHI_02831  (Shirou)
+#: 街編・2日目-15.ks:742
+msgctxt "page63.1"
+msgid "Sorry, it's a little crowded in various ways over here...”"
+msgstr "Kusura bakma, burası çeşitli bakımlardan biraz kalabalık...”"
+
+#. ses: CTY0215_RN2_02832  (?)
+#: 街編・2日目-15.ks:744
+msgctxt "page63.2"
+msgid "《Hm, is it really that bad?"
+msgstr "《Hmm, cidden o kadar kötü mü?"
+
+#. ses: CTY0215_RN2_02833  (?)
+#: 街編・2日目-15.ks:747
+msgctxt "page63.3"
+msgid "Aww, what would you ever do without me?"
+msgstr "Ayy, ben olmasam ne yapardın?"
+
+#. ses: CTY0215_RN2_02834  (?)
+#: 街編・2日目-15.ks:750
+msgctxt "page63.4"
+msgid "You end up calling me every time you're in a pinch～[heart]》"
+msgstr "Ne zaman başın sıkışsa dönüp beni arıyorsun～[heart]》"
+
+#: 街編・2日目-15.ks:755
+msgctxt "page64.0"
+msgid "Her sugary-sweet voice makes me wonder if she's gone mad. Actually, maybe I'm the one going crazy here."
+msgstr "Şekerli mi şekerli sesi, aklını kaçırdı mı diye düşündürüyor. Aslında belki de burada delirmekte olan benim."
+
+#: 街編・2日目-15.ks:756
+msgctxt "page64.1"
+msgid "And, there's another cr[ruby text=\"  Tohsaka\"]isis next to me just waiting to happen."
+msgstr "Üstelik yanımda patlamayı bekleyen bir kr[ruby text=\"  Tohsaka\"]iz daha var."
+
+#. ses: CTY0215_SHI_02835  (Shirou)
+#: 街編・2日目-15.ks:763
+msgctxt "page65.0"
+msgid "“...Tohsaka, just what's going on?"
+msgstr "“...Tohsaka, neler oluyor?"
+
+#. ses: CTY0215_SHI_02836  (Shirou)
+#: 街編・2日目-15.ks:765
+msgctxt "page65.1"
+msgid "Somehow, I get the feeling I'm calling a hopelessly different place...”"
+msgstr "Nedense bambaşka bir yeri arıyormuşum gibi geliyor...”"
+
+#: 街編・2日目-15.ks:768
+msgctxt "page65.2"
+msgid "Covering the receiver, I ask the Tohsaka next to me."
+msgstr "Ahizeyi elimle kapatıp yanımdaki Tohsaka'ya soruyorum."
+
+#. ses: CTY0215_RIN_02837  (Rin)
+#: 街編・2日目-15.ks:774
+msgctxt "page66.0"
+msgid "“...Yeah. It's hard to believe, but if you make a call inside this box, it's like it connects to a [font italic=1]different place[rf]."
+msgstr "“...Evet. İnanması zor ama bu kutunun içinden arama yaparsan sanki [font italic=1]başka bir yere[rf] bağlanıyor."
+
+#. ses: CTY0215_RIN_02838  (Rin)
+#: 街編・2日目-15.ks:776
+msgctxt "page66.1"
+msgid "It's because this chest was created using the parallel world-traveling Zelretch's Second Sorcery. It's not strange that something like this would happen.”"
+msgstr "Çünkü bu sandık, paralel dünyalar arasında dolaşan Zelretch'in İkinci Gerçek Büyüsü kullanılarak yapılmış. Böyle bir şeyin olması tuhaf değil.”"
+
+#. ses: CTY0215_SHI_02839  (Shirou)
+#: 街編・2日目-15.ks:780
+msgctxt "page67.0"
+msgid "“Hahaa, I get it now[line len=3]Wait, this is pointless, isn't it?”"
+msgstr "“Hahaa, şimdi anladım[line len=3]Dur, bu işe yaramaz, değil mi?”"
+
+#: 街編・2日目-15.ks:782
+msgctxt "page67.1"
+msgid "Even if we call a parallel dimension for assistance, with the exception of that sorcerer, Jewel Sage Zelretch, they won't be able to come over here."
+msgstr "Paralel bir boyutu yardıma çağırsak bile, o büyücü, Mücevher Bilgesi Zelretch dışında buraya gelemezler."
+
+#: 街編・2日目-15.ks:783
+msgctxt "page67.2"
+msgid "Fuji-nee, that girl from earlier, and this other Tohsaka are all of no use to us whatsoever."
+msgstr "Fuji-nee, az önceki kız ve bu öteki Tohsaka, hiçbirinin bize zerre faydası yok."
+
+#: 街編・2日目-15.ks:784
+msgctxt "page67.3"
+msgid "It's useless, but the voice on the phone continues to talk without a care."
+msgstr "Faydasız ama telefondaki ses hiç umursamadan konuşmaya devam ediyor."
+
+#. ses: CTY0215_RN2_0283a  (?)
+#: 街編・2日目-15.ks:790
+msgctxt "page68.0"
+msgid "《Okay, I'll head over there right away."
+msgstr "《Tamam, hemen oraya geliyorum."
+
+#. ses: CTY0215_RN2_0283b  (?)
+#: 街編・2日目-15.ks:792
+msgctxt "page68.1"
+msgid "Are you prepared?"
+msgstr "Hazır mısın?"
+
+#. ses: CTY0215_RN2_0283c  (?)
+#: 街編・2日目-15.ks:796
+msgctxt "page68.2"
+msgid "Since it's your request, I'll do anything you ask, my Emiya-kun [heart]》"
+msgstr "Madem rica eden sensin, ne istersen yaparım, benim Emiya-kun'um [heart]》"
+
+#. ses: CTY0215_SHI_0283d  (Shirou)
+#: 街編・2日目-15.ks:805
+msgctxt "page69.0"
+msgid "As sweet as honey."
+msgstr "Bal gibi tatlı."
+
+#: 街編・2日目-15.ks:806
+msgctxt "page69.1"
+msgid "Did she just... kiss the receiver?"
+msgstr "Az önce... ahizeyi mi öptü?"
+
+#. ses: CTY0215_SHI_0283e  (Shirou)
+#: 街編・2日目-15.ks:812
+msgctxt "page70.0"
+msgid "“Ha, haha. Hahahaha.”"
+msgstr "“Ha, haha. Hahahaha.”"
+
+#. ses: CTY0215_RIN_0283f  (Rin)
+#: 街編・2日目-15.ks:816
+msgctxt "page70.1"
+msgid "“...What are you laughing at? Give that here.”"
+msgstr "“...Neye gülüyorsun? Ver şunu.”"
+
+#. ses: CTY0215_SHI_02840  (Shirou)
+#: 街編・2日目-15.ks:818
+msgctxt "page70.2"
+msgid "“Um, I really think it'd be better to hang up.”"
+msgstr "“Şey, bence cidden kapatmak daha iyi olur.”"
+
+#: 街編・2日目-15.ks:820
+msgctxt "page70.3"
+msgid "The TWO of them are existences which should never meet each other."
+msgstr "Bu İKİSİ asla karşılaşmaması gereken iki varlık."
+
+#: 街編・2日目-15.ks:821
+msgctxt "page70.4"
+msgid "Just like a torch and gasoline."
+msgstr "Tıpkı meşale ile benzin gibi."
+
+#. ses: CTY0215_RIN_02841  (Rin)
+#: 街編・2日目-15.ks:827
+msgctxt "page71.0"
+msgid "“Just hand it over!"
+msgstr "“Ver dedim!"
+
+#. ses: CTY0215_RIN_02842  (Rin)
+#: 街編・2日目-15.ks:829
+msgctxt "page71.1"
+msgid "For some reason, I've been getting major goosebumps this whole time!"
+msgstr "Nedense bu süre boyunca tüylerim diken diken oluyor!"
+
+#. ses: CTY0215_RIN_02843  (Rin)
+#: 街編・2日目-15.ks:831
+msgctxt "page71.2"
+msgid "I don't know who it is, but that woman is really getting on my nerves!”"
+msgstr "Kim olduğunu bilmiyorum ama o kadın fena halde sinirime dokunuyor!”"
+
+#. ses: CTY0215_RN2_02844  (?)
+#: 街編・2日目-15.ks:833
+msgctxt "page71.3"
+msgid "《W[line len=3]What, was that a woman's voice just now!?"
+msgstr "《N[line len=3]Ne, o az önce bir kadın sesi miydi!?"
+
+#. ses: CTY0215_RN2_02845  (?)
+#: 街編・2日目-15.ks:835
+msgctxt "page71.4"
+msgid "Wait, Shirou, what are you doing!?》"
+msgstr "Dur, Shirou, ne yapıyorsun sen!?》"
+
+#: 街編・2日目-15.ks:841
+msgctxt "page72.0"
+msgid "[line len=3]I can feel a fight about to break out."
+msgstr "[line len=3]Bir kavganın patlak vermek üzere olduğunu hissedebiliyorum."
+
+#: 街編・2日目-15.ks:842
+msgctxt "page72.1"
+msgid "And it's Tohsaka vs. Alternate Universe Tohsaka. Oh dear god."
+msgstr "Üstelik Tohsaka, Alternatif Evren Tohsaka'sına karşı. Aman Allahım."
+
+#: 街編・2日目-15.ks:843
+msgctxt "page72.2"
+msgid "...Ahh, I just want to cover my ears and curl up into a ball..."
+msgstr "...Ahh, sadece kulaklarımı tıkayıp top gibi kıvrılmak istiyorum..."
+
+#. ses: CTY0215_RIN_02846  (Rin)
+#: 街編・2日目-15.ks:849
+msgctxt "page73.0"
+msgid "“Good afternoon, hello? Could this be Sakura?”"
+msgstr "“İyi günler, alo? Sakura olabilir mi?”"
+
+#: 街編・2日目-15.ks:850
+msgctxt "page73.1"
+msgid "That you could think that is a wee bit terrifying, Tohsaka-san."
+msgstr "Böyle düşünebilmen birazcık korkutucu, Tohsaka-san."
+
+#: 街編・2日目-15.ks:851
+msgctxt "page73.2"
+msgid "Please hold back what you say a bit."
+msgstr "Lütfen söyleyeceklerini biraz tut."
+
+#. ses: CTY0215_RN2_02847  (?)
+#: 街編・2日目-15.ks:855
+msgctxt "page74.0"
+msgid "《[line len=3]Sakura?"
+msgstr "《[line len=3]Sakura mı?"
+
+#. ses: CTY0215_RN2_02848  (?)
+#: 街編・2日目-15.ks:857
+msgctxt "page74.1"
+msgid "Don't be ridiculous. And likewise, who are you?》"
+msgstr "Saçmalama. Hem asıl sen kimsin?》"
+
+#. ses: CTY0215_RIN_02849  (Rin)
+#: 街編・2日目-15.ks:860
+msgctxt "page74.2"
+msgid "“Who[line len=3]?”"
+msgstr "“Kim mi[line len=3]?”"
+
+#. ses: CTY0215_RN2_0284a  (?)
+#: 街編・2日目-15.ks:866
+msgctxt "page75.0"
+msgid "《Ah, so that's it. I get it,[waitvoice time=3500][move textoff=0 time=100 path=(430,203,255)(430,242,255)(430,225,255) storage=携帯電話01e accel=0] is this the appearance of a thieving cat?"
+msgstr "《Ha, demek öyle. Anladım,[waitvoice time=3500][move textoff=0 time=100 path=(430,203,255)(430,242,255)(430,225,255) storage=携帯電話01e accel=0] hırsız bir kedi mi çıktı ortaya?"
+
+#. ses: CTY0215_RN2_0284b  (?)
+#: 街編・2日目-15.ks:868
+msgctxt "page75.1"
+msgid "No wonder Emiya-kun was troubled. He was caught by some ill-natured woman and threatened into phoning me to sever our relationship. It's like that, right?》"
+msgstr "Emiya-kun'un derdi olmasına şaşmamalı. Kötü huylu bir kadının eline düşmüş ve tehditle beni arayıp ilişkimizi kesmeye zorlanmış. Öyle bir şey, değil mi?》"
+
+#. ses: CTY0215_RIN_0284c  (Rin)
+#: 街編・2日目-15.ks:874
+msgctxt "page76.0"
+msgid "“Wha[line len=3][waitvoice time=600][wait canskip=0 time=400][chgfg textoff=0 time=200 storage=凛私服07c髪a(近)]You're one to talk! This whole time you've been going on like some nymphomaniac! It's embarrassing just listening to you!”"
+msgstr "“Ne[line len=3][waitvoice time=600][wait canskip=0 time=400][chgfg textoff=0 time=200 storage=凛私服07c髪a(近)]Sen mi söylüyorsun bunu! Demin beri nemfomanlar gibi konuşup duruyorsun! Dinlerken utanıyorum!”"
+
+#: 街編・2日目-15.ks:878
+msgctxt "page77.0"
+msgid "...Tohsaka is snarling at Tohsaka."
+msgstr "...Tohsaka, Tohsaka'ya hırlıyor."
+
+#: 街編・2日目-15.ks:879
+msgctxt "page77.1"
+msgid "They both don't seem to realize they're talking to themselves. I'm not sure if that's a blessing or a curse."
+msgstr "İkisi de kendileriyle konuştuklarının farkında değil gibi. Bu nimet mi lanet mi, emin değilim."
+
+#. ses: CTY0215_RIN_0284d  (Rin)
+#: 街編・2日目-15.ks:885
+msgctxt "page78.0"
+msgid "“I don't care who you are or where you're from, but sickly-sweet girls like you don't suit Emiya-kun!"
+msgstr "“Kim olduğun ya da nereden geldiğin umurumda değil ama senin gibi yapış yapış tatlı kızlar Emiya-kun'a yakışmaz!"
+
+#. ses: CTY0215_RIN_0284e  (Rin)
+#: 街編・2日目-15.ks:888
+msgctxt "page78.1"
+msgid "What this idiot needs is someone who will stick with him through thick and thin, and guide him whenever he strays from the correct path... Right, only someone like an honor student that carries herself like a committee chairman!”"
+msgstr "Bu aptalın ihtiyacı olan şey, iyi günde kötü günde yanında duracak ve doğru yoldan saptığında ona yol gösterecek biri... Evet, ancak sınıf başkanı gibi davranan bir onur öğrencisi!”"
+
+#. ses: CTY0215_RIN_0284f  (Rin)
+#: 街編・2日目-15.ks:893
+msgctxt "page79.0"
+msgid "“Get it? A girl like you with pudding for brains can't measure up in the slightest."
+msgstr "“Anladın mı? Senin gibi kafasında muhallebi olan bir kız zerre kadar boy ölçüşemez."
+
+#. ses: CTY0215_RIN_02850  (Rin)
+#: 街編・2日目-15.ks:896
+msgctxt "page79.1"
+msgid "If you understand, hang up and go repent at a convent for your life up to this point...!”"
+msgstr "Anladıysan telefonu kapat da şimdiye kadarki hayatın için bir manastırda tövbe et...!”"
+
+#. ses: CTY0215_SHI_02851  (Shirou)
+#: 街編・2日目-15.ks:900
+msgctxt "page80.0"
+msgid "“...Tohsaka.”"
+msgstr "“...Tohsaka.”"
+
+#: 街編・2日目-15.ks:901
+msgctxt "page80.1"
+msgid "Didn't you turn off the filter way too soon?"
+msgstr "Filtreyi fazla erken kapatmadın mı?"
+
+#: 街編・2日目-15.ks:902
+msgctxt "page80.2"
+msgid "Or rather, maybe her intuition already figured out that she's speaking to herself."
+msgstr "Ya da belki sezgileri kendisiyle konuştuğunu çoktan anlamıştır."
+
+#. ses: CTY0215_RN2_02852  (?)
+#: 街編・2日目-15.ks:908
+msgctxt "page81.0"
+msgid "《...I'm shocked. Even if he made a mistake, I thought there would be some worthy points from a woman who caught Shirou by her wiles and yet, how disappointing."
+msgstr "《...Şoktayım. Hata yapmış olsa bile, Shirou'yu hileleriyle tuzağa düşüren kadında takdire değer yanlar olur sanmıştım, ama ne hayal kırıklığı."
+
+#. ses: CTY0215_RN2_02853  (?)
+#: 街編・2日目-15.ks:911
+msgctxt "page81.1"
+msgid "\"Committee chairman?\" [waitvoice time=1500][wait canskip=0 time=400][chgfg textoff=0 time=200 storage=携帯電話01e]\"Through thick and thin?\""
+msgstr "“Sınıf başkanı” mı? [waitvoice time=1500][wait canskip=0 time=400][chgfg textoff=0 time=200 storage=携帯電話01e]“İyi günde kötü günde” mi?"
+
+#. ses: CTY0215_RN2_02854  (?)
+#: 街編・2日目-15.ks:914
+msgctxt "page81.2"
+msgid "The one who doesn't understand is you, miss. You couldn't possibly take care of him with that little resolve...!》"
+msgstr "Anlamayan sensin, küçük hanım. O kadarcık kararlılıkla onunla asla ilgilenemezsin...!》"
+
+#. ses: CTY0215_RN2_02855  (?)
+#: 街編・2日目-15.ks:918
+msgctxt "page82.0"
+msgid "《Listen, it even took me years to figure it out. I'm really stubborn, you know?"
+msgstr "《Bak, bunu çözmek benim bile yıllarımı aldı. Cidden inatçıyımdır, biliyor musun?"
+
+#. ses: CTY0215_RN2_02856  (?)
+#: 街編・2日目-15.ks:920
+msgctxt "page82.1"
+msgid "Have you ever forged a blade? Relentless hammering will only produce something hard, yet brittle. At times, you have to handle your work delicately or the product won't be flexible. It's the same thing here."
+msgstr "Hiç kılıç dövdün mü? Acımasızca çekiçlemek sert ama kırılgan bir şey çıkarır ancak. Bazen işine narince yaklaşman gerekir, yoksa ürün esnek olmaz. Burada da aynı şey geçerli."
+
+#. ses: CTY0215_RN2_02857  (?)
+#: 街編・2日目-15.ks:922
+msgctxt "page82.2"
+msgid "Understand? Your ideas are too slow. Incredibly slow. It's like I'm really talking to myself from three years ago. Don't be mad![waitvoice time=11300][chgfg textoff=0 time=200 storage=携帯電話01e][move textoff=0 time=100 path=(430,203,255)(430,242,255)(430,225,255)(430,203,255)(430,242,255)(430,225,255) storage=携帯電話01e accel=0] Ohohohohoho!》"
+msgstr "Anladın mı? Fikirlerin çok yavaş. İnanılmaz yavaş. Sanki sahiden üç yıl önceki kendimle konuşuyorum. Kızma![waitvoice time=11300][chgfg textoff=0 time=200 storage=携帯電話01e][move textoff=0 time=100 path=(430,203,255)(430,242,255)(430,225,255)(430,203,255)(430,242,255)(430,225,255) storage=携帯電話01e accel=0] Ohohohohoho!》"
+
+#. ses: CTY0215_SHI_02858  (Shirou)
+#: 街編・2日目-15.ks:932
+msgctxt "page83.0"
+msgid "...God, what did I do to deserve this?"
+msgstr "...Tanrım, bunu hak edecek ne yaptım ben?"
+
+#. ses: CTY0215_RIN_02859  (Rin)
+#: 街編・2日目-15.ks:938
+msgctxt "page84.0"
+msgid "“Grr...!"
+msgstr "“Grr...!"
+
+#. ses: CTY0215_RIN_0285a  (Rin)
+#: 街編・2日目-15.ks:941
+msgctxt "page84.1"
+msgid "H-Hmph! Middle-aged women say the darndest things."
+msgstr "H-Hıh! Orta yaşlı kadınlar da ne laflar ediyor."
+
+#. ses: CTY0215_RIN_0285b  (Rin)
+#: 街編・2日目-15.ks:943
+msgctxt "page84.2"
+msgid "You must've used some dirty means to seduce him, right? Shirou's a real idiot if he's gonna get taken in by a floozy like you."
+msgstr "Onu baştan çıkarmak için kesin pis yollara başvurmuşsundur, değil mi? Senin gibi bir şıllığa kanacaksa Shirou cidden aptalın teki."
+
+#. ses: CTY0215_RIN_0285c  (Rin)
+#: 街編・2日目-15.ks:946
+msgctxt "page84.3"
+msgid "Yeah, I'll make sure to beat some sense into him after this...!”"
+msgstr "Evet, bundan sonra kafasına biraz akıl sokacağıma emin olabilirsin...!”"
+
+#. ses: CTY0215_RN2_0285d  (?)
+#: 街編・2日目-15.ks:952
+msgctxt "page85.0"
+msgid "《Hold it right there."
+msgstr "《Dur bakalım orada."
+
+#. ses: CTY0215_RN2_0285e  (?)
+#: 街編・2日目-15.ks:954
+msgctxt "page85.1"
+msgid "I don't care what you say about me, but saying that to Shirou is foul play."
+msgstr "Benim hakkımda ne dersen de umurumda değil ama bunu Shirou'ya söylemek faul."
+
+#. ses: CTY0215_RN2_0285f  (?)
+#: 街編・2日目-15.ks:956
+msgctxt "page85.2"
+msgid "After all, it sounds like he's over there with you. I won't forgive you if you break the prize after losing the argument."
+msgstr "Ne de olsa anlaşılan orada seninle birlikte. Tartışmayı kaybettikten sonra ödülü kırarsan seni affetmem."
+
+#. ses: CTY0215_RN2_02860  (?)
+#: 街編・2日目-15.ks:963
+msgctxt "page85.3"
+msgid "...Got that? If you hurt my Emiya-kun, no matter where you hide, I will hunt you down and kill you.》"
+msgstr "...Anladın mı? Benim Emiya-kun'uma zarar verirsen, nereye saklanırsan saklan seni bulup öldürürüm.》"
+
+#. ses: CTY0215_SHI_02861  (Shirou)
+#: 街編・2日目-15.ks:970
+msgctxt "page86.0"
+msgid "Too much love can hurt."
+msgstr "Fazla sevgi can yakabiliyor."
+
+#: 街編・2日目-15.ks:971
+msgctxt "page86.1"
+msgid "Seriously, Parallel World Me. What the hell happened?"
+msgstr "Cidden, Paralel Dünyadaki Ben. Ne halt oldu öyle?"
+
+#: 街編・2日目-15.ks:972
+msgctxt "page86.2"
+msgid "In what way? By what means? How did you get Tohsaka Rin to fall that madly in love with you...!?"
+msgstr "Hangi yoldan? Hangi araçlarla? Tohsaka Rin'i sana böyle delice aşık etmeyi nasıl başardın...!?"
+
+#. ses: CTY0215_RIN_02862  (Rin)
+#: 街編・2日目-15.ks:978
+msgctxt "page87.0"
+msgid "“Al-[waitvoice time=300][wait canskip=0 time=400]Alright, if you say something like that, I can see that you're really serious[waitvoice time=4700][wait canskip=0 time=300] for now."
+msgstr "“Pe-[waitvoice time=300][wait canskip=0 time=400]Peki, böyle bir şey söylüyorsan şimdilik[waitvoice time=4700][wait canskip=0 time=300] cidden ciddi olduğunu görüyorum."
+
+#. ses: CTY0215_RIN_02863  (Rin)
+#: 街編・2日目-15.ks:981
+msgctxt "page87.1"
+msgid "...So you love him, but how should I put it, what's so good about him? Do you just have bad taste?"
+msgstr "...Demek onu seviyorsun, ama nasıl desem, onda bu kadar iyi olan ne? Zevkin mi kötü sadece?"
+
+#. ses: CTY0215_RIN_02864  (Rin)
+#: 街編・2日目-15.ks:983
+msgctxt "page87.2"
+msgid "Emiya Shirou's quiet, unsociable idealism just doesn't understand how a woman's heart works. He's not that great of a catch. Seriously, why are you so into him?”"
+msgstr "Emiya Shirou'nun sessiz, asosyal idealizmi bir kadın kalbinin nasıl işlediğini hiç mi hiç anlamaz. O kadar matah bir kısmet değil. Cidden, neden ona bu kadar tutkunsun?”"
+
+#: 街編・2日目-15.ks:987
+msgctxt "page88.0"
+msgid "I want to object, but I'll probably just end up getting kicked, so I'll keep quiet for now."
+msgstr "İtiraz etmek istiyorum ama muhtemelen tekme yemekle sonuçlanır, o yüzden şimdilik susacağım."
+
+#. ses: CTY0215_RN2_02865  (?)
+#: 街編・2日目-15.ks:992
+msgctxt "page89.0"
+msgid "...Huh?"
+msgstr "...Ha?"
+
+#: 街編・2日目-15.ks:994
+msgctxt "page89.1"
+msgid "The other end fell silent."
+msgstr "Karşı taraf sustu."
+
+#: 街編・2日目-15.ks:995
+msgctxt "page89.2"
+msgid "Even though it was obvious the Tohsaka over here was pressing for a response."
+msgstr "Oysa buradaki Tohsaka'nın bir cevap için bastırdığı belliydi."
+
+#. ses: CTY0215_RIN_02866  (Rin)
+#: 街編・2日目-15.ks:1001
+msgctxt "page90.0"
+msgid "“...Hey. Why are you so quiet? Give me some kind of rebuttal, you.”"
+msgstr "“...Hey. Neden bu kadar sessizsin? Bana bir karşı cevap ver, sen.”"
+
+#. ses: CTY0215_RN2_02867  (?)
+#: 街編・2日目-15.ks:1004
+msgctxt "page90.1"
+msgid "No response."
+msgstr "Cevap yok."
+
+#: 街編・2日目-15.ks:1005
+msgctxt "page90.2"
+msgid "The Tohsaka on the other end faintly laughs as though amused."
+msgstr "Öbür uçtaki Tohsaka eğleniyormuş gibi hafifçe gülüyor."
+
+#. ses: CTY0215_RIN_02868  (Rin)
+#: 街編・2日目-15.ks:1010
+msgctxt "page91.0"
+msgid "“H-Hmph, so it's not that much after all."
+msgstr "“H-Hıh, demek o kadar da bir şey değilmiş."
+
+#. ses: CTY0215_RIN_02869  (Rin)
+#: 街編・2日目-15.ks:1012
+msgctxt "page91.1"
+msgid "With Shirou's main points, even you-”"
+msgstr "Shirou'nun temel özellikleriyle sen bile-”"
+
+#. ses: CTY0215_RN2_0286a  (?)
+#: 街編・2日目-15.ks:1016
+msgctxt "page91.2"
+msgid "《[line len=3]Yes, I love everything about him.》"
+msgstr "《[line len=3]Evet, onun her şeyini seviyorum.》"
+
+#: 街編・2日目-15.ks:1027
+msgctxt "page91.3"
+msgid "They were only words, but [sestop time=3000 nowait=true]they deeply rattled the Tohsaka over here."
+msgstr "Sadece birkaç sözdü ama [sestop time=3000 nowait=true]buradaki Tohsaka'yı derinden sarstı."
+
+#. ses: CTY0215_RIN_0286b  (Rin)
+#: 街編・2日目-15.ks:1036
+msgctxt "page92.0"
+msgid "“W-Wha...”"
+msgstr "“N-Ne...”"
+
+#. ses: CTY0215_RN2_0286c  (?)
+#: 街編・2日目-15.ks:1038
+msgctxt "page92.1"
+msgid "《I told you, his oafishness, his thickheadeness, the way he blurts out whatever he thinks, his childish idealism, the way he ignores his wounds, all of it."
+msgstr "《Söyledim ya, onun sakarlığı, kalın kafalılığı, aklına geleni pat diye söylemesi, çocukça idealizmi, yaralarını yok sayması, hepsi."
+
+#. ses: CTY0215_RN2_0286d  (?)
+#: 街編・2日目-15.ks:1040
+msgctxt "page92.2"
+msgid "You should be more honest with yourself, too. Worded a different way, didn't you just admit that you love him in spite of all his faults?》"
+msgstr "Sen de kendine karşı daha dürüst olmalısın. Başka bir deyişle, onu bütün kusurlarına rağmen sevdiğini az önce itiraf etmedin mi?》"
+
+#. ses: CTY0215_RIN_0286e  (Rin)
+#: 街編・2日目-15.ks:1049
+msgctxt "page93.0"
+msgid "“Whaaa...!"
+msgstr "“Neee...!"
+
+#. ses: CTY0215_RIN_0286f  (Rin)
+#: 街編・2日目-15.ks:1051
+msgctxt "page93.1"
+msgid "Stop messing around! I seriously can't stand those things-”"
+msgstr "Dalga geçmeyi bırak! O şeylere cidden katlanamıyorum-”"
+
+#. ses: CTY0215_RN2_02870  (?)
+#: 街編・2日目-15.ks:1057
+msgctxt "page94.0"
+msgid "《Sure, sure, we'll go with that."
+msgstr "《Tabii tabii, öyle olsun."
+
+#. ses: CTY0215_RN2_02871  (?)
+#: 街編・2日目-15.ks:1059
+msgctxt "page94.1"
+msgid "But you know, miss, I don't \"stick with him through thick and thin.\" I protect him when he struggles, lend him a hand when it really counts, and only see the best in him."
+msgstr "Ama biliyor musun, küçük hanım, ben “iyi günde kötü günde yanında durmuyorum.” Zorlandığında onu koruyor, gerçekten gerektiğinde ona el uzatıyor ve onda sadece en iyiyi görüyorum."
+
+#. ses: CTY0215_RN2_02872  (?)
+#: 街編・2日目-15.ks:1062
+msgctxt "page94.2"
+msgid "So I'll declare it now. Rather than becoming happy together,[waitvoice time=4800][chgfg textoff=0 time=200 storage=携帯電話01e] I will,[waitvoice time=5500][wait canskip=0 time=300][chgfg textoff=0 time=200 storage=携帯電話01b] with no questions asked, and more than anyone else, give him happiness.》"
+msgstr "O yüzden şimdi ilan ediyorum. Birlikte mutlu olmaktansa,[waitvoice time=4800][chgfg textoff=0 time=200 storage=携帯電話01e] ben,[waitvoice time=5500][wait canskip=0 time=300][chgfg textoff=0 time=200 storage=携帯電話01b] soru sormadan ve herkesten daha fazla, ona mutluluk vereceğim.》"
+
+#. ses: CTY0215_RIN_02873  (Rin)
+#: 街編・2日目-15.ks:1067
+msgctxt "page95.0"
+msgid "“Gah[line len=3][waitvoice time=600][wait canskip=0 time=400][chgfg textoff=0 time=300 storage=凛私服07c髪a(近)]O-Of course, I already knew... N-No, I mean, why would I ever go through that much trouble for him!?"
+msgstr "“Gah[line len=3][waitvoice time=600][wait canskip=0 time=400][chgfg textoff=0 time=300 storage=凛私服07c髪a(近)]T-Tabii ki zaten biliyordum... Y-Yok, yani, onun için neden bu kadar zahmete gireyim ki!?"
+
+#. ses: CTY0215_RIN_02874  (Rin)
+#: 街編・2日目-15.ks:1070
+msgctxt "page95.1"
+msgid "T-T-Too bad! I see your point, but I don't think Emiya-kun is someone who needs that much[line len=3]”"
+msgstr "Y-Y-Yazık! Demek istediğini anlıyorum ama Emiya-kun'un o kadar şeye ihtiyacı olan biri olduğunu sanmıyorum[line len=3]”"
+
+#. ses: CTY0215_RN2_02875  (?)
+#: 街編・2日目-15.ks:1075
+msgctxt "page96.0"
+msgid "《Is that so? Then I'll do as I like."
+msgstr "《Öyle mi? O zaman ben de canımın istediğini yaparım."
+
+#. ses: CTY0215_RN2_02876  (?)
+#: 街編・2日目-15.ks:1077
+msgctxt "page96.1"
+msgid "You might think that, but to me he's the greatest partner I could ask for."
+msgstr "Sen öyle düşünebilirsin ama benim için o isteyebileceğim en harika eş."
+
+#. ses: CTY0215_RN2_02877  (?)
+#: 街編・2日目-15.ks:1080
+msgctxt "page96.2"
+msgid "Say, isn't that right, Shirou? We'd never be ashamed of our mutual love."
+msgstr "Hey, öyle değil mi, Shirou? Karşılıklı aşkımızdan asla utanmayız."
+
+#. ses: CTY0215_RN2_02878  (?)
+#: 街編・2日目-15.ks:1082
+msgctxt "page96.3"
+msgid "So, for that reeeason, reward me with a biiig kiss～[heart]》"
+msgstr "O yüzden, bu sebeeeple, beni kocamaaan bir öpücükle ödüllendir～[heart]》"
+
+#. ses: CTY0215_RIN_02879  (Rin)
+#: 街編・2日目-15.ks:1090
+msgctxt "page97.0"
+msgid "“Fine then! Take as many of him as you like!"
+msgstr "“İyi o zaman! Ondan kaç tane istersen al!"
+
+#. ses: CTY0215_RIN_0287a  (Rin)
+#: 街編・2日目-15.ks:1092
+msgctxt "page97.1"
+msgid "Mutual love!? Greatest man!?"
+msgstr "Karşılıklı aşkmış!? En harika adammış!?"
+
+#. ses: CTY0215_RIN_0287b  (Rin)
+#: 街編・2日目-15.ks:1094
+msgctxt "page97.2"
+msgid "With such a naive person, you'll have nothing but trouble!"
+msgstr "Böyle saf biriyle başın dertten kurtulmaz!"
+
+#. ses: CTY0215_RIN_0287c  (Rin)
+#: 街編・2日目-15.ks:1096
+msgctxt "page97.3"
+msgid "Hmph! Heroes and princes on white horses are just dreams! Drown in your ideals and die...!!!”"
+msgstr "Hıh! Kahramanlar ve beyaz atlı prensler sadece rüya! İdeallerinde boğul da geber...!!!”"
+
+#: 街編・2日目-15.ks:1124
+msgctxt "page98.0"
+msgid "...Now she's done it..."
+msgstr "...İşte şimdi yaptı yapacağını..."
+
+#: 街編・2日目-15.ks:1125
+msgctxt "page98.1"
+msgid "In her emotional turmoil, Tohsaka might have activated her Magic Crest, or maybe it was just brute strength."
+msgstr "Duygusal çalkantısı içinde Tohsaka Büyü Mührünü etkinleştirmiş olabilir, ya da belki sadece kaba kuvvetti."
+
+#: 街編・2日目-15.ks:1126
+msgctxt "page98.2"
+msgid "At any rate, the cellphone is now a magnificent piece of junk."
+msgstr "Her halükarda cep telefonu artık muhteşem bir hurda yığını."
+
+#. ses: CTY0215_RIN_0287d  (Rin)
+#: 街編・2日目-15.ks:1132
+msgctxt "page99.0"
+msgid "“...Huh. Mobile phones sure are fragile.”"
+msgstr "“...Ha. Cep telefonları cidden kırılgan şeylermiş.”"
+
+#. ses: CTY0215_SHI_0287e  (Shirou)
+#: 街編・2日目-15.ks:1134
+msgctxt "page99.1"
+msgid "“That's... No, never mind.”"
+msgstr "“O... Yok, boş ver.”"
+
+#: 街編・2日目-15.ks:1135
+msgctxt "page99.2"
+msgid "Our hopes of calling for rescue were now dashed, but that was still preferable to continuing that conversation until the battery ran out."
+msgstr "Kurtarma çağırma umudumuz artık suya düştü ama yine de pil bitene kadar o konuşmayı sürdürmekten iyiydi."
+
+#. ses: CTY0215_RIN_0287f  (Rin)
+#: 街編・2日目-15.ks:1141
+msgctxt "page100.0"
+msgid "“Well, it doesn't matter too much because it had been useless, but... that woman just now sure was getting on my nerves."
+msgstr "“Eh, zaten işe yaramazdı, o yüzden pek önemli değil ama... o az önceki kadın cidden sinirime dokunuyordu."
+
+#. ses: CTY0215_RIN_02880  (Rin)
+#: 街編・2日目-15.ks:1143
+msgctxt "page100.1"
+msgid "Emiya-kun, was she an acquaintance of yours?”"
+msgstr "Emiya-kun, senin tanıdığın mıydı?”"
+
+#. ses: CTY0215_SHI_02881  (Shirou)
+#: 街編・2日目-15.ks:1149
+msgctxt "page101.0"
+msgid "“Don't know her. I've never even seen her face.”"
+msgstr "“Tanımıyorum. Yüzünü bile hiç görmedim.”"
+
+#: 街編・2日目-15.ks:1150
+msgctxt "page101.1"
+msgid "Though I can easily imagine what it looks like."
+msgstr "Gerçi neye benzediğini rahatça hayal edebiliyorum."
+
+#. ses: CTY0215_RIN_02882  (Rin)
+#: 街編・2日目-15.ks:1155
+msgctxt "page102.0"
+msgid "“...That's okay then."
+msgstr "“...O zaman tamam."
+
+#. ses: CTY0215_RIN_02883  (Rin)
+#: 街編・2日目-15.ks:1157
+msgctxt "page102.1"
+msgid "The one who was suckered in was that world's Emiya-kun, but be more careful after this."
+msgstr "Kandırılan o dünyanın Emiya-kun'uydu ama bundan sonra daha dikkatli ol."
+
+#. ses: CTY0215_RIN_02884  (Rin)
+#: 街編・2日目-15.ks:1160
+msgctxt "page102.2"
+msgid "That woman is a formidable opponent for you. No, your natural enemy.”"
+msgstr "O kadın senin için zorlu bir rakip. Hayır, doğal düşmanın.”"
+
+#. ses: CTY0215_SHI_02885  (Shirou)
+#: 街編・2日目-15.ks:1162
+msgctxt "page102.3"
+msgid "“...I see. Got it, I'll bear that in mind.”"
+msgstr "“...Anladım. Peki, aklımda tutarım.”"
+
+#: 街編・2日目-15.ks:1163
+msgctxt "page102.4"
+msgid "I nod with many thoughts flowing through my mind."
+msgstr "Aklımdan bin bir düşünce geçerken başımı sallıyorum."
+
+#. ses: CTY0215_RIN_02886  (Rin)
+#: 街編・2日目-15.ks:1168
+msgctxt "page103.0"
+msgid "“Very good. You're an honest one, Emiya-kun.”"
+msgstr "“Çok güzel. Dürüst birisin, Emiya-kun.”"
+
+#: 街編・2日目-15.ks:1169
+msgctxt "page103.1"
+msgid "I enthusiastically mean it as well."
+msgstr "Ben de bunu hevesle söylüyorum."
+
+#: 街編・2日目-15.ks:1170
+msgctxt "page103.2"
+msgid "After all, it was a warning from the person herself."
+msgstr "Ne de olsa bu uyarı bizzat kendisinden geldi."
+
+#. ses: CTY0215_SHI_02887  (Shirou)
+#: 街編・2日目-15.ks:1174
+msgctxt "page104.0"
+msgid "“However... Now we're back to where we started."
+msgstr "“Yine de... Artık başladığımız yere döndük."
+
+#. ses: CTY0215_SHI_02888  (Shirou)
+#: 街編・2日目-15.ks:1176
+msgctxt "page104.1"
+msgid "It's impossible to use the cellphone to call for help...”"
+msgstr "Yardım çağırmak için cep telefonunu kullanmak imkansız...”"
+
+#. ses: CTY0215_RIN_02889  (Rin)
+#: 街編・2日目-15.ks:1179
+msgctxt "page104.2"
+msgid "“I guess it's to be expected when relying on something useless."
+msgstr "“İşe yaramaz bir şeye güvenince bu kadarı normal herhalde."
+
+#. ses: CTY0215_RIN_0288a  (Rin)
+#: 街編・2日目-15.ks:1181
+msgctxt "page104.3"
+msgid "There should still be another way. Let's use our brains.”"
+msgstr "Hala başka bir yol olmalı. Kafamızı çalıştıralım.”"
+
+#: 街編・2日目-15.ks:1186
+msgctxt "page105.0"
+msgid "The tone she proposes that in sounds impatient for some reason."
+msgstr "Bunu önerirken kullandığı ton nedense sabırsız geliyor."
+
+#. ses: CTY0215_SHI_0288b  (Shirou)
+#: 街編・2日目-15.ks:1189
+msgctxt "page105.1"
+msgid "\"Still walled in on all sides,\" I grumble."
+msgstr "“Hala dört bir yandan duvarla çevriliyiz,” diye homurdanıyorum."
+
+#: 街編・2日目-15.ks:1190
+msgctxt "page105.2"
+msgid "Inside this cramped yet boundless room,"
+msgstr "Bu daracık ama sınırsız odanın içinde,"
+
+#: 街編・2日目-15.ks:1191
+msgctxt "page105.3"
+msgid "\"Just what are we really going to do?\" I worry while cradling my head in my palms."
+msgstr "“Cidden ne yapacağız ki?” diye başımı avuçlarımın arasına alıp endişeleniyorum."
+

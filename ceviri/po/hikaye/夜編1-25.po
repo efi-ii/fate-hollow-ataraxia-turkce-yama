@@ -1,0 +1,1581 @@
+# Fate/hollow ataraxia - 夜編1-25.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編1-25.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編1-25.ks:10
+msgctxt "page0.0"
+msgid "We finally met on the hill road leading towards the church."
+msgstr "Sonunda kiliseye çıkan yokuşta buluştuk."
+
+#: 夜編1-25.ks:11
+msgctxt "page0.1"
+msgid "Lancer kept his promise."
+msgstr "Lancer sözünü tuttu."
+
+#. ses: NGH0125_RAN_0078c  (Lancer)
+#: 夜編1-25.ks:14
+msgctxt "page0.2"
+msgid "“Yo. What's this? You're just a wee bit early.”"
+msgstr "“Yo. Bu da ne? Birazcık erkencisin.”"
+
+#: 夜編1-25.ks:16
+msgctxt "page0.3"
+msgid "His jokes might be casual, but his armor isn't."
+msgstr "Şakaları rahat olabilir, ama zırhı hiç öyle değil."
+
+#: 夜編1-25.ks:17
+msgctxt "page0.4"
+msgid "It was half a year ago that I last saw him in full battle array."
+msgstr "Onu tam savaş teçhizatıyla en son altı ay önce görmüştüm."
+
+#: 夜編1-25.ks:18
+msgctxt "page0.5"
+msgid "...Ah, that's right."
+msgstr "...Ah, doğru ya."
+
+#: 夜編1-25.ks:19
+msgctxt "page0.6"
+msgid "It's already been half a year since the war ended."
+msgstr "Savaş biteli altı ay oldu bile."
+
+#. ses: NGH0125_SHI_0078d  (Shirou)
+#: 夜編1-25.ks:26
+msgctxt "page1.0"
+msgid "“So, what's the plan? You said that we know our enemy's tactics, but do we have a counter-plan?”"
+msgstr "“Eee, plan ne? Düşmanın taktiklerini bildiğimizi söylemiştin, ama bir karşı planımız var mı?”"
+
+#: 夜編1-25.ks:28
+msgctxt "page1.1"
+msgid "Stopping the as of yet unseen Master's trump card, Fragarach, is the key to this battle."
+msgstr "Henüz ortaya çıkmamış Efendinin kozunu, Fragarach'ı durdurmak bu dövüşün anahtarı."
+
+#. ses: NGH0125_RAN_0078e  (Lancer)
+#: 夜編1-25.ks:31
+msgctxt "page1.2"
+msgid "“No, Fragarach can't be stopped. It's an extremely well-made counter Noble Phantasm. In a fair fight, no matter what we do, we're gonna lose."
+msgstr "“Hayır, Fragarach durdurulamaz. Son derece iyi yapılmış bir karşı hamle Asil İmgesi. Adil bir dövüşte ne yaparsak yapalım kaybederiz."
+
+#. ses: NGH0125_RAN_0078f  (Lancer)
+#: 夜編1-25.ks:33
+msgctxt "page1.3"
+msgid "As far as trump cards go, you can say that Fragarach is one of the strongest.”"
+msgstr "Koz dediğin şeyler arasında Fragarach en güçlülerinden biri sayılabilir.”"
+
+#: 夜編1-25.ks:44
+msgctxt "page2.0"
+msgid "So Lancer says."
+msgstr "Lancer böyle diyor."
+
+#: 夜編1-25.ks:45
+msgctxt "page2.1"
+msgid "There is no way to defeat Fragarach. That thing is a missile that reacts to the enemy's trump card and is released when a clash occurs."
+msgstr "Fragarach'ı yenmenin yolu yok. O şey, düşmanın kozuna tepki veren ve bir çarpışma olduğunda fırlatılan bir füze."
+
+#: 夜編1-25.ks:46
+msgctxt "page2.2"
+msgid "Thus, to defeat Bazett, one must not use one's own Noble Phantasm."
+msgstr "Bu yüzden Bazett'i yenmek için kişinin kendi Asil İmgesini kullanmaması gerekir."
+
+#: 夜編1-25.ks:47
+msgctxt "page2.3"
+msgid "If you restrain your own trump card, Fragarach's power will be effectively halved."
+msgstr "Kendi kozunu dizginlersen, Fragarach'ın gücü fiilen yarıya iner."
+
+#. ses: NGH0125_SHI_00790  (Shirou)
+#: 夜編1-25.ks:54
+msgctxt "page3.0"
+msgid "“That's all?”"
+msgstr "“Hepsi bu mu?”"
+
+#. ses: NGH0125_RAN_00791  (Lancer)
+#: 夜編1-25.ks:56
+msgctxt "page3.1"
+msgid "“That's all. If I don't use my lance, Fragarach is just gonna be a low-level Noble Phantasm. Of course, if she keeps hitting me with it, the \"No Noble Phantasm\" policy might become a tad annoying.”"
+msgstr "“Hepsi bu. Mızrağımı kullanmazsam Fragarach düşük seviye bir Asil İmge olup kalır. Tabii beni onunla vurup durursa, “Asil İmge yok” politikası biraz can sıkıcı olabilir.”"
+
+#: 夜編1-25.ks:60
+msgctxt "page4.0"
+msgid "The look in Lancer's eyes tell me that there's no way he would lose with this strategy."
+msgstr "Lancer'ın gözlerindeki ifade, bu stratejiyle kaybetmesinin mümkün olmadığını söylüyor."
+
+#: 夜編1-25.ks:61
+msgctxt "page4.1"
+msgid "...Come to think of it, amateur magic and regular ranged attacks, like arrows and knife-throwing, won't even scratch him."
+msgstr "...Düşününce, amatör büyüler de ok ve bıçak fırlatma gibi sıradan uzaktan saldırılar da ona çizik bile atamaz."
+
+#: 夜編1-25.ks:62
+msgctxt "page4.2"
+msgid "His combat skill is also superior to Bazett's. Should he fight consistently, victory should not be a problem."
+msgstr "Dövüş becerisi de Bazett'inkinden üstün. İstikrarlı dövüşürse zafer sorun olmamalı."
+
+#: 夜編1-25.ks:64
+msgctxt "page4.3"
+msgid "However..."
+msgstr "Yine de..."
+
+#. ses: NGH0125_RAN_00792  (Lancer)
+#: 夜編1-25.ks:72
+msgctxt "page5.0"
+msgid "“I'm gonna settle things with that woman using my Noble Phantasm."
+msgstr "“O kadınla işimi Asil İmgemi kullanarak bitireceğim."
+
+#. ses: NGH0125_RAN_00793  (Lancer)
+#: 夜編1-25.ks:74
+msgctxt "page5.1"
+msgid "It'll be over soon, so just stay back and watch.”"
+msgstr "Az sonra her şey bitecek, o yüzden geride durup izle.”"
+
+#: 夜編1-25.ks:76
+msgctxt "page5.2"
+msgid "Fragarach is undefeatable."
+msgstr "Fragarach yenilmez."
+
+#: 夜編1-25.ks:77
+msgctxt "page5.3"
+msgid "Despite this fact, Lancer still rose to the sword's challenge."
+msgstr "Buna rağmen Lancer, kılıcın meydan okumasını kabul etti."
+
+#: 夜編1-25.ks:88
+msgctxt "page6.0"
+msgid "We climb up the hill, towards the makeshift arena."
+msgstr "Derme çatma arenaya doğru tepeye tırmanıyoruz."
+
+#: 夜編1-25.ks:89
+msgctxt "page6.1"
+msgid "The moonlight is dim, and my eyes cloud a little when I look up."
+msgstr "Ay ışığı solgun; yukarı baktığımda gözlerim biraz bulanıyor."
+
+#: 夜編1-25.ks:91
+msgctxt "page6.2"
+msgid "The moon is dark tonight, or perhaps the stars are close."
+msgstr "Bu gece ay karanlık, ya da belki yıldızlar yakında."
+
+#: 夜編1-25.ks:93
+msgctxt "page6.3"
+msgid "In the void of the night where one can touch the darkness with a stretch of hand, there are two figures awaiting our arrival."
+msgstr "Elini uzatsan karanlığa dokunabileceğin gecenin boşluğunda, gelişimizi bekleyen iki silüet var."
+
+#: 夜編1-25.ks:98
+msgctxt "page7.0"
+msgid "No longer knowing how many times this had occurred before..."
+msgstr "Bunun daha önce kaç kez yaşandığını artık bilmeden..."
+
+#: 夜編1-25.ks:99
+msgctxt "page7.1"
+msgid "The lady magus, followed by the dark shadow, Avenger, fixes her stare onto the enemy as always."
+msgstr "Kadın büyücü, arkasında kara gölge, yani Avenger ile birlikte, her zamanki gibi bakışını düşmana dikiyor."
+
+#. ses: NGH0125_BAZ_00794  (Bazett)
+#: 夜編1-25.ks:105
+msgctxt "page7.2"
+msgid "As if seeing a ghost, her sight becomes transfixed onto Lancer's figure."
+msgstr "Hayalet görmüş gibi, gözleri Lancer'ın siluetine takılıp kalıyor."
+
+#: 夜編1-25.ks:110
+msgctxt "page8.0"
+msgid "Lancer pays no attention to the magus. With his index finger, he estimates the distance to his foe."
+msgstr "Lancer büyücüye hiç aldırmıyor. İşaret parmağıyla düşmanına olan mesafeyi tahmin ediyor."
+
+#: 夜編1-25.ks:111
+msgctxt "page8.1"
+msgid "One, two, three, four..."
+msgstr "Bir, iki, üç, dört..."
+
+#: 夜編1-25.ks:113
+msgctxt "page8.2"
+msgid "The distance is about ten meters."
+msgstr "Mesafe on metre kadar."
+
+#: 夜編1-25.ks:114
+msgctxt "page8.3"
+msgid "He steps into throwing range, and points the tip of his spear to the ground."
+msgstr "Atış menziline giriyor ve mızrağının ucunu yere çeviriyor."
+
+#. ses: NGH0125_RAN_00795  (Lancer)
+#: 夜編1-25.ks:123
+msgctxt "page9.0"
+msgid "Was that some sort of spell?"
+msgstr "Bu bir tür büyü müydü?"
+
+#: 夜編1-25.ks:124
+msgctxt "page9.1"
+msgid "A square with a rune at each corner appeares, but it doesn't feel like magic at work."
+msgstr "Her köşesinde bir rün olan bir kare beliriyor, ama büyü işliyormuş gibi bir his vermiyor."
+
+#: 夜編1-25.ks:126
+msgctxt "page9.2"
+msgid "Not moving a step away from his position, Lancer swings his spear once in the direction of his opponent."
+msgstr "Yerinden bir adım bile kıpırdamadan Lancer mızrağını rakibine doğru bir kez savuruyor."
+
+#: 夜編1-25.ks:127
+msgctxt "page9.3"
+msgid "[line len=3]\"Your move.\""
+msgstr "[line len=3]“Sıra sende.”"
+
+#: 夜編1-25.ks:128
+msgctxt "page9.4"
+msgid "No names are exchanged. The battle's aura speaks for itself."
+msgstr "İsimler söylenmiyor. Dövüşün havası her şeyi anlatıyor."
+
+#. ses: NGH0125_BAZ_00796  (Bazett)
+#: 夜編1-25.ks:135
+msgctxt "page10.0"
+msgid "“Avenger[line len=3]What is that?”"
+msgstr "“Avenger[line len=3]O da ne?”"
+
+#: 夜編1-25.ks:137
+msgctxt "page10.1"
+msgid "Bazett asks the shadow."
+msgstr "Bazett gölgeye soruyor."
+
+#. ses: NGH0125_ANR_00797  (Avenger)
+#: 夜編1-25.ks:139
+msgctxt "page10.2"
+msgid "“A Servant. Isn't that obvious?”"
+msgstr "“Bir Hizmetkar. Belli değil mi?”"
+
+#. ses: NGH0125_BAZ_00798  (Bazett)
+#: 夜編1-25.ks:145
+msgctxt "page11.0"
+msgid "“Impossible. I have not seen a Servant like this before."
+msgstr "“İmkansız. Daha önce böyle bir Hizmetkar görmedim."
+
+#. ses: NGH0125_BAZ_00799  (Bazett)
+#: 夜編1-25.ks:147
+msgctxt "page11.1"
+msgid "Which class does he belong to, Avenger?"
+msgstr "Hangi sınıfa ait, Avenger?"
+
+#. ses: NGH0125_BAZ_0079a  (Bazett)
+#: 夜編1-25.ks:149
+msgctxt "page11.2"
+msgid "Not Saber."
+msgstr "Saber değil."
+
+#. ses: NGH0125_BAZ_0079b  (Bazett)
+#: 夜編1-25.ks:151
+msgctxt "page11.3"
+msgid "Not Archer,"
+msgstr "Archer değil,"
+
+#. ses: NGH0125_BAZ_0079c  (Bazett)
+#: 夜編1-25.ks:153
+msgctxt "page11.4"
+msgid "Rider, Caster, or Assassin. None of them."
+msgstr "Rider, Caster ya da Assassin de değil. Hiçbiri."
+
+#. ses: NGH0125_BAZ_0079d  (Bazett)
+#: 夜編1-25.ks:155
+msgctxt "page11.5"
+msgid "That's[line len=3]”"
+msgstr "Bu[line len=3]”"
+
+#. ses: NGH0125_ANR_0079e  (Avenger)
+#: 夜編1-25.ks:160
+msgctxt "page12.0"
+msgid "“It's blatantly obvious."
+msgstr "“Gün gibi ortada."
+
+#. ses: NGH0125_ANR_0079f  (Avenger)
+#: 夜編1-25.ks:162
+msgctxt "page12.1"
+msgid "Come on, Master. [font italic=1]Can't you figure out who he is just by looking at the weapon?”[rf]"
+msgstr "Hadi ama Efendim. [font italic=1]Sırf silahına bakarak kim olduğunu çıkaramıyor musun?”[rf]"
+
+#: 夜編1-25.ks:167
+msgctxt "page13.0"
+msgid "The shadow cackles."
+msgstr "Gölge kıkırdıyor."
+
+#: 夜編1-25.ks:169
+msgctxt "page13.1"
+msgid "But now..."
+msgstr "Ama şimdi..."
+
+#: 夜編1-25.ks:170
+msgctxt "page13.2"
+msgid "The lady magus has lost all her fighting spirit."
+msgstr "Kadın büyücü bütün dövüş ruhunu yitirmiş."
+
+#: 夜編1-25.ks:171
+msgctxt "page13.3"
+msgid "Gazing at the enemy in front of her, she is about to burst into tears, not even sure why herself."
+msgstr "Karşısındaki düşmana bakarken, sebebini kendisi bile bilmeden gözyaşlarına boğulmak üzere."
+
+#: 夜編1-25.ks:173
+msgctxt "page13.4"
+msgid "[line len=3]Then Lancer's cold words pierce her heart."
+msgstr "[line len=3]Sonra Lancer'ın soğuk sözleri yüreğine saplanıyor."
+
+#. ses: NGH0125_RAN_007a0  (Lancer)
+#: 夜編1-25.ks:181
+msgctxt "page14.0"
+msgid "“Oi. I've come to take your life.”"
+msgstr "“Hey. Canını almaya geldim.”"
+
+#. ses: NGH0125_BAZ_007a1  (Bazett)
+#: 夜編1-25.ks:185
+msgctxt "page14.1"
+msgid "“Huh[line len=3]?”"
+msgstr "“Ha[line len=3]?”"
+
+#: 夜編1-25.ks:187
+msgctxt "page14.2"
+msgid "She lifts her fists, as if she is afraid."
+msgstr "Korkmuş gibi yumruklarını kaldırıyor."
+
+#: 夜編1-25.ks:188
+msgctxt "page14.3"
+msgid "Her resolve is completely gone."
+msgstr "Kararlılığından eser kalmadı."
+
+#. ses: NGH0125_BAZ_007a2  (Bazett)
+#: 夜編1-25.ks:195
+msgctxt "page15.0"
+msgid "“Wait[line len=3]Please wait, I[line len=3]don't have a reason to fight you."
+msgstr "“Dur[line len=3]Lütfen dur, benim[line len=3]seninle dövüşmem için bir neden yok."
+
+#. ses: NGH0125_BAZ_007a3  (Bazett)
+#: 夜編1-25.ks:197
+msgctxt "page15.1"
+msgid "You, too, there's no reason to fight me.”"
+msgstr "Senin de benimle dövüşmen için bir neden yok.”"
+
+#. ses: NGH0125_RAN_007a4  (Lancer)
+#: 夜編1-25.ks:203
+msgctxt "page15.2"
+msgid "“'Course there is. You're here to win the Holy Grail War."
+msgstr "“Olmaz olur mu. Sen Kutsal Kase Savaşı'nı kazanmak için buradasın."
+
+#. ses: NGH0125_RAN_007a5  (Lancer)
+#: 夜編1-25.ks:205
+msgctxt "page15.3"
+msgid "The fighting won't stop 'til all Servants are defeated."
+msgstr "Bütün Hizmetkarlar yenilene kadar dövüş bitmez."
+
+#. ses: NGH0125_RAN_007a6  (Lancer)
+#: 夜編1-25.ks:207
+msgctxt "page15.4"
+msgid "And now, you and I are here to finish each other off.”"
+msgstr "Ve şimdi sen ve ben birbirimizin işini bitirmek için buradayız.”"
+
+#: 夜編1-25.ks:213
+msgctxt "page16.0"
+msgid "The shadow laughs."
+msgstr "Gölge gülüyor."
+
+#: 夜編1-25.ks:214
+msgctxt "page16.1"
+msgid "A smile that says, \"That's right.\""
+msgstr "“Aynen öyle” diyen bir gülümseme."
+
+#. ses: NGH0125_BAZ_007a7  (Bazett)
+#: 夜編1-25.ks:220
+msgctxt "page17.0"
+msgid "“No[line len=3]I,[waitvoice time=1800][shock vmax=10 time=300 count=-3] I won't fight you...!"
+msgstr "“Hayır[line len=3]Ben,[waitvoice time=1800][shock vmax=10 time=300 count=-3] seninle dövüşmeyeceğim...!"
+
+#. ses: NGH0125_BAZ_007a8  (Bazett)
+#: 夜編1-25.ks:223
+msgctxt "page17.1"
+msgid "No, I won't fight you, I won't fight you,[waitvoice time=5700][shock vmax=10 time=300 count=-3] I won't fight you...!"
+msgstr "Hayır, seninle dövüşmeyeceğim, seninle dövüşmeyeceğim,[waitvoice time=5700][shock vmax=10 time=300 count=-3] seninle dövüşmeyeceğim...!"
+
+#. ses: NGH0125_BAZ_007a9  (Bazett)
+#: 夜編1-25.ks:225
+msgctxt "page17.2"
+msgid "Because, because[line len=3][waitvoice time=1800][wait canskip=0 time=600][chgfg textoff=0 pos=c time=300 storage=バゼット02i(遠)]You know me[line len=3][waitvoice time=5400][wait canskip=0 time=300]Right...?”"
+msgstr "Çünkü, çünkü[line len=3][waitvoice time=1800][wait canskip=0 time=600][chgfg textoff=0 pos=c time=300 storage=バゼット02i(遠)]Beni tanıyorsun[line len=3][waitvoice time=5400][wait canskip=0 time=300]Değil mi...?”"
+
+#. ses: NGH0125_RAN_007aa  (Lancer)
+#: 夜編1-25.ks:233
+msgctxt "page18.0"
+msgid "“Nope. Don't recall knowing a loser like you.”"
+msgstr "“Yoo. Senin gibi bir ezik tanıdığımı hatırlamıyorum.”"
+
+#: 夜編1-25.ks:236
+msgctxt "page18.1"
+msgid "A simple sentence."
+msgstr "Basit bir cümle."
+
+#: 夜編1-25.ks:238
+msgctxt "page18.2"
+msgid "Her knees nearly give out, like a puppet with its strings cut."
+msgstr "İpleri kesilmiş bir kukla gibi dizleri neredeyse boşalıyor."
+
+#. ses: NGH0125_BAZ_007ab  (Bazett)
+#: 夜編1-25.ks:252
+msgctxt "page18.3"
+msgid "“[line len=6]Then, you are my enemy?”"
+msgstr "“[line len=6]Öyleyse sen benim düşmanım mısın?”"
+
+#: 夜編1-25.ks:254
+msgctxt "page18.4"
+msgid "Not the support of strings but her own will keeps her standing."
+msgstr "Onu ayakta tutan ipler değil, kendi iradesi."
+
+#. ses: NGH0125_RAN_007ac  (Lancer)
+#: 夜編1-25.ks:262
+msgctxt "page19.0"
+msgid "“That's right. If you're a rune-user, you should know the meaning of the \"A[ruby text=Ford]th nG[ruby text=\"  Fork\"]abla\".”"
+msgstr "“Aynen öyle. Rün kullanıcısıysan “A[ruby text=Geçit]th nG[ruby text=\"  Çatal\"]abla”nın anlamını bilmen gerekir.”"
+
+#. ses: NGH0125_BAZ_007ad  (Bazett)
+#: 夜編1-25.ks:268
+msgctxt "page19.1"
+msgid "“...The warrior that sets this seal no longer has retreat as an option."
+msgstr "“...Bu mührü koyan savaşçının artık geri çekilme seçeneği yoktur."
+
+#. ses: NGH0125_BAZ_007ae  (Bazett)
+#: 夜編1-25.ks:270
+msgctxt "page19.2"
+msgid "No warrior who sees this seal is allowed to refuse combat."
+msgstr "Bu mührü gören hiçbir savaşçının dövüşü reddetmesine izin yoktur."
+
+#. ses: NGH0125_BAZ_007af  (Bazett)
+#: 夜編1-25.ks:277
+msgctxt "page19.3"
+msgid "[line len=3]This is the curse of one-on-one combat passed down to us, the Knights of the Red Branch.”"
+msgstr "[line len=3]Bu, biz Kızıl Dal Şövalyeleri'ne miras kalan teke tek dövüş lanetidir.”"
+
+#: 夜編1-25.ks:287
+msgctxt "page20.0"
+msgid "That is the real reason behind the magic that Lancer cast."
+msgstr "Lancer'ın yaptığı büyünün asıl sebebi bu."
+
+#: 夜編1-25.ks:288
+msgctxt "page20.1"
+msgid "The lady magus resumes her battle pose. The spearman grips the cursed lance tightly with both hands."
+msgstr "Kadın büyücü dövüş duruşunu yeniden alıyor. Mızraklı savaşçı lanetli mızrağı iki eliyle sımsıkı kavrıyor."
+
+#: 夜編1-25.ks:298
+msgctxt "page21.0"
+msgid "...The air freezes."
+msgstr "...Hava donup kalıyor."
+
+#: 夜編1-25.ks:299
+msgctxt "page21.1"
+msgid "Lancer's Noble Phantasm is eagerly waiting for its master's call."
+msgstr "Lancer'ın Asil İmgesi, efendisinin çağrısını hevesle bekliyor."
+
+#: 夜編1-25.ks:319
+msgctxt "page22.0"
+msgid "And on the other side, ten meters away from him, a lead-colored sphere is floating behind the lady magus' figure."
+msgstr "Karşı tarafta, ondan on metre ötede, kadın büyücünün siluetinin arkasında kurşun rengi bir küre süzülüyor."
+
+#: 夜編1-25.ks:320
+msgctxt "page22.1"
+msgid "This is a mystery of Bazett Fraga McRemitz, the sword Fragarach from the Age of Gods."
+msgstr "Bu, Bazett Fraga McRemitz'in bir gizemi: Tanrılar Çağı'ndan kalma Fragarach kılıcı."
+
+#: 夜編1-25.ks:321
+msgctxt "page22.2"
+msgid "Lancer is well aware of its abilities, and had also concluded that its limitless countering power cannot be defeated."
+msgstr "Lancer onun yeteneklerinin gayet farkında; sınırsız karşı hamle gücünün de yenilemeyeceğine hükmetmişti."
+
+#: 夜編1-25.ks:329
+msgctxt "page23.0"
+msgid "Yet, having made that judgment, his grip does not weaken."
+msgstr "Yine de bu hükme varmış olsa bile eli gevşemiyor."
+
+#. ses: NGH0125_RAN_007b0  (Lancer)
+#: 夜編1-25.ks:332
+msgctxt "page23.1"
+msgid "“[line len=6]Your heart.”"
+msgstr "“[line len=6]Kalbini.”"
+
+#: 夜編1-25.ks:335
+msgctxt "page23.2"
+msgid "The spearman's arms ripple with strength."
+msgstr "Mızraklı savaşçının kolları güçle dalgalanıyor."
+
+#: 夜編1-25.ks:336
+msgctxt "page23.3"
+msgid "It is not a throw. Lancer's own body becomes one with his spear."
+msgstr "Bu bir fırlatma değil. Lancer'ın bedeni mızrağıyla bir oluyor."
+
+#. ses: NGH0125_BAZ_007b1  (Bazett)
+#: 夜編1-25.ks:344
+msgctxt "page24.0"
+msgid "“[line len=3]\"Answ[ruby text=\"That Which Comes Later Cuts First\"]erer.\"”"
+msgstr "“[line len=3]“Answ[ruby text=\"Sonradan Gelen İlk Keser\"]erer.””"
+
+#: 夜編1-25.ks:348
+msgctxt "page24.1"
+msgid "The sphere starts expanding."
+msgstr "Küre genişlemeye başlıyor."
+
+#: 夜編1-25.ks:353
+msgctxt "page24.2"
+msgid "That sword of the gods protected by a mysterious force and a certain concept locks on to the spearman's heart."
+msgstr "Esrarengiz bir güç ve belli bir kavramla korunan o tanrı kılıcı, mızraklı savaşçının kalbine kilitleniyor."
+
+#. ses: NGH0125_RAN_007b2  (Lancer)
+#: 夜編1-25.ks:364
+msgctxt "page24.3"
+msgid "“[line len=3]I'm taking it[line len=3]!”"
+msgstr "“[line len=3]Alıyorum onu[line len=3]!”"
+
+#: 夜編1-25.ks:374
+msgctxt "page25.0"
+msgid "The leap and revelation of the true name, all in the same instant."
+msgstr "Sıçrayış ve gerçek ismin açığa vurulması, hepsi aynı anda."
+
+#: 夜編1-25.ks:375
+msgctxt "page25.1"
+msgid "The first to take to the air was the cursed red spear, Gae Bolg."
+msgstr "Havaya ilk yükselen, lanetli kızıl mızrak Gae Bolg oldu."
+
+#. ses: NGH0125_BAZ_007b3  (Bazett)
+#: 夜編1-25.ks:378
+msgctxt "page25.2"
+msgid "“[line len=3]You took me too lightly, Servant...!”"
+msgstr "“[line len=3]Beni fazla hafife aldın, Hizmetkar...!”"
+
+#: 夜編1-25.ks:382
+msgctxt "page25.3"
+msgid "Fragarach, the sword that alters light, rises to intercept it."
+msgstr "Işığı değiştiren kılıç Fragarach, onu karşılamak için yükseliyor."
+
+#: 夜編1-25.ks:387
+msgctxt "page25.4"
+msgid "\"The oath of A[ruby text=Ford]th nG[ruby text=\"  Fork\"]abla\" leaves no room for hesitation."
+msgstr "“A[ruby text=Geçit]th nG[ruby text=\"  Çatal\"]abla yemini” tereddüde yer bırakmıyor."
+
+#: 夜編1-25.ks:388
+msgctxt "page25.5"
+msgid "Both are aiming to destroy the enemy with their greatest strike...!"
+msgstr "İkisi de düşmanı en güçlü darbesiyle yok etmeyi amaçlıyor...!"
+
+#: 夜編1-25.ks:397
+msgctxt "page26.0"
+msgid "The points cross."
+msgstr "Uçlar birbirinin yanından geçiyor."
+
+#: 夜編1-25.ks:398
+msgctxt "page26.1"
+msgid "An attack that means death to both of them."
+msgstr "İkisi için de ölüm demek olan bir saldırı."
+
+#: 夜編1-25.ks:399
+msgctxt "page26.2"
+msgid "The spearman does not have a shield to deflect the sword, and the magus cannot dodge the lance."
+msgstr "Mızraklının kılıcı saptıracak kalkanı yok, büyücünün de mızraktan kaçması imkansız."
+
+#: 夜編1-25.ks:400
+msgctxt "page26.3"
+msgid "However, if they are to strike each other simultaneously, the lady magus will come out unharmed."
+msgstr "Ama birbirlerine aynı anda vuracak olurlarsa, kadın büyücü yara almadan çıkacak."
+
+#: 夜編1-25.ks:401
+msgctxt "page26.4"
+msgid "Just by a little."
+msgstr "Çok küçük bir farkla."
+
+#: 夜編1-25.ks:402
+msgctxt "page26.5"
+msgid "Should the magus' sword hit its target just a little sooner, the battle will be decided that very instant."
+msgstr "Büyücünün kılıcı hedefine birazcık daha erken ulaşırsa, dövüş o anda sonuçlanacak."
+
+#: 夜編1-25.ks:410
+msgctxt "page27.0"
+msgid "Fragarach, the sword that alters light."
+msgstr "Fragarach, ışığı değiştiren kılıç."
+
+#: 夜編1-25.ks:411
+msgctxt "page27.1"
+msgid "What this sword gouges out isn't the enemy's heart."
+msgstr "Bu kılıcın oyup çıkardığı şey düşmanın kalbi değil."
+
+#: 夜編1-25.ks:414
+msgctxt "page27.2"
+msgid "It severs the fate of mutual destruction. It is a cursed sword of certain victory."
+msgstr "Karşılıklı yok oluş kaderini kesip atar. Kesin zaferin lanetli kılıcıdır."
+
+#: 夜編1-25.ks:423
+msgctxt "page28.0"
+msgid "Because of this, it is impossible for Fragarach to attack first."
+msgstr "Bu yüzden Fragarach'ın ilk saldırması imkansız."
+
+#: 夜編1-25.ks:425
+msgctxt "page28.1"
+msgid "The enemy has to use its trump card before that. That is the prerequisite for releasing Fragarach."
+msgstr "Düşmanın ondan önce kozunu kullanması gerekir. Fragarach'ı salıvermenin ön koşulu budur."
+
+#: 夜編1-25.ks:427
+msgctxt "page28.2"
+msgid "The enemy will always move first."
+msgstr "İlk hamleyi her zaman düşman yapacak."
+
+#: 夜編1-25.ks:429
+msgctxt "page28.3"
+msgid "Accordingly, even if Fragarach defeats the enemy in one blow, the lady magus will be simultaneously destroyed by the opponent's Noble Phantasm."
+msgstr "Dolayısıyla Fragarach düşmanı tek darbede yense bile, kadın büyücü aynı anda rakibinin Asil İmgesiyle yok edilecek."
+
+#: 夜編1-25.ks:430
+msgctxt "page28.4"
+msgid "What sounds like a certain kill is a mutual attack made with the premise of one's own death."
+msgstr "Kesin bir öldürme gibi görünen şey, aslında kendi ölümünü peşinen kabul ederek yapılan karşılıklı bir saldırı."
+
+#: 夜編1-25.ks:438
+msgctxt "page29.0"
+msgid "However, Bazett's sword reverses all of that."
+msgstr "Ne var ki Bazett'in kılıcı bütün bunları tersine çeviriyor."
+
+#: 夜編1-25.ks:439
+msgctxt "page29.1"
+msgid "It is released immediately after the activation of the enemy's Noble Phantasm, yet no matter how fast the opposing weapon is, it will always reach its target first, taking the enemy's life."
+msgstr "Düşmanın Asil İmgesi etkinleştirildikten hemen sonra salıverilir; yine de karşıdaki silah ne kadar hızlı olursa olsun, hedefine her zaman ilk o ulaşır ve düşmanın canını alır."
+
+#: 夜編1-25.ks:440
+msgctxt "page29.2"
+msgid "A Noble Phantasm that delivers the final blow in a needle-thin concentrated blast. That alone deserves praise."
+msgstr "Son darbeyi iğne inceliğinde yoğunlaşmış bir patlamayla indiren bir Asil İmge. Sadece bu bile övgüyü hak ediyor."
+
+#: 夜編1-25.ks:441
+msgctxt "page29.3"
+msgid "But its truly dreaded power lies in its special ability."
+msgstr "Ama asıl korkulan gücü, özel yeteneğinde yatıyor."
+
+#: 夜編1-25.ks:442
+msgctxt "page29.4"
+msgid "[font italic=1]That Which Comes Later Cuts First.[rf]"
+msgstr "[font italic=1]Sonradan Gelen İlk Keser.[rf]"
+
+#: 夜編1-25.ks:443
+msgctxt "page29.5"
+msgid "Like that second name implies, Fragarach warps the idea of cause and effect, rewriting its own attack as the \"event that occurred first.\""
+msgstr "O ikinci adın ima ettiği gibi, Fragarach neden-sonuç kavramını büküp kendi saldırısını “önce gerçekleşen olay” olarak yeniden yazar."
+
+#: 夜編1-25.ks:461
+msgctxt "page30.0"
+msgid "And the result?"
+msgstr "Peki ya sonuç?"
+
+#: 夜編1-25.ks:462
+msgctxt "page30.1"
+msgid "No matter how great a Noble Phantasm may be, the dead cannot use it."
+msgstr "Bir Asil İmge ne kadar büyük olursa olsun, ölüler onu kullanamaz."
+
+#: 夜編1-25.ks:463
+msgctxt "page30.2"
+msgid "[font italic=1]The one who is killed first cannot counter-attack.[rf]"
+msgstr "[font italic=1]İlk öldürülen karşı saldırı yapamaz.[rf]"
+
+#: 夜編1-25.ks:464
+msgctxt "page30.3"
+msgid "Fragarach is a Mystic Code that exaggerates this fact."
+msgstr "Fragarach bu gerçeği abartılı biçimde hayata geçiren bir Mistik Kod."
+
+#: 夜編1-25.ks:465
+msgctxt "page30.4"
+msgid "It is a conceptual curse that distorts fate."
+msgstr "Kaderi çarpıtan kavramsal bir lanet."
+
+#: 夜編1-25.ks:469
+msgctxt "page31.0"
+msgid "That weapon is a cursed sword of reversal that can nullify any attack."
+msgstr "O silah, her saldırıyı hükümsüz kılabilen, tersine çevirmenin lanetli kılıcı."
+
+#: 夜編1-25.ks:470
+msgctxt "page31.1"
+msgid "With time as its blade, this trick of the gods has no equal."
+msgstr "Kılıcının ağzı zaman olan bu tanrı hilesinin eşi yok."
+
+#: 夜編1-25.ks:472
+msgctxt "page31.2"
+msgid "And therefore..."
+msgstr "Ve bu yüzden..."
+
+#: 夜編1-25.ks:473
+msgctxt "page31.3"
+msgid "Lancer, who released his spear first, will not be exepted from this curse[line len=2]"
+msgstr "Mızrağını ilk salan Lancer da bu lanetten muaf tutulmayacak[line len=2]"
+
+#. ses: NGH0125_RAN_007b4  (Lancer)
+#: 夜編1-25.ks:489
+msgctxt "page32.0"
+msgid "The sword of the war god is approaching."
+msgstr "Savaş tanrısının kılıcı yaklaşıyor."
+
+#: 夜編1-25.ks:490
+msgctxt "page32.1"
+msgid "Once Fragarach is let loose, it cannot be stopped."
+msgstr "Fragarach bir kez salıverildi mi durdurulamaz."
+
+#: 夜編1-25.ks:491
+msgctxt "page32.2"
+msgid "The moment he used Gae Bolg against Fragarach, he had already lost. The spearman is well aware of this."
+msgstr "Gae Bolg'u Fragarach'a karşı kullandığı an zaten kaybetmişti. Mızraklı savaşçı bunu gayet iyi biliyor."
+
+#: 夜編1-25.ks:495
+msgctxt "page33.0"
+msgid "To survive an attack made by the sword of the war god, one needs to possess an auto-resurrecting Noble Phantasm, or more than one life."
+msgstr "Savaş tanrısının kılıcıyla yapılan bir saldırıdan sağ çıkmak için, kendiliğinden diriltme sağlayan bir Asil İmgeye ya da birden fazla cana sahip olmak gerekir."
+
+#: 夜編1-25.ks:496
+msgctxt "page33.1"
+msgid "In other words, \"something that is resurrected after being killed\" would be Fragarach's natural enemy."
+msgstr "Başka bir deyişle, “öldürüldükten sonra dirilen bir şey” Fragarach'ın doğal düşmanı olurdu."
+
+#: 夜編1-25.ks:497
+msgctxt "page33.2"
+msgid "Of course, Lancer does not have anything of the sort."
+msgstr "Elbette Lancer'da böyle bir şey yok."
+
+#: 夜編1-25.ks:498
+msgctxt "page33.3"
+msgid "The spearman knew the conclusion of the battle he entered before it even started."
+msgstr "Mızraklı savaşçı, daha başlamadan girdiği dövüşün sonucunu biliyordu."
+
+#: 夜編1-25.ks:509
+msgctxt "page34.0"
+msgid "At that time..."
+msgstr "O sırada..."
+
+#: 夜編1-25.ks:510
+msgctxt "page34.1"
+msgid "For only a split second, he thought he saw the man in front of him waver."
+msgstr "Bir anlığına, karşısındaki adamın titrediğini gördüğünü sandı."
+
+#. ses: NGH0125_ANR_05e97  (Avenger)
+#: 夜編1-25.ks:519
+msgctxt "page35.0"
+msgid "“[line len=3]It's not like I wanna say this."
+msgstr "“[line len=3]Bunu söylemek istediğimden değil."
+
+#. ses: NGH0125_ANR_05e98  (Avenger)
+#: 夜編1-25.ks:521
+msgctxt "page35.1"
+msgid "But I'm kinda at my wits' end here. I didn't think there'd be a time limit.”"
+msgstr "Ama çaresiz kalmış gibiyim. Süre sınırı olacağını düşünmemiştim.”"
+
+#: 夜編1-25.ks:525
+msgctxt "page36.0"
+msgid "He had no way of understanding what it meant."
+msgstr "Bunun ne anlama geldiğini kavramasının yolu yoktu."
+
+#: 夜編1-25.ks:526
+msgctxt "page36.1"
+msgid "Only,"
+msgstr "Yalnızca,"
+
+#. ses: NGH0125_ANR_05e99  (Avenger)
+#: 夜編1-25.ks:529
+msgctxt "page36.2"
+msgid "“I'm counting on you. At this rate, it's not gonna end well."
+msgstr "“Sana güveniyorum. Böyle giderse sonu iyi olmayacak."
+
+#. ses: NGH0125_ANR_05e9a  (Avenger)
+#: 夜編1-25.ks:531
+msgctxt "page36.3"
+msgid "I don't wanna see her end up like that.”"
+msgstr "Onun o hale geldiğini görmek istemiyorum.”"
+
+#: 夜編1-25.ks:533
+msgctxt "page36.4"
+msgid "That man's complaint was one he had experienced as well."
+msgstr "O adamın şikayeti, kendisinin de yaşadığı bir şeydi."
+
+#: 夜編1-25.ks:541
+msgctxt "page37.0"
+msgid "It's an old story."
+msgstr "Eski bir hikaye."
+
+#: 夜編1-25.ks:544
+msgctxt "page37.1"
+msgid "\"[line len=3]Perhaps... I wanted to be killed by your hands[line len=3]\""
+msgstr "“[line len=3]Belki de... Senin elinden öldürülmek istiyordum[line len=3]”"
+
+#: 夜編1-25.ks:547
+msgctxt "page37.2"
+msgid "In a serene voice, as in a prayer, the witch from the realm of shadows smiled."
+msgstr "Gölgeler diyarının cadısı, dua eder gibi dingin bir sesle gülümsedi."
+
+#: 夜編1-25.ks:553
+msgctxt "page38.0"
+msgid "[line len=3]Oddly enough, that's when he received his demonic spear."
+msgstr "[line len=3]Ne tuhaftır ki, iblis mızrağını o zaman aldı."
+
+#: 夜編1-25.ks:555
+msgctxt "page38.1"
+msgid "The witch was no longer human."
+msgstr "Cadı artık insan değildi."
+
+#: 夜編1-25.ks:556
+msgctxt "page38.2"
+msgid "She had excelled too much as a warrior, been too knowledgeable in sorcery, and slain too many men, gods, and spirits."
+msgstr "Bir savaşçı olarak fazla sivrilmiş, büyücülükte fazla bilgi edinmiş ve fazla sayıda insan, tanrı ve ruh öldürmüştü."
+
+#: 夜編1-25.ks:557
+msgctxt "page38.3"
+msgid "The woman who had been the only teacher that the Hound of Culann ever looked up to had been saddled with a fate where even her own death was out of her reach."
+msgstr "Culann'ın Tazısı'nın hayatta saygıyla baktığı tek öğretmen olan o kadın, kendi ölümüne bile erişemeyeceği bir kadere mahkum edilmişti."
+
+#: 夜編1-25.ks:558
+msgctxt "page38.4"
+msgid "The witch's realm will one day be sundered from the mortal world, reduced to a land of the dead."
+msgstr "Cadının diyarı bir gün fani dünyadan kopacak ve bir ölüler ülkesine dönüşecek."
+
+#: 夜編1-25.ks:559
+msgctxt "page38.5"
+msgid "The reward for a human that became too close to godhood was ascension to a plane that is neither of this world nor the next."
+msgstr "Tanrılığa fazla yaklaşan bir insanın ödülü, ne bu dünyaya ne de ötekine ait bir düzleme yükselmekti."
+
+#: 夜編1-25.ks:565
+msgctxt "page39.0"
+msgid "“What a predicament. I suppose I should have died before I became this way.”"
+msgstr "“Ne açmaz ama. Sanırım bu hale gelmeden önce ölmeliydim.”"
+
+#: 夜編1-25.ks:567
+msgctxt "page39.1"
+msgid "In the gloomy castle's garden, the witch laughed."
+msgstr "Kasvetli şatonun bahçesinde cadı güldü."
+
+#: 夜編1-25.ks:568
+msgctxt "page39.2"
+msgid "It was the same hearty laugh that he was so fond of."
+msgstr "Onun o kadar sevdiği içten kahkahaydı bu."
+
+#: 夜編1-25.ks:569
+msgctxt "page39.3"
+msgid "The beloved disciple, still but a youth, had finally arrived at the castle by the shortest route."
+msgstr "Henüz delikanlı olan sevgili öğrencisi, nihayet en kısa yoldan şatoya varmıştı."
+
+#: 夜編1-25.ks:571
+msgctxt "page39.4"
+msgid "Even so[line len=3]"
+msgstr "Yine de[line len=3]"
+
+#: 夜編1-25.ks:577
+msgctxt "page40.0"
+msgid "“If only you were born a little earlier. Young, still so young.”"
+msgstr "“Keşke biraz daha erken doğsaydın. Genç, hala o kadar gençsin ki.”"
+
+#: 夜編1-25.ks:578
+msgctxt "page40.1"
+msgid "The witch chuckled."
+msgstr "Cadı kıkırdadı."
+
+#: 夜編1-25.ks:579
+msgctxt "page40.2"
+msgid "The beloved disciple accepted it, as a mature warrior."
+msgstr "Sevgili öğrenci bunu olgun bir savaşçı gibi kabullendi."
+
+#. ses: NGH0125_RAN_007b9  (Lancer)
+#: 夜編1-25.ks:581
+msgctxt "page40.3"
+msgid "“Sorry.”"
+msgstr "“Kusura bakma.”"
+
+#: 夜編1-25.ks:583
+msgctxt "page40.4"
+msgid "He had intended to live fast, but,"
+msgstr "Hızlı yaşamayı niyet etmişti, ama,"
+
+#. ses: NGH0125_RAN_007ba  (Lancer)
+#: 夜編1-25.ks:586
+msgctxt "page40.5"
+msgid "“It seems I got too sidetracked[line len=3]”"
+msgstr "“Görünen o ki fazla oyalanmışım[line len=3]”"
+
+#: 夜編1-25.ks:590
+msgctxt "page40.6"
+msgid "...as a man, he had left the woman he loved until it was too late, and regretted it."
+msgstr "...bir erkek olarak, sevdiği kadını iş işten geçene dek bekletmiş ve bunun pişmanlığını duymuştu."
+
+#: 夜編1-25.ks:614
+msgctxt "page41.0"
+msgid "The war god's sword pierces the spearman's chest."
+msgstr "Savaş tanrısının kılıcı mızraklının göğsünü deliyor."
+
+#. ses: NGH0125_RAN_007bb  (Lancer)
+#: 夜編1-25.ks:616
+msgctxt "page41.1"
+msgid "“Kh......!”"
+msgstr "“Kh......!”"
+
+#: 夜編1-25.ks:617
+msgctxt "page41.2"
+msgid "Sharp pain, a feeling he had almost forgotten, briefly fills him with energy."
+msgstr "Neredeyse unuttuğu bir his olan keskin acı, bir an için içini enerjiyle dolduruyor."
+
+#: 夜編1-25.ks:618
+msgctxt "page41.3"
+msgid "Strength flows into the crumbling fist again."
+msgstr "Dağılmakta olan yumruğuna yeniden güç akıyor."
+
+#: 夜編1-25.ks:622
+msgctxt "page41.4"
+msgid "[line len=3]The spear has left behind but one regret."
+msgstr "[line len=3]Mızrak geride tek bir pişmanlık bıraktı."
+
+#: 夜編1-25.ks:624
+msgctxt "page41.5"
+msgid "The demonic spear only ever took away the lives of his loved ones."
+msgstr "İblis mızrağı hep yalnızca sevdiklerinin canını aldı."
+
+#: 夜編1-25.ks:625
+msgctxt "page41.6"
+msgid "His one and only close friend. His son that grew up in a distant foreign land."
+msgstr "Biricik yakın dostunun. Uzak, yabancı bir diyarda büyüyen oğlunun."
+
+#: 夜編1-25.ks:626
+msgctxt "page41.7"
+msgid "But before that, it was meant to kill a single woman."
+msgstr "Ama ondan önce, tek bir kadını öldürmesi gerekiyordu."
+
+#: 夜編1-25.ks:633
+msgctxt "page42.0"
+msgid "Thinking back, he spent his whole life getting sidetracked."
+msgstr "Geriye dönüp baktığında, bütün ömrünü oyalanarak geçirmişti."
+
+#: 夜編1-25.ks:634
+msgctxt "page42.1"
+msgid "One person is not a substitute for another, but if doing so will save someone, then he might as well accomplish now what he regretted not being able to in his youth."
+msgstr "Bir insan bir başkasının yerini tutmaz, ama bunu yapmak birini kurtaracaksa, gençliğinde yapamadığı için pişman olduğu şeyi şimdi yerine getirebilirdi."
+
+#: 夜編1-25.ks:636
+msgctxt "page42.2"
+msgid "His lips curl into a resolute grin."
+msgstr "Dudakları kararlı bir sırıtışla kıvrılıyor."
+
+#: 夜編1-25.ks:637
+msgctxt "page42.3"
+msgid "The spearman grimaces as his heart is torn apart, and,"
+msgstr "Kalbi paramparça olurken mızraklının yüzü buruşuyor ve,"
+
+#. ses: NGH0125_RAN_007bc  (Lancer)
+#: 夜編1-25.ks:640
+msgctxt "page42.4"
+msgid "“Ah, but[line len=3]why don't I ever have any luck with good women?”"
+msgstr "“Ah, ama[line len=3]neden iyi kadınlar konusunda hiç şansım yaver gitmez ki?”"
+
+#: 夜編1-25.ks:642
+msgctxt "page42.5"
+msgid "Though late in doing so, he complains about his fate."
+msgstr "Geç de olsa kaderinden yakınıyor."
+
+#. ses: NGH0125_BAZ_007bd  (Bazett)
+#: 夜編1-25.ks:658
+msgctxt "page43.0"
+msgid "“Gotcha......!”"
+msgstr "“Yakaladım......!”"
+
+#: 夜編1-25.ks:660
+msgctxt "page43.1"
+msgid "And so, the lady magus is confident in her victory."
+msgstr "Ve böylece kadın büyücü zaferinden emin."
+
+#: 夜編1-25.ks:661
+msgctxt "page43.2"
+msgid "The sword of the war god has hit its target before the enemy's lance."
+msgstr "Savaş tanrısının kılıcı, düşmanın mızrağından önce hedefini buldu."
+
+#: 夜編1-25.ks:662
+msgctxt "page43.3"
+msgid "At that moment, the enemy's attack became an \"impossible event\" that will disappear back in time."
+msgstr "O anda düşmanın saldırısı, zamanda geriye dönüp yok olacak “imkansız bir olay”a dönüştü."
+
+#: 夜編1-25.ks:663
+msgctxt "page43.4"
+msgid "This is the world's fundamental law."
+msgstr "Bu, dünyanın temel yasasıdır."
+
+#: 夜編1-25.ks:664
+msgctxt "page43.5"
+msgid "A natural result, protected by the absolute order that is time."
+msgstr "Zaman denen mutlak düzenin koruduğu doğal bir sonuç."
+
+#. ses: NGH0125_BAZ_007be  (Bazett)
+#: 夜編1-25.ks:672
+msgctxt "page44.0"
+msgid "“[line len=3]Huh?”"
+msgstr "“[line len=3]Ha?”"
+
+#: 夜編1-25.ks:674
+msgctxt "page44.1"
+msgid "Yet there is another law for her to learn."
+msgstr "Oysa öğrenmesi gereken bir yasa daha var."
+
+#: 夜編1-25.ks:675
+msgctxt "page44.2"
+msgid "A concept may be defeated by another concept."
+msgstr "Bir kavram, başka bir kavramla yenilebilir."
+
+#: 夜編1-25.ks:676
+msgctxt "page44.3"
+msgid "The spearman is no exception to the curse of time, either."
+msgstr "Mızraklı savaşçı da zamanın lanetinden muaf değil."
+
+#. ses: NGH0125_BAZ_007bf  (Bazett)
+#: 夜編1-25.ks:743
+msgctxt "page45.0"
+msgid "It ruptures."
+msgstr "Patlayıp yırtılıyor."
+
+#: 夜編1-25.ks:744
+msgctxt "page45.1"
+msgid "Like a flash of lightning, the sharp tip pierces through her ribcage. The moment it shoots through the heart, the spear becomes a thousand sharp thorns, destroying the female magus' body from within."
+msgstr "Bir şimşek çakması gibi sivri uç göğüs kafesini delip geçiyor. Kalbi delip çıktığı anda mızrak binlerce keskin dikene dönüşüp kadın büyücünün bedenini içeriden parçalıyor."
+
+#. ses: NGH0125_BAZ_007c0  (Bazett)
+#: 夜編1-25.ks:757
+msgctxt "page46.0"
+msgid "“Ah[line len=3]This, spear.”"
+msgstr "“Ah[line len=3]Bu, mızrak.”"
+
+#: 夜編1-25.ks:759
+msgctxt "page46.1"
+msgid "Her body breaks open."
+msgstr "Bedeni yarılıp açılıyor."
+
+#: 夜編1-25.ks:760
+msgctxt "page46.2"
+msgid "Pain and surprise force out her sealed memories."
+msgstr "Acı ve şaşkınlık, mühürlenmiş anılarını dışarı zorluyor."
+
+#: 夜編1-25.ks:769
+msgctxt "page47.0"
+msgid "Fragarach may be the curse that alters the order of events, but this spear is a weapon that truly reverses the cause and effect itself."
+msgstr "Fragarach olayların sırasını değiştiren lanet olabilir, ama bu mızrak neden-sonucun kendisini gerçekten tersine çeviren bir silah."
+
+#: 夜編1-25.ks:770
+msgctxt "page47.1"
+msgid "The moment its true name is revealed, Gae Bolg has already pierced the enemy's heart."
+msgstr "Gerçek ismi açığa vurulduğu anda Gae Bolg düşmanın kalbini çoktan delmişti."
+
+#: 夜編1-25.ks:771
+msgctxt "page47.2"
+msgid "Thus[line len=3]even going back in time to kill its master is useless."
+msgstr "Dolayısıyla[line len=3]zamanda geriye gidip sahibini öldürmek bile işe yaramaz."
+
+#: 夜編1-25.ks:772
+msgctxt "page47.3"
+msgid "For a spear that already held the piercing of the adversary's heart as the result, even the death of its master will not prevent this duty from being fulfilled."
+msgstr "Düşmanın kalbini delmeyi sonuç olarak zaten elinde tutan bir mızrak için, sahibinin ölümü bile bu görevin yerine gelmesini engellemeyecektir."
+
+#: 夜編1-25.ks:777
+msgctxt "page48.0"
+msgid "...Yeah, that's how it was."
+msgstr "...Evet, işte böyle olmuştu."
+
+#: 夜編1-25.ks:778
+msgctxt "page48.1"
+msgid "Her dying brain cannot recognize the enemy in front of her eyes, yet..."
+msgstr "Ölmekte olan beyni gözünün önündeki düşmanı tanıyamıyor, yine de..."
+
+#: 夜編1-25.ks:779
+msgctxt "page48.2"
+msgid "This was a clash between two opposing rules."
+msgstr "Bu, birbirine zıt iki kuralın çarpışmasıydı."
+
+#: 夜編1-25.ks:780
+msgctxt "page48.3"
+msgid "This man is the only opponent in this world that would revert it to the natural order[line len=3]"
+msgstr "Bu adam, dünyada onu doğal düzene geri döndürecek tek rakip[line len=3]"
+
+#. ses: NGH0125_RAN_007c1  (Lancer)
+#: 夜編1-25.ks:787
+msgctxt "page49.0"
+msgid "“I didn't say goodbye to you back then.”"
+msgstr "“O zaman sana veda etmemiştim.”"
+
+#: 夜編1-25.ks:789
+msgctxt "page49.1"
+msgid "She notices the spearman before her."
+msgstr "Önündeki mızraklı savaşçıyı fark ediyor."
+
+#: 夜編1-25.ks:790
+msgctxt "page49.2"
+msgid "A little far."
+msgstr "Biraz uzakta."
+
+#: 夜編1-25.ks:791
+msgctxt "page49.3"
+msgid "Even if she reaches out as far as she can, she would just barely fail to reach him."
+msgstr "Elini uzanabildiği kadar uzatsa bile ona kıl payı yetişemeyecek."
+
+#. ses: NGH0125_RAN_007c2  (Lancer)
+#: 夜編1-25.ks:797
+msgctxt "page50.0"
+msgid "“...You forgot something. Here, I'll give it back.”"
+msgstr "“...Bir şey unutmuşsun. Al, geri veriyorum.”"
+
+#: 夜編1-25.ks:804
+msgctxt "page50.1"
+msgid "The spear is pulled out."
+msgstr "Mızrak çekilip çıkarılıyor."
+
+#: 夜編1-25.ks:806
+msgctxt "page50.2"
+msgid "With a clank, something hard drops to the ground."
+msgstr "Sert bir şey şıngırdayarak yere düşüyor."
+
+#: 夜編1-25.ks:807
+msgctxt "page50.3"
+msgid "Unable to keep upright, the magus' body collapses."
+msgstr "Dik duramayan büyücünün bedeni yığılıyor."
+
+#: 夜編1-25.ks:825
+msgctxt "page51.0"
+msgid "She falls over into a pool of her own blood."
+msgstr "Kendi kanından bir gölcüğün içine devriliyor."
+
+#: 夜編1-25.ks:826
+msgctxt "page51.1"
+msgid "With her pupils already fading..."
+msgstr "Göz bebekleri çoktan sönmeye başlamışken..."
+
+#. ses: NGH0125_BAZ_007c3  (Bazett)
+#: 夜編1-25.ks:829
+msgctxt "page51.2"
+msgid "“[line len=3], ah.”"
+msgstr "“[line len=3], ah.”"
+
+#: 夜編1-25.ks:831
+msgctxt "page51.3"
+msgid "She finds the earring carved from ore, rolling on the ground."
+msgstr "Yerde yuvarlanan, cevherden oyulmuş küpeyi buluyor."
+
+#: 夜編1-25.ks:832
+msgctxt "page51.4"
+msgid "She remembers it."
+msgstr "Onu hatırlıyor."
+
+#: 夜編1-25.ks:834
+msgctxt "page51.5"
+msgid "She remembers it, so she manages to reach out and grasp it tightly."
+msgstr "Hatırlıyor, bu yüzden elini uzatıp onu sımsıkı kavramayı başarıyor."
+
+#: 夜編1-25.ks:836
+msgctxt "page51.6"
+msgid "This action uses up half of her remaining life, but the feeling of the stone in her palm makes her happy enough for it to be worth it."
+msgstr "Bu hareket kalan ömrünün yarısını tüketiyor, ama avcundaki taşın hissi onu buna değecek kadar mutlu ediyor."
+
+#. ses: NGH0125_BAZ_007c4  (Bazett)
+#: 夜編1-25.ks:861
+msgctxt "page52.0"
+msgid "“I know this. This, you know...”"
+msgstr "“Bunu biliyorum. Bu, biliyor musun...”"
+
+#: 夜編1-25.ks:864
+msgctxt "page52.1"
+msgid "Lying on the ground, she tries to reach into her pocket."
+msgstr "Yerde yatarken elini cebine atmaya çalışıyor."
+
+#: 夜編1-25.ks:866
+msgctxt "page52.2"
+msgid "But her arms can no longer move. She cannot take out the amulet she has stowed away."
+msgstr "Ama kolları artık kıpırdamıyor. Sakladığı muskayı çıkaramıyor."
+
+#. ses: NGH0125_BAZ_007c5  (Bazett)
+#: 夜編1-25.ks:872
+msgctxt "page53.0"
+msgid "“Ah... Hey, wait."
+msgstr "“Ah... Hey, bekle."
+
+#. ses: NGH0125_BAZ_007c6  (Bazett)
+#: 夜編1-25.ks:874
+msgctxt "page53.1"
+msgid "I.. I, have, one, too...”"
+msgstr "Ben.. Benim, de, bir tane, var...”"
+
+#: 夜編1-25.ks:876
+msgctxt "page53.2"
+msgid "She doesn't understand what she's trying to say herself."
+msgstr "Ne demeye çalıştığını kendisi de anlamıyor."
+
+#: 夜編1-25.ks:877
+msgctxt "page53.3"
+msgid "But the fact that she can't show what's inside her pocket fills her with so much sorrow, she becomes that much further away from understanding."
+msgstr "Ama cebindekini gösterememek onu o kadar büyük bir hüzne boğuyor ki, anlamaktan bir o kadar daha uzaklaşıyor."
+
+#: 夜編1-25.ks:885
+msgctxt "page54.0"
+msgid "The spearman is leaving."
+msgstr "Mızraklı savaşçı gidiyor."
+
+#: 夜編1-25.ks:886
+msgctxt "page54.1"
+msgid "Eyes full of sorrow, the magus happily repeats again and again,"
+msgstr "Gözleri hüzün dolu büyücü, mutlulukla tekrar tekrar söylüyor,"
+
+#. ses: NGH0125_BAZ_007c7  (Bazett)
+#: 夜編1-25.ks:889
+msgctxt "page54.2"
+msgid "“Wai...t... I, have one... have one...[waitvoice time=8400][noise monocro=0 type=ltDodge opacity=168] have one...[waitvoice time=11200][wait canskip=0 time=500] have,[waitvoice time=13800][stopnoise] one[line len=3]”"
+msgstr "“Bek...le... Bende, bir tane var... bir tane var...[waitvoice time=8400][noise monocro=0 type=ltDodge opacity=168] bir tane var...[waitvoice time=11200][wait canskip=0 time=500] var,[waitvoice time=13800][stopnoise] bir tane[line len=3]”"
+
+#: 夜編1-25.ks:891
+msgctxt "page54.3"
+msgid "Ten seconds later, even that has stopped."
+msgstr "On saniye sonra bu bile kesiliyor."
+
+#: 夜編1-25.ks:892
+msgctxt "page54.4"
+msgid "All told, it took one minute."
+msgstr "Her şey toplam bir dakika sürdü."
+
+#: 夜編1-25.ks:893
+msgctxt "page54.5"
+msgid "Lancer's prediction was painfully accurate."
+msgstr "Lancer'ın tahmini acı verecek kadar isabetliydi."
+
+#. ses: NGH0125_RAN_007c8  (Lancer)
+#: 夜編1-25.ks:908
+msgctxt "page55.0"
+msgid "“Man, that wasn't worth it.”"
+msgstr "“Vay be, buna değmezdi.”"
+
+#: 夜編1-25.ks:911
+msgctxt "page55.1"
+msgid "Stepping away from Bazett's corpse, Lancer lets out a heavy sigh."
+msgstr "Bazett'in cesedinden uzaklaşan Lancer derin bir iç çekiyor."
+
+#: 夜編1-25.ks:912
+msgctxt "page55.2"
+msgid "He is using his spear like a walking stick to support his bloodstained body."
+msgstr "Kana bulanmış bedenini desteklemek için mızrağını baston gibi kullanıyor."
+
+#. ses: NGH0125_SHI_007c9  (Shirou)
+#: 夜編1-25.ks:917
+msgctxt "page56.0"
+msgid "...In any case, the outcome is clear."
+msgstr "...Her halükarda sonuç belli."
+
+#: 夜編1-25.ks:918
+msgctxt "page56.1"
+msgid "The only one left is Bazett's Servant, Avenger."
+msgstr "Geriye yalnızca Bazett'in Hizmetkarı Avenger kaldı."
+
+#: 夜編1-25.ks:919
+msgctxt "page56.2"
+msgid "Without his Master, he shouldn't put up too much of a fight."
+msgstr "Efendisi olmadan fazla direnemez herhalde."
+
+#. ses: NGH0125_ANR_007ca  (Avenger)
+#: 夜編1-25.ks:925
+msgctxt "page57.0"
+msgid "“Well done."
+msgstr "“Aferin."
+
+#. ses: NGH0125_ANR_007cb  (Avenger)
+#: 夜編1-25.ks:927
+msgctxt "page57.1"
+msgid "So, got anything left to take me on, Lancer?”"
+msgstr "Eee, benimle kapışacak halin kaldı mı, Lancer?”"
+
+#. ses: NGH0125_RAN_007cc  (Lancer)
+#: 夜編1-25.ks:930
+msgctxt "page57.2"
+msgid "“I'd like to say yes. But, well,"
+msgstr "“Var demek isterdim. Ama, eh,"
+
+#. ses: NGH0125_RAN_007cd  (Lancer)
+#: 夜編1-25.ks:932
+msgctxt "page57.3"
+msgid "guess that just ain't happening with me like this.”"
+msgstr "bu halimle pek öyle olacağa benzemiyor.”"
+
+#: 夜編1-25.ks:936
+msgctxt "page58.0"
+msgid "Lancer's body is fading away."
+msgstr "Lancer'ın bedeni solup siliniyor."
+
+#: 夜編1-25.ks:937
+msgctxt "page58.1"
+msgid "...The battle between Fragarach and Gae Bolg was one of mutual destruction."
+msgstr "...Fragarach ile Gae Bolg arasındaki dövüş karşılıklı yok oluştu."
+
+#: 夜編1-25.ks:938
+msgctxt "page58.2"
+msgid "Each received a blow, so there's no reason why Lancer would be the only survivor."
+msgstr "İkisi de birer darbe aldı, o yüzden sağ kalanın yalnızca Lancer olması için bir sebep yok."
+
+#. ses: NGH0125_RAN_007ce  (Lancer)
+#: 夜編1-25.ks:945
+msgctxt "page59.0"
+msgid "“Sorry 'bout that. Do whatever you want from here on out."
+msgstr "“Kusura bakma. Bundan sonrasında canın ne isterse onu yap."
+
+#. ses: NGH0125_RAN_007cf  (Lancer)
+#: 夜編1-25.ks:948
+msgctxt "page59.1"
+msgid "After all, my work here is done. Right, kid?”"
+msgstr "Ne de olsa buradaki işim bitti. Değil mi, evlat?”"
+
+#: 夜編1-25.ks:949
+msgctxt "page59.2"
+msgid "This must be a true man's spirit."
+msgstr "Gerçek bir erkek ruhu bu olsa gerek."
+
+#: 夜編1-25.ks:952
+msgctxt "page59.3"
+msgid "Muttering something about losing face, he soon disappears."
+msgstr "Yüz karası gibi bir şeyler mırıldanarak çok geçmeden gözden kayboluyor."
+
+#. ses: NGH0125_SHI_007d0  (Shirou)
+#: 夜編1-25.ks:957
+msgctxt "page60.0"
+msgid "...But what now?"
+msgstr "...Peki şimdi ne olacak?"
+
+#: 夜編1-25.ks:958
+msgctxt "page60.1"
+msgid "Bazett, thought to be the one reproducing the Holy Grail War, is now defeated."
+msgstr "Kutsal Kase Savaşı'nı yeniden canlandıran kişi olduğu düşünülen Bazett artık yenildi."
+
+#: 夜編1-25.ks:959
+msgctxt "page60.2"
+msgid "There's no dramatic change yet, but we should be freed from the binds of these four days at dawn[line len=3]"
+msgstr "Henüz çarpıcı bir değişiklik yok, ama şafakta bu dört günün zincirlerinden kurtulmamız gerek[line len=3]"
+
+#. ses: NGH0125_ANR_007d1  (Avenger)
+#: 夜編1-25.ks:963
+msgctxt "page61.0"
+msgid "“As if. Just killing Bazett ain't gonna stop the Holy Grail War. After all, as long as I'm here, the girl's gonna keep coming back to life, over and over.”"
+msgstr "“Daha neler. Bazett'i öldürmek Kutsal Kase Savaşı'nı durdurmaya yetmez. Ne de olsa ben burada olduğum sürece kız tekrar tekrar hayata dönüp duracak.”"
+
+#: 夜編1-25.ks:965
+msgctxt "page61.1"
+msgid "The shadow laughs."
+msgstr "Gölge gülüyor."
+
+#: 夜編1-25.ks:966
+msgctxt "page61.2"
+msgid "His Master is dead, yet Avenger seems to be unaffected."
+msgstr "Efendisi öldü, ama Avenger bundan etkilenmiş görünmüyor."
+
+#. ses: NGH0125_SHI_007d2  (Shirou)
+#: 夜編1-25.ks:970
+msgctxt "page62.0"
+msgid "“You[line len=3]”"
+msgstr "“Sen[line len=3]”"
+
+#. ses: NGH0125_ANR_007d3  (Avenger)
+#: 夜編1-25.ks:972
+msgctxt "page62.1"
+msgid "“Hey, wait, calm down."
+msgstr "“Hey, dur, sakin ol."
+
+#. ses: NGH0125_ANR_007d4  (Avenger)
+#: 夜編1-25.ks:974
+msgctxt "page62.2"
+msgid "You went to all the trouble of killing Bazett. Now you get a special show.”"
+msgstr "Bazett'i öldürmek için onca zahmete girdin. Şimdi özel bir gösteri izleyeceksin.”"
+
+#. ses: NGH0125_SHI_007d5  (Shirou)
+#: 夜編1-25.ks:988
+msgctxt "page63.0"
+msgid "The moon is dyed black."
+msgstr "Ay kararıyor."
+
+#: 夜編1-25.ks:989
+msgctxt "page63.1"
+msgid "All of a sudden, those beasts have gathered around the church."
+msgstr "Birdenbire o canavarlar kilisenin etrafında toplanmış."
+
+#: 夜編1-25.ks:1002
+msgctxt "page64.0"
+msgid "\"Failed Failed Failed[line len=3]!\"[rf]"
+msgstr "“Başarısız Başarısız Başarısız[line len=3]!”[rf]"
+
+#. ses: NGH0125_SHI_007d6  (Shirou)
+#: 夜編1-25.ks:1008
+msgctxt "page65.0"
+msgid "“Kuh......[waitvoice time=2100][wait canskip=0 time=800] Wait, what the...?"
+msgstr "“Kuh......[waitvoice time=2100][wait canskip=0 time=800] Dur, ne oluyor...?"
+
+#. ses: NGH0125_SHI_007d7  (Shirou)
+#: 夜編1-25.ks:1010
+msgctxt "page65.1"
+msgid "They aren't going to attack...?”"
+msgstr "Saldırmayacaklar mı...?”"
+
+#: 夜編1-25.ks:1012
+msgctxt "page65.2"
+msgid "The beasts aren't moving an inch."
+msgstr "Canavarlar bir santim bile kıpırdamıyor."
+
+#: 夜編1-25.ks:1013
+msgctxt "page65.3"
+msgid "Their glittering eyes are transfixed not on me, but on the Servant."
+msgstr "Parıldayan gözleri bana değil, Hizmetkara dikilmiş."
+
+#: 夜編1-25.ks:1014
+msgctxt "page65.4"
+msgid "...Delighted by the failure of another, distorted by the perverted glee."
+msgstr "...Bir başkasının başarısızlığından haz duyan, sapkın bir neşeyle çarpılmış."
+
+#: 夜編1-25.ks:1024
+msgctxt "page66.0"
+msgid "\"Yes, Yes, Again, Failed Again[line len=3]!\"[rf]"
+msgstr "“Evet, Evet, Yine, Yine Başarısız[line len=3]!”[rf]"
+
+#. ses: NGH0125_ANR_007d8  (Avenger)
+#: 夜編1-25.ks:1034
+msgctxt "page67.0"
+msgid "“...Dammit. I lost my Master, so I guess I gotta join them now.”"
+msgstr "“...Lanet olsun. Efendimi kaybettim, sanırım artık onlara katılmam gerekiyor.”"
+
+#: 夜編1-25.ks:1036
+msgctxt "page67.1"
+msgid "Spoken like a condemned criminal, terrified of the ultimate punishment."
+msgstr "En ağır cezadan dehşete düşmüş bir idam mahkumu gibi konuşuyor."
+
+#: 夜編1-25.ks:1037
+msgctxt "page67.2"
+msgid "\"Ah, I don't want this,\" he says."
+msgstr "“Ah, bunu istemiyorum” diyor."
+
+#: 夜編1-25.ks:1048
+msgctxt "page67.3"
+msgid "The Servant genuinely begs me to help, then..."
+msgstr "Hizmetkar benden içtenlikle yardım dileniyor, sonra..."
+
+#: 夜編1-25.ks:1049
+msgctxt "page67.4"
+msgid "With a tearing sound, he transforms into a hideous monster."
+msgstr "Bir yırtılma sesiyle iğrenç bir canavara dönüşüyor."
+
+#: 夜編1-25.ks:1061
+msgctxt "page68.0"
+msgid "\"Yes Yes Yes[line len=3]!\"[rf]"
+msgstr "“Evet Evet Evet[line len=3]!”[rf]"
+
+#. ses: NGH0125_SHI_007d9  (Shirou)
+#: 夜編1-25.ks:1065
+msgctxt "page69.0"
+msgid "“Wha[line len=3]What the hell are you?”"
+msgstr "“Ne[line len=3]Sen de neyin nesisin?”"
+
+#: 夜編1-25.ks:1067
+msgctxt "page69.1"
+msgid "He's the same."
+msgstr "O da aynı."
+
+#: 夜編1-25.ks:1068
+msgctxt "page69.2"
+msgid "The Servant Avenger's entire body is melting, morphing into the shape of one of those beasts[line len=3]"
+msgstr "Hizmetkar Avenger'ın bütün bedeni eriyor, o canavarlardan birinin şekline bürünüyor[line len=3]"
+
+#. ses: NGH0125_ANR_007da  (Avenger)
+#: 夜編1-25.ks:1079
+msgctxt "page70.0"
+msgid "“This is how I fail."
+msgstr "“Ben böyle başarısız oluyorum."
+
+#. ses: NGH0125_ANR_007db  (Avenger)
+#: 夜編1-25.ks:1081
+msgctxt "page70.1"
+msgid "Look closely, Emiya Shirou. This is my true form. I'll keep losing forever. I'll keep dying forever."
+msgstr "İyi bak, Emiya Shirou. Gerçek halim bu. Sonsuza dek kaybetmeye devam edeceğim. Sonsuza dek ölmeye devam edeceğim."
+
+#. ses: NGH0125_ANR_007dc  (Avenger)
+#: 夜編1-25.ks:1083
+msgctxt "page70.2"
+msgid "As long as I'm here, the Holy Grail War will not end.”"
+msgstr "Ben burada olduğum sürece Kutsal Kase Savaşı bitmeyecek.”"
+
+#: 夜編1-25.ks:1097
+msgctxt "page71.0"
+msgid "\"You Too, You Too, You Too...!\"[rf]"
+msgstr "“Sen de, Sen de, Sen de...!”[rf]"
+
+#: 夜編1-25.ks:1100
+msgctxt "page72.0"
+msgid "His body is shivering."
+msgstr "Bedeni titriyor."
+
+#: 夜編1-25.ks:1101
+msgctxt "page72.1"
+msgid "The thing that used to be Avenger, despite being terrified by the surrounding beasts and bleeding profusely all over its body, holds onto its sanity and continues to cry out."
+msgstr "Bir zamanlar Avenger olan şey, etrafındaki canavarlardan dehşete kapılmış ve her yerinden bol bol kanıyor olsa da aklına tutunup haykırmayı sürdürüyor."
+
+#. ses: NGH0125_ANR_007dd  (Avenger)
+#: 夜編1-25.ks:1110
+msgctxt "page73.0"
+msgid "“Listen, go to the [font italic=1]Heaven's Cup[rf][line len=3] [waitvoice time=4900]Ha, kuh, yaa, guh, [waitvoice time=9800]fill the blank spaces.[waitvoice time=11900] Stop.[waitvoice time=13400] Fill the Holy Grail.[waitvoice time=16500] Stop it, stop it.[waitvoice time=20300] Erase all the possibilities.[waitvoice time=22800] Stop it stop it stop it, can't see can't see can't see anything...![waitvoice time=30800] Yes, come and kill the real me,[waitvoice time=35400] stop it, stop it, don't come,[waitvoice time=40700] if you come to kill me, I'll kill you too...!!!!”"
+msgstr "“Dinle, [font italic=1]Heaven's Cup[rf]'a git[line len=3] [waitvoice time=4900]Ha, kuh, yaa, guh, [waitvoice time=9800]boşlukları doldur.[waitvoice time=11900] Dur.[waitvoice time=13400] Kutsal Kaseyi doldur.[waitvoice time=16500] Kes şunu, kes şunu.[waitvoice time=20300] Bütün olasılıkları sil.[waitvoice time=22800] Kes şunu kes şunu kes şunu, göremiyorum göremiyorum hiçbir şey göremiyorum...![waitvoice time=30800] Evet, gel de asıl beni öldür,[waitvoice time=35400] dur, dur, gelme,[waitvoice time=40700] beni öldürmeye gelirsen ben de seni öldürürüm...!!!!”"
+
+#: 夜編1-25.ks:1114
+msgctxt "page74.0"
+msgid "...The black shadow is being devoured by the beasts."
+msgstr "...Kara gölge canavarlar tarafından yutuluyor."
+
+#: 夜編1-25.ks:1115
+msgctxt "page74.1"
+msgid "The ceremony did not take much time."
+msgstr "Ayin fazla zaman almadı."
+
+#: 夜編1-25.ks:1116
+msgctxt "page74.2"
+msgid "The beasts are disappearing one by one, and then finally, in its place..."
+msgstr "Canavarlar birer birer kayboluyor ve sonunda, onların yerinde..."
+
+#: 夜編1-25.ks:1127
+msgctxt "page74.3"
+msgid "Lacking all signs of intelligence, a new hideous creature is crouching in front of me."
+msgstr "Hiçbir zeka belirtisi taşımayan yeni bir iğrenç yaratık önümde çömelmiş duruyor."
+
+#. ses: NGH0125_ANR_007de  (Avenger)
+#: 夜編1-25.ks:1138
+msgctxt "page75.0"
+msgid "Our eyes meet."
+msgstr "Göz göze geliyoruz."
+
+#: 夜編1-25.ks:1139
+msgctxt "page75.1"
+msgid "The creature tilts its head curiously, and then hops into the bushes like a frog."
+msgstr "Yaratık merakla başını yana eğiyor ve sonra bir kurbağa gibi çalıların içine zıplıyor."
+
+#. ses: NGH0125_SHI_007df  (Shirou)
+#: 夜編1-25.ks:1147
+msgctxt "page76.0"
+msgid "...I'm the only one left in the square."
+msgstr "...Meydanda kalan yalnızca benim."
+
+#: 夜編1-25.ks:1148
+msgctxt "page76.1"
+msgid "Bazett's body has disappeared without a trace as well. Returned to the first day, probably."
+msgstr "Bazett'in cesedi de iz bırakmadan kayboldu. İlk güne dönmüş olmalı."
+
+#. ses: NGH0125_SHI_007e0  (Shirou)
+#: 夜編1-25.ks:1157
+msgctxt "page77.0"
+msgid "“...Heaven's... Cup...?”"
+msgstr "“...Heaven's... Cup...?”"
+
+#: 夜編1-25.ks:1159
+msgctxt "page77.1"
+msgid "The words are familiar."
+msgstr "Bu sözler tanıdık."
+
+#: 夜編1-25.ks:1160
+msgctxt "page77.2"
+msgid "Heaven's Cup. In the Holy Grail War six months ago, there was a little girl that went by that name."
+msgstr "Heaven's Cup. Altı ay önceki Kutsal Kase Savaşı'nda bu adla anılan küçük bir kız vardı."
+
+#: 夜編1-25.ks:1161
+msgctxt "page77.3"
+msgid "...That should be the last piece of this puzzle."
+msgstr "...Bu yapbozun son parçası olsa gerek."
+
+#: 夜編1-25.ks:1162
+msgctxt "page77.4"
+msgid "On that day, awaiting its end with the break of dawn..."
+msgstr "O gün, sonunu şafağın sökmesiyle bekleyen..."
+
+#: 夜編1-25.ks:1163
+msgctxt "page77.5"
+msgid "In the winter castle where the little girl waits, the last path will be revealed[line len=3]"
+msgstr "Küçük kızın beklediği kış şatosunda, son yol açığa çıkacak[line len=3]"
+

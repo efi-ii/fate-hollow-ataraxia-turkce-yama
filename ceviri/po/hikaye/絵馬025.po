@@ -1,0 +1,179 @@
+# Fate/hollow ataraxia - 絵馬025.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬025.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__25_RIN_0000  (Rin)
+#: 絵馬025.ks:5
+msgctxt "page0.0"
+msgid "“Leysritt's primary weapon, the \"halberd.\""
+msgstr "“Leysritt'in ana silahı “teber”."
+
+#. ses: EMA__25_RIN_0001  (Rin)
+#: 絵馬025.ks:7
+msgctxt "page0.1"
+msgid "A spear with an axe, familiar from RPGs.[br][wait canskip=0 time=400][chgfg time=400 storage=凛巫女服02a(中) last=凛巫女服01a(中)]I'll leave the commentary on this weird weapon to you.”"
+msgstr "RPG'lerden aşina olunan, baltalı bir mızrak.[br][wait canskip=0 time=400][chgfg time=400 storage=凛巫女服02a(中) last=凛巫女服01a(中)]Bu tuhaf silahın yorumunu sana bırakıyorum.”"
+
+#. ses: EMA__25_ARC_0000  (Archer)
+#: 絵馬025.ks:12
+msgctxt "page1.0"
+msgid "“...Are you sure?”"
+msgstr "“...Emin misin?”"
+
+#. ses: EMA__25_RIN_0010  (Rin)
+#: 絵馬025.ks:17
+msgctxt "page2.0"
+msgid "“Go for it!”"
+msgstr "“Hadi bakalım!”"
+
+#. ses: EMA__25_ARC_0010  (Archer)
+#: 絵馬025.ks:22
+msgctxt "page3.0"
+msgid "“Fine,[wait canskip=0 time=400][chgfg time=300 storage=アーチャー神主01g(中) last=アーチャー神主01i(中)] I'll accept[line len=3]”"
+msgstr "“Peki,[wait canskip=0 time=400][chgfg time=300 storage=アーチャー神主01g(中) last=アーチャー神主01i(中)] kabul ediyorum[line len=3]”"
+
+#. ses: EMA__25_ARC_0020  (Archer)
+#: 絵馬025.ks:39
+msgctxt "page4.0"
+msgid "“The halberd, as you can see, can be used for cutting, slashing, and stabbing. However, it is inferior when compared to the normal sword, axe, or spear.”"
+msgstr "“Teber, gördüğün gibi, kesmek, biçmek ve saplamak için kullanılabilir. Ancak sıradan bir kılıç, balta ya da mızrakla karşılaştırıldığında daha zayıftır.”"
+
+#. ses: EMA__25_ARC_0030  (Archer)
+#: 絵馬025.ks:45
+msgctxt "page5.0"
+msgid "“This weapon is used almost exclusively to trip the opponent.[wm canskip=0][wait canskip=0 time=400][chgfg time=300 storage=アーチャー神主01a(近) textoff=0] In short, to put them in a position where you can kill them easily.”"
+msgstr "“Bu silah neredeyse yalnızca rakibe çelme takmak için kullanılır.[wm canskip=0][wait canskip=0 time=400][chgfg time=300 storage=アーチャー神主01a(近) textoff=0] Kısacası onları kolayca öldürebileceğin bir konuma sokmak için.”"
+
+#. ses: EMA__25_ARC_0040  (Archer)
+#: 絵馬025.ks:51
+msgctxt "page6.0"
+msgid "“The shape of the tip is designed to drag down an enemy on horseback. For its original use, it's a very easy weapon to handle[line len=3]”"
+msgstr "“Ucunun şekli, at üstündeki düşmanı aşağı çekmek üzere tasarlanmıştır. Asıl kullanımı bakımından idaresi çok kolay bir silahtır[line len=3]”"
+
+#. ses: EMA__25_ARC_0050  (Archer)
+#: 絵馬025.ks:56
+msgctxt "page7.0"
+msgid "“But this halberd is an extreme case."
+msgstr "“Ama bu teber uç bir örnek."
+
+#. ses: EMA__25_ARC_0051  (Archer)
+#: 絵馬025.ks:58
+msgctxt "page7.1"
+msgid "Firstly, it is too heavy for most men to wield.[wait canskip=0 time=400][chgfg time=300 storage=アーチャー神主01b(近)] Quite an inhuman weapon.”"
+msgstr "Her şeyden önce, çoğu adamın kullanamayacağı kadar ağır.[wait canskip=0 time=400][chgfg time=300 storage=アーチャー神主01b(近)] Epey insanlık dışı bir silah.”"
+
+#. ses: EMA__25_ARC_0060  (Archer)
+#: 絵馬025.ks:63
+msgctxt "page8.0"
+msgid "“If a rational Servant had it, they would recognize it as illogical and discard it. Fighting barehanded would be preferable to that.”"
+msgstr "“Aklı başında bir Hizmetkarın elinde olsaydı mantıksız bulup atardı. Çıplak elle dövüşmek bile ondan iyi olurdu.”"
+
+#. ses: EMA__25_ARC_0070  (Archer)
+#: 絵馬025.ks:68
+msgctxt "page9.0"
+msgid "“But, the one wielding it is the Einzbern's man-made doll, a homunculus.”"
+msgstr "“Ama onu kullanan, Einzbern'in insan yapımı bebeği, bir homunkulus.”"
+
+#. ses: EMA__25_ARC_0080  (Archer)
+#: 絵馬025.ks:73
+msgctxt "page10.0"
+msgid "“They do not tire, and have strength equal to that of a Servant. No, probably even surpassing that... but the threat they pose is another story. [wait canskip=0 time=400]Back to the weapon.”"
+msgstr "“Yorulmazlar ve bir Hizmetkarınkine denk güçleri var. Hayır, muhtemelen onu bile aşar... ama yarattıkları tehdit ayrı mesele. [wait canskip=0 time=400]Silaha dönelim.”"
+
+#. ses: EMA__25_ARC_0090  (Archer)
+#: 絵馬025.ks:78
+msgctxt "page11.0"
+msgid "“At first glance, this halberd seems to be a replica of an antique, but there's no doubt that the latest Einzbern technology has been used to make it.”"
+msgstr "“İlk bakışta bu teber antika bir silahın kopyası gibi görünüyor, ama yapımında Einzbern'in en son teknolojisinin kullanıldığına şüphe yok.”"
+
+#. ses: EMA__25_ARC_0100  (Archer)
+#: 絵馬025.ks:83
+msgctxt "page12.0"
+msgid "“So of course it also has various magical properties.[br][chgfg time=300 storage=アーチャー神主01c(近)]　Especially since the homunculi had to consider the possibility of facing many different weapons or even Noble Phantasms[line len=3]”"
+msgstr "“Dolayısıyla elbette çeşitli büyülü özellikleri de var.[br][chgfg time=300 storage=アーチャー神主01c(近)]　Özellikle homunkulusların pek çok farklı silahla, hatta Asil İmgelerle karşılaşma ihtimalini hesaba katması gerektiğinden[line len=3]”"
+
+#. ses: EMA__25_ARC_0110  (Archer)
+#: 絵馬025.ks:88
+msgctxt "page13.0"
+msgid "“It is a weapon that is tough rather than sharp.[br]　It was forged to give priority to winning. Thus it functions as offensive armor.”"
+msgstr "“Keskin olmaktan çok dayanıklı bir silah.[br]　Kazanmaya öncelik verilerek dövülmüş. Böylece saldırı zırhı işlevi görüyor.”"
+
+#. ses: EMA__25_RIN_0020  (Rin)
+#: 絵馬025.ks:94
+msgctxt "page14.0"
+msgid "“Attacking with armor? Sounds downright... offensive.”"
+msgstr "“Zırhla saldırmak mı? Kulağa düpedüz... saldırgan geliyor.”"
+
+#. ses: EMA__25_ARC_0120  (Archer)
+#: 絵馬025.ks:99
+msgctxt "page15.0"
+msgid "“[line len=3]Mhmm.[wait canskip=0 time=400][loopmove both=1 time=1200 path=(518,127,255,1000)(537,144,255,1000)(559,144,255,1000)(583,127,255,1000)(559,144,255,1000)(537,144,255,1000)(518,127,255,1000) mover=RestiveMover storage=凛巫女服01m(遠) accel=1 frame=1 decel=2 spline=1][chgfg time=300 storage=アーチャー神主01a(近)] Anyway, the material suited for this is a material even better than the Tungsten steel, which can pierce through a tank. [wait canskip=0 time=400]\"Rhenium.\"”"
+msgstr "“[line len=3]Hı hı.[wait canskip=0 time=400][loopmove both=1 time=1200 path=(518,127,255,1000)(537,144,255,1000)(559,144,255,1000)(583,127,255,1000)(559,144,255,1000)(537,144,255,1000)(518,127,255,1000) mover=RestiveMover storage=凛巫女服01m(遠) accel=1 frame=1 decel=2 spline=1][chgfg time=300 storage=アーチャー神主01a(近)] Neyse, buna uygun malzeme, tankı bile delebilen tungsten çeliğinden daha üstün bir malzeme. [wait canskip=0 time=400]“Renyum.””"
+
+#. ses: EMA__25_ARC_0130  (Archer)
+#: 絵馬025.ks:104
+msgctxt "page16.0"
+msgid "“Rhenium, compared with Tungsten, is much more rare and expensive, but in this case that isn't an issue.”"
+msgstr "“Renyum, tungstene kıyasla çok daha nadir ve pahalıdır, ama bu durumda bu sorun değil.”"
+
+#. ses: EMA__25_ARC_0140  (Archer)
+#: 絵馬025.ks:109
+msgctxt "page17.0"
+msgid "“Named after the \"Rhine\" river, this alloy exceeds the strength of Tungsten. For a homunculus who doesn't need to worry about the trade-offs, it's perfect.”"
+msgstr "“Adını “Ren” nehrinden alan bu alaşım, tungstenin dayanıklılığını aşar. Artı eksiyi dert etmesi gerekmeyen bir homunkulus için mükemmel.”"
+
+#. ses: EMA__25_RIN_0030  (Rin)
+#: 絵馬025.ks:115
+msgctxt "page18.0"
+msgid "“...Is it that heavy?”"
+msgstr "“...O kadar mı ağır?”"
+
+#. ses: EMA__25_ARC_0150  (Archer)
+#: 絵馬025.ks:120
+msgctxt "page19.0"
+msgid "“Tremendously.[br][wait canskip=0 time=400][chgfg time=300 storage=アーチャー神主01e(近)]　It's three times as dense as iron. Heavier than even lead or gold[line len=3]”"
+msgstr "“Muazzam derecede.[br][wait canskip=0 time=400][chgfg time=300 storage=アーチャー神主01e(近)]　Demirden üç kat daha yoğun. Kurşundan, hatta altından bile ağır[line len=3]”"
+
+#. ses: EMA__25_ARC_0160  (Archer)
+#: 絵馬025.ks:125
+msgctxt "page20.0"
+msgid "“Can you imagine what a blow from a weapon like that would feel like?"
+msgstr "“Böyle bir silahtan gelen darbenin nasıl hissettireceğini hayal edebiliyor musun?"
+
+#. ses: EMA__25_ARC_0161  (Archer)
+#: 絵馬025.ks:127
+msgctxt "page20.1"
+msgid "I'm sure you can't. In that area, it has the extra plus of inducing hesitation in the enemy.”"
+msgstr "Edemediğine eminim. Bu bakımdan düşmanda tereddüt yaratmak gibi fazladan bir artısı da var.”"
+
+#. ses: EMA__25_ARC_0170  (Archer)
+#: 絵馬025.ks:132
+msgctxt "page21.0"
+msgid "“A delicate-looking homunculus, wielding an unknown weapon never seen in the history of human warfare. This is how to inspire fear[line len=3]”"
+msgstr "“İnsanlık savaş tarihinde hiç görülmemiş bilinmeyen bir silah kullanan narin görünümlü bir homunkulus. Korku salmanın yolu işte budur[line len=3]”"
+
+#. ses: EMA__25_RIN_0040  (Rin)
+#: 絵馬025.ks:137
+msgctxt "page22.0"
+msgid "“The way you're talking now, it's almost... like you just finished a duel or something.”"
+msgstr "“Şu anki konuşma tarzın neredeyse... daha yeni bir düelloyu bitirmişsin falan gibi.”"
+
+#. ses: EMA__25_ARC_0180  (Archer)
+#: 絵馬025.ks:145
+msgctxt "page23.0"
+msgid "“......No.”"
+msgstr "“......Hayır.”"
+
+#. ses: EMA__25_ARC_0190  (Archer)
+#: 絵馬025.ks:150
+msgctxt "page24.0"
+msgid "“It would be like a dream if a weapon like that existed...[br]　so I was just letting my imagination run wild.”"
+msgstr "“Öyle bir silah var olsaydı rüya gibi olurdu...[br]　o yüzden hayal gücümü serbest bırakıyordum sadece.”"
+

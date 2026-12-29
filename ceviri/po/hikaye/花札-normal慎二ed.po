@@ -1,0 +1,75 @@
+# Fate/hollow ataraxia - 花札-normal慎二ed.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal慎二ed.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HSINE_SHI_1260  (Shirou)
+#: 花札-normal慎二ed.ks:11
+msgctxt "page0.0"
+msgid "「Well done, Shinji! I knew you could do it. [hfwaitvoice canskip=1][wait canskip=0 time=800][hfsay storage=HSINE_SHI_1261 splitpart=2]Now take me!」"
+msgstr "「Aferin, Shinji! Başaracağını biliyordum. [hfwaitvoice canskip=1][wait canskip=0 time=800][hfsay storage=HSINE_SHI_1261 splitpart=2]Şimdi beni al!」"
+
+#. ses: HSINE_RIN_1254  (Rin)
+#: 花札-normal慎二ed.ks:19
+msgctxt "page1.0"
+msgid "「Although I hate to admit it, it's your victory. [hfwaitvoice canskip=1][wait canskip=0 time=800][hfsay storage=HSINE_RIN_1255 splitpart=2]Now take me!」"
+msgstr "「Kabul etmekten nefret etsem de zafer senin. [hfwaitvoice canskip=1][wait canskip=0 time=800][hfsay storage=HSINE_RIN_1255 splitpart=2]Şimdi beni al!」"
+
+#. ses: HSINE_SAK_1257  (Sakura)
+#: 花札-normal慎二ed.ks:27
+msgctxt "page2.0"
+msgid "「I knew that Nii-san was the legendary hero, after all...! I'm so happy! [hfwaitvoice canskip=1][wait canskip=0 time=800][hfsay storage=HSINE_SAK_1258 splitpart=2]Now take me!」"
+msgstr "「Nii-san'ın efsanevi kahraman olduğunu zaten biliyordum...! Çok mutluyum! [hfwaitvoice canskip=1][wait canskip=0 time=800][hfsay storage=HSINE_SAK_1258 splitpart=2]Şimdi beni al!」"
+
+#. ses: HSINE_CAS_1246  (Caster)
+#: 花札-normal慎二ed.ks:35
+msgctxt "page3.0"
+msgid "「You are truly the strongest magus of all! [hfwaitvoice canskip=1][wait canskip=0 time=800][hfsay storage=HSINE_CAS_1247 splitpart=2]Now take me!」"
+msgstr "「Sen gerçekten en güçlü büyücüsün! [hfwaitvoice canskip=1][wait canskip=0 time=800][hfsay storage=HSINE_CAS_1247 splitpart=2]Şimdi al beni!」"
+
+#. ses: HSINE_RAD_1252  (Rider)
+#: 花札-normal慎二ed.ks:44
+msgctxt "page4.0"
+msgid "「Yeah yeah, you fought well, Shinji. [wait canskip=0 time=800]Now take me!」"
+msgstr "「Evet evet, iyi dövüştün, Shinji. [wait canskip=0 time=800]Şimdi al beni!」"
+
+#. ses: HSINE_IRI_1249  (Illya)
+#: 花札-normal慎二ed.ks:52
+msgctxt "page5.0"
+msgid "「Oh, why don't you just go die? [hfwaitvoice canskip=1 time=2740][wait canskip=0 time=800][hfsay storage=HSINE_IRI_1250 splitpart=2]Now take me!」"
+msgstr "「Of, gidip gebersene sen? [hfwaitvoice canskip=1 time=2740][wait canskip=0 time=800][hfsay storage=HSINE_IRI_1250 splitpart=2]Şimdi beni al!」"
+
+#. ses: HSINE_SIN_1263  (Shinji)
+#: 花札-normal慎二ed.ks:63
+msgctxt "page6.0"
+msgid "「Oh[line len=3]OooooOOOOOOOHHHHH! [hfwaitvoice canskip=1][wait canskip=0 time=300][hfsay storage=HSINE_SIN_1264 splitpart=2]MY DEAREST WISH[wait canskip=0 time=300]...[wait canskip=0 time=300]... [wait canskip=0 time=300]GRANTED AT LAST[wait canskip=0 time=300]!!!!!」"
+msgstr "「Oh[line len=3]OooooOOOOOOOHHHHH! [hfwaitvoice canskip=1][wait canskip=0 time=300][hfsay storage=HSINE_SIN_1264 splitpart=2]EN BÜYÜK DİLEĞİM[wait canskip=0 time=300]...[wait canskip=0 time=300]... [wait canskip=0 time=300]NİHAYET GERÇEK OLDU[wait canskip=0 time=300]!!!!!」"
+
+#. ses: HSINE_SIN_1265  (Shinji)
+#: 花札-normal慎二ed.ks:67
+msgctxt "page6.1"
+msgid "「Look well, Tohsaka, Emiya! Gaze upon the face of true genius!」"
+msgstr "「İyi bakın, Tohsaka, Emiya! Gerçek dehanın yüzüne bakın!」"
+
+#. ses: HSINE_SIN_1266  (Shinji)
+#: 花札-normal慎二ed.ks:71
+msgctxt "page7.0"
+msgid "「Ahhh, may I never[br]"
+msgstr "「Ahhh, ne olur[br]"
+
+#: 花札-normal慎二ed.ks:72
+msgctxt "page7.1"
+msgid "awake from this dream-----!」"
+msgstr "bu rüyadan hiç uyanmayayım-----!」"
+
+#: 花札-normal慎二ed.ks:82
+msgctxt "page8.0"
+msgid "「BAD END.」[rf]"
+msgstr "「KÖTÜ SON.」[rf]"
+

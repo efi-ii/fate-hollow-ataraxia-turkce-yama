@@ -1,0 +1,710 @@
+# Fate/hollow ataraxia - 衛宮邸・1日目-37.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・1日目-37.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・1日目-37.ks:4
+msgctxt "page0.0"
+msgid "I step outside the storehouse."
+msgstr "Depodan dışarı adımımı atıyorum."
+
+#: 衛宮邸・1日目-37.ks:5
+msgctxt "page0.1"
+msgid "Having completed a bunch of tasks, I'm heading back to the house..."
+msgstr "Bir sürü işi bitirmiş, eve doğru dönüyorum ki..."
+
+#. ses: EMI0137_SHI_034bd  (Shirou)
+#: 衛宮邸・1日目-37.ks:10
+msgctxt "page0.2"
+msgid "“...Oh?”"
+msgstr "“...Ha?”"
+
+#: 衛宮邸・1日目-37.ks:14
+msgctxt "page0.3"
+msgid "Rider is outside."
+msgstr "Rider dışarıda."
+
+#: 衛宮邸・1日目-37.ks:15
+msgctxt "page0.4"
+msgid "Just heading out, or so I thought. She looks suspicious."
+msgstr "Ya da öyle sandım, sadece çıkıyor gibiydi. Şüpheli görünüyor."
+
+#: 衛宮邸・1日目-37.ks:21
+msgctxt "page1.0"
+msgid "Rider... What is she doing?"
+msgstr "Rider... Ne yapıyor bu?"
+
+#: 衛宮邸・1日目-37.ks:23
+msgctxt "page1.1"
+msgid "I immediately run upstairs and look out to the courtyard from the window."
+msgstr "Hemen üst kata koşup pencereden avluya bakıyorum."
+
+#: 衛宮邸・1日目-37.ks:42
+msgctxt "page2.0"
+msgid "She's keeping an eye on the house. Is she hiding from someone?"
+msgstr "Evi gözetliyor. Birinden mi saklanıyor?"
+
+#: 衛宮邸・1日目-37.ks:46
+msgctxt "page3.0"
+msgid "Rider acting that suspiciously is a rare sight."
+msgstr "Rider'ın bu kadar şüpheli davrandığını görmek nadirdir."
+
+#: 衛宮邸・1日目-37.ks:47
+msgctxt "page3.1"
+msgid "Is she going out shopping in secret...?"
+msgstr "Gizlice alışverişe mi gidiyor yoksa...?"
+
+#: 衛宮邸・1日目-37.ks:48
+msgctxt "page3.2"
+msgid "I can see Sakura or Saber trying something like this, but Rider going out in this state of alertness..."
+msgstr "Sakura ya da Saber'ın böyle bir şey denediğini görebilirim ama Rider'ın bu kadar tetikte dışarı çıkması..."
+
+#. ses: EMI0137_SHI_034be  (Shirou)
+#: 衛宮邸・1日目-37.ks:54
+msgctxt "page4.0"
+msgid "“...No. Her objective is inside.”"
+msgstr "“...Hayır. Hedefi içeride.”"
+
+#: 衛宮邸・1日目-37.ks:55
+msgctxt "page4.1"
+msgid "If Rider wants to sneak out, all she has to do is jump up to the roof."
+msgstr "Rider sıvışmak isteseydi tek yapması gereken çatıya sıçramaktı."
+
+#: 衛宮邸・1日目-37.ks:56
+msgctxt "page4.2"
+msgid "If she does that, no one other than Saber can catch her, or even notice her."
+msgstr "Öyle yaparsa Saber'dan başka kimse onu yakalayamaz, hatta fark edemez."
+
+#: 衛宮邸・1日目-37.ks:57
+msgctxt "page4.3"
+msgid "So that means her goal isn't outside, it's inside the yard[line len=3]"
+msgstr "Demek ki hedefi dışarıda değil, avlunun içinde[line len=3]"
+
+#. ses: EMI0137_SHI_034bf  (Shirou)
+#: 衛宮邸・1日目-37.ks:61
+msgctxt "page5.0"
+msgid "“...I see.”"
+msgstr "“...Anlıyorum.”"
+
+#: 衛宮邸・1日目-37.ks:62
+msgctxt "page5.1"
+msgid "What Rider is interested in..."
+msgstr "Rider'ın ilgilendiği şey..."
+
+#: 衛宮邸・1日目-37.ks:63
+msgctxt "page5.2"
+msgid "That something is where the bicycles are stored, that I know."
+msgstr "O şeyin bisikletlerin konduğu yerde olduğunu biliyorum."
+
+#. ses: EMI0137_SHI_034c0  (Shirou)
+#: 衛宮邸・1日目-37.ks:68
+msgctxt "page6.0"
+msgid "“Really, Rider...”"
+msgstr "“Cidden, Rider...”"
+
+#: 衛宮邸・1日目-37.ks:73
+msgctxt "page6.1"
+msgid "I run downstairs towards the front gate."
+msgstr "Aşağı koşup ön kapıya gidiyorum."
+
+#. ses: EMI0137_SHI_034c1  (Shirou)
+#: 衛宮邸・1日目-37.ks:79
+msgctxt "page7.0"
+msgid "“Hey! Rider!”"
+msgstr "“Hey! Rider!”"
+
+#: 衛宮邸・1日目-37.ks:80
+msgctxt "page7.1"
+msgid "I call out."
+msgstr "Sesleniyorum."
+
+#: 衛宮邸・1日目-37.ks:81
+msgctxt "page7.2"
+msgid "Just as I thought, Rider is currently crouching down and examining bicycle Number One... My one beloved bike."
+msgstr "Tam tahmin ettiğim gibi, Rider şu an çömelmiş, Bir Numaralı bisikleti inceliyor... Biricik sevgili bisikletimi."
+
+#. ses: EMI0137_RAD_034c2  (Rider)
+#: 衛宮邸・1日目-37.ks:86
+msgctxt "page8.0"
+msgid "“S-Shirou? Heading out?”"
+msgstr "“S-Shirou? Dışarı mı çıkıyorsunuz?”"
+
+#. ses: EMI0137_SHI_034c3  (Shirou)
+#: 衛宮邸・1日目-37.ks:88
+msgctxt "page8.1"
+msgid "“No, just came out of the shed. What about you? If you're going out to buy something, Number Two is over there.”"
+msgstr "“Yok, depodan yeni çıktım. Ya sen? Bir şey almaya gideceksen İki Numara orada.”"
+
+#. ses: EMI0137_RAD_034c4  (Rider)
+#: 衛宮邸・1日目-37.ks:92
+msgctxt "page8.2"
+msgid "Bicycle Number Two is exclusively for shopping. A typical \"mama-chari,\" complete with a basket installed in front."
+msgstr "İki Numaralı bisiklet sadece alışveriş içindir. Önüne sepet takılmış tipik bir “mama-chari”."
+
+#: 衛宮邸・1日目-37.ks:93
+msgctxt "page8.3"
+msgid "Number One, on the other hand, is a race bike with flat handlebars."
+msgstr "Bir Numara ise düz gidonlu bir yarış bisikleti."
+
+#. ses: EMI0137_RAD_034c5  (Rider)
+#: 衛宮邸・1日目-37.ks:100
+msgctxt "page9.0"
+msgid "“...I have a good reason, Shirou.”"
+msgstr "“...Geçerli bir sebebim var, Shirou.”"
+
+#. ses: EMI0137_SHI_034c6  (Shirou)
+#: 衛宮邸・1日目-37.ks:102
+msgctxt "page9.1"
+msgid "“Ah, let's hear it.”"
+msgstr "“Ha, dinliyorum.”"
+
+#. ses: EMI0137_RAD_034c7  (Rider)
+#: 衛宮邸・1日目-37.ks:107
+msgctxt "page9.2"
+msgid "“Of course, it is only for you to hear."
+msgstr "“Elbette, bunu yalnızca sizin duymanız için söylüyorum."
+
+#. ses: EMI0137_RAD_034c8  (Rider)
+#: 衛宮邸・1日目-37.ks:109
+msgctxt "page9.3"
+msgid "You cannot let anyone else know, [waitvoice time=3574]Sakura included[line len=3][waitvoice time=5797]As you can see, there is nothing else in the world I love more than a fast vehicle.”"
+msgstr "Başka kimsenin bilmesine izin veremezsiniz, [waitvoice time=3574]Sakura da dahil[line len=3][waitvoice time=5797]Gördüğünüz gibi, dünyada hızlı bir taşıttan daha çok sevdiğim hiçbir şey yok.”"
+
+#. ses: EMI0137_SHI_034c9  (Shirou)
+#: 衛宮邸・1日目-37.ks:111
+msgctxt "page9.4"
+msgid "“Oh, I know that.”"
+msgstr "“Ha, onu biliyorum.”"
+
+#: 衛宮邸・1日目-37.ks:112
+msgctxt "page9.5"
+msgid "Is that the so-called secret?"
+msgstr "Sözüm ona sır bu mu yani?"
+
+#. ses: EMI0137_RAD_034ca  (Rider)
+#: 衛宮邸・1日目-37.ks:119
+msgctxt "page10.0"
+msgid "“[line len=3]You should really let people finish their sentences, you know."
+msgstr "“[line len=3]İnsanların cümlesini bitirmesine izin vermelisiniz, biliyor musunuz."
+
+#. ses: EMI0137_RAD_034cb  (Rider)
+#: 衛宮邸・1日目-37.ks:121
+msgctxt "page10.1"
+msgid "Even though I respect your insight, you are still not quite clear of the reasons involved.”"
+msgstr "Sezginize saygı duyuyorum ama işin içindeki sebepleri hala tam kavramış değilsiniz.”"
+
+#. ses: EMI0137_SHI_034cc  (Shirou)
+#: 衛宮邸・1日目-37.ks:124
+msgctxt "page10.2"
+msgid "I'm perfectly aware of her reasons, but I remain silent."
+msgstr "Sebeplerini gayet iyi biliyorum ama susuyorum."
+
+#: 衛宮邸・1日目-37.ks:125
+msgctxt "page10.3"
+msgid "Rider is right, I should let her finish first."
+msgstr "Rider haklı, önce bitirmesine izin vermeliyim."
+
+#. ses: EMI0137_RAD_034cd  (Rider)
+#: 衛宮邸・1日目-37.ks:130
+msgctxt "page11.0"
+msgid "“Listen."
+msgstr "“Dinleyin."
+
+#. ses: EMI0137_RAD_034ce  (Rider)
+#: 衛宮邸・1日目-37.ks:132
+msgctxt "page11.1"
+msgid "It is true that Number Two has large carrying capacity and is easy to maintain, making it ideal for casual outings and shopping.”"
+msgstr "İki Numara'nın taşıma kapasitesinin büyük ve bakımının kolay olduğu doğru, bu da onu gündelik gezintiler ve alışveriş için ideal kılıyor.”"
+
+#. ses: EMI0137_RAD_034cf  (Rider)
+#: 衛宮邸・1日目-37.ks:137
+msgctxt "page12.0"
+msgid "“...However, um... A vehicle that goes so slow no matter how fast I pedal just does not suit me."
+msgstr "“...Ancak, şey... Ne kadar hızlı pedal çevirirsem çevireyim bu kadar yavaş giden bir taşıt bana hiç uymuyor."
+
+#. ses: EMI0137_RAD_034d0  (Rider)
+#: 衛宮邸・1日目-37.ks:140
+msgctxt "page12.1"
+msgid "No, this is not even a matter of my taste. If I really start pedaling, it breaks. What kind of vehicle is that? A vehicle is one that, for one hundred units of energy taken, produces one hundred units of work."
+msgstr "Hayır, bu zevk meselesi bile değil. Gerçekten pedallamaya başlarsam bozuluyor. Bu nasıl bir taşıt? Taşıt, harcanan yüz birim enerjiye karşılık yüz birim iş üreten şeydir."
+
+#. ses: EMI0137_RAD_034d1  (Rider)
+#: 衛宮邸・1日目-37.ks:142
+msgctxt "page12.2"
+msgid "That is to say, in terms of speed, bike Number Two defies the laws of thermodynamics.”"
+msgstr "Yani hız bakımından İki Numaralı bisiklet termodinamik yasalarına meydan okuyor.”"
+
+#. ses: EMI0137_SHI_034d2  (Shirou)
+#: 衛宮邸・1日目-37.ks:147
+msgctxt "page13.0"
+msgid "No, this is the law of physics."
+msgstr "Hayır, bu fizik yasasının ta kendisi."
+
+#: 衛宮邸・1日目-37.ks:148
+msgctxt "page13.1"
+msgid "Driving something that was designed to go 20 km/h at 100 km/h is nothing short of suicidal."
+msgstr "Saatte 20 km gidecek şekilde tasarlanmış bir şeyi 100 km ile sürmek düpedüz intihardır."
+
+#. ses: EMI0137_RAD_034d3  (Rider)
+#: 衛宮邸・1日目-37.ks:153
+msgctxt "page14.0"
+msgid "“But Number One is different from the sluggish Number Two, being equipped with a high-speed gear system."
+msgstr "“Fakat Bir Numara, hantal İki Numara'dan farklı; yüksek hızlı bir vites sistemiyle donatılmış."
+
+#. ses: EMI0137_RAD_034d4  (Rider)
+#: 衛宮邸・1日目-37.ks:155
+msgctxt "page14.1"
+msgid "With this, none of my concerns should be an issue."
+msgstr "Bununla endişelerimin hiçbiri sorun olmamalı."
+
+#. ses: EMI0137_RAD_034d5  (Rider)
+#: 衛宮邸・1日目-37.ks:157
+msgctxt "page14.2"
+msgid "It should also solve the power delivery problem.”"
+msgstr "Güç aktarımı problemini de çözmesi gerekir.”"
+
+#: 衛宮邸・1日目-37.ks:159
+msgctxt "page14.3"
+msgid "...Now I have absolutely no idea what in the world Rider is planning."
+msgstr "...Artık Rider'ın ne halt planladığına dair hiçbir fikrim yok."
+
+#. ses: EMI0137_RAD_034d6  (Rider)
+#: 衛宮邸・1日目-37.ks:164
+msgctxt "page15.0"
+msgid "“...Whew.[waitvoice time=1315][wait canskip=0 time=400][chgfg textoff=0 time=300 storage=ライダー私服01b(中)] What do you think, Shirou?"
+msgstr "“...Uf.[waitvoice time=1315][wait canskip=0 time=400][chgfg textoff=0 time=300 storage=ライダー私服01b(中)] Ne dersiniz, Shirou?"
+
+#. ses: EMI0137_RAD_034d7  (Rider)
+#: 衛宮邸・1日目-37.ks:166
+msgctxt "page15.1"
+msgid "With that said, I thought you could perhaps understand my humble request.”"
+msgstr "Bunları söyledikten sonra, mütevazı ricamı belki anlayabileceğinizi düşündüm.”"
+
+#. ses: EMI0137_SHI_034d8  (Shirou)
+#: 衛宮邸・1日目-37.ks:169
+msgctxt "page15.2"
+msgid "I'm sorry, but I don't, not really. And since I don't, the answer is straightforward."
+msgstr "Kusura bakma ama anlamıyorum, pek de değil. Anlamadığım için de cevap gayet net."
+
+#. ses: EMI0137_SHI_034d9  (Shirou)
+#: 衛宮邸・1日目-37.ks:173
+msgctxt "page16.0"
+msgid "“Let's see... No.”"
+msgstr "“Bakalım... Hayır.”"
+
+#. ses: EMI0137_RAD_034da  (Rider)
+#: 衛宮邸・1日目-37.ks:175
+msgctxt "page16.1"
+msgid "“...[wait canskip=0 time=400][chgfg textoff=0 time=300 storage=ライダー私服04g(中)][say storage=EMI0137_RAD_034da]That was a quick decision, Shirou.”"
+msgstr "“...[wait canskip=0 time=400][chgfg textoff=0 time=300 storage=ライダー私服04g(中)][say storage=EMI0137_RAD_034da]Kararınız çabuk oldu, Shirou.”"
+
+#: 衛宮邸・1日目-37.ks:176
+msgctxt "page16.2"
+msgid "Of course."
+msgstr "Elbette."
+
+#: 衛宮邸・1日目-37.ks:177
+msgctxt "page16.3"
+msgid "I cannot afford a rocket of this kind that will run wildly around the neighborhood to be born from our garage."
+msgstr "Mahallede deli gibi koşturacak bu cins bir roketin bizim garajdan doğmasına izin veremem."
+
+#. ses: EMI0137_RAD_034db  (Rider)
+#: 衛宮邸・1日目-37.ks:182
+msgctxt "page17.0"
+msgid "“...Maybe... if I continue to ride Number Two, the slow speed stress will cause alopecia areata. Do you not agree?”"
+msgstr "“...Belki de... İki Numara'ya binmeye devam edersem düşük hız stresi saçkıran yapar. Sizce de öyle değil mi?”"
+
+#. ses: EMI0137_SHI_034dc  (Shirou)
+#: 衛宮邸・1日目-37.ks:184
+msgctxt "page17.1"
+msgid "“...Will it really? Even though Sakura will cry, the answer is still no.”"
+msgstr "“...Sahiden mi? Sakura ağlayacak olsa bile cevap yine hayır.”"
+
+#: 衛宮邸・1日目-37.ks:188
+msgctxt "page18.0"
+msgid "The birth of a Crazy Train isn't the only issue here."
+msgstr "Burada mesele yalnızca bir Çılgın Tren'in doğması değil."
+
+#: 衛宮邸・1日目-37.ks:189
+msgctxt "page18.1"
+msgid "If she uses this chance to increase her sphere of influence, the power balance at our house, already precarious at best, will start to slide even more."
+msgstr "Bu fırsattan yararlanıp nüfuz alanını genişletirse, evimizdeki zaten pamuk ipliğine bağlı güç dengesi daha da kaymaya başlayacak."
+
+#: 衛宮邸・1日目-37.ks:191
+msgctxt "page18.2"
+msgid "To put it bluntly, my position is diminishing."
+msgstr "Açıkça söylemek gerekirse, benim konumum giderek küçülüyor."
+
+#. ses: EMI0137_RAD_034dd  (Rider)
+#: 衛宮邸・1日目-37.ks:196
+msgctxt "page19.0"
+msgid "“Shirou."
+msgstr "“Shirou."
+
+#. ses: EMI0137_RAD_034de  (Rider)
+#: 衛宮邸・1日目-37.ks:199
+msgctxt "page19.1"
+msgid "If you refuse to let me use Number One, I have no choice but to resort to radical measures.”"
+msgstr "Bir Numara'yı kullanmama izin vermeyi reddederseniz, radikal önlemlere başvurmaktan başka çarem kalmayacak.”"
+
+#. ses: EMI0137_SHI_034df  (Shirou)
+#: 衛宮邸・1日目-37.ks:203
+msgctxt "page19.2"
+msgid "“...Uh. Rider, d-does that mean... you are going to snatch my beloved Bianchi away by force...?”"
+msgstr "“...Şey. Rider, y-yani... sevgili Bianchi'mi zorla mı alacaksın...?”"
+
+#. ses: EMI0137_RAD_034e0  (Rider)
+#: 衛宮邸・1日目-37.ks:208
+msgctxt "page20.0"
+msgid "“No, that is the last resort. I am not the same as Saber.”"
+msgstr "“Hayır, o son çare. Ben Saber gibi değilim.”"
+
+#: 衛宮邸・1日目-37.ks:210
+msgctxt "page20.1"
+msgid "Suddenly, Rider's view on Saber becomes very clear."
+msgstr "Bir anda Rider'ın Saber hakkındaki görüşü apaçık ortaya çıkıyor."
+
+#. ses: EMI0137_RAD_034e1  (Rider)
+#: 衛宮邸・1日目-37.ks:215
+msgctxt "page21.0"
+msgid "“Shirou, Number One is not the only good transportation method in this world."
+msgstr "“Shirou, bu dünyadaki tek iyi ulaşım yöntemi Bir Numara değil."
+
+#. ses: EMI0137_RAD_034e2  (Rider)
+#: 衛宮邸・1日目-37.ks:217
+msgctxt "page21.1"
+msgid "It is fine if you will not let me borrow it. I shall just have to look for an even faster mount."
+msgstr "Onu bana ödünç vermeyecekseniz sorun değil. Daha da hızlı bir binek ararım, olur biter."
+
+#. ses: EMI0137_RAD_034e3  (Rider)
+#: 衛宮邸・1日目-37.ks:219
+msgctxt "page21.2"
+msgid "I will start with Taiga's scooter, and then I shall borrow the Fujimura Group's big bike.”"
+msgstr "Önce Taiga'nın scooter'ından başlarım, sonra da Fujimura Grubu'nun büyük motorunu ödünç alırım.”"
+
+#. ses: EMI0137_SHI_034e4  (Shirou)
+#: 衛宮邸・1日目-37.ks:225
+msgctxt "page22.0"
+msgid "“[line len=3]Geh.”"
+msgstr "“[line len=3]Ghe.”"
+
+#: 衛宮邸・1日目-37.ks:226
+msgctxt "page22.1"
+msgid "She's venting her anger, and is venting it on me."
+msgstr "Öfkesini kusuyor, üstelik bana kusuyor."
+
+#: 衛宮邸・1日目-37.ks:227
+msgctxt "page22.2"
+msgid "The big bike... Would that be old man Raiga's that I worked on? With my strength alone, I couldn't even lift that monstrosity if it were to fall."
+msgstr "Büyük motor... Üzerinde çalıştığım, ihtiyar Raiga'nınki mi yani? Devrilse o canavarı tek başıma kaldıramam bile."
+
+#. ses: EMI0137_RAD_034e5  (Rider)
+#: 衛宮邸・1日目-37.ks:232
+msgctxt "page23.0"
+msgid "“You still think it is all right, Shirou?”"
+msgstr "“Hala sorun olmadığını mı düşünüyorsunuz, Shirou?”"
+
+#. ses: EMI0137_SHI_034e6  (Shirou)
+#: 衛宮邸・1日目-37.ks:234
+msgctxt "page23.1"
+msgid "“...It's fine either way."
+msgstr "“...Her iki türlü de fark etmez."
+
+#. ses: EMI0137_SHI_034e7  (Shirou)
+#: 衛宮邸・1日目-37.ks:236
+msgctxt "page23.2"
+msgid "Rider, do you have your bike license?”"
+msgstr "Rider, motosiklet ehliyetin var mı?”"
+
+#: 衛宮邸・1日目-37.ks:238
+msgctxt "page23.3"
+msgid "If she is going to charge around on the road, she needs to follow the traffic laws."
+msgstr "Yollarda fırtına gibi esecekse trafik kurallarına uyması gerekir."
+
+#: 衛宮邸・1日目-37.ks:239
+msgctxt "page23.4"
+msgid "No one can interfere if Rider is on her Pegasus, but if she's riding a motorcycle, she has to follow human society's rules."
+msgstr "Rider Pegasus'unun sırtındayken kimse karışamaz ama motosiklet sürüyorsa insan toplumunun kurallarına uymak zorunda."
+
+#. ses: EMI0137_RAD_034e8  (Rider)
+#: 衛宮邸・1日目-37.ks:244
+msgctxt "page24.0"
+msgid "“...Riding skills have nothing to do with a license.”"
+msgstr "“...Sürüş becerisinin ehliyetle hiçbir ilgisi yoktur.”"
+
+#. ses: EMI0137_SHI_034e9  (Shirou)
+#: 衛宮邸・1日目-37.ks:246
+msgctxt "page24.1"
+msgid "“No. If you want to ride a motorcycle, you need to take a course and get a license."
+msgstr "“Hayır. Motosiklet sürmek istiyorsan kursa gidip ehliyet alman lazım."
+
+#. ses: EMI0137_SHI_034ea  (Shirou)
+#: 衛宮邸・1日目-37.ks:248
+msgctxt "page24.2"
+msgid "To put it bluntly, if you get in trouble with the police, our house is done for. Sakura will cry for sure.”"
+msgstr "Açıkça söyleyeyim, başın polisle derde girerse evimizin işi biter. Sakura kesin ağlar.”"
+
+#. ses: EMI0137_RAD_034eb  (Rider)
+#: 衛宮邸・1日目-37.ks:251
+msgctxt "page24.3"
+msgid "“Oh...”"
+msgstr "“Ah...”"
+
+#: 衛宮邸・1日目-37.ks:252
+msgctxt "page24.4"
+msgid "Sakura's influence is not to be underestimated."
+msgstr "Sakura'nın nüfuzu hafife alınmamalı."
+
+#: 衛宮邸・1日目-37.ks:286
+msgctxt "page24.5"
+msgid "...But then again, I can't see Rider letting herself get caught by police, either."
+msgstr "...Gerçi Rider'ın polise yakalanmasına da ihtimal vermiyorum."
+
+#: 衛宮邸・1日目-37.ks:290
+msgctxt "page25.0"
+msgid "Rider looks visibly discouraged..."
+msgstr "Rider gözle görülür şekilde morali bozulmuş görünüyor..."
+
+#: 衛宮邸・1日目-37.ks:291
+msgctxt "page25.1"
+msgid "...Seems like she's finally given up."
+msgstr "...Galiba sonunda vazgeçti."
+
+#: 衛宮邸・1日目-37.ks:292
+msgctxt "page25.2"
+msgid "Number One is a no-go, but when I have time, I'll try to assemble a Number Four for her to use, something better than a \"mama-chari\"[line len=3]"
+msgstr "Bir Numara olmaz, ama vaktim olunca ona kullanması için “mama-chari”den daha iyi bir Dört Numara toplamaya çalışırı[line len=3]"
+
+#. ses: EMI0137_RAD_034ec  (Rider)
+#: 衛宮邸・1日目-37.ks:296
+msgctxt "page26.0"
+msgid "“...............[say storage=EMI0137_RAD_034ec]Shirou...”"
+msgstr "“...............[say storage=EMI0137_RAD_034ec]Shirou...”"
+
+#: 衛宮邸・1日目-37.ks:304
+msgctxt "page26.1"
+msgid "Suddenly, there is a whispering voice beside my ear."
+msgstr "Birden kulağımın dibinde fısıltılı bir ses beliriyor."
+
+#: 衛宮邸・1日目-37.ks:305
+msgctxt "page26.2"
+msgid "Rider walks up to my side,[se storage=se028 nowait=true] her icy hand stroking the back of my neck[line len=3]"
+msgstr "Rider yanıma yaklaşıyor,[se storage=se028 nowait=true] buz gibi eli ensemi okşa[line len=3]"
+
+#. ses: EMI0137_RAD_034ed  (Rider)
+#: 衛宮邸・1日目-37.ks:310
+msgctxt "page27.0"
+msgid "“Then... we shall play by your rules, equal trade.”"
+msgstr "“O halde... sizin kurallarınızla oynayalım; eşit takas.”"
+
+#. ses: EMI0137_SHI_034ee  (Shirou)
+#: 衛宮邸・1日目-37.ks:314
+msgctxt "page27.1"
+msgid "“Eh[line len=3]?”"
+msgstr "“Ha[line len=3]?”"
+
+#. ses: EMI0137_RAD_034ef  (Rider)
+#: 衛宮邸・1日目-37.ks:320
+msgctxt "page27.2"
+msgid "“If... you will let me use Number One, I will reward you... fufu.”"
+msgstr "“Eğer... Bir Numara'yı kullanmama izin verirseniz, sizi ödüllendiririm... fufu.”"
+
+#: 衛宮邸・1日目-37.ks:327
+msgctxt "page28.0"
+msgid "Her fingers slide under my chin."
+msgstr "Parmakları çenemin altında geziniyor."
+
+#: 衛宮邸・1日目-37.ks:333
+msgctxt "page28.1"
+msgid "With her lips almost nibbling my ear and an unimaginably sweet voice..."
+msgstr "Dudakları neredeyse kulağımı dişleyecek kadar yakın, hayal edilemeyecek kadar tatlı bir sesle..."
+
+#. ses: EMI0137_SHI_034f0  (Shirou)
+#: 衛宮邸・1日目-37.ks:338
+msgctxt "page29.0"
+msgid "“R-R-Reward...!?”"
+msgstr "“Ö-Ö-Ödül mü...!?”"
+
+#. ses: EMI0137_RAD_034f1  (Rider)
+#: 衛宮邸・1日目-37.ks:342
+msgctxt "page29.1"
+msgid "“Whatever you desire, Shirou... Anything you want to do to me."
+msgstr "“Ne arzu ederseniz, Shirou... Bana yapmak istediğiniz her şey."
+
+#. ses: EMI0137_RAD_034f2  (Rider)
+#: 衛宮邸・1日目-37.ks:343
+msgctxt "page29.2"
+msgid "No part of me is off-limits... Shirou, what do you want to do...?”"
+msgstr "Hiçbir yerim yasak değil... Shirou, ne yapmak istersiniz...?”"
+
+#: 衛宮邸・1日目-37.ks:347
+msgctxt "page30.0"
+msgid "Her voice echoes like an incantation."
+msgstr "Sesi bir büyü sözü gibi yankılanıyor."
+
+#: 衛宮邸・1日目-37.ks:348
+msgctxt "page30.1"
+msgid "What I desire from Rider..."
+msgstr "Rider'dan arzuladığım şey..."
+
+#: 衛宮邸・1日目-37.ks:349
+msgctxt "page30.2"
+msgid "What I want to do to Rider... Anything..."
+msgstr "Rider'a yapmak istediğim şey... Her şey..."
+
+#: 衛宮邸・1日目-37.ks:350
+msgctxt "page30.3"
+msgid "...Did she use some kind of seduction spell?"
+msgstr "...Bir çeşit baştan çıkarma büyüsü mü yaptı?"
+
+#: 衛宮邸・1日目-37.ks:351
+msgctxt "page30.4"
+msgid "My body is burning up.[seloop time=500 storage=se028 nowait=true] But the feel of Rider's skin is as cold as ground water."
+msgstr "Bedenim cayır cayır yanıyor.[seloop time=500 storage=se028 nowait=true] Ama Rider'ın teni yeraltı suyu kadar soğuk."
+
+#: 衛宮邸・1日目-37.ks:352
+msgctxt "page30.5"
+msgid "My head starts spinning, the surroundings are muddled, and it feels like I'm about to say something unthinkable[line len=3]"
+msgstr "Başım dönmeye başlıyor, etrafım bulanıyor ve akıl almaz bir şey söylemek üzereymişim gibi[line len=3]"
+
+#. ses: EMI0137_SHI_034f3  (Shirou)
+#: 衛宮邸・1日目-37.ks:356
+msgctxt "page31.0"
+msgid "“...Rider, that's...”"
+msgstr "“...Rider, bu...”"
+
+#. ses: EMI0137_RAD_034f4  (Rider)
+#: 衛宮邸・1日目-37.ks:359
+msgctxt "page31.1"
+msgid "“Anything... is allowed. Shirou and I can[line len=3]fufu.”"
+msgstr "“Her şeye... izin var. Shirou ile ben[line len=3]fufu.”"
+
+#: 衛宮邸・1日目-37.ks:367
+msgctxt "page31.2"
+msgid "She gently caresses my cheek."
+msgstr "Yanağımı usulca okşuyor."
+
+#: 衛宮邸・1日目-37.ks:368
+msgctxt "page31.3"
+msgid "Facing her, there is no escape from the seductive eyes that are now piercing me."
+msgstr "Onunla yüz yüzeyken, şu an beni delip geçen baştan çıkarıcı gözlerden kaçış yok."
+
+#. ses: EMI0137_SHI_034f5  (Shirou)
+#: 衛宮邸・1日目-37.ks:378
+msgctxt "page32.0"
+msgid "Huh...?"
+msgstr "Ha...?"
+
+#: 衛宮邸・1日目-37.ks:379
+msgctxt "page32.1"
+msgid "That's strange, is Sakura staring at us?"
+msgstr "Tuhaf, Sakura bize mi bakıyor?"
+
+#. ses: EMI0137_RAD_034f6  (Rider)
+#: 衛宮邸・1日目-37.ks:389
+msgctxt "page33.0"
+msgid "“[line len=3]Ahem."
+msgstr "“[line len=3]Öhöm."
+
+#. ses: EMI0137_RAD_034f7  (Rider)
+#: 衛宮邸・1日目-37.ks:391
+msgctxt "page33.1"
+msgid "That was a joke, of course, Shirou.”"
+msgstr "Elbette şakaydı, Shirou.”"
+
+#: 衛宮邸・1日目-37.ks:397
+msgctxt "page34.0"
+msgid "With a swoosh, Rider's hand slipped away like a snake. Nonchalantly,[chgfg time=300 storage=桜私服08e(遠) textoff=0] as if nothing had happened[line len=3]"
+msgstr "Rider'ın eli bir yılan gibi “vıjt” diye kayıp gidiyor. Gayet kayıtsızca,[chgfg time=300 storage=桜私服08e(遠) textoff=0] sanki hiçbir şey olmamış gi[line len=3]"
+
+#. ses: EMI0137_SAK_034f8  (Sakura)
+#: 衛宮邸・1日目-37.ks:403
+msgctxt "page35.0"
+msgid "““Ri-[waitvoice time=1349][large]Ri-[rf],[large][waitvoice time=2598][shock vmax=20 time=800 count=-12] Rider![rf]””"
+msgstr "““Ri-[waitvoice time=1349][large]Ri-[rf],[large][waitvoice time=2598][shock vmax=20 time=800 count=-12] Rider![rf]””"
+
+#. ses: EMI0137_RAD_034f9  (Rider)
+#: 衛宮邸・1日目-37.ks:408
+msgctxt "page36.0"
+msgid "“Well then, [waitvoice time=1344]I am heading out,[waitvoice time=3515][chgfg time=200 storage=ライダー私服01a(中) textoff=0] you two can take your time.”"
+msgstr "“O halde, [waitvoice time=1344]ben çıkıyorum,[waitvoice time=3515][chgfg time=200 storage=ライダー私服01a(中) textoff=0] siz keyfinize bakın.”"
+
+#. ses: EMI0137_SHI_034fa  (Shirou)
+#: 衛宮邸・1日目-37.ks:410
+msgctxt "page36.1"
+msgid "“Ah... Wait, Sakura... Nothing happened!”"
+msgstr "“Ah... Dur, Sakura... Hiçbir şey olmadı!”"
+
+#. ses: EMI0137_SAK_034fb  (Sakura)
+#: 衛宮邸・1日目-37.ks:413
+msgctxt "page36.2"
+msgid "“Senpai...[waitvoice time=1717][movefg opacity=255 left=804 top=2 time=600 accel=2 storage=ライダー私服01a(中) textoff=0] um...[waitvoice time=3359] What did you want to do!?”"
+msgstr "“Senpai...[waitvoice time=1717][movefg opacity=255 left=804 top=2 time=600 accel=2 storage=ライダー私服01a(中) textoff=0] şey...[waitvoice time=3359] Ne yapmak istiyordun!?”"
+
+#: 衛宮邸・1日目-37.ks:417
+msgctxt "page37.0"
+msgid "She heard everything word for word!"
+msgstr "Her şeyi kelimesi kelimesine duymuş!"
+
+#. ses: EMI0137_SHI_034fc  (Shirou)
+#: 衛宮邸・1日目-37.ks:419
+msgctxt "page37.1"
+msgid "“Wait... It was nothing like that! Rider!”"
+msgstr "“Dur... Öyle bir şey değildi! Rider!”"
+
+#: 衛宮邸・1日目-37.ks:420
+msgctxt "page37.2"
+msgid "She sure can change gears fast."
+msgstr "Gerçekten de çabuk vites değiştiriyor."
+
+#: 衛宮邸・1日目-37.ks:421
+msgctxt "page37.3"
+msgid "Rider's peddling the Number Two like she saw a ghost, disappearing into Miyama in the blink of an eye."
+msgstr "Rider hayalet görmüş gibi İki Numara'ya pedal basıyor ve göz açıp kapayıncaya kadar Miyama'nın içinde kayboluyor."
+
+#. ses: EMI0137_SHI_034fd  (Shirou)
+#: 衛宮邸・1日目-37.ks:425
+msgctxt "page38.0"
+msgid "“Oh, for the love of...! It's not like that, I didn't do any of the things I want to do with you with Rider!”"
+msgstr "“Of, yeter be...! Öyle değil, seninle yapmak istediğim şeylerin hiçbirini Rider ile yapmadım!”"
+
+#. ses: EMI0137_SAK_034fe  (Sakura)
+#: 衛宮邸・1日目-37.ks:428
+msgctxt "page38.1"
+msgid "“Then what things do you want to do with me...?[waitvoice time=3810][chgfg time=300 storage=桜私服08k(中) textoff=0] Oh, Senpai...”"
+msgstr "“O halde benimle ne yapmak istiyorsun...?[waitvoice time=3810][chgfg time=300 storage=桜私服08k(中) textoff=0] Ah, Senpai...”"
+
+#. ses: EMI0137_SHI_034ff  (Shirou)
+#: 衛宮邸・1日目-37.ks:433
+msgctxt "page39.0"
+msgid "“It's not like that! Or maybe it is!?"
+msgstr "“Öyle değil diyorum! Ya da belki öyle mi!?"
+
+#. ses: EMI0137_SHI_03500  (Shirou)
+#: 衛宮邸・1日目-37.ks:435
+msgctxt "page39.1"
+msgid "It was nothing, Rider just wanted to ride Number One, that's all!”"
+msgstr "Hiçbir şey yoktu, Rider sadece Bir Numara'ya binmek istiyordu, hepsi bu!”"
+
+#. ses: EMI0137_SAK_03501  (Sakura)
+#: 衛宮邸・1日目-37.ks:439
+msgctxt "page39.2"
+msgid "“Yes... That's right, I'm number two to Senpai already...”"
+msgstr "“Evet... Doğru, ben Senpai için çoktan iki numarayım...”"
+
+#: 衛宮邸・1日目-37.ks:441
+msgctxt "page39.3"
+msgid "This is such a strange misunderstanding[line len=3]"
+msgstr "Bu ne tuhaf bir yanlış anlama bö[line len=3]"
+
+#: 衛宮邸・1日目-37.ks:442
+msgctxt "page39.4"
+msgid "Aah, I'll have to find Rider later... Need to get her to explain things to Sakura."
+msgstr "Aah, sonra Rider'ı bulmam lazım... Sakura'ya meseleyi onun anlatması gerek."
+

@@ -1,0 +1,329 @@
+# Fate/hollow ataraxia - 街編・3日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・3日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・3日目-11.ks:7
+msgctxt "page0.0"
+msgid "I finally arrive at the outskirts of Shinto, where a secluded Western-style mansion has been built on top of a prominent hill."
+msgstr "Sonunda Shinto'nun kenar mahallelerine, göze çarpan bir tepenin üstüne kurulmuş ıssız bir Batı tarzı konağa varıyorum."
+
+#: 街編・3日目-11.ks:8
+msgctxt "page0.1"
+msgid "I know there's nothing here, yet I have a feeling I should try looking around one more time."
+msgstr "Burada hiçbir şey olmadığını biliyorum, yine de bir kez daha bakmam gerekiyormuş gibi hissediyorum."
+
+#. ses: CTY0311_SHI_02b71  (Shirou)
+#: 街編・3日目-11.ks:16
+msgctxt "page1.0"
+msgid "“...I left right away last time. Today, there's no rush.”"
+msgstr "“...Geçen sefer hemen ayrılmıştım. Bugün acelem yok.”"
+
+#: 街編・3日目-11.ks:17
+msgctxt "page1.1"
+msgid "I'm well aware that this is trespassing, but I really want to have a good look inside."
+msgstr "Bunun haneye tecavüz olduğunun gayet farkındayım ama içeriye iyice bakmak istiyorum."
+
+#: 街編・3日目-11.ks:20
+msgctxt "page2.0"
+msgid "The Tohsaka and Matou mansions are both fine examples of Western-style architecture, but I don't feel particularly fascinated by the buildings themselves."
+msgstr "Tohsaka ve Matou konakları da Batı tarzı mimarinin güzel örnekleri ama binaların kendisine pek hayran kaldığımı söyleyemem."
+
+#: 街編・3日目-11.ks:21
+msgctxt "page2.1"
+msgid "This house, however, I find strangely attractive."
+msgstr "Oysa bu ev bana tuhaf biçimde çekici geliyor."
+
+#: 街編・3日目-11.ks:22
+msgctxt "page2.2"
+msgid "Modest in its splendor, the structure just feels aesthetically pleasing. I wouldn't mind even a maintenance job in this building."
+msgstr "İhtişamında mütevazı olan bu yapı estetik olarak insanın içine siniyor. Bu binada bakım işine bile razı olurum."
+
+#: 街編・3日目-11.ks:31
+msgctxt "page3.0"
+msgid "The mansion is full of light inside."
+msgstr "Konağın içi ışıkla dolu."
+
+#: 街編・3日目-11.ks:32
+msgctxt "page3.1"
+msgid "I guess there are quite a lot of windows."
+msgstr "Epey pencere var galiba."
+
+#: 街編・3日目-11.ks:33
+msgctxt "page3.2"
+msgid "It's like being on the peak of a mountain. And on a fair day like this, my vision grows hazy with the blinding white sunlight."
+msgstr "Bir dağın zirvesinde olmak gibi. Böyle açık bir günde de göz alan beyaz güneş ışığıyla görüşüm bulanıyor."
+
+#: 街編・3日目-11.ks:35
+msgctxt "page3.3"
+msgid "And so, immersed in this heaven-like world, I do notice something that wasn't here last time."
+msgstr "Böylece bu cennet misali dünyaya dalmışken, geçen sefer burada olmayan bir şeyi fark ediyorum."
+
+#. ses: CTY0311_SHI_02b72  (Shirou)
+#: 街編・3日目-11.ks:39
+msgctxt "page4.0"
+msgid "“[line len=3]Someone's there[line len=3]”"
+msgstr "“[line len=3]Biri var[line len=3]”"
+
+#: 街編・3日目-11.ks:41
+msgctxt "page4.1"
+msgid "I feel signs of human presence on the second floor."
+msgstr "İkinci katta insan varlığının izlerini seziyorum."
+
+#: 街編・3日目-11.ks:43
+msgctxt "page4.2"
+msgid "But what's coming from there isn't just signs of a living being."
+msgstr "Ama oradan gelen yalnız bir canlının izleri değil."
+
+#: 街編・3日目-11.ks:44
+msgctxt "page4.3"
+msgid "There is a clear sense of hostility, aimed at the intruder[line len=3]no, aimed directly at me."
+msgstr "Davetsiz misafire yönelmiş apaçık bir düşmanlık hissi var[line len=3]hayır, doğrudan bana yönelmiş."
+
+#: 街編・3日目-11.ks:53
+msgctxt "page5.0"
+msgid "I come up to the second floor."
+msgstr "İkinci kata çıkıyorum."
+
+#. ses: CTY0311_SHI_02b73  (Shirou)
+#: 街編・3日目-11.ks:57
+msgctxt "page5.1"
+msgid "...The footsteps are coming closer."
+msgstr "...Ayak sesleri yaklaşıyor."
+
+#: 街編・3日目-11.ks:58
+msgctxt "page5.2"
+msgid "A figure slowly appears out of the white haze[line len=3]"
+msgstr "Beyaz pusun içinden ağır ağır bir siluet beliriyor[line len=3]"
+
+#. ses: CTY0311_ARC_02b74  (Archer)
+#: 街編・3日目-11.ks:68
+msgctxt "page6.0"
+msgid "“...Well, if it isn't that stupid face again."
+msgstr "“...Bak sen, yine o aptal surat."
+
+#. ses: CTY0311_ARC_02b75  (Archer)
+#: 街編・3日目-11.ks:70
+msgctxt "page6.1"
+msgid "Good grief, you sure like to waste my time, Emiya Shirou.”"
+msgstr "Aman yarabbi, vaktimi boşa harcamaya bayılıyorsun Emiya Shirou.”"
+
+#: 街編・3日目-11.ks:72
+msgctxt "page6.2"
+msgid "[line len=3]Hold on, that's my line."
+msgstr "[line len=3]Dur bakalım, o benim repliğim."
+
+#. ses: CTY0311_SHI_02b76  (Shirou)
+#: 街編・3日目-11.ks:78
+msgctxt "page7.0"
+msgid "“I got all tensed up for nothing. Why the heck are you here, Archer? Tohsaka's grace ran out and you got kicked out of the house?”"
+msgstr "“Boşuna gerilmişim. Senin burada ne işin var be Archer? Tohsaka'nın sabrı taştı da evden mi kovuldun?”"
+
+#. ses: CTY0311_ARC_02b77  (Archer)
+#: 街編・3日目-11.ks:81
+msgctxt "page7.1"
+msgid "“Impressive. Your perception isn't bad, and not entirely wrong."
+msgstr "“Etkileyici. Sezgin fena değil, büsbütün yanlış da sayılmaz."
+
+#. ses: CTY0311_ARC_02b78  (Archer)
+#: 街編・3日目-11.ks:83
+msgctxt "page7.2"
+msgid "I need to finish up a job I've been entrusted with. And so I will not be coming back until my Master is satisfied...”"
+msgstr "Bana emanet edilen bir işi bitirmem gerekiyor. O yüzden Efendim tatmin olana dek dönmeyeceğim...”"
+
+#. ses: CTY0311_ARC_02b79  (Archer)
+#: 街編・3日目-11.ks:89
+msgctxt "page8.0"
+msgid "“But your guess actually had a basis in reality."
+msgstr "“Ama tahmininin aslında gerçekte bir dayanağı vardı."
+
+#. ses: CTY0311_ARC_02b7a  (Archer)
+#: 街編・3日目-11.ks:91
+msgctxt "page8.1"
+msgid "I see. Torn apart by an internal conflict, unable to find your place and running away... That's not just someone else's problem, you know."
+msgstr "Anlıyorum. İçsel bir çatışmayla parçalanıp yerini bulamayınca kaçmak... Bu yalnız başkasının sorunu değil, biliyorsun."
+
+#. ses: CTY0311_ARC_02b7b  (Archer)
+#: 街編・3日目-11.ks:93
+msgctxt "page8.2"
+msgid "Anxiety over your future causes you to unconsciously bring it up. Man up and choose your target, while you still can.”"
+msgstr "Geleceğine dair kaygı, farkında olmadan bunu açmana yol açıyor. Hala yapabiliyorken erkek gibi davran da hedefini seç.”"
+
+#. ses: CTY0311_SHI_02b7c  (Shirou)
+#: 街編・3日目-11.ks:95
+msgctxt "page8.3"
+msgid "“[line len=3]Ugh,[waitvoice time=1000][shock vmax=10 time=300 count=-2] that's none of your business. Keep your nose out of my private matters.”"
+msgstr "“[line len=3]Ööf,[waitvoice time=1000][shock vmax=10 time=300 count=-2] bu seni ilgilendirmez. Özel işlerime burnunu sokma.”"
+
+#: 街編・3日目-11.ks:99
+msgctxt "page9.0"
+msgid "Well, sometimes even I feel uneasy about it."
+msgstr "Eh, bazen ben de bu konuda içim rahat değil."
+
+#: 街編・3日目-11.ks:100
+msgctxt "page9.1"
+msgid "...But enough of that. It's certainly true that Archer has been absent from the Tohsaka residence lately."
+msgstr "...Ama yeter. Archer'ın son zamanlarda Tohsaka konağında bulunmadığı kesin."
+
+#: 街編・3日目-11.ks:102
+msgctxt "page9.2"
+msgid "What Tohsaka probably entrusted him with, as an overseer of Fuyuki[line len=3]is \"maintaining public order.\""
+msgstr "Tohsaka'nın, Fuyuki'nin gözetmeni olarak ona büyük ihtimalle emanet ettiği şey[line len=3]“kamu düzenini sağlamak”."
+
+#. ses: CTY0311_SHI_02b7d  (Shirou)
+#: 街編・3日目-11.ks:106
+msgctxt "page10.0"
+msgid "“...Hm. So were you hoping to find something here? Otherwise, I doubt you'd come near a place like this.”"
+msgstr "“...Hımm. Peki burada bir şey bulmayı mı umuyordun? Yoksa böyle bir yerin yanına bile yaklaşacağını sanmam.”"
+
+#. ses: CTY0311_ARC_02b7e  (Archer)
+#: 街編・3日目-11.ks:111
+msgctxt "page11.0"
+msgid "“Oh no. I have no interest in this mansion. In fact, I did not even know it existed. I am just about done, and I saw nothing particularly unusual. I do not intend to waste any more time here.”"
+msgstr "“Yo, hayır. Bu konakla ilgilenmiyorum. Hatta var olduğunu bile bilmiyordum. İşim bitmek üzere, pek olağandışı bir şey görmedim. Burada daha fazla vakit kaybetmeye niyetim yok.”"
+
+#. ses: CTY0311_SHI_02b7f  (Shirou)
+#: 街編・3日目-11.ks:113
+msgctxt "page11.1"
+msgid "“??? So why did you come, then? You must have thought it looked suspicious, at least?”"
+msgstr "“??? O zaman niye geldin? En azından şüpheli göründüğünü düşünmüş olmalısın, değil mi?”"
+
+#. ses: CTY0311_ARC_02b80  (Archer)
+#: 街編・3日目-11.ks:119
+msgctxt "page12.0"
+msgid "“You, yourself, are the reason. You came in here a while back. That, by itself, is plenty of cause for investigation.”"
+msgstr "“Sebep sensin. Bir süre önce buraya girmiştin. Bu, tek başına, araştırma için fazlasıyla yeterli sebep.”"
+
+#. ses: CTY0311_SHI_02b81  (Shirou)
+#: 街編・3日目-11.ks:121
+msgctxt "page12.1"
+msgid "“What's with that? You're saying you just came to see if I was up to anything bad?”"
+msgstr "“O ne demek? Yani sadece bir haylazlık peşinde miyim diye bakmaya mı geldiğini söylüyorsun?”"
+
+#: 街編・3日目-11.ks:122
+msgctxt "page12.2"
+msgid "\"On what basis?\" I glare at him."
+msgstr "“Neye dayanarak?” diye ona ters ters bakıyorum."
+
+#: 街編・3日目-11.ks:124
+msgctxt "page12.3"
+msgid "Archer looks down upon me with a doubtful gaze."
+msgstr "Archer kuşkulu bir bakışla beni süzüyor."
+
+#. ses: CTY0311_ARC_02b82  (Archer)
+#: 街編・3日目-11.ks:129
+msgctxt "page13.0"
+msgid "“And you, what brought [font italic=1]you[rf] here?"
+msgstr "“Peki [font italic=1]seni[rf] buraya ne getirdi?"
+
+#. ses: CTY0311_ARC_02b83  (Archer)
+#: 街編・3日目-11.ks:131
+msgctxt "page13.1"
+msgid "Didn't I tell you that I never knew about this mansion?”"
+msgstr "Sana bu konaktan hiç haberim olmadığını söylemedim mi?”"
+
+#: 街編・3日目-11.ks:133
+msgctxt "page13.2"
+msgid "[line len=3]Archer never knew about it."
+msgstr "[line len=3]Archer'ın bundan hiç haberi yoktu."
+
+#: 街編・3日目-11.ks:134
+msgctxt "page13.3"
+msgid "I suddenly get a feeling that this fact carries a significant meaning to it, and..."
+msgstr "Birden bu gerçeğin büyük bir anlam taşıdığı hissine kapılıyorum, ve..."
+
+#. ses: CTY0311_SHI_02b84  (Shirou)
+#: 街編・3日目-11.ks:144
+msgctxt "page13.4"
+msgid "“Kh[line len=3]”"
+msgstr "“Kh[line len=3]”"
+
+#: 街編・3日目-11.ks:145
+msgctxt "page13.5"
+msgid "I'm blinded by the strong sunlight."
+msgstr "Güçlü güneş ışığı gözümü alıyor."
+
+#. ses: CTY0311_ARC_02b85  (Archer)
+#: 街編・3日目-11.ks:151
+msgctxt "page14.0"
+msgid "“Oh well, it will become clear eventually. I came expecting to find some clues, but judging by the looks of you, this wasn't the right place."
+msgstr "“Eh neyse, sonunda anlaşılır. Birkaç ipucu bulurum diye gelmiştim ama haline bakılırsa burası doğru yer değilmiş."
+
+#. ses: CTY0311_ARC_02b86  (Archer)
+#: 街編・3日目-11.ks:153
+msgctxt "page14.1"
+msgid "[line len=3]As I thought, it seems I can't gather all of the evidence.”"
+msgstr "[line len=3]Düşündüğüm gibi, bütün kanıtları toplayamıyorum galiba.”"
+
+#: 街編・3日目-11.ks:155
+msgctxt "page14.2"
+msgid "He's heading for the hallway."
+msgstr "Koridora yöneliyor."
+
+#. ses: CTY0311_ARC_02b87  (Archer)
+#: 街編・3日目-11.ks:159
+msgctxt "page15.0"
+msgid "“Oh, right. The owner of this mansion passed away 60 years ago."
+msgstr "“Ha, doğru. Bu konağın sahibi 60 yıl önce vefat etmiş."
+
+#. ses: CTY0311_ARC_02b88  (Archer)
+#: 街編・3日目-11.ks:161
+msgctxt "page15.1"
+msgid "The name was Edelfelt. It seems they are a well-known magus lineage from a distant land.”"
+msgstr "Adı Edelfelt'miş. Uzak bir diyardan tanınmış bir büyücü soyuymuş.”"
+
+#. ses: CTY0311_SHI_02b89  (Shirou)
+#: 街編・3日目-11.ks:163
+msgctxt "page15.2"
+msgid "“Edelfelt...?”"
+msgstr "“Edelfelt...?”"
+
+#: 街編・3日目-11.ks:171
+msgctxt "page15.3"
+msgid "...That name, I'm sure I've heard it somewhere[line len=3]"
+msgstr "...O ismi mutlaka bir yerden duydum[line len=3]"
+
+#. ses: CTY0311_ARC_02b8a  (Archer)
+#: 街編・3日目-11.ks:177
+msgctxt "page16.0"
+msgid "“I do not care what you are looking for, but if you find something new, do tell."
+msgstr "“Ne aradığın umurumda değil ama yeni bir şey bulursan haber ver."
+
+#. ses: CTY0311_ARC_02b8b  (Archer)
+#: 街編・3日目-11.ks:179
+msgctxt "page16.1"
+msgid "Come to think of it, if you come across a corpse or two, you might even get a detective mystery going.”"
+msgstr "Düşününce, bir iki cesede rastlarsan polisiye bile başlatabilirsin.”"
+
+#: 街編・3日目-11.ks:180
+msgctxt "page16.2"
+msgid "He disappears, leaving nothing but a bad taste behind."
+msgstr "Geride ağızda kötü bir tattan başka bir şey bırakmadan kayboluyor."
+
+#. ses: CTY0311_SHI_02b8c  (Shirou)
+#: 街編・3日目-11.ks:184
+msgctxt "page17.0"
+msgid "“What's up with that guy? Like hell am I going to tell him, even if I do find something.”"
+msgstr "“Bu adamın derdi ne? Bir şey bulsam bile ona söyleyeceğimi sanıyorsa rüyada görür.”"
+
+#: 街編・3日目-11.ks:186
+msgctxt "page17.1"
+msgid "Thus making sure to have the last word, I resume the search."
+msgstr "Böylece son sözü de söyleyip aramaya devam ediyorum."
+
+#: 街編・3日目-11.ks:187
+msgctxt "page17.2"
+msgid "...Well..."
+msgstr "...Eh..."
+
+#: 街編・3日目-11.ks:188
+msgctxt "page17.3"
+msgid "If Archer couldn't find anything, the odds of discovering new clues myself are pretty slim."
+msgstr "Archer bir şey bulamadıysa benim yeni ipucu bulma ihtimalim pek zayıf."
+

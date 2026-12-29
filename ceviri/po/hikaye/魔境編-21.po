@@ -1,0 +1,156 @@
+# Fate/hollow ataraxia - 魔境編-21.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編-21.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: MAKYO21_IRI_04f13  (Illya)
+#: 魔境編-21.ks:9
+msgctxt "page0.0"
+msgid "“Oh? Why, good afternoon, Shirou! What brings you here today?"
+msgstr "“Aa? Vay, iyi öğlenler, Shirou! Bugün seni buraya getiren ne?"
+
+#. ses: MAKYO21_IRI_04f14  (Illya)
+#: 魔境編-21.ks:11
+msgctxt "page0.1"
+msgid "I don't remember you promising you'd come play with me today.”"
+msgstr "Bugün benimle oynamaya geleceğine söz verdiğini hatırlamıyorum.”"
+
+#: 魔境編-21.ks:12
+msgctxt "page0.2"
+msgid "Before I had a chance to call for her, Illya had already appeared in the salon."
+msgstr "Daha ben ona seslenmeye fırsat bulamadan Illya salonda belirmişti bile."
+
+#: 魔境編-21.ks:13
+msgctxt "page0.3"
+msgid "Her timing is so good it's almost as if she read my mind."
+msgstr "Zamanlaması öyle yerinde ki sanki aklımı okumuş."
+
+#. ses: MAKYO21_SHI_04f15  (Shirou)
+#: 魔境編-21.ks:17
+msgctxt "page1.0"
+msgid "“That's right, I didn't, but I do have something I wanted to talk to you about."
+msgstr "“Doğru, söz vermedim ama seninle konuşmak istediğim bir şey var."
+
+#. ses: MAKYO21_SHI_04f16  (Shirou)
+#: 魔境編-21.ks:19
+msgctxt "page1.1"
+msgid "There's something I want you to tell me, Illya, and don't leave anything out.”"
+msgstr "Bana anlatmanı istediğim bir şey var, Illya, hiçbir şeyi atlama.”"
+
+#: 魔境編-21.ks:20
+msgctxt "page1.2"
+msgid "I get to the point straight away."
+msgstr "Doğrudan konuya giriyorum."
+
+#: 魔境編-21.ks:21
+msgctxt "page1.3"
+msgid "All my hesitation disappeared once I made this decision."
+msgstr "Bu kararı verince bütün tereddüdüm uçup gitti."
+
+#: 魔境編-21.ks:22
+msgctxt "page1.4"
+msgid "Resolving myself, I look straight at Illya and..."
+msgstr "Kararımı verip doğrudan Illya'ya bakıyorum ve..."
+
+#. ses: MAKYO21_IRI_04f17  (Illya)
+#: 魔境編-21.ks:27
+msgctxt "page2.0"
+msgid "“Tell you what?”"
+msgstr "“Neyi anlatayım?”"
+
+#. ses: MAKYO21_SHI_04f18  (Shirou)
+#: 魔境編-21.ks:29
+msgctxt "page2.1"
+msgid "“Ah[line len=3][waitvoice time=800][wait canskip=0 time=300]Umm[line len=3][waitvoice time=1800][wait canskip=0 time=500]Er, what was it?”"
+msgstr "“Ah[line len=3][waitvoice time=800][wait canskip=0 time=300]Şey[line len=3][waitvoice time=1800][wait canskip=0 time=500]Ee, neydi?”"
+
+#: 魔境編-21.ks:30
+msgctxt "page2.2"
+msgid "My mouth gapes wide. I forgot what I was going to ask."
+msgstr "Ağzım açık kalıyor. Ne soracağımı unuttum."
+
+#: 魔境編-21.ks:31
+msgctxt "page2.3"
+msgid "No, I didn't know what I wanted to ask from the start."
+msgstr "Hayır, en baştan ne sormak istediğimi bilmiyordum."
+
+#. ses: MAKYO21_SHI_04f19  (Shirou)
+#: 魔境編-21.ks:35
+msgctxt "page3.0"
+msgid "“...That's strange... I feel like I needed to discuss something important with you, but[line len=3]”"
+msgstr "“...Tuhaf... Seninle önemli bir şey konuşmam gerekiyormuş gibi hissediyorum ama[line len=3]”"
+
+#. ses: MAKYO21_IRI_04f1a  (Illya)
+#: 魔境編-21.ks:38
+msgctxt "page3.1"
+msgid "“Something important that you've now forgotten, right?"
+msgstr "“Şimdi unuttuğun önemli bir şey, değil mi?"
+
+#. ses: MAKYO21_IRI_04f1b  (Illya)
+#: 魔境編-21.ks:40
+msgctxt "page3.2"
+msgid "Don't worry, it'll come to you at some point."
+msgstr "Merak etme, bir ara aklına gelir."
+
+#. ses: MAKYO21_IRI_04f1c  (Illya)
+#: 魔境編-21.ks:42
+msgctxt "page3.3"
+msgid "Things you've forgotten always pop back into your head suddenly one day.”"
+msgstr "Unuttuğun şeyler bir gün mutlaka aniden kafana dank eder.”"
+
+#. ses: MAKYO21_SHI_04f1d  (Shirou)
+#: 魔境編-21.ks:46
+msgctxt "page4.0"
+msgid "“...Perhaps you're right. Sorry, next time I'll remember for sure.”"
+msgstr "“...Belki haklısın. Kusura bakma, bir dahaki sefere kesin hatırlarım.”"
+
+#: 魔境編-21.ks:47
+msgctxt "page4.1"
+msgid "Her smile encourages me, causing my strange sense of unease to vanish."
+msgstr "Gülümsemesi beni yüreklendiriyor, içimdeki tuhaf huzursuzluk dağılıp gidiyor."
+
+#. ses: MAKYO21_IRI_04f1e  (Illya)
+#: 魔境編-21.ks:53
+msgctxt "page5.0"
+msgid "“Hey, Shirou."
+msgstr "“Hey, Shirou."
+
+#. ses: MAKYO21_IRI_04f1f  (Illya)
+#: 魔境編-21.ks:55
+msgctxt "page5.1"
+msgid "In that case, you don't have any plans for this afternoon, right?"
+msgstr "O zaman bu öğleden sonra bir planın yok, değil mi?"
+
+#. ses: MAKYO21_IRI_04f20  (Illya)
+#: 魔境編-21.ks:57
+msgctxt "page5.2"
+msgid "Then let's have tea. Wait a moment, I'll have Sella prepare some.”"
+msgstr "O halde çay içelim. Biraz bekle, Sella'ya hazırlattırayım.”"
+
+#. ses: MAKYO21_SHI_04f21  (Shirou)
+#: 魔境編-21.ks:62
+msgctxt "page6.0"
+msgid "“...Well, drinking tea and talking are basically the same thing...”"
+msgstr "“...Eh, çay içmekle sohbet etmek aşağı yukarı aynı şey...”"
+
+#: 魔境編-21.ks:64
+msgctxt "page6.1"
+msgid "Still not entirely satisfied with that, I sit in a chair."
+msgstr "Hala bundan tam tatmin olmasam da bir sandalyeye oturuyorum."
+
+#: 魔境編-21.ks:65
+msgctxt "page6.2"
+msgid "It's still early, but since we are in such a beautiful lounge..."
+msgstr "Daha erken ama madem böyle güzel bir salondayız..."
+
+#: 魔境編-21.ks:66
+msgctxt "page6.3"
+msgid "Just like Illya said, drinking tea in the afternoon isn't bad at all[line len=3]"
+msgstr "Tam Illya'nın dediği gibi, öğleden sonra çay içmek hiç fena değil[line len=3]"
+

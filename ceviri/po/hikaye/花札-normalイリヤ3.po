@@ -1,0 +1,83 @@
+# Fate/hollow ataraxia - 花札-normalイリヤ3.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normalイリヤ3.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HIRI3_IRI_0419  (Illya)
+#: 花札-normalイリヤ3.ks:10
+msgctxt "page0.0"
+msgid "「Ah, it's Shirou.」"
+msgstr "「Ah, Shirou'ymuş.」"
+
+#. ses: HIRI3_SHI_0433  (Shirou)
+#: 花札-normalイリヤ3.ks:13
+msgctxt "page0.1"
+msgid "「Hey...[hfwaitvoice canskip=1][wait canskip=0 time=500][hffacechg chara=士郎 face=悩 layer=1 time=200][hfsay storage=HIRI3_SHI_0434 splitpart=2] What?」"
+msgstr "「Selam...[hfwaitvoice canskip=1][wait canskip=0 time=500][hffacechg chara=士郎 face=悩 layer=1 time=200][hfsay storage=HIRI3_SHI_0434 splitpart=2] Ne var?」"
+
+#. ses: HIRI3_SAV_0430  (Saber)
+#: 花札-normalイリヤ3.ks:17
+msgctxt "page0.2"
+msgid "「Illyasviel, what on Earth are you thinking, bringing Berserker along in broad daylight?」"
+msgstr "「Illyasviel, güpegündüz Berserker'ı yanında getirmekle ne halt ettiğini sanıyorsun?」"
+
+#. ses: HIRI3_IRI_0420  (Illya)
+#: 花札-normalイリヤ3.ks:20
+msgctxt "page0.3"
+msgid "「Well, what if another Master tried to stop me? Wouldn't that be bad?」"
+msgstr "「E, ya başka bir Efendi beni durdurmaya kalkarsa? Fena olmaz mı?」"
+
+#. ses: HIRI3_SHI_0436  (Shirou)
+#: 花札-normalイリヤ3.ks:23
+msgctxt "page0.4"
+msgid "「Another Master[line len=1]Wait...[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HIRI3_SHI_0437 splitpart=2] It can't be!」"
+msgstr "「Başka bir Efendi[line len=1]Dur...[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HIRI3_SHI_0437 splitpart=2] Olamaz!」"
+
+#. ses: HIRI3_IRI_0421  (Illya)
+#: 花札-normalイリヤ3.ks:27
+msgctxt "page0.5"
+msgid "「Hehehe, I wonder if we aren't heading to the same place? It's no good with Saber around, though.」"
+msgstr "「Hehehe, acaba aynı yere mi gidiyoruz? Gerçi Saber yanındayken olmaz.」"
+
+#. ses: HIRI3_SAV_0431  (Saber)
+#: 花札-normalイリヤ3.ks:30
+msgctxt "page0.6"
+msgid "「I see, Illyasviel. So that means you have received one of those letters as well.」"
+msgstr "「Anlıyorum, Illyasviel. Demek o mektuplardan sen de aldın.」"
+
+#. ses: HIRI3_IRI_0423  (Illya)
+#: 花札-normalイリヤ3.ks:33
+msgctxt "page0.7"
+msgid "「Yes, it's just a waste of time, but I thought, if Shirou's around, maybe it'll be fun? [hfwaitvoice canskip=1][hffacechg chara=イリヤ face=喜 layer=0 time=200][hfsay storage=HIRI3_IRI_0424 splitpart=2]Let's go together, okay?」"
+msgstr "「Evet, sadece vakit kaybı ama Shirou oradaysa belki eğlenceli olur diye düşündüm. [hfwaitvoice canskip=1][hffacechg chara=イリヤ face=喜 layer=0 time=200][hfsay storage=HIRI3_IRI_0424 splitpart=2]Birlikte gidelim, olur mu?」"
+
+#. ses: HIRI3_SHI_0438  (Shirou)
+#: 花札-normalイリヤ3.ks:36
+msgctxt "page0.8"
+msgid "「...Forgive me, Illya. I promised Saber that I'd take her to a hot spring today.」"
+msgstr "「...Kusura bakma, Illya. Saber'a bugün onu kaplıcaya götüreceğime söz verdim.」"
+
+#. ses: HIRI3_IRI_0426  (Illya)
+#: 花札-normalイリヤ3.ks:39
+msgctxt "page0.9"
+msgid "「Oh... [hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=イリヤ face=怒 layer=0 time=200][hfchance layer=0][hfsay storage=HIRI3_IRI_0427 splitpart=2]Well, that's fine. I'll just break you and then bring you along by force.」"
+msgstr "「Ya... [hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=イリヤ face=怒 layer=0 time=200][hfchance layer=0][hfsay storage=HIRI3_IRI_0427 splitpart=2]Eh, sorun değil. Seni kırar, zorla yanımda götürürüm.」"
+
+#. ses: HIRI3_IRI_0428  (Illya)
+#: 花札-normalイリヤ3.ks:43
+msgctxt "page1.0"
+msgid "「Don't worry, I'll go easy on you. Can't go together if you're dead, can we?"
+msgstr "「Merak etme, sana yumuşak davranacağım. Ölürsen birlikte gidemeyiz, değil mi?"
+
+#. ses: HIRI3_IRI_0429  (Illya)
+#: 花札-normalイリヤ3.ks:45
+msgctxt "page1.1"
+msgid "Come on, let's go, Berserker!」"
+msgstr "Hadi, gidelim, Berserker!」"
+

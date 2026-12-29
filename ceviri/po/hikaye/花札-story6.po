@@ -1,0 +1,501 @@
+# Fate/hollow ataraxia - 花札-story6.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story6.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST6_DTG_2106  (Taiga (Dojo))
+#: 花札-story6.ks:9
+msgctxt "page0.0"
+msgid "「This forest sure is deep. I wonder if Berserker really is in there.」"
+msgstr "「Bu orman amma da derinmiş. Berserker gerçekten içeride mi acaba?」"
+
+#. ses: HST6_DIR_2042  (Illya (Dojo))
+#: 花札-story6.ks:12
+msgctxt "page0.1"
+msgid "「...There's no mistaking it, he's somewhere nearby. I can feel his presence.」"
+msgstr "「...Hiç şüphe yok, yakınlarda bir yerde. Varlığını hissedebiliyorum.」"
+
+#. ses: HST6_DTG_2107  (Taiga (Dojo))
+#: 花札-story6.ks:15
+msgctxt "page0.2"
+msgid "「Oh? Then we can just walk straight all the way, can't we?」"
+msgstr "「Oh? O zaman dümdüz yürüyebiliriz, değil mi?」"
+
+#. ses: HST6_DTG_2109  (Taiga (Dojo))
+#: 花札-story6.ks:18
+msgctxt "page0.3"
+msgid "「I never told you, but I really don't trust my sense of direction, [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=うーん2 layer=1 left=7 top=397 time=200][se storage=se025.wav][hfchance layer=1][hfquake layer=message1 time=800 wait=0 hmax=5 vmax=15][hfsay storage=HST6_DTG_2110 splitpart=2]ouch!」"
+msgstr "「Sana hiç söylemedim ama yön duyuma hiç güvenmem, [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=うーん2 layer=1 left=7 top=397 time=200][se storage=se025.wav][hfchance layer=1][hfquake layer=message1 time=800 wait=0 hmax=5 vmax=15][hfsay storage=HST6_DTG_2110 splitpart=2]ay!」"
+
+#. ses: HST6_DTG_2112  (Taiga (Dojo))
+#: 花札-story6.ks:22
+msgctxt "page0.4"
+msgid "「Oww... [hfwaitvoice canskip=1][hfwww layer=1][hfsay storage=HST6_DTG_2113 splitpart=2]Seriously now, a tree somehow growing in the middle of the road, blocking the way[line len=3]」"
+msgstr "「Ahh... [hfwaitvoice canskip=1][hfwww layer=1][hfsay storage=HST6_DTG_2113 splitpart=2]Yahu cidden, yolun ortasında bir ağaç bitmiş, geçişi kapatıyor[line len=3]」"
+
+#. ses: HST6_DTG_2114  (Taiga (Dojo))
+#: 花札-story6.ks:32
+msgctxt "page0.5"
+msgid "「Gya-------![rf]」"
+msgstr "「Gya-------![rf]」"
+
+#. ses: HST6_DTG_2115  (Taiga (Dojo))
+#: 花札-story6.ks:36
+msgctxt "page1.0"
+msgid "「Macho! The kind of macho whose muscle aura causes crops to shrivel in a half-acre around him!」"
+msgstr "「Kas yığını! Kas aurası yarım dönümlük alandaki ekinleri kurutacak cinsten bir kas yığını!」"
+
+#. ses: HST6_DTG_2116  (Taiga (Dojo))
+#: 花札-story6.ks:42
+msgctxt "page1.1"
+msgid "「I-I-I-I-Is this the legendary Einzbern loli Master!!!!?」"
+msgstr "「B-B-B-B-Bu o efsanevi Einzbern loli Efendisi mi yoksa!!!!?」"
+
+#. ses: HST6_IRI_2066  (Illya)
+#: 花札-story6.ks:47
+msgctxt "page1.2"
+msgid "「Of course it isn't, you dumb Taiga!"
+msgstr "「Tabii ki değil, salak Taiga!"
+
+#. ses: HST6_IRI_2067  (Illya)
+#: 花札-story6.ks:49
+msgctxt "page1.3"
+msgid "Honestly, even after becoming a Servant, your brain's as empty as ever.」"
+msgstr "Cidden, Hizmetkar olduktan sonra bile kafan her zamanki gibi bomboş.」"
+
+#. ses: HST6_DTG_2118  (Taiga (Dojo))
+#: 花札-story6.ks:52
+msgctxt "page1.4"
+msgid "「Huh? What's with the sudden change of clothes, Illya-chan? [hfwaitvoice canskip=1][hffeelgood layer=1][hfsay storage=HST6_DTG_2119 splitpart=2]Where did your ancient-era gym uniform go?」"
+msgstr "「Ha? Bu ani kıyafet değişikliği de ne Illya-chan? [hfwaitvoice canskip=1][hffeelgood layer=1][hfsay storage=HST6_DTG_2119 splitpart=2]Antik çağ spor kıyafetin nereye gitti?」"
+
+#. ses: HST6_IRI_2069  (Illya)
+#: 花札-story6.ks:55
+msgctxt "page1.5"
+msgid "「Strike-[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST6_IRI_2070 splitpart=2]dumb! Look well, I am over here,[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST6_IRI_2071 splitpart=3] and that one is a fake.」"
+msgstr "「Tam [hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST6_IRI_2070 splitpart=2]salaksın! İyi bak, ben buradayım,[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST6_IRI_2071 splitpart=3] o ise sahte.」"
+
+#. ses: HST6_IRI_2072  (Illya)
+#: 花札-story6.ks:58
+msgctxt "page1.6"
+msgid "「Come on, stop hiding behind Taiga's back and come out, you homeless loser.」"
+msgstr "「Hadi, Taiga'nın arkasına saklanmayı bırak da çık ortaya, evsiz zavallı.」"
+
+#. ses: HST6_DTG_2120  (Taiga (Dojo))
+#: 花札-story6.ks:64
+msgctxt "page1.7"
+msgid "「Ah, Illya-chan."
+msgstr "「Ah, Illya-chan."
+
+#. ses: HST6_DTG_2122  (Taiga (Dojo))
+#: 花札-story6.ks:66
+msgctxt "page1.8"
+msgid "Hmmmm? Wait, why are there two of you?」"
+msgstr "Hmmmm? Dur, neden iki tane sen var?」"
+
+#. ses: HST6_DTG_2123  (Taiga (Dojo))
+#: 花札-story6.ks:69
+msgctxt "page1.9"
+msgid "「Oh, and who's that unshakable brick wall of a human over there, could it be...?」"
+msgstr "「Oh, şuradaki sarsılmaz tuğla duvar gibi insan da kim, yoksa...?」"
+
+#. ses: HST6_DTG_2124  (Taiga (Dojo))
+#: 花札-story6.ks:75
+msgctxt "page1.10"
+msgid "「Uh. This strength is on an entirely different level from what we faced before.」"
+msgstr "「Uh. Bu güç, daha önce karşılaştıklarımızdan bambaşka bir seviyede.」"
+
+#. ses: HST6_DTG_2125  (Taiga (Dojo))
+#: 花札-story6.ks:79
+msgctxt "page2.0"
+msgid "「Could it be that the one person who got a voice in Fate...?」"
+msgstr "「Yoksa Fate'te seslendirilen tek o kişi mi...?」"
+
+#. ses: HST6_IRI_2073  (Illya)
+#: 花札-story6.ks:82
+msgctxt "page2.1"
+msgid "「That's right. I am the genuine Illyasviel[br]"
+msgstr "「Aynen öyle. Gerçek Illyasviel[br]"
+
+#: 花札-story6.ks:83
+msgctxt "page2.2"
+msgid "von Einzbern」"
+msgstr "von Einzbern benim.」"
+
+#. ses: HST6_IRI_2074  (Illya)
+#: 花札-story6.ks:87
+msgctxt "page3.0"
+msgid "「And this is my Servant, Berserker.」"
+msgstr "「Bu da Hizmetkarım Berserker.」"
+
+#. ses: HST6_IRI_2076  (Illya)
+#: 花札-story6.ks:90
+msgctxt "page3.1"
+msgid "「Unlike a certain other pair that deceives the strongest just with their popularity alone,[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST6_IRI_2077 splitpart=2] this is the true strongest combo.」"
+msgstr "「Sırf popülerlikleriyle en güçlüyü kandıran malum başka bir ikilinin aksine,[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST6_IRI_2077 splitpart=2] gerçek en güçlü ikili budur.」"
+
+#. ses: HST6_DTG_2126  (Taiga (Dojo))
+#: 花札-story6.ks:93
+msgctxt "page3.2"
+msgid "「Genuine...? Um. Judging from the flow up until now[fadebgm time=200 volume=40][seloop storage=se253 nowait=true][line len=3]"
+msgstr "「Gerçek mi...? Şey. Şu ana kadarki gidişata bakılırsa[fadebgm time=200 volume=40][seloop storage=se253 nowait=true][line len=3]"
+
+#: 花札-story6.ks:96
+msgctxt "page3.3"
+msgid "Illya-chan twin character is all the craze now?」"
+msgstr "Illya-chan'ın ikizi karakteri şimdi moda mı oldu?」"
+
+#. ses: HST6_IRI_2078  (Illya)
+#: 花札-story6.ks:99
+msgctxt "page3.4"
+msgid "「......That's pretty weak comedy, even for Taiga.」"
+msgstr "「......Taiga için bile epey zayıf bir komedi.」"
+
+#. ses: HST6_IRI_2079  (Illya)
+#: 花札-story6.ks:104
+msgctxt "page3.5"
+msgid "「Well, I guess it can't be helped. When a phony like that becomes a Master, it's only natural for her Servant to drop a rank or two.」"
+msgstr "「Gerçi yapacak bir şey yok herhalde. Böyle bir sahtekar Efendi olunca Hizmetkarının bir iki kademe düşmesi gayet doğal.」"
+
+#. ses: HST6_DTG_2127  (Taiga (Dojo))
+#: 花札-story6.ks:107
+msgctxt "page3.6"
+msgid "「Guh, so comedy was my skill all along?」"
+msgstr "「Gıh, demek benim yeteneğim baştan beri komediymiş, öyle mi?」"
+
+#. ses: HST6_DTG_2129  (Taiga (Dojo))
+#: 花札-story6.ks:110
+msgctxt "page3.7"
+msgid "「Well, I don't really care, but,[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST6_DTG_2130 splitpart=2] umm, you, the serious Illya-chan!」"
+msgstr "「Neyse, pek umurumda değil ama,[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST6_DTG_2130 splitpart=2] şey, sen, ciddi Illya-chan!」"
+
+#. ses: HST6_DTG_2131  (Taiga (Dojo))
+#: 花札-story6.ks:113
+msgctxt "page3.8"
+msgid "「What do you mean, the one over here is a phony? Did... someone disguise themselves as Illya-chan?」"
+msgstr "「Buradakinin sahte olduğunu söylerken ne demek istiyorsun? Yani... biri Illya-chan kılığına mı girmiş?」"
+
+#. ses: HST6_DIR_2044  (Illya (Dojo))
+#: 花札-story6.ks:116
+msgctxt "page3.9"
+msgid "「No disguise. I am the real Illya... However, how should I say it... This Illya had a different life, or something like that...」"
+msgstr "「Kılık falan yok. Ben gerçek Illya'yım... Ama, nasıl desem... Bu Illya farklı bir hayat yaşadı, öyle bir şey işte...」"
+
+#. ses: HST6_IRI_2080  (Illya)
+#: 花札-story6.ks:119
+msgctxt "page3.10"
+msgid "「In other words, it's myself that was summoned from a different universe, Taiga. Completely different from the Heroic Spirits that transcend the time axis, she's an entirely real person from another world.」"
+msgstr "「Yani o, başka bir evrenden çağrılmış benim Taiga. Zaman eksenini aşan Kahraman Ruhlardan bambaşka, başka bir dünyadan gelmiş tamamen gerçek bir insan.」"
+
+#. ses: HST6_IRI_2081  (Illya)
+#: 花札-story6.ks:123
+msgctxt "page3.11"
+msgid "「Am I right, Miss Fake? Had I gone to your universe, I'd be the phony one. This is our world, however.」"
+msgstr "「Yanılıyor muyum, Bayan Sahte? Ben sizin evreninize gitseydim sahte olan ben olurdum. Ama burası bizim dünyamız.」"
+
+#. ses: HST6_IRI_2082  (Illya)
+#: 花札-story6.ks:127
+msgctxt "page3.12"
+msgid "「Sorry, but we have no place for the likes of you, who got kicked out of their universe. Be good and vanish here, like the fake you are.」"
+msgstr "「Kusura bakma ama kendi evreninden kovulmuş senin gibilere burada yer yok. Uslu ol da sahteliğine yaraşır şekilde burada yok ol.」"
+
+#. ses: HST6_DTG_2132  (Taiga (Dojo))
+#: 花札-story6.ks:131
+msgctxt "page3.13"
+msgid "「Mm!? Hold on a moment, Illya-chan is Illya-chan, yet she's still going to kill Illya-chan?」"
+msgstr "「Mm!? Bir dakika, Illya-chan Illya-chan'dır, ama yine de Illya-chan'ı öldürecek mi?」"
+
+#. ses: HST6_IRI_2083  (Illya)
+#: 花札-story6.ks:134
+msgctxt "page3.14"
+msgid "「......That's right. Should there be more than one Illyas in this world, sooner or later it is going to split into two.」"
+msgstr "「......Aynen öyle. Bu dünyada birden fazla Illya olursa dünya er geç ikiye bölünür.」"
+
+#. ses: HST6_IRI_2084  (Illya)
+#: 花札-story6.ks:137
+msgctxt "page3.15"
+msgid "「I'm sure you know this, too. If you were to see another version of yourself that appeared from a parallel world, what would you do?」"
+msgstr "「Eminim bunu sen de biliyorsun. Paralel bir dünyadan çıkıp gelen başka bir kendini görsen ne yapardın?」"
+
+#. ses: HST6_DIR_2045  (Illya (Dojo))
+#: 花札-story6.ks:140
+msgctxt "page3.16"
+msgid "「...Give my own self priority."
+msgstr "「...Önceliği kendime verirdim."
+
+#. ses: HST6_DIR_2046  (Illya (Dojo))
+#: 花札-story6.ks:142
+msgctxt "page3.17"
+msgid "I am no one but myself. I wouldn't tolerate any other self[line len=3]」"
+msgstr "Ben kendimden başkası değilim. Başka bir ben'e asla tahammül edemem[line len=3]」"
+
+#. ses: HST6_DIR_2047  (Illya (Dojo))
+#: 花札-story6.ks:146
+msgctxt "page3.18"
+msgid "「Indeed, the Illya of this world has no choice but kill her other self...」"
+msgstr "「Gerçekten de bu dünyanın Illya'sının öteki benliğini öldürmekten başka çaresi yok...」"
+
+#. ses: HST6_IRI_2086  (Illya)
+#: 花札-story6.ks:149
+msgctxt "page3.19"
+msgid "「...Good. [hfwaitvoice canskip=1][hffacechg chara=イリヤ face=楽 layer=0 time=200][hfsay storage=HST6_IRI_2087 splitpart=2]I'm glad to be the kind of person that respects reason.」"
+msgstr "「...Güzel. [hfwaitvoice canskip=1][hffacechg chara=イリヤ face=楽 layer=0 time=200][hfsay storage=HST6_IRI_2087 splitpart=2]Mantığa saygı duyan biri olduğuma sevindim.」"
+
+#. ses: HST6_IRI_2088  (Illya)
+#: 花札-story6.ks:152
+msgctxt "page3.20"
+msgid "「I will not ask about what happened in the other universe, and why you left it.」"
+msgstr "「Diğer evrende neler olduğunu ve neden oradan ayrıldığını sormayacağım.」"
+
+#. ses: HST6_IRI_2089  (Illya)
+#: 花札-story6.ks:156
+msgctxt "page4.0"
+msgid "「In order to maintain order, you will vanish here, Illyasviel.」"
+msgstr "「Düzeni korumak için burada yok olacaksın Illyasviel.」"
+
+#. ses: HST6_DIR_2048  (Illya (Dojo))
+#: 花札-story6.ks:161
+msgctxt "page4.1"
+msgid "「...Oh well. I thought I'd be able to convince her somehow, but turns out I'm a Master here too, after all.」"
+msgstr "「...Eh, ne yapalım. Onu bir şekilde ikna edebileceğimi sanmıştım ama burada da ne de olsa Efendi olmuşum.」"
+
+#. ses: HST6_DIR_2049  (Illya (Dojo))
+#: 花札-story6.ks:164
+msgctxt "page4.2"
+msgid "「Sorry, Taiga. This is it for me. Give up on the Holy Grail.」"
+msgstr "「Üzgünüm Taiga. Benden buraya kadar. Kutsal Kaseden vazgeç.」"
+
+#. ses: HST6_IRI_2090  (Illya)
+#: 花札-story6.ks:167
+msgctxt "page4.3"
+msgid "「..................Fine. Do it, Berserker.」"
+msgstr "「..................Peki. Yap şunu Berserker.」"
+
+#. ses: HST6_DIR_2051  (Illya (Dojo))
+#: 花札-story6.ks:218
+msgctxt "page5.0"
+msgid "「T-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST6_DIR_2052 splitpart=2]Taiga...!?」"
+msgstr "「T-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST6_DIR_2052 splitpart=2]Taiga...!?」"
+
+#. ses: HST6_DTG_2134  (Taiga (Dojo))
+#: 花札-story6.ks:222
+msgctxt "page5.1"
+msgid "「Hmm, don't you think it's kinda strange? [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=うーん2 layer=1 time=200][hfsay storage=HST6_DTG_2135 splitpart=2]If Illya-chan is killed, doesn't that mean that we both lose?」"
+msgstr "「Hmm, sence de biraz tuhaf değil mi? [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=うーん2 layer=1 time=200][hfsay storage=HST6_DTG_2135 splitpart=2]Illya-chan öldürülürse ikimiz de kaybetmiş olmuyor muyuz?」"
+
+#. ses: HST6_DTG_2136  (Taiga (Dojo))
+#: 花札-story6.ks:225
+msgctxt "page5.2"
+msgid "「And you didn't even have a match or anything. That's weird.」"
+msgstr "「Üstelik maç falan da yapmadınız. Bu çok saçma.」"
+
+#. ses: HST6_IRI_2092  (Illya)
+#: 花札-story6.ks:229
+msgctxt "page5.3"
+msgid "「D-[hfwaitvoice canskip=1][wait canskip=0 time=200][hfangry layer=0][hfsay storage=HST6_IRI_2093 splitpart=2]Didn't I just say that this Illya is a fake!?」"
+msgstr "「B-[hfwaitvoice canskip=1][wait canskip=0 time=200][hfangry layer=0][hfsay storage=HST6_IRI_2093 splitpart=2]Bu Illya sahte dedim ya az önce!?」"
+
+#. ses: HST6_IRI_2094  (Illya)
+#: 花札-story6.ks:232
+msgctxt "page5.4"
+msgid "「In any case, that Illya can't stay around for long, and she's not even the same Illya that you know!」"
+msgstr "「Zaten o Illya burada uzun süre kalamaz, üstelik senin tanıdığın Illya bile değil!」"
+
+#. ses: HST6_IRI_2095  (Illya)
+#: 花札-story6.ks:236
+msgctxt "page6.0"
+msgid "「Or is it that you're fine with a fake Master, Taiga?」"
+msgstr "「Yoksa sahte bir Efendi sana yetiyor mu Taiga?」"
+
+#. ses: HST6_DTG_2137  (Taiga (Dojo))
+#: 花札-story6.ks:243
+msgctxt "page6.1"
+msgid "「No good! No interest in counterfeit goods!」"
+msgstr "「Olmaz! Çakma mallarla işim olmaz!」"
+
+#. ses: HST6_IRI_2096  (Illya)
+#: 花札-story6.ks:249
+msgctxt "page6.2"
+msgid "「I know, right? In that case, just quietly[line len=3]」"
+msgstr "「Değil mi? O zaman sessizce[line len=3]」"
+
+#. ses: HST6_DTG_2139  (Taiga (Dojo))
+#: 花札-story6.ks:252
+msgctxt "page6.3"
+msgid "「But that's different![hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST6_DTG_2140 splitpart=2] Frankly, genuine or not, it's all fine with me!」"
+msgstr "「Ama bu başka![hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST6_DTG_2140 splitpart=2] Açıkçası gerçek olsun olmasın, benim için hepsi aynı!」"
+
+#. ses: HST6_DTG_2141  (Taiga (Dojo))
+#: 花札-story6.ks:256
+msgctxt "page7.0"
+msgid "「And besides, these difficult questions are too troublesome for me!」"
+msgstr "「Hem bu zor sorular bana fazla zahmetli!」"
+
+#. ses: HST6_DTG_2142  (Taiga (Dojo))
+#: 花札-story6.ks:260
+msgctxt "page7.1"
+msgid "「Illya-chan is Illya-chan!」"
+msgstr "「Illya-chan Illya-chan'dır!」"
+
+#. ses: HST6_DTG_2143  (Taiga (Dojo))
+#: 花札-story6.ks:263
+msgctxt "page7.2"
+msgid "「Even if she came from elsewhere, she knew me and summoned me.」"
+msgstr "「Başka yerden gelmiş olsa bile beni tanıyordu ve beni çağırdı.」"
+
+#. ses: HST6_DTG_2144  (Taiga (Dojo))
+#: 花札-story6.ks:267
+msgctxt "page8.0"
+msgid "「As a Servant, I am perfectly fine with that!」"
+msgstr "「Bir Hizmetkar olarak bunda hiçbir sakınca görmüyorum!」"
+
+#. ses: HST6_DTG_2145  (Taiga (Dojo))
+#: 花札-story6.ks:270
+msgctxt "page8.1"
+msgid "「Yes, should the whole of humanity consist of Illya-chans, I wouldn't be bothered much at all!」"
+msgstr "「Evet, bütün insanlık Illya-chan'lardan oluşsa bile hiç dert etmem!」"
+
+#. ses: HST6_IRI_2098  (Illya)
+#: 花札-story6.ks:275
+msgctxt "page8.2"
+msgid "「Wha[line len=3][hfchance layer=0]Taiga, what nonsense are you saying!? Are you really going to go that far to protect me!?」"
+msgstr "「Ne[line len=3][hfchance layer=0]Taiga, sen ne saçmalıyorsun!? Beni korumak için gerçekten bu kadar ileri mi gideceksin!?」"
+
+#. ses: HST6_DTG_2146  (Taiga (Dojo))
+#: 花札-story6.ks:279
+msgctxt "page8.3"
+msgid "「Well, if I don't, I'll vanish, too, won't I!?」"
+msgstr "「Eh, gitmezsem ben de yok olurum, değil mi!?」"
+
+#. ses: HST6_DTG_2147  (Taiga (Dojo))
+#: 花札-story6.ks:282
+msgctxt "page8.4"
+msgid "「And also, that Illya-chan is Illya-chan, too!」"
+msgstr "「Hem o Illya-chan da Illya-chan!」"
+
+#. ses: HST6_DTG_2148  (Taiga (Dojo))
+#: 花札-story6.ks:286
+msgctxt "page9.0"
+msgid "「If this one's a fake, use the Holy Grail to make space for one more!」"
+msgstr "「Buradaki sahteyse Kutsal Kaseyi kullanıp bir kişilik daha yer açarız!」"
+
+#. ses: HST6_DIR_2057  (Illya (Dojo))
+#: 花札-story6.ks:289
+msgctxt "page9.1"
+msgid "「B-But... whatever I do, I can't win to the real one... Taiga, we're going to lose...?」"
+msgstr "「A-Ama... ne yaparsam yapayım gerçeğini yenemem... Taiga, kaybedeceğiz...?」"
+
+#. ses: HST6_DTG_2149  (Taiga (Dojo))
+#: 花札-story6.ks:293
+msgctxt "page9.2"
+msgid "「It's alright, I don't care who the opponent is!」"
+msgstr "「Sorun yok, rakip kim olursa olsun umurumda değil!」"
+
+#. ses: HST6_DTG_2150  (Taiga (Dojo))
+#: 花札-story6.ks:296
+msgctxt "page9.3"
+msgid "「Yes, I'm the woman that wouldn't normally exist! If you're fine with that, then just come along!」"
+msgstr "「Evet, ben normalde var olmaması gereken bir kadınım! Bu sana uyuyorsa peşimden gel!」"
+
+#. ses: HST6_DTG_2151  (Taiga (Dojo))
+#: 花札-story6.ks:300
+msgctxt "page10.0"
+msgid "「I'll teach you a lifestyle no one will want to copy!」"
+msgstr "「Sana kimsenin taklit etmek istemeyeceği bir yaşam tarzı öğreteceğim!」"
+
+#. ses: HST6_DIR_2058  (Illya (Dojo))
+#: 花札-story6.ks:303
+msgctxt "page10.1"
+msgid "「T-Taiga...! Sounds like something a Fist Mustard would say, but are you really fine with me...?」"
+msgstr "「T-Taiga...! Tam bir Yumruk Hardalı'nın söyleyeceği laf, ama ben sana gerçekten uyuyor muyum...?」"
+
+#. ses: HST6_DTG_2152  (Taiga (Dojo))
+#: 花札-story6.ks:306
+msgctxt "page10.2"
+msgid "「Yep! Heck, even better with the Buruma!」"
+msgstr "「Aynen! Hatta buruma'yla daha da iyi!」"
+
+#. ses: HST6_DTG_2153  (Taiga (Dojo))
+#: 花札-story6.ks:310
+msgctxt "page10.3"
+msgid "「So much that I even feel some hatred in this brutal moe power!」"
+msgstr "「O kadar ki bu acımasız moe gücünde biraz nefret bile hissediyorum!」"
+
+#. ses: HST6_DIR_2060  (Illya (Dojo))
+#: 花札-story6.ks:313
+msgctxt "page10.4"
+msgid "「...Haha. [hfwaitvoice canskip=1][hfwww layer=1][hfsay storage=HST6_DIR_2061 splitpart=2]So dumb, what an idiot!"
+msgstr "「...Haha. [hfwaitvoice canskip=1][hfwww layer=1][hfsay storage=HST6_DIR_2061 splitpart=2]Ne kadar salakça, ne aptalsın!"
+
+#. ses: HST6_DIR_2062  (Illya (Dojo))
+#: 花札-story6.ks:315
+msgctxt "page10.5"
+msgid "But I'm touched, teacher! I'll be your apprentice!」"
+msgstr "Ama duygulandım hocam! Çırağın olacağım!」"
+
+#. ses: HST6_DIR_2063  (Illya (Dojo))
+#: 花札-story6.ks:319
+msgctxt "page10.6"
+msgid "「You're a Servant, Taiga, but I'll always respect you as my teacher!」"
+msgstr "「Sen bir Hizmetkarsın Taiga, ama sana hep hocam olarak saygı duyacağım!」"
+
+#. ses: HST6_DTG_2155  (Taiga (Dojo))
+#: 花札-story6.ks:322
+msgctxt "page10.7"
+msgid "「R-Really?[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST6_DTG_2156 splitpart=2] Score! Thank you, Illya-chan! After running the Taiga dojo for so many years, I finally have my beloved student!」"
+msgstr "「C-Cidden mi?[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST6_DTG_2156 splitpart=2] Yaşasın! Teşekkürler Illya-chan! Bunca yıldır Kaplan Dojo'yu işlettikten sonra sonunda sevgili bir öğrencim oldu!」"
+
+#. ses: HST6_IRI_2100  (Illya)
+#: 花札-story6.ks:327
+msgctxt "page10.8"
+msgid "「...[hfchance layer=0][hfsay storage=HST6_IRI_2100 splitpart=1]Hey. Why are you smiling, Berserker?」"
+msgstr "「...[hfchance layer=0][hfsay storage=HST6_IRI_2100 splitpart=1]Hey. Niye gülümsüyorsun Berserker?」"
+
+#. ses: HST6_IRI_2101  (Illya)
+#: 花札-story6.ks:332
+msgctxt "page10.9"
+msgid "「...Hmph. Just say it, you're misunderstanding, anyway.」"
+msgstr "「...Hımf. Söyle bari, zaten yanlış anlıyorsun.」"
+
+#. ses: HST6_IRI_2103  (Illya)
+#: 花札-story6.ks:335
+msgctxt "page10.10"
+msgid "「You two [hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST6_IRI_2104 splitpart=2]idiots over there! Let's end this farce. If you intend to fight, I shall play along.」"
+msgstr "「Siz ikiniz [hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST6_IRI_2104 splitpart=2]şuradaki salaklar! Bu maskaralığa bir son verelim. Dövüşecekseniz ben de ayak uydururum.」"
+
+#. ses: HST6_IRI_2105  (Illya)
+#: 花札-story6.ks:338
+msgctxt "page10.11"
+msgid "「I'll have you see just how much a fake me and a comedian Servant are worth in a battle!」"
+msgstr "「Sahte bir ben ile komedyen bir Hizmetkarın savaşta ne kadar ettiğini göstereceğim size!」"
+
+#. ses: HST6_DIR_2064  (Illya (Dojo))
+#: 花札-story6.ks:342
+msgctxt "page10.12"
+msgid "「T-They're coming, teacher! Is everything ready!?」"
+msgstr "「G-Geliyorlar hocam! Her şey hazır mı!?」"
+
+#. ses: HST6_DTG_2157  (Taiga (Dojo))
+#: 花札-story6.ks:346
+msgctxt "page10.13"
+msgid "「Excellent! Here we go, Illya-chan!"
+msgstr "「Mükemmel! Hadi bakalım Illya-chan!"
+
+#. ses: HST6_DTG_2159  (Taiga (Dojo))
+#: 花札-story6.ks:348
+msgctxt "page10.14"
+msgid "I shall defeat Illya-chan, and make it one less heroine for you!」"
+msgstr "Illya-chan'ı yenip senin için bir kadın kahraman eksilteceğim!」"
+
+#. ses: HST6_DIR_2065  (Illya (Dojo))
+#: 花札-story6.ks:351
+msgctxt "page10.15"
+msgid "「...Well, no matter how it ends, I don't think there'll be any fewer heroines...」"
+msgstr "「...Gerçi nasıl biterse bitsin, kadın kahramanların sayısı azalacakmış gibi gelmiyor bana...」"
+

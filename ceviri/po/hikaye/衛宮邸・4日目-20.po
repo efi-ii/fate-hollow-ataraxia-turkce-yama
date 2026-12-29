@@ -1,0 +1,426 @@
+# Fate/hollow ataraxia - 衛宮邸・4日目-20.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・4日目-20.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMI0420_RAD_03c46  (Rider)
+#: 衛宮邸・4日目-20.ks:8
+msgctxt "page0.0"
+msgid "“Thank you, Shirou. Sorry for taking up your time.”"
+msgstr "“Teşekkür ederim, Shirou. Vaktinizi aldığım için özür dilerim.”"
+
+#. ses: EMI0420_SHI_03c47  (Shirou)
+#: 衛宮邸・4日目-20.ks:10
+msgctxt "page0.1"
+msgid "“Oh no, it's me who should be apologizing for the intrusion. Bringing tea is the least I can do.”"
+msgstr "“Yok canım, asıl ben rahatsız ettiğim için özür dilemeliyim. Çay getirmek en azından yapabileceğim şey.”"
+
+#: 衛宮邸・4日目-20.ks:11
+msgctxt "page0.2"
+msgid "Taking her cup from the tray, Rider quietly nods her thanks."
+msgstr "Tepsiden fincanını alan Rider sessizce başıyla teşekkür ediyor."
+
+#: 衛宮邸・4日目-20.ks:12
+msgctxt "page0.3"
+msgid "Everyone has their favorite cup. The one with the cat pattern is Tohsaka's, the girly one is Sakura's, Saber's is blue and white Seto porcelain, and Rider's a large Bizenware cup."
+msgstr "Herkesin sevdiği bir fincanı var. Kedi desenli olan Tohsaka'nın, kız işi olan Sakura'nın, Saber'ınki mavi beyaz Seto porseleni, Rider'ınki de kocaman bir Bizen seramiği kupa."
+
+#: 衛宮邸・4日目-20.ks:13
+msgctxt "page0.4"
+msgid "It goes without saying that Fuji-nee has a magnificent tiger-striped piece."
+msgstr "Fuji-nee'de muhteşem bir kaplan çizgili parça olduğunu söylemeye gerek yok."
+
+#. ses: EMI0420_SHI_03c48  (Shirou)
+#: 衛宮邸・4日目-20.ks:17
+msgctxt "page1.0"
+msgid "“...Alright then.”"
+msgstr "“...Pekala o zaman.”"
+
+#: 衛宮邸・4日目-20.ks:18
+msgctxt "page1.1"
+msgid "I shall devote myself to some relaxed reading this afternoon."
+msgstr "Bu öğleden sonramı keyifli bir okumaya adayacağım."
+
+#: 衛宮邸・4日目-20.ks:19
+msgctxt "page1.2"
+msgid "...But then, just barging in, taking a book and leaving is kind of rude."
+msgstr "...Ama öylece dalıp kitap alıp çıkmak biraz kabalık olur."
+
+#: 衛宮邸・4日目-20.ks:20
+msgctxt "page1.3"
+msgid "Rider, our very own bibliophile, does not seem to mind. However, she doesn't seem to have any other leisure activities[line len=3]a silly scene pops into my head."
+msgstr "Bizim kitap kurdu Rider'ın buna aldırdığı yok gibi. Ne var ki başka bir boş zaman uğraşı da yok gibi[line len=3]kafamda saçma bir sahne canlanıyor."
+
+#. ses: EMI0420_RAD_03c49  (Rider)
+#: 衛宮邸・4日目-20.ks:26
+msgctxt "page2.0"
+msgid "“...For some reason, you seem to be troubled.”"
+msgstr "“...Nedense canınız sıkılmış gibi görünüyor.”"
+
+#. ses: EMI0420_SHI_03c4a  (Shirou)
+#: 衛宮邸・4日目-20.ks:28
+msgctxt "page2.1"
+msgid "“Oh, I'm relatively calm...”"
+msgstr "“Yo, nispeten sakinim...”"
+
+#. ses: EMI0420_RAD_03c4b  (Rider)
+#: 衛宮邸・4日目-20.ks:34
+msgctxt "page2.2"
+msgid "“[line len=3]Do you want to invite me someplace?”"
+msgstr "“[line len=3]Beni bir yere davet etmek mi istiyorsunuz?”"
+
+#: 衛宮邸・4日目-20.ks:35
+msgctxt "page2.3"
+msgid "I'm having trouble with a reply."
+msgstr "Cevap vermekte zorlanıyorum."
+
+#: 衛宮邸・4日目-20.ks:36
+msgctxt "page2.4"
+msgid "To say that I don't would be a lie."
+msgstr "İstemiyorum desem yalan olur."
+
+#. ses: EMI0420_SHI_03c4c  (Shirou)
+#: 衛宮邸・4日目-20.ks:42
+msgctxt "page3.0"
+msgid "“Mmph. Please don't tease me like that.”"
+msgstr "“Mmph. Lütfen benimle böyle dalga geçme.”"
+
+#. ses: EMI0420_RAD_03c4d  (Rider)
+#: 衛宮邸・4日目-20.ks:46
+msgctxt "page3.1"
+msgid "“I have no such intention. [waitvoice time=2441][wait canskip=false time=300][chgfg time=300 storage=ライダー私服02a(中) textoff=0]Speaking of that, Shirou.”"
+msgstr "“Öyle bir niyetim yok. [waitvoice time=2441][wait canskip=false time=300][chgfg time=300 storage=ライダー私服02a(中) textoff=0]Bundan bahsetmişken, Shirou.”"
+
+#. ses: EMI0420_SHI_03c4e  (Shirou)
+#: 衛宮邸・4日目-20.ks:48
+msgctxt "page3.2"
+msgid "“What?”"
+msgstr "“Efendim?”"
+
+#. ses: EMI0420_RAD_03c4f  (Rider)
+#: 衛宮邸・4日目-20.ks:50
+msgctxt "page3.3"
+msgid "“Do you happen to know about the pool in Shinto?”"
+msgstr "“Shinto'daki havuzdan haberiniz var mı acaba?”"
+
+#. ses: EMI0420_SHI_03c50  (Shirou)
+#: 衛宮邸・4日目-20.ks:52
+msgctxt "page3.4"
+msgid "“Ah... Waku Waku Splash, is it?”"
+msgstr "“Ha... Waku Waku Splash mı?”"
+
+#: 衛宮邸・4日目-20.ks:56
+msgctxt "page4.0"
+msgid "It's an indoor, all-weather dome-type water resort[line len=3]one dazzling title. Like an okonomiyaki made with top-grade wheat flour and eggs, put in a box, then decorated with ribbons and golden leaves. That is the kind of recreational facility it aims to be. In short, it's a pool."
+msgstr "Kapalı, her havada açık, kubbe tipi bir su tatil köyü[line len=3]ne göz alıcı bir unvan. Birinci sınıf buğday unu ve yumurtayla yapılmış bir okonomiyaki'yi kutuya koyup kurdeleler ve altın yapraklarla süslemek gibi. Hedeflediği eğlence tesisi türü bu. Kısacası, havuz."
+
+#: 衛宮邸・4日目-20.ks:57
+msgctxt "page4.1"
+msgid "Out of nowhere, it has popped up in Shinto, taking me completely by surprise."
+msgstr "Hiç yoktan Shinto'da pıtrak gibi bitiverdi ve beni fena hazırlıksız yakaladı."
+
+#. ses: EMI0420_SHI_03c51  (Shirou)
+#: 衛宮邸・4日目-20.ks:61
+msgctxt "page5.0"
+msgid "“Looks like it's up and running already.”"
+msgstr "“Görünüşe göre çoktan açılmış.”"
+
+#. ses: EMI0420_RAD_03c52  (Rider)
+#: 衛宮邸・4日目-20.ks:63
+msgctxt "page5.1"
+msgid "“Indeed, it is. I was quite surprised when I found out as well. It is rather convenient. The fact that is it open all year, whether winter or rain, that is.”"
+msgstr "“Gerçekten de açıldı. Öğrendiğimde ben de epey şaşırmıştım. Oldukça kullanışlı. Kış olsun yağmur olsun, yıl boyu açık olması yani.”"
+
+#: 衛宮邸・4日目-20.ks:64
+msgctxt "page5.2"
+msgid "She keeps nodding. It truly is an impressive concept."
+msgstr "Başını sallayıp duruyor. Gerçekten etkileyici bir fikir."
+
+#: 衛宮邸・4日目-20.ks:65
+msgctxt "page5.3"
+msgid "However, seeing Rider bring up a topic like this is a bit unusual."
+msgstr "Ancak Rider'ın böyle bir konu açması biraz alışılmadık."
+
+#. ses: EMI0420_SHI_03c53  (Shirou)
+#: 衛宮邸・4日目-20.ks:69
+msgctxt "page6.0"
+msgid "“Have you gone there already?”"
+msgstr "“Sen oraya çoktan gittin mi?”"
+
+#. ses: EMI0420_RAD_03c54  (Rider)
+#: 衛宮邸・4日目-20.ks:73
+msgctxt "page6.1"
+msgid "“Yes, twice so far.”"
+msgstr "“Evet, şimdiye kadar iki kez.”"
+
+#: 衛宮邸・4日目-20.ks:74
+msgctxt "page6.2"
+msgid "Oho, the plot thickens."
+msgstr "Oho, olay derinleşiyor."
+
+#: 衛宮邸・4日目-20.ks:75
+msgctxt "page6.3"
+msgid "Moreover, seeing Rider, the adult representative of the Emiya household, in a swimsuit is nothing short of a luxury."
+msgstr "Dahası, Emiya evinin yetişkin temsilcisi Rider'ı mayoyla görmek düpedüz bir lüks."
+
+#. ses: EMI0420_SHI_03c55  (Shirou)
+#: 衛宮邸・4日目-20.ks:79
+msgctxt "page7.0"
+msgid "“Oh...? So you already have a swimsuit.”"
+msgstr "“Ya...? Demek mayon da var.”"
+
+#. ses: EMI0420_RAD_03c56  (Rider)
+#: 衛宮邸・4日目-20.ks:83
+msgctxt "page7.1"
+msgid "“I chose mine while shopping together with Sakura. [waitvoice time=4662][wait canskip=false time=400][chgfg time=300 storage=ライダー私服01d(中) textoff=0]Would you like to see[line len=3]Shirou?”"
+msgstr "“Benimkini Sakura'yla alışverişteyken seçtim. [waitvoice time=4662][wait canskip=false time=400][chgfg time=300 storage=ライダー私服01d(中) textoff=0]Görmek ister misiniz[line len=3]Shirou?”"
+
+#: 衛宮邸・4日目-20.ks:84
+msgctxt "page7.2"
+msgid "...D-Don't ask that with a sidelong glance, you're not leaving much room for misunderstanding."
+msgstr "...B-Bunu göz ucuyla bakarak sorma, yanlış anlaşılmaya pek yer bırakmıyorsun."
+
+#: 衛宮邸・4日目-20.ks:85
+msgctxt "page7.3"
+msgid "Rider putting on a swimsuit is like an ogre taking a metal club, so to speak, or Saber wielding the Excalibur, quickly approaching the \"invincible\" territory."
+msgstr "Rider'ın mayo giymesi, deyim yerindeyse, bir devin demir topuz kuşanması ya da Saber'ın Excalibur'u savurması gibi; hızla “yenilmez” bölgesine yaklaşıyor."
+
+#. ses: EMI0420_SHI_03c57  (Shirou)
+#: 衛宮邸・4日目-20.ks:89
+msgctxt "page8.0"
+msgid "“...I would, but..."
+msgstr "“...İsterdim ama..."
+
+#. ses: EMI0420_SHI_03c58  (Shirou)
+#: 衛宮邸・4日目-20.ks:91
+msgctxt "page8.1"
+msgid "Rider, when you went to Splash, was there any trouble?”"
+msgstr "Rider, Splash'e gittiğinde bir sorun oldu mu?”"
+
+#: 衛宮邸・4日目-20.ks:92
+msgctxt "page8.2"
+msgid "Had I been there, I would have caused some, no doubt."
+msgstr "Ben orada olsaydım mutlaka bir sorun çıkarırdım."
+
+#. ses: EMI0420_RAD_03c59  (Rider)
+#: 衛宮邸・4日目-20.ks:98
+msgctxt "page9.0"
+msgid "“Yes... There were a lot of males calling out.”"
+msgstr "“Evet... Seslenen pek çok erkek oldu.”"
+
+#. ses: EMI0420_SHI_03c5a  (Shirou)
+#: 衛宮邸・4日目-20.ks:100
+msgctxt "page9.1"
+msgid "“That's because of you, Rider... But to think that you went to the pool, alone...”"
+msgstr "“Senin yüzünden, Rider... Ama havuza tek başına gittiğin düşünülürse...”"
+
+#. ses: EMI0420_RAD_03c5b  (Rider)
+#: 衛宮邸・4日目-20.ks:106
+msgctxt "page10.0"
+msgid "“Well... Sometimes, I long for a swim, like in the past.”"
+msgstr "“Eh... Bazen, eskisi gibi yüzmeyi özlüyorum.”"
+
+#: 衛宮邸・4日目-20.ks:107
+msgctxt "page10.1"
+msgid "I nod to those words."
+msgstr "Bu sözlere başımı sallıyorum."
+
+#: 衛宮邸・4日目-20.ks:108
+msgctxt "page10.2"
+msgid "The chalk white of palace walls against the deep blue of the Aegean sea. That's how her home must have looked like."
+msgstr "Ege Denizi'nin derin mavisine karşı saray duvarlarının kireç beyazı. Onun yuvası herhalde böyle görünüyordu."
+
+#. ses: EMI0420_RAD_03c5c  (Rider)
+#: 衛宮邸・4日目-20.ks:112
+msgctxt "page11.0"
+msgid "“Still, it is an interesting establishment. You could invite one of the females to go along, too.”"
+msgstr "“Yine de ilginç bir tesis. Kadınlardan birini de davet edebilirsiniz.”"
+
+#: 衛宮邸・4日目-20.ks:113
+msgctxt "page11.1"
+msgid "That's right, that's what she's suggesting, with a smile."
+msgstr "Aynen öyle, gülümseyerek bunu öneriyor."
+
+#: 衛宮邸・4日目-20.ks:114
+msgctxt "page11.2"
+msgid "A pool date with a girl. So much potential, divine punishment is inevitable."
+msgstr "Bir kızla havuz randevusu. Bu kadar büyük bir potansiyelin ilahi ceza getirmesi kaçınılmaz."
+
+#: 衛宮邸・4日目-20.ks:118
+msgctxt "page12.0"
+msgid "However."
+msgstr "Yine de."
+
+#. ses: EMI0420_SHI_03c5d  (Shirou)
+#: 衛宮邸・4日目-20.ks:121
+msgctxt "page12.1"
+msgid "That aside, what bothers me is that the person in front of me is talking almost as if she isn't one. Pushing my luck,"
+msgstr "Onu bir yana bırakırsak, beni rahatsız eden, karşımdaki kişinin sanki kendisi onlardan değilmiş gibi konuşması. Şansımı zorlayıp,"
+
+#. ses: EMI0420_SHI_03c5e  (Shirou)
+#: 衛宮邸・4日目-20.ks:123
+msgctxt "page12.2"
+msgid "“So, how about we go together?”"
+msgstr "“Eee, birlikte gitsek nasıl olur?”"
+
+#. ses: EMI0420_RAD_03c5f  (Rider)
+#: 衛宮邸・4日目-20.ks:129
+msgctxt "page13.0"
+msgid "“With me?"
+msgstr "“Benimle mi?"
+
+#. ses: EMI0420_RAD_03c60  (Rider)
+#: 衛宮邸・4日目-20.ks:131
+msgctxt "page13.1"
+msgid "Hmm...[waitvoice time=1489][wait canskip=false time=300][chgfg storage=ライダー私服03c(中) time=200 textoff=0] No, I shall pass. I have a feeling it will not end well, in more ways than one.”"
+msgstr "Hmm...[waitvoice time=1489][wait canskip=false time=300][chgfg storage=ライダー私服03c(中) time=200 textoff=0] Hayır, almayayım. Bunun birden fazla açıdan iyi bitmeyeceği gibi bir his var içimde.”"
+
+#: 衛宮邸・4日目-20.ks:135
+msgctxt "page14.0"
+msgid "...I tried. Sadly, that's not the answer I hoped for. Well, it's only natural."
+msgstr "...Denedim. Ne yazık ki umduğum cevap bu değil. Eh, gayet doğal."
+
+#. ses: EMI0420_SHI_03c61  (Shirou)
+#: 衛宮邸・4日目-20.ks:139
+msgctxt "page15.0"
+msgid "“Um, then what if Sakura was there too?”"
+msgstr "“Şey, peki Sakura da olsaydı?”"
+
+#. ses: EMI0420_RAD_03c62  (Rider)
+#: 衛宮邸・4日目-20.ks:143
+msgctxt "page15.1"
+msgid "“Should you go with Sakura, I think you would enjoy it more without myself around.”"
+msgstr "“Sakura'yla giderseniz, ben ortalıkta olmazsam daha çok keyif alırsınız diye düşünüyorum.”"
+
+#. ses: EMI0420_SHI_03c63  (Shirou)
+#: 衛宮邸・4日目-20.ks:145
+msgctxt "page15.2"
+msgid "“I see... Then my hopes of seeing Rider's swimsuit-clad figure have been dashed, for the time being.”"
+msgstr "“Anlıyorum... O zaman Rider'ı mayolu görme umudum şimdilik suya düştü.”"
+
+#: 衛宮邸・4日目-20.ks:146
+msgctxt "page15.3"
+msgid "How unfortunate."
+msgstr "Ne talihsiz."
+
+#: 衛宮邸・4日目-20.ks:147
+msgctxt "page15.4"
+msgid "I doubt she'll agree even if I keep on persuading."
+msgstr "İkna etmeye devam etsem de razı olacağını sanmıyorum."
+
+#: 衛宮邸・4日目-20.ks:148
+msgctxt "page15.5"
+msgid "As I sit there, plunged into the depths of depression, Rider sips her tea with a wry smile."
+msgstr "Ben depresyonun dibine batmış otururken Rider yamuk bir gülümsemeyle çayından yudumluyor."
+
+#. ses: EMI0420_RAD_03c64  (Rider)
+#: 衛宮邸・4日目-20.ks:154
+msgctxt "page16.0"
+msgid "“Do not feel down, Shirou."
+msgstr "“Moralinizi bozmayın, Shirou."
+
+#. ses: EMI0420_RAD_03c65  (Rider)
+#: 衛宮邸・4日目-20.ks:156
+msgctxt "page16.1"
+msgid "With luck, perhaps a chance meeting at the pool could happen.”"
+msgstr "Şansınız yaver giderse belki havuzda bir tesadüfi karşılaşma olabilir.”"
+
+#. ses: EMI0420_SHI_03c66  (Shirou)
+#: 衛宮邸・4日目-20.ks:158
+msgctxt "page16.2"
+msgid "“Alright, I'll hope for it...”"
+msgstr "“Peki, onu umut edeceğim...”"
+
+#: 衛宮邸・4日目-20.ks:159
+msgctxt "page16.3"
+msgid "Should my wish be granted, someday, somewhere, a chance to lay my eyes on swimsuit-clad Rider may manifest itself."
+msgstr "Dileğim kabul olursa, bir gün, bir yerde, mayolu Rider'ı gözlerimle görme fırsatı karşıma çıkabilir."
+
+#: 衛宮邸・4日目-20.ks:160
+msgctxt "page16.4"
+msgid "Rider in a swimsuit... I bet she looks great."
+msgstr "Mayolu Rider... Bahse girerim harika görünür."
+
+#: 衛宮邸・4日目-20.ks:164
+msgctxt "page17.0"
+msgid "...Wait a moment."
+msgstr "...Dur bir dakika."
+
+#: 衛宮邸・4日目-20.ks:165
+msgctxt "page17.1"
+msgid "Having imagined it for a moment, I notice one serious problem."
+msgstr "Bunu bir an hayal edince ciddi bir sorun fark ediyorum."
+
+#. ses: EMI0420_SHI_03c67  (Shirou)
+#: 衛宮邸・4日目-20.ks:169
+msgctxt "page18.0"
+msgid "“Hold on, Rider.”"
+msgstr "“Bir saniye, Rider.”"
+
+#. ses: EMI0420_RAD_03c68  (Rider)
+#: 衛宮邸・4日目-20.ks:173
+msgctxt "page18.1"
+msgid "“What is it, Shirou?”"
+msgstr "“Ne var, Shirou?”"
+
+#. ses: EMI0420_SHI_03c69  (Shirou)
+#: 衛宮邸・4日目-20.ks:175
+msgctxt "page18.2"
+msgid "“When putting on the swimsuit, the glasses[line len=3]what did you do with them?”"
+msgstr "“Mayoyu giyerken, gözlükleri[line len=3]ne yaptın?”"
+
+#: 衛宮邸・4日目-20.ks:179
+msgctxt "page19.0"
+msgid "I don't think she could keep swimming with glasses on. On the other hand, she still has her Mystic Eyes."
+msgstr "Gözlüklerle yüzmeye devam edebileceğini sanmıyorum. Öte yandan hala Mistik Gözleri var."
+
+#: 衛宮邸・4日目-20.ks:180
+msgctxt "page19.1"
+msgid "The kind that even the owner herself may have trouble controlling once the seal is taken off[line len=3]"
+msgstr "Hani mührü kaldırılınca sahibinin bile kontrol etmekte zorlanabileceği türden[line len=3]"
+
+#: 衛宮邸・4日目-20.ks:184
+msgctxt "page20.0"
+msgid "Could it be... a blindfold to go with the swimsuit?"
+msgstr "Yoksa... mayoya uygun bir göz bağı mı?"
+
+#: 衛宮邸・4日目-20.ks:185
+msgctxt "page20.1"
+msgid "She's already incredibly hot even with her Servant outfit's body-conscious blindfold. Including one with the swimsuit is just going off the scale...!"
+msgstr "Zaten Hizmetkar kıyafetindeki vücuda oturan göz bağıyla bile inanılmaz seksi. Mayoyla birlikte bir tanesini katmak ölçeği tamamen patlatır...!"
+
+#: 衛宮邸・4日目-20.ks:189
+msgctxt "page21.0"
+msgid "But then Rider says, laughing[line len=3]"
+msgstr "Ama sonra Rider gülerek[line len=3]"
+
+#. ses: EMI0420_RAD_03c6a  (Rider)
+#: 衛宮邸・4日目-20.ks:193
+msgctxt "page21.1"
+msgid "“Well, who knows?”"
+msgstr "“Kim bilir?”"
+
+#. ses: EMI0420_SHI_03c6b  (Shirou)
+#: 衛宮邸・4日目-20.ks:195
+msgctxt "page21.2"
+msgid "“What do you mean, \"who knows\"...? Rider! This is no laughing matter!”"
+msgstr "““Kim bilir” de ne demek...? Rider! Bu gülünecek mesele değil!”"
+
+#. ses: EMI0420_RAD_03c6c  (Rider)
+#: 衛宮邸・4日目-20.ks:201
+msgctxt "page22.0"
+msgid "“Rin had once said, \"having many a secret is key to a woman's beauty.\" Let us follow this thought.”"
+msgstr "“Rin bir keresinde “bir kadının güzelliğinin anahtarı bol sırrı olmasıdır” demişti. Bu düşünceyi izleyelim.”"
+
+#. ses: EMI0420_SHI_03c6d  (Shirou)
+#: 衛宮邸・4日目-20.ks:203
+msgctxt "page22.1"
+msgid "“Wah, what's up with that!? I-I'm really worried about here!”"
+msgstr "“Vah, bu da ne!? Ben orada cidden endişeleniyorum!”"
+

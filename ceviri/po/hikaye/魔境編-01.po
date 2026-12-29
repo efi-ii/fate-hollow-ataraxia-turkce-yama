@@ -1,0 +1,410 @@
+# Fate/hollow ataraxia - 魔境編-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 魔境編-01.ks:5
+msgctxt "page0.0"
+msgid "After a long journey, I finally arrive at the forest on the outskirts of the town."
+msgstr "Uzun bir yolculuğun ardından nihayet kasabanın dışındaki ormana varıyorum."
+
+#: 魔境編-01.ks:6
+msgctxt "page0.1"
+msgid "About two more hours and I'll be at the Einzbern castle, which I'm even starting to get used to. However..."
+msgstr "İki saat kadar daha yürürsem, artık alışmaya bile başladığım Einzbern şatosunda olacağım. Ancak..."
+
+#: 魔境編-01.ks:9
+msgctxt "page0.2"
+msgid "For some reason, something amazing is blocking my way to the forest."
+msgstr "Nedense muazzam bir şey ormana giden yolumu kesiyor."
+
+#. ses: MAKYO01_SHI_04bb6  (Shirou)
+#: 魔境編-01.ks:15
+msgctxt "page1.0"
+msgid "“...Hello? Can I ask what you're doing here?”"
+msgstr "“...Merhaba? Burada ne yaptığını sorabilir miyim?”"
+
+#. ses: MAKYO01_BAS_04bb7  (BAS)
+#: 魔境編-01.ks:18
+msgctxt "page1.1"
+msgid "There's no reply."
+msgstr "Cevap yok."
+
+#: 魔境編-01.ks:19
+msgctxt "page1.2"
+msgid "I can't tell whether that's a \"yes\" or a \"no.\""
+msgstr "Bunun “evet” mi “hayır” mı olduğunu anlayamıyorum."
+
+#. ses: MAKYO01_SHI_04bb8  (Shirou)
+#: 魔境編-01.ks:26
+msgctxt "page2.0"
+msgid "“...A gatekeeper, I guess... [waitvoice time=1400][wm canskip=0][wdash canskip=0][wait canskip=0 time=400][dash textoff=0 hidefg=0 mx=740 opacity=255 layer=base irot=-0.0 cx=21 imag=1.3 time=1500 cy=300 mag=1.3 my=0 storage=oアインツ森入り口-(朝靄) rot=-0.0 accel=0][movefg opacity=255 textoff=0 left=-227 top=0 time=1500 accel=0 storage=バーサーカー01a(近)]Is it okay if I enter the forest? I need to talk to Illya.”"
+msgstr "“...Kapı bekçisi herhalde... [waitvoice time=1400][wm canskip=0][wdash canskip=0][wait canskip=0 time=400][dash textoff=0 hidefg=0 mx=740 opacity=255 layer=base irot=-0.0 cx=21 imag=1.3 time=1500 cy=300 mag=1.3 my=0 storage=oアインツ森入り口-(朝靄) rot=-0.0 accel=0][movefg opacity=255 textoff=0 left=-227 top=0 time=1500 accel=0 storage=バーサーカー01a(近)]Ormana girmemde sakınca var mı? Illya'yla konuşmam gerekiyor.”"
+
+#. ses: MAKYO01_BAS_04bb9  (BAS)
+#: 魔境編-01.ks:31
+msgctxt "page2.1"
+msgid "There's no reply."
+msgstr "Cevap yok."
+
+#: 魔境編-01.ks:32
+msgctxt "page2.2"
+msgid "Not a single word."
+msgstr "Tek kelime bile yok."
+
+#. ses: MAKYO01_BAS_04bbb  (BAS)
+#: 魔境編-01.ks:44
+msgctxt "page3.0"
+msgid "...He didn't say anything, so I guess that means it's okay to go."
+msgstr "...Bir şey demediğine göre, demek ki geçebilirim."
+
+#: 魔境編-01.ks:45
+msgctxt "page3.1"
+msgid "He's more or less an acquaintance. Even if he is Berserker, he should have recognized me."
+msgstr "Az çok tanışıyoruz sayılır. Berserker de olsa beni tanımış olmalı."
+
+#. ses: MAKYO01_SHI_04bbc  (Shirou)
+#: 魔境編-01.ks:49
+msgctxt "page4.0"
+msgid "“Okay. I'll be just passing through.”"
+msgstr "“Peki. Ben şöyle geçiveriyorum.”"
+
+#: 魔境編-01.ks:50
+msgctxt "page4.1"
+msgid "I raise my hands and pass along his side..."
+msgstr "Ellerimi kaldırıp yanından süzülmeye kalkıyorum..."
+
+#. ses: MAKYO01_SHI_04bbe  (Shirou)
+#: 魔境編-01.ks:59
+msgctxt "page5.0"
+msgid "“Eeeeeeek!!!!?”"
+msgstr "“İiiiiiiik!!!!?”"
+
+#: 魔境編-01.ks:67
+msgctxt "page5.1"
+msgid "The huge monster roars."
+msgstr "Devasa canavar kükrüyor."
+
+#: 魔境編-01.ks:68
+msgctxt "page5.2"
+msgid "It's as if he's saying, \"Move any further, and I'll send you flying back to Miyama.\""
+msgstr "Sanki “Bir adım daha atarsan seni uçurup Miyama'ya geri postalarım” diyor."
+
+#. ses: MAKYO01_SHI_04bbf  (Shirou)
+#: 魔境編-01.ks:72
+msgctxt "page6.0"
+msgid "“I-I-Is that a \"no,\" sir? Are you perhaps suggesting that I should just call it a day!?”"
+msgstr "“B-B-Bu bir ‘hayır’ mıydı efendim? Yoksa bugünlük vazgeçmemi mi öneriyorsunuz!?”"
+
+#. ses: MAKYO01_BAS_04bc0  (BAS)
+#: 魔境編-01.ks:79
+msgctxt "page6.1"
+msgid "M-M-Mr. Berserker is slowly losing his temper."
+msgstr "B-B-Bay Berserker yavaş yavaş sabrını yitiriyor."
+
+#: 魔境編-01.ks:80
+msgctxt "page6.2"
+msgid "I've truly no idea what he's saying. Would someone please find an interpreter!?"
+msgstr "Ne dediği hakkında en ufak bir fikrim yok. Biri şuraya bir tercüman bulsun lütfen!?"
+
+#. ses: MAKYO01_IRI_04bc1  (Illya)
+#: 魔境編-01.ks:88
+msgctxt "page7.0"
+msgid "“What an uncouth visitor."
+msgstr "“Ne görgüsüz bir ziyaretçi."
+
+#. ses: MAKYO01_IRI_04bc2  (Illya)
+#: 魔境編-01.ks:90
+msgctxt "page7.1"
+msgid "Coming to a lady's house without an appointment, it's only natural that you'd be turned away... Wait."
+msgstr "Randevusuz bir hanımefendinin evine gelirsen kapıdan çevrilmen gayet doğal... Bir dakika."
+
+#. ses: MAKYO01_IRI_04bc3  (Illya)
+#: 魔境編-01.ks:92
+msgctxt "page7.2"
+msgid "Why, if it isn't Shirou.”"
+msgstr "Aa, bu Shirou değil mi?”"
+
+#. ses: MAKYO01_SHI_04bc4  (Shirou)
+#: 魔境編-01.ks:96
+msgctxt "page8.0"
+msgid "“Illya...?”"
+msgstr "“Illya...?”"
+
+#. ses: MAKYO01_IRI_04bc5  (Illya)
+#: 魔境編-01.ks:103
+msgctxt "page8.1"
+msgid "“That's right. Good afternoon, Onii-chan! It sure is rare to see you here!”"
+msgstr "“Ta kendisi. Tünaydın, Onii-chan! Seni burada görmek ne büyük sürpriz!”"
+
+#: 魔境編-01.ks:106
+msgctxt "page8.2"
+msgid "Illya waves her hands energetically."
+msgstr "Illya ellerini coşkuyla sallıyor."
+
+#: 魔境編-01.ks:107
+msgctxt "page8.3"
+msgid "But, for some reason, she doesn't leave the forest."
+msgstr "Ama nedense ormandan dışarı çıkmıyor."
+
+#. ses: MAKYO01_SHI_04bc6  (Shirou)
+#: 魔境編-01.ks:111
+msgctxt "page9.0"
+msgid "“Hey, Illya!"
+msgstr "“Hey, Illya!"
+
+#. ses: MAKYO01_SHI_04bc7  (Shirou)
+#: 魔境編-01.ks:113
+msgctxt "page9.1"
+msgid "I want to go to the castle for a while, so would you mind telling Berserker to let me pass?”"
+msgstr "Bir süreliğine şatoya gitmek istiyorum. Berserker'a geçmeme izin vermesini söyler misin?”"
+
+#. ses: MAKYO01_IRI_04bc8  (Illya)
+#: 魔境編-01.ks:121
+msgctxt "page10.0"
+msgid "“Oh, I see. You came so you could visit the castle, not so you could see me."
+msgstr "“Ha, anladım. Beni görmek için değil, şatoyu gezmek için gelmişsin yani."
+
+#. ses: MAKYO01_IRI_04bc9  (Illya)
+#: 魔境編-01.ks:124
+msgctxt "page10.1"
+msgid "That's no good.[waitvoice time=1800][chgfg textoff=0 time=300 storage=イリヤコート01c(遠)] Our house is under construction and is not accepting visitors at this time. You, who does not understand a girl's feelings, please go back home.”"
+msgstr "Olmaz öyle şey.[waitvoice time=1800][chgfg textoff=0 time=300 storage=イリヤコート01c(遠)] Evimiz şu anda tadilatta, ziyaretçi kabul edilmiyor. Bir kızın duygularından anlamayan sen, lütfen evine dön.”"
+
+#: 魔境編-01.ks:135
+msgctxt "page11.0"
+msgid "Illya waves her hand goodbye."
+msgstr "Illya el sallayarak veda ediyor."
+
+#: 魔境編-01.ks:136
+msgctxt "page11.1"
+msgid "Even if I wanted to stop her, an impenetrable wall is blocking my path."
+msgstr "Onu durdurmak istesem bile aşılmaz bir duvar yolumu kesiyor."
+
+#. ses: MAKYO01_SHI_04bca  (Shirou)
+#: 魔境編-01.ks:142
+msgctxt "page12.0"
+msgid "“Hey, wait."
+msgstr "“Hey, bekle."
+
+#. ses: MAKYO01_SHI_04bcb  (Shirou)
+#: 魔境編-01.ks:144
+msgctxt "page12.1"
+msgid "Going to the castle and going to see you means the same thing to me.”"
+msgstr "Benim için şatoya gitmekle seni görmeye gitmek aynı şey.”"
+
+#: 魔境編-01.ks:148
+msgctxt "page12.2"
+msgid "I say it like it is."
+msgstr "Olduğu gibi söylüyorum."
+
+#: 魔境編-01.ks:149
+msgctxt "page12.3"
+msgid "Even I understand how girls feel."
+msgstr "Ben bile kızların halinden anlarım."
+
+#. ses: MAKYO01_IRI_04bcc  (Illya)
+#: 魔境編-01.ks:157
+msgctxt "page13.0"
+msgid "“...For you, that was well done, but it's still a no-go."
+msgstr "“...Senden beklenmeyecek kadar iyiydi ama yine de olmaz."
+
+#. ses: MAKYO01_IRI_04bcd  (Illya)
+#: 魔境編-01.ks:159
+msgctxt "page13.1"
+msgid "There's nothing in the castle, anyways. There's nothing that will benefit you if you come, and there are no clues regarding the Holy Grail War, either."
+msgstr "Zaten şatoda hiçbir şey yok. Gelsen sana faydası dokunacak bir şey de yok, Kutsal Kase Savaşı'yla ilgili ipucu da."
+
+#. ses: MAKYO01_IRI_04bce  (Illya)
+#: 魔境編-01.ks:161
+msgctxt "page13.2"
+msgid "Walking around town would be more productive than examining my castle.”"
+msgstr "Benim şatomu inceleyeceğine kasabada dolaşman daha verimli olur.”"
+
+#. ses: MAKYO01_SHI_04bcf  (Shirou)
+#: 魔境編-01.ks:165
+msgctxt "page14.0"
+msgid "“That's not true. Your castle is a lot of fun.”"
+msgstr "“Hiç de bile. Senin şaton çok eğlenceli.”"
+
+#: 魔境編-01.ks:166
+msgctxt "page14.1"
+msgid "It's quite elegant inside, I can see Illya whenever I want, and Sella and Liz are there too."
+msgstr "İçi gayet şık, istediğim zaman Illya'yı görebiliyorum, Sella ile Liz de orada."
+
+#: 魔境編-01.ks:167
+msgctxt "page14.2"
+msgid "And as for the Holy Grail War clues... You'll never know if you don't look."
+msgstr "Kutsal Kase Savaşı ipuçlarına gelince... Bakmadan bilemezsin."
+
+#: 魔境編-01.ks:168
+msgctxt "page14.3"
+msgid "I mean, Illya is one of the Masters, too."
+msgstr "Sonuçta Illya da Efendilerden biri."
+
+#: 魔境編-01.ks:169
+msgctxt "page14.4"
+msgid "Even if there wasn't anything in the castle, there's still the chance of Illya herself getting involved in some kind of trouble."
+msgstr "Şatoda hiçbir şey olmasa bile, Illya'nın başının bir belaya girme ihtimali hala var."
+
+#. ses: MAKYO01_IRI_04bd0  (Illya)
+#: 魔境編-01.ks:175
+msgctxt "page15.0"
+msgid "“...Oh come on, I know exactly what you're thinking."
+msgstr "“...Hadi ama, aklından geçeni gayet iyi biliyorum."
+
+#. ses: MAKYO01_IRI_04bd1  (Illya)
+#: 魔境編-01.ks:177
+msgctxt "page15.1"
+msgid "I don't really want you to come, but... even if I tell you no, you never learn. You'll probably keep coming back here, anyways.”"
+msgstr "Gelmeni pek istemiyorum ama... hayır desem de uslanmıyorsun. Muhtemelen yine gelip duracaksın.”"
+
+#. ses: MAKYO01_IRI_04bd2  (Illya)
+#: 魔境編-01.ks:183
+msgctxt "page16.0"
+msgid "“Fine. If you want it so badly, I'll think about it."
+msgstr "“Peki. Madem o kadar istiyorsun, bir düşüneyim."
+
+#. ses: MAKYO01_IRI_04bd3  (Illya)
+#: 魔境編-01.ks:186
+msgctxt "page16.1"
+msgid "Even if I turn you away, you'll just come back later."
+msgstr "Seni geri çevirsem de sonra yine geleceksin zaten."
+
+#. ses: MAKYO01_IRI_04bd4  (Illya)
+#: 魔境編-01.ks:189
+msgctxt "page16.2"
+msgid "But since you insist, I'll prepare a special performance just for you.”"
+msgstr "Ama madem ısrar ediyorsun, sana özel bir gösteri hazırlayacağım.”"
+
+#: 魔境編-01.ks:194
+msgctxt "page17.0"
+msgid "Her solemn expression suddenly changed to a suspicious-looking grin."
+msgstr "Ciddi yüz ifadesi birden şüpheli bir sırıtışa dönüştü."
+
+#: 魔境編-01.ks:195
+msgctxt "page17.1"
+msgid "...This is the visage of an imp that has just come up with an extraordinary new prank."
+msgstr "...Bu, aklına yepyeni, müthiş bir muziplik gelmiş küçük bir şeytanın yüzü."
+
+#. ses: MAKYO01_SHI_04bd5  (Shirou)
+#: 魔境編-01.ks:202
+msgctxt "page18.0"
+msgid "“Hey, Illya?"
+msgstr "“Hey, Illya?"
+
+#. ses: MAKYO01_SHI_04bd6  (Shirou)
+#: 魔境編-01.ks:204
+msgctxt "page18.1"
+msgid "You're thinking of something naughty again, aren't you?”"
+msgstr "Yine bir yaramazlık düşünüyorsun, değil mi?”"
+
+#: 魔境編-01.ks:206
+msgctxt "page18.2"
+msgid "A host welcoming their guests is great, but getting carried away with it is definitely not."
+msgstr "Ev sahibinin misafirlerini ağırlaması güzel şey, ama işi abartması kesinlikle güzel değil."
+
+#. ses: MAKYO01_IRI_04bd7  (Illya)
+#: 魔境編-01.ks:211
+msgctxt "page19.0"
+msgid "“Oh yeah, if I'm going to do that, I have to hurry and get ready."
+msgstr "“Ha evet, bunu yapacaksam acele edip hazırlanmam lazım."
+
+#. ses: MAKYO01_IRI_04bd8  (Illya)
+#: 魔境編-01.ks:214
+msgctxt "page19.1"
+msgid "I'll have to clear the forest, make a cliff, then prepare a tank to greet you,[waitvoice time=5600][chgfg textoff=0 time=300 storage=イリヤコート08g(遠)] and... Oh, that's right, I have to give Sella and Liz a part or I'd be failing my duty as a host.”"
+msgstr "Ormanı temizlemem, bir uçurum yapmam, sonra seni karşılayacak bir tank hazırlamam gerekecek,[waitvoice time=5600][chgfg textoff=0 time=300 storage=イリヤコート08g(遠)] bir de... Ha, doğru, Sella ile Liz'e de bir rol vermezsem ev sahipliği görevimi ihmal etmiş olurum.”"
+
+#: 魔境編-01.ks:215
+msgctxt "page19.2"
+msgid "She's not listening."
+msgstr "Beni dinlemiyor bile."
+
+#: 魔境編-01.ks:221
+msgctxt "page20.0"
+msgid "I could already hear Illya's magic circuits turning on at full blast."
+msgstr "Illya'nın büyü devrelerinin tam güçle çalışmaya başladığını duyabiliyorum şimdiden."
+
+#: 魔境編-01.ks:222
+msgctxt "page20.1"
+msgid "...From what I've heard, her magic just skips over logic and provides the result."
+msgstr "...Duyduğuma göre, onun büyüsü mantık basamaklarını atlayıp doğrudan sonucu veriyor."
+
+#: 魔境編-01.ks:223
+msgctxt "page20.2"
+msgid "She's sort of a miniature Holy Grail. Whatever she wants, as long as it's something within the limits of her magical energy, it will somehow materialize despite even Illya herself not knowing how."
+msgstr "Bir nevi minyatür Kutsal Kase. Ne isterse, büyü enerjisinin sınırları dahilinde olduğu sürece, Illya'nın kendisi bile nasıl olduğunu bilmeden bir şekilde gerçek oluveriyor."
+
+#. ses: MAKYO01_IRI_04bd9  (Illya)
+#: 魔境編-01.ks:230
+msgctxt "page21.0"
+msgid "“...Got to have a moat, yep. A castle siege just isn't right without one."
+msgstr "“...Hendek şart, evet. Hendeksiz şato kuşatması olmaz."
+
+#. ses: MAKYO01_IRI_04bda  (Illya)
+#: 魔境編-01.ks:232
+msgctxt "page21.1"
+msgid "And a maze... Hmm, with my reserves of magical energy, that might be a bit too much...”"
+msgstr "Bir de labirent... Hımm, büyü enerjisi stoğumla bu biraz fazla kaçabilir...”"
+
+#: 魔境編-01.ks:234
+msgctxt "page21.2"
+msgid "An irreversible event is unfolding at an amazing speed."
+msgstr "Geri dönüşü olmayan bir olay inanılmaz bir hızla gelişiyor."
+
+#: 魔境編-01.ks:235
+msgctxt "page21.3"
+msgid "Alas, the wish-granting power of the Holy Grail is being used on something really worthless..."
+msgstr "Yazık, Kutsal Kasenin dilek gerçekleştirme gücü cidden beş para etmez bir şeye harcanıyor..."
+
+#. ses: MAKYO01_SHI_04bdb  (Shirou)
+#: 魔境編-01.ks:239
+msgctxt "page22.0"
+msgid "“You see, Illya, I only want to get to the castle, right?”"
+msgstr "“Bak Illya, ben sadece şatoya gitmek istiyorum, tamam mı?”"
+
+#. ses: MAKYO01_IRI_04bdc  (Illya)
+#: 魔境編-01.ks:242
+msgctxt "page22.1"
+msgid "“Alright, once everything's ready I'll gladly welcome you. For now, enjoy this brief moment of peace."
+msgstr "“Pekala, her şey hazır olunca seni memnuniyetle ağırlayacağım. O zamana kadar şu kısacık huzurun tadını çıkar."
+
+#. ses: MAKYO01_IRI_04bdd  (Illya)
+#: 魔境編-01.ks:245
+msgctxt "page22.2"
+msgid "...Hehe, prepare yourself, okay? When this is complete, I'm going to rush you off your feet more than you'd ever imagined.”"
+msgstr "...Hehe, hazır ol, tamam mı? Bu tamamlanınca seni hayal bile edemeyeceğin kadar koşturacağım.”"
+
+#: 魔境編-01.ks:249
+msgctxt "page23.0"
+msgid "After proclaiming my death sentence, Illya disappears into the mist."
+msgstr "İdam fermanımı ilan ettikten sonra Illya sisin içinde gözden kayboluyor."
+
+#. ses: MAKYO01_SHI_04bde  (Shirou)
+#: 魔境編-01.ks:251
+msgctxt "page23.1"
+msgid "“...This doesn't look good...”"
+msgstr "“...Bu işin sonu hayra alamet değil...”"
+
+#: 魔境編-01.ks:252
+msgctxt "page23.2"
+msgid "It looks like I'm going to have to overcome a terrifying trial in order to enter the Einzbern castle."
+msgstr "Görünüşe göre Einzbern şatosuna girebilmek için dehşet verici bir sınavdan geçmem gerekecek."
+
+#: 魔境編-01.ks:256
+msgctxt "page24.0"
+msgid "The giant remains silent."
+msgstr "Dev sessizliğini koruyor."
+
+#: 魔境編-01.ks:257
+msgctxt "page24.1"
+msgid "Yet somehow, I felt like he was saying, \"Don't lose heart, boy,\" as a way of encouragement."
+msgstr "Yine de nedense, cesaret verircesine “Moralini bozma, çocuk” dediğini hissettim."
+

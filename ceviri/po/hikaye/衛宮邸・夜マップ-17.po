@@ -1,0 +1,623 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-17.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-17.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMIMP17_SHI_03f8d  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:8
+msgctxt "page0.0"
+msgid "I've got spare time on my hands, so I'm using it to breeze through some preparations for breakfast tomorrow."
+msgstr "Elimde boş vakit var, ben de bunu yarınki kahvaltının hazırlıklarını aradan çıkarmak için kullanıyorum."
+
+#. ses: EMIMP17_RIN_03f8e  (Rin)
+#: 衛宮邸・夜マップ-17.ks:11
+msgctxt "page0.1"
+msgid "“Heeey, Emiya-kun, come here a minute.”"
+msgstr "“Heeey, Emiya-kun, bir dakika buraya gel.”"
+
+#: 衛宮邸・夜マップ-17.ks:13
+msgctxt "page0.2"
+msgid "Oh, looks like Tohsaka's calling me."
+msgstr "Oh, Tohsaka beni çağırıyor galiba."
+
+#. ses: EMIMP17_SAV_03f8f  (Saber)
+#: 衛宮邸・夜マップ-17.ks:22
+msgctxt "page1.0"
+msgid "“Rin has just gotten out, I will be using the bath now if that is all right.”"
+msgstr "“Rin banyodan yeni çıktı, sakıncası yoksa şimdi ben banyoyu kullanacağım.”"
+
+#. ses: EMIMP17_SAK_03f90  (Sakura)
+#: 衛宮邸・夜マップ-17.ks:25
+msgctxt "page1.1"
+msgid "“You should go ahead too, Rider. I still need to finish my homework, so I'll go later.”"
+msgstr "“Sen de önden gir, Rider. Benim daha ödevimi bitirmem gerekiyor, sonra girerim.”"
+
+#. ses: EMIMP17_RAD_03f91  (Rider)
+#: 衛宮邸・夜マップ-17.ks:28
+msgctxt "page1.2"
+msgid "“But Sakura, you should still[line len=3]”"
+msgstr "“Ama Sakura, senin yine de[line len=3]”"
+
+#: 衛宮邸・夜マップ-17.ks:33
+msgctxt "page2.0"
+msgid "They continue on like that as I head into the hallway."
+msgstr "Onlar böyle devam ederken ben koridora çıkıyorum."
+
+#: 衛宮邸・夜マップ-17.ks:37
+msgctxt "page3.0"
+msgid "...Since I'll be last, should I turn down the gas before my turn?"
+msgstr "...En son ben gireceğime göre sıram gelmeden gazı kapatsam mı?"
+
+#: 衛宮邸・夜マップ-17.ks:38
+msgctxt "page3.1"
+msgid "I'll get dizzy from the accumulated steam after the girls have gone if I don't. Well, putting that aside for now..."
+msgstr "Kapatmazsam kızlardan sonra biriken buhardan başım döner. Neyse, onu şimdilik bir kenara bırakalım..."
+
+#. ses: EMIMP17_SHI_03f92  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:44
+msgctxt "page4.0"
+msgid "“What is it, Tohsaka[line len=3]Huh?”"
+msgstr "“Ne oldu, Tohsaka[line len=3]Ha?”"
+
+#: 衛宮邸・夜マップ-17.ks:45
+msgctxt "page4.1"
+msgid "Has she already gone to her room?"
+msgstr "Çoktan odasına mı gitmiş?"
+
+#: 衛宮邸・夜マップ-17.ks:46
+msgctxt "page4.2"
+msgid "Normally you'd stay put after calling someone out... Oh well."
+msgstr "İnsan birine seslendikten sonra normalde yerinde durur... Neyse."
+
+#. ses: EMIMP17_SHI_03f93  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:51
+msgctxt "page5.0"
+msgid "“...Maybe I should bring her a drink since she just got out of the bath?”"
+msgstr "“...Banyodan yeni çıktığına göre ona içecek bir şey götürsem mi acaba?”"
+
+#: 衛宮邸・夜マップ-17.ks:52
+msgctxt "page5.1"
+msgid "But if I suddenly brought her a can of beer, she'd probably just hit me while going on about trying to make her fat or something."
+msgstr "Ama pat diye bir kutu bira götürürsem kesin beni şişmanlatmaya çalışıyorsun falan diye söylenerek bir tane patlatır."
+
+#: 衛宮邸・夜マップ-17.ks:53
+msgctxt "page5.2"
+msgid "She's the opposite to Fuji-nee who always needs a drink after a bath."
+msgstr "Banyodan sonra mutlaka bir içkiye ihtiyaç duyan Fuji-nee'nin tam tersi."
+
+#. ses: EMIMP17_SHI_03f94  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:59
+msgctxt "page6.0"
+msgid "“What would be good then? A snack maybe?”"
+msgstr "“O zaman ne iyi olur? Atıştırmalık belki?”"
+
+#: 衛宮邸・夜マップ-17.ks:60
+msgctxt "page6.1"
+msgid "While mumbling these things to myself, I head towards Tohsaka's room."
+msgstr "Kendi kendime böyle mırıldanarak Tohsaka'nın odasına gidiyorum."
+
+#. ses: EMIMP17_SHI_03f95  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:66
+msgctxt "page7.0"
+msgid "“I'm coming in, Tohsaka.”"
+msgstr "“Giriyorum, Tohsaka.”"
+
+#. ses: EMIMP17_RIN_03f96  (Rin)
+#: 衛宮邸・夜マップ-17.ks:68
+msgctxt "page7.1"
+msgid "“Oh, there you are! Come on in!”"
+msgstr "“Ha, geldin demek! Gir içeri!”"
+
+#: 衛宮邸・夜マップ-17.ks:69
+msgctxt "page7.2"
+msgid "Tohsaka's voice sounds unusually cheerful."
+msgstr "Tohsaka'nın sesi alışılmadık derecede neşeli."
+
+#: 衛宮邸・夜マップ-17.ks:70
+msgctxt "page7.3"
+msgid "And yet, perhaps there is some kind of law of equivalent exchange that makes me become anxious whenever Tohsaka seems to be in high-spirits[line len=3]?"
+msgstr "Yine de Tohsaka keyifli göründüğü her seferde beni endişelendiren bir tür eşdeğer takas yasası mı var acaba[line len=3]?"
+
+#. ses: EMIMP17_SHI_03f97  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:77
+msgctxt "page8.0"
+msgid "“...Tohsaka, did you need something?”"
+msgstr "“...Tohsaka, bir şey mi istedin?”"
+
+#. ses: EMIMP17_RIN_03f98  (Rin)
+#: 衛宮邸・夜マップ-17.ks:80
+msgctxt "page8.1"
+msgid "“You don't have to be so on-guard. I won't bite.”"
+msgstr "“Bu kadar tetikte durmana gerek yok. Isırmam.”"
+
+#: 衛宮邸・夜マップ-17.ks:84
+msgctxt "page9.0"
+msgid "I wonder if I'm overthinking this?"
+msgstr "Acaba fazla mı kuruntu yapıyorum?"
+
+#: 衛宮邸・夜マップ-17.ks:85
+msgctxt "page9.1"
+msgid "But then again, Tohsaka smells so nice fresh out of the bath[line len=2]and with just the two of us in this room at night, of course I'll be nervous."
+msgstr "Ama öte yandan Tohsaka banyodan yeni çıkmış, mis gibi kokuyor[line len=2]ve gece vakti bu odada baş başayız, tabii ki gerilirim."
+
+#. ses: EMIMP17_RIN_03f99  (Rin)
+#: 衛宮邸・夜マップ-17.ks:91
+msgctxt "page10.0"
+msgid "“Well then, as for why I called you here, Emiya-kun[line len=3]”"
+msgstr "“Pekala, seni buraya neden çağırdığıma gelince, Emiya-kun[line len=3]”"
+
+#. ses: EMIMP17_RIN_03f9b  (Rin)
+#: 衛宮邸・夜マップ-17.ks:101
+msgctxt "page10.1"
+msgid "“This is something I can only ask of you[line len=2]”"
+msgstr "“Bunu yalnızca senden isteyebilirim[line len=2]”"
+
+#: 衛宮邸・夜マップ-17.ks:108
+msgctxt "page11.0"
+msgid "Tohsaka's words were highly suggestive."
+msgstr "Tohsaka'nın sözleri epey imalıydı."
+
+#: 衛宮邸・夜マップ-17.ks:109
+msgctxt "page11.1"
+msgid "I'm a nervous wreck, having no idea of what she's thinking or intends to[line len=2]"
+msgstr "Ne düşündüğüne ya da neye niyetlendiğine dair hiçbir fikrim yok, sinirlerim alt üst[line len=2]"
+
+#. ses: EMIMP17_RIN_03f9c  (Rin)
+#: 衛宮邸・夜マップ-17.ks:115
+msgctxt "page12.0"
+msgid "“Rub my shoulders.”"
+msgstr "“Omuzlarımı ov.”"
+
+#. ses: EMIMP17_SHI_03f9d  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:117
+msgctxt "page12.1"
+msgid "“.........Come again?”"
+msgstr "“.........Efendim?”"
+
+#. ses: EMIMP17_RIN_03f9e  (Rin)
+#: 衛宮邸・夜マップ-17.ks:120
+msgctxt "page12.2"
+msgid "“Like I said, my shoulders. A massage right out of the bath would be really effective.”"
+msgstr "“Dedim ya, omuzlarım. Banyodan hemen sonra masaj gerçekten iyi gelir.”"
+
+#: 衛宮邸・夜マップ-17.ks:128
+msgctxt "page13.0"
+msgid "...And just like that, my sweet expectations were blown away with one swift strike."
+msgstr "...Ve işte böyle, tatlı beklentilerim tek bir hızlı darbeyle uçup gitti."
+
+#: 衛宮邸・夜マップ-17.ks:129
+msgctxt "page13.1"
+msgid "As though Tohsaka had struck it like a ball at the batting cages, sending it flying beautifully into the net."
+msgstr "Sanki Tohsaka onlara vuruş kafesindeki bir top gibi vurmuş ve güzelce fileye yollamış."
+
+#. ses: EMIMP17_RIN_03f9f  (Rin)
+#: 衛宮邸・夜マップ-17.ks:136
+msgctxt "page14.0"
+msgid "“...Come on, you're the only one I can really ask for something like this. It would be awkward with Saber or Sakura and Rider might crush my collarbone.”"
+msgstr "“...Hadi ama, böyle bir şeyi gerçekten isteyebileceğim tek kişi sensin. Saber ya da Sakura'dan istemek tuhaf olur, Rider da köprücük kemiğimi ezebilir.”"
+
+#. ses: EMIMP17_SHI_03fa0  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:138
+msgctxt "page14.1"
+msgid "“Okay, I get it. I probably am the only one you could ask.”"
+msgstr "“Tamam, anladım. Herhalde gerçekten isteyebileceğin tek kişi benim.”"
+
+#: 衛宮邸・夜マップ-17.ks:144
+msgctxt "page15.0"
+msgid "I completely understand, but it's still really depressing."
+msgstr "Gayet iyi anlıyorum ama yine de çok moral bozucu."
+
+#: 衛宮邸・夜マップ-17.ks:145
+msgctxt "page15.1"
+msgid "Tohsaka's shoulders seem to be bothering her after a bath and there isn't anyone else suitable to ask."
+msgstr "Banyodan sonra Tohsaka'nın omuzları ağrıyor galiba ve isteyebileceği uygun başka kimse yok."
+
+#: 衛宮邸・夜マップ-17.ks:146
+msgctxt "page15.2"
+msgid "...Well, it's not like there aren't some Servants that might be good at something like this, but..."
+msgstr "...Gerçi bu tür işlerde iyi olabilecek Hizmetkarlar yok değil ama..."
+
+#: 衛宮邸・夜マップ-17.ks:147
+msgctxt "page15.3"
+msgid "Taking a step back."
+msgstr "Bir adım geri atalım."
+
+#. ses: EMIMP17_SHI_03fa1  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:151
+msgctxt "page16.0"
+msgid "“Tohsaka, are your shoulders stiff?”"
+msgstr "“Tohsaka, omuzların mı tutuldu?”"
+
+#. ses: EMIMP17_RIN_03fa2  (Rin)
+#: 衛宮邸・夜マップ-17.ks:155
+msgctxt "page16.1"
+msgid "“Yeah, I guess I have bad circulation because of my low blood pressure, so they get stiff easily.”"
+msgstr "“Evet, tansiyonum düşük olduğu için galiba kan dolaşımım kötü, o yüzden çabuk tutuluyorlar.”"
+
+#. ses: EMIMP17_SHI_03fa3  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:157
+msgctxt "page16.2"
+msgid "“...So stiff shoulders aren't all about the size of those things, huh?”"
+msgstr "“...Demek omuz tutulması tamamen o şeylerin büyüklüğüyle ilgili değilmiş, ha?”"
+
+#: 衛宮邸・夜マップ-17.ks:164
+msgctxt "page17.0"
+msgid "[line len=3]I've heard people talk about that, but I wonder how true it is?"
+msgstr "[line len=3]İnsanların bundan bahsettiğini duymuştum ama ne kadar doğru acaba?"
+
+#: 衛宮邸・夜マップ-17.ks:165
+msgctxt "page17.1"
+msgid "That's in a domain men could only imagine, but someone like Sakura might know the truth of the matter."
+msgstr "Bu, erkeklerin ancak hayal edebileceği bir alan ama Sakura gibi biri işin aslını biliyor olabilir."
+
+#. ses: EMIMP17_RIN_03fa4  (Rin)
+#: 衛宮邸・夜マップ-17.ks:171
+msgctxt "page18.0"
+msgid "“Did you say something, Emiya-kun?”"
+msgstr "“Bir şey mi dedin, Emiya-kun?”"
+
+#. ses: EMIMP17_SHI_03fa5  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:173
+msgctxt "page18.1"
+msgid "“No, I mean, I definitely wasn't comparing your tendency to get sore shoulders to Sakura's, it never even crossed my mind.”"
+msgstr "“Yok, yani, omuz ağrısına yatkınlığını kesinlikle Sakura'nınkiyle falan karşılaştırmıyordum, aklımın ucundan bile geçmedi.”"
+
+#. ses: EMIMP17_RIN_03fa6  (Rin)
+#: 衛宮邸・夜マップ-17.ks:178
+msgctxt "page18.2"
+msgid "“I see, I'll just ignore the previous comment then.”"
+msgstr "“Anlıyorum, o zaman az önceki lafı duymazdan geliyorum.”"
+
+#: 衛宮邸・夜マップ-17.ks:182
+msgctxt "page19.0"
+msgid "[line len=3]I narrowly avoided stepping in it, big time."
+msgstr "[line len=3]Büyük bir çuvallamadan kıl payı kurtuldum."
+
+#: 衛宮邸・夜マップ-17.ks:183
+msgctxt "page19.1"
+msgid "But, because of that I have no chance of getting out of this massage."
+msgstr "Ama bu yüzden masajdan yırtma şansım kalmadı."
+
+#. ses: EMIMP17_RIN_03fa7  (Rin)
+#: 衛宮邸・夜マップ-17.ks:189
+msgctxt "page20.0"
+msgid "“You're good at things like this, right, Emiya-kun?”"
+msgstr "“Sen bu tür işlerde iyisindir, değil mi Emiya-kun?”"
+
+#. ses: EMIMP17_SHI_03fa8  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:191
+msgctxt "page20.1"
+msgid "“Not to brag, but I have some confidence from practicing on Fuji-nee.”"
+msgstr "“Övünmek gibi olmasın ama Fuji-nee üzerinde pratik yaptığım için kendime biraz güvenim var.”"
+
+#. ses: EMIMP17_RIN_03fa9  (Rin)
+#: 衛宮邸・夜マップ-17.ks:195
+msgctxt "page20.2"
+msgid "“Haha, if Fujimura-sensei really lets you do that[line len=3][waitvoice time=4429][chgfg time=300 storage=凛私服01e(近) textoff=0]I'm a bit jealous.”"
+msgstr "“Haha, Fujimura-sensei sahiden buna izin veriyorsa[line len=3][waitvoice time=4429][chgfg time=300 storage=凛私服01e(近) textoff=0]Biraz kıskandım.”"
+
+#. ses: EMIMP17_SHI_03faa  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:199
+msgctxt "page21.0"
+msgid "“Is that so?”"
+msgstr "“Öyle mi?”"
+
+#. ses: EMIMP17_RIN_03fab  (Rin)
+#: 衛宮邸・夜マップ-17.ks:202
+msgctxt "page21.1"
+msgid "“Not like that, it's just nice to have someone you can so easily rely on for these sort of things[line len=3]”"
+msgstr "“Öyle değil canım, sadece bu tür işlerde bu kadar rahat güvenebileceğin birinin olması güzel[line len=3]”"
+
+#. ses: EMIMP17_SHI_03fac  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:204
+msgctxt "page21.2"
+msgid "“I wonder... I've never had a shoulder rub from Fuji-nee... Well, it's not that she hasn't given me one, but...”"
+msgstr "“Bilmem... Fuji-nee bana hiç omuz masajı yapmadı... Yani yapmadı değil ama...”"
+
+#: 衛宮邸・夜マップ-17.ks:208
+msgctxt "page22.0"
+msgid "Fuji-nee was like, \"Come on Shirou, you're also really stiff, aren't you?\" and just started... Aah."
+msgstr "Fuji-nee “Hadi Shirou, sen de epey tutulmuşsun, değil mi?” deyip başlayıverdi... Ahh."
+
+#. ses: EMIMP17_SHI_03fad  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:212
+msgctxt "page23.0"
+msgid "“......That's right. It somehow became some sort of chiropractic experiment, ultimately ending with the development of a new submission hold...”"
+msgstr "“......Aynen. Nasıl olduysa bir tür kayropraktik deneyine döndü, sonunda da yeni bir pes ettirme tekniğinin geliştirilmesiyle bitti...”"
+
+#. ses: EMIMP17_RIN_03fae  (Rin)
+#: 衛宮邸・夜マップ-17.ks:216
+msgctxt "page23.1"
+msgid "“I stand corrected. I suppose there's not much to be jealous about.”"
+msgstr "“Sözümü geri alıyorum. Sanırım kıskanacak pek bir şey yok.”"
+
+#: 衛宮邸・夜マップ-17.ks:220
+msgctxt "page24.0"
+msgid "I have a feeling I've just exposed the true idiotic relationship between me and Fuji-nee to Tohsaka again."
+msgstr "Fuji-nee ile aramdaki o aptalca ilişkinin gerçek yüzünü Tohsaka'ya yine açık etmiş gibiyim."
+
+#: 衛宮邸・夜マップ-17.ks:221
+msgctxt "page24.1"
+msgid "[line len=3]I think to myself, \"How? How could Fuji-nee, despite being a bit older than me, seriously turn that into wrestling practice?\""
+msgstr "[line len=3]İçimden “Nasıl? Fuji-nee benden biraz büyük olduğu halde bunu nasıl cidden güreş antrenmanına çevirebildi?” diye düşünüyorum."
+
+#. ses: EMIMP17_RIN_03faf  (Rin)
+#: 衛宮邸・夜マップ-17.ks:227
+msgctxt "page25.0"
+msgid "“...You don't have to try any wrestling or chiropractic moves, just give me a normal massage.”"
+msgstr "“...Güreş ya da kayropraktik numarası denemene gerek yok, sadece normal bir masaj yap yeter.”"
+
+#. ses: EMIMP17_SHI_03fb0  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:229
+msgctxt "page25.1"
+msgid "“Just relax and leave it to me, I won't even ask for a tip... Okay then, Tohsaka...”"
+msgstr "“Sen rahatla ve işi bana bırak, bahşiş bile istemem... Pekala o zaman, Tohsaka...”"
+
+#: 衛宮邸・夜マップ-17.ks:234
+msgctxt "page26.0"
+msgid "I stand behind Tohsaka and reach out for her shoulders."
+msgstr "Tohsaka'nın arkasına geçip omuzlarına uzanıyorum."
+
+#: 衛宮邸・夜マップ-17.ks:235
+msgctxt "page26.1"
+msgid "...But as I get closer, the scent of her hair[line len=3]"
+msgstr "...Ama yaklaştıkça saçlarının kokusu[line len=3]"
+
+#. ses: EMIMP17_RIN_03fb1  (Rin)
+#: 衛宮邸・夜マップ-17.ks:241
+msgctxt "page27.0"
+msgid "“Shirou? Is there something wrong?”"
+msgstr "“Shirou? Bir sorun mu var?”"
+
+#. ses: EMIMP17_SHI_03fb2  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:243
+msgctxt "page27.1"
+msgid "“......It's nothing, just a little nervous. This being the first time and all.”"
+msgstr "“......Bir şey yok, sadece biraz gerginim. Ne de olsa ilk kez falan.”"
+
+#: 衛宮邸・夜マップ-17.ks:247
+msgctxt "page28.0"
+msgid "That isn't the real reason I'm nervous."
+msgstr "Gergin olmamın gerçek sebebi bu değil."
+
+#: 衛宮邸・夜マップ-17.ks:248
+msgctxt "page28.1"
+msgid "The thought of Tohsaka, with her slender neck and shoulders, unconsciously making girlish moans..."
+msgstr "İnce boynu ve omuzlarıyla Tohsaka'nın farkında olmadan kızsı iniltiler çıkarması düşüncesi..."
+
+#: 衛宮邸・夜マップ-17.ks:249
+msgctxt "page28.2"
+msgid "......Calm down."
+msgstr "......Sakin ol."
+
+#: 衛宮邸・夜マップ-17.ks:250
+msgctxt "page28.3"
+msgid "This is just a shoulder rub, a massage, there is no further meaning to it."
+msgstr "Bu yalnızca bir omuz ovma, bir masaj; başka bir anlamı yok."
+
+#. ses: EMIMP17_RIN_03fb3  (Rin)
+#: 衛宮邸・夜マップ-17.ks:256
+msgctxt "page29.0"
+msgid "“If you touch any weird places, I'll kill you.”"
+msgstr "“Tuhaf yerlere dokunursan seni öldürürüm.”"
+
+#. ses: EMIMP17_SHI_03fb4  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:258
+msgctxt "page29.1"
+msgid "“...Even if that place is really stiff?”"
+msgstr "“...Orası gerçekten çok tutulmuş olsa bile mi?”"
+
+#. ses: EMIMP17_RIN_03fb5  (Rin)
+#: 衛宮邸・夜マップ-17.ks:262
+msgctxt "page29.2"
+msgid "“[line len=4]Dummy.”"
+msgstr "“[line len=4]Salak.”"
+
+#: 衛宮邸・夜マップ-17.ks:266
+msgctxt "page30.0"
+msgid "Saying that actually calmed me down."
+msgstr "Bunu söylemek aslında beni sakinleştirdi."
+
+#: 衛宮邸・夜マップ-17.ks:267
+msgctxt "page30.1"
+msgid "Gripping her shoulders, I use my fingertips to search for stiffness in her muscles... Huh?"
+msgstr "Omuzlarını kavrayıp parmak uçlarımla kaslarındaki sertlikleri arıyorum... Ha?"
+
+#. ses: EMIMP17_SHI_03fb6  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:273
+msgctxt "page31.0"
+msgid "“Ahh, madam is quite stiff.”"
+msgstr "“Aa, hanımefendi epey tutulmuş.”"
+
+#. ses: EMIMP17_RIN_03fb7  (Rin)
+#: 衛宮邸・夜マップ-17.ks:277
+msgctxt "page31.1"
+msgid "“I know, it's probably because I'm, you know, a hard working girl.”"
+msgstr "“Biliyorum, herhalde ben, malum, çalışkan bir kız olduğum içindir.”"
+
+#. ses: EMIMP17_SHI_03fb8  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:281
+msgctxt "page31.2"
+msgid "“You probably have your share of troubles.”"
+msgstr "“Senin de payına düşen dertler vardır herhalde.”"
+
+#. ses: EMIMP17_RIN_03fb9  (Rin)
+#: 衛宮邸・夜マップ-17.ks:285
+msgctxt "page31.3"
+msgid "“I have things like an incapable student to worry about, after all.”"
+msgstr "“Ne de olsa beceriksiz bir öğrenci gibi dertlerim var.”"
+
+#: 衛宮邸・夜マップ-17.ks:288
+msgctxt "page32.0"
+msgid "So, basically it's my fault."
+msgstr "Yani kısacası suç bende."
+
+#: 衛宮邸・夜マップ-17.ks:289
+msgctxt "page32.1"
+msgid "...Meaning, giving this massage is like a way to make up for my incompetence?"
+msgstr "...Demek bu masajı yapmak bir bakıma beceriksizliğimi telafi etmek oluyor?"
+
+#. ses: EMIMP17_RIN_03fba  (Rin)
+#: 衛宮邸・夜マップ-17.ks:295
+msgctxt "page33.0"
+msgid "“I'm kidding. If you were all it took to make my shoulders stiff, my blood pressure would have killed me by now.”"
+msgstr "“Şaka yapıyorum. Omuzlarımı tutturmaya sen tek başına yetseydin tansiyonum beni çoktan öldürmüştü.”"
+
+#. ses: EMIMP17_SHI_03fbb  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:297
+msgctxt "page33.1"
+msgid "“That's harsh. Well then, if I were a bit more capable would your shoulders not get [font italic=1]as[rf] stiff?”"
+msgstr "“Ağır oldu. Peki, biraz daha becerikli olsaydım omuzların [font italic=1]o kadar[rf] tutulmaz mıydı?”"
+
+#: 衛宮邸・夜マップ-17.ks:300
+msgctxt "page34.0"
+msgid "She moans as my hands move."
+msgstr "Ellerim hareket ettikçe inliyor."
+
+#: 衛宮邸・夜マップ-17.ks:301
+msgctxt "page34.1"
+msgid "As I massage below her collarbone, Tohsaka lets out a light sound of pleasure."
+msgstr "Köprücük kemiğinin altına masaj yaparken Tohsaka hafif bir keyif sesi çıkarıyor."
+
+#. ses: EMIMP17_RIN_03fbc  (Rin)
+#: 衛宮邸・夜マップ-17.ks:307
+msgctxt "page35.0"
+msgid "“Well, who knows?"
+msgstr "“Eh, kim bilir?"
+
+#. ses: EMIMP17_RIN_03fbd  (Rin)
+#: 衛宮邸・夜マップ-17.ks:309
+msgctxt "page35.1"
+msgid "Aah... But it's nice to get your shoulders rubbed. Especially since I don't get massages that often.”"
+msgstr "Ahh... Ama insanın omuzlarının ovulması güzel. Hele ben pek sık masaj yaptırmadığım için.”"
+
+#. ses: EMIMP17_SHI_03fbe  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:311
+msgctxt "page35.2"
+msgid "“...Yeah.”"
+msgstr "“...Evet.”"
+
+#: 衛宮邸・夜マップ-17.ks:315
+msgctxt "page36.0"
+msgid "Tohsaka's been living alone for a long time and there's not really anyone at school she could ask. Probably not even Mitsuzuri."
+msgstr "Tohsaka uzun zamandır tek başına yaşıyor, okulda da isteyebileceği pek kimse yok. Herhalde Mitsuzuri'den bile istemez."
+
+#. ses: EMIMP17_RIN_03fbf  (Rin)
+#: 衛宮邸・夜マップ-17.ks:321
+msgctxt "page37.0"
+msgid "“It's not easy to leave your back open to another person and be able to relax."
+msgstr "“Sırtını bir başkasına açık bırakıp rahatlayabilmek kolay değil."
+
+#. ses: EMIMP17_RIN_03fc0  (Rin)
+#: 衛宮邸・夜マップ-17.ks:323
+msgctxt "page37.1"
+msgid "Being constantly suspicious is the standard attitude in our trade, don't you think? Even getting a shoulder rub is a risk.”"
+msgstr "Sürekli şüpheci olmak bizim meslekte standart tavırdır, sence de öyle değil mi? Omuz masajı yaptırmak bile bir risk.”"
+
+#. ses: EMIMP17_SHI_03fc1  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:325
+msgctxt "page37.2"
+msgid "“On top of that, you even have your image to keep up at school."
+msgstr "“Üstüne okulda koruman gereken bir imajın da var."
+
+#. ses: EMIMP17_SHI_03fc2  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:327
+msgctxt "page37.3"
+msgid "It's no wonder you can't ask other people for a quick shoulder rub.”"
+msgstr "Başkalarından şöyle bir omuz ovmasını isteyememen hiç şaşırtıcı değil.”"
+
+#. ses: EMIMP17_RIN_03fc3  (Rin)
+#: 衛宮邸・夜マップ-17.ks:333
+msgctxt "page38.0"
+msgid "“...Hmmm. It seems you've been watching me, Emiya-kun.”"
+msgstr "“...Hımm. Görünüşe göre beni gözlüyormuşsun, Emiya-kun.”"
+
+#. ses: EMIMP17_SHI_03fc4  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:335
+msgctxt "page38.1"
+msgid "“Leaving me aside, your juniors would become disillusioned if they saw you like this, so you probably shouldn't let down your guard.”"
+msgstr "“Beni bir kenara bırak, kouhai'lerin seni böyle görseler hayal kırıklığına uğrarlar, o yüzden gardını indirmesen iyi olur.”"
+
+#: 衛宮邸・夜マップ-17.ks:339
+msgctxt "page39.0"
+msgid "I apply more pressure upwards from the nape of her neck."
+msgstr "Ensesinden yukarı doğru daha fazla bastırıyorum."
+
+#: 衛宮邸・夜マップ-17.ks:340
+msgctxt "page39.1"
+msgid "Hm... It really is stiff. Enough to make me consider buying bathing products to help deal with stiff shoulders from now on."
+msgstr "Hm... Gerçekten de tutulmuş. Bundan böyle omuz tutulmasına iyi gelen banyo ürünleri almayı düşündürecek kadar."
+
+#. ses: EMIMP17_RIN_03fc5  (Rin)
+#: 衛宮邸・夜マップ-17.ks:346
+msgctxt "page40.0"
+msgid "“Uuuh... Ummm, haaah, well done, well done."
+msgstr "“Uuuh... Hımmm, haaah, aferin, aferin."
+
+#. ses: EMIMP17_RIN_03fc6  (Rin)
+#: 衛宮邸・夜マップ-17.ks:348
+msgctxt "page40.1"
+msgid "Even just this makes me kind of happy you're here, you know?”"
+msgstr "Sırf bu bile burada olmana sevinmeme yetiyor, biliyor musun?”"
+
+#. ses: EMIMP17_SHI_03fc7  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:350
+msgctxt "page40.2"
+msgid "“Alright! If that's the case, I will thoroughly defeat you through the art of massage!”"
+msgstr "“Pekala! Madem öyle, seni masaj sanatıyla tamamen dize getireceğim!”"
+
+#. ses: EMIMP17_RIN_03fc8  (Rin)
+#: 衛宮邸・夜マップ-17.ks:355
+msgctxt "page40.3"
+msgid "“Huh? If you do it like that[line len=2]ah......”"
+msgstr "“Ha? Öyle yaparsan[line len=2]ah......”"
+
+#: 衛宮邸・夜マップ-17.ks:359
+msgctxt "page41.0"
+msgid "Saying that, I immersed myself into Tohsaka's massage."
+msgstr "Bunu söyleyip kendimi Tohsaka'nın masajına kaptırdım."
+
+#: 衛宮邸・夜マップ-17.ks:360
+msgctxt "page41.1"
+msgid "Her voice was[line len=2]faintly sensual. I guess this isn't so bad."
+msgstr "Sesi[line len=2]hafiften şehvaniydi. Galiba bu o kadar da fena değil."
+
+#. ses: EMIMP17_RIN_03fc9  (Rin)
+#: 衛宮邸・夜マップ-17.ks:367
+msgctxt "page42.0"
+msgid "“Mm... ah, right there... mmm, amazing.”"
+msgstr "“Mm... ah, tam orası... mmm, harika.”"
+
+#. ses: EMIMP17_SHI_03fca  (Shirou)
+#: 衛宮邸・夜マップ-17.ks:369
+msgctxt "page42.1"
+msgid "“Heh, this much isn't even a warm-up. The real thing starts now, Tohsaka...!”"
+msgstr "“Heh, bu daha ısınma bile sayılmaz. Asıl şimdi başlıyor, Tohsaka...!”"
+
+#. ses: EMIMP17_RIN_03fcb  (Rin)
+#: 衛宮邸・夜マップ-17.ks:373
+msgctxt "page42.2"
+msgid "“Wha, you're still going!?[waitvoice time=2294][shock vmax=10 time=1800 count=25][chgfg time=300 storage=凛私服13c(近) pos=c textoff=0] Hnnnnnng～!”"
+msgstr "“Ne, hala devam mı ediyorsun!?[waitvoice time=2294][shock vmax=10 time=1800 count=25][chgfg time=300 storage=凛私服13c(近) pos=c textoff=0] Hnnnnnng～!”"
+
+#: 衛宮邸・夜マップ-17.ks:377
+msgctxt "page43.0"
+msgid "Her shrieks filled with ple[ruby text=\"  relaxation\"]asure reverberate throughout the room."
+msgstr "Ze[ruby text=\"  rahatlama\"]vk dolu çığlıkları bütün odada yankılanıyor."
+
+#: 衛宮邸・夜マップ-17.ks:378
+msgctxt "page43.1"
+msgid "Like this, the shoulder massage goes on late into the night."
+msgstr "Böylece omuz masajı gecenin geç saatlerine kadar sürüyor."
+
+#: 衛宮邸・夜マップ-17.ks:380
+msgctxt "page43.2"
+msgid "...However, my hands, have become sore..."
+msgstr "...Ne var ki ellerim ağrımaya başladı..."
+

@@ -1,0 +1,864 @@
+# Fate/hollow ataraxia - 花札チュートリアル(前).ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札チュートリアル(前).ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HTUT_SER_2784  (Sella)
+#: 花札チュートリアル(前).ks:9
+msgctxt "page0.0"
+msgid "「It is time for a tutorial! Please join us for the lecture. Of course, the topic will be the game of Hanafuda.」"
+msgstr "「Alıştırma dersi vakti! Lütfen dersimize katılın. Elbette konumuz Hanafuda oyunu olacak.」"
+
+#. ses: HTUT_SER_2785  (Sella)
+#: 花札チュートリアル(前).ks:12
+msgctxt "page0.1"
+msgid "「See that you listen well, Leysritt.」"
+msgstr "「İyi dinle, Leysritt.」"
+
+#. ses: HTUT_RIZ_2727  (Leysritt)
+#: 花札チュートリアル(前).ks:16
+msgctxt "page0.2"
+msgid "「Okay, got it.」"
+msgstr "「Tamam, anladım.」"
+
+#. ses: HTUT_SER_2786  (Sella)
+#: 花札チュートリアル(前).ks:20
+msgctxt "page0.3"
+msgid "「Hanafuda is a variation on the matching game of karuta. It is played with twelve sets of four cards, one set for each month of the year, for a total of 48 cards. Each card depicts a flower related to its month.」"
+msgstr "「Hanafuda, karuta eşleştirme oyununun bir çeşididir. Yılın her ayı için bir tane olmak üzere dörder kartlık on iki takımla, toplam 48 kartla oynanır. Her kart, ait olduğu aya özgü bir çiçeği betimler.」"
+
+#. ses: HTUT_SER_2787  (Sella)
+#: 花札チュートリアル(前).ks:23
+msgctxt "page0.4"
+msgid "「It is said that the game has its origins in the game of Kai-ooi (\"shell-matching\"), enjoyed by nobles in the Heian period, and in the game of Tenshou karuta, which enjoyed great popularity during the Edo period.」"
+msgstr "「Oyunun kökeninin, Heian döneminde soyluların keyifle oynadığı Kai-ooi (“deniz kabuğu eşleştirme”) oyunuyla, Edo döneminde büyük rağbet gören Tenshou karutasına dayandığı söylenir.」"
+
+#. ses: HTUT_RIZ_2728  (Leysritt)
+#: 花札チュートリアル(前).ks:27
+msgctxt "page0.5"
+msgid "「...A card game? From aces to queens?」"
+msgstr "「...Kart oyunu mu? Astan kıza kadar mı?」"
+
+#. ses: HTUT_SER_2788  (Sella)
+#: 花札チュートリアル(前).ks:31
+msgctxt "page0.6"
+msgid "「Yes. You may think of it that way.」"
+msgstr "「Evet. Öyle düşünebilirsin.」"
+
+#. ses: HTUT_SER_2789  (Sella)
+#: 花札チュートリアル(前).ks:34
+msgctxt "page0.7"
+msgid "「But unlike those playing cards, Hanafuda cards depict beautiful scenes of nature throughout the four seasons, and each card has a specific point value.」"
+msgstr "「Ancak o iskambil kartlarının aksine Hanafuda kartları dört mevsim boyunca doğanın güzel manzaralarını betimler ve her kartın belirli bir puan değeri vardır.」"
+
+#. ses: HTUT_RIZ_2729  (Leysritt)
+#: 花札チュートリアル(前).ks:39
+msgctxt "page0.8"
+msgid "「Grab the most cards to win. Animal cards are double-double points!」"
+msgstr "「En çok kartı kapan kazanır. Hayvan kartları kat kat puan!」"
+
+#. ses: HTUT_SER_2790  (Sella)
+#: 花札チュートリアル(前).ks:44
+msgctxt "page0.9"
+msgid "「You are completely mistaken."
+msgstr "「Tamamen yanılıyorsun."
+
+#. ses: HTUT_SER_2791  (Sella)
+#: 花札チュートリアル(前).ks:50
+msgctxt "page0.10"
+msgid "Allow me to explain the correct way to play.」"
+msgstr "Doğru oynanışı açıklamama izin ver.」"
+
+#. ses: HTUT_SER_2793  (Sella)
+#: 花札チュートリアル(前).ks:53
+msgctxt "page0.11"
+msgid "「Now then, [hfwaitvoice canskip=1][movefg opacity=255 left=186 top=16 time=300 accel=2 storage=こいこいとはタイトル textoff=0 wait=false][hfsay storage=HTUT_SER_2794 splitpart=2]the game we will play today is called \"Koi-Koi.\"」"
+msgstr "「Şimdi, [hfwaitvoice canskip=1][movefg opacity=255 left=186 top=16 time=300 accel=2 storage=こいこいとはタイトル textoff=0 wait=false][hfsay storage=HTUT_SER_2794 splitpart=2]bugün oynayacağımız oyunun adı “Koi-Koi”.」"
+
+#. ses: HTUT_SER_2795  (Sella)
+#: 花札チュートリアル(前).ks:57
+msgctxt "page0.12"
+msgid "「Koi-Koi is a game for two players. Both players match their cards and combine them to create so-called yaku.」"
+msgstr "「Koi-Koi iki kişilik bir oyundur. İki oyuncu da kartlarını eşleştirir ve bunları birleştirerek yaku denen kombinasyonlar oluşturur.」"
+
+#. ses: HTUT_SER_2796  (Sella)
+#: 花札チュートリアル(前).ks:60
+msgctxt "page0.13"
+msgid "「Each yaku has a different point value. The objective is to win multiple rounds and claim all of your opponent's points first.」"
+msgstr "「Her yaku'nun puan değeri farklıdır. Amaç, birkaç el kazanıp rakibinin bütün puanlarını ilk sen almaktır.」"
+
+#. ses: HTUT_SER_2797  (Sella)
+#: 花札チュートリアル(前).ks:64
+msgctxt "page0.14"
+msgid "「[line len=3]Will this do for a summary?」"
+msgstr "「[line len=3]Özet olarak bu yeter mi?」"
+
+#. ses: HTUT_RIZ_2730  (Leysritt)
+#: 花札チュートリアル(前).ks:68
+msgctxt "page0.15"
+msgid "「More or less.」"
+msgstr "「Aşağı yukarı.」"
+
+#. ses: HTUT_SER_2798  (Sella)
+#: 花札チュートリアル(前).ks:72
+msgctxt "page0.16"
+msgid "「Then, I will now give a detailed explanation of each step in order.」"
+msgstr "「O halde şimdi her adımı sırasıyla ayrıntılı olarak açıklayacağım.」"
+
+#. ses: HTUT_SER_2799  (Sella)
+#: 花札チュートリアル(前).ks:76
+msgctxt "page0.17"
+msgid "「First, we select the dealer[line len=3]"
+msgstr "「Önce dağıtıcıyı seçeriz[line len=3]"
+
+#. ses: HTUT_SER_2800  (Sella)
+#: 花札チュートリアル(前).ks:78
+msgctxt "page0.18"
+msgid "At the beginning of the game, both players draw a card. Whoever drew the earlier month card becomes the dealer. The dealer's turn is first.」"
+msgstr "Oyunun başında iki oyuncu da birer kart çeker. Daha erken aya ait kartı çeken dağıtıcı olur. İlk sıra dağıtıcınındır.」"
+
+#. ses: HTUT_RIZ_2732  (Leysritt)
+#: 花札チュートリアル(前).ks:82
+msgctxt "page0.19"
+msgid "「For example, if a May card and a November card were drawn,[hfwaitvoice canskip=1][wait time=400 canskip=true][hfchance pos=lower][hfsay storage=HTUT_RIZ_2733 splitpart=2] the person with the May card would play first.」"
+msgstr "「Mesela mayıs kartı ile kasım kartı çekildiyse,[hfwaitvoice canskip=1][wait time=400 canskip=true][hfchance pos=lower][hfsay storage=HTUT_RIZ_2733 splitpart=2] mayıs kartını çeken önce oynar.」"
+
+#. ses: HTUT_SER_2801  (Sella)
+#: 花札チュートリアル(前).ks:86
+msgctxt "page0.20"
+msgid "「Right.」"
+msgstr "「Doğru.」"
+
+#. ses: HTUT_SER_2802  (Sella)
+#: 花札チュートリアル(前).ks:89
+msgctxt "page0.21"
+msgid "「Once the dealer has been chosen, the next step is to deal each player a hand. [fig left=188 index=1000 top=64 time=300 storage=山札配置]The cards are distributed[line len=3]」"
+msgstr "「Dağıtıcı seçildikten sonra sıradaki adım her oyuncuya bir el dağıtmaktır. [fig left=188 index=1000 top=64 time=300 storage=山札配置]Kartlar dağıtılır[line len=3]」"
+
+#. ses: HTUT_SER_2803  (Sella)
+#: 花札チュートリアル(前).ks:93
+msgctxt "page0.22"
+msgid "「Each player has a [hfkw]hand[hfekw] of eight cards. Eight or more cards are placed face-up on the [hfkw]table[hfekw]. The remaining 24 cards constitute the [hfkw]deck[hfekw], face-down.」"
+msgstr "「Her oyuncunun sekiz kartlık bir [hfkw]eli[hfekw] olur. [hfkw]Masaya[hfekw] yüzü açık sekiz ya da daha fazla kart konur. Kalan 24 kart ise yüzü kapalı [hfkw]desteyi[hfekw] oluşturur.」"
+
+#. ses: HTUT_SER_2804  (Sella)
+#: 花札チュートリアル(前).ks:97
+msgctxt "page0.23"
+msgid "「Once that is finished, game preparation is over.」"
+msgstr "「Bu bitince oyun hazırlığı tamamlanmış olur.」"
+
+#. ses: HTUT_RIZ_2734  (Leysritt)
+#: 花札チュートリアル(前).ks:101
+msgctxt "page0.24"
+msgid "「Beginning of a tragedy, you rascals!」"
+msgstr "「Bir trajedinin başlangıcı, sizi haylazlar!」"
+
+#. ses: HTUT_SER_2806  (Sella)
+#: 花札チュートリアル(前).ks:105
+msgctxt "page0.25"
+msgid "「...Let us begin the game. [hfwaitvoice canskip=1][hfstopsweat][hffacechg2 chara=セラ face=楽 layer=1 time=200][hfsay storage=HTUT_SER_2807 splitpart=2]As I said before, the dealer goes first.」"
+msgstr "「...Oyuna başlayalım. [hfwaitvoice canskip=1][hfstopsweat][hffacechg2 chara=セラ face=楽 layer=1 time=200][hfsay storage=HTUT_SER_2807 splitpart=2]Daha önce de dediğim gibi, ilk dağıtıcı oynar.」"
+
+#. ses: HTUT_SER_2808  (Sella)
+#: 花札チュートリアル(前).ks:108
+msgctxt "page0.26"
+msgid "「This player draws one card from her [hfkw]hand[hfekw] and places it on the [hfkw]table[hfekw].」"
+msgstr "「Bu oyuncu [hfkw]elinden[hfekw] bir kart alıp [hfkw]masaya[hfekw] koyar.」"
+
+#. ses: HTUT_SER_2810  (Sella)
+#: 花札チュートリアル(前).ks:111
+msgctxt "page0.27"
+msgid "「At this point, if a card of the same month is already on the table, the player can capture the matching cards. [hfwaitvoice canskip=1][wait canskip=true time=2000][hfsay storage=HTUT_SER_2811 splitpart=2]The captured cards are then put aside without returning to the player's [hfkw]hand[hfekw].」"
+msgstr "「Bu noktada masada aynı aydan bir kart varsa, oyuncu eşleşen kartları alabilir. [hfwaitvoice canskip=1][wait canskip=true time=2000][hfsay storage=HTUT_SER_2811 splitpart=2]Alınan kartlar oyuncunun [hfkw]eline[hfekw] dönmez, kenara ayrılır.」"
+
+#. ses: HTUT_SER_2813  (Sella)
+#: 花札チュートリアル(前).ks:114
+msgctxt "page0.28"
+msgid "「The same player then draws one card from the [hfkw]deck[hfekw], [hfwaitvoice canskip=1][fig left=188 index=1000 top=64 time=500 storage=プレイヤーターン4][wait canskip=true time=2000][hfsay storage=HTUT_SER_2814 splitpart=2]then places it on the table. [hfwaitvoice canskip=1][fig left=188 index=1000 top=64 time=500 storage=プレイヤーターン5][wait canskip=true time=2000][hfsay storage=HTUT_SER_2815 splitpart=3]If this card also belongs to the same month as any of the cards on the table, the player may match those cards and keep them.」"
+msgstr "「Ardından aynı oyuncu [hfkw]desteden[hfekw] bir kart çeker, [hfwaitvoice canskip=1][fig left=188 index=1000 top=64 time=500 storage=プレイヤーターン4][wait canskip=true time=2000][hfsay storage=HTUT_SER_2814 splitpart=2]sonra onu masaya koyar. [hfwaitvoice canskip=1][fig left=188 index=1000 top=64 time=500 storage=プレイヤーターン5][wait canskip=true time=2000][hfsay storage=HTUT_SER_2815 splitpart=3]Bu kart da masadaki kartlardan biriyle aynı aya aitse, oyuncu o kartları eşleştirip alabilir.」"
+
+#. ses: HTUT_SER_2816  (Sella)
+#: 花札チュートリアル(前).ks:118
+msgctxt "page0.29"
+msgid "「So basically, if you are lucky enough, you could get four cards in one turn, but if you're not, you may wind up with none at all.」"
+msgstr "「Yani kısacası şansınız yaver giderse tek turda dört kart alabilirsiniz, gitmezse hiç alamayabilirsiniz.」"
+
+#. ses: HTUT_SER_2817  (Sella)
+#: 花札チュートリアル(前).ks:121
+msgctxt "page0.30"
+msgid "「If neither the card you drew from your [hfkw]hand[hfekw] nor the card you drew from the [hfkw]deck[hfekw] contain a matching month, they are to remain on the [hfkw]table[hfekw].」"
+msgstr "「Ne [hfkw]elinizden[hfekw] oynadığınız kart ne de [hfkw]desteden[hfekw] çektiğiniz kart eşleşen bir aya sahipse, ikisi de [hfkw]masada[hfekw] kalır.」"
+
+#. ses: HTUT_RIZ_2735  (Leysritt)
+#: 花札チュートリアル(前).ks:126
+msgctxt "page0.31"
+msgid "「Now the dealer's turn is over?」"
+msgstr "「Dağıtıcının sırası şimdi bitti mi?」"
+
+#. ses: HTUT_SER_2818  (Sella)
+#: 花札チュートリアル(前).ks:129
+msgctxt "page0.32"
+msgid "「Not quite. You cannot take points for the cards you have accumulated just yet.」"
+msgstr "「Tam olarak değil. Biriktirdiğiniz kartlar için henüz puan alamazsınız.」"
+
+#. ses: HTUT_SER_2819  (Sella)
+#: 花札チュートリアル(前).ks:133
+msgctxt "page0.33"
+msgid "「To score points with the cards, you must use them to create [hfkw]yaku[hfekw].」"
+msgstr "「Kartlarla puan almak için onları kullanarak [hfkw]yaku[hfekw] oluşturmanız gerekir.」"
+
+#. ses: HTUT_RIZ_2737  (Leysritt)
+#: 花札チュートリアル(前).ks:138
+msgctxt "page0.34"
+msgid "「What kinds of yaku? Like, butterflies are fluttery, [hfwaitvoice canskip=1][stopmove][hfsigh pos=lower][hfsay storage=HTUT_RIZ_2738 splitpart=2]use magic water and make them fluttery ashes... Like that?」"
+msgstr "「Ne tür yaku'lar? Mesela kelebekler pır pır eder, [hfwaitvoice canskip=1][stopmove][hfsigh pos=lower][hfsay storage=HTUT_RIZ_2738 splitpart=2]sihirli su kullan da pır pır küle dönsünler... Onun gibi mi?」"
+
+#. ses: HTUT_SER_2821  (Sella)
+#: 花札チュートリアル(前).ks:142
+msgctxt "page0.35"
+msgid "「...I regret to inform you that no such yaku exists. [hfwaitvoice canskip=1][hfstopsweat][hffacechg chara=セラ face=楽 layer=1 time=200][hfsay storage=HTUT_SER_2822 splitpart=2]Please use the list here as a reference. Let's have a look.」"
+msgstr "「...Üzülerek bildirmeliyim ki öyle bir yaku yok. [hfwaitvoice canskip=1][hfstopsweat][hffacechg chara=セラ face=楽 layer=1 time=200][hfsay storage=HTUT_SER_2822 splitpart=2]Lütfen buradaki listeyi referans al. Bir bakalım.」"
+
+#. ses: HTUT_RIZ_2740  (Leysritt)
+#: 花札チュートリアル(前).ks:150
+msgctxt "page1.0"
+msgid "「...[hfwaitvoice canskip=1][wait canskip=true time=400][hfsay storage=HTUT_RIZ_2741 splitpart=2]...[hfwaitvoice canskip=1][wait canskip=true time=400][hfsay storage=HTUT_RIZ_2742 splitpart=3]Impossible.」"
+msgstr "「...[hfwaitvoice canskip=1][wait canskip=true time=400][hfsay storage=HTUT_RIZ_2741 splitpart=2]...[hfwaitvoice canskip=1][wait canskip=true time=400][hfsay storage=HTUT_RIZ_2742 splitpart=3]İmkansız.」"
+
+#. ses: HTUT_SER_2823  (Sella)
+#: 花札チュートリアル(前).ks:153
+msgctxt "page1.1"
+msgid "「Fear not. The yaku may seem extremely difficult to remember at the start, but you shall gradually begin to recognize them as you play.」"
+msgstr "「Korkma. Yaku'ları akılda tutmak başta son derece zor görünebilir ama oynadıkça yavaş yavaş tanımaya başlayacaksın.」"
+
+#. ses: HTUT_SER_2824  (Sella)
+#: 花札チュートリアル(前).ks:158
+msgctxt "page1.2"
+msgid "「During the game, you will be notified when you have all the necessary cards for a yaku, or when you need only one more card to complete one, so rest assured.」"
+msgstr "「Oyun sırasında bir yaku için gereken bütün kartlar elinde olduğunda ya da tamamlamana tek kart kaldığında uyarılacaksın, içiniz rahat olsun.」"
+
+#. ses: HTUT_RIZ_2743  (Leysritt)
+#: 花札チュートリアル(前).ks:162
+msgctxt "page1.3"
+msgid "「What a relief.」"
+msgstr "「Oh, rahatladım.」"
+
+#. ses: HTUT_SER_2825  (Sella)
+#: 花札チュートリアル(前).ks:166
+msgctxt "page1.4"
+msgid "「If the cards you have captured allow you to create a yaku, then you have the option to call [hfkw]game[hfekw][stoptrans][fg left=550 index=11000000 top=52 time=600 storage=勝負 textoff=0 layer=4 wait=false].」"
+msgstr "「Aldığınız kartlarla bir yaku oluşturabiliyorsanız, [hfkw]maç[hfekw][stoptrans][fg left=550 index=11000000 top=52 time=600 storage=勝負 textoff=0 layer=4 wait=false] ilan etme hakkınız olur.」"
+
+#. ses: HTUT_RIZ_2744  (Leysritt)
+#: 花札チュートリアル(前).ks:170
+msgctxt "page1.5"
+msgid "「...What if you don't wanna?」"
+msgstr "「...Ya istemezsen?」"
+
+#. ses: HTUT_SER_2826  (Sella)
+#: 花札チュートリアル(前).ks:174
+msgctxt "page1.6"
+msgid "「If you wish to continue without declaring [hfkw]game[hfekw], you may call [hfkw]koi-koi[hfekw] [stoptrans][fg left=146 index=11000000 top=47 time=500 storage=こいこい textoff=0 layer=4 wait=false]instead.」"
+msgstr "「[hfkw]Maç[hfekw] ilan etmeden devam etmek istiyorsanız, onun yerine [hfkw]koi-koi[hfekw] diyebilirsiniz. [stoptrans][fg left=146 index=11000000 top=47 time=500 storage=こいこい textoff=0 layer=4 wait=false]」"
+
+#. ses: HTUT_RIZ_2745  (Leysritt)
+#: 花札チュートリアル(前).ks:178
+msgctxt "page1.7"
+msgid "「Koi-koi!」"
+msgstr "「Koi-koi!」"
+
+#. ses: HTUT_SER_2827  (Sella)
+#: 花札チュートリアル(前).ks:181
+msgctxt "page1.8"
+msgid "「When aiming to create a high-scoring [hfkw]yaku[hfekw] to deal heavy damage to your opponent, the ability to call [hfkw]koi-koi[hfekw] becomes an advantage.」"
+msgstr "「Rakibinize ağır hasar verecek yüksek puanlı bir [hfkw]yaku[hfekw] oluşturmayı hedefliyorsanız, [hfkw]koi-koi[hfekw] diyebilmek bir avantaj olur.」"
+
+#. ses: HTUT_RIZ_2746  (Leysritt)
+#: 花札チュートリアル(前).ks:185
+msgctxt "page1.9"
+msgid "「Koi-koi!」"
+msgstr "「Koi-koi!」"
+
+#. ses: HTUT_SER_2828  (Sella)
+#: 花札チュートリアル(前).ks:188
+msgctxt "page1.10"
+msgid "「If you have not yet assembled any yaku and cannot declare [hfkw]game[hfekw], or if you have called [hfkw]koi-koi[hfekw], the next turn may begin.」"
+msgstr "「Henüz hiç yaku toplayamadığınız için [hfkw]maç[hfekw] ilan edemiyorsanız ya da [hfkw]koi-koi[hfekw] dediyseniz, sıradaki tur başlayabilir.」"
+
+#. ses: HTUT_RIZ_2747  (Leysritt)
+#: 花札チュートリアル(前).ks:192
+msgctxt "page1.11"
+msgid "「Koi-koi!」"
+msgstr "「Koi-koi!」"
+
+#. ses: HTUT_SER_2829  (Sella)
+#: 花札チュートリアル(前).ks:198
+msgctxt "page1.12"
+msgid "「Yes, yes.」"
+msgstr "「Evet, evet.」"
+
+#. ses: HTUT_SER_2830  (Sella)
+#: 花札チュートリアル(前).ks:201
+msgctxt "page1.13"
+msgid "「The opposing player's turn proceeds exactly the same as the dealer's.」"
+msgstr "「Rakip oyuncunun sırası da dağıtıcınınkiyle tamamen aynı şekilde ilerler.」"
+
+#. ses: HTUT_SER_2831  (Sella)
+#: 花札チュートリアル(前).ks:204
+msgctxt "page1.14"
+msgid "「These turns are then repeated until either player calls [hfkw]game[hfekw], or until one player runs out of the cards in their hand.」"
+msgstr "「Bu turlar, oyunculardan biri [hfkw]maç[hfekw] ilan edene ya da birinin elindeki kartlar bitene kadar tekrarlanır.」"
+
+#. ses: HTUT_RIZ_2748  (Leysritt)
+#: 花札チュートリアル(前).ks:208
+msgctxt "page1.15"
+msgid "「Got it.」"
+msgstr "「Anladım.」"
+
+#. ses: HTUT_RIZ_2749  (Leysritt)
+#: 花札チュートリアル(前).ks:212
+msgctxt "page1.16"
+msgid "「...But what happens if we both can't make a yaku? Game over?」"
+msgstr "「...Ama ikimiz de yaku yapamazsak ne olur? Oyun biter mi?」"
+
+#. ses: HTUT_SER_2832  (Sella)
+#: 花札チュートリアル(前).ks:215
+msgctxt "page1.17"
+msgid "「In that case, the cards are dealt again and the game starts over. Even when both players have points remaining, the cards are redistributed and play continues.」"
+msgstr "「Öyle olursa kartlar yeniden dağıtılır ve oyun baştan başlar. İki oyuncunun da puanı kalmış olsa bile kartlar yeniden dağıtılıp oyuna devam edilir.」"
+
+#. ses: HTUT_SER_2833  (Sella)
+#: 花札チュートリアル(前).ks:218
+msgctxt "page1.18"
+msgid "「In Koi-Koi, points are counted individually, starting at 1.」"
+msgstr "「Koi-Koi'de puanlar 1'den başlayarak tek tek sayılır.」"
+
+#. ses: HTUT_SER_2834  (Sella)
+#: 花札チュートリアル(前).ks:223
+msgctxt "page1.19"
+msgid "「Each player has 12 points at the start. The first player to declare game after creating a scoring yaku will see the equivalent number of points deducted from the opponent's score.」"
+msgstr "「Her oyuncu başta 12 puana sahiptir. Puan getiren bir yaku oluşturup ilk maç ilan eden oyuncu, o kadar puanı rakibinin skorundan düşürür.」"
+
+#. ses: HTUT_SER_2835  (Sella)
+#: 花札チュートリアル(前).ks:226
+msgctxt "page1.20"
+msgid "「The game ends when one player's score drops to zero. At that time, the player left with one or more points is, of course, the winner.」"
+msgstr "「Oyun, bir oyuncunun skoru sıfıra inince biter. O anda bir ya da daha fazla puanı kalan oyuncu elbette kazanandır.」"
+
+#. ses: HTUT_RIZ_2750  (Leysritt)
+#: 花札チュートリアル(前).ks:231
+msgctxt "page1.21"
+msgid "「So defeat means death, fufufufufuuuu.」"
+msgstr "「Yani yenilmek ölmek demek, fufufufufuuuu.」"
+
+#. ses: HTUT_SER_2836  (Sella)
+#: 花札チュートリアル(前).ks:234
+msgctxt "page1.22"
+msgid "「When your opponent is the [hfkw]dealer[hfekw], completing a yaku while drawing the last card will declare [hfkw]game[hfekw] automatically, so please do not be alarmed if this should happen.」"
+msgstr "「Rakibiniz [hfkw]dağıtıcı[hfekw] olduğunda, son kartı çekerken bir yaku tamamlanırsa [hfkw]maç[hfekw] kendiliğinden ilan edilir, o yüzden böyle bir şey olursa lütfen telaşlanmayın.」"
+
+#. ses: HTUT_RIZ_2751  (Leysritt)
+#: 花札チュートリアル(前).ks:238
+msgctxt "page1.23"
+msgid "「You can't koi-koi?」"
+msgstr "「Koi-koi diyemiyor musun?」"
+
+#. ses: HTUT_SER_2837  (Sella)
+#: 花札チュートリアル(前).ks:241
+msgctxt "page1.24"
+msgid "「I trust this will serve as a general idea of how the game is played?」"
+msgstr "「Sanırım bu, oyunun nasıl oynandığına dair genel bir fikir vermiştir?」"
+
+#. ses: HTUT_RIZ_2753  (Leysritt)
+#: 花札チュートリアル(前).ks:246
+msgctxt "page1.25"
+msgid "「Yeah, for sure. [hfwaitvoice canskip=1][hfsigh pos=lower][hfsay storage=HTUT_RIZ_2754 splitpart=2]Roughly. Probably. Definitely.」"
+msgstr "「Evet, tabii. [hfwaitvoice canskip=1][hfsigh pos=lower][hfsay storage=HTUT_RIZ_2754 splitpart=2]Kabaca. Herhalde. Kesinlikle.」"
+
+#. ses: HTUT_SER_2838  (Sella)
+#: 花札チュートリアル(前).ks:251
+msgctxt "page1.26"
+msgid "「...Let's just ignore that and move on with the tutorial."
+msgstr "「...Bunu duymamış gibi yapıp derse devam edelim."
+
+#. ses: HTUT_SER_2839  (Sella)
+#: 花札チュートリアル(前).ks:253
+msgctxt "page1.27"
+msgid "Apart from the twelve months, as I explained before, there are four further groupings of cards.」"
+msgstr "Daha önce anlattığım on iki ayın dışında kartların dört ayrı grubu daha vardır.」"
+
+#. ses: HTUT_RIZ_2756  (Leysritt)
+#: 花札チュートリアル(前).ks:258
+msgctxt "page1.28"
+msgid "「Um, let's see, [hfkw]Light[hfekw][hfwaitvoice canskip=1][fg left=118 index=1000 top=130 time=300 storage=コウ札 layer=6][hfsay storage=HTUT_RIZ_2757 splitpart=2], [hfkw]Animal[hfekw][hfwaitvoice canskip=1][fg left=264 index=1000 top=130 time=300 storage=タネ札 layer=7][hfsay storage=HTUT_RIZ_2758 splitpart=3], [hfkw]Ribbon[hfekw][hfwaitvoice canskip=1][fg left=412 index=1000 top=130 time=300 storage=タン札 layer=8][hfsay storage=HTUT_RIZ_2759 splitpart=4], and [hfkw]Dreg[hfekw] [hfwaitvoice canskip=1][fg left=560 index=1000 top=130 time=300 storage=カス札 layer=9][hfsay storage=HTUT_RIZ_2760 splitpart=5]cards... Right?"
+msgstr "「Hımm, bakalım, [hfkw]Işık[hfekw][hfwaitvoice canskip=1][fg left=118 index=1000 top=130 time=300 storage=コウ札 layer=6][hfsay storage=HTUT_RIZ_2757 splitpart=2], [hfkw]Hayvan[hfekw][hfwaitvoice canskip=1][fg left=264 index=1000 top=130 time=300 storage=タネ札 layer=7][hfsay storage=HTUT_RIZ_2758 splitpart=3], [hfkw]Kurdele[hfekw][hfwaitvoice canskip=1][fg left=412 index=1000 top=130 time=300 storage=タン札 layer=8][hfsay storage=HTUT_RIZ_2759 splitpart=4] ve [hfkw]Posa[hfekw] [hfwaitvoice canskip=1][fg left=560 index=1000 top=130 time=300 storage=カス札 layer=9][hfsay storage=HTUT_RIZ_2760 splitpart=5]kartları... Değil mi?"
+
+#. ses: HTUT_RIZ_2761  (Leysritt)
+#: 花札チュートリアル(前).ks:264
+msgctxt "page1.29"
+msgid "Cards with cool pictures are the strongest?」"
+msgstr "Havalı resimli kartlar en güçlüsü mü?」"
+
+#. ses: HTUT_SER_2840  (Sella)
+#: 花札チュートリアル(前).ks:268
+msgctxt "page1.30"
+msgid "「Well, in a way, you're neither right nor wrong. Once you've memorized the five [hfkw]Light[hfekw] cards, they are very simple to recognize.」"
+msgstr "「Şey, bir bakıma ne haklısın ne haksız. Beş [hfkw]Işık[hfekw] kartını ezberledin mi onları tanımak çok kolaydır.」"
+
+#. ses: HTUT_SER_2841  (Sella)
+#: 花札チュートリアル(前).ks:277
+msgctxt "page1.31"
+msgid "「The January, March, August, November, and December suits each contain one [hfkw]Light[hfekw] card, which are indeed those with the most beautiful and vibrant illustrations in the game.」"
+msgstr "「Ocak, mart, ağustos, kasım ve aralık takımlarının her birinde bir [hfkw]Işık[hfekw] kartı bulunur; bunlar gerçekten de oyunun en güzel ve en canlı resimli kartlarıdır.」"
+
+#. ses: HTUT_SER_2842  (Sella)
+#: 花札チュートリアル(前).ks:280
+msgctxt "page1.32"
+msgid "「Yaku including the [hfkw]Light[hfekw] cards range from the [hfkw]Three Lights[hfekw] to the [hfkw]Five Lights[hfekw] yaku, and are worth a great number of points.」"
+msgstr "「[hfkw]Işık[hfekw] kartlarını içeren yaku'lar [hfkw]Üç Işık[hfekw] yaku'sundan [hfkw]Beş Işık[hfekw] yaku'suna kadar uzanır ve çok yüksek puan eder.」"
+
+#. ses: HTUT_SER_2843  (Sella)
+#: 花札チュートリアル(前).ks:284
+msgctxt "page1.33"
+msgid "「[hfkw]Animal[hfekw] cards all depict animals. You may also choose to remember them as the flashiest cards after the [hfkw]Light[hfekw] cards, or as the cards without ribbons on them.」"
+msgstr "「[hfkw]Hayvan[hfekw] kartlarının hepsinde hayvan resmi vardır. Onları [hfkw]Işık[hfekw] kartlarından sonraki en gösterişli kartlar ya da üzerinde kurdele olmayan kartlar diye de aklınızda tutabilirsiniz.」"
+
+#. ses: HTUT_SER_2844  (Sella)
+#: 花札チュートリアル(前).ks:287
+msgctxt "page1.34"
+msgid "「The [hfkw]Animal[hfekw] and the [hfkw]Inoshikachou[hfekw] [hfkw]yaku[hfekw] are among those that can be created using [hfkw]Animal[hfekw] cards.」"
+msgstr "「[hfkw]Hayvan[hfekw] ve [hfkw]Inoshikacho[hfekw] [hfkw]yaku'ları[hfekw], [hfkw]Hayvan[hfekw] kartlarıyla oluşturulabilenler arasındadır.」"
+
+#. ses: HTUT_SER_2845  (Sella)
+#: 花札チュートリアル(前).ks:291
+msgctxt "page1.35"
+msgid "「[hfkw]Ribbon[hfekw] cards, just as their name implies, depict either red or blue poetry ribbons. Among their possible yaku are the [hfkw]Ribbons[hfekw], [hfkw]Red Poems[hfekw], and [hfkw]Blue Poems[hfekw] combinations.」"
+msgstr "「[hfkw]Kurdele[hfekw] kartlarında, adından da anlaşılacağı üzere, kırmızı ya da mavi şiir kurdeleleri bulunur. Olası yaku'ları arasında [hfkw]Kurdeleler[hfekw], [hfkw]Kırmızı Şiirler[hfekw] ve [hfkw]Mavi Şiirler[hfekw] kombinasyonları vardır.」"
+
+#. ses: HTUT_SER_2846  (Sella)
+#: 花札チュートリアル(前).ks:294
+msgctxt "page1.36"
+msgid "「There are three blue [hfkw]Ribbon[hfekw] cards. In addition to that, there are seven red [hfkw]Ribbon[hfekw] cards, three with writing and four without.」"
+msgstr "「Üç tane mavi [hfkw]Kurdele[hfekw] kartı vardır. Bunun yanında, üçü yazılı dördü yazısız olmak üzere yedi tane de kırmızı [hfkw]Kurdele[hfekw] kartı vardır.」"
+
+#. ses: HTUT_RIZ_2762  (Leysritt)
+#: 花札チュートリアル(前).ks:298
+msgctxt "page1.37"
+msgid "「Please give... Illya... a bigger part... Okay, done.」"
+msgstr "「Lütfen... Illya'ya... daha büyük bir rol verin... Tamam, bitti.」"
+
+#. ses: HTUT_SER_2847  (Sella)
+#: 花札チュートリアル(前).ks:302
+msgctxt "page1.38"
+msgid "「Kindly refrain from writing wishes on the ribbons."
+msgstr "「Kurdelelere dilek yazmaktan kaçınır mısın lütfen."
+
+#. ses: HTUT_SER_2848  (Sella)
+#: 花札チュートリアル(前).ks:304
+msgctxt "page1.39"
+msgid "...However, such consideration surely is that of a model maid.」"
+msgstr "...Gerçi böyle bir düşüncelilik kesinlikle örnek bir hizmetçiye yakışır.」"
+
+#. ses: HTUT_SER_2849  (Sella)
+#: 花札チュートリアル(前).ks:308
+msgctxt "page1.40"
+msgid "「All other cards outside the [hfkw]Light[hfekw], [hfkw]Animal[hfekw], and [hfkw]Ribbon[hfekw] classifications are [hfkw]Dreg[hfekw] cards, which depict comparatively simple images.」"
+msgstr "「[hfkw]Işık[hfekw], [hfkw]Hayvan[hfekw] ve [hfkw]Kurdele[hfekw] sınıflarının dışındaki bütün kartlar [hfkw]Posa[hfekw] kartıdır; bunlarda görece sade resimler bulunur.」"
+
+#: 花札チュートリアル(前).ks:311
+msgctxt "page1.41"
+msgid "「...NEET?」"
+msgstr "「...NEET mi?」"
+
+#: 花札チュートリアル(前).ks:314
+msgctxt "page1.42"
+msgid "「Just whom are you trying to provoke with your constant sidebars?」"
+msgstr "「Sürekli araya sıkıştırdığın laflarla kimi kışkırtmaya çalışıyorsun?」"
+
+#. ses: HTUT_SER_2850  (Sella)
+#: 花札チュートリアル(前).ks:320
+msgctxt "page2.0"
+msgid "「However, even these [hfkw]Dreg[hfekw] cards may be used to create a [hfkw]Dregs[hfekw] yaku, and in a game where one point can decide victory or defeat, they are not to be taken lightly.」"
+msgstr "「Ancak bu [hfkw]Posa[hfekw] kartları bile bir [hfkw]Posalar[hfekw] yaku'su oluşturmak için kullanılabilir; tek bir puanın zaferi ya da yenilgiyi belirleyebildiği bir oyunda hafife alınmamalıdır.」"
+
+#: 花札チュートリアル(前).ks:323
+msgctxt "page2.1"
+msgid "「Show your NEET power!」"
+msgstr "「NEET gücünü göster!」"
+
+#. ses: HTUT_SER_2851  (Sella)
+#: 花札チュートリアル(前).ks:328
+msgctxt "page2.2"
+msgid "「What are you TALKING about?」"
+msgstr "「NE diyorsun sen?」"
+
+#. ses: HTUT_SER_2852  (Sella)
+#: 花札チュートリアル(前).ks:334
+msgctxt "page2.3"
+msgid "「This concludes the explanation of the cards. Next, we will discuss [hfkw]yaku[hfekw].」"
+msgstr "「Kartların açıklaması burada bitiyor. Sırada [hfkw]yaku'ları[hfekw] konuşacağız.」"
+
+#. ses: HTUT_RIZ_2764  (Leysritt)
+#: 花札チュートリアル(前).ks:338
+msgctxt "page2.4"
+msgid "「There's more?」"
+msgstr "「Daha mı var?」"
+
+#. ses: HTUT_SER_2853  (Sella)
+#: 花札チュートリアル(前).ks:342
+msgctxt "page2.5"
+msgid "「Naturally. They are the foundation of the game, after all.」"
+msgstr "「Elbette. Sonuçta oyunun temeli onlar.」"
+
+#. ses: HTUT_SER_2854  (Sella)
+#: 花札チュートリアル(前).ks:345
+msgctxt "page2.6"
+msgid "「In truth, the best way to learn the [hfkw]yaku[hfekw] is to play the game. You will gradually begin to remember them as you go along. However, I shall provide a brief overview.」"
+msgstr "「Doğrusunu söylemek gerekirse [hfkw]yaku'ları[hfekw] öğrenmenin en iyi yolu oyunu oynamaktır. Oynadıkça yavaş yavaş aklında kalacak. Yine de kısa bir özet geçeyim.」"
+
+#. ses: HTUT_RIZ_2765  (Leysritt)
+#: 花札チュートリアル(前).ks:348
+msgctxt "page2.7"
+msgid "「Ohh?」"
+msgstr "「Ooo?」"
+
+#. ses: HTUT_SER_2855  (Sella)
+#: 花札チュートリアル(前).ks:352
+msgctxt "page2.8"
+msgid "「There are 12 types of possible [hfkw]yaku[hfekw] in Koi-Koi. In principle, cards of the same type form a [hfkw]yaku[hfekw].」"
+msgstr "「Koi-Koi'de 12 çeşit [hfkw]yaku[hfekw] mümkündür. Prensip olarak aynı türden kartlar bir [hfkw]yaku[hfekw] oluşturur.」"
+
+#. ses: HTUT_SER_2856  (Sella)
+#: 花札チュートリアル(前).ks:356
+msgctxt "page2.9"
+msgid "「Depending on how many [hfkw]Light[hfekw] cards you hold, you may use them to create the [hfkw]Three Lights[hfekw], [hfkw]Four Lights[hfekw], or [hfkw]Five Lights[hfekw] yaku.」"
+msgstr "「Elindeki [hfkw]Işık[hfekw] kartlarının sayısına göre onlarla [hfkw]Üç Işık[hfekw], [hfkw]Dört Işık[hfekw] ya da [hfkw]Beş Işık[hfekw] yaku'larını oluşturabilirsin.」"
+
+#. ses: HTUT_SER_2857  (Sella)
+#: 花札チュートリアル(前).ks:359
+msgctxt "page2.10"
+msgid "「Please note the special [hfkw]Rainman[hfekw] card, which nullifies the [hfkw]Three Lights[hfekw] yaku and, if used with [hfkw]Four Lights[hfekw], will form the [hfkw]Rain Four Lights[hfekw] yaku instead, which is worth only seven points instead of the eight awarded for a Four Lights yaku without it.」"
+msgstr "「Lütfen özel [hfkw]Yağmur Adamı[hfekw] kartına dikkat et; bu kart [hfkw]Üç Işık[hfekw] yaku'sunu geçersiz kılar, [hfkw]Dört Işık[hfekw] ile birlikte kullanılırsa da onun yerine [hfkw]Yağmurlu Dört Işık[hfekw] yaku'sunu oluşturur; bu da o kartsız Dört Işık'ın verdiği sekiz puan yerine yalnızca yedi puan eder.」"
+
+#. ses: HTUT_RIZ_2766  (Leysritt)
+#: 花札チュートリアル(前).ks:363
+msgctxt "page2.11"
+msgid "「Why?」"
+msgstr "「Niye?」"
+
+#. ses: HTUT_SER_2859  (Sella)
+#: 花札チュートリアル(前).ks:367
+msgctxt "page2.12"
+msgid "「That's simply what the rules are... [hfwaitvoice canskip=1][wait time=600 canskip=true][hfsay storage=HTUT_SER_2860 splitpart=2]Though I must admit that it is a bit irksome.」"
+msgstr "「Kural böyle işte... [hfwaitvoice canskip=1][wait time=600 canskip=true][hfsay storage=HTUT_SER_2860 splitpart=2]Gerçi biraz can sıkıcı olduğunu itiraf etmeliyim.」"
+
+#. ses: HTUT_SER_2861  (Sella)
+#: 花札チュートリアル(前).ks:371
+msgctxt "page2.13"
+msgid "「But, drawing on my vast stores of knowledge, I would surmise[line len=2]」"
+msgstr "「Ama engin bilgi birikimime dayanarak tahmin yürütecek olursam[line len=2]」"
+
+#. ses: HTUT_SER_2862  (Sella)
+#: 花札チュートリアル(前).ks:375
+msgctxt "page2.14"
+msgid "「The man depicted on the [hfkw]Rainman[hfekw] card, that is, the November [hfkw]Light[hfekw] card, is thought to be modeled after the master calligrapher Ono no Michikaze of the Heian period.」"
+msgstr "「[hfkw]Yağmur Adamı[hfekw] kartındaki, yani kasım ayının [hfkw]Işık[hfekw] kartındaki adamın, Heian döneminin usta hattatı Ono no Michikaze örnek alınarak çizildiği düşünülür.」"
+
+#. ses: HTUT_SER_2863  (Sella)
+#: 花札チュートリアル(前).ks:378
+msgctxt "page2.15"
+msgid "「It is said that during a creative slump, Michikaze saw a frog jumping over and over to reach a willow branch and was inspired to write again. However, other accounts hold that this was actually a premonition of peril for the Emperor.」"
+msgstr "「Rivayete göre Michikaze yaratıcılığının tıkandığı bir dönemde, söğüt dalına ulaşmak için tekrar tekrar zıplayan bir kurbağa görmüş ve yeniden yazmaya ilham bulmuş. Ancak başka anlatılara göre bu aslında İmparator için bir tehlikenin habercisiymiş.」"
+
+#. ses: HTUT_SER_2865  (Sella)
+#: 花札チュートリアル(前).ks:381
+msgctxt "page2.16"
+msgid "「Furthermore, as the other [hfkw]Light[hfekw] cards depict scenes of cherry blossoms or the moon, imagine how the [hfkw][hfwaitvoice canskip=1][hfsigh pos=lower][hfsay storage=HTUT_SER_2866 splitpart=2]Rain[hfekw] could spoil a lovely view. One might also remember it that way.」"
+msgstr "「Ayrıca diğer [hfkw]Işık[hfekw] kartları kiraz çiçeği ya da ay manzaralarını betimlediğinden, [hfkw][hfwaitvoice canskip=1][hfsigh pos=lower][hfsay storage=HTUT_SER_2866 splitpart=2]yağmurun[hfekw] güzel bir manzarayı nasıl berbat edebileceğini düşün. Böyle de aklında tutabilirsin.」"
+
+#. ses: HTUT_RIZ_2767  (Leysritt)
+#: 花札チュートリアル(前).ks:385
+msgctxt "page2.17"
+msgid "「Hmmm. So just remembering that it's a special card is OK?」"
+msgstr "「Hımmm. Yani özel bir kart olduğunu hatırlamak yeterli mi?」"
+
+#. ses: HTUT_SER_2867  (Sella)
+#: 花札チュートリアル(前).ks:389
+msgctxt "page2.18"
+msgid "「Indeed.」"
+msgstr "「Gerçekten de.」"
+
+#. ses: HTUT_SER_2869  (Sella)
+#: 花札チュートリアル(前).ks:393
+msgctxt "page2.19"
+msgid "「Moving on, with certain pairs of a [hfkw]Light[hfekw] and an [hfkw]Animal[hfekw] card, the [hfkw]Flower view[hfekw], [hfwaitvoice canskip=1][fg left=160 index=1000 top=134 time=500 storage=花見酒 layer=6][hfsay storage=HTUT_SER_2870 splitpart=2]or cherry blossoms and sake, and the [hfkw]Moon view[hfekw], [hfwaitvoice canskip=1][fg left=458 index=1000 top=135 time=500 storage=月見酒 layer=7][hfsay storage=HTUT_SER_2871 splitpart=3]or moon and sake, yaku may be created.」"
+msgstr "「Devam edelim. Belirli [hfkw]Işık[hfekw] ve [hfkw]Hayvan[hfekw] kartı çiftleriyle [hfkw]Çiçek Seyri[hfekw], [hfwaitvoice canskip=1][fg left=160 index=1000 top=134 time=500 storage=花見酒 layer=6][hfsay storage=HTUT_SER_2870 splitpart=2]yani kiraz çiçeği ve sake, ile [hfkw]Ay Seyri[hfekw], [hfwaitvoice canskip=1][fg left=458 index=1000 top=135 time=500 storage=月見酒 layer=7][hfsay storage=HTUT_SER_2871 splitpart=3]yani ay ve sake, yaku'ları oluşturulabilir.」"
+
+#. ses: HTUT_SER_2873  (Sella)
+#: 花札チュートリアル(前).ks:396
+msgctxt "page2.20"
+msgid "「These two special [hfkw]yaku[hfekw] depict exactly what their names state, and should therefore be fairly easy to remember. [hfwaitvoice canskip=1][hffacechg2 chara=セラ face=喜 layer=1 time=200][hfpop pos=lower][hfsay storage=HTUT_SER_2874 splitpart=2]Quite an elegant variety of [hfkw]yaku[hfekw], if I do say so myself.」"
+msgstr "「Bu iki özel [hfkw]yaku[hfekw] tam olarak adlarının söylediği şeyi betimler, o yüzden akılda tutması oldukça kolay olmalı. [hfwaitvoice canskip=1][hffacechg2 chara=セラ face=喜 layer=1 time=200][hfpop pos=lower][hfsay storage=HTUT_SER_2874 splitpart=2]Kendi adıma konuşacak olursam, epey zarif bir [hfkw]yaku[hfekw] çeşidi.」"
+
+#. ses: HTUT_SER_2876  (Sella)
+#: 花札チュートリアル(前).ks:402
+msgctxt "page2.21"
+msgid "「The [hfkw]Inoshikacho[hfekw] yaku is next. This special [hfkw]yaku[hfekw] consisting of the Boar, Deer and Butterfly, has a significant point value, which is further increased by adding other [hfkw]Animal[hfekw] cards. [hfwaitvoice canskip=1][hffeelgood pos=lower][hfsay storage=HTUT_SER_2877 splitpart=2]Completing it is rather difficult, however.」"
+msgstr "「Sırada [hfkw]Inoshikacho[hfekw] yaku'su var. Yaban Domuzu, Geyik ve Kelebek'ten oluşan bu özel [hfkw]yaku[hfekw] ciddi bir puan değerine sahiptir ve başka [hfkw]Hayvan[hfekw] kartları eklendikçe bu değer daha da artar. [hfwaitvoice canskip=1][hffeelgood pos=lower][hfsay storage=HTUT_SER_2877 splitpart=2]Ancak tamamlaması oldukça zordur.」"
+
+#. ses: HTUT_SER_2879  (Sella)
+#: 花札チュートリアル(前).ks:406
+msgctxt "page2.22"
+msgid "「Continuing on, we come to the [hfkw]Red Poems[hfekw][hfwaitvoice canskip=1][fg left=109 index=1000 top=135 time=500 storage=赤短 layer=6][hfsay storage=HTUT_SER_2880 splitpart=2] and [hfkw]Blue Poems[hfekw][hfwaitvoice canskip=1][fg left=429 index=1000 top=135 time=500 storage=青短 layer=7][hfsay storage=HTUT_SER_2881 splitpart=3] yaku, the point value of which can be increased with other [hfkw]Ribbon[hfekw] cards.」"
+msgstr "「Devam edersek, [hfkw]Kırmızı Şiirler[hfekw][hfwaitvoice canskip=1][fg left=109 index=1000 top=135 time=500 storage=赤短 layer=6][hfsay storage=HTUT_SER_2880 splitpart=2] ve [hfkw]Mavi Şiirler[hfekw][hfwaitvoice canskip=1][fg left=429 index=1000 top=135 time=500 storage=青短 layer=7][hfsay storage=HTUT_SER_2881 splitpart=3] yaku'larına geliriz; bunların puan değeri başka [hfkw]Kurdele[hfekw] kartlarıyla artırılabilir.」"
+
+#. ses: HTUT_RIZ_2768  (Leysritt)
+#: 花札チュートリアル(前).ks:410
+msgctxt "page2.23"
+msgid "「For [hfkw]Red Poems[hfekw] yaku, you have to get the ones with writing?」"
+msgstr "「[hfkw]Kırmızı Şiirler[hfekw] yaku'su için yazılı olanları mı almak lazım?」"
+
+#. ses: HTUT_SER_2882  (Sella)
+#: 花札チュートリアル(前).ks:414
+msgctxt "page2.24"
+msgid "「You do indeed. Completing both the [hfkw]Blue Poems[hfekw] and the [hfkw]Red Poems[hfekw] yaku will earn you 10 points.」"
+msgstr "「Aynen öyle. Hem [hfkw]Mavi Şiirler[hfekw] hem de [hfkw]Kırmızı Şiirler[hfekw] yaku'sunu tamamlamak sana 10 puan kazandırır.」"
+
+#. ses: HTUT_RIZ_2769  (Leysritt)
+#: 花札チュートリアル(前).ks:417
+msgctxt "page2.25"
+msgid "「Red, [hffacechg2 chara=リズ face=哀 layer=1 time=100]blue, [hffacechg2 chara=リズ face=喜 layer=1 time=100]red, [hffacechg2 chara=リズ face=哀 layer=1 time=100]blue, [hffacechg2 chara=リズ face=喜 layer=1 time=100]red, [hffacechg2 chara=リズ face=哀 layer=1 time=100]blue, [hffacechg2 chara=リズ face=怒2 layer=1 time=150]aaaaaaaahhhh... [hffacechg2 chara=リズ face=怒 layer=1 time=150][hfangry layer=1]Scaryyyy!」"
+msgstr "「Kırmızı, [hffacechg2 chara=リズ face=哀 layer=1 time=100]mavi, [hffacechg2 chara=リズ face=喜 layer=1 time=100]kırmızı, [hffacechg2 chara=リズ face=哀 layer=1 time=100]mavi, [hffacechg2 chara=リズ face=喜 layer=1 time=100]kırmızı, [hffacechg2 chara=リズ face=哀 layer=1 time=100]mavi, [hffacechg2 chara=リズ face=怒2 layer=1 time=150]aaaaaaaahhhh... [hffacechg2 chara=リズ face=怒 layer=1 time=150][hfangry layer=1]Korkunçç!」"
+
+#. ses: HTUT_SER_2883  (Sella)
+#: 花札チュートリアル(前).ks:424
+msgctxt "page2.26"
+msgid "「Do be quiet.」"
+msgstr "「Sus bakayım.」"
+
+#. ses: HTUT_SER_2884  (Sella)
+#: 花札チュートリアル(前).ks:432
+msgctxt "page3.0"
+msgid "「Ahem. Where were we? [br][fg left=133 index=1000 top=79 time=500 storage=たね layer=6 wait=false]Ah, yes. Five [hfkw]Animal[hfekw] cards together will form the [hfkw]Animal[hfekw] yaku.」"
+msgstr "「Öhöm. Nerede kalmıştık? [br][fg left=133 index=1000 top=79 time=500 storage=たね layer=6 wait=false]Ah, evet. Beş [hfkw]Hayvan[hfekw] kartı bir araya gelince [hfkw]Hayvan[hfekw] yaku'sunu oluşturur.」"
+
+#. ses: HTUT_SER_2885  (Sella)
+#: 花札チュートリアル(前).ks:436
+msgctxt "page3.1"
+msgid "「Furthermore, any five [hfkw]Ribbon[hfekw] cards, regardless of their color, can be assembled into a [hfkw]Ribbon[hfekw] yaku.」"
+msgstr "「Ayrıca rengi ne olursa olsun herhangi beş [hfkw]Kurdele[hfekw] kartı bir [hfkw]Kurdele[hfekw] yaku'sunda birleştirilebilir.」"
+
+#. ses: HTUT_RIZ_2770  (Leysritt)
+#: 花札チュートリアル(前).ks:441
+msgctxt "page3.2"
+msgid "「Once you have formed one of these yaku, each additional [hfkw]Animal[hfekw] or [hfkw]Ribbon[hfekw] card you obtain will earn you an extra point.」"
+msgstr "「Bu yaku'lardan birini oluşturduktan sonra aldığın her ek [hfkw]Hayvan[hfekw] ya da [hfkw]Kurdele[hfekw] kartı sana fazladan bir puan kazandırır.」"
+
+#. ses: HTUT_SER_2886  (Sella)
+#: 花札チュートリアル(前).ks:448
+msgctxt "page3.3"
+msgid "「That's right. When you have six or seven cards, you get two or three points, respectively.」"
+msgstr "「Doğru. Altı ya da yedi kartın olduğunda sırasıyla iki ya da üç puan alırsın.」"
+
+#. ses: HTUT_SER_2887  (Sella)
+#: 花札チュートリアル(前).ks:452
+msgctxt "page3.4"
+msgid "「And finally, we have the ten [hfkw]Dreg[hfekw] cards, which can form the [hfkw]Dregs[hfekw] yaku.」"
+msgstr "「Ve son olarak [hfkw]Posalar[hfekw] yaku'sunu oluşturabilen on [hfkw]Posa[hfekw] kartımız var.」"
+
+#. ses: HTUT_SER_2888  (Sella)
+#: 花札チュートリアル(前).ks:455
+msgctxt "page3.5"
+msgid "「Collecting 10 of them will earn you one point. It may not look like much, but [hfkw]yaku[hfekw] is a [hfkw]yaku[hfekw].」"
+msgstr "「Onlardan 10 tane toplamak sana bir puan kazandırır. Pek bir şey gibi görünmeyebilir ama [hfkw]yaku[hfekw] [hfkw]yaku'dur[hfekw].」"
+
+#: 花札チュートリアル(前).ks:457
+msgctxt "page3.6"
+msgid "「The plainest of the plain... Has to be [hfwww pos=lower]NEET charisma!? Waaah, kind of cool.」"
+msgstr "「Sadenin sadesi... Bu olsa olsa [hfwww pos=lower]NEET karizması!? Vaaay, havalıymış sanki.」"
+
+#: 花札チュートリアル(前).ks:461
+msgctxt "page3.7"
+msgid "「I implore you to do something with your life. Are those two terms not total opposites?」"
+msgstr "「Yalvarırım hayatınla bir şeyler yap. O iki kelime birbirinin tam zıddı değil mi?」"
+
+#. ses: HTUT_SER_2889  (Sella)
+#: 花札チュートリアル(前).ks:467
+msgctxt "page3.8"
+msgid "「Anyway, this concludes the basic explanation of the hanafuda game of Koi-Koi.」"
+msgstr "「Her neyse, hanafuda oyunu Koi-Koi'nin temel açıklaması burada bitiyor.」"
+
+#. ses: HTUT_RIZ_2771  (Leysritt)
+#: 花札チュートリアル(前).ks:472
+msgctxt "page3.9"
+msgid "「Whew. I'm full.」"
+msgstr "「Of. Doydum.」"
+
+#. ses: HTUT_SER_2890  (Sella)
+#: 花札チュートリアル(前).ks:476
+msgctxt "page3.10"
+msgid "「Oh, are you? Then please think of the following as the dessert.」"
+msgstr "「Öyle mi? O zaman lütfen sıradakini tatlı niyetine düşün.」"
+
+#. ses: HTUT_RIZ_2772  (Leysritt)
+#: 花札チュートリアル(前).ks:482
+msgctxt "page3.11"
+msgid "「O-Okay.」"
+msgstr "「T-Tamam.」"
+
+#. ses: HTUT_SER_2891  (Sella)
+#: 花札チュートリアル(前).ks:488
+msgctxt "page3.12"
+msgid "「I shall now introduce the special aspects limited to this game, the Tora-Buru Hanafuda Travel Journal.」"
+msgstr "「Şimdi bu oyuna, Belalı Hanafuda Günlüğü'ne özgü özellikleri tanıtacağım.」"
+
+#. ses: HTUT_SER_2892  (Sella)
+#: 花札チュートリアル(前).ks:492
+msgctxt "page3.13"
+msgid "「By selecting the Rules option from the title screen, you may view a menu of rules concerning scoring yaku that you can toggle before starting play.」"
+msgstr "「Başlık ekranından Kurallar seçeneğini seçerek, oyuna başlamadan önce açıp kapatabileceğin puan getiren yaku kurallarının menüsünü görebilirsin.」"
+
+#. ses: HTUT_SER_2893  (Sella)
+#: 花札チュートリアル(前).ks:495
+msgctxt "page3.14"
+msgid "「However, it's perfectly fine to ignore them for now and simply immerse yourself in play.」"
+msgstr "「Ancak şimdilik bunları görmezden gelip kendini oyuna kaptırmanda hiçbir sakınca yok.」"
+
+#. ses: HTUT_RIZ_2773  (Leysritt)
+#: 花札チュートリアル(前).ks:499
+msgctxt "page3.15"
+msgid "「Oka～y.」"
+msgstr "「Peki～i.」"
+
+#. ses: HTUT_SER_2895  (Sella)
+#: 花札チュートリアル(前).ks:505
+msgctxt "page3.16"
+msgid "「Select Settings from the title screen or from the left-hand side of the stage during play to configure the game.」"
+msgstr "「Oyunu ayarlamak için başlık ekranından ya da oyun sırasında sahnenin sol tarafından Ayarlar'ı seç.」"
+
+#. ses: HTUT_RIZ_2774  (Leysritt)
+#: 花札チュートリアル(前).ks:509
+msgctxt "page3.17"
+msgid "「Perfect for a high-strung person like you.」"
+msgstr "「Senin gibi gergin biri için birebir.」"
+
+#. ses: HTUT_SER_2896  (Sella)
+#: 花札チュートリアル(前).ks:512
+msgctxt "page3.18"
+msgid "「The [hfkw]Yaku List[hfekw] and [hfkw]Card List[hfekw] may be accessed in the same way. It may prove invaluable during play, so please feel free to use it when needed.」"
+msgstr "「[hfkw]Yaku Listesi[hfekw] ile [hfkw]Kart Listesi[hfekw]'ne de aynı şekilde ulaşılabilir. Oyun sırasında paha biçilmez olabilir, o yüzden gerektiğinde çekinmeden kullan.」"
+
+#. ses: HTUT_SER_2897  (Sella)
+#: 花札チュートリアル(前).ks:518
+msgctxt "page3.19"
+msgid "「Finally...」"
+msgstr "「Son olarak...」"
+
+#. ses: HTUT_SER_2898  (Sella)
+#: 花札チュートリアル(前).ks:525
+msgctxt "page3.20"
+msgid "「We now come to the most special special feature of the Tora-Buru Hanafuda Travel Journal game, and that is... the [hfkw]Noble Phantasms[hfekw]!」"
+msgstr "「Şimdi Belalı Hanafuda Günlüğü oyununun en özel mi özel özelliğine geldik, o da... [hfkw]Asil İmgeler[hfekw]!」"
+
+#. ses: HTUT_RIZ_2776  (Leysritt)
+#: 花札チュートリアル(前).ks:528
+msgctxt "page3.21"
+msgid "「[hfkw]Noble Phantasms[hfekw]?」"
+msgstr "「[hfkw]Asil İmgeler[hfekw] mi?」"
+
+#. ses: HTUT_SER_2899  (Sella)
+#: 花札チュートリアル(前).ks:532
+msgctxt "page3.22"
+msgid "「Yes, [hfkw]Noble Phantasms[hfekw]! In this game, each character comes with their own special move!」"
+msgstr "「Evet, [hfkw]Asil İmgeler[hfekw]! Bu oyunda her karakterin kendine özgü bir özel hamlesi var!」"
+
+#. ses: HTUT_SER_2900  (Sella)
+#: 花札チュートリアル(前).ks:549
+msgctxt "page3.23"
+msgid "「Characters in this game may amass a set amount of [hfkw]Magic Points[hfekw]. These [hfkw]MP[hfekw] can then be used for special moves which can greatly alter the course of a game.」"
+msgstr "「Bu oyundaki karakterler belirli miktarda [hfkw]Büyü Puanı[hfekw] biriktirebilir. Bu [hfkw]MP[hfekw] daha sonra oyunun gidişatını büyük ölçüde değiştirebilen özel hamleler için kullanılabilir.」"
+
+#. ses: HTUT_RIZ_2778  (Leysritt)
+#: 花札チュートリアル(前).ks:557
+msgctxt "page3.24"
+msgid "「But how do you raise your MP?"
+msgstr "「Peki MP nasıl yükseltilir?"
+
+#. ses: HTUT_RIZ_2779  (Leysritt)
+#: 花札チュートリアル(前).ks:559
+msgctxt "page3.25"
+msgid "With passionate and lovey-dovey erotic things?」"
+msgstr "Ateşli ve cıvık cıvık erotik şeylerle mi?」"
+
+#. ses: HTUT_SER_2901  (Sella)
+#: 花札チュートリアル(前).ks:565
+msgctxt "page3.26"
+msgid "「NO! The most basic way to increase your MP is through obtaining [hfkw]Light[hfekw] cards. But simply having them in your hand will have no effect. They must be placed on the [hfkw]table[hfekw] and picked up first.」"
+msgstr "「HAYIR! MP'ni artırmanın en temel yolu [hfkw]Işık[hfekw] kartları elde etmektir. Ama onları sadece elinde tutmanın hiçbir etkisi olmaz. Önce [hfkw]masaya[hfekw] konup oradan alınmaları gerekir.」"
+
+#. ses: HTUT_SER_2902  (Sella)
+#: 花札チュートリアル(前).ks:568
+msgctxt "page3.27"
+msgid "「Furthermore, each character has a certain special [hfkw]MP-raising card[hfekw] type as well. However, just which cards they are is a secret.」"
+msgstr "「Ayrıca her karakterin belirli bir özel [hfkw]MP artıran kart[hfekw] türü de vardır. Ancak bunların hangi kartlar olduğu sır.」"
+
+#. ses: HTUT_RIZ_2780  (Leysritt)
+#: 花札チュートリアル(前).ks:572
+msgctxt "page3.28"
+msgid "「Huh?!」"
+msgstr "「Haa?!」"
+
+#. ses: HTUT_SER_2904  (Sella)
+#: 花札チュートリアル(前).ks:576
+msgctxt "page3.29"
+msgid "「Fufufu. Now now, we must not give away the surprise, especially where the [hfkw]Noble Phantasms[hfekw] are concerned.[hfwaitvoice canskip=1][stopmove][hfsigh pos=lower][hfsay storage=HTUT_SER_2905 splitpart=2] Please experience for yourself as you play the game.」"
+msgstr "「Fufufu. Aa, aa, sürprizi bozmamalıyız, hele söz konusu [hfkw]Asil İmgeler[hfekw] olunca.[hfwaitvoice canskip=1][stopmove][hfsigh pos=lower][hfsay storage=HTUT_SER_2905 splitpart=2] Lütfen oyunu oynarken kendin tecrübe et.」"
+
+#. ses: HTUT_RIZ_2781  (Leysritt)
+#: 花札チュートリアル(前).ks:580
+msgctxt "page3.30"
+msgid "「Huuuuuhhh?」"
+msgstr "「Haaaaaa?」"
+
+#. ses: HTUT_SER_2906  (Sella)
+#: 花札チュートリアル(前).ks:583
+msgctxt "page3.31"
+msgid "「The effects of the various [hfkw]Noble Phantasms[hfekw] on the game vary widely from character to character. For more information, please make use of the [hfkw]Noble Phantasm Summary[hfekw] panel found in the [hfkw]Settings[hfekw] menu.」"
+msgstr "「Çeşitli [hfkw]Asil İmgelerin[hfekw] oyun üzerindeki etkileri karakterden karaktere büyük farklılık gösterir. Daha fazla bilgi için lütfen [hfkw]Ayarlar[hfekw] menüsündeki [hfkw]Asil İmge Özeti[hfekw] panelinden yararlan.」"
+
+#. ses: HTUT_SER_2907  (Sella)
+#: 花札チュートリアル(前).ks:586
+msgctxt "page3.32"
+msgid "「Noble Phantasms of characters that you have not yet played, or ones that have not yet been used against you will not be shown there, so please be careful.」"
+msgstr "「Henüz oynamadığın karakterlerin ya da sana karşı henüz kullanılmamış olanların Asil İmgeleri orada gösterilmez, o yüzden lütfen dikkat et.」"
+
+#. ses: HTUT_RIZ_2782  (Leysritt)
+#: 花札チュートリアル(前).ks:590
+msgctxt "page3.33"
+msgid "「...Seems like MP aren't easy to get. Isn't using them kinda hard?」"
+msgstr "「...MP kolay kazanılmıyor gibi. Kullanmak biraz zor değil mi?」"
+
+#. ses: HTUT_SER_2908  (Sella)
+#: 花札チュートリアル(前).ks:594
+msgctxt "page3.34"
+msgid "「Practice is key. Observe the timing carefully, and activate them at just the right moment.」"
+msgstr "「Anahtar, pratik yapmak. Zamanlamayı dikkatle gözlemle ve onları tam doğru anda etkinleştir.」"
+
+#. ses: HTUT_SER_2909  (Sella)
+#: 花札チュートリアル(前).ks:598
+msgctxt "page3.35"
+msgid "「Now let us conclude with a practice game.」"
+msgstr "「Şimdi bir alıştırma oyunuyla bitirelim.」"
+
+#. ses: HTUT_RIZ_2783  (Leysritt)
+#: 花札チュートリアル(前).ks:602
+msgctxt "page3.36"
+msgid "「Yeah.」"
+msgstr "「Evet.」"
+

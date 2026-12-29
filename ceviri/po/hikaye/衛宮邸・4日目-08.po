@@ -1,0 +1,809 @@
+# Fate/hollow ataraxia - 衛宮邸・4日目-08.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・4日目-08.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMI0408_SHI_03bb6  (Shirou)
+#: 衛宮邸・4日目-08.ks:11
+msgctxt "page0.0"
+msgid "“Wow[line len=3]when did I bring THAT in?”"
+msgstr "“Vay[line len=3]BUNU ne zaman getirmişim ki?”"
+
+#: 衛宮邸・4日目-08.ks:19
+msgctxt "page0.1"
+msgid "It's been an hour since we started cleaning up the storehouse."
+msgstr "Depoyu temizlemeye başlayalı bir saat oldu."
+
+#: 衛宮邸・4日目-08.ks:20
+msgctxt "page0.2"
+msgid "This junkyard-like atmosphere makes me a little dizzy, even more than I expected."
+msgstr "Bu hurdalık havası beklediğimden bile fazla başımı döndürüyor."
+
+#. ses: EMI0408_SAV_03bb7  (Saber)
+#: 衛宮邸・4日目-08.ks:27
+msgctxt "page1.0"
+msgid "“Shirou, where should I put this iron plate?”"
+msgstr "“Shirou, bu demir plakayı nereye koyayım?”"
+
+#: 衛宮邸・4日目-08.ks:28
+msgctxt "page1.1"
+msgid "...What the heck?"
+msgstr "...Bu da ne böyle?"
+
+#: 衛宮邸・4日目-08.ks:29
+msgctxt "page1.2"
+msgid "It's a table-sized iron griddle that, for some reason, has been lying dormant deep in the bowels of the storehouse."
+msgstr "Nedense deponun derinliklerinde uykuya yatmış, masa büyüklüğünde bir demir sac."
+
+#. ses: EMI0408_SHI_03bb8  (Shirou)
+#: 衛宮邸・4日目-08.ks:33
+msgctxt "page2.0"
+msgid "“...I've no clue... Well, just leave it outside for now.”"
+msgstr "“...Hiçbir fikrim yok... Neyse, şimdilik dışarıda bırak.”"
+
+#. ses: EMI0408_SAV_03bb9  (Saber)
+#: 衛宮邸・4日目-08.ks:37
+msgctxt "page2.1"
+msgid "“Understood.”"
+msgstr "“Anlaşıldı.”"
+
+#: 衛宮邸・4日目-08.ks:42
+msgctxt "page3.0"
+msgid "For now, the two of us are just throwing the scattered stuff outside."
+msgstr "Şimdilik ikimiz dağınık eşyaları sadece dışarı atıyoruz."
+
+#: 衛宮邸・4日目-08.ks:43
+msgctxt "page3.1"
+msgid "A pile of completely unrelated junk in front of her, Saber accompanies me without a hint of amazement."
+msgstr "Önünde birbiriyle hiç alakasız bir hurda yığını duran Saber, en ufak bir şaşkınlık belirtisi göstermeden bana eşlik ediyor."
+
+#. ses: EMI0408_SHI_03bba  (Shirou)
+#: 衛宮邸・4日目-08.ks:51
+msgctxt "page4.0"
+msgid "“...However, now that I look at it...”"
+msgstr "“...Gerçi şimdi bakınca...”"
+
+#: 衛宮邸・4日目-08.ks:53
+msgctxt "page4.1"
+msgid "There's probably enough junk to fill a light truck here."
+msgstr "Burada küçük bir kamyonu dolduracak kadar hurda var herhalde."
+
+#: 衛宮邸・4日目-08.ks:54
+msgctxt "page4.2"
+msgid "And this is just the stuff from the first floor. How much is packed in there altogether? I'm afraid to even guess."
+msgstr "Üstelik bunlar sadece birinci kattan çıkanlar. İçeride toplam ne kadar tıkılı? Tahmin etmeye bile korkuyorum."
+
+#. ses: EMI0408_SAV_03bbb  (Saber)
+#: 衛宮邸・4日目-08.ks:61
+msgctxt "page5.0"
+msgid "“Shirou, what would one use this iron plate for?”"
+msgstr "“Shirou, bu demir plaka ne için kullanılır?”"
+
+#. ses: EMI0408_SHI_03bbc  (Shirou)
+#: 衛宮邸・4日目-08.ks:63
+msgctxt "page5.1"
+msgid "“Oh, that one... Wait, isn't it a taiyaki griddle? Why on Earth do we have one?”"
+msgstr "“Ha, o... Dur, o taiyaki sacı değil mi? Bizde neden böyle bir şey var ki?”"
+
+#: 衛宮邸・4日目-08.ks:64
+msgctxt "page5.2"
+msgid "...Furthermore, this isn't even meant for domestic use. It's a big one with a hinge, not unlike the type you may see at a food cart."
+msgstr "...Üstelik ev kullanımı için bile değil. Seyyar tezgahlarda görebileceğin türden, menteşeli, büyük bir şey."
+
+#: 衛宮邸・4日目-08.ks:65
+msgctxt "page5.3"
+msgid "Besides that, we also have what looks like a plate for making takoyaki, a cotton candy machine, and a Christmas tree-like something with skates."
+msgstr "Bunun dışında takoyaki yapmaya yarayan bir sac, bir pamuk şeker makinesi ve patenli, yılbaşı ağacına benzer bir şey de var."
+
+#. ses: EMI0408_SHI_03bbd  (Shirou)
+#: 衛宮邸・4日目-08.ks:69
+msgctxt "page6.0"
+msgid "“...We could stage a whole festival with the stuff out of this storehouse...”"
+msgstr "“...Bu depodan çıkanlarla koca bir şenlik kurabiliriz...”"
+
+#. ses: EMI0408_SAV_03bbe  (Saber)
+#: 衛宮邸・4日目-08.ks:73
+msgctxt "page6.1"
+msgid "“Was it you who brought all of this in, Shirou?”"
+msgstr "“Bunların hepsini sen mi getirdin, Shirou?”"
+
+#. ses: EMI0408_SHI_03bbf  (Shirou)
+#: 衛宮邸・4日目-08.ks:75
+msgctxt "page6.2"
+msgid "“Only about half of it. The other half I've never even seen before."
+msgstr "“Sadece yarısını. Diğer yarısını daha önce hiç görmedim bile."
+
+#. ses: EMI0408_SHI_03bc0  (Shirou)
+#: 衛宮邸・4日目-08.ks:77
+msgctxt "page6.3"
+msgid "...Well, it's all nothing but junk anyway.”"
+msgstr "...Zaten hepsi hurdadan ibaret.”"
+
+#: 衛宮邸・4日目-08.ks:82
+msgctxt "page7.0"
+msgid "...Although the things I put away are the \"stuff that you could use once fixed\" type. It's never been the \"stuff that was brought from god-knows-where\" type."
+msgstr "...Gerçi benim kaldırdığım şeyler “tamir edilince kullanılabilecek” türden. Hiçbir zaman “kim bilir nereden getirilmiş” türden olmadı."
+
+#. ses: EMI0408_SAV_03bc1  (Saber)
+#: 衛宮邸・4日目-08.ks:88
+msgctxt "page8.0"
+msgid "“So you have nothing to do with it."
+msgstr "“O halde bunlarla senin bir ilgin yok."
+
+#. ses: EMI0408_SAV_03bc2  (Saber)
+#: 衛宮邸・4日目-08.ks:90
+msgctxt "page8.1"
+msgid "Then, from where have all these seemingly disordered, yet similar goods have come[line len=3]?”"
+msgstr "Peki bu dağınık gibi görünen ama yine de birbirine benzeyen mallar nereden gelmiş[line len=3]?”"
+
+#: 衛宮邸・4日目-08.ks:91
+msgctxt "page8.2"
+msgid "There is only one name I can reply with."
+msgstr "Cevap olarak verebileceğim tek bir isim var."
+
+#: 衛宮邸・4日目-08.ks:93
+msgctxt "page8.3"
+msgid "Even Saber should have realized it by now."
+msgstr "Saber bile şimdiye kadar fark etmiş olmalı."
+
+#: 衛宮邸・4日目-08.ks:94
+msgctxt "page8.4"
+msgid "But, pretending to be stumped myself, I keep silent."
+msgstr "Ama kendim de şaşırmış gibi yapıp susuyorum."
+
+#. ses: EMI0408_TIG_03bc3  (Taiga)
+#: 衛宮邸・4日目-08.ks:105
+msgctxt "page9.0"
+msgid "“Wow, this sure brings back memories. What's up, Shirou? Why'd you spread stuff out like this? You wouldn't be preparing for a festival, by chance?”"
+msgstr "“Vay, bunlar ne anıları canlandırdı. Ne oluyor, Shirou? Eşyaları niye böyle yaydın? Yoksa şenlik hazırlığı mı yapıyorsun?”"
+
+#: 衛宮邸・4日目-08.ks:106
+msgctxt "page9.1"
+msgid "So. The culprit chose a good time to make an appearance."
+msgstr "İşte. Suçlu ortaya çıkmak için güzel bir zaman seçti."
+
+#: 衛宮邸・4日目-08.ks:107
+msgctxt "page9.2"
+msgid "Like a criminal returning to the scene of the crime."
+msgstr "Olay yerine dönen bir suçlu gibi."
+
+#. ses: EMI0408_SHI_03bc4  (Shirou)
+#: 衛宮邸・4日目-08.ks:111
+msgctxt "page10.0"
+msgid "“Not preparing, but rather, cleaning up."
+msgstr "“Hazırlık değil, temizlik."
+
+#. ses: EMI0408_SHI_03bc5  (Shirou)
+#: 衛宮邸・4日目-08.ks:113
+msgctxt "page10.1"
+msgid "I'm thinking of finally doing something about all the junk that a certain someone has brought from somewhere.”"
+msgstr "Birilerinin şuradan buradan getirdiği bu hurdalara nihayet bir çare bulmayı düşünüyorum.”"
+
+#. ses: EMI0408_TIG_03bc6  (Taiga)
+#: 衛宮邸・4日目-08.ks:119
+msgctxt "page11.0"
+msgid "“H-How dare you call it \"junk\"! It's almost all been collected for your own sake, Shirou!”"
+msgstr "“N-Ne cüretle onlara “hurda” dersin! Neredeyse hepsi senin iyiliğin için toplandı, Shirou!”"
+
+#. ses: EMI0408_SAV_03bc7  (Saber)
+#: 衛宮邸・4日目-08.ks:123
+msgctxt "page11.1"
+msgid "“Does that mean that all the objects here are things that Shirou wanted?”"
+msgstr "“Yani buradaki tüm eşyalar Shirou'nun istediği şeyler mi?”"
+
+#. ses: EMI0408_TIG_03bc8  (Taiga)
+#: 衛宮邸・4日目-08.ks:129
+msgctxt "page12.0"
+msgid "“That's right! He spent hours clinging to the store window, always looking at that iron plate over there."
+msgstr "“Aynen öyle! Saatlerce dükkan vitrinine yapışıp hep şuradaki demir plakaya bakardı."
+
+#. ses: EMI0408_TIG_03bc9  (Taiga)
+#: 衛宮邸・4日目-08.ks:132
+msgctxt "page12.1"
+msgid "And then years later, his kind Big Sis, having accidentally come across one in her house, was nice enough to remember and give it to him as a present.”"
+msgstr "Yıllar sonra da şefkatli Ablası, evinde tesadüfen bir tane görünce hatırlayacak kadar nazik davranıp ona hediye etti.”"
+
+#. ses: EMI0408_SAV_03bca  (Saber)
+#: 衛宮邸・4日目-08.ks:137
+msgctxt "page13.0"
+msgid "“How wonderful."
+msgstr "“Ne kadar harika."
+
+#. ses: EMI0408_SAV_03bcb  (Saber)
+#: 衛宮邸・4日目-08.ks:139
+msgctxt "page13.1"
+msgid "Taiga, your sisterly care is an inspiration for siblings everywhere.”"
+msgstr "Taiga, ablalık şefkatin her yerdeki kardeşler için bir ilham kaynağı.”"
+
+#. ses: EMI0408_TIG_03bcc  (Taiga)
+#: 衛宮邸・4日目-08.ks:142
+msgctxt "page13.2"
+msgid "“Yeah, isn't it!?"
+msgstr "“Di mi ama!?"
+
+#. ses: EMI0408_TIG_03bcd  (Taiga)
+#: 衛宮邸・4日目-08.ks:145
+msgctxt "page13.3"
+msgid "And yet, not only does he not put it to good use, for some reason he tosses it into the storehouse and forgets about it too!”"
+msgstr "Ama o, onu güzelce kullanmadığı gibi bir de nedense depoya atıp unutuyor!”"
+
+#. ses: EMI0408_SHI_03bce  (Shirou)
+#: 衛宮邸・4日目-08.ks:149
+msgctxt "page14.0"
+msgid "“...Hold on a moment, Fuji-nee. And you too, Saber."
+msgstr "“...Bir dakika, Fuji-nee. Sen de, Saber."
+
+#. ses: EMI0408_SHI_03bcf  (Shirou)
+#: 衛宮邸・4日目-08.ks:151
+msgctxt "page14.1"
+msgid "Don't you think there's something wrong with that story?”"
+msgstr "Sizce de bu hikayede bir tuhaflık yok mu?”"
+
+#. ses: EMI0408_TIG_03bd0  (Taiga)
+#: 衛宮邸・4日目-08.ks:155
+msgctxt "page14.2"
+msgid "“What? Isn't it a great story?”"
+msgstr "“Ne? Harika bir hikaye değil mi?”"
+
+#. ses: EMI0408_SHI_03bd1  (Shirou)
+#: 衛宮邸・4日目-08.ks:159
+msgctxt "page15.0"
+msgid "“Now look here. It's true that I wanted it at some point, but how many years passed since then? I may have stuck around food carts as a kid, but all I want now is a new frying pan, at most."
+msgstr "“Bak şimdi. Bir ara onu istediğim doğru ama o günden bu yana kaç yıl geçti? Çocukken seyyar tezgahların etrafında dolanmış olabilirim ama şimdi en fazla yeni bir tava istiyorum."
+
+#. ses: EMI0408_SHI_03bd2  (Shirou)
+#: 衛宮邸・4日目-08.ks:162
+msgctxt "page15.1"
+msgid "And that, for instance[line len=3]”"
+msgstr "Ve şu, mesela[line len=3]”"
+
+#: 衛宮邸・4日目-08.ks:163
+msgctxt "page15.2"
+msgid "\"Um,\" I point at the taiyaki griddle."
+msgstr "“Şunu,” diyerek taiyaki sacını gösteriyorum."
+
+#. ses: EMI0408_SHI_03bd3  (Shirou)
+#: 衛宮邸・4日目-08.ks:167
+msgctxt "page16.0"
+msgid "“How do you propose we use this monstrosity, now that we have it?”"
+msgstr "“Madem artık elimizde, bu canavarı nasıl kullanmamızı öneriyorsun?”"
+
+#. ses: EMI0408_TIG_03bd4  (Taiga)
+#: 衛宮邸・4日目-08.ks:171
+msgctxt "page16.1"
+msgid "“What are you saying, Shirou?"
+msgstr "“Ne diyorsun sen, Shirou?"
+
+#. ses: EMI0408_TIG_03bd5  (Taiga)
+#: 衛宮邸・4日目-08.ks:173
+msgctxt "page16.2"
+msgid "It's an iron plate for grilling taiyaki. Just start making some and it'll be alright.”"
+msgstr "Taiyaki pişirmek için demir sac bu. Yapmaya başla, gerisi gelir.”"
+
+#. ses: EMI0408_SAV_03bd6  (Saber)
+#: 衛宮邸・4日目-08.ks:177
+msgctxt "page16.3"
+msgid "“Amazing. Would this allow one to make taiyaki at their own home?”"
+msgstr "“Muhteşem. Bununla insan kendi evinde taiyaki yapabilir mi?”"
+
+#: 衛宮邸・4日目-08.ks:181
+msgctxt "page17.0"
+msgid "...Sorry, Saber."
+msgstr "...Kusura bakma, Saber."
+
+#: 衛宮邸・4日目-08.ks:182
+msgctxt "page17.1"
+msgid "Terribly sorry to crush your dreams and expectations, but being oriented for commercial use, it's not much help in a regular home."
+msgstr "Hayallerini ve beklentilerini yıktığım için çok üzgünüm ama ticari kullanım için yapıldığından sıradan bir evde pek işe yaramaz."
+
+#. ses: EMI0408_SHI_03bd7  (Shirou)
+#: 衛宮邸・4日目-08.ks:186
+msgctxt "page18.0"
+msgid "“It's no good, Saber. You won't be making taiyaki with that thing."
+msgstr "“Olmaz, Saber. Bu şeyle taiyaki yapamazsın."
+
+#. ses: EMI0408_SHI_03bd8  (Shirou)
+#: 衛宮邸・4日目-08.ks:188
+msgctxt "page18.1"
+msgid "Besides, [waitvoice time=1164][chgfg time=300 storage=セイバー私服01c(中) textoff=0]Fuji-nee, how the heck were you planning to grill stuff on this, anyway?”"
+msgstr "Hem [waitvoice time=1164][chgfg time=300 storage=セイバー私服01c(中) textoff=0]Fuji-nee, bunun üstünde bir şey pişirmeyi nasıl planlıyordun ki?”"
+
+#. ses: EMI0408_TIG_03bd9  (Taiga)
+#: 衛宮邸・4日目-08.ks:192
+msgctxt "page18.2"
+msgid "“What do you mean, \"how\"? Don't you know how to make taiyaki yourself, Shirou?”"
+msgstr "“Nasıl derken? Kendi başına taiyaki yapmayı bilmiyor musun, Shirou?”"
+
+#. ses: EMI0408_SHI_03bda  (Shirou)
+#: 衛宮邸・4日目-08.ks:198
+msgctxt "page19.0"
+msgid "“That's not the problem! We don't have a heat source that's big enough."
+msgstr "“Sorun o değil! Yeterince büyük bir ısı kaynağımız yok."
+
+#. ses: EMI0408_SHI_03bdb  (Shirou)
+#: 衛宮邸・4日目-08.ks:200
+msgctxt "page19.1"
+msgid "The stupid thing is half the size of a tatami mat. How do you propose we keep it hot enough, you dumb tiger?”"
+msgstr "Aptal şey yarım tatami kadar. Onu yeterince sıcak tutmamızı nasıl öneriyorsun, salak kaplan?”"
+
+#. ses: EMI0408_TIG_03bdc  (Taiga)
+#: 衛宮邸・4日目-08.ks:204
+msgctxt "page19.2"
+msgid "“Bah, you kept saying you wanted it even when I told you.”"
+msgstr "“Pöh, söylediğim halde istiyorum deyip durdun.”"
+
+#. ses: EMI0408_SHI_03bdd  (Shirou)
+#: 衛宮邸・4日目-08.ks:208
+msgctxt "page20.0"
+msgid "“Did not. And why is it that you only remember stuff like this, anyway?"
+msgstr "“Demedim. Hem sen neden sadece böyle şeyleri hatırlıyorsun?"
+
+#. ses: EMI0408_SHI_03bde  (Shirou)
+#: 衛宮邸・4日目-08.ks:212
+msgctxt "page20.1"
+msgid "......Well, I do appreciate your feelings."
+msgstr "......Gerçi duygularını takdir ediyorum."
+
+#. ses: EMI0408_SHI_03bdf  (Shirou)
+#: 衛宮邸・4日目-08.ks:214
+msgctxt "page20.2"
+msgid "So where did you get it from?”"
+msgstr "Peki bunu nereden buldun?”"
+
+#. ses: EMI0408_TIG_03be0  (Taiga)
+#: 衛宮邸・4日目-08.ks:218
+msgctxt "page20.3"
+msgid "“They left it at our place after a festival.”"
+msgstr "“Bir şenlikten sonra bizim evde bırakmışlar.”"
+
+#. ses: EMI0408_SHI_03be1  (Shirou)
+#: 衛宮邸・4日目-08.ks:220
+msgctxt "page20.4"
+msgid "“Ah...”"
+msgstr "“Ha...”"
+
+#: 衛宮邸・4日目-08.ks:223
+msgctxt "page21.0"
+msgid "It must have been used at a food cart during the festival, then left with the family."
+msgstr "Şenlikte bir seyyar tezgahta kullanılmış, sonra da ailede kalmış olmalı."
+
+#: 衛宮邸・4日目-08.ks:224
+msgctxt "page21.1"
+msgid "Some young guy in the Fujimura Group will probably get scolded by the old man Raiga for not looking after the inventory."
+msgstr "Fujimura Grubu'ndan bir delikanlı, envantere sahip çıkmadığı için ihtiyar Raiga'dan büyük ihtimalle azar işitecek."
+
+#: 衛宮邸・4日目-08.ks:225
+msgctxt "page21.2"
+msgid "...Unfortunately."
+msgstr "...Ne yazık ki."
+
+#: 衛宮邸・4日目-08.ks:227
+msgctxt "page21.3"
+msgid "I bet the rest followed a similar sequence of events. I'll get them to take it all back when opportunity arises."
+msgstr "Bahse girerim gerisi de benzer bir yoldan gelmiştir. Fırsat çıkınca hepsini geri aldırırım."
+
+#. ses: EMI0408_SAV_03be2  (Saber)
+#: 衛宮邸・4日目-08.ks:233
+msgctxt "page22.0"
+msgid "“Shirou.”"
+msgstr "“Shirou.”"
+
+#: 衛宮邸・4日目-08.ks:235
+msgctxt "page22.1"
+msgid "Having found something in the mountain of junk, Saber suddenly stops."
+msgstr "Hurda yığınında bir şey bulan Saber aniden duruyor."
+
+#. ses: EMI0408_SHI_03be3  (Shirou)
+#: 衛宮邸・4日目-08.ks:239
+msgctxt "page23.0"
+msgid "“Saber? Did you find something?”"
+msgstr "“Saber? Bir şey mi buldun?”"
+
+#: 衛宮邸・4日目-08.ks:241
+msgctxt "page23.1"
+msgid "Maybe some dangerous magic-related item got mixed in there?"
+msgstr "Yoksa tehlikeli bir büyülü eşya mı karışmış?"
+
+#: 衛宮邸・4日目-08.ks:242
+msgctxt "page23.2"
+msgid "I rush over to her side."
+msgstr "Hemen yanına koşuyorum."
+
+#. ses: EMI0408_SAV_03be4  (Saber)
+#: 衛宮邸・4日目-08.ks:253
+msgctxt "page24.0"
+msgid "“[line len=3]What could this possibly be?”"
+msgstr "“[line len=3]Bu ne olabilir ki?”"
+
+#: 衛宮邸・4日目-08.ks:266
+msgctxt "page24.1"
+msgid "In her hands, she holds a shaved ice machine."
+msgstr "Elinde bir rendelenmiş buz makinesi tutuyor."
+
+#: 衛宮邸・4日目-08.ks:267
+msgctxt "page24.2"
+msgid "This time, it's not a commercial, meant for festival use type, but a regular penguin-shaped one."
+msgstr "Bu seferki şenlikler için yapılmış ticari bir model değil, sıradan, penguen şeklinde bir tane."
+
+#: 衛宮邸・4日目-08.ks:268
+msgctxt "page24.3"
+msgid "Deeply impressed by something, she keeps looking at it in the eyes, motionless."
+msgstr "Bir şeyden derinden etkilenmiş, kıpırdamadan makinenin gözlerinin içine bakıyor."
+
+#. ses: EMI0408_SHI_03be5  (Shirou)
+#: 衛宮邸・4日目-08.ks:272
+msgctxt "page25.0"
+msgid "“That's a tool for making shaved ice.”"
+msgstr "“O, rendelenmiş buz yapma aleti.”"
+
+#. ses: EMI0408_SAV_03be6  (Saber)
+#: 衛宮邸・4日目-08.ks:280
+msgctxt "page25.1"
+msgid "“S-Shaved ice... [waitvoice time=2469][wait canskip=false time=500]Could something so charming be really used to make frozen sweets?”"
+msgstr "“R-Rendelenmiş buz... [waitvoice time=2469][wait canskip=false time=500]Böylesine sevimli bir şey gerçekten dondurulmuş tatlı yapmak için kullanılabiliyor mu?”"
+
+#: 衛宮邸・4日目-08.ks:285
+msgctxt "page25.2"
+msgid "...The fact that this cute little thing could actually be used for something seems to be a shock for her."
+msgstr "...Bu şirin küçük şeyin gerçekten bir işe yarayabilmesi onun için şok olmuş gibi."
+
+#: 衛宮邸・4日目-08.ks:289
+msgctxt "page25.3"
+msgid "The hands holding the penguin start trembling."
+msgstr "Pengueni tutan elleri titremeye başlıyor."
+
+#. ses: EMI0408_SHI_03be7  (Shirou)
+#: 衛宮邸・4日目-08.ks:295
+msgctxt "page26.0"
+msgid "“Alright. How about we make some once we're done cleaning up?”"
+msgstr "“Tamam. Temizlik bitince yapmaya ne dersin?”"
+
+#: 衛宮邸・4日目-08.ks:306
+msgctxt "page26.1"
+msgid "We've worked up quite a sweat."
+msgstr "Epey terledik."
+
+#: 衛宮邸・4日目-08.ks:307
+msgctxt "page26.2"
+msgid "After a day of hard work, a reward like that would really hit the spot."
+msgstr "Zorlu bir günün ardından böyle bir ödül cuk oturur."
+
+#: 衛宮邸・4日目-08.ks:318
+msgctxt "page27.0"
+msgid "Sadly, we don't have any syrup."
+msgstr "Ne yazık ki şurubumuz yok."
+
+#: 衛宮邸・4日目-08.ks:320
+msgctxt "page27.1"
+msgid "Instead, I'll whip something up with matcha powder and sugar and cool it down in the fridge."
+msgstr "Onun yerine matcha tozu ve şekerle bir şeyler karıştırıp buzdolabında soğutacağım."
+
+#: 衛宮邸・4日目-08.ks:327
+msgctxt "page28.0"
+msgid "Regarding the festival food cart drama, once we finished with the cleaning, I gave the Fujimura Group a call[line len=3]"
+msgstr "Şenlik tezgahı hikayesine gelince, temizlik bitince Fujimura Grubu'nu aradım[line len=3]"
+
+#. ses: EMI0408_OTZ_03be8  (OTZ)
+#: 衛宮邸・4日目-08.ks:330
+msgctxt "page28.1"
+msgid "“Ah, so that's where it was...”"
+msgstr "“Ha, demek oradaymış...”"
+
+#: 衛宮邸・4日目-08.ks:332
+msgctxt "page28.2"
+msgid "The family members that showed up, after a few words of exasperation, ended up retrieving Fuji-nee as well."
+msgstr "Gelen aile üyeleri, birkaç hayıflanma sözünden sonra Fuji-nee'yi de alıp götürdü."
+
+#. ses: EMI0408_TIG_03be9  (Taiga)
+#: 衛宮邸・4日目-08.ks:340
+msgctxt "page29.0"
+msgid "“I'll have a word with Grandpa and be back soon, so remember to leave some for me!"
+msgstr "“Dedemle bir konuşup hemen dönerim, bana da ayırmayı unutma!"
+
+#. ses: EMI0408_TIG_03bea  (Taiga)
+#: 衛宮邸・4日目-08.ks:343
+msgctxt "page29.1"
+msgid "...But if I'm starting to run late, do the right thing and come save me, I'll sure appreciate it.”"
+msgstr "...Ama gecikmeye başlarsam doğru olanı yapıp gel beni kurtar, çok makbule geçer.”"
+
+#: 衛宮邸・4日目-08.ks:345
+msgctxt "page29.2"
+msgid "Like that. Sounds like she's not coming back for a while."
+msgstr "Böyle işte. Görünüşe göre bir süre dönmeyecek."
+
+#. ses: EMI0408_SAV_03beb  (Saber)
+#: 衛宮邸・4日目-08.ks:353
+msgctxt "page30.0"
+msgid "“Shirou, how would you go about using this?”"
+msgstr "“Shirou, bunu nasıl kullanırsın?”"
+
+#: 衛宮邸・4日目-08.ks:355
+msgctxt "page30.1"
+msgid "There is no hiding the fact that the sparkling clean shaved ice machine on top of the table is now the subject of Saber's undivided attention."
+msgstr "Masanın üstündeki pırıl pırıl temizlenmiş rendelenmiş buz makinesinin artık Saber'ın tüm dikkatinin odağı olduğu gün gibi ortada."
+
+#. ses: EMI0408_SHI_03bec  (Shirou)
+#: 衛宮邸・4日目-08.ks:364
+msgctxt "page31.0"
+msgid "“Mm, just a moment.”"
+msgstr "“Hmm, bir saniye.”"
+
+#: 衛宮邸・4日目-08.ks:368
+msgctxt "page31.1"
+msgid "I put a plate inside its belly."
+msgstr "Karnının içine bir tabak koyuyorum."
+
+#: 衛宮邸・4日目-08.ks:369
+msgctxt "page31.2"
+msgid "As I open its head [chgfg time=200 storage=セイバー私服01c(中) textoff=0]and load the ice, I notice Saber cringing slightly."
+msgstr "Kafasını açıp [chgfg time=200 storage=セイバー私服01c(中) textoff=0]buzu doldururken Saber'ın hafifçe irkildiğini fark ediyorum."
+
+#. ses: EMI0408_SAV_03bed  (Saber)
+#: 衛宮邸・4日目-08.ks:375
+msgctxt "page32.0"
+msgid "“...The way it opens, um... is not very pretty.”"
+msgstr "“...Açılış şekli, şey... pek hoş değil.”"
+
+#. ses: EMI0408_SHI_03bee  (Shirou)
+#: 衛宮邸・4日目-08.ks:377
+msgctxt "page32.1"
+msgid "“Haha. Yeah, that's where it's just too functional.”"
+msgstr "“Haha. Evet, işte o kısmı fazlasıyla işlevsel.”"
+
+#: 衛宮邸・4日目-08.ks:381
+msgctxt "page33.0"
+msgid "With a bitter smile, I take the handle mounted on top of the head and spin it a few times."
+msgstr "Buruk bir gülümsemeyle kafasının üstüne takılı kolu tutup birkaç kez çeviriyorum."
+
+#: 衛宮邸・4日目-08.ks:383
+msgctxt "page33.1"
+msgid "As I do so, little pieces of cut ice start to accumulate on the plate in its belly."
+msgstr "Ben çevirdikçe karnındaki tabağın üstünde küçük buz parçacıkları birikmeye başlıyor."
+
+#: 衛宮邸・4日目-08.ks:385
+msgctxt "page33.2"
+msgid "No matter how hard Saber is trying to feign disinterest, she looks about to burst with curiosity."
+msgstr "Saber ilgisizmiş gibi davranmaya ne kadar çalışırsa çalışsın, meraktan patlayacak gibi."
+
+#. ses: EMI0408_SAV_03bef  (Saber)
+#: 衛宮邸・4日目-08.ks:393
+msgctxt "page34.0"
+msgid "“Shirou, does this machine happen to exist in any other shapes... Say, a lion or a panther, perhaps?”"
+msgstr "“Shirou, bu makinenin başka şekilleri de var mı acaba... Mesela aslan ya da panter?”"
+
+#. ses: EMI0408_SHI_03bf0  (Shirou)
+#: 衛宮邸・4日目-08.ks:397
+msgctxt "page34.1"
+msgid "“Ha[line len=6]”"
+msgstr "“Ha[line len=6]”"
+
+#: 衛宮邸・4日目-08.ks:399
+msgctxt "page34.2"
+msgid "...Crap."
+msgstr "...Hay aksi."
+
+#: 衛宮邸・4日目-08.ks:400
+msgctxt "page34.3"
+msgid "Despite having seen Saber like this many times before, the sheer imbalance still makes the corners of my mouth jerk up involuntarily."
+msgstr "Saber'ı bu halde daha önce defalarca görmüş olmama rağmen, bu kocaman tezat yine ağzımın kenarlarını elimde olmadan yukarı çekiyor."
+
+#. ses: EMI0408_SAV_03bf1  (Saber)
+#: 衛宮邸・4日目-08.ks:407
+msgctxt "page35.0"
+msgid "“Shirou, why are you turning away?"
+msgstr "“Shirou, niye başını çeviriyorsun?"
+
+#. ses: EMI0408_SAV_03bf2  (Saber)
+#: 衛宮邸・4日目-08.ks:409
+msgctxt "page35.1"
+msgid "Besides, if you stop, the ice will melt away. You have to finish shaving it quickly.”"
+msgstr "Hem durursan buz eriyip gidecek. Rendelemeyi çabuk bitirmelisin.”"
+
+#. ses: EMI0408_SHI_03bf3  (Shirou)
+#: 衛宮邸・4日目-08.ks:411
+msgctxt "page35.2"
+msgid "“Uh, sorry. Erm... Let's see, I don't really know, but perhaps there is a lion-shaped one, after all.”"
+msgstr "“Ha, kusura bakma. Şey... Bakalım, pek bilmiyorum ama belki de aslan şeklinde bir tane vardır.”"
+
+#. ses: EMI0408_SAV_03bf4  (Saber)
+#: 衛宮邸・4日目-08.ks:421
+msgctxt "page36.0"
+msgid "“Ah... Does it really exist?”"
+msgstr "“Ah... Gerçekten var mı?”"
+
+#. ses: EMI0408_SHI_03bf5  (Shirou)
+#: 衛宮邸・4日目-08.ks:423
+msgctxt "page36.1"
+msgid "“Oh, I mean, I haven't seen one myself, but I wouldn't be surprised if it did.”"
+msgstr "“Yani, kendim görmedim ama olsa şaşırmazdım.”"
+
+#: 衛宮邸・4日目-08.ks:424
+msgctxt "page36.2"
+msgid "I keep working the handle."
+msgstr "Kolu çevirmeye devam ediyorum."
+
+#: 衛宮邸・4日目-08.ks:427
+msgctxt "page36.3"
+msgid "As soon as there is about a cupful, I take out the plate, put some matcha syrup on top, and hand it over to Saber."
+msgstr "Bir bardak kadar olunca tabağı çıkarıp üstüne biraz matcha şurubu döküyor ve Saber'a uzatıyorum."
+
+#: 衛宮邸・4日目-08.ks:429
+msgctxt "page36.4"
+msgid "Delighted, she takes a spoon, and then suddenly stops, looking at me."
+msgstr "Sevinçle bir kaşık alıyor, sonra birden durup bana bakıyor."
+
+#. ses: EMI0408_SAV_03bf6  (Saber)
+#: 衛宮邸・4日目-08.ks:435
+msgctxt "page37.0"
+msgid "“[line len=3]Will you not have some yourself, Shirou?”"
+msgstr "“[line len=3]Sen kendine de almayacak mısın, Shirou?”"
+
+#. ses: EMI0408_SHI_03bf7  (Shirou)
+#: 衛宮邸・4日目-08.ks:437
+msgctxt "page37.1"
+msgid "“This is plenty enough for me.”"
+msgstr "“Bana bu kadarı fazlasıyla yeter.”"
+
+#: 衛宮邸・4日目-08.ks:438
+msgctxt "page37.2"
+msgid "I show her my cup of the tea that I had been brewing at the same time."
+msgstr "Aynı sırada demlediğim çay fincanını ona gösteriyorum."
+
+#. ses: EMI0408_SAV_03bf8  (Saber)
+#: 衛宮邸・4日目-08.ks:444
+msgctxt "page38.0"
+msgid "“...I see. In that case, I will dig in.”"
+msgstr "“...Anlıyorum. O halde yumuluyorum.”"
+
+#: 衛宮邸・4日目-08.ks:445
+msgctxt "page38.1"
+msgid "Scooping up a bit with the spoon, she brings it to her mouth."
+msgstr "Kaşıkla azıcık alıp ağzına götürüyor."
+
+#: 衛宮邸・4日目-08.ks:446
+msgctxt "page38.2"
+msgid "She looks quite calm on the outside, but I bet she was really looking forward to it."
+msgstr "Dışarıdan gayet sakin görünüyor ama bahse girerim bunu dört gözle beklemişti."
+
+#: 衛宮邸・4日目-08.ks:450
+msgctxt "page38.3"
+msgid "Having eaten a mouthful, she nods approvingly, looks at the penguin, then me, and keeps going."
+msgstr "Bir lokma yedikten sonra onaylarcasına başını sallıyor, penguene, sonra bana bakıyor ve devam ediyor."
+
+#. ses: EMI0408_SHI_03bf9  (Shirou)
+#: 衛宮邸・4日目-08.ks:454
+msgctxt "page39.0"
+msgid "“Saber, did they have something like this in the olden days?”"
+msgstr "“Saber, eski zamanlarda böyle bir şey var mıydı?”"
+
+#. ses: EMI0408_SAV_03bfa  (Saber)
+#: 衛宮邸・4日目-08.ks:458
+msgctxt "page39.1"
+msgid "“...Let me see. Indeed, I have tasted food articles that were not made as nourishment alone."
+msgstr "“...Bir düşüneyim. Gerçekten de yalnız beslenmek için yapılmamış yiyecekler tattım."
+
+#. ses: EMI0408_SAV_03bfb  (Saber)
+#: 衛宮邸・4日目-08.ks:460
+msgctxt "page39.2"
+msgid "However, none were developed in an ice room like this one in front of me now.”"
+msgstr "Ancak hiçbiri şu an önümde duran buna benzer bir buz odasında yapılmazdı.”"
+
+#: 衛宮邸・4日目-08.ks:462
+msgctxt "page39.3"
+msgid "\"That was a luxury reserved for select few,\" she concludes, returning to her shaved ice."
+msgstr "“O, seçkin azınlığa ayrılmış bir lükstü,” diye sözünü bitirip rendelenmiş buzuna dönüyor."
+
+#. ses: EMI0408_SHI_03bfc  (Shirou)
+#: 衛宮邸・4日目-08.ks:473
+msgctxt "page40.0"
+msgid "“Ah, Saber. Shaved ice does melt easily, but if you don't slow down[line len=3]”"
+msgstr "“Ah, Saber. Rendelenmiş buz kolay erir ama yavaşlamazsan[line len=3]”"
+
+#: 衛宮邸・4日目-08.ks:477
+msgctxt "page40.1"
+msgid "Looks like my warning came a little late. She has already stopped, her face turning a different color."
+msgstr "Görünüşe göre uyarım biraz geç kaldı. Çoktan durdu, yüzü renk değiştiriyor."
+
+#. ses: EMI0408_SHI_03bfd  (Shirou)
+#: 衛宮邸・4日目-08.ks:483
+msgctxt "page41.0"
+msgid "“[line len=3]you might get a headache, or so I was going to say. Guess it's too late now.”"
+msgstr "“[line len=3]başın ağrıyabilir, diyecektim. Sanırım artık çok geç.”"
+
+#: 衛宮邸・4日目-08.ks:485
+msgctxt "page41.1"
+msgid "She nods. As her eyes start to tear up a bit, I pass her my teacup."
+msgstr "Başını sallıyor. Gözleri hafifçe yaşarmaya başlayınca fincanımı ona uzatıyorum."
+
+#: 衛宮邸・4日目-08.ks:488
+msgctxt "page41.2"
+msgid "She takes what I thought was fairly hot tea down in one gulp."
+msgstr "Bence hayli sıcak olan çayı tek yudumda deviriyor."
+
+#. ses: EMI0408_SAV_03bfe  (Saber)
+#: 衛宮邸・4日目-08.ks:496
+msgctxt "page42.0"
+msgid "“...What is it, Shirou?"
+msgstr "“...Ne oldu, Shirou?"
+
+#. ses: EMI0408_SAV_03bff  (Saber)
+#: 衛宮邸・4日目-08.ks:498
+msgctxt "page42.1"
+msgid "Is seeing me get a headache because of the ice really that amusing?”"
+msgstr "Buz yüzünden başımın ağrımasını görmek gerçekten bu kadar eğlenceli mi?”"
+
+#. ses: EMI0408_SHI_03c00  (Shirou)
+#: 衛宮邸・4日目-08.ks:500
+msgctxt "page42.2"
+msgid "“Huh...? Oh no, not that it's amusing, I mean, uh..."
+msgstr "“Ha...? Ah yok, eğlenceli olduğundan değil, yani, şey..."
+
+#. ses: EMI0408_SHI_03c01  (Shirou)
+#: 衛宮邸・4日目-08.ks:502
+msgctxt "page42.3"
+msgid "Nevermind that, it's just going to melt if you keep talking.”"
+msgstr "Boş ver onu, konuşmaya devam edersen eriyip gidecek.”"
+
+#. ses: EMI0408_SAV_03c02  (Saber)
+#: 衛宮邸・4日目-08.ks:506
+msgctxt "page42.4"
+msgid "“[line len=3]Is that so?”"
+msgstr "“[line len=3]Öyle mi?”"
+
+#: 衛宮邸・4日目-08.ks:513
+msgctxt "page43.0"
+msgid "Unconvinced, the ice is still on her mind, and she soon goes back to enjoying it."
+msgstr "İkna olmasa da aklı buzda ve çok geçmeden yine keyfini çıkarmaya dönüyor."
+
+#. ses: EMI0408_SHI_03c03  (Shirou)
+#: 衛宮邸・4日目-08.ks:517
+msgctxt "page44.0"
+msgid "“[line len=3]I wonder if we could find it in Shinto.”"
+msgstr "“[line len=3]Acaba Shinto'da bulabilir miyiz?”"
+
+#. ses: EMI0408_SAV_03c04  (Saber)
+#: 衛宮邸・4日目-08.ks:520
+msgctxt "page44.1"
+msgid "“Shirou? What is the matter, is something on your mind?"
+msgstr "“Shirou? Ne oldu, aklında bir şey mi var?"
+
+#. ses: EMI0408_SAV_03c05  (Saber)
+#: 衛宮邸・4日目-08.ks:523
+msgctxt "page44.2"
+msgid "Hm, you wanted to eat some shaved ice after all?”"
+msgstr "Hm, demek sonuçta sen de rendelenmiş buz yemek istiyordun?”"
+
+#. ses: EMI0408_SHI_03c06  (Shirou)
+#: 衛宮邸・4日目-08.ks:525
+msgctxt "page44.3"
+msgid "“Yeah. But, some other time."
+msgstr "“Evet. Ama başka zaman."
+
+#. ses: EMI0408_SHI_03c07  (Shirou)
+#: 衛宮邸・4日目-08.ks:527
+msgctxt "page44.4"
+msgid "Anyhow, next time I'll make sure to get some syrup[line len=3]”"
+msgstr "Her neyse, bir dahaki sefere şurup almayı unutmam[line len=3]”"
+
+#. ses: EMI0408_SAV_03c08  (Saber)
+#: 衛宮邸・4日目-08.ks:535
+msgctxt "page45.0"
+msgid "She tilts her head in confusion."
+msgstr "Şaşkınlıkla başını yana eğiyor."
+
+#: 衛宮邸・4日目-08.ks:536
+msgctxt "page45.1"
+msgid "If there will be a next time, somehow[line len=3]I'll get a job at a storehouse in Shinto or something, and find that lion-shaped shaved ice machine, no matter how rare it may be."
+msgstr "Bir dahaki sefer olursa, bir şekilde[line len=3]Shinto'daki bir depoda falan işe girip o aslan şeklindeki rendelenmiş buz makinesini, ne kadar nadir olursa olsun, bulacağım."
+
+#: 衛宮邸・4日目-08.ks:538
+msgctxt "page45.2"
+msgid "...Until then, I'll postpone eating shaved ice with Saber."
+msgstr "...O güne kadar Saber'la rendelenmiş buz yemeyi erteleyeceğim."
+

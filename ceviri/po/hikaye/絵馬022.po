@@ -1,0 +1,41 @@
+# Fate/hollow ataraxia - 絵馬022.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬022.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__22_ARC_0000  (Archer)
+#: 絵馬022.ks:5
+msgctxt "page0.0"
+msgid "“\"Sakura's maid outfit is waitress-style (Left)[br]　　Rider is dressed as one of the maids from Tsukihime (Right)\"[br]　　　　　　　　　　　So says the person in charge.”"
+msgstr "““Sakura'nın hizmetçi kıyafeti garson tarzında (Sol)[br]　　Rider, Tsukihime'deki hizmetçilerden biri gibi giyinmiş (Sağ)”[br]　　　　　　　　　　　Sorumlu kişi böyle diyor.”"
+
+#. ses: EMA__22_RIN_0000  (Rin)
+#: 絵馬022.ks:10
+msgctxt "page1.0"
+msgid "“Rider's super thoroughbred ponytail looks great, but Sakura's outfit suits her too.”"
+msgstr "“Rider'ın safkan at kuyruğu harika görünüyor, ama Sakura'nın kıyafeti de ona yakışmış.”"
+
+#. ses: EMA__22_ARC_0010  (Archer)
+#: 絵馬022.ks:15
+msgctxt "page2.0"
+msgid "“Ohh?”"
+msgstr "“Yaaa?”"
+
+#. ses: EMA__22_RIN_0010  (Rin)
+#: 絵馬022.ks:21
+msgctxt "page3.0"
+msgid "“Don't give me that expectant look. There is no punchline.[br][chgfg time=300 storage=凛巫女服01d(中)]　If you praise her with the right timing,[move textoff=0 spread=1 mx=555 magnify=1 time=250 my=180 path=(542,190,255,1)(528,198,255,1.179)(506,209,0,1) storage=020_溜息 accel=-2 spline=1] she can climb trees just fine.”"
+msgstr "“Öyle beklentiyle bakma. Lafın devamı yok.[br][chgfg time=300 storage=凛巫女服01d(中)]　Doğru zamanda översen,[move textoff=0 spread=1 mx=555 magnify=1 time=250 my=180 path=(542,190,255,1)(528,198,255,1.179)(506,209,0,1) storage=020_溜息 accel=-2 spline=1] gaza gelip ağaca bile tırmanır.”"
+
+#. ses: EMA__22_ARC_0020  (Archer)
+#: 絵馬022.ks:26
+msgctxt "page4.0"
+msgid "“...I worry for the future of your alleged apprentice.”"
+msgstr "“...Sözde çırağının geleceği için endişeleniyorum.”"
+

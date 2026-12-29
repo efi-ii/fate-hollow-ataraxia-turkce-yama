@@ -1,0 +1,222 @@
+# Fate/hollow ataraxia - 学校・4日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・4日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・4日目-01.ks:6
+msgctxt "page0.0"
+msgid "After finishing lunch, I walk through the school building."
+msgstr "Öğle yemeğini bitirdikten sonra okul binasında dolaşıyorum."
+
+#: 学校・4日目-01.ks:7
+msgctxt "page0.1"
+msgid "Even though it's a holiday, I can see people here and there."
+msgstr "Tatil günü olmasına rağmen orada burada insanlar görünüyor."
+
+#: 学校・4日目-01.ks:8
+msgctxt "page0.2"
+msgid "It's probably the students who are working hard at their club activities. I'm sure the building where the music and art rooms are is even more crowded."
+msgstr "Muhtemelen kulüp faaliyetlerine asılan öğrencilerdir. Müzik ve resim odalarının olduğu bina eminim daha da kalabalıktır."
+
+#: 学校・4日目-01.ks:19
+msgctxt "page1.0"
+msgid "For some reason, I turn around."
+msgstr "Nedense arkama dönüyorum."
+
+#: 学校・4日目-01.ks:20
+msgctxt "page1.1"
+msgid "Nothing in particular stands out."
+msgstr "Göze çarpan özel bir şey yok."
+
+#. ses: SCH0401_SHI_00f2e  (Shirou)
+#: 学校・4日目-01.ks:23
+msgctxt "page1.2"
+msgid "The only odd part is the fact that I had no reason to look behind me."
+msgstr "Tek tuhaf şey, arkama bakmam için hiçbir sebep olmaması."
+
+#: 学校・4日目-01.ks:31
+msgctxt "page2.0"
+msgid "I suddenly get an urge to drink some tea and head towards the student council room."
+msgstr "Birden canım çay çekiyor ve öğrenci konseyi odasına yöneliyorum."
+
+#: 学校・4日目-01.ks:32
+msgctxt "page2.1"
+msgid "I peer into the classrooms from the hall and, just as I thought, I can see several students inside."
+msgstr "Koridordan sınıflara göz atıyorum; tahmin ettiğim gibi içeride birkaç öğrenci görünüyor."
+
+#: 学校・4日目-01.ks:33
+msgctxt "page2.2"
+msgid "The hallway isn't exactly quiet."
+msgstr "Koridor pek sessiz sayılmaz."
+
+#: 学校・4日目-01.ks:34
+msgctxt "page2.3"
+msgid "But behind me, it's silent. Even though I can hear people's voices from in front of me as I walk ahead..."
+msgstr "Ama arkam sessiz. Yürürken önümden insan sesleri duyabildiğim halde..."
+
+#. ses: SCH0401_SHI_00f2f  (Shirou)
+#: 学校・4日目-01.ks:44
+msgctxt "page2.4"
+msgid "...when I turn around, the hallway behind me is completely silent like someplace else altogether."
+msgstr "...arkama döndüğümde koridorun o tarafı bambaşka bir yer gibi tamamen sessiz."
+
+#. ses: SCH0401_SHI_00f30  (Shirou)
+#: 学校・4日目-01.ks:48
+msgctxt "page3.0"
+msgid "“...Why did I turn around...?”"
+msgstr "“...Niye arkama döndüm ki...?”"
+
+#: 学校・4日目-01.ks:49
+msgctxt "page3.1"
+msgid "There is nothing in particular that stands out."
+msgstr "Göze çarpan özel bir şey yok."
+
+#: 学校・4日目-01.ks:50
+msgctxt "page3.2"
+msgid "There was no reason for me to turn."
+msgstr "Dönmem için bir sebep yoktu."
+
+#: 学校・4日目-01.ks:51
+msgctxt "page3.3"
+msgid "I'd understand if there was some reason for me to look behind, like if I'd felt a chill, but just looking back for no particular reason makes me feel uneasy."
+msgstr "Arkama bakmamın bir nedeni olsa, mesela bir ürperti hissetsem anlardım; ama ortada sebep yokken dönüp bakmak içimi huzursuz ediyor."
+
+#: 学校・4日目-01.ks:55
+msgctxt "page4.0"
+msgid "Ghost stories are getting popular lately, and I can see this becoming one."
+msgstr "Son zamanlarda hayalet hikayeleri moda oldu; bunun da onlardan birine dönüşeceğini görebiliyorum."
+
+#: 学校・4日目-01.ks:56
+msgctxt "page4.1"
+msgid "A story about having an urge to turn around when there's no reason to."
+msgstr "Sebep yokken arkana dönme isteği duymayı anlatan bir hikaye."
+
+#. ses: SCH0401_SHI_00f31  (Shirou)
+#: 学校・4日目-01.ks:60
+msgctxt "page5.0"
+msgid "“Well, I guess it's normal for a school this time of the year.”"
+msgstr "“Gerçi senenin bu zamanında bir okul için normal sayılır herhalde.”"
+
+#: 学校・4日目-01.ks:61
+msgctxt "page5.1"
+msgid "Entrance exams are closing in, and a lot of students are becoming overly sensitive under the stress."
+msgstr "Giriş sınavları yaklaşıyor ve pek çok öğrenci stres altında fazla hassaslaşıyor."
+
+#: 学校・4日目-01.ks:62
+msgctxt "page5.2"
+msgid "These past four days I've had a lot to think about, so I may just be worn out without realizing it."
+msgstr "Bu dört günde düşünecek çok şeyim oldu; farkında olmadan yorulmuş olabilirim."
+
+#. ses: SCH0401_SHI_00f32  (Shirou)
+#: 学校・4日目-01.ks:70
+msgctxt "page6.0"
+msgid "“[line len=3]That's right. Maybe I should just go home and rest.”"
+msgstr "“[line len=3]Doğru. Belki eve gidip dinlensem iyi olur.”"
+
+#: 学校・4日目-01.ks:71
+msgctxt "page6.1"
+msgid "The student council room can wait for another time."
+msgstr "Öğrenci konseyi odası başka zamana kalsın."
+
+#: 学校・4日目-01.ks:73
+msgctxt "page6.2"
+msgid "I walk down the hall.[seloop storage=se318.wav] Controlling the frequent urge to look back, I leave the school."
+msgstr "Koridorda ilerliyorum.[seloop storage=se318.wav] Sık sık arkama bakma isteğimi bastırarak okuldan çıkıyorum."
+
+#. ses: SCH0401_SHI_00f33  (Shirou)
+#: 学校・4日目-01.ks:88
+msgctxt "page7.0"
+msgid "“Wait a second,[waitvoice time=1300][shock vmax=15 time=500 count=-5] this isn't my imagination, damn it!!”"
+msgstr "“Dur bir saniye,[waitvoice time=1300][shock vmax=15 time=500 count=-5] bu benim hayal gücüm değil, lanet olsun!!”"
+
+#: 学校・4日目-01.ks:96
+msgctxt "page7.1"
+msgid "Something's there."
+msgstr "Bir şey var."
+
+#: 学校・4日目-01.ks:97
+msgctxt "page7.2"
+msgid "I can't see it but something is staying close behind me."
+msgstr "Göremiyorum ama bir şey hemen arkamdan ayrılmıyor."
+
+#. ses: SCH0401_SHI_00f34  (Shirou)
+#: 学校・4日目-01.ks:105
+msgctxt "page8.0"
+msgid "“...No way. You two aren't still following me, are you?”"
+msgstr "“...Yok artık. Siz ikiniz hala peşimde değilsiniz, değil mi?”"
+
+#: 学校・4日目-01.ks:106
+msgctxt "page8.1"
+msgid "I stare into any hiding place I can see."
+msgstr "Görebildiğim her saklanma yerine dik dik bakıyorum."
+
+#: 学校・4日目-01.ks:110
+msgctxt "page8.2"
+msgid "..............................................................But there is no trace of them."
+msgstr "..............................................................Ama onlardan eser yok."
+
+#. ses: SCH0401_SHI_00f35  (Shirou)
+#: 学校・4日目-01.ks:117
+msgctxt "page9.0"
+msgid "“...I guess it was just my imagination. Maybe I'm becoming a little oversensitive after all...”"
+msgstr "“...Sanırım sadece hayal gücümmüş. Belki de gerçekten biraz fazla hassaslaşıyorum...”"
+
+#: 学校・4日目-01.ks:119
+msgctxt "page9.1"
+msgid "I shrug my shoulders in relief."
+msgstr "Rahatlayarak omuz silkiyorum."
+
+#: 学校・4日目-01.ks:120
+msgctxt "page9.2"
+msgid "Maybe I'll buy a grapefruit or something on my way home and try imitating aromatherapy."
+msgstr "Eve dönerken belki bir greyfurt falan alıp aromaterapi taklidi yaparım."
+
+#. ses: SCH0401_SHI_00f36  (Shirou)
+#: 学校・4日目-01.ks:122
+msgctxt "page9.3"
+msgid "“[line len=6], there you are!”"
+msgstr "“[line len=6], işte oradasın!”"
+
+#: 学校・4日目-01.ks:131
+msgctxt "page9.4"
+msgid "After making a feint, I make a ferocious dash for the stairs."
+msgstr "Bir sahte hamle yapıp merdivenlere doğru deli gibi atılıyorum."
+
+#. ses: SCH0401_SHI_00f37  (Shirou)
+#: 学校・4日目-01.ks:137
+msgctxt "page10.0"
+msgid "“...Hm.”"
+msgstr "“...Hm.”"
+
+#: 学校・4日目-01.ks:138
+msgctxt "page10.1"
+msgid "I feel like I saw something familiar dash down the stairs."
+msgstr "Merdivenlerden aşağı tanıdık bir şeyin fırladığını gördüm gibi."
+
+#: 学校・4日目-01.ks:139
+msgctxt "page10.2"
+msgid "I'm not completely sure, but it was probably[line len=3]"
+msgstr "Tamamen emin değilim ama muhtemelen[line len=3]"
+
+#. ses: SCH0401_SHI_00f38  (Shirou)
+#: 学校・4日目-01.ks:141
+msgctxt "page10.3"
+msgid "“...But even then, why?”"
+msgstr "“...Ama öyle olsa bile, neden?”"
+
+#: 学校・4日目-01.ks:142
+msgctxt "page10.4"
+msgid "I don't understand the motive, but there may be something behind all this."
+msgstr "Amacını anlamıyorum ama bunun arkasında bir şeyler olabilir."
+
+#: 学校・4日目-01.ks:143
+msgctxt "page10.5"
+msgid "Even if I try to chase after her I won't be able to catch up, so maybe it would be best to pretend I didn't see anything and head home..."
+msgstr "Peşinden koşsam da yetişemem; o yüzden en iyisi hiçbir şey görmemiş gibi yapıp eve gitmek..."
+

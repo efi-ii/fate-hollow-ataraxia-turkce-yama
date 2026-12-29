@@ -1,0 +1,776 @@
+# Fate/hollow ataraxia - 学校・4日目-14.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・4日目-14.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・4日目-14.ks:5
+msgctxt "page0.0"
+msgid "I came up to the rooftop on a whim."
+msgstr "Aklıma esti, çatıya çıktım."
+
+#: 学校・4日目-14.ks:13
+msgctxt "page0.1"
+msgid "Since the weather's nice, I thought I'd go relax in the sun up here, where no one[line len=3]"
+msgstr "Hava güzel olduğu için burada, kimsenin[line len=3] olmadığı bir yerde güneşte keyif yapayım dedim."
+
+#: 学校・4日目-14.ks:18
+msgctxt "page0.2"
+msgid "[line len=3]No, wait a minute."
+msgstr "[line len=3]Yok, dur bir dakika."
+
+#. ses: SCH0414_SHI_00fb7  (Shirou)
+#: 学校・4日目-14.ks:22
+msgctxt "page1.0"
+msgid "“Um... What are you guys doing here?”"
+msgstr "“Şey... Siz burada ne yapıyorsunuz?”"
+
+#. ses: SCH0414_RIZ_00fb8  (Leysritt)
+#: 学校・4日目-14.ks:25
+msgctxt "page1.1"
+msgid "“Ah, Shirou.”"
+msgstr "“A, Shirou.”"
+
+#. ses: SCH0414_SER_00fb9  (Sella)
+#: 学校・4日目-14.ks:28
+msgctxt "page1.2"
+msgid "“Leysritt. It would have been better to just ignore him.”"
+msgstr "“Leysritt. Onu görmezden gelsek daha iyi olurdu.”"
+
+#: 学校・4日目-14.ks:33
+msgctxt "page2.0"
+msgid "The black maid approaches me as carelessly as a baby chick, but the blue maid lets her naked hostility show."
+msgstr "Siyahlı hizmetçi yavru civciv gibi umursamazca yanıma geliyor, mavili hizmetçi ise düşmanlığını hiç saklamıyor."
+
+#: 学校・4日目-14.ks:34
+msgctxt "page2.1"
+msgid "The one in black and speaking broken Japanese is Leysritt... Illya simply calls her Liz... And the crabby one in blue is Sella."
+msgstr "Siyahlar içinde olup bozuk bir Japoncayla konuşan Leysritt... Illya ona kısaca Liz diyor... Mavili huysuz olan da Sella."
+
+#: 学校・4日目-14.ks:35
+msgctxt "page2.2"
+msgid "Illya's guardians, the maids of the Einzbern Castle... It goes without saying that they definitely should not be here."
+msgstr "Illya'nın muhafızları, Einzbern Şatosu'nun hizmetçileri... Burada kesinlikle bulunmamaları gerektiğini söylemeye gerek yok."
+
+#. ses: SCH0414_RIZ_00fba  (Leysritt)
+#: 学校・4日目-14.ks:41
+msgctxt "page3.0"
+msgid "“Great. Shirou must know.”"
+msgstr "“Harika. Shirou bilir kesin.”"
+
+#. ses: SCH0414_SER_00fbb  (Sella)
+#: 学校・4日目-14.ks:44
+msgctxt "page3.1"
+msgid "“Stop where you are, Leysritt. We have no need of any help from him. This mission is ours alone. Stand down now.”"
+msgstr "“Olduğun yerde kal, Leysritt. Onun yardımına ihtiyacımız yok. Bu görev yalnızca bize ait. Derhal geri çekil.”"
+
+#: 学校・4日目-14.ks:48
+msgctxt "page3.2"
+msgid "Sella declares flatly."
+msgstr "Sella kestirip atıyor."
+
+#: 学校・4日目-14.ks:49
+msgctxt "page3.3"
+msgid "Liz draws back, looking disappointed."
+msgstr "Liz hayal kırıklığına uğramış bir ifadeyle geri çekiliyor."
+
+#. ses: SCH0414_SER_00fbc  (Sella)
+#: 学校・4日目-14.ks:57
+msgctxt "page4.0"
+msgid "“Then, fare thee well."
+msgstr "“O halde hoşça kalınız."
+
+#. ses: SCH0414_SER_00fbd  (Sella)
+#: 学校・4日目-14.ks:59
+msgctxt "page4.1"
+msgid "Please do not tell anyone of meeting us here.”"
+msgstr "Bizimle burada karşılaştığınızı lütfen kimseye söylemeyiniz.”"
+
+#. ses: SCH0414_SHI_00fbe  (Shirou)
+#: 学校・4日目-14.ks:61
+msgctxt "page4.2"
+msgid "“...Of course, I won't tell it to anyone at school, but..."
+msgstr "“...Tabii ki okulda kimseye söylemem ama..."
+
+#. ses: SCH0414_SHI_00fbf  (Shirou)
+#: 学校・4日目-14.ks:63
+msgctxt "page4.3"
+msgid "If you're trying to avoid being noticed, you could have at least worn normal clothes. If anyone else were to come up here, there'd be an uproar like you couldn't imagine.”"
+msgstr "Fark edilmemeye çalışıyorsanız hiç olmazsa normal kıyafet giyebilirdiniz. Başka biri buraya çıkarsa hayal bile edemeyeceğiniz bir kıyamet kopar.”"
+
+#. ses: SCH0414_SER_00fc0  (Sella)
+#: 学校・4日目-14.ks:69
+msgctxt "page5.0"
+msgid "“Do not worry. We are already using magic to ward people off. The only ones who can notice us are those who possess magic themselves. And there are not that many of them in this city.”"
+msgstr "“Endişelenmeyiniz. İnsanları uzak tutmak için çoktan büyü kullanıyoruz. Bizi yalnızca kendisi de büyüye sahip olanlar fark edebilir. Bu şehirde de onlardan pek fazla yok.”"
+
+#. ses: SCH0414_SHI_00fc1  (Shirou)
+#: 学校・4日目-14.ks:73
+msgctxt "page6.0"
+msgid "“Oh. Yeah, that's right, you'd definitely be found out by someone. There are still some teachers in the staff room, and the athletic clubs are here even though it's a holiday."
+msgstr "“Ha. Evet, doğru, biri sizi kesin fark ederdi. Öğretmenler odasında hala birkaç öğretmen var, tatil olmasına rağmen spor kulüpleri de burada."
+
+#. ses: SCH0414_SHI_00fc2  (Shirou)
+#: 学校・4日目-14.ks:75
+msgctxt "page6.1"
+msgid "So, you two are basically on a covert op[line len=3]?”"
+msgstr "Yani siz ikiniz aslında gizli bir operasyondasınız[line len=3], öyle mi?”"
+
+#: 学校・4日目-14.ks:76
+msgctxt "page6.2"
+msgid "...Hey, wait a minute."
+msgstr "...Hey, bir dakika."
+
+#: 学校・4日目-14.ks:84
+msgctxt "page6.3"
+msgid "If that's the case, then what was that all about...?"
+msgstr "Eğer öyleyse, o zaman o neydi...?"
+
+#. ses: SCH0414_SHI_00fc3  (Shirou)
+#: 学校・4日目-14.ks:88
+msgctxt "page7.0"
+msgid "“Does that... apply to Liz, too?”"
+msgstr "“Bu... Liz için de geçerli mi?”"
+
+#. ses: SCH0414_SER_00fc4  (Sella)
+#: 学校・4日目-14.ks:91
+msgctxt "page7.1"
+msgid "“Apply to Liz? Whatever do you mean?”"
+msgstr "“Liz için mi? Ne demek istiyorsunuz?”"
+
+#. ses: SCH0414_SHI_00fc5  (Shirou)
+#: 学校・4日目-14.ks:93
+msgctxt "page7.2"
+msgid "“Ah, no... How should I put this? Liz...”"
+msgstr "“Ah, yok... Nasıl söylesem? Liz...”"
+
+#. ses: SCH0414_SER_00fc6  (Sella)
+#: 学校・4日目-14.ks:96
+msgctxt "page7.3"
+msgid "“Of what are you speaking? Do come out with it.”"
+msgstr "“Neden bahsediyorsunuz? Açıkça söyleyiniz.”"
+
+#. ses: SCH0414_SHI_00fc7  (Shirou)
+#: 学校・4日目-14.ks:100
+msgctxt "page8.0"
+msgid "“Ah... I saw her down in the shopping district buying a cake while dressed like that... Is that okay?”"
+msgstr "“Ah... Onu çarşıda o kılıkla pasta alırken gördüm de... Bu sorun olmuyor mu?”"
+
+#. ses: SCH0414_SER_00fc8  (Sella)
+#: 学校・4日目-14.ks:104
+msgctxt "page8.1"
+msgid "“...Why, that is indeed a most interesting sighting."
+msgstr "“...Vay, doğrusu pek ilginç bir gözlem."
+
+#. ses: SCH0414_SER_00fc9  (Sella)
+#: 学校・4日目-14.ks:106
+msgctxt "page8.2"
+msgid "Allow me to ask, was that a one-time happening? Or a serial occurrence?”"
+msgstr "İzninizle sorayım, bu bir defaya mahsus bir hadise miydi? Yoksa mütemadiyen tekerrür eden bir vaka mı?”"
+
+#. ses: SCH0414_SHI_00fca  (Shirou)
+#: 学校・4日目-14.ks:110
+msgctxt "page9.0"
+msgid "“Oh no, I definitely wouldn't call it serial."
+msgstr "“Ah hayır, mütemadiyen demem kesinlikle."
+
+#. ses: SCH0414_SHI_00fcb  (Shirou)
+#: 学校・4日目-14.ks:112
+msgctxt "page9.1"
+msgid "Only about once a week or so.”"
+msgstr "Haftada bir falan sadece.”"
+
+#. ses: SCH0414_SER_00fcc  (Sella)
+#: 学校・4日目-14.ks:118
+msgctxt "page9.2"
+msgid "“Leysritt!”"
+msgstr "“Leysritt!”"
+
+#. ses: SCH0414_RIZ_00fcd  (Leysritt)
+#: 学校・4日目-14.ks:122
+msgctxt "page9.3"
+msgid "“...It's okay. We, all friends. Shirou help translate.”"
+msgstr "“...Sorun yok. Biz, hepimiz arkadaş. Shirou, tercüme yardım et.”"
+
+#. ses: SCH0414_SER_00fce  (Sella)
+#: 学校・4日目-14.ks:128
+msgctxt "page10.0"
+msgid "“That is far too much trouble!"
+msgstr "“Bu fazlasıyla zahmetli!"
+
+#. ses: SCH0414_SER_00fcf  (Sella)
+#: 学校・4日目-14.ks:131
+msgctxt "page10.1"
+msgid "...Honestly. I had wondered where you'd been getting such low-quality cakes from, but to think that they came from a mere bakery, and one in that distasteful shopping district...”"
+msgstr "...Doğrusu. O kalitesiz pastaları nereden bulduğunu merak ediyordum, meğer sıradan bir pastaneden, hem de o nahoş çarşıdakinden geliyormuş...”"
+
+#. ses: SCH0414_RIZ_00fd0  (Leysritt)
+#: 学校・4日目-14.ks:137
+msgctxt "page11.0"
+msgid "“...Okay. Then, no more?”"
+msgstr "“...Tamam. O zaman, artık yok?”"
+
+#. ses: SCH0414_SER_00fd1  (Sella)
+#: 学校・4日目-14.ks:141
+msgctxt "page11.1"
+msgid "“That would be wise. Order a catalog, we shall have them delivered from now on."
+msgstr "“Akıllıca olur. Bir katalog sipariş et, bundan sonra evimize teslim ettireceğiz."
+
+#. ses: SCH0414_SER_00fd2  (Sella)
+#: 学校・4日目-14.ks:144
+msgctxt "page11.2"
+msgid "Yes. That would be the smart thing to do.”"
+msgstr "Evet. En akıllıcası bu olur.”"
+
+#. ses: SCH0414_SHI_00fd3  (Shirou)
+#: 学校・4日目-14.ks:151
+msgctxt "page12.0"
+msgid "I can't tell at all whether they love or hate each other, but either way, they sure are one interesting pair."
+msgstr "Birbirlerini seviyorlar mı nefret mi ediyorlar hiç anlayamıyorum ama her halükarda ilginç bir ikili oldukları kesin."
+
+#: 学校・4日目-14.ks:152
+msgctxt "page12.1"
+msgid "But, why is this duo here in the first place?"
+msgstr "Peki bu ikili zaten neden burada?"
+
+#. ses: SCH0414_SHI_00fd4  (Shirou)
+#: 学校・4日目-14.ks:154
+msgctxt "page12.2"
+msgid "“...You're not here looking for that bakery, are you?”"
+msgstr "“...O pastaneyi aramaya gelmediniz, değil mi?”"
+
+#: 学校・4日目-14.ks:155
+msgctxt "page12.3"
+msgid "You want Beko-chan, and that's over two kilometers away from here."
+msgstr "Beko-chan'ı istiyorsanız, orası buradan iki kilometreden daha uzakta."
+
+#. ses: SCH0414_RIZ_00fd5  (Leysritt)
+#: 学校・4日目-14.ks:162
+msgctxt "page13.0"
+msgid "“Nope. Looking for...”"
+msgstr "“Yok. Aradığımız...”"
+
+#. ses: SCH0414_SER_00fd6  (Sella)
+#: 学校・4日目-14.ks:166
+msgctxt "page13.1"
+msgid "“It does not concern you. Let me make myself clear. Neither Leysritt nor I have the slightest interest in this school building."
+msgstr "“Sizi ilgilendirmez. Açık konuşayım. Ne Leysritt'in ne de benim bu okul binasıyla en ufak bir ilgimiz var."
+
+#. ses: SCH0414_SER_00fd7  (Sella)
+#: 学校・4日目-14.ks:169
+msgctxt "page13.2"
+msgid "The reason why we came to such a lowly place is to have you[line len=3]”"
+msgstr "Böyle aşağılık bir yere gelmemizin sebebi sizin[line len=3]”"
+
+#: 学校・4日目-14.ks:174
+msgctxt "page14.0"
+msgid "Sella closes her mouth as if she made a mistake."
+msgstr "Sella hata yapmış gibi ağzını kapatıyor."
+
+#. ses: SCH0414_SHI_00fd8  (Shirou)
+#: 学校・4日目-14.ks:176
+msgctxt "page14.1"
+msgid "“Eh? Me?”"
+msgstr "“Ha? Ben mi?”"
+
+#: 学校・4日目-14.ks:178
+msgctxt "page14.2"
+msgid "...Hmmmm. It seems that I'm part of the reason why these two are here on the roof."
+msgstr "...Hımmm. Anlaşılan bu ikisinin çatıda olmasının sebeplerinden biri benmişim."
+
+#. ses: SCH0414_SER_00fd9  (Sella)
+#: 学校・4日目-14.ks:184
+msgctxt "page15.0"
+msgid "“[line len=3]Indeed. This must not continue. In order to avoid trouble, we must clarify the reason why we are here.”"
+msgstr "“[line len=3]Gerçekten de. Bu böyle devam edemez. Sorun çıkmaması için burada bulunma sebebimizi açıklığa kavuşturmalıyız.”"
+
+#: 学校・4日目-14.ks:187
+msgctxt "page15.1"
+msgid "She nods to herself."
+msgstr "Kendi kendine başını sallıyor."
+
+#: 学校・4日目-14.ks:188
+msgctxt "page15.2"
+msgid "...I have a bad feeling about this. My ability to sense approaching man-made disasters has gotten a lot keener recently."
+msgstr "...İçimde kötü bir his var. Yaklaşan insan yapımı felaketleri sezme yeteneğim son zamanlarda hayli keskinleşti."
+
+#. ses: SCH0414_SHI_00fda  (Shirou)
+#: 学校・4日目-14.ks:195
+msgctxt "page16.0"
+msgid "“...I see. In that case, I'll leave you to it. I won't ask what you were doing, so please go ahead and enjoy the nice view from up here.”"
+msgstr "“...Anladım. O halde sizi işinizle baş başa bırakayım. Ne yaptığınızı sormayacağım, buradan güzel manzaranın tadını çıkarmaya devam edin lütfen.”"
+
+#. ses: SCH0414_SER_00fdb  (Sella)
+#: 学校・4日目-14.ks:199
+msgctxt "page16.1"
+msgid "“Please wait a moment, Emiya-sama."
+msgstr "“Lütfen bir dakika bekleyiniz, Emiya-sama."
+
+#. ses: SCH0414_SER_00fdc  (Sella)
+#: 学校・4日目-14.ks:201
+msgctxt "page16.2"
+msgid "Forgive me for changing the subject, but does that sack in your hands contain what people call a boxed lunch?”"
+msgstr "Konuyu değiştirdiğim için bağışlayınız, elinizdeki o torbanın içinde insanların kutu öğle yemeği dediği şey mi var?”"
+
+#: 学校・4日目-14.ks:205
+msgctxt "page17.0"
+msgid "Our conversation just did a 180."
+msgstr "Sohbetimiz bir anda 180 derece döndü."
+
+#: 学校・4日目-14.ks:206
+msgctxt "page17.1"
+msgid "Indeed, the object I'm holding now is most definitely a lunchbox. I just felt like packing one and bringing it with me."
+msgstr "Gerçekten de şu an elimde tuttuğum şey kesinlikle bir öğle yemeği kutusu. Canım bir tane hazırlayıp yanımda getirmek istemişti."
+
+#. ses: SCH0414_RIZ_00fdd  (Leysritt)
+#: 学校・4日目-14.ks:215
+msgctxt "page18.0"
+msgid "“Boxed lunch...? Sella, Shirou... Delicious?”"
+msgstr "“Kutu öğle yemeği...? Sella, Shirou... Lezzetli?”"
+
+#. ses: SCH0414_SER_00fde  (Sella)
+#: 学校・4日目-14.ks:217
+msgctxt "page18.1"
+msgid "“According to Milady, they are beyond compare."
+msgstr "“Milady'ye göre eşi benzeri yokmuş."
+
+#. ses: SCH0414_SER_00fdf  (Sella)
+#: 学校・4日目-14.ks:219
+msgctxt "page18.2"
+msgid "And if Milady, who is so particular about taste, said so, it must be first rate indeed.”"
+msgstr "Damak tadı konusunda bu kadar titiz olan Milady böyle dediyse, gerçekten birinci sınıf olmalı.”"
+
+#. ses: SCH0414_RIZ_00fe0  (Leysritt)
+#: 学校・4日目-14.ks:220
+msgctxt "page18.3"
+msgid "“..................[rep fliplr=0 storages=セラ01a(中),リズ01a(近) time=300 flipud=0 poss=c,r bg=o屋上-(昼) indexes=1000,2000][say storage=SCH0414_RIZ_00fe0]Shirou, we eat.”"
+msgstr "“..................[rep fliplr=0 storages=セラ01a(中),リズ01a(近) time=300 flipud=0 poss=c,r bg=o屋上-(昼) indexes=1000,2000][say storage=SCH0414_RIZ_00fe0]Shirou, biz yiyoruz.”"
+
+#. ses: SCH0414_SHI_00fe1  (Shirou)
+#: 学校・4日目-14.ks:227
+msgctxt "page19.0"
+msgid "“Uwaah, too close, too close...!”"
+msgstr "“Uvaaa, çok yakınsınız, çok yakınsınız...!”"
+
+#. ses: SCH0414_RIZ_00fe3  (Leysritt)
+#: 学校・4日目-14.ks:235
+msgctxt "page19.1"
+msgid "...Um."
+msgstr "...Şey."
+
+#: 学校・4日目-14.ks:236
+msgctxt "page19.2"
+msgid "The two stare intently and silently this way."
+msgstr "İkisi sessizce, dik dik bu tarafa bakıyor."
+
+#: 学校・4日目-14.ks:237
+msgctxt "page19.3"
+msgid "Liz... just seems to aim for my lunch."
+msgstr "Liz... sadece yemeğime göz dikmiş gibi."
+
+#: 学校・4日目-14.ks:238
+msgctxt "page19.4"
+msgid "Sella, on the other hand, has malicious intent in her eyes. Those are the eyes of a dangerous rival, one who'll be all over you the moment she sees a gap in your armor."
+msgstr "Sella'nın gözlerinde ise kötü niyet var. Bunlar tehlikeli bir rakibin gözleri; zırhında bir açık gördüğü an üstüne çullanacak biri."
+
+#. ses: SCH0414_SHI_00fe4  (Shirou)
+#: 学校・4日目-14.ks:242
+msgctxt "page20.0"
+msgid "“A-Anyway, I'll see you two later! I'll visit the castle soon, so goodbye for now!”"
+msgstr "“N-Neyse, sonra görüşürüz! Yakında şatoya uğrarım, şimdilik hoşça kalın!”"
+
+#. ses: SCH0414_SHI_00fe5  (Shirou)
+#: 学校・4日目-14.ks:264
+msgctxt "page21.0"
+msgid "“[line len=6]Whew.”"
+msgstr "“[line len=6]Uf.”"
+
+#: 学校・4日目-14.ks:265
+msgctxt "page21.1"
+msgid "I finally catch my breath after escaping to the classroom."
+msgstr "Sınıfa kaçtıktan sonra nihayet nefesimi toparlıyorum."
+
+#: 学校・4日目-14.ks:266
+msgctxt "page21.2"
+msgid "It's not like I really needed to run away, but that rooftop is tactically unsound."
+msgstr "Kaçmama gerçekten gerek yoktu ama o çatı taktik açıdan sağlam değil."
+
+#: 学校・4日目-14.ks:267
+msgctxt "page21.3"
+msgid "The only thing that Emiya Shirou has ever met up there is bad luck."
+msgstr "Emiya Shirou'nun orada karşılaştığı tek şey kötü talih olmuştur."
+
+#: 学校・4日目-14.ks:268
+msgctxt "page21.4"
+msgid "Tohsaka keeps joking about it, saying that an aura of defeat hangs about that place."
+msgstr "Tohsaka, orada bir yenilgi aurası asılı kaldığını söyleyip duruyor."
+
+#. ses: SCH0414_SHI_00fe6  (Shirou)
+#: 学校・4日目-14.ks:272
+msgctxt "page22.0"
+msgid "“This place, by comparison, is my base camp.”"
+msgstr "“Burası ise kıyaslandığında benim üs kampım.”"
+
+#: 学校・4日目-14.ks:273
+msgctxt "page22.1"
+msgid "It's the classroom I've gotten so used to."
+msgstr "Alışık olduğum o sınıf."
+
+#: 学校・4日目-14.ks:274
+msgctxt "page22.2"
+msgid "Here, neither Tohsaka nor a Super Tohsaka MK II + Sakura double team could pose any threat to me, let alone a possibly ill-intentioned pair of maids."
+msgstr "Burada ne Tohsaka ne de Süper Tohsaka MK II + Sakura ikili takımı bana tehdit oluşturabilir, kaldı ki niyeti bozuk bir hizmetçi çifti."
+
+#: 学校・4日目-14.ks:275
+msgctxt "page22.3"
+msgid "If I had to describe it, I'd say that just being here raises my battle prowess to be at least equal to that of any intruder."
+msgstr "Tarif etmem gerekirse, sırf burada bulunmam bile savaş gücümü herhangi bir davetsiz misafirinkine en azından eşit hale getiriyor."
+
+#. ses: SCH0414_SHI_00fe7  (Shirou)
+#: 学校・4日目-14.ks:279
+msgctxt "page23.0"
+msgid "“[line len=3]Now then.”"
+msgstr "“[line len=3]Şimdi.”"
+
+#: 学校・4日目-14.ks:282
+msgctxt "page23.1"
+msgid "I relax as I sit down on a chair."
+msgstr "Bir sandalyeye oturup gevşiyorum."
+
+#: 学校・4日目-14.ks:283
+msgctxt "page23.2"
+msgid "Maybe I'll go to the now-empty archery range to eat my lunch after I've rested for a[line len=3]"
+msgstr "Belki bir süre dinlendikten sonra artık boşalmış okçuluk alanına gidip yemeğimi[line len=3]"
+
+#: 学校・4日目-14.ks:288
+msgctxt "page23.3"
+msgid "[line len=6]Just what the heck is this now?"
+msgstr "[line len=6]Bu da neyin nesi şimdi?"
+
+#. ses: SCH0414_SHI_00fe8  (Shirou)
+#: 学校・4日目-14.ks:292
+msgctxt "page24.0"
+msgid "“Uh, hi... What possible reason would you have to come here?”"
+msgstr "“Eee, selam... Buraya gelmek için ne gibi bir sebebiniz olabilir?”"
+
+#: 学校・4日目-14.ks:293
+msgctxt "page24.1"
+msgid "I ask her as I kick out at the desk."
+msgstr "Sıraya tekme savururken soruyorum."
+
+#. ses: SCH0414_SER_00fe9  (Sella)
+#: 学校・4日目-14.ks:295
+msgctxt "page24.2"
+msgid "“...How strange. Will you not continue your search for a recorder left behind in some unsuspecting girl's desk?”"
+msgstr "“...Ne tuhaf. Masum bir kızın sırasında unuttuğu blok flütü aramaya devam etmeyecek misiniz?”"
+
+#. ses: SCH0414_SHI_00fea  (Shirou)
+#: 学校・4日目-14.ks:299
+msgctxt "page24.3"
+msgid "“Why would I do such a thing!?”"
+msgstr "“Niye öyle bir şey yapayım!?”"
+
+#: 学校・4日目-14.ks:301
+msgctxt "page24.4"
+msgid "The blue maid clicks her tongue in disapproval."
+msgstr "Mavili hizmetçi hoşnutsuzca dilini şaklatıyor."
+
+#. ses: SCH0414_SER_00feb  (Sella)
+#: 学校・4日目-14.ks:307
+msgctxt "page25.0"
+msgid "“...What a puzzle. A boy of high school age, here at school during a holiday...[waitvoice time=5600][chgfg textoff=0 time=200 storage=セラ01e(遠)] I can think of no other reason why you would be here.”"
+msgstr "“...Ne muamma. Lise çağında bir erkek, tatil gününde okulda...[waitvoice time=5600][chgfg textoff=0 time=200 storage=セラ01e(遠)] Burada bulunmanız için başka bir sebep düşünemiyorum.”"
+
+#. ses: SCH0414_SHI_00fec  (Shirou)
+#: 学校・4日目-14.ks:309
+msgctxt "page25.1"
+msgid "“Guh... How did that twisted sense of logic get into your head!? I demand you get it back out this instant!”"
+msgstr "“Guh... O çarpık mantık kafanıza nasıl girdi!? Derhal çıkarmanızı talep ediyorum!”"
+
+#. ses: SCH0414_SER_00fed  (Sella)
+#: 学校・4日目-14.ks:315
+msgctxt "page26.0"
+msgid "“Twisted...? [waitvoice time=2600][chgfg time=200 textoff=0 storage=セラ01a(遠)] But a significant portion of the books Leysritt bought contained such themes... Around one in three, I would say.”"
+msgstr "“Çarpık mı...? [waitvoice time=2600][chgfg time=200 textoff=0 storage=セラ01a(遠)] Ama Leysritt'in satın aldığı kitapların hatırı sayılır bir kısmında bu tür temalar vardı... Aşağı yukarı üçte biri diyebilirim.”"
+
+#. ses: SCH0414_SHI_00fee  (Shirou)
+#: 学校・4日目-14.ks:323
+msgctxt "page26.1"
+msgid "She's hopelessly misinformed."
+msgstr "Fena halde yanlış bilgilendirilmiş."
+
+#: 学校・4日目-14.ks:324
+msgctxt "page26.2"
+msgid "Whatever Liz has bought, there wasn't the slightest bit of common sense in it."
+msgstr "Liz ne satın aldıysa, içlerinde zerre sağduyu yokmuş."
+
+#. ses: SCH0414_SER_00fef  (Sella)
+#: 学校・4日目-14.ks:329
+msgctxt "page27.0"
+msgid "“...I see. So I was mistaken in believing you to be sexually aroused by your female classmates' musical instruments."
+msgstr "“...Anladım. Demek kız sınıf arkadaşlarınızın müzik aletlerine karşı cinsel heyecan duyduğunuza inanmakla yanılmışım."
+
+#. ses: SCH0414_SER_00ff0  (Sella)
+#: 学校・4日目-14.ks:332
+msgctxt "page27.1"
+msgid "...How unfortunate. I would have found it slightly admirable if you felt lust towards an instrument rather than the girl's body itself.”"
+msgstr "...Ne talihsizlik. Bir kızın bedeni yerine bir müzik aletine şehvet duysaydınız, bunu bir nebze takdire şayan bulurdum.”"
+
+#: 学校・4日目-14.ks:333
+msgctxt "page27.2"
+msgid "Sella's shoulders slump in disappointment."
+msgstr "Sella'nın omuzları hayal kırıklığıyla çöküyor."
+
+#: 学校・4日目-14.ks:334
+msgctxt "page27.3"
+msgid "Meanwhile, Liz has been staring at my lunchbox the whole time."
+msgstr "Bu sırada Liz başından beri yemek kutumu süzüyor."
+
+#. ses: SCH0414_SHI_00ff1  (Shirou)
+#: 学校・4日目-14.ks:338
+msgctxt "page28.0"
+msgid "“So... If you guys don't have any business here, would you mind leaving?”"
+msgstr "“O zaman... Burada bir işiniz yoksa lütfen gider misiniz?”"
+
+#: 学校・4日目-14.ks:339
+msgctxt "page28.1"
+msgid "I came to school today because I wanted to take it easy, so it'd be great if they could leave me in peace."
+msgstr "Bugün okula kafa dinlemek için geldim, beni rahat bırakırlarsa harika olur."
+
+#. ses: SCH0414_SER_00ff2  (Sella)
+#: 学校・4日目-14.ks:345
+msgctxt "page29.0"
+msgid "“Oh, please take no notice of us. We simply wish to observe your daily activities at school. Please spend your day off as you normally would, be it sifting through the girls' lockers or pleasuring yourself upon the desk of the girl you harbor secret feelings for.”"
+msgstr "“Ah, bize aldırmayınız. Yalnızca okuldaki günlük faaliyetlerinizi gözlemlemek istiyoruz. Tatil gününüzü her zamanki gibi geçiriniz; ister kız öğrencilerin dolaplarını karıştırın, ister gizliden gönül verdiğiniz kızın sırasında kendinizi tatmin edin.”"
+
+#. ses: SCH0414_SHI_00ff3  (Shirou)
+#: 学校・4日目-14.ks:348
+msgctxt "page29.1"
+msgid "In conclusion..."
+msgstr "Sonuç olarak..."
+
+#: 学校・4日目-14.ks:349
+msgctxt "page29.2"
+msgid "If I cannot escape from these two. It looks like my peaceful morning will never come."
+msgstr "Bu ikisinden kurtulamazsam huzurlu sabahım hiç gelmeyecek gibi."
+
+#. ses: SCH0414_SHI_00ff4  (Shirou)
+#: 学校・4日目-14.ks:353
+msgctxt "page30.0"
+msgid "“Okay.”"
+msgstr "“Peki.”"
+
+#: 学校・4日目-14.ks:354
+msgctxt "page30.1"
+msgid "I stand up."
+msgstr "Ayağa kalkıyorum."
+
+#. ses: SCH0414_SER_00ff5  (Sella)
+#: 学校・4日目-14.ks:359
+msgctxt "page30.2"
+msgid "“Emiya-sama? Is it the recorder, after all?”"
+msgstr "“Emiya-sama? Demek sonunda blok flüt mü?”"
+
+#. ses: SCH0414_SHI_00ff6  (Shirou)
+#: 学校・4日目-14.ks:361
+msgctxt "page30.3"
+msgid "“Hey look, a super gigantic ultra special strawberry cake from Fleur, down there in the schoolyard!”"
+msgstr "“Bakın, aşağıda okul bahçesinde Fleur'den süper devasa ultra özel bir çilekli pasta!”"
+
+#. ses: SCH0414_SER_00ff7  (Sella)
+#: 学校・4日目-14.ks:369
+msgctxt "page31.0"
+msgid "“A super giant cake...!?[waitvoice time=2700][move textoff=0 time=120 path=(306,93,255)(306,74,255)(306,99,255)(306,75,255) storage=セラ01f(近) accel=0] Could it be, perhaps, the legendary creature that attacked Athens?!”"
+msgstr "“Süper dev bir pasta mı...!?[waitvoice time=2700][move textoff=0 time=120 path=(306,93,255)(306,74,255)(306,99,255)(306,75,255) storage=セラ01f(近) accel=0] Yoksa, belki de, Atina'ya saldıran o efsanevi yaratık mı?!”"
+
+#: 学校・4日目-14.ks:385
+msgctxt "page31.1"
+msgid "Sella runs to the window, while Liz stands with her unwavering gaze still fixed on my lunch."
+msgstr "Sella pencereye koşuyor, Liz ise sarsılmaz bakışlarını hala öğle yemeğime dikmiş duruyor."
+
+#. ses: SCH0414_SER_00ff8  (Sella)
+#: 学校・4日目-14.ks:397
+msgctxt "page32.0"
+msgid "“Where!?[waitvoice time=800][shock vmax=15 time=400 count=3] Where is it, Emiya-sama!?"
+msgstr "“Nerede!?[waitvoice time=800][shock vmax=15 time=400 count=3] Nerede o, Emiya-sama!?"
+
+#. ses: SCH0414_SER_00ff9  (Sella)
+#: 学校・4日目-14.ks:401
+msgctxt "page32.1"
+msgid "If it is indeed as big as you say, then [waitvoice time=1500][movefg opacity=0 left=282 top=65 time=100 accel=0 storage=ハートa textoff=0][movefg opacity=255 left=281 top=56 time=100 accel=0 storage=ハートb textoff=0]it should at least be ten meters across at the very least! [waitvoice time=3300][movefg opacity=255 left=282 top=75 time=100 accel=0 storage=ハートa textoff=0][movefg opacity=0 left=281 top=56 time=100 accel=0 storage=ハートb textoff=0]Anything less would be simply unforgivable! [waitvoice time=5000][movefg opacity=0 left=282 top=75 time=100 accel=0 storage=ハートa textoff=0][movefg opacity=255 left=281 top=56 time=100 accel=0 storage=ハートb textoff=0]Completely tasteless, plain, [waitvoice time=6700][movefg opacity=255 left=282 top=75 time=100 accel=0 storage=ハートa textoff=0][movefg opacity=0 left=281 top=56 time=100 accel=0 storage=ハートb textoff=0]decorated with whipped cream in such perfect symmetry [waitvoice time=8300][movefg opacity=0 left=282 top=75 time=100 accel=0 storage=ハートa textoff=0][movefg opacity=255 left=281 top=56 time=100 accel=0 storage=ハートb textoff=0]that each white peak seems as if it was copied and pasted into its place, [waitvoice time=10100][movefg opacity=255 left=282 top=75 time=100 accel=0 storage=ハートa textoff=0][movefg opacity=0 left=281 top=56 time=300 accel=0 storage=ハートb textoff=0]the ultimate, impossible to defend against, the one and only! [waitvoice time=11300][movefg opacity=0 left=282 top=75 time=100 accel=0 storage=ハートa textoff=0][movefg opacity=255 left=281 top=56 time=100 accel=0 storage=ハートb textoff=0]An instant words cannot describe!"
+msgstr "Gerçekten söylediğiniz kadar büyükse, o halde [waitvoice time=1500][movefg opacity=0 left=282 top=65 time=100 accel=0 storage=ハートa textoff=0][movefg opacity=255 left=281 top=56 time=100 accel=0 storage=ハートb textoff=0]en azından on metre çapında olmalı! [waitvoice time=3300][movefg opacity=255 left=282 top=75 time=100 accel=0 storage=ハートa textoff=0][movefg opacity=0 left=281 top=56 time=100 accel=0 storage=ハートb textoff=0]Daha küçüğü düpedüz affedilmez! [waitvoice time=5000][movefg opacity=0 left=282 top=75 time=100 accel=0 storage=ハートa textoff=0][movefg opacity=255 left=281 top=56 time=100 accel=0 storage=ハートb textoff=0]Tamamen zevksiz, sade, [waitvoice time=6700][movefg opacity=255 left=282 top=75 time=100 accel=0 storage=ハートa textoff=0][movefg opacity=0 left=281 top=56 time=100 accel=0 storage=ハートb textoff=0]üstü krem şantiyle öyle kusursuz bir simetriyle süslenmiş ki [waitvoice time=8300][movefg opacity=0 left=282 top=75 time=100 accel=0 storage=ハートa textoff=0][movefg opacity=255 left=281 top=56 time=100 accel=0 storage=ハートb textoff=0]her beyaz tepecik sanki kopyalanıp yerine yapıştırılmış gibi duran, [waitvoice time=10100][movefg opacity=255 left=282 top=75 time=100 accel=0 storage=ハートa textoff=0][movefg opacity=0 left=281 top=56 time=300 accel=0 storage=ハートb textoff=0]karşı koyulması imkansız, nihai, biricik pasta! [waitvoice time=11300][movefg opacity=0 left=282 top=75 time=100 accel=0 storage=ハートa textoff=0][movefg opacity=255 left=281 top=56 time=100 accel=0 storage=ハートb textoff=0]Kelimelerin anlatamayacağı bir an!"
+
+#. ses: SCH0414_SER_00ffa  (Sella)
+#: 学校・4日目-14.ks:406
+msgctxt "page32.2"
+msgid "...Ahhh, should such a horrific and lowly cake exist, simply thinking about it is enough to make my magic circuits collapse in upon themselves!”"
+msgstr "...Ahhh, böylesine korkunç ve aşağılık bir pasta var olsaydı, sırf düşünmek bile büyü devrelerimin kendi üstüne çökmesine yeterdi!”"
+
+#: 学校・4日目-14.ks:419
+msgctxt "page33.0"
+msgid "\"Kyaaaaaa!\" Sella screams in joy."
+msgstr "Sella sevinçten “Kyaaaaaa!” diye çığlık atıyor."
+
+#: 学校・4日目-14.ks:420
+msgctxt "page33.1"
+msgid "...Um. It sounds like the Einzbern's magic circuits have a fatal flaw or two in them somewhere."
+msgstr "...Şey. Anlaşılan Einzbern'lerin büyü devrelerinde bir iki tane ölümcül kusur var."
+
+#. ses: SCH0414_SER_00ffb  (Sella)
+#: 学校・4日目-14.ks:434
+msgctxt "page34.0"
+msgid "“Huh?! Liz! What has become of Emiya-sama!?”"
+msgstr "“Ha?! Liz! Emiya-sama'ya ne oldu!?”"
+
+#. ses: SCH0414_RIZ_00ffc  (Leysritt)
+#: 学校・4日目-14.ks:436
+msgctxt "page34.1"
+msgid "“Hallway. Like a deer. \"Taptaptap,\" like that.”"
+msgstr "“Koridor. Geyik gibi. “Tıptıptıp,” böyle.”"
+
+#. ses: SCH0414_SER_00ffd  (Sella)
+#: 学校・4日目-14.ks:439
+msgctxt "page34.2"
+msgid "“It can't be, was that just a feint...!?"
+msgstr "“Olamaz, sadece bir aldatmaca mıydı...!?"
+
+#. ses: SCH0414_SER_00ffe  (Sella)
+#: 学校・4日目-14.ks:441
+msgctxt "page34.3"
+msgid "Kuh, how cunning...! [waitvoice time=2200][chgfg textoff=0 time=200 storage=セラ02e(遠)]After him, Leysritt! We must not let him escape!”"
+msgstr "Kuh, ne kurnaz...! [waitvoice time=2200][chgfg textoff=0 time=200 storage=セラ02e(遠)]Peşinden, Leysritt! Kaçmasına izin vermemeliyiz!”"
+
+#. ses: SCH0414_SHI_00fff  (Shirou)
+#: 学校・4日目-14.ks:448
+msgctxt "page35.0"
+msgid "“...Did I do something to deserve this?”"
+msgstr "“...Bunu hak edecek ne yaptım?”"
+
+#: 学校・4日目-14.ks:449
+msgctxt "page35.1"
+msgid "Certainly nothing that I can remember, but since they're chasing me, I'd better run for it."
+msgstr "Hatırladığım hiçbir şey yok ama peşimde olduklarına göre tabanları yağlasam iyi olur."
+
+#: 学校・4日目-14.ks:450
+msgctxt "page35.2"
+msgid "Fortunately, this is not the castle, but the school. I shouldn't have any trouble losing them[line len=3]"
+msgstr "Neyse ki burası şato değil, okul. Onları atlatmakta zorlanmam herhalde[line len=3]"
+
+#. ses: SCH0414_SHI_01000  (Shirou)
+#: 学校・4日目-14.ks:475
+msgctxt "page36.0"
+msgid "“[line len=3], whew.”"
+msgstr "“[line len=3], uf.”"
+
+#: 学校・4日目-14.ks:476
+msgctxt "page36.1"
+msgid "I catch my breath and wipe the sweat off my forehead."
+msgstr "Nefesimi toparlayıp alnımdaki teri siliyorum."
+
+#: 学校・4日目-14.ks:477
+msgctxt "page36.2"
+msgid "I circle back around the club building and the auditorium before taking shelter in the archery range."
+msgstr "Kulüp binasının ve konferans salonunun arkasından dolanıp okçuluk alanına sığınıyorum."
+
+#: 学校・4日目-14.ks:481
+msgctxt "page37.0"
+msgid "By the time I'd finally shaken my pursuers, it was almost noon, and..."
+msgstr "Takipçilerimi nihayet atlattığımda neredeyse öğlen olmuştu ve..."
+
+#. ses: SCH0414_RIZ_01001  (Leysritt)
+#: 学校・4日目-14.ks:486
+msgctxt "page37.1"
+msgid "“Mm. Shirou, welcome.”"
+msgstr "“Mm. Shirou, hoş geldin.”"
+
+#: 学校・4日目-14.ks:488
+msgctxt "page37.2"
+msgid "Liz was already waiting for me at the range."
+msgstr "Liz beni okçuluk alanında çoktan bekliyordu."
+
+#. ses: SCH0414_SER_01002  (Sella)
+#: 学校・4日目-14.ks:500
+msgctxt "page38.0"
+msgid "“W-We found you... *huff*... [waitvoice time=2300]*huff*...[waitvoice time=3200][line len=3] E-[waitvoice time=3400]Emiya-sama, please do not [waitvoice time=6500]concern [waitvoice time=8100]yourself [waitvoice time=9000]with [waitvoice time=9300]us and proceed at your leisure.”"
+msgstr "“S-Sizi bulduk... *hah*... [waitvoice time=2300]*hah*...[waitvoice time=3200][line len=3] E-[waitvoice time=3400]Emiya-sama, lütfen [waitvoice time=6500]bizimle [waitvoice time=8100]ilgilenmeyin, [waitvoice time=9000]keyfinize [waitvoice time=9300]bakmaya devam edin.”"
+
+#: 学校・4日目-14.ks:501
+msgctxt "page38.1"
+msgid "Sella arrives, short of breath."
+msgstr "Sella nefes nefese içeri giriyor."
+
+#: 学校・4日目-14.ks:502
+msgctxt "page38.2"
+msgid "I'd heard she was hardly the athletic type, but to tail me all the way here would have taken a fair bit of energy. She must have quite some tenacity."
+msgstr "Pek atletik biri olmadığını duymuştum, beni ta buraya kadar takip etmek epey enerji istemiş olmalı. Hatırı sayılır bir azmi varmış."
+
+#: 学校・4日目-14.ks:503
+msgctxt "page38.3"
+msgid "...There's definitely something very wrong with those Einzbern magic circuits."
+msgstr "...Einzbern'lerin o büyü devrelerinde kesinlikle çok yanlış bir şeyler var."
+
+#. ses: SCH0414_SHI_01003  (Shirou)
+#: 学校・4日目-14.ks:509
+msgctxt "page39.0"
+msgid "“...All right, all right. I give up. Let's just settle down and eat. I'll split it with you two, so please be satisfied with that.”"
+msgstr "“...Tamam, tamam. Pes ediyorum. Hadi oturup yiyelim. İkinizle paylaşacağım, lütfen bununla yetinin.”"
+
+#: 学校・4日目-14.ks:522
+msgctxt "page39.1"
+msgid "...I see."
+msgstr "...Anlıyorum."
+
+#: 学校・4日目-14.ks:523
+msgctxt "page39.2"
+msgid "Sella may be another story, but Liz will be perfectly satisfied if I just share my lunch with her."
+msgstr "Sella ayrı bir mesele olabilir ama Liz, yemeğimi onunla paylaşmam yeterse gayet memnun olacak."
+
+#. ses: SCH0414_SER_01004  (Sella)
+#: 学校・4日目-14.ks:527
+msgctxt "page40.0"
+msgid "“I... [waitvoice time=1300]see... [waitvoice time=3600]*huff*... I [waitvoice time=6500]must also have nourishment [waitvoice time=9600]after this. [waitvoice time=11100]Today we will settle for Emiya-sama's cooking, [waitvoice time=13600]and call it research. [waitvoice time=15800]In-depth investigation to... [waitvoice time=18100]*huff*... [waitvoice time=19200]follow... [waitvoice time=20500]*huff*... [waitvoice time=21700]later.”"
+msgstr "“Anlıyorum... [waitvoice time=1300]demek... [waitvoice time=3600]*hah*... benim de [waitvoice time=6500]bunun ardından [waitvoice time=9600]beslenmem gerekiyor. [waitvoice time=11100]Bugünlük Emiya-sama'nın yemekleriyle yetinip [waitvoice time=13600]buna araştırma diyelim. [waitvoice time=15800]Derinlemesine inceleme... [waitvoice time=18100]*hah*... [waitvoice time=19200]sonra... [waitvoice time=20500]*hah*... [waitvoice time=21700]yapılacak.”"
+
+#: 学校・4日目-14.ks:533
+msgctxt "page40.1"
+msgid "Sella staggers towards the boxed lunch on wavering steps before finally collapsing in front of it."
+msgstr "Sella sendeleyen adımlarla yemek kutusuna doğru yürüyor ve sonunda önünde yere yığılıyor."
+
+#. ses: SCH0414_RIZ_01005  (Leysritt)
+#: 学校・4日目-14.ks:539
+msgctxt "page41.0"
+msgid "“Sella, don't hog."
+msgstr "“Sella, hepsini alma."
+
+#. ses: SCH0414_RIZ_01006  (Leysritt)
+#: 学校・4日目-14.ks:541
+msgctxt "page41.1"
+msgid "Shirou said, split it for two.”"
+msgstr "Shirou dedi, ikiye böl.”"
+
+#: 学校・4日目-14.ks:543
+msgctxt "page41.2"
+msgid "And as Liz sees it, there's none for me."
+msgstr "Ve Liz'e göre, bana hiçbir şey kalmıyor."
+
+#. ses: SCH0414_SHI_01007  (Shirou)
+#: 学校・4日目-14.ks:547
+msgctxt "page42.0"
+msgid "“...Well, if that's what it takes for you to leave me alone, it's fine, I guess.”"
+msgstr "“...Neyse, beni rahat bırakmanız için gereken buysa sorun değil galiba.”"
+
+#: 学校・4日目-14.ks:552
+msgctxt "page42.1"
+msgid "But that reminds me."
+msgstr "Ama bu bana hatırlattı."
+
+#: 学校・4日目-14.ks:553
+msgctxt "page42.2"
+msgid "What were these two doing here, anyway?"
+msgstr "Bu ikisi burada ne yapıyordu ki?"
+

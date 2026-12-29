@@ -1,0 +1,2682 @@
+# Fate/hollow ataraxia - 街・特別編-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街・特別編-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街・特別編-04.ks:5
+msgctxt "page0.0"
+msgid "...I promised to go out with Rider."
+msgstr "...Rider'la dışarı çıkacağıma söz vermiştim."
+
+#: 街・特別編-04.ks:6
+msgctxt "page0.1"
+msgid "The promise itself was for us to go shopping for clothes together with Sakura, but Rider seemed reluctant to go."
+msgstr "Aslında söz, Sakura'yla birlikte kıyafet alışverişine gitmekti ama Rider gitmeye gönülsüz görünüyordu."
+
+#. ses: CTYEH04_SHI_01ada  (Shirou)
+#: 街・特別編-04.ks:14
+msgctxt "page1.0"
+msgid "“Rider, got a minute?”"
+msgstr "“Rider, bir dakikan var mı?”"
+
+#. ses: CTYEH04_RAD_01adb  (Rider)
+#: 街・特別編-04.ks:16
+msgctxt "page1.1"
+msgid "“Shirou? Of course.”"
+msgstr "“Shirou? Elbette.”"
+
+#: 街・特別編-04.ks:21
+msgctxt "page1.2"
+msgid "As I hear her typically cool reply, I open the door."
+msgstr "Her zamanki serinkanlı cevabını duyunca kapıyı açıyorum."
+
+#: 街・特別編-04.ks:22
+msgctxt "page1.3"
+msgid "Rider has been idly resting in her room. It doesn't look like she has anything especially important to do."
+msgstr "Rider odasında boş boş dinleniyordu. Özellikle önemli bir işi varmış gibi görünmüyor."
+
+#. ses: CTYEH04_SHI_01adc  (Shirou)
+#: 街・特別編-04.ks:24
+msgctxt "page1.4"
+msgid "“Great. Are you free today, Rider?”"
+msgstr "“Harika. Bugün boş musun, Rider?”"
+
+#. ses: CTYEH04_RAD_01add  (Rider)
+#: 街・特別編-04.ks:29
+msgctxt "page2.0"
+msgid "“That is a difficult question. I daresay there are no tasks for me today.”"
+msgstr "“Bu zor bir soru. Bugün benim için bir görev olmadığını söyleyebilirim.”"
+
+#: 街・特別編-04.ks:30
+msgctxt "page2.1"
+msgid "She's absorbed in her reading as always. It's a convenient time to invite her out."
+msgstr "Her zamanki gibi okumasına dalmış. Onu dışarı davet etmek için uygun bir zaman."
+
+#. ses: CTYEH04_SHI_01ade  (Shirou)
+#: 街・特別編-04.ks:34
+msgctxt "page3.0"
+msgid "“In that case, do you want to go shopping with Sakura? Well, I'll be going as well.”"
+msgstr "“O zaman Sakura'yla alışverişe gitmek ister misin? Yani ben de geleceğim.”"
+
+#. ses: CTYEH04_RAD_01adf  (Rider)
+#: 街・特別編-04.ks:36
+msgctxt "page3.1"
+msgid "“...[wait canskip=false time=300][chgfg time=200 storage=ライダー私服04a(中) textoff=0][say storage=CTYEH04_RAD_01adf]Me too?”"
+msgstr "“...[wait canskip=false time=300][chgfg time=200 storage=ライダー私服04a(中) textoff=0][say storage=CTYEH04_RAD_01adf]Ben de mi?”"
+
+#: 街・特別編-04.ks:40
+msgctxt "page4.0"
+msgid "She gives a dubious reply."
+msgstr "Kuşkulu bir cevap veriyor."
+
+#: 街・特別編-04.ks:41
+msgctxt "page4.1"
+msgid "Well, naturally, it's unusual for the three of us to go out shopping together."
+msgstr "Eh, tabii, üçümüzün birlikte alışverişe çıkması alışılmadık."
+
+#. ses: CTYEH04_SHI_01ae0  (Shirou)
+#: 街・特別編-04.ks:45
+msgctxt "page5.0"
+msgid "“Yeah. Look, didn't I make all those promises before?”"
+msgstr "“Evet. Bak, daha önce onca söz vermemiş miydim?”"
+
+#. ses: CTYEH04_RAD_01ae1  (Rider)
+#: 街・特別編-04.ks:48
+msgctxt "page5.1"
+msgid "“*sigh*... I understand. Let me go check with Sakura first. Shirou, could you go wait by the entrance?”"
+msgstr "“*ah*... Anlıyorum. Önce gidip Sakura'ya sorayım. Shirou, siz girişte bekler misiniz?”"
+
+#: 街・特別編-04.ks:52
+msgctxt "page6.0"
+msgid "Like Sakura's servant that she is, Rider stands up."
+msgstr "Sakura'nın hizmetkarına yaraşır şekilde Rider ayağa kalkıyor."
+
+#: 街・特別編-04.ks:53
+msgctxt "page6.1"
+msgid "Girls always have to make all kinds of preparations. I guess I'll just have to go ahead and wait for them."
+msgstr "Kızların her zaman türlü hazırlık yapması gerekiyor. Sanırım önden gidip onları beklemem gerekecek."
+
+#: 街・特別編-04.ks:59
+msgctxt "page7.0"
+msgid "Somehow, Rider doesn't seem to be in a good mood."
+msgstr "Nedense Rider'ın keyfi yerinde değil gibi."
+
+#: 街・特別編-04.ks:60
+msgctxt "page7.1"
+msgid "As I thought, she suspects something... During the promise that night, Rider seemed disinterested to the very end."
+msgstr "Tahmin ettiğim gibi, bir şeylerden şüpheleniyor... O geceki söz sırasında Rider sonuna kadar ilgisiz görünmüştü."
+
+#: 街・特別編-04.ks:61
+msgctxt "page7.2"
+msgid "I feel a tinge of guilt for pushing her regardless."
+msgstr "Buna rağmen onu zorladığım için bir parça suçluluk duyuyorum."
+
+#: 街・特別編-04.ks:68
+msgctxt "page8.0"
+msgid "...And it's together with both Rider and Sakura, huh?"
+msgstr "...Hem de Rider ile Sakura'yla birlikte, ha?"
+
+#: 街・特別編-04.ks:69
+msgctxt "page8.1"
+msgid "I wonder what somebody watching us would think."
+msgstr "Bizi gören biri ne düşünür acaba?"
+
+#: 街・特別編-04.ks:70
+msgctxt "page8.2"
+msgid "They would probably guess that Rider is our guardian... Or maybe that Rider and Sakura are friends, and I'm Sakura's older brother... [seloop time=2500 storage=se046.wav]I wonder about that."
+msgstr "Muhtemelen Rider'ın velimiz olduğunu tahmin ederlerdi... Ya da belki Rider ile Sakura'nın arkadaş, benim de Sakura'nın ağabeyi olduğumu... [seloop time=2500 storage=se046.wav]Acaba."
+
+#: 街・特別編-04.ks:73
+msgctxt "page9.0"
+msgid "...Sakura is taking a pretty long time to get ready."
+msgstr "...Sakura'nın hazırlanması epey uzun sürüyor."
+
+#: 街・特別編-04.ks:74
+msgctxt "page9.1"
+msgid "The phone in the living room rang, but somebody answered it before I could get up."
+msgstr "Oturma odasındaki telefon çaldı ama ben kalkamadan biri açtı."
+
+#. ses: CTYEH04_SHI_01ae2  (Shirou)
+#: 街・特別編-04.ks:80
+msgctxt "page10.0"
+msgid "“...I wonder if we should have just met in Shinto.”"
+msgstr "“...Shinto'da buluşsaymışız keşke.”"
+
+#: 街・特別編-04.ks:81
+msgctxt "page10.1"
+msgid "I've been sitting by the door for a while now, checking the foldout ads in the morning newspaper..."
+msgstr "Bir süredir kapının yanında oturmuş, sabah gazetesinin katlamalı reklamlarına bakıyorum..."
+
+#. ses: CTYEH04_RAD_01ae3  (Rider)
+#: 街・特別編-04.ks:90
+msgctxt "page11.0"
+msgid "Rider was suddenly standing behind me."
+msgstr "Rider birden arkamda dikiliverdi."
+
+#: 街・特別編-04.ks:91
+msgctxt "page11.1"
+msgid "Startled, I jump back."
+msgstr "Ürküp geriye sıçrıyorum."
+
+#. ses: CTYEH04_SHI_01ae4  (Shirou)
+#: 街・特別編-04.ks:95
+msgctxt "page12.0"
+msgid "“W-What's wrong, Rider?"
+msgstr "“N-Ne oldu, Rider?"
+
+#. ses: CTYEH04_SHI_01ae5  (Shirou)
+#: 街・特別編-04.ks:97
+msgctxt "page12.1"
+msgid "Did you see an interesting ad?”"
+msgstr "İlginç bir reklam mı gördün?”"
+
+#. ses: CTYEH04_RAD_01ae6  (Rider)
+#: 街・特別編-04.ks:100
+msgctxt "page12.2"
+msgid "“...Well, this is rather difficult to say, Shirou.”"
+msgstr "“...Eh, bunu söylemek epey zor, Shirou.”"
+
+#: 街・特別編-04.ks:101
+msgctxt "page12.3"
+msgid "She's speaking strangely."
+msgstr "Tuhaf konuşuyor."
+
+#: 街・特別編-04.ks:102
+msgctxt "page12.4"
+msgid "Is there some kind of trouble, or[line len=3]"
+msgstr "Bir sorun mu var, yoksa[line len=3]"
+
+#. ses: CTYEH04_SAK_01ae7  (Sakura)
+#: 街・特別編-04.ks:113
+msgctxt "page13.0"
+msgid "“Sorry, Senpai!”"
+msgstr "“Özür dilerim, Senpai!”"
+
+#: 街・特別編-04.ks:114
+msgctxt "page13.1"
+msgid "A very flustered Sakura comes running up in her school uniform."
+msgstr "Epey telaşlı bir Sakura okul üniformasıyla koşarak geliyor."
+
+#: 街・特別編-04.ks:115
+msgctxt "page13.2"
+msgid "As I'm thinking, \"Hmm, going to Shinto in uniform? Well, it's not that strange,\" among other things, she hastily puts on her shoes[line len=3]"
+msgstr "Ben “Hmm, Shinto'ya üniformayla mı? Eh, o kadar da tuhaf değil,” falan diye düşünürken o aceleyle ayakkabılarını giyiyor[line len=3]"
+
+#. ses: CTYEH04_RAD_01ae8  (Rider)
+#: 街・特別編-04.ks:121
+msgctxt "page14.0"
+msgid "“Sakura, the shoehorn.”"
+msgstr "“Sakura, ayakkabı çekeceği.”"
+
+#. ses: CTYEH04_SAK_01ae9  (Sakura)
+#: 街・特別編-04.ks:124
+msgctxt "page14.1"
+msgid "“Thanks, Rider! Ah, sorry, Senpai. Some urgent business came up at the archery club and I need to run to school... so...”"
+msgstr "“Sağ ol, Rider! Ah, özür dilerim, Senpai. Okçuluk kulübünde acil bir iş çıktı, okula koşmam gerekiyor... o yüzden...”"
+
+#. ses: CTYEH04_RAD_01aea  (Rider)
+#: 街・特別編-04.ks:130
+msgctxt "page14.2"
+msgid "“Sakura is saying that we cannot go shopping together.”"
+msgstr "“Sakura birlikte alışverişe gidemeyeceğimizi söylüyor.”"
+
+#: 街・特別編-04.ks:133
+msgctxt "page15.0"
+msgid "Rider adds, as Sakura flies out the door. Just as she's leaving the house, Sakura turns back[line len=3]"
+msgstr "Sakura kapıdan fırlarken Rider ekliyor. Tam evden çıkarken Sakura geri dönüyor[line len=3]"
+
+#. ses: CTYEH04_SAK_01aeb  (Sakura)
+#: 街・特別編-04.ks:142
+msgctxt "page16.0"
+msgid "“Senpai, please take care of Rider for today!"
+msgstr "“Senpai, lütfen bugün Rider'a göz kulak ol!"
+
+#. ses: CTYEH04_SAK_01aec  (Sakura)
+#: 街・特別編-04.ks:144
+msgctxt "page16.1"
+msgid "Alright, I'm off～!”"
+msgstr "Pekala, ben kaçtım～!”"
+
+#. ses: CTYEH04_RAD_01aed  (Rider)
+#: 街・特別編-04.ks:151
+msgctxt "page17.0"
+msgid "“Have a good trip[line len=3]Watch out for traffic.”"
+msgstr "“İyi yolculuklar[line len=3]Trafiğe dikkat et.”"
+
+#. ses: CTYEH04_SAK_01aee  (Sakura)
+#: 街・特別編-04.ks:156
+msgctxt "page17.1"
+msgid "“Okay!”"
+msgstr "“Tamam!”"
+
+#: 街・特別編-04.ks:159
+msgctxt "page18.0"
+msgid "Sakura runs off in a big hurry."
+msgstr "Sakura büyük bir telaşla koşarak gidiyor."
+
+#: 街・特別編-04.ks:160
+msgctxt "page18.1"
+msgid "Since being appointed the captain of the archery club, she's become a lot more spirited."
+msgstr "Okçuluk kulübü kaptanı atandığından beri çok daha canlı oldu."
+
+#: 街・特別編-04.ks:161
+msgctxt "page18.2"
+msgid "Before, she would have been really dejected about not being able to go. It's a very welcome change."
+msgstr "Eskiden gidemeyeceği için cidden üzülürdü. Bu çok hoş bir değişiklik."
+
+#: 街・特別編-04.ks:162
+msgctxt "page18.3"
+msgid "Uh, anyway, telling me to take care of Rider..."
+msgstr "Şey, her neyse, Rider'a göz kulak olmamı söylemek..."
+
+#. ses: CTYEH04_SHI_01af0  (Shirou)
+#: 街・特別編-04.ks:169
+msgctxt "page19.0"
+msgid "“So, looks like you're left with me, Rider.”"
+msgstr "“Eee, görünüşe göre bana kaldın, Rider.”"
+
+#: 街・特別編-04.ks:170
+msgctxt "page19.1"
+msgid "The silence is painful."
+msgstr "Sessizlik acı veriyor."
+
+#: 街・特別編-04.ks:171
+msgctxt "page19.2"
+msgid "The original plan was to go with both Sakura and Rider. However, the crucial member, Sakura, has now gone missing. I don't want to exaggerate, but I'm not good at dealing with sudden accidents like these."
+msgstr "Asıl plan hem Sakura hem Rider'la gitmekti. Ne var ki kilit isim Sakura şimdi ortadan kayboldu. Abartmak istemem ama böyle ani kazalarla başa çıkmakta iyi değilim."
+
+#. ses: CTYEH04_RAD_01af1  (Rider)
+#: 街・特別編-04.ks:177
+msgctxt "page20.0"
+msgid "“Seeing as she was in a hurry, I had only offered to see her off, and did not have a chance to ask about the two of us.”"
+msgstr "“Acelesi olduğunu görünce yalnızca onu uğurlamayı teklif ettim, ikimiz hakkında sormaya fırsatım olmadı.”"
+
+#. ses: CTYEH04_SHI_01af2  (Shirou)
+#: 街・特別編-04.ks:179
+msgctxt "page20.1"
+msgid "“I'm wondering if this is really okay too."
+msgstr "“Ben de bunun gerçekten uygun olup olmadığını merak ediyorum."
+
+#. ses: CTYEH04_SHI_01af3  (Shirou)
+#: 街・特別編-04.ks:181
+msgctxt "page20.2"
+msgid "...Hmm, what to do...”"
+msgstr "...Hmm, ne yapsam...”"
+
+#: 街・特別編-04.ks:185
+msgctxt "page21.0"
+msgid "...I'm a bit lost here."
+msgstr "...Biraz afalladım."
+
+#: 街・特別編-04.ks:187
+msgctxt "page21.1"
+msgid "We stand by the door, utterly bewildered. There's definitely something off about just the two of us going shopping together."
+msgstr "Tamamen şaşkın halde kapının yanında dikiliyoruz. İkimizin birlikte alışverişe gitmesinde kesinlikle bir gariplik var."
+
+#: 街・特別編-04.ks:188
+msgctxt "page21.2"
+msgid "It doesn't even compare to going out with Illya. No, even if it was someone like Saber, this is still weirder on a whole new level."
+msgstr "Illya'yla dışarı çıkmaya benzemiyor bile. Yok, Saber gibi biri olsa bile bu bambaşka bir düzeyde tuhaf."
+
+#: 街・特別編-04.ks:189
+msgctxt "page21.3"
+msgid "Rider, whom Sakura left in my care, is just as confused."
+msgstr "Sakura'nın bana emanet ettiği Rider da en az benim kadar şaşkın."
+
+#. ses: CTYEH04_RAD_01af4  (Rider)
+#: 街・特別編-04.ks:195
+msgctxt "page22.0"
+msgid "“...What will we do, Shirou?”"
+msgstr "“...Ne yapacağız, Shirou?”"
+
+#. ses: CTYEH04_SHI_01af5  (Shirou)
+#: 街・特別編-04.ks:197
+msgctxt "page22.1"
+msgid "“...We could put off shopping until another day.”"
+msgstr "“...Alışverişi başka güne erteleyebiliriz.”"
+
+#. ses: CTYEH04_RAD_01af6  (Rider)
+#: 街・特別編-04.ks:200
+msgctxt "page22.2"
+msgid "“I think that would be fine as well.”"
+msgstr "“Sanırım o da uygun olur.”"
+
+#. ses: CTYEH04_SHI_01af7  (Shirou)
+#: 街・特別編-04.ks:204
+msgctxt "page23.0"
+msgid "“However, after Sakura told me to take care of you, if we just spend all day eating snacks in front of the TV, you know how disappointed she'll be.”"
+msgstr "“Ne var ki Sakura sana göz kulak olmamı söyledikten sonra bütün günü televizyon karşısında atıştırarak geçirirsek ne kadar hayal kırıklığına uğrar biliyorsun.”"
+
+#. ses: CTYEH04_RAD_01af8  (Rider)
+#: 街・特別編-04.ks:207
+msgctxt "page23.1"
+msgid "“That is...”"
+msgstr "“O...”"
+
+#. ses: CTYEH04_SAK_01af9  (Sakura)
+#: 街・特別編-04.ks:217
+msgctxt "page24.0"
+msgid "“\"Geez, why wouldn't you go with Rider, Senpai!? We've waited so long for a chance like this, so please escort [shock vmax=20 time=400 count=-4]her properly.\""
+msgstr "““Ya, neden Rider'la gitmedin ki, Senpai!? Böyle bir fırsatı o kadar bekledik, lütfen ona [shock vmax=20 time=400 count=-4]doğru düzgün eşlik et.”"
+
+#. ses: CTYEH04_SAK_01afa  (Sakura)
+#: 街・特別編-04.ks:218
+msgctxt "page24.1"
+msgid "\"Rider is a girl too, so she needs to spread her wings in Shinto once in a while. [waitvoice time=6090][chgfg time=300 storage=桜私服04d(近) textoff=0]Senpai, even though you always bother with Saber, you treat Rider so coldly. [waitvoice time=12274][chgfg time=300 storage=桜私服15c(近) textoff=0]Fine, fine, I guess I've misjudged you all along, Senpai. [waitvoice time=16831][chgfg time=300 storage=桜私服13d(近) textoff=0]Hmph, Rider and I are just good-for-nothing outcasts to you, figures!\" [waitvoice time=24041][shock vmax=20 time=400 count=-4]is what she'll say!”"
+msgstr "“Rider da bir kız, arada bir Shinto'da kanatlarını açması gerek. [waitvoice time=6090][chgfg time=300 storage=桜私服04d(近) textoff=0]Senpai, Saber'la hep ilgilenirken Rider'a çok soğuk davranıyorsun. [waitvoice time=12274][chgfg time=300 storage=桜私服15c(近) textoff=0]Peki peki, demek bunca zaman seni yanlış tanımışım, Senpai. [waitvoice time=16831][chgfg time=300 storage=桜私服13d(近) textoff=0]Hıh, Rider ile ben senin gözünde işe yaramaz iki dışlanmışız, belliydi zaten!” [waitvoice time=24041][shock vmax=20 time=400 count=-4]diyecek o!”"
+
+#. ses: CTYEH04_RAD_01afb  (Rider)
+#: 街・特別編-04.ks:229
+msgctxt "page25.0"
+msgid "That's not right."
+msgstr "Bu doğru değil."
+
+#: 街・特別編-04.ks:230
+msgctxt "page25.1"
+msgid "This is more than just disappointment, it's plain sulking."
+msgstr "Bu hayal kırıklığının ötesinde, düpedüz küsmek."
+
+#. ses: CTYEH04_RAD_01afc  (Rider)
+#: 街・特別編-04.ks:236
+msgctxt "page26.0"
+msgid "“I am personally fine with it, but...”"
+msgstr "“Benim açımdan sorun değil ama...”"
+
+#. ses: CTYEH04_SHI_01afd  (Shirou)
+#: 街・特別編-04.ks:238
+msgctxt "page26.1"
+msgid "“Sorry, my bad. No, Sakura had a point... Umm, Rider.”"
+msgstr "“Pardon, hata bende. Yok, Sakura haklı... Şey, Rider.”"
+
+#: 街・特別編-04.ks:239
+msgctxt "page26.2"
+msgid "\"What?\" her gaze says as she looks at me."
+msgstr "Bana bakan gözleri “Ne?” diyor."
+
+#: 街・特別編-04.ks:240
+msgctxt "page26.3"
+msgid "Well, time to gather up my courage."
+msgstr "Eh, cesaretimi toplama vakti."
+
+#. ses: CTYEH04_SHI_01afe  (Shirou)
+#: 街・特別編-04.ks:244
+msgctxt "page27.0"
+msgid "“If it's all right with you, let's go out together.”"
+msgstr "“Senin için sakıncası yoksa birlikte çıkalım.”"
+
+#. ses: CTYEH04_RAD_01aff  (Rider)
+#: 街・特別編-04.ks:247
+msgctxt "page27.1"
+msgid "“...Just with me? What about Saber or Taiga?”"
+msgstr "“...Sadece benimle mi? Saber ya da Taiga ne olacak?”"
+
+#: 街・特別編-04.ks:248
+msgctxt "page27.2"
+msgid "Adding more people to our party now would be strange."
+msgstr "Şimdi gruba daha fazla kişi eklemek tuhaf olur."
+
+#: 街・特別編-04.ks:250
+msgctxt "page27.3"
+msgid "Shaking her head, it looks like she's finally given up."
+msgstr "Başını iki yana sallıyor, sonunda pes etmiş gibi."
+
+#. ses: CTYEH04_RAD_01b00  (Rider)
+#: 街・特別編-04.ks:256
+msgctxt "page28.0"
+msgid "“...I understand. If that is your wish, Shirou, I shall accompany you.”"
+msgstr "“...Anlıyorum. Eğer dileğiniz buysa, Shirou, size eşlik edeceğim.”"
+
+#. ses: CTYEH04_SHI_01b01  (Shirou)
+#: 街・特別編-04.ks:258
+msgctxt "page28.1"
+msgid "“It's decided then[line len=3]Are you ready to go?”"
+msgstr "“O zaman anlaştık[line len=3]Gitmeye hazır mısın?”"
+
+#. ses: CTYEH04_RAD_01b02  (Rider)
+#: 街・特別編-04.ks:261
+msgctxt "page28.2"
+msgid "“Yes, I am always prepared.”"
+msgstr "“Evet, her zaman hazırım.”"
+
+#: 街・特別編-04.ks:265
+msgctxt "page29.0"
+msgid "Somehow I think that's something only a naturally beautiful woman could say."
+msgstr "Nedense bunu ancak doğal güzelliği olan bir kadın söyleyebilir gibi geliyor."
+
+#: 街・特別編-04.ks:266
+msgctxt "page29.1"
+msgid "You'd think that one would wear something more fashionable or bold for an outing like this... But then, Rider's problem is that she doesn't have anything like that."
+msgstr "Böyle bir çıkış için insan daha şık ya da iddialı bir şey giyer diye düşünürsün... Ama Rider'ın sorunu, öyle bir şeyi olmaması."
+
+#. ses: CTYEH04_RAD_01b03  (Rider)
+#: 街・特別編-04.ks:272
+msgctxt "page30.0"
+msgid "“What is the matter? Shirou, you seem worried.”"
+msgstr "“Ne oldu? Shirou, endişeli görünüyorsunuz.”"
+
+#. ses: CTYEH04_SHI_01b04  (Shirou)
+#: 街・特別編-04.ks:274
+msgctxt "page30.1"
+msgid "“It's nothing. Why don't we go to the Mount Miyama shopping district... No, how about Shinto?”"
+msgstr "“Yok bir şey. Miyama Dağı çarşısına gitsek... Yok, Shinto'ya ne dersin?”"
+
+#: 街・特別編-04.ks:275
+msgctxt "page30.2"
+msgid "In my haste our schedule has returned to a blank slate once again."
+msgstr "Telaşımdan programımız yine bomboş bir sayfaya döndü."
+
+#: 街・特別編-04.ks:276
+msgctxt "page30.3"
+msgid "Well, I'll take her out to Shinto, and I'm sure I'll think of something there."
+msgstr "Neyse, onu Shinto'ya götürürüm, orada bir şey akıl ederim eminim."
+
+#: 街・特別編-04.ks:287
+msgctxt "page31.0"
+msgid "Now then... I notice this all the time, but Rider attracts attention. It's a somewhat different matter than with Saber."
+msgstr "Peki o zaman... Bunu hep fark ediyorum ama Rider dikkat çekiyor. Saber'ınkinden biraz farklı bir durum."
+
+#: 街・特別編-04.ks:288
+msgctxt "page31.1"
+msgid "Saber just has that charming air about her, but with Rider we're more likely to inspire looks of jealousy."
+msgstr "Saber'ın sadece o sevimli havası var, Rider'la ise kıskanç bakışlara yol açmamız daha muhtemel."
+
+#. ses: CTYEH04_RAD_01b05  (Rider)
+#: 街・特別編-04.ks:294
+msgctxt "page32.0"
+msgid "“Shirou. We have finally arrived, but do we have anything planned for today?”"
+msgstr "“Shirou. Nihayet vardık, peki bugün için bir planımız var mı?”"
+
+#. ses: CTYEH04_SHI_01b06  (Shirou)
+#: 街・特別編-04.ks:296
+msgctxt "page32.1"
+msgid "“Hmm. I haven't thought that far ahead.”"
+msgstr "“Hmm. O kadar ileriyi düşünmedim.”"
+
+#: 街・特別編-04.ks:297
+msgctxt "page32.2"
+msgid "At first, I had only thought of going shopping with Sakura."
+msgstr "Başta sadece Sakura'yla alışverişe gitmeyi düşünmüştüm."
+
+#: 街・特別編-04.ks:298
+msgctxt "page32.3"
+msgid "Her first and foremost worry would be to make sure the three of us are enjoying ourselves together."
+msgstr "Onun ilk ve en büyük kaygısı üçümüzün birlikte iyi vakit geçirdiğinden emin olmak olurdu."
+
+#: 街・特別編-04.ks:299
+msgctxt "page32.4"
+msgid "Unfortunately, Rider and I are a poor match for just having fun."
+msgstr "Ne yazık ki Rider ile ben sırf eğlenmek için pek uyumlu değiliz."
+
+#: 街・特別編-04.ks:300
+msgctxt "page32.5"
+msgid "I'm just the way I am, while Rider thinks of Sakura first. How we would have fun together is beyond me."
+msgstr "Ben neysem oyum, Rider ise önce Sakura'yı düşünür. İkimiz birlikte nasıl eğleniriz, aklım almıyor."
+
+#. ses: CTYEH04_RAD_01b07  (Rider)
+#: 街・特別編-04.ks:306
+msgctxt "page33.0"
+msgid "“...This city is quite busy as always.”"
+msgstr "“...Bu şehir her zamanki gibi epey kalabalık.”"
+
+#. ses: CTYEH04_SHI_01b08  (Shirou)
+#: 街・特別編-04.ks:308
+msgctxt "page33.1"
+msgid "“Rider, what about your hometown... Ah, it wouldn't be the same at all, would it?”"
+msgstr "“Rider, peki ya senin memleketin... Ah, hiç aynı olmaz, değil mi?”"
+
+#: 街・特別編-04.ks:309
+msgctxt "page33.2"
+msgid "I can't even begin to imagine what the Mediterranean Sea was like during the Age of Gods."
+msgstr "Tanrılar Çağı'nda Akdeniz nasıldı, hayal bile edemiyorum."
+
+#. ses: CTYEH04_RAD_01b09  (Rider)
+#: 街・特別編-04.ks:315
+msgctxt "page34.0"
+msgid "“Well then, we will only be getting in people's way if we stand here. Let us move, Shirou.”"
+msgstr "“Peki öyleyse, burada durursak yalnızca insanlara engel oluruz. Yürüyelim, Shirou.”"
+
+#. ses: CTYEH04_SHI_01b0a  (Shirou)
+#: 街・特別編-04.ks:317
+msgctxt "page34.1"
+msgid "“I agree. Yeah, let's go over there.”"
+msgstr "“Katılıyorum. Evet, şu tarafa gidelim.”"
+
+#: 街・特別編-04.ks:318
+msgctxt "page34.2"
+msgid "For now, there's still some time before lunch."
+msgstr "Şimdilik öğle yemeğine daha biraz vakit var."
+
+#: 街・特別編-04.ks:319
+msgctxt "page34.3"
+msgid "It will be hard to find our way around during lunchtime however, so first[line len=3]"
+msgstr "Ancak öğle saatinde yolumuzu bulmak zor olacak, o yüzden önce[line len=3]"
+
+#. ses: CTYEH04_SHI_01b0b  (Shirou)
+#: 街・特別編-04.ks:323
+msgctxt "page35.0"
+msgid "“Let's have lunch, while the crowds aren't too bad.”"
+msgstr "“Kalabalık fazla olmadan öğle yemeği yiyelim.”"
+
+#. ses: CTYEH04_RAD_01b0c  (Rider)
+#: 街・特別編-04.ks:326
+msgctxt "page35.1"
+msgid "“Understood. If you could recommend a place, I would gladly follow you, Shirou.”"
+msgstr "“Anlaşıldı. Bir yer önerirseniz sizi seve seve takip ederim, Shirou.”"
+
+#: 街・特別編-04.ks:330
+msgctxt "page36.0"
+msgid "Even after being told that, I still don't know what to do... It figures that the pub I used to work at wouldn't be open, so I've no choice but to choose from the places I've heard about from Tohsaka and Sakura."
+msgstr "Bunu duyduktan sonra bile ne yapacağımı bilemiyorum... Belli ki eskiden çalıştığım meyhane açık değildir, o yüzden Tohsaka ile Sakura'dan duyduğum yerlerden birini seçmekten başka çarem yok."
+
+#. ses: CTYEH04_RAD_01b0d  (Rider)
+#: 街・特別編-04.ks:336
+msgctxt "page37.0"
+msgid "“Shirou? I am not as picky as Saber when it comes to food, so please relax.”"
+msgstr "“Shirou? Yemek konusunda Saber kadar seçici değilim, o yüzden rahat olun.”"
+
+#: 街・特別編-04.ks:337
+msgctxt "page37.1"
+msgid "Rider easily says something that would make Saber indignant with rage if she ever were to overhear it."
+msgstr "Rider, Saber bir duysa öfkeden köpüreceği bir şeyi kolayca söyleyiveriyor."
+
+#: 街・特別編-04.ks:338
+msgctxt "page37.2"
+msgid "...No, Saber isn't with us. A big relief."
+msgstr "...Yok, Saber yanımızda değil. Büyük rahatlama."
+
+#: 街・特別編-04.ks:349
+msgctxt "page38.0"
+msgid "We order the hot sandwich early lunch combo."
+msgstr "Sıcak sandviçli erken öğle menüsünü sipariş ediyoruz."
+
+#: 街・特別編-04.ks:350
+msgctxt "page38.1"
+msgid "I brought Rider to this cafe, doing our best to not stand out. Whether it's with Saber or Rider, when we stand in line together I just make her look even better."
+msgstr "Rider'ı bu kafeye getirdim, elimizden geldiğince dikkat çekmemeye çalışıyoruz. İster Saber'la ister Rider'la sırada beklerken, yanımda durunca ancak onların daha da güzel görünmesini sağlıyorum."
+
+#: 街・特別編-04.ks:353
+msgctxt "page39.0"
+msgid "I already dread the inevitable, \"Hey Emiya, who was that beauty with the super long hair you were together with during the weekend? A new girlfriend?\""
+msgstr "Kaçınılmaz soruyu şimdiden korkuyla bekliyorum: “Hey Emiya, hafta sonu yanındaki o upuzun saçlı güzel kimdi? Yeni sevgilin mi?”"
+
+#: 街・特別編-04.ks:354
+msgctxt "page39.1"
+msgid "And if you're going to call her my new girlfriend, just who is my old girlfriend supposed to be?"
+msgstr "Hem ona yeni sevgilim diyeceksen eski sevgilim kim oluyor ki?"
+
+#. ses: CTYEH04_SHI_01b0e  (Shirou)
+#: 街・特別編-04.ks:357
+msgctxt "page40.0"
+msgid "“..................[say storage=CTYEH04_SHI_01b0e]No way, would that be Fuji-nee?”"
+msgstr "“..................[say storage=CTYEH04_SHI_01b0e]Yok artık, yoksa Fuji-nee mi?”"
+
+#. ses: CTYEH04_RAD_01b0f  (Rider)
+#: 街・特別編-04.ks:360
+msgctxt "page40.1"
+msgid "“Up until now it has certainly seemed that way, but saying so would be a disservice to Sakura, would it not?”"
+msgstr "“Şimdiye kadar öyle göründüğü kesin ama bunu söylemek Sakura'ya haksızlık olur, değil mi?”"
+
+#: 街・特別編-04.ks:361
+msgctxt "page40.2"
+msgid "How did Rider answer that so precisely?"
+msgstr "Rider buna nasıl bu kadar tam isabetle cevap verdi?"
+
+#: 街・特別編-04.ks:362
+msgctxt "page40.3"
+msgid "I'm worried that I might have been seen through by those Mystic Eyes behind her glasses and blurted out something I shouldn't have."
+msgstr "Gözlüklerinin ardındaki o Mistik Gözlerle içimi okumuş ve söylememem gereken bir şeyi ağzımdan kaçırmış olabilirim diye endişeleniyorum."
+
+#. ses: CTYEH04_RAD_01b10  (Rider)
+#: 街・特別編-04.ks:368
+msgctxt "page41.0"
+msgid "“In a setting like this, Sakura matches you much better than I. However, for you to say that I do not suit you as well as Taiga makes it a matter of my personal honor.”"
+msgstr "“Böyle bir ortamda Sakura size benden çok daha fazla yakışıyor. Ancak size Taiga kadar yakışmadığımı söylemeniz, bunu benim için kişisel bir onur meselesi yapar.”"
+
+#: 街・特別編-04.ks:371
+msgctxt "page42.0"
+msgid "I weakly sigh in response to Rider's assertion."
+msgstr "Rider'ın iddiasına karşılık halsizce iç geçiriyorum."
+
+#: 街・特別編-04.ks:374
+msgctxt "page42.1"
+msgid "In her head, Rider has constructed a hierarchy of the people in my house, with Sakura at the top. Though Rider puts herself lower down, she doesn't seem too impressed with having Fuji-nee above her."
+msgstr "Rider kafasında evimdeki insanların bir hiyerarşisini kurmuş, en tepede de Sakura var. Kendini aşağıya koysa da Fuji-nee'nin kendisinden yukarıda olmasından pek hoşnut görünmüyor."
+
+#. ses: CTYEH04_SHI_01b11  (Shirou)
+#: 街・特別編-04.ks:380
+msgctxt "page43.0"
+msgid "“Fuji-nee and I are like brother and sister... I guess it's that way with you too, Rider.”"
+msgstr "“Fuji-nee ile ben abla kardeş gibiyiz... Sanırım seninle de öyle, Rider.”"
+
+#: 街・特別編-04.ks:381
+msgctxt "page43.1"
+msgid "Suddenly, I imagine us as an office lady cousin or sister and younger grade school brother."
+msgstr "Birden ikimizi ofis çalışanı bir kuzen ya da abla ile ilkokul çağındaki küçük erkek kardeş olarak hayal ediyorum."
+
+#: 街・特別編-04.ks:382
+msgctxt "page43.2"
+msgid "Rider casually looks around the inside of the cafe. \"Is that so,\" her tone of voice says, though it isn't really clear."
+msgstr "Rider kafenin içine şöyle bir göz gezdiriyor. Pek net olmasa da ses tonu “Öyle mi?” diyor."
+
+#. ses: CTYEH04_RAD_01b12  (Rider)
+#: 街・特別編-04.ks:390
+msgctxt "page44.0"
+msgid "“Though I may not look it, I'm actually a younger sister...”"
+msgstr "“Öyle görünmeyebilirim ama aslında küçük kardeşim...”"
+
+#: 街・特別編-04.ks:391
+msgctxt "page44.1"
+msgid "Rider blurts out something incomprehensible."
+msgstr "Rider anlaşılmaz bir şeyi ağzından kaçırıyor."
+
+#: 街・特別編-04.ks:392
+msgctxt "page44.2"
+msgid "If I had a younger sister who was superior to me in every way like her, it'd be a real problem for me."
+msgstr "Onun gibi her bakımdan benden üstün bir küçük kız kardeşim olsaydı, gerçekten başım dertte olurdu."
+
+#: 街・特別編-04.ks:393
+msgctxt "page44.3"
+msgid "Not because she'd be muscling in on Illya's territory, but because I would have no idea how to deal with it."
+msgstr "Illya'nın alanına el atacağından değil, onunla nasıl başa çıkacağımı hiç bilemeyeceğimden."
+
+#. ses: CTYEH04_RAD_01b13  (Rider)
+#: 街・特別編-04.ks:399
+msgctxt "page45.0"
+msgid "“Shirou. Your face says that you would be troubled if I were your younger sister.”"
+msgstr "“Shirou. Yüzünüz, küçük kız kardeşiniz olsaydım başınızın derde gireceğini söylüyor.”"
+
+#. ses: CTYEH04_SHI_01b14  (Shirou)
+#: 街・特別編-04.ks:401
+msgctxt "page45.1"
+msgid "“Ah[line len=3]Well, you're pretty sharp, Rider. Sorry.”"
+msgstr "“Ah[line len=3]Eh, epey keskinsin, Rider. Kusura bakma.”"
+
+#: 街・特別編-04.ks:402
+msgctxt "page45.2"
+msgid "...I reflect."
+msgstr "...Kendimi sorguluyorum."
+
+#: 街・特別編-04.ks:403
+msgctxt "page45.3"
+msgid "Not on whether Rider is like a sister right now, but on how immature I am."
+msgstr "Rider'ın şu an kardeş gibi olup olmadığını değil, ne kadar toy olduğumu."
+
+#: 街・特別編-04.ks:404
+msgctxt "page45.4"
+msgid "If Rider says \"I'm a younger sister too,\" then that's the way it is."
+msgstr "Rider “ben de küçük kardeşim” diyorsa öyledir."
+
+#. ses: CTYEH04_SHI_01b15  (Shirou)
+#: 街・特別編-04.ks:408
+msgctxt "page46.0"
+msgid "“A-Ahem."
+msgstr "“Ö-Öhöm."
+
+#. ses: CTYEH04_SHI_01b16  (Shirou)
+#: 街・特別編-04.ks:410
+msgctxt "page46.1"
+msgid "...So, what should we do after this, Rider?”"
+msgstr "...Eee, bundan sonra ne yapalım, Rider?”"
+
+#. ses: CTYEH04_RAD_01b17  (Rider)
+#: 街・特別編-04.ks:414
+msgctxt "page46.2"
+msgid "I don't think it was that unexpected of a question, but there's no response either."
+msgstr "O kadar beklenmedik bir soru olduğunu sanmıyorum ama cevap da gelmiyor."
+
+#. ses: CTYEH04_RAD_01b18  (Rider)
+#: 街・特別編-04.ks:420
+msgctxt "page47.0"
+msgid "“What would you like to do, Shirou?”"
+msgstr "“Siz ne yapmak istersiniz, Shirou?”"
+
+#. ses: CTYEH04_SHI_01b19  (Shirou)
+#: 街・特別編-04.ks:422
+msgctxt "page47.1"
+msgid "“Me? Well[line len=3]”"
+msgstr "“Ben mi? Eh[line len=3]”"
+
+#: 街・特別編-04.ks:423
+msgctxt "page47.2"
+msgid "We were really supposed to be heading somewhere with Sakura. Umm, that would be..."
+msgstr "Aslında Sakura'yla bir yere gidecektik. Şey, orası..."
+
+#. ses: CTYEH04_SHI_01b1a  (Shirou)
+#: 街・特別編-04.ks:427
+msgctxt "page48.0"
+msgid "“I remember. We were supposed to pick some clothes for you, originally.”"
+msgstr "“Hatırladım. Aslında sana kıyafet seçecektik.”"
+
+#. ses: CTYEH04_RAD_01b1b  (Rider)
+#: 街・特別編-04.ks:431
+msgctxt "page48.1"
+msgid "She stiffens so much that even a passerby would notice."
+msgstr "Öyle bir kaskatı kesiliyor ki yoldan geçen biri bile fark ederdi."
+
+#: 街・特別編-04.ks:432
+msgctxt "page48.2"
+msgid "Back then I recommended that she go shopping with Sakura as well, but Rider was obstinate right up to the end."
+msgstr "O zaman da Sakura'yla alışverişe gitmesini önermiştim ama Rider sonuna kadar inat etmişti."
+
+#. ses: CTYEH04_RAD_01b1c  (Rider)
+#: 街・特別編-04.ks:438
+msgctxt "page49.0"
+msgid "“It is nice of you and Sakura to go out of your way for me, but I can pick my own clothes.”"
+msgstr "“Sakura ve sizin benim için bu kadar zahmete girmeniz hoş ama kıyafetlerimi kendim seçebilirim.”"
+
+#. ses: CTYEH04_SHI_01b1d  (Shirou)
+#: 街・特別編-04.ks:440
+msgctxt "page49.1"
+msgid "“No, you could do that... but Sakura and I decided that we wanted to see you in different outfits.”"
+msgstr "“Yok, seçebilirsin tabii... ama Sakura'yla ben seni farklı kıyafetlerde görmek istediğimize karar verdik.”"
+
+#: 街・特別編-04.ks:441
+msgctxt "page49.2"
+msgid "I try putting on a downcast face that says, \"Is it no good?\", as I ask her."
+msgstr "“Olmaz mı?” diyen mahzun bir yüz takınmaya çalışarak soruyorum."
+
+#: 街・特別編-04.ks:442
+msgctxt "page49.3"
+msgid "Even though I hang my head, Rider's reply is cool."
+msgstr "Başımı önüme eğsem de Rider'ın cevabı soğukkanlı."
+
+#. ses: CTYEH04_RAD_01b1e  (Rider)
+#: 街・特別編-04.ks:448
+msgctxt "page50.0"
+msgid "“...I do not think you will get to see what you hoped for.”"
+msgstr "“...Umduğunuzu göreceğinizi sanmıyorum.”"
+
+#. ses: CTYEH04_SHI_01b1f  (Shirou)
+#: 街・特別編-04.ks:450
+msgctxt "page50.1"
+msgid "“Sure I will. You're underestimating yourself, Rider. It'll be fine, some people are still cute even though they're tall.”"
+msgstr "“Göreceğim tabii. Kendini küçümsüyorsun, Rider. Sorun olmaz, bazı insanlar uzun boylu olsa da sevimlidir.”"
+
+#. ses: CTYEH04_RAD_01b20  (Rider)
+#: 街・特別編-04.ks:453
+msgctxt "page50.2"
+msgid "“I would not go so far as to say that. Sakura is definitely the cute one. I do not mind that.”"
+msgstr "“O kadarını söylemezdim. Sevimli olan kesinlikle Sakura. Bunda bir sakınca görmüyorum.”"
+
+#: 街・特別編-04.ks:458
+msgctxt "page51.0"
+msgid "How blunt."
+msgstr "Ne kadar da dobra."
+
+#: 街・特別編-04.ks:459
+msgctxt "page51.1"
+msgid "Looks like all I did was make her hate it even more."
+msgstr "Yaptığım tek şey ondan daha da nefret etmesini sağlamak olmuş gibi."
+
+#: 街・特別編-04.ks:460
+msgctxt "page51.2"
+msgid "I play with my leftover sandwich and pickles, wondering what we should do."
+msgstr "Ne yapacağımızı düşünerek artan sandviçim ve turşuyla oynuyorum."
+
+#. ses: CTYEH04_SHI_01b21  (Shirou)
+#: 街・特別編-04.ks:464
+msgctxt "page52.0"
+msgid "“In that case, hmm... Ah, how about a movie, Rider?”"
+msgstr "“O halde, hmm... Ah, filme ne dersin, Rider?”"
+
+#. ses: CTYEH04_RAD_01b22  (Rider)
+#: 街・特別編-04.ks:467
+msgctxt "page52.1"
+msgid "“While I have watched a few, it is not something I do often, even on TV. Saber would probably like that kind of thing.”"
+msgstr "“Birkaç tane izlemiş olsam da sık yaptığım bir şey değil, televizyonda bile. Saber herhalde böyle şeylerden hoşlanırdı.”"
+
+#: 街・特別編-04.ks:470
+msgctxt "page53.0"
+msgid "Saber does spend a lot of time in front of the TV, but does that mean she likes it? Anyway, Rider doesn't seem to be against the movies."
+msgstr "Saber televizyon karşısında çok zaman geçiriyor ama bu hoşlandığı anlamına mı gelir? Neyse, Rider sinemaya karşı gibi görünmüyor."
+
+#: 街・特別編-04.ks:471
+msgctxt "page53.1"
+msgid "Then[line len=3]"
+msgstr "O halde[line len=3]"
+
+#. ses: CTYEH04_SHI_01b23  (Shirou)
+#: 街・特別編-04.ks:477
+msgctxt "page54.0"
+msgid "“It's been a long time for me as well, so let's go see something.”"
+msgstr "“Ben de gitmeyeli çok oldu, hadi bir şeyler izleyelim.”"
+
+#. ses: CTYEH04_RAD_01b24  (Rider)
+#: 街・特別編-04.ks:480
+msgctxt "page54.1"
+msgid "“...Understood. Do you have any recommendations, Shirou?”"
+msgstr "“...Anlaşıldı. Öneriniz var mı, Shirou?”"
+
+#: 街・特別編-04.ks:483
+msgctxt "page55.0"
+msgid "It's decided. This will take up a good amount of time."
+msgstr "Karar verildi. Bu epey zaman alır."
+
+#: 街・特別編-04.ks:484
+msgctxt "page55.1"
+msgid "Even after I went through such trouble to come here with Rider, it's pathetic that we got bored so quickly."
+msgstr "Rider'la buraya gelmek için onca zahmete girdikten sonra bile bu kadar çabuk sıkılmamız acınası."
+
+#: 街・特別編-04.ks:487
+msgctxt "page55.2"
+msgid "[line len=3]But, wait."
+msgstr "[line len=3]Ama dur."
+
+#: 街・特別編-04.ks:488
+msgctxt "page55.3"
+msgid "I just realized that at this point, it might as well be a date."
+msgstr "Bu noktada bunun pekala bir randevu sayılabileceğini yeni fark ettim."
+
+#: 街・特別編-04.ks:506
+msgctxt "page56.0"
+msgid "The movie theater has... \"Fate/Zero\" and \"Tiger Dojo - The Movie.\""
+msgstr "Sinemada... “Fate/Zero” ve “Kaplan Dojo - Film” var."
+
+#: 街・特別編-04.ks:507
+msgctxt "page56.1"
+msgid "Which one should we see?"
+msgstr "Hangisini izlesek?"
+
+#. ses: CTYEH04_RAD_01b25  (Rider)
+#: 街・特別編-04.ks:514
+msgctxt "page57.0"
+msgid "Rider's expression says that she would be fine with either."
+msgstr "Rider'ın yüz ifadesi ikisine de razı olduğunu söylüyor."
+
+#: 街・特別編-04.ks:515
+msgctxt "page57.1"
+msgid "It's up to me, so whichever one, there's no turning back now[line len=3]!"
+msgstr "Karar bende, hangisi olursa olsun artık geri dönüş yok[line len=3]!"
+
+#. ses: CTYEH04_SAK_01b26  (Sakura)
+#: 街・特別編-04.ks:586
+msgctxt "page58.0"
+msgid "[line len=3]\"Hah, haah[line len=1]hah...\""
+msgstr "[line len=3]“Haa, haah[line len=1]haa...”"
+
+#. ses: CTYEH04_SAK_01b27  (Sakura)
+#: 街・特別編-04.ks:601
+msgctxt "page59.0"
+msgid "[line len=3]\"Nee-san! Big trouble!\""
+msgstr "[line len=3]“Nee-san! Büyük felaket!”"
+
+#. ses: CTYEH04_SAK_01b28  (Sakura)
+#: 街・特別編-04.ks:612
+msgctxt "page60.0"
+msgid "\"She's not here... Oh no...\""
+msgstr "“Burada değil... Olamaz...”"
+
+#. ses: CTYEH04_SAK_01b29  (Sakura)
+#: 街・特別編-04.ks:614
+msgctxt "page60.1"
+msgid "\"N-Nee-saaaaan!\""
+msgstr "“N-Nee-saaaaan!”"
+
+#. ses: CTYEH04_SAK_01b2a  (Sakura)
+#: 街・特別編-04.ks:631
+msgctxt "page61.0"
+msgid "\"Terrible news, Nee-san! Senpai died in the storehou[line len=3]\""
+msgstr "“Korkunç haber, Nee-san! Senpai depoda öld[line len=3]”"
+
+#. ses: CTYEH04_SAK_01b2b  (Sakura)
+#: 街・特別編-04.ks:636
+msgctxt "page61.1"
+msgid "\"Aaaahhhh!!!\"[rf]"
+msgstr "“Aaaahhhh!!!”[rf]"
+
+#. ses: CTYEH04_SAK_01b2c  (Sakura)
+#: 街・特別編-04.ks:652
+msgctxt "page62.0"
+msgid "[line len=3]\"How could this be...\""
+msgstr "[line len=3]“Bu nasıl olabilir...”"
+
+#. ses: CTYEH04_SAK_01b2d  (Sakura)
+#: 街・特別編-04.ks:654
+msgctxt "page62.1"
+msgid "\"Even Nee-san got...\""
+msgstr "“Nee-san bile...”"
+
+#. ses: CTYEH04_RIN_01b2e  (Rin)
+#: 街・特別編-04.ks:659
+msgctxt "page63.0"
+msgid "\"Ugh...[waitvoice time=900][wait canskip=0 time=300]uh...[waitvoice time=2245][wait canskip=0 time=400]Ergh...\""
+msgstr "“Ugh...[waitvoice time=900][wait canskip=0 time=300]ıh...[waitvoice time=2245][wait canskip=0 time=400]Ergh...”"
+
+#. ses: CTYEH04_SAK_01b2f  (Sakura)
+#: 街・特別編-04.ks:673
+msgctxt "page64.0"
+msgid "\"Ah, [waitvoice time=1040]N-[waitvoice time=2050][wm canskip=0][move textoff=0 time=80 path=(364,81,255)(364,127,255)(364,110,255)(364,90,255)(364,126,255)(364,104,255) storage=fgサクラ02a accel=-2]Nee-san, hang in there!\""
+msgstr "“Ah, [waitvoice time=1040]N-[waitvoice time=2050][wm canskip=0][move textoff=0 time=80 path=(364,81,255)(364,127,255)(364,110,255)(364,90,255)(364,126,255)(364,104,255) storage=fgサクラ02a accel=-2]Nee-san, dayan!”"
+
+#. ses: CTYEH04_RIN_01b30  (Rin)
+#: 街・特別編-04.ks:688
+msgctxt "page65.0"
+msgid "\"Argh, [waitvoice time=1380]Sa-[waitvoice time=1980]Sakura...\""
+msgstr "“Argh, [waitvoice time=1380]Sa-[waitvoice time=1980]Sakura...”"
+
+#. ses: CTYEH04_RIN_01b31  (Rin)
+#: 街・特別編-04.ks:690
+msgctxt "page65.1"
+msgid "\"I, [waitvoice time=880]I screwed up..."
+msgstr "“Ben, [waitvoice time=880]ben batırdım..."
+
+#. ses: CTYEH04_RIN_01b32  (Rin)
+#: 街・特別編-04.ks:692
+msgctxt "page65.2"
+msgid "Those guys actually... [waitvoice time=2310]appeared..."
+msgstr "Onlar gerçekten... [waitvoice time=2310]ortaya çıktı..."
+
+#. ses: CTYEH04_RIN_01b34  (Rin)
+#: 街・特別編-04.ks:694
+msgctxt "page65.3"
+msgid "Take care of... [waitvoice time=1700]the company...\""
+msgstr "Şirkete... [waitvoice time=1700]sahip çık...”"
+
+#. ses: CTYEH04_SAK_01b35  (Sakura)
+#: 街・特別編-04.ks:701
+msgctxt "page66.0"
+msgid "\"Hold on, Nee-san![waitvoice time=1800][wait canskip=0 time=500] Your head."
+msgstr "“Dayan, Nee-san![waitvoice time=1800][wait canskip=0 time=500] Başın."
+
+#. ses: CTYEH04_SAK_01b37  (Sakura)
+#: 街・特別編-04.ks:703
+msgctxt "page66.1"
+msgid "Don't speak!"
+msgstr "Konuşma!"
+
+#. ses: CTYEH04_SAK_01b38  (Sakura)
+#: 街・特別編-04.ks:705
+msgctxt "page66.2"
+msgid "Right now, we need medical[line len=3]\""
+msgstr "Şu an tıbbi yardıma[line len=3]”"
+
+#. ses: CTYEH04_RIN_01b39  (Rin)
+#: 街・特別編-04.ks:712
+msgctxt "page67.0"
+msgid "\"Fufufu, [waitvoice time=900][wait canskip=0 time=300]fufufufu.\""
+msgstr "“Fufufu, [waitvoice time=900][wait canskip=0 time=300]fufufufu.”"
+
+#. ses: CTYEH04_SAK_01b3a  (Sakura)
+#: 街・特別編-04.ks:722
+msgctxt "page68.0"
+msgid "\"W-Who's there!?\"[rf]"
+msgstr "“K-Kim var orada!?”[rf]"
+
+#. ses: CTYEH04_SAK_01b3b  (Sakura)
+#: 街・特別編-04.ks:746
+msgctxt "page69.0"
+msgid "\"Eeehhh!?\"[rf]"
+msgstr "“Eeehhh!?”[rf]"
+
+#. ses: CTYEH04_SAK_01b3c  (Sakura)
+#: 街・特別編-04.ks:754
+msgctxt "page70.0"
+msgid "\"A-Another Nee-san!\""
+msgstr "“B-Bir Nee-san daha!”"
+
+#. ses: CTYEH04_SAK_01b3e  (Sakura)
+#: 街・特別編-04.ks:756
+msgctxt "page70.1"
+msgid "\"What sort of trick is this!?\""
+msgstr "“Bu nasıl bir numara!?”"
+
+#. ses: CTYEH04_RIN_01b3f  (Rin)
+#: 街・特別編-04.ks:769
+msgctxt "page71.0"
+msgid "\"Oh, looks like this Sakura is pretty pathetic.\""
+msgstr "“Aa, bu Sakura bayağı acınası görünüyor.”"
+
+#. ses: CTYEH04_RIN_01b40  (Rin)
+#: 街・特別編-04.ks:771
+msgctxt "page71.1"
+msgid "\"She's just like a stuffed doll, hahaha.\""
+msgstr "“Tıpkı içi doldurulmuş bir bez bebek, hahaha.”"
+
+#. ses: CTYEH04_SAV_01b41  (Saber)
+#: 街・特別編-04.ks:787
+msgctxt "page72.0"
+msgid "\"Hm, but Rin, this Sakura is a little more charming than the one I know."
+msgstr "“Hm, ama Rin, bu Sakura benim tanıdığımdan biraz daha sevimli."
+
+#. ses: CTYEH04_SAV_01b42  (Saber)
+#: 街・特別編-04.ks:789
+msgctxt "page72.1"
+msgid "Rounder too.\""
+msgstr "Daha tombul da.”"
+
+#. ses: CTYEH04_RIN_01b43  (Rin)
+#: 街・特別編-04.ks:794
+msgctxt "page73.0"
+msgid "\"You said it, hahaha.\""
+msgstr "“Aynen öyle, hahaha.”"
+
+#. ses: CTYEH04_RIN_01b45  (Rin)
+#: 街・特別編-04.ks:797
+msgctxt "page73.1"
+msgid "\"All[line len=6]clear!\""
+msgstr "“Hepsi[line len=6]temiz!”"
+
+#. ses: CTYEH04_SAV_01b46  (Saber)
+#: 街・特別編-04.ks:802
+msgctxt "page74.0"
+msgid "\"[line len=3]Clear!\""
+msgstr "“[line len=3]Temiz!”"
+
+#. ses: CTYEH04_RIN_01b47  (Rin)
+#: 街・特別編-04.ks:807
+msgctxt "page75.0"
+msgid "\"Well then, would you mind dying?\""
+msgstr "“O zaman ölmeye ne dersin?”"
+
+#. ses: CTYEH04_SAK_01b48  (Sakura)
+#: 街・特別編-04.ks:820
+msgctxt "page76.0"
+msgid "\"Wha[line len=3]Strange, this is strange!\""
+msgstr "“Ne[line len=3]Tuhaf, bu çok tuhaf!”"
+
+#. ses: CTYEH04_SAK_01b49  (Sakura)
+#: 街・特別編-04.ks:822
+msgctxt "page76.1"
+msgid "\"Could it be that this person isn't Nee-san!?\""
+msgstr "“Yoksa bu kişi Nee-san değil mi!?”"
+
+#. ses: CTYEH04_SAK_01b4a  (Sakura)
+#: 街・特別編-04.ks:831
+msgctxt "page77.0"
+msgid "\"Kyaaaaa----!!!!!\"[rf]"
+msgstr "“Kyaaaaa----!!!!!”[rf]"
+
+#: 街・特別編-04.ks:1053
+msgctxt "page78.0"
+msgid "\"I'm so moved! I unconsciously forgot about all the bad things in my life!"
+msgstr "“Çok duygulandım! Hayatımdaki bütün kötü şeyleri farkında olmadan unutmuşum!"
+
+#: 街・特別編-04.ks:1054
+msgctxt "page78.1"
+msgid "I can't even remember the good things!\""
+msgstr "İyi şeyleri bile hatırlayamıyorum!”"
+
+#: 街・特別編-04.ks:1063
+msgctxt "page79.0"
+msgid "\"Nyaa～awn.\""
+msgstr "“Nyaa～vn.”"
+
+#: 街・特別編-04.ks:1073
+msgctxt "page80.0"
+msgid "\"Oh, geez. [wait canskip=0 time=400]Even I, Kohaku, can't stop my tears! [wait canskip=0 time=500]It's such a merciless take on love!"
+msgstr "“Of ya. [wait canskip=0 time=400]Ben Kohaku bile gözyaşlarımı tutamıyorum! [wait canskip=0 time=500]Aşka ne kadar acımasız bir bakış!"
+
+#: 街・特別編-04.ks:1076
+msgctxt "page80.1"
+msgid "Right? Hisui-chan!\""
+msgstr "Değil mi? Hisui-chan!”"
+
+#: 街・特別編-04.ks:1082
+msgctxt "page81.0"
+msgid "\"The movie is a masterpiece.\""
+msgstr "“Film bir başyapıt.”"
+
+#. ses: CTYEH04_RAD_01b4c  (Rider)
+#: 街・特別編-04.ks:1195
+msgctxt "page82.0"
+msgid "It's... kinda hard to comment on what we just watched."
+msgstr "Az önce izlediğimiz şey hakkında... yorum yapmak biraz zor."
+
+#: 街・特別編-04.ks:1196
+msgctxt "page82.1"
+msgid "A two-hour daydream, or some sort of poor life choice."
+msgstr "İki saatlik bir hayal ya da bir tür berbat hayat tercihi."
+
+#: 街・特別編-04.ks:1197
+msgctxt "page82.2"
+msgid "Even Rider looks like she doesn't know what to say."
+msgstr "Rider bile ne diyeceğini bilemiyor gibi."
+
+#. ses: CTYEH04_RAD_01b4d  (Rider)
+#: 街・特別編-04.ks:1203
+msgctxt "page83.0"
+msgid "“......What kind of movie was that, Shirou?”"
+msgstr "“......O ne biçim bir filmdi, Shirou?”"
+
+#. ses: CTYEH04_SHI_01b4e  (Shirou)
+#: 街・特別編-04.ks:1205
+msgctxt "page83.1"
+msgid "“Don't ask me, I honestly don't know.”"
+msgstr "“Bana sorma, dürüst olmak gerekirse bilmiyorum.”"
+
+#: 街・特別編-04.ks:1206
+msgctxt "page83.2"
+msgid "I wonder if it's all right to make a movie like that. No, is it okay to show such a movie? I wish the movie theater would be a little more conscious of the fact that it's expected to offer entertainment. Or rather, I'd like them to stop showing this right now. Before there is a second or third victim!!"
+msgstr "Böyle bir film yapmak uygun mu acaba? Yok, böyle bir filmi göstermek serbest mi? Sinemanın eğlence sunması beklendiğinin biraz daha farkında olmasını isterdim. Daha doğrusu, şunu hemen şimdi göstermeyi kessinler isterim. İkinci ya da üçüncü bir kurban çıkmadan!!"
+
+#. ses: CTYEH04_SHI_01b4f  (Shirou)
+#: 街・特別編-04.ks:1210
+msgctxt "page84.0"
+msgid "“No, but...”"
+msgstr "“Yok ama...”"
+
+#: 街・特別編-04.ks:1211
+msgctxt "page84.1"
+msgid "I should be the one taking responsibility for choosing this to begin with. It's my fault for charging into a worthless movie just because the showtime was close."
+msgstr "Baştan bunu seçtiğim için sorumluluğu benim üstlenmem lazım. Sırf seans yakın diye değersiz bir filme dalmak benim kabahatim."
+
+#. ses: CTYEH04_RAD_01b50  (Rider)
+#: 街・特別編-04.ks:1220
+msgctxt "page85.0"
+msgid "“...Do you think Taiga or Saber would have enjoyed it?”"
+msgstr "“...Sizce Taiga ya da Saber bundan keyif alır mıydı?”"
+
+#. ses: CTYEH04_SHI_01b51  (Shirou)
+#: 街・特別編-04.ks:1222
+msgctxt "page85.1"
+msgid "“I wonder about that. I have a hunch Fuji-nee would have been ecstatic...”"
+msgstr "“Acaba. İçimden bir ses Fuji-nee'nin kendinden geçeceğini söylüyor...”"
+
+#: 街・特別編-04.ks:1223
+msgctxt "page85.2"
+msgid "Why do the two of us have to think about such difficult things after a movie?"
+msgstr "Bir filmden sonra ikimiz neden böyle zor şeyler düşünmek zorundayız ki?"
+
+#: 街・特別編-04.ks:1224
+msgctxt "page85.3"
+msgid "After waiting so long to come out to Shinto with Rider, it makes me a little sad that our date is going to end."
+msgstr "Rider'la Shinto'ya çıkmak için o kadar bekledikten sonra randevumuzun biteceğini düşünmek beni biraz üzüyor."
+
+#. ses: CTYEH04_RAD_01b52  (Rider)
+#: 街・特別編-04.ks:1230
+msgctxt "page86.0"
+msgid "“At any rate, I actually found it quite interesting.”"
+msgstr "“Her neyse, aslında epey ilginç buldum.”"
+
+#. ses: CTYEH04_SHI_01b53  (Shirou)
+#: 街・特別編-04.ks:1232
+msgctxt "page86.1"
+msgid "“Thanks for that... Oh, we still have time.”"
+msgstr "“Bunun için sağ ol... Aa, daha vaktimiz var.”"
+
+#: 街・特別編-04.ks:1233
+msgctxt "page86.2"
+msgid "It's still too early for the 3 o'clock tea break though."
+msgstr "Ama saat 3 çay molası için hala erken."
+
+#: 街・特別編-04.ks:1234
+msgctxt "page86.3"
+msgid "Again, we've got nothing to do."
+msgstr "Yine yapacak bir şeyimiz yok."
+
+#: 街・特別編-04.ks:1235
+msgctxt "page86.4"
+msgid "At this rate, we could wander around the seaside park and then hit the pool, but we didn't bring our bathing suits."
+msgstr "Bu gidişle sahil parkında dolaşıp ardından havuza gidebiliriz ama mayolarımızı getirmedik."
+
+#. ses: CTYEH04_RAD_01b54  (Rider)
+#: 街・特別編-04.ks:1241
+msgctxt "page87.0"
+msgid "“Shirou, could I ask a favor?”"
+msgstr "“Shirou, sizden bir ricada bulunabilir miyim?”"
+
+#. ses: CTYEH04_SHI_01b55  (Shirou)
+#: 街・特別編-04.ks:1243
+msgctxt "page87.1"
+msgid "“Hmm?”"
+msgstr "“Hmm?”"
+
+#. ses: CTYEH04_RAD_01b56  (Rider)
+#: 街・特別編-04.ks:1246
+msgctxt "page87.2"
+msgid "“After this, I would like to drop by that bookstore over there.”"
+msgstr "“Bundan sonra şuradaki kitapçıya uğramak isterim.”"
+
+#: 街・特別編-04.ks:1250
+msgctxt "page88.0"
+msgid "What Rider is pointing to is Shinto's largest department store, Verde."
+msgstr "Rider'ın gösterdiği yer Shinto'nun en büyük mağazası Verde."
+
+#: 街・特別編-04.ks:1251
+msgctxt "page88.1"
+msgid "If I remember correctly, Shinto's biggest bookstore is in there as well."
+msgstr "Yanlış hatırlamıyorsam Shinto'nun en büyük kitapçısı da orada."
+
+#. ses: CTYEH04_SHI_01b57  (Shirou)
+#: 街・特別編-04.ks:1255
+msgctxt "page89.0"
+msgid "“That's right, it's been a while since I've been there[line len=3]”"
+msgstr "“Doğru ya, oraya gitmeyeli epey oldu[line len=3]”"
+
+#: 街・特別編-04.ks:1256
+msgctxt "page89.1"
+msgid "I think Rider might be interested in a new book."
+msgstr "Rider'ın yeni bir kitapla ilgileniyor olabileceğini düşünüyorum."
+
+#: 街・特別編-04.ks:1257
+msgctxt "page89.2"
+msgid "Somehow, this still resembles a date... Right?"
+msgstr "Nedense bu hala randevuya benziyor... Değil mi?"
+
+#. ses: CTYEH04_RAD_01b58  (Rider)
+#: 街・特別編-04.ks:1268
+msgctxt "page90.0"
+msgid "“Ahh, so this is already out... Hmm.”"
+msgstr "“Ahh, demek bu çıkmış bile... Hmm.”"
+
+#: 街・特別編-04.ks:1269
+msgctxt "page90.1"
+msgid "We walk around the bookstore together."
+msgstr "Birlikte kitapçıda dolaşıyoruz."
+
+#: 街・特別編-04.ks:1270
+msgctxt "page90.2"
+msgid "Though I'm wondering what book Rider is looking for, we first look at the news section. Then, we go through the history, sports, monthly magazines, and so on."
+msgstr "Rider'ın hangi kitabı aradığını merak etsem de önce yeni çıkanlar bölümüne bakıyoruz. Ardından tarih, spor, aylık dergiler falan derken gidiyoruz."
+
+#. ses: CTYEH04_RAD_01b59  (Rider)
+#: 街・特別編-04.ks:1277
+msgctxt "page91.0"
+msgid "Rider is really serious about looking for her book."
+msgstr "Rider kitabını ararken gerçekten ciddi."
+
+#: 街・特別編-04.ks:1278
+msgctxt "page91.1"
+msgid "I'm just casually paging through the magazines, but I'm more worried about the woman next to me."
+msgstr "Ben dergileri öylesine karıştırıyorum ama aklım daha çok yanımdaki kadında."
+
+#: 街・特別編-04.ks:1282
+msgctxt "page92.0"
+msgid "Well, what should I do now?"
+msgstr "Eh, şimdi ne yapmalıyım?"
+
+#: 街・特別編-04.ks:1283
+msgctxt "page92.1"
+msgid "The two of us pass by the fashion magazine corner, paying no attention to the colorful racks around us."
+msgstr "İkimiz, etrafımızdaki rengarenk raflara hiç aldırmadan moda dergisi köşesinin önünden geçiyoruz."
+
+#. ses: CTYEH04_SHI_01b5a  (Shirou)
+#: 街・特別編-04.ks:1287
+msgctxt "page93.0"
+msgid "“As I thought, this is just wasted on me.”"
+msgstr "“Tahmin ettiğim gibi, bu benim için boşa kürek.”"
+
+#: 街・特別編-04.ks:1288
+msgctxt "page93.1"
+msgid "Trying on clothes, deciding whether this or that fits Rider well... That's difficult for me."
+msgstr "Kıyafet denemek, şunun ya da bunun Rider'a yakışıp yakışmadığına karar vermek... Bunlar bana zor."
+
+#: 街・特別編-04.ks:1289
+msgctxt "page93.2"
+msgid "When it comes to fashion, it definitely would have been better if Sakura or Tohsaka were here."
+msgstr "Moda söz konusu olduğunda Sakura ya da Tohsaka burada olsa kesinlikle daha iyi olurdu."
+
+#. ses: CTYEH04_RAD_01b5b  (Rider)
+#: 街・特別編-04.ks:1295
+msgctxt "page94.0"
+msgid "“......Shirou?”"
+msgstr "“......Shirou?”"
+
+#: 街・特別編-04.ks:1296
+msgctxt "page94.1"
+msgid "Her voice startles me."
+msgstr "Sesi beni yerimden sıçratıyor."
+
+#: 街・特別編-04.ks:1297
+msgctxt "page94.2"
+msgid "A mysterious pair of eyes are gazing at me from the other side of the rack."
+msgstr "Rafın öbür tarafından bana bakan gizemli bir çift göz."
+
+#: 街・特別編-04.ks:1298
+msgctxt "page94.3"
+msgid "Did she figure out what I was thinking?[line len=3]I wave my hands hurriedly in an attempt to distract her."
+msgstr "Ne düşündüğümü anladı mı?[line len=3]Dikkatini dağıtmak için telaşla ellerimi sallıyorum."
+
+#. ses: CTYEH04_SHI_01b5c  (Shirou)
+#: 街・特別編-04.ks:1302
+msgctxt "page95.0"
+msgid "“No, it's nothing[line len=3]Did you decide on what you're going to buy?”"
+msgstr "“Yok, bir şey yok[line len=3]Ne alacağına karar verdin mi?”"
+
+#. ses: CTYEH04_RAD_01b5d  (Rider)
+#: 街・特別編-04.ks:1305
+msgctxt "page95.1"
+msgid "“Not yet, I would like some more time to choose. Is there anything you wanted to get, Shirou?”"
+msgstr "“Henüz değil, seçmek için biraz daha zaman istiyorum. Sizin almak istediğiniz bir şey var mıydı, Shirou?”"
+
+#: 街・特別編-04.ks:1306
+msgctxt "page95.2"
+msgid "Don't ask me, because there really isn't."
+msgstr "Bana sorma, çünkü cidden yok."
+
+#: 街・特別編-04.ks:1307
+msgctxt "page95.3"
+msgid "Rider is just looking at books, but I feel like a nuisance by hovering around her this whole time."
+msgstr "Rider sadece kitaplara bakıyor ama bunca süredir etrafında dolanarak baş belası gibi hissediyorum."
+
+#. ses: CTYEH04_SHI_01b5e  (Shirou)
+#: 街・特別編-04.ks:1311
+msgctxt "page96.0"
+msgid "“Nah, I'm just going to take a short walk. Let's wait for each other by the entrance.”"
+msgstr "“Yok, ben biraz yürüyüşe çıkacağım. Girişte birbirimizi bekleyelim.”"
+
+#. ses: CTYEH04_RAD_01b5f  (Rider)
+#: 街・特別編-04.ks:1314
+msgctxt "page96.1"
+msgid "“Understood. Just give me fifteen minutes.”"
+msgstr "“Anlaşıldı. Bana on beş dakika verin.”"
+
+#: 街・特別編-04.ks:1318
+msgctxt "page97.0"
+msgid "I'm sure this is best for Rider, too."
+msgstr "Eminim Rider için de en iyisi bu."
+
+#: 街・特別編-04.ks:1324
+msgctxt "page97.1"
+msgid "Leaving her behind, I exit the store. I check the directory to see what else Verde has."
+msgstr "Onu geride bırakıp mağazadan çıkıyorum. Verde'de başka neler olduğunu görmek için kat rehberine bakıyorum."
+
+#. ses: CTYEH04_SHI_01b60  (Shirou)
+#: 街・特別編-04.ks:1331
+msgctxt "page98.0"
+msgid "“The upper floor is an amusement area... Huh.”"
+msgstr "“Üst kat eğlence alanıymış... Ha.”"
+
+#: 街・特別編-04.ks:1332
+msgctxt "page98.1"
+msgid "After this, maybe we can check out the arcade upstairs."
+msgstr "Bundan sonra belki üst kattaki oyun salonuna bakabiliriz."
+
+#: 街・特別編-04.ks:1333
+msgctxt "page98.2"
+msgid "I'm not especially good at video games, but Rider would probably be good at the physical games. Her motor skills and reflexes far exceed those of a human... No no, wait, if Rider goes all out then this will turn into something absolutely ridiculous."
+msgstr "Video oyunlarında pek iyi değilim ama Rider fiziksel oyunlarda herhalde iyi olur. Motor becerileri ve refleksleri bir insanınkini kat kat aşıyor... Yok yok, dur, Rider kendini tamamen verirse iş düpedüz saçma bir hal alır."
+
+#. ses: CTYEH04_SHI_01b61  (Shirou)
+#: 街・特別編-04.ks:1355
+msgctxt "page99.0"
+msgid "“...It's no good. If Rider does something crazy I won't be able to make any excuses for it.”"
+msgstr "“...Olmaz. Rider çılgınca bir şey yaparsa bunun için hiçbir bahane bulamam.”"
+
+#: 街・特別編-04.ks:1359
+msgctxt "page99.1"
+msgid "In that case, we could try some coin-op games... It's not a bad idea, but it just doesn't feel right."
+msgstr "O halde jetonlu oyunlardan birkaçını deneyebiliriz... Fena fikir değil ama nedense içime sinmiyor."
+
+#: 街・特別編-04.ks:1360
+msgctxt "page99.2"
+msgid "That doesn't really fit."
+msgstr "Pek uymuyor."
+
+#. ses: CTYEH04_SHI_01b62  (Shirou)
+#: 街・特別編-04.ks:1364
+msgctxt "page100.0"
+msgid "“Men's fashion, ladies', culture, restaurants, and... groceries & eat-in fast food are at the bottom.”"
+msgstr "“Erkek giyim, kadın giyim, kültür, restoranlar ve... en altta market ve oturmalı fast food.”"
+
+#: 街・特別編-04.ks:1365
+msgctxt "page100.1"
+msgid "The women's fashion floor is in the middle, huh?"
+msgstr "Kadın giyim katı ortada, ha?"
+
+#: 街・特別編-04.ks:1366
+msgctxt "page100.2"
+msgid "If I bring Rider there[line len=3]"
+msgstr "Rider'ı oraya götürürsem[line len=3]"
+
+#. ses: CTYEH04_SHI_01b63  (Shirou)
+#: 街・特別編-04.ks:1371
+msgctxt "page101.0"
+msgid "I had originally given up on the idea, but I'm having second thoughts now. We really should do something date-like for once."
+msgstr "Başta bu fikirden vazgeçmiştim ama şimdi tereddüt ediyorum. Bir kerecik olsun gerçekten randevu gibi bir şey yapmalıyız."
+
+#: 街・特別編-04.ks:1372
+msgctxt "page101.1"
+msgid "To just go home now would make all of this be in vain. I've gone through all this trouble to be here together with Rider, after all."
+msgstr "Şimdi eve dönersek bütün bunlar boşa gider. Ne de olsa Rider'la burada olmak için onca zahmete girdim."
+
+#. ses: CTYEH04_SHI_01b64  (Shirou)
+#: 街・特別編-04.ks:1376
+msgctxt "page102.0"
+msgid "“......[shock vmax=20 time=600 count=-3]Alright.”"
+msgstr "“......[shock vmax=20 time=600 count=-3]Pekala.”"
+
+#: 街・特別編-04.ks:1379
+msgctxt "page102.1"
+msgid "I think about what to do as I head back to the bookstore."
+msgstr "Kitapçıya dönerken ne yapacağımı düşünüyorum."
+
+#: 街・特別編-04.ks:1380
+msgctxt "page102.2"
+msgid "Since it's come to this, I'm taking drastic measures. Rather than making some half-assed explanation, I'll just drag her straight there!"
+msgstr "Mademki iş buraya geldi, sert önlemlere başvuracağım. Yarım yamalak bir açıklama yapmaktansa onu doğrudan oraya sürükleyeceğim!"
+
+#. ses: CTYEH04_RAD_01b65  (Rider)
+#: 街・特別編-04.ks:1386
+msgctxt "page103.0"
+msgid "“Welcome back, Shirou. Did I keep you waiting?”"
+msgstr "“Hoş geldiniz, Shirou. Sizi beklettim mi?”"
+
+#. ses: CTYEH04_SHI_01b66  (Shirou)
+#: 街・特別編-04.ks:1388
+msgctxt "page103.1"
+msgid "“No, I should be the one saying that. Well, come with me, Rider.”"
+msgstr "“Yok, onu benim demem lazım. Eh, gel benimle, Rider.”"
+
+#. ses: CTYEH04_RAD_01b67  (Rider)
+#: 街・特別編-04.ks:1391
+msgctxt "page103.2"
+msgid "“...Very well, is there something you need to do, Shirou?”"
+msgstr "“...Peki, yapmanız gereken bir şey mi var, Shirou?”"
+
+#. ses: CTYEH04_SHI_01b68  (Shirou)
+#: 街・特別編-04.ks:1393
+msgctxt "page103.3"
+msgid "“I'm not sure if it's something I need, something Sakura needs, or something you need. Anyway, you'll understand when we get there.”"
+msgstr "“Bu benim mi ihtiyacım, Sakura'nın mı, senin mi, emin değilim. Her neyse, oraya varınca anlarsın.”"
+
+#. ses: CTYEH04_RAD_01b69  (Rider)
+#: 街・特別編-04.ks:1396
+msgctxt "page103.4"
+msgid "“...? I do not quite understand. But are you trying to say, essentially, that it is a problem affecting all of us?”"
+msgstr "“...? Pek anlayamadım. Ama özetle bunun hepimizi etkileyen bir sorun olduğunu mu söylemek istiyorsunuz?”"
+
+#. ses: CTYEH04_SHI_01b6a  (Shirou)
+#: 街・特別編-04.ks:1398
+msgctxt "page103.5"
+msgid "“Yeah, you could say that. It's something I promised Sakura.”"
+msgstr "“Evet, öyle de denebilir. Sakura'ya söz verdiğim bir şey.”"
+
+#: 街・特別編-04.ks:1416
+msgctxt "page104.0"
+msgid "[line len=3]Movement complete."
+msgstr "[line len=3]Hareket tamamlandı."
+
+#: 街・特別編-04.ks:1419
+msgctxt "page104.1"
+msgid "Having successfully avoided saying anything to Rider, we arrive at the ladies' floor."
+msgstr "Rider'a tek kelime etmemeyi başarıyla sürdürerek kadın katına varıyoruz."
+
+#. ses: CTYEH04_RAD_01b6b  (Rider)
+#: 街・特別編-04.ks:1425
+msgctxt "page105.0"
+msgid "“W-W-What is this place!?”"
+msgstr "“B-B-Burası da neresi!?”"
+
+#. ses: CTYEH04_SHI_01b6c  (Shirou)
+#: 街・特別編-04.ks:1427
+msgctxt "page105.1"
+msgid "“What, you say? As you can see, it's the women's clothing and accessories section.”"
+msgstr "“Neresi mi? Gördüğün gibi, kadın giyim ve aksesuar bölümü.”"
+
+#. ses: CTYEH04_RAD_01b6d  (Rider)
+#: 街・特別編-04.ks:1430
+msgctxt "page105.2"
+msgid "“Were you plotting against me this whole time, Shirou......!?”"
+msgstr "“Bunca zamandır bana karşı dolap mı çeviriyordunuz, Shirou......!?”"
+
+#: 街・特別編-04.ks:1431
+msgctxt "page105.3"
+msgid "A baseless attack on my reputation."
+msgstr "İtibarıma asılsız bir saldırı."
+
+#: 街・特別編-04.ks:1432
+msgctxt "page105.4"
+msgid "It's impossible for me to pull off a gambit as risky as trying to deceive Rider to begin with."
+msgstr "Zaten Rider'ı kandırmaya çalışmak gibi riskli bir kumarın altından kalkmam imkansız."
+
+#. ses: CTYEH04_SHI_01b6e  (Shirou)
+#: 街・特別編-04.ks:1436
+msgctxt "page106.0"
+msgid "“I didn't trick you. I just didn't explain anything. Verbal persuasion might be Tohsaka's specialty, but I'm useless at it.”"
+msgstr "“Seni kandırmadım. Sadece hiçbir şey açıklamadım. Sözle ikna Tohsaka'nın uzmanlığı olabilir ama ben o işte hiç beceremem.”"
+
+#. ses: CTYEH04_RAD_01b6f  (Rider)
+#: 街・特別編-04.ks:1439
+msgctxt "page106.1"
+msgid "“Then does that not make you a pupil of Tohsaka Rin? That a master would pass down such artifice to her student...”"
+msgstr "“O zaman bu sizi Tohsaka Rin'in öğrencisi yapmaz mı? Bir ustanın öğrencisine böyle bir hile aktarması...”"
+
+#. ses: CTYEH04_SHI_01b70  (Shirou)
+#: 街・特別編-04.ks:1441
+msgctxt "page106.2"
+msgid "“No, I don't think I've become that kind of student.”"
+msgstr "“Yok, o tür bir öğrenci olduğumu sanmıyorum.”"
+
+#: 街・特別編-04.ks:1444
+msgctxt "page107.0"
+msgid "\"Really,\" I gesture as I reply."
+msgstr "“Cidden,” diye cevap verirken el hareketi yapıyorum."
+
+#: 街・特別編-04.ks:1446
+msgctxt "page107.1"
+msgid "I wonder if she believes me. Rider grits her teeth as she glares at me."
+msgstr "Bana inanıyor mu acaba? Rider dişlerini sıkarak bana dik dik bakıyor."
+
+#. ses: CTYEH04_RAD_01b71  (Rider)
+#: 街・特別編-04.ks:1452
+msgctxt "page108.0"
+msgid "“...Shirou, this is cowardice.”"
+msgstr "“...Shirou, bu korkaklık.”"
+
+#. ses: CTYEH04_SHI_01b72  (Shirou)
+#: 街・特別編-04.ks:1454
+msgctxt "page108.1"
+msgid "“I think so too. But I don't think you would have come along if I didn't do this, Rider.”"
+msgstr "“Bence de. Ama bunu yapmasaydım benimle geleceğini sanmıyorum, Rider.”"
+
+#: 街・特別編-04.ks:1456
+msgctxt "page108.2"
+msgid "As soon as one even says the \"fa\" in \"fashion,\" Rider refuses immediately. To put it frankly, my desire to see Rider dress up outweighed my fear of her anger."
+msgstr "Daha “moda”nın “mo”su ağızdan çıkar çıkmaz Rider derhal reddediyor. Açıkçası, Rider'ı süslenmiş görme isteğim onun öfkesinden duyduğum korkuyu bastırdı."
+
+#. ses: CTYEH04_SHI_01b73  (Shirou)
+#: 街・特別編-04.ks:1460
+msgctxt "page109.0"
+msgid "“Besides, I promised Sakura. \"Look after Rider for today,\" she said. Just going to the movies and dropping by a bookstore hardly qualifies as \"fun,\" does it?”"
+msgstr "“Hem Sakura'ya söz verdim. “Bugün Rider'a göz kulak ol” dedi. Sinemaya gidip kitapçıya uğramaya pek “eğlence” denmez, değil mi?”"
+
+#. ses: CTYEH04_RAD_01b74  (Rider)
+#: 街・特別編-04.ks:1463
+msgctxt "page109.1"
+msgid "“That is true, but this is a completely...”"
+msgstr "“Bu doğru ama bu tamamen...”"
+
+#. ses: CTYEH04_SHI_01b75  (Shirou)
+#: 街・特別編-04.ks:1465
+msgctxt "page109.2"
+msgid "“Either way, coming here to try out clothes was the whole point of our trip from the start.”"
+msgstr "“Nasıl olursa olsun, baştan beri gezimizin asıl amacı buraya kıyafet denemeye gelmekti.”"
+
+#: 街・特別編-04.ks:1468
+msgctxt "page110.0"
+msgid "Although I had completely given up until just a little while ago."
+msgstr "Gerçi daha az öncesine kadar tamamen vazgeçmiştim."
+
+#: 街・特別編-04.ks:1469
+msgctxt "page110.1"
+msgid "Even if Sakura were here, I have a feeling this scene would have played out the same way."
+msgstr "Sakura burada olsaydı bile bu sahne aynı şekilde yaşanırdı gibi geliyor."
+
+#. ses: CTYEH04_SHI_01b76  (Shirou)
+#: 街・特別編-04.ks:1473
+msgctxt "page111.0"
+msgid "“And so, if I'm going to be looking after you, then I have no choice but to help you pick some new clothes. Sakura entrusted me with your care after all.”"
+msgstr "“Dolayısıyla sana göz kulak olacaksam yeni kıyafet seçmene yardım etmekten başka çarem yok. Ne de olsa Sakura seni bana emanet etti.”"
+
+#. ses: CTYEH04_RAD_01b77  (Rider)
+#: 街・特別編-04.ks:1476
+msgctxt "page111.1"
+msgid "“...That is some strange logic you are trying to convince me with.”"
+msgstr "“...Beni ikna etmeye çalıştığınız mantık pek tuhaf.”"
+
+#. ses: CTYEH04_SHI_01b78  (Shirou)
+#: 街・特別編-04.ks:1480
+msgctxt "page112.0"
+msgid "“This is more about sentiment than logic."
+msgstr "“Bu mantıktan çok his meselesi."
+
+#. ses: CTYEH04_SHI_01b79  (Shirou)
+#: 街・特別編-04.ks:1482
+msgctxt "page112.1"
+msgid "Besides, I want to see what you look like in different outfits, Rider.”"
+msgstr "Hem seni farklı kıyafetlerde görmek istiyorum, Rider.”"
+
+#: 街・特別編-04.ks:1487
+msgctxt "page113.0"
+msgid "It's something I sort of had been thinking about for a while now."
+msgstr "Bu bir süredir kafamın bir köşesinde olan bir şey."
+
+#: 街・特別編-04.ks:1488
+msgctxt "page113.1"
+msgid "Just once, I'd like to see her dressed up."
+msgstr "Bir kereliğine de olsa onu süslenmiş görmek istiyorum."
+
+#: 街・特別編-04.ks:1490
+msgctxt "page113.2"
+msgid "...Well, if I put it like that, then Rider is sure to respond with:"
+msgstr "...Eh, bunu böyle söylersem Rider mutlaka şöyle karşılık verir:"
+
+#. ses: CTYEH04_RAD_01b7a  (Rider)
+#: 街・特別編-04.ks:1496
+msgctxt "page114.0"
+msgid "“...But Shirou, I am not...”"
+msgstr "“...Ama Shirou, ben o kadar...”"
+
+#. ses: CTYEH04_SHI_01b7b  (Shirou)
+#: 街・特別編-04.ks:1498
+msgctxt "page114.1"
+msgid "“That cute?”"
+msgstr "“Sevimli değil misin?”"
+
+#: 街・特別編-04.ks:1507
+msgctxt "page115.0"
+msgid "It seems I've hit it right on as Rider suddenly sinks into silence."
+msgstr "Rider birden sessizliğe gömüldüğüne göre tam on ikiden vurmuşum."
+
+#: 街・特別編-04.ks:1508
+msgctxt "page115.1"
+msgid "It's not true of course, but her inferiority complex isn't something that can be wiped out in one day."
+msgstr "Elbette doğru değil ama aşağılık kompleksi bir günde silinip gidecek bir şey değil."
+
+#: 街・特別編-04.ks:1509
+msgctxt "page115.2"
+msgid "When it comes to this, Rider is pretty stubborn."
+msgstr "Bu konuda Rider epey inatçı."
+
+#: 街・特別編-04.ks:1510
+msgctxt "page115.3"
+msgid "...Recently, how should I put this, I've started to get the feeling that that aspect of her is pretty \"cute\" in and of itself."
+msgstr "...Son zamanlarda, nasıl desem, o tarafının kendi başına bayağı “sevimli” olduğunu hissetmeye başladım."
+
+#. ses: CTYEH04_SHI_01b7d  (Shirou)
+#: 街・特別編-04.ks:1514
+msgctxt "page116.0"
+msgid "“You just need to try on everything. First of all, anything looks good on you, Rider.”"
+msgstr "“Her şeyi denemen yeter. Her şeyden önce, sana her şey yakışır, Rider.”"
+
+#. ses: CTYEH04_RAD_01b7e  (Rider)
+#: 街・特別編-04.ks:1518
+msgctxt "page116.1"
+msgid "...When she gives me that look, I feel guilty, like I'm bullying her."
+msgstr "...Bana öyle bakınca onu eziyormuşum gibi suçluluk duyuyorum."
+
+#: 街・特別編-04.ks:1519
+msgctxt "page116.2"
+msgid "Speaking of which, it must look like I'm hitting on her or something."
+msgstr "Bu arada, ona asılıyormuşum falan gibi görünüyor olmalı."
+
+#. ses: CTYEH04_SHI_01b7f  (Shirou)
+#: 街・特別編-04.ks:1523
+msgctxt "page117.0"
+msgid "“Uh, no, don't misunderstand, Rider."
+msgstr "“Yo, hayır, yanlış anlama, Rider."
+
+#. ses: CTYEH04_SHI_01b80  (Shirou)
+#: 街・特別編-04.ks:1525
+msgctxt "page117.1"
+msgid "It's not like I'm picking on you. It's more of a, \"What would Sakura think?\" situation. It may be for my own personal interests, but I would never do this just to make fun of you...”"
+msgstr "Sana sataşıyor falan değilim. Daha çok “Sakura ne düşünürdü?” durumu. Kendi kişisel merakım için olabilir ama bunu sırf seninle dalga geçmek için asla yapmazdım...”"
+
+#. ses: CTYEH04_RAD_01b81  (Rider)
+#: 街・特別編-04.ks:1532
+msgctxt "page118.0"
+msgid "[line len=3]Crap, even I don't understand what I'm saying anymore."
+msgstr "[line len=3]Kahretsin, artık ne dediğimi ben bile anlamıyorum."
+
+#: 街・特別編-04.ks:1533
+msgctxt "page118.1"
+msgid "I'm just going to screw myself over at this rate. And embarrass Rider. In that case, this calls for some truly extreme measures...!"
+msgstr "Bu gidişle kendi bacağıma sıkacağım. Rider'ı da utandıracağım. O halde durum gerçekten aşırı önlemler gerektiriyor...!"
+
+#. ses: CTYEH04_SHI_01b82  (Shirou)
+#: 街・特別編-04.ks:1538
+msgctxt "page119.0"
+msgid "“Dammit, anyway, just come with me!”"
+msgstr "“Lanet olsun, her neyse, gel benimle!”"
+
+#: 街・特別編-04.ks:1539
+msgctxt "page119.1"
+msgid "I seize Rider's hand."
+msgstr "Rider'ın elini kapıyorum."
+
+#. ses: CTYEH04_RAD_01b83  (Rider)
+#: 街・特別編-04.ks:1546
+msgctxt "page119.2"
+msgid "“[line len=3], ah...”"
+msgstr "“[line len=3], ah...”"
+
+#: 街・特別編-04.ks:1548
+msgctxt "page119.3"
+msgid "...I feel her soft palm."
+msgstr "...Yumuşak avcunu hissediyorum."
+
+#: 街・特別編-04.ks:1549
+msgctxt "page119.4"
+msgid "In my haste, I think I'm turning this into something it shouldn't be."
+msgstr "Telaşımdan bunu olmaması gereken bir şeye çeviriyorum gibi."
+
+#: 街・特別編-04.ks:1552
+msgctxt "page120.0"
+msgid "...This is bad. Rider has such gentle hands, and they're unexpectedly tender."
+msgstr "...Bu kötü. Rider'ın elleri ne kadar nazik, üstelik beklenmedik biçimde yumuşacık."
+
+#: 街・特別編-04.ks:1553
+msgctxt "page120.1"
+msgid "I wonder which one of us is blushing more. Once it dawned on me what I'm actually doing, I immediately took the lead to conceal my face and prevent Rider herself from noticing."
+msgstr "Hangimiz daha çok kızarıyor acaba. Ne yaptığımı kavradığım anda yüzümü gizlemek ve Rider'ın da fark etmesini önlemek için hemen öne geçtim."
+
+#. ses: CTYEH04_RAD_01b84  (Rider)
+#: 街・特別編-04.ks:1559
+msgctxt "page121.0"
+msgid "“Shirou[line len=4]”"
+msgstr "“Shirou[line len=4]”"
+
+#: 街・特別編-04.ks:1560
+msgctxt "page121.1"
+msgid "Without looking back, I leap into the store in front of us."
+msgstr "Arkama bakmadan önümüzdeki mağazaya dalıyorum."
+
+#: 街・特別編-04.ks:1563
+msgctxt "page121.2"
+msgid "If the store clerk in front of us noticed anything strange, she stifled it with a smile."
+msgstr "Önümüzdeki tezgahtar tuhaf bir şey fark ettiyse bile bunu bir gülümsemeyle bastırdı."
+
+#: 街・特別編-04.ks:1564
+msgctxt "page121.3"
+msgid "Ugh, did she see everything that went on back there?"
+msgstr "Of, arkada olan her şeyi gördü mü acaba?"
+
+#. ses: CTYEH04_CLR_01b85  (CLR)
+#: 街・特別編-04.ks:1568
+msgctxt "page122.0"
+msgid "“Welcome. Is there anything I can help you with today?”"
+msgstr "“Hoş geldiniz. Bugün size yardımcı olabileceğim bir şey var mı?”"
+
+#. ses: CTYEH04_SHI_01b86  (Shirou)
+#: 街・特別編-04.ks:1570
+msgctxt "page122.1"
+msgid "“Er, ummm, I don't really need anything, that is, but she, erm...”"
+msgstr "“Ee, şeyy, aslında bir şeye ihtiyacım yok, yani, ama o, ıı...”"
+
+#: 街・特別編-04.ks:1571
+msgctxt "page122.2"
+msgid "I'm mentally panicking while I speak to the clerk."
+msgstr "Tezgahtarla konuşurken içimden panik yapıyorum."
+
+#: 街・特別編-04.ks:1572
+msgctxt "page122.3"
+msgid "I hadn't thought of anything to say."
+msgstr "Söyleyecek bir şey düşünmemiştim."
+
+#. ses: CTYEH04_SHI_01b87  (Shirou)
+#: 街・特別編-04.ks:1578
+msgctxt "page123.0"
+msgid "“I don't think Rider has any good-looking clothes.”"
+msgstr "“Rider'ın güzel kıyafetleri olduğunu sanmıyorum.”"
+
+#. ses: CTYEH04_CLR_01b88  (CLR)
+#: 街・特別編-04.ks:1580
+msgctxt "page123.1"
+msgid "“Rider? Would that be the customer over here?”"
+msgstr "“Rider mı? Buradaki müşterimiz mi?”"
+
+#: 街・特別編-04.ks:1582
+msgctxt "page123.2"
+msgid "That's right, it's not like she knows who that is just by the name."
+msgstr "Doğru ya, sadece isimden kim olduğunu bilecek hali yok."
+
+#: 街・特別編-04.ks:1583
+msgctxt "page123.3"
+msgid "\"Yep,\" I nod."
+msgstr "“Evet,” diye başımı sallıyorum."
+
+#: 街・特別編-04.ks:1584
+msgctxt "page123.4"
+msgid "Now all I have to do is sit back and watch as those two try on different outfits."
+msgstr "Artık yapmam gereken tek şey arkama yaslanıp ikisinin farklı kıyafetler denemesini izlemek."
+
+#: 街・特別編-04.ks:1588
+msgctxt "page124.0"
+msgid "I lift my head up in relief, knowing that the clerk will take care of everything after this."
+msgstr "Bundan sonrasıyla tezgahtarın ilgileneceğini bilerek rahatlamış halde başımı kaldırıyorum."
+
+#: 街・特別編-04.ks:1589
+msgctxt "page124.1"
+msgid "I thought that Rider would be shooting me unhappy looks since I forcibly dragged her here, but[line len=3]"
+msgstr "Onu zorla buraya sürüklediğim için Rider'ın bana hoşnutsuz bakışlar atacağını düşünmüştüm ama[line len=3]"
+
+#. ses: CTYEH04_RAD_01b89  (Rider)
+#: 街・特別編-04.ks:1594
+msgctxt "page125.0"
+msgid "“......That is correct.”"
+msgstr "“......Doğru.”"
+
+#: 街・特別編-04.ks:1596
+msgctxt "page125.1"
+msgid "? Rider, who had been so unhappy right until now, is smiling."
+msgstr "? Şimdiye kadar o kadar hoşnutsuz olan Rider gülümsüyor."
+
+#: 街・特別編-04.ks:1597
+msgctxt "page125.2"
+msgid "Thinking that she had finally settled back into a good mood, I was about to breathe a sigh of relief, when..."
+msgstr "Sonunda keyfi yerine geldi diye rahat bir nefes almak üzereydim ki..."
+
+#. ses: CTYEH04_RAD_01b8a  (Rider)
+#: 街・特別編-04.ks:1603
+msgctxt "page126.0"
+msgid "“My boyfriend is saying that he would like you to make me look cuter.”"
+msgstr "“Erkek arkadaşım, beni daha sevimli göstermenizi istediğini söylüyor.”"
+
+#. ses: CTYEH04_SHI_01b8b  (Shirou)
+#: 街・特別編-04.ks:1606
+msgctxt "page126.1"
+msgid "“[quake vmax=30 hmax=0 time=800]Whaaaaaaaaaa!!!?”"
+msgstr "“[quake vmax=30 hmax=0 time=800]Neeeeeeeeee!!!?”"
+
+#: 街・特別編-04.ks:1607
+msgctxt "page126.2"
+msgid "B-[shock vmax=20 time=300 count=-3]Boyfriend!?"
+msgstr "E-[shock vmax=20 time=300 count=-3]Erkek arkadaş!?"
+
+#: 街・特別編-04.ks:1608
+msgctxt "page126.3"
+msgid "Not just a boy who's a friend, but \"my boyfriend\"!?"
+msgstr "Sadece arkadaş olan bir erkek değil, “erkek arkadaşım” mı!?"
+
+#: 街・特別編-04.ks:1609
+msgctxt "page126.4"
+msgid "Wouldn't that be like saying \"My Darling\"!?"
+msgstr "Bu “Sevgilim” demek gibi bir şey değil mi!?"
+
+#. ses: CTYEH04_SHI_01b8c  (Shirou)
+#: 街・特別編-04.ks:1613
+msgctxt "page127.0"
+msgid "“No, um, Rider and I are...!”"
+msgstr "“Yok, şey, Rider ile ben...!”"
+
+#: 街・特別編-04.ks:1614
+msgctxt "page127.1"
+msgid "The clerk keeps up her smile. Although I half-tricked Rider to get her to come here, right now she's even smiling warmly at me."
+msgstr "Tezgahtar gülümsemesini koruyor. Rider'ı buraya getirmek için yarı yarıya kandırmış olmama rağmen şimdi bana bile sıcacık gülümsüyor."
+
+#: 街・特別編-04.ks:1616
+msgctxt "page127.2"
+msgid "Why is it that I'm the only one that feels helpless even though the atmosphere has suddenly improved!?"
+msgstr "Ortam birden düzelmişken neden çaresiz hisseden tek kişi benim!?"
+
+#. ses: CTYEH04_SHI_01b8d  (Shirou)
+#: 街・特別編-04.ks:1620
+msgctxt "page128.0"
+msgid "“[shock hmax=20 time=800 count=8]No, no, no! She's like, like an older sister to me!”"
+msgstr "“[shock hmax=20 time=800 count=8]Hayır, hayır, hayır! O benim, benim ablam gibi!”"
+
+#. ses: CTYEH04_RAD_01b8e  (Rider)
+#: 街・特別編-04.ks:1625
+msgctxt "page128.1"
+msgid "“Shirou... Please do not say such cold things to me."
+msgstr "“Shirou... Lütfen bana böyle soğuk şeyler söylemeyin."
+
+#. ses: CTYEH04_RAD_01b8f  (Rider)
+#: 街・特別編-04.ks:1627
+msgctxt "page128.2"
+msgid "Weren't you just telling me how cute and charming you think I am?”"
+msgstr "Az önce beni ne kadar sevimli ve hoş bulduğunuzu söylemiyor muydunuz?”"
+
+#: 街・特別編-04.ks:1630
+msgctxt "page129.0"
+msgid "There's no lie in what she just said, but it sure has some undertones to it."
+msgstr "Az önce söylediğinde yalan yok ama altında bir şeyler sezdiriyor."
+
+#: 街・特別編-04.ks:1631
+msgctxt "page129.1"
+msgid "It almost sounds like I sweet-talked her into this..."
+msgstr "Sanki onu tatlı sözlerle buna ikna etmişim gibi..."
+
+#. ses: CTYEH04_CLR_01b90  (CLR)
+#: 街・特別編-04.ks:1635
+msgctxt "page130.0"
+msgid "“She is very beautiful. I am sure that not even a model could compare to the young lady here.”"
+msgstr "“Kendisi çok güzel. Eminim bir manken bile bu genç hanımla boy ölçüşemez.”"
+
+#. ses: CTYEH04_SHI_01b91  (Shirou)
+#: 街・特別編-04.ks:1638
+msgctxt "page130.1"
+msgid "“T-That's true. Anyone can see that she's the real deal. But that's another matter. The fact is that Rider and I aren't like that...”"
+msgstr "“D-Doğru. Herkes onun hakikaten öyle olduğunu görebilir. Ama o ayrı mesele. Gerçek şu ki Rider ile ben öyle bir şey...”"
+
+#: 街・特別編-04.ks:1641
+msgctxt "page131.0"
+msgid "In my panic, I vehemently deny everything."
+msgstr "Paniğim içinde her şeyi hararetle inkar ediyorum."
+
+#: 街・特別編-04.ks:1642
+msgctxt "page131.1"
+msgid "That is, I'd be really happy if I had someone like Rider for a girlfriend, but I'm afraid that would be frightfully good luck. She really isn't my girlfriend."
+msgstr "Yani Rider gibi bir sevgilim olsa gerçekten çok mutlu olurdum ama korkarım bu ürkütücü bir şans olurdu. O gerçekten sevgilim değil."
+
+#: 街・特別編-04.ks:1643
+msgctxt "page131.2"
+msgid "But here she is, twisting reality around and teasingly snuggling up against me."
+msgstr "Ama işte karşımda, gerçeği eğip bükerek muzipçe bana sokuluyor."
+
+#. ses: CTYEH04_RAD_01b92  (Rider)
+#: 街・特別編-04.ks:1649
+msgctxt "page132.0"
+msgid "“Cute, right?"
+msgstr "“Sevimli, değil mi?"
+
+#. ses: CTYEH04_RAD_01b93  (Rider)
+#: 街・特別編-04.ks:1651
+msgctxt "page132.1"
+msgid "He is so nice to me, but he is actually very shy.”"
+msgstr "Bana çok iyi davranıyor ama aslında çok utangaç.”"
+
+#: 街・特別編-04.ks:1654
+msgctxt "page132.2"
+msgid "Her whispers aren't directed at the clerk, but at me."
+msgstr "Fısıltıları tezgahtara değil, bana yöneltilmiş."
+
+#: 街・特別編-04.ks:1657
+msgctxt "page133.0"
+msgid "...In any case, I probably do look like I'm trying to cover up my shyness."
+msgstr "...Her neyse, muhtemelen utancımı saklamaya çalışıyor gibi görünüyorum."
+
+#: 街・特別編-04.ks:1658
+msgctxt "page133.1"
+msgid "[line len=3]It's more effective on me than even a Noble Phantasm."
+msgstr "[line len=3]Bu benim üzerimde bir Asil İmgeden bile daha etkili."
+
+#: 街・特別編-04.ks:1659
+msgctxt "page133.2"
+msgid "My heart is beating past its limit, and I've become red up to my ears."
+msgstr "Kalbim sınırını aşarak atıyor, kulaklarıma kadar kızardım."
+
+#. ses: CTYEH04_RAD_01b94  (Rider)
+#: 街・特別編-04.ks:1664
+msgctxt "page134.0"
+msgid "“Normally he is so assertive when nobody is around, but in front of other people he calls me his sister or his guardian. So cold of him."
+msgstr "“Normalde etrafta kimse yokken çok iddialıdır ama başkalarının yanında bana ablam ya da velim der. Ne kadar da soğuk."
+
+#. ses: CTYEH04_RAD_01b95  (Rider)
+#: 街・特別編-04.ks:1666
+msgctxt "page134.1"
+msgid "Therefore, I would really like to make him call me his adorable girlfriend for once.”"
+msgstr "Bu yüzden bir kere olsun bana sevimli sevgilim demesini gerçekten çok istiyorum.”"
+
+#. ses: CTYEH04_SHI_01b96  (Shirou)
+#: 街・特別編-04.ks:1673
+msgctxt "page135.0"
+msgid "Without thinking I wildly look around, as if scanning for enemies."
+msgstr "Düşünmeden, düşman tarar gibi çılgınca etrafa bakınıyorum."
+
+#: 街・特別編-04.ks:1674
+msgctxt "page135.1"
+msgid "I think I would start crying if anyone were watching this, but I can't help but hope that someone out there might give me a helping hand."
+msgstr "Biri bunu izliyor olsa ağlamaya başlardım sanırım ama bir yerlerden birinin bana yardım eli uzatmasını ummadan edemiyorum."
+
+#: 街・特別編-04.ks:1675
+msgctxt "page135.2"
+msgid "No friends or enemies to be found."
+msgstr "Ne dost var ne düşman."
+
+#: 街・特別編-04.ks:1677
+msgctxt "page135.3"
+msgid "Meanwhile, up close, Rider's lips melt into an elegant smile."
+msgstr "Bu sırada, hemen yakınımda Rider'ın dudakları zarif bir gülümsemeye eriyor."
+
+#. ses: CTYEH04_RAD_01b97  (Rider)
+#: 街・特別編-04.ks:1683
+msgctxt "page136.0"
+msgid "“Say... Shirou? Will you not say how cute I am?”"
+msgstr "“Eee... Shirou? Ne kadar sevimli olduğumu söylemeyecek misiniz?”"
+
+#. ses: CTYEH04_SHI_01b98  (Shirou)
+#: 街・特別編-04.ks:1685
+msgctxt "page136.1"
+msgid "“N-No, that would just lead to a pretty big misunderstanding.”"
+msgstr "“Y-Yok, bu bayağı büyük bir yanlış anlaşılmaya yol açar.”"
+
+#. ses: CTYEH04_RAD_01b99  (Rider)
+#: 街・特別編-04.ks:1688
+msgctxt "page136.2"
+msgid "“...I see. If words will not make it clear enough, I shall just have to speak through my actions.”"
+msgstr "“...Anlıyorum. Sözler yeterince açık edemeyecekse eylemlerimle konuşmak zorunda kalacağım.”"
+
+#: 街・特別編-04.ks:1693
+msgctxt "page137.0"
+msgid "My feet are glued to the floor like toffee."
+msgstr "Ayaklarım lokum gibi yere yapışmış."
+
+#: 街・特別編-04.ks:1696
+msgctxt "page137.1"
+msgid "Is Rider seducing me?"
+msgstr "Rider beni baştan mı çıkarıyor?"
+
+#: 街・特別編-04.ks:1697
+msgctxt "page137.2"
+msgid "Wait, from the clerk's point of view, the one doing the seduction would have been me, so Rider looks like she's just returning the favor."
+msgstr "Dur, tezgahtarın gözünden bakınca baştan çıkarmayı ben yapmış olurum, yani Rider sadece karşılık veriyor gibi görünüyor."
+
+#. ses: CTYEH04_CLR_01b9a  (CLR)
+#: 街・特別編-04.ks:1701
+msgctxt "page138.0"
+msgid "“In that case, we do have some lovely outfits from this year's fall and winter collections.”"
+msgstr "“O halde bu yılın sonbahar-kış koleksiyonundan çok hoş kıyafetlerimiz var.”"
+
+#. ses: CTYEH04_RAD_01b9b  (Rider)
+#: 街・特別編-04.ks:1707
+msgctxt "page138.1"
+msgid "“Might you have any recommendations? Do you have something in... this size?”"
+msgstr "“Önereceğiniz bir şey var mı? Bunun... bu bedeni mevcut mu?”"
+
+#. ses: CTYEH04_CLR_01b9c  (CLR)
+#: 街・特別編-04.ks:1709
+msgctxt "page138.2"
+msgid "“Yes, I think that style suits you perfectly, miss. In fact, you would probably do well in some of our imported outfits.”"
+msgstr "“Evet, bu tarz size çok yakışır, hanımefendi. Hatta ithal kıyafetlerimizden bazıları sizde harika dururdu.”"
+
+#: 街・特別編-04.ks:1713
+msgctxt "page139.0"
+msgid "I should take a deep breath now that the subject of attention has changed[line len=3]"
+msgstr "İlgi konusu değiştiğine göre derin bir nefes almalıyım[line len=3]"
+
+#. ses: CTYEH04_RAD_01b9d  (Rider)
+#: 街・特別編-04.ks:1718
+msgctxt "page139.1"
+msgid "“Shirou[line len=3]”"
+msgstr "“Shirou[line len=3]”"
+
+#: 街・特別編-04.ks:1720
+msgctxt "page139.2"
+msgid "I don't even get a chance to do that."
+msgstr "Onu bile yapmaya fırsat bulamıyorum."
+
+#: 街・特別編-04.ks:1721
+msgctxt "page139.3"
+msgid "At the sound of my name, my brain somehow responds."
+msgstr "Adımı duyunca beynim bir şekilde tepki veriyor."
+
+#: 街・特別編-04.ks:1722
+msgctxt "page139.4"
+msgid "If she would just come out and say, \"Forgive me, Shirou, it was all a joke\"[line len=3]I would gladly give her a year's worth of gratitude."
+msgstr "Şöyle çıkıp “Affedin beni Shirou, hepsi şakaydı” dese[line len=3]ona bir yıllık minnetimi seve seve sunarım."
+
+#: 街・特別編-04.ks:1723
+msgctxt "page139.5"
+msgid "Heck, I'd build her a temple and offer her a sacrifice right there."
+msgstr "Hatta ona bir tapınak diker, hemen orada bir de kurban keserim."
+
+#. ses: CTYEH04_SHI_01b9e  (Shirou)
+#: 街・特別編-04.ks:1729
+msgctxt "page140.0"
+msgid "“No, look, I'm going to wait here, no, I'll be outside.”"
+msgstr "“Yok, bak, ben burada bekleyeceğim, yok, dışarıda olacağım.”"
+
+#. ses: CTYEH04_RAD_01b9f  (Rider)
+#: 街・特別編-04.ks:1733
+msgctxt "page140.1"
+msgid "“That will not do.”"
+msgstr "“Bu olmaz.”"
+
+#: 街・特別編-04.ks:1734
+msgctxt "page140.2"
+msgid "She's blocked my only escape route. Stubborn."
+msgstr "Tek kaçış yolumu tıkadı. İnatçı."
+
+#: 街・特別編-04.ks:1735
+msgctxt "page140.3"
+msgid "But I still feel like I can get out of it by challenging Rider."
+msgstr "Ama Rider'a meydan okuyarak hala bundan sıyrılabilirim gibi geliyor."
+
+#. ses: CTYEH04_SHI_01ba0  (Shirou)
+#: 街・特別編-04.ks:1739
+msgctxt "page141.0"
+msgid "“What do you mean, \"That will not do?\" I think it'll do just fine.”"
+msgstr "“Ne demek “bu olmaz”? Bence gayet güzel olur.”"
+
+#. ses: CTYEH04_RAD_01ba1  (Rider)
+#: 街・特別編-04.ks:1742
+msgctxt "page141.1"
+msgid "“Were not you the one who promised to see whether I am cute or not? If you will not tell me, then I would not know how cute I am, either.”"
+msgstr "“Sevimli olup olmadığımı görmeye söz veren siz değil miydiniz? Siz söylemezseniz ne kadar sevimli olduğumu ben de bilemem.”"
+
+#: 街・特別編-04.ks:1746
+msgctxt "page142.0"
+msgid "What is she saying!?"
+msgstr "Ne diyor bu!?"
+
+#: 街・特別編-04.ks:1747
+msgctxt "page142.1"
+msgid "That clerk over there has been trained to compliment you as much and as elaborately as you want!"
+msgstr "Şu tezgahtar size istediğiniz kadar ve istediğiniz ayrıntıda iltifat etmek için eğitilmiş!"
+
+#: 街・特別編-04.ks:1749
+msgctxt "page142.2"
+msgid "But now Rider is actually clinging to my arm, if not just nuzzling up to me. It does make me kind of happy, but this can't end well."
+msgstr "Ama şimdi Rider, bana sokulmuyorsa resmen koluma yapışmış. Bu beni biraz mutlu ediyor ama sonu iyi bitmeyecek."
+
+#. ses: CTYEH04_RAD_01ba2  (Rider)
+#: 街・特別編-04.ks:1755
+msgctxt "page143.0"
+msgid "“Shirou, I have a suggestion...”"
+msgstr "“Shirou, bir önerim var...”"
+
+#. ses: CTYEH04_SHI_01ba3  (Shirou)
+#: 街・特別編-04.ks:1757
+msgctxt "page143.1"
+msgid "“W-What is it? I'll listen to whatever you have to say, but first would you take your hand[line len=3]”"
+msgstr "“N-Ne? Ne diyeceksen dinlerim ama önce elini çeker misin[line len=3]”"
+
+#. ses: CTYEH04_RAD_01ba4  (Rider)
+#: 街・特別編-04.ks:1762
+msgctxt "page144.0"
+msgid "“Picking out new clothes is fine, but I hear that fashion is best approached from the foundation."
+msgstr "“Yeni kıyafet seçmek güzel ama duyduğuma göre modaya en iyi temelden yaklaşılırmış."
+
+#. ses: CTYEH04_RAD_01ba5  (Rider)
+#: 街・特別編-04.ks:1765
+msgctxt "page144.1"
+msgid "Would you help me out over there, too, Shirou?”"
+msgstr "Orada da bana yardım eder misiniz, Shirou?”"
+
+#: 街・特別編-04.ks:1766
+msgctxt "page144.2"
+msgid "...Foundation? A base of something?"
+msgstr "...Temel mi? Bir şeyin altı mı?"
+
+#: 街・特別編-04.ks:1767
+msgctxt "page144.3"
+msgid "Filled with dread, I look in the direction she's pointing."
+msgstr "İçim dehşetle dolarak gösterdiği yöne bakıyorum."
+
+#. ses: CTYEH04_SHI_01ba6  (Shirou)
+#: 街・特別編-04.ks:1773
+msgctxt "page145.0"
+msgid "“[line len=8]That's, uh, bad...”"
+msgstr "“[line len=8]Bu, ıı, kötü...”"
+
+#: 街・特別編-04.ks:1776
+msgctxt "page145.1"
+msgid "My legs begin trembling."
+msgstr "Bacaklarım titremeye başlıyor."
+
+#: 街・特別編-04.ks:1777
+msgctxt "page145.2"
+msgid "Why am I frightened to the point of tears, you ask?"
+msgstr "Neden gözlerim dolacak kadar korkuyorum diye mi soruyorsun?"
+
+#: 街・特別編-04.ks:1779
+msgctxt "page145.3"
+msgid "Because she's telling me to go into the lingerie section[line len=3]That's why!"
+msgstr "Çünkü bana iç çamaşırı bölümüne gitmemi söylüyor[line len=3]İşte bu yüzden!"
+
+#: 街・特別編-04.ks:1781
+msgctxt "page145.4"
+msgid "[line len=3]My body is assailed by a fit of shivering that turns my pores inside out."
+msgstr "[line len=3]Bedenimi, gözeneklerimi tersyüz eden bir titreme nöbeti sarıyor."
+
+#. ses: CTYEH04_SHI_01ba7  (Shirou)
+#: 街・特別編-04.ks:1787
+msgctxt "page146.0"
+msgid "“[shock vmax=30 time=300 count=-3]N-No way, you know I can't do that, Rider!”"
+msgstr "“[shock vmax=30 time=300 count=-3]İ-İmkansız, bunu yapamayacağımı biliyorsun, Rider!”"
+
+#. ses: CTYEH04_RAD_01ba8  (Rider)
+#: 街・特別編-04.ks:1791
+msgctxt "page146.1"
+msgid "“Do not be so cold. You do not want to see me in my underwear? I guess I am not lovely after all.”"
+msgstr "“Bu kadar soğuk olmayın. Beni iç çamaşırımla görmek istemiyor musunuz? Demek ki yine de güzel değilmişim.”"
+
+#. ses: CTYEH04_SHI_01ba9  (Shirou)
+#: 街・特別編-04.ks:1793
+msgctxt "page146.2"
+msgid "“That's not what I meant, you're pretty enough as it is!”"
+msgstr "“Öyle demek istemedim, zaten yeterince güzelsin!”"
+
+#: 街・特別編-04.ks:1796
+msgctxt "page147.0"
+msgid "...Jesus, I just blurted that out reflexively without even thinking."
+msgstr "...Vay anasını, hiç düşünmeden refleksle ağzımdan çıkıverdi."
+
+#: 街・特別編-04.ks:1797
+msgctxt "page147.1"
+msgid "I've dug myself a hole so deep you could build a temple inside of it."
+msgstr "Kendime içine tapınak dikilebilecek kadar derin bir çukur kazdım."
+
+#. ses: CTYEH04_RAD_01baa  (Rider)
+#: 街・特別編-04.ks:1803
+msgctxt "page148.0"
+msgid "“If you think I am pretty, then by all means come and help me choose, Shirou.”"
+msgstr "“Güzel olduğumu düşünüyorsanız, buyurun gelin de seçmeme yardım edin, Shirou.”"
+
+#. ses: CTYEH04_SHI_01bab  (Shirou)
+#: 街・特別編-04.ks:1805
+msgctxt "page148.1"
+msgid "“[shock vmax=10 time=800 count=20]Nononono! I'm a guy, and that's right in the middle of forbidden female territory! I'm telling you, I'll definitely be kicked out!”"
+msgstr "“[shock vmax=10 time=800 count=20]Hayırhayırhayır! Ben erkeğim, orası da yasak kadın bölgesinin tam ortası! Sana diyorum, kesin kapı dışarı edilirim!”"
+
+#. ses: CTYEH04_CLR_01bac  (CLR)
+#: 街・特別編-04.ks:1809
+msgctxt "page149.0"
+msgid "“Of course not, sir. There are plenty of customers browsing the underwear section together with their significant other.”"
+msgstr "“Elbette hayır, beyefendi. İç çamaşırı bölümünü sevgilisiyle birlikte gezen pek çok müşterimiz var.”"
+
+#: 街・特別編-04.ks:1813
+msgctxt "page149.1"
+msgid "...Is this damn store clerk, with the worst timing, tag-teaming me with Rider now?"
+msgstr "...Bu lanet tezgahtar da en kötü zamanlamayla şimdi Rider'la ikili takım mı oluyor?"
+
+#: 街・特別編-04.ks:1814
+msgctxt "page149.2"
+msgid "Speaking of which, do such men even exist!?"
+msgstr "Bu arada, böyle erkekler gerçekten var mı ki!?"
+
+#: 街・特別編-04.ks:1815
+msgctxt "page149.3"
+msgid "My highest possible respect for them, no joke!"
+msgstr "Onlara en yüce saygılarımı sunuyorum, şaka değil!"
+
+#. ses: CTYEH04_RAD_01bad  (Rider)
+#: 街・特別編-04.ks:1821
+msgctxt "page150.0"
+msgid "“See, there is precedent for it after all, [waitvoice time=5326]Shirou... [waitvoice time=6430][chgfg time=300 storage=ライダー私服01c(近) textoff=0]Do you not want to see me?”"
+msgstr "“Bakın, demek ki bunun emsali varmış, [waitvoice time=5326]Shirou... [waitvoice time=6430][chgfg time=300 storage=ライダー私服01c(近) textoff=0]Beni görmek istemiyor musunuz?”"
+
+#: 街・特別編-04.ks:1823
+msgctxt "page150.1"
+msgid "[line len=3]The enchantress from the Age of Gods smiles innocently[line len=3]"
+msgstr "[line len=3]Tanrılar Çağı'ndan gelen büyücü kadın masumca gülümsüyor[line len=3]"
+
+#: 街・特別編-04.ks:1824
+msgctxt "page150.2"
+msgid "This is unfair. There's no way I can go against that."
+msgstr "Bu haksızlık. Buna karşı koymam imkansız."
+
+#: 街・特別編-04.ks:1827
+msgctxt "page151.0"
+msgid "One by one, my various internal restraints are coming loose."
+msgstr "İçimdeki türlü frenler birer birer boşalıyor."
+
+#: 街・特別編-04.ks:1828
+msgctxt "page151.1"
+msgid "Ah, should I admit that I really want to see her, my sense of reason will surely start melting away."
+msgstr "Ah, onu gerçekten görmek istediğimi itiraf edersem aklıselimim kesinlikle erimeye başlayacak."
+
+#: 街・特別編-04.ks:1829
+msgctxt "page151.2"
+msgid "The reckless excitement I feel about seeing Rider is threatening to swallow me up, to the point that I doubt if I'll be able to go home."
+msgstr "Rider'ı görecek olmanın pervasız heyecanı beni yutmakla tehdit ediyor, öyle ki eve dönebileceğimden şüpheliyim."
+
+#. ses: CTYEH04_SHI_01bae  (Shirou)
+#: 街・特別編-04.ks:1834
+msgctxt "page152.0"
+msgid "I'm at a loss for words."
+msgstr "Diyecek söz bulamıyorum."
+
+#: 街・特別編-04.ks:1836
+msgctxt "page152.1"
+msgid "Rider's hand is grasping my arm so affectionately."
+msgstr "Rider'ın eli koluma öyle şefkatle sarılmış ki."
+
+#: 街・特別編-04.ks:1837
+msgctxt "page152.2"
+msgid "Even though her whispers are soft, her grip is quite firm."
+msgstr "Fısıltıları yumuşak olsa da tutuşu epey sıkı."
+
+#. ses: CTYEH04_RAD_01baf  (Rider)
+#: 街・特別編-04.ks:1843
+msgctxt "page153.0"
+msgid "“The proof of the pudding is in the eating, as they say. Once you get a look at me, Shirou, it will all be clear.”"
+msgstr "“Ne demişler, görmeden bilinmez. Bana bir kez bakınca her şey açıklığa kavuşacak, Shirou.”"
+
+#: 街・特別編-04.ks:1846
+msgctxt "page153.1"
+msgid "And so, she starts to drag me along[line len=3]"
+msgstr "Derken beni sürüklemeye başlıyor[line len=3]"
+
+#: 街・特別編-04.ks:1850
+msgctxt "page153.2"
+msgid "Even though I plant my feet and resist with all my might, [sestop time=1000 nowait=true]she's so strong that I might as well resist being towed by a truck."
+msgstr "Ayaklarımı yere basıp bütün gücümle direnmeme rağmen [sestop time=1000 nowait=true]o kadar güçlü ki bir kamyon tarafından çekilmeye direnmekten farkı yok."
+
+#. ses: CTYEH04_SHI_01bb0  (Shirou)
+#: 街・特別編-04.ks:1857
+msgctxt "page154.0"
+msgid "“Ah[line len=3]No, really, just stooooo[shock vmax=20 time=400 count=-5]p!"
+msgstr "“Ah[line len=3]Yok, cidden, duuuur[shock vmax=20 time=400 count=-5] artık!"
+
+#. ses: CTYEH04_SHI_01bb1  (Shirou)
+#: 街・特別編-04.ks:1859
+msgctxt "page154.1"
+msgid "Waitwaitwait! Is this really okay with you, Rider[shock vmax=20 time=400 count=-5]!?”"
+msgstr "Durdurdur! Bu senin için gerçekten sorun değil mi, Rider[shock vmax=20 time=400 count=-5]!?”"
+
+#. ses: CTYEH04_RAD_01bb2  (Rider)
+#: 街・特別編-04.ks:1862
+msgctxt "page154.2"
+msgid "“I do not mind. Actually, I do not have much fashion sense when it comes to underwear, so I would be grateful if you watched.”"
+msgstr "“Benim için sakıncası yok. Aslında iç çamaşırı konusunda pek moda anlayışım yoktur, o yüzden izlerseniz minnettar olurum.”"
+
+#. ses: CTYEH04_SHI_01bb3  (Shirou)
+#: 街・特別編-04.ks:1864
+msgctxt "page154.3"
+msgid "“Just go for function over form!”"
+msgstr "“Şekle değil işlevine bak, yeter!”"
+
+#: 街・特別編-04.ks:1865
+msgctxt "page154.4"
+msgid "Even against my yells of protest, Rider doesn't ease up at all."
+msgstr "Protesto çığlıklarıma rağmen Rider hiç gevşemiyor."
+
+#: 街・特別編-04.ks:1870
+msgctxt "page154.5"
+msgid "I'm being pulled straight into the lingerie section."
+msgstr "Doğruca iç çamaşırı bölümüne çekiliyorum."
+
+#. ses: CTYEH04_RAD_01bb4  (Rider)
+#: 街・特別編-04.ks:1874
+msgctxt "page155.0"
+msgid "“Of course. But in addition to that, you can add a personal taste to it, Shirou.”"
+msgstr "“Elbette. Ama buna ek olarak siz de kişisel bir zevk katabilirsiniz, Shirou.”"
+
+#. ses: CTYEH04_SHI_01bb5  (Shirou)
+#: 街・特別編-04.ks:1876
+msgctxt "page155.1"
+msgid "“[shock vmax=20 time=400 count=-5]Eeeep, don't speed it up, waaaait!”"
+msgstr "“[shock vmax=20 time=400 count=-5]İiiih, hızlandırma, duuur!”"
+
+#: 街・特別編-04.ks:1877
+msgctxt "page155.2"
+msgid "The land of lace and frills stretches out before me."
+msgstr "Dantel ve fırfır diyarı önümde uzanıyor."
+
+#: 街・特別編-04.ks:1878
+msgctxt "page155.3"
+msgid "I'm greeted by a world that dazzles the senses, and with Rider at that!"
+msgstr "Duyularımı kamaştıran bir dünya beni karşılıyor, hem de Rider'la!"
+
+#. ses: CTYEH04_RAD_01bb6  (Rider)
+#: 街・特別編-04.ks:1885
+msgctxt "page156.0"
+msgid "“Now... Where should we start? [waitvoice time=5679][chgfg time=300 storage=ライダー私服01c(中) textoff=0]There is so much to choose from that I feel a little lost.”"
+msgstr "“Şimdi... Nereden başlayalım? [waitvoice time=5679][chgfg time=300 storage=ライダー私服01c(中) textoff=0]Seçilecek o kadar çok şey var ki biraz şaşırdım.”"
+
+#. ses: CTYEH04_SHI_01bb8  (Shirou)
+#: 街・特別編-04.ks:1902
+msgctxt "page157.0"
+msgid "[line len=3]No, it was more like a hellish paradise."
+msgstr "[line len=3]Hayır, daha çok cehennemvari bir cennetti."
+
+#: 街・特別編-04.ks:1903
+msgctxt "page157.1"
+msgid "I don't really remember what happened after that."
+msgstr "Ondan sonra ne olduğunu pek hatırlamıyorum."
+
+#: 街・特別編-04.ks:1904
+msgctxt "page157.2"
+msgid "Anyway, all I'll say is that Rider was incredible in many ways."
+msgstr "Her neyse, tek diyeceğim, Rider birçok bakımdan inanılmazdı."
+
+#. ses: CTYEH04_SHI_01bb9  (Shirou)
+#: 街・特別編-04.ks:1908
+msgctxt "page158.0"
+msgid "“It's going to be a rough night. I don't think I'll be getting any sleep...”"
+msgstr "“Zor bir gece olacak. Hiç uyuyabileceğimi sanmıyorum...”"
+
+#: 街・特別編-04.ks:1909
+msgctxt "page158.1"
+msgid "I'm worn out in more ways than one."
+msgstr "Birden fazla anlamda bitkinim."
+
+#: 街・特別編-04.ks:1910
+msgctxt "page158.2"
+msgid "As we were getting off the bus, Rider had her usual cool expression on."
+msgstr "Otobüsten inerken Rider'ın yüzünde her zamanki serinkanlı ifadesi vardı."
+
+#. ses: CTYEH04_RAD_01bba  (Rider)
+#: 街・特別編-04.ks:1916
+msgctxt "page159.0"
+msgid "“Shirou, this is just common advice, but I shall let you know that a cornered mouse will bite a cat."
+msgstr "“Shirou, bu sıradan bir öğüt ama köşeye sıkışan farenin kediyi ısıracağını bilmenizi isterim."
+
+#. ses: CTYEH04_RAD_01bbb  (Rider)
+#: 街・特別編-04.ks:1918
+msgctxt "page159.1"
+msgid "Keep pressing on like that, and your luck will end up in a catastrophe instead.”"
+msgstr "Böyle üstelemeye devam ederseniz şansınız felakete dönüşür.”"
+
+#: 街・特別編-04.ks:1920
+msgctxt "page159.2"
+msgid "...That really is how it turned out. I tried my best to get Rider to try on some different clothes, but she turned the tables on me in the end."
+msgstr "...Gerçekten de öyle oldu. Rider'a farklı kıyafetler denetmek için elimden geleni yaptım ama sonunda bana karşı kozu o oynadı."
+
+#. ses: CTYEH04_RAD_01bbc  (Rider)
+#: 街・特別編-04.ks:1926
+msgctxt "page160.0"
+msgid "“Besides, women are not to be teased too much."
+msgstr "“Ayrıca kadınlarla fazla dalga geçilmez."
+
+#. ses: CTYEH04_RAD_01bbd  (Rider)
+#: 街・特別編-04.ks:1928
+msgctxt "page160.1"
+msgid "I stopped there because I am me, but had it been Sakura or Rin, you can be sure that the retaliation would have been severe[line len=3]”"
+msgstr "Ben, ben olduğum için orada durdum ama Sakura ya da Rin olsaydı misillemenin ağır olacağından emin olabilirsiniz[line len=3]”"
+
+#: 街・特別編-04.ks:1935
+msgctxt "page161.0"
+msgid "As we walk in line, I nod \"yes\" to each point of Rider's sermon."
+msgstr "Yan yana yürürken Rider'ın vaazının her maddesine başımla “evet” diyorum."
+
+#: 街・特別編-04.ks:1936
+msgctxt "page161.1"
+msgid "Eventually, she did try on a bunch of different clothes, but I had gone into such a useless state that we didn't end up buying anything. I think I just kept saying \"yeah, okay\" or something towards the end."
+msgstr "Sonunda bir sürü farklı kıyafet denedi ama ben o kadar işe yaramaz bir hale gelmiştim ki hiçbir şey almadık. Sanırım sona doğru sadece “evet, tamam” gibi şeyler deyip duruyordum."
+
+#. ses: CTYEH04_RAD_01bbe  (Rider)
+#: 街・特別編-04.ks:1942
+msgctxt "page162.0"
+msgid "“...That is all. Thank you for taking care of me today.”"
+msgstr "“...Hepsi bu. Bugün benimle ilgilendiğiniz için teşekkür ederim.”"
+
+#. ses: CTYEH04_SHI_01bbf  (Shirou)
+#: 街・特別編-04.ks:1944
+msgctxt "page162.1"
+msgid "“Ah, yeah...”"
+msgstr "“Ah, evet...”"
+
+#: 街・特別編-04.ks:1945
+msgctxt "page162.2"
+msgid "I notice that it's evening, and we've reached the road home."
+msgstr "Akşam olduğunu ve eve giden yola vardığımızı fark ediyorum."
+
+#: 街・特別編-04.ks:1946
+msgctxt "page162.3"
+msgid "Like I promised Sakura, I was Rider's companion for a day."
+msgstr "Sakura'ya söz verdiğim gibi bir günlüğüne Rider'a yoldaşlık ettim."
+
+#. ses: CTYEH04_SHI_01bc0  (Shirou)
+#: 街・特別編-04.ks:1950
+msgctxt "page163.0"
+msgid "“But I'm still glad you had some fun, Rider.”"
+msgstr "“Ama yine de eğlendiğine sevindim, Rider.”"
+
+#: 街・特別編-04.ks:1952
+msgctxt "page163.1"
+msgid "At first I wasn't sure how things would go."
+msgstr "Başta işlerin nasıl gideceğinden emin değildim."
+
+#: 街・特別編-04.ks:1954
+msgctxt "page163.2"
+msgid "Not only did lunch go by uneventfully, the movie was pretty strange as well. And nothing good came out of forcing the situation at Verde."
+msgstr "Öğle yemeği olaysız geçmekle kalmadı, film de epey tuhaftı. Verde'de durumu zorlamaktan da hayırlı bir şey çıkmadı."
+
+#: 街・特別編-04.ks:1956
+msgctxt "page163.3"
+msgid "Still, if Rider really had fun firing back at me, then maybe it wasn't so bad after all."
+msgstr "Yine de Rider bana karşılık verirken gerçekten eğlendiyse belki o kadar da kötü olmamıştır."
+
+#. ses: CTYEH04_RAD_01bc1  (Rider)
+#: 街・特別編-04.ks:1962
+msgctxt "page164.0"
+msgid "“Did you have fun, Shirou?”"
+msgstr "“Siz eğlendiniz mi, Shirou?”"
+
+#: 街・特別編-04.ks:1963
+msgctxt "page164.1"
+msgid "At hearing the question, I can't help but wonder."
+msgstr "Bu soruyu duyunca düşünmeden edemiyorum."
+
+#: 街・特別編-04.ks:1964
+msgctxt "page164.2"
+msgid "Rather than enjoying it, in the end I worked my tail off accompanying her. But even then, I guess I could say that[line len=3]my answer wouldn't be much different than hers."
+msgstr "Keyif almaktan çok, sonunda ona eşlik ederken canım çıktı. Ama yine de şunu söyleyebilirim[line len=3]cevabım onunkinden pek farklı olmazdı."
+
+#. ses: CTYEH04_RAD_01bc2  (Rider)
+#: 街・特別編-04.ks:1970
+msgctxt "page165.0"
+msgid "“As for me[line len=3]as long as you enjoyed yourself, Shirou, I am satisfied.”"
+msgstr "“Bana gelince[line len=3]siz keyif aldıysanız ben memnunum, Shirou.”"
+
+#: 街・特別編-04.ks:1971
+msgctxt "page165.1"
+msgid "An answer that considers the feelings of the other."
+msgstr "Karşısındakinin duygularını gözeten bir cevap."
+
+#: 街・特別編-04.ks:1972
+msgctxt "page165.2"
+msgid "Timidity, or just lack of confidence?[line len=3]No, it's more because we don't really know how to feel about all this."
+msgstr "Çekingenlik mi, yoksa sadece özgüven eksikliği mi?[line len=3]Yok, daha çok bütün bunlar hakkında ne hissedeceğimizi pek bilmememizden."
+
+#: 街・特別編-04.ks:1974
+msgctxt "page165.3"
+msgid "With a sigh, I think about Sakura, who should have been with us."
+msgstr "İçimi çekerek yanımızda olması gereken Sakura'yı düşünüyorum."
+
+#. ses: CTYEH04_SHI_01bc3  (Shirou)
+#: 街・特別編-04.ks:1978
+msgctxt "page166.0"
+msgid "“Sakura would have had fun if she were here.”"
+msgstr "“Sakura burada olsaydı eğlenirdi.”"
+
+#. ses: CTYEH04_RAD_01bc4  (Rider)
+#: 街・特別編-04.ks:1981
+msgctxt "page166.1"
+msgid "“[line len=4]You think so?”"
+msgstr "“[line len=4]Öyle mi dersiniz?”"
+
+#: 街・特別編-04.ks:1982
+msgctxt "page166.2"
+msgid "A vague reply."
+msgstr "Muğlak bir cevap."
+
+#: 街・特別編-04.ks:1983
+msgctxt "page166.3"
+msgid "I don't know. But if Sakura were here, I have a feeling that this peace and quiet right now on the familiar road home would have an entirely different feel to it."
+msgstr "Bilmiyorum. Ama Sakura burada olsaydı tanıdık dönüş yolundaki şu anki huzur ve sessizliğin bambaşka bir havası olurdu gibi geliyor."
+
+#: 街・特別編-04.ks:1985
+msgctxt "page166.4"
+msgid "In a way, it's a bit of happiness that's also hard to come by[line len=3]"
+msgstr "Bir bakıma bu da kolay bulunmayan bir mutluluk parçası[line len=3]"
+
+#. ses: CTYEH04_SHI_01bc5  (Shirou)
+#: 街・特別編-04.ks:1993
+msgctxt "page167.0"
+msgid "“Well... We're just about home. I wonder what should I tell Sakura?”"
+msgstr "“Eh... Neredeyse eve geldik. Sakura'ya ne anlatsam acaba?”"
+
+#. ses: CTYEH04_RAD_01bc6  (Rider)
+#: 街・特別編-04.ks:1996
+msgctxt "page167.1"
+msgid "“Why not tell her the truth?”"
+msgstr "“Neden ona gerçeği anlatmayasınız?”"
+
+#. ses: CTYEH04_SHI_01bc7  (Shirou)
+#: 街・特別編-04.ks:1998
+msgctxt "page167.2"
+msgid "“...If we do something like that, I know I'll regret the anger and jealousy that's sure to follow.”"
+msgstr "“...Öyle bir şey yaparsak ardından kesin gelecek öfke ve kıskançlıktan pişman olacağımı biliyorum.”"
+
+#: 街・特別編-04.ks:1999
+msgctxt "page167.3"
+msgid "If she said something like, \"Next time, please look at me, Senpai!\", I'd be in really big trouble."
+msgstr "“Bir dahaki sefere lütfen bana bakın, Senpai!” gibi bir şey derse başım cidden büyük belada demektir."
+
+#: 街・特別編-04.ks:2000
+msgctxt "page167.4"
+msgid "\"I'm just beat for today\"[line len=3]As I sigh for the thousandth time[line len=3]"
+msgstr "“Bugün bittim artık”[line len=3]Bininci kez iç geçirirken[line len=3]"
+
+#. ses: CTYEH04_RAD_01bc8  (Rider)
+#: 街・特別編-04.ks:2010
+msgctxt "page168.0"
+msgid "“Thank you[line len=3]for today, Shirou.”"
+msgstr "“Teşekkür ederim[line len=3]bugün için, Shirou.”"
+
+#. ses: CTYEH04_SHI_01bc9  (Shirou)
+#: 街・特別編-04.ks:2012
+msgctxt "page168.1"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: 街・特別編-04.ks:2019
+msgctxt "page168.2"
+msgid "...Wait."
+msgstr "...Dur."
+
+#: 街・特別編-04.ks:2020
+msgctxt "page168.3"
+msgid "She's just kissed me lightly on the forehead."
+msgstr "Az önce alnıma hafifçe bir öpücük kondurdu."
+
+#. ses: CTYEH04_SHI_01bca  (Shirou)
+#: 街・特別編-04.ks:2026
+msgctxt "page169.0"
+msgid "“Uh... [waitvoice time=1261][shock vmax=20 time=400 count=-4]W-What was that just now, Rider!?”"
+msgstr "“Ee... [waitvoice time=1261][shock vmax=20 time=400 count=-4]A-Az önceki neydi, Rider!?”"
+
+#. ses: CTYEH04_RAD_01bcb  (Rider)
+#: 街・特別編-04.ks:2029
+msgctxt "page169.1"
+msgid "“Please calm down. If you make such a fuss, Saber and Sakura will pick up on it right away.”"
+msgstr "“Lütfen sakin olun. Bu kadar yaygara koparırsanız Saber ile Sakura hemen fark eder.”"
+
+#. ses: CTYEH04_SHI_01bcc  (Shirou)
+#: 街・特別編-04.ks:2031
+msgctxt "page169.2"
+msgid "“That's not what I meant. Hah, what a shocker...”"
+msgstr "“Onu demek istemedim. Haa, ne şok...”"
+
+#: 街・特別編-04.ks:2035
+msgctxt "page170.0"
+msgid "Touching my forehead, I sigh."
+msgstr "Alnıma dokunarak iç geçiriyorum."
+
+#: 街・特別編-04.ks:2036
+msgctxt "page170.1"
+msgid "If I did that, it would just seem conceited and unnatural. It probably only looked cool because she was the one doing it."
+msgstr "Bunu ben yapsam kendini beğenmiş ve yapmacık dururdu. Muhtemelen sırf o yaptığı için havalıydı."
+
+#: 街・特別編-04.ks:2037
+msgctxt "page170.2"
+msgid "Being beautiful sure is an advantage."
+msgstr "Güzel olmak cidden avantaj."
+
+#. ses: CTYEH04_SHI_01bcd  (Shirou)
+#: 街・特別編-04.ks:2041
+msgctxt "page171.0"
+msgid "“...You're beautiful even now, Rider. Even if you were a guy, I think you'd be good-looking enough to make me jealous.”"
+msgstr "“...Şimdi bile güzelsin, Rider. Erkek olsan bile bence beni kıskandıracak kadar yakışıklı olurdun.”"
+
+#. ses: CTYEH04_RAD_01bce  (Rider)
+#: 街・特別編-04.ks:2044
+msgctxt "page171.1"
+msgid "“Shirou, if you were a girl, I think you would be the noble type that nobody could leave alone, like Sakura.”"
+msgstr "“Shirou, kız olsaydınız bence Sakura gibi kimsenin kendi haline bırakamayacağı asil türden olurdunuz.”"
+
+#. ses: CTYEH04_SHI_01bcf  (Shirou)
+#: 街・特別編-04.ks:2047
+msgctxt "page171.2"
+msgid "...She's patronizing me again. Rider is without peer when it comes to that."
+msgstr "...Yine bana küçükmüşüm gibi davranıyor. Rider bu konuda eşsizdir."
+
+#. ses: CTYEH04_SAK_01bd0  (Sakura)
+#: 街・特別編-04.ks:2058
+msgctxt "page172.0"
+msgid "“Welcome back, Rider. How was today?"
+msgstr "“Hoş geldin, Rider. Bugün nasıldı?"
+
+#. ses: CTYEH04_SAK_01bd1  (Sakura)
+#: 街・特別編-04.ks:2060
+msgctxt "page172.1"
+msgid "Thanks for your hard work too, Senpai. Dinner is ready[line len=3]”"
+msgstr "Siz de zahmet ettiniz, Senpai. Akşam yemeği hazır[line len=3]”"
+
+#. ses: CTYEH04_RAD_01bd2  (Rider)
+#: 街・特別編-04.ks:2063
+msgctxt "page172.2"
+msgid "“We are finally home. I definitely had enough fun for the both of us, Sakura[line len=3]”"
+msgstr "“Sonunda eve geldik. İkimize de yetecek kadar eğlendiğim kesin, Sakura[line len=3]”"
+

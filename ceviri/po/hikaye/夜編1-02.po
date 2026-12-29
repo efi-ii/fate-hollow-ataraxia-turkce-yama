@@ -1,0 +1,290 @@
+# Fate/hollow ataraxia - 夜編1-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編1-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編1-02.ks:5
+msgctxt "page0.0"
+msgid "The temple gate stands in silence."
+msgstr "Tapınağın kapısı sessizlik içinde duruyor."
+
+#: 夜編1-02.ks:6
+msgctxt "page0.1"
+msgid "The stone steps seem to go on forever into the night sky."
+msgstr "Taş basamaklar gece göğünde sonsuza dek uzanıyor gibi."
+
+#: 夜編1-02.ks:7
+msgctxt "page0.2"
+msgid "...Somehow, I can picture them leading to the heavens."
+msgstr "...Nedense cennete çıktıklarını gözümde canlandırabiliyorum."
+
+#: 夜編1-02.ks:9
+msgctxt "page0.3"
+msgid "But fortunately, the moon is not overhead, so the stairs connect properly right up to Ryuudou Temple and not to another world."
+msgstr "Ama neyse ki ay tepemizde değil, o yüzden merdivenler başka bir dünyaya değil, doğrudan Ryuudou Tapınağı'na bağlanıyor."
+
+#: 夜編1-02.ks:16
+msgctxt "page1.0"
+msgid "I peek inside through the gate."
+msgstr "Kapıdan içeri göz atıyorum."
+
+#: 夜編1-02.ks:25
+msgctxt "page1.1"
+msgid "There's nothing unusual about the temple grounds."
+msgstr "Tapınak avlusunda olağandışı bir şey yok."
+
+#: 夜編1-02.ks:26
+msgctxt "page1.2"
+msgid "I'd like to go investigate more, but that would require stepping onto the premises..."
+msgstr "Daha fazla araştırmak isterdim, ama bunun için içeri adım atmam gerek..."
+
+#. ses: NGH0102_KOJ_00746  (Assassin (Kojirou))
+#: 夜編1-02.ks:30
+msgctxt "page1.3"
+msgid "“[line len=3]You there. One more step, and your head shall fall from your neck.”"
+msgstr "“[line len=3]Hey sen. Bir adım daha atarsan kellen boynundan düşer.”"
+
+#: 夜編1-02.ks:32
+msgctxt "page1.4"
+msgid "And so stands the Servant still guarding the gate."
+msgstr "Kapıyı hala bekleyen Hizmetkar böylece karşıma dikiliyor."
+
+#. ses: NGH0102_SHI_00747  (Shirou)
+#: 夜編1-02.ks:36
+msgctxt "page2.0"
+msgid "“You must be bored out of your mind. There's no need for a guard anymore, yet you're still faithful to your duty."
+msgstr "“Sıkıntıdan patlıyor olmalısın. Artık bekçiye gerek yok, ama sen hala görevine sadıksın."
+
+#. ses: NGH0102_SHI_00748  (Shirou)
+#: 夜編1-02.ks:38
+msgctxt "page2.1"
+msgid "...Mmph. Or perhaps, there are actually a lot of statue thieves and the like around?”"
+msgstr "...Mmph. Yoksa buralarda cidden bir sürü heykel hırsızı falan mı var?”"
+
+#. ses: NGH0102_KOJ_00749  (Assassin (Kojirou))
+#: 夜編1-02.ks:43
+msgctxt "page3.0"
+msgid "“Haha. I have seen no thieves, but there are others who pass by often. Right this moment, there's someone passing by you.”"
+msgstr "“Haha. Hırsız görmedim, ama sık sık gelip geçen başkaları var. Şu anda bile yanından biri geçiyor.”"
+
+#. ses: NGH0102_SHI_0074a  (Shirou)
+#: 夜編1-02.ks:45
+msgctxt "page3.1"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: 夜編1-02.ks:46
+msgctxt "page3.2"
+msgid "Naturally, there is no one around."
+msgstr "Tabii ki etrafta kimse yok."
+
+#: 夜編1-02.ks:47
+msgctxt "page3.3"
+msgid "I only felt a chilling, yet warm wind brush by my cheek."
+msgstr "Yalnızca yanağımı yalayıp geçen ürpertici ama ılık bir esinti hissettim."
+
+#. ses: NGH0102_SHI_0074b  (Shirou)
+#: 夜編1-02.ks:51
+msgctxt "page4.0"
+msgid "“Stop. Ghosts are a strictly prohibited topic at the temple."
+msgstr "“Dur. Tapınakta hayalet konusu kesinlikle yasaktır."
+
+#. ses: NGH0102_SHI_0074c  (Shirou)
+#: 夜編1-02.ks:53
+msgctxt "page4.1"
+msgid "I'm already alone and frightened, it's no fair if you intimidate me, too[line len=3]”"
+msgstr "Zaten yalnızım ve korkuyorum, bir de sen beni korkutursan haksızlık olur[line len=3]”"
+
+#: 夜編1-02.ks:54
+msgctxt "page4.2"
+msgid "Or... maybe that's how it is."
+msgstr "Ya da... belki de öyledir."
+
+#: 夜編1-02.ks:55
+msgctxt "page4.3"
+msgid "Servants are spirits, maybe they do see those things."
+msgstr "Hizmetkarlar ruh sonuçta, belki de o şeyleri görüyorlardır."
+
+#. ses: NGH0102_SHI_0074d  (Shirou)
+#: 夜編1-02.ks:59
+msgctxt "page5.0"
+msgid "“...Uh. Do they really come out around here?”"
+msgstr "“...Ee. Buralarda gerçekten çıkıyorlar mı?”"
+
+#. ses: NGH0102_KOJ_0074e  (Assassin (Kojirou))
+#: 夜編1-02.ks:62
+msgctxt "page5.1"
+msgid "“Of course. It's just that you've never noticed."
+msgstr "“Elbette. Sadece sen hiç fark etmedin."
+
+#. ses: NGH0102_KOJ_0074f  (Assassin (Kojirou))
+#: 夜編1-02.ks:64
+msgctxt "page5.2"
+msgid "I was also just a commoner while alive, and I have questioned their existence just the same. Now that I am of the same kind, I see them come here all the time.”"
+msgstr "Ben de hayattayken sıradan biriydim ve varlıklarını aynı şekilde sorgulardım. Artık onlarla aynı türden olduğum için sürekli buraya geldiklerini görüyorum.”"
+
+#: 夜編1-02.ks:68
+msgctxt "page6.0"
+msgid "I see."
+msgstr "Anlıyorum."
+
+#: 夜編1-02.ks:69
+msgctxt "page6.1"
+msgid "...Well, as long as I can't even see one, I suppose no harm can come from them either."
+msgstr "...Eh, birini bile göremediğime göre onlardan bir zarar da gelmez herhalde."
+
+#: 夜編1-02.ks:70
+msgctxt "page6.2"
+msgid "If ghosts really can harm people, it would be the ones we can actually see."
+msgstr "Hayaletler gerçekten insana zarar verebiliyorsa, bu görebildiklerimiz olurdu."
+
+#: 夜編1-02.ks:71
+msgctxt "page6.3"
+msgid "If there's no form, it probably can't kill you."
+msgstr "Bir şekli yoksa muhtemelen seni öldüremez."
+
+#. ses: NGH0102_KOJ_00750  (Assassin (Kojirou))
+#: 夜編1-02.ks:77
+msgctxt "page7.0"
+msgid "“If you're that curious, then why don't you die once?"
+msgstr "“Madem bu kadar merak ediyorsun, neden bir kere ölmüyorsun?"
+
+#. ses: NGH0102_KOJ_00751  (Assassin (Kojirou))
+#: 夜編1-02.ks:79
+msgctxt "page7.1"
+msgid "The vixen here would be happy to provide you with a near-death experience, I'm sure.”"
+msgstr "Buradaki cadaloz sana ölüme yakın bir tecrübe yaşatmaktan eminim memnuniyet duyar.”"
+
+#. ses: NGH0102_SHI_00752  (Shirou)
+#: 夜編1-02.ks:81
+msgctxt "page7.2"
+msgid "“I'm good, thanks. I don't trust Caster that much."
+msgstr "“Almayayım, sağ ol. Caster'a o kadar güvenmiyorum."
+
+#. ses: NGH0102_SHI_00753  (Shirou)
+#: 夜編1-02.ks:83
+msgctxt "page7.3"
+msgid "How should I put this... I feel like she would begin with good intentions, but then start getting evil ideas and, in the end, betray you.”"
+msgstr "Nasıl desem... İyi niyetle başlar, sonra aklına kötü fikirler gelir ve sonunda sana ihanet eder gibi geliyor.”"
+
+#. ses: NGH0102_KOJ_00754  (Assassin (Kojirou))
+#: 夜編1-02.ks:88
+msgctxt "page8.0"
+msgid "“No doubt about it. When she dons her Servant attire, you need to watch out.”"
+msgstr "“Hiç şüphesiz. Hizmetkar kıyafetini giydiğinde dikkat etmen gerek.”"
+
+#: 夜編1-02.ks:93
+msgctxt "page9.0"
+msgid "Caster used to be good-hearted, probably."
+msgstr "Caster eskiden iyi kalpliymiş, herhalde."
+
+#: 夜編1-02.ks:97
+msgctxt "page9.1"
+msgid "But a lifetime in the shadows left her stained deeply with spite. Despite reforming, she still puts on her wicked grin from time to time."
+msgstr "Ama gölgelerde geçen bir ömür onu kinle derinden lekelemiş. Uslanmış olmasına rağmen ara sıra hala o şeytani sırıtışını takınıyor."
+
+#: 夜編1-02.ks:98
+msgctxt "page9.2"
+msgid "If I were to rank her on the list of Servants to never let your guard down against,[chgfg textoff=0 time=200 storage=キャスターローブ無し02b(近)] she would be the first or second."
+msgstr "Asla gardını indirmemen gereken Hizmetkarlar listesinde sıralasam,[chgfg textoff=0 time=200 storage=キャスターローブ無し02b(近)] birinci ya da ikinci olurdu."
+
+#. ses: NGH0102_KOJ_00755  (Assassin (Kojirou))
+#: 夜編1-02.ks:104
+msgctxt "page10.0"
+msgid "“But what brings you here tonight?"
+msgstr "“Peki bu gece seni buraya getiren ne?"
+
+#. ses: NGH0102_KOJ_00756  (Assassin (Kojirou))
+#: 夜編1-02.ks:106
+msgctxt "page10.1"
+msgid "If it's just a mundane errand, leave it until daylight. I have no obligation to serve as a gatekeeper, but the Command Spell is still in effect. There are no exceptions for strangers at this hour.”"
+msgstr "Sıradan bir iş ise gündüze bırak. Kapı bekçiliği yapmak gibi bir yükümlülüğüm yok, ama Komut Büyüsü hala yürürlükte. Bu saatte yabancılara istisna yok.”"
+
+#. ses: NGH0102_SHI_00757  (Shirou)
+#: 夜編1-02.ks:110
+msgctxt "page11.0"
+msgid "“Ah, right. You were protecting it because of her Command Spell.”"
+msgstr "“Ha, doğru. Orayı onun Komut Büyüsü yüzünden koruyordun.”"
+
+#: 夜編1-02.ks:113
+msgctxt "page11.1"
+msgid "From the beginning, the Holy Grail War meant nothing for this Servant. Assassin is just a swordsman that intercepts enemies trying to pass through the gate."
+msgstr "En başından beri Kutsal Kase Savaşı bu Hizmetkar için hiçbir şey ifade etmiyordu. Assassin yalnızca kapıdan geçmeye çalışan düşmanları karşılayan bir kılıç ustası."
+
+#: 夜編1-02.ks:114
+msgctxt "page11.2"
+msgid "The irregularities in town have nothing to do with him, and must not interest him very much either."
+msgstr "Şehirdeki tuhaflıkların onunla bir ilgisi yok, muhtemelen pek de ilgisini çekmiyor."
+
+#. ses: NGH0102_SHI_00758  (Shirou)
+#: 夜編1-02.ks:118
+msgctxt "page12.0"
+msgid "“...I'm going back then. Sorry for bothering you.”"
+msgstr "“...O zaman ben dönüyorum. Rahatsız ettiğim için kusura bakma.”"
+
+#. ses: NGH0102_KOJ_00759  (Assassin (Kojirou))
+#: 夜編1-02.ks:121
+msgctxt "page12.1"
+msgid "“Hmm. Just window shopping?”"
+msgstr "“Hmm. Sadece vitrin mi bakıyordun?”"
+
+#. ses: NGH0102_SHI_0075a  (Shirou)
+#: 夜編1-02.ks:125
+msgctxt "page13.0"
+msgid "“It's fine, since you're on guard duty and all."
+msgstr "“Sorun değil, ne de olsa nöbettesin."
+
+#. ses: NGH0102_SHI_0075b  (Shirou)
+#: 夜編1-02.ks:127
+msgctxt "page13.1"
+msgid "I'll try to remember to bring a present or something next time.”"
+msgstr "Bir dahaki sefere bir hediye falan getirmeyi unutmamaya çalışırım.”"
+
+#: 夜編1-02.ks:129
+msgctxt "page13.2"
+msgid "I turn my back to the temple gate."
+msgstr "Tapınak kapısına sırtımı dönüyorum."
+
+#. ses: NGH0102_KOJ_0075c  (Assassin (Kojirou))
+#: 夜編1-02.ks:135
+msgctxt "page14.0"
+msgid "“How considerate of you. Then I'd like to request a beautiful flower... No, two of them."
+msgstr "“Ne düşüncelisin. O zaman güzel bir çiçek rica edeyim... Yok, iki tane."
+
+#. ses: NGH0102_KOJ_0075d  (Assassin (Kojirou))
+#: 夜編1-02.ks:137
+msgctxt "page14.1"
+msgid "I'm not complaining, but a man's senses become dull from all this moonlight.”"
+msgstr "Şikayet etmiyorum, ama bunca ay ışığı insanın duyularını köreltiyor.”"
+
+#: 夜編1-02.ks:140
+msgctxt "page15.0"
+msgid "\"Bring Saber and Rider,\" eh?"
+msgstr "“Saber'la Rider'ı getir,” ha?"
+
+#: 夜編1-02.ks:141
+msgctxt "page15.1"
+msgid "Is it boldness or just idle curiosity?"
+msgstr "Cüret mi bu, yoksa sadece boş bir merak mı?"
+
+#: 夜編1-02.ks:142
+msgctxt "page15.2"
+msgid "If anybody could try to hit on two former enemy Servants, it would be this guy."
+msgstr "Eski iki düşman Hizmetkara asılmayı deneyebilecek biri varsa, o da bu herif olurdu."
+
+#: 夜編1-02.ks:146
+msgctxt "page16.0"
+msgid "Well[line len=3]I guess it's not that unlikely."
+msgstr "Eh[line len=3]sanırım o kadar da ihtimal dışı değil."
+
+#: 夜編1-02.ks:147
+msgctxt "page16.1"
+msgid "On some lovely moonlit spring evening, by some mistake... who knows? A night party like that might just happen."
+msgstr "Ay ışığının güzel olduğu bir bahar akşamında, bir yanlışlık eseri... kim bilir? Öyle bir gece partisi pekala yaşanabilir."
+

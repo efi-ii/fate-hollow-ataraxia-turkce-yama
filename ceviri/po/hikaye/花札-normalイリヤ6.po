@@ -1,0 +1,251 @@
+# Fate/hollow ataraxia - 花札-normalイリヤ6.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normalイリヤ6.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HIRI6_RAN_0462  (Lancer)
+#: 花札-normalイリヤ6.ks:10
+msgctxt "page0.0"
+msgid "「Wow, totally unexpected... not."
+msgstr "「Vay, hiç beklemiyordum... yok yahu."
+
+#. ses: HIRI6_RAN_0463  (Lancer)
+#: 花札-normalイリヤ6.ks:12
+msgctxt "page0.1"
+msgid "Seeing the whole lot of you after beating Saber...」"
+msgstr "Saber'ı yendikten sonra hepinizi karşımda görmek...」"
+
+#. ses: HIRI6_RAN_0464  (Lancer)
+#: 花札-normalイリヤ6.ks:15
+msgctxt "page0.2"
+msgid "「Hey, lad. Why the hell are you here?」"
+msgstr "「Hey, delikanlı. Senin burada ne halt işin var?」"
+
+#. ses: HIRI6_SHI_0471  (Shirou)
+#: 花札-normalイリヤ6.ks:18
+msgctxt "page0.3"
+msgid "「Um, just the way things turned out, I guess?」"
+msgstr "「Iı, işler öyle gelişti, galiba?」"
+
+#. ses: HIRI6_IRI_0450  (Illya)
+#: 花札-normalイリヤ6.ks:21
+msgctxt "page0.4"
+msgid "「Heh, so Lancer's the last opponent? Quite a letdown, compared to Saber.」"
+msgstr "「Heh, demek son rakip Lancer? Saber'a göre epey hayal kırıklığı.」"
+
+#. ses: HIRI6_RAN_0465  (Lancer)
+#: 花札-normalイリヤ6.ks:24
+msgctxt "page0.5"
+msgid "「Now you said it, brat."
+msgstr "「Söyledin bakalım, velet."
+
+#. ses: HIRI6_RAN_0466  (Lancer)
+#: 花札-normalイリヤ6.ks:26
+msgctxt "page0.6"
+msgid "I'll make sure ya regret those words[line len=3]」"
+msgstr "O lafları sana pişman edeceğim[line len=3]」"
+
+#. ses: HIRI6_IRI_0451  (Illya)
+#: 花札-normalイリヤ6.ks:30
+msgctxt "page0.7"
+msgid "「Get mad, Berserker.」"
+msgstr "「Çıldır, Berserker.」"
+
+#. ses: HIRI6_SHI_0472  (Shirou)
+#: 花札-normalイリヤ6.ks:39
+msgctxt "page0.8"
+msgid "「Man, what's that all of a sudden?」"
+msgstr "「Yahu, birden bu ne?」"
+
+#. ses: HIRI6_RAN_0468  (Lancer)
+#: 花札-normalイリヤ6.ks:43
+msgctxt "page0.9"
+msgid "「Ha, bring it on! I'll drill right through ya[line len=4][hfwaitvoice canskip=1][move textoff=0 opacity=255 base=hf_バーサーカー-怒 cx=88 layer=0 py=115 px=95 affine=(94,185,+0.0,1,255,88,88)(97,301,3.691,1,255,88,88)(102,374,24.146,1,255,88,88)(103,331,10.954,1,255,88,88)(106,348,13.57,1,255,88,88) time=300 cy=88 mag=1 deg=+0.0 accel=0][se storage=se115.wav][wm canskip=0][se storage=se290.wav][hffacechg chara=ランサー face=驚 layer=1 time=200][hfchance layer=1][hfsay storage=HIRI6_RAN_0469 splitpart=2]Gah!」"
+msgstr "「Ha, gelsin bakalım! Seni delip geçeceğim[line len=4][hfwaitvoice canskip=1][move textoff=0 opacity=255 base=hf_バーサーカー-怒 cx=88 layer=0 py=115 px=95 affine=(94,185,+0.0,1,255,88,88)(97,301,3.691,1,255,88,88)(102,374,24.146,1,255,88,88)(103,331,10.954,1,255,88,88)(106,348,13.57,1,255,88,88) time=300 cy=88 mag=1 deg=+0.0 accel=0][se storage=se115.wav][wm canskip=0][se storage=se290.wav][hffacechg chara=ランサー face=驚 layer=1 time=200][hfchance layer=1][hfsay storage=HIRI6_RAN_0469 splitpart=2]Gah!」"
+
+#. ses: HIRI6_IRI_0452  (Illya)
+#: 花札-normalイリヤ6.ks:47
+msgctxt "page0.10"
+msgid "「Oh well, just as I thought. Lancer can only go this far.」"
+msgstr "「Neyse, tahmin ettiğim gibi. Lancer ancak bu kadar olur.」"
+
+#. ses: HIRI6_IRI_0453  (Illya)
+#: 花札-normalイリヤ6.ks:51
+msgctxt "page1.0"
+msgid "「Alright, now that the obstacles are dealt with, shall we go, Onii-chan? Oh, and Berserker, it's okay now.」"
+msgstr "「Pekala, engeller de halledildiğine göre gidelim mi, Onii-chan? Ha, Berserker, artık tamam.」"
+
+#. ses: HIRI6_SHI_0474  (Shirou)
+#: 花札-normalイリヤ6.ks:56
+msgctxt "page1.1"
+msgid "「Well, Lancer wouldn't die from just that... [hfwaitvoice canskip=1][wait canskip=0 time=500][hffacechg chara=士郎 face=悩 layer=1 time=200][hfsay storage=HIRI6_SHI_0475 splitpart=2]I guess.」"
+msgstr "「Eh, Lancer sırf bundan ölmez... [hfwaitvoice canskip=1][wait canskip=0 time=500][hffacechg chara=士郎 face=悩 layer=1 time=200][hfsay storage=HIRI6_SHI_0475 splitpart=2]herhalde.」"
+
+#. ses: HIRI6_GIL_0439  (Gilgamesh)
+#: 花札-normalイリヤ6.ks:59
+msgctxt "page1.2"
+msgid "「Heh. He couldn't even do his job as a scout. Guess that's all the small fry is good for.」"
+msgstr "「Heh. Gözcülük işini bile beceremedi. Küçük balık ancak buna yarıyor demek.」"
+
+#. ses: HIRI6_IRI_0454  (Illya)
+#: 花札-normalイリヤ6.ks:63
+msgctxt "page1.3"
+msgid "「Aaah!」"
+msgstr "「Aaah!」"
+
+#. ses: HIRI6_GIL_0440  (Gilgamesh)
+#: 花札-normalイリヤ6.ks:66
+msgctxt "page1.4"
+msgid "「Like a human doll... How can you be delighted by defeating just a minor minion?」"
+msgstr "「İnsan bir oyuncak bebek gibi... Sadece ufak bir uşağı yenmekle nasıl bu kadar sevinebiliyorsun?」"
+
+#. ses: HIRI6_GIL_0441  (Gilgamesh)
+#: 花札-normalイリヤ6.ks:70
+msgctxt "page2.0"
+msgid "「The likes of Lancer are the lowest of the low among us. Not even the basic human rights need to apply for them.」"
+msgstr "「Lancer gibiler aramızda en aşağının aşağısıdır. Onlara temel insan haklarının bile uygulanmasına gerek yok.」"
+
+#. ses: HIRI6_SHI_0476  (Shirou)
+#: 花札-normalイリヤ6.ks:73
+msgctxt "page2.1"
+msgid "「...Um, let's say they do. That much, at least.」"
+msgstr "「...Iı, uygulansın diyelim. En azından o kadarı.」"
+
+#. ses: HIRI6_IRI_0455  (Illya)
+#: 花札-normalイリヤ6.ks:76
+msgctxt "page2.2"
+msgid "「Shirou, I don't like him. Just like cats and cockroaches. Do something.」"
+msgstr "「Shirou, ben onu sevmiyorum. Kediler ve hamam böcekleri gibi. Bir şeyler yap.」"
+
+#. ses: HIRI6_SHI_0477  (Shirou)
+#: 花札-normalイリヤ6.ks:80
+msgctxt "page2.3"
+msgid "「Ehhhhh!? [hfsweat layer=1]But even if you tell me to...」"
+msgstr "「Haaaaa!? [hfsweat layer=1]Ama bunu söylesen de...」"
+
+#. ses: HIRI6_IRI_0456  (Illya)
+#: 花札-normalイリヤ6.ks:84
+msgctxt "page2.4"
+msgid "「You won once before, didn't you?」"
+msgstr "「Daha önce bir kez yenmiştin, değil mi?」"
+
+#. ses: HIRI6_SHI_0478  (Shirou)
+#: 花札-normalイリヤ6.ks:88
+msgctxt "page2.5"
+msgid "「T-That's because I had Tohsaka's help...」"
+msgstr "「Ç-Çünkü Tohsaka'nın yardımı vardı da...」"
+
+#. ses: HIRI6_IRI_0457  (Illya)
+#: 花札-normalイリヤ6.ks:92
+msgctxt "page2.6"
+msgid "「What, are you saying that you can't win unless you do the dirty stuff with Rin!?」"
+msgstr "「Ne, Rin'le ayıp şeyler yapmadan kazanamayacağını mı söylüyorsun!?」"
+
+#. ses: HIRI6_SHI_0479  (Shirou)
+#: 花札-normalイリヤ6.ks:96
+msgctxt "page2.7"
+msgid "「D-Don't say that out loud!」"
+msgstr "「B-Bunu yüksek sesle söyleme!」"
+
+#. ses: HIRI6_IRI_0458  (Illya)
+#: 花札-normalイリヤ6.ks:100
+msgctxt "page2.8"
+msgid "「Pfft. I can give you as much magical energy as you'd like, just do something about him already.」"
+msgstr "「Peh. Sana istediğin kadar Büyü Enerjisi veririm, yeter ki şunun icabına bak artık.」"
+
+#. ses: HIRI6_SHI_0480  (Shirou)
+#: 花札-normalイリヤ6.ks:104
+msgctxt "page2.9"
+msgid "「Ack, do you even realize what you're saying, Illya!?」"
+msgstr "「Ay, ne dediğinin farkında mısın sen, Illya!?」"
+
+#. ses: HIRI6_GIL_0442  (Gilgamesh)
+#: 花札-normalイリヤ6.ks:107
+msgctxt "page2.10"
+msgid "「...Huh. Satisfying your carnal desires with a little child... I am surprised."
+msgstr "「...Hıh. Küçük bir çocukla şehvani arzularını tatmin etmek... Şaşırdım doğrusu."
+
+#. ses: HIRI6_GIL_0443  (Gilgamesh)
+#: 花札-normalイリヤ6.ks:110
+msgctxt "page2.11"
+msgid "It is unusual even for my Saber-loving self.」"
+msgstr "Saber'a düşkün olan benim için bile sıra dışı bir durum.」"
+
+#. ses: HIRI6_SHI_0481  (Shirou)
+#: 花札-normalイリヤ6.ks:114
+msgctxt "page2.12"
+msgid "「Just what are you implying!?"
+msgstr "「Ne ima ediyorsun sen!?"
+
+#. ses: HIRI6_SHI_0482  (Shirou)
+#: 花札-normalイリヤ6.ks:116
+msgctxt "page2.13"
+msgid "...Damn it, don't have much choice, do I!?」"
+msgstr "...Kahretsin, pek seçeneğim yok, değil mi!?」"
+
+#. ses: HIRI6_GIL_0444  (Gilgamesh)
+#: 花札-normalイリヤ6.ks:119
+msgctxt "page2.14"
+msgid "「Don't be in such a hurry to die, mongrel. Kotomine still needs to go pick Lancer up.」"
+msgstr "「Ölmek için bu kadar acele etme, melez. Kotomine'nin daha gidip Lancer'ı alması gerekiyor.」"
+
+#. ses: HIRI6_IRI_0459  (Illya)
+#: 花札-normalイリヤ6.ks:122
+msgctxt "page2.15"
+msgid "「Heh. Can't face us by yourself, can you, so-called King of Heroes?」"
+msgstr "「Heh. Bizimle tek başına yüzleşemiyorsun, öyle mi, sözde Kahramanlar Kralı?」"
+
+#. ses: HIRI6_GIL_0445  (Gilgamesh)
+#: 花札-normalイリヤ6.ks:125
+msgctxt "page2.16"
+msgid "「What are you saying? Surely you peasants won't be holding my cards for me.」"
+msgstr "「Ne diyorsun sen? Kartlarımı siz köylülere tutturacak değilim herhalde.」"
+
+#. ses: HIRI6_SHI_0483  (Shirou)
+#: 花札-normalイリヤ6.ks:128
+msgctxt "page2.17"
+msgid "「...That's all you need Lancer for?」"
+msgstr "「...Lancer'a sadece bunun için mi ihtiyacın var?」"
+
+#. ses: HIRI6_GIL_0446  (Gilgamesh)
+#: 花札-normalイリヤ6.ks:131
+msgctxt "page2.18"
+msgid "「What, could there be anything else?」"
+msgstr "「Ne, başka bir şey olabilir mi ki?」"
+
+#. ses: HIRI6_IRI_0460  (Illya)
+#: 花札-normalイリヤ6.ks:134
+msgctxt "page2.19"
+msgid "「...Lancer's having a pretty hard time too, isn't he?」"
+msgstr "「...Lancer'ın da işi epey zor, değil mi?」"
+
+#. ses: HIRI6_KOT_0461  (Kotomine)
+#: 花札-normalイリヤ6.ks:137
+msgctxt "page2.20"
+msgid "「Sorry for the wait, Gilgamesh.」"
+msgstr "「Beklettiğim için kusura bakma, Gilgamesh.」"
+
+#. ses: HIRI6_RAN_0470  (Lancer)
+#: 花札-normalイリヤ6.ks:141
+msgctxt "page2.21"
+msgid "「Damn, this ain't happening again...」"
+msgstr "「Lanet, yine mi aynısı...」"
+
+#. ses: HIRI6_SHI_0484  (Shirou)
+#: 花札-normalイリヤ6.ks:144
+msgctxt "page2.22"
+msgid "「Lancer, that's exactly what a loser would say.」"
+msgstr "「Lancer, tam bir ezik böyle derdi.」"
+
+#. ses: HIRI6_GIL_0448  (Gilgamesh)
+#: 花札-normalイリヤ6.ks:147
+msgctxt "page2.23"
+msgid "「Hm. Very well, let us showcase the sheer difference in our ranks. [hfwaitvoice canskip=1][hffacechg chara=ギルガメッシュ face=喜 layer=0 time=200][hfsay storage=HIRI6_GIL_0449 splitpart=2]With this very self!」"
+msgstr "「Hm. Pekala, rütbelerimizin arasındaki uçurumu gösterelim. [hfwaitvoice canskip=1][hffacechg chara=ギルガメッシュ face=喜 layer=0 time=200][hfsay storage=HIRI6_GIL_0449 splitpart=2]Bizzat kendimle!」"
+

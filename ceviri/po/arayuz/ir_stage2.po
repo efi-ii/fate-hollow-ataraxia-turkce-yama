@@ -1,0 +1,47 @@
+# Fate/hollow ataraxia - ir_stage2.txt
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha ir_stage2.txt\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "satir0"
+msgid "Watch the timing!"
+msgstr "Zamanlamaya dikkat!"
+
+msgctxt "satir1"
+msgid "Proceed with caution!"
+msgstr "Dikkatli ilerle!"
+
+msgctxt "satir2"
+msgid "Don't panic!"
+msgstr "Panik yapma!"
+
+msgctxt "satir4"
+msgid "Have some rest and recover health!"
+msgstr "Dinlen de canın yenilensin!"
+
+msgctxt "satir5"
+msgid "Rest!"
+msgstr "Dinlen!"
+
+msgctxt "satir6"
+msgid "You're about to lose! Rest!"
+msgstr "Kaybetmek üzeresin! Dinlen!"
+
+msgctxt "satir8"
+msgid "Stuff yourself!"
+msgstr "Tıka basa ye!"
+
+msgctxt "satir9"
+msgid "Eat! Eat!"
+msgstr "Ye! Ye!"
+
+msgctxt "satir10"
+msgid "Hurry up, eat!!"
+msgstr "Çabuk, ye!!"
+

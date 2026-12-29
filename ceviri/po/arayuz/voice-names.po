@@ -1,0 +1,186 @@
+# Fate/hollow ataraxia - voice-names.dic
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha voice-names.dic\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_セイバー"
+msgid "Saber"
+msgstr "Saber"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_アーチャー"
+msgid "Archer"
+msgstr "Archer"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_ランサー"
+msgid "Lancer"
+msgstr "Lancer"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_バーサーカー"
+msgid "Berserker"
+msgstr "Berserker"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_キャスター"
+msgid "Caster"
+msgstr "Caster"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_ライダー"
+msgid "Rider"
+msgstr "Rider"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_アサシン"
+msgid "Assassin"
+msgstr "Assassin"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_ハサン"
+msgid "True Assassin"
+msgstr "Gerçek Assassin"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_士郎"
+msgid "Emiya Shirou"
+msgstr "Emiya Shirou"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_凛"
+msgid "Tohsaka Rin"
+msgstr "Tohsaka Rin"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_桜"
+msgid "Matou Sakura"
+msgstr "Matou Sakura"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_イリヤ"
+msgid "Illiyasviel von Einzbern"
+msgstr "Illyasviel von Einzbern"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_葛木"
+msgid "Kuzuki Souichirou"
+msgstr "Kuzuki Souichirou"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_言峰"
+msgid "Kotomine Kirei"
+msgstr "Kotomine Kirei"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_ギルガメッシュ"
+msgid "Gilgamesh"
+msgstr "Gilgamesh"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_臓硯"
+msgid "Matou Zouken"
+msgstr "Matou Zouken"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_慎二"
+msgid "Matou Shinji"
+msgstr "Matou Shinji"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_藤ねえ"
+msgid "Fujimura Taiga"
+msgstr "Fujimura Taiga"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_美綴"
+msgid "Mitsuzuri Ayako"
+msgstr "Mitsuzuri Ayako"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_一成"
+msgid "Ryuudou Issei"
+msgstr "Ryuudou Issei"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_時臣"
+msgid "Tohsaka Tokiomi"
+msgstr "Tohsaka Tokiomi"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_切嗣"
+msgid "Emiya Kiritsugu"
+msgstr "Emiya Kiritsugu"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_カレン"
+msgid "Caren Hortensia"
+msgstr "Caren Ortensia"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_バゼット"
+msgid "Bazett Fraga McRemitz"
+msgstr "Bazett Fraga McRemitz"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_ルヴィア"
+msgid "Luviagelita Edelfelt"
+msgstr "Luviagelita Edelfelt"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_セラ"
+msgid "Sella"
+msgstr "Sella"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_リズ"
+msgid "Leysritt"
+msgstr "Leysritt"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_氷室"
+msgid "Himuro Kane"
+msgstr "Himuro Kane"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_三枝"
+msgid "Saegusa Yukika"
+msgstr "Saegusa Yukika"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_蒔寺"
+msgid "Makidera Kaede"
+msgstr "Makidera Kaede"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_ステンノ"
+msgid "Stheno"
+msgstr "Stheno"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_エウリュアレ"
+msgid "Euryale"
+msgstr "Euryale"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_アヴェンジャー"
+msgid "Avenger"
+msgstr "Avenger"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_？？？"
+msgid "? ? ?"
+msgstr "? ? ?"
+
+#. karakter adi (ses ayarlari)
+msgctxt "voicename_others"
+msgid "OTHERS"
+msgstr "DİĞERLERİ"
+

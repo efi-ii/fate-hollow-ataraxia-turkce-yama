@@ -1,0 +1,273 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-13.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-13.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜マップ-13.ks:5
+msgctxt "page0.0"
+msgid "...That reminds me, she did mention something about sending a letter to Tohsaka."
+msgstr "...Aklıma geldi, Tohsaka'ya mektup göndereceğinden bahsetmişti."
+
+#. ses: EMIMP13_SHI_03df1  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:11
+msgctxt "page1.0"
+msgid "“Sakura, are you there?”"
+msgstr "“Sakura, orada mısın?”"
+
+#. ses: EMIMP13_SAK_03df2  (Sakura)
+#: 衛宮邸・夜マップ-13.ks:13
+msgctxt "page1.1"
+msgid "“Senpai? Sure, come on in.”"
+msgstr "“Senpai? Tabii, gel içeri.”"
+
+#: 衛宮邸・夜マップ-13.ks:14
+msgctxt "page1.2"
+msgid "She answers as if she's occupied with something."
+msgstr "Bir şeyle meşgulmüş gibi cevap veriyor."
+
+#. ses: EMIMP13_SHI_03df3  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:16
+msgctxt "page1.3"
+msgid "“Excuse me.”"
+msgstr "“Kusura bakma.”"
+
+#: 衛宮邸・夜マップ-13.ks:19
+msgctxt "page1.4"
+msgid "It looks like she's writing something."
+msgstr "Bir şeyler yazıyor gibi."
+
+#: 衛宮邸・夜マップ-13.ks:20
+msgctxt "page1.5"
+msgid "There is a somewhat large piece of paper on the desk."
+msgstr "Masada irice bir kağıt var."
+
+#. ses: EMIMP13_SHI_03df4  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:26
+msgctxt "page2.0"
+msgid "“As I thought. You're writing that letter you were talking about, right?”"
+msgstr "“Tahmin ettiğim gibi. Bahsettiğin o mektubu yazıyorsun, değil mi?”"
+
+#. ses: EMIMP13_SAK_03df5  (Sakura)
+#: 衛宮邸・夜マップ-13.ks:29
+msgctxt "page2.1"
+msgid "“Yes, I figured I'd make a report on the current state of affairs for Nee-san. Just hold on a minute, I'll be done soon.”"
+msgstr "“Evet, Nee-san'a buradaki son durumu rapor edeyim dedim. Bir saniye bekle, hemen bitiriyorum.”"
+
+#: 衛宮邸・夜マップ-13.ks:33
+msgctxt "page3.0"
+msgid "Tohsaka is currently in London."
+msgstr "Tohsaka şu anda Londra'da."
+
+#: 衛宮邸・夜マップ-13.ks:34
+msgctxt "page3.1"
+msgid "She's not exactly available on a moment's notice, so an opportunity to send a letter like this must not be wasted."
+msgstr "Her istediğin an ulaşabileceğin biri değil, o yüzden böyle mektup gönderme fırsatı kaçırılmaz."
+
+#: 衛宮邸・夜マップ-13.ks:35
+msgctxt "page3.2"
+msgid "...This would have been much easier with email, but Tohsaka stubbornly refuses to do anything with computers."
+msgstr "...E-postayla çok daha kolay olurdu ama Tohsaka inatla bilgisayara elini sürmüyor."
+
+#. ses: EMIMP13_SHI_03df6  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:39
+msgctxt "page4.0"
+msgid "“......Say, do you think Tohsaka will be back before long?”"
+msgstr "“......Sence Tohsaka yakında döner mi?”"
+
+#. ses: EMIMP13_SAK_03df7  (Sakura)
+#: 衛宮邸・夜マップ-13.ks:42
+msgctxt "page4.1"
+msgid "“Not in the next few days, at least. She said that October looks doubtful, and that she'll definitely let us know when she's about to leave.”"
+msgstr "“En azından önümüzdeki birkaç gün içinde değil. Ekim ayı pek mümkün görünmüyormuş, yola çıkacağı zaman mutlaka haber vereceğini söyledi.”"
+
+#. ses: EMIMP13_SHI_03df8  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:44
+msgctxt "page4.2"
+msgid "“I see. I guess the chances of her coming back before the 11th are pretty low.”"
+msgstr "“Anladım. Ayın 11'inden önce dönme ihtimali epey düşük galiba.”"
+
+#: 衛宮邸・夜マップ-13.ks:48
+msgctxt "page5.0"
+msgid "Things aren't going well. If only Tohsaka were here, we'd be able to solve this whole messed up situation... Well, maybe not, but we could at least find some clues leading to it."
+msgstr "İşler iyi gitmiyor. Tohsaka burada olsaydı, bu arapsaçına dönmüş durumu çözebilirdik... Belki de çözemezdik ama en azından bizi çözüme götürecek birkaç ipucu bulurduk."
+
+#. ses: EMIMP13_SAK_03df9  (Sakura)
+#: 衛宮邸・夜マップ-13.ks:54
+msgctxt "page6.0"
+msgid "“Hehe. What, do you really want Nee-san to come back that much?”"
+msgstr "“Hehe. Ne o, Nee-san'ın dönmesini o kadar çok mu istiyorsun?”"
+
+#: 衛宮邸・夜マップ-13.ks:55
+msgctxt "page6.1"
+msgid "Sakura asks."
+msgstr "Sakura soruyor."
+
+#: 衛宮邸・夜マップ-13.ks:56
+msgctxt "page6.2"
+msgid "She looks somewhat delighted."
+msgstr "Epey keyiflenmiş görünüyor."
+
+#. ses: EMIMP13_SHI_03dfa  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:60
+msgctxt "page7.0"
+msgid "“T-That's not really it."
+msgstr "“Ö-Öyle değil aslında."
+
+#. ses: EMIMP13_SHI_03dfb  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:62
+msgctxt "page7.1"
+msgid "We can actually have some peace while she's gone. I-I wouldn't even really mind if she stayed away for the rest of the year!”"
+msgstr "O yokken biraz huzur bulabiliyoruz. Y-Yıl sonuna kadar dönmese bile umurumda olmaz!”"
+
+#. ses: EMIMP13_SAK_03dfc  (Sakura)
+#: 衛宮邸・夜マップ-13.ks:69
+msgctxt "page8.0"
+msgid "“Hmmmm.[waitvoice time=1563][wm canskip=0][chgfg textoff=0 time=200 storage=桜私服06a(中)] So what you actually mean is that it's okay until the end of this year, but you won't be able to endure it next year. Is that right, Senpai?”"
+msgstr "“Hmmmm.[waitvoice time=1563][wm canskip=0][chgfg textoff=0 time=200 storage=桜私服06a(中)] Yani asıl demek istediğin, bu yılın sonuna kadar sorun yok ama seneye dayanamayacaksın. Öyle mi, Senpai?”"
+
+#. ses: EMIMP13_SHI_03dfd  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:73
+msgctxt "page9.0"
+msgid "“[line len=3]Guh.”"
+msgstr "“[line len=3]Guh.”"
+
+#: 衛宮邸・夜マップ-13.ks:74
+msgctxt "page9.1"
+msgid "I'm at a loss for words. Sakura is getting more difficult to deal with, day by day."
+msgstr "Söyleyecek söz bulamıyorum. Sakura'yla baş etmek her geçen gün daha da zorlaşıyor."
+
+#: 衛宮邸・夜マップ-13.ks:75
+msgctxt "page9.2"
+msgid "Even without the older sister around, the younger one is becoming a pretty strong lady. With an environment this unique, experience must be just piling up."
+msgstr "Ablası ortalıkta yokken bile küçüğü epey güçlü bir hanım oluyor. Böyle eşsiz bir ortamda tecrübe birikip duruyor olmalı."
+
+#: 衛宮邸・夜マップ-13.ks:76
+msgctxt "page9.3"
+msgid "...And now if Tohsaka comes back on top of that... I wonder what's going to happen."
+msgstr "...Bir de üstüne Tohsaka dönerse... Neler olacak, merak ediyorum."
+
+#. ses: EMIMP13_SHI_03dfe  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:80
+msgctxt "page10.0"
+msgid "“...Well, if Tohsaka comes back, there'll be neither rest nor quiet, let's leave it at that. On a serious note, I want to ask you something."
+msgstr "“...Neyse, Tohsaka dönerse ne huzur kalır ne rahat, bunu böyle bırakalım. Ciddi bir şey soracağım sana."
+
+#. ses: EMIMP13_SHI_03dff  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:82
+msgctxt "page10.1"
+msgid "Could you just write, \"We need to talk,\" in the margin of the letter?”"
+msgstr "Mektubun kenarına sadece “Konuşmamız lazım” diye yazar mısın?”"
+
+#. ses: EMIMP13_SAK_03e00  (Sakura)
+#: 衛宮邸・夜マップ-13.ks:87
+msgctxt "page11.0"
+msgid "“Eh, just that and nothing else?[waitvoice time=2653][chgfg textoff=0 time=300 storage=桜私服02a(中)] Nee-san might overlook it if you don't put more feeling into it, you know?"
+msgstr "“Ha, sadece bu mu, başka hiçbir şey yok mu?[waitvoice time=2653][chgfg textoff=0 time=300 storage=桜私服02a(中)] İçine biraz daha duygu katmazsan Nee-san gözden kaçırabilir, biliyorsun."
+
+#. ses: EMIMP13_SAK_03e01  (Sakura)
+#: 衛宮邸・夜マップ-13.ks:90
+msgctxt "page11.1"
+msgid "I mean, she might tear it up and throw it out if she thinks it doesn't sound desperate enough.”"
+msgstr "Yani, yeterince çaresiz bulmazsa yırtıp atabilir de.”"
+
+#. ses: EMIMP13_SHI_03e02  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:94
+msgctxt "page12.0"
+msgid "“...Can't argue there, she definitely could."
+msgstr "“...Buna itiraz edemem, gerçekten yapabilir."
+
+#. ses: EMIMP13_SHI_03e03  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:97
+msgctxt "page12.1"
+msgid "Alright, just tell her that we're having some problems, and to call when she gets a chance. That we need her help with something... Oh, no, wait, I mean, she's busy, this isn't worth asking her to come back over. I'm sure she has her own problems to deal with, and I wouldn't want to be a nuisance...”"
+msgstr "Tamam, sadece birtakım sorunlar yaşadığımızı, fırsat bulunca aramasını söyle. Bir konuda yardımına ihtiyacımız olduğunu... Yok, hayır, dur, yani, meşgul, bunun için onu geri çağırmaya değmez. Eminim kendi dertleri vardır, ona yük olmak istemem...”"
+
+#. ses: EMIMP13_SHI_03e04  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:102
+msgctxt "page13.0"
+msgid "“......Yeah, let's not. Even if she could come, I think there's a good chance it might just make things even worse.[waitvoice time=11200][seloop storage=se594.wav time=100][chgfg textoff=0 time=300 storage=桜私服01c(中)] She's doing whatever she wants in London, and she won't restrain herself here. Yeah, okay, let's not do that.”"
+msgstr "“......Evet, boş verelim. Gelebilse bile, bence işleri daha da kötüleştirme ihtimali yüksek.[waitvoice time=11200][seloop storage=se594.wav time=100][chgfg textoff=0 time=300 storage=桜私服01c(中)] Londra'da canının istediğini yapıyor, burada da kendini tutmayacaktır. Evet, tamam, hiç bulaşmayalım.”"
+
+#: 衛宮邸・夜マップ-13.ks:106
+msgctxt "page14.0"
+msgid "That was close."
+msgstr "Ucuz atlattık."
+
+#: 衛宮邸・夜マップ-13.ks:107
+msgctxt "page14.1"
+msgid "You never know what kind of debt you might be getting yourself into when asking Tohsaka for help."
+msgstr "Tohsaka'dan yardım isterken ne tür bir borcun altına girdiğini asla bilemezsin."
+
+#: 衛宮邸・夜マップ-13.ks:108
+msgctxt "page14.2"
+msgid "Being forced into servitude at her residence for a year is not unlikely."
+msgstr "Bir yıl boyunca evinde köle gibi çalışmak zorunda kalmak hiç de uzak ihtimal değil."
+
+#. ses: EMIMP13_SAK_03e05  (Sakura)
+#: 衛宮邸・夜マップ-13.ks:115
+msgctxt "page15.0"
+msgid "“Senpai? Is that all?”"
+msgstr "“Senpai? Hepsi bu kadar mı?”"
+
+#. ses: EMIMP13_SHI_03e06  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:117
+msgctxt "page15.1"
+msgid "“Huh? Oh[line len=3]um, the first one should be fine. Just ask her to call. If she doesn't see it, that's fine. We don't need her lousy help, we can do this ourselves.”"
+msgstr "“Ha? Şey[line len=3]ee, ilki yeter. Sadece aramasını iste. Görmezse de sorun değil. Onun o işe yaramaz yardımına ihtiyacımız yok, bunu kendimiz halledebiliriz.”"
+
+#. ses: EMIMP13_SAK_03e07  (Sakura)
+#: 衛宮邸・夜マップ-13.ks:124
+msgctxt "page16.0"
+msgid "“\"...ourselves.\" There."
+msgstr "““...kendimiz.” İşte oldu."
+
+#. ses: EMIMP13_SAK_03e08  (Sakura)
+#: 衛宮邸・夜マップ-13.ks:128
+msgctxt "page16.1"
+msgid "Okay, I got that all down. Well, I'm sending this off to Nee-san first thing tomorrow!”"
+msgstr "Tamam, hepsini yazdım. Yarın sabah ilk iş bunu Nee-san'a gönderiyorum!”"
+
+#: 衛宮邸・夜マップ-13.ks:130
+msgctxt "page16.2"
+msgid "Sakura's hands shift into high gear, putting the letter in the envelope and sealing it with a cute sticker."
+msgstr "Sakura'nın elleri vitesi yükseltiyor; mektubu zarfa koyup sevimli bir çıkartmayla kapatıyor."
+
+#. ses: EMIMP13_SHI_03e09  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:134
+msgctxt "page17.0"
+msgid "“Hm?”"
+msgstr "“Hm?”"
+
+#: 衛宮邸・夜マップ-13.ks:135
+msgctxt "page17.1"
+msgid "I was getting some evil vibes from Sakura's behavior just now... But I guess that's just my imagination."
+msgstr "Az önce Sakura'nın davranışlarından şeytani bir hava aldım gibi... Ama herhalde bana öyle geldi."
+
+#. ses: EMIMP13_SHI_03e0a  (Shirou)
+#: 衛宮邸・夜マップ-13.ks:137
+msgctxt "page17.2"
+msgid "“Alright, please do.”"
+msgstr "“Tamam, sana zahmet.”"
+
+#. ses: EMIMP13_SAK_03e0b  (Sakura)
+#: 衛宮邸・夜マップ-13.ks:140
+msgctxt "page17.3"
+msgid "“Okay. Please look forward to it, Senpai.”"
+msgstr "“Peki. Sabırsızlıkla bekle, Senpai.”"
+
+#: 衛宮邸・夜マップ-13.ks:141
+msgctxt "page17.4"
+msgid "That smile really bothers me, for some reason."
+msgstr "O gülümseme nedense beni fena huylandırıyor."
+
+#: 衛宮邸・夜マップ-13.ks:142
+msgctxt "page17.5"
+msgid "...I get a feeling I've just triggered a switch that should not have been touched..."
+msgstr "...İçimde, dokunulmaması gereken bir düğmeye basmışım gibi bir his var..."
+

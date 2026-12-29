@@ -1,0 +1,137 @@
+﻿(function() {
+var d = %[
+ "fontFiles" => ["calibri.ttf", "SabonNextLTPro-Display_0.ttf", "BernhardModernStd-Roman.ttf", "FZST.ttf"],
+ "special_characters" => %[",Calibri" => [["♪", "～", "〜", "「", "」", "『", "』", "　", "■", "＊", "＃", "《", "》", "☆"], "MS Gothic"]],
+];
+
+// Android'de oyun yalnızca belirli dil adlarını tanır, paket orada "russian" adıyla kurulur. Geçmiş sayfaları kaydedildiği
+// dilin ayarlarını istediği için iki ad da aynı ayarlara bağlanır (PC kaydı Android'de, Android kaydı PC'de açılabilsin).
+if (typeof(global.languageSettings) === "Object")
+{
+ if (global.languageSettings["turkish"] === void) global.languageSettings["turkish"] = d;
+ if (global.languageSettings["russian"] === void && (typeof(global.languages) !== "Object" || global.languages.find("russian") < 0)) global.languageSettings["russian"] = d;
+}
+
+// Discord: oyunun hangi bölümünde olunduğu Türkçe gösterilir.
+// Oyun klasöründe discord_kapali.txt varsa hiç gösterilmez. Buradaki bir hata oyunu etkilemez.
+try
+{
+ if (!global.isKirikiroid && typeof(global.trDiscord) === "undefined" && !global.Storages.isExistentStorage(global.System.exePath + "discord_kapali.txt"))
+ {
+  global.trDiscord = %[
+   "uygulama" => "1587503777408221186",
+   "resim" => "caren",
+   "son" => "", "bas" => (new global.Date()).getTime() \ 1000, "hazir" => false
+  ];
+  if (typeof(global.DiscordRPC) === "undefined")
+  {
+   var yol;
+   try { yol = global.find_file_in_language_paths("krdiscordrpc.dll", "turkish"); } catch (e) {}
+   global.Plugins.link(typeof(yol) === "String" ? yol : "krdiscordrpc.dll");
+  }
+  // Dosya adının başı -> yer. Uzun adlar önce gelmeli.
+  global.trDiscord.yerler = [
+   "衛宮邸・夜", "Emiya Konağı (gece)", "衛宮邸", "Emiya Konağı", "学校", "Okul",
+   "街・特別編", "Şehir", "街編", "Şehir", "柳洞寺", "Ryuudou Tapınağı", "合宿編", "Ryuudou Tapınağı",
+   "ランサー港", "Liman", "カレン", "Kilise", "夜編", "Gece sokakları", "魔境編", "Einzbern Ormanı",
+   "裏マップ", "Ters harita", "真・冒頭", "Hikaye"
+  ];
+  // Sahne adları: oyunun sahne listesinden (yetişkin işaretli sahnelerin adı gösterilmez, sadece yer görünür).
+  global.trDiscord.sahneAdi = function(dosya, sayfa)
+  {
+   var t = global.trDiscord;
+   if (t.sahneler === void)
+   {
+    t.sahneler = %[];
+    try
+    {
+     var liste = [].load("シーン一覧.txt");
+     for (var i = 0; i < liste.count; i++)
+     {
+      if (liste[i][0] == "#") continue;
+      var s = liste[i].split("\t");
+      if (s.count < 5) continue;
+      var a = "%s-%02d".sprintf(s[3], s[4]), gizli = s[5] == "h" || s[5] == "h_alt" || s[5] == "mature" || s[5] == "mature_alt";
+      if (gizli) t.sahneler[a] = "";
+      else if (t.sahneler[a] === void) t.sahneler[a] = global.__(s[2]);
+     }
+    }
+    catch (e) { global.Debug.message("Türkçe yama Discord: " + e.message); }
+   }
+   var ad = t.sahneler[global.Storages.chopStorageExt(dosya)];
+   if (ad !== void) return ad;
+   return sayfa === "title" ? "" : sayfa;
+  };
+  global.trDiscord.bolum = function()
+  {
+   var kag = global.kag, dosya = "", etiket = "", sayfa = "";
+   if (typeof(kag.conductor.curStorage) === "String") dosya = global.Storages.extractStorageName(kag.conductor.curStorage);
+   if (typeof(kag.currentLabel) === "String") etiket = kag.currentLabel;
+   if (typeof(kag.currentPageName) === "String") sayfa = global.__(kag.currentPageName);
+   var kucuk = dosya.toLowerCase();
+   if (typeof(global.iriyacastle_object) === "Object" && global.iriyacastle_object !== null) return ["Harekat: Illya'nın Şatosu", "Oynuyor"];
+   if (kucuk === "hanafuda.ks" || dosya.indexOf("花札") === 0)
+   {
+    var tur = "Oynuyor";
+    if (dosya.indexOf("チュートリアル") >= 0 || etiket.indexOf("*tutorial") === 0) tur = "Nasıl oynanır";
+    else if (dosya.indexOf("花札-story") === 0 || etiket.indexOf("story") === 1) tur = "Hikaye modu";
+    else if (dosya.indexOf("花札-normal") === 0 || etiket.indexOf("normal") === 1) tur = "Normal mod";
+    else if (etiket.indexOf("*title") === 0) tur = "Menüde";
+    return ["Belalı Hanafuda Günlüğü", tur];
+   }
+   if (kucuk === "jinja.ks" || dosya.indexOf("おみくじ") === 0 || dosya.indexOf("絵馬") === 0)
+    return ["Tohsaka Tapınağı", dosya.indexOf("おみくじ") === 0 ? "Fal çekiyor" : dosya.indexOf("絵馬") === 0 ? "Adak tahtalarını okuyor" : "Geziyor"];
+   if (kucuk === "title.ks" || kucuk === "logo.ks" || dosya === "")
+   {
+    if (etiket.indexOf("gallery") >= 0) return ["Ekstralar", "Galeride"];
+    if (etiket === "*music") return ["Ekstralar", "Müzik dinliyor"];
+    if (etiket === "*movie") return ["Ekstralar", "Videolar"];
+    if (etiket === "*scene" || etiket === "*return_scene") return ["Ekstralar", "Sahne seçiyor"];
+    return ["Ana menüde", ""];
+   }
+   if (kucuk === "staffroll.ks") return ["Jenerik", ""];
+   var gun = 0;
+   try { if (global.tf.gameDate !== void) gun = +global.tf.gameDate; } catch (e) {}
+   gun = (gun >= 8 && gun <= 11) ? gun + " Ekim" : "";
+   if (kucuk === "flowtrackerplugin.ks" || kucuk === "first.ks") return ["Haritada", gun];
+   for (var i = 0; i < global.trDiscord.yerler.count; i += 2)
+    if (dosya.indexOf(global.trDiscord.yerler[i]) === 0)
+    {
+     var yer = global.trDiscord.yerler[i + 1], g = dosya.indexOf("日目");
+     if (g > 0) yer += " · " + dosya.charAt(g - 1) + ". gün";
+     return [yer, global.trDiscord.sahneAdi(dosya, sayfa)];
+    }
+   return ["Okuyor", global.trDiscord.sahneAdi(dosya, sayfa)];
+  };
+  global.trDiscord.guncelle = function()
+  {
+   try
+   {
+    if (typeof(global.kag) !== "Object" || !global.kag.isMain) return;
+    if (!global.trDiscord.hazir)
+    {
+     global.DiscordRPC.Initialize(global.trDiscord.uygulama, void, false, "");
+     global.trDiscord.hazir = true;
+    }
+    var b = global.trDiscord.bolum();
+    if (b[1].length > 60) b[1] = b[1].substring(0, 60) + "…";
+    var anahtar = b[0] + "|" + b[1];
+    if (anahtar === global.trDiscord.son) return;
+    global.trDiscord.son = anahtar;
+    var y = %[ "details" => b[0], "startTimestamp" => global.trDiscord.bas,
+     "largeImageKey" => global.trDiscord.resim, "largeImageText" => "Türkçe yama: efi" ];
+    if (b[1].length >= 2) y.state = b[1];
+    global.DiscordRPC.UpdatePresence(y);
+    global.Debug.message("Türkçe yama Discord: " + anahtar);
+   }
+   catch (e) { global.Debug.message("Türkçe yama Discord: " + e.message); }
+  };
+  global.trDiscord.zaman = new global.Timer(global.trDiscord.guncelle, "");
+  global.trDiscord.zaman.interval = 2000;
+  global.trDiscord.zaman.enabled = true;
+ }
+}
+catch (e) { global.Debug.message("Türkçe yama Discord: " + e.message); }
+
+return d;
+})()

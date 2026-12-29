@@ -1,0 +1,228 @@
+# Fate/hollow ataraxia - ランサー港-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha ランサー港-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ランサー港-09.ks:10
+msgctxt "page0.0"
+msgid "The sky is clear."
+msgstr "Gökyüzü açık."
+
+#: ランサー港-09.ks:11
+msgctxt "page0.1"
+msgid "The autumn mood is covered up by the intense sunlight."
+msgstr "Sonbahar havası, yakıcı güneşin ardında kaybolup gidiyor."
+
+#: ランサー港-09.ks:12
+msgctxt "page0.2"
+msgid "The soft ocean breeze gently caresses my face. Only the screeching of seagulls breaks the peaceful silence of the docks."
+msgstr "Tatlı okyanus meltemi yüzümü okşuyor. Rıhtımın huzurlu sessizliğini yalnızca martı çığlıkları bozuyor."
+
+#: ランサー港-09.ks:13
+msgctxt "page0.3"
+msgid "Without argument, this is a perfect location."
+msgstr "Tartışmasız, kusursuz bir yer."
+
+#: ランサー港-09.ks:14
+msgctxt "page0.4"
+msgid "Fuyuki's harbor. A refreshing spot for an old man that would like an afternoon stroll, or a sportsman training for a marathon. But..."
+msgstr "Fuyuki limanı. Öğleden sonra yürüyüşü isteyen bir ihtiyar ya da maratona hazırlanan bir sporcu için ferah bir nokta. Ama..."
+
+#: ランサー港-09.ks:20
+msgctxt "page1.0"
+msgid "The charged atmosphere between these two radically different men may soon turn it into a warzone...!"
+msgstr "Birbirinden kökten farklı bu iki adam arasındaki gergin hava burayı her an savaş alanına çevirebilir...!"
+
+#. ses: LANCR09_SHI_004c3  (Shirou)
+#: ランサー港-09.ks:26
+msgctxt "page1.1"
+msgid "“Wait, there's another...!?”"
+msgstr "“Dur, bir tane daha mı var...!?”"
+
+#: ランサー港-09.ks:28
+msgctxt "page1.2"
+msgid "Right behind Lancer."
+msgstr "Lancer'ın hemen arkasında."
+
+#: ランサー港-09.ks:29
+msgctxt "page1.3"
+msgid "That brown-skinned man enjoying his new-found leisure time, his strong back shining in the sunlight, can only be...!"
+msgstr "Yeni keşfettiği boş vaktin tadını çıkaran, güçlü sırtı güneşte parlayan şu esmer adam olsa olsa...!"
+
+#. ses: LANCR09_ARC_004c4  (Archer)
+#: ランサー港-09.ks:35
+msgctxt "page2.0"
+msgid "“Heh, that's the sixteenth amberjack I've caught today."
+msgstr "“Heh, bu bugün tuttuğum on altıncı sarıkuyruk."
+
+#. ses: LANCR09_ARC_004c5  (Archer)
+#: ランサー港-09.ks:37
+msgctxt "page2.1"
+msgid "This sure is a great spot. The fishing's so great it's almost funny. By the way, you back there, what's your catch looking like so far?”"
+msgstr "Gerçekten harika bir yermiş. Balık o kadar bol ki neredeyse komik. Bu arada, hey sen arkadaki, sende durumlar nasıl?”"
+
+#. ses: LANCR09_RAN_004c6  (Lancer)
+#: ランサー港-09.ks:42
+msgctxt "page2.2"
+msgid "“Can it. Why the hell would I talk to an ass like you? Shaddup and get lost.”"
+msgstr "“Kes sesini. Senin gibi bir hıyarla niye konuşayım lan? Kapa çeneni de toz ol.”"
+
+#. ses: LANCR09_ARC_004c7  (Archer)
+#: ランサー港-09.ks:52
+msgctxt "page3.0"
+msgid "“Ha, ha, ha. Just those eight mackerel, huh?"
+msgstr "“Ha, ha, ha. Sadece şu sekiz uskumru mu?"
+
+#. ses: LANCR09_ARC_004c8  (Archer)
+#: ランサー港-09.ks:54
+msgctxt "page3.1"
+msgid "Guess that's all that antique style of yours is good for, [se storage=se608.wav]whooaaa, here comes the seventeenth!”"
+msgstr "Demek o antika tarzınla elinden bu kadarı geliyor, [se storage=se608.wav]vaayy, işte on yedinci geliyor!”"
+
+#. ses: LANCR09_RAN_004c9  (Lancer)
+#: ランサー港-09.ks:58
+msgctxt "page4.0"
+msgid "“How many times I gotta tell ya to shut up, you goddamn hipster!? Yer scaring off all the fish with your yodeling!”"
+msgstr "“Kaç kere çeneni kapa diyeceğim sana, lanet olası hipster!? Viyaklayıp duruyorsun, bütün balıkları kaçırıyorsun!”"
+
+#. ses: LANCR09_ARC_004ca  (Archer)
+#: ランサー港-09.ks:62
+msgctxt "page5.0"
+msgid "“Heh. Blaming others for your lack of skill used to be beneath you, Lancer. If the ones near you are getting away, then why don't you just switch to a rod with a reel?"
+msgstr "“Heh. Beceriksizliğinin suçunu başkasına atmayı kendine yakıştırmazdın eskiden, Lancer. Yanındakiler kaçıyorsa niye makaralı bir oltaya geçmiyorsun?"
+
+#. ses: LANCR09_ARC_004cb  (Archer)
+#: ランサー港-09.ks:65
+msgctxt "page5.1"
+msgid "Although I suppose such a modern tool might be too advanced for a Luddite like you... Oh, do excuse me, here comes the eighteeeenth!”"
+msgstr "Gerçi senin gibi bir teknoloji düşmanına böyle modern bir alet fazla gelebilir... Ah, kusura bakma, on sekizinciiii geliyor!”"
+
+#. ses: LANCR09_ARC_0100  (Archer)
+#: ランサー港-09.ks:72
+msgctxt "page6.0"
+msgid "\"Yahoo!\" cries the man in the red jacket."
+msgstr "“Yahoo!” diye bağırıyor kırmızı ceketli adam."
+
+#: ランサー港-09.ks:73
+msgctxt "page6.1"
+msgid "...Well, this is a sight to see."
+msgstr "...Vay be, ne manzara ama."
+
+#: ランサー港-09.ks:74
+msgctxt "page6.2"
+msgid "I never knew that adults reverting to childishness could be so unpleasant to watch..."
+msgstr "Yetişkinlerin çocuklaşmasını izlemenin bu kadar can sıkıcı olacağını hiç düşünmemiştim..."
+
+#. ses: LANCR09_SHI_004cc  (Shirou)
+#: ランサー港-09.ks:78
+msgctxt "page7.0"
+msgid "“......Is this for real?”"
+msgstr "“......Ciddi misin ya?”"
+
+#: ランサー港-09.ks:82
+msgctxt "page7.1"
+msgid "...I'm hardly one to talk, but I get the overwhelming urge to just look away."
+msgstr "...Gerçi benim de laf edecek halim yok ama içimden başımı çevirip gitmek geliyor."
+
+#: ランサー港-09.ks:83
+msgctxt "page7.2"
+msgid "Dressed like a fine fisherman head to toe, with stylish pants and jacket, his distasteful implement is a spare-no-expense 99% carbon fishing rod."
+msgstr "Baştan aşağı şık pantolonu ve ceketiyle tam bir balıkçı gibi giyinmiş; o sevimsiz aleti de masraftan kaçılmamış %99 karbon bir olta."
+
+#: ランサー港-09.ks:84
+msgctxt "page7.3"
+msgid "The reel he's using is the pinnacle of modern technology, a sixteen-ball-bearing, no-vibration model, with high-speed electric reeling to boot...!"
+msgstr "Kullandığı makara ise modern teknolojinin zirvesi: on altı bilyeli, titreşimsiz bir model, üstelik yüksek hızlı elektrikli sarma özelliği de var...!"
+
+#. ses: LANCR09_SHI_004cd  (Shirou)
+#: ランサー港-09.ks:88
+msgctxt "page8.0"
+msgid "“...Must be nice. That's the latest model reel he's using...”"
+msgstr "“...Ne güzel valla. Kullandığı makara en son model...”"
+
+#: ランサー港-09.ks:90
+msgctxt "page8.1"
+msgid "That reel is the one artifact that allows the man in red to match, if not surpass, Lancer's wild intuition."
+msgstr "O makara, kırmızılı adamın Lancer'ın vahşi sezgisine denk olmasını, hatta onu geçmesini sağlayan tek eser."
+
+#: ランサー港-09.ks:91
+msgctxt "page8.2"
+msgid "All you have to do is input the data, and the reel can practically catch the fish by itself. It's all so overwhelmingly high-tech, one can hardly tell whether he came here to fish or to watch the machine do its job."
+msgstr "Verileri girmen yeter, makara balığı neredeyse kendi kendine tutuyor. Her şey o kadar ileri teknoloji ki, buraya balık tutmaya mı yoksa makinenin işini yapmasını izlemeye mi geldiği belli değil."
+
+#: ランサー港-09.ks:95
+msgctxt "page9.0"
+msgid "Everything else he's got with him screams top-of-the-line."
+msgstr "Yanındaki diğer her şey de “en üst sınıf” diye bağırıyor."
+
+#: ランサー港-09.ks:96
+msgctxt "page9.1"
+msgid "It must have cost over 203,000 yen altogether, enough to turn the most die-hard fishing freak green with envy."
+msgstr "Toplamda 203.000 yenden fazla tutmuş olmalı; en hasta balık tutkununu bile kıskançlıktan çatlatır."
+
+#: ランサー港-09.ks:98
+msgctxt "page9.2"
+msgid "Incidentally, all of it is bootleg, created through projection."
+msgstr "Bu arada, hepsi yansıtmayla yaratılmış korsan mal."
+
+#. ses: LANCR09_ARC_004ce  (Archer)
+#: ランサー港-09.ks:107
+msgctxt "page10.0"
+msgid "“Ha, ha, ha. The way things stand, there's no need to wait for sunrise, for our competition is over already! I started with just a light warm-up, but there's no need to even look now."
+msgstr "“Ha, ha, ha. Bu gidişle gün doğumunu beklemeye gerek yok, yarışmamız çoktan bitti! Sadece hafif bir ısınmayla başladım ama artık bakmaya bile gerek kalmadı."
+
+#. ses: LANCR09_ARC_004cf  (Archer)
+#: ランサー港-09.ks:109
+msgctxt "page10.1"
+msgid "Hey, Lancer, you won't mind if I catch all the fish in the harbor, right?”"
+msgstr "Hey, Lancer, limandaki bütün balıkları tutsam sorun olmaz, değil mi?”"
+
+#. ses: LANCR09_RAN_004d0  (Lancer)
+#: ランサー港-09.ks:117
+msgctxt "page11.0"
+msgid "“Yeah, yeah, just go ahead and try. That'll be the last day I call you Archer.”"
+msgstr "“Evet, evet, hadi dene bakalım. O gün sana Archer diyeceğim son gün olur.”"
+
+#. ses: LANCR09_ARC_004d1  (Archer)
+#: ランサー港-09.ks:119
+msgctxt "page11.1"
+msgid "“Well said, Lancer."
+msgstr "“Güzel söyledin, Lancer."
+
+#. ses: LANCR09_ARC_004d2  (Archer)
+#: ランサー港-09.ks:121
+msgctxt "page11.2"
+msgid "Hoho, to think that this would be the battlefield where we sort out who's the top dog...! Let us decide, once and for all, which one of us is the king of this harbor!”"
+msgstr "Hoho, kimin en tepede olduğunu belirleyeceğimiz savaş meydanının burası olacağını kim düşünürdü...! Bu limanın kralının hangimiz olduğuna bir kez ve ebediyen karar verelim!”"
+
+#: ランサー港-09.ks:129
+msgctxt "page12.0"
+msgid "Archer is in high spirits, while Lancer just looks fed up with the whole thing."
+msgstr "Archer coşmuş durumda, Lancer ise bütün bu işten bıkmış görünüyor."
+
+#: ランサー港-09.ks:130
+msgctxt "page12.1"
+msgid "...Told you, didn't I?"
+msgstr "...Demiştim, değil mi?"
+
+#: ランサー港-09.ks:131
+msgctxt "page12.2"
+msgid "Say something weird, and you'll attract someone even weirder."
+msgstr "Tuhaf bir şey söylersen, daha da tuhaf birini çekersin."
+
+#: ランサー港-09.ks:136
+msgctxt "page13.0"
+msgid "I leave the harbor as quietly as possible so as to not get between them."
+msgstr "Aralarına girmemek için limandan olabildiğince sessizce ayrılıyorum."
+
+#: ランサー港-09.ks:137
+msgctxt "page13.1"
+msgid "...Praying, in my heart, that the guy in red won't have cause to change his name from Archer to Angler anytime soon."
+msgstr "...İçimden de, kırmızılı herifin yakın zamanda adını Archer'dan Oltacı'ya çevirmek zorunda kalmamasını diliyorum."
+

@@ -1,0 +1,321 @@
+# Fate/hollow ataraxia - 花札-normalバゼット6.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normalバゼット6.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 花札-normalバゼット6.ks:11
+msgctxt "page0.0"
+msgid "「Your effort is most admirable. Welcome."
+msgstr "「Çabanız son derece takdire şayan. Hoş geldiniz."
+
+#: 花札-normalバゼット6.ks:12
+msgctxt "page0.1"
+msgid "Lost in your own desire, beautiful yet foolish, bearer of the Holy Grail.」"
+msgstr "Kendi arzusunda kaybolmuş, güzel ama aptal, Kutsal Kasenin taşıyıcısı.」"
+
+#: 花札-normalバゼット6.ks:16
+msgctxt "page0.2"
+msgid "「Wha[line len=3]No way, you... Kirei, you're alive!?」"
+msgstr "「N[line len=3]Olamaz, sen... Kirei, yaşıyor musun!?」"
+
+#: 花札-normalバゼット6.ks:18
+msgctxt "page0.3"
+msgid "「Oho. I thought I saw a familiar figure there, but to think it would actually be you.」"
+msgstr "「Oho. Orada tanıdık bir siluet gördüm sandım, ama gerçekten sen olacağın aklıma gelmezdi.」"
+
+#: 花札-normalバゼット6.ks:20
+msgctxt "page0.4"
+msgid "「There is no need to be surprised, however."
+msgstr "「Yine de şaşırmaya gerek yok."
+
+#: 花札-normalバゼット6.ks:21
+msgctxt "page0.5"
+msgid "Both of us are humans that ought to be dead. How about we overlook this little misunderstanding of ours for now?」"
+msgstr "İkimiz de ölmüş olması gereken insanlarız. Bu küçük yanlış anlamayı şimdilik görmezden gelsek nasıl olur?」"
+
+#: 花札-normalバゼット6.ks:23
+msgctxt "page0.6"
+msgid "「Ah[line len=3][hfwww layer=1]T-That's right, if I am alive and well, someone as tough as you are couldn't possibly die so easily!」"
+msgstr "「Ah[line len=3][hfwww layer=1]D-Doğru, ben sapasağlam yaşıyorsam, senin kadar dayanıklı birinin öyle kolay ölmesi mümkün değil!」"
+
+#: 花札-normalバゼット6.ks:29
+msgctxt "page0.7"
+msgid "「Indeed, that is exactly it. Expecting you to retire quietly is just ridiculous.」"
+msgstr "「Gerçekten de, tam olarak öyle. Senin sessizce kenara çekilmeni beklemek düpedüz gülünç.」"
+
+#: 花札-normalバゼット6.ks:31
+msgctxt "page0.8"
+msgid "「You were probably just going to observe until things settle down a little."
+msgstr "「Herhalde ortalık biraz durulana kadar sadece izleyecektin."
+
+#: 花札-normalバゼット6.ks:32
+msgctxt "page0.9"
+msgid "Truly, I am troubled by your meticulousness.」"
+msgstr "Doğrusu, titizliğin beni zor durumda bırakıyor.」"
+
+#: 花札-normalバゼット6.ks:36
+msgctxt "page0.10"
+msgid "「However, it is time you stepped out of obscurity. If you are alive, Caren ought to quiet down, and, above all[line len=3]」"
+msgstr "「Ancak artık karanlıktan çıkma vaktin geldi. Sen yaşıyorsan Caren'in sesi kesilmeli, her şeyden önemlisi de[line len=3]」"
+
+#: 花札-normalバゼット6.ks:40
+msgctxt "page0.11"
+msgid "「...Kirei? Why are you not saying anything?"
+msgstr "「...Kirei? Neden bir şey söylemiyorsun?"
+
+#: 花札-normalバゼット6.ks:42
+msgctxt "page0.12"
+msgid "Is there something wrong with me...?」"
+msgstr "Bende bir tuhaflık mı var...?」"
+
+#: 花札-normalバゼット6.ks:44
+msgctxt "page0.13"
+msgid "「Oh no, I am but thoroughly enjoying the taste of the ironic cycle that is fate.」"
+msgstr "「Yo, sadece kader denen o ironik döngünün tadını doyasıya çıkarıyorum.」"
+
+#: 花札-normalバゼット6.ks:46
+msgctxt "page0.14"
+msgid "「And so[line len=3]have you come here for revenge, Bazett Fraga McRemitz? I was under the impression that such is the nature of our relationship.」"
+msgstr "「Ve böylece[line len=3]intikam için mi geldin, Bazett Fraga McRemitz? Aramızdaki ilişkinin doğasının bu olduğunu sanıyordum.」"
+
+#: 花札-normalバゼット6.ks:48
+msgctxt "page0.15"
+msgid "「Eh...? [wait canskip=0 time=300]No, not[line len=3]I'm, [wait canskip=0 time=200]um, [wait canskip=0 time=200]not quite revenge[line len=3]」"
+msgstr "「Ha...? [wait canskip=0 time=300]Hayır, pek[line len=3]Ben, [wait canskip=0 time=200]şey, [wait canskip=0 time=200]tam olarak intikam değil[line len=3]」"
+
+#: 花札-normalバゼット6.ks:50
+msgctxt "page0.16"
+msgid "「In that case, what is the purpose of this visit?"
+msgstr "「O halde bu ziyaretin amacı ne?"
+
+#: 花札-normalバゼット6.ks:51
+msgctxt "page0.17"
+msgid "For you, there ought to be no other reason.」"
+msgstr "Senin için başka bir sebep olamaz.」"
+
+#: 花札-normalバゼット6.ks:55
+msgctxt "page0.18"
+msgid "「T-There is!"
+msgstr "「V-Var!"
+
+#: 花札-normalバゼット6.ks:56
+msgctxt "page0.19"
+msgid "I came to visit the one hot spring that can grant a person's wishes!」"
+msgstr "Kişinin dileklerini gerçekleştirebilen o tek kaplıcayı ziyarete geldim!」"
+
+#: 花札-normalバゼット6.ks:58
+msgctxt "page0.20"
+msgid "「Oho, so that's what it is."
+msgstr "「Oho, demek mesele bu."
+
+#: 花札-normalバゼット6.ks:59
+msgctxt "page0.21"
+msgid "Then this is indeed the place you seek. That leaflet is the one that I distributed, after all.」"
+msgstr "O halde aradığın yer gerçekten de burası. Ne de olsa o broşürü ben dağıttım.」"
+
+#: 花札-normalバゼット6.ks:62
+msgctxt "page0.22"
+msgid "「Eh?」"
+msgstr "「Ha?」"
+
+#: 花札-normalバゼット6.ks:65
+msgctxt "page0.23"
+msgid "「The leaflet... was written by... you...?」"
+msgstr "「Broşürü... sen mi... yazdın...?」"
+
+#: 花札-normalバゼット6.ks:67
+msgctxt "page0.24"
+msgid "「That is right."
+msgstr "「Aynen öyle."
+
+#: 花札-normalバゼット6.ks:68
+msgctxt "page0.25"
+msgid "Was any part of it difficult to understand, I wonder?」"
+msgstr "Anlaşılması güç bir yeri mi vardı acaba?」"
+
+#: 花札-normalバゼット6.ks:71
+msgctxt "page0.26"
+msgid "「[line len=3]No, the leaflet aside.」"
+msgstr "「[line len=3]Hayır, broşürü bir kenara bırak.」"
+
+#: 花札-normalバゼット6.ks:74
+msgctxt "page0.27"
+msgid "「What I'm saying is that I came all the way to this hot spring in order to have my wish granted.」"
+msgstr "「Demek istediğim, dileğim yerine gelsin diye ta bu kaplıcaya kadar geldim.」"
+
+#: 花札-normalバゼット6.ks:76
+msgctxt "page0.28"
+msgid "「I see. The wish itself, however..."
+msgstr "「Anlıyorum. Gerçi dileğin kendisi..."
+
+#: 花札-normalバゼット6.ks:77
+msgctxt "page0.29"
+msgid "I did not realize you were capable of such a plain lifestyle as a human.」"
+msgstr "Bir insan olarak böyle sade bir yaşam tarzına yatkın olduğunu fark etmemiştim.」"
+
+#: 花札-normalバゼット6.ks:80
+msgctxt "page0.30"
+msgid "「...! T-That's... Even I have a wish or two, really[line len=3]」"
+msgstr "「...! Ş-Şey... Benim bile bir iki dileğim var, gerçekten[line len=3]」"
+
+#: 花札-normalバゼット6.ks:82
+msgctxt "page0.31"
+msgid "「Splendid."
+msgstr "「Muhteşem."
+
+#: 花札-normalバゼット6.ks:83
+msgctxt "page0.32"
+msgid "So you have matured to the point where you have your own desires.」"
+msgstr "Demek kendi arzuların olacak kadar olgunlaşmışsın.」"
+
+#: 花札-normalバゼット6.ks:85
+msgctxt "page0.33"
+msgid "「But then, you seem to have reverted to your old self the moment you set foot in this place.」"
+msgstr "「Yine de buraya adımını attığın an eski haline dönmüş gibisin.」"
+
+#: 花札-normalバゼット6.ks:88
+msgctxt "page1.0"
+msgid "「You have not shown any progress, McRemitz."
+msgstr "「Hiç ilerleme göstermemişsin, McRemitz."
+
+#: 花札-normalバゼット6.ks:89
+msgctxt "page1.1"
+msgid "For you, one who dreamed of nothing but a chance to meet me once again, to have fallen so far[line len=3]?」"
+msgstr "Senin gibi, benimle bir kez daha karşılaşma şansından başka bir şey düşlemeyen birinin bu kadar düşmesi[line len=3]?」"
+
+#: 花札-normalバゼット6.ks:94
+msgctxt "page1.2"
+msgid "「If so, there is no need to go any further."
+msgstr "「Öyleyse daha ileri gitmene gerek yok."
+
+#: 花札-normalバゼット6.ks:95
+msgctxt "page1.3"
+msgid "That wish has been granted. Hurry back home to the dark forest you came here from.」"
+msgstr "O dilek gerçekleşti. Hemen geldiğin o karanlık ormana, evine dön.」"
+
+#: 花札-normalバゼット6.ks:97
+msgctxt "page1.4"
+msgid "「[line len=3]No."
+msgstr "「[line len=3]Hayır."
+
+#: 花札-normalバゼット6.ks:98
+msgctxt "page1.5"
+msgid "There is no need for that, you surrogate priest. My objective is what lies beyond you.」"
+msgstr "Buna gerek yok, seni vekil rahip. Hedefim senin ötende yatıyor.」"
+
+#: 花札-normalバゼット6.ks:100
+msgctxt "page1.6"
+msgid "「Ohh?」"
+msgstr "「Yaaa?」"
+
+#: 花札-normalバゼット6.ks:102
+msgctxt "page1.7"
+msgid "「...How irritating."
+msgstr "「...Ne sinir bozucu."
+
+#: 花札-normalバゼット6.ks:103
+msgctxt "page1.8"
+msgid "The wish that won't come true. For you to lose again the once-abandoned miracle that is now just out of your reach.」"
+msgstr "Gerçekleşmeyecek dilek. Bir zamanlar terk edilmiş, şimdi parmaklarının ucundaki mucizeyi yine kaybetmen.」"
+
+#: 花札-normalバゼット6.ks:105
+msgctxt "page1.9"
+msgid "「I'll be passing through now."
+msgstr "「Ben artık geçiyorum."
+
+#: 花札-normalバゼット6.ks:106
+msgctxt "page1.10"
+msgid "Should you choose to stand in my way, I shall accept the challenge head-on this time.」"
+msgstr "Yoluma çıkmayı seçersen, bu sefer meydan okumayı göğüs göğüse kabul ederim.」"
+
+#: 花札-normalバゼット6.ks:108
+msgctxt "page1.11"
+msgid "「[line len=3]You certainly have changed."
+msgstr "「[line len=3]Gerçekten değişmişsin."
+
+#: 花札-normalバゼット6.ks:109
+msgctxt "page1.12"
+msgid "Slowly learning the plain way of life, aren't you?」"
+msgstr "Sade yaşamayı yavaş yavaş öğreniyorsun, değil mi?」"
+
+#: 花札-normalバゼット6.ks:111
+msgctxt "page1.13"
+msgid "「So, how about you, over there?"
+msgstr "「Peki ya sen, ordaki?"
+
+#: 花札-normalバゼット6.ks:112
+msgctxt "page1.14"
+msgid "Your Master may be saying that, but do you still possess the will to fight?」"
+msgstr "Efendin öyle diyebilir, ama sende hala savaşma isteği var mı?」"
+
+#: 花札-normalバゼット6.ks:114
+msgctxt "page1.15"
+msgid "「Ah, me?"
+msgstr "「Ha, ben mi?"
+
+#: 花札-normalバゼット6.ks:116
+msgctxt "page1.16"
+msgid "Hmm... Being partners and all, much as I'd like to sit this one out[line len=3]」"
+msgstr "Hmm... Ortağız falan, bu sefer kenarda durmayı ne kadar istesem de[line len=3]」"
+
+#: 花札-normalバゼット6.ks:119
+msgctxt "page1.17"
+msgid "「[line len=3]Well, gotta pay back what the chief owes. We'll be taking your head now.」"
+msgstr "「[line len=3]Eh, patronun borcunu ödemek lazım. Şimdi kelleni alacağız.」"
+
+#: 花札-normalバゼット6.ks:122
+msgctxt "page1.18"
+msgid "「Oh, and your daughter too, please, just for me.」"
+msgstr "「Ha, bir de kızını lütfen, sırf benim için.」"
+
+#: 花札-normalバゼット6.ks:124
+msgctxt "page1.19"
+msgid "「Aren't you a greedy one, Avenger."
+msgstr "「Pek açgözlüsün, Avenger."
+
+#: 花札-normalバゼット6.ks:125
+msgctxt "page1.20"
+msgid "How about you pick just one?」"
+msgstr "Sadece birini seçsen olmaz mı?」"
+
+#: 花札-normalバゼット6.ks:128
+msgctxt "page1.21"
+msgid "「No, no. \"Desires need no limits\" is my personal motto."
+msgstr "「Yok yok. “Arzuların sınıra ihtiyacı yoktur” benim şahsi düsturum."
+
+#: 花札-normalバゼット6.ks:129
+msgctxt "page1.22"
+msgid "But then[line len=3]」"
+msgstr "Ama sonra[line len=3]」"
+
+#: 花札-normalバゼット6.ks:131
+msgctxt "page1.23"
+msgid "「Once you begin to think that, they get even harder to lay your hands on, don't they?」"
+msgstr "「Böyle düşünmeye başladığın anda onlara ulaşmak daha da zorlaşıyor, değil mi?」"
+
+#: 花札-normalバゼット6.ks:133
+msgctxt "page1.24"
+msgid "「Yeah. Life's tough, eh? You self-centered villain, you.」"
+msgstr "「Evet. Hayat zor, ha? Seni bencil kötü adam.」"
+
+#: 花札-normalバゼット6.ks:135
+msgctxt "page1.25"
+msgid "「Very well."
+msgstr "「Pekala."
+
+#: 花札-normalバゼット6.ks:136
+msgctxt "page1.26"
+msgid "Then[line len=3]Let us begin this barren exchange of gifts, black Santa.」"
+msgstr "O halde[line len=3]Bu verimsiz hediye takasına başlayalım, kara Noel Baba.」"
+
+#: 花札-normalバゼット6.ks:139
+msgctxt "page2.0"
+msgid "「You, those who have been pushed off the stage. Whoever you have become, you shall show me now[line len=3]」"
+msgstr "「Sizler, sahneden itilip atılmış olanlar. Neye dönüştüyseniz, şimdi bana göstereceksiniz[line len=3]」"
+

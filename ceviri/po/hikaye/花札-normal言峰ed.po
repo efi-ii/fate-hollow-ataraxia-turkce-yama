@@ -1,0 +1,77 @@
+# Fate/hollow ataraxia - 花札-normal言峰ed.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal言峰ed.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HKOTE_RAN_0594  (Lancer)
+#: 花札-normal言峰ed.ks:9
+msgctxt "page0.0"
+msgid "「So ya did get yer hot spring in the end, ya bastard.」"
+msgstr "「Demek sonunda kaplıcanı kaptın, seni piç.」"
+
+#. ses: HKOTE_GIL_0589  (Gilgamesh)
+#: 花札-normal言峰ed.ks:12
+msgctxt "page0.1"
+msgid "「Indeed. I never thought it would be a facility of this sort. Well, I'd say it does pass muster as a bathing place.」"
+msgstr "「Gerçekten de. Bunun bu tür bir tesis olacağı hiç aklıma gelmezdi. Eh, bir hamam olarak sınıfı geçer diyebilirim.」"
+
+#. ses: HKOTE_RAN_0595  (Lancer)
+#: 花札-normal言峰ed.ks:16
+msgctxt "page0.2"
+msgid "「What bullshit are ya spewing now? Didn't we just snatch the land title away from a woman and a little girl!?」"
+msgstr "「Ne saçmalıyorsun sen şimdi? Daha yeni bir kadınla küçük bir kızın elinden tapuyu kapmadık mı!?」"
+
+#. ses: HKOTE_KOT_0593  (Kotomine)
+#: 花札-normal言峰ed.ks:19
+msgctxt "page0.3"
+msgid "「I don't particularly care. And they have strawberry milk here, too.」"
+msgstr "「Pek umurumda değil. Üstelik burada çilekli süt de var.」"
+
+#. ses: HKOTE_RAN_0596  (Lancer)
+#: 花札-normal言峰ed.ks:23
+msgctxt "page0.4"
+msgid "「Shut up, you sham of a priest. Stop sticking yer pinky out while you drink, and furthermore, is that even strawberry to begin with? Bet ya stuck some chili powder in there, didn't ya!?」"
+msgstr "「Kes sesini, sahte rahip. İçerken serçe parmağını kaldırıp durma, ayrıca o şey en başta çilekli mi ki? Kesin içine acı biber tozu koymuşsundur, değil mi!?」"
+
+#. ses: HKOTE_GIL_0590  (Gilgamesh)
+#: 花札-normal言峰ed.ks:27
+msgctxt "page0.5"
+msgid "「Fuhahahaha, Lancer, your composure must be quite impressive for you to look away in the midst of a match with one such as myself!」"
+msgstr "「Fuhahahaha, Lancer, benim gibi biriyle maçın ortasında gözünü kaçırabildiğine göre soğukkanlılığın epey etkileyici olmalı!」"
+
+#. ses: HKOTE_RAN_0597  (Lancer)
+#: 花札-normal言峰ed.ks:30
+msgctxt "page0.6"
+msgid "「Keh, as if I'd lose to a bastard like ya in a real battle with no Noble Phantasms!」"
+msgstr "「Heh, Asil İmge'siz gerçek bir kavgada senin gibi bir piçe yenilecek değilim!」"
+
+#. ses: HKOTE_GIL_0591  (Gilgamesh)
+#: 花札-normal言峰ed.ks:33
+msgctxt "page0.7"
+msgid "「Who said there'd be no Noble Phantasms? Fuhahaha, now you shall know the true difference in our strength! King's Treasury!」"
+msgstr "「Asil İmge olmayacak diyen kim? Fuhahaha, şimdi gücümüz arasındaki gerçek farkı öğreneceksin! Kralın Hazinesi!」"
+
+#. ses: HKOTE_RAN_0598  (Lancer)
+#: 花札-normal言峰ed.ks:37
+msgctxt "page0.8"
+msgid "「What the heck is that! Hey, this is supposed to be table tennis, dammiiiiitttt!?」"
+msgstr "「O da neyin nesi! Hey, bu masa tenisi olacaktı, lanet olsuuuuun!?」"
+
+#. ses: HKOTE_GIL_0592  (Gilgamesh)
+#: 花札-normal言峰ed.ks:41
+msgctxt "page0.9"
+msgid "「Return that if you can, Lancer. Despite being a mongrel, you did manage to return a fair number of my shots.」"
+msgstr "「Yapabiliyorsan onu geri gönder, Lancer. Bir melez olmana rağmen atışlarımdan epey bir kısmını geri göndermeyi başardın.」"
+
+#. ses: HKOTE_RAN_0600  (Lancer)
+#: 花札-normal言峰ed.ks:44
+msgctxt "page0.10"
+msgid "「Kuh, a fair number, he says... [hfwaitvoice canskip=1][hfangry layer=1][hfsay storage=HKOTE_RAN_0601 splitpart=2]Hey wait, don't tell me that I'm the one who gets stuck picking them up, too...!」"
+msgstr "「Kıh, epey bir kısmını, diyor... [hfwaitvoice canskip=1][hfangry layer=1][hfsay storage=HKOTE_RAN_0601 splitpart=2]Hey dur, sakın bana onları toplamak zorunda kalan da benim deme...!」"
+

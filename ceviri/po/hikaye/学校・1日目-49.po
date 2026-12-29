@@ -1,0 +1,325 @@
+# Fate/hollow ataraxia - 学校・1日目-49.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・1日目-49.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: SCH0149_SHI_00b7a  (Shirou)
+#: 学校・1日目-49.ks:6
+msgctxt "page0.0"
+msgid "“Good morning, Fujimura-sensei.”"
+msgstr "“Günaydın, Fujimura-sensei.”"
+
+#. ses: SCH0149_TIG_00b7b  (Taiga)
+#: 学校・1日目-49.ks:9
+msgctxt "page0.1"
+msgid "“'Morning! How's everyone doing?”"
+msgstr "“Günaydııın! Herkes nasıl?”"
+
+#: 学校・1日目-49.ks:10
+msgctxt "page0.2"
+msgid "A relaxed morning greeting that does not befit a teacher."
+msgstr "Bir öğretmene hiç yakışmayan, rahat bir sabah selamı."
+
+#: 学校・1日目-49.ks:11
+msgctxt "page0.3"
+msgid "...Well, it is Fuji-nee after all. Looking sharp really isn't like her, so it would bother me if she did."
+msgstr "...Neyse, sonuçta Fuji-nee bu. Jilet gibi durmak ona göre değil, öyle yapsa asıl o zaman canımı sıkardı."
+
+#. ses: SCH0149_SHI_00b7c  (Shirou)
+#: 学校・1日目-49.ks:15
+msgctxt "page1.0"
+msgid "“I'm not bothered, but I probably should be.”"
+msgstr "“Canım sıkılmıyor, ama herhalde sıkılmalı.”"
+
+#. ses: SCH0149_TIG_00b7d  (Taiga)
+#: 学校・1日目-49.ks:17
+msgctxt "page1.1"
+msgid "“What is it?[waitvoice time=800][chgfg storage=藤05a(中) time=300 textoff=0] Something bothering you, Shirou?”"
+msgstr "“Ne oldu?[waitvoice time=800][chgfg storage=藤05a(中) time=300 textoff=0] Bir şey mi canını sıkıyor, Shirou?”"
+
+#: 学校・1日目-49.ks:18
+msgctxt "page1.2"
+msgid "Fuji-nee noticed me inclining my head in doubt."
+msgstr "Fuji-nee başımı şüpheyle yana eğdiğimi fark etti."
+
+#: 学校・1日目-49.ks:19
+msgctxt "page1.3"
+msgid "Here, we're strictly teacher and student, but it's just before homeroom and class hasn't started yet."
+msgstr "Burada kesinlikle öğretmen-öğrenciyiz, ama henüz sınıf saati başlamadı, ders de başlamadı."
+
+#. ses: SCH0149_SHI_00b7e  (Shirou)
+#: 学校・1日目-49.ks:23
+msgctxt "page2.0"
+msgid "“Oh, nothing. I was just thinking you seem the same as ever.”"
+msgstr "“Yok bir şey. Sadece hep aynı görünüyorsun diye düşünüyordum.”"
+
+#. ses: SCH0149_TIG_00b7f  (Taiga)
+#: 学校・1日目-49.ks:26
+msgctxt "page2.1"
+msgid "“Mmmmmph.[waitvoice time=1400][wait canskip=0 time=400][chgfg time=300 storage=藤08c(中) textoff=0] Are you trying to say that I don't look like a teacher, Emiya-kun?”"
+msgstr "“Mmmmmh.[waitvoice time=1400][wait canskip=0 time=400][chgfg time=300 storage=藤08c(中) textoff=0] Öğretmene benzemiyorsun mu demek istiyorsun, Emiya-kun?”"
+
+#. ses: SCH0149_SHI_00b80  (Shirou)
+#: 学校・1日目-49.ks:28
+msgctxt "page2.2"
+msgid "“I wouldn't go that far, but... No, there's nothing in particular bothering me right now.”"
+msgstr "“O kadar ileri gitmezdim ama... Yok, şu an beni rahatsız eden belli bir şey yok.”"
+
+#: 学校・1日目-49.ks:32
+msgctxt "page3.0"
+msgid "We see each other all the time, and know each other's problems all too well."
+msgstr "Birbirimizi sürekli görüyoruz, birbirimizin dertlerini de fazlasıyla iyi biliyoruz."
+
+#: 学校・1日目-49.ks:33
+msgctxt "page3.1"
+msgid "In that sense, you could even call it an ideal teacher-student relationship where nothing needs to be hidden[line len=3]well, no, you couldn't. Being like siblings is a bit too close."
+msgstr "O bakımdan, hiçbir şeyin saklanmasına gerek olmayan ideal bir öğretmen-öğrenci ilişkisi bile denebilir[line len=3]yok, denemez. Kardeş gibi olmak biraz fazla yakın."
+
+#. ses: SCH0149_TIG_00b81  (Taiga)
+#: 学校・1日目-49.ks:39
+msgctxt "page4.0"
+msgid "“Mmmh. Shirou, you've got to start taking things more seriously.”"
+msgstr "“Mmmh. Shirou, artık işleri daha ciddiye almaya başlaman lazım.”"
+
+#. ses: SCH0149_SHI_00b82  (Shirou)
+#: 学校・1日目-49.ks:41
+msgctxt "page4.1"
+msgid "“Eh? Did I do something?”"
+msgstr "“Ee? Bir şey mi yaptım?”"
+
+#. ses: SCH0149_TIG_00b83  (Taiga)
+#: 学校・1日目-49.ks:44
+msgctxt "page4.2"
+msgid "“See, it's not long till you graduate, and you're still playing around, aren't you? That's no good, no good at all![waitvoice time=7900][chgfg time=300 storage=藤10b(中) textoff=0] As your teacher, I'm concerned, very concerned!”"
+msgstr "“Bak, mezuniyetine az kaldı, sen hala aylak aylak geziyorsun, değil mi? Bu hiç olmaz, hiç olmaz![waitvoice time=7900][chgfg time=300 storage=藤10b(中) textoff=0] Öğretmenin olarak endişeliyim, çok endişeliyim!”"
+
+#: 学校・1日目-49.ks:45
+msgctxt "page4.3"
+msgid "Fuji-nee keeps lamenting, but she doesn't sound very serious."
+msgstr "Fuji-nee dövünüp duruyor ama pek ciddi gibi durmuyor."
+
+#: 学校・1日目-49.ks:46
+msgctxt "page4.4"
+msgid "I suppose that's why students find her easy to approach for all sorts of advice. It's one of her virtues."
+msgstr "Sanırım öğrenciler her türlü konuda ona kolayca akıl danışabiliyor, sebebi bu. Onun erdemlerinden biri."
+
+#. ses: SCH0149_TIG_00b84  (Taiga)
+#: 学校・1日目-49.ks:52
+msgctxt "page5.0"
+msgid "“Shirou, you should rely on your homeroom teacher too and ask me for advice.”"
+msgstr "“Shirou, sen de sınıf öğretmenine güvenip benden akıl danışmalısın.”"
+
+#. ses: SCH0149_SHI_00b85  (Shirou)
+#: 学校・1日目-49.ks:54
+msgctxt "page5.1"
+msgid "“Like tonight's dinner menu?”"
+msgstr "“Bu akşamki yemek menüsü gibi mi?”"
+
+#. ses: SCH0149_TIG_00b86  (Taiga)
+#: 学校・1日目-49.ks:57
+msgctxt "page5.2"
+msgid "“Ah, meat would be great[line len=3][waitvoice time=2900][chgfg time=200 storage=藤06a(中) textoff=0]Yep, lots of fat and protein in those steaks!”"
+msgstr "“Ah, et harika olur[line len=3][waitvoice time=2900][chgfg time=200 storage=藤06a(中) textoff=0]Evet, o bifteklerde bol yağ ve protein!”"
+
+#: 学校・1日目-49.ks:58
+msgctxt "page5.3"
+msgid "Early morning at school, and this is what we end up discussing?"
+msgstr "Sabahın köründe okulda, sonunda konuştuğumuz şey bu mu?"
+
+#: 学校・1日目-49.ks:59
+msgctxt "page5.4"
+msgid "All of a sudden, a figure walks past like a shadow[line len=3]"
+msgstr "Birden yanımızdan gölge gibi bir siluet geçiyor[line len=3]"
+
+#. ses: SCH0149_SHI_00b87  (Shirou)
+#: 学校・1日目-49.ks:67
+msgctxt "page6.0"
+msgid "“Good morning, Kuzuki-sensei.”"
+msgstr "“Günaydın, Kuzuki-sensei.”"
+
+#. ses: SCH0149_TIG_00b88  (Taiga)
+#: 学校・1日目-49.ks:69
+msgctxt "page6.1"
+msgid "“Ah, good morning.”"
+msgstr "“Ah, günaydın.”"
+
+#. ses: SCH0149_KUZ_00b89  (Kuzuki)
+#: 学校・1日目-49.ks:73
+msgctxt "page6.2"
+msgid "“Good morning.”"
+msgstr "“Günaydın.”"
+
+#: 学校・1日目-49.ks:74
+msgctxt "page6.3"
+msgid "This is Kuzuki, the strict ethics teacher."
+msgstr "Bu, sert ahlak dersi öğretmeni Kuzuki."
+
+#: 学校・1日目-49.ks:75
+msgctxt "page6.4"
+msgid "It's said that students admire him more with every year they spend in the school, and I was no exception. As I went into my third year, I began to appreciate his style."
+msgstr "Öğrencilerin okulda geçirdikleri her yılla ona daha çok hayran oldukları söylenir, ben de istisna değildim. Üçüncü sınıfa geçtikçe tarzını takdir etmeye başladım."
+
+#. ses: SCH0149_KUZ_00b8a  (Kuzuki)
+#: 学校・1日目-49.ks:79
+msgctxt "page7.0"
+msgid "“Fujimura-sensei, about this month's arrangements.”"
+msgstr "“Fujimura-sensei, bu ayın düzenlemeleri hakkında.”"
+
+#. ses: SCH0149_TIG_00b8b  (Taiga)
+#: 学校・1日目-49.ks:82
+msgctxt "page7.1"
+msgid "“The preparations for the cultural festival and exams, right?[waitvoice time=2900][chgfg time=300 storage=藤01a(中) textoff=0] Oh, what did they decide about the date for the regular teachers' meeting?”"
+msgstr "“Kültür festivali ve sınavların hazırlıkları, değil mi?[waitvoice time=2900][chgfg time=300 storage=藤01a(中) textoff=0] Ha, olağan öğretmenler toplantısının tarihi için ne karar verdiler?”"
+
+#. ses: SCH0149_KUZ_00b8c  (Kuzuki)
+#: 学校・1日目-49.ks:85
+msgctxt "page7.2"
+msgid "“It is this evening. There is also the matter of guidance counseling for the third-year students.”"
+msgstr "“Bu akşam. Bir de üçüncü sınıf öğrencilerinin rehberlik görüşmeleri meselesi var.”"
+
+#. ses: SCH0149_TIG_00b8d  (Taiga)
+#: 学校・1日目-49.ks:88
+msgctxt "page7.3"
+msgid "“I see. Career choice is definitely tough. But the students respect you well.”"
+msgstr "“Anladım. Meslek seçimi gerçekten zor. Ama öğrenciler size çok saygı duyuyor.”"
+
+#: 学校・1日目-49.ks:92
+msgctxt "page8.0"
+msgid "Fuji-nee is holding a very professional conversation."
+msgstr "Fuji-nee gayet profesyonel bir konuşma sürdürüyor."
+
+#: 学校・1日目-49.ks:93
+msgctxt "page8.1"
+msgid "[line len=3]I almost instinctively rub my eyes to make sure I'm not dreaming."
+msgstr "[line len=3]Rüya görmediğimden emin olmak için neredeyse içgüdüsel olarak gözlerimi ovuşturuyorum."
+
+#. ses: SCH0149_KUZ_00b8e  (Kuzuki)
+#: 学校・1日目-49.ks:99
+msgctxt "page9.0"
+msgid "“No, I am not quite as popular as you are, Fujimura-sensei.”"
+msgstr "“Hayır, sizin kadar popüler değilim, Fujimura-sensei.”"
+
+#. ses: SCH0149_TIG_00b8f  (Taiga)
+#: 学校・1日目-49.ks:102
+msgctxt "page9.1"
+msgid "“That's not true.[waitvoice time=1500][chgfg time=300 storage=藤08d(中) textoff=0] Look, Emiya-kun's expression says it all.”"
+msgstr "“Hiç de değil.[waitvoice time=1500][chgfg time=300 storage=藤08d(中) textoff=0] Bakın, Emiya-kun'un yüzü her şeyi söylüyor.”"
+
+#: 学校・1日目-49.ks:103
+msgctxt "page9.2"
+msgid "Don't just dump it on me."
+msgstr "Topu öylece bana atma."
+
+#: 学校・1日目-49.ks:104
+msgctxt "page9.3"
+msgid "But I can't horse around like usual in front of Kuzuki."
+msgstr "Ama Kuzuki'nin önünde her zamanki gibi şaklabanlık edemem."
+
+#. ses: SCH0149_SHI_00b90  (Shirou)
+#: 学校・1日目-49.ks:108
+msgctxt "page10.0"
+msgid "“I believe you are a teacher I can rely on, Kuzuki-sensei.”"
+msgstr "“Güvenebileceğim bir öğretmen olduğunuza inanıyorum, Kuzuki-sensei.”"
+
+#. ses: SCH0149_KUZ_00b91  (Kuzuki)
+#: 学校・1日目-49.ks:111
+msgctxt "page10.1"
+msgid "“...I see. I will try to live up to that trust.[waitvoice time=4900][chgfg time=300 storage=葛木01a眼鏡(中) textoff=0] Excuse me.”"
+msgstr "“...Anlıyorum. Bu güvene layık olmaya çalışacağım.[waitvoice time=4900][chgfg time=300 storage=葛木01a眼鏡(中) textoff=0] İzninizle.”"
+
+#: 学校・1日目-49.ks:112
+msgctxt "page10.2"
+msgid "Kuzuki[clfg rule=シャッター左から storage=葛木01a眼鏡(中) time=300 textoff=0] heads towards the classroom."
+msgstr "Kuzuki[clfg rule=シャッター左から storage=葛木01a眼鏡(中) time=300 textoff=0] sınıfa doğru yöneliyor."
+
+#: 学校・1日目-49.ks:113
+msgctxt "page10.3"
+msgid "The moment his slim figure disappears down the hallway, the two of us breathe a collective sigh of relief[line len=3]and she pats me on the shoulder."
+msgstr "İnce silueti koridorda gözden kaybolduğu anda ikimiz birden rahat bir nefes alıyoruz[line len=3]ve omzumu pat pat vuruyor."
+
+#. ses: SCH0149_TIG_00b92  (Taiga)
+#: 学校・1日目-49.ks:125
+msgctxt "page11.0"
+msgid "“Really, Shirou, acting like a good kid all of a sudden.”"
+msgstr "“Cidden Shirou, birdenbire uslu çocuk gibi davranıyorsun.”"
+
+#. ses: SCH0149_SHI_00b93  (Shirou)
+#: 学校・1日目-49.ks:127
+msgctxt "page11.1"
+msgid "“And you, stop acting innocent all of a sudden... I mean, you sure can pull it off though.”"
+msgstr "“Sen de birdenbire masum ayağı yapmayı bırak... Yani, gerçi bunu gayet iyi beceriyorsun.”"
+
+#. ses: SCH0149_TIG_00b94  (Taiga)
+#: 学校・1日目-49.ks:130
+msgctxt "page11.2"
+msgid "“What's with that tone? You aren't lumping me with the delinquent girls, are you? Hm? Delinquent girl? Girly?”"
+msgstr "“Bu ne biçim ton? Beni serseri kızlarla bir tutmuyorsun, değil mi? Hı? Serseri kız mı? Kız mı?”"
+
+#: 学校・1日目-49.ks:131
+msgctxt "page11.3"
+msgid "The idea of being called a \"girl\" apparently pleases her, so she repeats it a few times."
+msgstr "Kendisine “kız” denmesi fikri anlaşılan hoşuna gidiyor, o yüzden birkaç kez tekrarlıyor."
+
+#. ses: SCH0149_SHI_00b95  (Shirou)
+#: 学校・1日目-49.ks:133
+msgctxt "page11.4"
+msgid "“...Definitely. Ah, but if I was raised by a delinquent, wouldn't that make me one too[waitvoice time=8000][se storage=se020.wav][line len=3]?”"
+msgstr "“...Kesinlikle. Ah, ama beni bir serseri büyüttüyse, ben de serseri sayılmaz mıyım[waitvoice time=8000][se storage=se020.wav][line len=3]?”"
+
+#: 学校・1日目-49.ks:134
+msgctxt "page11.5"
+msgid "Looks like we wasted all of the pre-homeroom time on this."
+msgstr "Görünüşe göre sınıf saati öncesi bütün vaktimizi buna harcadık."
+
+#. ses: SCH0149_TIG_00b96  (Taiga)
+#: 学校・1日目-49.ks:139
+msgctxt "page12.0"
+msgid "“Ah, it's almost time. Mmmm, I'm sure you're not a delinquent."
+msgstr "“Ah, neredeyse vakit geldi. Mmmm, serseri olmadığına eminim."
+
+#. ses: SCH0149_TIG_00b97  (Taiga)
+#: 学校・1日目-49.ks:141
+msgctxt "page12.1"
+msgid "Alright, to the classroom!”"
+msgstr "Hadi, sınıfa!”"
+
+#. ses: SCH0149_SHI_00b98  (Shirou)
+#: 学校・1日目-49.ks:143
+msgctxt "page12.2"
+msgid "“...Ack, we should just about make it this time.”"
+msgstr "“...Eyvah, bu sefer ucu ucuna yetişiriz.”"
+
+#. ses: SCH0149_TIG_00b99  (Taiga)
+#: 学校・1日目-49.ks:146
+msgctxt "page12.3"
+msgid "“[line len=6]Ayaah!”"
+msgstr "“[line len=6]Ayaah!”"
+
+#: 学校・1日目-49.ks:171
+msgctxt "page13.0"
+msgid "She dashes forward with an odd battle cry. No way!"
+msgstr "Tuhaf bir savaş narasıyla ileri atılıyor. Olamaz!"
+
+#: 学校・1日目-49.ks:172
+msgctxt "page13.1"
+msgid "What happened to the serious teacher just now[line len=3]?"
+msgstr "Az önceki ciddi öğretmene ne oldu[line len=3]?"
+
+#. ses: SCH0149_TIG_00b9a  (Taiga)
+#: 学校・1日目-49.ks:179
+msgctxt "page14.0"
+msgid "“Hey, hey, you'll be late if you don't make it, Emiya-kun!!”"
+msgstr "“Hey, hey, yetişemezsen geç kalırsın, Emiya-kun!!”"
+
+#. ses: SCH0149_SHI_00b9b  (Shirou)
+#: 学校・1日目-49.ks:181
+msgctxt "page14.1"
+msgid "“Kuh, delinquent or not, get your own identity sorted out first...!”"
+msgstr "“Kh, serseri olsan da olmasan da, önce kendi kimliğine bir karar ver...!”"
+

@@ -1,0 +1,161 @@
+# Fate/hollow ataraxia - 花札-normal氷室3.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal氷室3.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HHIM3_MAK_0224  (Makidera)
+#: 花札-normal氷室3.ks:10
+msgctxt "page0.0"
+msgid "「Ha-ha-ha, a sweeping victory![hfwaitvoice canskip=1][hfpop layer=0][hfsay storage=HHIM3_MAK_0225 splitpart=2]　Don’t worry about why we were attacked, there are no enemies for now!」"
+msgstr "「Ha-ha-ha, ezici bir zafer![hfwaitvoice canskip=1][hfpop layer=0][hfsay storage=HHIM3_MAK_0225 splitpart=2]　Neden saldırıya uğradığımızı dert etmeyin, şimdilik düşman yok!」"
+
+#. ses: HHIM3_HIM_0218  (Himuro)
+#: 花札-normal氷室3.ks:13
+msgctxt "page0.1"
+msgid "「That’s right. Rather than fighting for the hot spring, it felt more like they were trying to accomplish a personal grudge. I wonder if it’s just my imagination.」"
+msgstr "「Doğru. Kaplıca için dövüşmekten çok kişisel bir garezlerini gidermeye çalışıyorlar gibiydi. Acaba sadece bana mı öyle geliyor.」"
+
+#. ses: HHIM3_MAK_0226  (Makidera)
+#: 花札-normal氷室3.ks:18
+msgctxt "page0.2"
+msgid "「Giku.」"
+msgstr "「Gık.」"
+
+#. ses: HHIM3_SER_0246  (Sella)
+#: 花札-normal氷室3.ks:25
+msgctxt "page0.3"
+msgid "「I found you, you three heinous girls!」"
+msgstr "「Sizi buldum, sizi üç hain kız!」"
+
+#. ses: HHIM3_HIM_0219  (Himuro)
+#: 花札-normal氷室3.ks:33
+msgctxt "page0.4"
+msgid "「……!　Yukika, duck!」"
+msgstr "「……!　Yukika, eğil!」"
+
+#. ses: HHIM3_SAE_0241  (SAE)
+#: 花札-normal氷室3.ks:38
+msgctxt "page0.5"
+msgid "「Kya!?」"
+msgstr "「Kya!?」"
+
+#. ses: HHIM3_RIZ_0232  (Leysritt)
+#: 花札-normal氷室3.ks:50
+msgctxt "page1.0"
+msgid "「……Regrettable.[hfwaitvoice canskip=1][r]"
+msgstr "「……Yazık oldu.[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM3_RIZ_0233  (Leysritt)
+#: 花札-normal氷室3.ks:51
+msgctxt "page1.1"
+msgid "Just a bit more, like this, splat.」"
+msgstr "Azıcık daha, böyle, şap diye.」"
+
+#. ses: HHIM3_MAK_0228  (Makidera)
+#: 花札-normal氷室3.ks:60
+msgctxt "page2.0"
+msgid "「Ah. Oh man, if it isn’t the maids you sometimes see at the Emiya’s.[hfwaitvoice canskip=1][r]"
+msgstr "「Aa. Vay be, bunlar Emiya'ların orada ara sıra gördüğün hizmetçiler değil mi.[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM3_MAK_0229  (Makidera)
+#: 花札-normal氷室3.ks:61
+msgctxt "page2.1"
+msgid "Are you looking for the hot spring as well?」"
+msgstr "Siz de mi kaplıcayı arıyorsunuz?」"
+
+#. ses: HHIM3_RIZ_0235  (Leysritt)
+#: 花札-normal氷室3.ks:64
+msgctxt "page2.2"
+msgid "「……Yes. A long awaited vacation.[hfwaitvoice canskip=1][hfwww layer=0][hfsay storage=HHIM3_RIZ_0236 splitpart=2] Sella also, looking forward to, Japanese hot spring.」"
+msgstr "「……Evet. Uzun zamandır beklenen tatil.[hfwaitvoice canskip=1][hfwww layer=0][hfsay storage=HHIM3_RIZ_0236 splitpart=2] Sella da, dört gözle bekliyor, Japon kaplıcasını.」"
+
+#. ses: HHIM3_HIM_0220  (Himuro)
+#: 花札-normal氷室3.ks:67
+msgctxt "page2.3"
+msgid "「Ho. If you’re also participating it means that the wish granting part was not just a rumor……」"
+msgstr "「Ho. Siz de katılıyorsanız, demek dilek gerçekleştirme kısmı sırf söylenti değilmiş……」"
+
+#. ses: HHIM3_HIM_0221  (Himuro)
+#: 花札-normal氷室3.ks:70
+msgctxt "page2.4"
+msgid "「How about this. Regardless of others, I do not wish to compete with you. As fellow minor role companions, let us join hands for now.」"
+msgstr "「Şuna ne dersiniz. Başkalarını bilmem ama sizinle yarışmak istemiyorum. Figüran yoldaşları olarak şimdilik el ele verelim.」"
+
+#. ses: HHIM3_SER_0248  (Sella)
+#: 花札-normal氷室3.ks:74
+msgctxt "page2.5"
+msgid "「………………How dare you talk so shamelessly.[hfwaitvoice canskip=1][r]"
+msgstr "「………………Nasıl bu kadar arsızca konuşabiliyorsunuz.[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM3_SER_0249  (Sella)
+#: 花札-normal氷室3.ks:75
+msgctxt "page2.6"
+msgid "I do not have any spare hands to hold with you.」"
+msgstr "Sizinle el ele tutuşacak boş elim yok.」"
+
+#. ses: HHIM3_RIZ_0238  (Leysritt)
+#: 花札-normal氷室3.ks:79
+msgctxt "page2.7"
+msgid "「(Hm Hm).[hfwaitvoice canskip=1][r]"
+msgstr "「(Hm hm).[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM3_RIZ_0239  (Leysritt)
+#: 花札-normal氷室3.ks:80
+msgctxt "page2.8"
+msgid "Bully, eradicate.[waitvoice time=3700 canskip=1][hffacechg chara=リズ face=喜 layer=0 time=200][hfpop layer=0] But it made Sella cry, impressive.」"
+msgstr "Zorbayı yok et.[waitvoice time=3700 canskip=1][hffacechg chara=リズ face=喜 layer=0 time=200][hfpop layer=0] Ama Sella'yı ağlattı, etkileyici.」"
+
+#. ses: HHIM3_RIZ_0240  (Leysritt)
+#: 花札-normal氷室3.ks:84
+msgctxt "page2.9"
+msgid "「……Can I have the negative of that picture later?」"
+msgstr "「……O resmin negatifini sonra alabilir miyim?」"
+
+#. ses: HHIM3_SER_0250  (Sella)
+#: 花札-normal氷室3.ks:90
+msgctxt "page2.10"
+msgid "「Be quiet, Leysritt!」"
+msgstr "「Sus, Leysritt!」"
+
+#. ses: HHIM3_SER_0251  (Sella)
+#: 花札-normal氷室3.ks:94
+msgctxt "page2.11"
+msgid "「―――We are done talking."
+msgstr "「―――Konuşmamız bitti."
+
+#. ses: HHIM3_SER_0252  (Sella)
+#: 花札-normal氷室3.ks:96
+msgctxt "page2.12"
+msgid "This time winning the game will destroy the evidence. Prepare yourself, Saegusa Yukika!」"
+msgstr "Bu sefer oyunu kazanmak kanıtı yok edecek. Hazır olun, Saegusa Yukika!」"
+
+#. ses: HHIM3_MAK_0230  (Makidera)
+#: 花札-normal氷室3.ks:100
+msgctxt "page2.13"
+msgid "「Heh?」"
+msgstr "「Ha?」"
+
+#. ses: HHIM3_HIM_0222  (Himuro)
+#: 花札-normal氷室3.ks:103
+msgctxt "page2.14"
+msgid "「Hm?」"
+msgstr "「Hm?」"
+
+#. ses: HHIM3_SAE_0243  (SAE)
+#: 花札-normal氷室3.ks:106
+msgctxt "page2.15"
+msgid "「Eh,"
+msgstr "「Eh,"
+
+#. ses: HHIM3_SAE_0245  (SAE)
+#: 花札-normal氷室3.ks:108
+msgctxt "page2.16"
+msgid "why am I singled out……?」"
+msgstr "neden özellikle ben……?」"
+

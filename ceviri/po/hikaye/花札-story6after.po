@@ -1,0 +1,173 @@
+# Fate/hollow ataraxia - 花札-story6after.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story6after.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST6E_DIR_2160  (Illya (Dojo))
+#: 花札-story6after.ks:10
+msgctxt "page0.0"
+msgid "「Awesome, we won! We won, Taiga!」"
+msgstr "「Süper, kazandık! Kazandık, Taiga!」"
+
+#. ses: HST6E_DTG_2169  (Taiga (Dojo))
+#: 花札-story6after.ks:14
+msgctxt "page0.1"
+msgid "「Bleh, that was close. Tough or not, a human castle is exactly what he is. That was one heck of a barehanded fight.」"
+msgstr "「Öf, kıl payıydı. Çetin mi çetin, tam anlamıyla insan kılığında bir kale. Acayip bir yumruk yumruğa dövüştü.」"
+
+#. ses: HST6E_DTG_2170  (Taiga (Dojo))
+#: 花札-story6after.ks:17
+msgctxt "page0.2"
+msgid "「But this makes it clear."
+msgstr "「Ama bu her şeyi açıklığa kavuşturdu."
+
+#. ses: HST6E_DTG_2171  (Taiga (Dojo))
+#: 花札-story6after.ks:19
+msgctxt "page0.3"
+msgid "We've won, so no more fake this or fake that.」"
+msgstr "Kazandık, artık sahte bu sahte şu yok.」"
+
+#. ses: HST6E_DTG_2172  (Taiga (Dojo))
+#: 花札-story6after.ks:22
+msgctxt "page0.4"
+msgid "「Illya-chans are all real now, okay?」"
+msgstr "「Illya-chan'ların hepsi artık gerçek, tamam mı?」"
+
+#. ses: HST6E_IRI_2163  (Illya)
+#: 花札-story6after.ks:25
+msgctxt "page0.5"
+msgid "「...Indeed. Do as you please.」"
+msgstr "「...Gerçekten de. Ne istersen yap.」"
+
+#. ses: HST6E_IRI_2164  (Illya)
+#: 花札-story6after.ks:28
+msgctxt "page0.6"
+msgid "「At this rate, the other Illya is going to vanish, but you may be able to find a way out.」"
+msgstr "「Bu gidişle diğer Illya yok olacak ama belki bir çıkış yolu bulabilirsiniz.」"
+
+#. ses: HST6E_IRI_2165  (Illya)
+#: 花札-story6after.ks:31
+msgctxt "page0.7"
+msgid "「You're strong enough to win against my Berserker, after all.」"
+msgstr "「Sonuçta Berserker'ımı yenecek kadar güçlüsünüz.」"
+
+#. ses: HST6E_DTG_2173  (Taiga (Dojo))
+#: 花札-story6after.ks:35
+msgctxt "page0.8"
+msgid "「Yep. Only one star remaining. There's no enemy worse than Berserker, so we got our wish in the basket.」"
+msgstr "「Evet. Sadece bir yıldız kaldı. Berserker'dan beter düşman yok, o yüzden dileğimiz cepte.」"
+
+#. ses: HST6E_IRI_2166  (Illya)
+#: 花札-story6after.ks:38
+msgctxt "page0.9"
+msgid "「Letting your guard down is forbidden. The last enemy is that[line len=3]」"
+msgstr "「Gardını indirmek yasak. Son düşman o[line len=3]」"
+
+#. ses: HST6E_IRI_2167  (Illya)
+#: 花札-story6after.ks:42
+msgctxt "page1.0"
+msgid "「...Well, whatever. It is indeed vexing, so I won't help you any further.」"
+msgstr "「...Neyse, boşver. Gerçekten sinir bozucu, o yüzden sana daha fazla yardım etmeyeceğim.」"
+
+#. ses: HST6E_IRI_2168  (Illya)
+#: 花札-story6after.ks:45
+msgctxt "page1.1"
+msgid "「See you later, Miss My Very Own Clone. Do your best to finish what this Illya couldn't.」"
+msgstr "「Sonra görüşürüz, Bayan Bana Özel Klonum. Bu Illya'nın beceremediğini bitirmek için elinden geleni yap.」"
+
+#. ses: HST6E_DTG_2174  (Taiga (Dojo))
+#: 花札-story6after.ks:55
+msgctxt "page1.2"
+msgid "「And they're gone... But is this really alright? Berserker-san probably went easy on you, didn't he?」"
+msgstr "「Gittiler... Ama bu gerçekten sorun olmaz mı? Berserker-san sana karşı herhalde yumuşak davrandı, değil mi?」"
+
+#. ses: HST6E_DIR_2161  (Illya (Dojo))
+#: 花札-story6after.ks:58
+msgctxt "page1.3"
+msgid "「Yeah. I didn't say anything, but he did protect both of us.」"
+msgstr "「Evet. Bir şey demedim ama ikimizi de korudu.」"
+
+#. ses: HST6E_DTG_2175  (Taiga (Dojo))
+#: 花札-story6after.ks:62
+msgctxt "page1.4"
+msgid "「Right. Enemy he may be, but a charmingly gallant one.」"
+msgstr "「Doğru. Düşman olsa da büyüleyici bir yiğitliği var.」"
+
+#. ses: HST6E_DTG_2176  (Taiga (Dojo))
+#: 花札-story6after.ks:66
+msgctxt "page2.0"
+msgid "「I guess Illya-chan just isn't Illya-chan without Berserker by her side.」"
+msgstr "「Sanırım yanında Berserker olmayan Illya-chan, Illya-chan olmuyor.」"
+
+#. ses: HST6E_DIR_2162  (Illya (Dojo))
+#: 花札-story6after.ks:69
+msgctxt "page2.1"
+msgid "「Uh. That was totally uncalled for, but I'll let that slide for now. I have Taiga, after all.」"
+msgstr "「Ee. Bu hiç gerekli değildi ama şimdilik görmezden geleceğim. Sonuçta Taiga'm var.」"
+
+#. ses: HST6E_ZOK_2180  (Zouken)
+#: 花札-story6after.ks:84
+msgctxt "page3.0"
+msgid "「And with that, the curtain drops on the fight of the two Illyas.」"
+msgstr "「Ve böylece iki Illya'nın dövüşünde perde iniyor.」"
+
+#. ses: HST6E_ZOK_2181  (Zouken)
+#: 花札-story6after.ks:89
+msgctxt "page4.0"
+msgid "「Only one enemy remaining now.」"
+msgstr "「Artık geriye tek bir düşman kaldı.」"
+
+#. ses: HST6E_ZOK_2182  (Zouken)
+#: 花札-story6after.ks:93
+msgctxt "page5.0"
+msgid "「However, that's when the shadow of everyone's favorite gilded troublemaker appears[line len=3]」"
+msgstr "「Ancak tam o sırada herkesin gözdesi yaldızlı baş belasının gölgesi belirir[line len=3]」"
+
+#. ses: HST6E_ZOK_2183  (Zouken)
+#: 花札-story6after.ks:98
+msgctxt "page6.0"
+msgid "「Next, on the Tora-Buru Hanafuda Journal, Final Episode!"
+msgstr "「Sırada, Belalı Hanafuda Günlüğü'nde Son Bölüm!"
+
+#. ses: HST6E_ZOK_2184  (Zouken)
+#: 花札-story6after.ks:100
+msgctxt "page6.1"
+msgid "\"Sudden appearance! Corrupted Kabuki Castle Kotomine! Run, Lancer, one second 'til explosion!\"」"
+msgstr "“Ani beliriş! Yozlaşmış Kabuki Kalesi Kotomine! Koş Lancer, patlamaya bir saniye!”」"
+
+#. ses: HST6E_ZOK_2185  (Zouken)
+#: 花札-story6after.ks:110
+msgctxt "page7.0"
+msgid "「Silver out...!!!!"
+msgstr "「Silver out...!!!!"
+
+#. ses: HST6E_ZOK_2186  (Zouken)
+#: 花札-story6after.ks:112
+msgctxt "page7.1"
+msgid "And one second left for me to live.」"
+msgstr "Ve benim yaşamama bir saniye kaldı.」"
+
+#. ses: HST6E_DTG_2177  (Taiga (Dojo))
+#: 花札-story6after.ks:117
+msgctxt "page7.2"
+msgid "「...But, you know...」"
+msgstr "「...Ama biliyor musun...」"
+
+#. ses: HST6E_DTG_2178  (Taiga (Dojo))
+#: 花札-story6after.ks:120
+msgctxt "page7.3"
+msgid "「The other Illya-chan never said anything about the buruma...」"
+msgstr "「Diğer Illya-chan buruma hakkında hiçbir şey söylemedi...」"
+
+#. ses: HST6E_DTG_2179  (Taiga (Dojo))
+#: 花札-story6after.ks:124
+msgctxt "page8.0"
+msgid "「I wonder buruma is justice the Illya-chans' world view...?」"
+msgstr "「Acaba “buruma adalettir” Illya-chan'ların dünya görüşü mü...?」"
+

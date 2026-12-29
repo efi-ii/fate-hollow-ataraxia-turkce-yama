@@ -1,0 +1,61 @@
+# Fate/hollow ataraxia - 裏マップ.fcf
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 裏マップ.fcf\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. sahne adi
+msgctxt "0.baslik"
+msgid "Reverse map entrance"
+msgstr "Ters harita girişi"
+
+#. sahne adi
+msgctxt "1.baslik"
+msgid "Golden bathtub"
+msgstr "Altın küvet"
+
+#. sahne adi
+msgctxt "3.baslik"
+msgid "Beginners"
+msgstr "Yeni başlayanlar"
+
+#. sahne adi
+msgctxt "5.baslik"
+msgid "Cherry blossom days"
+msgstr "Kiraz çiçeği günleri"
+
+#. sahne adi
+msgctxt "6.baslik"
+msgid "The backside of Kibisis"
+msgstr "Kibisis’in arka yüzü"
+
+#. sahne adi
+msgctxt "7.baslik"
+msgid "Himuro the Love Detective (Act One)"
+msgstr "Aşk Dedektifi Himuro (Birinci Perde)"
+
+#. sahne adi
+msgctxt "8.baslik"
+msgid "???"
+msgstr "???"
+
+#. sahne adi
+msgctxt "10.baslik"
+msgid "Sequel."
+msgstr "Devamı."
+
+#. sahne adi
+msgctxt "11.baslik"
+msgid "Himuro the Love Detective (Act Two)"
+msgstr "Aşk Dedektifi Himuro (İkinci Perde)"
+
+#. sahne adi
+msgctxt "12.baslik"
+msgid "Himuro the Love Detective (Final)"
+msgstr "Aşk Dedektifi Himuro (Final)"
+

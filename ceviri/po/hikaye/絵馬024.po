@@ -1,0 +1,77 @@
+# Fate/hollow ataraxia - 絵馬024.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬024.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__24_RIN_0000  (Rin)
+#: 絵馬024.ks:5
+msgctxt "page0.0"
+msgid "“A shrine maiden outfit, it goes without saying.”"
+msgstr "“Söylemeye gerek yok, bir tapınak bakiresi kıyafeti.”"
+
+#. ses: EMA__24_RIN_0010  (Rin)
+#: 絵馬024.ks:10
+msgctxt "page1.0"
+msgid "“By the way, I'm surprised by how good this looks on Saber. I really think it goes beyond the usual \"East and West\" blend.”"
+msgstr "“Bu arada, Saber'a ne kadar yakıştığına şaşırdım. Sahiden bildiğimiz “Doğu-Batı” karışımının ötesine geçiyor bence.”"
+
+#. ses: EMA__24_SAV_0000  (Saber)
+#: 絵馬024.ks:15
+msgctxt "page2.0"
+msgid "“I am troubled. Despite this appearance, I am still a servant of God.”"
+msgstr "“Sıkıntıdayım. Bu görünüşüme rağmen ben hala Tanrı'nın bir kuluyum.”"
+
+#. ses: EMA__24_RIN_0020  (Rin)
+#: 絵馬024.ks:20
+msgctxt "page3.0"
+msgid "“Hehehe.[br] Shirou must be glad to see some variety too?”"
+msgstr "“Hehehe.[br] Shirou da biraz değişiklik gördüğüne sevinmiştir, değil mi?”"
+
+#. ses: EMA__24_SAV_0010  (Saber)
+#: 絵馬024.ks:27
+msgctxt "page4.0"
+msgid "“R-Rin... Such imprudence before an altar...”"
+msgstr "“R-Rin... Bir sunağın önünde böyle bir densizlik...”"
+
+#. ses: EMA__24_RIN_0030  (Rin)
+#: 絵馬024.ks:32
+msgctxt "page5.0"
+msgid "“Hehehe, just where do you think this is?”"
+msgstr "“Hehehe, sen burayı neresi sanıyorsun?”"
+
+#. ses: EMA__24_RIN_0040  (Rin)
+#: 絵馬024.ks:38
+msgctxt "page6.0"
+msgid "“The revered Tohsaka Shrine itself![br] Above all, be honest to yourself, or you won't even get a miko outfit as your payment.”"
+msgstr "“Yüce Tohsaka Tapınağı'nın ta kendisi![br] Her şeyden önce kendine karşı dürüst ol, yoksa ücret olarak bir miko kıyafeti bile alamazsın.”"
+
+#. ses: EMA__24_SAV_0020  (Saber)
+#: 絵馬024.ks:43
+msgctxt "page7.0"
+msgid "“Eh... Uh, I mean...[br][chgfg time=300 storage=セイバー巫女服01c(中)] ...Ah, what about the adorable Rider and Sakura at our feet?”"
+msgstr "“Ha... Şey, yani...[br][chgfg time=300 storage=セイバー巫女服01c(中)] ...Ah, ya ayaklarımızın dibindeki sevimli Rider ile Sakura?”"
+
+#. ses: EMA__24_RIN_0050  (Rin)
+#: 絵馬024.ks:48
+msgctxt "page8.0"
+msgid "“These are the caricatures that Doc doodled. The character designer found them in the trash bin.”"
+msgstr "“Bunlar Doc'un çiziktirdiği karikatürler. Karakter tasarımcısı onları çöp kutusunda bulmuş.”"
+
+#. ses: EMA__24_RIN_0060  (Rin)
+#: 絵馬024.ks:53
+msgctxt "page9.0"
+msgid "“These probably won't be used, let alone rampaging through the streets[br] or forming a committee.”"
+msgstr "“Bunlar büyük ihtimalle kullanılmayacak; bırak sokakları kasıp kavurmalarını[br] ya da bir komite kurmalarını.”"
+
+#. ses: EMA__24_SAV_0030  (Saber)
+#: 絵馬024.ks:58
+msgctxt "page10.0"
+msgid "“Fandisks are monstrous, indeed.”"
+msgstr "“Fandiskler gerçekten de canavarca şeyler.”"
+

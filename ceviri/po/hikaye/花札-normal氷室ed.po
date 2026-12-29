@@ -1,0 +1,203 @@
+# Fate/hollow ataraxia - 花札-normal氷室ed.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal氷室ed.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HHIME_SAE_0376  (SAE)
+#: 花札-normal氷室ed.ks:10
+msgctxt "page0.0"
+msgid "「Haa, the water’s warm and nice…… Takes off the fatigue of the day, right? Kane-chan, Maki-chan.」"
+msgstr "「Haa, su sıcacık ne güzel…… Günün yorgunluğunu alıyor, değil mi? Kane-chan, Maki-chan.」"
+
+#. ses: HHIME_HIM_0350  (Himuro)
+#: 花札-normal氷室ed.ks:13
+msgctxt "page0.1"
+msgid "「Ah. The wish-granting utility seems to have disappeared, but it still was worth the trouble.」"
+msgstr "「Ah. Dilek gerçekleştirme özelliği kaybolmuş görünüyor, ama yine de zahmete değdi.」"
+
+#. ses: HHIME_HIM_0351  (Himuro)
+#: 花札-normal氷室ed.ks:16
+msgctxt "page0.2"
+msgid "「The imitations have also disappeared. Let us stay here for the night.」"
+msgstr "「Taklitler de kayboldu. Geceyi burada geçirelim.」"
+
+#. ses: HHIME_SAE_0378  (SAE)
+#: 花札-normal氷室ed.ks:21
+msgctxt "page0.3"
+msgid "「Eh?　Is it really fine, Kane-chan?[hfwaitvoice canskip=1 time=3158][r]"
+msgstr "「Ha?　Sahiden sorun olmaz mı, Kane-chan?[hfwaitvoice canskip=1 time=3158][r]"
+
+#. ses: HHIME_SAE_0379  (SAE)
+#: 花札-normal氷室ed.ks:22
+msgctxt "page0.4"
+msgid "Maki and I don’t have the money…」"
+msgstr "Maki'yle benim paramız yok…」"
+
+#. ses: HHIME_HIM_0352  (Himuro)
+#: 花札-normal氷室ed.ks:25
+msgctxt "page0.5"
+msgid "「What are you saying? I'm pretty sure there’s a reservation for Yukika at that inn’s reception.」"
+msgstr "「Ne diyorsun? O hanın resepsiyonunda Yukika adına bir rezervasyon olduğuna eminim.」"
+
+#. ses: HHIME_HIM_0353  (Himuro)
+#: 花札-normal氷室ed.ks:28
+msgctxt "page0.6"
+msgid "「A gushing hot spring resort near a gushing a hot spring. I believe you would be the only one invited.」"
+msgstr "「Kaynar bir kaplıcanın yanında fışkıran bir kaplıca tatil yeri. Davet edilen tek kişinin sen olacağını sanıyorum.」"
+
+#. ses: HHIME_SAE_0381  (SAE)
+#: 花札-normal氷室ed.ks:31
+msgctxt "page0.7"
+msgid "「Eh, I wonder about that.[hfwaitvoice canskip=1][r]"
+msgstr "「Ha, bilmem ki.[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIME_SAE_0382  (SAE)
+#: 花札-normal氷室ed.ks:32
+msgctxt "page0.8"
+msgid "Ah, then would it be fine if I invite my brothers and Tsuda-san from the temple?」"
+msgstr "Aa, o zaman ağabeylerimi ve tapınaktan Tsuda-san'ı davet etsem olur mu?」"
+
+#. ses: HHIME_HIM_0354  (Himuro)
+#: 花札-normal氷室ed.ks:36
+msgctxt "page0.9"
+msgid "「Go ahead and invite. I don’t know about Mr. Tsuda, but your brothers will certainly be welcome. After all, the owner of the resort owns a large company……[waitvoice time=10700][hffacechg chara=氷室 face=怒 layer=1 time=200][hfwww layer=1][playstop time=1000 nowait=1] Huh!?」"
+msgstr "「Buyur davet et. Bay Tsuda'yı bilmem, ama ağabeylerin kesinlikle hoş karşılanacaktır. Ne de olsa tatil yerinin sahibinin büyük bir şirketi var……[waitvoice time=10700][hffacechg chara=氷室 face=怒 layer=1 time=200][hfwww layer=1][playstop time=1000 nowait=1] Ha!?」"
+
+#. ses: HHIME_MAK_0363  (Makidera)
+#: 花札-normal氷室ed.ks:41
+msgctxt "page0.10"
+msgid "「Yahoo![hfwaitvoice canskip=1][r]"
+msgstr "「Yahoo![hfwaitvoice canskip=1][r]"
+
+#. ses: HHIME_MAK_0364  (Makidera)
+#: 花札-normal氷室ed.ks:42
+msgctxt "page0.11"
+msgid "Move aside, I need space!」"
+msgstr "Kenara çekilin, bana yer lazım!」"
+
+#. ses: HHIME_HIM_0355  (Himuro)
+#: 花札-normal氷室ed.ks:59
+msgctxt "page1.0"
+msgid "「……She didn’t reflect on her actions at all.」"
+msgstr "「……Yaptıklarından hiç ders çıkarmamış.」"
+
+#. ses: HHIME_SAE_0383  (SAE)
+#: 花札-normal氷室ed.ks:63
+msgctxt "page1.1"
+msgid "「Ahaha. Maki-chan sure is energetic.」"
+msgstr "「Ahaha. Maki-chan gerçekten enerjik.」"
+
+#. ses: HHIME_MAK_0366  (Makidera)
+#: 花札-normal氷室ed.ks:67
+msgctxt "page1.2"
+msgid "「Yes, the source of my worry is gone!"
+msgstr "「Evet, derdimin kaynağı gitti!"
+
+#. ses: HHIME_MAK_0367  (Makidera)
+#: 花札-normal氷室ed.ks:68
+msgctxt "page1.3"
+msgid "I had a lot of exercise today, and this air makes me feel free down to the very depths of my heart.」"
+msgstr "Bugün bol bol hareket ettim, bu hava da beni kalbimin ta derinlerine kadar özgür hissettiriyor.」"
+
+#. ses: HHIME_MAK_0368  (Makidera)
+#: 花札-normal氷室ed.ks:71
+msgctxt "page1.4"
+msgid "「……I mean…」"
+msgstr "「……Yani diyorum ki…」"
+
+#. ses: HHIME_MAK_0370  (Makidera)
+#: 花札-normal氷室ed.ks:75
+msgctxt "page1.5"
+msgid "「A hot spring is fine as just a hot spring![hfwaitvoice canskip=1][r]"
+msgstr "「Kaplıca sadece kaplıca olarak da gayet iyi![hfwaitvoice canskip=1][r]"
+
+#. ses: HHIME_MAK_0371  (Makidera)
+#: 花札-normal氷室ed.ks:76
+msgctxt "page1.6"
+msgid "Having your wishes come true… They didn’t understand what’s a hot spring all about!」"
+msgstr "Dileklerin gerçekleşmesiymiş… Onlar kaplıcanın ne olduğunu hiç anlamamışlar!」"
+
+#. ses: HHIME_HIM_0356  (Himuro)
+#: 花札-normal氷室ed.ks:79
+msgctxt "page1.7"
+msgid "「Ho. You say some smart things. Indeed, it’s befitting to end the day in such a relaxing manner.」"
+msgstr "「Ho. Akıllıca şeyler söylüyorsun. Gerçekten de günü böyle rahatlatıcı bir şekilde bitirmek yerinde.」"
+
+#. ses: HHIME_HIM_0357  (Himuro)
+#: 花札-normal氷室ed.ks:82
+msgctxt "page1.8"
+msgid "「……Well, part of it is because we worked hard earlier.[hffacechg chara=氷室 face=喜 layer=1 time=200] Those troublesome imitations deserve a little thanks.」"
+msgstr "「……Eh, bunun bir kısmı da demin çok çalışmış olmamızdan.[hffacechg chara=氷室 face=喜 layer=1 time=200] O baş belası taklitler küçük bir teşekkürü hak ediyor.」"
+
+#. ses: HHIME_MAK_0372  (Makidera)
+#: 花札-normal氷室ed.ks:86
+msgctxt "page1.9"
+msgid "「Ahahaha!　No, one time was enough for me, sorry!」"
+msgstr "「Ahahaha!　Yok, bir kez bana yetti, kusura bakma!」"
+
+#. ses: HHIME_HIM_0359  (Himuro)
+#: 花札-normal氷室ed.ks:89
+msgctxt "page1.10"
+msgid "「I agree with that. Facing my repulsive self once was more than enough.[hfwaitvoice canskip=1][r]"
+msgstr "「Buna katılıyorum. İğrenç benliğimle bir kez yüzleşmek fazlasıyla yetti.[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIME_HIM_0360  (Himuro)
+#: 花札-normal氷室ed.ks:90
+msgctxt "page1.11"
+msgid "Don’t you agree, Yukika?」"
+msgstr "Sence de öyle değil mi, Yukika?」"
+
+#. ses: HHIME_SAE_0384  (SAE)
+#: 花札-normal氷室ed.ks:93
+msgctxt "page1.12"
+msgid "「Yes, I don’t really like causing trouble.」"
+msgstr "「Evet, ben pek sorun çıkarmayı sevmiyorum.」"
+
+#. ses: HHIME_MAK_0374  (Makidera)
+#: 花札-normal氷室ed.ks:96
+msgctxt "page1.13"
+msgid "「Yes, yes.[hfwaitvoice canskip=1][r]"
+msgstr "「Evet, evet.[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIME_MAK_0375  (Makidera)
+#: 花札-normal氷室ed.ks:97
+msgctxt "page1.14"
+msgid "I've had enough of seeing Yukika full of agressive personality.」"
+msgstr "Saldırgan kişilikle dolu Yukika'yı görmek bana yetti artık.」"
+
+#. ses: HHIME_HIM_0361  (Himuro)
+#: 花札-normal氷室ed.ks:100
+msgctxt "page1.15"
+msgid "「Indeed. Makinoji’s and mine were terrible, but Yukika was the biggest victim. Honestly, I did not believe we could win against her.」"
+msgstr "「Gerçekten de. Makinoji'ninkiyle benimki berbattı, ama en büyük kurban Yukika'ydı. Açıkçası ona karşı kazanabileceğimize inanmıyordum.」"
+
+#. ses: HHIME_THG_0387  (THG)
+#: 花札-normal氷室ed.ks:111
+msgctxt "page3.0"
+msgid "「That’s right.」[hfwaitvoice canskip=1][r]"
+msgstr "「Doğru.」[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIME_THG_0388  (THG)
+#: 花札-normal氷室ed.ks:112
+msgctxt "page3.1"
+msgid "「Exactly, exactly.」[hfwaitvoice canskip=1][r]"
+msgstr "「Aynen, aynen.」[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIME_THG_0389  (THG)
+#: 花札-normal氷室ed.ks:113
+msgctxt "page3.2"
+msgid "「Case is closed~♪」"
+msgstr "「Dava kapandı～♪」"
+
+#. ses: HHIME_SAE_0385  (SAE)
+#: 花札-normal氷室ed.ks:120
+msgctxt "page4.0"
+msgid "「Ah, but I’m really glad that mine’s got to be a brave one.」"
+msgstr "「Aa, ama benimkinin cesur biri çıkmasına çok sevindim.」"
+

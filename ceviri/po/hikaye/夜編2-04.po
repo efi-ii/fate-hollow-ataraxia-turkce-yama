@@ -1,0 +1,168 @@
+# Fate/hollow ataraxia - 夜編2-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編2-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編2-04.ks:13
+msgctxt "page0.0"
+msgid "We go down the opposite side of the residential district from the Emiya household."
+msgstr "Emiya evinden, yerleşim bölgesinin karşı tarafından aşağı iniyoruz."
+
+#: 夜編2-04.ks:14
+msgctxt "page0.1"
+msgid "From the entrance of the neighborhood to the hill that Tohsaka's house is on, there was nothing out of place."
+msgstr "Mahallenin girişinden Tohsaka'nın evinin bulunduğu tepeye kadar olağan dışı hiçbir şey yoktu."
+
+#. ses: NGH0204_SAV_00810  (Saber)
+#: 夜編2-04.ks:20
+msgctxt "page1.0"
+msgid "“I know it is out of the blue, but what do you think of the difference between Rin's and Sakura's houses, Shirou?”"
+msgstr "“Biraz damdan düşer gibi olacak ama Rin'in evi ile Sakura'nın evi arasındaki fark hakkında ne düşünüyorsun, Shirou?”"
+
+#. ses: NGH0204_SHI_00811  (Shirou)
+#: 夜編2-04.ks:22
+msgctxt "page1.1"
+msgid "“Now that you ask, I haven't really thought about it."
+msgstr "“Sen sorunca fark ettim, pek üzerinde durmamıştım."
+
+#. ses: NGH0204_SHI_00812  (Shirou)
+#: 夜編2-04.ks:24
+msgctxt "page1.2"
+msgid "Why, all of a sudden? Did you notice something strange?”"
+msgstr "Nereden çıktı şimdi bu? Garip bir şey mi dikkatini çekti?”"
+
+#. ses: NGH0204_SAV_00813  (Saber)
+#: 夜編2-04.ks:31
+msgctxt "page2.0"
+msgid "“Eh?[waitvoice time=200][wait canskip=0 time=400][chgfg textoff=0 time=300 storage=セイバー鎧06b(中)] N-No, this has nothing to do with the patrol. It is just something I have wondered about before,[waitvoice time=8100][chgfg textoff=0 time=300 storage=セイバー鎧01c(中)] but it is difficult to ask in front of the people involved.”"
+msgstr "“E?[waitvoice time=200][wait canskip=0 time=400][chgfg textoff=0 time=300 storage=セイバー鎧06b(中)] H-Hayır, bunun devriyeyle hiçbir ilgisi yok. Sadece eskiden beri merak ettiğim bir şey,[waitvoice time=8100][chgfg textoff=0 time=300 storage=セイバー鎧01c(中)] ama ilgili kişilerin yanında sormak zor.”"
+
+#. ses: NGH0204_SHI_00814  (Shirou)
+#: 夜編2-04.ks:33
+msgctxt "page2.1"
+msgid "“Difficult to ask, eh? Something to do with magic?”"
+msgstr "“Sorması zor, ha? Büyüyle ilgili bir şey mi?”"
+
+#. ses: NGH0204_SAV_00815  (Saber)
+#: 夜編2-04.ks:38
+msgctxt "page3.0"
+msgid "“...Nothing like that. Well, not really."
+msgstr "“...Öyle bir şey değil. Yani, tam olarak değil."
+
+#. ses: NGH0204_SAV_00816  (Saber)
+#: 夜編2-04.ks:42
+msgctxt "page3.1"
+msgid "You see, Sakura's house is, in every respect, larger. However, the Tohsaka family are the supervisors of this land."
+msgstr "Şöyle ki, Sakura'nın evi her bakımdan daha büyük. Oysa bu toprakların gözetmeni Tohsaka ailesidir."
+
+#. ses: NGH0204_SAV_00817  (Saber)
+#: 夜編2-04.ks:44
+msgctxt "page3.2"
+msgid "I just do not think it right for a lord to have a smaller estate than a vassal.”"
+msgstr "Bir lordun, vasalından daha küçük bir malikaneye sahip olmasını doğru bulmuyorum, o kadar.”"
+
+#. ses: NGH0204_SHI_00818  (Shirou)
+#: 夜編2-04.ks:49
+msgctxt "page4.0"
+msgid "Saber's not one to worry about money. Rather, she's the type that I would prefer to be more fussy about money."
+msgstr "Saber para derdi çeken biri değil. Aslında parayı biraz daha dert etmesini tercih edeceğim türden."
+
+#: 夜編2-04.ks:50
+msgctxt "page4.1"
+msgid "But I think this is more the case of a \"former king\" having a particularly strict evaluation criteria for her colleagues."
+msgstr "Ama sanırım bu daha çok, “eski bir kral”ın meslektaşlarını değerlendirirken son derece katı ölçütleri olmasıyla ilgili."
+
+#: 夜編2-04.ks:51
+msgctxt "page4.2"
+msgid "The person that governs a piece of land must have an appropriately furnished estate, is the way a member of royalty would think."
+msgstr "Bir toprak parçasını yöneten kişinin ona yaraşır bir malikanesi olmalıdır; hanedandan biri böyle düşünür işte."
+
+#: 夜編2-04.ks:52
+msgctxt "page4.3"
+msgid "Moving on."
+msgstr "Konuya devam."
+
+#. ses: NGH0204_SAV_00819  (Saber)
+#: 夜編2-04.ks:58
+msgctxt "page5.0"
+msgid "“So, I was wondering... I understand that Rin does not want to exploit a family member, but this is also a matter of a lord's duty. Before it gives rise to unnecessary quarreling, shall I advise her to either expand the Tohsaka household or, perhaps, annex the Matou residence instead?”"
+msgstr "“Bu yüzden düşünüyordum da... Rin'in aileden birini sömürmek istemediğini anlıyorum, ama bu aynı zamanda bir lordun göreviyle ilgili bir mesele. Gereksiz çekişmelere yol açmadan önce, ona ya Tohsaka hanesini büyütmesini ya da belki Matou konağını topraklarına katmasını tavsiye etmeli miyim?”"
+
+#: 夜編2-04.ks:59
+msgctxt "page5.1"
+msgid "Advice like that may well end up with a sisters' quarrel that will leave the whole of Fuyuki in ruins."
+msgstr "Böyle bir tavsiye, pekala bütün Fuyuki'yi harabeye çevirecek bir kız kardeş kavgasıyla sonuçlanabilir."
+
+#: 夜編2-04.ks:60
+msgctxt "page5.2"
+msgid "The scary thing is, Tohsaka would probably agree with Saber's point."
+msgstr "İşin korkutucu yanı, Tohsaka büyük ihtimalle Saber'a hak verirdi."
+
+#. ses: NGH0204_SHI_0081a  (Shirou)
+#: 夜編2-04.ks:64
+msgctxt "page6.0"
+msgid "“Please don't. Besides, this lord rules from the shadows, right?"
+msgstr "“Lütfen yapma. Hem bu lord gölgelerden yönetiyor, değil mi?"
+
+#. ses: NGH0204_SHI_0081b  (Shirou)
+#: 夜編2-04.ks:67
+msgctxt "page6.1"
+msgid "It would be bad if she stood out too much, so I think she tries to live modestly.”"
+msgstr "Fazla göze batması iyi olmaz, o yüzden bence mütevazı yaşamaya çalışıyor.”"
+
+#. ses: NGH0204_SAV_0081c  (Saber)
+#: 夜編2-04.ks:72
+msgctxt "page7.0"
+msgid "“Hm... Now that you say it, that does seem to be the case."
+msgstr "“Hm... Sen söyleyince gerçekten de öyle gibi görünüyor."
+
+#. ses: NGH0204_SAV_0081d  (Saber)
+#: 夜編2-04.ks:74
+msgctxt "page7.1"
+msgid "Rin's choice of modest lifestyle must be to hide her position as the head of the Tohsaka family.”"
+msgstr "Rin'in mütevazı yaşam tarzını seçmesi, Tohsaka ailesinin reisi olduğunu gizlemek için olmalı.”"
+
+#. ses: NGH0204_SHI_0081e  (Shirou)
+#: 夜編2-04.ks:78
+msgctxt "page8.0"
+msgid "“Yep, that's right. So don't you tell her, \"Rin, you sure manage to live in poverty,\" or anything of the sort, as the damage will be done to me instead.”"
+msgstr "“Aynen öyle. O yüzden sakın ona “Rin, fakirlik içinde yaşamayı cidden iyi beceriyorsun” falan deme, çünkü faturası bana kesilir.”"
+
+#. ses: NGH0204_SAV_0081f  (Saber)
+#: 夜編2-04.ks:81
+msgctxt "page8.1"
+msgid "“Yes. Then, as Rin's friends,[waitvoice time=2700][chgfg textoff=0 time=300 storage=セイバー私服12c(中)] let us pretend not to notice her efforts.”"
+msgstr "“Peki. O halde Rin'in dostları olarak,[waitvoice time=2700][chgfg textoff=0 time=300 storage=セイバー私服12c(中)] onun çabalarını fark etmemiş gibi yapalım.”"
+
+#: 夜編2-04.ks:82
+msgctxt "page8.2"
+msgid "Tohsaka is blessed to have such an understanding ally."
+msgstr "Tohsaka böyle anlayışlı bir müttefiki olduğu için şanslı."
+
+#: 夜編2-04.ks:83
+msgctxt "page8.3"
+msgid "Of course, it's a misinterpretation, but it's all fine as long as the result is the same."
+msgstr "Tabii bu bir yanlış anlama, ama sonuç aynı olduğu sürece sorun yok."
+
+#. ses: NGH0204_SHI_00820  (Shirou)
+#: 夜編2-04.ks:87
+msgctxt "page9.0"
+msgid "“On that note, how about we go back? There doesn't seem to be anything unusual here.”"
+msgstr "“Hazır yeri gelmişken, geri dönelim mi? Burada olağan dışı bir şey yok gibi.”"
+
+#: 夜編2-04.ks:89
+msgctxt "page9.1"
+msgid "After a long detour, the moon marches on."
+msgstr "Uzun bir dolambaçlı yoldan sonra ay yürüyüşünü sürdürüyor."
+
+#: 夜編2-04.ks:90
+msgctxt "page9.2"
+msgid "Before it gets straight overhead, let's do what needs to be done."
+msgstr "Tam tepemize çıkmadan, yapılması gerekeni yapalım."
+

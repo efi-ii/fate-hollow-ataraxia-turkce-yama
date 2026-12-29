@@ -1,0 +1,272 @@
+# Fate/hollow ataraxia - 夜編2-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編2-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編2-00.ks:4
+msgctxt "page0.0"
+msgid "I'll go patrol with Saber."
+msgstr "Saber ile devriyeye çıkacağım."
+
+#: 夜編2-00.ks:5
+msgctxt "page0.1"
+msgid "The situation around town isn't too urgent, but if I have nothing else to do, I should at least take a look around."
+msgstr "Kasabadaki durum pek acil değil ama yapacak başka işim yoksa en azından etrafa bir göz atmalıyım."
+
+#. ses: NGH0200_SHI_007e1  (Shirou)
+#: 夜編2-00.ks:15
+msgctxt "page1.0"
+msgid "“Saber, do you have a minute? I'd like to go patrolling through the town for a bit.”"
+msgstr "“Saber, bir dakikan var mı? Biraz kasabada devriye gezmek istiyorum.”"
+
+#. ses: NGH0200_SAV_007e2  (Saber)
+#: 夜編2-00.ks:23
+msgctxt "page2.0"
+msgid "“Yes. I am prepared."
+msgstr "“Evet. Hazırım."
+
+#. ses: NGH0200_SAV_007e3  (Saber)
+#: 夜編2-00.ks:25
+msgctxt "page2.1"
+msgid "I am ready to investigate or just wait for more development."
+msgstr "İster araştırma yapalım ister yeni bir gelişme bekleyelim, ikisine de hazırım."
+
+#. ses: NGH0200_SAV_007e4  (Saber)
+#: 夜編2-00.ks:27
+msgctxt "page2.2"
+msgid "The choice is yours, Shirou.”"
+msgstr "Seçim senin, Shirou.”"
+
+#: 夜編2-00.ks:30
+msgctxt "page3.0"
+msgid "Saber replies immediately, as if having read my thoughts."
+msgstr "Saber düşüncelerimi okumuş gibi anında karşılık veriyor."
+
+#: 夜編2-00.ks:31
+msgctxt "page3.1"
+msgid "I'm very thankful, but..."
+msgstr "Çok minnettarım ama..."
+
+#. ses: NGH0200_SHI_007e5  (Shirou)
+#: 夜編2-00.ks:38
+msgctxt "page4.0"
+msgid "“Uh, even if you say it's up to me..."
+msgstr "“Iı, bana kalmış desen de..."
+
+#. ses: NGH0200_SHI_007e6  (Shirou)
+#: 夜編2-00.ks:40
+msgctxt "page4.1"
+msgid "I called you because I was going out on patrol. If I didn't want to go, I wouldn't have said anything.”"
+msgstr "Devriyeye çıkacağım için seni çağırdım. Gitmek istemeseydim hiçbir şey demezdim.”"
+
+#: 夜編2-00.ks:41
+msgctxt "page4.2"
+msgid "Saber's reply was a little weird."
+msgstr "Saber'ın cevabı biraz tuhaftı."
+
+#: 夜編2-00.ks:43
+msgctxt "page4.3"
+msgid "I guess she noticed it herself as well, as she lets out an \"ah\" of surprise."
+msgstr "Sanırım o da fark etti; şaşkınlıkla “ah” diyor."
+
+#. ses: NGH0200_SAV_007e7  (Saber)
+#: 夜編2-00.ks:48
+msgctxt "page5.0"
+msgid "“...You are right. The one who wanted to accompany you on a patrol was me."
+msgstr "“...Haklısın. Sana devriyede eşlik etmek isteyen bendim."
+
+#. ses: NGH0200_SAV_007e8  (Saber)
+#: 夜編2-00.ks:50
+msgctxt "page5.1"
+msgid "I did not want to test your resolve, but it looks like I just did.”"
+msgstr "Kararlılığını sınamak istemedim ama öyle yapmış gibi oldum.”"
+
+#: 夜編2-00.ks:53
+msgctxt "page6.0"
+msgid "She bows her head as an apology."
+msgstr "Özür dilemek için başını eğiyor."
+
+#: 夜編2-00.ks:54
+msgctxt "page6.1"
+msgid "I... don't think that's necessary."
+msgstr "Ben... buna gerek olduğunu sanmıyorum."
+
+#: 夜編2-00.ks:55
+msgctxt "page6.2"
+msgid "I wasn't particularly motivated to go myself, but now that I got a push in the right direction, it's all good."
+msgstr "Kendim gitmeye pek hevesli değildim ama doğru yöne itildiğime göre her şey yolunda."
+
+#. ses: NGH0200_SHI_007e9  (Shirou)
+#: 夜編2-00.ks:59
+msgctxt "page7.0"
+msgid "“Maybe your senses got a little dulled by the peace, too. There hasn't been much happening during summer vacation, so maybe you've loosened up a little.”"
+msgstr "“Belki sen de huzurdan biraz körelmişsindir. Yaz tatilinde pek bir şey olmadı, biraz gevşemiş olabilirsin.”"
+
+#. ses: NGH0200_SAV_007ea  (Saber)
+#: 夜編2-00.ks:65
+msgctxt "page7.1"
+msgid "“That is not possible. I am your sword. As long as you need me, no blunders will be tolerated.”"
+msgstr "“Bu mümkün değil. Ben senin kılıcınım. Bana ihtiyacın olduğu sürece hiçbir gaf hoş görülemez.”"
+
+#: 夜編2-00.ks:68
+msgctxt "page8.0"
+msgid "Saber's determination seems flawless."
+msgstr "Saber'ın kararlılığı kusursuz görünüyor."
+
+#: 夜編2-00.ks:69
+msgctxt "page8.1"
+msgid "That's very reliable of her, however..."
+msgstr "Bu çok güven verici ama..."
+
+#. ses: NGH0200_SHI_007eb  (Shirou)
+#: 夜編2-00.ks:73
+msgctxt "page9.0"
+msgid "“I'm glad to hear it, but that's just another way of saying that you can't rest as long as I remain a rookie."
+msgstr "“Bunu duyduğuma sevindim ama bu, ben acemi kaldığım sürece senin dinlenemeyeceğini söylemenin başka bir yolu."
+
+#. ses: NGH0200_SHI_007ec  (Shirou)
+#: 夜編2-00.ks:76
+msgctxt "page9.1"
+msgid "...Oh well. I guess I'm still a troublesome pupil to you.”"
+msgstr "...Neyse. Galiba senin için hala başa bela bir öğrenciyim.”"
+
+#. ses: NGH0200_SAV_007ed  (Saber)
+#: 夜編2-00.ks:84
+msgctxt "page10.0"
+msgid "“Ah, no, I do not mean to fault you, I just attempted to express my readiness to stand by your side until the end,[waitvoice time=7900][chgfg textoff=0 time=300 storage=セイバー私服04c(中)] and although I do not say it in words, I do think you are doing quite well[line len=3]”"
+msgstr "“Ah, hayır, seni kusurlu bulmak niyetinde değilim, yalnızca sonuna kadar yanında durmaya hazır olduğumu ifade etmeye çalıştım,[waitvoice time=7900][chgfg textoff=0 time=300 storage=セイバー私服04c(中)] sözle söylemesem de bence gayet iyi gidiyorsun[line len=3]”"
+
+#: 夜編2-00.ks:88
+msgctxt "page11.0"
+msgid "Saber hastily corrects herself."
+msgstr "Saber aceleyle sözünü düzeltiyor."
+
+#: 夜編2-00.ks:89
+msgctxt "page11.1"
+msgid "Although I do want to talk more, if we make noise in the corridor, we might attract an undesired third person."
+msgstr "Daha konuşmak isterdim ama koridorda gürültü yaparsak istenmeyen üçüncü bir kişiyi üstümüze çekebiliriz."
+
+#. ses: NGH0200_SAV_007ee  (Saber)
+#: 夜編2-00.ks:95
+msgctxt "page12.0"
+msgid "“Why, in fact, as each day passes, I feel even more grateful for your[line len=3][waitvoice time=4900][chgfg textoff=0 time=200 storage=セイバー私服13c(中)]Are you even listening, Shirou!?”"
+msgstr "“Hatta her geçen gün sana karşı daha da minnet duyuyorum[line len=3][waitvoice time=4900][chgfg textoff=0 time=200 storage=セイバー私服13c(中)]Beni dinliyor musun sen, Shirou!?”"
+
+#. ses: NGH0200_SHI_007ef  (Shirou)
+#: 夜編2-00.ks:97
+msgctxt "page12.1"
+msgid "“Sorry, Saber, but let's talk more about that later.”"
+msgstr "“Kusura bakma Saber, ama bunu sonra konuşalım.”"
+
+#. ses: NGH0200_SAV_007f0  (Saber)
+#: 夜編2-00.ks:103
+msgctxt "page12.2"
+msgid "I cut the conversation short and grab Saber's hand."
+msgstr "Sözü kısa kesip Saber'ın elini tutuyorum."
+
+#: 夜編2-00.ks:104
+msgctxt "page12.3"
+msgid "Before we get discovered by other inhabitants, I hurriedly escape from the hallway."
+msgstr "Evin diğer sakinleri bizi fark etmeden aceleyle koridordan sıvışıyorum."
+
+#: 夜編2-00.ks:112
+msgctxt "page13.0"
+msgid "We do our best to sneak outside."
+msgstr "Sessizce dışarı süzülmek için elimizden geleni yapıyoruz."
+
+#: 夜編2-00.ks:113
+msgctxt "page13.1"
+msgid "The Emiya residence surroundings are peaceful and quiet. Nothing is out of the ordinary."
+msgstr "Emiya konağının çevresi sakin ve huzurlu. Olağandışı hiçbir şey yok."
+
+#. ses: NGH0200_SHI_007f1  (Shirou)
+#: 夜編2-00.ks:119
+msgctxt "page14.0"
+msgid "“Well then[line len=3]let's go have a quick look around town. We don't know where the problem is, though, and we don't even know if there is anything out of the ordinary in the first place, so today's patrol might end up being pointless.”"
+msgstr "“Pekala o zaman[line len=3]hadi kasabada hızlıca bir tur atalım. Gerçi sorunun nerede olduğunu bilmiyoruz, ortada olağandışı bir şey var mı onu bile bilmiyoruz, o yüzden bugünkü devriye boşa çıkabilir.”"
+
+#: 夜編2-00.ks:120
+msgctxt "page14.1"
+msgid "That said, time to hit the road... Mm, but before that..."
+msgstr "Bununla birlikte yola koyulma vakti... Mm, ama ondan önce..."
+
+#. ses: NGH0200_SHI_007f2  (Shirou)
+#: 夜編2-00.ks:124
+msgctxt "page15.0"
+msgid "“Saber?”"
+msgstr "“Saber?”"
+
+#. ses: NGH0200_SAV_007f3  (Saber)
+#: 夜編2-00.ks:132
+msgctxt "page15.1"
+msgid "“Yes, what is it, Shirou?”"
+msgstr "“Evet, ne oldu, Shirou?”"
+
+#: 夜編2-00.ks:133
+msgctxt "page15.2"
+msgid "Why is she so energetic and eager?"
+msgstr "Neden bu kadar enerjik ve hevesli ki?"
+
+#. ses: NGH0200_SHI_007f4  (Shirou)
+#: 夜編2-00.ks:137
+msgctxt "page16.0"
+msgid "“...Hey, I don't really know if you should wear armor around town."
+msgstr "“...Bak, kasabada zırhla dolaşman doğru mu, pek emin değilim."
+
+#. ses: NGH0200_SHI_007f5  (Shirou)
+#: 夜編2-00.ks:139
+msgctxt "page16.1"
+msgid "It's still before ten, and it'll be weird if we get seen by other people. Wouldn't it be fine just to armor yourself when we meet enemies?”"
+msgstr "Saat daha ona gelmedi, başkaları bizi görürse tuhaf olur. Zırhını ancak düşmanla karşılaşınca kuşansan olmaz mı?”"
+
+#. ses: NGH0200_SAV_007f6  (Saber)
+#: 夜編2-00.ks:142
+msgctxt "page16.2"
+msgid "“No. Since we do not know our enemies, we must make sure to concentrate on our defenses."
+msgstr "“Hayır. Düşmanlarımızı tanımadığımıza göre savunmamıza yoğunlaştığımızdan emin olmalıyız."
+
+#. ses: NGH0200_SAV_007f7  (Saber)
+#: 夜編2-00.ks:144
+msgctxt "page16.3"
+msgid "Shirou, please worry about how you appear to other people when you have learned to defend yourself.”"
+msgstr "Shirou, başkalarına nasıl göründüğünü lütfen kendini savunmayı öğrendiğin zaman dert et.”"
+
+#. ses: NGH0200_SHI_007f8  (Shirou)
+#: 夜編2-00.ks:148
+msgctxt "page17.0"
+msgid "“Guh.”"
+msgstr "“Ghh.”"
+
+#: 夜編2-00.ks:149
+msgctxt "page17.1"
+msgid "Ugh... I've made her angry for the first time in a while."
+msgstr "Uf... Uzun zamandır ilk kez onu kızdırdım."
+
+#: 夜編2-00.ks:150
+msgctxt "page17.2"
+msgid "I can't really agree not to care about how we look, but when it comes to battles, her intuition is irrefutable."
+msgstr "Nasıl göründüğümüzü umursamamaya pek katılamam ama iş savaşa gelince onun sezgisi tartışılmaz."
+
+#: 夜編2-00.ks:151
+msgctxt "page17.3"
+msgid "In other words, now that she is on high alert, this \"evening stroll\" will not end as simply that."
+msgstr "Başka bir deyişle, şimdi tam teyakkuzda olduğuna göre bu “akşam gezintisi” yalnızca gezinti olarak bitmeyecek."
+
+#. ses: NGH0200_SHI_007f9  (Shirou)
+#: 夜編2-00.ks:155
+msgctxt "page18.0"
+msgid "“...Okay. I'll leave it up to you. But the moment you see someone you know, make sure to disarm immediately.”"
+msgstr "“...Peki. Sana bırakıyorum. Ama tanıdık birini gördüğün an silahını hemen ortadan kaldırmayı unutma.”"
+
+#. ses: NGH0200_SAV_007fa  (Saber)
+#: 夜編2-00.ks:158
+msgctxt "page18.1"
+msgid "“Yes. It will depend on the situation, but I shall try to comply.”"
+msgstr "“Evet. Duruma bağlı olacak ama uymaya çalışacağım.”"
+

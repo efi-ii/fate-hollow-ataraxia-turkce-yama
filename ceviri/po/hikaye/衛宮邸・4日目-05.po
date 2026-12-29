@@ -1,0 +1,592 @@
+# Fate/hollow ataraxia - 衛宮邸・4日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・4日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMI0405_SHI_03b7d  (Shirou)
+#: 衛宮邸・4日目-05.ks:7
+msgctxt "page0.0"
+msgid "“Hm...?”"
+msgstr "“Hm...?”"
+
+#: 衛宮邸・4日目-05.ks:8
+msgctxt "page0.1"
+msgid "Why are Saber and Tohsaka in the hallway?"
+msgstr "Saber ile Tohsaka koridorda ne arıyor?"
+
+#: 衛宮邸・4日目-05.ks:9
+msgctxt "page0.2"
+msgid "I thought they'd be talking, but they're just standing there quietly."
+msgstr "Konuşuyorlardır sanmıştım ama sessizce öylece dikiliyorlar."
+
+#: 衛宮邸・4日目-05.ks:10
+msgctxt "page0.3"
+msgid "Or rather, they're directing some sharp stares over this way[line len=3]"
+msgstr "Daha doğrusu, keskin bakışlarını bu tarafa dikmişler[line len=3]"
+
+#. ses: EMI0405_SHI_03b7e  (Shirou)
+#: 衛宮邸・4日目-05.ks:13
+msgctxt "page0.4"
+msgid "I'll pretend I never saw this and go somewhere else."
+msgstr "Bunu hiç görmemiş gibi yapıp başka yere gideyim."
+
+#: 衛宮邸・4日目-05.ks:14
+msgctxt "page0.5"
+msgid "Just as that thought crosses my mind[line len=3]"
+msgstr "Tam bu düşünce aklımdan geçerken[line len=3]"
+
+#. ses: EMI0405_RAD_03b7f  (Rider)
+#: 衛宮邸・4日目-05.ks:18
+msgctxt "page1.0"
+msgid "“*sigh*... So your weight has not gone up at all?”"
+msgstr "“*of*... Yani kilon hiç artmamış mı?”"
+
+#. ses: EMI0405_SAK_03b80  (Sakura)
+#: 衛宮邸・4日目-05.ks:20
+msgctxt "page1.1"
+msgid "“Ri, R-R-Rider! Of course it hasn't!”"
+msgstr "“Ri, R-R-Rider! Tabii ki artmadı!”"
+
+#: 衛宮邸・4日目-05.ks:22
+msgctxt "page1.2"
+msgid "These voices sound like Sakura and Rider."
+msgstr "Bu sesler Sakura ile Rider'ınkine benziyor."
+
+#: 衛宮邸・4日目-05.ks:23
+msgctxt "page1.3"
+msgid "A woman's weight is a subject of great importance, but also a very delicate one. Thus, for men, it is also an exceedingly dangerous one, should they be foolish enough to bring it up."
+msgstr "Bir kadının kilosu büyük önem taşıyan ama bir o kadar da hassas bir konudur. Bu yüzden erkekler için, onu açacak kadar aptallık ederlerse, son derece tehlikelidir de."
+
+#: 衛宮邸・4日目-05.ks:24
+msgctxt "page1.4"
+msgid "Even engaging in the act of thoughtlessly eavesdropping on a formation of women discussing it is just asking to be taken down by a sweeping hip throw."
+msgstr "Bunu tartışan bir kadın topluluğunu düşüncesizce gizlice dinlemeye kalkmak bile kalçadan savurma atışıyla yere serilmeyi davet etmektir."
+
+#: 衛宮邸・4日目-05.ks:25
+msgctxt "page1.5"
+msgid "So, despite this, why are Saber and Tohsaka just standing there?"
+msgstr "Peki öyleyse Saber ile Tohsaka neden orada dikiliyor?"
+
+#. ses: EMI0405_RAD_03b81  (Rider)
+#: 衛宮邸・4日目-05.ks:29
+msgctxt "page2.0"
+msgid "“But Sakura, to get bigger while losing weight, that kind of thing is not normal, not in this dimension.”"
+msgstr "“Ama Sakura, kilo verirken büyümek normal bir şey değil, en azından bu boyutta değil.”"
+
+#. ses: EMI0405_SAK_03b82  (Sakura)
+#: 衛宮邸・4日目-05.ks:31
+msgctxt "page2.1"
+msgid "“I-I wonder if that's right?[waitvoice time=2040][chgfg time=300 storage=セイバー私服04e(遠),凛私服08d(遠) textoff=0] The waist isn't any tighter, is it?”"
+msgstr "“A-Acaba doğru mu?[waitvoice time=2040][chgfg time=300 storage=セイバー私服04e(遠),凛私服08d(遠) textoff=0] Belim de hiç sıkılaşmamış, değil mi?”"
+
+#. ses: EMI0405_RAD_03b83  (Rider)
+#: 衛宮邸・4日目-05.ks:33
+msgctxt "page2.2"
+msgid "“Is that so...? Excuse me.”"
+msgstr "“Öyle mi...? İzninle.”"
+
+#. ses: EMI0405_SAK_03b84  (Sakura)
+#: 衛宮邸・4日目-05.ks:35
+msgctxt "page2.3"
+msgid "“Eh? R-Rider!?”"
+msgstr "“Ha? R-Rider!?”"
+
+#: 衛宮邸・4日目-05.ks:40
+msgctxt "page3.0"
+msgid "Just what are they doing over there...? Hm. There's no way to know without taking a peek."
+msgstr "Orada ne yapıyorlar acaba...? Hm. Bir göz atmadan öğrenmenin yolu yok."
+
+#. ses: EMI0405_SHI_03b85  (Shirou)
+#: 衛宮邸・4日目-05.ks:47
+msgctxt "page4.0"
+msgid "“Ah... Excuse me.”"
+msgstr "“Ah... Affedersiniz.”"
+
+#: 衛宮邸・4日目-05.ks:49
+msgctxt "page4.1"
+msgid "Raising my hand, I walk past. It's not like this is an undercover investigation or anything."
+msgstr "Elimi kaldırıp yanlarından geçiyorum. Gizli bir soruşturma falan yürütmüyorum ya."
+
+#: 衛宮邸・4日目-05.ks:50
+msgctxt "page4.2"
+msgid "As I turn around the corner[line len=3]"
+msgstr "Köşeyi dönerken[line len=3]"
+
+#. ses: EMI0405_SAK_03b86  (Sakura)
+#: 衛宮邸・4日目-05.ks:57
+msgctxt "page5.0"
+msgid "“[move time=140 path=(398,101,255)(436,68,255)(508,76,255)(547,97,255)(519,78,255)(472,95,255) storage=桜私服05f(中) accel=-2 spline=1 textoff=0]S-S-S-S-Senpai!!!”"
+msgstr "“[move time=140 path=(398,101,255)(436,68,255)(508,76,255)(547,97,255)(519,78,255)(472,95,255) storage=桜私服05f(中) accel=-2 spline=1 textoff=0]S-S-S-S-Senpai!!!”"
+
+#. ses: EMI0405_RAD_03b87  (Rider)
+#: 衛宮邸・4日目-05.ks:61
+msgctxt "page5.1"
+msgid "“Good afternoon, Shirou.”"
+msgstr "“İyi günler, Shirou.”"
+
+#: 衛宮邸・4日目-05.ks:62
+msgctxt "page5.2"
+msgid "Rider had Sakura easily lifted up by her waist."
+msgstr "Rider, Sakura'yı belinden kolayca havaya kaldırmış."
+
+#: 衛宮邸・4日目-05.ks:63
+msgctxt "page5.3"
+msgid "Sakura realizes she's been seen, and jumps back in panic."
+msgstr "Sakura görüldüğünü fark edince panikle geri sıçrıyor."
+
+#. ses: EMI0405_RAD_03b88  (Rider)
+#: 衛宮邸・4日目-05.ks:69
+msgctxt "page6.0"
+msgid "“Well, neither your weight nor your waist have changed.”"
+msgstr "“Evet, ne kilon ne belin değişmiş.”"
+
+#. ses: EMI0405_SHI_03b89  (Shirou)
+#: 衛宮邸・4日目-05.ks:74
+msgctxt "page6.1"
+msgid "“...Ah, so that was you doing measurements before.”"
+msgstr "“...Ha, demin ölçüm yapan sendin demek.”"
+
+#: 衛宮邸・4日目-05.ks:75
+msgctxt "page6.2"
+msgid "Rider's showing an admirable amount of chutzpah doing that."
+msgstr "Rider bunu yaparak takdire şayan bir cüret sergiliyor."
+
+#. ses: EMI0405_SAK_03b8a  (Sakura)
+#: 衛宮邸・4日目-05.ks:81
+msgctxt "page7.0"
+msgid "“S-Senpai? How long have you been listening!?”"
+msgstr "“S-Senpai? Ne zamandır dinliyorsun!?”"
+
+#. ses: EMI0405_SHI_03b8b  (Shirou)
+#: 衛宮邸・4日目-05.ks:85
+msgctxt "page7.1"
+msgid "“How long... Uh, since something about body weight.”"
+msgstr "“Ne zamandır... Şey, vücut ağırlığıyla ilgili bir şeyler konuşulduğundan beri.”"
+
+#: 衛宮邸・4日目-05.ks:90
+msgctxt "page8.0"
+msgid "I don't know if saying that was a good idea, but I don't think I can claim I heard nothing."
+msgstr "Bunu söylemek iyi bir fikir miydi bilmiyorum ama hiçbir şey duymadığımı iddia edebileceğimi sanmıyorum."
+
+#. ses: EMI0405_SHI_03b8c  (Shirou)
+#: 衛宮邸・4日目-05.ks:94
+msgctxt "page8.1"
+msgid "“Well, I think you look the same as always, so wouldn't it be better not to worry so much about it?"
+msgstr "“Bence her zamanki gibi görünüyorsun, o yüzden bu kadar kafana takmasan daha iyi olmaz mı?"
+
+#. ses: EMI0405_SHI_03b8d  (Shirou)
+#: 衛宮邸・4日目-05.ks:96
+msgctxt "page8.2"
+msgid "...I'll tell you right now I didn't hear an actual number though.”"
+msgstr "...Yalnız şimdiden söyleyeyim, gerçek rakamı duymadım.”"
+
+#. ses: EMI0405_RAD_03b8e  (Rider)
+#: 衛宮邸・4日目-05.ks:102
+msgctxt "page9.0"
+msgid "“I am 57 [ruby text=\"125 lbs\"]kilograms.”"
+msgstr "“Ben 57 [ruby text=\"125 libre\"]kiloyum.”"
+
+#: 衛宮邸・4日目-05.ks:103
+msgctxt "page9.1"
+msgid "Ooh, hearing something like that will definitely bring bad luck..."
+msgstr "Ooo, böyle bir şey duymak kesin uğursuzluk getirir..."
+
+#: 衛宮邸・4日目-05.ks:104
+msgctxt "page9.2"
+msgid "...Still, only that for her height... She's really slender. And her sizes are... ah, yeah."
+msgstr "...Yine de o boya göre sadece bu kadar... Gerçekten incecik. Ölçüleri de... hah, evet."
+
+#: 衛宮邸・4日目-05.ks:105
+msgctxt "page9.3"
+msgid "So when they were talking about Sakura getting bigger, they meant her[line len=3]"
+msgstr "Yani Sakura'nın büyümesinden bahsederken, onun[line len=3] kastediyorlardı."
+
+#. ses: EMI0405_SAK_03b8f  (Sakura)
+#: 衛宮邸・4日目-05.ks:111
+msgctxt "page10.0"
+msgid "“Senpai, why is your face red?”"
+msgstr "“Senpai, yüzün neden kızardı?”"
+
+#. ses: EMI0405_RAD_03b90  (Rider)
+#: 衛宮邸・4日目-05.ks:115
+msgctxt "page10.1"
+msgid "“He has probably noticed that your chest has gotten bigger."
+msgstr "“Muhtemelen göğüslerinin büyüdüğünü fark etti."
+
+#. ses: EMI0405_RAD_03b91  (Rider)
+#: 衛宮邸・4日目-05.ks:117
+msgctxt "page10.2"
+msgid "He may not look like it, but he is, in fact, carefully observing it right now.”"
+msgstr "Öyle görünmeyebilir ama aslında şu anda onları dikkatle inceliyor.”"
+
+#. ses: EMI0405_SSK_03b92  (SSK)
+#: 衛宮邸・4日目-05.ks:124
+msgctxt "page11.0"
+msgid "““Whaaa!?””"
+msgstr "““Neeeee!?””"
+
+#: 衛宮邸・4日目-05.ks:125
+msgctxt "page11.1"
+msgid "Ah, Sakura and I yelled in unison there."
+msgstr "Ah, orada Sakura ile aynı anda bağırdık."
+
+#: 衛宮邸・4日目-05.ks:126
+msgctxt "page11.2"
+msgid "But while I was just shocked, Sakura is pissed."
+msgstr "Ama ben sadece şaşkınken Sakura resmen köpürmüş."
+
+#. ses: EMI0405_SAK_03b93  (Sakura)
+#: 衛宮邸・4日目-05.ks:133
+msgctxt "page12.0"
+msgid "“[shock vmax=30 time=300 count=-3]Rider! You don't need to tell Senpai things like that!”"
+msgstr "“[shock vmax=30 time=300 count=-3]Rider! Senpai'ye böyle şeyler söylemene gerek yok!”"
+
+#. ses: EMI0405_RAD_03b94  (Rider)
+#: 衛宮邸・4日目-05.ks:137
+msgctxt "page12.1"
+msgid "“There is no point in hiding it."
+msgstr "“Saklamanın bir anlamı yok."
+
+#. ses: EMI0405_RAD_03b95  (Rider)
+#: 衛宮邸・4日目-05.ks:139
+msgctxt "page12.2"
+msgid "Sakura, you should use all the weapons at your disposal. Would not now also be a good chance to reveal the confession you have been keeping secret?”"
+msgstr "Sakura, elindeki bütün silahları kullanmalısın. Sakladığın o itirafı açıklamak için de şimdi iyi bir fırsat olmaz mı?”"
+
+#. ses: EMI0405_SHI_03b96  (Shirou)
+#: 衛宮邸・4日目-05.ks:143
+msgctxt "page12.3"
+msgid "“[shock vmax=30 time=300 count=-3]It'd trouble me if she confessed!”"
+msgstr "“[shock vmax=30 time=300 count=-3]İtiraf ederse başım derde girer!”"
+
+#. ses: EMI0405_SAK_03b97  (Sakura)
+#: 衛宮邸・4日目-05.ks:149
+msgctxt "page13.0"
+msgid "“That's right, it'd trouble Senpai!”"
+msgstr "“Aynen öyle, Senpai'nin başı derde girer!”"
+
+#. ses: EMI0405_RAD_03b98  (Rider)
+#: 衛宮邸・4日目-05.ks:153
+msgctxt "page13.1"
+msgid "“Oh? I think this is something to be happy about, rather than sad.[waitvoice time=6725][wait canskip=false time=300][chgfg storage=ライダー私服01c(中) time=300 textoff=0] That said, I am certain there is no shortage of those who will resent you for it[line len=3]”"
+msgstr "“Ya? Bence bu üzülecek değil, sevinilecek bir şey.[waitvoice time=6725][wait canskip=false time=300][chgfg storage=ライダー私服01c(中) time=300 textoff=0] Yine de sizi bu yüzden kıskanacak kimselerin eksik olmayacağına eminim[line len=3]”"
+
+#: 衛宮邸・4日目-05.ks:155
+msgctxt "page13.2"
+msgid "Rider shoots off a quick glance at the other side of the wall."
+msgstr "Rider duvarın öbür tarafına hızlıca bir bakış atıyor."
+
+#: 衛宮邸・4日目-05.ks:156
+msgctxt "page13.3"
+msgid "It seems she's noticed the two eavesdroppers."
+msgstr "Anlaşılan iki gizli dinleyiciyi fark etmiş."
+
+#. ses: EMI0405_SAK_03b99  (Sakura)
+#: 衛宮邸・4日目-05.ks:162
+msgctxt "page14.0"
+msgid "“No... Nee-san wouldn't get angry over something like this.”"
+msgstr "“Hayır... Abla böyle bir şeye kızmaz.”"
+
+#. ses: EMI0405_RAD_03b9a  (Rider)
+#: 衛宮邸・4日目-05.ks:166
+msgctxt "page14.1"
+msgid "“Rin is a human girl as well."
+msgstr "“Rin de bir insan kızı sonuçta."
+
+#. ses: EMI0405_RAD_03b9b  (Rider)
+#: 衛宮邸・4日目-05.ks:168
+msgctxt "page14.2"
+msgid "It would likely very much irritate her that you, Sakura, are blessed with a constitution which lets your breasts grow larger, yet leaves your weight unchanged. Since the two of you are related, all the more so."
+msgstr "Senin kilon değişmeden göğüslerinin büyümesini sağlayan bir bünyeyle kutsanmış olman Rin'i muhtemelen çok sinirlendiriyordur, Sakura. İkiniz akraba olduğunuza göre daha da çok."
+
+#. ses: EMI0405_RAD_03b9c  (Rider)
+#: 衛宮邸・4日目-05.ks:171
+msgctxt "page14.3"
+msgid "No doubt, to Rin, your body is a defense firmer than the strongest of castles.”"
+msgstr "Hiç şüphesiz, Rin'e göre senin vücudun en güçlü kaleden bile sağlam bir savunmadır.”"
+
+#: 衛宮邸・4日目-05.ks:172
+msgctxt "page14.4"
+msgid "...Rider calmly invites a bloodbath with those words."
+msgstr "...Rider o sözlerle gayet sakin bir şekilde kan dökülmesine davetiye çıkarıyor."
+
+#. ses: EMI0405_SHI_03b9d  (Shirou)
+#: 衛宮邸・4日目-05.ks:176
+msgctxt "page15.0"
+msgid "“Ugh... B-But Saber doesn't care, I'm sure of it.”"
+msgstr "“Ğh... A-Ama Saber'ın umrunda değil, eminim.”"
+
+#: 衛宮邸・4日目-05.ks:177
+msgctxt "page15.1"
+msgid "Sorry, Tohsaka."
+msgstr "Kusura bakma, Tohsaka."
+
+#: 衛宮邸・4日目-05.ks:178
+msgctxt "page15.2"
+msgid "I can't defend you in this situation."
+msgstr "Bu durumda seni savunamam."
+
+#. ses: EMI0405_SAK_03b9e  (Sakura)
+#: 衛宮邸・4日目-05.ks:184
+msgctxt "page16.0"
+msgid "“T-That's right! Saber's a Servant after all, so she doesn't care about her figure, she said as much before...”"
+msgstr "“D-Doğru! Saber sonuçta bir Hizmetkar, o yüzden vücudunu umursamıyor, daha önce de söylemişti...”"
+
+#. ses: EMI0405_RAD_03b9f  (Rider)
+#: 衛宮邸・4日目-05.ks:188
+msgctxt "page16.1"
+msgid "“It seems she has a complex about it, so she is saying the opposite of what she feels. I do not understand it either.”"
+msgstr "“Bu konuda kompleksi var gibi görünüyor, bu yüzden hissettiğinin tersini söylüyor. Ben de anlamıyorum.”"
+
+#: 衛宮邸・4日目-05.ks:193
+msgctxt "page17.0"
+msgid "Hahaha... Enough, my stomach hurts."
+msgstr "Hahaha... Yeter, midem ağrıdı."
+
+#: 衛宮邸・4日目-05.ks:194
+msgctxt "page17.1"
+msgid "If this wall were to suddenly collapse, there would be one ridiculous battle[line len=3]I'm not even sure if risking my life could possibly prevent it."
+msgstr "Bu duvar birden çökse, saçma sapan bir savaş çıkar[line len=3]Canımı ortaya koysam bile bunu engelleyebileceğimden emin değilim."
+
+#: 衛宮邸・4日目-05.ks:200
+msgctxt "page18.0"
+msgid "I can't keep breaking out in cold sweat though."
+msgstr "Yine de soğuk ter döküp duramam."
+
+#: 衛宮邸・4日目-05.ks:201
+msgctxt "page18.1"
+msgid "...For some reason, it feels like Sakura's got a second bombshell to announce."
+msgstr "...Nedense Sakura'nın patlatacağı ikinci bir bombası varmış gibi geliyor."
+
+#. ses: EMI0405_SAK_03ba0  (Sakura)
+#: 衛宮邸・4日目-05.ks:207
+msgctxt "page19.0"
+msgid "“...S-So, you do know, after all? Senpai?”"
+msgstr "“...Y-Yani sonuçta biliyorsun, öyle mi? Senpai?”"
+
+#. ses: EMI0405_SHI_03ba1  (Shirou)
+#: 衛宮邸・4日目-05.ks:209
+msgctxt "page19.1"
+msgid "“N-No, I don't know your size, but compared with how you were before, you did become quite, uh[line len=3]”"
+msgstr "“H-Hayır, ölçünü bilmiyorum ama eskiye kıyasla epey, şey oldun[line len=3]”"
+
+#: 衛宮邸・4日目-05.ks:212
+msgctxt "page20.0"
+msgid "Two years ago, I thought she looked so thin and frail."
+msgstr "İki yıl önce ne kadar zayıf ve narin göründüğünü düşünmüştüm."
+
+#: 衛宮邸・4日目-05.ks:213
+msgctxt "page20.1"
+msgid "Is it the soil or water in my house? I've seen her grow up right before my eyes."
+msgstr "Evimin toprağından mı suyundan mı? Gözümün önünde büyüdüğünü gördüm."
+
+#: 衛宮邸・4日目-05.ks:214
+msgctxt "page20.2"
+msgid "Just like a tree in a garden, nutrition must be the important factor, right."
+msgstr "Tıpkı bahçedeki bir ağaç gibi, önemli olan beslenme olsa gerek."
+
+#. ses: EMI0405_SAK_03ba2  (Sakura)
+#: 衛宮邸・4日目-05.ks:220
+msgctxt "page21.0"
+msgid "“T-That's because your cooking is so delicious, Senpai. I always end up eating too much.”"
+msgstr "“Ç-Çünkü yemeklerin o kadar lezzetli ki, Senpai. Hep fazla yiyorum.”"
+
+#. ses: EMI0405_SHI_03ba3  (Shirou)
+#: 衛宮邸・4日目-05.ks:222
+msgctxt "page21.1"
+msgid "“Ah, that makes me happy[line len=3]”"
+msgstr "“Ah, bu beni mutlu etti[line len=3]”"
+
+#. ses: EMI0405_RAD_03ba4  (Rider)
+#: 衛宮邸・4日目-05.ks:226
+msgctxt "page21.2"
+msgid "“That is why you need to watch your weight, Sakura.”"
+msgstr "“Kilona bu yüzden dikkat etmelisin, Sakura.”"
+
+#: 衛宮邸・4日目-05.ks:233
+msgctxt "page22.0"
+msgid "Rider shoots another glance at the other side of the wall."
+msgstr "Rider duvarın öbür tarafına bir bakış daha atıyor."
+
+#: 衛宮邸・4日目-05.ks:234
+msgctxt "page22.1"
+msgid "[line len=3]Her Mystic Eyes may be blocked by those glasses, but they still seem to pierce right through the wall, casually playing with those on the other end."
+msgstr "[line len=3]Mistik Gözleri o gözlükle engellenmiş olabilir ama yine de duvarı delip geçiyor, öte taraftakilerle rahat rahat oynuyor gibi."
+
+#. ses: EMI0405_SAK_03ba5  (Sakura)
+#: 衛宮邸・4日目-05.ks:240
+msgctxt "page23.0"
+msgid "“I'm getting too big for them again... At this range, though, it's getting hard to find cute ones.”"
+msgstr "“Yine onlar için fazla büyüyorum... Gerçi bu bedende sevimli olanlarını bulmak zorlaşıyor.”"
+
+#: 衛宮邸・4日目-05.ks:241
+msgctxt "page23.1"
+msgid "Ah, is that right... Wait,[se storage=se028 nowait=true] Sakura's underwear?"
+msgstr "Ha, öyle miymiş... Dur,[se storage=se028 nowait=true] Sakura'nın iç çamaşırı mı?"
+
+#: 衛宮邸・4日目-05.ks:243
+msgctxt "page23.2"
+msgid "I better guard myself against my mind's eye."
+msgstr "Zihin gözüme karşı kendimi korusam iyi olur."
+
+#: 衛宮邸・4日目-05.ks:244
+msgctxt "page23.3"
+msgid "If I think about those big plump breasts wrapped in a brassiere, the main CPU will definitely overheat."
+msgstr "Sütyene sarılı o kocaman dolgun göğüsleri düşünürsem ana işlemci kesin aşırı ısınır."
+
+#. ses: EMI0405_SAK_03ba6  (Sakura)
+#: 衛宮邸・4日目-05.ks:250
+msgctxt "page24.0"
+msgid "“Nee-san's so lucky. There's plenty of really cute and pretty domestic styles that fit someone her size."
+msgstr "“Abla çok şanslı. Onun bedenine göre çok sevimli ve güzel yerli modeller bol bol var."
+
+#. ses: EMI0405_SAK_03ba7  (Sakura)
+#: 衛宮邸・4日目-05.ks:252
+msgctxt "page24.1"
+msgid "And Saber-san can wear things from the juniors section, which are also really cute...”"
+msgstr "Saber-san da genç reyonundan giyinebiliyor, onlar da gerçekten çok sevimli...”"
+
+#. ses: EMI0405_RAD_03ba8  (Rider)
+#: 衛宮邸・4日目-05.ks:256
+msgctxt "page24.2"
+msgid "“[line len=3]Is that so? But Rin said herself that it is the opposite when it comes to imports, did she not?”"
+msgstr "“[line len=3]Öyle mi? Ama Rin kendisi, ithal mallarda durumun tam tersi olduğunu söylememiş miydi?”"
+
+#: 衛宮邸・4日目-05.ks:261
+msgctxt "page25.0"
+msgid "...I'd like her to avoid bringing in nationalistic issues in this topic."
+msgstr "...Bu konuya milliyetçilik meselelerini karıştırmasa iyi olur."
+
+#: 衛宮邸・4日目-05.ks:262
+msgctxt "page25.1"
+msgid "This place may have turned into a veritable women's dorm, but I'm still a healthy young man."
+msgstr "Burası resmen bir kız yurduna dönmüş olabilir ama ben hala sağlıklı bir delikanlıyım."
+
+#. ses: EMI0405_SHI_03ba9  (Shirou)
+#: 衛宮邸・4日目-05.ks:268
+msgctxt "page26.0"
+msgid "“Ah geez...! Fine, ignore me. Rather than just stand here, I'll go make some tea.”"
+msgstr "“Of ya...! Tamam, beni yok sayın. Burada dikileceğime gidip çay yapayım.”"
+
+#. ses: EMI0405_SAK_03baa  (Sakura)
+#: 衛宮邸・4日目-05.ks:272
+msgctxt "page26.1"
+msgid "“Ah... Sorry, Senpai, making you listen to this. You're a guy, so this must be...”"
+msgstr "“Ah... Kusura bakma Senpai, bunları sana dinlettik. Sen erkeksin, bu yüzden bu kesin...”"
+
+#. ses: EMI0405_RAD_03bab  (Rider)
+#: 衛宮邸・4日目-05.ks:276
+msgctxt "page26.2"
+msgid "“Because he is a guy, he should enjoy this, right?”"
+msgstr "“Erkek olduğu için bundan keyif alması gerekir, değil mi?”"
+
+#. ses: EMI0405_SAK_03bac  (Sakura)
+#: 衛宮邸・4日目-05.ks:282
+msgctxt "page27.0"
+msgid "“R-Rider, geez, you've been so bad all this time!”"
+msgstr "“R-Rider ya, demindir ne kadar kötüsün!”"
+
+#: 衛宮邸・4日目-05.ks:283
+msgctxt "page27.1"
+msgid "That's because she's making fun of us, Sakura."
+msgstr "Çünkü bizimle dalga geçiyor, Sakura."
+
+#: 衛宮邸・4日目-05.ks:284
+msgctxt "page27.2"
+msgid "You, me, and those two behind the corner."
+msgstr "Seninle, benimle ve köşenin arkasındaki o ikisiyle."
+
+#: 衛宮邸・4日目-05.ks:285
+msgctxt "page27.3"
+msgid "I shall retreat, for the time being..."
+msgstr "Şimdilik geri çekileceğim..."
+
+#: 衛宮邸・4日目-05.ks:287
+msgctxt "page27.4"
+msgid "I walk towards the kitchen on unsteady feet[line len=3]"
+msgstr "Sendeleyen adımlarla mutfağa doğru yürüyorum[line len=3]"
+
+#. ses: EMI0405_SAV_03bae  (Saber)
+#: 衛宮邸・4日目-05.ks:299
+msgctxt "page28.0"
+msgid "Those two are waiting for me with that look in their eyes."
+msgstr "O ikisi gözlerinde o bakışla beni bekliyor."
+
+#: 衛宮邸・4日目-05.ks:300
+msgctxt "page28.1"
+msgid "I didn't do anything wrong."
+msgstr "Ben yanlış bir şey yapmadım."
+
+#: 衛宮邸・4日目-05.ks:301
+msgctxt "page28.2"
+msgid "If there was a wrongdoer, it would be Sakura's physics-defying chest."
+msgstr "Ortada bir suçlu varsa, o da Sakura'nın fizik kurallarına meydan okuyan göğsü."
+
+#. ses: EMI0405_RIN_03baf  (Rin)
+#: 衛宮邸・4日目-05.ks:307
+msgctxt "page29.0"
+msgid "“Emiya-kun? Would you mind coming with me for a little chat?”"
+msgstr "“Emiya-kun? Benimle gelip biraz sohbet eder misin?”"
+
+#. ses: EMI0405_SAV_03bb0  (Saber)
+#: 衛宮邸・4日目-05.ks:311
+msgctxt "page29.1"
+msgid "“I also have something to talk to Shirou about.”"
+msgstr "“Benim de Shirou ile konuşacaklarım var.”"
+
+#. ses: EMI0405_RIN_03bb1  (Rin)
+#: 衛宮邸・4日目-05.ks:315
+msgctxt "page29.2"
+msgid "“Oh my, it seems to be about the same subject. Then shall we go together?”"
+msgstr "“Aman, konu aynı gibi. O halde birlikte gidelim mi?”"
+
+#. ses: EMI0405_SHI_03bb2  (Shirou)
+#: 衛宮邸・4日目-05.ks:319
+msgctxt "page30.0"
+msgid "“Ah, I was about to make tea for Sakura and Rider and myself...”"
+msgstr "“Ah, ben de Sakura, Rider ve kendim için çay yapacaktım...”"
+
+#. ses: EMI0405_RIN_03bb3  (Rin)
+#: 衛宮邸・4日目-05.ks:323
+msgctxt "page30.1"
+msgid "“Oh, then I'll make it for you. Saber?”"
+msgstr "“Ha, o zaman sana ben yaparım. Saber?”"
+
+#. ses: EMI0405_SAV_03bb4  (Saber)
+#: 衛宮邸・4日目-05.ks:327
+msgctxt "page30.2"
+msgid "“Understood, Rin. I shall secure Shirou in a room.”"
+msgstr "“Anlaşıldı, Rin. Shirou'yu bir odada emniyete alacağım.”"
+
+#: 衛宮邸・4日目-05.ks:333
+msgctxt "page31.0"
+msgid "She firmly grasps my arm[line len=3]Ah, it seems my right to veto, to remain silent, and even my basic human rights are all gone. Danger, Will Robinson."
+msgstr "Kolumu sıkıca kavrıyor[line len=3]Ah, görünüşe göre veto hakkım, susma hakkım, hatta en temel insan haklarım bile uçup gitmiş. Tehlike, Will Robinson."
+
+#: 衛宮邸・4日目-05.ks:334
+msgctxt "page31.1"
+msgid "By having me sacrificed here, a face-to-face confrontation will be averted elsewhere, and peace will be preserved in our residence... Or not."
+msgstr "Benim burada kurban edilmemle başka yerde bir yüzleşme önlenecek, evimizde barış korunacak... Ya da korunmayacak."
+
+#. ses: EMI0405_SHI_03bb5  (Shirou)
+#: 衛宮邸・4日目-05.ks:338
+msgctxt "page32.0"
+msgid "“...It can't be helped. Nothing ventured, nothing gained.”"
+msgstr "“...Yapacak bir şey yok. Risk almadan kazanılmaz.”"
+
+#: 衛宮邸・4日目-05.ks:340
+msgctxt "page32.1"
+msgid "Thus, one peaceful morning is sacrificed for stress relief."
+msgstr "Böylece huzurlu bir sabah stres atmaya kurban gidiyor."
+
+#: 衛宮邸・4日目-05.ks:341
+msgctxt "page32.2"
+msgid "Being the only guy here sure is hard..."
+msgstr "Burada tek erkek olmak gerçekten zor..."
+

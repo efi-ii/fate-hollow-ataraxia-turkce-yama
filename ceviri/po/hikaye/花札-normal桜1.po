@@ -1,0 +1,77 @@
+# Fate/hollow ataraxia - 花札-normal桜1.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal桜1.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HSAK1_RAD_0958  (Rider)
+#: 花札-normal桜1.ks:10
+msgctxt "page0.0"
+msgid "「Sakura, we have received a notice.」"
+msgstr "「Sakura, bir bildiri aldık.」"
+
+#. ses: HSAK1_SAK_0964  (Sakura)
+#: 花札-normal桜1.ks:13
+msgctxt "page0.1"
+msgid "「Let's see[line len=2]To the Holy Grail War participants."
+msgstr "「Bakalım[line len=2]Kutsal Kase Savaşı katılımcılarına."
+
+#. ses: HSAK1_SAK_0965  (Sakura)
+#: 花札-normal桜1.ks:15
+msgctxt "page0.2"
+msgid "Welcome to the Holy Grail Springs?」"
+msgstr "Kutsal Kase Kaplıcaları'na hoş geldiniz mi?」"
+
+#. ses: HSAK1_RAD_0959  (Rider)
+#: 花札-normal桜1.ks:18
+msgctxt "page0.3"
+msgid "「Indeed. \"Far beyond a door that only Servants can open, great happiness awaits the first who enter,\" it says.」"
+msgstr "「Evet. “Yalnızca Hizmetkarların açabileceği bir kapının çok ötesinde, ilk girene büyük bir mutluluk bekliyor,” diyor.」"
+
+#. ses: HSAK1_SAK_0966  (Sakura)
+#: 花札-normal桜1.ks:21
+msgctxt "page0.4"
+msgid "「How did it get here?」"
+msgstr "「Buraya nasıl gelmiş?」"
+
+#. ses: HSAK1_RAD_0960  (Rider)
+#: 花札-normal桜1.ks:24
+msgctxt "page0.5"
+msgid "「Lancer dropped it off. He appeared to be on an errand from Kotomine Kirei.」"
+msgstr "「Lancer bıraktı. Görünüşe göre Kotomine Kirei'nin bir işiyle koşturuyordu.」"
+
+#. ses: HSAK1_SAK_0967  (Sakura)
+#: 花札-normal桜1.ks:28
+msgctxt "page0.6"
+msgid "「He sure does work Lancer hard, doesn't he?」"
+msgstr "「Lancer'ı gerçekten de çok çalıştırıyor, değil mi?」"
+
+#. ses: HSAK1_RAD_0961  (Rider)
+#: 花札-normal桜1.ks:31
+msgctxt "page0.7"
+msgid "「As a fellow Servant, I can only sympathize[line len=2]So what are you going to do, Sakura?」"
+msgstr "「Bir Hizmetkar olarak ona ancak acıyabilirim[line len=2]Peki ne yapacaksın, Sakura?」"
+
+#. ses: HSAK1_SAK_0968  (Sakura)
+#: 花札-normal桜1.ks:34
+msgctxt "page0.8"
+msgid "「Um... They do say it's to achieve happiness... I guess I should go.」"
+msgstr "「Şey... Mutluluğa erişmek içinmiş diyorlar... Galiba gitmeliyim.」"
+
+#. ses: HSAK1_RAD_0962  (Rider)
+#: 花札-normal桜1.ks:38
+msgctxt "page0.9"
+msgid "「Understood. Then let us depart."
+msgstr "「Anlaşıldı. O halde yola çıkalım."
+
+#. ses: HSAK1_RAD_0963  (Rider)
+#: 花札-normal桜1.ks:40
+msgctxt "page0.10"
+msgid "I will use all my strength to secure your victory.」"
+msgstr "Zaferini sağlamak için bütün gücümü kullanacağım.」"
+

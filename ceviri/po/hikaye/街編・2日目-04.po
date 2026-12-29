@@ -1,0 +1,523 @@
+# Fate/hollow ataraxia - 街編・2日目-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・2日目-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・2日目-04.ks:5
+msgctxt "page0.0"
+msgid "On a whim, I drop by the Miyama shopping district."
+msgstr "Aklıma esip Miyama alışveriş caddesine uğruyorum."
+
+#. ses: CTY0204_SHI_025a8  (Shirou)
+#: 街編・2日目-04.ks:8
+msgctxt "page0.1"
+msgid "“...Oh?”"
+msgstr "“...Aa?”"
+
+#: 街編・2日目-04.ks:9
+msgctxt "page0.2"
+msgid "It's Rider. But she doesn't have work today... Something's up."
+msgstr "Rider bu. Ama bugün işi yok ki... Bir şeyler dönüyor."
+
+#. ses: CTY0204_RAD_025a9  (Rider)
+#: 街編・2日目-04.ks:14
+msgctxt "page1.0"
+msgid "...Is she buying something?"
+msgstr "...Bir şey mi satın alıyor?"
+
+#: 街編・2日目-04.ks:16
+msgctxt "page1.1"
+msgid "She furrows her brow as she alternates between looking at the shop's display and the note in her hand."
+msgstr "Kaşlarını çatmış, bir dükkanın vitrinine bir elindeki nota bakıp duruyor."
+
+#. ses: CTY0204_RAD_025aa  (Rider)
+#: 街編・2日目-04.ks:22
+msgctxt "page2.0"
+msgid "“...[line len=3]... *sigh*”"
+msgstr "“...[line len=3]... *of*”"
+
+#: 街編・2日目-04.ks:23
+msgctxt "page2.1"
+msgid "...and lets out a sigh."
+msgstr "...ve iç çekiyor."
+
+#: 街編・2日目-04.ks:24
+msgctxt "page2.2"
+msgid "Even the other shoppers can't help but look a bit concerned about her."
+msgstr "Diğer alışverişçiler bile ona biraz kaygıyla bakmadan edemiyor."
+
+#: 街編・2日目-04.ks:25
+msgctxt "page2.3"
+msgid "At this rate, I have a feeling Rider won't be done with her shopping before sunset."
+msgstr "Böyle giderse Rider'ın alışverişi gün batmadan bitmeyecek gibime geliyor."
+
+#. ses: CTY0204_SHI_025ab  (Shirou)
+#: 街編・2日目-04.ks:29
+msgctxt "page3.0"
+msgid "“Hey, Rider. What's wrong?”"
+msgstr "“Hey, Rider. Ne oldu?”"
+
+#. ses: CTY0204_RAD_025ac  (Rider)
+#: 街編・2日目-04.ks:32
+msgctxt "page3.1"
+msgid "“[line len=3]Shirou!?”"
+msgstr "“[line len=3]Shirou!?”"
+
+#: 街編・2日目-04.ks:33
+msgctxt "page3.2"
+msgid "Looks like the note had taken all of her attention away."
+msgstr "Anlaşılan not bütün dikkatini almış."
+
+#: 街編・2日目-04.ks:34
+msgctxt "page3.3"
+msgid "Considering that Rider always notices me no less than five meters away, being surprised this much is unusual."
+msgstr "Rider'ın beni beş metreden az olmayan mesafeden hep fark ettiği düşünülürse bu kadar şaşırması alışılmadık bir şey."
+
+#. ses: CTY0204_RAD_025ad  (Rider)
+#: 街編・2日目-04.ks:40
+msgctxt "page4.0"
+msgid "“Ah... Are you here shopping, Shirou?”"
+msgstr "“Ah... Alışverişe mi geldiniz, Shirou?”"
+
+#. ses: CTY0204_SHI_025ae  (Shirou)
+#: 街編・2日目-04.ks:42
+msgctxt "page4.1"
+msgid "“Something like that. What about you?”"
+msgstr "“Onun gibi bir şey. Ya sen?”"
+
+#: 街編・2日目-04.ks:43
+msgctxt "page4.2"
+msgid "\"I've been found out\"[line len=3]her dejected expression seems to say."
+msgstr "“Yakalandım”[line len=3]mahzun ifadesi bunu söylüyor gibi."
+
+#: 街編・2日目-04.ks:44
+msgctxt "page4.3"
+msgid "It's hard to imagine the always resolute Rider being this timid."
+msgstr "Her zaman kararlı olan Rider'ın bu kadar ürkek olduğunu hayal etmek zor."
+
+#. ses: CTY0204_RAD_025af  (Rider)
+#: 街編・2日目-04.ks:50
+msgctxt "page5.0"
+msgid "“Shirou, could I ask you a question?”"
+msgstr "“Shirou, size bir soru sorabilir miyim?”"
+
+#. ses: CTY0204_SHI_025b0  (Shirou)
+#: 街編・2日目-04.ks:52
+msgctxt "page5.1"
+msgid "“Hm?”"
+msgstr "“Hm?”"
+
+#. ses: CTY0204_RAD_025b1  (Rider)
+#: 街編・2日目-04.ks:55
+msgctxt "page5.2"
+msgid "“How long have you been watching me?”"
+msgstr "“Beni ne zamandır izliyorsunuz?”"
+
+#. ses: CTY0204_SHI_025b2  (Shirou)
+#: 街編・2日目-04.ks:57
+msgctxt "page5.3"
+msgid "“From a bit earlier, when you were looking at your note, troubled... Could it be that you just aren't very good at shopping?”"
+msgstr "“Az önceden beri, elindeki nota dertli dertli bakarken... Yoksa alışverişte pek iyi değil misin?”"
+
+#: 街編・2日目-04.ks:61
+msgctxt "page6.0"
+msgid "After seeing her in that state, I certainly can't say it's one of her stronger points."
+msgstr "Onu o halde gördükten sonra bunun güçlü yanlarından biri olduğunu hiç söyleyemem."
+
+#: 街編・2日目-04.ks:62
+msgctxt "page6.1"
+msgid "Glancing at me, her shoulders droop again."
+msgstr "Bana bir göz atıp omuzlarını yine düşürüyor."
+
+#. ses: CTY0204_RAD_025b3  (Rider)
+#: 街編・2日目-04.ks:68
+msgctxt "page7.0"
+msgid "“No... Had it been just a lightbulb, things would be simple...”"
+msgstr "“Hayır... Yalnızca bir ampul olsaydı işler kolay olurdu...”"
+
+#: 街編・2日目-04.ks:69
+msgctxt "page7.1"
+msgid "That said, when the light went out in the bathroom the other day, she did go out and get us one with lightning speed. At times of trouble, she can definitely be relied upon."
+msgstr "Bununla birlikte, geçen gün banyonun ışığı söndüğünde gidip bize yıldırım hızıyla bir ampul almıştı. Zor zamanlarda kesinlikle güvenilir biri."
+
+#. ses: CTY0204_SHI_025b4  (Shirou)
+#: 街編・2日目-04.ks:73
+msgctxt "page8.0"
+msgid "“So your weak point is... groceries, perhaps?”"
+msgstr "“Yani zayıf noktan... yiyecek alışverişi mi?”"
+
+#. ses: CTY0204_RAD_025b5  (Rider)
+#: 街編・2日目-04.ks:76
+msgctxt "page8.1"
+msgid "“...Was it that obvious?”"
+msgstr "“...Bu kadar belli miydi?”"
+
+#: 街編・2日目-04.ks:77
+msgctxt "page8.2"
+msgid "She nods dejectedly."
+msgstr "Mahzun mahzun başını sallıyor."
+
+#: 街編・2日目-04.ks:78
+msgctxt "page8.3"
+msgid "Seeing such a beauty hang her head, feelings of guilt overcome me."
+msgstr "Böyle bir güzelin başını öne eğdiğini görmek içimi suçlulukla dolduruyor."
+
+#. ses: CTY0204_SHI_025b6  (Shirou)
+#: 街編・2日目-04.ks:82
+msgctxt "page9.0"
+msgid "“But you do have a list, right?”"
+msgstr "“Ama elinde bir liste var, değil mi?”"
+
+#. ses: CTY0204_RAD_025b7  (Rider)
+#: 街編・2日目-04.ks:85
+msgctxt "page9.1"
+msgid "“Yes, Sakura has kindly made one for me.”"
+msgstr "“Evet, Sakura sağ olsun bana bir tane hazırladı.”"
+
+#: 街編・2日目-04.ks:86
+msgctxt "page9.2"
+msgid "If you have a list from Sakura, the household's Kitchen Authority herself, there should be no difficulties..."
+msgstr "Elinde bizzat evin Mutfak Otoritesi Sakura'dan bir liste varsa zorluk çıkmaması gerekir..."
+
+#. ses: CTY0204_RAD_025b8  (Rider)
+#: 街編・2日目-04.ks:96
+msgctxt "page10.0"
+msgid "“Here it is...”"
+msgstr "“İşte burada...”"
+
+#: 街編・2日目-04.ks:97
+msgctxt "page10.1"
+msgid "Rider shows me her note."
+msgstr "Rider notunu gösteriyor."
+
+#: 街編・2日目-04.ks:98
+msgctxt "page10.2"
+msgid "In Sakura's meticulous handwriting, I see a list containing items such as \"lettuce: 2 heads\" and \"chicken legs\" among other things."
+msgstr "Sakura'nın titiz el yazısıyla, diğer şeylerin yanı sıra “marul: 2 baş” ve “tavuk but” gibi kalemler içeren bir liste görüyorum."
+
+#. ses: CTY0204_SHI_025b9  (Shirou)
+#: 街編・2日目-04.ks:102
+msgctxt "page11.0"
+msgid "“Oh. This should be pretty simple.”"
+msgstr "“Ha. Bu epey basit olmalı.”"
+
+#. ses: CTY0204_RAD_025ba  (Rider)
+#: 街編・2日目-04.ks:105
+msgctxt "page11.1"
+msgid "“It may be for you, being able to cook by yourself."
+msgstr "“Sizin için öyle olabilir, kendi başınıza yemek yapabildiğiniz için."
+
+#. ses: CTY0204_RAD_025bb  (Rider)
+#: 街編・2日目-04.ks:108
+msgctxt "page11.2"
+msgid "But for someone as inexperienced as I, this is just too vague.”"
+msgstr "Ama benim kadar tecrübesiz biri için bu fazlasıyla belirsiz.”"
+
+#: 街編・2日目-04.ks:110
+msgctxt "page11.3"
+msgid "She lost me."
+msgstr "Burada koptum."
+
+#. ses: CTY0204_RAD_025bc  (Rider)
+#: 街編・2日目-04.ks:118
+msgctxt "page12.0"
+msgid "“...Let me see. For example, tomatoes, over there.”"
+msgstr "“...Bakın. Mesela şuradaki domatesler.”"
+
+#: 街編・2日目-04.ks:119
+msgctxt "page12.1"
+msgid "Looking in the direction Rider is pointing, I see a bunch of bright-red tomatoes, 3 for 312 or 6 for 530 yen."
+msgstr "Rider'ın gösterdiği yöne bakınca bir yığın kıpkırmızı domates görüyorum: 3 tanesi 312 ya da 6 tanesi 530 yen."
+
+#: 街編・2日目-04.ks:120
+msgctxt "page12.2"
+msgid "...I guess I'd go for six. Any less than that and it won't be enough even for a salad... Ah, wait."
+msgstr "...Ben altılıyı alırdım herhalde. Bundan azı salataya bile yetmez... Ah, dur."
+
+#. ses: CTY0204_RAD_025bd  (Rider)
+#: 街編・2日目-04.ks:125
+msgctxt "page13.0"
+msgid "“They come from different places and with different prices. As a result, it is difficult for me to select the ones that would satisfy Sakura's expectations.”"
+msgstr "“Farklı yerlerden geliyorlar ve fiyatları da farklı. Bu yüzden Sakura'nın beklentilerini karşılayacak olanları seçmek benim için zor.”"
+
+#. ses: CTY0204_SHI_025be  (Shirou)
+#: 街編・2日目-04.ks:127
+msgctxt "page13.1"
+msgid "“...Why not just get the ones with the cheapest unit price?”"
+msgstr "“...Birim fiyatı en ucuz olanları alsan ya?”"
+
+#: 街編・2日目-04.ks:128
+msgctxt "page13.2"
+msgid "Our household isn't that picky about tomatoes."
+msgstr "Bizim ev domates konusunda o kadar seçici değil."
+
+#: 街編・2日目-04.ks:129
+msgctxt "page13.3"
+msgid "Tohsaka might have an opinion about it, but Sakura certainly wouldn't."
+msgstr "Tohsaka'nın bir fikri olabilir ama Sakura'nın kesinlikle olmazdı."
+
+#. ses: CTY0204_RAD_025bf  (Rider)
+#: 街編・2日目-04.ks:135
+msgctxt "page14.0"
+msgid "“If it is tomatoes and lettuce I can manage. But when it comes to potatoes, there is Irish cobbler and May Queen. I am at my wit's end trying to choose the type suitable for cooking.”"
+msgstr "“Domatesle marulu halledebilirim. Ama iş patatese gelince Irish Cobbler var, May Queen var. Yemeğe uygun olanı seçmeye çalışırken aklım tamamen karışıyor.”"
+
+#. ses: CTY0204_RAD_025c0  (Rider)
+#: 街編・2日目-04.ks:141
+msgctxt "page15.0"
+msgid "“And with meat, there is domestic and foreign-produced. But within domestic, there are various brands of Japanese beef. Finally, there is a large range of prices per gram, on sale or not. The number of choices astounds me.”"
+msgstr "“Ette de yerli ve ithal olanı var. Yerlinin içinde de çeşit çeşit Japon sığır eti markası. Son olarak da indirimli olsun olmasın gram fiyatı açısından geniş bir yelpaze. Seçenek sayısı beni hayrete düşürüyor.”"
+
+#. ses: CTY0204_SHI_025c1  (Shirou)
+#: 街編・2日目-04.ks:143
+msgctxt "page15.1"
+msgid "“...I see. I understand the problem now.”"
+msgstr "“...Anlıyorum. Sorunu şimdi kavradım.”"
+
+#: 街編・2日目-04.ks:144
+msgctxt "page15.2"
+msgid "In other words, creating a shopping strategy is difficult without a vision of the meal."
+msgstr "Yani yemeğin ne olacağını düşünmeden alışveriş stratejisi kurmak zor."
+
+#: 街編・2日目-04.ks:154
+msgctxt "page16.0"
+msgid "Like, today we'll have a steak, or maybe a stew."
+msgstr "Mesela bugün biftek yiyeceğiz, ya da belki yahni gibi."
+
+#: 街編・2日目-04.ks:155
+msgctxt "page16.1"
+msgid "For kitchen commanders like Sakura and me, changing and following the new strategy on the spot is easy. But for the rank and file combatants like Rider, deciphering the commanding officer's intentions can cause a great deal of anxiety."
+msgstr "Sakura'yla benim gibi mutfak komutanları için yeni stratejiyi anında değiştirip uygulamak kolay. Ama Rider gibi sıradan erler için komutanın niyetini çözmek büyük bir kaygıya yol açabiliyor."
+
+#. ses: CTY0204_RAD_025c2  (Rider)
+#: 街編・2日目-04.ks:163
+msgctxt "page17.0"
+msgid "“I am grateful for your understanding, Shirou.”"
+msgstr "“Anlayışınız için minnettarım, Shirou.”"
+
+#. ses: CTY0204_SHI_025c3  (Shirou)
+#: 街編・2日目-04.ks:165
+msgctxt "page17.1"
+msgid "“It seems you're having a hard time in a lot of ways, huh? Ah, but you know...”"
+msgstr "“Galiba birçok açıdan zorlanıyorsun, ha? Ah, ama biliyorsun...”"
+
+#: 街編・2日目-04.ks:166
+msgctxt "page17.2"
+msgid "I've just remembered about the other Servant in our household."
+msgstr "Evimizdeki diğer Hizmetkar aklıma geldi."
+
+#: 街編・2日目-04.ks:167
+msgctxt "page17.3"
+msgid "She also goes shopping quite often, yet I don't recall hearing anything of the sort from her."
+msgstr "O da sık sık alışverişe gider ama ondan böyle bir şey duyduğumu hatırlamıyorum."
+
+#. ses: CTY0204_SHI_025c4  (Shirou)
+#: 街編・2日目-04.ks:171
+msgctxt "page18.0"
+msgid "“Saber doesn't seem to have any problems with grocery shopping, does she?”"
+msgstr "“Saber yiyecek alışverişinde hiç sorun yaşamıyor gibi, değil mi?”"
+
+#. ses: CTY0204_RAD_025c5  (Rider)
+#: 街編・2日目-04.ks:174
+msgctxt "page18.1"
+msgid "“...Pardon me, but there is one big difference between us.”"
+msgstr "“...Kusura bakmayın ama aramızda büyük bir fark var.”"
+
+#. ses: CTY0204_SHI_025c6  (Shirou)
+#: 街編・2日目-04.ks:176
+msgctxt "page18.2"
+msgid "“What kind of a difference?”"
+msgstr "“Ne gibi bir fark?”"
+
+#. ses: CTY0204_RAD_025c7  (Rider)
+#: 街編・2日目-04.ks:182
+msgctxt "page19.0"
+msgid "“She has a truly voracious appetite. Therefore, she makes shopping decisions on an entirely different level."
+msgstr "“Onun gerçekten doymak bilmez bir iştahı var. Bu yüzden alışveriş kararlarını bambaşka bir düzeyde veriyor."
+
+#. ses: CTY0204_RAD_025c8  (Rider)
+#: 街編・2日目-04.ks:185
+msgctxt "page19.1"
+msgid "[line len=3]That is, she is able to choose the foods that look most delicious.”"
+msgstr "[line len=3]Yani en lezzetli görünen yiyecekleri seçebiliyor.”"
+
+#. ses: CTY0204_SHI_025c9  (Shirou)
+#: 街編・2日目-04.ks:187
+msgctxt "page19.2"
+msgid "“Yeah[line len=3]”"
+msgstr "“Evet[line len=3]”"
+
+#: 街編・2日目-04.ks:189
+msgctxt "page19.3"
+msgid "Simple is best."
+msgstr "Basit olan en iyisidir."
+
+#: 街編・2日目-04.ks:190
+msgctxt "page19.4"
+msgid "That's right, Saber possesses a very straightforward kind of grace."
+msgstr "Doğru, Saber'ın gayet dosdoğru bir zarafeti var."
+
+#: 街編・2日目-04.ks:191
+msgctxt "page19.5"
+msgid "Of course, that includes the \"nevermind the cost\" type of grace, as well."
+msgstr "Elbette buna “bedeli boş ver” türünden zarafet de dahil."
+
+#. ses: CTY0204_SHI_025ca  (Shirou)
+#: 街編・2日目-04.ks:195
+msgctxt "page20.0"
+msgid "“...I guess I'll ask Sakura to make a more specific list next time.”"
+msgstr "“...Galiba bir dahaki sefere Sakura'dan daha ayrıntılı bir liste isteyeceğim.”"
+
+#. ses: CTY0204_RAD_025cb  (Rider)
+#: 街編・2日目-04.ks:198
+msgctxt "page20.1"
+msgid "“I have received such a list once, but a different problem arose...”"
+msgstr "“Bir keresinde öyle bir liste almıştım ama başka bir sorun çıktı...”"
+
+#: 街編・2日目-04.ks:201
+msgctxt "page21.0"
+msgid "Most likely, Rider became worried that she might be buying something different from the list's specifications."
+msgstr "Büyük ihtimalle Rider listede belirtilenden farklı bir şey almaktan endişelenmiştir."
+
+#: 街編・2日目-04.ks:202
+msgctxt "page21.1"
+msgid "No, this problem needs a more drastic solution."
+msgstr "Yok, bu soruna daha köklü bir çözüm lazım."
+
+#. ses: CTY0204_SHI_025cc  (Shirou)
+#: 街編・2日目-04.ks:206
+msgctxt "page22.0"
+msgid "“You should also remember what the planned menu is. Then you'll be able to come up with your own decisions.”"
+msgstr "“Planlanan menünün ne olduğunu da aklında tutmalısın. O zaman kendi kararlarını verebilirsin.”"
+
+#. ses: CTY0204_RAD_025cd  (Rider)
+#: 街編・2日目-04.ks:209
+msgctxt "page22.1"
+msgid "“I am but a beginner, with no confidence in my sense of taste, unable to match up to you two. Despite the fact that Sakura tells me that I have to...”"
+msgstr "“Ben daha yeni başlayan biriyim; damak zevkime güvenmiyorum, ikinize yetişemem. Sakura bana mecbur olduğumu söylese de...”"
+
+#: 街編・2日目-04.ks:212
+msgctxt "page23.0"
+msgid "That would be Sakura's sympathy for a fellow woman, definitely."
+msgstr "Bu kesinlikle Sakura'nın hemcinsine duyduğu şefkat."
+
+#: 街編・2日目-04.ks:213
+msgctxt "page23.1"
+msgid "No matter how much I tell Rider to improve her cooking skills, my words simply don't have enough persuasive power to produce any result."
+msgstr "Rider'a yemek yapma becerisini geliştirmesini ne kadar söylersem söyleyeyim, sözlerim bir sonuç verecek kadar ikna edici olmuyor."
+
+#. ses: CTY0204_SHI_025ce  (Shirou)
+#: 街編・2日目-04.ks:217
+msgctxt "page24.0"
+msgid "“...Alright."
+msgstr "“...Pekala."
+
+#. ses: CTY0204_SHI_025cf  (Shirou)
+#: 街編・2日目-04.ks:219
+msgctxt "page24.1"
+msgid "I have some time to spare, so let's forget about the menu for now, I'll just accompany you for a while.”"
+msgstr "Biraz boş vaktim var, o yüzden menüyü şimdilik unutalım, bir süre sana eşlik edeyim.”"
+
+#. ses: CTY0204_RAD_025d0  (Rider)
+#: 街編・2日目-04.ks:222
+msgctxt "page24.2"
+msgid "“...Is that really okay, Shirou?”"
+msgstr "“...Bu sahiden sorun olmaz mı, Shirou?”"
+
+#. ses: CTY0204_SHI_025d1  (Shirou)
+#: 街編・2日目-04.ks:224
+msgctxt "page24.3"
+msgid "“Yeah. I could use some things for the fridge too, so it's better to get it all done together rather than each on our own.”"
+msgstr "“Olmaz. Buzdolabı için bana da bir iki şey lazım, ayrı ayrı yapmaktansa hepsini birlikte halletmek daha iyi.”"
+
+#: 街編・2日目-04.ks:227
+msgctxt "page25.0"
+msgid "And as we do so, I can teach her some of the finer shopping techniques."
+msgstr "Bunu yaparken ona alışverişin ince tekniklerinden birkaçını da öğretebilirim."
+
+#: 街編・2日目-04.ks:228
+msgctxt "page25.1"
+msgid "Like choosing vegetables, meat, the right time to look for special sales, there are a lot of small tricks that make life easier."
+msgstr "Sebze ve et seçmek, özel indirimlere bakmanın doğru zamanı gibi, hayatı kolaylaştıran bir sürü küçük püf noktası var."
+
+#. ses: CTY0204_RAD_025d2  (Rider)
+#: 街編・2日目-04.ks:234
+msgctxt "page26.0"
+msgid "“[line len=3]That is a great help. You have my gratitude, Shirou.”"
+msgstr "“[line len=3]Bu büyük bir yardım. Size minnettarım, Shirou.”"
+
+#: 街編・2日目-04.ks:235
+msgctxt "page26.1"
+msgid "Straightening up her back, she bows politely."
+msgstr "Sırtını dikleştirip kibarca eğiliyor."
+
+#. ses: CTY0204_RAD_025d3  (Rider)
+#: 街編・2日目-04.ks:241
+msgctxt "page27.0"
+msgid "“Some day, I will have the privilege of repaying this favor to you.”"
+msgstr "“Bir gün bu iyiliğinizin karşılığını verme şerefine nail olacağım.”"
+
+#. ses: CTY0204_SHI_025d4  (Shirou)
+#: 街編・2日目-04.ks:243
+msgctxt "page27.1"
+msgid "“There's no need to go overboard, it's just grocery shopping...”"
+msgstr "“O kadar abartmaya gerek yok, altı üstü yiyecek alışverişi...”"
+
+#: 街編・2日目-04.ks:244
+msgctxt "page27.2"
+msgid "...I'm feeling slightly embarrassed."
+msgstr "...Biraz utanıyorum."
+
+#: 街編・2日目-04.ks:245
+msgctxt "page27.3"
+msgid "Having Rider suddenly become timid and rely on me is extremely rare, after all."
+msgstr "Ne de olsa Rider'ın birden ürkekleşip bana güvenmesi son derece nadir."
+
+#. ses: CTY0204_RAD_025d5  (Rider)
+#: 街編・2日目-04.ks:251
+msgctxt "page28.0"
+msgid "“...What is wrong? Your face is red, Shirou.”"
+msgstr "“...Ne oldu? Yüzünüz kızardı, Shirou.”"
+
+#. ses: CTY0204_SHI_025d6  (Shirou)
+#: 街編・2日目-04.ks:253
+msgctxt "page28.1"
+msgid "“I-It's nothing.”"
+msgstr "“Y-Yok bir şey.”"
+
+#. ses: CTY0204_RAD_025d7  (Rider)
+#: 街編・2日目-04.ks:256
+msgctxt "page28.2"
+msgid "“Could it be that this is the same kind of face you have while shopping together with Sakura?”"
+msgstr "“Yoksa Sakura'yla birlikte alışveriş yaparken de yüzünüz böyle mi oluyor?”"
+
+#. ses: CTY0204_SHI_025d8  (Shirou)
+#: 街編・2日目-04.ks:258
+msgctxt "page28.3"
+msgid "“I'm telling you, it's nothing, [waitvoice time=2200][shock vmax=20 time=400 count=-3]really!”"
+msgstr "“Diyorum ya, bir şey yok, [waitvoice time=2200][shock vmax=20 time=400 count=-3]gerçekten!”"
+
+#. ses: CTY0204_RAD_025d9  (Rider)
+#: 街編・2日目-04.ks:264
+msgctxt "page29.0"
+msgid "“...That is good..."
+msgstr "“...Bu iyi..."
+
+#. ses: CTY0204_RAD_025da  (Rider)
+#: 街編・2日目-04.ks:266
+msgctxt "page29.1"
+msgid "Then let us take care of this task, starting from the closest one. First, the vegetables...”"
+msgstr "O halde en yakındakinden başlayarak şu işi halledelim. Önce sebzeler...”"
+
+#. ses: CTY0204_SHI_025db  (Shirou)
+#: 街編・2日目-04.ks:268
+msgctxt "page29.2"
+msgid "“Right[line len=3]step by step.”"
+msgstr "“Evet[line len=3]adım adım.”"
+

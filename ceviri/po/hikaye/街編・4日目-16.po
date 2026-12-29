@@ -1,0 +1,1303 @@
+# Fate/hollow ataraxia - 街編・4日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・4日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・4日目-16.ks:5
+msgctxt "page0.0"
+msgid "I finally made it to the shopping district."
+msgstr "Sonunda alışveriş caddesine vardım."
+
+#: 街編・4日目-16.ks:6
+msgctxt "page0.1"
+msgid "It's a little early for lunch preparations, but I walk around, looking for any big sales, and..."
+msgstr "Öğle hazırlığı için biraz erken ama büyük bir indirim var mı diye dolaşıyorum ve..."
+
+#: 街編・4日目-16.ks:7
+msgctxt "page0.2"
+msgid "Suddenly, I see Sakura."
+msgstr "Birden Sakura'yı görüyorum."
+
+#: 街編・4日目-16.ks:9
+msgctxt "page0.3"
+msgid "Oh, this is great. We can talk about today's menu[line len=3]"
+msgstr "Aa, harika oldu. Bugünün menüsünü konuşabili[line len=3]"
+
+#. ses: CTY0416_SHI_02fdc  (Shirou)
+#: 街編・4日目-16.ks:14
+msgctxt "page1.0"
+msgid "“......Eh?”"
+msgstr "“......He?”"
+
+#: 街編・4日目-16.ks:15
+msgctxt "page1.1"
+msgid "I stop and take a good look at her companion."
+msgstr "Durup yanındakine iyice bakıyorum."
+
+#: 街編・4日目-16.ks:16
+msgctxt "page1.2"
+msgid "There's no mistake."
+msgstr "Yanılmıyorum."
+
+#: 街編・4日目-16.ks:17
+msgctxt "page1.3"
+msgid "...A Caster-Sakura duo, huh?"
+msgstr "...Caster'la Sakura ikilisi mi?"
+
+#: 街編・4日目-16.ks:18
+msgctxt "page1.4"
+msgid "I've seen her around lately, but it's rather unusual for someone to accompany her."
+msgstr "Caster'ı son zamanlarda ortalıkta görüyorum ama birinin ona eşlik etmesi epey nadir."
+
+#. ses: CTY0416_SAK_02fdd  (Sakura)
+#: 街編・4日目-16.ks:24
+msgctxt "page2.0"
+msgid "“Ah, Senpai!”"
+msgstr "“Aa, Senpai!”"
+
+#: 街編・4日目-16.ks:25
+msgctxt "page2.1"
+msgid "Sakura turns around and calls over happily."
+msgstr "Sakura arkasını dönüp neşeyle sesleniyor."
+
+#. ses: CTY0416_CAS_02fde  (Caster)
+#: 街編・4日目-16.ks:28
+msgctxt "page2.2"
+msgid "“Oh my. Emiya-kun, isn't it? Good day to you.”"
+msgstr "“Vay, Emiya-kun değil mi? İyi günler.”"
+
+#: 街編・4日目-16.ks:34
+msgctxt "page3.0"
+msgid "[line len=3]None of that \"boy\" business."
+msgstr "[line len=3]O “evlat” muhabbeti yok."
+
+#: 街編・4日目-16.ks:35
+msgctxt "page3.1"
+msgid "That in and of itself is weird, but she's also standing next to Sakura and smiling happily."
+msgstr "Bu kendi başına tuhaf ama üstüne bir de Sakura'nın yanında durmuş mutlu mutlu gülümsüyor."
+
+#: 街編・4日目-16.ks:36
+msgctxt "page3.2"
+msgid "A cataclysm, or a perhaps chance granted by the heavens?"
+msgstr "Bir felaket mi, yoksa göklerin bahşettiği bir fırsat mı?"
+
+#. ses: CTY0416_SHI_02fdf  (Shirou)
+#: 街編・4日目-16.ks:43
+msgctxt "page4.0"
+msgid "“Hello. You know Caster, Sakura?”"
+msgstr "“Merhaba. Caster'ı tanıyor musun, Sakura?”"
+
+#. ses: CTY0416_SAK_02fe0  (Sakura)
+#: 街編・4日目-16.ks:46
+msgctxt "page4.1"
+msgid "“Oh? You've met her before, Senpai?"
+msgstr "“Aa? Daha önce tanıştınız mı, Senpai?"
+
+#. ses: CTY0416_SAK_02fe1  (Sakura)
+#: 街編・4日目-16.ks:48
+msgctxt "page4.2"
+msgid "Ah, it's because she's staying at Ryuudou-senpai's house. That makes sense.”"
+msgstr "Ha, Ryuudou-senpai'nin evinde kaldığı için. Mantıklı.”"
+
+#. ses: CTY0416_CAS_02fe2  (Caster)
+#: 街編・4日目-16.ks:54
+msgctxt "page5.0"
+msgid "“I suppose I don't need to introduce myself."
+msgstr "“Kendimi tanıtmama gerek yok herhalde."
+
+#. ses: CTY0416_CAS_02fe3  (Caster)
+#: 街編・4日目-16.ks:56
+msgctxt "page5.1"
+msgid "Hello, Emiya-kun. I'm friends with Matou-san.”"
+msgstr "Merhaba, Emiya-kun. Matou-san'la arkadaşız.”"
+
+#. ses: CTY0416_SAK_02fe4  (Sakura)
+#: 街編・4日目-16.ks:59
+msgctxt "page5.2"
+msgid "“Senpai takes care of me at his home.”"
+msgstr "“Senpai'nin evinde bana bakıyorlar.”"
+
+#. ses: CTY0416_CAS_02fe5  (Caster)
+#: 街編・4日目-16.ks:62
+msgctxt "page5.3"
+msgid "“Yes. We are both in a rather similar situation,[waitvoice time=2842][chgfg textoff=0 time=300 storage=キャスター私服01c(中)] and we just had a little chat.”"
+msgstr "“Evet. İkimizin de durumu epey benzer,[waitvoice time=2842][chgfg textoff=0 time=300 storage=キャスター私服01c(中)] biraz sohbet ettik işte.”"
+
+#. ses: CTY0416_SHI_02fe6  (Shirou)
+#: 街編・4日目-16.ks:69
+msgctxt "page6.0"
+msgid "I gulp down the retort welling up in my throat."
+msgstr "Boğazımda kabaran lafı yutuyorum."
+
+#: 街編・4日目-16.ks:70
+msgctxt "page6.1"
+msgid "This Caster is not the Caster I know."
+msgstr "Bu Caster, benim tanıdığım Caster değil."
+
+#: 街編・4日目-16.ks:71
+msgctxt "page6.2"
+msgid "No matter how one looks at it, she's a well educated woman and a perfect, beautiful wife."
+msgstr "Nereden bakarsan bak, o iyi eğitimli bir kadın ve kusursuz, güzel bir eş."
+
+#: 街編・4日目-16.ks:73
+msgctxt "page6.3"
+msgid "Well, this is a truly unbelievable situation."
+msgstr "Vallahi, gerçekten akıl almaz bir durum."
+
+#. ses: CTY0416_SHI_02fe7  (Shirou)
+#: 街編・4日目-16.ks:80
+msgctxt "page7.0"
+msgid "“...Um, excuse me."
+msgstr "“...Şey, affedersiniz."
+
+#. ses: CTY0416_SHI_02fe8  (Shirou)
+#: 街編・4日目-16.ks:82
+msgctxt "page7.1"
+msgid "I have a small question, if you will... How did you two get to know each other?”"
+msgstr "Küçük bir sorum olacak... İkiniz nasıl tanıştınız?”"
+
+#: 街編・4日目-16.ks:84
+msgctxt "page7.2"
+msgid "The extreme shock made me go into news reporter mode."
+msgstr "Aşırı şok beni haber muhabiri moduna soktu."
+
+#. ses: CTY0416_SAK_02fe9  (Sakura)
+#: 街編・4日目-16.ks:87
+msgctxt "page7.3"
+msgid "“Right, you see...!”"
+msgstr "“Ha, şöyle oldu...!”"
+
+#. ses: CTY0416_RAN_02fea  (Lancer)
+#: 街編・4日目-16.ks:97
+msgctxt "page8.0"
+msgid "“Ah, what a cute young lady."
+msgstr "“Ah, ne tatlı bir genç hanım."
+
+#. ses: CTY0416_RAN_02feb  (Lancer)
+#: 街編・4日目-16.ks:99
+msgctxt "page8.1"
+msgid "What was it called nowadays? A maid? Anyway, being a family-oriented woman is great."
+msgstr "Bugünlerde ne diyorlardı? Hizmetçi mi? Neyse, aileye düşkün bir kadın olmak harika bir şey."
+
+#. ses: CTY0416_RAN_02fec  (Lancer)
+#: 街編・4日目-16.ks:101
+msgctxt "page8.2"
+msgid "So, what do ya say? If you're done shopping, why don't we hang out? I'll carry your stuff and all.”"
+msgstr "Ee, ne diyorsun? Alışverişin bittiyse biraz takılalım mı? Poşetlerini ben taşırım.”"
+
+#. ses: CTY0416_SAK_02fed  (Sakura)
+#: 街編・4日目-16.ks:107
+msgctxt "page9.0"
+msgid "“Eh, um, t-that's...”"
+msgstr "“Eh, şey, ö-öyle...”"
+
+#. ses: CTY0416_RAN_02fee  (Lancer)
+#: 街編・4日目-16.ks:109
+msgctxt "page9.1"
+msgid "“Don't be so scared. I ain't gonna run away with your groceries and eat them. I just like to enjoy life when I can, that's all. You'll have a sweet time, won't be bored, and you won't regre[line len=3]”"
+msgstr "“Bu kadar korkma. Aldıklarını kaçırıp yiyecek değilim. Sadece fırsat bulunca hayatın tadını çıkarmayı severim, o kadar. Tatlı vakit geçirirsin, sıkılmazsın ve pişman olma[line len=3]”"
+
+#. ses: CTY0416_CAS_02fef  (Caster)
+#: 街編・4日目-16.ks:131
+msgctxt "page10.0"
+msgid "“Hold on a second, you mongrel![rf]"
+msgstr "“Dur bakalım, seni melez![rf]"
+
+#. ses: CTY0416_CAS_02ff0  (Caster)
+#: 街編・4日目-16.ks:135
+msgctxt "page10.1"
+msgid "THIS IS EVERYONE'S MOUNT MIYAMA SHOPPING DISTRICT! I cannot allow selfish and conceited behavior here, not even if the ch[ruby text=\"  heavens\"]urch permits it!”"
+msgstr "BURASI HERKESİN MİYAMA DAĞI ÇARŞISI! Burada bencil ve kibirli davranışlara izin veremem, kil[ruby text=\"  gökler\"]ise izin verse bile!”"
+
+#. ses: CTY0416_RAN_02ff1  (Lancer)
+#: 街編・4日目-16.ks:141
+msgctxt "page11.0"
+msgid "“Geh[line len=3]It's the witch from the mountain."
+msgstr "“Iyy[line len=3]Dağdaki cadı."
+
+#. ses: CTY0416_RAN_02ff2  (Lancer)
+#: 街編・4日目-16.ks:143
+msgctxt "page11.1"
+msgid "Piss off. I was talking to the lady, the YOUNG lady."
+msgstr "Defol. Ben hanımla konuşuyordum, GENÇ hanımla."
+
+#. ses: CTY0416_RAN_02ff3  (Lancer)
+#: 街編・4日目-16.ks:145
+msgctxt "page11.2"
+msgid "Understood? Not some old hag with no children. Take your mackerel and flounder and get your ass outta here!”"
+msgstr "Anladın mı? Çocuksuz yaşlı bir kocakarıyla değil. Uskumrunla pisi balığını al da defol git buradan!”"
+
+#. ses: CTY0416_CAS_02ff4  (Caster)
+#: 街編・4日目-16.ks:148
+msgctxt "page11.3"
+msgid "“Old... hag?”"
+msgstr "“Yaşlı... kocakarı mı?”"
+
+#. ses: CTY0416_CAS_02ff5  (Caster)
+#: 街編・4日目-16.ks:156
+msgctxt "page12.0"
+msgid "“Hohohoho. I didn't quite get what you said, Lancer. Would you like to say that one more time?"
+msgstr "“Hohohoho. Ne dediğini pek anlayamadım, Lancer. Bir daha söylemek ister misin?"
+
+#. ses: CTY0416_CAS_02ff6  (Caster)
+#: 街編・4日目-16.ks:158
+msgctxt "page12.1"
+msgid "Just so I won't need to hold back. I'll make sure you're rolling around on the grill like the worthless hotdog you are!”"
+msgstr "Sırf kendimi tutmama gerek kalmasın diye. Seni beş para etmez bir sosis gibi ızgarada yuvarlandırırım!”"
+
+#. ses: CTY0416_RAN_02ff7  (Lancer)
+#: 街編・4日目-16.ks:165
+msgctxt "page13.0"
+msgid "“You dumbass, what are you doing!? Learn to recognize where you are and what you're allowed to do there!”"
+msgstr "“Salak karı, ne yapıyorsun!? Nerede olduğunu ve orada neye izin olduğunu öğren!”"
+
+#. ses: CTY0416_CAS_02ff8  (Caster)
+#: 街編・4日目-16.ks:167
+msgctxt "page13.1"
+msgid "“Come to think of it."
+msgstr "“Şimdi düşündüm de."
+
+#. ses: CTY0416_CAS_02ff9  (Caster)
+#: 街編・4日目-16.ks:169
+msgctxt "page13.2"
+msgid "I am a customer, and you are, what, a clerk at a fish market? You should learn how to put a smile on your face to greet customers even if it doesn't suit you.”"
+msgstr "Ben müşteriyim, sen ise neydi, balıkçı tezgahtarı mı? Yakışmasa da müşterileri selamlamak için yüzüne gülümseme takmayı öğrenmelisin.”"
+
+#. ses: CTY0416_RAN_02ffa  (Lancer)
+#: 街編・4日目-16.ks:184
+msgctxt "page14.0"
+msgid "“Keh! Somehow the damn vixen managed to get used to shopping[line len=3]Dammit, today's really not my day!"
+msgstr "“Keh! Lanet tilki bir şekilde alışveriş yapmayı öğrenmiş[line len=3]Kahretsin, bugün cidden günüm değil!"
+
+#. ses: CTY0416_RAN_02ffb  (Lancer)
+#: 街編・4日目-16.ks:186
+msgctxt "page14.1"
+msgid "Screw this, I can't afford to get fired here toooo!”"
+msgstr "Boş ver, burada da kovulmayı göze alamaaaam!”"
+
+#. ses: CTY0416_CAS_02ffc  (Caster)
+#: 街編・4日目-16.ks:188
+msgctxt "page14.2"
+msgid "“Hehehe, you are unwise, Lancer."
+msgstr "“Hehehe, akılsızlık ediyorsun, Lancer."
+
+#. ses: CTY0416_CAS_02ffd  (Caster)
+#: 街編・4日目-16.ks:190
+msgctxt "page14.3"
+msgid "A shopping district is the housewives' domain, better believe it...!”"
+msgstr "Alışveriş caddesi ev hanımlarının sahasıdır, inan bana...!”"
+
+#. ses: CTY0416_CAS_02ffe  (Caster)
+#: 街編・4日目-16.ks:196
+msgctxt "page15.0"
+msgid "“...Well."
+msgstr "“...Neyse."
+
+#. ses: CTY0416_CAS_02fff  (Caster)
+#: 街編・4日目-16.ks:198
+msgctxt "page15.1"
+msgid "I'm sorry for all the ruckus, young lady. Perhaps I should not have intervened?”"
+msgstr "Bunca gürültü için kusura bakma, genç hanım. Belki de karışmamalıydım?”"
+
+#. ses: CTY0416_SAK_03000  (Sakura)
+#: 街編・4日目-16.ks:203
+msgctxt "page15.2"
+msgid "“Ah, n-no, thank you!"
+msgstr "“Ah, h-hayır, teşekkür ederim!"
+
+#. ses: CTY0416_SAK_03001  (Sakura)
+#: 街編・4日目-16.ks:206
+msgctxt "page15.3"
+msgid "Um, if you don't mind me asking, what's your name[line len=3]”"
+msgstr "Şey, sormamda sakınca yoksa adınız ne[line len=3]”"
+
+#. ses: CTY0416_SAK_03002  (Sakura)
+#: 街編・4日目-16.ks:215
+msgctxt "page16.0"
+msgid "“...And with that we became friends, see?”"
+msgstr "“...Ve böylece arkadaş olduk, gördün mü?”"
+
+#. ses: CTY0416_SHI_03003  (Shirou)
+#: 街編・4日目-16.ks:217
+msgctxt "page16.1"
+msgid "“Caster, do you mind, for a moment...?”"
+msgstr "“Caster, bir dakika gelir misin...?”"
+
+#: 街編・4日目-16.ks:220
+msgctxt "page16.2"
+msgid "I motion Caster over to the side."
+msgstr "Caster'ı kenara çağırıyorum."
+
+#. ses: CTY0416_SHI_03004  (Shirou)
+#: 街編・4日目-16.ks:224
+msgctxt "page17.0"
+msgid "“Hey, what's going on? I'm thankful you helped Sakura, but... you're not planning something again, are you?”"
+msgstr "“Hey, neler oluyor? Sakura'ya yardım ettiğin için minnettarım ama... yine bir şeyler çevirmiyorsun, değil mi?”"
+
+#. ses: CTY0416_CAS_03005  (Caster)
+#: 街編・4日目-16.ks:227
+msgctxt "page17.1"
+msgid "“Do not worry. I have no other intentions. I just didn't like Lancer's reckless behavior here."
+msgstr "“Endişelenme. Başka bir niyetim yok. Sadece Lancer'ın buradaki pervasız davranışından hoşlanmadım."
+
+#. ses: CTY0416_CAS_03006  (Caster)
+#: 街編・4日目-16.ks:230
+msgctxt "page17.2"
+msgid "Men like him have always annoyed me.”"
+msgstr "Onun gibi erkekler her zaman sinirimi bozmuştur.”"
+
+#: 街編・4日目-16.ks:232
+msgctxt "page17.3"
+msgid "She curves her lips into a beautiful smile."
+msgstr "Dudakları güzel bir gülümsemeyle kıvrılıyor."
+
+#: 街編・4日目-16.ks:233
+msgctxt "page17.4"
+msgid "It doesn't look like this elegant newlywed wife is lying."
+msgstr "Bu zarif, yeni evli eş yalan söylüyor gibi görünmüyor."
+
+#. ses: CTY0416_CAS_03007  (Caster)
+#: 街編・4日目-16.ks:239
+msgctxt "page18.0"
+msgid "“And Matou-san is Souichirou-sama's student."
+msgstr "“Hem Matou-san Souichirou-sama'nın öğrencisi."
+
+#. ses: CTY0416_CAS_03008  (Caster)
+#: 街編・4日目-16.ks:241
+msgctxt "page18.1"
+msgid "She's been kind enough to tell me a lot about the school.”"
+msgstr "Sağ olsun okul hakkında bana pek çok şey anlattı.”"
+
+#. ses: CTY0416_SHI_03009  (Shirou)
+#: 街編・4日目-16.ks:243
+msgctxt "page18.2"
+msgid "“...Oh? So Issei doesn't talk about stuff like that?”"
+msgstr "“...Ya? Issei bu tür şeylerden bahsetmiyor mu?”"
+
+#. ses: CTY0416_CAS_0300a  (Caster)
+#: 街編・4日目-16.ks:249
+msgctxt "page19.0"
+msgid "“He... Well, he's kind of a brother-in-law to Souichirou-sama, and I wouldn't mind if we were a little closer...”"
+msgstr "“O... Valla o Souichirou-sama'nın bir nevi kayınbiraderi ve biraz daha yakın olsak hiç itirazım olmazdı...”"
+
+#. ses: CTY0416_SAK_0300b  (Sakura)
+#: 街編・4日目-16.ks:252
+msgctxt "page19.1"
+msgid "“Then if you marry Kuzuki-sensei, you'll be Ryuudou-senpai's sister-in-law!”"
+msgstr "“O zaman Kuzuki-sensei'yle evlenirseniz Ryuudou-senpai'nin yengesi olursunuz!”"
+
+#: 街編・4日目-16.ks:253
+msgctxt "page19.2"
+msgid "Wow... Issei's misfortune with women seems to never cease!"
+msgstr "Vay... Issei'nin kadınlarla olan talihsizliği bitmek bilmiyor!"
+
+#. ses: CTY0416_SAK_0300c  (Sakura)
+#: 街編・4日目-16.ks:259
+msgctxt "page20.0"
+msgid "“You'll become less reserved with each other after that."
+msgstr "“Ondan sonra birbirinize karşı daha az çekingen olursunuz."
+
+#. ses: CTY0416_SAK_0300d  (Sakura)
+#: 街編・4日目-16.ks:261
+msgctxt "page20.1"
+msgid "I'm jealous of Ryuudou-senpai...[waitvoice time=3400][chgfg textoff=0 storage=桜私服05e(中) pos=r time=400] Right, Senpai?”"
+msgstr "Ryuudou-senpai'yi kıskanıyorum...[waitvoice time=3400][chgfg textoff=0 storage=桜私服05e(中) pos=r time=400] Değil mi, Senpai?”"
+
+#. ses: CTY0416_SHI_0300e  (Shirou)
+#: 街編・4日目-16.ks:263
+msgctxt "page20.2"
+msgid "“...Yeah, maybe.”"
+msgstr "“...Evet, belki.”"
+
+#. ses: CTY0416_SAK_0300f  (Sakura)
+#: 街編・4日目-16.ks:266
+msgctxt "page20.3"
+msgid "“I'm envious. Newlyweds... It's so lovely!”"
+msgstr "“İmreniyorum. Yeni evliler... Ne kadar güzel!”"
+
+#. ses: CTY0416_CAS_03010  (Caster)
+#: 街編・4日目-16.ks:269
+msgctxt "page20.4"
+msgid "“Hehehe, oh no, I feel embarrassed now.”"
+msgstr "“Hehehe, ay, utandım şimdi.”"
+
+#: 街編・4日目-16.ks:273
+msgctxt "page21.0"
+msgid "She may be acting humble, but there's no hiding the joy overflowing from within."
+msgstr "Alçakgönüllü davranıyor olabilir ama içinden taşan sevinci saklayamıyor."
+
+#: 街編・4日目-16.ks:274
+msgctxt "page21.1"
+msgid "All right, all right, Caster-san. No matter how calm you pretend to be, it's all there in plain view."
+msgstr "Tamam, tamam, Caster-san. Ne kadar sakinmiş gibi yaparsan yap, her şey ortada."
+
+#. ses: CTY0416_CAS_03011  (Caster)
+#: 街編・4日目-16.ks:280
+msgctxt "page22.0"
+msgid "“And what about you, Matou-san? Have you met the man of your dreams already?”"
+msgstr "“Peki ya sen, Matou-san? Hayallerinin erkeğiyle tanıştın mı bile?”"
+
+#. ses: CTY0416_SAK_03012  (Sakura)
+#: 街編・4日目-16.ks:283
+msgctxt "page22.1"
+msgid "“[shock vmax=20 time=300 count=-3]Eh?! U-Um...!”"
+msgstr "“[shock vmax=20 time=300 count=-3]He?! Ş-şey...!”"
+
+#. ses: CTY0416_SAK_03013  (Sakura)
+#: 街編・4日目-16.ks:289
+msgctxt "page23.0"
+msgid "“I mean, um....[waitvoice time=2545][chgfg textoff=0 time=300 storage=桜私服16a頬(中)] I n-never had a relationship where I thought as far as m-marrying, and[waitvoice time=9648][chgfg textoff=0 time=300 storage=桜私服05d頬(中)] it's still a while before I start considering it, and[line len=3]"
+msgstr "“Yani, şey....[waitvoice time=2545][chgfg textoff=0 time=300 storage=桜私服16a頬(中)] H-hiç e-evlenmeyi düşünecek kadar ileri giden bir ilişkim olmadı ve[waitvoice time=9648][chgfg textoff=0 time=300 storage=桜私服05d頬(中)] bunu düşünmeye başlamama daha çok var ve[line len=3]"
+
+#. ses: CTY0416_SAK_03014  (Sakura)
+#: 街編・4日目-16.ks:291
+msgctxt "page23.1"
+msgid "B-But even though his parents aren't here, I do get along pretty well with his guardian, so,[waitvoice time=8894][chgfg textoff=0 time=300 storage=桜私服02b頬(中)] sometime in the future,[waitvoice time=10252][chgfg textoff=0 time=300 storage=桜私服08a頬(中)] I...”"
+msgstr "A-ama ailesi burada olmasa da vasisiyle gayet iyi anlaşıyorum, o yüzden,[waitvoice time=8894][chgfg textoff=0 time=300 storage=桜私服02b頬(中)] ileride bir gün,[waitvoice time=10252][chgfg textoff=0 time=300 storage=桜私服08a頬(中)] ben...”"
+
+#: 街編・4日目-16.ks:295
+msgctxt "page24.0"
+msgid "Flapping about, Sakura makes weird motions."
+msgstr "Sakura kollarını çırpınır gibi sallayıp garip hareketler yapıyor."
+
+#. ses: CTY0416_CAS_03015  (Caster)
+#: 街編・4日目-16.ks:298
+msgctxt "page24.1"
+msgid "“Hehe, isn't that cute?”"
+msgstr "“Hehe, ne şirin, değil mi?”"
+
+#: 街編・4日目-16.ks:299
+msgctxt "page24.2"
+msgid "And Caster just looks on with a smile."
+msgstr "Caster da gülümseyerek izliyor."
+
+#. ses: CTY0416_SHI_03016  (Shirou)
+#: 街編・4日目-16.ks:310
+msgctxt "page24.3"
+msgid "Maybe she's embarrassed because she comes here often and doesn't want someone to overhear, or something[line len=3]?"
+msgstr "Belki buraya sık geldiği için birinin kulak misafiri olmasını istemediğinden utanıyordur falan[line len=3]?"
+
+#: 街編・4日目-16.ks:323
+msgctxt "page25.0"
+msgid "Eeek! Isn't that Rider looking at us from over there...!!?"
+msgstr "İiik! Oradan bize bakan Rider değil mi...!!?"
+
+#. ses: CTY0416_RAD_03017  (Rider)
+#: 街編・4日目-16.ks:328
+msgctxt "page25.1"
+msgid "...Rider glares this way, not as if to jeer, but more like a snake focusing on its prey."
+msgstr "...Rider bu tarafa dik dik bakıyor; alay etmek için değil, avına odaklanmış bir yılan gibi."
+
+#. ses: CTY0416_SAK_03018  (Sakura)
+#: 街編・4日目-16.ks:335
+msgctxt "page26.0"
+msgid "“...Isn't that so? Senpai!”"
+msgstr "“...Öyle değil mi? Senpai!”"
+
+#. ses: CTY0416_SHI_03019  (Shirou)
+#: 街編・4日目-16.ks:337
+msgctxt "page26.1"
+msgid "“Huh?”"
+msgstr "“He?”"
+
+#. ses: CTY0416_SAK_0301a  (Sakura)
+#: 街編・4日目-16.ks:342
+msgctxt "page26.2"
+msgid "“I was saying that you're my teacher at cooking.”"
+msgstr "“Yemek yapmayı sen öğrettin diyordum.”"
+
+#. ses: CTY0416_SHI_0301b  (Shirou)
+#: 街編・4日目-16.ks:344
+msgctxt "page26.3"
+msgid "“Well, if you mean the basics, then I guess.”"
+msgstr "“Eh, temelleri kastediyorsan, sanırım.”"
+
+#. ses: CTY0416_CAS_0301c  (Caster)
+#: 街編・4日目-16.ks:350
+msgctxt "page27.0"
+msgid "“Really?"
+msgstr "“Sahi mi?"
+
+#. ses: CTY0416_CAS_0301d  (Caster)
+#: 街編・4日目-16.ks:353
+msgctxt "page27.1"
+msgid "It's good to be cooking for Souichirou-sama, but preparing meals as a couple is just lovely.”"
+msgstr "Souichirou-sama için yemek yapmak güzel ama karı koca birlikte yemek hazırlamak bir başka güzel.”"
+
+#. ses: CTY0416_CAS_0301e  (Caster)
+#: 街編・4日目-16.ks:360
+msgctxt "page28.0"
+msgid "“Souichirou-sama, would you please take care of this porgy that came straight from Akashi?”"
+msgstr "“Souichirou-sama, Akashi'den yeni gelen bu çipurayla ilgilenir misiniz lütfen?”"
+
+#. ses: CTY0416_KUZ_0301f  (Kuzuki)
+#: 街編・4日目-16.ks:363
+msgctxt "page28.1"
+msgid "“Yes, however, there is no need for any tools.”"
+msgstr "“Evet, ancak hiçbir alete gerek yok.”"
+
+#. ses: CTY0416_CAS_03020  (Caster)
+#: 街編・4日目-16.ks:376
+msgctxt "page29.0"
+msgid "“Aaah, Souichirou-sama!"
+msgstr "“Aaah, Souichirou-sama!"
+
+#. ses: CTY0416_CAS_03021  (Caster)
+#: 街編・4日目-16.ks:378
+msgctxt "page29.1"
+msgid "What skill you have at making liv[ruby text=ikezukuri]e sashimi! And with your bare hands, too!”"
+msgstr "Canlı canlı can[ruby text=ikezukuri]lı sashimi yapmakta ne ustasınız! Hem de çıplak elle!”"
+
+#. ses: CTY0416_KUZ_03022  (Kuzuki)
+#: 街編・4日目-16.ks:381
+msgctxt "page29.2"
+msgid "“Although it differs from taking care of a living person...”"
+msgstr "“Canlı bir insanla ilgilenmekten farklı olsa da...”"
+
+#. ses: CTY0416_KUZ_03023  (Kuzuki)
+#: 街編・4日目-16.ks:387
+msgctxt "page30.0"
+msgid "“A skill designed solely for snatching one's life away... To use it for peaceful food processing is a great experience. You have my gratitude, Caster.”"
+msgstr "“Yalnızca can almak için tasarlanmış bir beceriyi... barışçıl yiyecek hazırlığında kullanmak harika bir deneyim. Sana minnettarım, Caster.”"
+
+#. ses: CTY0416_CAS_03024  (Caster)
+#: 街編・4日目-16.ks:394
+msgctxt "page31.0"
+msgid "“Ah, such kind words... oh!"
+msgstr "“Ah, ne güzel sözler... oh!"
+
+#. ses: CTY0416_CAS_03025  (Caster)
+#: 街編・4日目-16.ks:397
+msgctxt "page31.1"
+msgid "Aaah, I want to see you in an apron...”"
+msgstr "Aaah, seni önlükle görmek istiyorum...”"
+
+#: 街編・4日目-16.ks:398
+msgctxt "page31.2"
+msgid "...I suppose why they would make sashimi from a fish that's still alive in a Zen temple is a question best left unanswered..."
+msgstr "...Zen tapınağında hala canlı bir balıktan neden sashimi yapsınlar sorusu herhalde cevapsız bırakılmalı..."
+
+#. ses: CTY0416_SHI_03026  (Shirou)
+#: 街編・4日目-16.ks:404
+msgctxt "page32.0"
+msgid "“But[line len=3]”"
+msgstr "“Ama[line len=3]”"
+
+#: 街編・4日目-16.ks:406
+msgctxt "page32.1"
+msgid "Looking at it now, perhaps the Sakura-Caster pairing isn't all that strange."
+msgstr "Şimdi bakınca, Sakura-Caster ikilisi belki de o kadar garip değil."
+
+#: 街編・4日目-16.ks:407
+msgctxt "page32.2"
+msgid "On one side, we have a housewife. On the other, a staunch domestic helper."
+msgstr "Bir yanda bir ev hanımı. Öbür yanda sadık bir ev yardımcısı."
+
+#: 街編・4日目-16.ks:408
+msgctxt "page32.3"
+msgid "Both seem to be the type to hold back their feelings, so they might actually be pretty similar."
+msgstr "İkisi de duygularını içine atan tiplere benziyor, o yüzden aslında epey benzer olabilirler."
+
+#. ses: CTY0416_SHI_03027  (Shirou)
+#: 街編・4日目-16.ks:414
+msgctxt "page33.0"
+msgid "“...You are both magi as well.”"
+msgstr "“...İkiniz de büyücüsünüz ayrıca.”"
+
+#: 街編・4日目-16.ks:415
+msgctxt "page33.1"
+msgid "Being in public, I keep my voice low."
+msgstr "Herkesin içinde olduğumuz için sesimi alçak tutuyorum."
+
+#. ses: CTY0416_SAK_03028  (Sakura)
+#: 街編・4日目-16.ks:424
+msgctxt "page34.0"
+msgid "“Ah, I'm no good at that at all!"
+msgstr "“Ah, ben o işte hiç iyi değilim!"
+
+#. ses: CTY0416_SAK_03029  (Sakura)
+#: 街編・4日目-16.ks:426
+msgctxt "page34.1"
+msgid "Even learning from Rider, I'm making no progress whatsoever. I'm totally different from Caster-san!"
+msgstr "Rider'dan öğrendiğim halde hiçbir ilerleme kaydedemiyorum. Caster-san'dan bambaşkayım!"
+
+#. ses: CTY0416_SAK_0302a  (Sakura)
+#: 街編・4日目-16.ks:428
+msgctxt "page34.2"
+msgid "I couldn't possibly compare to her!”"
+msgstr "Onunla asla kıyaslanamam!”"
+
+#. ses: CTY0416_CAS_0302b  (Caster)
+#: 街編・4日目-16.ks:434
+msgctxt "page35.0"
+msgid "“You don't need to put yourself down. You have plenty of potential... Your latent powers are unbelievable.”"
+msgstr "“Kendini küçümsemene gerek yok. Bolca potansiyelin var... Gizli güçlerin inanılmaz.”"
+
+#: 街編・4日目-16.ks:435
+msgctxt "page35.1"
+msgid "Hmm... So Caster can even see that?"
+msgstr "Hmm... Demek Caster bunu bile görebiliyor?"
+
+#. ses: CTY0416_SAK_0302c  (Sakura)
+#: 街編・4日目-16.ks:441
+msgctxt "page36.0"
+msgid "“Ahaha. \"As plentiful as the extra flesh you have,\" is what a certain someone once told me.”"
+msgstr "“Ahaha. ‘Fazla etin kadar bol,’ demişti bir zamanlar biri bana.”"
+
+#: 街編・4日目-16.ks:442
+msgctxt "page36.1"
+msgid "...I look around."
+msgstr "...Etrafa bakınıyorum."
+
+#: 街編・4日目-16.ks:443
+msgctxt "page36.2"
+msgid "Perhaps it's not just Rider. Any chance that Tohsaka might be passing by...?"
+msgstr "Belki sadece Rider değildir. Tohsaka'nın buradan geçiyor olma ihtimali var mı...?"
+
+#. ses: CTY0416_SAK_0302d  (Sakura)
+#: 街編・4日目-16.ks:449
+msgctxt "page37.0"
+msgid "“I think that we, as women, have a lot of roles to fill in addition to being magi."
+msgstr "“Bence biz kadınların büyücü olmanın yanında üstlenmemiz gereken pek çok rol var."
+
+#. ses: CTY0416_SAK_0302e  (Sakura)
+#: 街編・4日目-16.ks:452
+msgctxt "page37.1"
+msgid "But even with all those responsibilities, you have such a lovely home, Caster-san."
+msgstr "Ama bütün bu sorumluluklara rağmen ne kadar güzel bir yuvanız var, Caster-san."
+
+#. ses: CTY0416_SAK_0302f  (Sakura)
+#: 街編・4日目-16.ks:455
+msgctxt "page37.2"
+msgid "Right, I will follow in your footsteps!”"
+msgstr "İşte, ben de sizin izinizden gideceğim!”"
+
+#: 街編・4日目-16.ks:456
+msgctxt "page37.3"
+msgid "Sakura clenches her fists with determination."
+msgstr "Sakura kararlılıkla yumruklarını sıkıyor."
+
+#: 街編・4日目-16.ks:457
+msgctxt "page37.4"
+msgid "As if saying, \"I have just now opened my eyes to life!\""
+msgstr "Sanki “Hayata gözlerimi az önce açtım!” der gibi."
+
+#. ses: CTY0416_SAK_03030  (Sakura)
+#: 街編・4日目-16.ks:463
+msgctxt "page38.0"
+msgid "“And even being such a great magus, you are so kind and elegant. You are really admirable.”"
+msgstr "“Üstelik böyle büyük bir büyücü olmanıza rağmen ne kadar nazik ve zarifsiniz. Gerçekten hayranlık uyandırıcısınız.”"
+
+#. ses: CTY0416_CAS_03031  (Caster)
+#: 街編・4日目-16.ks:466
+msgctxt "page38.1"
+msgid "“Why, I'm embarrassed. And I have plenty of imperfections, too.”"
+msgstr "“Aa, utandırıyorsun beni. Benim de bir sürü kusurum var.”"
+
+#: 街編・4日目-16.ks:470
+msgctxt "page39.0"
+msgid "She laughs."
+msgstr "Gülüyor."
+
+#: 街編・4日目-16.ks:471
+msgctxt "page39.1"
+msgid "She sounds modest, yet, at the same time, somehow realistic."
+msgstr "Alçakgönüllü geliyor ama aynı zamanda nedense gerçekçi."
+
+#. ses: CTY0416_SHI_03032  (Shirou)
+#: 街編・4日目-16.ks:475
+msgctxt "page40.0"
+msgid "“...Hmm, the combination of magic and everyday life."
+msgstr "“...Hmm, büyüyle günlük hayatın birleşimi."
+
+#. ses: CTY0416_SHI_03033  (Shirou)
+#: 街編・4日目-16.ks:477
+msgctxt "page40.1"
+msgid "Caster, what do you think about that?”"
+msgstr "Caster, bu konuda ne düşünüyorsun?”"
+
+#: 街編・4日目-16.ks:478
+msgctxt "page40.2"
+msgid "Since I don't know a lot of magi, I'm a little curious."
+msgstr "Pek fazla büyücü tanımadığım için biraz merak ediyorum."
+
+#. ses: CTY0416_CAS_03034  (Caster)
+#: 街編・4日目-16.ks:484
+msgctxt "page41.0"
+msgid "“That thought in itself is incorrect, boy."
+msgstr "“O düşüncenin kendisi yanlış, evlat."
+
+#. ses: CTY0416_CAS_03035  (Caster)
+#: 街編・4日目-16.ks:486
+msgctxt "page41.1"
+msgid "\"Magic\" and \"everyday life\" cannot coexist. You should not even think about combining them."
+msgstr "‘Büyü’ ile ‘günlük hayat’ bir arada var olamaz. Onları birleştirmeyi aklından bile geçirmemelisin."
+
+#. ses: CTY0416_CAS_03036  (Caster)
+#: 街編・4日目-16.ks:488
+msgctxt "page41.2"
+msgid "The fundamentals of magic are \"distortion and reversal.\" No matter what kind of magic it is, when used, it will distort the norm."
+msgstr "Büyünün temeli ‘çarpıtma ve tersine çevirme’dir. Ne tür bir büyü olursa olsun, kullanıldığında normu çarpıtır."
+
+#. ses: CTY0416_CAS_03037  (Caster)
+#: 街編・4日目-16.ks:490
+msgctxt "page41.3"
+msgid "Therefore, if you want to live correctly, you have to separate magic from normal life.”"
+msgstr "Bu yüzden doğru yaşamak istiyorsan büyüyü normal hayattan ayırmalısın.”"
+
+#. ses: CTY0416_SHI_03038  (Shirou)
+#: 街編・4日目-16.ks:494
+msgctxt "page42.0"
+msgid "“[line len=3]You can't live in both worlds?”"
+msgstr "“[line len=3]İki dünyada birden yaşayamaz mısın?”"
+
+#. ses: CTY0416_CAS_03039  (Caster)
+#: 街編・4日目-16.ks:497
+msgctxt "page42.1"
+msgid "“You must wholly live in both worlds, that is."
+msgstr "“İki dünyada da tam olarak yaşamalısın, mesele bu."
+
+#. ses: CTY0416_CAS_0303a  (Caster)
+#: 街編・4日目-16.ks:499
+msgctxt "page42.2"
+msgid "A magus is someone who crosses that boundary all the time. He is free to focus on either side, but he must never try to erase the line that separates both."
+msgstr "Büyücü, o sınırı sürekli geçen kişidir. İki taraftan birine odaklanmakta özgürdür ama ikisini ayıran çizgiyi asla silmeye kalkmamalıdır."
+
+#. ses: CTY0416_CAS_0303b  (Caster)
+#: 街編・4日目-16.ks:501
+msgctxt "page42.3"
+msgid "In order to fully immerse yourself in magic, you must exclude your normal life."
+msgstr "Kendini büyüye tamamen vermek için normal hayatını dışarıda bırakmalısın."
+
+#. ses: CTY0416_CAS_0303c  (Caster)
+#: 街編・4日目-16.ks:503
+msgctxt "page42.4"
+msgid "Once you choose that path as a human, you must create an inner and an outer face in order to master it."
+msgstr "İnsan olarak o yolu seçtiğinde, ustalaşmak için bir iç bir de dış yüz yaratmalısın."
+
+#. ses: CTY0416_CAS_0303d  (Caster)
+#: 街編・4日目-16.ks:506
+msgctxt "page42.5"
+msgid "Then you can start deciding how to live as a person divided between magic and real life.”"
+msgstr "Ancak ondan sonra büyüyle gerçek hayat arasında bölünmüş biri olarak nasıl yaşayacağına karar vermeye başlayabilirsin.”"
+
+#. ses: CTY0416_SHI_0303e  (Shirou)
+#: 街編・4日目-16.ks:510
+msgctxt "page43.0"
+msgid "“Then how about you?"
+msgstr "“Peki ya sen?"
+
+#. ses: CTY0416_SHI_0303f  (Shirou)
+#: 街編・4日目-16.ks:512
+msgctxt "page43.1"
+msgid "You are Kuzuki-sensei's wife now, but what about your side as a magus[line len=3]?”"
+msgstr "Artık Kuzuki-sensei'nin karısısın ama büyücü tarafın ne olacak[line len=3]?”"
+
+#. ses: CTY0416_CAS_03040  (Caster)
+#: 街編・4日目-16.ks:517
+msgctxt "page44.0"
+msgid "“It's no different from what it used to be, naturally."
+msgstr "“Eskisinden hiçbir farkı yok, doğal olarak."
+
+#. ses: CTY0416_CAS_03041  (Caster)
+#: 街編・4日目-16.ks:519
+msgctxt "page44.1"
+msgid "I have no doubts about the magus side of myself."
+msgstr "Büyücü tarafım konusunda hiçbir şüphem yok."
+
+#. ses: CTY0416_CAS_03042  (Caster)
+#: 街編・4日目-16.ks:521
+msgctxt "page44.2"
+msgid "I just use my powers as I see fit."
+msgstr "Güçlerimi sadece uygun gördüğüm gibi kullanıyorum."
+
+#. ses: CTY0416_CAS_03043  (Caster)
+#: 街編・4日目-16.ks:524
+msgctxt "page44.3"
+msgid "...But it's true that, nowadays, I don't turn into my magus self as often as I have in the past.”"
+msgstr "...Ama şu da doğru ki, bugünlerde eskisi kadar sık büyücü halime bürünmüyorum.”"
+
+#. ses: CTY0416_SHI_03044  (Shirou)
+#: 街編・4日目-16.ks:528
+msgctxt "page45.0"
+msgid "“I see...”"
+msgstr "“Anladım...”"
+
+#. ses: CTY0416_SAK_03045  (Sakura)
+#: 街編・4日目-16.ks:531
+msgctxt "page45.1"
+msgid "“That's so profound.”"
+msgstr "“Ne kadar derin.”"
+
+#. ses: CTY0416_CAS_03046  (Caster)
+#: 街編・4日目-16.ks:537
+msgctxt "page46.0"
+msgid "“Right now, both of us are women before we are magi."
+msgstr "“Şu anda ikimiz de büyücü olmadan önce kadınız."
+
+#. ses: CTY0416_CAS_03047  (Caster)
+#: 街編・4日目-16.ks:539
+msgctxt "page46.1"
+msgid "But when the time comes, should you have the power to support the man you love... Isn't that part of a wife's duty, I wonder?”"
+msgstr "Ama zamanı geldiğinde sevdiğin erkeği destekleyecek güce sahip olmak... acaba bu bir eşin görevinin parçası değil mi?”"
+
+#. ses: CTY0416_SAK_03048  (Sakura)
+#: 街編・4日目-16.ks:542
+msgctxt "page46.2"
+msgid "“I see... The power to make your loved one happy."
+msgstr "“Anlıyorum... Sevdiğini mutlu edecek güç."
+
+#. ses: CTY0416_SAK_03049  (Sakura)
+#: 街編・4日目-16.ks:545
+msgctxt "page46.3"
+msgid "From now on, I must start rigorous training just as I did when I learned to cook!”"
+msgstr "Bundan sonra yemek yapmayı öğrenirken yaptığım gibi sıkı bir eğitime başlamalıyım!”"
+
+#: 街編・4日目-16.ks:550
+msgctxt "page47.0"
+msgid "Sakura seems enamored by Caster, who gives off a feeling of being a senpai in life."
+msgstr "Sakura, hayatta bir senpai havası veren Caster'a hayran olmuş gibi."
+
+#: 街編・4日目-16.ks:551
+msgctxt "page47.1"
+msgid "...I can't tell if it's a friendly exchange or a self-improvement rally."
+msgstr "...Bu dostça bir sohbet mi yoksa kişisel gelişim mitingi mi, anlayamıyorum."
+
+#. ses: CTY0416_SAK_0304a  (Sakura)
+#: 街編・4日目-16.ks:558
+msgctxt "page48.0"
+msgid "“Right? That's how a caring woman should be![waitvoice time=4533][chgfg textoff=0 storage=桜私服06c(中) pos=r time=300] Imitating Miss Perfect is no good!”"
+msgstr "“Değil mi? Düşünceli bir kadın böyle olmalı![waitvoice time=4533][chgfg textoff=0 storage=桜私服06c(中) pos=r time=300] Bayan Kusursuz'u taklit etmek iyi değil!”"
+
+#. ses: CTY0416_SHI_0304b  (Shirou)
+#: 街編・4日目-16.ks:560
+msgctxt "page48.1"
+msgid "“Mi-... Miss Perfect?"
+msgstr "“Ba-... Bayan Kusursuz mu?"
+
+#. ses: CTY0416_SHI_0304c  (Shirou)
+#: 街編・4日目-16.ks:562
+msgctxt "page48.2"
+msgid "Who the heck is that?”"
+msgstr "O da kim be?”"
+
+#: 街編・4日目-16.ks:563
+msgctxt "page48.3"
+msgid "I feel like I've heard that name many times before."
+msgstr "Bu ismi daha önce defalarca duymuş gibiyim."
+
+#. ses: CTY0416_SAK_0304d  (Sakura)
+#: 街編・4日目-16.ks:569
+msgctxt "page49.0"
+msgid "“Of course, Nee......[waitvoice time=2014][chgfg textoff=0 time=300 storage=桜私服05f(中)] To, Toh... Toh-[waitvoice time=4794][wait canskip=0 time=300][chgfg textoff=0 storage=桜私服08k(中) pos=r time=300]Tohno-san! There's just such a person at this rival women's academy!"
+msgstr "“Tabii ki, Abl......[waitvoice time=2014][chgfg textoff=0 time=300 storage=桜私服05f(中)] To, Toh... Toh-[waitvoice time=4794][wait canskip=0 time=300][chgfg textoff=0 storage=桜私服08k(中) pos=r time=300]Tohno-san! Rakip kız akademisinde tam öyle biri var!"
+
+#. ses: CTY0416_SAK_0304e  (Sakura)
+#: 街編・4日目-16.ks:571
+msgctxt "page49.1"
+msgid "The one that they call Miss Perfect.”"
+msgstr "Ona Bayan Kusursuz diyorlar.”"
+
+#: 街編・4日目-16.ks:580
+msgctxt "page50.0"
+msgid "Oh? Guess every school has somebody with that nickname... And here I was about to guess Tohsaka."
+msgstr "Ya? Demek her okulda o lakabı taşıyan biri varmış... Ben de Tohsaka diyecektim neredeyse."
+
+#: 街編・4日目-16.ks:581
+msgctxt "page50.1"
+msgid "Well, not that Sakura would speak ill of her older sister."
+msgstr "Tabii Sakura'nın ablasının arkasından kötü konuşacağı yok ya."
+
+#. ses: CTY0416_CAS_0304f  (Caster)
+#: 街編・4日目-16.ks:588
+msgctxt "page51.0"
+msgid "“Oh? What sort of a girl is she?”"
+msgstr "“Ya? Nasıl bir kızmış o?”"
+
+#. ses: CTY0416_SAK_03050  (Sakura)
+#: 街編・4日目-16.ks:591
+msgctxt "page51.1"
+msgid "“She's really unbearable, this Miss Perfect. Everyone is fooled by her.”"
+msgstr "“Gerçekten çekilmez, o Bayan Kusursuz. Herkes onun tarafından kandırılıyor.”"
+
+#: 街編・4日目-16.ks:592
+msgctxt "page51.2"
+msgid "\"I'm also a victim,\" her deposition seems to say."
+msgstr "İfadesi sanki “Ben de mağdurum,” diyor."
+
+#: 街編・4日目-16.ks:593
+msgctxt "page51.3"
+msgid "...Hmph. It sounds like Sakura really got treated badly by that girl from the rival school."
+msgstr "...Hıh. Sakura'ya o rakip okuldaki kız gerçekten kötü davranmış gibi görünüyor."
+
+#. ses: CTY0416_SAK_03051  (Sakura)
+#: 街編・4日目-16.ks:599
+msgctxt "page52.0"
+msgid "“She comes from a well-known family and is also a great beauty... Her chest is flat, though."
+msgstr "“Tanınmış bir aileden geliyor, üstelik müthiş bir güzel... Gerçi göğsü düz."
+
+#. ses: CTY0416_SAK_03052  (Sakura)
+#: 街編・4日目-16.ks:601
+msgctxt "page52.1"
+msgid "She's a top student and even secretly excels in magecraft..."
+msgstr "Birinci sınıf bir öğrenci, gizlice büyücülükte de çok iyi..."
+
+#. ses: CTY0416_SAK_03053  (Sakura)
+#: 街編・4日目-16.ks:604
+msgctxt "page52.2"
+msgid "But she's basically one clumsy miser, and yet she puts on an air of superiority that has everyone in the dark!”"
+msgstr "Ama aslında sakar bir cimri, yine de herkesi karanlıkta bırakan bir üstünlük havası takınıyor!”"
+
+#. ses: CTY0416_SHI_03054  (Shirou)
+#: 街編・4日目-16.ks:613
+msgctxt "page53.0"
+msgid "“Huh...”"
+msgstr "“Hıh...”"
+
+#: 街編・4日目-16.ks:614
+msgctxt "page53.1"
+msgid "I'd never have thought there would be another walking paradox of the universe in this world."
+msgstr "Bu dünyada bir tane daha yürüyen evrensel paradoks olacağını hiç düşünmezdim."
+
+#: 街編・4日目-16.ks:615
+msgctxt "page53.2"
+msgid "I can't say whether the world is big, or Japan is small..."
+msgstr "Dünya mı büyük yoksa Japonya mı küçük, bilemiyorum..."
+
+#. ses: CTY0416_SAK_03055  (Sakura)
+#: 街編・4日目-16.ks:622
+msgctxt "page54.0"
+msgid "“And now she travels all over the world, goes to a foreign school, and has an international career arranged for her! It's like having a 40cm cannon for a toy! Bam, bam, fire wherever you feel like!”"
+msgstr "“Şimdi de dünyayı dolaşıyor, yabancı okula gidiyor, uluslararası kariyeri hazır! Oyuncak yerine 40 santimlik bir top verilmiş gibi! Güm, güm, canın nereye isterse ateş et!”"
+
+#. ses: CTY0416_CAS_03056  (Caster)
+#: 街編・4日目-16.ks:625
+msgctxt "page54.1"
+msgid "“Hmm... She seems to be wearing a thick mask."
+msgstr "“Hmm... Kalın bir maske takıyor gibi."
+
+#. ses: CTY0416_CAS_03057  (Caster)
+#: 街編・4日目-16.ks:627
+msgctxt "page54.2"
+msgid "It must be troubling to have such a person as a rival.”"
+msgstr "Böyle birine rakip olmak zahmetli olsa gerek.”"
+
+#. ses: CTY0416_SAK_03058  (Sakura)
+#: 街編・4日目-16.ks:634
+msgctxt "page55.0"
+msgid "“I-It definitely is!"
+msgstr "“K-kesinlikle öyle!"
+
+#. ses: CTY0416_SAK_03059  (Sakura)
+#: 街編・4日目-16.ks:636
+msgctxt "page55.1"
+msgid "She looks orderly on the outside, and everyone's getting fooled by that! And she has a flat chest, too!”"
+msgstr "Dışarıdan düzgün görünüyor, herkes de buna kanıyor! Üstelik göğsü de düz!”"
+
+#. ses: CTY0416_SHI_0305a  (Shirou)
+#: 街編・4日目-16.ks:638
+msgctxt "page55.2"
+msgid "“Sakura, chest size aside, please continue...”"
+msgstr "“Sakura, göğüs ölçüsünü bir kenara bırak da lütfen devam et...”"
+
+#. ses: CTY0416_SAK_0305b  (Sakura)
+#: 街編・4日目-16.ks:643
+msgctxt "page55.3"
+msgid "“O-Okay, we'll get back to chest sizes later[line len=3]”"
+msgstr "“P-peki, göğüs ölçülerine sonra döneriz[line len=3]”"
+
+#. ses: CTY0416_SAK_0305c  (Sakura)
+#: 街編・4日目-16.ks:649
+msgctxt "page56.0"
+msgid "“She's like a roller coaster, sucking innocent bystanders in for a ride, it's terrible."
+msgstr "“Roller coaster gibi, masum seyircileri yolculuğa sürüklüyor, berbat bir şey."
+
+#. ses: CTY0416_SAK_0305d  (Sakura)
+#: 街編・4日目-16.ks:652
+msgctxt "page56.1"
+msgid "But it's so high-class that these amusement park visitors are unable to complain, they are just forced to accept it. Without an attraction like that, the park's popularity would fall... Because everyone's attracted to Nee-... I mean, to a Miss Perfect like that...”"
+msgstr "Ama o kadar seçkin ki lunapark ziyaretçileri şikayet edemiyor, mecburen kabulleniyor. Böyle bir eğlence aracı olmasa parkın popülerliği düşer... Çünkü herkes Abl-... yani, böyle bir Bayan Kusursuz'a çekiliyor...”"
+
+#. ses: CTY0416_SHI_0305e  (Shirou)
+#: 街編・4日目-16.ks:656
+msgctxt "page57.0"
+msgid "“...That... is certainly a problem.”"
+msgstr "“...Bu... gerçekten bir sorun.”"
+
+#: 街編・4日目-16.ks:657
+msgctxt "page57.1"
+msgid "But you've been making an interesting comparison for a while now, Sakura."
+msgstr "Ama bir süredir ilginç benzetmeler yapıyorsun, Sakura."
+
+#. ses: CTY0416_SAK_0305f  (Sakura)
+#: 街編・4日目-16.ks:663
+msgctxt "page58.0"
+msgid "“B-But the biggest problem is, she's turned one innocent boy into a mindless servant!"
+msgstr "“A-ama en büyük sorun, masum bir çocuğu akılsız bir uşağa çevirmiş olması!"
+
+#. ses: CTY0416_SAK_03060  (Sakura)
+#: 街編・4日目-16.ks:666
+msgctxt "page58.1"
+msgid "N-Not that I would resist doing that once or twice, if I could!”"
+msgstr "B-ben de elimden gelse bunu bir iki kere yapmaya hayır demezdim gerçi!”"
+
+#. ses: CTY0416_CAS_03061  (Caster)
+#: 街編・4日目-16.ks:669
+msgctxt "page58.2"
+msgid "“Oh my. She sounds like a pro.”"
+msgstr "“Vay. Profesyonel birine benziyor.”"
+
+#. ses: CTY0416_SAK_03062  (Sakura)
+#: 街編・4日目-16.ks:675
+msgctxt "page59.0"
+msgid "“Ah, n-no!"
+msgstr "“Ah, h-hayır!"
+
+#. ses: CTY0416_SAK_03063  (Sakura)
+#: 街編・4日目-16.ks:678
+msgctxt "page59.1"
+msgid "Um, maybe the boy got used to it or something, but lately he looks happy when Miss Perfect is ordering him around."
+msgstr "Şey, belki çocuk alıştı falan ama son zamanlarda Bayan Kusursuz ona emir verince mutlu görünüyor."
+
+#. ses: CTY0416_SAK_03064  (Sakura)
+#: 街編・4日目-16.ks:681
+msgctxt "page59.2"
+msgid "But I still think it's bad to order people around! I am definitely against that!”"
+msgstr "Ama yine de insanlara emir yağdırmak bence kötü! Buna kesinlikle karşıyım!”"
+
+#: 街編・4日目-16.ks:692
+msgctxt "page60.0"
+msgid "She exudes an aura of determination."
+msgstr "Kararlılık saçan bir hava yayıyor."
+
+#: 街編・4日目-16.ks:693
+msgctxt "page60.1"
+msgid "I involuntarily take a few steps back."
+msgstr "İstemsizce birkaç adım geri çekiliyorum."
+
+#. ses: CTY0416_SHI_03065  (Shirou)
+#: 街編・4日目-16.ks:697
+msgctxt "page61.0"
+msgid "“I-Is that so... Sakura is... um, err..."
+msgstr "“Ö-öyle mi... Sakura sen... şey, ııı..."
+
+#. ses: CTY0416_SHI_03066  (Shirou)
+#: 街編・4日目-16.ks:699
+msgctxt "page61.1"
+msgid "V-Very kind. Y-Yes, that's it.”"
+msgstr "Ç-çok naziksin. E-evet, öyle.”"
+
+#: 街編・4日目-16.ks:700
+msgctxt "page61.2"
+msgid "\"Hahaha,\" I squeeze out a smile."
+msgstr "“Hahaha,” diye zorla bir gülümseme çıkarıyorum."
+
+#. ses: CTY0416_SAK_03067  (Sakura)
+#: 街編・4日目-16.ks:706
+msgctxt "page62.0"
+msgid "“Right! And so I would like to become a well-mannered wife like yourself, Caster-san!”"
+msgstr "“Evet! Bu yüzden ben de sizin gibi görgülü bir eş olmak istiyorum, Caster-san!”"
+
+#. ses: CTY0416_CAS_03068  (Caster)
+#: 街編・4日目-16.ks:709
+msgctxt "page62.1"
+msgid "“Yes, I understand your story fully."
+msgstr "“Evet, anlattığını tamamen anladım."
+
+#. ses: CTY0416_CAS_03069  (Caster)
+#: 街編・4日目-16.ks:711
+msgctxt "page62.2"
+msgid "Matou-san, you want to rescue that boy and make him happy, right?”"
+msgstr "Matou-san, o çocuğu kurtarıp mutlu etmek istiyorsun, değil mi?”"
+
+#. ses: CTY0416_SAK_0306a  (Sakura)
+#: 街編・4日目-16.ks:717
+msgctxt "page63.0"
+msgid "“Ah, um... That's...[waitvoice time=3231][wait canskip=0 time=400][chgfg  storage=桜私服08f頬(中) pos=r time=300] I just think that something should be done about it.”"
+msgstr "“Ah, şey... O...[waitvoice time=3231][wait canskip=0 time=400][chgfg  storage=桜私服08f頬(中) pos=r time=300] Sadece bu konuda bir şeyler yapılmalı diye düşünüyorum.”"
+
+#. ses: CTY0416_CAS_0306b  (Caster)
+#: 街編・4日目-16.ks:720
+msgctxt "page63.1"
+msgid "“But you have Emiya-kun, Matou-san.”"
+msgstr "“Ama senin Emiya-kun'un var, Matou-san.”"
+
+#. ses: CTY0416_SAK_0306c  (Sakura)
+#: 街編・4日目-16.ks:723
+msgctxt "page63.2"
+msgid "“Ah[waitvoice time=853][wait canskip=0 time=400]... No,[waitvoice time=1380][wait canskip=0 time=300][chgfg storage=桜私服13b頬(中) pos=r time=300] that's...”"
+msgstr "“Ah[waitvoice time=853][wait canskip=0 time=400]... Hayır,[waitvoice time=1380][wait canskip=0 time=300][chgfg storage=桜私服13b頬(中) pos=r time=300] o...”"
+
+#. ses: CTY0416_CAS_0306d  (Caster)
+#: 街編・4日目-16.ks:729
+msgctxt "page64.0"
+msgid "“I'm happy that you want to be like me, but..."
+msgstr "“Benim gibi olmak istemene sevindim ama..."
+
+#. ses: CTY0416_CAS_0306e  (Caster)
+#: 街編・4日目-16.ks:731
+msgctxt "page64.1"
+msgid "Trying to imitate me would not do you any good.”"
+msgstr "Beni taklit etmeye çalışmak sana bir fayda getirmez.”"
+
+#. ses: CTY0416_SAK_0306f  (Sakura)
+#: 街編・4日目-16.ks:734
+msgctxt "page64.2"
+msgid "“Ah... Okay.”"
+msgstr "“Ah... Peki.”"
+
+#. ses: CTY0416_CAS_03070  (Caster)
+#: 街編・4日目-16.ks:740
+msgctxt "page65.0"
+msgid "“I have my bad side too, so please learn from it. Nobody else needs to fall into an evil man's grasp[line len=3]”"
+msgstr "“Benim de kötü bir yanım var, lütfen ondan ders çıkar. Başka kimsenin kötü bir adamın pençesine düşmesine gerek yok[line len=3]”"
+
+#: 街編・4日目-16.ks:742
+msgctxt "page65.1"
+msgid "One quick glare thrown my way is enough to send chills down my spine."
+msgstr "Bana fırlattığı tek bir keskin bakış omurgamdan aşağı ürperti göndermeye yetiyor."
+
+#. ses: CTY0416_CAS_03071  (Caster)
+#: 街編・4日目-16.ks:748
+msgctxt "page66.0"
+msgid "“You are not that sort of a man, are you?”"
+msgstr "“Sen o tür bir erkek değilsin, değil mi?”"
+
+#. ses: CTY0416_SAK_03072  (Sakura)
+#: 街編・4日目-16.ks:751
+msgctxt "page66.1"
+msgid "“I know that Senpai is a good person! Definitely!”"
+msgstr "“Senpai'nin iyi biri olduğunu biliyorum! Kesinlikle!”"
+
+#. ses: CTY0416_CAS_03073  (Caster)
+#: 街編・4日目-16.ks:754
+msgctxt "page66.2"
+msgid "“So there you have it. How fortunate, Boy. This lady will definitely make you happy[line len=3]”"
+msgstr "“İşte oldu. Ne şanslısın, evlat. Bu genç hanım seni kesinlikle mutlu edecek[line len=3]”"
+
+#. ses: CTY0416_SHI_03074  (Shirou)
+#: 街編・4日目-16.ks:757
+msgctxt "page66.3"
+msgid "I don't know how to answer that, so I just keep silent."
+msgstr "Buna nasıl cevap vereceğimi bilemediğim için susuyorum."
+
+#. ses: CTY0416_CAS_03075  (Caster)
+#: 街編・4日目-16.ks:763
+msgctxt "page67.0"
+msgid "“And you have nothing to worry about from Miss Perfect."
+msgstr "“Bayan Kusursuz'dan da endişelenecek bir şeyin yok."
+
+#. ses: CTY0416_CAS_03076  (Caster)
+#: 街編・4日目-16.ks:765
+msgctxt "page67.1"
+msgid "The only important things are yourself and the one you hold dear.”"
+msgstr "Önemli olan tek şey sen ve değer verdiğin kişi.”"
+
+#. ses: CTY0416_SAK_03077  (Sakura)
+#: 街編・4日目-16.ks:773
+msgctxt "page68.0"
+msgid "“R-Right...!"
+msgstr "“D-doğru...!"
+
+#. ses: CTY0416_SAK_03078  (Sakura)
+#: 街編・4日目-16.ks:776
+msgctxt "page68.1"
+msgid "Really, you are an inspiration for wives everywhere, Caster-san! You're so different from Miss Perfect...!"
+msgstr "Gerçekten de her yerdeki eşlere ilham kaynağısınız, Caster-san! Bayan Kusursuz'dan o kadar farklısınız ki...!"
+
+#. ses: CTY0416_SAK_03079  (Sakura)
+#: 街編・4日目-16.ks:779
+msgctxt "page68.2"
+msgid "Kuuh... It makes me tear up inside!”"
+msgstr "Kuuh... İçimden gözlerim doluyor!”"
+
+#: 街編・4日目-16.ks:786
+msgctxt "page69.0"
+msgid "I guess this is what you'd call crying out of happiness."
+msgstr "Sevinçten ağlamak dedikleri bu olsa gerek."
+
+#: 街編・4日目-16.ks:787
+msgctxt "page69.1"
+msgid "There's nothing fancy to them, yet Caster's words seem to carry about as much destructive energy as her Rule Breaker."
+msgstr "Süslü hiçbir yanı yok ama Caster'ın sözleri sanki Rule Breaker'ı kadar yıkıcı bir güç taşıyor."
+
+#: 街編・4日目-16.ks:788
+msgctxt "page69.2"
+msgid "Anyway, I'm glad that Sakura's problems are being solved."
+msgstr "Neyse, Sakura'nın sorunlarının çözülüyor olmasına sevindim."
+
+#. ses: CTY0416_SAK_0307a  (Sakura)
+#: 街編・4日目-16.ks:797
+msgctxt "page70.0"
+msgid "“Could I call you Onee-sama, please, Caster-san?”"
+msgstr "“Size Onee-sama diyebilir miyim, lütfen, Caster-san?”"
+
+#. ses: CTY0416_CAS_0307b  (Caster)
+#: 街編・4日目-16.ks:800
+msgctxt "page70.1"
+msgid "“Oh, my. It looks like I've made a cute little sister.”"
+msgstr "“Aman da aman. Sanırım tatlı bir küçük kız kardeşim oldu.”"
+
+#. ses: CTY0416_SHI_0307c  (Shirou)
+#: 街編・4日目-16.ks:806
+msgctxt "page71.0"
+msgid "“S-Sakura... An older sister... Don't you already...”"
+msgstr "“S-Sakura... Abla mı... Senin zaten...”"
+
+#. ses: CTY0416_SAK_0307d  (Sakura)
+#: 街編・4日目-16.ks:809
+msgctxt "page71.1"
+msgid "“Senpai, let's invite Caster-san over to our house and listen to her advice on how to live life the right way!"
+msgstr "“Senpai, Caster-san'ı evimize davet edip hayatı doğru yaşama konusunda tavsiyelerini dinleyelim!"
+
+#. ses: CTY0416_SAK_0307e  (Sakura)
+#: 街編・4日目-16.ks:811
+msgctxt "page71.2"
+msgid "Especially the part about dealing with Miss Perfect!”"
+msgstr "Özellikle Bayan Kusursuz'la başa çıkma kısmını!”"
+
+#. ses: CTY0416_CAS_0307f  (Caster)
+#: 街編・4日目-16.ks:817
+msgctxt "page72.0"
+msgid "“That is a tempting invitation. I'll think about it."
+msgstr "“Cazip bir davet. Düşüneceğim."
+
+#. ses: CTY0416_CAS_03080  (Caster)
+#: 街編・4日目-16.ks:819
+msgctxt "page72.1"
+msgid "Right, won't you shop with us as well, Emiya-kun?”"
+msgstr "Hadi, bizimle alışveriş yapmaz mısın, Emiya-kun?”"
+
+#. ses: CTY0416_SAK_03081  (Sakura)
+#: 街編・4日目-16.ks:822
+msgctxt "page72.2"
+msgid "“That sounds great! Senpai, let's go decide today's menu for lunch.”"
+msgstr "“Harika olur! Senpai, gidip bugünkü öğle menüsünü belirleyelim.”"
+
+#. ses: CTY0416_SHI_03082  (Shirou)
+#: 街編・4日目-16.ks:828
+msgctxt "page73.0"
+msgid "“Ah, right, that's what I originally came here for, after all.”"
+msgstr "“Ha, doğru, sonuçta buraya en başta bunun için gelmiştim.”"
+
+#: 街編・4日目-16.ks:829
+msgctxt "page73.1"
+msgid "...Something isn't quite right, but this isn't a good time to say \"no.\""
+msgstr "...Bir şeyler tam yerinde değil ama şimdi “hayır” demenin zamanı değil."
+
+#: 街編・4日目-16.ks:831
+msgctxt "page73.2"
+msgid "Sakura is full of joy and cheer, and Caster seems unusually happy as well."
+msgstr "Sakura neşe ve sevinç dolu, Caster da alışılmadık derecede mutlu görünüyor."
+
+#: 街編・4日目-16.ks:832
+msgctxt "page73.3"
+msgid "...Calm, yet painful, time marches on, wrapping around my neck like a silk string..."
+msgstr "...Sakin ama acı veren zaman, ipek bir ip gibi boynuma dolanarak akıp gidiyor..."
+

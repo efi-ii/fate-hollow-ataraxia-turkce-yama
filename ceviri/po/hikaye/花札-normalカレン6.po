@@ -1,0 +1,321 @@
+# Fate/hollow ataraxia - 花札-normalカレン6.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normalカレン6.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 花札-normalカレン6.ks:10
+msgctxt "page0.0"
+msgid "「Your effort is most admirable. Welcome."
+msgstr "「Çabanız son derece takdire şayan. Hoş geldiniz."
+
+#: 花札-normalカレン6.ks:11
+msgctxt "page0.1"
+msgid "Lost in your own desire, wretched yet beautiful, bearer of the Holy Grail[line len=3][playstop time=400 nowait=1]」"
+msgstr "Kendi arzusunda kaybolmuş, sefil ama güzel, Kutsal Kasenin taşıyıcısı[line len=3][playstop time=400 nowait=1]」"
+
+#: 花札-normalカレン6.ks:24
+msgctxt "page0.2"
+msgid "「...Too damn long. [wait canskip=0 time=300]Well, they do say similar ones repel each other. Guess it ain't gonna be easy... Wait, [wait canskip=0 time=400][hffacechg chara=ランサー face=怒 layer=0 time=200][hfstamp layer=0][se volume=80 storage=se564.wav]huh!?」"
+msgstr "「...Lanet olası çok uzun. [wait canskip=0 time=300]Eh, benzerler birbirini iter derler. Kolay olmayacak galiba... Dur, [wait canskip=0 time=400][hffacechg chara=ランサー face=怒 layer=0 time=200][hfstamp layer=0][se volume=80 storage=se564.wav]ha!?」"
+
+#: 花札-normalカレン6.ks:27
+msgctxt "page0.3"
+msgid "「My own perfect, no, somewhat degraded clone, still a great guy, just spewing out bitterness and hating same as me?!」"
+msgstr "「Benim kusursuz, hayır, biraz yıpranmış klonum, hala harika bir herif, benim gibi acı ve nefret kusup duruyor?!」"
+
+#: 花札-normalカレン6.ks:30
+msgctxt "page0.4"
+msgid "「Damn. Great, when did this become the Girl's Side!?」"
+msgstr "「Lanet olsun. Harika, bu iş ne zaman Girl's Side oldu!?」"
+
+#: 花札-normalカレン6.ks:33
+msgctxt "page0.5"
+msgid "Uh. An idiot, ain't ya?」"
+msgstr "Iı. Salaksın sen, değil mi?」"
+
+#: 花札-normalカレン6.ks:36
+msgctxt "page0.6"
+msgid "「An idiot I am not!」"
+msgstr "「Salak falan değilim!」"
+
+#: 花札-normalカレン6.ks:38
+msgctxt "page0.7"
+msgid "「Lighten up. It's a joke, just a joke."
+msgstr "「Gevşe biraz. Şaka, sadece şaka."
+
+#: 花札-normalカレン6.ks:40
+msgctxt "page0.8"
+msgid "Ain't a monkey with a mirror, know darn well why we both exist.」"
+msgstr "Aynaya bakan maymun değilim, ikimizin neden var olduğunu gayet iyi biliyorum.」"
+
+#: 花札-normalカレン6.ks:43
+msgctxt "page0.9"
+msgid "「Wow. Two copies of the same Heroic Spirit summoned to the same era... This sure is unusual.」"
+msgstr "「Vay. Aynı döneme aynı Kahraman Ruhun iki kopyası çağrılmış... Bu gerçekten alışılmadık.」"
+
+#: 花札-normalカレン6.ks:45
+msgctxt "page0.10"
+msgid "「The Servant system certainly allows it, though. The Good Cu Chulainn and the Evil Cu Chulainn, is it?」"
+msgstr "「Yine de Hizmetkar sistemi buna kesinlikle izin veriyor. İyi Cu Chulainn ve Kötü Cu Chulainn, öyle mi?」"
+
+#: 花札-normalカレン6.ks:48
+msgctxt "page0.11"
+msgid "「Yep. Well, being neutral to begin with, it ain't getting split up.」"
+msgstr "「Evet. Eh, zaten en baştan tarafsız olduğundan ikiye bölünecek hali yok.」"
+
+#: 花札-normalカレン6.ks:50
+msgctxt "page0.12"
+msgid "「A few tiny bits here and there, just a change in Masters, nothin' more.」"
+msgstr "「Şurada burada ufak tefek farklar, sadece Efendi değişikliği, başka bir şey değil.」"
+
+#: 花札-normalカレン6.ks:52
+msgctxt "page0.13"
+msgid "「Ya don't say. Ain't more than a clown's role from where I look. Gettin' lumped together with that guy? I'll pass.」"
+msgstr "「Deme ya. Benim durduğum yerden soytarılıktan öteye geçmiyor. O herifle aynı kefeye konmak? Ben almayayım.」"
+
+#: 花札-normalカレン6.ks:55
+msgctxt "page0.14"
+msgid "「WHAT!?"
+msgstr "「NE!?"
+
+#: 花札-normalカレン6.ks:57
+msgctxt "page0.15"
+msgid "A clown's role, how do ya figure, eh!?」"
+msgstr "Soytarılık ha, nereden çıkardın bunu, ha!?」"
+
+#: 花札-normalカレン6.ks:59
+msgctxt "page0.16"
+msgid "「See?」"
+msgstr "「Gördün mü?」"
+
+#: 花札-normalカレン6.ks:61
+msgctxt "page0.17"
+msgid "「Ah... Birth is much, but breeding is more, isn't it?"
+msgstr "「Ah... Soy önemlidir ama terbiye daha da önemlidir, değil mi?"
+
+#: 花札-normalカレン6.ks:63
+msgctxt "page0.18"
+msgid "...My sympathies.」"
+msgstr "...Başınız sağ olsun.」"
+
+#: 花札-normalカレン6.ks:65
+msgctxt "page0.19"
+msgid "「Who could have thought that Lancer-san would become so predisposed to a comedian's role? Being blessed with a very much unusual boss, plus very much unusual colleagues[line len=3]」"
+msgstr "「Lancer-san'ın komedyen rolüne bu kadar yatkın hale geleceğini kim düşünebilirdi? Fevkalade sıra dışı bir patrona, üstüne fevkalade sıra dışı iş arkadaşlarına sahip olunca[line len=3]」"
+
+#: 花札-normalカレン6.ks:67
+msgctxt "page0.20"
+msgid "「What are you doing? The sooner we clean up, the sooner we can go have a break,[line len=3][wait canskip=0 time=400][hffacechg chara=ギルガメッシュ face=ポカーン layer=0 time=100]Oh, [wait canskip=0 time=600][hffacechg chara=ギルガメッシュ face=喜 layer=0 time=100][play storage=bgm143.ogg][hfquake time=1000 vmax=8 hmax=8 layer=0 wait=0][hfquake layer=message0 time=1000 wait=0 vmax=8 hmax=8]Ooooooohhhhhh!!!!??」"
+msgstr "「Ne yapıyorsunuz? Ne kadar çabuk ortalığı toplarsak o kadar çabuk mola veririz,[line len=3][wait canskip=0 time=400][hffacechg chara=ギルガメッシュ face=ポカーン layer=0 time=100]Aa, [wait canskip=0 time=600][hffacechg chara=ギルガメッシュ face=喜 layer=0 time=100][play storage=bgm143.ogg][hfquake time=1000 vmax=8 hmax=8 layer=0 wait=0][hfquake layer=message0 time=1000 wait=0 vmax=8 hmax=8]Oooooooohhhhhh!!!!??」"
+
+#: 花札-normalカレン6.ks:72
+msgctxt "page0.21"
+msgid "「An illustrious, extraordinary meeting of the two, absolutely bound to be fate!"
+msgstr "「İkilinin şanlı, olağanüstü buluşması, kesinlikle kader olmalı!"
+
+#: 花札-normalカレン6.ks:76
+msgctxt "page0.22"
+msgid "Lancer, who is this adorable little child!?"
+msgstr "Lancer, bu sevimli küçük çocuk da kim!?"
+
+#: 花札-normalカレン6.ks:77
+msgctxt "page0.23"
+msgid "A god!?」"
+msgstr "Bir tanrı mı!?」"
+
+#: 花札-normalカレン6.ks:81
+msgctxt "page0.24"
+msgid "「That's the King of Heroes for you. Anyone with blonde hair and petite body will do."
+msgstr "「Kahramanlar Kralı'ndan da bu beklenir. Sarı saçlı, ufak tefek kim olsa kabulü."
+
+#: 花札-normalカレン6.ks:83
+msgctxt "page0.25"
+msgid "But are you aware that he is a boy, however?」"
+msgstr "Ama onun bir oğlan olduğunun farkında mısın?」"
+
+#: 花札-normalカレン6.ks:86
+msgctxt "page0.26"
+msgid "「Geh. Fools. Don't you dare mock me, you low-lifes!"
+msgstr "「Ehh. Ahmaklar. Benimle alay etmeye cüret etmeyin, sizi aşağılıklar!"
+
+#: 花札-normalカレン6.ks:90
+msgctxt "page0.27"
+msgid "Personally, as long as they are cute, anyone is all-OK. Know this: for the true Heroic Spirit, gender has no meaning!」"
+msgstr "Şahsen tatlı oldukları sürece herkes bana uyar. Şunu bil: gerçek bir Kahraman Ruh için cinsiyetin hiçbir anlamı yoktur!」"
+
+#: 花札-normalカレン6.ks:93
+msgctxt "page0.28"
+msgid "「Oh. Turns out that in addition to being a hopelessly self-righteous, elitist, egoistic ruler, he's also a narcissist[line len=3][wait canskip=0 time=400][hffacechg chara=カレン face=喜2 layer=1 time=200](Fascinating)」"
+msgstr "「Aa. Meğer iflah olmaz derecede kendini beğenmiş, seçkinci, bencil bir hükümdar olmasının yanında bir de narsistmiş[line len=3][wait canskip=0 time=400][hffacechg chara=カレン face=喜2 layer=1 time=200](Büyüleyici)」"
+
+#: 花札-normalカレン6.ks:96
+msgctxt "page0.29"
+msgid "「Ahahahaha."
+msgstr "「Ahahahaha."
+
+#: 花札-normalカレン6.ks:98
+msgctxt "page0.30"
+msgid "[line len=3]Everyone, let us deal with THAT first.」"
+msgstr "[line len=3]Arkadaşlar, önce ŞU şeyle ilgilenelim.」"
+
+#: 花札-normalカレン6.ks:100
+msgctxt "page0.31"
+msgid "「Bah, failed to trigger the flag yet again."
+msgstr "「Püf, bayrağı yine tetikleyemedim."
+
+#: 花札-normalカレン6.ks:102
+msgctxt "page0.32"
+msgid "And I have yet to see any choices. Where have I gone wrong, Lancer?」"
+msgstr "Üstelik henüz hiç seçenek de görmedim. Nerede hata yaptım, Lancer?」"
+
+#: 花札-normalカレン6.ks:104
+msgctxt "page0.33"
+msgid "「Yer very existence is wrong, s'all I can say... Hey, Kotomine. Open yer mouth already and say something.」"
+msgstr "「Varlığın baştan aşağı hata, diyebileceğim bu... Hey, Kotomine. Ağzını aç da bir şey söyle artık.」"
+
+#: 花札-normalカレン6.ks:107
+msgctxt "page0.34"
+msgid "「...Let me see."
+msgstr "「...Bir bakayım."
+
+#: 花札-normalカレン6.ks:108
+msgctxt "page0.35"
+msgid "While this lineup is somewhat surprising, the fact remains: these are the winners that have survived.」"
+msgstr "Bu kadro biraz şaşırtıcı olsa da gerçek değişmiyor: hayatta kalan kazananlar bunlar.」"
+
+#: 花札-normalカレン6.ks:110
+msgctxt "page0.36"
+msgid "「However[line len=3]my child."
+msgstr "「Yine de[line len=3]evladım."
+
+#: 花札-normalカレン6.ks:111
+msgctxt "page0.37"
+msgid "As far as I can see, you have no wish of your own. What have you come here for?」"
+msgstr "Görebildiğim kadarıyla kendine ait hiçbir dileğin yok. Buraya ne için geldin?」"
+
+#: 花札-normalカレン6.ks:113
+msgctxt "page0.38"
+msgid "「...Indeed. While I have no wishes, there is something I do desire.」"
+msgstr "「...Gerçekten de. Dileğim yok, ama arzuladığım bir şey var.」"
+
+#: 花札-normalカレン6.ks:115
+msgctxt "page0.39"
+msgid "「Well, it is about to fall into my hands soon enough, with the hot spring's powers or without.」"
+msgstr "「Eh, sıcak suyun gücü olsa da olmasa da, çok geçmeden elime düşecek.」"
+
+#: 花札-normalカレン6.ks:117
+msgctxt "page0.40"
+msgid "「Oh? Then, would you be so kind as to tell me what it is?"
+msgstr "「Yaa? O halde ne olduğunu bana söyleme lütfunda bulunur musun?"
+
+#: 花札-normalカレン6.ks:118
+msgctxt "page0.41"
+msgid "What could an inhuman being like yourself possibly wish for?」"
+msgstr "Senin gibi insanlık dışı bir varlık ne dileyebilir ki?」"
+
+#: 花札-normalカレン6.ks:120
+msgctxt "page0.42"
+msgid "「Certainly. For the time being, I would like my own role to be set in stone.」"
+msgstr "「Elbette. Şimdilik kendi rolümün taşa kazınmasını isterdim.」"
+
+#: 花札-normalカレン6.ks:122
+msgctxt "page0.43"
+msgid "「Look. Overshadowing my character, wearing concealing clothes, even dragging the same Servants along. An eyesore like that, you know?」"
+msgstr "「Bak. Karakterimi gölgede bırakıyor, kapalı kıyafetler giyiyor, hatta aynı Hizmetkarları peşinde sürüklüyor. Böyle göze batan bir şey, biliyorsun.」"
+
+#: 花札-normalカレン6.ks:124
+msgctxt "page0.44"
+msgid "「The type that, at times of conflict, instead of strengthening her defenses, starts with wiping out the enemy first, aren't you?"
+msgstr "「Çatışma anında savunmasını güçlendirmek yerine önce düşmanı yok etmekle başlayan tiplerdensin, değil mi?"
+
+#: 花札-normalカレン6.ks:125
+msgctxt "page0.45"
+msgid "Are you saying that your predecessor is in the way?」"
+msgstr "Selefinin yoluna çıktığını mı söylüyorsun?」"
+
+#: 花札-normalカレン6.ks:127
+msgctxt "page0.46"
+msgid "「Right. I also have numerous grudges collected over the years."
+msgstr "「Evet. Ayrıca yıllar içinde biriktirdiğim bir sürü garezim de var."
+
+#: 花札-normalカレン6.ks:129
+msgctxt "page0.47"
+msgid "I'd like it very much, [se storage=se452.wav]your life.」"
+msgstr "Çok isterdim, [se storage=se452.wav]canını.」"
+
+#: 花札-normalカレン6.ks:131
+msgctxt "page0.48"
+msgid "「What a twisted little child."
+msgstr "「Ne kadar çarpık bir küçük çocuk."
+
+#: 花札-normalカレン6.ks:132
+msgctxt "page0.49"
+msgid "As a married man, sadness fills me. Nay, I would like to have one look at your father's face.」"
+msgstr "Evli bir adam olarak içim hüzünle doluyor. Yo, babanın yüzünü bir kez görmek isterdim.」"
+
+#: 花札-normalカレン6.ks:134
+msgctxt "page0.50"
+msgid "「Yes. I myself would like to see the face of the one who neglected me so that I would grow up with a personality like this.」"
+msgstr "「Evet. Beni böyle bir kişilikle büyüyecek kadar ihmal eden kişinin yüzünü ben de görmek isterdim.」"
+
+#: 花札-normalカレン6.ks:136
+msgctxt "page0.51"
+msgid "「[line len=3]Although I may be tempted to spit on that face the moment I see it.」"
+msgstr "「[line len=3]Gerçi onu gördüğüm an yüzüne tükürmek isteyebilirim.」"
+
+#: 花札-normalカレン6.ks:139
+msgctxt "page0.52"
+msgid "「(snicker)」"
+msgstr "「(kıh kıh)」"
+
+#: 花札-normalカレン6.ks:141
+msgctxt "page0.53"
+msgid "「Hehe.」"
+msgstr "「Hehe.」"
+
+#: 花札-normalカレン6.ks:152
+msgctxt "page0.54"
+msgid "[hfu][cm]「[hfl]「[hfu]Ke[hfl]h[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]![hfl]![hfu]」[hfl]」"
+msgstr "[hfu][cm]「[hfl]「[hfu]Ke[hfl]h[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]ke[hfl]he[hfu]![hfl]![hfu]」[hfl]」"
+
+#: 花札-normalカレン6.ks:165
+msgctxt "page1.0"
+msgid "「Hahahahahahahahahaha!」"
+msgstr "「Hahahahahahahahahaha!」"
+
+#: 花札-normalカレン6.ks:171
+msgctxt "page2.0"
+msgid "「Yes!"
+msgstr "「Evet!"
+
+#: 花札-normalカレン6.ks:172
+msgctxt "page2.1"
+msgid "Seems like fun! I shall join your party, as well!」"
+msgstr "Eğlenceli görünüyor! Ben de partinize katılacağım!」"
+
+#: 花札-normalカレン6.ks:174
+msgctxt "page2.2"
+msgid "「...Sure can't read the mood, the tough guys...」"
+msgstr "「...Sert herifler gerçekten ortam okumayı bilmiyor...」"
+
+#: 花札-normalカレン6.ks:176
+msgctxt "page2.3"
+msgid "「Ahahahaha."
+msgstr "「Ahahahaha."
+
+#: 花札-normalカレン6.ks:178
+msgctxt "page2.4"
+msgid "I really wish he'd do me a favor and die.」"
+msgstr "Bana bir iyilik yapıp ölmesini çok isterdim.」"
+
+#: 花札-normalカレン6.ks:181
+msgctxt "page2.5"
+msgid "「Oh, but there's just no meaning to killing him here, is there... The future sure is cruel... I just don't want to grow up...」"
+msgstr "「Aa, ama onu burada öldürmenin hiçbir anlamı yok, değil mi... Gelecek gerçekten acımasız... Büyümek istemiyorum...」"
+

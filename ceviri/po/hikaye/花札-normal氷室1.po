@@ -1,0 +1,434 @@
+# Fate/hollow ataraxia - 花札-normal氷室1.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal氷室1.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HHIM1_HIM_0131  (Himuro)
+#: 花札-normal氷室1.ks:14
+msgctxt "page0.0"
+msgid "(*Reading*)"
+msgstr "(*Okuyor*)"
+
+#. ses: HHIM1_MAK_0165  (Makidera)
+#: 花札-normal氷室1.ks:17
+msgctxt "page0.1"
+msgid "「……………………………………………………………………………………………………………………[hffacechg chara=蒔寺 face=哀 layer=0 time=200]Ha.」"
+msgstr "「……………………………………………………………………………………………………………[hffacechg chara=蒔寺 face=哀 layer=0 time=200]Ha.」"
+
+#. ses: HHIM1_MAK_0166  (Makidera)
+#: 花札-normal氷室1.ks:21
+msgctxt "page0.2"
+msgid "「Hey, Kane. I’ve kept it a secret until now, but I’m actually an alien from the ‘dying of boredom’ planet, ya’know?」"
+msgstr "「Hey, Kane. Şimdiye kadar sır gibi sakladım ama ben aslında ‘sıkıntıdan ölme’ gezegeninden gelen bir uzaylıyım, biliyor musun?」"
+
+#. ses: HHIM1_HIM_0132  (Himuro)
+#: 花札-normal氷室1.ks:24
+msgctxt "page0.3"
+msgid "「Yes. You’re also from the republic of ‘prettier when silent’. It’s a difficult situation.」"
+msgstr "「Evet. Aynı zamanda ‘susunca daha güzel’ cumhuriyetindensin. Zor bir durum.」"
+
+#. ses: HHIM1_HIM_0134  (Himuro)
+#: 花札-normal氷室1.ks:27
+msgctxt "page0.4"
+msgid "「Hey, you there.[hfwaitvoice canskip=1][r]"
+msgstr "「Hey, bakar mısınız.[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM1_HIM_0135  (Himuro)
+#: 花札-normal氷室1.ks:29
+msgctxt "page0.5"
+msgid "Excuse me, can I get some more coffee?」"
+msgstr "Pardon, biraz daha kahve alabilir miyim?」"
+
+#. ses: HHIM1_MAK_0167  (Makidera)
+#: 花札-normal氷室1.ks:35
+msgctxt "page0.6"
+msgid "「I’m trying to do it naturally, ya’know!」"
+msgstr "「Doğal davranmaya çalışıyorum ya!」"
+
+#. ses: HHIM1_MAK_0168  (Makidera)
+#: 花札-normal氷室1.ks:38
+msgctxt "page0.7"
+msgid "「Listen Kane. What you’re missing is awareness, a sense of crisis!"
+msgstr "「Dinle Kane. Sende eksik olan şey farkındalık, kriz duygusu!"
+
+#: 花札-normal氷室1.ks:39
+msgctxt "page0.8"
+msgid "And the spirit to treat your poor best friend!」"
+msgstr "Bir de zavallı can dostuna bir şeyler ısmarlama ruhu!」"
+
+#. ses: HHIM1_HIM_0137  (Himuro)
+#: 花札-normal氷室1.ks:42
+msgctxt "page0.9"
+msgid "「You’re less noisier than usual. Is there something on your mind?[hfwaitvoice canskip=1][r]"
+msgstr "「Her zamankinden daha az gürültülüsün. Aklında bir şey mi var?[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM1_HIM_0138  (Himuro)
+#: 花札-normal氷室1.ks:43
+msgctxt "page0.10"
+msgid "Most likely, a big mess that needs cleaning up?」"
+msgstr "Büyük ihtimalle temizlenmesi gereken büyük bir pislik?」"
+
+#. ses: HHIM1_MAK_0170  (Makidera)
+#: 花札-normal氷室1.ks:48
+msgctxt "page0.11"
+msgid "「N-Nothing of the sort, I have nothing to hide![hfwaitvoice canskip=1][r]"
+msgstr "「Ö-Öyle bir şey yok, saklayacak bir şeyim yok![hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM1_MAK_0171  (Makidera)
+#: 花札-normal氷室1.ks:49
+msgctxt "page0.12"
+msgid "I’m just quiet! Really.」"
+msgstr "Sadece sessizim! Sahiden.」"
+
+#. ses: HHIM1_MAK_0172  (Makidera)
+#: 花札-normal氷室1.ks:53
+msgctxt "page0.13"
+msgid "「It’s not like that, really, I just think the current situation is kinda bad, somewhat.」"
+msgstr "「Öyle değil, sahiden, sadece şu anki durum biraz, bir nevi kötü diye düşünüyorum.」"
+
+#. ses: HHIM1_HIM_0139  (Himuro)
+#: 花札-normal氷室1.ks:56
+msgctxt "page0.14"
+msgid "「...Hmm. Well, it could be a problem for a girl to spend her holiday alone in a coffee shop.」"
+msgstr "「...Hmm. Eh, bir kız için tatilini kafede tek başına geçirmek sorun olabilir.」"
+
+#. ses: HHIM1_MAK_0174  (Makidera)
+#: 花札-normal氷室1.ks:59
+msgctxt "page0.15"
+msgid "「Huh? Isn’t it another story alone?[hfwaitvoice canskip=1 time=2694][r]"
+msgstr "「Ha? O tek başınayken ayrı hikaye değil mi?[hfwaitvoice canskip=1 time=2694][r]"
+
+#. ses: HHIM1_MAK_0175  (Makidera)
+#: 花札-normal氷室1.ks:60
+msgctxt "page0.16"
+msgid "It shouldn’t be a problem with the three of us?」"
+msgstr "Üçümüz birlikteyken sorun olmaz ya?」"
+
+#. ses: HHIM1_MAK_0176  (Makidera)
+#: 花札-normal氷室1.ks:63
+msgctxt "page0.17"
+msgid "「All I’m saying is that I don’t wanna die of boredom, or stay in Miyama until it gets cold.」"
+msgstr "「Demek istediğim sadece sıkıntıdan ölmek ya da havalar soğuyana kadar Miyama'da kalmak istemiyorum.」"
+
+#. ses: HHIM1_HIM_0140  (Himuro)
+#: 花札-normal氷室1.ks:66
+msgctxt "page0.18"
+msgid "「……(I see. I thought it was my fault we didn’t have any smalltalk, but it was hers……)」"
+msgstr "「……(Anlıyorum. Hiç sohbet etmeyişimizin suçu bende sanmıştım, meğer onunmuş……)」"
+
+#. ses: HHIM1_HIM_0141  (Himuro)
+#: 花札-normal氷室1.ks:69
+msgctxt "page0.19"
+msgid "「……Well, that’s fine.[r]"
+msgstr "「……Neyse, sorun yok.[r]"
+
+#: 花札-normal氷室1.ks:70
+msgctxt "page0.20"
+msgid "So how about we wait for Yukika before leaving?」"
+msgstr "O zaman gitmeden önce Yukika'yı beklesek nasıl olur?」"
+
+#. ses: HHIM1_HIM_0142  (Himuro)
+#: 花札-normal氷室1.ks:73
+msgctxt "page0.21"
+msgid "「Luckily I have enough cash today. You won’t have to start a funding campaign.」"
+msgstr "「Neyse ki bugün yeterince nakdim var. Bağış kampanyası başlatmana gerek kalmayacak.」"
+
+#. ses: HHIM1_MAK_0178  (Makidera)
+#: 花札-normal氷室1.ks:77
+msgctxt "page0.22"
+msgid "「Hya! As expected from our bourgeois, you’re so reliable![hfwaitvoice canskip=1][r]"
+msgstr "「Hya! Burjuvamızdan beklenen de buydu, ne kadar güvenilirsin![hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM1_MAK_0179  (Makidera)
+#: 花札-normal氷室1.ks:78
+msgctxt "page0.23"
+msgid "But isn’t our dear Yukki-cchi late?」"
+msgstr "Ama bizim Yukki-cchi gecikmedi mi?」"
+
+#. ses: HHIM1_HIM_0143  (Himuro)
+#: 花札-normal氷室1.ks:81
+msgctxt "page0.24"
+msgid "「That’s right. It’s rare for Yukika to be late. I wonder if something bad happened[se storage=se548.wav]―――」"
+msgstr "「Doğru. Yukika'nın gecikmesi ender görülür. Başına kötü bir şey mi geldi acaba[se storage=se548.wav]―――」"
+
+#. ses: HHIM1_MAK_0181  (Makidera)
+#: 花札-normal氷室1.ks:84
+msgctxt "page0.25"
+msgid "「Ah, she’s here.[hfwaitvoice canskip=1][r]"
+msgstr "「A, geldi.[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM1_MAK_0182  (Makidera)
+#: 花札-normal氷室1.ks:85
+msgctxt "page0.26"
+msgid "Hey, Yukki-cchi, over here... eh?」"
+msgstr "Hey, Yukki-cchi, buraya... ha?」"
+
+#. ses: HHIM1_SAE_0202  (SAE)
+#: 花札-normal氷室1.ks:91
+msgctxt "page1.0"
+msgid "「B-B-B-Bad news, Maki-chan, Kane-chan! I just heard something amazing...!"
+msgstr "「K-K-K-Kötü haber, Maki-chan, Kane-chan! Az önce inanılmaz bir şey duydum...!"
+
+#: 花札-normal氷室1.ks:96
+msgctxt "page1.1"
+msgid "Also, sorry for being late!」"
+msgstr "Bir de geciktiğim için özür dilerim!」"
+
+#. ses: HHIM1_MAK_0184  (Makidera)
+#: 花札-normal氷室1.ks:100
+msgctxt "page1.2"
+msgid "「Y-Yes, we didn’t wait long so it’s fine.[hfwaitvoice canskip=1][r]"
+msgstr "「E-Evet, çok beklemedik, sorun yok.[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM1_MAK_0185  (Makidera)
+#: 花札-normal氷室1.ks:101
+msgctxt "page1.3"
+msgid "Calm down first. Would you like some cold water?」"
+msgstr "Önce bir sakinleş. Soğuk su ister misin?」"
+
+#. ses: HHIM1_SAE_0203  (SAE)
+#: 花札-normal氷室1.ks:107
+msgctxt "page1.4"
+msgid "「Y-Yes, thank you.」"
+msgstr "「E-Evet, teşekkür ederim.」"
+
+#. ses: HHIM1_HIM_0145  (Himuro)
+#: 花札-normal氷室1.ks:110
+msgctxt "page1.5"
+msgid "「You seem to have calmed down.[hfwaitvoice canskip=1][r]"
+msgstr "「Sakinleşmiş görünüyorsun.[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM1_HIM_0146  (Himuro)
+#: 花札-normal氷室1.ks:111
+msgctxt "page1.6"
+msgid "So, what would that amazing story be?」"
+msgstr "Eee, şu inanılmaz hikaye neymiş?」"
+
+#. ses: HHIM1_SAE_0204  (SAE)
+#: 花札-normal氷室1.ks:117
+msgctxt "page1.7"
+msgid "「Yes. Have you two heard there’s a hot spring near the Ryuudou mountain?」"
+msgstr "「Evet. Ryuudou dağının yakınında bir kaplıca olduğunu duydunuz mu?」"
+
+#. ses: HHIM1_HIM_0148  (Himuro)
+#: 花札-normal氷室1.ks:124
+msgctxt "page1.8"
+msgid "「……No, first I hear of it.[hfwaitvoice canskip=1][r]"
+msgstr "「……Hayır, ilk kez duyuyorum.[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM1_HIM_0149  (Himuro)
+#: 花札-normal氷室1.ks:125
+msgctxt "page1.9"
+msgid "Maki’s expression is saying the same thing, so I don’t think there’s such a thing there.」"
+msgstr "Maki'nin yüzü de aynısını söylüyor, o yüzden orada öyle bir şey olduğunu sanmıyorum.」"
+
+#. ses: HHIM1_SAE_0205  (SAE)
+#: 花札-normal氷室1.ks:128
+msgctxt "page1.10"
+msgid "「That’s right. But once a year, during this time only, a phantom secret hot spring gushes forth.」"
+msgstr "「Doğru. Ama yılda bir kez, yalnızca bu sıralarda, hayalet gibi gizli bir kaplıca fışkırıyormuş.」"
+
+#. ses: HHIM1_SAE_0206  (SAE)
+#: 花札-normal氷室1.ks:132
+msgctxt "page1.11"
+msgid "「Only few people in Fuyuki know about this, but it will grant the wish of the first person to enter it during that time.」"
+msgstr "「Fuyuki'de bunu bilen çok az kişi var, ama o sırada içine ilk giren kişinin dileğini gerçekleştiriyormuş.」"
+
+#. ses: HHIM1_MAK_0187  (Makidera)
+#: 花札-normal氷室1.ks:137
+msgctxt "page1.12"
+msgid "「W-What are you talking about. S-Silly Yukki-chi, it’s such a fake story,[waitvoice time=5000 canskip=1][hfpop layer=0] only pure hearted maidens will believe it, or greedy people such as myself!」"
+msgstr "「N-Neden bahsediyorsun. A-Aptal Yukki-chi, bu o kadar uydurma bir hikaye ki,[waitvoice time=5000 canskip=1][hfpop layer=0] buna ancak saf kalpli genç kızlar ya da benim gibi açgözlüler inanır!」"
+
+#. ses: HHIM1_MAK_0188  (Makidera)
+#: 花札-normal氷室1.ks:140
+msgctxt "page1.13"
+msgid "「A-And that phantom secret hot spring is covered.」"
+msgstr "「V-Ve o hayalet gizli kaplıca bizde kapalı.」"
+
+#. ses: HHIM1_SAE_0208  (SAE)
+#: 花札-normal氷室1.ks:143
+msgctxt "page1.14"
+msgid "「Eh... I-I guess that’s how it is?[hfwaitvoice canskip=1][r]"
+msgstr "「Ha... Ö-Öyle mi oluyor yani?[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM1_SAE_0209  (SAE)
+#: 花札-normal氷室1.ks:144
+msgctxt "page1.15"
+msgid "But Gil-kun told me this... and also gave me admission tickets.」"
+msgstr "Ama bunu bana Gil-kun söyledi... üstelik giriş biletleri de verdi.」"
+
+#. ses: HHIM1_MAK_0189  (Makidera)
+#: 花札-normal氷室1.ks:149
+msgctxt "page1.16"
+msgid "「Oh, I didn’t say you are to blame!」"
+msgstr "「A, suç sende demedim ki!」"
+
+#. ses: HHIM1_MAK_0190  (Makidera)
+#: 花札-normal氷室1.ks:153
+msgctxt "page1.17"
+msgid "「I just think it’s best to leave those magical stuff to Tohsaka, I never said it’s pointless―――」"
+msgstr "「Sadece o sihirli şeyleri Tohsaka'ya bırakmak en iyisi diye düşünüyorum, boşuna demedim―――」"
+
+#. ses: HHIM1_HIM_0151  (Himuro)
+#: 花札-normal氷室1.ks:156
+msgctxt "page1.18"
+msgid "「……Hm. Wait Maki.[hfwaitvoice canskip=1][r]"
+msgstr "「……Hm. Dur Maki.[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM1_HIM_0152  (Himuro)
+#: 花札-normal氷室1.ks:157
+msgctxt "page1.19"
+msgid "Yukika’s story isn’t complete nonsense.」"
+msgstr "Yukika'nın hikayesi büsbütün saçmalık değil.」"
+
+#. ses: HHIM1_HIM_0154  (Himuro)
+#: 花札-normal氷室1.ks:160
+msgctxt "page1.20"
+msgid "「There is certainly such a legend in that mountain.[hfwaitvoice canskip=1][r]"
+msgstr "「O dağda gerçekten de böyle bir efsane var.[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM1_HIM_0155  (Himuro)
+#: 花札-normal氷室1.ks:161
+msgctxt "page1.21"
+msgid "The Ryuudou Temple fame originates from Mount Ryuudou, which has a spiritually clean water source.」"
+msgstr "Ryuudou Tapınağı'nın ünü, manevi açıdan arı bir su kaynağına sahip Ryuudou Dağı'ndan geliyor.」"
+
+#. ses: HHIM1_HIM_0156  (Himuro)
+#: 花札-normal氷室1.ks:164
+msgctxt "page1.22"
+msgid "「According to legend, things like curing an incurable disease or earning a large sum of money occurred on a yearly basis. That is in correspondence with Yukika’s story.」"
+msgstr "「Efsaneye göre tedavisi olmayan bir hastalığın iyileşmesi ya da büyük bir servet kazanılması gibi şeyler her yıl yaşanırmış. Bu da Yukika'nın hikayesiyle örtüşüyor.」"
+
+#. ses: HHIM1_MAK_0191  (Makidera)
+#: 花札-normal氷室1.ks:168
+msgctxt "page1.23"
+msgid "「……He, he... T-That sounds like a fairy tale. B-But pure me doesn’t have any such wish...」"
+msgstr "「……He, he... M-Masal gibi geliyor. A-Ama saf ben'in öyle bir dileği yok ki...」"
+
+#. ses: HHIM1_HIM_0158  (Himuro)
+#: 花札-normal氷室1.ks:171
+msgctxt "page1.24"
+msgid "「Isn’t it fine?[hfwaitvoice canskip=1][r]"
+msgstr "「Fena mı?[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM1_HIM_0159  (Himuro)
+#: 花札-normal氷室1.ks:172
+msgctxt "page1.25"
+msgid "Didn’t you say you were dying of boredom?[hfwaitvoice canskip=1][r]"
+msgstr "Sıkıntıdan ölüyorum demiyor muydun?[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM1_HIM_0160  (Himuro)
+#: 花札-normal氷室1.ks:173
+msgctxt "page1.26"
+msgid "Let’s go check it out together.」"
+msgstr "Gidip birlikte bakalım.」"
+
+#. ses: HHIM1_MAK_0192  (Makidera)
+#: 花札-normal氷室1.ks:177
+msgctxt "page1.27"
+msgid "「No, that’s not what…」"
+msgstr "「Yok, öyle değil…」"
+
+#. ses: HHIM1_SAE_0210  (SAE)
+#: 花札-normal氷室1.ks:181
+msgctxt "page1.28"
+msgid "「T-That’s right!」"
+msgstr "「A-Aynen!」"
+
+#. ses: HHIM1_SAE_0212  (SAE)
+#: 花札-normal氷室1.ks:184
+msgctxt "page1.29"
+msgid "「Maki-chan always says stuff like ‘I’m bored’, and ‘I need an incentive to be born again’!」"
+msgstr "「Maki-chan hep ‘Sıkıldım’, ‘Yeniden doğmak için bir teşvik lazım’ gibi şeyler söylüyor!」"
+
+#. ses: HHIM1_MAK_2970  (Makidera)
+#: 花札-normal氷室1.ks:189
+msgctxt "page1.30"
+msgid "「Hey, Wa…!?[hfwaitvoice canskip=1][wait time=400 canskip=1][r]"
+msgstr "「Hey, Du…!?[hfwaitvoice canskip=1][wait time=400 canskip=1][r]"
+
+#. ses: HHIM1_MAK_2971  (Makidera)
+#: 花札-normal氷室1.ks:190
+msgctxt "page1.31"
+msgid "[small]No, U-Um…… I don’t think I hold such an overambitious wish anymore…」[rf]"
+msgstr "[small]Yok, Ş-Şey…… Artık öyle fazla hırslı bir dileğim kaldığını sanmıyorum…」[rf]"
+
+#. ses: HHIM1_SAE_0213  (SAE)
+#: 花札-normal氷室1.ks:193
+msgctxt "page1.32"
+msgid "「Ah, that’s right, Kane-chan. If we meet other people looking for the hot spring as well, we should compete against them with this.」"
+msgstr "「Ah, doğru ya, Kane-chan. Kaplıcayı arayan başka insanlarla da karşılaşırsak onlarla bununla yarışmalıyız.」"
+
+#. ses: HHIM1_HIM_0162  (Himuro)
+#: 花札-normal氷室1.ks:196
+msgctxt "page1.33"
+msgid "「Hanafuda……?[hfwaitvoice canskip=1][r]"
+msgstr "「Hanafuda mı……?[hfwaitvoice canskip=1][r]"
+
+#. ses: HHIM1_HIM_0163  (Himuro)
+#: 花札-normal氷室1.ks:197
+msgctxt "page1.34"
+msgid "This sounds even better. Hanafuda is Maki’s expertise. It's your time to shine, Kaede.」"
+msgstr "Bu daha da iyi. Hanafuda Maki'nin uzmanlık alanı. Parlama vaktin geldi, Kaede.」"
+
+#. ses: HHIM1_SAE_0215  (SAE)
+#: 花札-normal氷室1.ks:201
+msgctxt "page1.35"
+msgid "「Really!?"
+msgstr "「Sahiden mi!?"
+
+#. ses: HHIM1_SAE_0216  (SAE)
+#: 花札-normal氷室1.ks:202
+msgctxt "page1.36"
+msgid "Yay, we’ll be counting on you, Maki-chan!"
+msgstr "Yaşasın, sana güveniyoruz, Maki-chan!"
+
+#. ses: HHIM1_SAE_0217  (SAE)
+#: 花札-normal氷室1.ks:203
+msgctxt "page1.37"
+msgid "Show us what the Black Panther of Homura is made of!」"
+msgstr "Homura'nın Kara Panteri neymiş göster bize!」"
+
+#. ses: HHIM1_MAK_0194  (Makidera)
+#: 花札-normal氷室1.ks:207
+msgctxt "page1.38"
+msgid "「U-Gu... An unexpectedly aggressive Yukki-cchi.」"
+msgstr "「U-Gu... Beklenmedik derecede saldırgan bir Yukki-cchi.」"
+
+#. ses: HHIM1_MAK_0195  (Makidera)
+#: 花札-normal氷室1.ks:211
+msgctxt "page1.39"
+msgid "「……As a fellow maiden, how in the world can I betray this innocent expectation?」"
+msgstr "「……Bir genç kız olarak bu masum beklentiye nasıl ihanet edebilirim ki?」"
+
+#. ses: HHIM1_MAK_0197  (Makidera)
+#: 花札-normal氷室1.ks:216
+msgctxt "page1.40"
+msgid "「Hey, I’m a girl as well!"
+msgstr "「Hey, ben de kızım ya!"
+
+#. ses: HHIM1_MAK_0198  (Makidera)
+#: 花札-normal氷室1.ks:217
+msgctxt "page1.41"
+msgid "I already saw this coming, but I’m going with you!」"
+msgstr "Bunu baştan görüyordum zaten, ben de sizinle geliyorum!」"
+
+#. ses: HHIM1_MAK_0200  (Makidera)
+#: 花札-normal氷室1.ks:221
+msgctxt "page1.42"
+msgid "「Alright, come with me, you two!"
+msgstr "「Pekala, siz ikiniz, benimle gelin!"
+
+#. ses: HHIM1_MAK_0201  (Makidera)
+#: 花札-normal氷室1.ks:222
+msgctxt "page1.43"
+msgid "I’ll show you the shortest path to the hot spring of dreams!」"
+msgstr "Size rüyaların kaplıcasına giden en kısa yolu göstereceğim!」"
+

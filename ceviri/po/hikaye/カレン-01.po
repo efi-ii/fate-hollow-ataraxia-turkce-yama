@@ -1,0 +1,56 @@
+# Fate/hollow ataraxia - カレン-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha カレン-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: カレン-01.ks:5
+msgctxt "page0.0"
+msgid "No signs of people in the plaza."
+msgstr "Meydanda hiç insan izi yok."
+
+#: カレン-01.ks:6
+msgctxt "page0.1"
+msgid "The house of God stands quiet, no visitors in sight."
+msgstr "Tanrı'nın evi sessizce duruyor, görünürde tek bir ziyaretçi bile yok."
+
+#: カレン-01.ks:8
+msgctxt "page0.2"
+msgid "...This place stands far away from the world."
+msgstr "...Burası dünyadan çok uzakta."
+
+#: カレン-01.ks:9
+msgctxt "page0.3"
+msgid "Further still from heaven. A place of confession for the lost[line len=3]"
+msgstr "Cennetten ise daha da uzak. Kaybolmuşlar için bir itiraf yeri[line len=3]"
+
+#: カレン-01.ks:13
+msgctxt "page1.0"
+msgid "A girl unknown to me is waiting at the church."
+msgstr "Kilisede tanımadığım bir kız bekliyor."
+
+#: カレン-01.ks:14
+msgctxt "page1.1"
+msgid "Whether it is the first time or the last, it has no meaning here."
+msgstr "İlk kez mi son kez mi olduğunun burada bir anlamı yok."
+
+#: カレン-01.ks:15
+msgctxt "page1.2"
+msgid "She is something that never existed to begin with. She is everywhere and nowhere, just like [font italic=1]him[rf]."
+msgstr "O, en baştan beri hiç var olmamış bir şey. Tıpkı [font italic=1]onun[rf] gibi hem her yerde hem hiçbir yerde."
+
+#: カレン-01.ks:17
+msgctxt "page1.3"
+msgid "The flow of time is irrelevant here."
+msgstr "Zamanın akışının burada bir önemi yok."
+
+#: カレン-01.ks:18
+msgctxt "page1.4"
+msgid "If I'm not mistaken, I am visiting this place for the[line len=3]"
+msgstr "Yanılmıyorsam, burayı ziyaret ettiğim[line len=3]"
+

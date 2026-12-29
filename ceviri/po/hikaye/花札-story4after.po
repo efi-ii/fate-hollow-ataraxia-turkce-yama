@@ -1,0 +1,113 @@
+# Fate/hollow ataraxia - 花札-story4after.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story4after.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST4E_DTG_1882  (Taiga (Dojo))
+#: 花札-story4after.ks:9
+msgctxt "page0.0"
+msgid "「Game!」"
+msgstr "「Maç bitti!」"
+
+#. ses: HST4E_DTG_1883  (Taiga (Dojo))
+#: 花札-story4after.ks:13
+msgctxt "page1.0"
+msgid "「Ha, did you really think the real heroine could win to the original supporting one, in this God-forsaken, faraway bonus mode!?」"
+msgstr "「Ha, Tanrı'nın unuttuğu bu ücra bonus modunda, asıl kadın kahramanın en başından yan rol olan birini yenebileceğini gerçekten sandın mı!?」"
+
+#. ses: HST4E_RIN_1878  (Rin)
+#: 花札-story4after.ks:16
+msgctxt "page1.1"
+msgid "「I see... The more you persist here, the less attention you get in the main story[line len=3]Yes, the victory is yours, Fujimura-sensei.」"
+msgstr "「Anlıyorum... Burada ne kadar ısrar edersen, ana hikayede o kadar az ilgi görüyorsun[line len=3]Evet, zafer sizin, Fujimura-sensei.」"
+
+#. ses: HST4E_RIN_1879  (Rin)
+#: 花札-story4after.ks:19
+msgctxt "page1.2"
+msgid "「This wish-granting star is particularly fitting for a teacher in a supporting role.」"
+msgstr "「Bu dilek yıldızı yan roldeki bir öğretmene özellikle yakışıyor.」"
+
+#. ses: HST4E_DTG_1885  (Taiga (Dojo))
+#: 花札-story4after.ks:33
+msgctxt "page1.3"
+msgid "「Heh. This display of sportsmanship,[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST4E_DTG_1886 splitpart=2] I do not dislike it.」"
+msgstr "「Heh. Bu sportmenlik gösterisi,[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST4E_DTG_1886 splitpart=2] hoşuma gitmedi değil.」"
+
+#. ses: HST4E_DTG_1887  (Taiga (Dojo))
+#: 花札-story4after.ks:36
+msgctxt "page1.4"
+msgid "「You were strong, too, Tohsaka-san. This is the way things turned out this time, but I'm sure there'll be a time when you bloom again as a leading character.」"
+msgstr "「Sen de güçlüydün, Tohsaka-san. Bu sefer işler böyle gitti ama eminim bir gün yeniden başrol olarak çiçek açacaksın.」"
+
+#. ses: HST4E_DTG_1888  (Taiga (Dojo))
+#: 花札-story4after.ks:39
+msgctxt "page1.5"
+msgid "「As your senior in the same position, I'll cheer just for you.」"
+msgstr "「Aynı konumdaki büyüğün olarak sadece senin için tezahürat edeceğim.」"
+
+#. ses: HST4E_RIN_1880  (Rin)
+#: 花札-story4after.ks:42
+msgctxt "page1.6"
+msgid "「Eh...? What do you mean by \"same position\"?」"
+msgstr "「Ee...? “Aynı konum” derken ne demek istiyorsunuz?」"
+
+#. ses: HST4E_DTG_1889  (Taiga (Dojo))
+#: 花札-story4after.ks:46
+msgctxt "page1.7"
+msgid "「Ufufu. This girl, she's still playing ignorant.」"
+msgstr "「Ufufu. Bu kız hala bilmezden geliyor.」"
+
+#. ses: HST4E_DTG_1890  (Taiga (Dojo))
+#: 花札-story4after.ks:50
+msgctxt "page2.0"
+msgid "「Come now, go back to your world.[nolr] Just like me, to your second-rate Tohsaka Shrine☆」"
+msgstr "「Haydi, kendi dünyana dön.[nolr] Benim gibi, ikinci sınıf Tohsaka Tapınağı'na☆」"
+
+#. ses: HST4E_RIN_1881  (Rin)
+#: 花札-story4after.ks:55
+msgctxt "page2.1"
+msgid "「You...! I'll remember this, you useless excuse for a teacher----!」"
+msgstr "「Seni...! Bunu unutmayacağım, işe yaramaz hoca bozuntusu----!」"
+
+#. ses: HST4E_DIR_1874  (Illya (Dojo))
+#: 花札-story4after.ks:65
+msgctxt "page2.2"
+msgid "「With this, Rin has also dropped out.」"
+msgstr "「Böylece Rin de elendi.」"
+
+#. ses: HST4E_DIR_1875  (Illya (Dojo))
+#: 花札-story4after.ks:68
+msgctxt "page2.3"
+msgid "「Rin and Sakura were both so cunning. Waiting until the ones before them lose, appearing only when we're tired.」"
+msgstr "「Rin'le Sakura ikisi de ne kurnazmış. Kendilerinden öncekiler kaybedene kadar bekleyip, ancak biz yorulunca ortaya çıkıyorlar.」"
+
+#. ses: HST4E_DIR_1876  (Illya (Dojo))
+#: 花札-story4after.ks:71
+msgctxt "page2.4"
+msgid "「Rather, they're both rotten. Say, what do you think about that, Archer?」"
+msgstr "「Daha doğrusu ikisi de çürük. Peki sen bu konuda ne düşünüyorsun, Archer?」"
+
+#. ses: HST4E_ARC_1872  (Archer)
+#: 花札-story4after.ks:75
+msgctxt "page2.5"
+msgid "「......Well, how should I put it? They're sisters, there's no helping the fact that they act alike. Would have helped if they got along, though.」"
+msgstr "「......Nasıl söylesem? Onlar kız kardeş, benzer davranmalarına yapacak bir şey yok. Gerçi iyi geçinseler işe yarardı.」"
+
+#. ses: HST4E_DIR_1877  (Illya (Dojo))
+#: 花札-story4after.ks:78
+msgctxt "page2.6"
+msgid "「You're right. Fufu, Shirou and Archer both have it tough.」"
+msgstr "「Haklısın. Fufu, Shirou'nun da Archer'ın da işi zor.」"
+
+#. ses: HST4E_ARC_1873  (Archer)
+#: 花札-story4after.ks:82
+msgctxt "page2.7"
+msgid "「...Geez. I'm a guy that really has no luck with women.」"
+msgstr "「...Of ya. Kadınlardan yana hiç şansı olmayan bir herifim ben.」"
+

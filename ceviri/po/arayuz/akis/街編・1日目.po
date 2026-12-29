@@ -1,0 +1,111 @@
+# Fate/hollow ataraxia - 街編・1日目.fcf
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・1日目.fcf\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. secim basligi
+msgctxt "2.baslik"
+msgid "Go to school?"
+msgstr "Okula gitmeli mi?"
+
+#. secenek
+msgctxt "2.0"
+msgid "Don’t go"
+msgstr "Gitme"
+
+#. secenek
+msgctxt "2.1"
+msgid "Go to school"
+msgstr "Okula git"
+
+#. secim basligi
+msgctxt "3.baslik"
+msgid "Her holiday villa"
+msgstr "Onun tatil villası"
+
+#. secenek
+msgctxt "3.0"
+msgid "...I guess I should go."
+msgstr "...Sanırım gitmeliyim."
+
+#. secenek
+msgctxt "3.1"
+msgid "...I guess I shouldn’t go."
+msgstr "...Sanırım gitmemeliyim."
+
+#. sahne adi
+msgctxt "4.baslik"
+msgid "The big three female Servants’ super-battle"
+msgstr "Üç büyük kadın Hizmetkarın süper savaşı"
+
+#. sahne adi
+msgctxt "7.baslik"
+msgid "Bridge of eternity - right"
+msgstr "Sonsuzluk köprüsü - sağ"
+
+#. sahne adi
+msgctxt "8.baslik"
+msgid "Sea of memories"
+msgstr "Anılar denizi"
+
+#. sahne adi
+msgctxt "9.baslik"
+msgid "Towards the “splash”"
+msgstr "“Cup” sesine doğru"
+
+#. sahne adi
+msgctxt "10.baslik"
+msgid "For your forgetful self"
+msgstr "Unutkan sen için"
+
+#. sahne adi
+msgctxt "15.baslik"
+msgid "Return of the wise man"
+msgstr "Bilgenin dönüşü"
+
+#. sahne adi
+msgctxt "16.baslik"
+msgid "Wabi-sabi-tsumami"
+msgstr "Wabi-sabi-tsumami"
+
+#. sahne adi
+msgctxt "17.baslik"
+msgid "After coming back"
+msgstr "Döndükten sonra"
+
+#. sahne adi
+msgctxt "18.baslik"
+msgid "Matou residents"
+msgstr "Matou sakinleri"
+
+#. sahne adi
+msgctxt "19.baslik"
+msgid "Spearman at work (flower shop edition)"
+msgstr "Mızrakçı iş başında (çiçekçi bölümü)"
+
+#. sahne adi
+msgctxt "21.baslik"
+msgid "Caster’s shopping (hobby edition)"
+msgstr "Caster’ın alışverişi (hobi bölümü)"
+
+#. sahne adi
+msgctxt "23.baslik"
+msgid "Murder at the twin mansion"
+msgstr "İkiz Konak cinayeti"
+
+#. sahne adi
+msgctxt "24.baslik"
+msgid "Murder at the empty mansion"
+msgstr "Boş konakta cinayet"
+
+#. sahne adi
+msgctxt "25.baslik"
+msgid "Murder at the empty mansion"
+msgstr "Boş konakta cinayet"
+

@@ -1,0 +1,1295 @@
+# Fate/hollow ataraxia - 衛宮邸・1日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・1日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMI0109_SHI_03322  (Shirou)
+#: 衛宮邸・1日目-09.ks:4
+msgctxt "page0.0"
+msgid "“Alright, Saber. I'll step outside for a mo[line len=3]”"
+msgstr "“Tamam, Saber. Ben bir dakika dışarı çıka[line len=3]”"
+
+#. ses: EMI0109_SAV_03323  (Saber)
+#: 衛宮邸・1日目-09.ks:6
+msgctxt "page0.1"
+msgid "“Right. I will not take long to finish changing, so would you please wait here, Shirou?”"
+msgstr "“Peki. Üstümü değiştirmem uzun sürmez, o yüzden lütfen burada bekler misin, Shirou?”"
+
+#. ses: EMI0109_SHI_03324  (Shirou)
+#: 衛宮邸・1日目-09.ks:8
+msgctxt "page0.2"
+msgid "“Eh... Right here!?”"
+msgstr "“Ha... Tam burada mı!?”"
+
+#. ses: EMI0109_SAV_03325  (Saber)
+#: 衛宮邸・1日目-09.ks:12
+msgctxt "page1.0"
+msgid "“Yes. I will be done soon enough."
+msgstr "“Evet. Birazdan biter."
+
+#. ses: EMI0109_SAV_03326  (Saber)
+#: 衛宮邸・1日目-09.ks:14
+msgctxt "page1.1"
+msgid "If you were to leave, I have a feeling you will somehow find an excuse to avoid this[line len=3]”"
+msgstr "Eğer dışarı çıkarsan bundan kaçmak için bir şekilde bahane uyduracakmışsın gibi geliyor[line len=3]”"
+
+#. ses: EMI0109_SHI_03327  (Shirou)
+#: 衛宮邸・1日目-09.ks:16
+msgctxt "page1.2"
+msgid "“I-It's nothing like that.”"
+msgstr "“Ö-Öyle bir şey yok.”"
+
+#. ses: EMI0109_SAV_03328  (Saber)
+#: 衛宮邸・1日目-09.ks:18
+msgctxt "page1.3"
+msgid "“Thank you.”"
+msgstr "“Teşekkür ederim.”"
+
+#: 衛宮邸・1日目-09.ks:22
+msgctxt "page2.0"
+msgid "...But despite her assurances, here she is, squirming about and clearly having trouble with her clothes. The atmosphere is definitely not Saber-like."
+msgstr "...Ama verdiği güvenceye rağmen, işte karşımda kıvranıp duruyor, giysileriyle boğuştuğu apaçık belli. Ortam hiç de Saber'lık değil."
+
+#. ses: EMI0109_SAV_03329  (Saber)
+#: 衛宮邸・1日目-09.ks:26
+msgctxt "page3.0"
+msgid "“...S-Shirou...!”"
+msgstr "“...S-Shirou...!”"
+
+#. ses: EMI0109_SHI_0332a  (Shirou)
+#: 衛宮邸・1日目-09.ks:28
+msgctxt "page3.1"
+msgid "“W-What?”"
+msgstr "“N-Ne oldu?”"
+
+#. ses: EMI0109_SAV_0332b  (Saber)
+#: 衛宮邸・1日目-09.ks:32
+msgctxt "page4.0"
+msgid "“The ribbon got undone..."
+msgstr "“Kurdele çözüldü..."
+
+#. ses: EMI0109_SAV_0332c  (Saber)
+#: 衛宮邸・1日目-09.ks:34
+msgctxt "page4.1"
+msgid "Where do you think this could have been tied at?”"
+msgstr "Sence bu nereye bağlıydı?”"
+
+#. ses: EMI0109_SHI_0332d  (Shirou)
+#: 衛宮邸・1日目-09.ks:36
+msgctxt "page4.2"
+msgid "“Ribb...!? I don't know!”"
+msgstr "“Kurde...!? Ben ne bileyim!”"
+
+#. ses: EMI0109_SAV_0332e  (Saber)
+#: 衛宮邸・1日目-09.ks:40
+msgctxt "page5.0"
+msgid "“If I could ask you to check instead...”"
+msgstr "“Onun yerine senden bakmanı rica edebilseydim...”"
+
+#. ses: EMI0109_SHI_0332f  (Shirou)
+#: 衛宮邸・1日目-09.ks:42
+msgctxt "page5.1"
+msgid "“No way!”"
+msgstr "“Mümkün değil!”"
+
+#. ses: EMI0109_SHI_03330  (Shirou)
+#: 衛宮邸・1日目-09.ks:46
+msgctxt "page6.0"
+msgid "“Kuh, that's it!"
+msgstr "“Kuh, yeter artık!"
+
+#. ses: EMI0109_SHI_03331  (Shirou)
+#: 衛宮邸・1日目-09.ks:48
+msgctxt "page6.1"
+msgid "Just put something on already[line len=3]Ah, th-that's right!”"
+msgstr "Bir an önce bir şeyler giy[line len=3]Ah, b-buldum!”"
+
+#. ses: EMI0109_SHI_03332  (Shirou)
+#: 衛宮邸・1日目-09.ks:52
+msgctxt "page7.0"
+msgid "“Saber, get your armor out.”"
+msgstr "“Saber, zırhını çıkar.”"
+
+#. ses: EMI0109_SAV_03333  (Saber)
+#: 衛宮邸・1日目-09.ks:54
+msgctxt "page7.1"
+msgid "“Eh... Why? There are no enemies to be seen here.”"
+msgstr "“Ha... Neden? Görünürde hiçbir düşman yok.”"
+
+#. ses: EMI0109_SHI_03334  (Shirou)
+#: 衛宮邸・1日目-09.ks:56
+msgctxt "page7.2"
+msgid "“Throw something on already[line len=3]”"
+msgstr "“Bir an önce üstüne bir şey geçir[line len=3]”"
+
+#. ses: EMI0109_SAV_03335  (Saber)
+#: 衛宮邸・1日目-09.ks:67
+msgctxt "page8.0"
+msgid "“...Would this be acceptable?”"
+msgstr "“...Bu kabul edilebilir mi?”"
+
+#. ses: EMI0109_SHI_03336  (Shirou)
+#: 衛宮邸・1日目-09.ks:69
+msgctxt "page8.1"
+msgid "“[line len=6], yeah... that works.”"
+msgstr "“[line len=6], evet... bu olur.”"
+
+#: 衛宮邸・1日目-09.ks:71
+msgctxt "page8.2"
+msgid "The tension gone all at once, I plunk down on the floor."
+msgstr "Gerginlik bir anda uçup gidiyor ve yere çöküyorum."
+
+#. ses: EMI0109_SAV_03337  (Saber)
+#: 衛宮邸・1日目-09.ks:78
+msgctxt "page9.0"
+msgid "“...Shirou.”"
+msgstr "“...Shirou.”"
+
+#. ses: EMI0109_SHI_03338  (Shirou)
+#: 衛宮邸・1日目-09.ks:80
+msgctxt "page9.1"
+msgid "“Hm?”"
+msgstr "“Hım?”"
+
+#. ses: EMI0109_SAV_03339  (Saber)
+#: 衛宮邸・1日目-09.ks:83
+msgctxt "page9.2"
+msgid "“After all, this battle uniform does suit me, right?”"
+msgstr "“Neticede bu savaş kıyafeti bana yakışıyor, değil mi?”"
+
+#. ses: EMI0109_SHI_0333a  (Shirou)
+#: 衛宮邸・1日目-09.ks:89
+msgctxt "page10.0"
+msgid "“Pardon me?”"
+msgstr "“Nasıl yani?”"
+
+#. ses: EMI0109_SAV_0333b  (Saber)
+#: 衛宮邸・1日目-09.ks:92
+msgctxt "page10.1"
+msgid "“Yes, this is how I have been from the start."
+msgstr "“Evet, en başından beri böyleyim."
+
+#. ses: EMI0109_SAV_0333c  (Saber)
+#: 衛宮邸・1日目-09.ks:94
+msgctxt "page10.2"
+msgid "Swimsuits and the likes of such splendid ornaments are...”"
+msgstr "Mayolar ve onun gibi göz alıcı süsler ise...”"
+
+#. ses: EMI0109_SHI_0333d  (Shirou)
+#: 衛宮邸・1日目-09.ks:98
+msgctxt "page11.0"
+msgid "“W-[waitvoice time=500][shock vmax=20 time=400 count=-3]Wait!”"
+msgstr "“D-[waitvoice time=500][shock vmax=20 time=400 count=-3]Dur!”"
+
+#. ses: EMI0109_SAV_0333e  (Saber)
+#: 衛宮邸・1日目-09.ks:102
+msgctxt "page11.1"
+msgid "“No, there is no need for consolation."
+msgstr "“Hayır, teselliye gerek yok."
+
+#. ses: EMI0109_SAV_0333f  (Saber)
+#: 衛宮邸・1日目-09.ks:104
+msgctxt "page11.2"
+msgid "Seeing your troubled self and the relief it brought just a moment ago, there can only be one conclusion.”"
+msgstr "O sıkıntılı halini ve demin duyduğun rahatlamayı görünce tek bir sonuca varılabilir.”"
+
+#. ses: EMI0109_SHI_03340  (Shirou)
+#: 衛宮邸・1日目-09.ks:108
+msgctxt "page12.0"
+msgid "“It's just a misunderstanding, a naked figure is enough to throw anyone into a panic!”"
+msgstr "“Sadece yanlış anlama bu, çıplak bir beden herkesi paniğe sürüklemeye yeter!”"
+
+#. ses: EMI0109_SAV_03341  (Saber)
+#: 衛宮邸・1日目-09.ks:111
+msgctxt "page12.1"
+msgid "“Is that so? My own naked body[line len=3]”"
+msgstr "“Öyle mi? Benim çıplak bedenim[line len=3]”"
+
+#: 衛宮邸・1日目-09.ks:116
+msgctxt "page13.0"
+msgid "Just how does she see herself? Frankly, I have no clue."
+msgstr "Kendini nasıl görüyor ki? Açıkçası hiçbir fikrim yok."
+
+#: 衛宮邸・1日目-09.ks:117
+msgctxt "page13.1"
+msgid "Damn, how am I supposed to make her understand?"
+msgstr "Lanet olsun, ona bunu nasıl anlatacağım?"
+
+#. ses: EMI0109_TIG_03342  (Taiga)
+#: 衛宮邸・1日目-09.ks:138
+msgctxt "page14.0"
+msgid "“La la, ooh yeah, the big brother's watching us, the big brother can hear us.”[rf]"
+msgstr "“La la, ooh yeah, Büyük Birader bizi izliyor, Büyük Birader bizi duyuyor.”[rf]"
+
+#: 衛宮邸・1日目-09.ks:148
+msgctxt "page15.0"
+msgid "...What's up with the creepy humming?"
+msgstr "...Bu ürkütücü mırıldanma da neyin nesi?"
+
+#: 衛宮邸・1日目-09.ks:149
+msgctxt "page15.1"
+msgid "Wait, the only one that could be singing this[line len=3]"
+msgstr "Bir dakika, bunu söyleyebilecek tek kişi[line len=3]"
+
+#. ses: EMI0109_SAV_03343  (Saber)
+#: 衛宮邸・1日目-09.ks:152
+msgctxt "page15.2"
+msgid "“Indeed, it is Taiga, heading towards this room.”"
+msgstr "“Gerçekten de Taiga bu, odaya doğru geliyor.”"
+
+#. ses: EMI0109_SHI_03344  (Shirou)
+#: 衛宮邸・1日目-09.ks:155
+msgctxt "page15.3"
+msgid "“[line len=3], wha...?”"
+msgstr "“[line len=3], ne...?”"
+
+#. ses: EMI0109_TIG_03345  (Taiga)
+#: 衛宮邸・1日目-09.ks:173
+msgctxt "page16.0"
+msgid "“We're all big brother's sons, that's why we love our brother, but we ran away, betrayed the love, and here comes a car on a pitch-black night.”[rf]"
+msgstr "“Hepimiz Büyük Birader'in evlatlarıyız, bu yüzden severiz biraderimizi, ama kaçtık, sevgiye ihanet ettik, ve zifiri karanlık bir gecede bir araba geliyor.”[rf]"
+
+#. ses: EMI0109_SHI_03346  (Shirou)
+#: 衛宮邸・1日目-09.ks:186
+msgctxt "page17.0"
+msgid "“S-S-Saber! Your armor!”"
+msgstr "“S-S-Saber! Zırhın!”"
+
+#. ses: EMI0109_SAV_03347  (Saber)
+#: 衛宮邸・1日目-09.ks:190
+msgctxt "page17.1"
+msgid "“Right...[waitvoice time=1149][chgfg textoff=0 time=200 storage=セイバー鎧08a(中)] Oh no, I cannot let her see this!”"
+msgstr "“Evet...[waitvoice time=1149][chgfg textoff=0 time=200 storage=セイバー鎧08a(中)] Ah hayır, bunu görmesine izin veremem!”"
+
+#. ses: EMI0109_TIG_03348  (Taiga)
+#: 衛宮邸・1日目-09.ks:208
+msgctxt "page18.0"
+msgid "“We all land in prison, gray walls all around, we're all humans, not some big brother's children, yet.”[rf]"
+msgstr "“Hepimiz hapse düşeriz, dört yanımız gri duvar, hepimiz insanız, bir Büyük Birader'in çocukları değiliz, henüz.”[rf]"
+
+#. ses: EMI0109_SHI_03349  (Shirou)
+#: 衛宮邸・1日目-09.ks:221
+msgctxt "page19.0"
+msgid "“Saber, hide in here!”"
+msgstr "“Saber, buraya saklan!”"
+
+#: 衛宮邸・1日目-09.ks:233
+msgctxt "page19.1"
+msgid "I push her inside the closet."
+msgstr "Onu dolabın içine itiyorum."
+
+#. ses: EMI0109_SAV_0334a  (Saber)
+#: 衛宮邸・1日目-09.ks:238
+msgctxt "page19.2"
+msgid "“[line len=3]Shirou!?”"
+msgstr "“[line len=3]Shirou!?”"
+
+#. ses: EMI0109_TIG_0334b  (Taiga)
+#: 衛宮邸・1日目-09.ks:248
+msgctxt "page20.0"
+msgid "“Oooh-no, oooh-no, little mouse, little mouse, stop it, little mouse! Oooh-no! Little mouse!"
+msgstr "“Ooo-olamaz, ooo-olamaz, küçük fare, küçük fare, yapma, küçük fare! Ooo-olamaz! Küçük fare!"
+
+#. ses: EMI0109_TIG_0334c  (Taiga)
+#: 衛宮邸・1日目-09.ks:252
+msgctxt "page20.1"
+msgid "Saber-chan, you in here!?”"
+msgstr "Saber-chan, burada mısın!?”"
+
+#. ses: EMI0109_TIG_0334d  (Taiga)
+#: 衛宮邸・1日目-09.ks:258
+msgctxt "page21.0"
+msgid "“...Eh? Shirou?”"
+msgstr "“...Ha? Shirou?”"
+
+#. ses: EMI0109_SHI_0334e  (Shirou)
+#: 衛宮邸・1日目-09.ks:260
+msgctxt "page21.1"
+msgid "“[shock vmax=20 time=300 count=-3]Yo. If you're looking for Saber, she's not here.”"
+msgstr "“[shock vmax=20 time=300 count=-3]Selam. Saber'ı arıyorsan burada yok.”"
+
+#: 衛宮邸・1日目-09.ks:261
+msgctxt "page21.2"
+msgid "The tension almost turns my voice inside out."
+msgstr "Gerginlikten sesim neredeyse tersyüz oluyor."
+
+#. ses: EMI0109_TIG_0334f  (Taiga)
+#: 衛宮邸・1日目-09.ks:267
+msgctxt "page22.0"
+msgid "“Oh, is that so? I was just going to ask her about today's shopping～"
+msgstr "“Ah, öyle mi? Ben de ona bugünkü alışverişi soracaktım～"
+
+#. ses: EMI0109_TIG_03350  (Taiga)
+#: 衛宮邸・1日目-09.ks:268
+msgctxt "page22.1"
+msgid "You seemed to think we were starting a restaurant tour journal, though.”"
+msgstr "Sen de restoran turu günlüğü tutmaya başlayacağız sandın galiba.”"
+
+#. ses: EMI0109_SHI_03351  (Shirou)
+#: 衛宮邸・1日目-09.ks:270
+msgctxt "page22.2"
+msgid "“I see. I guess stuff like that is okay once in a while?”"
+msgstr "“Anlıyorum. Arada bir öyle şeyler de olur herhalde?”"
+
+#. ses: EMI0109_TIG_03352  (Taiga)
+#: 衛宮邸・1日目-09.ks:276
+msgctxt "page23.0"
+msgid "“Oh. You are suddenly so understanding, great."
+msgstr "“Ooo. Birden ne kadar da anlayışlı oldun, harika."
+
+#. ses: EMI0109_TIG_03353  (Taiga)
+#: 衛宮邸・1日目-09.ks:279
+msgctxt "page23.1"
+msgid "I leave you for 30 minutes and you've grown up already, good boy～♪”"
+msgstr "Seni 30 dakika yalnız bırakıyorum, hemen büyümüşsün, aferin sana～♪”"
+
+#. ses: EMI0109_SHI_03354  (Shirou)
+#: 衛宮邸・1日目-09.ks:281
+msgctxt "page23.2"
+msgid "“Yeah. I left the male viewpoint behind for a moment and saw it through the eyes of the other gender."
+msgstr "“Evet. Bir anlığına erkek bakış açısını bir kenara bırakıp olaya karşı cinsin gözünden baktım."
+
+#. ses: EMI0109_SHI_03355  (Shirou)
+#: 衛宮邸・1日目-09.ks:283
+msgctxt "page23.3"
+msgid "And that's why you should go back to the living room, Fuji-nee.”"
+msgstr "İşte bu yüzden oturma odasına dönmelisin, Fuji-nee.”"
+
+#. ses: EMI0109_TIG_03356  (Taiga)
+#: 衛宮邸・1日目-09.ks:289
+msgctxt "page24.0"
+msgid "“Ahaha, now that you've told me, go back I shall."
+msgstr "“Ahaha, madem söyledin, döneyim bari."
+
+#. ses: EMI0109_TIG_03357  (Taiga)
+#: 衛宮邸・1日目-09.ks:294
+msgctxt "page24.1"
+msgid "But why are you in Saber-chan's room, anyway?”"
+msgstr "Ama sen Saber-chan'ın odasında ne arıyorsun ki?”"
+
+#. ses: EMI0109_TIG_0600  (Taiga)
+#: 衛宮邸・1日目-09.ks:308
+msgctxt "page25.0"
+msgid "...Ugh, I guess my trick didn't work out."
+msgstr "...Of, galiba numaram tutmadı."
+
+#: 衛宮邸・1日目-09.ks:309
+msgctxt "page25.1"
+msgid "Knowing Fuji-nee, I thought it actually could...!"
+msgstr "Fuji-nee'yi tanıdığım için tutabilir sanmıştım...!"
+
+#. ses: EMI0109_SHI_03358  (Shirou)
+#: 衛宮邸・1日目-09.ks:313
+msgctxt "page26.0"
+msgid "“Oh, well, I just brought tea for Saber."
+msgstr "“Ha, şey, sadece Saber'a çay getirdim."
+
+#. ses: EMI0109_SHI_03359  (Shirou)
+#: 衛宮邸・1日目-09.ks:315
+msgctxt "page26.1"
+msgid "I wonder where she went, seriously... Oh, that's right, maybe you can try the dojo?”"
+msgstr "Nereye gitti acaba, cidden... Ah, tabii, belki dojoya bakabilirsin?”"
+
+#. ses: EMI0109_TIG_0335a  (Taiga)
+#: 衛宮邸・1日目-09.ks:319
+msgctxt "page26.2"
+msgid "“Oooh, chocolate snacks too～...?”"
+msgstr "“Ooo, çikolatalı atıştırmalık da var～...?”"
+
+#: 衛宮邸・1日目-09.ks:323
+msgctxt "page27.0"
+msgid "...She ain't listening."
+msgstr "...Dinlemiyor bile."
+
+#: 衛宮邸・1日目-09.ks:327
+msgctxt "page27.1"
+msgid "No, wait. This may be a blessing in disguise."
+msgstr "Yok, dur. Belki de bunda bir hayır vardır."
+
+#: 衛宮邸・1日目-09.ks:328
+msgctxt "page27.2"
+msgid "These prized chocolate truffles, a rare and unique Noble Phantasm, will be more than enough to distract her...!"
+msgstr "Bu kıymetli çikolatalı truffle'lar, nadir ve eşsiz bir Asil İmge, onun dikkatini dağıtmaya fazlasıyla yeter...!"
+
+#. ses: EMI0109_SHI_0335b  (Shirou)
+#: 衛宮邸・1日目-09.ks:335
+msgctxt "page28.0"
+msgid "“[line len=3]Yeah. Let's have some tea, Fuji-nee."
+msgstr "“[line len=3]Evet. Gel çay içelim, Fuji-nee."
+
+#. ses: EMI0109_SHI_0335c  (Shirou)
+#: 衛宮邸・1日目-09.ks:337
+msgctxt "page28.1"
+msgid "If we go out on the veranda, I'm sure she'll be lured out by the chocolate in no time.”"
+msgstr "Verandaya çıkarsak, eminim çikolatanın kokusuna çok geçmeden damlar.”"
+
+#: 衛宮邸・1日目-09.ks:354
+msgctxt "page29.0"
+msgid "Fuji-nee is staring at the back of the room with suspicion."
+msgstr "Fuji-nee odanın arka tarafına şüpheyle bakıyor."
+
+#: 衛宮邸・1日目-09.ks:355
+msgctxt "page29.1"
+msgid "Following her line of sight[line len=3]"
+msgstr "Bakışlarını takip edince[line len=3]"
+
+#: 衛宮邸・1日目-09.ks:356
+msgctxt "page29.2"
+msgid "A tray on top of the table, an opened paper bag left on the floor, and, finally, Saber's regular clothes, methodically folded away in the corner of the room."
+msgstr "Masanın üstünde bir tepsi, yerde açık bırakılmış bir kese kağıdı ve nihayet, odanın köşesinde düzgünce katlanıp kenara konmuş Saber'ın günlük kıyafetleri."
+
+#. ses: EMI0109_TIG_0335f  (Taiga)
+#: 衛宮邸・1日目-09.ks:376
+msgctxt "page31.0"
+msgid "“......Shirou?”"
+msgstr "“......Shirou?”"
+
+#: 衛宮邸・1日目-09.ks:377
+msgctxt "page31.1"
+msgid "A piece of fatally incriminating evidence has been left behind."
+msgstr "Ölümcül derecede suçlayıcı bir delil geride kalmış."
+
+#: 衛宮邸・1日目-09.ks:378
+msgctxt "page31.2"
+msgid "...This would be a good time to get anemia, go pale and faint..."
+msgstr "...Tam da kansızlık geçirip beti benzi atarak bayılmanın sırası..."
+
+#. ses: EMI0109_TIG_03360  (Taiga)
+#: 衛宮邸・1日目-09.ks:384
+msgctxt "page32.0"
+msgid "“Onee-chan thinks those clothes look an awful lot like the ones that Saber-chan was wearing earlier.”"
+msgstr "“Abla bu kıyafetleri demin Saber-chan'ın üstündekilere feci benzetiyor.”"
+
+#. ses: EMI0109_SHI_03361  (Shirou)
+#: 衛宮邸・1日目-09.ks:386
+msgctxt "page32.1"
+msgid "“H-Hmm."
+msgstr "“H-Hmm."
+
+#. ses: EMI0109_SHI_03362  (Shirou)
+#: 衛宮邸・1日目-09.ks:388
+msgctxt "page32.2"
+msgid "She must have several sets of her favorite hand-me-down from Tohsaka[line len=3]”"
+msgstr "Tohsaka'dan kalma o en sevdiği eskilerden birkaç takım daha vardır herha[line len=3]”"
+
+#. ses: EMI0109_TIG_03363  (Taiga)
+#: 衛宮邸・1日目-09.ks:394
+msgctxt "page33.0"
+msgid "“Hmm, still warm, she must have just taken them off."
+msgstr "“Hmm, hala sıcak, daha yeni çıkarmış olmalı."
+
+#. ses: EMI0109_TIG_03364  (Taiga)
+#: 衛宮邸・1日目-09.ks:396
+msgctxt "page33.1"
+msgid "Why would Saber-chan be changing, I wonder?”"
+msgstr "Saber-chan neden üstünü değiştiriyor olsun acaba?”"
+
+#. ses: EMI0109_SHI_03365  (Shirou)
+#: 衛宮邸・1日目-09.ks:398
+msgctxt "page33.2"
+msgid "“F-[waitvoice time=858][shock vmax=15 time=300 count=-3]For a bath, maybe?”"
+msgstr "“B-[waitvoice time=858][shock vmax=15 time=300 count=-3]Banyo için olabilir mi?”"
+
+#. ses: EMI0109_TIG_03366  (Taiga)
+#: 衛宮邸・1日目-09.ks:401
+msgctxt "page33.3"
+msgid "“Did she run naked from here?”"
+msgstr "“Buradan çıplak mı koşturdu yani?”"
+
+#. ses: EMI0109_SHI_03367  (Shirou)
+#: 衛宮邸・1日目-09.ks:403
+msgctxt "page33.4"
+msgid "“Um, well...”"
+msgstr "“Şey, yani...”"
+
+#. ses: EMI0109_TIG_03368  (Taiga)
+#: 衛宮邸・1日目-09.ks:409
+msgctxt "page34.0"
+msgid "“I bet she's still in this room.”"
+msgstr "“Bence hala bu odada.”"
+
+#. ses: EMI0109_TIG_0336a  (Taiga)
+#: 衛宮邸・1日目-09.ks:434
+msgctxt "page34.1"
+msgid "“Shiiiiirooooouuuuu!!!”[rf]"
+msgstr "“Shiiiiirooooouuuuu!!!”[rf]"
+
+#. ses: EMI0109_SHI_0336b  (Shirou)
+#: 衛宮邸・1日目-09.ks:438
+msgctxt "page35.0"
+msgid "“Y-You're annoying the neighbors, Fuji-nee!”"
+msgstr "“K-Komşuları rahatsız ediyorsun, Fuji-nee!”"
+
+#. ses: EMI0109_TIG_0336c  (Taiga)
+#: 衛宮邸・1日目-09.ks:448
+msgctxt "page35.1"
+msgid "“Shaddup!"
+msgstr "“Kapa çeneni!"
+
+#. ses: EMI0109_TIG_0336d  (Taiga)
+#: 衛宮邸・1日目-09.ks:450
+msgctxt "page35.2"
+msgid "Our neighbors are all good people, they won't complain, no matter how much noise we make!"
+msgstr "Komşularımızın hepsi iyi insanlar, ne kadar gürültü yaparsak yapalım şikayet etmezler!"
+
+#. ses: EMI0109_TIG_0336e  (Taiga)
+#: 衛宮邸・1日目-09.ks:455
+msgctxt "page35.3"
+msgid "Whether we start a kitchen utensil band, or launch fireworks!”"
+msgstr "İster mutfak gereçleriyle bando kuralım, ister havai fişek patlatalım!”"
+
+#: 衛宮邸・1日目-09.ks:461
+msgctxt "page35.4"
+msgid "Wonderful."
+msgstr "Harika."
+
+#: 衛宮邸・1日目-09.ks:462
+msgctxt "page35.5"
+msgid "A level of indifference worthy of an average city dweller."
+msgstr "Sıradan bir şehirliye yaraşır bir umursamazlık."
+
+#. ses: EMI0109_SHI_0336f  (Shirou)
+#: 衛宮邸・1日目-09.ks:466
+msgctxt "page36.0"
+msgid "“Yeah right, with all the strange noise you keep making, they probably just gave up!”"
+msgstr "“Aynen, sürekli çıkardığın o tuhaf sesler yüzünden muhtemelen vazgeçmişlerdir!”"
+
+#. ses: EMI0109_TIG_03370  (Taiga)
+#: 衛宮邸・1日目-09.ks:469
+msgctxt "page36.1"
+msgid "“Diverting the subject is futile!"
+msgstr "“Konuyu saptırmak boşuna!"
+
+#. ses: EMI0109_TIG_03371  (Taiga)
+#: 衛宮邸・1日目-09.ks:471
+msgctxt "page36.2"
+msgid "Let us go and discover the scene of this inappropriate conduct!"
+msgstr "Haydi gidip bu uygunsuz davranışın sahnesini ortaya çıkaralım!"
+
+#. ses: EMI0109_TIG_03372  (Taiga)
+#: 衛宮邸・1日目-09.ks:473
+msgctxt "page36.3"
+msgid "Surrender yourself!”"
+msgstr "Teslim ol!”"
+
+#. ses: EMI0109_SHI_03373  (Shirou)
+#: 衛宮邸・1日目-09.ks:475
+msgctxt "page36.4"
+msgid "“All I did was bring the tea, it's all a misunderstanding!”"
+msgstr "“Tek yaptığım çay getirmekti, hepsi bir yanlış anlama!”"
+
+#. ses: EMI0109_TIG_03374  (Taiga)
+#: 衛宮邸・1日目-09.ks:485
+msgctxt "page37.0"
+msgid "“Miss Under, Miss Over, who cares!!!"
+msgstr "“Yanlış anlama, doğru anlama, kimin umurunda!!!"
+
+#. ses: EMI0109_TIG_03375  (Taiga)
+#: 衛宮邸・1日目-09.ks:489
+msgctxt "page37.1"
+msgid "You undress Saber-chan, [waitvoice time=1635]scheming bad things, [waitvoice time=3000][chgfg textoff=0 time=300 storage=藤05b(中)]but then me, a bearer of justice, appears on the stage![waitvoice time=5770][chgfg textoff=0 time=300 storage=藤10b(中)] \"Oh no, this guy's top class,\" you think, and hide Saber-chan in the closet, [waitvoice time=9900][fadein time=100 storage=white][shock vmax=30 time=400 count=3][se storage=se106.wav][rep fliplr=0 storages=藤07a頬腕b(中) time=800 flipud=0 poss=c bg=i衛宮邸_セイバー部屋 indexes=1000]but you're seen through in 1 minute 20 seconds flat...!”"
+msgstr "Saber-chan'ı soyuyorsun, [waitvoice time=1635]kötü planlar kuruyorsun, [waitvoice time=3000][chgfg textoff=0 time=300 storage=藤05b(中)]ama sonra ben, adaletin bayraktarı, sahneye çıkıyorum![waitvoice time=5770][chgfg textoff=0 time=300 storage=藤10b(中)] “Eyvah, bu herif birinci sınıf,” diye düşünüp Saber-chan'ı dolaba saklıyorsun, [waitvoice time=9900][fadein time=100 storage=white][shock vmax=30 time=400 count=3][se storage=se106.wav][rep fliplr=0 storages=藤07a頬腕b(中) time=800 flipud=0 poss=c bg=i衛宮邸_セイバー部屋 indexes=1000]ama tam 1 dakika 20 saniyede foyan ortaya çıkıyor...!”"
+
+#: 衛宮邸・1日目-09.ks:495
+msgctxt "page38.0"
+msgid "You got it all wrong! Totally wrong, except for the closet!"
+msgstr "Her şeyi yanlış anlamışsın! Dolap kısmı hariç tamamen yanlış!"
+
+#: 衛宮邸・1日目-09.ks:496
+msgctxt "page38.1"
+msgid "And just say it was 80 seconds already!"
+msgstr "Bir de 80 saniye desene şuna!"
+
+#. ses: EMI0109_TIG_03376  (Taiga)
+#: 衛宮邸・1日目-09.ks:502
+msgctxt "page39.0"
+msgid "“So, how about a little inspection?"
+msgstr "“Eee, küçük bir denetime ne dersin?"
+
+#. ses: EMI0109_TIG_03377  (Taiga)
+#: 衛宮邸・1日目-09.ks:505
+msgctxt "page39.1"
+msgid "Kekeke. I hope you are ready, Shirou.”"
+msgstr "Kekeke. Umarım hazırsındır, Shirou.”"
+
+#. ses: EMI0109_SHI_03378  (Shirou)
+#: 衛宮邸・1日目-09.ks:508
+msgctxt "page39.2"
+msgid "Ready for what, I wonder?"
+msgstr "Neye hazır olacakmışım acaba?"
+
+#: 衛宮邸・1日目-09.ks:509
+msgctxt "page39.3"
+msgid "Ugh, I wish I could just disappear..."
+msgstr "Of, keşke yok olup gidebilsem..."
+
+#. ses: EMI0109_TIG_03379  (Taiga)
+#: 衛宮邸・1日目-09.ks:517
+msgctxt "page40.0"
+msgid "“It's alright, Saber-chan!”"
+msgstr "“Sorun yok, Saber-chan!”"
+
+#: 衛宮邸・1日目-09.ks:518
+msgctxt "page40.1"
+msgid "A regular Servant would be able to dematerialize."
+msgstr "Normal bir Hizmetkar maddesizleşebilirdi."
+
+#: 衛宮邸・1日目-09.ks:523
+msgctxt "page40.2"
+msgid "But since Saber has no spirit form[line len=3]"
+msgstr "Ama Saber'ın ruh formu olmadığı iç[line len=3]"
+
+#. ses: EMI0109_TIG_0337a  (Taiga)
+#: 衛宮邸・1日目-09.ks:532
+msgctxt "page41.0"
+msgid "“[line len=7]Huh?”"
+msgstr "“[line len=7]Ha?”"
+
+#: 衛宮邸・1日目-09.ks:533
+msgctxt "page41.1"
+msgid "Yeah, I'm already done fo..."
+msgstr "Evet, ben çoktan bitti..."
+
+#: 衛宮邸・1日目-09.ks:540
+msgctxt "page41.2"
+msgid "[line len=3]So it comes to this."
+msgstr "[line len=3]Demek iş buraya vardı."
+
+#. ses: EMI0109_SAV_0337b  (Saber)
+#: 衛宮邸・1日目-09.ks:546
+msgctxt "page42.0"
+msgid "“Pardon me, it seems I had dozed off."
+msgstr "“Kusura bakma, görünüşe göre uyuyakalmışım."
+
+#. ses: EMI0109_SAV_0337c  (Saber)
+#: 衛宮邸・1日目-09.ks:548
+msgctxt "page42.1"
+msgid "Did something happen, Taiga?”"
+msgstr "Bir şey mi oldu, Taiga?”"
+
+#. ses: EMI0109_TIG_0337d  (Taiga)
+#: 衛宮邸・1日目-09.ks:551
+msgctxt "page42.2"
+msgid "“That voice... It's got to be Saber-chan.”"
+msgstr "“Bu ses... Saber-chan olmalı.”"
+
+#. ses: EMI0109_TIG_0337e  (Taiga)
+#: 衛宮邸・1日目-09.ks:557
+msgctxt "page43.0"
+msgid "“So why are you in the closet and with a raincoat on?”"
+msgstr "“Peki neden dolabın içindesin ve üstünde yağmurluk var?”"
+
+#. ses: EMI0109_SAV_0337f  (Saber)
+#: 衛宮邸・1日目-09.ks:560
+msgctxt "page43.1"
+msgid "“Hm... I simply happen to be in the mood for it, occasionally.”"
+msgstr "“Hmm... Arada bir içimden böylesi geliyor, o kadar.”"
+
+#: 衛宮邸・1日目-09.ks:561
+msgctxt "page43.2"
+msgid "What kind of mood?"
+msgstr "Ne biçim bir “içinden gelme” bu?"
+
+#. ses: EMI0109_SHI_03380  (Shirou)
+#: 衛宮邸・1日目-09.ks:565
+msgctxt "page44.0"
+msgid "“S... So that's where you were, Saber."
+msgstr "“D... Demek oradaydın, Saber."
+
+#. ses: EMI0109_SHI_03381  (Shirou)
+#: 衛宮邸・1日目-09.ks:567
+msgctxt "page44.1"
+msgid "And I didn't even notice, ahahaha.”"
+msgstr "Hiç fark etmemişim, ahahaha.”"
+
+#. ses: EMI0109_TIG_03382  (Taiga)
+#: 衛宮邸・1日目-09.ks:570
+msgctxt "page44.2"
+msgid "“Eheheh, I see.”"
+msgstr "“Eheheh, anlıyorum.”"
+
+#. ses: EMI0109_TIG_03383  (Taiga)
+#: 衛宮邸・1日目-09.ks:576
+msgctxt "page45.0"
+msgid "“Righty, being too shy to show herself to Shirou, she hid in the closet instead, the super-maiden!”"
+msgstr "“Pekala, Shirou'ya görünmekten utanıp dolaba saklanmış, süper masum genç kız!”"
+
+#. ses: EMI0109_SAV_03384  (Saber)
+#: 衛宮邸・1日目-09.ks:581
+msgctxt "page45.1"
+msgid "“Huh...?”"
+msgstr "“Ha...?”"
+
+#. ses: EMI0109_TIG_03385  (Taiga)
+#: 衛宮邸・1日目-09.ks:584
+msgctxt "page45.2"
+msgid "“But, you know, this is the kind of pure innocence I admire.”"
+msgstr "“Ama biliyor musun, hayran olduğum saflık işte bu cinsten.”"
+
+#. ses: EMI0109_SHI_03386  (Shirou)
+#: 衛宮邸・1日目-09.ks:586
+msgctxt "page45.3"
+msgid "“W-What are you saying, Fuji-nee?”"
+msgstr "“N-Ne diyorsun, Fuji-nee?”"
+
+#. ses: EMI0109_TIG_03387  (Taiga)
+#: 衛宮邸・1日目-09.ks:593
+msgctxt "page46.0"
+msgid "“And that's where you come in, Shirou!"
+msgstr "“İşte burada sen devreye giriyorsun, Shirou!"
+
+#. ses: EMI0109_TIG_03388  (Taiga)
+#: 衛宮邸・1日目-09.ks:596
+msgctxt "page46.1"
+msgid "Now that your Onee-chan approves, it may even get lovey-dovey[line len=3][waitvoice time=4600][wait canskip=0 time=200][chgfg textoff=0 time=300 storage=藤06a(中)]Come, Saber-chan, it's time!”"
+msgstr "Artık Ablan da onay verdiğine göre, iş fingirdeşmeye bile varabi[line len=3][waitvoice time=4600][wait canskip=0 time=200][chgfg textoff=0 time=300 storage=藤06a(中)]Gel, Saber-chan, vakit geldi!”"
+
+#. ses: EMI0109_SAV_03389  (Saber)
+#: 衛宮邸・1日目-09.ks:603
+msgctxt "page47.0"
+msgid "“I refuse.”"
+msgstr "“Reddediyorum.”"
+
+#. ses: EMI0109_TIG_0338a  (Taiga)
+#: 衛宮邸・1日目-09.ks:607
+msgctxt "page47.1"
+msgid "“Oh you, Saber-chan.”"
+msgstr "“Ah seni, Saber-chan.”"
+
+#. ses: EMI0109_TIG_0338b  (Taiga)
+#: 衛宮邸・1日目-09.ks:613
+msgctxt "page48.0"
+msgid "“Onee-chan might have to resort to using force, you know?”"
+msgstr "“Abla zor kullanmak zorunda kalabilir, biliyorsun değil mi?”"
+
+#. ses: EMI0109_SAV_0338c  (Saber)
+#: 衛宮邸・1日目-09.ks:618
+msgctxt "page48.1"
+msgid "“[line len=3]Please stop. You ought to realize that you are still no match for me, Taiga.”"
+msgstr "“[line len=3]Lütfen dur. Hala bana denk olmadığını fark etmen gerekir, Taiga.”"
+
+#: 衛宮邸・1日目-09.ks:631
+msgctxt "page48.2"
+msgid "\"What do I do now?\" her eyes are asking me."
+msgstr "Gözleri bana “Şimdi ne yapayım?” diye soruyor."
+
+#. ses: EMI0109_SHI_0338d  (Shirou)
+#: 衛宮邸・1日目-09.ks:636
+msgctxt "page49.0"
+msgid "It's a tough choice."
+msgstr "Zor bir seçim."
+
+#: 衛宮邸・1日目-09.ks:637
+msgctxt "page49.1"
+msgid "However, we cannot allow Fuji-nee to see Saber's true form."
+msgstr "Ancak Fuji-nee'nin Saber'ın gerçek halini görmesine izin veremeyiz."
+
+#: 衛宮邸・1日目-09.ks:638
+msgctxt "page49.2"
+msgid "For Fuji-nee's own sake, if anything."
+msgstr "Her şeyden önce Fuji-nee'nin kendi iyiliği için."
+
+#: 衛宮邸・1日目-09.ks:642
+msgctxt "page49.3"
+msgid "\"Do it,\" I signal to her."
+msgstr "“Yap,” diye işaret ediyorum ona."
+
+#. ses: EMI0109_TIG_0338e  (Taiga)
+#: 衛宮邸・1日目-09.ks:658
+msgctxt "page50.0"
+msgid "“TooooOOOOH!”"
+msgstr "“HAAAAAAYT!”"
+
+#: 衛宮邸・1日目-09.ks:659
+msgctxt "page50.1"
+msgid "Full of fighting spirit, Fuji-nee comes charging at Saber!"
+msgstr "Savaş azmiyle dolup taşan Fuji-nee, Saber'ın üstüne doğru atılıyor!"
+
+#. ses: EMI0109_SAV_0338f  (Saber)
+#: 衛宮邸・1日目-09.ks:667
+msgctxt "page50.2"
+msgid "“Please forgive me, Taiga.”"
+msgstr "“Lütfen beni bağışla, Taiga.”"
+
+#: 衛宮邸・1日目-09.ks:685
+msgctxt "page51.0"
+msgid "The two of them circle around the overcrowded room."
+msgstr "İkisi tıka basa dolu odada birbirinin etrafında dönüp duruyor."
+
+#: 衛宮邸・1日目-09.ks:686
+msgctxt "page51.1"
+msgid "The skill advantage is overwhelmingly on Saber's side, but..."
+msgstr "Yetenek üstünlüğü ezici bir şekilde Saber'da, ama..."
+
+#. ses: EMI0109_TIG_03390  (Taiga)
+#: 衛宮邸・1日目-09.ks:705
+msgctxt "page52.0"
+msgid "“Hehehe, don't take me lightly, Saber-chan!"
+msgstr "“Hehehe, beni hafife alma, Saber-chan!"
+
+#. ses: EMI0109_TIG_03391  (Taiga)
+#: 衛宮邸・1日目-09.ks:707
+msgctxt "page52.1"
+msgid "Take that! Fuji-ryuu Secret Technique!”"
+msgstr "Al sana! Fuji Ekolü Gizli Tekniği!”"
+
+#. ses: EMI0109_TIG_03392  (Taiga)
+#: 衛宮邸・1日目-09.ks:727
+msgctxt "page53.0"
+msgid "“Um, Secret Truffle Throw!”"
+msgstr "“Şey, Gizli Truffle Fırlatışı!”"
+
+#: 衛宮邸・1日目-09.ks:728
+msgctxt "page53.1"
+msgid "A black projectile flies through the air."
+msgstr "Siyah bir mermi havada uçuyor."
+
+#: 衛宮邸・1日目-09.ks:729
+msgctxt "page53.2"
+msgid "Is that a chocolate truffle I brought with tea[line len=3]!?"
+msgstr "O çayla birlikte getirdiğim çikolatalı truffle'lardan biri mi yo[line len=3]!?"
+
+#. ses: EMI0109_SAV_03393  (Saber)
+#: 衛宮邸・1日目-09.ks:740
+msgctxt "page54.0"
+msgid "Her extremely sharp dynamic vision became her downfall."
+msgstr "Son derece keskin hareketli görüşü onun sonu oldu."
+
+#: 衛宮邸・1日目-09.ks:741
+msgctxt "page54.1"
+msgid "Instinctively, Saber follows the path of the flying chocolate."
+msgstr "Saber içgüdüsel olarak uçan çikolatanın yolunu gözleriyle izliyor."
+
+#. ses: EMI0109_TIG_03394  (Taiga)
+#: 衛宮邸・1日目-09.ks:769
+msgctxt "page55.0"
+msgid "“A chance! Toooooryaaaaaa!”"
+msgstr "“Fırsat bu! Hooooooryaaaaaa!”"
+
+#. ses: EMI0109_SHI_03395  (Shirou)
+#: 衛宮邸・1日目-09.ks:786
+msgctxt "page56.0"
+msgid "“Ah[line len=9]!”"
+msgstr "“Ah[line len=9]!”"
+
+#: 衛宮邸・1日目-09.ks:787
+msgctxt "page56.1"
+msgid "...It's over."
+msgstr "...Her şey bitti."
+
+#. ses: EMI0109_TIG_03396  (Taiga)
+#: 衛宮邸・1日目-09.ks:795
+msgctxt "page57.0"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#. ses: EMI0109_SAV_03397  (Saber)
+#: 衛宮邸・1日目-09.ks:798
+msgctxt "page57.1"
+msgid "“Who do you think you are, wasting food like that, Taiga!”"
+msgstr "“Sen kendini ne sanıyorsun da yiyeceği böyle ziyan ediyorsun, Taiga!”"
+
+#: 衛宮邸・1日目-09.ks:799
+msgctxt "page57.2"
+msgid "Hurry up and notice it already, Saber."
+msgstr "Artık bir zahmet fark et, Saber."
+
+#: 衛宮邸・1日目-09.ks:800
+msgctxt "page57.3"
+msgid "So, how do we explain the armor to her now?[line len=3]Well, I have no clue."
+msgstr "Peki şimdi zırhı ona nasıl açıklayacağız?[line len=3]Valla hiçbir fikrim yok."
+
+#. ses: EMI0109_TIG_03398  (Taiga)
+#: 衛宮邸・1日目-09.ks:806
+msgctxt "page58.0"
+msgid "“Oh, so that's what you had on, Saber-chan.”"
+msgstr "“Haa, demek üstünde bu vardı, Saber-chan.”"
+
+#. ses: EMI0109_SAV_03399  (Saber)
+#: 衛宮邸・1日目-09.ks:809
+msgctxt "page58.1"
+msgid "“What would you mean by \"that\"[line len=3][waitvoice time=2245][chgfg textoff=0 time=200 storage=セイバー鎧06b(中)]!![waitvoice time=3000][wait canskip=0 time=600][chgfg textoff=0 time=300 storage=セイバー鎧10c(中)]......?”"
+msgstr "““Bu” derken neyi kastediyor[line len=3][waitvoice time=2245][chgfg textoff=0 time=200 storage=セイバー鎧06b(中)]!![waitvoice time=3000][wait canskip=0 time=600][chgfg textoff=0 time=300 storage=セイバー鎧10c(中)]......?”"
+
+#. ses: EMI0109_SHI_0339a  (Shirou)
+#: 衛宮邸・1日目-09.ks:813
+msgctxt "page59.0"
+msgid "“...Um, Fuji-nee. That's, uh...”"
+msgstr "“...Şey, Fuji-nee. O, ııı...”"
+
+#. ses: EMI0109_TIG_0339b  (Taiga)
+#: 衛宮邸・1日目-09.ks:816
+msgctxt "page59.1"
+msgid "“Ehe, with an outfit like that, [waitvoice time=2086]it must have been so embarrassing to show yourself to Shirou."
+msgstr "“Ehe, böyle bir kılıkla [waitvoice time=2086]Shirou'nun karşısına çıkmak çok utanç verici olmalıydı."
+
+#: 衛宮邸・1日目-09.ks:817
+msgctxt "page59.2"
+msgid "I see, I see.”"
+msgstr "Anlıyorum, anlıyorum.”"
+
+#. ses: EMI0109_SHI_0339c  (Shirou)
+#: 衛宮邸・1日目-09.ks:825
+msgctxt "page60.0"
+msgid "“Fuji-nee... Aren't you surprised at all?”"
+msgstr "“Fuji-nee... Hiç şaşırmadın mı?”"
+
+#. ses: EMI0109_TIG_0339d  (Taiga)
+#: 衛宮邸・1日目-09.ks:828
+msgctxt "page60.1"
+msgid "“Why would I be?”"
+msgstr "“Niye şaşırayım ki?”"
+
+#. ses: EMI0109_SHI_0339e  (Shirou)
+#: 衛宮邸・1日目-09.ks:830
+msgctxt "page60.2"
+msgid "“Well... You know, the armor she's wearing?"
+msgstr "“Yani... Şu üstündeki zırh var ya?"
+
+#. ses: EMI0109_SHI_0339f  (Shirou)
+#: 衛宮邸・1日目-09.ks:832
+msgctxt "page60.3"
+msgid "The plate mail stuff?”"
+msgstr "Şu levha zırh falan?”"
+
+#. ses: EMI0109_TIG_033a0  (Taiga)
+#: 衛宮邸・1日目-09.ks:835
+msgctxt "page60.4"
+msgid "“Right, awesome cosplay.”"
+msgstr "“Aynen, harika cosplay.”"
+
+#. ses: EMI0109_SAV_033a1  (Saber)
+#: 衛宮邸・1日目-09.ks:841
+msgctxt "page61.0"
+msgid "“Cos-play...?”"
+msgstr "“Cos-play...?”"
+
+#. ses: EMI0109_SHI_033a2  (Shirou)
+#: 衛宮邸・1日目-09.ks:843
+msgctxt "page61.1"
+msgid "“Ah...”"
+msgstr "“Ah...”"
+
+#. ses: EMI0109_TIG_033a3  (Taiga)
+#: 衛宮邸・1日目-09.ks:849
+msgctxt "page62.0"
+msgid "“They show those on the news sometimes."
+msgstr "“Bazen haberlerde gösteriyorlar böylelerini."
+
+#. ses: EMI0109_TIG_033a4  (Taiga)
+#: 衛宮邸・1日目-09.ks:852
+msgctxt "page62.1"
+msgid "So this must be a really fashionable one, that's what I thought anyway.”"
+msgstr "Bu da bayağı modaya uygun bir tanesi olmalı, en azından ben öyle düşündüm.”"
+
+#: 衛宮邸・1日目-09.ks:853
+msgctxt "page62.2"
+msgid "Living in a peaceful country, one peaceful inhabitant's peaceful way of thinking."
+msgstr "Huzurlu bir ülkede yaşayan huzurlu bir sakinin huzurlu düşünce tarzı."
+
+#: 衛宮邸・1日目-09.ks:854
+msgctxt "page62.3"
+msgid "Peace is a wonderful thing."
+msgstr "Huzur ne güzel şey."
+
+#. ses: EMI0109_SHI_033a5  (Shirou)
+#: 衛宮邸・1日目-09.ks:858
+msgctxt "page63.0"
+msgid "“Th...[waitvoice time=878][shock vmax=10 time=300 count=-3] That is exactly right! This is cosplay!"
+msgstr "“İ-...[waitvoice time=878][shock vmax=10 time=300 count=-3] Aynen öyle! Bu cosplay!"
+
+#. ses: EMI0109_SHI_033a6  (Shirou)
+#: 衛宮邸・1日目-09.ks:860
+msgctxt "page63.1"
+msgid "C-C-Came out great, right?”"
+msgstr "G-G-Güzel olmuş, değil mi?”"
+
+#. ses: EMI0109_TIG_033a7  (Taiga)
+#: 衛宮邸・1日目-09.ks:863
+msgctxt "page63.2"
+msgid "“Really, and that's actual steel, isn't it?”"
+msgstr "“Sahiden de, üstelik bu gerçek çelik, değil mi?”"
+
+#. ses: EMI0109_SAV_033a8  (Saber)
+#: 衛宮邸・1日目-09.ks:866
+msgctxt "page63.3"
+msgid "“T-That's the main attraction!”"
+msgstr "“A-Asıl olayı da bu zaten!”"
+
+#. ses: EMI0109_TIG_033a9  (Taiga)
+#: 衛宮邸・1日目-09.ks:869
+msgctxt "page63.4"
+msgid "“I didn't know we had such skilled craftsmen in this town.”"
+msgstr "“Bu kasabada bu kadar usta zanaatkarlar olduğunu bilmiyordum.”"
+
+#. ses: EMI0109_SHI_033aa  (Shirou)
+#: 衛宮邸・1日目-09.ks:871
+msgctxt "page63.5"
+msgid "“I made it myself![waitvoice time=1531][shock vmax=20 time=300 count=-3] In the storehouse!”"
+msgstr "“Kendim yaptım![waitvoice time=1531][shock vmax=20 time=300 count=-3] Depoda!”"
+
+#. ses: EMI0109_TIG_033ab  (Taiga)
+#: 衛宮邸・1日目-09.ks:877
+msgctxt "page64.0"
+msgid "“Yeah, I can see you having the skill and the willpower for it.”"
+msgstr "“Aynen, sende bunun becerisi de iradesi de var, görebiliyorum.”"
+
+#. ses: EMI0109_SHI_033ac  (Shirou)
+#: 衛宮邸・1日目-09.ks:879
+msgctxt "page64.1"
+msgid "“It was tough, many times I almost gave up.”"
+msgstr "“Zordu, kaç kere neredeyse pes ediyordum.”"
+
+#. ses: EMI0109_TIG_033ad  (Taiga)
+#: 衛宮邸・1日目-09.ks:882
+msgctxt "page64.2"
+msgid "“That's great. As your guardian, Onee-chan is happy for you."
+msgstr "“Harika. Vasin olarak Ablan senin adına seviniyor."
+
+#. ses: EMI0109_TIG_033ae  (Taiga)
+#: 衛宮邸・1日目-09.ks:885
+msgctxt "page64.3"
+msgid "By the way, what motivated you?”"
+msgstr "Bu arada, seni buna iten neydi?”"
+
+#. ses: EMI0109_SHI_033af  (Shirou)
+#: 衛宮邸・1日目-09.ks:887
+msgctxt "page64.4"
+msgid "“Um, well... I got a request for the cultural festival.”"
+msgstr "“Şey, yani... Kültür festivali için bir sipariş aldım.”"
+
+#. ses: EMI0109_TIG_033b0  (Taiga)
+#: 衛宮邸・1日目-09.ks:895
+msgctxt "page65.0"
+msgid "“Now that's definitely a lie.”"
+msgstr "“İşte bu kesinlikle yalan.”"
+
+#. ses: EMI0109_TIG_033b2  (Taiga)
+#: 衛宮邸・1日目-09.ks:907
+msgctxt "page66.0"
+msgid "“See, Saber-chan had those from way back when.”"
+msgstr "“Baksana, Saber-chan'da bunlar ta o zamanlardan beri vardı.”"
+
+#: 衛宮邸・1日目-09.ks:909
+msgctxt "page66.1"
+msgid "...What?"
+msgstr "...Ne?"
+
+#. ses: EMI0109_SAV_033b3  (Saber)
+#: 衛宮邸・1日目-09.ks:915
+msgctxt "page67.0"
+msgid "“When did I ever appear in front of you in this form...?”"
+msgstr "“Ben ne zaman senin karşına bu halde çıktım ki...?”"
+
+#. ses: EMI0109_TIG_033b4  (Taiga)
+#: 衛宮邸・1日目-09.ks:918
+msgctxt "page67.1"
+msgid "“Watching a history drama at lunch, playing a game."
+msgstr "“Öğle yemeğinde tarihi dizi izlerken, oyun oynarken."
+
+#. ses: EMI0109_TIG_033b5  (Taiga)
+#: 衛宮邸・1日目-09.ks:921
+msgctxt "page67.2"
+msgid "So when Saber-chan gets riled up, those are her special go-to clothes, basically.”"
+msgstr "Yani Saber-chan kendini kaptırınca giydiği özel kıyafeti bu, kısacası.”"
+
+#: 衛宮邸・1日目-09.ks:924
+msgctxt "page68.0"
+msgid "...Um, what can I say."
+msgstr "...Şey, ne diyebilirim ki."
+
+#: 衛宮邸・1日目-09.ks:926
+msgctxt "page68.1"
+msgid "Whenever Saber really gets into it, she unconsciously transforms..."
+msgstr "Demek Saber kendini gerçekten kaptırdığında farkında olmadan dönüşüyormuş..."
+
+#. ses: EMI0109_TIG_033b6  (Taiga)
+#: 衛宮邸・1日目-09.ks:932
+msgctxt "page69.0"
+msgid "“Well, they do suit you, actually."
+msgstr "“Aslında sana yakışıyor."
+
+#. ses: EMI0109_TIG_033b7  (Taiga)
+#: 衛宮邸・1日目-09.ks:934
+msgctxt "page69.1"
+msgid "But shouldn't a girl look cute, after all?"
+msgstr "Ama ne de olsa bir kız şirin görünmeli, değil mi?"
+
+#. ses: EMI0109_TIG_033b8  (Taiga)
+#: 衛宮邸・1日目-09.ks:935
+msgctxt "page69.2"
+msgid "I bought you a bathing suit, even.”"
+msgstr "Sana mayo bile aldım.”"
+
+#. ses: EMI0109_SAV_033b9  (Saber)
+#: 衛宮邸・1日目-09.ks:938
+msgctxt "page69.3"
+msgid "“[line len=3]Right.”"
+msgstr "“[line len=3]Evet.”"
+
+#. ses: EMI0109_TIG_033ba  (Taiga)
+#: 衛宮邸・1日目-09.ks:944
+msgctxt "page70.0"
+msgid "“You too, Shirou. Make sure to escort her."
+msgstr "“Sen de, Shirou. Ona eşlik etmeyi unutma."
+
+#. ses: EMI0109_TIG_033bb  (Taiga)
+#: 衛宮邸・1日目-09.ks:946
+msgctxt "page70.1"
+msgid "Saber-chan will be in trouble if you're too shy, you know?”"
+msgstr "Çok utangaç davranırsan Saber-chan zor durumda kalır, biliyorsun değil mi?”"
+
+#. ses: EMI0109_SHI_033bc  (Shirou)
+#: 衛宮邸・1日目-09.ks:949
+msgctxt "page70.2"
+msgid "“......Okay.”"
+msgstr "“......Tamam.”"
+
+#: 衛宮邸・1日目-09.ks:953
+msgctxt "page71.0"
+msgid "She scolds the two of us lightheartedly."
+msgstr "İkimizi de hafifçe azarlıyor."
+
+#: 衛宮邸・1日目-09.ks:954
+msgctxt "page71.1"
+msgid "For now, the worst is behind us, the misunderstanding has been cleared... Plastered over with a misunderstanding that's even more strange than the first."
+msgstr "Şimdilik en kötüsü geride kaldı, yanlış anlama çözüldü... İlkinden de tuhaf bir yanlış anlamayla üstü sıvandı."
+
+#. ses: EMI0109_TIG_033bd  (Taiga)
+#: 衛宮邸・1日目-09.ks:960
+msgctxt "page72.0"
+msgid "“Alright then. Having that rare win against Saber-chan today, I feel great."
+msgstr "“Peki o halde. Bugün Saber-chan'a karşı nadir bir zafer kazandığım için keyfim yerinde."
+
+#. ses: EMI0109_TIG_033be  (Taiga)
+#: 衛宮邸・1日目-09.ks:962
+msgctxt "page72.1"
+msgid "Oh, and Shirou, I'll have some tea and chocolate.”"
+msgstr "Ha, Shirou, ben biraz çayla çikolata alayım.”"
+
+#. ses: EMI0109_SHI_033bf  (Shirou)
+#: 衛宮邸・1日目-09.ks:966
+msgctxt "page72.2"
+msgid "“......Yeah.”"
+msgstr "“......Tabii.”"
+
+#: 衛宮邸・1日目-09.ks:973
+msgctxt "page73.0"
+msgid "Looking to be in high spirits, Fuji-nee seizes one of the teacups."
+msgstr "Keyfi pek yerinde görünen Fuji-nee, fincanlardan birini kapıyor."
+
+#: 衛宮邸・1日目-09.ks:974
+msgctxt "page73.1"
+msgid "I can do nothing but watch silently, even as she takes off with a large portion of the truffles."
+msgstr "Truffle'ların büyük bir kısmıyla birlikte kaçıp giderken bile sessizce izlemekten başka bir şey yapamıyorum."
+
+#. ses: EMI0109_TIG_033c0  (Taiga)
+#: 衛宮邸・1日目-09.ks:981
+msgctxt "page74.0"
+msgid "“Cosplay, huh...? Guess it's popular even in this house...”"
+msgstr "“Cosplay ha...? Bu evde bile popülermiş demek...”"
+
+#. ses: EMI0109_TIG_033c2  (Taiga)
+#: 衛宮邸・1日目-09.ks:990
+msgctxt "page75.0"
+msgid "“Sakura-chan wears black pajamas with red stripes, and even Rider-san has a sexy purple outfit."
+msgstr "“Sakura-chan kırmızı çizgili siyah pijama giyiyor, Rider-san'ın bile seksi mor bir kıyafeti var."
+
+#. ses: EMI0109_TIG_033c3  (Taiga)
+#: 衛宮邸・1日目-09.ks:991
+msgctxt "page75.1"
+msgid "Maybe I should get one of those～. But what would be good～? I guess a mask would work...”"
+msgstr "Belki ben de öyle bir şey edinmeliyim～. Ama ne güzel olur ki～? Bir maske iş görür herhalde...”"
+
+#. ses: EMI0109_SAV_033c4  (Saber)
+#: 衛宮邸・1日目-09.ks:1003
+msgctxt "page76.0"
+msgid "“...Shirou.”"
+msgstr "“...Shirou.”"
+
+#. ses: EMI0109_SHI_033c5  (Shirou)
+#: 衛宮邸・1日目-09.ks:1005
+msgctxt "page76.1"
+msgid "“Aah... Think of it as a new hobby, I guess. Can't be helped.”"
+msgstr "“Aah... Yeni bir hobi gibi düşün herhalde. Elden bir şey gelmez.”"
+
+#. ses: EMI0109_SAV_033c6  (Saber)
+#: 衛宮邸・1日目-09.ks:1008
+msgctxt "page76.2"
+msgid "“Right, I will watch out from now on...”"
+msgstr "“Evet, bundan sonra dikkatli olacağım...”"
+
+#. ses: EMI0109_SHI_033c7  (Shirou)
+#: 衛宮邸・1日目-09.ks:1012
+msgctxt "page77.0"
+msgid "“No need to get so depressed over it."
+msgstr "“Bunun için bu kadar moralini bozmana gerek yok."
+
+#. ses: EMI0109_SHI_033c8  (Shirou)
+#: 衛宮邸・1日目-09.ks:1014
+msgctxt "page77.1"
+msgid "Oh, right, about that bathing suit.”"
+msgstr "Ha, bir de şu mayo meselesi.”"
+
+#. ses: EMI0109_SAV_033c9  (Saber)
+#: 衛宮邸・1日目-09.ks:1017
+msgctxt "page77.2"
+msgid "“Yes?”"
+msgstr "“Evet?”"
+
+#. ses: EMI0109_SHI_033ca  (Shirou)
+#: 衛宮邸・1日目-09.ks:1019
+msgctxt "page77.3"
+msgid "“There should be a better place to show it off."
+msgstr "“Onu göstereceğin daha iyi bir yer olmalı."
+
+#. ses: EMI0109_SHI_033cb  (Shirou)
+#: 衛宮邸・1日目-09.ks:1021
+msgctxt "page77.4"
+msgid "How about we go to the pool in Shinto sometime?”"
+msgstr "Bir ara Shinto'daki havuza gitmeye ne dersin?”"
+
+#. ses: EMI0109_SAV_033cc  (Saber)
+#: 衛宮邸・1日目-09.ks:1028
+msgctxt "page78.0"
+msgid "Quite out of character."
+msgstr "Bana hiç yakışmayan bir çıkış."
+
+#: 衛宮邸・1日目-09.ks:1029
+msgctxt "page78.1"
+msgid "Scratching my cheek, I force it out."
+msgstr "Yanağımı kaşıyarak sözleri zorla ağzımdan çıkarıyorum."
+
+#. ses: EMI0109_SHI_033cd  (Shirou)
+#: 衛宮邸・1日目-09.ks:1033
+msgctxt "page79.0"
+msgid "“Um, I mean... I heard a new pool opened in Shinto, so...”"
+msgstr "“Şey, yani... Shinto'da yeni bir havuz açılmış diye duydum da...”"
+
+#: 衛宮邸・1日目-09.ks:1034
+msgctxt "page79.1"
+msgid "A brief pause."
+msgstr "Kısa bir sessizlik."
+
+#: 衛宮邸・1日目-09.ks:1035
+msgctxt "page79.2"
+msgid "Taking a quick breath,"
+msgstr "Hızlıca bir nefes alıp,"
+
+#. ses: EMI0109_SAV_033ce  (Saber)
+#: 衛宮邸・1日目-09.ks:1040
+msgctxt "page80.0"
+msgid "“Yes, I will gladly accompany you.”"
+msgstr "“Evet, sana memnuniyetle eşlik ederim.”"
+
+#: 衛宮邸・1日目-09.ks:1041
+msgctxt "page80.1"
+msgid "Just like that, a pool date promise has been made."
+msgstr "İşte böylece bir havuz randevusu için sözleşmiş oluyoruz."
+

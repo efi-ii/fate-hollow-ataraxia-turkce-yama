@@ -1,0 +1,52 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-26.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-26.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜マップ-26.ks:5
+msgctxt "page0.0"
+msgid "I've come out to the storehouse."
+msgstr "Depoya geldim."
+
+#: 衛宮邸・夜マップ-26.ks:6
+msgctxt "page0.1"
+msgid "I don't have anything that needs to be repaired right away, but I came anyway because I felt like it."
+msgstr "Hemen tamir etmem gereken bir şey yok ama içimden geldiği için yine de geldim."
+
+#: 衛宮邸・夜マップ-26.ks:13
+msgctxt "page1.0"
+msgid "I sit cross-legged on my usual seat, and survey my surroundings, not doing anything in particular."
+msgstr "Her zamanki yerime bağdaş kurup oturuyorum ve özel bir şey yapmadan etrafı süzüyorum."
+
+#. ses: EMIMP26_SHI_04477  (Shirou)
+#: 衛宮邸・夜マップ-26.ks:15
+msgctxt "page1.1"
+msgid "“..............................Now then.”"
+msgstr "“..............................Evet.”"
+
+#: 衛宮邸・夜マップ-26.ks:16
+msgctxt "page1.2"
+msgid "I've been here long enough."
+msgstr "Burada yeterince kaldım."
+
+#: 衛宮邸・夜マップ-26.ks:17
+msgctxt "page1.3"
+msgid "I couldn't really think of anything to do out here either. Guess I'll go back to my room and sleep."
+msgstr "Burada da yapacak bir şey aklıma gelmedi. En iyisi odama dönüp uyuyayım."
+
+#: 衛宮邸・夜マップ-26.ks:21
+msgctxt "page2.0"
+msgid "But, um..."
+msgstr "Ama, ee..."
+
+#: 衛宮邸・夜マップ-26.ks:22
+msgctxt "page2.1"
+msgid "Why am I coming to the storehouse at night?"
+msgstr "Gece gece depoya neden geliyorum ki?"
+

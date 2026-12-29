@@ -1,0 +1,95 @@
+# Fate/hollow ataraxia - 花札-normalメイドed.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normalメイドed.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HMAIDE_RIZ_0818  (Leysritt)
+#: 花札-normalメイドed.ks:9
+msgctxt "page0.0"
+msgid "「Sella, how beautiful. The forest is glowing.」"
+msgstr "「Sella, ne güzel. Orman parlıyor.」"
+
+#. ses: HMAIDE_SER_0824  (Sella)
+#: 花札-normalメイドed.ks:14
+msgctxt "page0.1"
+msgid "「These are the summer insects known as fireflies."
+msgstr "「Bunlar ateşböceği denen yaz böcekleri."
+
+#. ses: HMAIDE_SER_0825  (Sella)
+#: 花札-normalメイドed.ks:16
+msgctxt "page0.2"
+msgid "Creatures that you won't see at the castle.」"
+msgstr "Şatoda göremeyeceğin canlılar.」"
+
+#. ses: HMAIDE_RIZ_0819  (Leysritt)
+#: 花札-normalメイドed.ks:20
+msgctxt "page0.3"
+msgid "「Yep. And the inn, made out of wood. How mysterious.」"
+msgstr "「Evet. Bir de han, ahşaptan yapılmış. Ne esrarengiz.」"
+
+#. ses: HMAIDE_SER_0826  (Sella)
+#: 花札-normalメイドed.ks:23
+msgctxt "page0.4"
+msgid "「...Indeed. Though I don't care much for humans in general, this country's culture is quite something.」"
+msgstr "「...Gerçekten. Gerçi genel olarak insanlardan pek hazzetmem ama bu ülkenin kültürü hayli kayda değer.」"
+
+#. ses: HMAIDE_SER_0827  (Sella)
+#: 花札-normalメイドed.ks:26
+msgctxt "page0.5"
+msgid "「Yes. Once we return to the inn, let us go to the hot spring one more time.」"
+msgstr "「Evet. Hana döndüğümüzde bir kez daha kaplıcaya girelim.」"
+
+#. ses: HMAIDE_RIZ_0820  (Leysritt)
+#: 花札-normalメイドed.ks:31
+msgctxt "page0.6"
+msgid "「I'm going in, too."
+msgstr "「Ben de giriyorum."
+
+#. ses: HMAIDE_RIZ_0821  (Leysritt)
+#: 花札-normalメイドed.ks:33
+msgctxt "page0.7"
+msgid "Sella, this time, together.」"
+msgstr "Sella, bu sefer, birlikte.」"
+
+#. ses: HMAIDE_SER_0829  (Sella)
+#: 花札-normalメイドed.ks:38
+msgctxt "page0.8"
+msgid "「N-[hfwaitvoice canskip=1][wait canskip=0 time=200][hfsay storage=HMAIDE_SER_0830 splitpart=2]No, [hfwaitvoice canskip=1][wait canskip=0 time=200][hfsay storage=HMAIDE_SER_0831 splitpart=3]that is... [hfwaitvoice canskip=1][wait canskip=0 time=300][hfsay storage=HMAIDE_SER_0832 splitpart=4]P-Please go in by yourself, Leysritt. Since we have the entire spring to ourselves, you'd do better to enjoy the spaciousness of the bath that way.」"
+msgstr "「H-[hfwaitvoice canskip=1][wait canskip=0 time=200][hfsay storage=HMAIDE_SER_0830 splitpart=2]Hayır, [hfwaitvoice canskip=1][wait canskip=0 time=200][hfsay storage=HMAIDE_SER_0831 splitpart=3]yani... [hfwaitvoice canskip=1][wait canskip=0 time=300][hfsay storage=HMAIDE_SER_0832 splitpart=4]L-Lütfen yalnız gir, Leysritt. Bütün kaplıca bize kaldığına göre, o şekilde hamamın genişliğinin tadını daha iyi çıkarırsın.」"
+
+#. ses: HMAIDE_RIZ_0822  (Leysritt)
+#: 花札-normalメイドed.ks:42
+msgctxt "page0.9"
+msgid "「......Mmph."
+msgstr "「......Mmf."
+
+#. ses: HMAIDE_RIZ_0823  (Leysritt)
+#: 花札-normalメイドed.ks:44
+msgctxt "page0.10"
+msgid "Sella, could it be... Hiding your chest?」"
+msgstr "Sella, yoksa... Göğsünü mü saklıyorsun?」"
+
+#. ses: HMAIDE_SER_0833  (Sella)
+#: 花札-normalメイドed.ks:50
+msgctxt "page0.11"
+msgid "「I-I-I-I'm not hiding anything!」"
+msgstr "「H-H-H-Hiçbir şey saklamıyorum!」"
+
+#. ses: HMAIDE_SER_0834  (Sella)
+#: 花札-normalメイドed.ks:54
+msgctxt "page0.12"
+msgid "「......Honestly."
+msgstr "「......Gerçekten."
+
+#. ses: HMAIDE_SER_0835  (Sella)
+#: 花札-normalメイドed.ks:56
+msgctxt "page0.13"
+msgid "We are both homunculi, constructed in the exact same fashion. So what could possibly explain this difference in our physique, I wonder...」"
+msgstr "İkimiz de tıpatıp aynı şekilde üretilmiş homunkuluslarız. Peki fiziğimizdeki bu farkı ne açıklayabilir acaba...」"
+

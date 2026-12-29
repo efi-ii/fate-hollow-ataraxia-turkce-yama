@@ -1,0 +1,73 @@
+# Fate/hollow ataraxia - 街編・1日目-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・1日目-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・1日目-03.ks:7
+msgctxt "page0.0"
+msgid "Incidentally, I overheard a rumor at a street corner."
+msgstr "Bu arada, bir sokak köşesinde bir söylenti kulağıma çalındı."
+
+#: 街編・1日目-03.ks:8
+msgctxt "page0.1"
+msgid "On the outskirts of Shinto, in the forest beyond the church, there stands a Western-style house, and nobody knows where it came from."
+msgstr "Shinto'nun dış mahallelerinde, kilisenin ötesindeki ormanda Batı tarzı bir ev duruyormuş ve nereden çıktığını kimse bilmiyormuş."
+
+#: 街編・1日目-03.ks:9
+msgctxt "page0.2"
+msgid "The rumor spread with surprising swiftness. It seems there are people who have actually found it, too."
+msgstr "Söylenti şaşırtıcı bir hızla yayılmış. Görünüşe göre gerçekten bulanlar da var."
+
+#. ses: CTY0103_SHI_02183  (Shirou)
+#: 街編・1日目-03.ks:13
+msgctxt "page1.0"
+msgid "“[line len=3]People sure are curious. The people that started this rumor, and the ones that went around every mansion to look for it.”"
+msgstr "“[line len=3]İnsanlar cidden meraklı. Bu söylentiyi başlatanlar da, aramak için malikane malikane dolaşanlar da.”"
+
+#: 街編・1日目-03.ks:15
+msgctxt "page1.1"
+msgid "One of these curious fellows is right here."
+msgstr "O meraklılardan biri de işte burada."
+
+#: 街編・1日目-03.ks:16
+msgctxt "page1.2"
+msgid "Man, don't I have better things to do?"
+msgstr "Yahu, yapacak daha iyi işim yok mu benim?"
+
+#. ses: CTY0103_SHI_02184  (Shirou)
+#: 街編・1日目-03.ks:51
+msgctxt "page2.0"
+msgid "“Whoa, that didn't take long.”"
+msgstr "“Vay, pek uzun sürmedi.”"
+
+#: 街編・1日目-03.ks:52
+msgctxt "page2.1"
+msgid "The rumoured haunted house was quite easy to find."
+msgstr "Söylentilere konu olan perili konağı bulmak gayet kolay oldu."
+
+#: 街編・1日目-03.ks:53
+msgctxt "page2.2"
+msgid "By the way, I never did get to hear what's so haunted about it."
+msgstr "Bu arada, neresinin o kadar perili olduğunu bir türlü duyamadım."
+
+#: 街編・1日目-03.ks:56
+msgctxt "page3.0"
+msgid "I have no business being in a place like this."
+msgstr "Böyle bir yerde hiçbir işim yok."
+
+#: 街編・1日目-03.ks:57
+msgctxt "page3.1"
+msgid "There's probably nothing inside, and it'd be trespassing to begin with."
+msgstr "İçinde muhtemelen hiçbir şey yoktur, zaten izinsiz girmek olur."
+
+#: 街編・1日目-03.ks:59
+msgctxt "page3.2"
+msgid "I[line len=3]"
+msgstr "Ben[line len=3]"
+

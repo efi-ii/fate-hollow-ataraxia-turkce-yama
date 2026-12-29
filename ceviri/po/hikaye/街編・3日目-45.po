@@ -1,0 +1,649 @@
+# Fate/hollow ataraxia - 街編・3日目-45.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・3日目-45.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: CTY0345_SHI_02cb6  (Shirou)
+#: 街編・3日目-45.ks:6
+msgctxt "page0.0"
+msgid "“Huh[line len=3]?”"
+msgstr "“Ha[line len=3]?”"
+
+#: 街編・3日目-45.ks:7
+msgctxt "page0.1"
+msgid "In the middle of the bridge, something strange catches my eye."
+msgstr "Köprünün ortasında tuhaf bir şey gözüme çarpıyor."
+
+#: 街編・3日目-45.ks:8
+msgctxt "page0.2"
+msgid "I stop and stare, but can't possibly understand what their intention is."
+msgstr "Durup bakakalıyorum ama niyetinin ne olduğunu bir türlü anlayamıyorum."
+
+#. ses: CTY0345_SHI_02cb7  (Shirou)
+#: 街編・3日目-45.ks:10
+msgctxt "page0.3"
+msgid "“......Just what are you trying to do?”"
+msgstr "“......Sen tam olarak ne yapmaya çalışıyorsun?”"
+
+#: 街編・3日目-45.ks:11
+msgctxt "page0.4"
+msgid "If I leave it alone, it'll come back to bite me later."
+msgstr "Kendi haline bırakırsam sonra dönüp beni ısırır."
+
+#: 街編・3日目-45.ks:12
+msgctxt "page0.5"
+msgid "As a friend, I should at least give a word of caution."
+msgstr "Bir arkadaş olarak en azından bir uyarıda bulunmalıyım."
+
+#. ses: CTY0345_RIN_02cb8  (Rin)
+#: 街編・3日目-45.ks:21
+msgctxt "page1.0"
+msgid "“What's this? I thought I saw something suspicious crawling up here like a spider, but it's none other than Shirou-kun from the Emiya household."
+msgstr "“Bu da ne? Buraya örümcek gibi tırmanan şüpheli bir şey gördüm sandım ama Emiya hanesinden Shirou-kun'un ta kendisiymiş."
+
+#. ses: CTY0345_RIN_02cb9  (Rin)
+#: 街編・3日目-45.ks:23
+msgctxt "page1.1"
+msgid "What brings you to a place like this? [waitvoice time=2786][chgfg textoff=0 time=300 storage=凛私服05b(遠)]It's dangerous here in the middle of the road, you know? Ah, could it be you're planning to jump off?”"
+msgstr "Seni buraya hangi rüzgar attı? [waitvoice time=2786][chgfg textoff=0 time=300 storage=凛私服05b(遠)]Yolun ortası burası, tehlikeli, biliyorsun değil mi? Ah, yoksa aşağı atlamayı mı planlıyorsun?”"
+
+#. ses: CTY0345_SHI_02cba  (Shirou)
+#: 街編・3日目-45.ks:27
+msgctxt "page2.0"
+msgid "“...............*sigh*”"
+msgstr "“...............*of*”"
+
+#: 街編・3日目-45.ks:28
+msgctxt "page2.1"
+msgid "Suddenly, I feel drained."
+msgstr "Birden bütün gücüm çekiliveriyor."
+
+#: 街編・3日目-45.ks:29
+msgctxt "page2.2"
+msgid "For her to seriously worry I'm going to jump off, I just don't get her thought process."
+msgstr "Atlayacağımdan ciddi ciddi endişelenmesi... Onun düşünce biçimine akıl erdiremiyorum."
+
+#. ses: CTY0345_SHI_02cbb  (Shirou)
+#: 街編・3日目-45.ks:33
+msgctxt "page3.0"
+msgid "“You know, Tohsaka. I don't think that's the right reaction to someone worrying about the well-being of a friend."
+msgstr "“Biliyor musun Tohsaka, arkadaşının iyiliği için endişelenen birine verilecek doğru tepki bu değil bence."
+
+#. ses: CTY0345_SHI_02cbc  (Shirou)
+#: 街編・3日目-45.ks:35
+msgctxt "page3.1"
+msgid "Also, you're the one who's doing something dangerous.”"
+msgstr "Üstelik tehlikeli iş yapan sensin.”"
+
+#. ses: CTY0345_RIN_02cbd  (Rin)
+#: 街編・3日目-45.ks:38
+msgctxt "page3.2"
+msgid "“Eh? No way, you saw that, Emiya-kun!?”"
+msgstr "“Eh? Olamaz, gördün mü Emiya-kun!?”"
+
+#. ses: CTY0345_RIN_02cbe  (Rin)
+#: 街編・3日目-45.ks:44
+msgctxt "page4.0"
+msgid "“Wait, then, you saw...?[waitvoice time=2866][chgfg textoff=0 time=200 storage=凛fd特殊03c頬(遠)] You were looking...?[waitvoice time=4717][chgfg textoff=0 time=200 storage=凛fd特殊03a(遠)] No, you were staring...[waitvoice time=7853][chgfg textoff=0 time=200 storage=凛私服17a頬(遠) last=凛fd特殊03a(遠)] Damn iiiit!”"
+msgstr "“Dur, o zaman gördün mü...?[waitvoice time=2866][chgfg textoff=0 time=200 storage=凛fd特殊03c頬(遠)] Bakıyor muydun...?[waitvoice time=4717][chgfg textoff=0 time=200 storage=凛fd特殊03a(遠)] Hayır, gözünü dikmiştin...[waitvoice time=7853][chgfg textoff=0 time=200 storage=凛私服17a頬(遠) last=凛fd特殊03a(遠)] Kahretsiiin!”"
+
+#. ses: CTY0345_SHI_02cbf  (Shirou)
+#: 街編・3日目-45.ks:47
+msgctxt "page4.1"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: 街編・3日目-45.ks:56
+msgctxt "page4.2"
+msgid "0.2 seconds after I tilted my head in confusion at Tohsaka's eccentric behavior..."
+msgstr "Tohsaka'nın acayip davranışı karşısında şaşkınlıkla başımı yana eğişimden 0,2 saniye sonra..."
+
+#: 街編・3日目-45.ks:57
+msgctxt "page4.3"
+msgid "A single punch, as if to counter-attack, made explosive contact with the side of my head."
+msgstr "Karşı saldırır gibi tek bir yumruk, kafamın yanında patlayarak temas etti."
+
+#. ses: CTY0345_RIN_02cc0  (Rin)
+#: 街編・3日目-45.ks:66
+msgctxt "page5.0"
+msgid "“[line len=3]I'm sorry, it was a misunderstanding.”"
+msgstr "“[line len=3]Özür dilerim, yanlış anlaşılma olmuş.”"
+
+#: 街編・3日目-45.ks:69
+msgctxt "page5.1"
+msgid "\"Sorry,\" she lowers her arms to her sides with a slight bow."
+msgstr "“Pardon,” diye kollarını iki yanına indirip hafifçe eğiliyor."
+
+#: 街編・3日目-45.ks:70
+msgctxt "page5.2"
+msgid "In addition to her study of Chinese martial arts, it seems like Tohsaka has taken up karate too."
+msgstr "Çin dövüş sanatlarına ek olarak Tohsaka karateye de başlamış galiba."
+
+#. ses: CTY0345_SHI_02cc1  (Shirou)
+#: 街編・3日目-45.ks:74
+msgctxt "page6.0"
+msgid "“...No, that was incredible, Tohsaka. The way you used your entire body as you threw it, that was one magnificent right hook. That may have even fractured my cheekbone.”"
+msgstr "“...Yok, inanılmazdı Tohsaka. Yumruğu atarken bütün bedenini kullanışın, muhteşem bir sağ kroşeydi. Elmacık kemiğimi bile çatlatmış olabilir.”"
+
+#: 街編・3日目-45.ks:75
+msgctxt "page6.1"
+msgid "Heh heh heh."
+msgstr "He he he."
+
+#: 街編・3日目-45.ks:76
+msgctxt "page6.2"
+msgid "I don't say it, but I tell her through the look in my eyes that her feelings alone aren't enough to earn my forgiveness."
+msgstr "Söylemiyorum ama bakışlarımla, affımı kazanmak için yalnız duygularının yetmeyeceğini anlatıyorum."
+
+#. ses: CTY0345_RIN_02cc2  (Rin)
+#: 街編・3日目-45.ks:81
+msgctxt "page7.0"
+msgid "“L-Like I already said, I'm sorry."
+msgstr "“Z-Zaten söyledim ya, özür dilerim."
+
+#. ses: CTY0345_RIN_02cc3  (Rin)
+#: 街編・3日目-45.ks:83
+msgctxt "page7.1"
+msgid "Everything just now was completely my fault. Everywhere, from top to bottom was my carelessness.”"
+msgstr "Demin olanlar tamamen benim suçumdu. Baştan sona, her yerinde dikkatsizliğim vardı.”"
+
+#: 街編・3日目-45.ks:87
+msgctxt "page8.0"
+msgid "It's unusual to hear such an earnest apology from Tohsaka."
+msgstr "Tohsaka'dan böyle içten bir özür duymak alışılmadık."
+
+#: 街編・3日目-45.ks:88
+msgctxt "page8.1"
+msgid "Troubling people is like a hobby for this red devil, but the moment when one of her careless mistakes ends up making trouble for someone, she becomes unexpectedly meek."
+msgstr "İnsanları uğraştırmak bu kızıl şeytan için hobi gibi bir şey ama dikkatsizce yaptığı bir hata birinin başına dert açtığı anda umulmadık şekilde süt dökmüş kediye dönüyor."
+
+#: 街編・3日目-45.ks:89
+msgctxt "page8.2"
+msgid "...At times like these Tohsaka tends to do whatever she pleases, but unfortunately, the place she chose is a two-lane roadway with a 60 km/h speed limit where even the slightest negligence can get you run over."
+msgstr "...Böyle zamanlarda Tohsaka canı ne isterse onu yapıyor ama ne yazık ki seçtiği yer, 60 km/sa hız sınırlı iki şeritli bir yol; en ufak bir dalgınlıkta ezilip gidebilirsin."
+
+#. ses: CTY0345_SHI_02cc4  (Shirou)
+#: 街編・3日目-45.ks:93
+msgctxt "page9.0"
+msgid "“...Well, try to slow down a bit next time. If your first reaction is to punch someone, I'm worried about your future.”"
+msgstr "“...Eh, bir dahaki sefere biraz yavaşlamaya çalış. İlk tepkin birini yumruklamaksa geleceğinden endişelenirim.”"
+
+#: 街編・3日目-45.ks:94
+msgctxt "page9.1"
+msgid "Not so much for her future as those of the innocent people in her near vicinity."
+msgstr "Onun geleceğinden çok yakınındaki masum insanların geleceği için."
+
+#. ses: CTY0345_RIN_02cc5  (Rin)
+#: 街編・3日目-45.ks:99
+msgctxt "page10.0"
+msgid "“H-How rude, I'm usually more calm."
+msgstr "“N-Ne kaba, ben genelde daha sakinimdir."
+
+#. ses: CTY0345_RIN_02cc6  (Rin)
+#: 街編・3日目-45.ks:102
+msgctxt "page10.1"
+msgid "If it was anyone else that saw me, I would've restrained myself.”"
+msgstr "Beni gören başka biri olsaydı kendimi tutardım.”"
+
+#. ses: CTY0345_SHI_02cc7  (Shirou)
+#: 街編・3日目-45.ks:104
+msgctxt "page10.2"
+msgid "“What!? S-So in your mind I'm guilty by default!?”"
+msgstr "“Ne!? Y-Yani kafanda ben peşinen suçluyum, öyle mi!?”"
+
+#. ses: CTY0345_RIN_02cc8  (Rin)
+#: 街編・3日目-45.ks:110
+msgctxt "page11.0"
+msgid "“Eh? No, that's not it, I mean that, if it had been someone else I wouldn't have panicked, or felt so embarrassed... Ah, no, I mean, anybody in that situation would've been guilty in my eyes, yeah.”"
+msgstr "“Eh? Hayır, öyle değil, demek istiyorum ki başkası olsaydı paniklemezdim, bu kadar utanmazdım... Ah, hayır, yani o durumda kim olsa gözümde suçlu olurdu, evet.”"
+
+#. ses: CTY0345_SHI_02cc9  (Shirou)
+#: 街編・3日目-45.ks:114
+msgctxt "page12.0"
+msgid "“...I don't really see your point."
+msgstr "“...Ne demek istediğini pek anlamadım."
+
+#. ses: CTY0345_SHI_02cca  (Shirou)
+#: 街編・3日目-45.ks:116
+msgctxt "page12.1"
+msgid "You're saying that only because it was me, that misunderstanding just now was a heavier offense?”"
+msgstr "Yani sırf ben olduğum için deminki yanlış anlaşılma daha ağır bir suç mu oluyor?”"
+
+#. ses: CTY0345_RIN_02ccb  (Rin)
+#: 街編・3日目-45.ks:119
+msgctxt "page12.2"
+msgid "“T-That's right. Umm... R-Right![waitvoice time=4864][chgfg textoff=0 time=300 storage=凛私服07a頬腕a(中)] Because you've got really good eyes, Shirou.”"
+msgstr "“Ö-Öyle. Şey... E-Evet![waitvoice time=4864][chgfg textoff=0 time=300 storage=凛私服07a頬腕a(中)] Çünkü gözlerin pek keskin, Shirou.”"
+
+#. ses: CTY0345_SHI_02ccc  (Shirou)
+#: 街編・3日目-45.ks:124
+msgctxt "page13.0"
+msgid "So that's it."
+msgstr "Demek mesele bu."
+
+#: 街編・3日目-45.ks:125
+msgctxt "page13.1"
+msgid "At this point, even I can understand what's going on."
+msgstr "Bu noktada ben bile neler olduğunu anlayabiliyorum."
+
+#: 街編・3日目-45.ks:126
+msgctxt "page13.2"
+msgid "After eating that devastating punch, I explained that I had just gotten here and she entered self-loathing mode."
+msgstr "O yıkıcı yumruğu yedikten sonra buraya daha yeni geldiğimi açıkladım, o da kendinden nefret moduna girdi."
+
+#: 街編・3日目-45.ks:127
+msgctxt "page13.3"
+msgid "After that, she refused to say anything but \"Don't ask me why\", but..."
+msgstr "Ondan sonra “Neden diye sorma” dışında hiçbir şey söylemeyi reddetti ama..."
+
+#. ses: CTY0345_SHI_02ccd  (Shirou)
+#: 街編・3日目-45.ks:132
+msgctxt "page14.0"
+msgid "“...I don't get it. Why did you climb up that steel frame? Are normal streets just too boring for you?”"
+msgstr "“...Anlamıyorum. O çelik kafese niye tırmandın? Normal sokaklar sana fazla mı sıkıcı geliyor?”"
+
+#: 街編・3日目-45.ks:136
+msgctxt "page14.1"
+msgid "Bullseye, huh?"
+msgstr "Tam on ikiden, ha?"
+
+#: 街編・3日目-45.ks:144
+msgctxt "page14.2"
+msgid "Apparently before I arrived, Tohsaka had been elegantly observing the city below from on top of that steel arch."
+msgstr "Görünüşe göre ben gelmeden önce Tohsaka o çelik kemerin tepesinden şehri zarafetle seyrediyormuş."
+
+#. ses: CTY0345_RIN_02cce  (Rin)
+#: 街編・3日目-45.ks:151
+msgctxt "page15.0"
+msgid "“A-Aren't you unusually sharp today, Emiya-kun?"
+msgstr "“S-Sen bugün alışılmadık şekilde keskin değil misin Emiya-kun?"
+
+#. ses: CTY0345_RIN_02ccf  (Rin)
+#: 街編・3日目-45.ks:153
+msgctxt "page15.1"
+msgid "...As I thought, you were watching from the beginning...?”"
+msgstr "...Düşündüğüm gibi, baştan beri mi izliyordun...?”"
+
+#. ses: CTY0345_SHI_02cd0  (Shirou)
+#: 街編・3日目-45.ks:157
+msgctxt "page16.0"
+msgid "“If I were watching from the beginning, I would have stopped you immediately."
+msgstr "“Baştan beri izlesem seni hemen durdururdum."
+
+#. ses: CTY0345_SHI_02cd1  (Shirou)
+#: 街編・3日目-45.ks:159
+msgctxt "page16.1"
+msgid "Climbing up there is reckless, even for you. This isn't the circus. If you fall, you won't get away with just a few scrapes."
+msgstr "Oraya tırmanmak senin için bile pervasızlık. Burası sirk değil. Düşersen birkaç sıyrıkla kurtulamazsın."
+
+#. ses: CTY0345_SHI_02cd2  (Shirou)
+#: 街編・3日目-45.ks:161
+msgctxt "page16.2"
+msgid "...Honestly, don't make me worry so much.”"
+msgstr "...Sahiden, beni bu kadar endişelendirme.”"
+
+#: 街編・3日目-45.ks:162
+msgctxt "page16.3"
+msgid "\"Idiot.\" I hit her head with a light chop."
+msgstr "“Aptal.” Kafasına hafif bir karate vuruşu indiriyorum."
+
+#. ses: CTY0345_RIN_02cd3  (Rin)
+#: 街編・3日目-45.ks:169
+msgctxt "page17.0"
+msgid "Tohsaka took my chop without complaint."
+msgstr "Tohsaka vuruşumu şikayetsiz kabul etti."
+
+#: 街編・3日目-45.ks:170
+msgctxt "page17.1"
+msgid "...Well, what can I say? It's impolite to say this, but a meek Tohsaka isn't bad either."
+msgstr "...Eh, ne diyeyim? Söylemesi ayıp ama uysal bir Tohsaka da fena değil."
+
+#. ses: CTY0345_SHI_02cd4  (Shirou)
+#: 街編・3日目-45.ks:174
+msgctxt "page18.0"
+msgid "“I don't know what you were trying to do, but next time please just walk across like a normal person. If you do that then I'll call it even for that right hook just now.”"
+msgstr "“Ne yapmaya çalıştığını bilmiyorum ama bir dahaki sefere lütfen normal insanlar gibi yürüyerek geç. Öyle yaparsan deminki sağ kroşeyi ödeşmiş sayarım.”"
+
+#. ses: CTY0345_RIN_02cd5  (Rin)
+#: 街編・3日目-45.ks:177
+msgctxt "page18.1"
+msgid "“...Fine. I can't make any promises, but I'll try my best not to do it again, unless it's do or die."
+msgstr "“...Peki. Söz veremem ama ölüm kalım meselesi olmadıkça bir daha yapmamaya elimden geleni yapacağım."
+
+#. ses: CTY0345_RIN_02cd6  (Rin)
+#: 街編・3日目-45.ks:180
+msgctxt "page18.2"
+msgid "Well, I'm done investigating anyway.”"
+msgstr "Eh, incelemeyi zaten bitirdim.”"
+
+#: 街編・3日目-45.ks:184
+msgctxt "page19.0"
+msgid "Saying \"I can't make any promises\" is just like her."
+msgstr "“Söz veremem” demesi tam ona göre."
+
+#: 街編・3日目-45.ks:185
+msgctxt "page19.1"
+msgid "At the very least, it means there's a possibility of her climbing that arch once more."
+msgstr "En azından o kemere bir kez daha tırmanma ihtimali var demek."
+
+#. ses: CTY0345_SHI_02cd7  (Shirou)
+#: 街編・3日目-45.ks:189
+msgctxt "page20.0"
+msgid "“Say, Tohsaka. You weren't investigating the monsters I told you about, were you?”"
+msgstr "“Söylesene Tohsaka. Sana anlattığım canavarları araştırmıyordun, değil mi?”"
+
+#. ses: CTY0345_RIN_02cd8  (Rin)
+#: 街編・3日目-45.ks:193
+msgctxt "page20.1"
+msgid "“...! ...Wait, just what in the world is going on?"
+msgstr "“...! ...Dur, dünyada neler oluyor böyle?"
+
+#. ses: CTY0345_RIN_02cd9  (Rin)
+#: 街編・3日目-45.ks:195
+msgctxt "page20.2"
+msgid "You're very observant, today of all days. Guessing that I was up on that steel frame is one thing, but how did you connect that with the familiars?”"
+msgstr "Hele bugün pek dikkatlisin. O çelik kafeste olduğumu tahmin etmen bir yana ama bunu yoldaşlarla nasıl ilişkilendirdin?”"
+
+#. ses: CTY0345_SHI_02cda  (Shirou)
+#: 街編・3日目-45.ks:197
+msgctxt "page20.3"
+msgid "“Well, um, how do I put it? It's just that...”"
+msgstr "“Şey, yani, nasıl desem? Sadece...”"
+
+#: 街編・3日目-45.ks:201
+msgctxt "page21.0"
+msgid "...Damn."
+msgstr "...Lanet olsun."
+
+#: 街編・3日目-45.ks:203
+msgctxt "page21.1"
+msgid "I met someone here before doing exactly the same thing as Tohsaka, but I'm not sure if I should tell her that."
+msgstr "Daha önce burada tam Tohsaka'nın yaptığının aynısını yapan biriyle karşılaştım ama bunu ona söylemeli miyim bilmiyorum."
+
+#. ses: CTY0345_RIN_02cdb  (Rin)
+#: 街編・3日目-45.ks:209
+msgctxt "page22.0"
+msgid "“It's what?”"
+msgstr "“Sadece ne?”"
+
+#. ses: CTY0345_SHI_02cdc  (Shirou)
+#: 街編・3日目-45.ks:211
+msgctxt "page22.1"
+msgid "“It's just that Archer did something pretty similar right here.”"
+msgstr "“Sadece Archer tam burada buna çok benzer bir şey yapmıştı.”"
+
+#: 街編・3日目-45.ks:216
+msgctxt "page23.0"
+msgid "...I knew she'd react like this."
+msgstr "...Böyle tepki vereceğini biliyordum."
+
+#: 街編・3日目-45.ks:217
+msgctxt "page23.1"
+msgid "The relationship between Tohsaka and Archer isn't really something you can easily explain."
+msgstr "Tohsaka ile Archer arasındaki ilişki öyle kolayca anlatılacak bir şey değil."
+
+#: 街編・3日目-45.ks:219
+msgctxt "page23.2"
+msgid "Even though their contract has been called off, there's no sign that either of them has cancelled it."
+msgstr "Anlaşmaları sona ermiş sayılsa da ikisinden birinin onu iptal ettiğine dair bir iz yok."
+
+#: 街編・3日目-45.ks:220
+msgctxt "page23.3"
+msgid "So like now, they show interest in the same things while pretending not to notice each other, insisting it's a relationship of \"give-and-take.\""
+msgstr "Bu yüzden şimdi olduğu gibi birbirlerini fark etmiyormuş gibi yaparken aynı şeylerle ilgileniyor, bunun bir “al-ver” ilişkisi olduğunda ısrar ediyorlar."
+
+#. ses: CTY0345_RIN_02cdd  (Rin)
+#: 街編・3日目-45.ks:226
+msgctxt "page24.0"
+msgid "“...Hmm. I was wondering why he never came by to greet me and there he is again, sticking his nose where it doesn't belong."
+msgstr "“...Hımm. Neden hiç selam vermeye uğramadığını merak ediyordum; bak yine ait olmadığı yere burnunu sokuyor."
+
+#. ses: CTY0345_RIN_02cde  (Rin)
+#: 街編・3日目-45.ks:229
+msgctxt "page24.1"
+msgid "So, what did he say, Emiya-kun?”"
+msgstr "Peki ne dedi Emiya-kun?”"
+
+#. ses: CTY0345_SHI_02cdf  (Shirou)
+#: 街編・3日目-45.ks:233
+msgctxt "page25.0"
+msgid "“Let's see... Well, nothing specific. He said he thinks of them as enemies and other stuff like \"if you defeat one more will come take its place\" and to \"just leave them alone because they're harmless.\"”"
+msgstr "“Bakayım... Yani belirli bir şey söylemedi. Onları düşman saydığını, “birini yenersen yerine bir tane daha gelir” gibi şeyler söyledi, “zararsızlar, kendi hallerine bırak” dedi.”"
+
+#. ses: CTY0345_RIN_02ce0  (Rin)
+#: 街編・3日目-45.ks:236
+msgctxt "page25.1"
+msgid "“......Anything else? Did he show any sign that he knew something about the source of these monsters you spoke of?”"
+msgstr "“......Başka bir şey? Bahsettiğin bu canavarların kaynağı hakkında bir şeyler bildiğine dair bir işaret verdi mi?”"
+
+#. ses: CTY0345_SHI_02ce1  (Shirou)
+#: 街編・3日目-45.ks:240
+msgctxt "page26.0"
+msgid "“I don't think so. It looked like he was still at the stage of trying to figure out what their goals are.”"
+msgstr "“Sanmıyorum. Henüz amaçlarının ne olduğunu çözmeye çalışma aşamasında gibiydi.”"
+
+#. ses: CTY0345_RIN_02ce2  (Rin)
+#: 街編・3日目-45.ks:243
+msgctxt "page26.1"
+msgid "“Huh? He's already investigated here and couldn't figure out something so simple? [waitvoice time=5646][chgfg textoff=0 time=300 storage=凛私服06a(近)]Those things could have only one goal!”"
+msgstr "“Ha? Burayı zaten incelemiş, böyle basit bir şeyi çözememiş mi? [waitvoice time=5646][chgfg textoff=0 time=300 storage=凛私服06a(近)]O şeylerin tek bir amacı olabilir!”"
+
+#. ses: CTY0345_SHI_02ce3  (Shirou)
+#: 街編・3日目-45.ks:245
+msgctxt "page26.2"
+msgid "“[line len=3]Wait. I'm the one who's surprised."
+msgstr "“[line len=3]Dur bir saniye. Şaşıran benim."
+
+#. ses: CTY0345_SHI_02ce4  (Shirou)
+#: 街編・3日目-45.ks:247
+msgctxt "page26.3"
+msgid "Tohsaka, you know what those monsters are after?”"
+msgstr "Tohsaka, o canavarların neyin peşinde olduğunu biliyor musun?”"
+
+#. ses: CTY0345_RIN_02ce5  (Rin)
+#: 街編・3日目-45.ks:253
+msgctxt "page27.0"
+msgid "“Yeah. I don't know why they're doing it, but their objective is obvious, isn't it?"
+msgstr "“Evet. Neden yaptıklarını bilmiyorum ama amaçları belli, değil mi?"
+
+#. ses: CTY0345_RIN_02ce6  (Rin)
+#: 街編・3日目-45.ks:255
+msgctxt "page27.1"
+msgid "Emiya-kun. From what you told me, those monsters are only killing you, right?”"
+msgstr "Emiya-kun. Anlattığına göre o canavarlar yalnız seni öldürüyor, doğru mu?”"
+
+#. ses: CTY0345_SHI_02ce7  (Shirou)
+#: 街編・3日目-45.ks:257
+msgctxt "page27.2"
+msgid "“Ah[line len=4]Well, that's true, but...”"
+msgstr "“Ah[line len=4]Eh, doğru ama...”"
+
+#. ses: CTY0345_RIN_02ce8  (Rin)
+#: 街編・3日目-45.ks:263
+msgctxt "page28.0"
+msgid "“In that case it's simple. They only appear on the fourth night and only go after you, who feels there's something off about the last four days."
+msgstr "“O halde basit. Yalnız dördüncü gece ortaya çıkıyor ve yalnız, son dört günde bir tuhaflık olduğunu sezen senin peşine düşüyorlar."
+
+#. ses: CTY0345_RIN_02ce9  (Rin)
+#: 街編・3日目-45.ks:265
+msgctxt "page28.1"
+msgid "They're gathering to stop you from clearing it.”"
+msgstr "Senin bunu temizlemeni engellemek için toplanıyorlar.”"
+
+#: 街編・3日目-45.ks:269
+msgctxt "page29.0"
+msgid "...For some reason, I felt a chill go down my spine."
+msgstr "...Nedense sırtımdan bir ürperti geçti."
+
+#: 街編・3日目-45.ks:270
+msgctxt "page29.1"
+msgid "Just as she says, those monsters have only been killing me. This shouldn't be surprising at all."
+msgstr "Aynen dediği gibi, o canavarlar yalnız beni öldürüyor. Buna hiç şaşmamak lazım."
+
+#: 街編・3日目-45.ks:272
+msgctxt "page29.2"
+msgid "But[line len=3]\"to stop you from clearing it\"[line len=3]Something about that phrasing was nauseatingly repulsive."
+msgstr "Ama[line len=3]“bunu temizlemeni engellemek”[line len=3]O ifadede mide bulandırıcı derecede itici bir şey vardı."
+
+#. ses: CTY0345_RIN_02cea  (Rin)
+#: 街編・3日目-45.ks:278
+msgctxt "page30.0"
+msgid "“Then again, I'm starting to wonder what the point of this is. I want to see these monsters, but no matter how much I search, I can't find them."
+msgstr "“Gerçi bunun anlamı ne diye merak etmeye başladım. O canavarları görmek istiyorum ama ne kadar arasam da bulamıyorum."
+
+#. ses: CTY0345_RIN_02ceb  (Rin)
+#: 街編・3日目-45.ks:281
+msgctxt "page30.1"
+msgid "...That damn Archer, how did he find them...?”"
+msgstr "...O lanet Archer, onları nasıl bulmuş...?”"
+
+#: 街編・3日目-45.ks:285
+msgctxt "page31.0"
+msgid "Archer had taken up position on the roof of the Shinto Center building and sniped at the monsters trying to invade."
+msgstr "Archer, Shinto Center binasının çatısında mevzilenip içeri sızmaya çalışan canavarları keskin nişancı gibi avlamıştı."
+
+#: 街編・3日目-45.ks:286
+msgctxt "page31.1"
+msgid "Without the great field of vision from that building's roof and Archer's hawk eyes, the discovery would have been difficult."
+msgstr "O binanın çatısının geniş görüş alanı ve Archer'ın şahin gözleri olmasa onları keşfetmek zor olurdu."
+
+#. ses: CTY0345_RIN_02cec  (Rin)
+#: 街編・3日目-45.ks:292
+msgctxt "page32.0"
+msgid "“...So, did he say anything else?"
+msgstr "“...Peki başka bir şey dedi mi?"
+
+#. ses: CTY0345_RIN_02ced  (Rin)
+#: 街編・3日目-45.ks:294
+msgctxt "page32.1"
+msgid "Something like, \"Oh, I can't do this alone\" or, \"I could really use some help right about now\"?”"
+msgstr "“Ah, bunu tek başıma yapamam” ya da “şu an bir yardım hiç fena olmazdı” gibi bir şey?”"
+
+#. ses: CTY0345_SHI_02cee  (Shirou)
+#: 街編・3日目-45.ks:296
+msgctxt "page32.2"
+msgid "“No, nothing like that."
+msgstr "“Hayır, öyle bir şey demedi."
+
+#. ses: CTY0345_SHI_02cef  (Shirou)
+#: 街編・3日目-45.ks:298
+msgctxt "page32.3"
+msgid "Ah, he didn't say anything, but he did glare at Ryuudou Temple.”"
+msgstr "Ha, bir şey söylemedi ama Ryuudou Tapınağı'na ters ters baktı.”"
+
+#. ses: CTY0345_RIN_02cf0  (Rin)
+#: 街編・3日目-45.ks:303
+msgctxt "page33.0"
+msgid "“Ryuudou Temple...? [waitvoice time=768][wait canskip=0 time=500]...[waitvoice time=2000][chgfg textoff=0 time=300 storage=凛私服11c(近)]I see, the familiars are flowing out from that direction.”"
+msgstr "“Ryuudou Tapınağı mı...? [waitvoice time=768][wait canskip=0 time=500]...[waitvoice time=2000][chgfg textoff=0 time=300 storage=凛私服11c(近)]Anlaşıldı, yoldaşlar o yönden akıyor.”"
+
+#: 街編・3日目-45.ks:307
+msgctxt "page34.0"
+msgid "I remembered Issei's ghost story."
+msgstr "Issei'nin hayalet hikayesini hatırladım."
+
+#: 街編・3日目-45.ks:308
+msgctxt "page34.1"
+msgid "The Kageyama Entrail Graveyard. The mountain used to abandon old women to die where not even the dead are buried. What is left is a mountain of discarded meat."
+msgstr "Kageyama Bağırsak Mezarlığı. Ölülerin bile gömülmediği, yaşlı kadınları ölüme terk etmek için kullanılan dağ. Geriye kalan, atılmış etten bir dağ."
+
+#: 街編・3日目-45.ks:312
+msgctxt "page34.2"
+msgid "Truly, it is a suitable graveyard for these creatures."
+msgstr "Gerçekten de bu yaratıklar için uygun bir mezarlık."
+
+#. ses: CTY0345_RIN_02cf1  (Rin)
+#: 街編・3日目-45.ks:318
+msgctxt "page35.0"
+msgid "“Okay, I think I understand the general situation now. It's a shame I couldn't find those monsters, well, I'm sure they'll show up in the end.”"
+msgstr "“Tamam, genel durumu artık anladım sanırım. Yazık ki o canavarları bulamadım, neyse, sonunda ortaya çıkarlar eminim.”"
+
+#: 街編・3日目-45.ks:320
+msgctxt "page35.1"
+msgid "Tohsaka stretches lazily, as if to say there's no point in investigating here any more."
+msgstr "Tohsaka burada daha fazla araştırmanın anlamı yok dercesine tembel tembel geriniyor."
+
+#. ses: CTY0345_RIN_02cf2  (Rin)
+#: 街編・3日目-45.ks:326
+msgctxt "page36.0"
+msgid "“I'm going home, but what about you Emiya-kun? Shall we head back together?”"
+msgstr "“Ben eve gidiyorum, sen ne yapıyorsun Emiya-kun? Birlikte dönelim mi?”"
+
+#. ses: CTY0345_SHI_02cf3  (Shirou)
+#: 街編・3日目-45.ks:328
+msgctxt "page36.1"
+msgid "“Hmm... No, I've still got things to do in town. Let's part here.”"
+msgstr "“Hımm... Yok, kasabada hala yapacak işlerim var. Burada ayrılalım.”"
+
+#. ses: CTY0345_RIN_02cf4  (Rin)
+#: 街編・3日目-45.ks:331
+msgctxt "page36.2"
+msgid "“Oh? Well, see you then. Don't wander around too late.”"
+msgstr "“Ya? Peki, görüşürüz. Çok geç saatlere kadar dolaşma.”"
+
+#: 街編・3日目-45.ks:335
+msgctxt "page37.0"
+msgid "Tohsaka heads to the footbridge."
+msgstr "Tohsaka yaya köprüsüne yöneliyor."
+
+#: 街編・3日目-45.ks:336
+msgctxt "page37.1"
+msgid "Jumping over there is no problem with her athletic prowess, but... she really should pick clothes better suited for these kinds of stunts."
+msgstr "Atletik yeteneğiyle oraya atlaması sorun değil ama... böyle numaralara daha uygun kıyafetler seçse iyi olur."
+
+#: 街編・3日目-45.ks:338
+msgctxt "page37.2"
+msgid "Well, leaving that aside..."
+msgstr "Eh, bunu bir kenara bırakırsak..."
+
+#. ses: CTY0345_SHI_02cf5  (Shirou)
+#: 街編・3日目-45.ks:342
+msgctxt "page38.0"
+msgid "“Hey! Is it really okay to leave Archer alone like that?”"
+msgstr "“Hey! Archer'ı böyle kendi haline bırakmak sahiden sorun olmaz mı?”"
+
+#. ses: CTY0345_RIN_02cf6  (Rin)
+#: 街編・3日目-45.ks:345
+msgctxt "page38.1"
+msgid "“Why not? Whatever he's doing, it's got nothing to do with me. You really shouldn't expect anything from him either, Emiya-kun. When it comes down to it, he's all talk and no action.”"
+msgstr "“Niye olsun? Ne yaparsa yapsın beni ilgilendirmez. Sen de ondan bir şey beklemesen iyi edersin Emiya-kun. İş ciddiye binince lafı çok, icraatı yoktur.”"
+
+#. ses: CTY0345_SHI_02cf7  (Shirou)
+#: 街編・3日目-45.ks:349
+msgctxt "page39.0"
+msgid "“Hm... Then, can I count on you instead, Tohsaka?”"
+msgstr "“Hm... O zaman onun yerine sana güvenebilir miyim Tohsaka?”"
+
+#. ses: CTY0345_RIN_02cf8  (Rin)
+#: 街編・3日目-45.ks:354
+msgctxt "page39.1"
+msgid "“Of course! You have to finish what you start, after all."
+msgstr "“Elbette! Ne de olsa başladığın işi bitirmen lazım."
+
+#. ses: CTY0345_RIN_02cf9  (Rin)
+#: 街編・3日目-45.ks:356
+msgctxt "page39.2"
+msgid "If you make it to the end, I'll help you out however I can. To make up for that right hook.”"
+msgstr "Sonuna kadar gidersen elimden geldiğince yardım ederim. O sağ kroşeyi telafi etmek için.”"
+
+#: 街編・3日目-45.ks:358
+msgctxt "page39.3"
+msgid "Without hesitation, Tohsaka jumps over to the footbridge and lands with a soft thump."
+msgstr "Tohsaka hiç tereddütsüz yaya köprüsüne atlayıp yumuşak bir sesle iniyor."
+
+#: 街編・3日目-45.ks:361
+msgctxt "page40.0"
+msgid "This is different than the time with Archer."
+msgstr "Bu, Archer'lı seferden farklı."
+
+#: 街編・3日目-45.ks:362
+msgctxt "page40.1"
+msgid "Leaving behind a feeling of refreshment, the red magus gracefully exits the stage."
+msgstr "Geride bir ferahlık hissi bırakan kızıl büyücü sahneden zarafetle çekiliyor."
+

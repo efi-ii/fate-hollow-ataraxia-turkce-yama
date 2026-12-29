@@ -1,0 +1,469 @@
+# Fate/hollow ataraxia - 衛宮邸・3日目-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・3日目-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・3日目-03.ks:5
+msgctxt "page0.0"
+msgid "We're all sitting in the living room as lunchtime draws near."
+msgstr "Öğle vakti yaklaşırken hepimiz oturma odasında oturuyoruz."
+
+#: 衛宮邸・3日目-03.ks:6
+msgctxt "page0.1"
+msgid "Suddenly, while watching television,"
+msgstr "Derken, televizyon izlerken birdenbire,"
+
+#. ses: EMI0303_TIG_0376f  (Taiga)
+#: 衛宮邸・3日目-03.ks:10
+msgctxt "page0.2"
+msgid "“It sure would be nice to get married.”"
+msgstr "“Evlenmek ne güzel olurdu.”"
+
+#: 衛宮邸・3日目-03.ks:12
+msgctxt "page0.3"
+msgid "Those are the words I hear."
+msgstr "Bu sözleri duyuyorum."
+
+#: 衛宮邸・3日目-03.ks:19
+msgctxt "page1.0"
+msgid "I sense a sudden and awkward tension in the air."
+msgstr "Havada ani ve tuhaf bir gerginlik seziyorum."
+
+#: 衛宮邸・3日目-03.ks:20
+msgctxt "page1.1"
+msgid "...I bet everyone feels the same way."
+msgstr "...Bahse girerim herkes aynı şeyi hissediyor."
+
+#. ses: EMI0303_IRI_03770  (Illya)
+#: 衛宮邸・3日目-03.ks:30
+msgctxt "page1.2"
+msgid "“What's this? Taiga, you planning to get married?”"
+msgstr "“Ne oluyor? Taiga, evlenmeyi mi düşünüyorsun?”"
+
+#: 衛宮邸・3日目-03.ks:33
+msgctxt "page1.3"
+msgid "Setting her cup of milk tea down on its saucer with a clink, Illya says what the rest of us are thinking."
+msgstr "Illya sütlü çay fincanını tabağına tık diye bırakıp hepimizin aklındakini söylüyor."
+
+#: 衛宮邸・3日目-03.ks:41
+msgctxt "page2.0"
+msgid "Sakura then speaks up, as well."
+msgstr "Ardından Sakura da lafa karışıyor."
+
+#. ses: EMI0303_SAK_03771  (Sakura)
+#: 衛宮邸・3日目-03.ks:44
+msgctxt "page2.1"
+msgid "“[line len=3]I suppose it's true what they say, about how there's total silence just before a bomb goes off.”[rf]"
+msgstr "“[line len=3]Demek doğruymuş, bomba patlamadan hemen önce tam bir sessizlik olurmuş.”[rf]"
+
+#. ses: EMI0303_IRI_03772  (Illya)
+#: 衛宮邸・3日目-03.ks:52
+msgctxt "page3.0"
+msgid "“If you need a place for the ceremony, I don't mind lending out Einzbern castle[line len=3][waitvoice time=5324][wait canskip=false time=300][chgfg time=300 storage=イリヤ02b(中) textoff=0]Although you'd need someone to stand at the altar with first, of course.”"
+msgstr "“Tören için yer lazımsa Einzbern şatosunu ödünç vermekten memnuniyet duyarım[line len=3][waitvoice time=5324][wait canskip=false time=300][chgfg time=300 storage=イリヤ02b(中) textoff=0]Tabii önce seninle nikah masasında duracak birine ihtiyacın var.”"
+
+#: 衛宮邸・3日目-03.ks:59
+msgctxt "page4.0"
+msgid "Tohsaka is the next to speak."
+msgstr "Sırada Tohsaka var."
+
+#. ses: EMI0303_RIN_03773  (Rin)
+#: 衛宮邸・3日目-03.ks:62
+msgctxt "page4.1"
+msgid "“[line len=3]That's the moment of the explosion.”[rf]"
+msgstr "“[line len=3]Patlama anı işte bu.”[rf]"
+
+#. ses: EMI0303_TIG_03774  (Taiga)
+#: 衛宮邸・3日目-03.ks:71
+msgctxt "page5.0"
+msgid "“I haven't got anyone like that!"
+msgstr "“Öyle biri falan yok ki!"
+
+#. ses: EMI0303_TIG_03775  (Taiga)
+#: 衛宮邸・3日目-03.ks:73
+msgctxt "page5.1"
+msgid "Shirou has gotten so reliable these days, so I was thinking I'd never have to, [se storage=se251.wav]but that was before we got our first freeloader, and that turned into two and then three, and now Kiritsugu-san's place is some kind of dreamy hot spring hotel, or no, a girl's school is the trend these days, yeah, a trend, oh geez, and now that it's become practically a brothel I can't afford to take my watchful eye off any of you for one second!”"
+msgstr "Shirou bu aralar o kadar güvenilir oldu ki hiç gerek kalmaz sanıyordum, [se storage=se251.wav]ama bu, ilk beleşçimiz gelmeden önceydi, sonra o ikiye, üçe çıktı, şimdi de Kiritsugu-san'ın evi rüya gibi bir kaplıca oteline döndü, yok yok, bu aralar kız okulu moda, evet, moda, of ya, ve artık neredeyse bir geneleve dönüştüğü için gözümü sizden bir saniye bile ayıramıyorum!”"
+
+#. ses: EMI0303_SAV_03776  (Saber)
+#: 衛宮邸・3日目-03.ks:83
+msgctxt "page6.0"
+msgid "“Taiga, please calm down!”"
+msgstr "“Taiga, lütfen sakin ol!”"
+
+#. ses: EMI0303_TIG_03777  (Taiga)
+#: 衛宮邸・3日目-03.ks:91
+msgctxt "page6.1"
+msgid "“W-W-What does that make me...!?"
+msgstr "“B-B-Ben ne oluyorum peki...!?"
+
+#. ses: EMI0303_TIG_03778  (Taiga)
+#: 衛宮邸・3日目-03.ks:93
+msgctxt "page6.2"
+msgid "At this rate, I thought that it'd forever be up to me to support Shirou as both a teacher and a big sister,[waitvoice time=2296] guiding him down the path of life with one hand on his back to keep him from straying,[waitvoice time=7041] although that was getting to be such a pain I'd considered just going with a nice castration instead,[waitvoice time=10712][chgfg storage=セイバー私服01c(中) time=300 textoff=0] or else going with our great country's time-honored traditional Infanticide☆System and consigning one or two of these capturable subjects to an infinite darkness, you see...”"
+msgstr "Bu gidişle Shirou'ya hem öğretmen hem abla olarak sonsuza kadar destek olmak bana kalacak sanmıştım,[waitvoice time=2296] sapmasın diye bir elim sırtında onu hayat yolunda yönlendirmek,[waitvoice time=7041] gerçi bu o kadar baş belası olmaya başlamıştı ki onun yerine güzelce hadım etmeyi,[waitvoice time=10712][chgfg storage=セイバー私服01c(中) time=300 textoff=0] ya da yüce ülkemizin köklü geleneği Çocuk Katli☆Sistemi'ni uygulayıp ele geçirilebilir hedeflerden birini ikisini sonsuz karanlığa yollamayı düşündüm, anlarsın ya...”"
+
+#. ses: EMI0303_RIN_03779  (Rin)
+#: 衛宮邸・3日目-03.ks:103
+msgctxt "page7.0"
+msgid "“[line len=3]Saber, do it. I won't mind.”"
+msgstr "“[line len=3]Saber, hallet. Ben karışmam.”"
+
+#. ses: EMI0303_TIG_0377a  (Taiga)
+#: 衛宮邸・3日目-03.ks:107
+msgctxt "page7.1"
+msgid "“Hmm? Things are getting interesting now! [waitvoice time=4218][wait canskip=0 time=400][shock vmax=20 time=300 count=-3][chgfg textoff=0 time=300 storage=藤fd特殊02c(中)]Alright, let's do it! Yeah, that's the right way! Let's do this first, and think about everything else later! Easy!”"
+msgstr "“Hmm? İşler ilginçleşiyor! [waitvoice time=4218][wait canskip=0 time=400][shock vmax=20 time=300 count=-3][chgfg textoff=0 time=300 storage=藤fd特殊02c(中)]Peki, yapalım! Evet, doğru yol bu! Önce bunu halledelim, gerisini sonra düşünürüz! Basit!”"
+
+#: 衛宮邸・3日目-03.ks:127
+msgctxt "page8.0"
+msgid "It did not look like a strong blow to me, but it sent Fuji-nee staggering before she gently collapsed onto the floor."
+msgstr "Bana pek sert bir darbe gibi görünmedi ama Fuji-nee'yi sendeletti ve yavaşça yere yığılmasına yol açtı."
+
+#: 衛宮邸・3日目-03.ks:129
+msgctxt "page8.1"
+msgid "...I feel sorry for Fuji-nee, but this was the most appropriate and fastest way of dealing with the issue."
+msgstr "...Fuji-nee'ye acıyorum ama bu, meseleyi çözmenin en uygun ve en hızlı yoluydu."
+
+#. ses: EMI0303_SAV_0377b  (Saber)
+#: 衛宮邸・3日目-03.ks:137
+msgctxt "page9.0"
+msgid "“Taiga is now sleeping. I apologize, Shirou. It was too sudden, and I ended up taking rather drastic measures.”"
+msgstr "“Taiga artık uyuyor. Özür dilerim, Shirou. Çok ani oldu, epey sert bir tedbire başvurmak zorunda kaldım.”"
+
+#: 衛宮邸・3日目-03.ks:139
+msgctxt "page9.1"
+msgid "After carrying Fuji-nee to her room, Saber apologizes."
+msgstr "Fuji-nee'yi odasına taşıdıktan sonra Saber özür diliyor."
+
+#. ses: EMI0303_SHI_0377c  (Shirou)
+#: 衛宮邸・3日目-03.ks:143
+msgctxt "page10.0"
+msgid "“Don't worry about it. [waitvoice time=2540][chgfg time=300 storage=凛私服02a(中) textoff=0]Who knows what tragedy might have unfolded if we let her go on.”"
+msgstr "“Dert etme. [waitvoice time=2540][chgfg time=300 storage=凛私服02a(中) textoff=0]Devam etmesine izin verseydik kim bilir ne facia yaşanırdı.”"
+
+#: 衛宮邸・3日目-03.ks:145
+msgctxt "page10.1"
+msgid "To begin with, it was Tohsaka who gave the order."
+msgstr "Zaten emri veren de Tohsaka'ydı."
+
+#. ses: EMI0303_RIN_0377d  (Rin)
+#: 衛宮邸・3日目-03.ks:153
+msgctxt "page11.0"
+msgid "“What? Are you going to tell me that we should have let Fujimura-sensei's true instincts run wild?”"
+msgstr "“Ne? Fujimura-sensei'nin asıl içgüdülerinin zıvanadan çıkmasına izin vermeliydik mi diyeceksin?”"
+
+#. ses: EMI0303_SHI_0377e  (Shirou)
+#: 衛宮邸・3日目-03.ks:155
+msgctxt "page11.1"
+msgid "“...No, I have no complaints."
+msgstr "“...Yok, bir şikayetim yok."
+
+#. ses: EMI0303_SHI_0377f  (Shirou)
+#: 衛宮邸・3日目-03.ks:158
+msgctxt "page11.2"
+msgid "Had Saber not done so, I would have been putting my own life on the line to stop it, probably.”"
+msgstr "Saber yapmasaydı, onu durdurmak için herhalde canımı ortaya koyardım.”"
+
+#: 衛宮邸・3日目-03.ks:159
+msgctxt "page11.3"
+msgid "Thinking it over, I'd say we got away with minimal damage this time."
+msgstr "Düşününce, bu sefer en az hasarla kurtulduk diyebilirim."
+
+#. ses: EMI0303_IRI_03780  (Illya)
+#: 衛宮邸・3日目-03.ks:165
+msgctxt "page12.0"
+msgid "“It sure is a problem for her though. If she wants to get married, she does need to think about herself more."
+msgstr "“Ama onun için gerçekten sorun. Evlenmek istiyorsa biraz da kendini düşünmesi lazım."
+
+#. ses: EMI0303_IRI_03781  (Illya)
+#: 衛宮邸・3日目-03.ks:167
+msgctxt "page12.1"
+msgid "She really is a teacher through and through, forever thinking about the good of others.”"
+msgstr "Tam bir öğretmen, hep başkalarının iyiliğini düşünüyor.”"
+
+#: 衛宮邸・3日目-03.ks:168
+msgctxt "page12.2"
+msgid "\"My oh my,\" remarks Illya as she puts on another pot of tea."
+msgstr "Illya bir demlik daha çay koyarken “Aman aman,” diyor."
+
+#. ses: EMI0303_RIN_03782  (Rin)
+#: 衛宮邸・3日目-03.ks:174
+msgctxt "page13.0"
+msgid "“Emiya-kun, how about you take Fujimura-sensei?”"
+msgstr "“Emiya-kun, Fujimura-sensei'yi sen alsan ya?”"
+
+#. ses: EMI0303_SAK_03783  (Sakura)
+#: 衛宮邸・3日目-03.ks:186
+msgctxt "page13.1"
+msgid "“Absolutely not!”"
+msgstr "“Kesinlikle olmaz!”"
+
+#: 衛宮邸・3日目-03.ks:187
+msgctxt "page13.2"
+msgid "Lightning-speed response."
+msgstr "Yıldırım hızında cevap."
+
+#: 衛宮邸・3日目-03.ks:188
+msgctxt "page13.3"
+msgid "The words were out of Sakura's mouth before Tohsaka could finish saying \"sensei\" and almost seemed to leave a sonic boom in their wake."
+msgstr "Sözler, Tohsaka “sensei” demeyi bitirmeden Sakura'nın ağzından çıktı; neredeyse arkalarında ses patlaması bıraktılar."
+
+#. ses: EMI0303_RIN_03784  (Rin)
+#: 衛宮邸・3日目-03.ks:194
+msgctxt "page14.0"
+msgid "“I'm kidding, I'm kidding. Look, Emiya-kun's freezing up in surprise.”"
+msgstr "“Şaka yapıyorum, şaka. Bak, Emiya-kun şaşkınlıktan donup kaldı.”"
+
+#. ses: EMI0303_SAK_03785  (Sakura)
+#: 衛宮邸・3日目-03.ks:198
+msgctxt "page14.1"
+msgid "“Um, Senpai. [waitvoice time=1289][wait canskip=false time=300][chgfg time=200 storage=桜私服12d頬(遠) textoff=0]Uh,[waitvoice time=2643] that's not really what it means, okay?”"
+msgstr "“Şey, Senpai. [waitvoice time=1289][wait canskip=false time=300][chgfg time=200 storage=桜私服12d頬(遠) textoff=0]Ee,[waitvoice time=2643] aslında öyle demek istemedim, tamam mı?”"
+
+#: 衛宮邸・3日目-03.ks:199
+msgctxt "page14.2"
+msgid "\"Then what the heck DOES it mean?\" is what I want to ask, but decide against delving in further."
+msgstr "“O zaman ne demek istedin Allah aşkına?” diye sormak istiyorum ama daha fazla kurcalamamaya karar veriyorum."
+
+#. ses: EMI0303_SHI_03786  (Shirou)
+#: 衛宮邸・3日目-03.ks:203
+msgctxt "page15.0"
+msgid "“Hahaha... Well, you know, if you tell her that, Fuji-nee may take a while to get it, too.”"
+msgstr "“Hahaha... Yani, bunu söylesen de Fuji-nee'nin anlaması biraz zaman alabilir.”"
+
+#. ses: EMI0303_RIN_03787  (Rin)
+#: 衛宮邸・3日目-03.ks:207
+msgctxt "page15.1"
+msgid "“Yeah, that's the way it usually is. It's the kind of topic we're all particularly distant from.”"
+msgstr "“Evet, genelde öyle olur. Hepimizin bilhassa uzak olduğu bir konu.”"
+
+#: 衛宮邸・3日目-03.ks:209
+msgctxt "page15.2"
+msgid "She's right about that. None of the usual crowd that gathers here has what you'd call a normal life in regards to marriage or family living."
+msgstr "Bunda haklı. Burada toplanan her zamanki kalabalıktan hiçbirinin evlilik ya da aile hayatı konusunda normal denebilecek bir yaşamı yok."
+
+#: 衛宮邸・3日目-03.ks:214
+msgctxt "page16.0"
+msgid "[line len=3]Suddenly, Sakura's eyes meet mine."
+msgstr "[line len=3]Birden Sakura'yla göz göze geliyoruz."
+
+#: 衛宮邸・3日目-03.ks:215
+msgctxt "page16.1"
+msgid "Tohsaka noticed. At an angle, I could see an unpleasant smile directed at me."
+msgstr "Tohsaka fark etti. Yan taraftan bana yöneltilmiş nahoş bir gülümseme görebiliyorum."
+
+#. ses: EMI0303_IRI_03788  (Illya)
+#: 衛宮邸・3日目-03.ks:224
+msgctxt "page17.0"
+msgid "“What are you talking about, Rin? Didn't you have a priest for a guardian and all?”"
+msgstr "“Neden bahsediyorsun, Rin? Senin velin bir rahip değil miydi?”"
+
+#. ses: EMI0303_RIN_03789  (Rin)
+#: 衛宮邸・3日目-03.ks:228
+msgctxt "page17.1"
+msgid "“But I wasn't living at the church, and it's not like we were close to begin with.”"
+msgstr "“Ama kilisede yaşamıyordum, zaten baştan beri pek yakın da değildik.”"
+
+#: 衛宮邸・3日目-03.ks:233
+msgctxt "page18.0"
+msgid "...I suppose so."
+msgstr "...Öyle herhalde."
+
+#: 衛宮邸・3日目-03.ks:234
+msgctxt "page18.1"
+msgid "Although I've never seen one myself, the church is where weddings are supposed to take place in Fuyuki."
+msgstr "Kendim hiç görmedim ama Fuyuki'de düğünlerin kilisede yapılması gerekiyor."
+
+#. ses: EMI0303_SHI_0378a  (Shirou)
+#: 衛宮邸・3日目-03.ks:241
+msgctxt "page19.0"
+msgid "“...Come to think of it, have there ever been any couples who got married by that guy?”"
+msgstr "“...Lafı gelmişken, o adamın nikahını kıydığı bir çift oldu mu hiç?”"
+
+#: 衛宮邸・3日目-03.ks:243
+msgctxt "page19.1"
+msgid "...That sounds... How should I put this...? Less like being wed and more like being judged before God, some weird sort of twilight zone maybe..."
+msgstr "...Kulağa... Nasıl desem...? Evlendirilmekten çok Tanrı'nın huzurunda yargılanmak gibi, tuhaf bir alacakaranlık kuşağı gibi geliyor belki..."
+
+#. ses: EMI0303_RIN_0378b  (Rin)
+#: 衛宮邸・3日目-03.ks:249
+msgctxt "page20.0"
+msgid "“Sure there were."
+msgstr "“Tabii ki oldu."
+
+#. ses: EMI0303_RIN_0378c  (Rin)
+#: 衛宮邸・3日目-03.ks:251
+msgctxt "page20.1"
+msgid "...Well, we know what kind of guy he really was, but that doesn't mean he wasn't devoted to his duties as a priest. I'm sure the couples who married in his church were quite satisfied.”"
+msgstr "...Yani, gerçekte nasıl biri olduğunu biliyoruz ama bu, rahiplik görevine bağlı olmadığı anlamına gelmez. Kilisesinde evlenen çiftler eminim gayet memnun kalmıştır.”"
+
+#: 衛宮邸・3日目-03.ks:258
+msgctxt "page21.0"
+msgid "[line len=3]Right."
+msgstr "[line len=3]Doğru."
+
+#: 衛宮邸・3日目-03.ks:259
+msgctxt "page21.1"
+msgid "The scary thing is, aside from his personality, as a priest that man was perfect."
+msgstr "İşin korkutucu yanı, kişiliği bir yana, o adam rahip olarak kusursuzdu."
+
+#: 衛宮邸・3日目-03.ks:260
+msgctxt "page21.2"
+msgid "...Well, when it comes to marriage, Kuzuki-sensei and Caster's story is the closest... Does that count?"
+msgstr "...Yani, evlilik deyince en yakın örnek Kuzuki-sensei ile Caster'ın hikayesi... O sayılır mı?"
+
+#. ses: EMI0303_SAV_0378d  (Saber)
+#: 衛宮邸・3日目-03.ks:269
+msgctxt "page22.0"
+msgid "“Would you mind if I interrupt for a moment?"
+msgstr "“Bir an araya girmemde sakınca var mı?"
+
+#. ses: EMI0303_SAV_0378e  (Saber)
+#: 衛宮邸・3日目-03.ks:271
+msgctxt "page22.1"
+msgid "I have had some experience with a \"wedding\" myself. The ceremony, such as it was, was held at the castle.”"
+msgstr "Benim de bir “düğün” tecrübem oldu. Tören, o kadarıyla, şatoda yapılmıştı.”"
+
+#. ses: EMI0303_SHI_0378f  (Shirou)
+#: 衛宮邸・3日目-03.ks:274
+msgctxt "page22.2"
+msgid "“Huh[line len=3]?”"
+msgstr "“Ha[line len=3]?”"
+
+#: 衛宮邸・3日目-03.ks:275
+msgctxt "page22.3"
+msgid "Sakura, Tohsaka, and I freeze in shock."
+msgstr "Sakura, Tohsaka ve ben şoktan donup kalıyoruz."
+
+#. ses: EMI0303_IRI_03790  (Illya)
+#: 衛宮邸・3日目-03.ks:281
+msgctxt "page23.0"
+msgid "“What are you all acting surprised for? It's only natural for Saber to have already been married.”"
+msgstr "“Niye hepiniz şaşırmış gibi yapıyorsunuz? Saber'ın zaten evlenmiş olması gayet doğal.”"
+
+#. ses: EMI0303_RIN_03791  (Rin)
+#: 衛宮邸・3日目-03.ks:285
+msgctxt "page23.1"
+msgid "“[line len=3]Come to think of it, it really is.”"
+msgstr "“[line len=3]Düşününce, gerçekten de öyle.”"
+
+#: 衛宮邸・3日目-03.ks:288
+msgctxt "page23.2"
+msgid "...I see."
+msgstr "...Anlıyorum."
+
+#: 衛宮邸・3日目-03.ks:289
+msgctxt "page23.3"
+msgid "Saber's legend includes a lot of facts that may or may not be true, but marriage is one that is often mentioned."
+msgstr "Saber'ın efsanesi doğru olup olmadığı belli olmayan bir sürü bilgi içerir, ama evlilik sıkça anılanlardan biri."
+
+#: 衛宮邸・3日目-03.ks:292
+msgctxt "page23.4"
+msgid "It's just that knowing the way it ends, it can't possibly be a good topic to bring up out of mere curiosity."
+msgstr "Yalnız, sonunun nasıl bittiğini bilince sırf meraktan açılacak güzel bir konu olamaz."
+
+#: 衛宮邸・3日目-03.ks:298
+msgctxt "page24.0"
+msgid "Tohsaka and Sakura seem to have the same thought as we exchange glances."
+msgstr "Tohsaka'yla Sakura'yla bakışırken onların da aynı şeyi düşündüğü anlaşılıyor."
+
+#. ses: EMI0303_IRI_03792  (Illya)
+#: 衛宮邸・3日目-03.ks:304
+msgctxt "page25.0"
+msgid "“So, how did the two of you end up living together?”"
+msgstr "“Eee, siz ikiniz nasıl birlikte yaşar oldunuz?”"
+
+#. ses: EMI0303_SAV_03793  (Saber)
+#: 衛宮邸・3日目-03.ks:310
+msgctxt "page26.0"
+msgid "“I do not think I will be very helpful as a reference, Illyasviel. Would that still be acceptable?”"
+msgstr "“Örnek olarak pek faydam olacağını sanmıyorum, Illyasviel. Bu yine de kabul edilir mi?”"
+
+#. ses: EMI0303_IRI_03794  (Illya)
+#: 衛宮邸・3日目-03.ks:313
+msgctxt "page26.1"
+msgid "“Yeah, I'm not planning a thorough study or anything.”"
+msgstr "“Evet, derinlemesine bir araştırma falan yapacak değilim.”"
+
+#. ses: EMI0303_SAV_03795  (Saber)
+#: 衛宮邸・3日目-03.ks:317
+msgctxt "page26.2"
+msgid "“Is that so?”"
+msgstr "“Öyle mi?”"
+
+#: 衛宮邸・3日目-03.ks:318
+msgctxt "page26.3"
+msgid "This is the part where not having Fuji-nee around really helps."
+msgstr "İşte Fuji-nee'nin ortalıkta olmaması burada gerçekten işe yarıyor."
+
+#. ses: EMI0303_SAV_03796  (Saber)
+#: 衛宮邸・3日目-03.ks:324
+msgctxt "page27.0"
+msgid "“The ceremony was magnificent and grand. As the entire country was involved, it lasted for nearly seven days."
+msgstr "“Tören görkemli ve muazzamdı. Bütün ülke işin içinde olduğu için neredeyse yedi gün sürdü."
+
+#. ses: EMI0303_SAV_03797  (Saber)
+#: 衛宮邸・3日目-03.ks:326
+msgctxt "page27.1"
+msgid "When she[line len=3]Guinevere and I were wed, our marriage was celebrated by all throughout the land. I swore to love her as a man, falsehood though it was."
+msgstr "O[line len=3]Guinevere ile ben evlendiğimizde, evliliğimizi ülkenin dört bir yanında herkes kutladı. Yalan da olsa, onu bir erkek olarak seveceğime yemin ettim."
+
+#. ses: EMI0303_SAV_03798  (Saber)
+#: 衛宮邸・3日目-03.ks:328
+msgctxt "page27.2"
+msgid "...However, I was a king before I was her husband."
+msgstr "...Ancak ben, onun kocası olmadan önce bir kraldım."
+
+#. ses: EMI0303_SAV_03799  (Saber)
+#: 衛宮邸・3日目-03.ks:330
+msgctxt "page27.3"
+msgid "To put it in a more cruel manner, you could say that I married her as a king.”"
+msgstr "Daha acımasızca söylersem, onunla bir kral olarak evlendiğimi söyleyebilirsiniz.”"
+
+#. ses: EMI0303_SAK_0379a  (Sakura)
+#: 衛宮邸・3日目-03.ks:336
+msgctxt "page28.0"
+msgid "“...Then you two were married even though you didn't love her?”"
+msgstr "“...Yani onu sevmediğiniz halde evlendiniz?”"
+
+#. ses: EMI0303_SAV_0379b  (Saber)
+#: 衛宮邸・3日目-03.ks:341
+msgctxt "page29.0"
+msgid "“...That is right. Though I did bear her good will in my own way, I am certain it was insufficient for a husband."
+msgstr "“...Doğru. Kendi usulümce ona iyi niyet beslesem de, bunun bir koca için yetersiz olduğundan eminim."
+
+#. ses: EMI0303_SAV_0379c  (Saber)
+#: 衛宮邸・3日目-03.ks:343
+msgctxt "page29.1"
+msgid "As a result, we betrayed each other. She led a life of misfortune, and I bear part of the blame for allowing her honor to be soiled.”"
+msgstr "Sonuç olarak birbirimize ihanet ettik. O talihsiz bir hayat sürdü ve onurunun lekelenmesine izin vermemin suçunun bir kısmı bana aittir.”"
+
+#. ses: EMI0303_SAV_0379d  (Saber)
+#: 衛宮邸・3日目-03.ks:348
+msgctxt "page30.0"
+msgid "“Still[line len=3]I, as a man, tried to love her as much as I possibly could."
+msgstr "“Yine de[line len=3]ben, bir erkek olarak, onu elimden geldiğince sevmeye çalıştım."
+
+#. ses: EMI0303_SAV_0379e  (Saber)
+#: 衛宮邸・3日目-03.ks:350
+msgctxt "page30.1"
+msgid "Although it was a political marriage, the wedding ceremony was the one time when I could earnestly wish for her happiness. To me, as a human, that was a very blissful moment.”"
+msgstr "Siyasi bir evlilik olsa da, düğün töreni onun mutluluğunu içtenlikle dileyebildiğim tek andı. Bir insan olarak benim için çok bahtiyar bir andı.”"
+
+#: 衛宮邸・3日目-03.ks:354
+msgctxt "page31.0"
+msgid "...The way she told that story was much too calm. I could not possibly understand just what kind of different emotions were mixed in there."
+msgstr "...O hikayeyi anlatışı fazlasıyla sakindi. İçine ne tür farklı duyguların karıştığını kavramam mümkün değil."
+
+#: 衛宮邸・3日目-03.ks:355
+msgctxt "page31.1"
+msgid "And with that, Saber's tale comes to an end with a smile, mixed with just a hint of loneliness."
+msgstr "Ve böylece Saber'ın anlatısı, hafif bir yalnızlık karışmış bir gülümsemeyle sona eriyor."
+

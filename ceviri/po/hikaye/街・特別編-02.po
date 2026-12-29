@@ -1,0 +1,2395 @@
+# Fate/hollow ataraxia - 街・特別編-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街・特別編-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街・特別編-02.ks:5
+msgctxt "page0.0"
+msgid "I promised to go to the pool with Sakura."
+msgstr "Sakura'yla havuza gideceğime söz vermiştim."
+
+#: 街・特別編-02.ks:6
+msgctxt "page0.1"
+msgid "Fortunately, I've got the tickets, Sakura said she already bought herself a swimsuit... Right, and what about mine..."
+msgstr "Neyse ki biletler elimde, Sakura kendine bir mayo aldığını söyledi... Doğru, ya benimki..."
+
+#: 街・特別編-02.ks:10
+msgctxt "page0.2"
+msgid "Yep, I got it, the one I've used before."
+msgstr "Evet, buldum, daha önce kullandığım."
+
+#. ses: CTYEH02_SHI_019fc  (Shirou)
+#: 街・特別編-02.ks:12
+msgctxt "page0.3"
+msgid "“All that's left is to call Sakura, and...”"
+msgstr "“Geriye bir tek Sakura'yı çağırmak kaldı, sonra...”"
+
+#. ses: CTYEH02_SHI_019fd  (Shirou)
+#: 街・特別編-02.ks:22
+msgctxt "page1.0"
+msgid "“Sakura, you there?”"
+msgstr "“Sakura, orada mısın?”"
+
+#. ses: CTYEH02_SAK_019fe  (Sakura)
+#: 街・特別編-02.ks:24
+msgctxt "page1.1"
+msgid "“Yes! Senpai, is that you? Please come in[line len=3]”"
+msgstr "“Evet! Senpai, sen misin? Lütfen içeri gel[line len=3]”"
+
+#: 街・特別編-02.ks:25
+msgctxt "page1.2"
+msgid "Great, she's here."
+msgstr "Harika, buradaymış."
+
+#: 街・特別編-02.ks:28
+msgctxt "page1.3"
+msgid "I steady my breath and open the door."
+msgstr "Nefesimi düzene sokup kapıyı açıyorum."
+
+#. ses: CTYEH02_RAD_019ff  (Rider)
+#: 街・特別編-02.ks:34
+msgctxt "page2.0"
+msgid "“Hello. You seem extremely tense, Shirou.”"
+msgstr "“Merhaba. Son derece gergin görünüyorsunuz, Shirou.”"
+
+#. ses: CTYEH02_SHI_01a00  (Shirou)
+#: 街・特別編-02.ks:36
+msgctxt "page2.1"
+msgid "“Ugh...”"
+msgstr "“Öff...”"
+
+#: 街・特別編-02.ks:37
+msgctxt "page2.2"
+msgid "...She should have told me if Rider was there as well."
+msgstr "...Rider'ın da orada olduğunu söylemeliydi."
+
+#: 街・特別編-02.ks:38
+msgctxt "page2.3"
+msgid "Her preemptive surprise attack ended up taking the initiative."
+msgstr "Onun önleyici baskını inisiyatifi ele geçirdi."
+
+#. ses: CTYEH02_SAK_01a01  (Sakura)
+#: 街・特別編-02.ks:44
+msgctxt "page3.0"
+msgid "“Senpai? Are you nervous?”"
+msgstr "“Senpai? Gergin misin?”"
+
+#. ses: CTYEH02_RAD_01a02  (Rider)
+#: 街・特別編-02.ks:47
+msgctxt "page3.1"
+msgid "“No, Sakura. Boys should feel some innocent anxiety whenever they enter a girl's room. I once read that the complacence that comes from being lovers can eat into you like rust into an iron pan[line len=3]”"
+msgstr "“Hayır, Sakura. Erkekler bir kızın odasına girdiklerinde masum bir endişe hissetmelidir. Bir keresinde sevgili olmanın getirdiği rehavetin, demir tavaya işleyen pas gibi insanı kemirebileceğini okumuştum[line len=3]”"
+
+#. ses: CTYEH02_SAK_01a03  (Sakura)
+#: 街・特別編-02.ks:50
+msgctxt "page3.2"
+msgid "“But don't we already know each other quite well?”"
+msgstr "“Ama biz zaten birbirimizi gayet iyi tanımıyor muyuz?”"
+
+#: 街・特別編-02.ks:54
+msgctxt "page4.0"
+msgid "Among the members of this household, Sakura is a particularly long-standing one."
+msgstr "Bu evin üyeleri arasında Sakura en eskilerinden biri."
+
+#: 街・特別編-02.ks:55
+msgctxt "page4.1"
+msgid "Although she and Rider started living here at pretty much the same time, Sakura has been coming here daily for much longer than that."
+msgstr "O ve Rider buraya aşağı yukarı aynı zamanda yerleşmiş olsalar da Sakura'nın her gün buraya gelmesi bundan çok daha eskiye dayanıyor."
+
+#. ses: CTYEH02_RAD_01a04  (Rider)
+#: 街・特別編-02.ks:61
+msgctxt "page5.0"
+msgid "“Sakura, Shirou is just going to settle here with an innocent look on his face. Before long, you will get dragged into this idle cohabitation lifestyle...”"
+msgstr "“Sakura, Shirou yüzünde masum bir ifadeyle buraya yerleşiverecek. Çok geçmeden sen de bu aylak birlikte yaşam tarzının içine sürükleneceksin...”"
+
+#. ses: CTYEH02_SHI_01a05  (Shirou)
+#: 街・特別編-02.ks:63
+msgctxt "page5.1"
+msgid "“Hold on, Rider.[waitvoice time=1574][chgfg time=300 storage=桜私服07d(中) textoff=0] That's not what I came to talk about,[waitvoice time=6749] I have more important matters.”"
+msgstr "“Dur bakalım, Rider.[waitvoice time=1574][chgfg time=300 storage=桜私服07d(中) textoff=0] Konuşmaya geldiğim şey bu değil,[waitvoice time=6749] daha önemli meselelerim var.”"
+
+#. ses: CTYEH02_SAK_01a06  (Sakura)
+#: 街・特別編-02.ks:69
+msgctxt "page6.0"
+msgid "“Do you need me to do something, Senpai?”"
+msgstr "“Bir şey yapmamı mı istiyorsun, Senpai?”"
+
+#. ses: CTYEH02_SHI_01a07  (Shirou)
+#: 街・特別編-02.ks:71
+msgctxt "page6.1"
+msgid "“Well, something that needs to be done, or rather something I want to do... Sakura, are you busy today?”"
+msgstr "“Eh, yapılması gereken bir şey, daha doğrusu yapmak istediğim bir şey... Sakura, bugün meşgul müsün?”"
+
+#: 街・特別編-02.ks:72
+msgctxt "page6.2"
+msgid "It's irritating, to say the least. If Sakura was alone, I could be getting straight to the point, but now I can't help but be conscious of what I'm saying."
+msgstr "En hafif tabirle sinir bozucu. Sakura yalnız olsaydı doğrudan konuya girebilirdim ama şimdi söylediklerime dikkat etmeden duramıyorum."
+
+#. ses: CTYEH02_SAK_01a08  (Sakura)
+#: 街・特別編-02.ks:78
+msgctxt "page7.0"
+msgid "“No... Nothing other than the usual house chores.”"
+msgstr "“Hayır... Her zamanki ev işlerinden başka bir şey yok.”"
+
+#. ses: CTYEH02_SHI_01a09  (Shirou)
+#: 街・特別編-02.ks:80
+msgctxt "page7.1"
+msgid "“That's good. Now, I even made all sorts of promises, remember?”"
+msgstr "“Güzel. Hani ben bir sürü söz bile vermiştim, hatırlıyor musun?”"
+
+#. ses: CTYEH02_SAK_01a0a  (Sakura)
+#: 街・特別編-02.ks:83
+msgctxt "page7.2"
+msgid "“Hm... Like buying a saucepan the next time you go shopping?”"
+msgstr "“Hm... Bir dahaki alışverişte bir sos tenceresi almak gibi mi?”"
+
+#. ses: CTYEH02_SHI_01a0b  (Shirou)
+#: 街・特別編-02.ks:85
+msgctxt "page7.3"
+msgid "“Well, that too, but... in Shinto, remember?”"
+msgstr "“Eh, o da var ama... Shinto'daki, hatırlıyor musun?”"
+
+#. ses: CTYEH02_SAK_01a0c  (Sakura)
+#: 街・特別編-02.ks:90
+msgctxt "page8.0"
+msgid "“Movie...?[waitvoice time=853][chgfg storage=桜私服08g(中) pos=r time=300 textoff=0] Ah.[waitvoice time=1473] Ah,[waitvoice time=3302] now I remember!”"
+msgstr "“Film mi...?[waitvoice time=853][chgfg storage=桜私服08g(中) pos=r time=300 textoff=0] Ah.[waitvoice time=1473] Ah,[waitvoice time=3302] şimdi hatırladım!”"
+
+#: 街・特別編-02.ks:91
+msgctxt "page8.1"
+msgid "\"Great, then let's go\"[line len=3]"
+msgstr "“Harika, o zaman gidelim”[line len=3]"
+
+#: 街・特別編-02.ks:92
+msgctxt "page8.2"
+msgid "...is what I would have said, but Sakura suddenly blushed and grew silent."
+msgstr "...diyecektim ama Sakura birden kızarıp sustu."
+
+#: 街・特別編-02.ks:93
+msgctxt "page8.3"
+msgid "...That must have been it, judging by her reaction."
+msgstr "...Tepkisine bakılırsa mesele o olmalı."
+
+#. ses: CTYEH02_SHI_01a0d  (Shirou)
+#: 街・特別編-02.ks:97
+msgctxt "page9.0"
+msgid "“So I thought we could go today... Sorry for being so sudden, Sakura.”"
+msgstr "“O yüzden bugün gideriz diye düşündüm... Bu kadar ani olduğu için kusura bakma, Sakura.”"
+
+#. ses: CTYEH02_SAK_01a0e  (Sakura)
+#: 街・特別編-02.ks:100
+msgctxt "page9.1"
+msgid "“Eh... Oh, I see, I was also just talking with Rider about what should I do today.”"
+msgstr "“Ha... Aa, anlıyorum, ben de tam Rider'la bugün ne yapacağımı konuşuyordum.”"
+
+#: 街・特別編-02.ks:103
+msgctxt "page10.0"
+msgid "So the timing's just right, basically."
+msgstr "Yani kısacası zamanlama tam denk gelmiş."
+
+#: 街・特別編-02.ks:104
+msgctxt "page10.1"
+msgid "Had I been a little late, their plans might have already been made. With that, I turn to the ever-present Rider."
+msgstr "Biraz daha geç kalsaydım planları çoktan yapılmış olabilirdi. Bu düşünceyle yanımızdan ayrılmayan Rider'a dönüyorum."
+
+#. ses: CTYEH02_SHI_01a0f  (Shirou)
+#: 街・特別編-02.ks:108
+msgctxt "page11.0"
+msgid "“[line len=3]Sorry about all the confusion, Rider.”"
+msgstr "“[line len=3]Kafa karışıklığı için kusura bakma, Rider.”"
+
+#. ses: CTYEH02_RAD_01a10  (Rider)
+#: 街・特別編-02.ks:111
+msgctxt "page11.1"
+msgid "“Ah... No no, I am not exactly busy either, so if the two of you have plans, I shall just take care of the house or something in the meantime.”"
+msgstr "“Ah... Yok yok, ben de pek meşgul sayılmam; ikinizin planı varsa bu arada evle falan ilgilenirim.”"
+
+#. ses: CTYEH02_SAK_01a11  (Sakura)
+#: 街・特別編-02.ks:114
+msgctxt "page11.2"
+msgid "“Say, that pool that we talked a bit about before...[waitvoice time=7379][chgfg storage=桜私服07b(中) pos=r time=300 textoff=0] Would you come too, Rider?"
+msgstr "“Hani daha önce biraz konuştuğumuz o havuz...[waitvoice time=7379][chgfg storage=桜私服07b(中) pos=r time=300 textoff=0] Sen de gelir misin, Rider?"
+
+#. ses: CTYEH02_SAK_01a12  (Sakura)
+#: 街・特別編-02.ks:117
+msgctxt "page11.3"
+msgid "You have a swimsuit, don't you?”"
+msgstr "Mayon var, değil mi?”"
+
+#. ses: CTYEH02_RAD_01a13  (Rider)
+#: 街・特別編-02.ks:120
+msgctxt "page11.4"
+msgid "“Yes, we bought ours together.”"
+msgstr "“Evet, birlikte almıştık.”"
+
+#: 街・特別編-02.ks:123
+msgctxt "page12.0"
+msgid "So that's how it was. In that case, we can probably all go together. That would be great, if somewhat unexpected."
+msgstr "Demek öyleymiş. O halde muhtemelen hep birlikte gidebiliriz. Biraz beklenmedik olsa da harika olurdu."
+
+#. ses: CTYEH02_SAK_01a14  (Sakura)
+#: 街・特別編-02.ks:129
+msgctxt "page13.0"
+msgid "“I think Rider should relax sometimes too...”"
+msgstr "“Bence Rider'ın da ara sıra dinlenmesi gerekiyor...”"
+
+#. ses: CTYEH02_RAD_01a15  (Rider)
+#: 街・特別編-02.ks:132
+msgctxt "page13.1"
+msgid "“I do take breaks, though Sakura does not see... But you are right.”"
+msgstr "“Mola veriyorum, sadece Sakura görmüyor... Ama haklısın.”"
+
+#: 街・特別編-02.ks:133
+msgctxt "page13.2"
+msgid "Rider and the two of us are looking at each other."
+msgstr "Rider ile ikimiz birbirimize bakıyoruz."
+
+#. ses: CTYEH02_RAD_01a16  (Rider)
+#: 街・特別編-02.ks:139
+msgctxt "page14.0"
+msgid "“Today, however, I shall pass."
+msgstr "“Ancak bugün pas geçeceğim."
+
+#. ses: CTYEH02_RAD_01a17  (Rider)
+#: 街・特別編-02.ks:141
+msgctxt "page14.1"
+msgid "I have been to that pool many times, so please go and enjoy it yourselves.”"
+msgstr "O havuza defalarca gittim; lütfen siz gidip keyfini çıkarın.”"
+
+#. ses: CTYEH02_SAK_01a18  (Sakura)
+#: 街・特別編-02.ks:144
+msgctxt "page14.2"
+msgid "“Oh... I see.[waitvoice time=2961][wait canskip=false time=200][chgfg time=300 storage=桜私服02a(中) textoff=0] Too bad...”"
+msgstr "“Ah... Anlıyorum.[waitvoice time=2961][wait canskip=false time=200][chgfg time=300 storage=桜私服02a(中) textoff=0] Yazık oldu...”"
+
+#: 街・特別編-02.ks:148
+msgctxt "page15.0"
+msgid "Sakura is dejected."
+msgstr "Sakura'nın morali bozuluyor."
+
+#: 街・特別編-02.ks:149
+msgctxt "page15.1"
+msgid "On the other hand, I strengthen my resolve."
+msgstr "Öte yandan ben kararımı pekiştiriyorum."
+
+#. ses: CTYEH02_SHI_01a19  (Shirou)
+#: 街・特別編-02.ks:153
+msgctxt "page16.0"
+msgid "“...I'm sorry for getting your hopes up, Rider.”"
+msgstr "“...Ümitlendirdiğim için kusura bakma, Rider.”"
+
+#: 街・特別編-02.ks:154
+msgctxt "page16.1"
+msgid "In a soft voice, I apologize quietly."
+msgstr "Alçak sesle, sessizce özür diliyorum."
+
+#: 街・特別編-02.ks:155
+msgctxt "page16.2"
+msgid "If Rider were to come along, I might end up distracted and neglect Sakura... Not that I intend to, of course, but it still could happen..."
+msgstr "Rider da gelseydi dikkatim dağılıp Sakura'yı ihmal edebilirdim... Elbette öyle bir niyetim yok ama yine de olabilirdi..."
+
+#. ses: CTYEH02_RAD_01a1a  (Rider)
+#: 街・特別編-02.ks:161
+msgctxt "page17.0"
+msgid "“[line len=3]Shirou.”"
+msgstr "“[line len=3]Shirou.”"
+
+#: 街・特別編-02.ks:162
+msgctxt "page17.1"
+msgid "Rider beckons to me."
+msgstr "Rider beni yanına çağırıyor."
+
+#: 街・特別編-02.ks:172
+msgctxt "page17.2"
+msgid "She whispers to me in a corner of the room, away from Sakura."
+msgstr "Odanın bir köşesinde, Sakura'dan uzakta bana fısıldıyor."
+
+#. ses: CTYEH02_RAD_01a1b  (Rider)
+#: 街・特別編-02.ks:176
+msgctxt "page18.0"
+msgid "“...Sakura is incredible.”"
+msgstr "“...Sakura inanılmaz.”"
+
+#. ses: CTYEH02_SHI_01a1c  (Shirou)
+#: 街・特別編-02.ks:178
+msgctxt "page18.1"
+msgid "“What do you mean?”"
+msgstr "“Ne demek istiyorsun?”"
+
+#. ses: CTYEH02_RAD_01a1d  (Rider)
+#: 街・特別編-02.ks:181
+msgctxt "page18.2"
+msgid "“No, I was simply wondering if I should not let you know beforehand. Should you be caught off-guard at the pool and the unthinkable happens, I will not be there, after all.”"
+msgstr "“Hayır, sadece size önceden haber vermem gerekir mi diye düşünüyordum. Havuzda hazırlıksız yakalanır da akla gelmeyecek bir şey olursa, ne de olsa orada olmayacağım.”"
+
+#. ses: CTYEH02_SHI_01a1e  (Shirou)
+#: 街・特別編-02.ks:183
+msgctxt "page18.3"
+msgid "“...Then, you're talking about Sakura's swimsuit?”"
+msgstr "“...Yani Sakura'nın mayosundan mı bahsediyorsun?”"
+
+#: 街・特別編-02.ks:187
+msgctxt "page19.0"
+msgid "I steal a glance at Sakura."
+msgstr "Sakura'ya kaçamak bir bakış atıyorum."
+
+#: 街・特別編-02.ks:188
+msgctxt "page19.1"
+msgid "Sakura is staring at us, wondering what we're up to."
+msgstr "Sakura ne karıştırdığımızı merak ederek bize bakıyor."
+
+#: 街・特別編-02.ks:189
+msgctxt "page19.2"
+msgid "Sakura's swimsuit[line len=3]"
+msgstr "Sakura'nın mayosu[line len=3]"
+
+#. ses: CTYEH02_SHI_01a1f  (Shirou)
+#: 街・特別編-02.ks:193
+msgctxt "page20.0"
+msgid "“Uh... That might certainly be the case."
+msgstr "“Şey... Bu gerçekten de öyle olabilir."
+
+#. ses: CTYEH02_SHI_01a20  (Shirou)
+#: 街・特別編-02.ks:195
+msgctxt "page20.1"
+msgid "But, if we're talking about that, aren't you just as amazing?”"
+msgstr "Ama bundan bahsediyorsak, sen de en az onun kadar inanılmaz değil misin?”"
+
+#. ses: CTYEH02_RAD_01a21  (Rider)
+#: 街・特別編-02.ks:198
+msgctxt "page20.2"
+msgid "“No, I am rather plain.”"
+msgstr "“Hayır, ben hayli sade kalırım.”"
+
+#. ses: CTYEH02_SHI_01a22  (Shirou)
+#: 街・特別編-02.ks:200
+msgctxt "page20.3"
+msgid "“You know that's not true, Rider. There's no way you would lose to Sakura in terms of vol-”"
+msgstr "“Öyle olmadığını biliyorsun, Rider. Hacim bakımından Sakura'ya asla yenilmez-”"
+
+#. ses: CTYEH02_SAK_01a23  (Sakura)
+#: 街・特別編-02.ks:203
+msgctxt "page20.4"
+msgid "“So I would lose to Rider, is it?”"
+msgstr "“Demek Rider'a yenilirim, öyle mi?”"
+
+#: 街・特別編-02.ks:205
+msgctxt "page20.5"
+msgid "That's odd. How did she manage to only catch that part?"
+msgstr "Tuhaf. Sadece o kısmı yakalamayı nasıl başardı?"
+
+#. ses: CTYEH02_SAK_01a24  (Sakura)
+#: 街・特別編-02.ks:211
+msgctxt "page21.0"
+msgid "“Senpai and Rider, what have you two been talking about?”"
+msgstr "“Senpai, Rider, siz ikiniz neden bahsediyordunuz?”"
+
+#. ses: CTYEH02_SHI_01a25  (Shirou)
+#: 街・特別編-02.ks:213
+msgctxt "page21.1"
+msgid "“What were we talking about? You know, I'd sure like crab for dinner tonight!”"
+msgstr "“Neden mi bahsediyorduk? Bilirsin, bu akşam yemeğinde canım fena yengeç çekiyor!”"
+
+#. ses: CTYEH02_RAD_01a26  (Rider)
+#: 街・特別編-02.ks:216
+msgctxt "page21.2"
+msgid "“No, Shirou and I were talking about getting ready for your date.”"
+msgstr "“Hayır, Shirou'yla randevunuzun hazırlığından konuşuyorduk.”"
+
+#. ses: CTYEH02_SHI_01a27  (Shirou)
+#: 街・特別編-02.ks:218
+msgctxt "page21.3"
+msgid "“Guh[line len=3]”"
+msgstr "“Ghh[line len=3]”"
+
+#: 街・特別編-02.ks:219
+msgctxt "page21.4"
+msgid "D-Did you really have to be so blunt, Rider...!?"
+msgstr "B-Bu kadar açık sözlü olmak zorunda mıydın, Rider...!?"
+
+#. ses: CTYEH02_SAK_01a28  (Sakura)
+#: 街・特別編-02.ks:225
+msgctxt "page22.0"
+msgid "“D-Date? Senpai and I are just going to the pool, that's all!”"
+msgstr "“R-Randevu mu? Senpai ile sadece havuza gidiyoruz, o kadar!”"
+
+#. ses: CTYEH02_RAD_01a29  (Rider)
+#: 街・特別編-02.ks:228
+msgctxt "page22.1"
+msgid "“I think that would make a splendid date, Sakura."
+msgstr "“Bence bu gayet harika bir randevu olur, Sakura."
+
+#. ses: CTYEH02_RAD_01a2a  (Rider)
+#: 街・特別編-02.ks:231
+msgctxt "page22.2"
+msgid "Shirou will give you his full and undivided attention today, so please rest easy.”"
+msgstr "Shirou bugün tüm dikkatini yalnız sana verecek, o yüzden içiniz rahat olsun.”"
+
+#. ses: CTYEH02_SHI_01a2b  (Shirou)
+#: 街・特別編-02.ks:233
+msgctxt "page22.3"
+msgid "“That's what I should say[line len=3]No, what I said. That's it.”"
+msgstr "“Onu benim söylemem gerekir[line len=3]Yo, yani söylediğim şey. İşte bu.”"
+
+#: 街・特別編-02.ks:237
+msgctxt "page23.0"
+msgid "Sakura and I are going to the pool together."
+msgstr "Sakura'yla ben birlikte havuza gidiyoruz."
+
+#: 街・特別編-02.ks:238
+msgctxt "page23.1"
+msgid "And that would be my genuine date with Sakura... I guess."
+msgstr "Bu da Sakura'yla gerçek randevum olacak... sanırım."
+
+#: 街・特別編-02.ks:239
+msgctxt "page23.2"
+msgid "Conscious of each other, we both feel a little awkward."
+msgstr "Birbirimizin farkında olunca ikimiz de biraz tuhaf hissediyoruz."
+
+#. ses: CTYEH02_SAK_01a2c  (Sakura)
+#: 街・特別編-02.ks:245
+msgctxt "page24.0"
+msgid "“Ah... S-Senpai... Please treat me well.”"
+msgstr "“Ah... S-Senpai... Bana iyi bak lütfen.”"
+
+#. ses: CTYEH02_SHI_01a2d  (Shirou)
+#: 街・特別編-02.ks:247
+msgctxt "page24.1"
+msgid "“...Yeah. Well then, is that the plan for today?”"
+msgstr "“...Tamam. O halde bugünün planı bu mu?”"
+
+#. ses: CTYEH02_SAK_01a2e  (Sakura)
+#: 街・特別編-02.ks:252
+msgctxt "page25.0"
+msgid "“Yes. Ah, I need to prepare a few things, so would you please mind waiting for me?”"
+msgstr "“Evet. Ah, birkaç şey hazırlamam gerekiyor, beni bekler misin lütfen?”"
+
+#: 街・特別編-02.ks:253
+msgctxt "page25.1"
+msgid "Of course, there's no way Sakura could only take five minutes to get ready like me."
+msgstr "Tabii Sakura'nın benim gibi beş dakikada hazırlanması imkansız."
+
+#. ses: CTYEH02_RAD_01a2f  (Rider)
+#: 街・特別編-02.ks:259
+msgctxt "page26.0"
+msgid "“Then, Sakura, I will handle the usual household chores.”"
+msgstr "“O halde, Sakura, her zamanki ev işlerini ben hallederim.”"
+
+#. ses: CTYEH02_SAK_01a30  (Sakura)
+#: 街・特別編-02.ks:262
+msgctxt "page26.1"
+msgid "“I'm so sorry Rider. [waitvoice time=1817][chgfg storage=桜私服02c(遠) pos=r time=300 textoff=0]For us to go off and play by ourselves...”"
+msgstr "“Çok özür dilerim, Rider. [waitvoice time=1817][chgfg storage=桜私服02c(遠) pos=r time=300 textoff=0]Biz kendi başımıza gidip eğlenirken...”"
+
+#. ses: CTYEH02_RAD_01a31  (Rider)
+#: 街・特別編-02.ks:265
+msgctxt "page26.2"
+msgid "“There is no need to apologize. Please, enjoy yourselves[line len=3]I can manage lunch here.”"
+msgstr "“Özür dilemene gerek yok. Lütfen keyfinize bakın[line len=3]Buradaki öğle yemeğini ben idare ederim.”"
+
+#: 街・特別編-02.ks:270
+msgctxt "page27.0"
+msgid "Rider tells the apologetic Sakura so, like an older sister."
+msgstr "Rider, mahcup Sakura'ya bir abla gibi böyle söylüyor."
+
+#: 街・特別編-02.ks:271
+msgctxt "page27.1"
+msgid "And, just to make sure Sakura doesn't try anything else, we leave her alone in her room..."
+msgstr "Sakura başka bir şey denemesin diye de onu odasında yalnız bırakıyoruz..."
+
+#. ses: CTYEH02_SHI_01a32  (Shirou)
+#: 街・特別編-02.ks:278
+msgctxt "page28.0"
+msgid "“Sorry for getting your hopes up, Rider.”"
+msgstr "“Ümitlendirdiğim için kusura bakma, Rider.”"
+
+#. ses: CTYEH02_RAD_01a33  (Rider)
+#: 街・特別編-02.ks:282
+msgctxt "page28.1"
+msgid "“No, this is my duty.”"
+msgstr "“Hayır, bu benim görevim.”"
+
+#. ses: CTYEH02_SHI_01a34  (Shirou)
+#: 街・特別編-02.ks:284
+msgctxt "page28.2"
+msgid "“...It makes me feel better to hear you say that, but it sure would be nice if you came along too.”"
+msgstr "“...Böyle demen içimi rahatlatıyor ama sen de gelsen kesin güzel olurdu.”"
+
+#. ses: CTYEH02_RAD_01a35  (Rider)
+#: 街・特別編-02.ks:287
+msgctxt "page28.3"
+msgid "“...Shirou, are you disappointed because I cannot go?"
+msgstr "“...Shirou, gidemediğim için mi üzgünsünüz?"
+
+#. ses: CTYEH02_RAD_01a36  (Rider)
+#: 街・特別編-02.ks:290
+msgctxt "page28.4"
+msgid "It does not seem like that much fun to me, but...[waitvoice time=4005][wait canskip=0 time=400][chgfg time=300 storage=ライダー私服04a(中) textoff=0] Oh, Saber?”"
+msgstr "Bana o kadar eğlenceli görünmüyor ama...[waitvoice time=4005][wait canskip=0 time=400][chgfg time=300 storage=ライダー私服04a(中) textoff=0] Aa, Saber?”"
+
+#. ses: CTYEH02_SAV_01a37  (Saber)
+#: 街・特別編-02.ks:298
+msgctxt "page29.0"
+msgid "“Shirou, what is the matter?”"
+msgstr "“Shirou, ne oldu?”"
+
+#. ses: CTYEH02_SHI_01a38  (Shirou)
+#: 街・特別編-02.ks:300
+msgctxt "page29.1"
+msgid "“Saber, I'll be going out with Sakura for now[line len=3]”"
+msgstr "“Saber, ben şimdilik Sakura'yla dışarı çıkacağım[line len=3]”"
+
+#. ses: CTYEH02_RAD_01a39  (Rider)
+#: 街・特別編-02.ks:305
+msgctxt "page30.0"
+msgid "“Yes. Sakura and Shirou will be spending some private time together, so we failures shall revel in camaraderie as we prepare our excuse for a lunch.”"
+msgstr "“Evet. Sakura ile Shirou baş başa vakit geçirecekler, biz başarısızlar da öğle yemeği bahanemizi hazırlarken yoldaşlığın tadını çıkaracağız.”"
+
+#: 街・特別編-02.ks:310
+msgctxt "page31.0"
+msgid "[line len=3]Huh?"
+msgstr "[line len=3]Ha?"
+
+#: 街・特別編-02.ks:311
+msgctxt "page31.1"
+msgid "Once again, Rider murmurs something outrageous."
+msgstr "Rider yine akıl almaz bir şey mırıldanıyor."
+
+#: 街・特別編-02.ks:312
+msgctxt "page31.2"
+msgid "I just stand there gaping, while Saber is taken aback."
+msgstr "Ben ağzım açık kalakalıyorum, Saber da şaşkına dönüyor."
+
+#. ses: CTYEH02_SAV_01a3a  (Saber)
+#: 街・特別編-02.ks:318
+msgctxt "page32.0"
+msgid "“Wha... Rider, just what is \"we failures\" supposed to mean!?”"
+msgstr "“Ne... Rider, “biz başarısızlar” da ne demek oluyor!?”"
+
+#. ses: CTYEH02_RAD_01a3b  (Rider)
+#: 街・特別編-02.ks:322
+msgctxt "page32.1"
+msgid "“Exactly as I said. Is it not acceptable for us Servants, neither one able to win the attention of our Masters, to come together to nourish our friendship?”"
+msgstr "“Aynen dediğim gibi. İkimiz de Efendilerinin ilgisini kazanamamış Hizmetkarlar olarak bir araya gelip dostluğumuzu beslememiz kabul edilemez mi?”"
+
+#: 街・特別編-02.ks:326
+msgctxt "page33.0"
+msgid "She keeps pulling on Saber's hand."
+msgstr "Saber'ın elinden çekiştirmeye devam ediyor."
+
+#: 街・特別編-02.ks:327
+msgctxt "page33.1"
+msgid "...It looks like Rider is trying to pull Saber away to keep her from interfering with our date...?"
+msgstr "...Rider, randevumuza karışmasın diye Saber'ı uzaklaştırmaya çalışıyor gibi...?"
+
+#. ses: CTYEH02_SAV_01a3c  (Saber)
+#: 街・特別編-02.ks:336
+msgctxt "page34.0"
+msgid "“What do you mean? Explain yourself, Rider!”"
+msgstr "“Ne demek istiyorsun? Açıkla kendini, Rider!”"
+
+#. ses: CTYEH02_RAD_01a3d  (Rider)
+#: 街・特別編-02.ks:341
+msgctxt "page34.1"
+msgid "“I would rather not speak of something so unrefined, Saber."
+msgstr "“Böyle kaba bir şeyden söz etmemeyi yeğlerim, Saber."
+
+#. ses: CTYEH02_RAD_01a3e  (Rider)
+#: 街・特別編-02.ks:344
+msgctxt "page34.2"
+msgid "Something like that would only exacerbate our bitterness. And then even love could bloom from the salt of the wounds we lick together.”"
+msgstr "Bu yalnızca acımızı derinleştirir. Sonra da birlikte yaladığımız yaraların tuzundan aşk bile filizlenebilir.”"
+
+#. ses: CTYEH02_SAV_01a3f  (Saber)
+#: 街・特別編-02.ks:350
+msgctxt "page35.0"
+msgid "“[line len=3]That is as absurd as something the King of Heroes would say."
+msgstr "“[line len=3]Bu, Kahramanlar Kralı'nın söyleyeceği türden bir saçmalık."
+
+#. ses: CTYEH02_SAV_01a40  (Saber)
+#: 街・特別編-02.ks:352
+msgctxt "page35.1"
+msgid "This may be rude of me, but a snake is but a pale imitation of a dragon.”"
+msgstr "Kabalık olacak ama yılan, ejderhanın soluk bir taklidinden başka bir şey değildir.”"
+
+#. ses: CTYEH02_RAD_01a41  (Rider)
+#: 街・特別編-02.ks:357
+msgctxt "page36.0"
+msgid "“Such nonsense! Both of them are serpents nonetheless. In the end, the difference is trivial enough for there to be affection between us."
+msgstr "“Ne saçmalık! Ne de olsa ikisi de sürüngendir. Sonuçta aradaki fark, aramızda muhabbet olmasına engel olmayacak kadar önemsiz."
+
+#. ses: CTYEH02_RAD_01a42  (Rider)
+#: 街・特別編-02.ks:359
+msgctxt "page36.1"
+msgid "Though, in our case, I suppose it would only come after a pointless confrontation to the death.”"
+msgstr "Gerçi bizim durumumuzda bu ancak ölümüne, anlamsız bir kapışmadan sonra gelirdi sanırım.”"
+
+#: 街・特別編-02.ks:363
+msgctxt "page37.0"
+msgid "It sounds like Rider is getting carried away."
+msgstr "Rider kendini iyice kaptırmış gibi."
+
+#: 街・特別編-02.ks:364
+msgctxt "page37.1"
+msgid "Is she actually upset about not being able to go out with Sakura, and taking it out on Saber?"
+msgstr "Yoksa Sakura'yla dışarı çıkamadığına gerçekten üzülüp hıncını Saber'dan mı çıkarıyor?"
+
+#. ses: CTYEH02_SAV_01a43  (Saber)
+#: 街・特別編-02.ks:370
+msgctxt "page38.0"
+msgid "“Shirou! Please do something about Rider!”"
+msgstr "“Shirou! Lütfen Rider'la ilgili bir şeyler yap!”"
+
+#. ses: CTYEH02_SHI_01a44  (Shirou)
+#: 街・特別編-02.ks:372
+msgctxt "page38.1"
+msgid "“...Do your best to be friends, and don't break things whenever you fight. Decide what you want for lunch together, and please go order it from somewhere.”"
+msgstr "“...Dost olmak için elinizden geleni yapın, kavga ederken de bir şeyleri kırmayın. Öğle yemeğinde ne istediğinize birlikte karar verip bir yerden sipariş edin.”"
+
+#. ses: CTYEH02_RAD_01a45  (Rider)
+#: 街・特別編-02.ks:377
+msgctxt "page39.0"
+msgid "“Understood.[waitvoice time=2070][wait canskip=false time=300][chgfg time=300 storage=ライダー私服01c(中) textoff=0][move time=250 textoff=0 path=(150,2,255)(162,6,255)(35,2,255)(48,10,255)(-75,2,255)(-54,11,255)(-176,2,255)(-160,12,255)(-286,4,0) storage=ライダー私服01c(中) accel=0][wait canskip=false time=70][move time=250 textoff=0 path=(294,73,255)(309,86,255)(194,73,255)(207,85,255)(77,73,255)(94,86,255)(-26,73,255)(-18,81,255)(-122,73,255)(-106,81,255)(-267,73,0) storage=セイバー私服09b(中) accel=0] Well then, Saber, as fellow scale-bearers, shall we spend today chilling each others' spines? Fufufufufu.”"
+msgstr "“Anlaşıldı.[waitvoice time=2070][wait canskip=false time=300][chgfg time=300 storage=ライダー私服01c(中) textoff=0][move time=250 textoff=0 path=(150,2,255)(162,6,255)(35,2,255)(48,10,255)(-75,2,255)(-54,11,255)(-176,2,255)(-160,12,255)(-286,4,0) storage=ライダー私服01c(中) accel=0][wait canskip=false time=70][move time=250 textoff=0 path=(294,73,255)(309,86,255)(194,73,255)(207,85,255)(77,73,255)(94,86,255)(-26,73,255)(-18,81,255)(-122,73,255)(-106,81,255)(-267,73,0) storage=セイバー私服09b(中) accel=0] O halde, Saber, pullu dostlar olarak bugünü birbirimizin tüylerini ürperterek geçirelim mi? Fufufufufu.”"
+
+#. ses: CTYEH02_SAK_01a46  (Sakura)
+#: 街・特別編-02.ks:388
+msgctxt "page40.0"
+msgid "“Senpai? Rider? What's going on?”"
+msgstr "“Senpai? Rider? Ne oluyor?”"
+
+#: 街・特別編-02.ks:389
+msgctxt "page40.1"
+msgid "Just when did she start watching all this? Without me noticing, Sakura had come up behind us."
+msgstr "Bütün bunları ne zamandır izliyordu? Ben fark etmeden Sakura arkamıza gelmiş."
+
+#. ses: CTYEH02_SHI_01a47  (Shirou)
+#: 街・特別編-02.ks:393
+msgctxt "page41.0"
+msgid "“Oh, are you all done? That was pretty fast.”"
+msgstr "“Aa, hazır mısın? Epey çabuk oldu.”"
+
+#. ses: CTYEH02_SAK_01a48  (Sakura)
+#: 街・特別編-02.ks:396
+msgctxt "page41.1"
+msgid "“Yes, I got everything prepared ahead of time, just in case!”"
+msgstr "“Evet, ne olur ne olmaz diye her şeyi önceden hazırlamıştım!”"
+
+#: 街・特別編-02.ks:400
+msgctxt "page42.0"
+msgid "It's so like Sakura to be completely and thoroughly prepared. I guess I wasn't the only one looking forward to this."
+msgstr "Eksiksiz ve dört dörtlük hazırlıklı olmak tam Sakura'ya göre. Demek bunu dört gözle bekleyen sadece ben değilmişim."
+
+#: 街・特別編-02.ks:401
+msgctxt "page42.1"
+msgid "The two of us stare at the corridor where Rider has gone off to."
+msgstr "İkimiz Rider'ın gözden kaybolduğu koridora bakakalıyoruz."
+
+#: 街・特別編-02.ks:402
+msgctxt "page42.2"
+msgid "Both of us are at a loss after watching their exchange."
+msgstr "Atışmalarını izledikten sonra ikimiz de ne diyeceğimizi bilemiyoruz."
+
+#. ses: CTYEH02_SAK_01a49  (Sakura)
+#: 街・特別編-02.ks:408
+msgctxt "page43.0"
+msgid "“...It looks like Rider was quite lonely after all.”"
+msgstr "“...Görünüşe göre Rider sonuçta epey yalnız kalmış.”"
+
+#. ses: CTYEH02_SHI_01a4a  (Shirou)
+#: 街・特別編-02.ks:410
+msgctxt "page43.1"
+msgid "“I think this and that are completely different."
+msgstr "“Bence bununla o bambaşka şeyler."
+
+#. ses: CTYEH02_SHI_01a4b  (Shirou)
+#: 街・特別編-02.ks:412
+msgctxt "page43.2"
+msgid "I wonder if she was just using us as an excuse to tease Saber.”"
+msgstr "Saber'a takılmak için bizi bahane olarak mı kullandı diye düşünüyorum.”"
+
+#. ses: CTYEH02_SAK_01a4c  (Sakura)
+#: 街・特別編-02.ks:418
+msgctxt "page44.0"
+msgid "“...I do hope that's all there is to it."
+msgstr "“...Umarım mesele bundan ibarettir."
+
+#. ses: CTYEH02_SAK_01a4d  (Sakura)
+#: 街・特別編-02.ks:420
+msgctxt "page44.1"
+msgid "I wonder if they'll be alright for lunch. Should we make something for them?”"
+msgstr "Öğle yemeğinde idare edebilecekler mi acaba? Onlar için bir şeyler yapsak mı?”"
+
+#. ses: CTYEH02_SHI_01a4e  (Shirou)
+#: 街・特別編-02.ks:422
+msgctxt "page44.2"
+msgid "“No, just leave them be. I'm looking forward to asking those two just what on Earth they ended up eating.”"
+msgstr "“Hayır, bırak kendi hallerine. O ikisine ne yediklerini sormayı dört gözle bekliyorum.”"
+
+#: 街・特別編-02.ks:426
+msgctxt "page45.0"
+msgid "I'm quite interested in finding out just what kind of lunch this mismatched pair would have."
+msgstr "Bu uyumsuz ikilinin nasıl bir öğle yemeği yiyeceğini hayli merak ediyorum."
+
+#: 街・特別編-02.ks:427
+msgctxt "page45.1"
+msgid "Either way, neither of them can cook, so going out is the best they can do."
+msgstr "Her halükarda ikisi de yemek yapamaz, yapabilecekleri en iyi şey dışarı çıkmak."
+
+#. ses: CTYEH02_SHI_01a4f  (Shirou)
+#: 街・特別編-02.ks:435
+msgctxt "page46.0"
+msgid "“Alright, should we leave about now?”"
+msgstr "“Pekala, artık çıkalım mı?”"
+
+#. ses: CTYEH02_SAK_01a50  (Sakura)
+#: 街・特別編-02.ks:438
+msgctxt "page46.1"
+msgid "“Yes, I'm looking forward to this very much, Senpai!”"
+msgstr "“Evet, bunu çok dört gözle bekliyorum, Senpai!”"
+
+#. ses: CTYEH02_SHI_01a51  (Shirou)
+#: 街・特別編-02.ks:442
+msgctxt "page46.2"
+msgid "“Then we're off... Hey, you two! We'll be back by evening, alright?”"
+msgstr "“O zaman biz gidiyoruz... Hey, siz ikiniz! Akşama döneriz, tamam mı?”"
+
+#: 街・特別編-02.ks:443
+msgctxt "page46.3"
+msgid "Can Saber and Rider even hear me? I'm a little bothered by the lack of response."
+msgstr "Saber ile Rider beni duyabiliyor mu acaba? Cevap gelmemesi biraz içime dert oluyor."
+
+#. ses: CTYEH02_SAK_01a52  (Sakura)
+#: 街・特別編-02.ks:450
+msgctxt "page47.0"
+msgid "“I-I'm a bit worried. Should we check up on them one more time?”"
+msgstr "“B-Biraz endişeleniyorum. Onlara bir kez daha baksak mı?”"
+
+#. ses: CTYEH02_SHI_01a53  (Shirou)
+#: 街・特別編-02.ks:452
+msgctxt "page47.1"
+msgid "“Nah, well... whatever they're doing, I'm sure they'll be fine.”"
+msgstr "“Yok, eh... ne yapıyorlarsa yapsınlar, eminim bir şey olmaz.”"
+
+#: 街・特別編-02.ks:467
+msgctxt "page48.0"
+msgid "We arrive at Shinto."
+msgstr "Shinto'ya varıyoruz."
+
+#: 街・特別編-02.ks:468
+msgctxt "page48.1"
+msgid "After another ten minute walk, we're at Waku Waku Splash."
+msgstr "On dakika daha yürüdükten sonra Waku Waku Splash'tayız."
+
+#. ses: CTYEH02_SAK_01a54  (Sakura)
+#: 街・特別編-02.ks:474
+msgctxt "page49.0"
+msgid "“If we had known it was this close, it would have been nice to come sooner.”"
+msgstr "“Bu kadar yakın olduğunu bilseydik daha önce gelmek güzel olurdu.”"
+
+#. ses: CTYEH02_SHI_01a55  (Shirou)
+#: 街・特別編-02.ks:476
+msgctxt "page49.1"
+msgid "“Yeah... But, well, I'm not sure how to put it.”"
+msgstr "“Evet... Ama, nasıl desem.”"
+
+#: 街・特別編-02.ks:481
+msgctxt "page50.0"
+msgid "I can't say I'm too happy about this."
+msgstr "Buna pek sevindiğimi söyleyemem."
+
+#: 街・特別編-02.ks:482
+msgctxt "page50.1"
+msgid "I wonder if a business like this will ever turn a profit in this countryside town?"
+msgstr "Acaba böyle bir işletme bu taşra kasabasında hiç kar edebilecek mi?"
+
+#: 街・特別編-02.ks:483
+msgctxt "page50.2"
+msgid "It seems overdone even for the whims of some rich guy's corporation. If they're actually serious about this, then it's something I can only offer my condolences for."
+msgstr "Zengin bir adamın şirketinin keyfi için bile abartılı görünüyor. Gerçekten ciddilerse onlara ancak başsağlığı dileyebilirim."
+
+#: 街・特別編-02.ks:485
+msgctxt "page50.3"
+msgid "Anyway, its name is certainly amusing."
+msgstr "Her neyse, adı gayet komik."
+
+#. ses: CTYEH02_SAK_01a56  (Sakura)
+#: 街・特別編-02.ks:490
+msgctxt "page51.0"
+msgid "“Is that so?”"
+msgstr "“Öyle mi?”"
+
+#. ses: CTYEH02_SHI_01a57  (Shirou)
+#: 街・特別編-02.ks:492
+msgctxt "page51.1"
+msgid "“Eh? Ah, well, I suppose that seeing really is believing.”"
+msgstr "“Ha? Ah, şey, görmeden inanmazmış insan derler ya.”"
+
+#: 街・特別編-02.ks:494
+msgctxt "page51.2"
+msgid "...I suppose the same applies to Sakura in her swimsuit."
+msgstr "...Sanırım aynı şey mayolu Sakura için de geçerli."
+
+#: 街・特別編-02.ks:495
+msgctxt "page51.3"
+msgid "It was enough to elicit an \"incredible\" compliment from Rider herself. One can't help but wonder about the destructive force it carries[line len=3]"
+msgstr "Bizzat Rider'dan “inanılmaz” iltifatını koparmaya yetmiş. İnsan taşıdığı yıkıcı gücü merak etmeden duramıyor[line len=3]"
+
+#. ses: CTYEH02_SAK_01a58  (Sakura)
+#: 街・特別編-02.ks:504
+msgctxt "page52.0"
+msgid "“Huh? Senpai, are you coming?”"
+msgstr "“Ha? Senpai, geliyor musun?”"
+
+#. ses: CTYEH02_SHI_01a59  (Shirou)
+#: 街・特別編-02.ks:506
+msgctxt "page52.1"
+msgid "“...Oh, right. Sorry, spaced out for a second there.”"
+msgstr "“...Ha, doğru. Kusura bakma, bir an dalmışım.”"
+
+#: 街・特別編-02.ks:513
+msgctxt "page53.0"
+msgid "Now that was undoubtedly a dangerous line of thought."
+msgstr "İşte bu kesinlikle tehlikeli bir düşünce silsilesiydi."
+
+#: 街・特別編-02.ks:514
+msgctxt "page53.1"
+msgid "...How shameful of me. It's just a date with Sakura with our bathing suits on, what am I getting nervous about?"
+msgstr "...Ne ayıp. Altı üstü üzerimizde mayolarla Sakura'yla bir randevu, neye heyecanlanıyorum?"
+
+#: 街・特別編-02.ks:515
+msgctxt "page53.2"
+msgid "We've been spending our daily lives together! We've been cooking together in the kitchen for more than two years! So this shouldn't be any different from bathing together, right... Wait, bathing!?"
+msgstr "Günlük hayatımızı birlikte geçiriyoruz! İki yıldan fazladır mutfakta birlikte yemek yapıyoruz! Yani bunun birlikte banyo yapmaktan bir farkı olmamalı, değil mi... Dur, banyo mu!?"
+
+#. ses: CTYEH02_SHI_01a5b  (Shirou)
+#: 街・特別編-02.ks:517
+msgctxt "page53.3"
+msgid "“Tch[line len=3]!”"
+msgstr "“Tch[line len=3]!”"
+
+#: 街・特別編-02.ks:518
+msgctxt "page53.4"
+msgid "Holy crap. I almost self-destructed without even knowing it."
+msgstr "Vay anasını. Farkına bile varmadan neredeyse kendimi imha ediyordum."
+
+#. ses: CTYEH02_SAK_01a5c  (Sakura)
+#: 街・特別編-02.ks:523
+msgctxt "page54.0"
+msgid "“[line len=4]Senpai, shouldn't we be turning back now?”"
+msgstr "“[line len=4]Senpai, artık geri dönmemiz gerekmez mi?”"
+
+#. ses: CTYEH02_SHI_01a5d  (Shirou)
+#: 街・特別編-02.ks:525
+msgctxt "page54.1"
+msgid "“...I hear you. It's right here, right here.”"
+msgstr "“...Duyuyorum. İşte burası, burası.”"
+
+#. ses: CTYEH02_SAK_01a5e  (Sakura)
+#: 街・特別編-02.ks:528
+msgctxt "page54.2"
+msgid "“I suppose you're worried about Saber-san, after all?”"
+msgstr "“Sonuçta Saber-san için endişeleniyorsun galiba?”"
+
+#: 街・特別編-02.ks:529
+msgctxt "page54.3"
+msgid "That's not it, Sakura... Ah, but then I can't exactly explain my unease to her, can I?"
+msgstr "Öyle değil Sakura... Ah, ama huzursuzluğumu ona tam olarak anlatamam, değil mi?"
+
+#. ses: CTYEH02_SAK_01a5f  (Sakura)
+#: 街・特別編-02.ks:535
+msgctxt "page55.0"
+msgid "“Wow, I see it. Senpai, do you have the tickets?”"
+msgstr "“Vay, görünüyor. Senpai, biletler yanında mı?”"
+
+#. ses: CTYEH02_SHI_01a60  (Shirou)
+#: 街・特別編-02.ks:537
+msgctxt "page55.1"
+msgid "“They're all here. Forgetting them is out of the question."
+msgstr "“Hepsi burada. Onları unutmak söz konusu bile olamaz."
+
+#. ses: CTYEH02_SHI_01a61  (Shirou)
+#: 街・特別編-02.ks:539
+msgctxt "page55.2"
+msgid "...All right. The changing rooms are separate, so I'll wait for you outside, okay?”"
+msgstr "...Pekala. Soyunma odaları ayrı, seni dışarıda beklerim, tamam mı?”"
+
+#. ses: CTYEH02_SAK_01a62  (Sakura)
+#: 街・特別編-02.ks:542
+msgctxt "page55.3"
+msgid "“Got it. See you in a bit, Senpai[line len=3]”"
+msgstr "“Tamam. Birazdan görüşürüz, Senpai[line len=3]”"
+
+#: 街・特別編-02.ks:566
+msgctxt "page56.0"
+msgid "......Well, then."
+msgstr "......Eh, pekala."
+
+#: 街・特別編-02.ks:567
+msgctxt "page56.1"
+msgid "Changing and then going into the pool. This all feels like a dream."
+msgstr "Üstünü değiştirip havuza girmek. Hepsi rüya gibi geliyor."
+
+#: 街・特別編-02.ks:568
+msgctxt "page56.2"
+msgid "The reason for that is simple enough. That is, Sakura's figure in a swimsuit."
+msgstr "Sebebi gayet basit: Sakura'nın mayolu hali."
+
+#: 街・特別編-02.ks:569
+msgctxt "page56.3"
+msgid "...For instance, I know that Saber is pretty and slim. Therefore, I can at least guess what I'm going to see."
+msgstr "...Mesela Saber'ın güzel ve narin olduğunu biliyorum. Dolayısıyla en azından ne göreceğimi tahmin edebilirim."
+
+#: 街・特別編-02.ks:570
+msgctxt "page56.4"
+msgid "Yet I'm completely in the dark with Sakura."
+msgstr "Ama Sakura konusunda tamamen karanlıktayım."
+
+#: 街・特別編-02.ks:571
+msgctxt "page56.5"
+msgid "It's like fighting a decisive battle against an enemy with an instant-kill weapon while being blindfolded."
+msgstr "Gözleri bağlı halde, tek vuruşta öldüren bir silahı olan düşmanla ölüm kalım savaşı vermek gibi."
+
+#. ses: CTYEH02_SHI_01a63  (Shirou)
+#: 街・特別編-02.ks:575
+msgctxt "page57.0"
+msgid "“..................A Noble Phantasm, huh?”"
+msgstr "“..................Bir Asil İmge, ha?”"
+
+#: 街・特別編-02.ks:576
+msgctxt "page57.1"
+msgid "A totally improper example comes to mind."
+msgstr "Aklıma son derece yakışıksız bir örnek geliyor."
+
+#: 街・特別編-02.ks:577
+msgctxt "page57.2"
+msgid "If Rider were to come with her, the imminent force of impact would have undoubtedly pulverized the existence of Emiya Shirou into microbial remnants, left to be obliterated within the sterile, chlorinated environment of the pool."
+msgstr "Rider da onunla gelseydi, yaklaşan darbenin şiddeti Emiya Shirou'nun varlığını hiç şüphesiz mikrop kalıntılarına kadar ufalar, havuzun steril, klorlu ortamında yok olup gitmeye terk ederdi."
+
+#: 街・特別編-02.ks:580
+msgctxt "page58.0"
+msgid "...Because, look."
+msgstr "...Çünkü baksana."
+
+#: 街・特別編-02.ks:581
+msgctxt "page58.1"
+msgid "She's got that curvy chest and butt..."
+msgstr "O kıvrımlı göğsü ve kalçasıyla..."
+
+#: 街・特別編-02.ks:582
+msgctxt "page58.2"
+msgid "But even so, Sakura's waist is so slim..."
+msgstr "Buna rağmen Sakura'nın beli incecik..."
+
+#. ses: CTYEH02_SHI_01a64  (Shirou)
+#: 街・特別編-02.ks:590
+msgctxt "page59.0"
+msgid "“[line len=3]Wait, stop. Pull yourself together, man.”"
+msgstr "“[line len=3]Bekle, dur. Kendine gel, adam.”"
+
+#: 街・特別編-02.ks:591
+msgctxt "page59.1"
+msgid "Just take it easy. Composure is surely the ticket to invincibility."
+msgstr "Sakin ol. Soğukkanlılık, yenilmezliğin anahtarıdır mutlaka."
+
+#: 街・特別編-02.ks:594
+msgctxt "page59.2"
+msgid "With that, I sit by the poolside, grasping my knees."
+msgstr "Bu düşünceyle dizlerime sarılıp havuz kenarında oturuyorum."
+
+#: 街・特別編-02.ks:595
+msgctxt "page59.3"
+msgid "It's terribly shameless of me, but I absolutely have to maintain my current posture."
+msgstr "Son derece utanmazca ama mevcut duruşumu kesinlikle korumam gerekiyor."
+
+#: 街・特別編-02.ks:596
+msgctxt "page59.4"
+msgid "I take a deep breath to calm myself down before Sakura comes out[line len=3]"
+msgstr "Sakura çıkmadan önce sakinleşmek için derin bir nefes alıyorum[line len=3]"
+
+#. ses: CTYEH02_SAK_01a65  (Sakura)
+#: 街・特別編-02.ks:600
+msgctxt "page60.0"
+msgid "“Senpai, sorry for making you wait!”"
+msgstr "“Senpai, beklettiğim için özür dilerim!”"
+
+#: 街・特別編-02.ks:602
+msgctxt "page60.1"
+msgid "I hear a merry voice."
+msgstr "Neşeli bir ses duyuyorum."
+
+#: 街・特別編-02.ks:604
+msgctxt "page60.2"
+msgid "Steel yourself, man. The more you know about a Noble Phantasm, the less of a threat it becomes. Rather than having weird fantasies, you should actually have a[line len=3]"
+msgstr "Kendine gel, adam. Bir Asil İmge hakkında ne kadar çok bilirsen o kadar az tehdit olur. Tuhaf hayaller kuracağına aslında şöyle bir[line len=3]"
+
+#. ses: CTYEH02_SAK_01a66  (Sakura)
+#: 街・特別編-02.ks:625
+msgctxt "page61.0"
+msgid "“Isn't this one amazing indoor pool? They really managed to build it!”"
+msgstr "“Ne muhteşem bir kapalı havuz, değil mi? Sahiden yapmayı başarmışlar!”"
+
+#: 街・特別編-02.ks:643
+msgctxt "page61.1"
+msgid "...What was that just now?"
+msgstr "...Az önceki neydi?"
+
+#. ses: CTYEH02_SAK_01a67  (Sakura)
+#: 街・特別編-02.ks:653
+msgctxt "page62.0"
+msgid "“Look, Senpai, they even have a water slide! I'd imagined this pool to only be fifty meters!”"
+msgstr "“Bak Senpai, su kaydırağı bile var! Ben bu havuzun sadece elli metrelik olacağını hayal etmiştim!”"
+
+#. ses: CTYEH02_SAK_01a68  (Sakura)
+#: 街・特別編-02.ks:666
+msgctxt "page63.0"
+msgid "“[line len=3]Senpai? Is something the matter?”"
+msgstr "“[line len=3]Senpai? Bir şey mi oldu?”"
+
+#. ses: CTYEH02_SHI_01a69  (Shirou)
+#: 街・特別編-02.ks:681
+msgctxt "page64.0"
+msgid "At last, my mind finally gets used to all this stimulation."
+msgstr "Nihayet zihnim bu uyaran bombardımanına alışıyor."
+
+#: 街・特別編-02.ks:682
+msgctxt "page64.1"
+msgid "Sakura is in a bikini, exposing a wondrous amount of skin."
+msgstr "Sakura bikinili ve hayret verici miktarda teni açıkta."
+
+#: 街・特別編-02.ks:683
+msgctxt "page64.2"
+msgid "Her pearly skin shines through it all. I can't take my eyes off her supple, voluptuous body, just barely covered by the fabric."
+msgstr "İnci gibi teni her şeyin arasından parlıyor. Kumaşın zar zor örttüğü o esnek, dolgun bedenden gözlerimi alamıyorum."
+
+#: 街・特別編-02.ks:684
+msgctxt "page64.3"
+msgid "To that end[line len=3]"
+msgstr "Bu nedenle[line len=3]"
+
+#. ses: CTYEH02_SAK_01a6a  (Sakura)
+#: 街・特別編-02.ks:692
+msgctxt "page65.0"
+msgid "“How is it? Does this look good on me?”"
+msgstr "“Nasıl? Bana yakışmış mı?”"
+
+#. ses: CTYEH02_SHI_01a6b  (Shirou)
+#: 街・特別編-02.ks:694
+msgctxt "page65.1"
+msgid "“...Uh, yeah, well...”"
+msgstr "“...Şey, evet, yani...”"
+
+#. ses: CTYEH02_SAK_01a6c  (Sakura)
+#: 街・特別編-02.ks:699
+msgctxt "page66.0"
+msgid "“At first I thought this was a little too bold. Then I realized Saber-san and Rider both have two-piece suits, so I had to work up some courage!”"
+msgstr "“İlk başta bunun biraz fazla cüretkar olduğunu düşündüm. Sonra Saber-san'la Rider'ın ikisinin de iki parçalı mayoları olduğunu fark edince cesaretimi toplamam gerekti!”"
+
+#: 街・特別編-02.ks:700
+msgctxt "page66.1"
+msgid "I see... So that's how it was."
+msgstr "Anlıyorum... Demek öyle olmuş."
+
+#: 街・特別編-02.ks:701
+msgctxt "page66.2"
+msgid "Well, thanks to this new-found boldness of hers, I'm having trouble staying on my feet."
+msgstr "Eh, bu yeni keşfettiği cesaret sayesinde ayakta durmakta zorlanıyorum."
+
+#. ses: CTYEH02_SHI_01a6d  (Shirou)
+#: 街・特別編-02.ks:711
+msgctxt "page67.0"
+msgid "“I-[waitvoice time=468]It suits you. [waitvoice time=888][clfg][fg index=1000 pos=c storage=桜fd特殊02b(中)][fg left=0 index=1000 top=0 storage=o新都_室内プール-(昼)][dash textoff=0 page=back mx=0 opacity=255 layer=all irot=-0.0 cx=391 imag=2.5 time=100 cy=237 mag=2.5 my=0 rot=-0.0 accel=0][transex textoff=0 time=200]That is, uh, [waitvoice time=3150][clfg][fg index=1000 pos=c storage=桜fd特殊02b(中)][fg left=0 index=1000 top=0 storage=o新都_室内プール-(昼)][dash textoff=0 page=back mx=0 opacity=255 layer=all irot=-0.0 cx=470 imag=2.9 time=100 cy=576 mag=2.9 my=0 rot=-0.0 accel=0][transex textoff=0 time=200]yeah.”"
+msgstr "“Y-[waitvoice time=468]Yakışmış. [waitvoice time=888][clfg][fg index=1000 pos=c storage=桜fd特殊02b(中)][fg left=0 index=1000 top=0 storage=o新都_室内プール-(昼)][dash textoff=0 page=back mx=0 opacity=255 layer=all irot=-0.0 cx=391 imag=2.5 time=100 cy=237 mag=2.5 my=0 rot=-0.0 accel=0][transex textoff=0 time=200]Yani, şey, [waitvoice time=3150][clfg][fg index=1000 pos=c storage=桜fd特殊02b(中)][fg left=0 index=1000 top=0 storage=o新都_室内プール-(昼)][dash textoff=0 page=back mx=0 opacity=255 layer=all irot=-0.0 cx=470 imag=2.9 time=100 cy=576 mag=2.9 my=0 rot=-0.0 accel=0][transex textoff=0 time=200]evet.”"
+
+#: 街・特別編-02.ks:712
+msgctxt "page67.1"
+msgid "It looks like my vocabulary has degenerated to beneath that of a kid in primary school."
+msgstr "Kelime hazinem ilkokul çocuğununkinin de altına gerilemiş görünüyor."
+
+#: 街・特別編-02.ks:713
+msgctxt "page67.2"
+msgid "Every time I look at Sakura, this... No, no, that's bad."
+msgstr "Sakura'ya her baktığımda, bu... Yo, yo, bu kötü."
+
+#. ses: CTYEH02_SAK_01a6e  (Sakura)
+#: 街・特別編-02.ks:723
+msgctxt "page68.0"
+msgid "“...Senpai? Is there something strange about the way I look?”"
+msgstr "“...Senpai? Görünüşümde bir tuhaflık mı var?”"
+
+#. ses: CTYEH02_SHI_01a6f  (Shirou)
+#: 街・特別編-02.ks:725
+msgctxt "page68.1"
+msgid "“There's absolutely nothing wrong with you. There's something wrong with me.”"
+msgstr "“Sende hiçbir tuhaflık yok. Tuhaflık bende.”"
+
+#: 街・特別編-02.ks:736
+msgctxt "page69.0"
+msgid "Just the sight of her ample cleavage and smooth, pearly neck makes my indecent self dizzy with unspeakable thoughts."
+msgstr "Cömert dekoltesini ve pürüzsüz, inci gibi boynunu görmek bile edepsiz yanımın ağza alınmayacak düşüncelerle başını döndürüyor."
+
+#: 街・特別編-02.ks:737
+msgctxt "page69.1"
+msgid "We're at the long-awaited pool, yet the male side of me can't help but think indecent things in this moment."
+msgstr "Dört gözle beklenen havuzdayız ama şu an içimdeki erkek tarafı edepsiz şeyler düşünmeden edemiyor."
+
+#. ses: CTYEH02_SAK_01a70  (Sakura)
+#: 街・特別編-02.ks:747
+msgctxt "page70.0"
+msgid "“...Senpai?”"
+msgstr "“...Senpai?”"
+
+#: 街・特別編-02.ks:748
+msgctxt "page70.1"
+msgid "Firmly, Sakura grabs my hand."
+msgstr "Sakura elimi sımsıkı tutuyor."
+
+#: 街・特別編-02.ks:749
+msgctxt "page70.2"
+msgid "Looking me right in the face, she says[line len=3]"
+msgstr "Yüzüme dosdoğru bakıp diyor ki[line len=3]"
+
+#. ses: CTYEH02_SAK_01a71  (Sakura)
+#: 街・特別編-02.ks:753
+msgctxt "page71.0"
+msgid "“Please look at me properly, Senpai.[waitvoice time=4558] This... [waitvoice time=4558][chgfg time=300 storage=桜fd特殊01c頬(近) textoff=0]T-This will be very embarrassing for me if you don't take a good look.”"
+msgstr "“Lütfen bana düzgünce bak, Senpai.[waitvoice time=4558] Bu... [waitvoice time=4558][chgfg time=300 storage=桜fd特殊01c頬(近) textoff=0]G-Güzelce bakmazsan bu benim için çok utanç verici olur.”"
+
+#: 街・特別編-02.ks:754
+msgctxt "page71.1"
+msgid "Sakura's cheeks slightly redden."
+msgstr "Sakura'nın yanakları hafifçe kızarıyor."
+
+#: 街・特別編-02.ks:755
+msgctxt "page71.2"
+msgid "Certainly, me being embarrassed is just going to make her feel the same."
+msgstr "Benim utanmam onun da aynı şeyi hissetmesine yol açacak elbette."
+
+#: 街・特別編-02.ks:756
+msgctxt "page71.3"
+msgid "At times like these, it is up to her companion to get a hold of himself."
+msgstr "Böyle zamanlarda kendine hakim olmak yanındakine düşer."
+
+#. ses: CTYEH02_SHI_01a72  (Shirou)
+#: 街・特別編-02.ks:768
+msgctxt "page72.0"
+msgid "As I calm down, sense and reason return to my mind."
+msgstr "Sakinleşince sağduyum ve aklım geri geliyor."
+
+#: 街・特別編-02.ks:769
+msgctxt "page72.1"
+msgid "First of all, I should clearly state my thoughts."
+msgstr "Her şeyden önce düşüncelerimi açıkça söylemeliyim."
+
+#. ses: CTYEH02_SHI_01a73  (Shirou)
+#: 街・特別編-02.ks:779
+msgctxt "page73.0"
+msgid "“Crap, my heart's pounding like crazy."
+msgstr "“Kahretsin, kalbim deli gibi atıyor."
+
+#. ses: CTYEH02_SHI_01a74  (Shirou)
+#: 街・特別編-02.ks:781
+msgctxt "page73.1"
+msgid "...You look absolutely cute, Sakura.”"
+msgstr "...Kesinlikle çok tatlı görünüyorsun, Sakura.”"
+
+#. ses: CTYEH02_SAK_01a75  (Sakura)
+#: 街・特別編-02.ks:787
+msgctxt "page73.2"
+msgid "“Really? [waitvoice time=2058][chgfg time=200 storage=桜fd特殊02b頬(中) textoff=0]You're not just flattering me, are you?”"
+msgstr "“Sahi mi? [waitvoice time=2058][chgfg time=200 storage=桜fd特殊02b頬(中) textoff=0]Sadece beni pohpohlamıyorsun, değil mi?”"
+
+#. ses: CTYEH02_SHI_01a76  (Shirou)
+#: 街・特別編-02.ks:789
+msgctxt "page73.3"
+msgid "“...Silly. If I was really trying to flatter you, wouldn't I have gushed much more amazing compliments than that?”"
+msgstr "“...Salak. Sahiden pohpohlamaya çalışsam bundan çok daha muhteşem iltifatlar yağdırmaz mıydım?”"
+
+#. ses: CTYEH02_SAK_01a77  (Sakura)
+#: 街・特別編-02.ks:794
+msgctxt "page74.0"
+msgid "“...! I did it, it really was worth it to wear a two-piece, after all! [waitvoice time=5418][shock vmax=30 time=400 count=-3][chgfg time=300 storage=桜fd特殊02b頬(近) pos=c textoff=0]I'm so happy, Senpai!”"
+msgstr "“...! Başardım, sonuçta iki parçalı giymeye gerçekten değmiş! [waitvoice time=5418][shock vmax=30 time=400 count=-3][chgfg time=300 storage=桜fd特殊02b頬(近) pos=c textoff=0]Çok mutluyum, Senpai!”"
+
+#. ses: CTYEH02_SHI_01a78  (Shirou)
+#: 街・特別編-02.ks:810
+msgctxt "page75.0"
+msgid "Sakura tightly embraces my arm."
+msgstr "Sakura koluma sımsıkı sarılıyor."
+
+#: 街・特別編-02.ks:812
+msgctxt "page75.1"
+msgid "Eh, uh, looking at her chest was just fine, but I don't think my heart was prepared to touch it...!"
+msgstr "Eh, şey, göğsüne bakmak neyse de, kalbim ona dokunmaya pek hazır değildi...!"
+
+#. ses: CTYEH02_SHI_01a79  (Shirou)
+#: 街・特別編-02.ks:816
+msgctxt "page76.0"
+msgid "“A-Anyway, let's go swim!”"
+msgstr "“N-Neyse, hadi yüzelim!”"
+
+#: 街・特別編-02.ks:817
+msgctxt "page76.1"
+msgid "I can cool off my head in the water."
+msgstr "Kafamı suda soğutabilirim."
+
+#: 街・特別編-02.ks:818
+msgctxt "page76.2"
+msgid "At this rate, if I keep brushing against her skin like this, my entire body will undoubtedly overheat."
+msgstr "Bu gidişle tenine böyle sürtünmeye devam edersem bütün vücudum kesinlikle aşırı ısınacak."
+
+#. ses: CTYEH02_SAK_01a7a  (Sakura)
+#: 街・特別編-02.ks:824
+msgctxt "page77.0"
+msgid "“Right, we've been wanting to come here for so long, after all.”"
+msgstr "“Doğru, sonuçta buraya ne zamandır gelmek istiyorduk.”"
+
+#: 街・特別編-02.ks:828
+msgctxt "page78.0"
+msgid "With Sakura still clinging to me, I turn to face the waterside."
+msgstr "Sakura hala bana yapışıkken su kenarına dönüyorum."
+
+#: 街・特別編-02.ks:829
+msgctxt "page78.1"
+msgid "Though I'm a little worried about other people staring at us, the most important thing is that we get in the pool...!"
+msgstr "Başkalarının bize bakması biraz içimi kurcalasa da en önemlisi havuza girmemiz...!"
+
+#: 街・特別編-02.ks:849
+msgctxt "page79.0"
+msgid "Although it's already October, within this dome it feels just like summertime."
+msgstr "Ekim ayında olsak da bu kubbenin içi tam yaz gibi."
+
+#: 街・特別編-02.ks:850
+msgctxt "page79.1"
+msgid "I know that what's beaming down from above isn't the summer sun."
+msgstr "Tepeden vuran şeyin yaz güneşi olmadığını biliyorum."
+
+#: 街・特別編-02.ks:851
+msgctxt "page79.2"
+msgid "Still, when I'm soaked in the pool, I can't feel anything but summer."
+msgstr "Yine de havuzda sırılsıklam olunca yazdan başka bir şey hissedemiyorum."
+
+#. ses: CTYEH02_SAK_01a7b  (Sakura)
+#: 街・特別編-02.ks:865
+msgctxt "page80.0"
+msgid "“Whoa whoa whoa...[waitvoice time=2693] hah, [waitvoice time=2693][se storage=se551.wav][wm canskip=0][haze_back][chgfg time=300 storage=桜fd特殊02b(中) textoff=0 last=桜fd特殊01e(中)][move textoff=0 time=400 path=(305,127,255)(311,143,255)(321,134,255) storage=桜fd特殊02b(中) accel=-2 spline=1]please wait for me, Senpai～”"
+msgstr "“Vaay vay vay...[waitvoice time=2693] hah, [waitvoice time=2693][se storage=se551.wav][wm canskip=0][haze_back][chgfg time=300 storage=桜fd特殊02b(中) textoff=0 last=桜fd特殊01e(中)][move textoff=0 time=400 path=(305,127,255)(311,143,255)(321,134,255) storage=桜fd特殊02b(中) accel=-2 spline=1]lütfen beni bekle, Senpai～”"
+
+#: 街・特別編-02.ks:866
+msgctxt "page80.1"
+msgid "Sakura awkwardly swims over to me."
+msgstr "Sakura acemice bana doğru yüzüyor."
+
+#: 街・特別編-02.ks:867
+msgctxt "page80.2"
+msgid "She's not a total beginner, but it's clear she isn't entirely confident yet."
+msgstr "Tamamen yeni başlayan sayılmaz ama henüz kendine pek güvenmediği belli."
+
+#: 街・特別編-02.ks:875
+msgctxt "page81.0"
+msgid "Sakura swims in the manner of someone who hasn't learned to float properly."
+msgstr "Sakura su üstünde kalmayı doğru dürüst öğrenmemiş biri gibi yüzüyor."
+
+#. ses: CTYEH02_SHI_01a7c  (Shirou)
+#: 街・特別編-02.ks:879
+msgctxt "page82.0"
+msgid "“Are you okay? We're not racing or anything, so there's no need to rush. Besides, you can just walk here.”"
+msgstr "“İyi misin? Yarışmıyoruz falan, acele etmene gerek yok. Hem burada yürüyebilirsin de.”"
+
+#. ses: CTYEH02_SAK_01a7d  (Sakura)
+#: 街・特別編-02.ks:882
+msgctxt "page82.1"
+msgid "“Ah...[waitvoice time=492][haze_back][chgfg time=300 storage=桜fd特殊02a(中) textoff=0 last=桜fd特殊01e(中)][move textoff=0 time=300 path=(305,188,255)(295,195,255)(291,187,255)(301,180,255) storage=桜fd特殊02a(中) accel=-2 spline=1] Yes, I'll try my best!”"
+msgstr "“Ah...[waitvoice time=492][haze_back][chgfg time=300 storage=桜fd特殊02a(中) textoff=0 last=桜fd特殊01e(中)][move textoff=0 time=300 path=(305,188,255)(295,195,255)(291,187,255)(301,180,255) storage=桜fd特殊02a(中) accel=-2 spline=1] Evet, elimden geleni yapacağım!”"
+
+#: 街・特別編-02.ks:888
+msgctxt "page83.0"
+msgid "Using... something that looks like the front crawl, she swims over."
+msgstr "Serbest stile benzeyen... bir şey kullanarak yanıma yüzüyor."
+
+#: 街・特別編-02.ks:889
+msgctxt "page83.1"
+msgid "Hmm... I suppose at this rate, I'll be giving swimming lessons?"
+msgstr "Hmm... Bu gidişle yüzme dersi vereceğim galiba?"
+
+#. ses: CTYEH02_SAK_01a7e  (Sakura)
+#: 街・特別編-02.ks:911
+msgctxt "page84.0"
+msgid "“Hah, I've finally caught up to you～"
+msgstr "“Hah, sonunda sana yetiştim～"
+
+#. ses: CTYEH02_SAK_01a7f  (Sakura)
+#: 街・特別編-02.ks:915
+msgctxt "page84.1"
+msgid "You must be so fast because you train often, don't you?”"
+msgstr "Sık sık antrenman yaptığın için bu kadar hızlısın, değil mi?”"
+
+#. ses: CTYEH02_SHI_01a80  (Shirou)
+#: 街・特別編-02.ks:917
+msgctxt "page84.2"
+msgid "“No, my time is probably about average. It's not like I have swimming practice every day.”"
+msgstr "“Yok, derecem herhalde ortalamadır. Her gün yüzme antrenmanı yapmıyorum ya.”"
+
+#. ses: CTYEH02_SAK_01a81  (Sakura)
+#: 街・特別編-02.ks:921
+msgctxt "page84.3"
+msgid "“Really? Swimming 25 meters freestyle is the best I can manage myself～”"
+msgstr "“Sahi mi? Benim en iyi yapabildiğim 25 metre serbest～”"
+
+#: 街・特別編-02.ks:925
+msgctxt "page85.0"
+msgid "Certainly, the way she swims it would be difficult."
+msgstr "Böyle yüzerek zorlanacağı kesin."
+
+#: 街・特別編-02.ks:926
+msgctxt "page85.1"
+msgid "Sakura puts unnecessary stress on her limbs. Although it looks like it should be easy enough to correct by focusing on endurance and just floating."
+msgstr "Sakura kollarına bacaklarına gereksiz yük bindiriyor. Gerçi dayanıklılığa ve sadece su üstünde kalmaya odaklanırsa düzeltmesi kolay görünüyor."
+
+#. ses: CTYEH02_SHI_01a82  (Shirou)
+#: 街・特別編-02.ks:930
+msgctxt "page86.0"
+msgid "“Sakura, I guess swimming isn't really one of your strengths?”"
+msgstr "“Sakura, galiba yüzme pek güçlü olduğun bir alan değil?”"
+
+#. ses: CTYEH02_SAK_01a83  (Sakura)
+#: 街・特別編-02.ks:934
+msgctxt "page86.1"
+msgid "“I'm generally weak when it comes to exercise of any kind, ahaha...[waitvoice time=5727][haze_back][chgfg storage=桜FD特殊01b(中) time=400] Ah, but I think archery fits me rather well.”"
+msgstr "“Genel olarak her türlü sporda zayıfımdır, ahaha...[waitvoice time=5727][haze_back][chgfg storage=桜FD特殊01b(中) time=400] Ah, ama okçuluk bana gayet uyuyor bence.”"
+
+#: 街・特別編-02.ks:938
+msgctxt "page87.0"
+msgid "That's a mysterious side of hers."
+msgstr "Bu onun gizemli bir yanı."
+
+#: 街・特別編-02.ks:939
+msgctxt "page87.1"
+msgid "Besides just increasing her popularity and social skills, becoming the archery club captain has also improved Sakura's muscle tone."
+msgstr "Okçuluk kulübü kaptanı olmak popülerliğini ve sosyal becerilerini artırmakla kalmadı, Sakura'nın kas tonusunu da geliştirdi."
+
+#: 街・特別編-02.ks:940
+msgctxt "page87.2"
+msgid "Though I should point out that drawing the bowstring takes more than strength alone."
+msgstr "Gerçi belirtmeliyim ki yayın kirişini çekmek için kuvvetten fazlası gerekir."
+
+#. ses: CTYEH02_SAK_01a84  (Sakura)
+#: 街・特別編-02.ks:947
+msgctxt "page88.0"
+msgid "“Senpai, you must be good at sports. I'm rather envious.”"
+msgstr "“Senpai, sporda iyi olmalısın. Seni epey kıskanıyorum.”"
+
+#. ses: CTYEH02_SHI_01a85  (Shirou)
+#: 街・特別編-02.ks:949
+msgctxt "page88.1"
+msgid "“Thanks, but it's more like I'm a jack of all trades and master of none. Personally, I think it'd be better to just specialize in one area.”"
+msgstr "“Sağ ol ama ben daha çok her işten biraz anlayıp hiçbirinde ustalaşamayanlardanım. Bence tek bir alanda uzmanlaşmak daha iyi.”"
+
+#: 街・特別編-02.ks:956
+msgctxt "page89.0"
+msgid "Speaking of specialties, I guess that would be archery for me."
+msgstr "Uzmanlıktan bahsetmişken, benimki sanırım okçuluk olurdu."
+
+#: 街・特別編-02.ks:957
+msgctxt "page89.1"
+msgid "Once my feelings are settled, I suppose it wouldn't be a bad idea to take up the bow once more."
+msgstr "İçim bir yatışınca yayı tekrar elime almak fena fikir olmayabilir."
+
+#: 街・特別編-02.ks:958
+msgctxt "page89.2"
+msgid "Oh, right. Archery isn't the issue now, it's the pool. Swimming at the pool."
+msgstr "Ha, doğru. Şu an mesele okçuluk değil, havuz. Havuzda yüzmek."
+
+#. ses: CTYEH02_SHI_01a86  (Shirou)
+#: 街・特別編-02.ks:962
+msgctxt "page90.0"
+msgid "“Sakura, so what can you swim?”"
+msgstr "“Sakura, peki sen ne yüzebiliyorsun?”"
+
+#. ses: CTYEH02_SAK_01a87  (Sakura)
+#: 街・特別編-02.ks:967
+msgctxt "page90.1"
+msgid "“Ummm, I'm not good at the backstroke.”"
+msgstr "“Ummm, sırtüstünde iyi değilim.”"
+
+#. ses: CTYEH02_SHI_01a88  (Shirou)
+#: 街・特別編-02.ks:969
+msgctxt "page90.2"
+msgid "“[line len=6]That would be awesome.”"
+msgstr "“[line len=6]Bu müthiş olurdu.”"
+
+#. ses: CTYEH02_SAK_01a89  (Sakura)
+#: 街・特別編-02.ks:971
+msgctxt "page90.3"
+msgid "“Pardon me?”"
+msgstr "“Efendim?”"
+
+#. ses: CTYEH02_SHI_01a8a  (Shirou)
+#: 街・特別編-02.ks:973
+msgctxt "page90.4"
+msgid "“Ah, no, it's nothing.”"
+msgstr "“Ah, yok, bir şey değil.”"
+
+#: 街・特別編-02.ks:974
+msgctxt "page90.5"
+msgid "What a failure I am. Thanks to these dirty thoughts, I'm on the verge of getting a nosebleed."
+msgstr "Ne beceriksizim. Bu pis düşünceler yüzünden burnum kanamak üzere."
+
+#: 街・特別編-02.ks:975
+msgctxt "page90.6"
+msgid "Doing the backstroke with that chest, huh... I bet those breasts sticking out of the water would cause unexpected water resistance."
+msgstr "O göğüsle sırtüstü yüzmek, ha... Bahse girerim sudan dışarı taşan o göğüsler beklenmedik bir su direnci yaratıyordur."
+
+#: 街・特別編-02.ks:976
+msgctxt "page90.7"
+msgid "Probably. [wait canskip=false time=400]Definitely. [wait canskip=false time=600]I dare say."
+msgstr "Muhtemelen. [wait canskip=false time=400]Kesinlikle. [wait canskip=false time=600]Cesaretle söyleyebilirim."
+
+#. ses: CTYEH02_SAK_01a8b  (Sakura)
+#: 街・特別編-02.ks:983
+msgctxt "page91.0"
+msgid "“I can't do the butterfly, and I can just barely manage the breaststroke. And because my front crawl is slow, I...”"
+msgstr "“Kelebek yapamıyorum, kurbağalamayı da zar zor idare ediyorum. Serbest stilim de yavaş olduğu için...”"
+
+#. ses: CTYEH02_SHI_01a8c  (Shirou)
+#: 街・特別編-02.ks:985
+msgctxt "page91.1"
+msgid "“Usually it's the opposite... I see. That's just like you, Sakura.”"
+msgstr "“Genelde tam tersi olur... Anlıyorum. Tam sana göre, Sakura.”"
+
+#. ses: CTYEH02_SAK_01a8d  (Sakura)
+#: 街・特別編-02.ks:991
+msgctxt "page91.2"
+msgid "“Ah, but there is something I'm good at!”"
+msgstr "“Ah, ama iyi olduğum bir şey var!”"
+
+#: 街・特別編-02.ks:992
+msgctxt "page91.3"
+msgid "She happily remembers something."
+msgstr "Sevinçle bir şey hatırlıyor."
+
+#. ses: CTYEH02_SHI_01a8e  (Shirou)
+#: 街・特別編-02.ks:996
+msgctxt "page92.0"
+msgid "“Really? Could it be the high dive, or maybe a water polo goalie?”"
+msgstr "“Sahi mi? Yüksekten atlama mı, yoksa su topu kaleciliği mi?”"
+
+#: 街・特別編-02.ks:997
+msgctxt "page92.1"
+msgid "I suggest things that don't really have anything to do with swimming."
+msgstr "Yüzmeyle pek ilgisi olmayan şeyler öneriyorum."
+
+#: 街・特別編-02.ks:1001
+msgctxt "page92.2"
+msgid "Waving her hands, Sakura giggles,"
+msgstr "Sakura ellerini sallayarak kıkırdıyor,"
+
+#. ses: CTYEH02_SAK_01a8f  (Sakura)
+#: 街・特別編-02.ks:1008
+msgctxt "page92.3"
+msgid "“[line len=3]It's diving!”"
+msgstr "“[line len=3]Dalış!”"
+
+#: 街・特別編-02.ks:1010
+msgctxt "page92.4"
+msgid "She sticks out her sizable chest as she says that."
+msgstr "Bunu söylerken hatırı sayılır göğsünü ileri çıkarıyor."
+
+#. ses: CTYEH02_SHI_01a90  (Shirou)
+#: 街・特別編-02.ks:1014
+msgctxt "page93.0"
+msgid "“......Eh?”"
+msgstr "“......Ha?”"
+
+#: 街・特別編-02.ks:1018
+msgctxt "page93.1"
+msgid "My eyes widen."
+msgstr "Gözlerim büyüyor."
+
+#: 街・特別編-02.ks:1019
+msgctxt "page93.2"
+msgid "Diving, as in freediving?"
+msgstr "Dalış derken, serbest dalış mı?"
+
+#. ses: CTYEH02_SAK_01a91  (Sakura)
+#: 街・特別編-02.ks:1026
+msgctxt "page94.0"
+msgid "“Um, let's see. It's a secret, but I have some confidence in my ability to hold my breath while underwater!”"
+msgstr "“Şey, bakalım. Bu bir sır ama su altında nefes tutma yeteneğime biraz güveniyorum!”"
+
+#. ses: CTYEH02_SHI_01a92  (Shirou)
+#: 街・特別編-02.ks:1028
+msgctxt "page94.1"
+msgid "“Ah, so that's it...”"
+msgstr "“Ah, demek o...”"
+
+#: 街・特別編-02.ks:1033
+msgctxt "page95.0"
+msgid "There's quite a simple, gloating atmosphere in the air."
+msgstr "Havada gayet basit, böbürlenmeli bir hava var."
+
+#: 街・特別編-02.ks:1034
+msgctxt "page95.1"
+msgid "Just how long can she actually hold her breath? Sakura's a tough girl, so I'm sure she'll last long."
+msgstr "Gerçekte nefesini ne kadar tutabiliyor ki? Sakura dayanıklı bir kız, o yüzden eminim uzun dayanır."
+
+#: 街・特別編-02.ks:1035
+msgctxt "page95.2"
+msgid "...All right."
+msgstr "...Pekala."
+
+#: 街・特別編-02.ks:1036
+msgctxt "page95.3"
+msgid "Right now, it's Sakura's chance to shine."
+msgstr "Şimdi Sakura'nın parlama zamanı."
+
+#. ses: CTYEH02_SHI_01a93  (Shirou)
+#: 街・特別編-02.ks:1040
+msgctxt "page96.0"
+msgid "“Then, wanna compete? At freediving?”"
+msgstr "“O halde yarışmaya ne dersin? Serbest dalışta?”"
+
+#. ses: CTYEH02_SAK_01a94  (Sakura)
+#: 街・特別編-02.ks:1044
+msgctxt "page96.1"
+msgid "“Huh? A contest? With you, Senpai!?”"
+msgstr "“Ha? Yarışma mı? Seninle mi, Senpai!?”"
+
+#. ses: CTYEH02_SHI_01a95  (Shirou)
+#: 街・特別編-02.ks:1046
+msgctxt "page96.2"
+msgid "“Yep. After I give the signal to dive, the first person that comes up loses. The loser has to treat the winner to lunch.”"
+msgstr "“Evet. Ben dalma işaretini verdikten sonra ilk yüzeye çıkan kaybeder. Kaybeden kazanana öğle yemeği ısmarlar.”"
+
+#. ses: CTYEH02_SAK_01a96  (Sakura)
+#: 街・特別編-02.ks:1052
+msgctxt "page96.3"
+msgid "“Eh, ehhhh? Ehhhhhh!?”"
+msgstr "“Ha, haaa? Haaaaaa!?”"
+
+#: 街・特別編-02.ks:1056
+msgctxt "page97.0"
+msgid "She flies into a flustered panic."
+msgstr "Telaşla paniğe kapılıyor."
+
+#: 街・特別編-02.ks:1057
+msgctxt "page97.1"
+msgid "Seeing as I'm not that great at freediving, it should be a good match with Sakura."
+msgstr "Serbest dalışta pek iyi olmadığım için Sakura'yla denk bir karşılaşma olur."
+
+#. ses: CTYEH02_SHI_01a97  (Shirou)
+#: 街・特別編-02.ks:1061
+msgctxt "page98.0"
+msgid "“Okay. Countdown, four～”"
+msgstr "“Tamam. Geri sayım, dört～”"
+
+#. ses: CTYEH02_SAK_01a98  (Sakura)
+#: 街・特別編-02.ks:1069
+msgctxt "page98.1"
+msgid "“Yes, then Senpai, please go ahead!”"
+msgstr "“Peki, o zaman Senpai, lütfen buyur!”"
+
+#. ses: CTYEH02_SHI_01a99  (Shirou)
+#: 街・特別編-02.ks:1071
+msgctxt "page98.2"
+msgid "“That's the spirit, Captain Matou!"
+msgstr "“İşte bu ruh, Kaptan Matou!"
+
+#. ses: CTYEH02_SHI_01a9a  (Shirou)
+#: 街・特別編-02.ks:1075
+msgctxt "page98.3"
+msgid "Well then, three, two, one... GO!”"
+msgstr "O halde, üç, iki, bir... BAŞLA!”"
+
+#: 街・特別編-02.ks:1088
+msgctxt "page99.0"
+msgid "With all my might, I take a deep breath and dive."
+msgstr "Var gücümle derin bir nefes alıp dalıyorum."
+
+#: 街・特別編-02.ks:1092
+msgctxt "page99.1"
+msgid "We're underwater."
+msgstr "Su altındayız."
+
+#: 街・特別編-02.ks:1093
+msgctxt "page99.2"
+msgid "Trying to keep my body from floating up, I sink below the surface."
+msgstr "Vücudum yukarı yükselmesin diye yüzeyin altına batıyorum."
+
+#: 街・特別編-02.ks:1094
+msgctxt "page99.3"
+msgid "Sakura said she's confident when it comes to freediving, but I wonder how long can she hold it...? She never did tell me a time, after all."
+msgstr "Sakura serbest dalışta kendine güvendiğini söyledi ama ne kadar dayanabilir ki...? Sonuçta bana hiç bir süre söylemedi."
+
+#. ses: CTYEH02_SHI_01a9b  (Shirou)
+#: 街・特別編-02.ks:1101
+msgctxt "page100.0"
+msgid "“......, mm...”"
+msgstr "“......, mm...”"
+
+#: 街・特別編-02.ks:1102
+msgctxt "page100.1"
+msgid "Soon, I can no longer distract myself with such thoughts."
+msgstr "Çok geçmeden artık kendimi böyle düşüncelerle oyalayamıyorum."
+
+#: 街・特別編-02.ks:1103
+msgctxt "page100.2"
+msgid "Even though I saved up a lot of air in my lungs, there isn't that much oxygen in it."
+msgstr "Ciğerlerimde bolca hava biriktirmiş olsam da içinde o kadar çok oksijen yok."
+
+#: 街・特別編-02.ks:1104
+msgctxt "page100.3"
+msgid "Rather, not moving my lungs is suffocating."
+msgstr "Aslında ciğerlerimi hareket ettirmemek boğucu geliyor."
+
+#: 街・特別編-02.ks:1105
+msgctxt "page100.4"
+msgid "Little by little, precious air starts to leak out of my mouth."
+msgstr "Kıymetli hava yavaş yavaş ağzımdan sızmaya başlıyor."
+
+#: 街・特別編-02.ks:1111
+msgctxt "page101.0"
+msgid "...I wonder how Sakura is doing?"
+msgstr "...Acaba Sakura ne durumda?"
+
+#: 街・特別編-02.ks:1114
+msgctxt "page101.1"
+msgid "Ah, there she is. Her expression looks pretty relaxed."
+msgstr "Aa, orada. İfadesi gayet rahat görünüyor."
+
+#: 街・特別編-02.ks:1120
+msgctxt "page102.0"
+msgid "...Sound seems so far away."
+msgstr "...Sesler çok uzaktan geliyor gibi."
+
+#: 街・特別編-02.ks:1121
+msgctxt "page102.1"
+msgid "Detached from the bustle of the pool, this is a different place where the noise doesn't reach."
+msgstr "Havuzun curcunasından kopuk, gürültünün ulaşmadığı bambaşka bir yer burası."
+
+#: 街・特別編-02.ks:1122
+msgctxt "page102.2"
+msgid "Though I can't hear the clamor of voices, the sounds of flutter kicks randomly pass by."
+msgstr "İnsanların uğultusunu duyamasam da ayak çırpma sesleri rastgele geçip gidiyor."
+
+#: 街・特別編-02.ks:1127
+msgctxt "page103.0"
+msgid "I feel the water pressure wrapping around my body."
+msgstr "Su basıncının vücudumu sardığını hissediyorum."
+
+#: 街・特別編-02.ks:1128
+msgctxt "page103.1"
+msgid "Just how much time has passed?"
+msgstr "Ne kadar zaman geçti acaba?"
+
+#: 街・特別編-02.ks:1129
+msgctxt "page103.2"
+msgid "The air I inhaled is slowly starting to come out."
+msgstr "Çektiğim hava yavaş yavaş dışarı çıkmaya başlıyor."
+
+#: 街・特別編-02.ks:1130
+msgctxt "page103.3"
+msgid "It seems easy enough when you first hold your breath, but gradually you start to feel that you definitely don't have enough air."
+msgstr "Nefesini ilk tuttuğunda kolay gibi görünür ama giderek havanın kesinlikle yetmediğini hissetmeye başlarsın."
+
+#. ses: CTYEH02_SHI_01a9c  (Shirou)
+#: 街・特別編-02.ks:1136
+msgctxt "page104.0"
+msgid "...This has seriously become intense."
+msgstr "...Bu cidden kızıştı."
+
+#: 街・特別編-02.ks:1137
+msgctxt "page104.1"
+msgid "...I can still hold it a little longer."
+msgstr "...Biraz daha dayanabilirim."
+
+#: 街・特別編-02.ks:1138
+msgctxt "page104.2"
+msgid "This is Sakura's field of expertise, so I want to do my best to be her opponent. Even with that thought, my lungs are screaming for air[line len=3]"
+msgstr "Bu Sakura'nın uzmanlık alanı, o yüzden ona layık bir rakip olmak için elimden geleni yapmak istiyorum. Bunu düşünsem de ciğerlerim hava diye feryat ediyor[line len=3]"
+
+#: 街・特別編-02.ks:1144
+msgctxt "page105.0"
+msgid "Sakura... Impressive, her expression hasn't changed at all."
+msgstr "Sakura... Etkileyici, ifadesi hiç değişmemiş."
+
+#: 街・特別編-02.ks:1145
+msgctxt "page105.1"
+msgid "Even though we're underwater, there's no difference from when she's above ground. [se storage=se553.wav volume=70]Looking at her, I can't laugh at her at all."
+msgstr "Su altında olmamıza rağmen karada olduğundan hiçbir farkı yok. [se storage=se553.wav volume=70]Ona bakınca onunla hiç dalga geçemiyorum."
+
+#: 街・特別編-02.ks:1146
+msgctxt "page105.2"
+msgid "On the other hand, Sakura seems to be looking at me with an impish smile."
+msgstr "Öte yandan Sakura bana muzip bir gülümsemeyle bakıyor gibi."
+
+#. ses: CTYEH02_SHI_01a9d  (Shirou)
+#: 街・特別編-02.ks:1156
+msgctxt "page106.0"
+msgid "...This is becoming more and more difficult."
+msgstr "...Bu giderek daha da zorlaşıyor."
+
+#: 街・特別編-02.ks:1157
+msgctxt "page106.1"
+msgid "...I regretfully watch the air spilling out of my mouth, wishing I could take back the oxygen bubbles."
+msgstr "...Ağzımdan dökülen havayı esefle izliyor, o oksijen kabarcıklarını geri alabilmeyi diliyorum."
+
+#: 街・特別編-02.ks:1158
+msgctxt "page106.2"
+msgid "...As my air runs out, water begins to come in through my nose."
+msgstr "...Havam tükendikçe burnumdan su girmeye başlıyor."
+
+#: 街・特別編-02.ks:1159
+msgctxt "page106.3"
+msgid "......Sakura seems to be watching with delight."
+msgstr "......Sakura keyifle izliyor gibi."
+
+#: 街・特別編-02.ks:1168
+msgctxt "page107.0"
+msgid "...I can't come up first."
+msgstr "...İlk ben çıkamam."
+
+#: 街・特別編-02.ks:1169
+msgctxt "page107.1"
+msgid "...If Sakura's having so much fun even with a simple game like this, I'll play with her for a few more seconds."
+msgstr "...Sakura böyle basit bir oyunda bile bu kadar eğleniyorsa onunla birkaç saniye daha oynarım."
+
+#. ses: CTYEH02_SHI_01a9e  (Shirou)
+#: 街・特別編-02.ks:1176
+msgctxt "page107.2"
+msgid "...Damn it, looks like this is my limit... At this rate I'll suffocate."
+msgstr "...Lanet olsun, galiba sınırım bu... Bu gidişle boğulacağım."
+
+#: 街・特別編-02.ks:1177
+msgctxt "page107.3"
+msgid "...But just for a few more seconds, I'll keep Sakura company for ten more seconds[line len=3]"
+msgstr "...Ama sadece birkaç saniye daha, on saniye daha Sakura'ya eşlik edeyim[line len=3]"
+
+#. ses: CTYEH02_SAK_01a9f  (Sakura)
+#: 街・特別編-02.ks:1185
+msgctxt "page108.0"
+msgid "“[line len=4]Senpai.”"
+msgstr "“[line len=4]Senpai.”"
+
+#: 街・特別編-02.ks:1188
+msgctxt "page108.1"
+msgid "A sound [se storage=se554.wav]that I shouldn't be able to hear underwater."
+msgstr "Su altında [se storage=se554.wav]duyamamam gereken bir ses."
+
+#: 街・特別編-02.ks:1189
+msgctxt "page108.2"
+msgid "The way she moves as she swims over to me..."
+msgstr "Bana doğru yüzerken hareket edişi..."
+
+#: 街・特別編-02.ks:1190
+msgctxt "page108.3"
+msgid "For someone who's supposed to be bad at swimming, she moves as gracefully as a mermaid."
+msgstr "Yüzmede kötü olması gereken biri için bir deniz kızı kadar zarif hareket ediyor."
+
+#: 街・特別編-02.ks:1217
+msgctxt "page109.0"
+msgid "A warm hand touches my face."
+msgstr "Sıcak bir el yüzüme dokunuyor."
+
+#: 街・特別編-02.ks:1218
+msgctxt "page109.1"
+msgid "Our lips meet."
+msgstr "Dudaklarımız birleşiyor."
+
+#: 街・特別編-02.ks:1219
+msgctxt "page109.2"
+msgid "In this underwater world, air is passed to me from mouth-to-mouth."
+msgstr "Bu su altı dünyasında ağızdan ağıza bana hava veriliyor."
+
+#. ses: CTYEH02_SHI_01aa0  (Shirou)
+#: 街・特別編-02.ks:1233
+msgctxt "page110.0"
+msgid "It was a warm, much-needed aid."
+msgstr "Sıcacık, çok ihtiyaç duyulan bir yardımdı."
+
+#: 街・特別編-02.ks:1234
+msgctxt "page110.1"
+msgid "As relief floods me while my lungs greedily devour the much-needed oxygen, I feel the vivid richness of her soft lips."
+msgstr "Ciğerlerim o çok muhtaç olduğu oksijeni açgözlülükle yutarken içim rahatlıyor, yumuşak dudaklarının canlı zenginliğini hissediyorum."
+
+#: 街・特別編-02.ks:1244
+msgctxt "page111.0"
+msgid "Sakura smiles through the water."
+msgstr "Sakura suyun içinden gülümsüyor."
+
+#: 街・特別編-02.ks:1245
+msgctxt "page111.1"
+msgid "In front of my satisfied self, Sakura swims towards the surface[line len=3]"
+msgstr "Halinden memnun benim önümde Sakura yüzeye doğru yüzüyor[line len=3]"
+
+#. ses: CTYEH02_SHI_01aa1  (Shirou)
+#: 街・特別編-02.ks:1250
+msgctxt "page112.0"
+msgid "I'm having trouble making sense of what just happened."
+msgstr "Az önce olanlara anlam vermekte zorlanıyorum."
+
+#: 街・特別編-02.ks:1252
+msgctxt "page112.1"
+msgid "Sakura's mysterious actions."
+msgstr "Sakura'nın gizemli hareketleri."
+
+#: 街・特別編-02.ks:1253
+msgctxt "page112.2"
+msgid "Saving me despite our contest."
+msgstr "Yarışmamıza rağmen beni kurtarması."
+
+#: 街・特別編-02.ks:1254
+msgctxt "page112.3"
+msgid "The softness of her lips, and the fire of her breath in my lungs."
+msgstr "Dudaklarının yumuşaklığı ve ciğerlerimdeki nefesinin ateşi."
+
+#. ses: CTYEH02_SAK_01aa2  (Sakura)
+#: 街・特別編-02.ks:1259
+msgctxt "page113.0"
+msgid "I think someone's calling \"Emiya-senpai.\""
+msgstr "Sanırım biri “Emiya-senpai” diye sesleniyor."
+
+#: 街・特別編-02.ks:1260
+msgctxt "page113.1"
+msgid "That's right, Sakura is up above. There's no need to stay down here anymore."
+msgstr "Doğru, Sakura yukarıda. Artık burada kalmama gerek yok."
+
+#: 街・特別編-02.ks:1264
+msgctxt "page113.2"
+msgid "My mind and vision blurring, I kick towards the surface."
+msgstr "Zihnim de görüşüm de bulanırken yüzeye doğru ayak çırpıyorum."
+
+#. ses: CTYEH02_SAK_01aa3  (Sakura)
+#: 街・特別編-02.ks:1288
+msgctxt "page114.0"
+msgid "“Ah～... Looks like it's my loss, Senpai.”"
+msgstr "“Ah～... Galiba ben kaybettim, Senpai.”"
+
+#. ses: CTYEH02_SHI_01aa4  (Shirou)
+#: 街・特別編-02.ks:1291
+msgctxt "page114.1"
+msgid "Taking a huge breath, I savor the fresh air."
+msgstr "Kocaman bir nefes alıp temiz havanın tadını çıkarıyorum."
+
+#: 街・特別編-02.ks:1292
+msgctxt "page114.2"
+msgid "Sakura, who came up first, looks as though she had already caught her breath."
+msgstr "İlk çıkan Sakura, soluğunu çoktan toparlamış gibi görünüyor."
+
+#. ses: CTYEH02_SHI_01aa5  (Shirou)
+#: 街・特別編-02.ks:1296
+msgctxt "page115.0"
+msgid "“...*gasp*... Haah, huu..."
+msgstr "“...*nefes*... Haah, huu..."
+
+#. ses: CTYEH02_SHI_01aa6  (Shirou)
+#: 街・特別編-02.ks:1298
+msgctxt "page115.1"
+msgid "No, I'm the one who lost.”"
+msgstr "Hayır, kaybeden benim.”"
+
+#. ses: CTYEH02_SAK_01aa7  (Sakura)
+#: 街・特別編-02.ks:1302
+msgctxt "page115.2"
+msgid "“But the rule was that the first person to come up loses.”"
+msgstr "“Ama kural, ilk çıkan kaybeder diyordu.”"
+
+#. ses: CTYEH02_SHI_01aa8  (Shirou)
+#: 街・特別編-02.ks:1304
+msgctxt "page115.3"
+msgid "“Hah... ah, I didn't beat you fairly, since you gave me air... Speaking of which, why?”"
+msgstr "“Hah... ah, bana hava verdiğin için seni adil şekilde yenmedim... Aklıma gelmişken, neden yaptın?”"
+
+#: 街・特別編-02.ks:1314
+msgctxt "page116.0"
+msgid "It's a question I shouldn't have asked."
+msgstr "Sormamam gereken bir soru."
+
+#: 街・特別編-02.ks:1315
+msgctxt "page116.1"
+msgid "A question that I should have pondered by diving once again and staying at the bottom of the pool until I figured it out."
+msgstr "Bir kez daha dalıp cevabını bulana kadar havuzun dibinde kalarak üzerine düşünmem gereken bir soru."
+
+#. ses: CTYEH02_SAK_01aaa  (Sakura)
+#: 街・特別編-02.ks:1319
+msgctxt "page117.0"
+msgid "“...Um, Senpai... Are you angry?”"
+msgstr "“...Şey, Senpai... Kızdın mı?”"
+
+#. ses: CTYEH02_SHI_01aab  (Shirou)
+#: 街・特別編-02.ks:1321
+msgctxt "page117.1"
+msgid "“I'm not mad. Actually, I'm really happy that you saved me."
+msgstr "“Kızmadım. Aslında beni kurtardığın için çok mutluyum."
+
+#. ses: CTYEH02_SHI_01aac  (Shirou)
+#: 街・特別編-02.ks:1323
+msgctxt "page117.2"
+msgid "But, that's what worries me. Why did you do that, Sakura?”"
+msgstr "Ama beni düşündüren de o. Neden yaptın, Sakura?”"
+
+#. ses: CTYEH02_SAK_01aad  (Sakura)
+#: 街・特別編-02.ks:1330
+msgctxt "page118.0"
+msgid "“......Well, Senpai, you looked like you were in a lot of pain.”"
+msgstr "“......Şey, Senpai, çok acı çekiyor gibi görünüyordun.”"
+
+#. ses: CTYEH02_SHI_01aae  (Shirou)
+#: 街・特別編-02.ks:1332
+msgctxt "page118.1"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#. ses: CTYEH02_SAK_01aaf  (Sakura)
+#: 街・特別編-02.ks:1334
+msgctxt "page118.2"
+msgid "“...I'm sorry, it just came into my head."
+msgstr "“...Özür dilerim, birden aklıma geliverdi."
+
+#. ses: CTYEH02_SAK_01ab0  (Sakura)
+#: 街・特別編-02.ks:1336
+msgctxt "page118.3"
+msgid "I saw you trying your best to struggle, so I just felt that I had to help you[line len=3][waitvoice time=6856]without thinking, [waitvoice time=8264]um, [waitvoice time=10256][haze_back][chgfg time=300 storage=桜fd特殊01c頬(中) textoff=0]I'm sorry.”"
+msgstr "Var gücünle debelendiğini görünce sana yardım etmem gerektiğini hissettim[line len=3][waitvoice time=6856]düşünmeden, [waitvoice time=8264]şey, [waitvoice time=10256][haze_back][chgfg time=300 storage=桜fd特殊01c頬(中) textoff=0]özür dilerim.”"
+
+#: 街・特別編-02.ks:1339
+msgctxt "page119.0"
+msgid "Sakura apologizes."
+msgstr "Sakura özür diliyor."
+
+#: 街・特別編-02.ks:1340
+msgctxt "page119.1"
+msgid "In other words, regardless of victory or defeat, Sakura did that just because she wanted to help me."
+msgstr "Yani Sakura, kazanmak ya da kaybetmek fark etmeksizin, sırf bana yardım etmek istediği için öyle yaptı."
+
+#. ses: CTYEH02_SHI_01ab1  (Shirou)
+#: 街・特別編-02.ks:1345
+msgctxt "page120.0"
+msgid "I shouldn't be unhappy."
+msgstr "Mutsuz olmam için bir sebep yok."
+
+#: 街・特別編-02.ks:1347
+msgctxt "page120.1"
+msgid "As Sakura recalls it, she blushes."
+msgstr "Sakura o anı hatırlayınca kızarıyor."
+
+#: 街・特別編-02.ks:1348
+msgctxt "page120.2"
+msgid "That underwater kiss was so pleasant that she's still embarrassed about it."
+msgstr "O su altı öpücüğü öyle hoştu ki hala utanıyor."
+
+#. ses: CTYEH02_SAK_01ab2  (Sakura)
+#: 街・特別編-02.ks:1357
+msgctxt "page121.0"
+msgid "“B-But I still lost, so I'll treat you to lunch!”"
+msgstr "“A-Ama yine de ben kaybettim, o yüzden öğle yemeğini ben ısmarlıyorum!”"
+
+#. ses: CTYEH02_SHI_01ab3  (Shirou)
+#: 街・特別編-02.ks:1359
+msgctxt "page121.1"
+msgid "“No, I cheated, so it should be my treat!”"
+msgstr "“Hayır, ben hile yaptım, o yüzden ikram benden olmalı!”"
+
+#. ses: CTYEH02_SAV_01ab5  (Saber)
+#: 街・特別編-02.ks:1363
+msgctxt "page121.2"
+msgid "“But nobody saw you cheat so you shouldn't have any problems with it!”[waitvoice time=4214][haze_back][se storage=se552.wav][se storage=se608.wav][fg opacity=0 opacity=0 left=-33 index=400 top=268 time=100 storage=セイバーfd特殊01d(遠) textoff=0][move textoff=0 time=120 path=(9,240,150)(21,225,200)(32,210,255)(34,198,255)(15,203,255)(15,190,255) storage=セイバーfd特殊01d(遠) accel=-2 spline=1][say storage=CTYEH02_SAV_01ab5]“That's right, Sakura is the one who came up first so it's her[line len=3]”"
+msgstr "“Ama hile yaptığını kimse görmedi, o yüzden bunda bir sorun olmamalı!”[waitvoice time=4214][haze_back][se storage=se552.wav][se storage=se608.wav][fg opacity=0 opacity=0 left=-33 index=400 top=268 time=100 storage=セイバーfd特殊01d(遠) textoff=0][move textoff=0 time=120 path=(9,240,150)(21,225,200)(32,210,255)(34,198,255)(15,203,255)(15,190,255) storage=セイバーfd特殊01d(遠) accel=-2 spline=1][say storage=CTYEH02_SAV_01ab5]“Evet, ilk yukarı çıkan Sakura olduğuna göre o[line len=3]”"
+
+#. ses: CTYEH02_RAD_01ab6  (Rider)
+#: 街・特別編-02.ks:1377
+msgctxt "page122.0"
+msgid "“Ahh, I looked away for a second[line len=3]Excuse us.”"
+msgstr "“Ahh, bir an gözümü ayırmışım[line len=3]Müsaadenizle.”"
+
+#: 街・特別編-02.ks:1391
+msgctxt "page122.1"
+msgid "[line len=3]What was that just now?"
+msgstr "[line len=3]Az önceki neydi?"
+
+#. ses: CTYEH02_SHI_01ab7  (Shirou)
+#: 街・特別編-02.ks:1395
+msgctxt "page123.0"
+msgid "“...Sakura. Just now, could that have been...?”"
+msgstr "“...Sakura. Az önceki, yoksa...?”"
+
+#. ses: CTYEH02_SAK_01ab8  (Sakura)
+#: 街・特別編-02.ks:1399
+msgctxt "page123.1"
+msgid "“Huh? [waitvoice time=1138]P-[waitvoice time=1879][haze_back][chgfg time=200 storage=桜fd特殊01f(中) textoff=0]Perhaps it was just an accidental resemblance?"
+msgstr "“Ha? [waitvoice time=1138]B-[waitvoice time=1879][haze_back][chgfg time=200 storage=桜fd特殊01f(中) textoff=0]Belki de sadece tesadüfi bir benzerliktir?"
+
+#. ses: CTYEH02_SAK_01ab9  (Sakura)
+#: 街・特別編-02.ks:1403
+msgctxt "page123.2"
+msgid "Well then, let's have lunch like this."
+msgstr "Neyse, hadi böylece öğle yemeği yiyelim."
+
+#. ses: CTYEH02_SAK_01aba  (Sakura)
+#: 街・特別編-02.ks:1405
+msgctxt "page123.3"
+msgid "Senpai, please buy the drinks. I will take care of the food.”"
+msgstr "Senpai, sen lütfen içecekleri al. Yiyecekleri ben hallederim.”"
+
+#. ses: CTYEH02_SHI_01abb  (Shirou)
+#: 街・特別編-02.ks:1407
+msgctxt "page123.4"
+msgid "“We'll call it a draw since it didn't count, huh? Roger that.”"
+msgstr "“Sayılmadığına göre berabere diyoruz, ha? Anlaşıldı.”"
+
+#: 街・特別編-02.ks:1414
+msgctxt "page124.0"
+msgid "If I had to say so, Sakura doesn't get anything out of this."
+msgstr "Doğrusunu söylemek gerekirse Sakura bundan hiçbir şey kazanmıyor."
+
+#: 街・特別編-02.ks:1415
+msgctxt "page124.1"
+msgid "But if she were to kiss me underwater again during a rematch, I have a feeling I would really become useless."
+msgstr "Ama rövanşta beni yine su altında öperse, gerçekten işe yaramaz hale geleceğim gibi bir his var içimde."
+
+#: 街・特別編-02.ks:1417
+msgctxt "page124.2"
+msgid "I feel like some of Sakura's breath is still lingering in my throat."
+msgstr "Sakura'nın nefesinin bir kısmı hala boğazımda duruyor gibi."
+
+#: 街・特別編-02.ks:1418
+msgctxt "page124.3"
+msgid "I place my fingers near my mouth in the hope that it'll warmly melt away[line len=3]"
+msgstr "Sıcacık eriyip gitmesi umuduyla parmaklarımı ağzımın yanına götürüyorum[line len=3]"
+
+#. ses: CTYEH02_SAK_01abc  (Sakura)
+#: 街・特別編-02.ks:1425
+msgctxt "page125.0"
+msgid "“...Senpai, is there anything in particular you'd like for lunch?”"
+msgstr "“...Senpai, öğle yemeğinde özellikle istediğin bir şey var mı?”"
+
+#: 街・特別編-02.ks:1426
+msgctxt "page125.1"
+msgid "Hearing that, my gaze returns to Sakura."
+msgstr "Bunu duyunca bakışlarım tekrar Sakura'ya dönüyor."
+
+#: 街・特別編-02.ks:1427
+msgctxt "page125.2"
+msgid "Though the memory of the kiss still makes me a little dizzy, somehow my mind feels completely clear."
+msgstr "Öpücüğün anısı hala başımı biraz döndürse de nedense zihnim pırıl pırıl."
+
+#. ses: CTYEH02_SHI_01abd  (Shirou)
+#: 街・特別編-02.ks:1431
+msgctxt "page126.0"
+msgid "“That's right. Since this is like summer by the beach, yakisoba would be nice.”"
+msgstr "“Doğru. Burası yazın deniz kenarı gibi olduğuna göre yakisoba güzel olurdu.”"
+
+#. ses: CTYEH02_SAK_01abe  (Sakura)
+#: 街・特別編-02.ks:1434
+msgctxt "page126.1"
+msgid "“Is that so?”"
+msgstr "“Öyle mi?”"
+
+#. ses: CTYEH02_SHI_01abf  (Shirou)
+#: 街・特別編-02.ks:1436
+msgctxt "page126.2"
+msgid "“Look, yakisoba is meant to be enjoyed at a beach house or festival booth, right? So why not look forward to it at the stands here?”"
+msgstr "“Baksana, yakisoba sahil kulübesinde ya da şenlik tezgahında yenecek bir şey, değil mi? O yüzden buradaki tezgahlarda neden dört gözle beklemeyelim?”"
+
+#. ses: CTYEH02_SAK_01ac0  (Sakura)
+#: 街・特別編-02.ks:1442
+msgctxt "page127.0"
+msgid "“It certainly isn't something you'd find at a fancy restaurant... It's odd, though, that assorted yakisoba is fine at Chinese restaurants.”"
+msgstr "“Gerçekten de lüks bir restoranda bulacağın türden bir şey değil... Gerçi tuhaf, Çin restoranlarında karışık yakisoba sorun olmuyor.”"
+
+#: 街・特別編-02.ks:1445
+msgctxt "page128.0"
+msgid "Somehow, our conversations always turn to cooking."
+msgstr "Nedense sohbetlerimiz hep yemek yapmaya dönüyor."
+
+#: 街・特別編-02.ks:1446
+msgctxt "page128.1"
+msgid "Well, I'm still a little unsteady on my feet after my earlier experience, but I guess we'll swim again after a lunch break."
+msgstr "Eh, az önce yaşadıklarımdan sonra ayaklarım hala biraz titriyor ama sanırım öğle molasından sonra yine yüzeceğiz."
+
+#. ses: CTYEH02_SAK_01ac1  (Sakura)
+#: 街・特別編-02.ks:1453
+msgctxt "page129.0"
+msgid "“Do you want to try the water slides after lunch, Senpai?”"
+msgstr "“Öğle yemeğinden sonra su kaydıraklarını denemek ister misin, Senpai?”"
+
+#. ses: CTYEH02_SHI_01ac2  (Shirou)
+#: 街・特別編-02.ks:1455
+msgctxt "page129.1"
+msgid "“That sounds great. All right, shall we play until we're all worn out?”"
+msgstr "“Harika olur. Pekala, bitkin düşene kadar eğlenelim mi?”"
+
+#. ses: CTYEH02_SAK_01ac3  (Sakura)
+#: 街・特別編-02.ks:1458
+msgctxt "page129.2"
+msgid "“Yes, then let's eat a lot to build up our stamina!”"
+msgstr "“Evet, o zaman dayanıklılığımız artsın diye bol bol yiyelim!”"
+
+#: 街・特別編-02.ks:1463
+msgctxt "page130.0"
+msgid "It looks like we'll be playing for a while yet."
+msgstr "Görünüşe göre daha bir süre eğleneceğiz."
+
+#: 街・特別編-02.ks:1464
+msgctxt "page130.1"
+msgid "The time Sakura and I have together is precious, so we'll enjoy ourselves to our hearts' content[line len=3]"
+msgstr "Sakura'yla geçirdiğim zaman kıymetli, o yüzden doya doya keyfini çıkaracağız[line len=3]"
+
+#. ses: CTYEH02_SAK_01ac4  (Sakura)
+#: 街・特別編-02.ks:1489
+msgctxt "page131.0"
+msgid "“Hahh, your shoulders look stiff, Senpai.”"
+msgstr "“Hahh, omuzların tutulmuş gibi, Senpai.”"
+
+#. ses: CTYEH02_SHI_01ac5  (Shirou)
+#: 街・特別編-02.ks:1491
+msgctxt "page131.1"
+msgid "“It's because the pool makes me move all the muscles I never use... ow ow ow.”"
+msgstr "“Havuz hiç kullanmadığım kasları çalıştırdığı için... ay ay ay.”"
+
+#: 街・特別編-02.ks:1495
+msgctxt "page132.0"
+msgid "In the end, we played our hearts out into the evening."
+msgstr "Sonunda akşama kadar canımız çıkana dek eğlendik."
+
+#: 街・特別編-02.ks:1497
+msgctxt "page132.1"
+msgid "While going down the water slide, fighting against the wave pool, and fixing Sakura's curious swimming style, we were soaked in the water all day."
+msgstr "Su kaydırağından kayarken, dalga havuzuyla boğuşurken, Sakura'nın o tuhaf yüzme stilini düzeltirken bütün gün suda sırılsıklamdık."
+
+#: 街・特別編-02.ks:1498
+msgctxt "page132.2"
+msgid "We swam until our fingertips were like prunes."
+msgstr "Parmak uçlarımız kuru erik gibi olana kadar yüzdük."
+
+#: 街・特別編-02.ks:1499
+msgctxt "page132.3"
+msgid "Eventually, by a silent agreement, both of us figured we should go back before sunset[line len=3]"
+msgstr "Sonunda sessiz bir anlaşmayla ikimiz de gün batmadan dönmemiz gerektiğini düşündük[line len=3]"
+
+#. ses: CTYEH02_SAK_01ac6  (Sakura)
+#: 街・特別編-02.ks:1505
+msgctxt "page133.0"
+msgid "“We should go practice at the pool more regularly, don't you think?”"
+msgstr "“Havuzda daha düzenli antrenman yapmalıyız, sence de öyle değil mi?”"
+
+#. ses: CTYEH02_SHI_01ac7  (Shirou)
+#: 街・特別編-02.ks:1507
+msgctxt "page133.1"
+msgid "“In that case it would be better to join a fitness club... Haah, but...”"
+msgstr "“O halde bir spor salonuna üye olmak daha iyi olurdu... Haah, ama...”"
+
+#: 街・特別編-02.ks:1509
+msgctxt "page133.2"
+msgid "I played with Sakura at Waku Waku Splash so we could return to those summer days once again."
+msgstr "O yaz günlerine bir kez daha dönebilmek için Sakura'yla Waku Waku Splash'ta eğlendim."
+
+#: 街・特別編-02.ks:1510
+msgctxt "page133.3"
+msgid "The confusion I felt during that kiss we shared underwater is now carved into my memory."
+msgstr "Su altında paylaştığımız o öpücükte hissettiğim şaşkınlık artık hafızama kazındı."
+
+#: 街・特別編-02.ks:1515
+msgctxt "page134.0"
+msgid "...After that, I wasn't so flustered at the sight of Sakura's swimsuit-clad figure."
+msgstr "...Ondan sonra Sakura'nın mayolu halini görünce o kadar elim ayağıma dolaşmadı."
+
+#: 街・特別編-02.ks:1516
+msgctxt "page134.1"
+msgid "If you compare it to what we did back then, it's no big deal."
+msgstr "O zaman yaptıklarımızla kıyaslayınca bu büyütülecek bir şey değil."
+
+#: 街・特別編-02.ks:1517
+msgctxt "page134.2"
+msgid "...If I think about it like that, that kiss was more like a good luck charm."
+msgstr "...Böyle düşününce o öpücük daha çok bir uğur tılsımı gibiydi."
+
+#. ses: CTYEH02_SAK_01ac8  (Sakura)
+#: 街・特別編-02.ks:1523
+msgctxt "page135.0"
+msgid "“If we go to the pool during the summer, don't you think the more tropical feeling would be fun?”"
+msgstr "“Yazın havuza gidersek o tropik hava daha eğlenceli olmaz mıydı sence?”"
+
+#. ses: CTYEH02_SHI_01ac9  (Shirou)
+#: 街・特別編-02.ks:1525
+msgctxt "page135.1"
+msgid "“Midsummer in October is already weird enough... I wonder what it would be like if we actually went during the summer.”"
+msgstr "“Ekimde yaz ortası zaten yeterince tuhaf... Gerçekten yazın gitsek nasıl olurdu acaba.”"
+
+#: 街・特別編-02.ks:1526
+msgctxt "page135.2"
+msgid "It would be more like, a tropical Hawaiian mood! But then again, there are more options during the actual summer."
+msgstr "Daha çok tropik bir Hawaii havası olurdu! Ama öte yandan gerçek yazda seçenek daha fazla."
+
+#. ses: CTYEH02_SHI_01aca  (Shirou)
+#: 街・特別編-02.ks:1530
+msgctxt "page136.0"
+msgid "“Next summer, I want to go to the beach.”"
+msgstr "“Gelecek yaz plaja gitmek istiyorum.”"
+
+#. ses: CTYEH02_SAK_01acb  (Sakura)
+#: 街・特別編-02.ks:1533
+msgctxt "page136.1"
+msgid "“Yeah, I think the ocean would certainly have much more space. And there might even be seawater baths and beach houses.”"
+msgstr "“Evet, bence denizde kesinlikle çok daha fazla yer olur. Deniz suyu banyoları ve sahil kulübeleri bile olabilir.”"
+
+#. ses: CTYEH02_SHI_01acc  (Shirou)
+#: 街・特別編-02.ks:1535
+msgctxt "page136.2"
+msgid "“And we could break open a watermelon on the sand, huh?”"
+msgstr "“Kumda karpuz da kırabiliriz, ha?”"
+
+#. ses: CTYEH02_SAK_01acd  (Sakura)
+#: 街・特別編-02.ks:1538
+msgctxt "page136.3"
+msgid "“Saber-san and Rider would probably get a little too serious about it, though.”"
+msgstr "“Gerçi Saber-san'la Rider herhalde işi biraz fazla ciddiye alır.”"
+
+#. ses: CTYEH02_SHI_01ace  (Shirou)
+#: 街・特別編-02.ks:1540
+msgctxt "page136.4"
+msgid "“Wouldn't it be even more so if Fuji-nee came along and whipped out her wooden sword?”"
+msgstr "“Fuji-nee de gelip tahta kılıcını çekerse daha da beter olmaz mı?”"
+
+#: 街・特別編-02.ks:1545
+msgctxt "page137.0"
+msgid "I imagine a bizarre scene of watermelon-breaking on the beach."
+msgstr "Plajda tuhaf bir karpuz kırma sahnesi hayal ediyorum."
+
+#: 街・特別編-02.ks:1546
+msgctxt "page137.1"
+msgid "Even if I prepared a dozen watermelons it would probably still become a contest."
+msgstr "On iki karpuz hazırlasam bile herhalde yine yarışmaya dönüşürdü."
+
+#: 街・特別編-02.ks:1547
+msgctxt "page137.2"
+msgid "We both break into grins as we imagine the same spectacle."
+msgstr "Aynı manzarayı hayal edince ikimiz de sırıtıyoruz."
+
+#. ses: CTYEH02_SAK_01acf  (Sakura)
+#: 街・特別編-02.ks:1553
+msgctxt "page138.0"
+msgid "“It would be so wonderful if we could all go together with Nee-san, Illya-san, and Mitsuzuri-senpai.”"
+msgstr "“Nee-san, Illya-san ve Mitsuzuri-senpai ile hep birlikte gidebilsek ne harika olurdu.”"
+
+#. ses: CTYEH02_SHI_01ad0  (Shirou)
+#: 街・特別編-02.ks:1555
+msgctxt "page138.1"
+msgid "“[line len=3]That would be nice, but I still wish that it could be just the two of us at the beach, like today.”"
+msgstr "“[line len=3]Güzel olurdu ama yine de bugünkü gibi plajda sadece ikimiz olalım isterdim.”"
+
+#: 街・特別編-02.ks:1557
+msgctxt "page138.2"
+msgid "Then, Sakura and I could once again share the same time we had together today."
+msgstr "O zaman Sakura'yla bugün birlikte geçirdiğimiz zamanı bir kez daha paylaşabilirdik."
+
+#: 街・特別編-02.ks:1558
+msgctxt "page138.3"
+msgid "Like, on the evening beach, the two of us could watch the sunset together[line len=3]"
+msgstr "Mesela akşam vakti sahilde ikimiz birlikte gün batımını izleyebilirdik[line len=3]"
+
+#. ses: CTYEH02_SAK_01ad1  (Sakura)
+#: 街・特別編-02.ks:1569
+msgctxt "page139.0"
+msgid "“......Senpai.”"
+msgstr "“......Senpai.”"
+
+#: 街・特別編-02.ks:1571
+msgctxt "page139.1"
+msgid "Sakura entwines her fingers with mine."
+msgstr "Sakura parmaklarını benimkilere doluyor."
+
+#: 街・特別編-02.ks:1572
+msgctxt "page139.2"
+msgid "The two water-soaked hands join up as if stuck together."
+msgstr "Suya doymuş iki el, birbirine yapışmış gibi kenetleniyor."
+
+#: 街・特別編-02.ks:1573
+msgctxt "page139.3"
+msgid "I feel her heartbeat throbbing through my palm."
+msgstr "Avucumdan kalp atışlarını hissediyorum."
+
+#. ses: CTYEH02_SAK_01ad2  (Sakura)
+#: 街・特別編-02.ks:1581
+msgctxt "page140.0"
+msgid "“Ah, look, it's the first evening star!”"
+msgstr "“Aa, bak, akşamın ilk yıldızı!”"
+
+#: 街・特別編-02.ks:1583
+msgctxt "page140.1"
+msgid "Sakura points to the western sky."
+msgstr "Sakura batı göğünü gösteriyor."
+
+#: 街・特別編-02.ks:1584
+msgctxt "page140.2"
+msgid "It's[line len=3]a star shining against the dark red sky."
+msgstr "Bu[line len=3]koyu kızıl gökte parlayan bir yıldız."
+
+#. ses: CTYEH02_SHI_01ad3  (Shirou)
+#: 街・特別編-02.ks:1587
+msgctxt "page140.3"
+msgid "“The evening star, huh?”"
+msgstr "“Akşam yıldızı, ha?”"
+
+#. ses: CTYEH02_SAK_01ad4  (Sakura)
+#: 街・特別編-02.ks:1592
+msgctxt "page141.0"
+msgid "“That's right, I'll look forward to searching for this first star at the beach with you, Senpai. [waitvoice time=9101][chgfg storage=桜私服07e(中) time=300 textoff=0]We'll definitely go, right?”"
+msgstr "“Aynen öyle, plajda bu ilk yıldızı seninle aramayı dört gözle bekleyeceğim, Senpai. [waitvoice time=9101][chgfg storage=桜私服07e(中) time=300 textoff=0]Kesin gideceğiz, değil mi?”"
+
+#: 街・特別編-02.ks:1594
+msgctxt "page141.1"
+msgid "\"Yep,\" I nod."
+msgstr "“Evet,” diyerek başımı sallıyorum."
+
+#: 街・特別編-02.ks:1595
+msgctxt "page141.2"
+msgid "I have no reason to refuse. I want the same thing, after all."
+msgstr "Reddetmek için hiçbir sebebim yok. Ne de olsa ben de aynı şeyi istiyorum."
+
+#. ses: CTYEH02_SHI_01ad5  (Shirou)
+#: 街・特別編-02.ks:1599
+msgctxt "page142.0"
+msgid "“Let's go home, Sakura. Saber and Rider are both waiting for us.”"
+msgstr "“Eve gidelim, Sakura. Saber ile Rider ikisi de bizi bekliyor.”"
+
+#. ses: CTYEH02_SAK_01ad6  (Sakura)
+#: 街・特別編-02.ks:1602
+msgctxt "page142.1"
+msgid "“Ah, we have to prepare dinner... [waitvoice time=3985][chgfg storage=桜私服02e(中) time=300 textoff=0]I wonder if they even managed to eat lunch.”"
+msgstr "“Ah, akşam yemeğini hazırlamamız lazım... [waitvoice time=3985][chgfg storage=桜私服02e(中) time=300 textoff=0]Acaba öğle yemeği yiyebildiler mi ki.”"
+
+#. ses: CTYEH02_SHI_01ad7  (Shirou)
+#: 街・特別編-02.ks:1604
+msgctxt "page142.2"
+msgid "“I have a hunch they only had yakisoba and frankfurters. Well, we'll soon hear it from them.”"
+msgstr "“İçimden bir ses sadece yakisoba ve sosis yediklerini söylüyor. Neyse, birazdan kendilerinden duyarız.”"
+
+#: 街・特別編-02.ks:1609
+msgctxt "page143.0"
+msgid "We start down the road home."
+msgstr "Eve giden yola koyuluyoruz."
+
+#: 街・特別編-02.ks:1610
+msgctxt "page143.1"
+msgid "All while holding hands the entire way."
+msgstr "Yol boyunca el ele."
+
+#. ses: CTYEH02_SHI_01ad8  (Shirou)
+#: 街・特別編-02.ks:1619
+msgctxt "page144.0"
+msgid "“We're back～”"
+msgstr "“Biz geldiiik～”"
+
+#. ses: CTYEH02_SAK_01ad9  (Sakura)
+#: 街・特別編-02.ks:1622
+msgctxt "page144.1"
+msgid "“Yes, we've returned～”"
+msgstr "“Evet, döndüüük～”"
+

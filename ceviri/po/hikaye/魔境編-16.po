@@ -1,0 +1,221 @@
+# Fate/hollow ataraxia - 魔境編-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: MAKYO16_SHI_04ea8  (Shirou)
+#: 魔境編-16.ks:5
+msgctxt "page0.0"
+msgid "“Hmmm... Since it's kind of a pain, I'll leave the choice up to you.”"
+msgstr "“Hmmm... Biraz zahmetli olduğundan seçimi sana bırakayım.”"
+
+#. ses: MAKYO16_TIG_04ea9  (Taiga)
+#: 魔境編-16.ks:8
+msgctxt "page0.1"
+msgid "“Ah, for real? What a good boy you are, showing such proper respect to your superiors. Onee-chan's so happy."
+msgstr "“Aa, sahi mi? Ne iyi çocuksun sen, büyüklerine gereken saygıyı gösteriyorsun. Onee-chan çok mutlu."
+
+#. ses: MAKYO16_TIG_04eaa  (Taiga)
+#: 魔境編-16.ks:11
+msgctxt "page0.2"
+msgid "Howeeeeever[line len=3]”"
+msgstr "Ama lakiiiin[line len=3]”"
+
+#. ses: MAKYO16_TIG_04eab  (Taiga)
+#: 魔境編-16.ks:25
+msgctxt "page1.0"
+msgid "“Don't leave such an important choice to a foooooe!”[rf]"
+msgstr "“Böyle önemli bir seçimi düşmaaaana bırakma!”[rf]"
+
+#. ses: MAKYO16_TIG_04eac  (Taiga)
+#: 魔境編-16.ks:38
+msgctxt "page2.0"
+msgid "“You rank amateur! Did you think you could get by the Quiz Ogre so easily?!"
+msgstr "“Seni çaylak! Yarışma Canavarı'nı bu kadar kolay atlatacağını mı sandın?!"
+
+#. ses: MAKYO16_TIG_04ead  (Taiga)
+#: 魔境編-16.ks:40
+msgctxt "page2.1"
+msgid "Fie! A weakling like you is only fit to taste the wrath of my Super High-Level Quiz!”"
+msgstr "Yuh! Senin gibi bir eziğe ancak Süper Üst Düzey Yarışmamın gazabını tatmak yakışır!”"
+
+#. ses: MAKYO16_TIG_04eae  (Taiga)
+#: 魔境編-16.ks:45
+msgctxt "page3.0"
+msgid "“Hehehe. Only those who achieve a perfect score shall be granted a lovely wallpaper featuring yours truly!”"
+msgstr "“Hehehe. Yalnızca tam puan alanlara yüce şahsımın yer aldığı şirin bir duvar kağıdı bahşedilecek!”"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:63
+msgctxt "page4.q0"
+msgid "When did Fate go on sale?"
+msgstr "Fate ne zaman satışa çıktı?"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:65
+msgctxt "page4.q1"
+msgid "August 30, 2003"
+msgstr "30 Ağustos 2003"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:66
+msgctxt "page4.q2"
+msgid "November 28, 2003"
+msgstr "28 Kasım 2003"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:67
+msgctxt "page4.q3"
+msgid "January 30, 2004"
+msgstr "30 Ocak 2004"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:71
+msgctxt "page4.q4"
+msgid "The Holy Grail in the original Fate story is the..."
+msgstr "Orijinal Fate hikayesindeki Kutsal Kase kaçıncıdır?"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:73
+msgctxt "page4.q5"
+msgid "777th"
+msgstr "777."
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:74
+msgctxt "page4.q6"
+msgid "726th"
+msgstr "726."
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:75
+msgctxt "page4.q7"
+msgid "783rd"
+msgstr "783."
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:79
+msgctxt "page4.q8"
+msgid "How much is Archer-san's fishing gear worth, all together?"
+msgstr "Archer-san'ın balık avı takımının toplam değeri ne kadar?"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:81
+msgctxt "page4.q9"
+msgid "200 000 plus tax"
+msgstr "200 000 artı vergi"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:82
+msgctxt "page4.q10"
+msgid "200 300 yen"
+msgstr "200 300 yen"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:83
+msgctxt "page4.q11"
+msgid "203 000 yen"
+msgstr "203 000 yen"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:87
+msgctxt "page4.q12"
+msgid "What do you think was Makidera-san's ancestors' occupation?"
+msgstr "Sence Makidera-san'ın atalarının mesleği neydi?"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:89
+msgctxt "page4.q13"
+msgid "Bandits"
+msgstr "Haydutluk"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:90
+msgctxt "page4.q14"
+msgid "Pirates"
+msgstr "Korsanlık"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:91
+msgctxt "page4.q15"
+msgid "Rebels"
+msgstr "İsyancılık"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:95
+msgctxt "page4.q16"
+msgid "What was the name of the Fire Dragon that was going to destroy the world with a card?"
+msgstr "Dünyayı bir kartla yok edecek olan Ateş Ejderhası'nın adı neydi?"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:97
+msgctxt "page4.q17"
+msgid "Goutsunashe"
+msgstr "Goutsunashe"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:98
+msgctxt "page4.q18"
+msgid "Libariteum"
+msgstr "Libariteum"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:99
+msgctxt "page4.q19"
+msgid "Payapaya"
+msgstr "Payapaya"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:103
+msgctxt "page4.q20"
+msgid "Which one of Saber's attributes is less than A? (Master: Tohsaka Rin)"
+msgstr "Saber'ın hangi özelliği A'dan düşüktür? (Efendi: Tohsaka Rin)"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:105
+msgctxt "page4.q21"
+msgid "STR"
+msgstr "STR"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:106
+msgctxt "page4.q22"
+msgid "AGI"
+msgstr "AGI"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:107
+msgctxt "page4.q23"
+msgid "LCK"
+msgstr "LCK"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:111
+msgctxt "page4.q24"
+msgid "What's the name of the river that runs through Fuyuki City?"
+msgstr "Fuyuki Şehri'nden geçen nehrin adı ne?"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:113
+msgctxt "page4.q25"
+msgid "Kinu River"
+msgstr "Kinu Nehri"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:114
+msgctxt "page4.q26"
+msgid "Rutou River"
+msgstr "Rutou Nehri"
+
+#. bilgi yarismasi
+#: 魔境編-16.ks:115
+msgctxt "page4.q27"
+msgid "Mion River"
+msgstr "Mion Nehri"
+

@@ -1,0 +1,64 @@
+﻿FATE/HOLLOW ATARAXIA — TÜRKÇE YAMA
+==================================
+Türkçe yama: efi
+
+Hikaye, menüler, arayüz, mini oyunlar ve oyun içi görseller Türkçedir.
+
+GEREKENLER
+----------
+Fate/hollow ataraxia ve üzerine kurulu İngilizce yama gerekir (oyun bu pakette yoktur).
+Kurulumla ilgili sorularınız ve yardım için Discord: efi_ii
+
+Oyun klasörünü tanımak için: içinde şu dosyalar bulunur
+    FateFD.exe (veya hollow-....exe), data.xp3, patch.xp3, patch_lang_english.xp3
+
+
+KOLAY KURULUM (önerilen)
+------------------------
+1. Zip dosyasını bir klasöre çıkarın (zip'in içinden doğrudan çalıştırmayın).
+2. Kurulum.exe'yi çalıştırın.
+3. Kurucu oyunu bilgisayarınızda kendisi arar ve listeye koyar.
+   Bulamazsa oyun klasörünü kurucu penceresine sürükleyip bırakın
+   ya da "Gözat..." ile seçin.
+4. "Türkçe Yamayı Kur" düğmesine basın.
+
+Windows "Windows bilgisayarınızı korudu" uyarısı verirse: "Ek bilgi" → "Yine de çalıştır".
+"Yazma izni yok" derse: Kurulum.exe'ye sağ tık → "Yönetici olarak çalıştır".
+
+
+ELLE KURULUM
+------------
+patch_lang_turkish.xp3 dosyasını oyun klasörüne (data.xp3'ün yanına) kopyalayın. Hepsi bu.
+
+
+OYUNU TÜRKÇE BAŞLATMA
+---------------------
+- Windows diliniz Türkçe ise oyun ilk açılışta Türkçe gelir.
+- Değilse: oyun penceresinin üstündeki menü çubuğundan  Language → Türkçe  seçin.
+- Dili ana menüdeyken değiştirmeniz önerilir.
+
+
+DISCORD
+-------
+Windows'ta Discord açıkken profilinizde oyunun hangi bölümünde olduğunuz görünür.
+İstemiyorsanız kurarken "Discord'da oyun durumunu göster" kutusunun işaretini kaldırın
+ya da oyun klasörüne discord_kapali.txt adlı boş bir dosya koyun.
+
+
+BİLİNMESİ GEREKENLER
+--------------------
+Yetişkinlere yönelik 5 sahne pakette yoktur; bu sahneler Türkçe değildir.
+Android kurulumu için Android klasöründeki ANDROID_KURULUM.txt dosyasını okuyun.
+Fate/stay night ile çalışmaz.
+
+
+KALDIRMA
+--------
+Kurulum.exe → "Yamayı Kaldır"  veya oyun klasöründen patch_lang_turkish.xp3 dosyasını silin.
+Kayıt dosyalarınız etkilenmez.
+
+
+ÜÇÜNCÜ TARAF
+------------
+Discord desteği krdiscordrpc eklentisiyle sağlanır (MIT lisansı):
+https://github.com/uyjulian/krdiscordrpc

@@ -1,0 +1,89 @@
+# Fate/hollow ataraxia - 花札-normalイリヤ1.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normalイリヤ1.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HIRI1_IRI_0402  (Illya)
+#: 花札-normalイリヤ1.ks:10
+msgctxt "page0.0"
+msgid "「\"Onsen\"?」"
+msgstr "「“Onsen” mi?」"
+
+#. ses: HIRI1_SER_0412  (Sella)
+#: 花札-normalイリヤ1.ks:13
+msgctxt "page0.1"
+msgid "「In other words, natural hot springs, Milady. In this country, it refers to those with a steady temperature of 25 degrees centigrade or more, as well as those with regulated minerals dissolved within their waters.」"
+msgstr "「Yani doğal kaplıca, küçük hanım. Bu ülkede sıcaklığı sürekli 25 derece ve üzerinde olan, ayrıca sularında belirli miktarda mineral çözünmüş olanlara denir.」"
+
+#. ses: HIRI1_IRI_0403  (Illya)
+#: 花札-normalイリヤ1.ks:16
+msgctxt "page0.2"
+msgid "「Hmm. So what's this all about?」"
+msgstr "「Hmm. Peki mesele ne?」"
+
+#. ses: HIRI1_RIZ_0410  (Leysritt)
+#: 花札-normalイリヤ1.ks:20
+msgctxt "page0.3"
+msgid "「Sella, sensitive to cold. Hot springs, fix it. Maybe.」"
+msgstr "「Sella, soğuğa hassas. Kaplıca, düzeltir. Belki.」"
+
+#. ses: HIRI1_SER_0414  (Sella)
+#: 花札-normalイリヤ1.ks:24
+msgctxt "page0.4"
+msgid "「My own condition is unimportant.[hfwaitvoice canskip=1][wait canskip=0 time=600][hffacechg chara=セラ face=楽 layer=1 time=200][hfsay storage=HIRI1_SER_0415 splitpart=2] However, we've just received this letter.」"
+msgstr "「Benim durumum önemsiz.[hfwaitvoice canskip=1][wait canskip=0 time=600][hffacechg chara=セラ face=楽 layer=1 time=200][hfsay storage=HIRI1_SER_0415 splitpart=2] Ancak az önce şu mektup elimize ulaştı.」"
+
+#. ses: HIRI1_IRI_0404  (Illya)
+#: 花札-normalイリヤ1.ks:27
+msgctxt "page0.5"
+msgid "「Read it and tell me what it says. If it sounds boring, just throw it in the garbage.」"
+msgstr "「Oku da ne dediğini söyle. Sıkıcıysa doğrudan çöpe at.」"
+
+#. ses: HIRI1_SER_0416  (Sella)
+#: 花札-normalイリヤ1.ks:30
+msgctxt "page0.6"
+msgid "「As you wish. In brief, it states that the first Master to reach the hot spring inn designated in this letter will receive a coupon good for a free night's stay there.」"
+msgstr "「Nasıl isterseniz. Kısaca, bu mektupta belirtilen kaplıca hanına ilk ulaşan Efendinin orada bir gecelik ücretsiz konaklama kuponu alacağı yazıyor.」"
+
+#. ses: HIRI1_IRI_0405  (Illya)
+#: 花札-normalイリヤ1.ks:33
+msgctxt "page0.7"
+msgid "「From who?」"
+msgstr "「Kimden?」"
+
+#. ses: HIRI1_SER_0417  (Sella)
+#: 花札-normalイリヤ1.ks:36
+msgctxt "page0.8"
+msgid "「The overseer of the Holy Grail War, Kotomine Kirei.」"
+msgstr "「Kutsal Kase Savaşı'nın gözetmeni Kotomine Kirei'den.」"
+
+#. ses: HIRI1_SER_0418  (Sella)
+#: 花札-normalイリヤ1.ks:40
+msgctxt "page1.0"
+msgid "「You may also wish to know that the coupons were originally won at random in a lottery by the King of Heroes[line len=2]」"
+msgstr "「Kuponların aslında Kahramanlar Kralı tarafından bir çekilişte tesadüfen kazanıldığını da bilmek isteyebilirsiniz[line len=2]」"
+
+#. ses: HIRI1_IRI_0407  (Illya)
+#: 花札-normalイリヤ1.ks:43
+msgctxt "page1.1"
+msgid "「Hmm...[hfwaitvoice canskip=1][hffacechg chara=イリヤ face=喜 layer=0 time=200][hfsay storage=HIRI1_IRI_0408 splitpart=2] If the other Masters come too, it should be fun. I'll go out and play with them to pass the time.」"
+msgstr "「Hmm...[hfwaitvoice canskip=1][hffacechg chara=イリヤ face=喜 layer=0 time=200][hfsay storage=HIRI1_IRI_0408 splitpart=2] Diğer Efendiler de gelirse eğlenceli olur. Gidip vakit geçirmek için onlarla oynayayım.」"
+
+#. ses: HIRI1_RIZ_0411  (Leysritt)
+#: 花札-normalイリヤ1.ks:47
+msgctxt "page1.2"
+msgid "「Please take care.」"
+msgstr "「Kendinize iyi bakın.」"
+
+#. ses: HIRI1_IRI_0409  (Illya)
+#: 花札-normalイリヤ1.ks:51
+msgctxt "page1.3"
+msgid "「Yeah. Okay, Berserker, let's go!」"
+msgstr "「Evet. Hadi Berserker, gidiyoruz!」"
+

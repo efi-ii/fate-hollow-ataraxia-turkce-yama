@@ -1,0 +1,480 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-18.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-18.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜マップ-18.ks:5
+msgctxt "page0.0"
+msgid "I'm at the door to Rider's room."
+msgstr "Rider'ın odasının kapısındayım."
+
+#. ses: EMIMP18_SHI_03fcc  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:8
+msgctxt "page0.1"
+msgid "I don't like this, but I have to ask Rider what she thinks."
+msgstr "Bu hiç hoşuma gitmiyor, ama Rider'ın ne düşündüğünü sormam lazım."
+
+#: 衛宮邸・夜マップ-18.ks:9
+msgctxt "page0.2"
+msgid "I couldn't ask in the morning since the opportunity didn't present itself. It should be a little easier to get a serious face-to-face conversation flowing at this hour."
+msgstr "Sabah fırsat çıkmadığı için soramamıştım. Bu saatte yüz yüze ciddi bir konuşma açmak biraz daha kolay olmalı."
+
+#. ses: EMIMP18_SHI_03fcd  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:13
+msgctxt "page1.0"
+msgid "“Hey, Rider, there's something I want to ask...”"
+msgstr "“Hey, Rider, sana sormak istediğim bir şey var...”"
+
+#: 衛宮邸・夜マップ-18.ks:16
+msgctxt "page1.1"
+msgid "I speak out as I slide the door open."
+msgstr "Kapıyı kaydırarak açarken sesleniyorum."
+
+#: 衛宮邸・夜マップ-18.ks:17
+msgctxt "page1.2"
+msgid "We'll chat for a bit, then, depending on how it goes, I'll try asking about her real intentions."
+msgstr "Biraz sohbet edeceğiz, sonra gidişata göre asıl niyetini sormayı deneyeceğim."
+
+#. ses: EMIMP18_RAD_03fce  (Rider)
+#: 衛宮邸・夜マップ-18.ks:24
+msgctxt "page2.0"
+msgid "“I see.[waitvoice time=1548][wait canskip=0 time=600][movefg textoff=0 opacity=255 pos=rc time=1300 accel=0 storage=ライダー私服02a(近)] To be honest, anything is fine with me as long as no harm comes to Sakura. Even if that means the Holy Grail War takes on its full course and destroys the whole town in the process.”"
+msgstr "“Anlıyorum.[waitvoice time=1548][wait canskip=0 time=600][movefg textoff=0 opacity=255 pos=rc time=1300 accel=0 storage=ライダー私服02a(近)] Açıkçası Sakura'ya zarar gelmediği sürece benim için her şey olur. Bu, Kutsal Kase Savaşı'nın sonuna kadar sürüp bu uğurda bütün kasabayı yok etmesi demek olsa bile.”"
+
+#: 衛宮邸・夜マップ-18.ks:29
+msgctxt "page3.0"
+msgid "[line len=3]So..."
+msgstr "[line len=3]Demek..."
+
+#: 衛宮邸・夜マップ-18.ks:32
+msgctxt "page3.1"
+msgid "Not having Sakura around turned out to be a plus. She speaks her mind calmly and with no reservations."
+msgstr "Sakura'nın yanımızda olmaması iyi olmuş. Sakin sakin, hiç çekinmeden aklındakini söylüyor."
+
+#: 衛宮邸・夜マップ-18.ks:33
+msgctxt "page3.2"
+msgid "On a second thought, that's definitely a minus. The intensity of her reply sends shivers down my spine."
+msgstr "Bir daha düşününce, bu kesinlikle kötü olmuş. Cevabının sertliği sırtımdan ürperti geçiriyor."
+
+#. ses: EMIMP18_SHI_03fcf  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:37
+msgctxt "page4.0"
+msgid "“...I see. Um, so, there's no way Sakura would ever want to fight, but if she did, then you're saying you'd be prepared to go into battle, right?”"
+msgstr "“...Anlıyorum. Şey, yani Sakura'nın savaşmak istemesinin imkanı yok, ama isterse savaşa girmeye hazır olduğunu söylüyorsun, öyle mi?”"
+
+#. ses: EMIMP18_RAD_03fd0  (Rider)
+#: 衛宮邸・夜マップ-18.ks:42
+msgctxt "page5.0"
+msgid "“If Sakura wants to win, then that's how it will be."
+msgstr "“Sakura kazanmak isterse öyle olur."
+
+#. ses: EMIMP18_RAD_03fd1  (Rider)
+#: 衛宮邸・夜マップ-18.ks:44
+msgctxt "page5.1"
+msgid "I would do everything I could to win the Holy Grail War. Just as the school was dyed blood-red, I am prepared to make an even bigger Blood Fort that would put Caster to shame."
+msgstr "Kutsal Kase Savaşı'nı kazanmak için elimden gelen her şeyi yaparım. Okul nasıl kan kırmızısına boyandıysa, Caster'ı utandıracak kadar daha büyük bir Bloodfort kurmaya da hazırım."
+
+#. ses: EMIMP18_RAD_03fd2  (Rider)
+#: 衛宮邸・夜マップ-18.ks:46
+msgctxt "page5.2"
+msgid "Should you stand in the way, no exception will be made for you either, Shirou.”"
+msgstr "Önüme çıkarsanız size de istisna tanınmayacak, Shirou.”"
+
+#. ses: EMIMP18_SHI_03fd3  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:51
+msgctxt "page6.0"
+msgid "...This is problematic. If, although it's a really big if, by a stroke of really bad luck Sakura decides to make such a decision, I can't tell Rider that I won't go against her. Painful as it is..."
+msgstr "...Bu sorunlu. Eğer, gerçi çok büyük bir eğer, ama kötü bir talih sonucu Sakura böyle bir karar verirse, Rider'a ona karşı çıkmayacağımı söyleyemem. Ne kadar acı olsa da..."
+
+#: 衛宮邸・夜マップ-18.ks:52
+msgctxt "page6.1"
+msgid "If Sakura were to lose her way, then I will have no choice but to resist."
+msgstr "Sakura yolunu kaybederse direnmekten başka çarem kalmaz."
+
+#: 衛宮邸・夜マップ-18.ks:53
+msgctxt "page6.2"
+msgid "Rider knows this full well, so she didn't ask me to ally with Sakura."
+msgstr "Rider bunu gayet iyi biliyor, o yüzden benden Sakura'yla ittifak kurmamı istemedi."
+
+#. ses: EMIMP18_SHI_03fd4  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:57
+msgctxt "page7.0"
+msgid "“Alright, theories aside."
+msgstr "“Tamam, teoriler bir yana."
+
+#. ses: EMIMP18_SHI_03fd5  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:59
+msgctxt "page7.1"
+msgid "It sure is a surprise. I thought of you as a much more passive character than this.”"
+msgstr "Gerçekten şaşırtıcı. Seni bundan çok daha pasif bir karakter sanıyordum.”"
+
+#: 衛宮邸・夜マップ-18.ks:61
+msgctxt "page7.2"
+msgid "I did not expect to hear that she would sacrifice the whole town's population."
+msgstr "Bütün kasabanın nüfusunu feda edeceğini duymayı beklemiyordum."
+
+#: 衛宮邸・夜マップ-18.ks:62
+msgctxt "page7.3"
+msgid "The image of Rider that I got over the last six months is that of a woman who has many interests, but simply doesn't act on most of them."
+msgstr "Son altı ayda Rider hakkında edindiğim izlenim, pek çok şeye ilgi duyan ama çoğunu hayata geçirmeyen bir kadındı."
+
+#. ses: EMIMP18_RAD_03fd6  (Rider)
+#: 衛宮邸・夜マップ-18.ks:68
+msgctxt "page8.0"
+msgid "“Yes, I believe your analysis is correct. I am not used to acting on my own, after all."
+msgstr "“Evet, analiziniz doğru sanırım. Sonuçta kendi başıma hareket etmeye alışık değilim."
+
+#. ses: EMIMP18_RAD_03fd7  (Rider)
+#: 衛宮邸・夜マップ-18.ks:70
+msgctxt "page8.1"
+msgid "But, if a chance were to arrive, it would be a different story. If I have to fight, I will fight with all I have."
+msgstr "Ama bir fırsat çıkarsa iş değişir. Savaşmam gerekirse bütün gücümle savaşırım."
+
+#. ses: EMIMP18_RAD_03fd8  (Rider)
+#: 衛宮邸・夜マップ-18.ks:73
+msgctxt "page8.2"
+msgid "When it is time to kill, I will kill. No mercy. No pity. So that the opponent cannot rise a second time, so that he cannot ever think of challenging me again.”"
+msgstr "Öldürme vakti geldiğinde öldürürüm. Ne merhamet ne acıma. Rakip bir daha ayağa kalkamasın, bana meydan okumayı aklının ucundan bile geçiremesin diye.”"
+
+#. ses: EMIMP18_SHI_03fd9  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:79
+msgctxt "page9.0"
+msgid "“[line len=3]Rider.”"
+msgstr "“[line len=3]Rider.”"
+
+#: 衛宮邸・夜マップ-18.ks:82
+msgctxt "page9.1"
+msgid "...It feels as if my body is about to literally freeze up."
+msgstr "...Sanki bedenim sahiden donup kalacakmış gibi."
+
+#: 衛宮邸・夜マップ-18.ks:83
+msgctxt "page9.2"
+msgid "Her Mystic Eyes behind her glasses, though suppressed, paralyze my extremities."
+msgstr "Gözlüğünün ardındaki Mistik Gözleri, bastırılmış olsa da kollarımı bacaklarımı felç ediyor."
+
+#. ses: EMIMP18_SHI_03fda  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:87
+msgctxt "page10.0"
+msgid "“...But that's only when someone picks a fight with you, right?"
+msgstr "“...Ama bu yalnızca biri sana sataştığında, değil mi?"
+
+#. ses: EMIMP18_SHI_03fdb  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:89
+msgctxt "page10.1"
+msgid "No, even if Sakura were to fight, she wouldn't allow something like that. Am I wrong?”"
+msgstr "Yok, Sakura savaşacak olsa bile böyle bir şeye izin vermezdi. Yanılıyor muyum?”"
+
+#. ses: EMIMP18_RAD_03fdc  (Rider)
+#: 衛宮邸・夜マップ-18.ks:94
+msgctxt "page11.0"
+msgid "“...That is right. But, Sakura's and my methods are fundamentally different. Saber said it as well. When the time comes, I will be willing to do anything."
+msgstr "“...Doğru. Ama Sakura'nın yöntemleriyle benimkiler temelde farklı. Saber de söylemişti. Vakti geldiğinde her şeyi yapmaya razı olurum."
+
+#. ses: EMIMP18_RAD_03fdd  (Rider)
+#: 衛宮邸・夜マップ-18.ks:96
+msgctxt "page11.1"
+msgid "I do not deny it. I do not have a noble soul like Saber does. If I had to fight, my own personality will change and kill anyone around me to my heart's content.”"
+msgstr "İnkar etmiyorum. Saber gibi asil bir ruhum yok. Savaşmak zorunda kalırsam kişiliğim değişir ve etrafımdaki herkesi canımın istediği kadar öldürürüm.”"
+
+#: 衛宮邸・夜マップ-18.ks:101
+msgctxt "page12.0"
+msgid "...I get an unpleasant feeling of deja vu."
+msgstr "...İçime tatsız bir déjà vu hissi çöküyor."
+
+#: 衛宮邸・夜マップ-18.ks:102
+msgctxt "page12.1"
+msgid "Rider's self-deprecating reply..."
+msgstr "Rider'ın kendini küçümseyen cevabı..."
+
+#: 衛宮邸・夜マップ-18.ks:108
+msgctxt "page12.2"
+msgid "Blends together with an ominous image."
+msgstr "Uğursuz bir görüntüyle birbirine karışıyor."
+
+#. ses: EMIMP18_SHI_03fde  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:112
+msgctxt "page13.0"
+msgid "“No[line len=3][waitvoice time=1397][shock vmax=20 time=300 count=-3]that won't happen, Rider."
+msgstr "“Hayır[line len=3][waitvoice time=1397][shock vmax=20 time=300 count=-3]öyle bir şey olmayacak, Rider."
+
+#. ses: EMIMP18_SHI_03fdf  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:114
+msgctxt "page13.1"
+msgid "Haven't we been living together for half a year under the same roof? Whether you like it or not, I have an idea of what kind of a person you are. Like hell I'd[line len=3]I won't let you say you're the same as them.”"
+msgstr "Altı aydır aynı çatı altında yaşamıyor muyuz? Beğen ya da beğenme, nasıl biri olduğuna dair bir fikrim var. Hayatta[line len=3]onlarla aynı olduğunu söylemene izin vermem.”"
+
+#: 衛宮邸・夜マップ-18.ks:117
+msgctxt "page13.2"
+msgid "It's because of my dizziness."
+msgstr "Başım döndüğü için oldu."
+
+#: 衛宮邸・夜マップ-18.ks:118
+msgctxt "page13.3"
+msgid "Like an idiot, I let my feelings flare up in a way that's very unlike \"me\"."
+msgstr "Aptal gibi, hiç “bana” göre olmayan bir şekilde duygularımın alevlenmesine izin verdim."
+
+#. ses: EMIMP18_RAD_03fe0  (Rider)
+#: 衛宮邸・夜マップ-18.ks:124
+msgctxt "page14.0"
+msgid "“...Shirou. This is a good chance. I will give you a piece of advice."
+msgstr "“...Shirou. Bu iyi bir fırsat. Size bir öğüt vereceğim."
+
+#. ses: EMIMP18_RAD_03fe1  (Rider)
+#: 衛宮邸・夜マップ-18.ks:126
+msgctxt "page14.1"
+msgid "I am a monster. Just like in the tales you have heard, I am an evil being that is feared by humans."
+msgstr "Ben bir canavarım. Tıpkı duyduğunuz masallardaki gibi, insanların korktuğu kötü bir varlığım."
+
+#. ses: EMIMP18_RAD_03fe2  (Rider)
+#: 衛宮邸・夜マップ-18.ks:128
+msgctxt "page14.2"
+msgid "These hands have been tainted by blood. I have been challenged by many brave warriors, yet I have devoured every single one of them."
+msgstr "Bu eller kana bulandı. Nice cesur savaşçı bana meydan okudu, ama ben her birini yuttum."
+
+#. ses: EMIMP18_RAD_03fe3  (Rider)
+#: 衛宮邸・夜マップ-18.ks:130
+msgctxt "page14.3"
+msgid "Although I may have the form of a human as you see me now, no one can deny that fundamental truth.”"
+msgstr "Şu an gördüğünüz gibi insan biçiminde olsam da bu temel gerçeği kimse inkar edemez.”"
+
+#. ses: EMIMP18_SHI_03fe4  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:136
+msgctxt "page15.0"
+msgid "“...I know the myth of Medusa."
+msgstr "“...Medusa efsanesini biliyorum."
+
+#. ses: EMIMP18_SHI_03fe5  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:138
+msgctxt "page15.1"
+msgid "But those were all intruders in the first place. You were always on the side receiving the attacks.”"
+msgstr "Ama onların hepsi zaten davetsiz misafirlerdi. Saldırıya uğrayan taraf her zaman sendin.”"
+
+#: 衛宮邸・夜マップ-18.ks:139
+msgctxt "page15.2"
+msgid "It wasn't Rider's fault that she was turned into an ugly monster or that she was hunted by humans."
+msgstr "Çirkin bir canavara dönüştürülmesi de, insanlar tarafından avlanması da Rider'ın suçu değildi."
+
+#: 衛宮邸・夜マップ-18.ks:140
+msgctxt "page15.3"
+msgid "The female monster by the name of Medusa has always been a victim in the end."
+msgstr "Medusa adındaki dişi canavar sonunda hep kurban olmuştur."
+
+#. ses: EMIMP18_SHI_03fe6  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:146
+msgctxt "page16.0"
+msgid "“...And as proof of that, the Rider that I know doesn't attack anyone. You care for Sakura, and you watch out for the rest of us, too. You really are a good person.”"
+msgstr "“...Bunun kanıtı da benim tanıdığım Rider'ın kimseye saldırmaması. Sakura'ya değer veriyorsun, geri kalanımızı da kolluyorsun. Sen gerçekten iyi birisin.”"
+
+#. ses: EMIMP18_RAD_03fe7  (Rider)
+#: 衛宮邸・夜マップ-18.ks:150
+msgctxt "page17.0"
+msgid "“...That is because I am the Heroic Spirit of Medusa."
+msgstr "“...Bunun sebebi benim Medusa'nın Kahraman Ruhu olmam."
+
+#. ses: EMIMP18_RAD_03fe8  (Rider)
+#: 衛宮邸・夜マップ-18.ks:152
+msgctxt "page17.1"
+msgid "Servants, no, Heroic Spirits are summoned in the form they had at their peak as a hero. This current me is actually nothing more than the monster that was called Medusa, at the time when it still took human form.”"
+msgstr "Hizmetkarlar, daha doğrusu Kahraman Ruhlar, kahraman olarak zirvede oldukları halleriyle çağrılır. Şu anki ben aslında, Medusa denen canavarın henüz insan biçimindeyken olduğu halinden başka bir şey değil.”"
+
+#. ses: EMIMP18_RAD_03fe9  (Rider)
+#: 衛宮邸・夜マップ-18.ks:157
+msgctxt "page18.0"
+msgid "“...But, since I am Medusa, there is a side of me that turns into a monster."
+msgstr "“...Ama ben Medusa olduğuma göre, canavara dönüşen bir yanım da var."
+
+#. ses: EMIMP18_RAD_03fea  (Rider)
+#: 衛宮邸・夜マップ-18.ks:159
+msgctxt "page18.1"
+msgid "I am not a human as you imagine it."
+msgstr "Ben sizin hayal ettiğiniz gibi bir insan değilim."
+
+#. ses: EMIMP18_RAD_03feb  (Rider)
+#: 衛宮邸・夜マップ-18.ks:161
+msgctxt "page18.2"
+msgid "I am truly the definition of a monster, a being who is endlessly monstrous, endlessly expanding... an inherently evil being, as far as humans are concerned.”"
+msgstr "Ben canavar kelimesinin ta tanımıyım; sonsuzca canavarlaşan, sonsuzca büyüyen bir varlık... insanlar açısından özünde kötü bir varlık.”"
+
+#. ses: EMIMP18_SHI_03fec  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:165
+msgctxt "page19.0"
+msgid "“......gh.”"
+msgstr "“......gh.”"
+
+#: 衛宮邸・夜マップ-18.ks:166
+msgctxt "page19.1"
+msgid "...Even I've thought about it before."
+msgstr "...Bunu daha önce ben de düşünmüştüm."
+
+#: 衛宮邸・夜マップ-18.ks:167
+msgctxt "page19.2"
+msgid "The difference between the female monster in Greek mythology and Rider's present form."
+msgstr "Yunan mitolojisindeki dişi canavarla Rider'ın şimdiki hali arasındaki fark."
+
+#: 衛宮邸・夜マップ-18.ks:169
+msgctxt "page19.3"
+msgid "I simply assumed that the myth was wrong."
+msgstr "Efsanenin yanlış olduğunu öylece varsaymıştım."
+
+#: 衛宮邸・夜マップ-18.ks:170
+msgctxt "page19.4"
+msgid "But[line len=3]such naive thoughts are no consolation in the face of this curse."
+msgstr "Ama[line len=3]bu tür saf düşünceler bu lanet karşısında hiçbir teselli değil."
+
+#. ses: EMIMP18_RAD_03fed  (Rider)
+#: 衛宮邸・夜マップ-18.ks:178
+msgctxt "page20.0"
+msgid "“I have killed. I have changed ever more with each death."
+msgstr "“Öldürdüm. Her ölümle biraz daha değiştim."
+
+#. ses: EMIMP18_RAD_03fee  (Rider)
+#: 衛宮邸・夜マップ-18.ks:180
+msgctxt "page20.1"
+msgid "As my name became more famous, the number of humans who came to challenge me increased with it."
+msgstr "Adım ün kazandıkça bana meydan okumaya gelen insanların sayısı da arttı."
+
+#. ses: EMIMP18_RAD_03fef  (Rider)
+#: 衛宮邸・夜マップ-18.ks:182
+msgctxt "page20.2"
+msgid "Humans, demons and heroes all coexist. Humans cannot win against demons. No matter how many thousands of soldiers are sent, humans just cannot go against monsters. This fundamental law protected me, and I fortified my self as a monster.”"
+msgstr "İnsanlar, iblisler ve kahramanlar bir arada var olur. İnsanlar iblisleri yenemez. Kaç bin asker gönderilirse gönderilsin, insanlar canavarlara karşı koyamaz. Bu temel yasa beni korudu, ben de benliğimi bir canavar olarak pekiştirdim.”"
+
+#: 衛宮邸・夜マップ-18.ks:188
+msgctxt "page21.0"
+msgid "The food chain between humans, demons and heroes."
+msgstr "İnsanlar, iblisler ve kahramanlar arasındaki besin zinciri."
+
+#: 衛宮邸・夜マップ-18.ks:190
+msgctxt "page21.1"
+msgid "Humans cannot win against demons, demons are defeated by heroes, and heroes are regulated by humans."
+msgstr "İnsanlar iblisleri yenemez, iblisler kahramanlara yenilir, kahramanları da insanlar dizginler."
+
+#: 衛宮邸・夜マップ-18.ks:191
+msgctxt "page21.2"
+msgid "Thanks to that rule, the now-transformed monster Medusa endlessly murdered humans to grow stronger, only to be sacrificed to one lone hero[line len=3]"
+msgstr "Bu kural sayesinde artık dönüşmüş canavar Medusa güçlenmek için durmadan insan öldürdü, sonunda da tek bir kahramana kurban gitti[line len=3]"
+
+#. ses: EMIMP18_RAD_03ff0  (Rider)
+#: 衛宮邸・夜マップ-18.ks:196
+msgctxt "page22.0"
+msgid "“[line len=3]That is what I am, Shirou. You do not know what my original self looked like."
+msgstr "“[line len=3]Ben buyum, Shirou. Asıl benliğimin neye benzediğini bilmiyorsunuz."
+
+#. ses: EMIMP18_RAD_03ff1  (Rider)
+#: 衛宮邸・夜マップ-18.ks:198
+msgctxt "page22.1"
+msgid "You cannot imagine how many warriors this \"self,\" secluded in its temple, devoured over so many years and what it matured into."
+msgstr "Tapınağına kapanmış bu “benliğin” onca yıl boyunca kaç savaşçı yuttuğunu ve neye dönüştüğünü hayal edemezsiniz."
+
+#. ses: EMIMP18_RAD_03ff2  (Rider)
+#: 衛宮邸・夜マップ-18.ks:201
+msgctxt "page22.2"
+msgid "...Even for me, it is impossible to comprehend just what sort of a monster I could become.”"
+msgstr "...Nasıl bir canavara dönüşebileceğimi benim bile kavramam imkansız.”"
+
+#: 衛宮邸・夜マップ-18.ks:204
+msgctxt "page23.0"
+msgid "No matter how much I try to overlook it, her real self is that of a monster, Rider explains matter-of-factly."
+msgstr "Ne kadar görmezden gelmeye çalışsam da asıl benliğinin bir canavar olduğunu Rider düpedüz anlatıyor."
+
+#: 衛宮邸・夜マップ-18.ks:205
+msgctxt "page23.1"
+msgid "I have neither the right nor power to deny that."
+msgstr "Bunu inkar etmeye ne hakkım var ne de gücüm."
+
+#. ses: EMIMP18_SHI_03ff3  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:209
+msgctxt "page24.0"
+msgid "“...Why... are you saying this now?"
+msgstr "“...Neden... şimdi bunu söylüyorsun?"
+
+#. ses: EMIMP18_SHI_03ff4  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:211
+msgctxt "page24.1"
+msgid "I've never looked at you in that light, and that's not going to change."
+msgstr "Sana hiç o gözle bakmadım, bu da değişmeyecek."
+
+#. ses: EMIMP18_SHI_03ff5  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:213
+msgctxt "page24.2"
+msgid "Just like with Saber, I[line len=3]”"
+msgstr "Tıpkı Saber'da olduğu gibi, ben[line len=3]”"
+
+#: 衛宮邸・夜マップ-18.ks:216
+msgctxt "page24.3"
+msgid "I thought I'd tell her not to fight needlessly from now on[line len=3]hearing the confession it lead to, I fully regret it."
+msgstr "Ona bundan sonra boş yere savaşmamasını söyleyeyim demiştim[line len=3]ama bunun yol açtığı itirafı duyunca fazlasıyla pişmanım."
+
+#. ses: EMIMP18_SHI_03ff6  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:224
+msgctxt "page25.0"
+msgid "“...It's pathetic, but all I can say is, \"Don't do it.\"”"
+msgstr "“...Acınası ama söyleyebildiğim tek şey “Yapma” oluyor.”"
+
+#. ses: EMIMP18_RAD_03ff7  (Rider)
+#: 衛宮邸・夜マップ-18.ks:227
+msgctxt "page25.1"
+msgid "“No, I am partly to blame for being unkind. I wanted to tell you this and make you feel uncomfortable.”"
+msgstr "“Hayır, nezaketsiz davranmakta benim de payım var. Bunu söyleyip sizi rahatsız etmek istedim.”"
+
+#. ses: EMIMP18_RAD_03ff8  (Rider)
+#: 衛宮邸・夜マップ-18.ks:232
+msgctxt "page26.0"
+msgid "“But I am satisfied with this. The misconceptions you had of me all this time have made me happy and troubled at the same time."
+msgstr "“Ama bu halden memnunum. Bunca zamandır hakkımda beslediğiniz yanlış düşünceler beni hem mutlu etti hem de tedirgin."
+
+#. ses: EMIMP18_RAD_03ff9  (Rider)
+#: 衛宮邸・夜マップ-18.ks:234
+msgctxt "page26.1"
+msgid "Thus, just in case, I wanted you to know the whole truth.”"
+msgstr "Bu yüzden, ne olur ne olmaz diye, bütün gerçeği bilmenizi istedim.”"
+
+#: 衛宮邸・夜マップ-18.ks:238
+msgctxt "page27.0"
+msgid "I no longer sense the dark shadow that had lingered up until now."
+msgstr "Şu ana kadar üstümüzde asılı kalan o karanlık gölgeyi artık hissetmiyorum."
+
+#: 衛宮邸・夜マップ-18.ks:239
+msgctxt "page27.1"
+msgid "Rider, back to her usual self, quickly bows her head."
+msgstr "Her zamanki haline dönen Rider hızlıca başını eğiyor."
+
+#. ses: EMIMP18_RAD_03ffa  (Rider)
+#: 衛宮邸・夜マップ-18.ks:245
+msgctxt "page28.0"
+msgid "“I am sorry to have made you worry, but please do not forget, Shirou. I will become a monster that eats humans when the time arises.”"
+msgstr "“Sizi endişelendirdiğim için üzgünüm, ama lütfen unutmayın, Shirou. Vakti geldiğinde insan yiyen bir canavara dönüşeceğim.”"
+
+#: 衛宮邸・夜マップ-18.ks:247
+msgctxt "page28.1"
+msgid "In her voice, I can sense a faint, pleading tone."
+msgstr "Sesinde hafif, yalvaran bir ton seziyorum."
+
+#. ses: EMIMP18_SHI_03ffb  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:249
+msgctxt "page28.2"
+msgid "“[line len=3]Okay. If that time comes, I'll strengthen my resolve, too."
+msgstr "“[line len=3]Peki. O vakit gelirse ben de kararlılığımı bileyeceğim."
+
+#. ses: EMIMP18_SHI_03ffc  (Shirou)
+#: 衛宮邸・夜マップ-18.ks:251
+msgctxt "page28.3"
+msgid "But that's entirely hypothetical. As long as Sakura is your Master, \"that time\" is never going to come.”"
+msgstr "Ama bu tamamen varsayım. Efendin Sakura olduğu sürece “o vakit” hiç gelmeyecek.”"
+
+#: 衛宮邸・夜マップ-18.ks:257
+msgctxt "page29.0"
+msgid "I wonder how much of her feelings I understood."
+msgstr "Duygularının ne kadarını anladım acaba?"
+
+#: 衛宮邸・夜マップ-18.ks:258
+msgctxt "page29.1"
+msgid "At the very least, I look her straight in the eye, and leave the room."
+msgstr "En azından gözlerinin içine bakıyorum ve odadan çıkıyorum."
+

@@ -1,0 +1,125 @@
+# Fate/hollow ataraxia - 花札-normal士郎3.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal士郎3.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HSHI3_IRI_1071  (Illya)
+#: 花札-normal士郎3.ks:11
+msgctxt "page0.0"
+msgid "「Fouuund yooouuu, Shirou♪」"
+msgstr "「Seniii bulduuum, Shirou♪」"
+
+#. ses: HSHI3_SHI_1085  (Shirou)
+#: 花札-normal士郎3.ks:14
+msgctxt "page0.1"
+msgid "「Oh, Illya? Fancy meeting you here[line len=2][hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=士郎 face=哀 time=200][hfsay storage=HSHI3_SHI_1086 splitpart=2]Wait, you brought Berserker along? It's the middle of the day, this is no time for a battle.」"
+msgstr "「Ha, Illya? Seninle burada karşılaşmak ne hoş[line len=2][hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=士郎 face=哀 time=200][hfsay storage=HSHI3_SHI_1086 splitpart=2]Dur, Berserker'ı da mı getirdin? Güpegündüz, savaşın sırası değil.」"
+
+#. ses: HSHI3_IRI_1072  (Illya)
+#: 花札-normal士郎3.ks:19
+msgctxt "page0.2"
+msgid "「It's okay, Shirou. There's no need to kill the other Masters anymore.」"
+msgstr "「Sorun yok, Shirou. Artık diğer Efendileri öldürmeye gerek yok.」"
+
+#. ses: HSHI3_SHI_1087  (Shirou)
+#: 花札-normal士郎3.ks:23
+msgctxt "page0.3"
+msgid "「Y-Yeah, that's absolutely right. So then, what's Berserker doing here?」"
+msgstr "「E-Evet, kesinlikle doğru. Peki o zaman Berserker'ın burada ne işi var?」"
+
+#. ses: HSHI3_IRI_1073  (Illya)
+#: 花札-normal士郎3.ks:27
+msgctxt "page0.4"
+msgid "「All the better to catch you with, Shirou!」"
+msgstr "「Seni daha kolay yakalayayım diye, Shirou!」"
+
+#. ses: HSHI3_SHI_1089  (Shirou)
+#: 花札-normal士郎3.ks:30
+msgctxt "page0.5"
+msgid "「To catch me, huh...? [hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=士郎 face=哀 time=200][hfchance layer=1][hfsay storage=HSHI3_SHI_1090 splitpart=2]Wha[line len=2]」"
+msgstr "「Beni yakalamak, ha...? [hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=士郎 face=哀 time=200][hfchance layer=1][hfsay storage=HSHI3_SHI_1090 splitpart=2]Ne[line len=2]」"
+
+#. ses: HSHI3_SAV_1080  (Saber)
+#: 花札-normal士郎3.ks:34
+msgctxt "page0.6"
+msgid "「Just what do you mean by that, Illyasviel?」"
+msgstr "「Bununla tam olarak ne demek istiyorsun, Illyasviel?」"
+
+#. ses: HSHI3_IRI_1074  (Illya)
+#: 花札-normal士郎3.ks:37
+msgctxt "page0.7"
+msgid "「Fufufu, Shirou and I will continue on to the Valhalla Hot Spring!」"
+msgstr "「Fufufu, Shirou'yla ben Valhalla Kaplıcası'na devam edeceğiz!」"
+
+#. ses: HSHI3_SHI_1091  (Shirou)
+#: 花札-normal士郎3.ks:40
+msgctxt "page0.8"
+msgid "「...That name makes it sound like it's the hot spring closest to heaven, or something.」"
+msgstr "「...O isim, cennete en yakın kaplıcaymış falan gibi duruyor.」"
+
+#. ses: HSHI3_IRI_1075  (Illya)
+#: 花札-normal士郎3.ks:43
+msgctxt "page0.9"
+msgid "「Yeah. When I went there last time with Taiga, they felt so good that things ended up getting really out of hand.」"
+msgstr "「Evet. Geçen sefer Taiga'yla gittiğimde o kadar iyi gelmişti ki işler iyice çığırından çıkmıştı.」"
+
+#. ses: HSHI3_SAV_1081  (Saber)
+#: 花札-normal士郎3.ks:48
+msgctxt "page0.10"
+msgid "「And why is it that Shirou must go together with you?」"
+msgstr "「Peki Shirou neden seninle gitmek zorunda?」"
+
+#. ses: HSHI3_IRI_1076  (Illya)
+#: 花札-normal士郎3.ks:52
+msgctxt "page0.11"
+msgid "「Why? Because I want him to, of course!」"
+msgstr "「Neden mi? Çünkü ben istiyorum, tabii ki!」"
+
+#. ses: HSHI3_SAV_1082  (Saber)
+#: 花札-normal士郎3.ks:56
+msgctxt "page0.12"
+msgid "「Illyasviel, Shirou is not your personal possession. He already has plans for today, so you must make your trip some other time.」"
+msgstr "「Illyasviel, Shirou senin şahsi malın değil. Bugün için planları var, o yüzden gezini başka bir zaman yapmalısın.」"
+
+#. ses: HSHI3_IRI_1077  (Illya)
+#: 花札-normal士郎3.ks:59
+msgctxt "page0.13"
+msgid "「Heh, somehow I knew Saber would get in the way.」"
+msgstr "「Heh, Saber'ın yoluma çıkacağını biliyordum zaten.」"
+
+#. ses: HSHI3_SHI_1092  (Shirou)
+#: 花札-normal士郎3.ks:62
+msgctxt "page0.14"
+msgid "「...Could it be, Illya, that the reason you brought Berserker is...」"
+msgstr "「...Illya, yoksa Berserker'ı getirmenin sebebi...」"
+
+#. ses: HSHI3_IRI_1078  (Illya)
+#: 花札-normal士郎3.ks:65
+msgctxt "page0.15"
+msgid "「That's right. To get rid of Saber if she becomes a nuisance. With Saber gone, I'll be free to do whatever I please with Shirou.」"
+msgstr "「Aynen. Saber başa bela olursa ondan kurtulmak için. Saber gidince Shirou'yla canımın istediğini yapmakta özgür olacağım.」"
+
+#. ses: HSHI3_SHI_1093  (Shirou)
+#: 花札-normal士郎3.ks:68
+msgctxt "page0.16"
+msgid "「[line len=2]Yes, well, it's true that I'd be helpless against you by myself, but...」"
+msgstr "「[line len=2]Evet, eh, tek başıma sana karşı çaresiz olacağım doğru, ama...」"
+
+#. ses: HSHI3_SAV_1083  (Saber)
+#: 花札-normal士郎3.ks:72
+msgctxt "page0.17"
+msgid "「Shirou, here they come!」"
+msgstr "「Shirou, geliyorlar!」"
+
+#. ses: HSHI3_IRI_1079  (Illya)
+#: 花札-normal士郎3.ks:76
+msgctxt "page0.18"
+msgid "「Go, Berserker!」"
+msgstr "「Hadi, Berserker!」"
+

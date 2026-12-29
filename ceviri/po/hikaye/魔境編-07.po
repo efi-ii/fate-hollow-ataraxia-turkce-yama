@@ -1,0 +1,748 @@
+# Fate/hollow ataraxia - 魔境編-07.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編-07.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 魔境編-07.ks:4
+msgctxt "page0.0"
+msgid "...Come to think of it..."
+msgstr "...Aklıma gelmişken..."
+
+#: 魔境編-07.ks:5
+msgctxt "page0.1"
+msgid "From what Liz said, this castle should have a courtyard somewhere."
+msgstr "Liz'in dediğine göre bu şatoda bir yerlerde bir avlu olmalı."
+
+#: 魔境編-07.ks:6
+msgctxt "page0.2"
+msgid "Sella is the one who looks after it, so she'd be mad if I just went in of my own accord. If I'm with Illya, though, there shouldn't be a problem."
+msgstr "Oraya bakan Sella olduğu için kendi kafama göre girersem kızar. Ama Illya'yla beraber olursam sorun çıkmaz."
+
+#. ses: MAKYO07_IRI_04c76  (Illya)
+#: 魔境編-07.ks:15
+msgctxt "page1.0"
+msgid "“Courtyard? We do have one, but it's pretty boring. [waitvoice time=5800][chgfg textoff=0 time=300 storage=イリヤ11a(中)]If you want to go somewhere to play, don't you think the third floor that Rin messed up would be more fun?”"
+msgstr "“Avlu mu? Var ama epey sıkıcı. [waitvoice time=5800][chgfg textoff=0 time=300 storage=イリヤ11a(中)]Oynamaya bir yere gitmek istiyorsan, Rin'in darmadağın ettiği üçüncü kat sence de daha eğlenceli olmaz mı?”"
+
+#. ses: MAKYO07_SHI_04c77  (Shirou)
+#: 魔境編-07.ks:17
+msgctxt "page1.1"
+msgid "“That's more dangerous than interesting, so no. For now, I just want a carefree day to spend with you, so let's go someplace where we can take a walk.”"
+msgstr "“Orası eğlenceliden çok tehlikeli, o yüzden olmaz. Şimdilik seninle kaygısız bir gün geçirmek istiyorum, yürüyüş yapabileceğimiz bir yere gidelim.”"
+
+#. ses: MAKYO07_IRI_04c78  (Illya)
+#: 魔境編-07.ks:23
+msgctxt "page2.0"
+msgid "“Oh...? [waitvoice time=2100][chgfg textoff=0 time=300 storage=イリヤ11a(中)]Mm, then I grant you special permission to enter the flower garden. Will you be okay wearing that? The courtyard is the coldest place in the castle, so you won't be able to enjoy it for very long without a coat on.”"
+msgstr "“Öyle mi...? [waitvoice time=2100][chgfg textoff=0 time=300 storage=イリヤ11a(中)]Hmm, o halde çiçek bahçesine girmen için sana özel izin veriyorum. Bu kıyafetle idare edebilecek misin? Avlu şatonun en soğuk yeri, paltosuz orada pek uzun süre keyif süremezsin.”"
+
+#. ses: MAKYO07_SHI_04c79  (Shirou)
+#: 魔境編-07.ks:27
+msgctxt "page3.0"
+msgid "“Is that right? Can I borrow a scarf, then?”"
+msgstr "“Öyle mi? O zaman bir atkı ödünç alabilir miyim?”"
+
+#. ses: MAKYO07_IRI_04c7a  (Illya)
+#: 魔境編-07.ks:30
+msgctxt "page3.1"
+msgid "“Sure, I'll bring you my favorite one. I'm going to go get my coat too, so just wait a bit.”"
+msgstr "“Tabii, en sevdiğimi getiririm. Ben de paltomu alacağım, biraz bekle.”"
+
+#. ses: MAKYO07_IRI_04c7b  (Illya)
+#: 魔境編-07.ks:40
+msgctxt "page4.0"
+msgid "“I said it before, but the courtyard's nothing special. Because the Einzberns come from snowy mountains, we don't have a tradition of growing flowers inside the castle.”"
+msgstr "“Demin de söyledim, avlu pek özel bir yer değil. Einzbernler karlı dağlardan geldiği için şatonun içinde çiçek yetiştirme geleneğimiz yok.”"
+
+#: 魔境編-07.ks:47
+msgctxt "page5.0"
+msgid "Still, Sella seems to have made a flower bed here after realizing that Illya wished for one."
+msgstr "Yine de Sella, Illya'nın bir çiçek tarhı istediğini fark edince burada bir tane yapmış gibi."
+
+#: 魔境編-07.ks:48
+msgctxt "page5.1"
+msgid "She may seem strict, but deep down, I bet she'd love to pamper Illya a bit."
+msgstr "Sert görünebilir ama eminim içten içe Illya'yı biraz şımartmaya bayılır."
+
+#. ses: MAKYO07_IRI_04c7c  (Illya)
+#: 魔境編-07.ks:52
+msgctxt "page6.0"
+msgid "“Okay, I'm opening it... I'm repeating myself, but don't be too disappointed, Shirou.”"
+msgstr "“Tamam, açıyorum... Tekrar ediyorum ama fazla hayal kırıklığına uğrama, Shirou.”"
+
+#: 魔境編-07.ks:71
+msgctxt "page7.0"
+msgid "The door opens."
+msgstr "Kapı açılıyor."
+
+#: 魔境編-07.ks:72
+msgctxt "page7.1"
+msgid "A biting chill, unheard of for autumn, nips at my cheeks."
+msgstr "Sonbaharda duyulmamış, ısıran bir ayaz yanaklarımı dişliyor."
+
+#: 魔境編-07.ks:73
+msgctxt "page7.2"
+msgid "A gray sky covers the old castle."
+msgstr "Eski şatonun üstünü gri bir gök kaplıyor."
+
+#: 魔境編-07.ks:74
+msgctxt "page7.3"
+msgid "Under the dark sunlight of eternal winter, the garden jumps into view."
+msgstr "Ebedi kışın loş güneş ışığı altında bahçe birden gözümün önüne seriliyor."
+
+#: 魔境編-07.ks:79
+msgctxt "page8.0"
+msgid "The breath we exhale turns white."
+msgstr "Verdiğimiz nefes bembeyaz oluyor."
+
+#: 魔境編-07.ks:80
+msgctxt "page8.1"
+msgid "This is a place where winter really has settled permanently."
+msgstr "Burası gerçekten kışın kalıcı olarak yerleştiği bir yer."
+
+#: 魔境編-07.ks:81
+msgctxt "page8.2"
+msgid "The profound silence seems almost like it's engraved into the courtyard itself."
+msgstr "Derin sessizlik neredeyse avlunun kendisine kazınmış gibi."
+
+#: 魔境編-07.ks:82
+msgctxt "page8.3"
+msgid "The castle appears to have been built in a \"U\" shape. The courtyard is probably right in the center."
+msgstr "Şato “U” şeklinde inşa edilmiş gibi. Avlu muhtemelen tam ortasında."
+
+#. ses: MAKYO07_IRI_04c7d  (Illya)
+#: 魔境編-07.ks:91
+msgctxt "page9.0"
+msgid "“See, you're disappointed, aren't you? Sella tried her best, but when it's so cold you can't really grow any more flowers than this.”"
+msgstr "“Gördün mü, hayal kırıklığına uğradın, değil mi? Sella elinden geleni yaptı ama bu kadar soğukta bundan fazla çiçek yetiştiremezsin.”"
+
+#: 魔境編-07.ks:92
+msgctxt "page9.1"
+msgid "Illya's voice lacks confidence."
+msgstr "Illya'nın sesinde özgüven yok."
+
+#: 魔境編-07.ks:93
+msgctxt "page9.2"
+msgid "But, for a commoner like myself, this park-like garden can only be something to be admired."
+msgstr "Ama benim gibi sıradan biri için parkı andıran bu bahçe hayranlık duyulacak bir şey."
+
+#. ses: MAKYO07_SHI_04c7e  (Shirou)
+#: 魔境編-07.ks:97
+msgctxt "page10.0"
+msgid "“That's not true. It's large, and yet well-maintained. The colors are vivid. Seeing flowers bloom in spite of this cold is luxury at its finest.”"
+msgstr "“Hiç de değil. Kocaman ama yine de bakımlı. Renkleri canlı. Bu soğuğa rağmen açan çiçekler görmek lüksün daniskası.”"
+
+#. ses: MAKYO07_IRI_04c7f  (Illya)
+#: 魔境編-07.ks:102
+msgctxt "page11.0"
+msgid "“I-I suppose. But its elegance isn't what it could be, I think. There ought to be a lot more decoration than this. [waitvoice time=8800][chgfg textoff=0 time=200 storage=イリヤコート08h(遠)]Like covering the grounds with fountains, or building a greeeeat big canopy and letting climbing vines grow over it. A big show like that, to make everyone go \"Wow!\" That's what we need.”"
+msgstr "“Ö-Öyle herhalde. Ama olabileceği kadar zarif değil bence. Bundan çok daha fazla süsleme olmalı. [waitvoice time=8800][chgfg textoff=0 time=200 storage=イリヤコート08h(遠)]Mesela her yanı fıskiyelerle doldurmak ya da kocaamaan bir çardak kurup üstüne sarmaşıklar salmak gibi. Herkese “Vay!” dedirtecek büyük bir gösteri. Bize lazım olan bu.”"
+
+#. ses: MAKYO07_SHI_04c80  (Shirou)
+#: 魔境編-07.ks:106
+msgctxt "page12.0"
+msgid "“You really go in for extravagance, don't you? I think that letting it be and look natural like this is much more calming though. There's not even a greenhouse. Don't you think that Sella planned it out this way?”"
+msgstr "“Sen gerçekten gösterişe bayılıyorsun, değil mi? Ama bence böyle doğal haline bırakmak çok daha huzur veriyor. Bir sera bile yok. Sella bunu bilerek böyle planlamış olabilir, sence?”"
+
+#. ses: MAKYO07_IRI_04c81  (Illya)
+#: 魔境編-07.ks:111
+msgctxt "page13.0"
+msgid "“Y-Yeah. She only decorates it on special occasions, and keeps it like this the rest of the time."
+msgstr "“E-Evet. Sadece özel günlerde süslüyor, diğer zamanlarda böyle bırakıyor."
+
+#. ses: MAKYO07_IRI_04c82  (Illya)
+#: 魔境編-07.ks:114
+msgctxt "page13.1"
+msgid "You know, Sella's actually really gentle when it comes to plants and animals. She says living things are happiest when they're allowed to live simply and display their natural colors.”"
+msgstr "Biliyor musun, Sella bitkiler ve hayvanlar söz konusu olunca aslında çok yumuşaktır. Canlıların sade bir hayat sürüp kendi doğal renklerini sergilemelerine izin verildiğinde en mutlu olduklarını söyler.”"
+
+#. ses: MAKYO07_SHI_04c83  (Shirou)
+#: 魔境編-07.ks:118
+msgctxt "page14.0"
+msgid "“...I see. She does say some pretty meaningful things. So does that mean that all the flowers here were already naturally growing in this place?”"
+msgstr "“...Anladım. Gerçekten de anlamlı şeyler söylüyor. Yani buradaki çiçeklerin hepsi zaten kendiliğinden burada yetişiyor muydu?”"
+
+#. ses: MAKYO07_IRI_04c84  (Illya)
+#: 魔境編-07.ks:123
+msgctxt "page15.0"
+msgid "“I think so. When I first came here, this courtyard wasn't maintained that well."
+msgstr "“Sanırım. Buraya ilk geldiğimde bu avlunun bakımı pek iyi değildi."
+
+#. ses: MAKYO07_IRI_04c85  (Illya)
+#: 魔境編-07.ks:125
+msgctxt "page15.1"
+msgid "But Sella and Liz did a lot to improve the soil. They put the flowers that were already blooming here into more nutritious earth and added slate to the soil that was already here to reinforce it.”"
+msgstr "Ama Sella ile Liz toprağı iyileştirmek için çok şey yaptı. Burada zaten açan çiçekleri daha besleyici toprağa aktardılar, mevcut toprağa da güçlendirmek için arduvaz kattılar.”"
+
+#: 魔境編-07.ks:130
+msgctxt "page16.0"
+msgid "She talks as though it happened ages ago."
+msgstr "Sanki asırlar önce olmuş gibi anlatıyor."
+
+#: 魔境編-07.ks:134
+msgctxt "page16.1"
+msgid "But even then... The fact that some flowers were still here when Illya came means that, ten years ago, this courtyard had been covered with them, probably."
+msgstr "Ama yine de... Illya geldiğinde burada hala birkaç çiçeğin olması, muhtemelen on yıl önce bu avlunun çiçeklerle kaplı olduğu anlamına geliyor."
+
+#. ses: MAKYO07_SHI_04c86  (Shirou)
+#: 魔境編-07.ks:138
+msgctxt "page17.0"
+msgid "“I see. So that means someday, this whole place will have plenty of flowers once again.”"
+msgstr "“Anladım. Demek bir gün bu yer yine çiçeklerle dolacak.”"
+
+#. ses: MAKYO07_IRI_04c87  (Illya)
+#: 魔境編-07.ks:142
+msgctxt "page17.1"
+msgid "“Yep. And when that happens, I suppose I'll forgive it for lacking in elegance. Sella said she wants to take time raising them, so I'll be looking forward to seeing what they'll be like in another two years.”"
+msgstr "“Evet. O gün geldiğinde zarafet eksikliğini de affederim herhalde. Sella çiçekleri acele etmeden yetiştirmek istediğini söyledi, iki yıl sonra nasıl olacaklarını merakla bekliyorum.”"
+
+#: 魔境編-07.ks:143
+msgctxt "page17.2"
+msgid "A courtyard grown into a flower garden, huh?"
+msgstr "Çiçek bahçesine dönüşmüş bir avlu, ha?"
+
+#: 魔境編-07.ks:144
+msgctxt "page17.3"
+msgid "I told her so myself, but if it really turns out that way, then this will become the most luxurious spot in the whole castle, without a doubt."
+msgstr "Bunu ona ben söyledim ama gerçekten öyle olursa burası hiç şüphesiz şatonun en şatafatlı yeri olacak."
+
+#: 魔境編-07.ks:153
+msgctxt "page18.0"
+msgid "We continue our aimless stroll through the courtyard."
+msgstr "Avluda amaçsızca dolaşmaya devam ediyoruz."
+
+#: 魔境編-07.ks:154
+msgctxt "page18.1"
+msgid "Illya is about twice as energetic as usual, running to and fro across the grounds."
+msgstr "Illya her zamankinin iki katı enerjik, bahçede oradan oraya koşturuyor."
+
+#. ses: MAKYO07_IRI_04c88  (Illya)
+#: 魔境編-07.ks:168
+msgctxt "page19.0"
+msgid "“Look! Look, Shirou! There's a little bird on that branch over there!"
+msgstr "“Bak! Bak Shirou! Şuradaki dalda küçük bir kuş var!"
+
+#. ses: MAKYO07_IRI_04c89  (Illya)
+#: 魔境編-07.ks:170
+msgctxt "page19.1"
+msgid "Wouldn't it be nice if she'd build a nest?!”"
+msgstr "Yuva yapsa ne güzel olurdu, değil mi?!”"
+
+#. ses: MAKYO07_IRI_04c8a  (Illya)
+#: 魔境編-07.ks:179
+msgctxt "page20.0"
+msgid "“Oh, there's something written on the pedestal over here... [waitvoice time=3100][movefg textoff=0 opacity=0 left=235 top=122 time=300 accel=0 storage=イリヤコート06d(中)][movefg textoff=0 opacity=255 left=223 top=174 time=300 accel=0 storage=イリヤコート10c(中)]Let's see now. Date: ○/○. On this day, construction of the flower bed began. May I be able to raise strong and healthy flowers within it... [waitvoice time=14800][wm canskip=0][wm canskip=0][movefg textoff=0 opacity=0 left=223 top=174 time=300 accel=0 storage=イリヤコート10c(中)][move textoff=0 time=150 path=(174,187,155)(196,174,255)(220,188,255)(234,175,255) storage=イリヤコート04a頬(中) accel=0 spline=1]Wooww, I can't believe Sella made a commemorative carving! Oooooh, it's like something out of a girls' comic! That's so unlike her!”"
+msgstr "“Aa, buradaki kaidenin üstünde bir şeyler yazıyor... [waitvoice time=3100][movefg textoff=0 opacity=0 left=235 top=122 time=300 accel=0 storage=イリヤコート06d(中)][movefg textoff=0 opacity=255 left=223 top=174 time=300 accel=0 storage=イリヤコート10c(中)]Bakalım. Tarih: ○/○. Bugün çiçek tarhının yapımına başlandı. İçinde güçlü ve sağlıklı çiçekler yetiştirebilmeyi diliyorum... [waitvoice time=14800][wm canskip=0][wm canskip=0][movefg textoff=0 opacity=0 left=223 top=174 time=300 accel=0 storage=イリヤコート10c(中)][move textoff=0 time=150 path=(174,187,155)(196,174,255)(220,188,255)(234,175,255) storage=イリヤコート04a頬(中) accel=0 spline=1]Vaayyy, Sella'nın hatıra yazısı kazıttığına inanamıyorum! Oooooh, kız çizgi romanlarından fırlamış gibi! Hiç ona göre değil!”"
+
+#. ses: MAKYO07_IRI_04c8b  (Illya)
+#: 魔境編-07.ks:188
+msgctxt "page21.0"
+msgid "“Ah, stop, stop! Stay away from there, Shirou! That's a trap for burglars over there. If you step on it, you'll fall straight down into the dungeon!”"
+msgstr "“Ah, dur, dur! Oradan uzak dur, Shirou! Orada hırsızlar için bir tuzak var. Üstüne basarsan doğruca zindana düşersin!”"
+
+#: 魔境編-07.ks:196
+msgctxt "page22.0"
+msgid "Though, it's definitely true that just watching her is making me feel energetic as well."
+msgstr "Gerçi sadece onu izlemek bile insana enerji veriyor, bu kesin."
+
+#: 魔境編-07.ks:197
+msgctxt "page22.1"
+msgid "I could walk all the way to the forest like this."
+msgstr "Böyle ormana kadar yürüyebilirim."
+
+#. ses: MAKYO07_IRI_04c8c  (Illya)
+#: 魔境編-07.ks:205
+msgctxt "page23.0"
+msgid "“Shirou, Shirou!"
+msgstr "“Shirou, Shirou!"
+
+#. ses: MAKYO07_IRI_04c8d  (Illya)
+#: 魔境編-07.ks:207
+msgctxt "page23.1"
+msgid "See that budding branch up there? Know what it is?”"
+msgstr "Şu yukarıdaki tomurcuklanan dalı görüyor musun? Ne olduğunu biliyor musun?”"
+
+#. ses: MAKYO07_SHI_04c8e  (Shirou)
+#: 魔境編-07.ks:209
+msgctxt "page23.2"
+msgid "“Huh? Ummm, that would be... I wonder what kind it is? I don't think it's walnut, that much I can tell.”"
+msgstr "“Ha? Şeyy, o... Acaba ne cinsi? Ceviz olduğunu sanmıyorum, o kadarını söyleyebilirim.”"
+
+#. ses: MAKYO07_IRI_04c8f  (Illya)
+#: 魔境編-07.ks:212
+msgctxt "page23.3"
+msgid "“Bzzzzt, wrooooong! That is indeed a budding walnut tree! This one is known as a wingnut, and though you'll note its shape is different, it's a member of the walnut family all the same!”"
+msgstr "“Bzzzzt, yaaanlııış! O tomurcuklanan bir ceviz ağacı! Bunun adı kanatlı ceviz, şeklinin farklı olduğunu fark edeceksin ama yine de ceviz ailesinden!”"
+
+#. ses: MAKYO07_SHI_04c90  (Shirou)
+#: 魔境編-07.ks:216
+msgctxt "page24.0"
+msgid "“Shoot, is that right? You sure know your trees, Illya.”"
+msgstr "“Tüh, öyle mi? Ağaçlardan iyi anlıyorsun, Illya.”"
+
+#. ses: MAKYO07_IRI_04c91  (Illya)
+#: 魔境編-07.ks:219
+msgctxt "page24.1"
+msgid "“Yep, I know all about different kinds of walnut trees. Kiritsugu was such a sneaky guy, I ended up remembering all this too before I knew it.”"
+msgstr "“Evet, her çeşit ceviz ağacını bilirim. Kiritsugu öyle sinsi bir adamdı ki farkına varmadan hepsini ezberlemiş oldum.”"
+
+#. ses: MAKYO07_SHI_04c92  (Shirou)
+#: 魔境編-07.ks:222
+msgctxt "page24.2"
+msgid "“Eh[line len=3]Kiri...tsugu?”"
+msgstr "“Eh[line len=3]Kiri...tsugu?”"
+
+#. ses: MAKYO07_IRI_04c93  (Illya)
+#: 魔境編-07.ks:227
+msgctxt "page25.0"
+msgid "“Kiritsugu means Kiritsugu, duh."
+msgstr "“Kiritsugu, Kiritsugu demek işte, hah."
+
+#. ses: MAKYO07_IRI_04c94  (Illya)
+#: 魔境編-07.ks:230
+msgctxt "page25.1"
+msgid "...Oh, that's right. I shouldn't suddenly bring him up in front of Shirou. The reason I first came here was because I heard about Kiritsugu's son and came to kill him.”"
+msgstr "...Ha, doğru. Shirou'nun yanında ondan birden bahsetmemeliydim. Buraya ilk gelme sebebim Kiritsugu'nun oğlunu duyup onu öldürmeye gelmemdi.”"
+
+#: 魔境編-07.ks:234
+msgctxt "page26.0"
+msgid "Illya's expression turns pensive."
+msgstr "Illya'nın yüzü düşünceli bir hal alıyor."
+
+#: 魔境編-07.ks:235
+msgctxt "page26.1"
+msgid "...That was my mistake just now."
+msgstr "...Az önceki benim hatamdı."
+
+#: 魔境編-07.ks:236
+msgctxt "page26.2"
+msgid "Illya was just keeping a light conversation going, and I had to go and screw it up."
+msgstr "Illya sadece hafif bir sohbet sürdürüyordu, ben de gidip her şeyi berbat ettim."
+
+#. ses: MAKYO07_SHI_04c95  (Shirou)
+#: 魔境編-07.ks:240
+msgctxt "page27.0"
+msgid "“......Sorry, that didn't come out quite right. I know you didn't mean anything serious.”"
+msgstr "“......Üzgünüm, ağzımdan tam istediğim gibi çıkmadı. Ciddi bir şey kastetmediğini biliyorum.”"
+
+#. ses: MAKYO07_IRI_04c96  (Illya)
+#: 魔境編-07.ks:243
+msgctxt "page27.1"
+msgid "“Heehee, no need to apologize. I was just as careless. Neither of us handled that very well, so let's forgive and forget.”"
+msgstr "“Hihi, özür dilemene gerek yok. Ben de aynı derecede dikkatsizdim. İkimiz de bunu pek iyi idare edemedik, o yüzden unutup geçelim.”"
+
+#. ses: MAKYO07_IRI_04c97  (Illya)
+#: 魔境編-07.ks:249
+msgctxt "page28.0"
+msgid "“And besiiiides, I don't know what to do if you apologize like that... [waitvoice time=6400][chgfg textoff=0 time=300 storage=イリヤコート02b(中)]Hehe, you sure are quick to look relieved, aren't you, Onii-chan? I'm still sooo upset, after all.”"
+msgstr "“Hem zateeen böyle özür dilersen ne yapacağımı bilemiyorum... [waitvoice time=6400][chgfg textoff=0 time=300 storage=イリヤコート02b(中)]Hehe, hemen rahatlamış bakıyorsun, değil mi, Onii-chan? Ne de olsa hala çoook kızgınım.”"
+
+#. ses: MAKYO07_SHI_04c98  (Shirou)
+#: 魔境編-07.ks:251
+msgctxt "page28.1"
+msgid "“Geh.”"
+msgstr "“Geh.”"
+
+#: 魔境編-07.ks:252
+msgctxt "page28.2"
+msgid "This little devil is still in top shape, I see."
+msgstr "Bu küçük şeytan hala formunun zirvesinde anlaşılan."
+
+#: 魔境編-07.ks:253
+msgctxt "page28.3"
+msgid "But even so, I feel that she's not motivated by hatred, but rather by affection this time. It's the role of the older brother to just accept the situation."
+msgstr "Yine de bu sefer onu güdenin nefret değil sevgi olduğunu hissediyorum. Durumu olduğu gibi kabullenmek ağabeyin görevi."
+
+#. ses: MAKYO07_SHI_04c99  (Shirou)
+#: 魔境編-07.ks:257
+msgctxt "page29.0"
+msgid "“Got it. I'll be more careful. Since I don't want to die just yet, I'll prepare myself so that if you're going to come at me, then I'm ready for you, [waitvoice time=7100][shock vmax=20 time=400 count=-2]any time.”"
+msgstr "“Anladım. Daha dikkatli olurum. Henüz ölmek istemediğimden, üstüme geleceksen diye hazırlıklı duracağım, [waitvoice time=7100][shock vmax=20 time=400 count=-2]ne zaman istersen.”"
+
+#. ses: MAKYO07_IRI_04c9a  (Illya)
+#: 魔境編-07.ks:260
+msgctxt "page29.1"
+msgid "“Okay. Then whenever I feel like being spoiled, I'll come assault you. And no excuses next time.”"
+msgstr "“Tamam. O zaman canım şımartılmak istediğinde gelip sana saldıracağım. Bir daha da bahane yok.”"
+
+#: 魔境編-07.ks:261
+msgctxt "page29.2"
+msgid "She answers with a smile that looks like it's about to pounce on me."
+msgstr "Üstüme atlayacakmış gibi bir gülümsemeyle cevap veriyor."
+
+#: 魔境編-07.ks:262
+msgctxt "page29.3"
+msgid "...What have I gotten myself into here? I'll really have to double the intensity of my training now..."
+msgstr "...Kendimi neyin içine soktum ben? Artık antrenmanımın yoğunluğunu gerçekten ikiye katlamam gerekecek..."
+
+#. ses: MAKYO07_SHI_04c9b  (Shirou)
+#: 魔境編-07.ks:266
+msgctxt "page30.0"
+msgid "“Ah... But about what you were saying before. What did you mean when you said Kiritsugu was a sneaky guy?"
+msgstr "“Ah... Ama demin söylediğin şeye dönelim. Kiritsugu'nun sinsi bir adam olduğunu söylerken ne demek istedin?"
+
+#. ses: MAKYO07_SHI_04c9c  (Shirou)
+#: 魔境編-07.ks:268
+msgctxt "page30.1"
+msgid "Did the old man do something to you, Illya?”"
+msgstr "Moruk sana bir şey mi yaptı, Illya?”"
+
+#. ses: MAKYO07_IRI_04c9d  (Illya)
+#: 魔境編-07.ks:277
+msgctxt "page31.0"
+msgid "“Yeah, he did. He was really sneaky, so when we went looking for winter buds together, he would count all kinds of walnut trees I'd never even heard of, like wingnuts and platycarya."
+msgstr "“Evet, yaptı. Cidden sinsiydi, beraber kış tomurcuğu aramaya çıktığımızda kanatlı ceviz, platikarya gibi adını bile duymadığım her çeşit ceviz ağacını sayardı."
+
+#. ses: MAKYO07_IRI_04c9e  (Illya)
+#: 魔境編-07.ks:281
+msgctxt "page31.1"
+msgid "I only knew what regular walnut trees looked like, so there was no way I could out-count Kiritsugu."
+msgstr "Ben sadece normal ceviz ağacının neye benzediğini biliyordum, Kiritsugu'dan fazla saymam mümkün değildi."
+
+#. ses: MAKYO07_IRI_04c9f  (Illya)
+#: 魔境編-07.ks:283
+msgctxt "page31.2"
+msgid "But even though he knew all that, he never told me there are other kinds until I noticed myself!”"
+msgstr "Ama bunların hepsini bildiği halde, ben kendim fark edene kadar başka çeşitleri olduğunu hiç söylemedi!”"
+
+#. ses: MAKYO07_SHI_04ca0  (Shirou)
+#: 魔境編-07.ks:287
+msgctxt "page32.0"
+msgid "“Hahaa. You only knew what red walnuts looked like, so you could only count those, but Kiritsugu would count the blue and yellow walnuts, too."
+msgstr "“Hahaa. Sen sadece kırmızı cevizin neye benzediğini bildiğin için yalnız onları sayabiliyordun ama Kiritsugu mavi ve sarı cevizleri de sayıyordu."
+
+#. ses: MAKYO07_SHI_04ca1  (Shirou)
+#: 魔境編-07.ks:289
+msgctxt "page32.1"
+msgid "That really is totally unfair. How can you hope to win against three to one odds like that? My old man was pretty immature himself.”"
+msgstr "Bu gerçekten düpedüz haksızlık. Üçe bir ihtimale karşı kazanmayı nasıl umabilirsin? Bizim moruk da bayağı çocuk ruhluymuş.”"
+
+#. ses: MAKYO07_IRI_04ca2  (Illya)
+#: 魔境編-07.ks:297
+msgctxt "page33.0"
+msgid "“I know! And even though Mother knew, she never told me and I had to figure everything out myself. She even said she was jealous that I got along so well with Kiritsugu."
+msgstr "“Aynen! Annem de biliyordu ama hiç söylemedi, her şeyi kendim çözmek zorunda kaldım. Hatta Kiritsugu'yla bu kadar iyi anlaşmamı kıskandığını bile söylemişti."
+
+#. ses: MAKYO07_IRI_04ca3  (Illya)
+#: 魔境編-07.ks:299
+msgctxt "page33.1"
+msgid "Even though they got along really well themselves and were together all the time.”"
+msgstr "Halbuki onlar da gayet iyi anlaşıyordu ve sürekli birlikteydiler.”"
+
+#: 魔境編-07.ks:304
+msgctxt "page34.0"
+msgid "\"Hmmmph!\" Illya thrusts her small lips out in a pout."
+msgstr "“Hıııh!” Illya küçük dudaklarını büzerek surat asıyor."
+
+#: 魔境編-07.ks:305
+msgctxt "page34.1"
+msgid "That gesture just now was really cute[line len=3]"
+msgstr "O hareketi gerçekten çok tatlıydı[line len=3]"
+
+#. ses: MAKYO07_SHI_04ca4  (Shirou)
+#: 魔境編-07.ks:308
+msgctxt "page34.2"
+msgid "“...Hold on. You said that your mother and Kiritsugu were together all the time[line len=3]”"
+msgstr "“...Bir dakika. Annenle Kiritsugu'nun sürekli birlikte olduğunu söyledin[line len=3]”"
+
+#: 魔境編-07.ks:311
+msgctxt "page34.3"
+msgid "From what Saber told me, Kiritsugu was living alone."
+msgstr "Saber'ın anlattığına göre Kiritsugu tek başına yaşıyordu."
+
+#: 魔境編-07.ks:312
+msgctxt "page34.4"
+msgid "Emiya Kiritsugu left his wife and daughter behind and came here to fight alone. That's what she said[line len=3]"
+msgstr "Emiya Kiritsugu karısıyla kızını geride bırakıp buraya tek başına savaşmaya gelmişti. Saber öyle demişti[line len=3]"
+
+#. ses: MAKYO07_IRI_04ca5  (Illya)
+#: 魔境編-07.ks:318
+msgctxt "page35.0"
+msgid "“Ahh, that. Like I said, Kiritsugu was a sneaky guy."
+msgstr "“Ha, o mu. Dedim ya, Kiritsugu sinsi bir adamdı."
+
+#. ses: MAKYO07_IRI_04ca6  (Illya)
+#: 魔境編-07.ks:320
+msgctxt "page35.1"
+msgid "Certainly, during the previous Holy Grail War, Kiritsugu fought alone without leading Saber."
+msgstr "Gerçekten de bir önceki Kutsal Kase Savaşı'nda Kiritsugu, Saber'ı yanına almadan tek başına dövüştü."
+
+#. ses: MAKYO07_IRI_04ca7  (Illya)
+#: 魔境編-07.ks:323
+msgctxt "page35.2"
+msgid "But that's a lie."
+msgstr "Ama bu bir yalan."
+
+#. ses: MAKYO07_IRI_04ca8  (Illya)
+#: 魔境編-07.ks:325
+msgctxt "page35.3"
+msgid "Kiritsugu brought Mother along with him to Japan, and he was definitely using her in a Master's role, having never really talked to Saber.”"
+msgstr "Kiritsugu annemi de Japonya'ya getirdi ve Saber'la neredeyse hiç konuşmadan annemi kesinlikle Efendi rolünde kullanıyordu.”"
+
+#. ses: MAKYO07_IRI_04ca9  (Illya)
+#: 魔境編-07.ks:329
+msgctxt "page36.0"
+msgid "“But because of that, Mother died."
+msgstr "“Ama bu yüzden annem öldü."
+
+#. ses: MAKYO07_IRI_04caa  (Illya)
+#: 魔境編-07.ks:331
+msgctxt "page36.1"
+msgid "Kiritsugu decided he would fight alone, win alone, and continue on to the next round alone each time."
+msgstr "Kiritsugu tek başına dövüşmeye, tek başına kazanmaya ve her seferinde bir sonraki tura tek başına devam etmeye karar verdi."
+
+#. ses: MAKYO07_IRI_04cab  (Illya)
+#: 魔境編-07.ks:333
+msgctxt "page36.2"
+msgid "But no way was everything going to go that smoothly for him, right?"
+msgstr "Ama her şeyin onun için bu kadar yolunda gitmesi mümkün değildi, değil mi?"
+
+#. ses: MAKYO07_IRI_04cac  (Illya)
+#: 魔境編-07.ks:335
+msgctxt "page36.3"
+msgid "In the end, Kiritsugu could not betray himself."
+msgstr "Sonunda Kiritsugu kendine ihanet edemedi."
+
+#. ses: MAKYO07_IRI_04cad  (Illya)
+#: 魔境編-07.ks:338
+msgctxt "page36.4"
+msgid "He chose to leave my mother, Irisviel[line len=3]no, both of us behind and fight alone.”"
+msgstr "Annem Irisviel'i[line len=3]hayır, ikimizi de geride bırakıp tek başına savaşmayı seçti.”"
+
+#. ses: MAKYO07_SHI_04cae  (Shirou)
+#: 魔境編-07.ks:343
+msgctxt "page37.0"
+msgid "Illya's account of the events from ten years ago is awfully fragmented, and I don't think I'm quite getting it all."
+msgstr "Illya'nın on yıl önceki olaylara dair anlatısı feci kopuk kopuk, hepsini tam kavradığımı sanmıyorum."
+
+#: 魔境編-07.ks:344
+msgctxt "page37.1"
+msgid "But what I do understand is..."
+msgstr "Ama anladığım şu..."
+
+#. ses: MAKYO07_SHI_04caf  (Shirou)
+#: 魔境編-07.ks:346
+msgctxt "page37.2"
+msgid "“...So. When Kiritsugu came to Fuyuki, you were left all alone.”"
+msgstr "“...Demek öyle. Kiritsugu Fuyuki'ye geldiğinde sen yapayalnız kaldın.”"
+
+#: 魔境編-07.ks:347
+msgctxt "page37.3"
+msgid "And Illya's mother died here in this city."
+msgstr "Illya'nın annesi de burada, bu şehirde öldü."
+
+#. ses: MAKYO07_IRI_04cb0  (Illya)
+#: 魔境編-07.ks:353
+msgctxt "page38.0"
+msgid "“No, that's not it. Even after Kiritsugu left, Mother was always with me."
+msgstr "“Hayır, öyle değil. Kiritsugu gittikten sonra bile annem hep yanımdaydı."
+
+#. ses: MAKYO07_IRI_04cb1  (Illya)
+#: 魔境編-07.ks:355
+msgctxt "page38.1"
+msgid "But the woman who died for Kiritsugu's sake in the fourth war was definitely the same Mother who gave birth to me.”"
+msgstr "Ama dördüncü savaşta Kiritsugu uğruna ölen kadın, beni dünyaya getiren o annemdi, bu kesin.”"
+
+#. ses: MAKYO07_IRI_04cb3  (Illya)
+#: 魔境編-07.ks:363
+msgctxt "page39.0"
+msgid "“And furthermore, I think the one who was really all alone wasn't me, but Saber."
+msgstr "“Hem bence gerçekten yapayalnız kalan ben değil, Saber'dı."
+
+#. ses: MAKYO07_IRI_04cb4  (Illya)
+#: 魔境編-07.ks:365
+msgctxt "page39.1"
+msgid "I said so before, but Kiritsugu and Saber never understood each other right up to the end.”"
+msgstr "Daha önce de söyledim, Kiritsugu'yla Saber sonuna kadar birbirini hiç anlamadı.”"
+
+#: 魔境編-07.ks:367
+msgctxt "page39.2"
+msgid "...Saber told me the same thing."
+msgstr "...Saber de bana aynı şeyi söylemişti."
+
+#: 魔境編-07.ks:368
+msgctxt "page39.3"
+msgid "Kiritsugu never really talked to her, and in the end, without allowing the Holy Grail to take form, he ordered her to destroy it with a Command Spell."
+msgstr "Kiritsugu onunla hiç doğru dürüst konuşmamış, sonunda da Kutsal Kasenin şekil almasına izin vermeden Komut Büyüsüyle ona Kaseyi yok etmesini emretmiş."
+
+#. ses: MAKYO07_SHI_04cb5  (Shirou)
+#: 魔境編-07.ks:372
+msgctxt "page40.0"
+msgid "“...I see. So that means Saber was acting independently of Kiritsugu?”"
+msgstr "“...Anladım. Yani Saber Kiritsugu'dan bağımsız hareket ediyordu, öyle mi?”"
+
+#. ses: MAKYO07_IRI_04cb6  (Illya)
+#: 魔境編-07.ks:378
+msgctxt "page41.0"
+msgid "“She'd have had to, wouldn't she?"
+msgstr "“Mecburdu, değil mi?"
+
+#. ses: MAKYO07_IRI_04cb7  (Illya)
+#: 魔境編-07.ks:380
+msgctxt "page41.1"
+msgid "There had to be some times when they worked together, but most of the time they went their separate ways, is what she said."
+msgstr "Beraber çalıştıkları zamanlar da olmuştur ama çoğunlukla ayrı yollardan gittiklerini söyledi."
+
+#. ses: MAKYO07_IRI_04cb8  (Illya)
+#: 魔境編-07.ks:382
+msgctxt "page41.2"
+msgid "Saber was always really open with me, even knowing that I was Irisviel's child."
+msgstr "Saber, Irisviel'in çocuğu olduğumu bildiği halde bana hep çok açık davrandı."
+
+#. ses: MAKYO07_IRI_04cb9  (Illya)
+#: 魔境編-07.ks:385
+msgctxt "page41.3"
+msgid "Oh that Saber, she even thought I was just a standard Einzbern homunculus at first and not Kiritsugu's daughter. Awfully rude of her, don't you think?”"
+msgstr "Ah şu Saber, başta beni Kiritsugu'nun kızı değil de sıradan bir Einzbern homunkulusu sanmıştı bile. Ne kadar ayıp, değil mi?”"
+
+#: 魔境編-07.ks:390
+msgctxt "page42.0"
+msgid "The war of ten years ago."
+msgstr "On yıl önceki savaş."
+
+#: 魔境編-07.ks:391
+msgctxt "page42.1"
+msgid "Even though she remembers it all, Saber obstinately refuses to talk about it."
+msgstr "Saber her şeyi hatırlamasına rağmen inatla bundan bahsetmeyi reddediyor."
+
+#: 魔境編-07.ks:392
+msgctxt "page42.2"
+msgid "It is already in the past."
+msgstr "Artık geçmişte kaldı."
+
+#: 魔境編-07.ks:393
+msgctxt "page42.3"
+msgid "Now that all the participants are gone, there's no reason to dig up the old bones."
+msgstr "Bütün katılımcılar gittiğine göre eski defterleri açmanın bir anlamı yok."
+
+#: 魔境編-07.ks:401
+msgctxt "page43.0"
+msgid "...However, there are still those who bear the scars of those times here."
+msgstr "...Yine de o günlerin yaralarını taşıyanlar hala burada."
+
+#: 魔境編-07.ks:402
+msgctxt "page43.1"
+msgid "A survivor of the war, and a girl who was left alone in the war of ten years past."
+msgstr "Savaştan sağ kurtulan biri ve on yıl önceki savaşta yalnız bırakılan bir kız."
+
+#: 魔境編-07.ks:403
+msgctxt "page43.2"
+msgid "That the two would have the same father, the spiral of fate must still be turning as it always has."
+msgstr "İkisinin de babasının aynı olması... kader sarmalı hala her zamanki gibi dönüyor olmalı."
+
+#. ses: MAKYO07_IRI_04cba  (Illya)
+#: 魔境編-07.ks:410
+msgctxt "page44.0"
+msgid "“Come on, Shirou, don't make that face. We can't forget about the past, but we don't have to drag it back out either, right?"
+msgstr "“Hadi Shirou, öyle surat yapma. Geçmişi unutamayız ama onu tekrar kurcalamak da zorunda değiliz, değil mi?"
+
+#. ses: MAKYO07_IRI_04cbb  (Illya)
+#: 魔境編-07.ks:414
+msgctxt "page44.1"
+msgid "We are who we are. It's fine if we just go on living our way.”"
+msgstr "Biz neysek oyuz. Kendi bildiğimiz gibi yaşayıp gitsek yeter.”"
+
+#: 魔境編-07.ks:415
+msgctxt "page44.2"
+msgid "...There's only honesty in that smiling face."
+msgstr "...O gülümseyen yüzde yalnızca samimiyet var."
+
+#: 魔境編-07.ks:416
+msgctxt "page44.3"
+msgid "As though to cheer me up, Illya turns to look straight at me."
+msgstr "Sanki beni neşelendirmek istercesine Illya dönüp doğrudan bana bakıyor."
+
+#. ses: MAKYO07_SHI_04cbc  (Shirou)
+#: 魔境編-07.ks:420
+msgctxt "page45.0"
+msgid "“Thank you. I'm really happy to hear you say that..."
+msgstr "“Teşekkür ederim. Bunu söylediğini duymak beni gerçekten çok mutlu etti..."
+
+#. ses: MAKYO07_SHI_04cbd  (Shirou)
+#: 魔境編-07.ks:422
+msgctxt "page45.1"
+msgid "But still, it feels like something doesn't add up. You said something about still feeling unsatisfied before.”"
+msgstr "Ama yine de bir şeyler tutmuyor gibi. Demin hala tatmin olmadığın bir şeyden bahsetmiştin.”"
+
+#. ses: MAKYO07_IRI_04cbe  (Illya)
+#: 魔境編-07.ks:428
+msgctxt "page46.0"
+msgid "“That's another story. There's no changing how things turned out with Kiritsugu, but that doesn't change anything about you, right?"
+msgstr "“O ayrı bir hikaye. Kiritsugu'yla işlerin nasıl bittiği artık değişmez ama bu seninle ilgili hiçbir şeyi değiştirmez, değil mi?"
+
+#. ses: MAKYO07_IRI_04cbf  (Illya)
+#: 魔境編-07.ks:431
+msgctxt "page46.1"
+msgid "Which meeeeans, that chasing after you, Onii-chan, [waitvoice time=4400][movefg textoff=0 opacity=0 time=300 pos=c accel=0 storage=イリヤコート02b(中)][move textoff=0 time=150 path=(151,1,155)(151,15,255)(151,4,255) storage=イリヤコート03b(中) accel=0]is already my life's work!”"
+msgstr "Bu daaa senin peşinden koşmak, Onii-chan, [waitvoice time=4400][movefg textoff=0 opacity=0 time=300 pos=c accel=0 storage=イリヤコート02b(中)][move textoff=0 time=150 path=(151,1,155)(151,15,255)(151,4,255) storage=イリヤコート03b(中) accel=0]artık benim hayat görevim demek!”"
+
+#: 魔境編-07.ks:435
+msgctxt "page47.0"
+msgid "\"Thank goodness!\" Illya seems to say as she frolics about."
+msgstr "Illya “Çok şükür!” dercesine etrafta hoplayıp zıplıyor."
+
+#: 魔境編-07.ks:436
+msgctxt "page47.1"
+msgid "Uuuu. Is this what it feels like to be overflowing with affection for a younger sibling?"
+msgstr "Uuuu. Küçük kardeşe duyulan sevginin taşıp dökülmesi böyle bir şey mi acaba?"
+
+#. ses: MAKYO07_IRI_04cc0  (Illya)
+#: 魔境編-07.ks:444
+msgctxt "page48.0"
+msgid "“So, now that we've cleared that up, let's talk about something less boring. We finally have time for ourselves, let's use it properly and go play!”"
+msgstr "“Neyse, madem bu da aydınlandı, daha az sıkıcı bir şeylerden konuşalım. Sonunda kendimize vakit ayırabildik, bunu doğru kullanıp gidip oynayalım!”"
+
+#: 魔境編-07.ks:447
+msgctxt "page48.1"
+msgid "She pulls my arm to urge me along."
+msgstr "Beni hadi diye kolumdan çekiyor."
+
+#: 魔境編-07.ks:448
+msgctxt "page48.2"
+msgid "I can definitely agree with that."
+msgstr "Buna kesinlikle katılıyorum."
+
+#. ses: MAKYO07_SHI_04cc1  (Shirou)
+#: 魔境編-07.ks:452
+msgctxt "page49.0"
+msgid "“Alright, then let's go play until the sun sets. Let's see, why don't we head towards the forest?”"
+msgstr "“Pekala, o zaman güneş batana kadar gidip oynayalım. Bakalım, ormana doğru gitmeye ne dersin?”"
+
+#. ses: MAKYO07_IRI_04cc2  (Illya)
+#: 魔境編-07.ks:456
+msgctxt "page49.1"
+msgid "“Yeah, let's![waitvoice time=1400][chgfg textoff=0 time=200 pos=c storage=イリヤコート04b頬(近)] And I can teach you all about the different kinds of walnut trees while we do."
+msgstr "“Evet, gidelim![waitvoice time=1400][chgfg textoff=0 time=200 pos=c storage=イリヤコート04b頬(近)] Hem bu arada sana ceviz ağacı çeşitlerini de öğretirim."
+
+#. ses: MAKYO07_IRI_04cc3  (Illya)
+#: 魔境編-07.ks:458
+msgctxt "page49.2"
+msgid "Even though it's far away, this is still the Einzbern Forest. There's probably more walnut buds than we can count out there[line len=3]”"
+msgstr "Uzak olsa da burası hala Einzbern Ormanı. Orada muhtemelen sayamayacağımız kadar çok ceviz tomurcuğu vardır[line len=3]”"
+
+#: 魔境編-07.ks:463
+msgctxt "page50.0"
+msgid "Illya takes my hand in hers, and together we leave the garden."
+msgstr "Illya elimi tutuyor ve birlikte bahçeden çıkıyoruz."
+
+#: 魔境編-07.ks:464
+msgctxt "page50.1"
+msgid "A search for walnuts that spans the divide of ten years."
+msgstr "On yıllık bir uçurumu aşan bir ceviz arayışı."
+
+#: 魔境編-07.ks:465
+msgctxt "page50.2"
+msgid "A bond that a man formed with his young daughter long ago."
+msgstr "Bir adamın uzun zaman önce küçük kızıyla kurduğu bir bağ."
+
+#: 魔境編-07.ks:466
+msgctxt "page50.3"
+msgid "The baton has now been passed to me."
+msgstr "Bayrak artık bana devredildi."
+

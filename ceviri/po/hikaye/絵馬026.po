@@ -1,0 +1,89 @@
+# Fate/hollow ataraxia - 絵馬026.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬026.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__26_RIN_0000  (Rin)
+#: 絵馬026.ks:7
+msgctxt "page0.0"
+msgid "“Aah! It's those![br][wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01i(中)][wshock canskip=0][lquake vmax=5 hmax=5 storage=凛巫女服01i(中)]　They were hung from the ceiling at Sankaidou, but they said that they weren't for sale and I couldn't buy them.”"
+msgstr "“Aah! Bunlar onlar![br][wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01i(中)][wshock canskip=0][lquake vmax=5 hmax=5 storage=凛巫女服01i(中)]　Sankaidou'da tavandan asılıydılar ama satılık olmadıklarını söylediler, alamadım.”"
+
+#. ses: EMA__26_ARC_0000  (Archer)
+#: 絵馬026.ks:12
+msgctxt "page1.0"
+msgid "“...Who would?[br][wait canskip=0 time=400][chgfg time=300 storage=アーチャー神主01k(中)]　These are probably throwing daggers crafted by the Azande or Ubangi tribes of Central Africa.”"
+msgstr "“...Kim alır ki?[br][wait canskip=0 time=400][chgfg time=300 storage=アーチャー神主01k(中)]　Bunlar muhtemelen Orta Afrika'daki Azande ya da Ubangi kabilelerinin yaptığı fırlatma hançerleri.”"
+
+#. ses: EMA__26_RIN_0010  (Rin)
+#: 絵馬026.ks:18
+msgctxt "page2.0"
+msgid "“Aren't these... different? They're a Noble Phantasm, right?”"
+msgstr "“Bunlar... farklı değil mi? Asil İmge bunlar, değil mi?”"
+
+#. ses: EMA__26_ARC_0010  (Archer)
+#: 絵馬026.ks:23
+msgctxt "page3.0"
+msgid "“No, not a Noble Phantasm. But they are quite a unique item."
+msgstr "“Hayır, Asil İmge değil. Ama epey eşsiz bir eşya."
+
+#. ses: EMA__26_ARC_0011  (Archer)
+#: 絵馬026.ks:25
+msgctxt "page3.1"
+msgid "Just like Berserker's axe-sword, it's an object that is an accompaniment of the person.”"
+msgstr "Tıpkı Berserker'ın balta-kılıcı gibi, sahibine eşlik eden bir nesne.”"
+
+#. ses: EMA__26_RIN_0020  (Rin)
+#: 絵馬026.ks:30
+msgctxt "page4.0"
+msgid "“I'd like to hear the details.”"
+msgstr "“Ayrıntıları duymak isterim.”"
+
+#. ses: EMA__26_ARC_0020  (Archer)
+#: 絵馬026.ks:35
+msgctxt "page5.0"
+msgid "“If you are fine with just the specs, then I shall tell you."
+msgstr "“Sadece teknik özellikler yeterse, anlatayım."
+
+#. ses: EMA__26_ARC_0021  (Archer)
+#: 絵馬026.ks:39
+msgctxt "page5.1"
+msgid "This is a pair of reverse-grip weapons, named Tawrich (Left) and Zarich (Right)”"
+msgstr "Bu, ters tutuşlu bir silah çifti; adları Tawrich (Sol) ve Zarich (Sağ)”"
+
+#. ses: EMA__26_ARC_0030  (Archer)
+#: 絵馬026.ks:43
+msgctxt "page6.0"
+msgid "“While the enemy's blade is caught with the left, the right is used to attack[line len=3]”"
+msgstr "“Düşmanın ağzı solla yakalanırken sağla saldırılır[line len=3]”"
+
+#. ses: EMA__26_RIN_0030  (Rin)
+#: 絵馬026.ks:48
+msgctxt "page7.0"
+msgid "“In Japanese,[br]　their names would be Hidari Shishigami (Left Death God) and Migi Shishigami (Right Death God), right?”"
+msgstr "“Japoncada[br]　adları Hidari Shishigami (Sol Ölüm Tanrısı) ve Migi Shishigami (Sağ Ölüm Tanrısı) olurdu, değil mi?”"
+
+#. ses: EMA__26_ARC_0040  (Archer)
+#: 絵馬026.ks:53
+msgctxt "page8.0"
+msgid "“As you can see, the shape was fashioned to imitate the fangs of a beast."
+msgstr "“Gördüğün gibi şekli bir canavarın dişlerini taklit edecek biçimde yapılmış."
+
+#. ses: EMA__26_ARC_0041  (Archer)
+#: 絵馬026.ks:55
+msgctxt "page8.1"
+msgid "In the era they were created, they were probably worshiped as real demon's fangs.”"
+msgstr "Yapıldıkları çağda muhtemelen gerçek iblis dişleri olarak tapınılıyordu.”"
+
+#. ses: EMA__26_RIN_0040  (Rin)
+#: 絵馬026.ks:60
+msgctxt "page9.0"
+msgid "“A demon's fangs, huh...? [wait canskip=0 time=800](gulp)”"
+msgstr "“İblis dişleri, ha...? [wait canskip=0 time=800](yutkunur)”"
+

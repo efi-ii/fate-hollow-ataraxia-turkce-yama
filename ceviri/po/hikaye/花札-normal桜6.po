@@ -1,0 +1,203 @@
+# Fate/hollow ataraxia - 花札-normal桜6.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal桜6.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HSAK6_RIN_1005  (Rin)
+#: 花札-normal桜6.ks:10
+msgctxt "page0.0"
+msgid "「Huh, so you managed to make it this far, Sakura.」"
+msgstr "「Hah, demek buraya kadar gelmeyi başardın, Sakura.」"
+
+#. ses: HSAK6_SAK_1020  (Sakura)
+#: 花札-normal桜6.ks:13
+msgctxt "page0.1"
+msgid "「Nee-san[line len=2]Yes, it looks like I have.」"
+msgstr "「Nee-san[line len=2]Evet, öyle görünüyor.」"
+
+#. ses: HSAK6_RIN_1006  (Rin)
+#: 花札-normal桜6.ks:16
+msgctxt "page0.2"
+msgid "「Well, of course! Though when you think about it, there haven't been any opponents along the way of any consequence... Could it be that they were all yours?」"
+msgstr "「E tabii! Gerçi düşününce yol boyunca dişe dokunur bir rakip çıkmadı... Yoksa hepsi sana mı düştü?」"
+
+#. ses: HSAK6_RIN_1007  (Rin)
+#: 花札-normal桜6.ks:24
+msgctxt "page0.3"
+msgid "「Wow, you've really got bad luck. Although I guess that's about normal for you.」"
+msgstr "「Vay, cidden şanssızmışsın. Gerçi bu senin için normal sayılır herhalde.」"
+
+#. ses: HSAK6_SAK_1023  (Sakura)
+#: 花札-normal桜6.ks:27
+msgctxt "page0.4"
+msgid "「[line len=2]So, I'll be off to that hot spring to claim the happiness I've earned now. [hfwaitvoice canskip=1][wait canskip=0 time=300][hffacechg chara=桜 face=喜 layer=1 time=200][hfsay storage=HSAK6_SAK_1024 splitpart=2]And I won't let even you stand in my way, Nee-san.」"
+msgstr "「[line len=2]O yüzden şimdi hak ettiğim mutluluğu almak için o kaplıcaya gideceğim. [hfwaitvoice canskip=1][wait canskip=0 time=300][hffacechg chara=桜 face=喜 layer=1 time=200][hfsay storage=HSAK6_SAK_1024 splitpart=2]Sen bile yoluma çıkamazsın, Nee-san.」"
+
+#. ses: HSAK6_ARC_0987  (Archer)
+#: 花札-normal桜6.ks:30
+msgctxt "page0.5"
+msgid "「You heard her, Rin. Think we can just let her pass by?」"
+msgstr "「Duydun, Rin. Geçmesine öylece izin verebilir miyiz sence?」"
+
+#. ses: HSAK6_SAK_1025  (Sakura)
+#: 花札-normal桜6.ks:33
+msgctxt "page0.6"
+msgid "「[line len=2]Eh?」"
+msgstr "「[line len=2]Ha?」"
+
+#. ses: HSAK6_RIN_1009  (Rin)
+#: 花札-normal桜6.ks:36
+msgctxt "page0.7"
+msgid "「What the heck? [hfwaitvoice canskip=1][hfwww layer=0][hfsay storage=HSAK6_RIN_1010 splitpart=2]For your information, this is a contest of magic, so it's play for keeps or go home!」"
+msgstr "「Ne demek o? [hfwaitvoice canskip=1][hfwww layer=0][hfsay storage=HSAK6_RIN_1010 splitpart=2]Bilgin olsun, bu bir büyü yarışması; ya sonuna kadar oynarsın ya evine dönersin!」"
+
+#. ses: HSAK6_ARC_0988  (Archer)
+#: 花札-normal桜6.ks:39
+msgctxt "page0.8"
+msgid "「[line len=3]That's too bad. I thought that if we yielded to her here, we might get to see a scene of beautiful sisterly affection as the younger thanks the elder for her kindness.」"
+msgstr "「[line len=3]Yazık. Burada ona yol verirsek, küçüğün büyüğüne iyiliği için teşekkür ettiği güzel bir kardeş sevgisi sahnesi görürüz diye düşünmüştüm.」"
+
+#. ses: HSAK6_RAD_0999  (Rider)
+#: 花札-normal桜6.ks:42
+msgctxt "page0.9"
+msgid "「...Archer."
+msgstr "「...Archer."
+
+#. ses: HSAK6_RAD_1000  (Rider)
+#: 花札-normal桜6.ks:44
+msgctxt "page0.10"
+msgid "I did not think you had it in you to show such thoughtfulness[line len=2]」"
+msgstr "Böyle bir düşünceliliği gösterebileceğini sanmazdım[line len=2]」"
+
+#. ses: HSAK6_ARC_0989  (Archer)
+#: 花札-normal桜6.ks:47
+msgctxt "page0.11"
+msgid "「It's true that I wouldn't be interested if this were any old war, but I can't say I'm not interested this time. That's all."
+msgstr "「Bu sıradan bir savaş olsaydı ilgilenmezdim, orası doğru; ama bu sefer ilgimi çekmiyor diyemem. O kadar."
+
+#. ses: HSAK6_ARC_0990  (Archer)
+#: 花札-normal桜6.ks:49
+msgctxt "page0.12"
+msgid "Our reasons are our own.」"
+msgstr "Sebeplerimiz bize ait.」"
+
+#. ses: HSAK6_SAK_1026  (Sakura)
+#: 花札-normal桜6.ks:52
+msgctxt "page0.13"
+msgid "「Eh... The reason why Nee-san wants to go to the hot spring?」"
+msgstr "「Ha... Nee-san'ın kaplıcaya gitmek istemesinin sebebi mi?」"
+
+#. ses: HSAK6_RIN_1011  (Rin)
+#: 花札-normal桜6.ks:56
+msgctxt "page0.14"
+msgid "「Hey! Archer, you[line len=2]」"
+msgstr "「Hey! Archer, sen[line len=2]」"
+
+#. ses: HSAK6_ARC_0991  (Archer)
+#: 花札-normal桜6.ks:59
+msgctxt "page0.15"
+msgid "「Oho? Having second thoughts, Rin? Your younger sister has come here to claim her true happiness by conquering Emiya Shirou.」"
+msgstr "「Oho? Fikrin mi değişiyor, Rin? Kız kardeşin Emiya Shirou'yu fethedip gerçek mutluluğunu almaya gelmiş.」"
+
+#. ses: HSAK6_ARC_0992  (Archer)
+#: 花札-normal桜6.ks:64
+msgctxt "page0.16"
+msgid "「Sheesh. The least you could do, after dragging me out here with you just because it'll benefit your diet, is listen to what I have to say.」"
+msgstr "「Öf. Sırf diyetine yarayacak diye beni peşinden sürükledin, en azından söyleyeceklerimi dinle.」"
+
+#. ses: HSAK6_SAK_1027  (Sakura)
+#: 花札-normal桜6.ks:67
+msgctxt "page0.17"
+msgid "「[line len=2]D... Diet?」"
+msgstr "「[line len=2]D... Diyet mi?」"
+
+#. ses: HSAK6_ARC_0994  (Archer)
+#: 花札-normal桜6.ks:70
+msgctxt "page0.18"
+msgid "「Pretty rude of her to stand in the way just because of that, isn't it? She spend so much talking about the extra flab around her heart, but it's what's around her waist that she's more[line len=2][hfwaitvoice canskip=1][se storage=se229.wav][se storage=se231.wav][hffacechg chara=アーチャー face=哀 layer=0 time=200][hfangry layer=0][hfsay storage=HSAK6_ARC_0995 splitpart=2]Urk!」"
+msgstr "「Sırf bunun için yola çıkması ne ayıp, değil mi? Kalbinin etrafındaki fazla yağlardan o kadar bahseder durur ama asıl dert ettiği belinin etrafındakiler[line len=2][hfwaitvoice canskip=1][se storage=se229.wav][se storage=se231.wav][hffacechg chara=アーチャー face=哀 layer=0 time=200][hfangry layer=0][hfsay storage=HSAK6_ARC_0995 splitpart=2]Ih!」"
+
+#. ses: HSAK6_RAD_1001  (Rider)
+#: 花札-normal桜6.ks:74
+msgctxt "page0.19"
+msgid "「...That was quite the right hook.」"
+msgstr "「...Epey sağlam bir sağ kroşeydi.」"
+
+#. ses: HSAK6_SAD_0996  (SAD)
+#: 花札-normal桜6.ks:78
+msgctxt "page0.20"
+msgid "「[line len=2]Ufufufufu. Is THAT the reason you're trying to stop us, Nee-san?」"
+msgstr "「[line len=2]Ufufufufu. Bizi durdurmaya çalışmanın sebebi BU mu, Nee-san?」"
+
+#. ses: HSAK6_RIN_1012  (Rin)
+#: 花札-normal桜6.ks:81
+msgctxt "page0.21"
+msgid "「Yes, Sakura, that's right. You wouldn't understand! To hear Shirou say[line len=2]"
+msgstr "「Evet, Sakura, aynen öyle. Sen anlayamazsın! Shirou'nun şöyle dediğini duymak[line len=2]"
+
+#. ses: HSAK6_RIN_1013  (Rin)
+#: 花札-normal桜6.ks:86
+msgctxt "page1.0"
+msgid "[large]『Huh? Did you gain a few, Tohsaka?』[rf]"
+msgstr "[large]『Ha? Birkaç kilo mu aldın, Tohsaka?』[rf]"
+
+#. ses: HSAK6_RIN_1014  (Rin)
+#: 花札-normal桜6.ks:93
+msgctxt "page2.0"
+msgid "Can you imagine how painful that would be?!」"
+msgstr "Bunun ne kadar acı vereceğini hayal edebiliyor musun?!」"
+
+#. ses: HSAK6_RAD_1002  (Rider)
+#: 花札-normal桜6.ks:96
+msgctxt "page2.1"
+msgid "「...If I'm not mistaken, that happened at dinner a few days ago.」"
+msgstr "「...Yanılmıyorsam bu birkaç gün önce akşam yemeğinde oldu.」"
+
+#. ses: HSAK6_RIN_1015  (Rin)
+#: 花札-normal桜6.ks:100
+msgctxt "page2.2"
+msgid "「And what if I HAVE put on a little weight?! Isn't that fine, Sakura? It'll all settle itself in the right places in addition to being nutritional!」"
+msgstr "「Biraz kilo ALMIŞSAM ne olmuş?! Sorun değil, değil mi Sakura? Hem besleyici olacak hem de hepsi doğru yerlere gidecek!」"
+
+#. ses: HSAK6_SAD_0997  (SAD)
+#: 花札-normal桜6.ks:104
+msgctxt "page2.3"
+msgid "「H-How does that have anything to do with it?!」"
+msgstr "「B-Bunun konuyla ne alakası var?!」"
+
+#. ses: HSAK6_RIN_1016  (Rin)
+#: 花札-normal桜6.ks:108
+msgctxt "page2.4"
+msgid "「Fufufu. All right, enough of this. Now that you've found me out, I won't hold back.」"
+msgstr "「Fufufu. Pekala, bu kadar yeter. Artık beni çözdüğüne göre kendimi tutmayacağım.」"
+
+#. ses: HSAK6_RAD_1003  (Rider)
+#: 花札-normal桜6.ks:111
+msgctxt "page2.5"
+msgid "「Didn't you tell us on your own just now?」"
+msgstr "「Az önce kendiniz söylemediniz mi?」"
+
+#. ses: HSAK6_RIN_1018  (Rin)
+#: 花札-normal桜6.ks:114
+msgctxt "page2.6"
+msgid "「How long are you planning to sleep for, Archer?[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HSAK6_RIN_1019 splitpart=2] Get up and come keep these two young ladies company. I can give you a little boost with a Command Spell, if that's what you'd prefer.」"
+msgstr "「Daha ne kadar uyumayı planlıyorsun, Archer?[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HSAK6_RIN_1019 splitpart=2] Kalk da şu iki genç hanıma eşlik et. İstersen Komut Büyüsüyle sana küçük bir destek verebilirim.」"
+
+#. ses: HSAK6_RAD_1004  (Rider)
+#: 花札-normal桜6.ks:117
+msgctxt "page2.7"
+msgid "「Sakura. Rin may not be in her right mind at the moment, but it seems she is serious. It would be best for us to prepare ourselves.」"
+msgstr "「Sakura. Rin şu an aklı başında olmayabilir ama ciddi olduğu anlaşılıyor. Hazırlıklı olmamız en iyisi.」"
+
+#. ses: HSAK6_SAD_0998  (SAD)
+#: 花札-normal桜6.ks:120
+msgctxt "page2.8"
+msgid "「Don't worry, Rider... I've got no intention of backing down from her...!」"
+msgstr "「Merak etme, Rider... Ona karşı geri adım atmaya hiç niyetim yok...!」"
+

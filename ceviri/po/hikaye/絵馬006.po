@@ -1,0 +1,53 @@
+# Fate/hollow ataraxia - 絵馬006.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬006.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__06_RIN_0000  (Rin)
+#: 絵馬006.ks:5
+msgctxt "page0.0"
+msgid "“It's \"Sella\" and \"Leysritt\" in their swimsuits.”"
+msgstr "“Mayolarıyla “Sella” ve “Leysritt”.”"
+
+#. ses: EMA__06_ARC_0000  (Archer)
+#: 絵馬006.ks:10
+msgctxt "page1.0"
+msgid "“Oh? It suits them better than one would think."
+msgstr "“Ooo? Sanıldığından daha çok yakışmış."
+
+#. ses: EMA__06_ARC_0001  (Archer)
+#: 絵馬006.ks:12
+msgctxt "page1.1"
+msgid "After all, their hairstyles are finally revealed. This will undoubtedly make some people very happy.”"
+msgstr "Ne de olsa saç modelleri nihayet ortaya çıktı. Bu, hiç şüphesiz bazı insanları çok mutlu edecek.”"
+
+#. ses: EMA__06_RIN_0010  (Rin)
+#: 絵馬006.ks:20
+msgctxt "page2.0"
+msgid "“It says here, \"Sella's small breasts are her selling point!\"”"
+msgstr "“Burada “Sella'nın satış noktası küçük göğüsleri!” yazıyor.”"
+
+#. ses: EMA__06_ARC_0010  (Archer)
+#: 絵馬006.ks:24
+msgctxt "page3.0"
+msgid "“...Are you angry?[chgfg time=300 storage=アーチャー神主01h(中)] You're not going to laugh it off?[wait canskip=0 time=400][chgfg time=300 storage=アーチャー神主01c(中)] Hmm."
+msgstr "“...Kızdın mı?[chgfg time=300 storage=アーチャー神主01h(中)] Gülüp geçmeyecek misin?[wait canskip=0 time=400][chgfg time=300 storage=アーチャー神主01c(中)] Hmm."
+
+#. ses: EMA__06_ARC_0011  (Archer)
+#: 絵馬006.ks:26
+msgctxt "page3.1"
+msgid "To be honest, although the subject of body types is tiresome, this is a once-in-a-lifetime opportunity, so I'll be thorough[line len=3]”"
+msgstr "Açıkçası vücut tipleri konusu yorucu olsa da bu hayatta bir kez yakalanacak bir fırsat, o yüzden etraflıca[line len=3]”"
+
+#. ses: EMA__06_RIN_0020  (Rin)
+#: 絵馬006.ks:35
+msgctxt "page4.0"
+msgid "“Please[wait canskip=0 time=100]-Won't[se storage=se114.wav][wait canskip=0 time=100][se storage=se114.wav]-You-Diiiiiiiie![wait canskip=0 time=200][br][se storage=se114.wav][wm canskip=0][wm canskip=0][move textoff=0 time=150 path=(100,0,255)(-41,0,255)(-20,0,255) storage=凛巫女服02c(中) accel=0][se storage=se230.wav][move textoff=0 time=150 path=(-116,0,255)(-203,0,255)(-302,0,255)(-442,0,255) storage=アーチャー神主01j(中) accel=0] Please try dying just onceeee!!!”"
+msgstr "“Lütfen[wait canskip=0 time=100]-Bir[se storage=se114.wav][wait canskip=0 time=100][se storage=se114.wav]-Keee-Geber![wait canskip=0 time=200][br][se storage=se114.wav][wm canskip=0][wm canskip=0][move textoff=0 time=150 path=(100,0,255)(-41,0,255)(-20,0,255) storage=凛巫女服02c(中) accel=0][se storage=se230.wav][move textoff=0 time=150 path=(-116,0,255)(-203,0,255)(-302,0,255)(-442,0,255) storage=アーチャー神主01j(中) accel=0] Sadece bir kerecik ölmeyi deneee!!!”"
+

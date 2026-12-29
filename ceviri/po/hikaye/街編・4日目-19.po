@@ -1,0 +1,689 @@
+# Fate/hollow ataraxia - 街編・4日目-19.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・4日目-19.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・4日目-19.ks:5
+msgctxt "page0.0"
+msgid "It's unusual for the riverside to show no signs of life."
+msgstr "Nehir kenarında yaşam belirtisi olmaması pek alışılmadık."
+
+#: 街編・4日目-19.ks:6
+msgctxt "page0.1"
+msgid "The townspeople's favorite place to relax has only two people..."
+msgstr "Kasaba halkının en sevdiği dinlenme yerinde sadece iki kişi var..."
+
+#: 街編・4日目-19.ks:10
+msgctxt "page0.2"
+msgid "And it's one ridiculously conspicuous and unusual pair to boot."
+msgstr "Üstelik gülünç derecede göze batan, tuhaf bir ikili."
+
+#. ses: CTY0419_SHI_030bd  (Shirou)
+#: 街編・4日目-19.ks:16
+msgctxt "page1.0"
+msgid "“.....................[wait canskip=0 time=1000][say name=士郎]This sure is rare.”"
+msgstr "“.....................[wait canskip=0 time=1000][say name=士郎]İşte bu nadir görülür.”"
+
+#: 街編・4日目-19.ks:19
+msgctxt "page1.1"
+msgid "No, it's not the combination itself that's rare."
+msgstr "Hayır, nadir olan ikilinin kendisi değil."
+
+#: 街編・4日目-19.ks:20
+msgctxt "page1.2"
+msgid "By all rights, they should be at each other's throats. Heck, if it wasn't for the fact that they have one Master, they'd be killing each other outright. But no, they're just chatting and eating ice cream...!"
+msgstr "Normalde birbirlerinin boğazına sarılmış olmaları gerekirdi. Aslında tek bir Efendiye bağlı olmasalar birbirlerini oracıkta öldürürlerdi. Ama hayır, sadece sohbet edip dondurma yiyorlar...!"
+
+#. ses: CTY0419_GIL_030be  (Gilgamesh)
+#: 街編・4日目-19.ks:26
+msgctxt "page2.0"
+msgid "“Ah, I'll have you know that's my treat.”"
+msgstr "“Ah, bilesin, o benim ikramım.”"
+
+#: 街編・4日目-19.ks:27
+msgctxt "page2.1"
+msgid "Another shocking fact is revealed."
+msgstr "Bir şok edici gerçek daha ortaya çıkıyor."
+
+#. ses: CTY0419_RAN_030bf  (Lancer)
+#: 街編・4日目-19.ks:30
+msgctxt "page2.2"
+msgid "“Ha, ha, ha. When it comes to ice cream, the very-berry-strong is best, after all!”"
+msgstr "“Ha, ha, ha. Dondurma dedin mi en iyisi bol çilekli olandır tabii!”"
+
+#: 街編・4日目-19.ks:31
+msgctxt "page2.3"
+msgid "Together with completely pointless commentary."
+msgstr "Yanında da tamamen lüzumsuz bir yorum."
+
+#: 街編・4日目-19.ks:32
+msgctxt "page2.4"
+msgid "Incidentally, Lancer's eating strawberry-flavored gelato."
+msgstr "Bu arada Lancer çilekli gelato yiyor."
+
+#. ses: CTY0419_GIL_030c0  (Gilgamesh)
+#: 街編・4日目-19.ks:38
+msgctxt "page3.0"
+msgid "“Ah, Onii-san's shocked."
+msgstr "“Aa, Onii-san şaşırmış."
+
+#. ses: CTY0419_GIL_030c1  (Gilgamesh)
+#: 街編・4日目-19.ks:40
+msgctxt "page3.1"
+msgid "Is it that weird for the two of us to be together?”"
+msgstr "İkimizin yan yana olması o kadar mı tuhaf?”"
+
+#. ses: CTY0419_RAN_030c2  (Lancer)
+#: 街編・4日目-19.ks:43
+msgctxt "page3.2"
+msgid "“Nah, it's gotta be the talking part. Ain't no wonder the kid froze up.”"
+msgstr "“Yok ya, konuşma kısmıdır kesin. Velet donup kaldıysa şaşmamalı.”"
+
+#. ses: CTY0419_RAN_030c3  (Lancer)
+#: 街編・4日目-19.ks:48
+msgctxt "page4.0"
+msgid "“You looking cute and innocent ain't right to begin with."
+msgstr "“Senin böyle şirin ve masum görünmen zaten baştan yanlış."
+
+#. ses: CTY0419_RAN_030c4  (Lancer)
+#: 街編・4日目-19.ks:50
+msgctxt "page4.1"
+msgid "It's like a different person. Way too much of a mystery, that growth process thing. It's a bigger gap than the one between monkeys and humans.”"
+msgstr "Sanki bambaşka biri. O büyüme süreci işi fazlasıyla esrarengiz. Maymunla insan arasındaki farktan daha büyük bir uçurum bu.”"
+
+#. ses: CTY0419_GIL_030c5  (Gilgamesh)
+#: 街編・4日目-19.ks:56
+msgctxt "page5.0"
+msgid "“Oh dear. I'm not well-liked, am I? I'd sure like to get along with my comrades under the same Master, though."
+msgstr "“Aman. Pek sevilmiyorum, değil mi? Oysa aynı Efendiye bağlı yoldaşlarımla iyi geçinmeyi çok isterdim."
+
+#. ses: CTY0419_GIL_030c6  (Gilgamesh)
+#: 街編・4日目-19.ks:59
+msgctxt "page5.1"
+msgid "Though, well, now that I think about it, I've certainly done a lot of things that could lead to misunderstandings. Can't be helped, I guess.”"
+msgstr "Gerçi, şimdi düşününce, yanlış anlaşılmaya yol açacak epey şey yapmışım. Elden bir şey gelmiyor sanırım.”"
+
+#. ses: CTY0419_RAN_030c7  (Lancer)
+#: 街編・4日目-19.ks:64
+msgctxt "page6.0"
+msgid "“That ain't no misunderstanding, you were a full-on tyrant. That won't change no matter how ya look at it. [waitvoice time=8243][wait canskip=0 time=300][chgfg textoff=0 time=300 storage=ランサーアロハ01b(中)]Gotta kick yer butt once and fix that at the root. Ain't no other remedy.”"
+msgstr "“Yanlış anlaşılma falan değil, düpedüz zorbaydın. Nereden bakarsan bak bu değişmez. [waitvoice time=8243][wait canskip=0 time=300][chgfg textoff=0 time=300 storage=ランサーアロハ01b(中)]Bir kere kıçına tekmeyi basıp bunu kökünden düzeltmek lazım. Başka çaresi yok.”"
+
+#. ses: CTY0419_GIL_030c8  (Gilgamesh)
+#: 街編・4日目-19.ks:73
+msgctxt "page7.0"
+msgid "“That's right. Why did I have to turn into such a person? But the future can't be changed. Aah, who'd have thought that knowing the future could be so depressing.”"
+msgstr "“Haklısın. Neden böyle birine dönüşmek zorunda kaldım ki? Ama gelecek değiştirilemiyor. Aah, geleceği bilmenin bu kadar iç karartıcı olacağı kimin aklına gelirdi.”"
+
+#: 街編・4日目-19.ks:74
+msgctxt "page7.1"
+msgid "The blond boy droops his shoulders dejectedly."
+msgstr "Sarışın çocuk mahzun mahzun omuzlarını düşürüyor."
+
+#. ses: CTY0419_SHI_030c9  (Shirou)
+#: 街編・4日目-19.ks:78
+msgctxt "page8.0"
+msgid "“I get it. I know that feeling, just a little.”"
+msgstr "“Anlıyorum. O hissi biraz da olsa bilirim.”"
+
+#. ses: CTY0419_GIL_030ca  (Gilgamesh)
+#: 街編・4日目-19.ks:81
+msgctxt "page8.1"
+msgid "“Really? That's great, then I can be good friends with you, Onii-san."
+msgstr "“Sahi mi? Ne güzel, o zaman seninle iyi arkadaş olabiliriz, Onii-san."
+
+#. ses: CTY0419_GIL_030cb  (Gilgamesh)
+#: 街編・4日目-19.ks:83
+msgctxt "page8.2"
+msgid "I'm so happy, I finally met a person who would be friends with me even after I become an adult!”"
+msgstr "Çok mutluyum, nihayet büyüdükten sonra bile benimle arkadaş kalacak biriyle tanıştım!”"
+
+#. ses: CTY0419_SHI_030cc  (Shirou)
+#: 街編・4日目-19.ks:85
+msgctxt "page8.3"
+msgid "“Ah. Sorry, that's impossible. I can't get along with the grown-up you. Fundamentally incompatible with my tastes, you could say.”"
+msgstr "“Ha. Kusura bakma, bu imkansız. Büyük halinle geçinemem. Zevklerime temelden aykırı diyebiliriz.”"
+
+#. ses: CTY0419_GIL_030cd  (Gilgamesh)
+#: 街編・4日目-19.ks:91
+msgctxt "page9.0"
+msgid "“Is that so... What a shock. Onii-san seemed so normal, but even he says that he prefers children... Once they grow up they're no longer to his taste. What a biased guy.”"
+msgstr "“Öyle mi... Ne büyük hayal kırıklığı. Onii-san pek normal görünüyordu ama o bile çocukları tercih ettiğini söylüyor... Bir kez büyüdüler mi artık zevkine uymuyorlar. Ne taraflı adam.”"
+
+#. ses: CTY0419_RAN_030ce  (Lancer)
+#: 街編・4日目-19.ks:96
+msgctxt "page10.0"
+msgid "“...Mmph. Hey kid, were you one of those folks...? [chgfg textoff=0 time=200 storage=ランサーアロハ01a(中)]I see, so that's how it is. [chgfg textoff=0 time=200 storage=ランサーアロハ01g(中)]I thought it was weird that out of all the Heroic Spirits of the sword, ya pulled such a little kid out...”"
+msgstr "“...Hımm. Hey velet, sen de o tiplerden miydin...? [chgfg textoff=0 time=200 storage=ランサーアロハ01a(中)]Anladım, mesele buymuş. [chgfg textoff=0 time=200 storage=ランサーアロハ01g(中)]Onca kılıç Kahraman Ruhu arasından böyle küçük bir velet çıkarman bana tuhaf gelmişti zaten...”"
+
+#. ses: CTY0419_SHI_030cf  (Shirou)
+#: 街編・4日目-19.ks:103
+msgctxt "page11.0"
+msgid "“T-That's not it at all-----!!"
+msgstr "“A-Alakası bile yok-----!!"
+
+#. ses: CTY0419_SHI_030d0  (Shirou)
+#: 街編・4日目-19.ks:105
+msgctxt "page11.1"
+msgid "My tastes are perfectly decent! Don't put me together with that pervert blond-----!!!”"
+msgstr "Benim zevklerim gayet düzgün! Beni o sapık sarışınla bir tutma-----!!!”"
+
+#. ses: CTY0419_GIL_030d1  (Gilgamesh)
+#: 街編・4日目-19.ks:108
+msgctxt "page11.2"
+msgid "“That's rude. You're the last person I want to hear that from, Onii-san."
+msgstr "“Ne kabalık. Bunu en son senden duymak isterim, Onii-san."
+
+#. ses: CTY0419_GIL_030d2  (Gilgamesh)
+#: 街編・4日目-19.ks:111
+msgctxt "page11.3"
+msgid "That one time you were blushing over Illya-san in a swimsuit was a serious crime.”"
+msgstr "O gün mayolu Illya-san karşısında kızarman ağır bir suçtu.”"
+
+#. ses: CTY0419_SHI_030d3  (Shirou)
+#: 街編・4日目-19.ks:115
+msgctxt "page12.0"
+msgid "“Guh, how does the King of Heroes (child) know that...!!!?"
+msgstr "“Ghh, Kahramanlar Kralı (çocuk) bunu nereden biliyor...!!!?"
+
+#. ses: CTY0419_SHI_030d4  (Shirou)
+#: 街編・4日目-19.ks:117
+msgctxt "page12.1"
+msgid "Ah, no, however... That has nothing to do with this. And Saber isn't very childlike to begin with.”"
+msgstr "Ah, hayır, ama... Bunun konuyla hiç ilgisi yok. Hem Saber zaten pek çocuksu değil.”"
+
+#: 街編・4日目-19.ks:118
+msgctxt "page12.2"
+msgid "Unfortunately."
+msgstr "Ne yazık ki."
+
+#. ses: CTY0419_RAN_030d5  (Lancer)
+#: 街編・4日目-19.ks:124
+msgctxt "page13.0"
+msgid "“Oh yeah? Sure looks like a child to me. Especially when ya put her against the likes of Rider, it ain't \"woman\" but \"baby\" that comes to mind.”"
+msgstr "“Yok ya? Bana bal gibi çocuk gibi görünüyor. Hele Rider gibilerin yanına koydun mu aklına “kadın” değil “bebek” gelir.”"
+
+#. ses: CTY0419_GIL_030d6  (Gilgamesh)
+#: 街編・4日目-19.ks:127
+msgctxt "page13.1"
+msgid "“Shh, don't, Lancer-san. If you keep going like that, you'll make Rider-san our enemy too.”"
+msgstr "“Şşş, yapma, Lancer-san. Böyle devam edersen Rider-san'ı da düşman ederiz.”"
+
+#. ses: CTY0419_SHI_030d7  (Shirou)
+#: 街編・4日目-19.ks:129
+msgctxt "page13.2"
+msgid "“I agree entirely. Could you please refrain from saying something so scary? Keep it up, and you may just find a rocket sent your way, you know?”"
+msgstr "“Tamamen katılıyorum. Böyle korkunç şeyler söylemekten kaçınır mısın? Devam edersen üstüne doğru bir roket yollanabilir, haberin olsun.”"
+
+#. ses: CTY0419_RAN_030d8  (Lancer)
+#: 街編・4日目-19.ks:135
+msgctxt "page14.0"
+msgid "“Rocket? From where?”"
+msgstr "“Roket mi? Nereden?”"
+
+#. ses: CTY0419_SHI_030d9  (Shirou)
+#: 街編・4日目-19.ks:137
+msgctxt "page14.1"
+msgid "“From [font italic=1]there[rf]. I could call her with a Command Spell if you want.”"
+msgstr "“[font italic=1]Oradan[rf]. İstersen bir Komut Büyüsüyle onu çağırabilirim.”"
+
+#. ses: CTY0419_RAN_030da  (Lancer)
+#: 街編・4日目-19.ks:143
+msgctxt "page15.0"
+msgid "“Don't! That ain't no rocket, that's a missile!”"
+msgstr "“Sakın! O roket değil, füze!”"
+
+#. ses: CTY0419_GIL_030db  (Gilgamesh)
+#: 街編・4日目-19.ks:146
+msgctxt "page15.1"
+msgid "“Ahaha. A nuclear one, at that.”"
+msgstr "“Ahaha. Hem de nükleer olanından.”"
+
+#. ses: CTY0419_RAN_030dc  (Lancer)
+#: 街編・4日目-19.ks:149
+msgctxt "page15.2"
+msgid "“Yeah. She's dangerous, she is. Not an ounce of mercy for her enemies.”"
+msgstr "“Evet. Tehlikelidir, fena tehlikeli. Düşmanlarına zerre merhameti yoktur.”"
+
+#: 街編・4日目-19.ks:153
+msgctxt "page16.0"
+msgid "The blond boy laughs merrily and the guy in the aloha shirt just shrugs his shoulders."
+msgstr "Sarışın çocuk neşeyle gülüyor, aloha gömlekli herif ise sadece omuz silkiyor."
+
+#: 街編・4日目-19.ks:154
+msgctxt "page16.1"
+msgid "...Hmmm."
+msgstr "...Hmmm."
+
+#: 街編・4日目-19.ks:155
+msgctxt "page16.2"
+msgid "I know we're in a park on a weekend and all that, but this pair might make a pretty funny combination."
+msgstr "Hafta sonu parktayız falan ama bu ikili gayet komik bir çift olabilir."
+
+#. ses: CTY0419_SHI_030dd  (Shirou)
+#: 街編・4日目-19.ks:165
+msgctxt "page17.0"
+msgid "“So. What are you two doing here, anyway?”"
+msgstr "“Neyse. Siz ikiniz burada ne yapıyorsunuz?”"
+
+#: 街編・4日目-19.ks:167
+msgctxt "page17.1"
+msgid "The aloha shirt guy doesn't even try to hide his displeasure."
+msgstr "Aloha gömlekli herif hoşnutsuzluğunu gizlemeye bile çalışmıyor."
+
+#: 街編・4日目-19.ks:168
+msgctxt "page17.2"
+msgid "The blond boy casts his eyes down sadly."
+msgstr "Sarışın çocuk hüzünle gözlerini indiriyor."
+
+#. ses: CTY0419_SHI_030de  (Shirou)
+#: 街編・4日目-19.ks:172
+msgctxt "page18.0"
+msgid "“It sure isn't like you. I bet there aren't that many things you actually hate."
+msgstr "“Sana hiç benzemiyor. Eminim gerçekten nefret ettiğin o kadar çok şey yoktur."
+
+#. ses: CTY0419_SHI_030df  (Shirou)
+#: 街編・4日目-19.ks:174
+msgctxt "page18.1"
+msgid "...Ah, could it be something to do with the Holy Grail War?”"
+msgstr "...Ha, Kutsal Kase Savaşı'yla ilgili bir şey olabilir mi?”"
+
+#. ses: CTY0419_RAN_030e0  (Lancer)
+#: 街編・4日目-19.ks:180
+msgctxt "page19.0"
+msgid "“Ha, don't be stupid. No way in hell I'd be bothered by some fight. Got a different headache this time. Holy Grail War's a stroll in a park next to this one.”"
+msgstr "“Ha, aptal olma. Bir dövüş yüzünden canımın sıkılacağı falan yok. Bu sefer başka bir baş ağrısı var. Kutsal Kase Savaşı bunun yanında çocuk oyuncağı.”"
+
+#. ses: CTY0419_GIL_030e1  (Gilgamesh)
+#: 街編・4日目-19.ks:182
+msgctxt "page19.1"
+msgid "“...Mmm, it's the opposite with me. Compared to participating in the Holy Grail War, well, I can certainly handle it, but...”"
+msgstr "“...Hmm, bende tam tersi. Kutsal Kase Savaşı'na katılmaya kıyasla, eh, bunu elbette idare edebilirim ama...”"
+
+#. ses: CTY0419_RAN_030e2  (Lancer)
+#: 街編・4日目-19.ks:188
+msgctxt "page20.0"
+msgid "“Really? Ain't head-on fighting better than some backstage intrigue? You're the type that likes a show of strength, right? Even more so than me, the type that'd make it clear who's the boss.”"
+msgstr "“Cidden mi? Göğüs göğüse dövüşmek perde arkası entrikalardan iyi değil mi? Sen güç gösterisini seven tiplerdensin, değil mi? Benden bile fazla, kimin patron olduğunu belli eden cinstensin.”"
+
+#. ses: CTY0419_GIL_030e3  (Gilgamesh)
+#: 街編・4日目-19.ks:193
+msgctxt "page21.0"
+msgid "“A competition of pure strength is not smart. If at all possible, I would like to win without fighting... [chgfg textoff=0 time=200 storage=ギル子供01d(中)]Well, leaving the question of strategy and tactics aside."
+msgstr "“Salt güç yarışı akıllıca değil. Mümkünse dövüşmeden kazanmak isterim... [chgfg textoff=0 time=200 storage=ギル子供01d(中)]Neyse, strateji ve taktik meselesini bir yana bırakalım."
+
+#. ses: CTY0419_GIL_030e4  (Gilgamesh)
+#: 街編・4日目-19.ks:197
+msgctxt "page21.1"
+msgid "As far as showing who's the boss, she sure did that already, Lancer-san. There's no room for doubt in her policy.”"
+msgstr "Kimin patron olduğunu göstermeye gelince, o bunu çoktan yaptı zaten, Lancer-san. Onun politikasında şüpheye yer yok.”"
+
+#. ses: CTY0419_RAN_030e5  (Lancer)
+#: 街編・4日目-19.ks:203
+msgctxt "page22.0"
+msgid "“Depends on the policy itself. Working people as hard as she does without a second thought, gotta wonder who's still human here?”"
+msgstr "“O politikanın ne olduğuna bağlı. İnsanı onun gibi gözünü kırpmadan çalıştırınca, insan burada hala kim insan diye merak ediyor.”"
+
+#. ses: CTY0419_GIL_030e6  (Gilgamesh)
+#: 街編・4日目-19.ks:206
+msgctxt "page22.1"
+msgid "“I don't know about \"human,\" but isn't she just fine for a boss?”"
+msgstr "““İnsan” mı bilmem ama patron olarak gayet iyi değil mi?”"
+
+#. ses: CTY0419_GIL_030e7  (Gilgamesh)
+#: 街編・4日目-19.ks:211
+msgctxt "page23.0"
+msgid "“Well, it's true that I can never get along with that kind of personality."
+msgstr "“Gerçi o tür bir kişilikle asla anlaşamayacağım doğru."
+
+#. ses: CTY0419_GIL_030e8  (Gilgamesh)
+#: 街編・4日目-19.ks:213
+msgctxt "page23.1"
+msgid "Being king means you've got to consider the point of view of everyone else, in addition to your own.”"
+msgstr "Kral olmak demek, kendi bakış açına ek olarak herkesinkini de hesaba katmak demektir.”"
+
+#. ses: CTY0419_RAN_030e9  (Lancer)
+#: 街編・4日目-19.ks:219
+msgctxt "page24.0"
+msgid "“Heh, that's splendid."
+msgstr "“Heh, bu harika."
+
+#. ses: CTY0419_RAN_030ea  (Lancer)
+#: 街編・4日目-19.ks:228
+msgctxt "page24.1"
+msgid "......Hey, kid. Got nothing to do with it, but I know this one total prick of a king."
+msgstr "......Hey, velet. Konuyla alakası yok ama tam bir pislik olan bir kral tanıyorum."
+
+#. ses: CTY0419_RAN_030eb  (Lancer)
+#: 街編・4日目-19.ks:231
+msgctxt "page24.2"
+msgid "Looks down on everyone but himself, calls them \"mongrels,\" claims that everyone in the world gotta serve him, and hates the guts of those that actually do like he says. Sound familiar?”"
+msgstr "Kendinden başka herkese tepeden bakar, onlara “melez” der, dünyadaki herkesin ona hizmet etmesi gerektiğini iddia eder, dediğini yapanlardan da nefret eder. Tanıdık geldi mi?”"
+
+#. ses: CTY0419_SHI_030ec  (Shirou)
+#: 街編・4日目-19.ks:235
+msgctxt "page25.0"
+msgid "“Sure does. Doesn't listen to what others tell him, thinks he can get anything with money, and totally forgets the crap he did in one day flat."
+msgstr "“Gelmez mi. Başkalarının dediğini dinlemez, parayla her şeyi alabileceğini sanır, yaptığı saçmalıkları bir günde tamamen unutur."
+
+#. ses: CTY0419_SHI_030ed  (Shirou)
+#: 街編・4日目-19.ks:237
+msgctxt "page25.1"
+msgid "Has terrible manners with women, gets rejected every other day, yet keeps coming back without ever learning anything. It's not, \"Do you like me?\" with him, it's more like, \"I have chosen you, and that is all that matters!\" Stuff like that.”"
+msgstr "Kadınlara karşı terbiyesi berbattır, gün aşırı reddedilir ama hiçbir şey öğrenmeden dönüp dolaşıp yine gelir. Onda “Benden hoşlanıyor musun?” diye bir şey yoktur, daha çok “Seni seçtim, gerisi önemsiz!” der. Öyle şeyler.”"
+
+#. ses: CTY0419_RAN_030ee  (Lancer)
+#: 街編・4日目-19.ks:243
+msgctxt "page26.0"
+msgid "“Yeah, yeah. Got no clue about repaying favors, either."
+msgstr "“Evet, evet. İyiliğe karşılık vermek nedir onu da bilmez."
+
+#. ses: CTY0419_RAN_030ef  (Lancer)
+#: 街編・4日目-19.ks:245
+msgctxt "page26.1"
+msgid "It ain't like he defaults on his debts, it's more like he chalks it up to a tribute he's entitled to. And what's more...”"
+msgstr "Borcunu ödemez değil, onu daha çok hakkı olan bir haraç sayar. Üstelik...”"
+
+#. ses: CTY0419_SHI_030f0  (Shirou)
+#: 街編・4日目-19.ks:247
+msgctxt "page26.2"
+msgid "“He won't lift a finger for someone else's sake. A king of NEETs. Collects from those who work hard, and then just puts his feet up.”"
+msgstr "“Başkası için parmağını kıpırdatmaz. NEET'lerin kralı. Çalışanlardan toplar, sonra da ayaklarını uzatıp yatar.”"
+
+#. ses: CTY0419_RAN_030f1  (Lancer)
+#: 街編・4日目-19.ks:252
+msgctxt "page27.0"
+msgid "“That's right. A real pain."
+msgstr "“Aynen. Tam bir baş belası."
+
+#. ses: CTY0419_RAN_030f2  (Lancer)
+#: 街編・4日目-19.ks:257
+msgctxt "page27.1"
+msgid "Well. Got nothing to do with anything, but what do ya think of that guy?”"
+msgstr "Neyse. Hiçbir şeyle alakası yok da, sen o herif hakkında ne düşünüyorsun?”"
+
+#: 街編・4日目-19.ks:263
+msgctxt "page28.0"
+msgid "Doesn't really matter."
+msgstr "Pek önemi de yok."
+
+#: 街編・4日目-19.ks:264
+msgctxt "page28.1"
+msgid "And then the blond boy says, from the bottom of his heart,"
+msgstr "Sonra sarışın çocuk yürekten şöyle diyor,"
+
+#. ses: CTY0419_GIL_030f3  (Gilgamesh)
+#: 街編・4日目-19.ks:268
+msgctxt "page28.2"
+msgid "“Wow, what a terrible person. Do such people really exist!?”"
+msgstr "“Vay, ne korkunç bir insan. Gerçekten böyle insanlar var mı!?”"
+
+#: 街編・4日目-19.ks:272
+msgctxt "page28.3"
+msgid "Yep, and it's you."
+msgstr "Evet, o da sensin."
+
+#. ses: CTY0419_RAN_030f4  (Lancer)
+#: 街編・4日目-19.ks:278
+msgctxt "page29.0"
+msgid "“Oho. Sure got the feel now, kid.”"
+msgstr "“Oho. Şimdi kavradın işi, velet.”"
+
+#. ses: CTY0419_SHI_030f5  (Shirou)
+#: 街編・4日目-19.ks:280
+msgctxt "page29.1"
+msgid "“Yeah. Were there anyone else here, I'm sure they'd relate just as well.”"
+msgstr "“Evet. Burada başka biri olsaydı eminim o da aynen anlardı.”"
+
+#: 街編・4日目-19.ks:282
+msgctxt "page29.2"
+msgid "We both nod."
+msgstr "İkimiz de başımızı sallıyoruz."
+
+#: 街編・4日目-19.ks:284
+msgctxt "page29.3"
+msgid "The child king stares at us in wonder."
+msgstr "Çocuk kral bize hayretle bakıyor."
+
+#. ses: CTY0419_SHI_030f6  (Shirou)
+#: 街編・4日目-19.ks:288
+msgctxt "page30.0"
+msgid "“So. What are you really doing here? You keep dodging the question, and I still have no idea what you're talking about.”"
+msgstr "“Peki. Gerçekten burada ne yapıyorsunuz? Soruyu sürekli savuşturuyorsunuz, neden bahsettiğinizi hala anlamadım.”"
+
+#. ses: CTY0419_RAN_030f7  (Lancer)
+#: 街編・4日目-19.ks:291
+msgctxt "page30.1"
+msgid "“Hm? We just don't want to go back, see?”"
+msgstr "“Hm? Sadece geri dönmek istemiyoruz, anladın mı?”"
+
+#. ses: CTY0419_GIL_030f8  (Gilgamesh)
+#: 街編・4日目-19.ks:294
+msgctxt "page30.2"
+msgid "“That's right. Our Master is such a tyrant.”"
+msgstr "“Aynen öyle. Efendimiz tam bir zorba.”"
+
+#. ses: CTY0419_SHI_030f9  (Shirou)
+#: 街編・4日目-19.ks:296
+msgctxt "page30.3"
+msgid "“Master...?”"
+msgstr "“Efendi mi...?”"
+
+#: 街編・4日目-19.ks:300
+msgctxt "page31.0"
+msgid "Their Master... Kotomine? No, can't be."
+msgstr "Efendileri... Kotomine mi? Yok, olamaz."
+
+#: 街編・4日目-19.ks:301
+msgctxt "page31.1"
+msgid "He's been dead since half a year ago. There must be someone else who formed a contract and keeps these two in this world."
+msgstr "Altı ay önce öldü. Sözleşme yapıp bu ikisini bu dünyada tutan başka biri olmalı."
+
+#: 街編・4日目-19.ks:302
+msgctxt "page31.2"
+msgid "What kind of person?"
+msgstr "Nasıl biri acaba?"
+
+#: 街編・4日目-19.ks:309
+msgctxt "page31.3"
+msgid "I have a feeling I sort of know, but maybe not yet."
+msgstr "Sanki biliyormuşum gibi bir his var ama belki henüz değil."
+
+#. ses: CTY0419_SHI_030fa  (Shirou)
+#: 街編・4日目-19.ks:313
+msgctxt "page32.0"
+msgid "“Huh. So what are they like?”"
+msgstr "“Ha. Peki nasıl biri?”"
+
+#. ses: CTY0419_RAN_030fb  (Lancer)
+#: 街編・4日目-19.ks:316
+msgctxt "page32.1"
+msgid "“Wish I knew myself. All I know is that they're no less rough on their Servants as the last one."
+msgstr "“Keşke ben de bilsem. Tek bildiğim, Hizmetkarlarına önceki kadar sert davrandığı."
+
+#. ses: CTY0419_RAN_030fc  (Lancer)
+#: 街編・4日目-19.ks:318
+msgctxt "page32.2"
+msgid "How 'bout you? You're getting better treatment, I bet?”"
+msgstr "Sen ne durumdasın? Eminim daha iyi muamele görüyorsundur?”"
+
+#. ses: CTY0419_GIL_030fd  (Gilgamesh)
+#: 街編・4日目-19.ks:323
+msgctxt "page33.0"
+msgid "“I don't know the details, either."
+msgstr "“Ben de ayrıntıları bilmiyorum."
+
+#. ses: CTY0419_GIL_030fe  (Gilgamesh)
+#: 街編・4日目-19.ks:325
+msgctxt "page33.1"
+msgid "All I got was stuff like, \"the church handed me off to a monastery, and I found my true calling.\""
+msgstr "Bana anlatılanlar “kilise beni bir manastıra devretti ve gerçek yolumu buldum” gibi şeylerden ibaretti."
+
+#. ses: CTY0419_GIL_030ff  (Gilgamesh)
+#: 街編・4日目-19.ks:328
+msgctxt "page33.2"
+msgid "It's a bit troubling to hear an odd bit of personal history told with such pride, too.”"
+msgstr "Tuhaf bir kişisel geçmişin bu kadar gururla anlatılmasını duymak da biraz tedirgin edici.”"
+
+#. ses: CTY0419_SHI_03100  (Shirou)
+#: 街編・4日目-19.ks:335
+msgctxt "page34.0"
+msgid "Well then, I couldn't entirely understand their story, but one thing is clear."
+msgstr "Eh, hikayelerini tam anlayamadım ama bir şey açık."
+
+#: 街編・4日目-19.ks:336
+msgctxt "page34.1"
+msgid "These two share a natural enemy, and it brought out a sense of camaraderie never seen before."
+msgstr "Bu ikisinin ortak bir can düşmanı var, bu da aralarında daha önce hiç görülmemiş bir yoldaşlık duygusu doğurmuş."
+
+#. ses: CTY0419_SHI_03101  (Shirou)
+#: 街編・4日目-19.ks:340
+msgctxt "page35.0"
+msgid "“...In short, you two are running away from your Master?”"
+msgstr "“...Kısacası siz ikiniz Efendinizden mi kaçıyorsunuz?”"
+
+#. ses: CTY0419_RAN_03102  (Lancer)
+#: 街編・4日目-19.ks:343
+msgctxt "page35.1"
+msgid "“No way we'd run. Just dragging feet a bit before we get saddled with another stupid order.”"
+msgstr "“Ne kaçması. Başımıza aptalca bir emir daha yüklenmeden önce biraz ayak sürüyoruz.”"
+
+#. ses: CTY0419_GIL_03103  (Gilgamesh)
+#: 街編・4日目-19.ks:346
+msgctxt "page35.2"
+msgid "“Lancer-san has it easy, his Command Spell bond is pretty weak. I'm tied like crazy. I only give you one hint, Onii-san, and get a big scolding afterwards.”"
+msgstr "“Lancer-san'ın işi kolay, Komut Büyüsü bağı gayet zayıf. Bense fena halde bağlıyım. Sana tek bir ipucu versem sonrasında okkalı bir azar yiyorum.”"
+
+#. ses: CTY0419_RAN_03104  (Lancer)
+#: 街編・4日目-19.ks:351
+msgctxt "page36.0"
+msgid "“No way. Sounds rough. Gotta really watch it when she's near and keep yer mouth shut all day."
+msgstr "“Yok artık. Zormuş. Yanındayken çok dikkat edip bütün gün ağzını kapalı tutman lazım."
+
+#. ses: CTY0419_RAN_03105  (Lancer)
+#: 街編・4日目-19.ks:353
+msgctxt "page36.1"
+msgid "Betcha Rider might like that, but for us, ain't nothing but torture.”"
+msgstr "Rider buna bayılırdı herhalde ama bizim için işkenceden başka bir şey değil.”"
+
+#: 街編・4日目-19.ks:357
+msgctxt "page37.0"
+msgid "The two of them are looking quite depressed."
+msgstr "İkisi de hayli bunalmış görünüyor."
+
+#: 街編・4日目-19.ks:358
+msgctxt "page37.1"
+msgid "So it's not that they fear her prowess as a magus, it's just that they dislike her as a person."
+msgstr "Demek mesele büyücülük hünerinden korkmaları değil, onu insan olarak sevmemeleri."
+
+#. ses: CTY0419_SHI_03106  (Shirou)
+#: 街編・4日目-19.ks:362
+msgctxt "page38.0"
+msgid "“Ah... I just remembered."
+msgstr "“Ha... Şimdi hatırladım."
+
+#. ses: CTY0419_SHI_03107  (Shirou)
+#: 街編・4日目-19.ks:364
+msgctxt "page38.1"
+msgid "Not too long ago, I got caught by some red cloth thing as I was walking here. The owner was asking whether I happened to see a suspicious pair around[line len=3]”"
+msgstr "Kısa süre önce buraya gelirken kırmızı bir bez gibisinden bir şeye yakalandım. Sahibi, etrafta şüpheli bir ikili görüp görmediğimi soruyordu[line len=3]”"
+
+#. ses: CTY0419_RAN_03108  (Lancer)
+#: 街編・4日目-19.ks:371
+msgctxt "page39.0"
+msgid "“See ya, kid. I just remembered some urgent business to take care of."
+msgstr "“Görüşürüz, velet. Acil bir işim olduğunu hatırladım şimdi."
+
+#. ses: CTY0419_RAN_03109  (Lancer)
+#: 街編・4日目-19.ks:373
+msgctxt "page39.1"
+msgid "Should you see her again, tell her you don't know about the blue guy, but the blond one comes to play in the park a lot.”"
+msgstr "Onu yine görürsen, mavi herifi bilmediğini ama sarışın olanın sık sık parka oynamaya geldiğini söyle.”"
+
+#. ses: CTY0419_GIL_0310a  (Gilgamesh)
+#: 街編・4日目-19.ks:379
+msgctxt "page40.0"
+msgid "“I'm afraid I cannot stay here anymore, either."
+msgstr "“Korkarım ben de burada daha fazla kalamayacağım."
+
+#. ses: CTY0419_GIL_0310b  (Gilgamesh)
+#: 街編・4日目-19.ks:381
+msgctxt "page40.1"
+msgid "Should you see her again, please tell her you don't know about the blond guy, but the blue one is at the harbor.”"
+msgstr "Onu yine görürsen lütfen sarışın olanı bilmediğini ama mavi olanın limanda olduğunu söyle.”"
+
+#: 街編・4日目-19.ks:392
+msgctxt "page41.0"
+msgid "\"Hmph,\" the two of them exchange equally nihilistic looks."
+msgstr "“Hıh,” diyerek ikisi birbirine aynı derecede nihilist bakışlar atıyor."
+
+#: 街編・4日目-19.ks:393
+msgctxt "page41.1"
+msgid "As expected of war-hardened veterans that survived many a battle."
+msgstr "Nice savaştan sağ çıkmış, savaşta pişmiş eski tüfeklerden de bu beklenirdi."
+
+#: 街編・4日目-19.ks:394
+msgctxt "page41.2"
+msgid "No matter how friendly they may look, they're always ready to kick each other below the belt!"
+msgstr "Ne kadar dostça görünürlerse görünsünler, her an birbirlerine bel altından tekme atmaya hazırlar!"
+
+#. ses: CTY0419_RAN_0310c  (Lancer)
+#: 街編・4日目-19.ks:400
+msgctxt "page42.0"
+msgid "“See ya later! You watch out too, kid!”"
+msgstr "“Sonra görüşürüz! Sen de dikkat et, velet!”"
+
+#: 街編・4日目-19.ks:403
+msgctxt "page42.1"
+msgid "Lancer's running away at full speed in the direction of the harbor."
+msgstr "Lancer liman yönüne doğru son sürat kaçıyor."
+
+#. ses: CTY0419_GIL_0310d  (Gilgamesh)
+#: 街編・4日目-19.ks:406
+msgctxt "page42.2"
+msgid "“See you next time."
+msgstr "“Bir dahaki sefere görüşürüz."
+
+#. ses: CTY0419_GIL_0310e  (Gilgamesh)
+#: 街編・4日目-19.ks:408
+msgctxt "page42.3"
+msgid "Should you feel like it, please keep her company for a little while!”"
+msgstr "Canın isterse lütfen biraz da onunla vakit geçir!”"
+
+#: 街編・4日目-19.ks:411
+msgctxt "page42.4"
+msgid "Not to be outdone by Lancer, the blond kid is rapidly escaping towards the Miyama streets."
+msgstr "Lancer'dan geri kalmamak için sarışın çocuk da Miyama sokaklarına doğru hızla tüyüyor."
+
+#: 街編・4日目-19.ks:415
+msgctxt "page43.0"
+msgid "...Alright then."
+msgstr "...Pekala o zaman."
+
+#: 街編・4日目-19.ks:416
+msgctxt "page43.1"
+msgid "The carefree Servants that play around and their Master, who forces manual labor on them."
+msgstr "Ortalıkta aylaklık eden kaygısız Hizmetkarlar ve onlara amelelik yaptıran Efendileri."
+
+#: 街編・4日目-19.ks:417
+msgctxt "page43.2"
+msgid "I do wonder which side has the worse luck. As an unrelated outsider, I still can't decide[line len=3]"
+msgstr "Hangi tarafın talihi daha kötü, merak ediyorum. Meseleyle ilgisi olmayan bir yabancı olarak hala karar veremiyorum[line len=3]"
+
+#. ses: CTY0419_SHI_0310f  (Shirou)
+#: 街編・4日目-19.ks:420
+msgctxt "page43.3"
+msgid "“Things sure look lively though.”"
+msgstr "“Ama ortalık epey hareketli görünüyor.”"
+
+#: 街編・4日目-19.ks:422
+msgctxt "page43.4"
+msgid "This new kind of love triangle not the least among them."
+msgstr "Bu yeni tür aşk üçgeni de o hareketliliğin en küçük kısmı değil."
+

@@ -1,0 +1,435 @@
+# Fate/hollow ataraxia - ランサー港-07.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha ランサー港-07.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ランサー港-07.ks:6
+msgctxt "page0.0"
+msgid "[line len=3]One conclusion."
+msgstr "[line len=3]Tek bir sonuç."
+
+#: ランサー港-07.ks:8
+msgctxt "page0.1"
+msgid "To defeat the enemy that is yet to be seen, Lancer's cooperation is essential."
+msgstr "Henüz ortaya çıkmamış düşmanı yenmek için Lancer'ın iş birliği şart."
+
+#: ランサー港-07.ks:9
+msgctxt "page0.2"
+msgid "It's not because the other Servants are unwilling to cooperate."
+msgstr "Diğer Hizmetkarlar iş birliğine yanaşmıyor diye değil."
+
+#: ランサー港-07.ks:10
+msgctxt "page0.3"
+msgid "If there is even someone who can defeat her at all..."
+msgstr "Onu yenebilecek biri varsa eğer..."
+
+#: ランサー港-07.ks:11
+msgctxt "page0.4"
+msgid "...It isn't Saber, and certainly not myself. No, she can fall by none other than the spearman's hand."
+msgstr "...O Saber değil, kesinlikle ben de değilim. Hayır, onu mızraklı savaşçının elinden başkası deviremez."
+
+#. ses: LANCR07_SHI_00484  (Shirou)
+#: ランサー港-07.ks:17
+msgctxt "page1.0"
+msgid "“Lancer.”"
+msgstr "“Lancer.”"
+
+#: ランサー港-07.ks:18
+msgctxt "page1.1"
+msgid "I call out to him."
+msgstr "Ona sesleniyorum."
+
+#: ランサー港-07.ks:19
+msgctxt "page1.2"
+msgid "This, too, is a new fragment of daily life that I haven't seen until now."
+msgstr "Bu da şimdiye dek görmediğim yeni bir günlük yaşam parçası."
+
+#: ランサー港-07.ks:25
+msgctxt "page2.0"
+msgid "I explain the situation to the best of my ability."
+msgstr "Durumu elimden geldiğince açıklıyorum."
+
+#: ランサー港-07.ks:26
+msgctxt "page2.1"
+msgid "About the reproducing of the Holy Grail War."
+msgstr "Kutsal Kase Savaşı'nın yeniden canlandırılmasını."
+
+#: ランサー港-07.ks:27
+msgctxt "page2.2"
+msgid "About Bazett Fraga McRemitz, who continues to fight at night."
+msgstr "Geceleri dövüşmeyi sürdüren Bazett Fraga McRemitz'i."
+
+#: ランサー港-07.ks:29
+msgctxt "page2.3"
+msgid "About the fact that she needs to be defeated for everything to be resolved[line len=3]and that as her former Servant, Lancer is the trump card."
+msgstr "Her şeyin çözülmesi için onun yenilmesi gerektiğini[line len=3]ve eski Hizmetkarı olarak Lancer'ın koz olduğunu."
+
+#. ses: LANCR07_RAN_00485  (Lancer)
+#: ランサー港-07.ks:37
+msgctxt "page3.0"
+msgid "Lancer remains silent."
+msgstr "Lancer sessiz kalıyor."
+
+#: ランサー港-07.ks:38
+msgctxt "page3.1"
+msgid "Telling him the truth won't be enough to change his response."
+msgstr "Gerçeği söylemek cevabını değiştirmeye yetmeyecek."
+
+#: ランサー港-07.ks:39
+msgctxt "page3.2"
+msgid "Just like before[line len=3][font color=0x999999]before?[line len=3][rf]he'll refuse, saying it has nothing to do with him."
+msgstr "Tıpkı daha önce olduğu gibi[line len=3][font color=0x999999]daha önce mi?[line len=3][rf]kendisiyle ilgisi olmadığını söyleyip reddedecek."
+
+#: ランサー港-07.ks:40
+msgctxt "page3.3"
+msgid "So, before that,"
+msgstr "O yüzden ondan önce,"
+
+#. ses: LANCR07_SHI_00486  (Shirou)
+#: ランサー港-07.ks:44
+msgctxt "page3.4"
+msgid "“I'll return this to you. It originally belonged to the two of you, didn't it?”"
+msgstr "“Bunu sana geri veriyorum. Aslında ikinize aitti, değil mi?”"
+
+#: ランサー港-07.ks:45
+msgctxt "page3.5"
+msgid "I toss the earring I found in the mansion over to him."
+msgstr "Konakta bulduğum küpeyi ona doğru fırlatıyorum."
+
+#: ランサー港-07.ks:56
+msgctxt "page4.0"
+msgid "[font color=0x9E0326][line len=3]That's not it, you idiot.[rf]"
+msgstr "[font color=0x9E0326][line len=3]O değil o, salak.[rf]"
+
+#. ses: LANCR07_RAN_00487  (Lancer)
+#: ランサー港-07.ks:64
+msgctxt "page5.0"
+msgid "“...Where did you find this?"
+msgstr "“...Bunu nerede buldun?"
+
+#. ses: LANCR07_RAN_00488  (Lancer)
+#: ランサー港-07.ks:66
+msgctxt "page5.1"
+msgid "You haven't met yet, have you?”"
+msgstr "Henüz karşılaşmadınız, değil mi?”"
+
+#. ses: LANCR07_SHI_00489  (Shirou)
+#: ランサー港-07.ks:68
+msgctxt "page5.2"
+msgid "“She dropped one of them."
+msgstr "“Tekini düşürmüş."
+
+#. ses: LANCR07_SHI_0048a  (Shirou)
+#: ランサー港-07.ks:70
+msgctxt "page5.3"
+msgid "You didn't go to that mansion?”"
+msgstr "Sen o konağa gitmedin mi?”"
+
+#. ses: LANCR07_RAN_0048b  (Lancer)
+#: ランサー港-07.ks:72
+msgctxt "page5.4"
+msgid "“It wasn't necessary. Plus...”"
+msgstr "“Gerek yoktu. Hem...”"
+
+#: ランサー港-07.ks:74
+msgctxt "page5.5"
+msgid "He couldn't afford to do so in the middle of the Holy Grail War."
+msgstr "Kutsal Kase Savaşı'nın ortasında bunu yapacak lüksü yoktu."
+
+#: ランサー港-07.ks:85
+msgctxt "page6.0"
+msgid "[font color=0x9E0326][line len=3]Damn, I give up.[rf]"
+msgstr "[font color=0x9E0326][line len=3]Of be, pes ediyorum.[rf]"
+
+#. ses: LANCR07_RAN_0048c  (Lancer)
+#: ランサー港-07.ks:93
+msgctxt "page7.0"
+msgid "“Anyway, I'll keep it for now. Is that okay for you to just hand it over like this?”"
+msgstr "“Neyse, şimdilik bende kalsın. Böyle elime tutuşturman sorun olmaz mı?”"
+
+#. ses: LANCR07_SHI_0048d  (Shirou)
+#: ランサー港-07.ks:95
+msgctxt "page7.1"
+msgid "“This is for the best. Well, to be honest, you're the last person I'd want to give it to.”"
+msgstr "“En iyisi bu. Yani, açık konuşmak gerekirse, bunu vermek isteyeceğim en son kişi sensin.”"
+
+#: ランサー港-07.ks:98
+msgctxt "page7.2"
+msgid "There's no point in saying that."
+msgstr "Bunu söylemenin anlamı yok."
+
+#: ランサー港-07.ks:99
+msgctxt "page7.3"
+msgid "Look, the point is..."
+msgstr "Bak, mesele şu ki..."
+
+#: ランサー港-07.ks:113
+msgctxt "page8.0"
+msgid "The earring has been returned to its owner."
+msgstr "Küpe sahibine geri döndü."
+
+#: ランサー港-07.ks:114
+msgctxt "page8.1"
+msgid "If even a present like this doesn't work, there is not much hope in getting Lancer's help."
+msgstr "Böyle bir hediye bile işe yaramazsa, Lancer'ın yardımını alma umudu pek kalmaz."
+
+#: ランサー港-07.ks:115
+msgctxt "page8.2"
+msgid "Just like before, I must think of a way to beat her with me and Saber[line len=3]"
+msgstr "Tıpkı daha önce olduğu gibi, Saber ile onu yenmenin bir yolunu düşünmem gerekecek[line len=3]"
+
+#. ses: LANCR07_RAN_0048e  (Lancer)
+#: ランサー港-07.ks:123
+msgctxt "page9.0"
+msgid "“Fine. When's the operation going down?”"
+msgstr "“Tamam. Operasyon ne zaman?”"
+
+#. ses: LANCR07_SHI_0048f  (Shirou)
+#: ランサー港-07.ks:125
+msgctxt "page9.1"
+msgid "“Let me think[line len=3]eh, [waitvoice time=2284][shock vmax=10 time=800 count=12]Ehhhhhhh!?”"
+msgstr "“Düşüneyim[line len=3]e, [waitvoice time=2284][shock vmax=10 time=800 count=12]Eeeeeeee!?”"
+
+#. ses: LANCR07_RAN_00490  (Lancer)
+#: ランサー港-07.ks:129
+msgctxt "page9.2"
+msgid "“The hell's your problem? I'm going with you, so tell me when.”"
+msgstr "“Ne derdin var senin? Seninle geliyorum işte, ne zaman olduğunu söyle.”"
+
+#. ses: LANCR07_SHI_00491  (Shirou)
+#: ランサー港-07.ks:132
+msgctxt "page9.3"
+msgid "A change of heart?"
+msgstr "Fikir mi değiştirdi?"
+
+#: ランサー港-07.ks:133
+msgctxt "page9.4"
+msgid "Lancer has agreed to cooperate."
+msgstr "Lancer iş birliği yapmayı kabul etti."
+
+#. ses: LANCR07_SHI_00492  (Shirou)
+#: ランサー港-07.ks:137
+msgctxt "page10.0"
+msgid "“N-No, ah, thanks. The time is before midnight, at the courtyard in front of the church. But...”"
+msgstr "“H-Hayır, ah, sağ ol. Gece yarısından önce, kilisenin önündeki avluda. Ama...”"
+
+#. ses: LANCR07_RAN_00493  (Lancer)
+#: ランサー港-07.ks:140
+msgctxt "page10.1"
+msgid "“Got it, see ya there."
+msgstr "“Anladım, orada görüşürüz."
+
+#. ses: LANCR07_RAN_00494  (Lancer)
+#: ランサー港-07.ks:143
+msgctxt "page10.2"
+msgid "...Oh, one condition. I'll eliminate the Master myself, so don't ya dare butt in. You don't need to bring Saber, either."
+msgstr "...Ha, bir şartım var. Efendiyi kendi elimle ortadan kaldıracağım, sakın araya girmeye kalkma. Saber'ı getirmene de gerek yok."
+
+#. ses: LANCR07_RAN_00495  (Lancer)
+#: ランサー港-07.ks:145
+msgctxt "page10.3"
+msgid "I know her tactics, it'll be over in a minute.”"
+msgstr "Taktiklerini biliyorum, bir dakikada biter.”"
+
+#: ランサー港-07.ks:147
+msgctxt "page10.4"
+msgid "\"See ya.\" Lancer goes back to his fishing spot."
+msgstr "“Görüşürüz.” Lancer balık tuttuğu yere geri dönüyor."
+
+#. ses: LANCR07_SHI_00496  (Shirou)
+#: ランサー港-07.ks:151
+msgctxt "page11.0"
+msgid "“Ah[line len=3]No, wait a minute...!”"
+msgstr "“Ah[line len=3]Hayır, bir dakika dur...!”"
+
+#. ses: LANCR07_RAN_00497  (Lancer)
+#: ランサー港-07.ks:154
+msgctxt "page11.1"
+msgid "“What? There something else?”"
+msgstr "“Ne var? Başka bir şey mi var?”"
+
+#. ses: LANCR07_SHI_00498  (Shirou)
+#: ランサー港-07.ks:156
+msgctxt "page11.2"
+msgid "“Um, no... I mean, is it really okay?"
+msgstr "“Şey, yok... Yani, gerçekten sorun değil mi?"
+
+#. ses: LANCR07_SHI_00499  (Shirou)
+#: ランサー港-07.ks:158
+msgctxt "page11.3"
+msgid "I know it's at my request, but didn't you swear not to kill women or Masters?”"
+msgstr "Ben istedim biliyorum, ama sen kadınları ve Efendileri öldürmemeye yemin etmemiş miydin?”"
+
+#. ses: LANCR07_RAN_0049a  (Lancer)
+#: ランサー港-07.ks:163
+msgctxt "page12.0"
+msgid "“Don't sweat the details. There'd be no fun in living if you let yourself be held back by everything you ever said.”"
+msgstr "“Ufak tefek şeylere takılma. Ağzından çıkan her laf elini kolunu bağlarsa yaşamanın bir keyfi kalmaz.”"
+
+#. ses: LANCR07_SHI_0049b  (Shirou)
+#: ランサー港-07.ks:165
+msgctxt "page12.1"
+msgid "“...Mmh.”"
+msgstr "“...Mmh.”"
+
+#: ランサー港-07.ks:166
+msgctxt "page12.2"
+msgid "So he says."
+msgstr "Diyor ha."
+
+#: ランサー港-07.ks:167
+msgctxt "page12.3"
+msgid "Who was the one who stuck by those \"details\" until the bitter end?"
+msgstr "O “ufak tefek şeyler”e son nefesine kadar bağlı kalan kimdi acaba?"
+
+#. ses: LANCR07_SHI_0049c  (Shirou)
+#: ランサー港-07.ks:171
+msgctxt "page13.0"
+msgid "“...Lancer, you know there will be consequences if you violate your geis. Will you be all right, breaking two oaths?”"
+msgstr "“...Lancer, geisini ihlal edersen bunun sonuçları olacağını biliyorsun. İki yemini birden bozmak sana bir şey yapmaz mı?”"
+
+#: ランサー港-07.ks:173
+msgctxt "page13.1"
+msgid "That was the end of his myth."
+msgstr "Onun efsanesinin sonu buydu."
+
+#: ランサー港-07.ks:174
+msgctxt "page13.2"
+msgid "Through a conspiracy by Medb, Cu Chulainn had his left arm sealed after eating what he knew to be dog meat."
+msgstr "Medb'in kurduğu bir komplo yüzünden Cu Chulainn, köpek eti olduğunu bile bile yedikten sonra sol kolu mühürlenmişti."
+
+#. ses: LANCR07_RAN_0049d  (Lancer)
+#: ランサー港-07.ks:179
+msgctxt "page14.0"
+msgid "“Ain't really a geis, so it'll be all right."
+msgstr "“Pek geis sayılmaz, o yüzden sorun olmaz."
+
+#. ses: LANCR07_RAN_0049e  (Lancer)
+#: ランサー港-07.ks:182
+msgctxt "page14.1"
+msgid "Guess I never told ya, but what Culann's hound was protecting 'til the very end was his friend's honor, something like that."
+msgstr "Sana hiç söylemedim galiba, ama Culann'ın tazısının en sona kadar koruduğu şey dostunun onuru, öyle bir şeydi."
+
+#. ses: LANCR07_RAN_0049f  (Lancer)
+#: ランサー港-07.ks:184
+msgctxt "page14.2"
+msgid "...What a pain. That means I gotta keep protecting it no matter what or I'll look lame, right?”"
+msgstr "...Ne dert ama. Yani her ne olursa olsun korumaya devam etmem lazım, yoksa rezil görünürüm, değil mi?”"
+
+#: ランサー港-07.ks:188
+msgctxt "page15.0"
+msgid "With a cynical smirk, Lancer disappears towards the wharf."
+msgstr "Alaycı bir sırıtışla Lancer rıhtıma doğru gözden kayboluyor."
+
+#: ランサー港-07.ks:194
+msgctxt "page16.0"
+msgid "...The twilight of Culann's hound."
+msgstr "...Culann'ın tazısının alacakaranlığı."
+
+#: ランサー港-07.ks:196
+msgctxt "page16.1"
+msgid "As he was surrounded by Queen Medb's forces, the bards sang to him like so:"
+msgstr "Kraliçe Medb'in güçleriyle kuşatıldığında, ozanlar ona şöyle seslenmişti:"
+
+#: ランサー港-07.ks:198
+msgctxt "page16.2"
+msgid "\"Give me your spear, or I will spread the story of your shame.\""
+msgstr "“Mızrağını bana ver, yoksa utancının hikayesini her yere yayarım.”"
+
+#: ランサー港-07.ks:200
+msgctxt "page16.3"
+msgid "In that era, the songs of the minstrels were treated as truth, even if they were pure fiction."
+msgstr "O çağda ozanların şarkıları, düpedüz uydurma olsalar bile gerçek kabul edilirdi."
+
+#: ランサー港-07.ks:201
+msgctxt "page16.4"
+msgid "Cu Chulainn gave his spears to the minstrels. The spears which had passed into the enemy's hands, one by one, snatched all that was dear to him."
+msgstr "Cu Chulainn mızraklarını ozanlara verdi. Düşmanın eline geçen mızraklar, değer verdiği her şeyi birer birer elinden aldı."
+
+#: ランサー港-07.ks:205
+msgctxt "page17.0"
+msgid "There were three minstrels."
+msgstr "Üç ozan vardı."
+
+#: ランサー港-07.ks:206
+msgctxt "page17.1"
+msgid "The first threatened Cu Chulainn's honor."
+msgstr "İlki Cu Chulainn'in onurunu tehdit etti."
+
+#: ランサー港-07.ks:207
+msgctxt "page17.2"
+msgid "The second pressed for the spear by threatening to mock all of Ulster otherwise."
+msgstr "İkincisi, aksi halde bütün Ulster'la alay edeceğini söyleyerek mızrağı istedi."
+
+#: ランサー港-07.ks:209
+msgctxt "page17.3"
+msgid "And the third..."
+msgstr "Üçüncüsü ise..."
+
+#: ランサー港-07.ks:210
+msgctxt "page17.4"
+msgid "Cu Chulainn had lost his charioteer and his favorite horse... Still, the third minstrel sang again for the last spear."
+msgstr "Cu Chulainn arabacısını ve en sevdiği atını yitirmişti... Yine de üçüncü ozan son mızrak için bir kez daha şarkı söyledi."
+
+#: ランサー港-07.ks:217
+msgctxt "page18.0"
+msgid "\"There are no more spears to give."
+msgstr "\"Verecek mızrak kalmadı."
+
+#: ランサー港-07.ks:218
+msgctxt "page18.1"
+msgid "For the price of my own honor, for the ransom over the honor of all Ulster, I have paid in full.\""
+msgstr "Kendi onurumun bedeli, bütün Ulster'ın onurunun fidyesi olarak borcumu tamamen ödedim.\""
+
+#: ランサー港-07.ks:220
+msgctxt "page18.2"
+msgid "So said Cu Chulainn, raising his voice."
+msgstr "Böyle dedi Cu Chulainn, sesini yükselterek."
+
+#: ランサー港-07.ks:225
+msgctxt "page19.0"
+msgid "To that,"
+msgstr "Buna karşılık,"
+
+#: ランサー港-07.ks:227
+msgctxt "page19.1"
+msgid "\"I see, I see! So let me sing to shame your family, and all who are dear to you.\""
+msgstr "“Anlıyorum, anlıyorum! O halde aileni ve sana değerli olan herkesi rezil edecek bir şarkı söyleyeyim.”"
+
+#: ランサー港-07.ks:229
+msgctxt "page19.2"
+msgid "The minstrel laughed and sang in reply."
+msgstr "Ozan güldü ve şarkıyla karşılık verdi."
+
+#: ランサー港-07.ks:234
+msgctxt "page20.0"
+msgid "Hearing this, Cu Chulainn laughed at the top of his voice, \"I have no choice, then,\" and tossed the last spear."
+msgstr "Bunu duyan Cu Chulainn kahkahayı bastı, “Başka çarem yok öyleyse” dedi ve son mızrağı fırlattı."
+
+#: ランサー港-07.ks:236
+msgctxt "page20.1"
+msgid "By the enemy's hand, the spear finally pierced the belly of the hound."
+msgstr "Sonunda, mızrak düşmanın eliyle tazının karnını deldi."
+
+#. ses: LANCR07_SHI_004a3  (Shirou)
+#: ランサー港-07.ks:247
+msgctxt "page21.0"
+msgid "I'm not sure why Lancer is willing to help, but everything is now fully prepared."
+msgstr "Lancer'ın neden yardım etmeye razı olduğundan emin değilim, ama artık her şey hazır."
+
+#: ランサー港-07.ks:249
+msgctxt "page21.1"
+msgid "Under the dim moonlight..."
+msgstr "Solgun ay ışığının altında..."
+
+#: ランサー港-07.ks:250
+msgctxt "page21.2"
+msgid "Tonight at the church, a conclusion will be reached."
+msgstr "Bu gece kilisede bir sonuca varılacak."
+

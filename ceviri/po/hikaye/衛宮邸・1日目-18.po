@@ -1,0 +1,491 @@
+# Fate/hollow ataraxia - 衛宮邸・1日目-18.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・1日目-18.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMI0118_SHI_03487  (Shirou)
+#: 衛宮邸・1日目-18.ks:6
+msgctxt "page0.0"
+msgid "“Saber, are you there?”"
+msgstr "“Saber, orada mısın?”"
+
+#: 衛宮邸・1日目-18.ks:7
+msgctxt "page0.1"
+msgid "I knock lightly on the door, but there's no response."
+msgstr "Kapıyı hafifçe çalıyorum ama cevap yok."
+
+#: 衛宮邸・1日目-18.ks:8
+msgctxt "page0.2"
+msgid "There's no way Saber wouldn't notice that. I guess she's not around."
+msgstr "Saber'ın bunu fark etmemesi imkansız. Sanırım ortalıkta yok."
+
+#: 衛宮邸・1日目-18.ks:9
+msgctxt "page0.3"
+msgid "I saw her in the living room just before, and since I have some spare time, I was going to ask her to come practice with me[line len=3]"
+msgstr "Az önce onu oturma odasında görmüştüm ve biraz boş vaktim olduğu için benimle antrenman yapmasını isteyecektim[line len=3]"
+
+#. ses: EMI0118_RAD_03488  (Rider)
+#: 衛宮邸・1日目-18.ks:16
+msgctxt "page1.0"
+msgid "“Saber?”"
+msgstr "“Saber mı?”"
+
+#: 衛宮邸・1日目-18.ks:17
+msgctxt "page1.1"
+msgid "When did Rider get here?"
+msgstr "Rider ne ara geldi?"
+
+#. ses: EMI0118_SHI_03489  (Shirou)
+#: 衛宮邸・1日目-18.ks:21
+msgctxt "page2.0"
+msgid "“Yeah, I'm looking for her. Did you see her around?”"
+msgstr "“Evet, onu arıyorum. Buralarda gördün mü?”"
+
+#. ses: EMI0118_RAD_0348a  (Rider)
+#: 衛宮邸・1日目-18.ks:25
+msgctxt "page2.1"
+msgid "“No, not on the way here.”"
+msgstr "“Hayır, buraya gelirken görmedim.”"
+
+#. ses: EMI0118_SHI_0348b  (Shirou)
+#: 衛宮邸・1日目-18.ks:27
+msgctxt "page2.2"
+msgid "“I see. Oh well.”"
+msgstr "“Anladım. Neyse.”"
+
+#: 衛宮邸・1日目-18.ks:31
+msgctxt "page3.0"
+msgid "Alright, I wonder where she might be...[se storage=se215.wav volume=50][shock vmax=10 hmax=10 time=800 count=2] But just as I'm about to head back to the main wing, Rider catches me by the sleeve."
+msgstr "Peki, nerede olabilir ki...[se storage=se215.wav volume=50][shock vmax=10 hmax=10 time=800 count=2] Ama tam ana binaya dönmek üzereyken Rider kolumdan yakalıyor."
+
+#. ses: EMI0118_RAD_0348c  (Rider)
+#: 衛宮邸・1日目-18.ks:38
+msgctxt "page4.0"
+msgid "“By the way... Do you have a moment?”"
+msgstr "“Bu arada... Bir dakikanız var mı?”"
+
+#. ses: EMI0118_SHI_0348d  (Shirou)
+#: 衛宮邸・1日目-18.ks:40
+msgctxt "page4.1"
+msgid "“Hm? What is it?”"
+msgstr "“Hm? Ne oldu?”"
+
+#. ses: EMI0118_RAD_0348e  (Rider)
+#: 衛宮邸・1日目-18.ks:42
+msgctxt "page4.2"
+msgid "“Right, well, the bicycle has really gotten out of shape recently... The handlebars just keep turning right, and it is becoming problematic. If you have time, it would be nice if you could take a look.”"
+msgstr "“Evet, şey, bisiklet son zamanlarda bayağı bozuldu... Gidon sürekli sağa dönüyor ve bu sorun olmaya başladı. Vaktiniz varsa bir bakabilirseniz iyi olur.”"
+
+#: 衛宮邸・1日目-18.ks:46
+msgctxt "page5.0"
+msgid "Oh, I see."
+msgstr "Ha, anlıyorum."
+
+#: 衛宮邸・1日目-18.ks:47
+msgctxt "page5.1"
+msgid "Now that she mentions it, I really have been skimping on maintenance lately. And the amount that goes into her steed would be considered luxury for any other regular bike."
+msgstr "Şimdi söyleyince, son zamanlarda bakımı cidden aksattım. Onun atına harcanan miktar da başka herhangi bir sıradan bisiklet için lüks sayılır."
+
+#: 衛宮邸・1日目-18.ks:48
+msgctxt "page5.2"
+msgid "Rider's own city bike[line len=3]a so-called \"mama-chari,\" had not been made to withstand things like drift turns."
+msgstr "Rider'ın kendi şehir bisikleti[line len=3]“mama-chari” denen şey, drift dönüşleri gibi şeylere dayanacak şekilde yapılmamıştı."
+
+#. ses: EMI0118_SHI_0348f  (Shirou)
+#: 衛宮邸・1日目-18.ks:52
+msgctxt "page6.0"
+msgid "“Alright, I'll check it out.”"
+msgstr "“Tamam, bir bakarım.”"
+
+#: 衛宮邸・1日目-18.ks:53
+msgctxt "page6.1"
+msgid "[line len=3]before I take it out with the rest of the garbage, that is."
+msgstr "[line len=3]yani onu çöplerle birlikte dışarı atmadan önce."
+
+#. ses: EMI0118_RAD_03490  (Rider)
+#: 衛宮邸・1日目-18.ks:57
+msgctxt "page6.2"
+msgid "“Thank you.”"
+msgstr "“Teşekkür ederim.”"
+
+#: 衛宮邸・1日目-18.ks:61
+msgctxt "page7.0"
+msgid "So,[se storage=se188.wav] with a light parting nod,[clfg time=400 rule=シャッター左から storage=ライダー私服01b(中) textoff=0] I go inside my own room, right next to Saber's."
+msgstr "Böylece,[se storage=se188.wav] hafif bir veda selamıyla,[clfg time=400 rule=シャッター左から storage=ライダー私服01b(中) textoff=0] Saber'ınkinin hemen yanındaki kendi odama giriyorum."
+
+#: 衛宮邸・1日目-18.ks:62
+msgctxt "page7.1"
+msgid "Right, I guess I'll go have a look at the bicycle[line len=3]"
+msgstr "Peki, gidip bisiklete bir bakayım herhalde[line len=3]"
+
+#. ses: EMI0118_SHI_03491  (Shirou)
+#: 衛宮邸・1日目-18.ks:72
+msgctxt "page8.0"
+msgid "“...Whew.”"
+msgstr "“...Vay.”"
+
+#: 衛宮邸・1日目-18.ks:79
+msgctxt "page9.0"
+msgid "And before I know it, it's all done."
+msgstr "Ve farkına bile varmadan her şey bitmiş."
+
+#: 衛宮邸・1日目-18.ks:80
+msgctxt "page9.1"
+msgid "This is bicycle \"Number Two,\" all fixed and polished to a sparkle."
+msgstr "İşte “İki Numara” bisikleti, baştan aşağı tamir edilmiş ve pırıl pırıl parlatılmış."
+
+#: 衛宮邸・1日目-18.ks:81
+msgctxt "page9.2"
+msgid "At first, I was just going to do the steering wheel bearings... and maybe adjust the brake cables, at most."
+msgstr "Başta sadece gidon rulmanlarını... olsa olsa bir de fren tellerini ayarlayacaktım."
+
+#: 衛宮邸・1日目-18.ks:85
+msgctxt "page10.0"
+msgid "And yet[line len=3]"
+msgstr "Ve yine de[line len=3]"
+
+#: 衛宮邸・1日目-18.ks:86
+msgctxt "page10.1"
+msgid "For every small part that bothered me, rather than overlook it, I kept thinking I'd be done soon anyway. So, I took it all apart and end up going over every single thing. But once it was all in pieces, the plan kept changing."
+msgstr "Beni rahatsız eden her küçük parçada, üstünden geçmek yerine nasılsa birazdan biter diye düşünüp durdum. Sonuçta hepsini söktüm ve sonunda her bir şeyin üstünden geçtim. Ama bir kere parçalara ayrılınca plan sürekli değişti."
+
+#. ses: EMI0118_SHI_03492  (Shirou)
+#: 衛宮邸・1日目-18.ks:90
+msgctxt "page11.0"
+msgid "“[line len=3]Well, I guess this should keep Rider happy.”"
+msgstr "“[line len=3]Eh, sanırım bu Rider'ı memnun eder.”"
+
+#: 衛宮邸・1日目-18.ks:91
+msgctxt "page11.1"
+msgid "I've even replaced the consumable parts with more durable ones. This is as good as this bike will get, so it should be fine... for another week or so."
+msgstr "Aşınan parçaları bile daha dayanıklılarıyla değiştirdim. Bu bisiklet bundan iyi olamaz, o yüzden sorun çıkmaz... bir hafta kadar daha."
+
+#: 衛宮邸・1日目-18.ks:98
+msgctxt "page12.0"
+msgid "Oil and sweat all over me,[movefg opacity=255 left=-446 top=34 time=450 accel=-2 storage=藤08e(中) textoff=0][wait canskip=false time=200][movefg opacity=255 time=600 pos=c accel=3 storage=藤01d(中) textoff=0][sestop time=100 nowait=true][seloop storage=se317.wav] I go back inside to have a shower, only to be met by Fuji-nee flying out of the living room."
+msgstr "Üstüm başım yağ ve ter,[movefg opacity=255 left=-446 top=34 time=450 accel=-2 storage=藤08e(中) textoff=0][wait canskip=false time=200][movefg opacity=255 time=600 pos=c accel=3 storage=藤01d(中) textoff=0][sestop time=100 nowait=true][seloop storage=se317.wav] duş almak için içeri dönüyorum ama oturma odasından fırlayan Fuji-nee ile karşılaşıyorum."
+
+#. ses: EMI0118_SHI_03493  (Shirou)
+#: 衛宮邸・1日目-18.ks:102
+msgctxt "page13.0"
+msgid "“Fuji-nee, \"no running in the hallways\" doesn't apply just to school...!”"
+msgstr "“Fuji-nee, “koridorlarda koşmak yok” sadece okul için geçerli değil...!”"
+
+#. ses: EMI0118_TIG_03494  (Taiga)
+#: 衛宮邸・1日目-18.ks:106
+msgctxt "page13.1"
+msgid "“Ah, sorry, Shirou. Please forgive me again!”"
+msgstr "“Ah, kusura bakma, Shirou. Yine affet beni!”"
+
+#: 衛宮邸・1日目-18.ks:114
+msgctxt "page13.2"
+msgid "Saying that, she runs away."
+msgstr "Bunu deyip kaçıp gidiyor."
+
+#. ses: EMI0118_SAK_03495  (Sakura)
+#: 衛宮邸・1日目-18.ks:129
+msgctxt "page14.0"
+msgid "“Ah, Senpai.”"
+msgstr "“Ah, Senpai.”"
+
+#: 衛宮邸・1日目-18.ks:130
+msgctxt "page14.1"
+msgid "Breathing heavily, here comes Sakura. Fuji-nee is understandable, but seeing Sakura race around the house is a bit unusual, not to mention difficult to deal with."
+msgstr "Soluk soluğa Sakura geliyor. Fuji-nee anlaşılır da, Sakura'yı evde oradan oraya koştururken görmek biraz alışılmadık, baş etmesi zor olduğunu saymıyorum bile."
+
+#. ses: EMI0118_SHI_03496  (Shirou)
+#: 衛宮邸・1日目-18.ks:134
+msgctxt "page15.0"
+msgid "“What the heck is going on?”"
+msgstr "“Ne halt dönüyor burada?”"
+
+#. ses: EMI0118_SAK_03497  (Sakura)
+#: 衛宮邸・1日目-18.ks:138
+msgctxt "page15.1"
+msgid "“Uh, Illya-san was going to come by, so I thought we'd have some tea. But it turned out that Fujimura-sensei had already snatched all the tea snacks. Storage number one, number two, even the emergency kit crackers...!”"
+msgstr "“Şey, Illya-san uğrayacaktı, ben de çay içeriz diye düşündüm. Ama meğer Fujimura-sensei bütün çay atıştırmalıklarını çoktan kapmış. Bir numaralı depo, iki numaralı, hatta acil durum çantasındaki krakerler bile...!”"
+
+#: 衛宮邸・1日目-18.ks:139
+msgctxt "page15.2"
+msgid "Sounds like a thorough job. So that's why she's being chased."
+msgstr "Titiz bir iş çıkarmış gibi. Demek o yüzden kovalanıyor."
+
+#. ses: EMI0118_SHI_03498  (Shirou)
+#: 衛宮邸・1日目-18.ks:143
+msgctxt "page16.0"
+msgid "“But such an uproar over a hungry tiger regressing to basic human instincts and wiping out the food reserves isn't really...”"
+msgstr "“Ama aç bir kaplanın temel insani içgüdülerine dönüp erzakı silip süpürmesi için böyle bir curcuna pek de...”"
+
+#: 衛宮邸・1日目-18.ks:144
+msgctxt "page16.1"
+msgid "I'll just make sure that she is properly scolded and that the replenishments are paid for out of her own pocket before she has the chance to escape."
+msgstr "Kaçma fırsatı bulmadan önce güzelce azarlanmasını ve yenilenen malzemenin kendi cebinden ödenmesini sağlarım, o kadar."
+
+#. ses: EMI0118_SAK_03499  (Sakura)
+#: 衛宮邸・1日目-18.ks:150
+msgctxt "page17.0"
+msgid "“But you see, she ate Saber's share, has been identified as the culprit by Illya, yet she's intent on hiding, running, and taunting us until her heart stops beating...”"
+msgstr "“Ama görüyorsun, Saber'ın payını yemiş, Illya tarafından suçlu olarak teşhis edilmiş, buna rağmen kalbi duruncaya kadar saklanıp kaçmaya ve bizimle alay etmeye kararlı...”"
+
+#. ses: EMI0118_SHI_0349a  (Shirou)
+#: 衛宮邸・1日目-18.ks:152
+msgctxt "page17.1"
+msgid "“Catch her immediately."
+msgstr "“Derhal yakalayın."
+
+#. ses: EMI0118_SHI_0349b  (Shirou)
+#: 衛宮邸・1日目-18.ks:154
+msgctxt "page17.2"
+msgid "I'll apologize to Illya personally.”"
+msgstr "Illya'dan bizzat ben özür dilerim.”"
+
+#. ses: EMI0118_SAK_0349c  (Sakura)
+#: 衛宮邸・1日目-18.ks:157
+msgctxt "page17.3"
+msgid "“But when I mentioned the how good the bits of candy in those snacks were, Illya-san just went nuts like never before.”"
+msgstr "“Ama o atıştırmalıkların içindeki şeker parçacıklarının ne kadar güzel olduğundan bahsedince Illya-san hiç görmediğim kadar delirdi.”"
+
+#. ses: EMI0118_SHI_0349d  (Shirou)
+#: 衛宮邸・1日目-18.ks:159
+msgctxt "page17.4"
+msgid "“Those are emergency rations...”"
+msgstr "“Onlar acil durum erzağı...”"
+
+#. ses: EMI0118_IRI_0349e  (Illya)
+#: 衛宮邸・1日目-18.ks:163
+msgctxt "page18.0"
+msgid "“Sakura, there she is! She's climbing up the roof.”"
+msgstr "“Sakura, işte orada! Çatıya tırmanıyor.”"
+
+#: 衛宮邸・1日目-18.ks:164
+msgctxt "page18.1"
+msgid "Illya's voice is coming from the yard... Wait, the roof?"
+msgstr "Illya'nın sesi bahçeden geliyor... Bir dakika, çatı mı?"
+
+#. ses: EMI0118_SAK_0349f  (Sakura)
+#: 衛宮邸・1日目-18.ks:170
+msgctxt "page19.0"
+msgid "“[move time=200 path=(292,72,255)(256,56,255)(250,67,255)(229,64,255) accel=-2 storage=桜私服05f(中) spline=1 textoff=0]Eh, uh, right, I'll be right there.[waitvoice time=3130][wm canskip=0][wait canskip=false time=300][chgfg time=200 storage=桜私服07d(中) textoff=0 last=桜私服05f(中)] So yeah, excuse me, Senpai[line len=3][waitvoice time=6207][chgfg time=200 storage=桜私服14c(中) textoff=0 last=桜私服07d(中)][wait canskip=false time=300][movefg opacity=0 left=-35 top=54 time=300 accel=2 storage=桜私服14c(中) textoff=0 last=桜私服14c(中)]Hold on, Rider, what is the rope for!?”"
+msgstr "“[move time=200 path=(292,72,255)(256,56,255)(250,67,255)(229,64,255) accel=-2 storage=桜私服05f(中) spline=1 textoff=0]Ha, şey, tamam, hemen geliyorum.[waitvoice time=3130][wm canskip=0][wait canskip=false time=300][chgfg time=200 storage=桜私服07d(中) textoff=0 last=桜私服05f(中)] Yani evet, izninle, Senpai[line len=3][waitvoice time=6207][chgfg time=200 storage=桜私服14c(中) textoff=0 last=桜私服07d(中)][wait canskip=false time=300][movefg opacity=0 left=-35 top=54 time=300 accel=2 storage=桜私服14c(中) textoff=0 last=桜私服14c(中)]Dur, Rider, ip ne için!?”"
+
+#: 衛宮邸・1日目-18.ks:171
+msgctxt "page19.1"
+msgid "Throwing on her sandals, Sakura goes out into the yard."
+msgstr "Sandaletlerini ayağına geçiren Sakura bahçeye çıkıyor."
+
+#: 衛宮邸・1日目-18.ks:172
+msgctxt "page19.2"
+msgid "Whatever Rider's up to, I don't think I want to know. Let's look the other way for now."
+msgstr "Rider ne işler karıştırıyorsa, bilmek istemiyorum galiba. Şimdilik görmezden gelelim."
+
+#. ses: EMI0118_SHI_034a0  (Shirou)
+#: 衛宮邸・1日目-18.ks:178
+msgctxt "page20.0"
+msgid "“Nevertheless...”"
+msgstr "“Yine de...”"
+
+#: 衛宮邸・1日目-18.ks:179
+msgctxt "page20.1"
+msgid "As usual, some aspects of big-game hunting came out."
+msgstr "Her zamanki gibi, büyük av avcılığının bazı yönleri ortaya çıktı."
+
+#: 衛宮邸・1日目-18.ks:180
+msgctxt "page20.2"
+msgid "I should help them before this really gets out of hand[line len=3]"
+msgstr "İşler cidden çığırından çıkmadan onlara yardım etmeliyim[line len=3]"
+
+#: 衛宮邸・1日目-18.ks:188
+msgctxt "page21.0"
+msgid "And thus, Fuji-nee is finally captured."
+msgstr "Ve böylece Fuji-nee nihayet yakalanıyor."
+
+#: 衛宮邸・1日目-18.ks:189
+msgctxt "page21.1"
+msgid "Illya and Sakura are in the living room, teaching her a lesson."
+msgstr "Illya ile Sakura oturma odasında ona ders veriyor."
+
+#: 衛宮邸・1日目-18.ks:191
+msgctxt "page21.2"
+msgid "As for me, I'm repairing the roof that she trampled on."
+msgstr "Bense üstünde tepindiği çatıyı onarıyorum."
+
+#: 衛宮邸・1日目-18.ks:192
+msgctxt "page21.3"
+msgid "There might still be a typhoon this year or something."
+msgstr "Bu yıl daha bir tayfun falan gelebilir."
+
+#. ses: EMI0118_SHI_034a1  (Shirou)
+#: 衛宮邸・1日目-18.ks:198
+msgctxt "page22.0"
+msgid "“Nevertheless[line len=3]”"
+msgstr "“Yine de[line len=3]”"
+
+#: 衛宮邸・1日目-18.ks:199
+msgctxt "page22.1"
+msgid "I feel kind of sorry for Archer. Could it be that he got cranky because we just left him perched on the rooftop all alone?"
+msgstr "Archer'a biraz acıyorum. Acaba onu çatıda tek başına tünemiş bıraktığımız için huysuzlandı mı?"
+
+#. ses: EMI0118_SHI_034a2  (Shirou)
+#: 衛宮邸・1日目-18.ks:205
+msgctxt "page23.0"
+msgid "“Just kidding, no way he would be.”"
+msgstr "“Şaka şaka, olacak şey değil.”"
+
+#: 衛宮邸・1日目-18.ks:206
+msgctxt "page23.1"
+msgid "With all the smoke and whatnot, I doubt that always staying here was one of his favorite jobs."
+msgstr "Onca duman falan düşünülünce, sürekli burada kalmanın onun en sevdiği işlerden biri olduğunu sanmıyorum."
+
+#: 衛宮邸・1日目-18.ks:207
+msgctxt "page23.2"
+msgid "Anyways, there's still time until dinner. I'll go get some rest someplace quiet."
+msgstr "Neyse, akşam yemeğine daha vakit var. Sessiz bir yere gidip biraz dinleneyim."
+
+#: 衛宮邸・1日目-18.ks:215
+msgctxt "page24.0"
+msgid "Nothing unnecessary, only a bare wooden floor."
+msgstr "Gereksiz hiçbir şey yok, sadece çıplak ahşap bir zemin."
+
+#: 衛宮邸・1日目-18.ks:216
+msgctxt "page24.1"
+msgid "After all, no matter how many residents we had, this place never saw much use."
+msgstr "Ne de olsa, kaç sakinimiz olursa olsun burası pek kullanılmadı."
+
+#: 衛宮邸・1日目-18.ks:217
+msgctxt "page24.2"
+msgid "From the beginning, I had forgotten it."
+msgstr "En baştan beri unutmuştum."
+
+#: 衛宮邸・1日目-18.ks:230
+msgctxt "page25.0"
+msgid "...I calm down my disarrayed mind."
+msgstr "...Dağınık zihnimi yatıştırıyorum."
+
+#: 衛宮邸・1日目-18.ks:231
+msgctxt "page25.1"
+msgid "This is where it all began. I'll indulge in this nostalgic feeling for a while."
+msgstr "Her şey burada başladı. Bir süre bu nostaljik hisse kendimi bırakayım."
+
+#. ses: EMI0118_SHI_034a3  (Shirou)
+#: 衛宮邸・1日目-18.ks:236
+msgctxt "page26.0"
+msgid "...I guess I just wanted to stand there for as long as I could."
+msgstr "...Sanırım sadece olabildiğince uzun süre burada durmak istedim."
+
+#: 衛宮邸・1日目-18.ks:237
+msgctxt "page26.1"
+msgid "Just quietly stand still at the entrance."
+msgstr "Sadece girişte sessizce öylece durmak."
+
+#. ses: EMI0118_SAV_034a4  (Saber)
+#: 衛宮邸・1日目-18.ks:244
+msgctxt "page27.0"
+msgid "“[line len=3]So you have come, Shirou.”"
+msgstr "“[line len=3]Demek geldin, Shirou.”"
+
+#: 衛宮邸・1日目-18.ks:247
+msgctxt "page27.1"
+msgid "I wonder how long did that last."
+msgstr "Bu ne kadar sürdü acaba."
+
+#: 衛宮邸・1日目-18.ks:248
+msgctxt "page27.2"
+msgid "All too fast, Saber's voice releases my bound body."
+msgstr "Saber'ın sesi, tutulmuş bedenimi bir anda çözüveriyor."
+
+#. ses: EMI0118_SHI_034a5  (Shirou)
+#: 衛宮邸・1日目-18.ks:252
+msgctxt "page28.0"
+msgid "“Yeah. What about you, how long have you been here for?”"
+msgstr "“Evet. Ya sen, ne kadar zamandır buradasın?”"
+
+#. ses: EMI0118_SAV_034a6  (Saber)
+#: 衛宮邸・1日目-18.ks:254
+msgctxt "page28.1"
+msgid "“Let me see... That would be since after lunch.”"
+msgstr "“Bir düşüneyim... Öğle yemeğinden beri.”"
+
+#: 衛宮邸・1日目-18.ks:255
+msgctxt "page28.2"
+msgid "In other words, just about half a day."
+msgstr "Yani neredeyse yarım gün."
+
+#. ses: EMI0118_SAV_034a7  (Saber)
+#: 衛宮邸・1日目-18.ks:263
+msgctxt "page29.0"
+msgid "“...Shirou, what is wrong? It seems like you had something to talk about, but...”"
+msgstr "“...Shirou, ne oldu? Sanki konuşmak istediğin bir şey vardı ama...”"
+
+#. ses: EMI0118_SHI_034a8  (Shirou)
+#: 衛宮邸・1日目-18.ks:265
+msgctxt "page29.1"
+msgid "“Oh, nothing[line len=3]”"
+msgstr "“Yok, bir şey değil[line len=3]”"
+
+#: 衛宮邸・1日目-18.ks:268
+msgctxt "page29.2"
+msgid "Well, sure, I was going to ask Saber to help me train, but it's already starting to get dark."
+msgstr "Eh, tamam, Saber'dan benimle antrenman yapmasını isteyecektim ama hava çoktan kararmaya başlıyor."
+
+#: 衛宮邸・1日目-18.ks:269
+msgctxt "page29.3"
+msgid "So what can we do now[line len=3]?"
+msgstr "Peki şimdi ne yapabiliriz[line len=3]?"
+
+#. ses: EMI0118_SHI_034a9  (Shirou)
+#: 衛宮邸・1日目-18.ks:273
+msgctxt "page30.0"
+msgid "“I just thought I'd relax here for a bit.”"
+msgstr "“Sadece biraz burada dinleneyim demiştim.”"
+
+#. ses: EMI0118_SAV_034aa  (Saber)
+#: 衛宮邸・1日目-18.ks:275
+msgctxt "page30.1"
+msgid "“I see. Indeed, here is a good place to calm down and meditate."
+msgstr "“Anladım. Gerçekten de burası sakinleşip meditasyon yapmak için güzel bir yer."
+
+#. ses: EMI0118_SAV_034ab  (Saber)
+#: 衛宮邸・1日目-18.ks:279
+msgctxt "page30.2"
+msgid "In that case, I will be leaving.”"
+msgstr "O halde ben gidiyorum.”"
+
+#. ses: EMI0118_SHI_034ac  (Shirou)
+#: 衛宮邸・1日目-18.ks:281
+msgctxt "page30.3"
+msgid "“No, it's[line len=3]”"
+msgstr "“Yok, o[line len=3]”"
+
+#: 衛宮邸・1日目-18.ks:282
+msgctxt "page30.4"
+msgid "Now that the two of us are here, I want Saber to stay for a while... Yeah, like I'm going to embarrass myself with that."
+msgstr "İkimiz de buradayken Saber'ın bir süre kalmasını istiyorum... Evet, tabii, bunu söyleyip kendimi rezil edeceğim."
+
+#. ses: EMI0118_SAV_034ad  (Saber)
+#: 衛宮邸・1日目-18.ks:288
+msgctxt "page31.0"
+msgid "“What is it?”"
+msgstr "“Ne oldu?”"
+
+#. ses: EMI0118_SHI_034ae  (Shirou)
+#: 衛宮邸・1日目-18.ks:290
+msgctxt "page31.1"
+msgid "“...Oh, nothing.”"
+msgstr "“...Yok, hiçbir şey.”"
+
+#: 衛宮邸・1日目-18.ks:296
+msgctxt "page31.2"
+msgid "Answering thus, I sit down and get comfortable."
+msgstr "Böyle cevap verip oturuyor ve rahatıma bakıyorum."
+
+#: 衛宮邸・1日目-18.ks:298
+msgctxt "page31.3"
+msgid "I'll probably soon forget all the smalltalk exchanged today, anyway.[l][textoff][clfg][dash page=back mx=0 opacity=180 layer=base irot=-0.0 cx=11 imag=1.5 time=10000 cy=339 mag=1.5 my=-333 storage=a11(fd) rot=-0.0 accel=0][transex time=600][wait canskip=0 time=800] Yet the evening sunlight dancing on the walls of the dojo, and Saber's gentle smile... Those will surely stay in my mind forever[line len=3]"
+msgstr "Bugün ettiğimiz havadan sudan lafların hepsini herhalde yakında unuturum zaten.[l][textoff][clfg][dash page=back mx=0 opacity=180 layer=base irot=-0.0 cx=11 imag=1.5 time=10000 cy=339 mag=1.5 my=-333 storage=a11(fd) rot=-0.0 accel=0][transex time=600][wait canskip=0 time=800] Ama dojonun duvarlarında dans eden akşam güneşi ve Saber'ın nazik gülümsemesi... Bunlar kesinlikle sonsuza dek aklımda kalacak[line len=3]"
+

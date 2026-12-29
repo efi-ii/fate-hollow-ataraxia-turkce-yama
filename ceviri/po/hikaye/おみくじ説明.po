@@ -1,0 +1,187 @@
+# Fate/hollow ataraxia - おみくじ説明.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha おみくじ説明.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: KUJIFAQ_RIN_0000  (Rin)
+#: おみくじ説明.ks:9
+msgctxt "page0.0"
+msgid "“Oh ye gods, who absolve us of our human misfortunes, please guard us from disaster, and purify our worldly sins. To thee I pray～～～”"
+msgstr "“Ey insanlığın talihsizliklerini bağışlayan tanrılar, bizi felaketlerden koruyun, dünyevi günahlarımızı arındırın. Size yakarıyorum～～～”"
+
+#. ses: KUJIFAQ_RIN_0010  (Rin)
+#: おみくじ説明.ks:15
+msgctxt "page1.0"
+msgid "“Welcome to the Tohsaka Shrine.[br]　I shall now instruct you in our methods of offering and prayer.”"
+msgstr "“Tohsaka Tapınağı'na hoş geldin.[br]　Şimdi sana sunu ve dua usullerimizi öğreteceğim.”"
+
+#. ses: KUJIFAQ_RIN_0020  (Rin)
+#: おみくじ説明.ks:20
+msgctxt "page2.0"
+msgid "“In order to keep from offending the gods, it is very important to cleanse yourself. And of course, one cannot forget the other rituals, such as clapping your hands. But most important of all[line len=3]”"
+msgstr "“Tanrıları gücendirmemek için kendini arındırman çok önemlidir. El çırpmak gibi diğer ritüelleri de elbette unutmamak gerekir. Ama hepsinden önemlisi[line len=3]”"
+
+#. ses: KUJIFAQ_RIN_0030  (Rin)
+#: おみくじ説明.ks:31
+msgctxt "page3.0"
+msgid "“\"D-O-N-A-T-I-O-N-S!\" [wait canskip=0 time=400]Over everything else, [wait canskip=0 time=300]\"[shock vmax=10 time=200 count=2][wait canskip=0 time=50]DO[shock vmax=10 time=200 count=2][wait canskip=0 time=50]NA[shock vmax=10 time=200 count=2][wait canskip=0 time=50]TIONS[shock vmax=10 time=200 count=2][wait canskip=0 time=50]!\" [shock vmax=10 time=200 count=2][wait canskip=0 time=50][chgfg time=100 storage=凛巫女服01f(近)][movefg opacity=255 left=-44 top=-54 time=100 accel=0 storage=071_white textoff=0][wm canskip=0][se storage=hfse013.wav][shock vmax=20 time=500 count=3][movefg opacity=0 left=-44 top=-54 time=200 accel=0 storage=071_white textoff=0 rule=koyama02r][wm canskip=0]Understood!?”"
+msgstr "““B-A-Ğ-I-Ş!” [wait canskip=0 time=400]Her şeyin üstünde, [wait canskip=0 time=300]“[shock vmax=10 time=200 count=2][wait canskip=0 time=50]BA[shock vmax=10 time=200 count=2][wait canskip=0 time=50]ĞIŞ[shock vmax=10 time=200 count=2][wait canskip=0 time=50]LAR[shock vmax=10 time=200 count=2][wait canskip=0 time=50]!” [shock vmax=10 time=200 count=2][wait canskip=0 time=50][chgfg time=100 storage=凛巫女服01f(近)][movefg opacity=255 left=-44 top=-54 time=100 accel=0 storage=071_white textoff=0][wm canskip=0][se storage=hfse013.wav][shock vmax=20 time=500 count=3][movefg opacity=0 left=-44 top=-54 time=200 accel=0 storage=071_white textoff=0 rule=koyama02r][wm canskip=0]Anlaşıldı mı!?”"
+
+#. ses: KUJIFAQ_RIN_0040  (Rin)
+#: おみくじ説明.ks:37
+msgctxt "page4.0"
+msgid "“On the bottom of the screen are your current \"funds.\" Using your funds, you can buy \"omikuji\" (written fortunes) and \"ema\" (votive pictures).”"
+msgstr "“Ekranın altında mevcut “bütçen” duruyor. Bütçenle “omikuji” (yazılı fal) ve “ema” (dilek tahtası) alabilirsin.”"
+
+#. ses: KUJIFAQ_RIN_0050  (Rin)
+#: おみくじ説明.ks:42
+msgctxt "page5.0"
+msgid "“One omikuji costs 100 yen.[br]　The fortunes range in type from \"great luck\" to \"great misfortune.\"”"
+msgstr "“Bir omikuji 100 yen.[br]　Fallar “büyük şans”tan “büyük talihsizlik”e kadar değişir.”"
+
+#. ses: KUJIFAQ_RIN_0060  (Rin)
+#: おみくじ説明.ks:47
+msgctxt "page6.0"
+msgid "“The contents vary from business, love, and academics to travel and lost items.[br]"
+msgstr "“İçerikleri iş, aşk, derslerden seyahate ve kayıp eşyalara kadar çeşitlidir.[br]"
+
+#: おみくじ説明.ks:49
+msgctxt "page6.1"
+msgid "If you are dissatisfied with the results, and you've got the cash, trying again for a better one is A-OK!”"
+msgstr "Sonuçtan memnun değilsen ve paran da varsa, daha iyisi için tekrar denemek gayet serbest!”"
+
+#. ses: KUJIFAQ_RIN_0070  (Rin)
+#: おみくじ説明.ks:54
+msgctxt "page7.0"
+msgid "“...Although it would probably behoove you to show the appropriate restraint.”"
+msgstr "“...Yine de ölçülü davranman muhtemelen yararına olur.”"
+
+#. ses: KUJIFAQ_RIN_0080  (Rin)
+#: おみくじ説明.ks:59
+msgctxt "page8.0"
+msgid "“Ema vary in price.[br]　Hovering your cursor over the ema will display its cost, so select carefully after consulting with what remains in your wallet.”"
+msgstr "“Ema'ların fiyatı farklıdır.[br]　İmleci bir ema'nın üstüne getirince fiyatı görünür, o yüzden cüzdanında ne kaldığına bakıp özenle seç.”"
+
+#. ses: KUJIFAQ_RIN_0090  (Rin)
+#: おみくじ説明.ks:64
+msgctxt "page9.0"
+msgid "“Depicted on the ema are the various character images, backgrounds, or other pictures used in this fandisc.”"
+msgstr "“Ema'ların üstünde bu fan diskinde kullanılan çeşitli karakter görselleri, arka planlar ve başka resimler yer alıyor.”"
+
+#. ses: KUJIFAQ_RIN_0100  (Rin)
+#: おみくじ説明.ks:69
+msgctxt "page10.0"
+msgid "“...It seems there are some rare and just plain strange ones among them, too."
+msgstr "“...Aralarında nadir ve düpedüz tuhaf olanlar da varmış."
+
+#. ses: KUJIFAQ_RIN_0101  (Rin)
+#: おみくじ説明.ks:72
+msgctxt "page10.1"
+msgid "Well, you probably guessed that already. And be sure to check out the short comments on each one you buy.”"
+msgstr "Eh, bunu tahmin etmişsindir. Aldığın her birindeki kısa yorumlara da bak.”"
+
+#. ses: KUJIFAQ_RIN_0110  (Rin)
+#: おみくじ説明.ks:77
+msgctxt "page11.0"
+msgid "“You can peruse the ema images you have purchased at your leisure in the Another gallery.”"
+msgstr "“Satın aldığın ema görsellerini Another galerisinde dilediğince inceleyebilirsin.”"
+
+#. ses: KUJIFAQ_RIN_0120  (Rin)
+#: おみくじ説明.ks:81
+msgctxt "page12.0"
+msgid "“The ema you've already bought will have a mark on them.[br]　[chgfg time=300 storage=凛巫女服01b(近)]By clicking on them again, you can view the short comments, this time, free of charge.”"
+msgstr "“Daha önce aldığın ema'ların üstünde bir işaret olur.[br]　[chgfg time=300 storage=凛巫女服01b(近)]Üstlerine tekrar tıklayarak kısa yorumları bu sefer bedava görebilirsin.”"
+
+#. ses: KUJIFAQ_RIN_0130  (Rin)
+#: おみくじ説明.ks:86
+msgctxt "page13.0"
+msgid "“There won't be many ema at the beginning of the game, but the number will gradually increase as you explore Fuyuki. [wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01c(近)]Mmm, how indecent.”"
+msgstr "“Oyunun başında pek ema olmaz ama Fuyuki'yi keşfettikçe sayıları giderek artar. [wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01c(近)]Hmm, ne edepsiz.”"
+
+#. ses: KUJIFAQ_RIN_0140  (Rin)
+#: おみくじ説明.ks:91
+msgctxt "page14.0"
+msgid "“There are"
+msgstr "“Toplam"
+
+#: おみくじ説明.ks:93
+msgctxt "page14.1"
+msgid "38"
+msgstr "38"
+
+#: おみくじ説明.ks:96
+msgctxt "page14.2"
+msgid "40"
+msgstr "40"
+
+#: おみくじ説明.ks:98
+msgctxt "page14.3"
+msgid "ema in total. Collect them all, if you feel like it."
+msgstr "ema var. Canın isterse hepsini topla."
+
+#. ses: KUJIFAQ_RIN_0141  (Rin)
+#: おみくじ説明.ks:99
+msgctxt "page14.4"
+msgid "Or perhaps I should say, [wait canskip=0 time=400][shock vmax=20 time=300 count=2][se storage=se054.wav]do it even if it costs you your life.[br] [chgfg time=300 storage=凛巫女服01f頬(近)][shock vmax=30 time=600 count=6][se storage=se054.wav]Think about the financial fate[se storage=se054.wav] of our household!”"
+msgstr "Ya da şöyle demeliyim: [wait canskip=0 time=400][shock vmax=20 time=300 count=2][se storage=se054.wav]canın pahasına da olsa topla.[br] [chgfg time=300 storage=凛巫女服01f頬(近)][shock vmax=30 time=600 count=6][se storage=se054.wav]Hanemizin maddi kaderini[se storage=se054.wav] düşün!”"
+
+#. ses: KUJIFAQ_RIN_0150  (Rin)
+#: おみくじ説明.ks:104
+msgctxt "page15.0"
+msgid "“So then what happens if those all-important funds run out?[br]　[chgfg time=300 storage=凛巫女服01c(近)][line len=3]If you were thinking that,[move textoff=0 opacity=255 base=048_ピカ cx=79 layer=0 py=171 px=538 affine=(538,171,-90,1.1,255,79,79)(538,171,-180,1,255,79,79) time=800 cy=79 mag=1 deg=+0.0 accel=-2][se storage=se452.wav][wm canskip=0] you're a sharp one.”"
+msgstr "“Peki o çok önemli bütçe biterse ne olur?[br]　[chgfg time=300 storage=凛巫女服01c(近)][line len=3]Bunu düşünüyorsan,[move textoff=0 opacity=255 base=048_ピカ cx=79 layer=0 py=171 px=538 affine=(538,171,-90,1.1,255,79,79)(538,171,-180,1,255,79,79) time=800 cy=79 mag=1 deg=+0.0 accel=-2][se storage=se452.wav][wm canskip=0] zekisin demektir.”"
+
+#. ses: KUJIFAQ_RIN_0160  (Rin)
+#: おみくじ説明.ks:110
+msgctxt "page16.0"
+msgid "“Your starting 500 yen will also increase as you move through the game. [chgfg time=300 storage=凛巫女服01m(近)]That method [move textoff=0 time=190 path=(122,46,255)(151,23,255)(174,46,255)(151,23,255)(122,46,255)(151,23,255)(174,46,255)(151,23,255) storage=凛巫女服01m(近) accel=0 spline=1]is top-secret Tohsaka information![br]　[wm canskip=0][wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01b(近)][move textoff=0 time=150 path=(151,46,255)(151,23,255)(151,34,255)(151,23,255) storage=凛巫女服01b(近) accel=0] ...I suppose that's not much, so here's[wm canskip=0] a bonus hint.”"
+msgstr "“Başlangıçtaki 500 yenin de oyunda ilerledikçe artar. [chgfg time=300 storage=凛巫女服01m(近)]Bunun yöntemi [move textoff=0 time=190 path=(122,46,255)(151,23,255)(174,46,255)(151,23,255)(122,46,255)(151,23,255)(174,46,255)(151,23,255) storage=凛巫女服01m(近) accel=0 spline=1]çok gizli Tohsaka bilgisidir![br]　[wm canskip=0][wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01b(近)][move textoff=0 time=150 path=(151,46,255)(151,23,255)(151,34,255)(151,23,255) storage=凛巫女服01b(近) accel=0] ...Bu kadarı da az sayılır herhalde, o yüzden işte[wm canskip=0] bir ekstra ipucu.”"
+
+#. ses: KUJIFAQ_RIN_0170  (Rin)
+#: おみくじ説明.ks:115
+msgctxt "page17.0"
+msgid "“There are several ways to increase your funds.”"
+msgstr "“Bütçeni artırmanın birkaç yolu var.”"
+
+#. ses: KUJIFAQ_RIN_0180  (Rin)
+#: おみくじ説明.ks:122
+msgctxt "page18.0"
+msgid "“The first is to just progress through the story.[br]　[chgfg time=300 storage=凛巫女服01c(近)]Maybe you should keep your eyes peeled for any episodes relating to money?”"
+msgstr "“Birincisi, hikayede ilerlemek.[br]　[chgfg time=300 storage=凛巫女服01c(近)]Parayla ilgili bölümlere gözünü dört açsan iyi olur belki?”"
+
+#. ses: KUJIFAQ_RIN_0190  (Rin)
+#: おみくじ説明.ks:130
+msgctxt "page19.0"
+msgid "“Or challenge some traditional Japanese games!”"
+msgstr "“Ya da geleneksel Japon oyunlarına meydan oku!”"
+
+#. ses: KUJIFAQ_RIN_0200  (Rin)
+#: おみくじ説明.ks:139
+msgctxt "page20.0"
+msgid "“Or just be born with good fortune.[wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01c(近)] Or something.”"
+msgstr "“Ya da doğuştan şanslı ol.[wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01c(近)] Öyle bir şey.”"
+
+#. ses: KUJIFAQ_RIN_0210  (Rin)
+#: おみくじ説明.ks:144
+msgctxt "page21.0"
+msgid "“Your funds will increase without warning, so keep that in mind.[br]　[chgfg time=300 storage=凛巫女服01b(近)]Those who are troubled by this, please continue your patronage of our shrine.”"
+msgstr "“Bütçen habersizce artacak, bunu aklında tut.[br]　[chgfg time=300 storage=凛巫女服01b(近)]Bundan rahatsız olanlar, lütfen tapınağımızı desteklemeye devam edin.”"
+
+#. ses: KUJIFAQ_RIN_0220  (Rin)
+#: おみくじ説明.ks:150
+msgctxt "page22.0"
+msgid "“This concludes the explanation.[br]　Thanks for listening. Feel free to take your time looking around.”"
+msgstr "“Açıklama burada bitiyor.[br]　Dinlediğin için teşekkürler. Etrafa rahat rahat bakabilirsin.”"
+
+#. ses: KUJIFAQ_ARC_0000  (Archer)
+#: おみくじ説明.ks:156
+msgctxt "page23.0"
+msgid "“...I'm here too, you know.”"
+msgstr "“...Ben de buradayım, biliyor musun.”"
+

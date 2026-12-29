@@ -1,0 +1,78 @@
+# Fate/hollow ataraxia - 魔境編-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 魔境編-09.ks:7
+msgctxt "page0.0"
+msgid "It's almost sunset."
+msgstr "Güneş batmak üzere."
+
+#: 魔境編-09.ks:8
+msgctxt "page0.1"
+msgid "It'll be dangerous to go through the forest after the sun goes down, so if I'm going back to the city tonight I'd better take my leave of the castle pretty soon, but[line len=3]"
+msgstr "Güneş battıktan sonra ormandan geçmek tehlikeli olur, o yüzden bu gece şehre döneceksem şatodan bir an önce ayrılsam iyi olur ama[line len=3]"
+
+#. ses: MAKYO09_IRI_04cf4  (Illya)
+#: 魔境編-09.ks:15
+msgctxt "page1.0"
+msgid "“Oh, Shirou, are you going home? It's already so late, so why don't you just stay here for the night?”"
+msgstr "“Aa, Shirou, eve mi gidiyorsun? Saat bu kadar geç olmuşken neden bu gece burada kalmıyorsun?”"
+
+#: 魔境編-09.ks:18
+msgctxt "page1.1"
+msgid "[line len=3]Illya called out and stopped me before I could depart."
+msgstr "[line len=3]Ben daha yola çıkamadan Illya seslenip beni durdurdu."
+
+#. ses: MAKYO09_SER_04cf5  (Sella)
+#: 魔境編-09.ks:26
+msgctxt "page2.0"
+msgid "“Milady. I am sure that Emiya-sama has matters of his own to attend to. You must not make unreasonable demands of him."
+msgstr "“Hanımefendi. Eminim Emiya-sama'nın ilgilenmesi gereken kendi işleri vardır. Ondan mantıksız isteklerde bulunmamalısınız."
+
+#. ses: MAKYO09_SER_04cf6  (Sella)
+#: 魔境編-09.ks:30
+msgctxt "page2.1"
+msgid "Emiya-sama is a gentleman. Having already come uninvited to the castle, he would surely not be so shameless as to spend the night here as well."
+msgstr "Emiya-sama bir beyefendidir. Şatoya davetsiz gelmişken, geceyi de burada geçirecek kadar utanmaz olacağını hiç sanmam."
+
+#. ses: MAKYO09_SER_04cf7  (Sella)
+#: 魔境編-09.ks:33
+msgctxt "page2.2"
+msgid "Is that not so, Emiya-sama?”"
+msgstr "Öyle değil mi, Emiya-sama?”"
+
+#. ses: MAKYO09_IRI_04cf8  (Illya)
+#: 魔境編-09.ks:40
+msgctxt "page3.0"
+msgid "“No way. You wouldn't leave so soon, right, Shirou?"
+msgstr "“Hayatta olmaz. Bu kadar çabuk gitmezsin, değil mi Shirou?"
+
+#. ses: MAKYO09_IRI_04cf9  (Illya)
+#: 魔境編-09.ks:42
+msgctxt "page3.1"
+msgid "You'll spend the night here, right?”"
+msgstr "Geceyi burada geçireceksin, değil mi?”"
+
+#. ses: MAKYO09_SHI_04cfa  (Shirou)
+#: 魔境編-09.ks:47
+msgctxt "page4.0"
+msgid "Two pairs of eyes, one sweetly pleading and one ice-cold, are trained on me like the barrels of a gun."
+msgstr "Biri tatlı tatlı yalvaran, biri buz gibi iki çift göz, silah namlusu gibi üstüme çevrilmiş."
+
+#: 魔境編-09.ks:48
+msgctxt "page4.1"
+msgid "Today is the fourth day."
+msgstr "Bugün dördüncü gün."
+
+#: 魔境編-09.ks:49
+msgctxt "page4.2"
+msgid "Saber is waiting for me at home, but..."
+msgstr "Saber evde beni bekliyor ama..."
+

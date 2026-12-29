@@ -1,0 +1,497 @@
+# Fate/hollow ataraxia - 衛宮邸・夜開始-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜開始-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜開始-15.ks:10
+msgctxt "page0.0"
+msgid "The bright light of the sun strikes my eyelids."
+msgstr "Güneşin parlak ışığı göz kapaklarıma vuruyor."
+
+#: 衛宮邸・夜開始-15.ks:11
+msgctxt "page0.1"
+msgid "As I start to regain consciousness, I can hear trees rustling in the cold wind that brushes against my skin."
+msgstr "Bilincim yerine gelmeye başlarken, tenimi yalayan soğuk rüzgarda hışırdayan ağaçları duyuyorum."
+
+#. ses: EMING15_BAZ_0468c  (Bazett)
+#: 衛宮邸・夜開始-15.ks:15
+msgctxt "page0.2"
+msgid "“Mmn[line len=3]”"
+msgstr "“Mmn[line len=3]”"
+
+#: 衛宮邸・夜開始-15.ks:16
+msgctxt "page0.3"
+msgid "Blood slowly begins to circulate again, spreading warmth through my entire body."
+msgstr "Kan yavaş yavaş yeniden dolaşmaya başlıyor, bütün bedenime sıcaklık yayıyor."
+
+#: 衛宮邸・夜開始-15.ks:19
+msgctxt "page0.4"
+msgid "I've just awoken from a long sleep."
+msgstr "Uzun bir uykudan yeni uyandım."
+
+#. ses: EMING15_BAZ_0468d  (Bazett)
+#: 衛宮邸・夜開始-15.ks:26
+msgctxt "page1.0"
+msgid "“Nn[line len=3], ah[line len=3]”"
+msgstr "“Nn[line len=3], ah[line len=3]”"
+
+#: 衛宮邸・夜開始-15.ks:30
+msgctxt "page1.1"
+msgid "I lift myself off the sofa."
+msgstr "Kanepeden doğruluyorum."
+
+#: 衛宮邸・夜開始-15.ks:31
+msgctxt "page1.2"
+msgid "Both my body and mind left unused for a long time, I hear a creak every time I move."
+msgstr "Uzun süre kullanılmamış hem bedenim hem zihnim, her kıpırdayışımda bir gıcırtı duyuyorum."
+
+#: 衛宮邸・夜開始-15.ks:35
+msgctxt "page1.3"
+msgid "To be honest, it hurts."
+msgstr "Açıkçası acıtıyor."
+
+#: 衛宮邸・夜開始-15.ks:36
+msgctxt "page1.4"
+msgid "Moving my arm, and even just thinking is painful."
+msgstr "Kolumu oynatmak, hatta yalnızca düşünmek bile acı veriyor."
+
+#: 衛宮邸・夜開始-15.ks:37
+msgctxt "page1.5"
+msgid "Yet this sensation is also accompanied by pleasure."
+msgstr "Yine de bu hisse zevk de eşlik ediyor."
+
+#: 衛宮邸・夜開始-15.ks:38
+msgctxt "page1.6"
+msgid "This pain that I have forgotten... I've come to accept it a little more than before."
+msgstr "Unuttuğum bu acı... Onu artık eskisinden biraz daha fazla kabullenebiliyorum."
+
+#. ses: EMING15_BAZ_0468e  (Bazett)
+#: 衛宮邸・夜開始-15.ks:42
+msgctxt "page2.0"
+msgid "“[line len=3], hm. My body...”"
+msgstr "“[line len=3], hm. Bedenim...”"
+
+#: 衛宮邸・夜開始-15.ks:44
+msgctxt "page2.1"
+msgid "Seems it can still operate, such as it is."
+msgstr "Haliyle de olsa hala çalışabiliyor gibi."
+
+#: 衛宮邸・夜開始-15.ks:45
+msgctxt "page2.2"
+msgid "My left arm doesn't move, but it was not there in the first place."
+msgstr "Sol kolum kımıldamıyor ama zaten en baştan orada değildi."
+
+#: 衛宮邸・夜開始-15.ks:46
+msgctxt "page2.3"
+msgid "Seized by a sudden urge, I cradle the lost arm against me."
+msgstr "Ani bir dürtüyle kaybettiğim kolu göğsüme bastırıyorum."
+
+#: 衛宮邸・夜開始-15.ks:47
+msgctxt "page2.4"
+msgid "It's a shame I lost it, but there's nothing I can do."
+msgstr "Onu kaybetmem yazık ama elimden bir şey gelmez."
+
+#: 衛宮邸・夜開始-15.ks:48
+msgctxt "page2.5"
+msgid "I shall think of a way to keep on living as before in this state, without averting my eyes."
+msgstr "Gözlerimi kaçırmadan, bu halimle eskisi gibi yaşamayı sürdürmenin bir yolunu düşüneceğim."
+
+#. ses: EMING15_BAZ_0468f  (Bazett)
+#: 衛宮邸・夜開始-15.ks:58
+msgctxt "page3.0"
+msgid "...I begin to feel dizzy under the intense sunlight beating down on me."
+msgstr "...Üzerime vuran yoğun güneşin altında başım dönmeye başlıyor."
+
+#: 衛宮邸・夜開始-15.ks:59
+msgctxt "page3.1"
+msgid "For an instant, the warmth makes me lower my guard,"
+msgstr "Bir an sıcaklık gardımı indirmeme yol açıyor,"
+
+#. ses: EMING15_ANR_04690  (Avenger)
+#: 衛宮邸・夜開始-15.ks:63
+msgctxt "page3.2"
+msgid "[font edgecolor=0x999999]“Yo. You awake now, Master?”[rf]"
+msgstr "[font edgecolor=0x999999]“Yo. Uyandın mı artık, Efendim?”[rf]"
+
+#: 衛宮邸・夜開始-15.ks:65
+msgctxt "page3.3"
+msgid "A voice comes from behind."
+msgstr "Arkadan bir ses geliyor."
+
+#: 衛宮邸・夜開始-15.ks:66
+msgctxt "page3.4"
+msgid "A voice I had never heard before, yet I feel deep affection for it."
+msgstr "Daha önce hiç duymadığım ama derin bir sevgi beslediğim bir ses."
+
+#. ses: EMING15_BAZ_04691  (Bazett)
+#: 衛宮邸・夜開始-15.ks:72
+msgctxt "page4.0"
+msgid "“Angra[line len=3]...!”"
+msgstr "“Angra[line len=3]...!”"
+
+#: 衛宮邸・夜開始-15.ks:74
+msgctxt "page4.1"
+msgid "I turn around, and the words trail off."
+msgstr "Arkamı dönüyorum ve sözlerim sönüp gidiyor."
+
+#: 衛宮邸・夜開始-15.ks:76
+msgctxt "page4.2"
+msgid "There's no one there. There was nothing there to begin with."
+msgstr "Orada kimse yok. En baştan orada hiçbir şey yoktu."
+
+#: 衛宮邸・夜開始-15.ks:77
+msgctxt "page4.3"
+msgid "\"Let's continue.\""
+msgstr "“Devam edelim.”"
+
+#: 衛宮邸・夜開始-15.ks:78
+msgctxt "page4.4"
+msgid "The owner of that voice, one that always talked back to me so casually, does not exist."
+msgstr "O sesin sahibi, hep öyle laubalice bana karşılık veren o ses, yok artık."
+
+#: 衛宮邸・夜開始-15.ks:85
+msgctxt "page5.0"
+msgid "Up from the sofa and towards the corner of the room."
+msgstr "Kanepeden kalkıp odanın köşesine gidiyorum."
+
+#: 衛宮邸・夜開始-15.ks:86
+msgctxt "page5.1"
+msgid "There, right in the spot where that \"someone\" used to be..."
+msgstr "Orada, tam o “birinin” eskiden durduğu yerde..."
+
+#: 衛宮邸・夜開始-15.ks:92
+msgctxt "page5.2"
+msgid "Like a farewell gift, something has been left behind."
+msgstr "Bir veda hediyesi gibi bir şey bırakılmış."
+
+#. ses: EMING15_BAZ_04692  (Bazett)
+#: 衛宮邸・夜開始-15.ks:100
+msgctxt "page6.0"
+msgid "A simple, nondescript white flower."
+msgstr "Sade, sıradan, beyaz bir çiçek."
+
+#: 衛宮邸・夜開始-15.ks:104
+msgctxt "page6.1"
+msgid "Countless times, he attempted to finish it and failed."
+msgstr "Sayısız kez onu tamamlamaya çalıştı ve başaramadı."
+
+#: 衛宮邸・夜開始-15.ks:105
+msgctxt "page6.2"
+msgid "A piece missing in the center, a puzzle that can never be perfectly complete."
+msgstr "Ortasında bir parçası eksik, asla kusursuzca tamamlanamayacak bir yapboz."
+
+#: 衛宮邸・夜開始-15.ks:106
+msgctxt "page6.3"
+msgid "And[line len=3]by filling the void that was himself, he has finally finished it."
+msgstr "Ve[line len=3]kendisi olan boşluğu doldurarak sonunda onu bitirmiş."
+
+#. ses: EMING15_BAZ_04693  (Bazett)
+#: 衛宮邸・夜開始-15.ks:113
+msgctxt "page7.0"
+msgid "“A fool of a man you are. This is the sort of thing you can get anywhere.”"
+msgstr "“Ne aptal adamsın sen. Bu, her yerde bulabileceğin türden bir şey.”"
+
+#: 衛宮邸・夜開始-15.ks:115
+msgctxt "page7.1"
+msgid "All sorts of scenes."
+msgstr "Türlü türlü sahne."
+
+#: 衛宮邸・夜開始-15.ks:116
+msgctxt "page7.2"
+msgid "The most insignificant, worthless patterns."
+msgstr "En önemsiz, en değersiz desenler."
+
+#: 衛宮邸・夜開始-15.ks:117
+msgctxt "page7.3"
+msgid "And yet that's what he viewed as something irreplaceable."
+msgstr "Yine de onun yeri doldurulamaz bir şey olarak gördüğü buydu."
+
+#: 衛宮邸・夜開始-15.ks:118
+msgctxt "page7.4"
+msgid "Something that will not be praised. Something that nobody will stop to notice."
+msgstr "Övülmeyecek bir şey. Kimsenin durup fark etmeyeceği bir şey."
+
+#: 衛宮邸・夜開始-15.ks:119
+msgctxt "page7.5"
+msgid "That's the simplistic beauty that he left here."
+msgstr "Burada bıraktığı yalın güzellik işte bu."
+
+#. ses: EMING15_BAZ_04694  (Bazett)
+#: 衛宮邸・夜開始-15.ks:126
+msgctxt "page8.0"
+msgid "“[line len=3], ahh[line len=3]”"
+msgstr "“[line len=3], ahh[line len=3]”"
+
+#: 衛宮邸・夜開始-15.ks:128
+msgctxt "page8.1"
+msgid "A single drop runs down my cheek."
+msgstr "Yanağımdan tek bir damla süzülüyor."
+
+#: 衛宮邸・夜開始-15.ks:129
+msgctxt "page8.2"
+msgid "The core of my brain starts to burn."
+msgstr "Beynimin özü yanmaya başlıyor."
+
+#: 衛宮邸・夜開始-15.ks:130
+msgctxt "page8.3"
+msgid "I realize that people can cry with joy, something I never learned as a child."
+msgstr "İnsanların sevinçten ağlayabileceğini fark ediyorum, çocukken hiç öğrenmediğim bir şey."
+
+#: 衛宮邸・夜開始-15.ks:131
+msgctxt "page8.4"
+msgid "Both regret and gratitude squeeze my chest."
+msgstr "Hem pişmanlık hem minnet göğsümü sıkıştırıyor."
+
+#: 衛宮邸・夜開始-15.ks:132
+msgctxt "page8.5"
+msgid "I feel heat at the corners of my eyes as I think of my regret for a better way that might have existed..."
+msgstr "Belki var olabilecek daha iyi bir yola duyduğum pişmanlığı düşünürken gözlerimin kenarında bir sıcaklık hissediyorum..."
+
+#: 衛宮邸・夜開始-15.ks:133
+msgctxt "page8.6"
+msgid "And the days that I've spent in the company of that Servant."
+msgstr "Ve o Hizmetkarla geçirdiğim günleri."
+
+#. ses: EMING15_ANR_04695  (Avenger)
+#: 衛宮邸・夜開始-15.ks:143
+msgctxt "page9.0"
+msgid "\"Come, let's continue the Holy Grail War, Bazett. This time for sure, your wish[line len=3]\"[rf]"
+msgstr "“Gel, Kutsal Kase Savaşı'na devam edelim, Bazett. Bu sefer kesinlikle dileğin[line len=3]”[rf]"
+
+#: 衛宮邸・夜開始-15.ks:148
+msgctxt "page10.0"
+msgid "It's just my imagination."
+msgstr "Yalnızca hayal gücüm."
+
+#: 衛宮邸・夜開始-15.ks:149
+msgctxt "page10.1"
+msgid "This is the kind of relationship he wished for, right until the very end."
+msgstr "Onun en sonuna kadar dilediği ilişki bu türden."
+
+#: 衛宮邸・夜開始-15.ks:150
+msgctxt "page10.2"
+msgid "And I, knowing that, was able to carry on, somehow."
+msgstr "Ben de bunu bildiğim için bir şekilde devam edebildim."
+
+#: 衛宮邸・夜開始-15.ks:151
+msgctxt "page10.3"
+msgid "Did I do my part well?"
+msgstr "Payıma düşeni iyi yaptım mı?"
+
+#: 衛宮邸・夜開始-15.ks:152
+msgctxt "page10.4"
+msgid "Not as a tragic separation, but as partners that do not trust each other going their own separate ways, just as he hoped for."
+msgstr "Trajik bir ayrılık olarak değil, tam onun umduğu gibi birbirine güvenmeyen ortakların ayrı yollara gitmesi olarak."
+
+#: 衛宮邸・夜開始-15.ks:156
+msgctxt "page11.0"
+msgid "...If I did, then I can say farewell with my head held high."
+msgstr "...Yaptıysam, başım dik veda edebilirim."
+
+#: 衛宮邸・夜開始-15.ks:158
+msgctxt "page11.1"
+msgid "[line len=3]That vain show-off of a man, with his worthless, meager pride."
+msgstr "[line len=3]O değersiz, cılız gururuyla kibirli gösteriş budalası adam."
+
+#: 衛宮邸・夜開始-15.ks:159
+msgctxt "page11.2"
+msgid "If we were able to keep it until the end, I'm sure we were the best partners there could be."
+msgstr "Onu sonuna kadar koruyabildiysek, eminim olabilecek en iyi ortaklardık."
+
+#. ses: EMING15_BAZ_04696  (Bazett)
+#: 衛宮邸・夜開始-15.ks:168
+msgctxt "page12.0"
+msgid "“...I guess this is the end. Goodbye, Avenger.”"
+msgstr "“...Sanırım bu son. Elveda, Avenger.”"
+
+#: 衛宮邸・夜開始-15.ks:172
+msgctxt "page12.1"
+msgid "The sun is high."
+msgstr "Güneş yüksekte."
+
+#: 衛宮邸・夜開始-15.ks:173
+msgctxt "page12.2"
+msgid "It's probably around noon."
+msgstr "Muhtemelen öğle civarı."
+
+#: 衛宮邸・夜開始-15.ks:174
+msgctxt "page12.3"
+msgid "I check my belongings, and,"
+msgstr "Eşyalarımı yokluyorum ve,"
+
+#. ses: EMING15_BAZ_04697  (Bazett)
+#: 衛宮邸・夜開始-15.ks:177
+msgctxt "page12.4"
+msgid "I notice that one left-hand leather glove is missing."
+msgstr "Sol el için olan bir deri eldivenin eksik olduğunu fark ediyorum."
+
+#: 衛宮邸・夜開始-15.ks:179
+msgctxt "page12.5"
+msgid "Sticky fingers, or maybe just timidity?"
+msgstr "Eli uzunluk mu, yoksa yalnızca çekingenlik mi?"
+
+#: 衛宮邸・夜開始-15.ks:180
+msgctxt "page12.6"
+msgid "If you're going to take one, just go ahead and take a set."
+msgstr "Birini alacaksan bari çekinme de çifti al."
+
+#: 衛宮邸・夜開始-15.ks:186
+msgctxt "page13.0"
+msgid "I've got a ton of things to do."
+msgstr "Yapacak bir sürü işim var."
+
+#: 衛宮邸・夜開始-15.ks:187
+msgctxt "page13.1"
+msgid "I went missing for six months. If the Holy Grail War is over, then I've most likely been written off as dead."
+msgstr "Altı aydır ortalıkta yoktum. Kutsal Kase Savaşı bittiyse büyük ihtimalle ölü diye defterden silinmişimdir."
+
+#. ses: EMING15_BAZ_04698  (Bazett)
+#: 衛宮邸・夜開始-15.ks:190
+msgctxt "page13.2"
+msgid "“...Well. First, I'll have to arrange for an artificial limb.”"
+msgstr "“...Eh. Önce bir protez kol ayarlamam gerekecek.”"
+
+#: 衛宮邸・夜開始-15.ks:192
+msgctxt "page13.3"
+msgid "The Association would have long since erased my position by now, and I have plenty to worry about just figuring out what to do from here on[line len=3]"
+msgstr "Birlik mevkimi çoktan silmiş olmalı, bundan sonra ne yapacağımı çözmek bile başıma yeterince dert açacak[line len=3]"
+
+#. ses: EMING15_BAZ_04699  (Bazett)
+#: 衛宮邸・夜開始-15.ks:196
+msgctxt "page14.0"
+msgid "“? What was that, just now?”"
+msgstr "“? Neydi o az önce?”"
+
+#: 衛宮邸・夜開始-15.ks:198
+msgctxt "page14.1"
+msgid "I heard a sound, something that definitely wasn't the chirping of birds outside."
+msgstr "Bir ses duydum, dışarıdaki kuşların cıvıltısı olmadığı kesin bir şey."
+
+#: 衛宮邸・夜開始-15.ks:199
+msgctxt "page14.2"
+msgid "...Honestly, I've really let myself go in these few months."
+msgstr "...Açıkçası şu birkaç ayda kendimi iyice salmışım."
+
+#: 衛宮邸・夜開始-15.ks:200
+msgctxt "page14.3"
+msgid "Curiosity winning over my sense of danger, I quietly walk up to the window."
+msgstr "Merakım tehlike hissime galip gelince sessizce pencereye yaklaşıyorum."
+
+#: 衛宮邸・夜開始-15.ks:207
+msgctxt "page14.4"
+msgid "What I heard was a set of footsteps."
+msgstr "Duyduğum, ayak sesleriydi."
+
+#: 衛宮邸・夜開始-15.ks:208
+msgctxt "page14.5"
+msgid "I see a boy and a girl that I remember from somewhere, climbing the hill and coming out through the trees."
+msgstr "Bir yerlerden hatırladığım bir oğlanla bir kızın tepeyi tırmanıp ağaçların arasından çıktığını görüyorum."
+
+#. ses: EMING15_SHI_0469a  (Shirou)
+#: 衛宮邸・夜開始-15.ks:214
+msgctxt "page15.0"
+msgid "“Hmm, so this is the so-called haunted house, huh...? But it sure is lacking in the \"haunted\" department. Do we really have to check it out?”"
+msgstr "“Hmm, demek şu meşhur perili konak bu, ha...? Ama “perili” yanı epey eksik kalmış. Gerçekten bakmamız şart mı?”"
+
+#. ses: EMING15_RIN_0469b  (Rin)
+#: 衛宮邸・夜開始-15.ks:216
+msgctxt "page15.1"
+msgid "“What are you saying now? We've come too far to turn back. Besides, you're the one who said we should come for a look once everything calmed down. Or what? You getting scared now?”"
+msgstr "“Şimdi ne diyorsun sen? Geri dönmek için fazla yol geldik. Hem her şey yatışınca bir bakmaya gelelim diyen sensin. Ne o? Şimdi korkmaya mı başladın?”"
+
+#. ses: EMING15_SHI_0469c  (Shirou)
+#: 衛宮邸・夜開始-15.ks:218
+msgctxt "page15.2"
+msgid "“N-No way. It'll take more than a ghost or two to scare me now.”"
+msgstr "“Y-Yok canım. Beni korkutmaya artık bir iki hayalet yetmez.”"
+
+#. ses: EMING15_RIN_0469d  (Rin)
+#: 衛宮邸・夜開始-15.ks:220
+msgctxt "page15.3"
+msgid "“Good answer. Well, let's get a move on. I'm actually quite interested in this place, too[line len=3]”"
+msgstr "“Güzel cevap. Eh, hadi kımıldayalım. Aslında burayı ben de epey merak ediyorum[line len=3]”"
+
+#: 衛宮邸・夜開始-15.ks:228
+msgctxt "page16.0"
+msgid "The boy and the girl walk up to the entrance, chatting all the way."
+msgstr "Oğlanla kız, yol boyunca çene çalarak girişe yürüyor."
+
+#: 衛宮邸・夜開始-15.ks:229
+msgctxt "page16.1"
+msgid "For some strange reason, I don't feel the will to fight at all now."
+msgstr "Tuhaf bir sebepten, şu an içimde hiç dövüşme isteği yok."
+
+#: 衛宮邸・夜開始-15.ks:230
+msgctxt "page16.2"
+msgid "If anything, a childish urge to set up a prank comes first."
+msgstr "Aksine, ilk aklıma gelen çocukça bir muziplik kurma dürtüsü."
+
+#: 衛宮邸・夜開始-15.ks:231
+msgctxt "page16.3"
+msgid "Should I, as the rumored ghost, play the part for a bit, I'm sure they'll be delighted[line len=3]And as I'm contemplating, I hear the key turn in the door lock."
+msgstr "Söylentilerdeki hayalet olarak bir süre rolümü oynasam, eminim bayılırlar[line len=3]Ben böyle düşünürken kapı kilidinde anahtarın döndüğünü duyuyorum."
+
+#. ses: EMING15_BAZ_0469e  (Bazett)
+#: 衛宮邸・夜開始-15.ks:239
+msgctxt "page17.0"
+msgid "“Not given much time to think, am I?"
+msgstr "“Düşünmeye pek vakit vermiyorlar, ha?"
+
+#. ses: EMING15_BAZ_0469f  (Bazett)
+#: 衛宮邸・夜開始-15.ks:241
+msgctxt "page17.1"
+msgid "[line len=3]Okay then, I wonder what kind of greeting should it be.”"
+msgstr "[line len=3]Pekala o zaman, acaba nasıl bir karşılama olsun.”"
+
+#: 衛宮邸・夜開始-15.ks:246
+msgctxt "page18.0"
+msgid "My face broadening into a grin, I stand at the window, waiting for the visitors."
+msgstr "Yüzüm bir sırıtışla genişlerken pencerenin önünde durup ziyaretçileri bekliyorum."
+
+#: 衛宮邸・夜開始-15.ks:247
+msgctxt "page18.1"
+msgid "\"Let's continue,\" he said."
+msgstr "“Devam edelim,” demişti."
+
+#: 衛宮邸・夜開始-15.ks:248
+msgctxt "page18.2"
+msgid "Right now, that much is enough."
+msgstr "Şu an bu kadarı yeter."
+
+#: 衛宮邸・夜開始-15.ks:249
+msgctxt "page18.3"
+msgid "I may not have an answer for the time being, but there's nothing wrong with running on in shameful worry."
+msgstr "Şimdilik bir cevabım olmayabilir ama utanç verici bir endişeyle koşmayı sürdürmekte yanlış bir şey yok."
+
+#: 衛宮邸・夜開始-15.ks:250
+msgctxt "page18.4"
+msgid "I'm sure it will be as painful as it always was, but there'll be a little bit of joy, too."
+msgstr "Eminim her zamanki kadar acı verici olacak ama biraz da sevinç olacak."
+
+#. ses: EMING15_BAZ_046a0  (Bazett)
+#: 衛宮邸・夜開始-15.ks:254
+msgctxt "page19.0"
+msgid "“[line len=3]I'll start in this town, now that I've crossed the ocean. I shall go and see the ordinary life that you saw every day.”"
+msgstr "“[line len=3]Okyanusu aştığıma göre bu kasabadan başlayacağım. Senin her gün gördüğün sıradan hayatı gidip göreceğim.”"
+
+#: 衛宮邸・夜開始-15.ks:262
+msgctxt "page20.0"
+msgid "My thoughts drift towards the future."
+msgstr "Düşüncelerim geleceğe kayıyor."
+
+#: 衛宮邸・夜開始-15.ks:263
+msgctxt "page20.1"
+msgid "The merry sound of footsteps is getting closer."
+msgstr "Ayak seslerinin neşeli tınısı yaklaşıyor."
+
+#: 衛宮邸・夜開始-15.ks:264
+msgctxt "page20.2"
+msgid "Saying goodbye to the nonexistent four days that only I knew, I greet the start of the fifth day and my new life[line len=3]"
+msgstr "Yalnızca benim bildiğim, var olmayan dört güne veda edip beşinci günün ve yeni hayatımın başlangıcını karşılıyorum[line len=3]"
+

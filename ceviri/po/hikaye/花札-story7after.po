@@ -1,0 +1,256 @@
+# Fate/hollow ataraxia - 花札-story7after.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story7after.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST7E_DTG_2366  (Taiga (Dojo))
+#: 花札-story7after.ks:15
+msgctxt "page0.0"
+msgid "「Alriiiiight![rf]」"
+msgstr "「Tamaaamdıııır![rf]」"
+
+#. ses: HST7E_DTG_2367  (Taiga (Dojo))
+#: 花札-story7after.ks:19
+msgctxt "page1.0"
+msgid "「Gilded guy and Lancer-niisan both out, no objections, and we have a perfect victory!」"
+msgstr "「Yaldızlı herif de Lancer-niisan da elendi, itiraz yok, zafer eksiksiz bizim!」"
+
+#. ses: HST7E_DIR_2334  (Illya (Dojo))
+#: 花札-story7after.ks:23
+msgctxt "page1.1"
+msgid "「Awesome! Bit by bit, huff by huff, this is the moment we have finally risen above human history!」"
+msgstr "「Harika! Azar azar, oflaya puflaya, sonunda insanlık tarihinin üstüne yükseldiğimiz an geldi!」"
+
+#. ses: HST7E_DIR_2335  (Illya (Dojo))
+#: 花札-story7after.ks:27
+msgctxt "page1.2"
+msgid "「[line len=3]Piece of cake.」"
+msgstr "「[line len=3]Çocuk oyuncağıydı.」"
+
+#. ses: HST7E_GIL_2348  (Gilgamesh)
+#: 花札-story7after.ks:33
+msgctxt "page1.3"
+msgid "「I won't accept it-----!"
+msgstr "「Bunu kabul etmiyorum-----!"
+
+#. ses: HST7E_GIL_2349  (Gilgamesh)
+#: 花札-story7after.ks:35
+msgctxt "page1.4"
+msgid "I am the King of Heroes, the oldest king of humanity. I won't let you call this circus a fight-----!」"
+msgstr "Ben Kahramanlar Kralıyım, insanlığın en kadim kralı. Bu sirke dövüş demene izin vermem-----!」"
+
+#. ses: HST7E_DTG_2369  (Taiga (Dojo))
+#: 花札-story7after.ks:41
+msgctxt "page1.5"
+msgid "「!? [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST7E_DTG_2370 splitpart=2]No way, the dojo is disappearing...!?"
+msgstr "「!? [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST7E_DTG_2370 splitpart=2]Olamaz, dojo yok oluyor...!?"
+
+#. ses: HST7E_DTG_2371  (Taiga (Dojo))
+#: 花札-story7after.ks:43
+msgctxt "page1.6"
+msgid "Is Goldie-kun going to just slaughter everyone, like in the original story...!?」"
+msgstr "Altın Çocuk-kun da asıl hikayedeki gibi herkesi katledecek mi yoksa...!?」"
+
+#. ses: HST7E_DIR_2336  (Illya (Dojo))
+#: 花札-story7after.ks:51
+msgctxt "page1.7"
+msgid "「Kyaaa～～～! It's the original story's drama, repeated!」"
+msgstr "「Kyaaa～～～! Asıl hikayedeki dram tekrar ediyor!」"
+
+#. ses: HST7E_DIR_2338  (Illya (Dojo))
+#: 花札-story7after.ks:55
+msgctxt "page2.0"
+msgid "「[hfangry layer=1][hfsay storage=HST7E_DIR_2338 splitpart=1]Teacher, my heart is starting to race again! This really is a romance!」"
+msgstr "「[hfangry layer=1][hfsay storage=HST7E_DIR_2338 splitpart=1]Sensei, kalbim yine küt küt atmaya başladı! İşte gerçek romantizm bu!」"
+
+#. ses: HST7E_DTG_2372  (Taiga (Dojo))
+#: 花札-story7after.ks:59
+msgctxt "page2.1"
+msgid "「Doesn't exist!"
+msgstr "「Öyle bir şey yok!"
+
+#. ses: HST7E_DTG_2373  (Taiga (Dojo))
+#: 花札-story7after.ks:61
+msgctxt "page2.2"
+msgid "No time for this, we're in a real pinch!」"
+msgstr "Bunun sırası değil, fena sıkıştık!」"
+
+#. ses: HST7E_DTG_2374  (Taiga (Dojo))
+#: 花札-story7after.ks:65
+msgctxt "page2.3"
+msgid "「Ah, screw it, is there no choice but to push the built-in proton switch on the Tora-shinai...!?」"
+msgstr "「Ah, batsın bu iş, Tora-shinai'nin içindeki proton düğmesine basmaktan başka çare yok mu...!?」"
+
+#. ses: HST7E_GIL_2350  (Gilgamesh)
+#: 花札-story7after.ks:69
+msgctxt "page2.4"
+msgid "「Fools, did you think you could win against me with nothing but smoke and mirrors? Showing off starts with me!」"
+msgstr "「Ahmaklar, ucuz numaralarla beni yenebileceğinizi mi sandınız? Gösterişin piri benim!」"
+
+#. ses: HST7E_DIR_2339  (Illya (Dojo))
+#: 花札-story7after.ks:73
+msgctxt "page2.5"
+msgid "「Kyaa, it's a nuclear romance!"
+msgstr "「Kyaa, nükleer romantizm bu!"
+
+#. ses: HST7E_DIR_2341  (Illya (Dojo))
+#: 花札-story7after.ks:75
+msgctxt "page2.6"
+msgid "Taiga or Goldie, no matter who wins, Fuyuki will be in ruins～～～!」"
+msgstr "Taiga da kazansa Altın Çocuk da kazansa, Fuyuki yerle bir olacak～～～!」"
+
+#. ses: HST7E_GIL_2351  (Gilgamesh)
+#: 花札-story7after.ks:80
+msgctxt "page2.7"
+msgid "「This is it for mankind!"
+msgstr "「İnsanlığın sonu geldi!"
+
+#. ses: HST7E_GIL_2352  (Gilgamesh)
+#: 花札-story7after.ks:82
+msgctxt "page2.8"
+msgid "Till death with me, to die with me!」"
+msgstr "Ölürsem hepinizi de yanımda götürürüm!」"
+
+#. ses: HST7E_DTG_2375  (Taiga (Dojo))
+#: 花札-story7after.ks:89
+msgctxt "page2.9"
+msgid "「He's putting it on, putting it on!"
+msgstr "「Yapıyor, harbiden yapıyor!"
+
+#. ses: HST7E_DTG_2376  (Taiga (Dojo))
+#: 花札-story7after.ks:91
+msgctxt "page2.10"
+msgid "Kyaah, he-lp-m-...!」"
+msgstr "Kyaah, im-da-a-t...!」"
+
+#. ses: HST7E_GIL_2353  (Gilgamesh)
+#: 花札-story7after.ks:113
+msgctxt "page2.11"
+msgid "「[line len=3]Nngh. Goodbye, me.」"
+msgstr "「[line len=3]Nngh. Elveda, ben.」"
+
+#. ses: HST7E_RAN_2355  (Lancer)
+#: 花札-story7after.ks:138
+msgctxt "page2.12"
+msgid "「..................[hfsigh layer=0]Fer chrissake. I just keeping having to do this.」"
+msgstr "「..................[hfsigh layer=0]Hay Allah'ım ya. Bu işler de hep bana kalıyor.」"
+
+#. ses: HST7E_DIR_2342  (Illya (Dojo))
+#: 花札-story7after.ks:142
+msgctxt "page2.13"
+msgid "「Lancer...? You saved us...?」"
+msgstr "「Lancer...? Bizi sen mi kurtardın...?」"
+
+#. ses: HST7E_RAN_2356  (Lancer)
+#: 花札-story7after.ks:145
+msgctxt "page2.14"
+msgid "「Did not. But if I let this idiot have his way, he'll get me involved in no time too. Stopped him out of yer own importance, that's all.」"
+msgstr "「Kurtarmadım. Ama bu salağı kendi haline bırakırsam, çok geçmeden beni de bulaştırır. Sırf kendi derdimden durdurdum, hepsi bu.」"
+
+#. ses: HST7E_RAN_2357  (Lancer)
+#: 花札-story7after.ks:149
+msgctxt "page2.15"
+msgid "「But more importantly, here, young lady. You've won this time.」"
+msgstr "「Asıl önemlisi, al bakalım, küçük hanım. Bu sefer sen kazandın.」"
+
+#. ses: HST7E_DIR_2343  (Illya (Dojo))
+#: 花札-story7after.ks:152
+msgctxt "page2.16"
+msgid "「Is this all right...?"
+msgstr "「Bunda bir sakınca yok mu...?"
+
+#. ses: HST7E_DIR_2344  (Illya (Dojo))
+#: 花札-story7after.ks:154
+msgctxt "page2.17"
+msgid "Once I take it, the Holy Grail War really is going to end with our victory...」"
+msgstr "Ben bunu alırsam, Kutsal Kase Savaşı gerçekten bizim zaferimizle bitecek...」"
+
+#. ses: HST7E_RAN_2358  (Lancer)
+#: 花札-story7after.ks:157
+msgctxt "page2.18"
+msgid "「It's fine. My principles are more important than some Grail.」"
+msgstr "「Sorun yok. İlkelerim benim için Kaseden falan daha önemli.」"
+
+#. ses: HST7E_RAN_2359  (Lancer)
+#: 花札-story7after.ks:160
+msgctxt "page2.19"
+msgid "「[line len=3]The victors gain, and the defeated lose."
+msgstr "「[line len=3]Kazanan alır, yenilen kaybeder."
+
+#. ses: HST7E_RAN_2360  (Lancer)
+#: 花札-story7after.ks:162
+msgctxt "page2.20"
+msgid "...I'm an old-fashioned guy. Ain't worth it deceiving anyone over that.」"
+msgstr "...Ben eski kafalı bir adamım. Bu konuda kimseyi kandırmaya değmez.」"
+
+#. ses: HST7E_DIR_2345  (Illya (Dojo))
+#: 花札-story7after.ks:166
+msgctxt "page2.21"
+msgid "「Lancer-aniki... You are in a totally good role this time. Like with the gilded guy, my heart[br]"
+msgstr "「Lancer-aniki... Bu sefer rolün acayip iyi. Yaldızlı herifte olduğu gibi, kalbim[br]"
+
+#: 花札-story7after.ks:167
+msgctxt "page2.22"
+msgid "just went \"thump\" again.」"
+msgstr "yine “güm” etti.」"
+
+#. ses: HST7E_DTG_2377  (Taiga (Dojo))
+#: 花札-story7after.ks:175
+msgctxt "page3.0"
+msgid "「Eeek!? Watch out, Lancer-niisan, she'll kill you, show her any more good will and Illya-chan's going to kill you right here!」"
+msgstr "「Eyvah!? Dikkat et Lancer-niisan, seni öldürecek, ona biraz daha iyi davranırsan Illya-chan seni şuracıkta öldürecek!」"
+
+#. ses: HST7E_RAN_2361  (Lancer)
+#: 花札-story7after.ks:179
+msgctxt "page3.1"
+msgid "「Yeah, drop by any time.」"
+msgstr "「Tamam, ne zaman istersen uğra.」"
+
+#. ses: HST7E_RAN_2362  (Lancer)
+#: 花札-story7after.ks:182
+msgctxt "page3.2"
+msgid "「However, get yer stuff done first.」"
+msgstr "「Ama önce kendi işlerini hallet.」"
+
+#. ses: HST7E_RAN_2363  (Lancer)
+#: 花札-story7after.ks:186
+msgctxt "page4.0"
+msgid "「Come on, while this guy's still out of it. The summoning spot oughta be at the back of the Ryuudou Temple, according to what he said.」"
+msgstr "「Hadi, bu herif hala kendinde değilken. Dediğine göre çağırma noktası Ryuudou Tapınağı'nın arkasında olmalıymış.」"
+
+#. ses: HST7E_DIR_2346  (Illya (Dojo))
+#: 花札-story7after.ks:202
+msgctxt "page5.0"
+msgid "「Got it."
+msgstr "「Anlaşıldı."
+
+#. ses: HST7E_DIR_2347  (Illya (Dojo))
+#: 花札-story7after.ks:204
+msgctxt "page5.1"
+msgid "Well then, we'll be going. Let us meet again, when the stars allow it.」"
+msgstr "O halde biz gidiyoruz. Yıldızlar izin verirse yine görüşelim.」"
+
+#. ses: HST7E_DTG_2378  (Taiga (Dojo))
+#: 花札-story7after.ks:208
+msgctxt "page5.2"
+msgid "「Farewell, Nii-san! I'll be back for the daily catch soon enough!」"
+msgstr "「Elveda Nii-san! Yakında günlük avımı almaya yine gelirim!」"
+
+#. ses: HST7E_RAN_2364  (Lancer)
+#: 花札-story7after.ks:245
+msgctxt "page5.3"
+msgid "「Oho, full of energy, are ya?"
+msgstr "「Oho, enerjin yerinde bakıyorum?"
+
+#. ses: HST7E_RAN_2365  (Lancer)
+#: 花札-story7after.ks:247
+msgctxt "page5.4"
+msgid "Alright, what shall we do? Well, gotta think after cleaning up.」"
+msgstr "Eee, ne yapsak şimdi? Neyse, ortalığı topladıktan sonra düşünürüz.」"
+

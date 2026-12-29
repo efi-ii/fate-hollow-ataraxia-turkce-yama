@@ -1,0 +1,2017 @@
+# Fate/hollow ataraxia - 街・特別編-13.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街・特別編-13.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街・特別編-13.ks:5
+msgctxt "page0.0"
+msgid "I promised Tohsaka that we'd go on a date sometime."
+msgstr "Tohsaka'ya bir ara randevuya çıkacağımıza söz vermiştim."
+
+#: 街・特別編-13.ks:6
+msgctxt "page0.1"
+msgid "The weather is nice, so maybe today would be good."
+msgstr "Hava güzel, belki bugün tam zamanıdır."
+
+#. ses: CTYEH13_SHI_01fe8  (Shirou)
+#: 街・特別編-13.ks:13
+msgctxt "page1.0"
+msgid "“Hey, Tohsaka[line len=3]Eh, she's not here?”"
+msgstr "“Hey, Tohsaka[line len=3]E, burada değil mi?”"
+
+#: 街・特別編-13.ks:14
+msgctxt "page1.1"
+msgid "\"What's up with that?\" I wonder as I absent-mindedly pace next to her door."
+msgstr "“Bu da neyin nesi?” diye düşünerek kapısının yanında dalgın dalgın volta atıyorum."
+
+#: 街・特別編-13.ks:15
+msgctxt "page1.2"
+msgid "And..."
+msgstr "Ve..."
+
+#. ses: CTYEH13_SAK_01fe9  (Sakura)
+#: 街・特別編-13.ks:17
+msgctxt "page1.3"
+msgid "“Senpai? Didn't Nee-san go back to her house?”"
+msgstr "“Senpai? Nee-san evine dönmemiş miydi?”"
+
+#. ses: CTYEH13_SHI_01fea  (Shirou)
+#: 街・特別編-13.ks:22
+msgctxt "page2.0"
+msgid "“Ah, right[line len=3]Thanks, Sakura.”"
+msgstr "“Ha, doğru[line len=3]Sağ ol Sakura.”"
+
+#: 街・特別編-13.ks:23
+msgctxt "page2.1"
+msgid "Looks like she went straight home after we ate[line len=3]Just my luck."
+msgstr "Görünüşe göre yemekten sonra doğruca evine gitmiş[line len=3]Şansıma tüküreyim."
+
+#. ses: CTYEH13_SAK_01feb  (Sakura)
+#: 街・特別編-13.ks:29
+msgctxt "page3.0"
+msgid "“Do you have some business with Nee-san?”"
+msgstr "“Nee-san'la bir işin mi vardı?”"
+
+#. ses: CTYEH13_SHI_01fec  (Shirou)
+#: 街・特別編-13.ks:31
+msgctxt "page3.1"
+msgid "“[line len=3]No, it's nothing."
+msgstr "“[line len=3]Yok, önemli değil."
+
+#. ses: CTYEH13_SHI_01fed  (Shirou)
+#: 街・特別編-13.ks:33
+msgctxt "page3.2"
+msgid "It's just... I was thinking of settling a debt with Tohsaka.”"
+msgstr "Sadece... Tohsaka'ya olan bir borcumu kapatmayı düşünüyordum.”"
+
+#. ses: CTYEH13_SAK_01fee  (Sakura)
+#: 街・特別編-13.ks:38
+msgctxt "page4.0"
+msgid "“Huh. Could it be that Nee-san has borrowed money from you, Senpai?”"
+msgstr "“Hı. Yoksa Nee-san senden borç para mı almış Senpai?”"
+
+#: 街・特別編-13.ks:39
+msgctxt "page4.1"
+msgid "My mouth hangs open at her ridiculous suggestion. Wouldn't it make more sense for [font italic=1]me[rf] to be the one borrowing money?"
+msgstr "Bu saçma tahmin karşısında ağzım açık kalıyor. Borç alan tarafın [font italic=1]ben[rf] olmam daha mantıklı olmaz mıydı?"
+
+#. ses: CTYEH13_SAK_01fef  (Sakura)
+#: 街・特別編-13.ks:45
+msgctxt "page5.0"
+msgid "“...I wonder if she is all right... hmm...”"
+msgstr "“...Acaba iyi mi o... hmm...”"
+
+#: 街・特別編-13.ks:46
+msgctxt "page5.1"
+msgid "Sakura tilts her head in thought. I head for the living room."
+msgstr "Sakura düşünceli düşünceli başını yana eğiyor. Ben oturma odasına gidiyorum."
+
+#: 街・特別編-13.ks:47
+msgctxt "page5.2"
+msgid "I'll call Tohsaka's house and ask her out over the phone."
+msgstr "Tohsaka'nın evini arayıp onu telefonda davet edeceğim."
+
+#. ses: CTYEH13_SHI_01ff0  (Shirou)
+#: 街・特別編-13.ks:57
+msgctxt "page6.0"
+msgid "Naturally, I'm quite nervous."
+msgstr "Doğal olarak epey gerginim."
+
+#. ses: CTYEH13_RIN_01ff1  (Rin)
+#: 街・特別編-13.ks:65
+msgctxt "page7.0"
+msgid "《...Yes, this is Tohsaka.》"
+msgstr "《...Evet, burası Tohsaka.》"
+
+#. ses: CTYEH13_SHI_01ff2  (Shirou)
+#: 街・特別編-13.ks:67
+msgctxt "page7.1"
+msgid "“gh! D-Don't surprise me like that, Tohsaska!”"
+msgstr "“gh! B-Beni öyle korkutma Tohsaska!”"
+
+#. ses: CTYEH13_RIN_01ff3  (Rin)
+#: 街・特別編-13.ks:69
+msgctxt "page7.2"
+msgid "《......I should say the same to you, Emiya-kun, for such an abrupt greeting.》"
+msgstr "《......Asıl sen beni korkutuyorsun Emiya-kun, böyle pat diye selamlayıp.》"
+
+#: 街・特別編-13.ks:72
+msgctxt "page8.0"
+msgid "Somehow, she sounds somewhat vague and evasive."
+msgstr "Nedense sesi biraz dalgın ve kaçamak geliyor."
+
+#: 街・特別編-13.ks:73
+msgctxt "page8.1"
+msgid "Fortunately, there's no one around to overhear me, but I cover the receiver and whisper into it anyway."
+msgstr "Neyse ki etrafta kulak misafiri olacak kimse yok, yine de ahizeyi kapatıp fısıldıyorum."
+
+#. ses: CTYEH13_SHI_01ff4  (Shirou)
+#: 街・特別編-13.ks:77
+msgctxt "page9.0"
+msgid "“Well, erm... Tohsaka, are you free today?”"
+msgstr "“Şey, yani... Tohsaka, bugün boş musun?”"
+
+#. ses: CTYEH13_RIN_01ff5  (Rin)
+#: 街・特別編-13.ks:79
+msgctxt "page9.1"
+msgid "《......Well, for now.》"
+msgstr "《......Eh, şimdilik.》"
+
+#. ses: CTYEH13_SHI_01ff6  (Shirou)
+#: 街・特別編-13.ks:81
+msgctxt "page9.2"
+msgid "“So, wanna head over to Shinto for some fun? You know, the debt thing we talked about.”"
+msgstr "“O zaman Shinto'ya eğlenmeye gidelim mi? Hani şu konuştuğumuz borç meselesi.”"
+
+#. ses: CTYEH13_RIN_01ff8  (Rin)
+#: 街・特別編-13.ks:88
+msgctxt "page10.0"
+msgid "《......Okay, that's fine with me. What time?》"
+msgstr "《......Tamam, benim için sorun yok. Saat kaçta?》"
+
+#. ses: CTYEH13_SHI_01ff9  (Shirou)
+#: 街・特別編-13.ks:90
+msgctxt "page10.1"
+msgid "“Really? Then let's meet in front of Shinto station at eleven.”"
+msgstr "“Gerçekten mi? O zaman on birde Shinto istasyonunun önünde buluşalım.”"
+
+#. ses: CTYEH13_RIN_01ffa  (Rin)
+#: 街・特別編-13.ks:92
+msgctxt "page10.2"
+msgid "《...Yeah... Okay... See you later, Emiya-kun...》"
+msgstr "《...Evet... Tamam... Sonra görüşürüz Emiya-kun...》"
+
+#: 街・特別編-13.ks:96
+msgctxt "page11.0"
+msgid "...Tohsaka accepted that invitation awfully quickly."
+msgstr "...Tohsaka bu daveti amma çabuk kabul etti."
+
+#: 街・特別編-13.ks:97
+msgctxt "page11.1"
+msgid "It's unlike her to accept it without complaint and that worries me, but a promise is a promise."
+msgstr "Şikayet etmeden kabul etmesi ona benzemiyor ve bu beni endişelendiriyor, ama söz sözdür."
+
+#. ses: CTYEH13_SHI_01ffb  (Shirou)
+#: 街・特別編-13.ks:105
+msgctxt "page12.0"
+msgid "“I'm going out for a bit.”"
+msgstr "“Ben biraz dışarı çıkıyorum.”"
+
+#. ses: CTYEH13_RAD_01ffc  (Rider)
+#: 街・特別編-13.ks:107
+msgctxt "page12.1"
+msgid "“On a date with Rin?”"
+msgstr "“Rin'le randevuya mı?”"
+
+#. ses: CTYEH13_SHI_01ffd  (Shirou)
+#: 街・特別編-13.ks:109
+msgctxt "page12.2"
+msgid "“Whaaaa!?”"
+msgstr "“Neeeee!?”"
+
+#: 街・特別編-13.ks:112
+msgctxt "page12.3"
+msgid "W-Why is Rider here all of a sudden...!?"
+msgstr "R-Rider durup dururken nereden çıktı...!?"
+
+#. ses: CTYEH13_SHI_01ffe  (Shirou)
+#: 街・特別編-13.ks:116
+msgctxt "page13.0"
+msgid "“D-D-Did you hear that!?”"
+msgstr "“D-D-Duydunuz mu!?”"
+
+#. ses: CTYEH13_RAD_01fff  (Rider)
+#: 街・特別編-13.ks:119
+msgctxt "page13.1"
+msgid "“Yes, though just barely. You sounded like you were enjoying yourself so I supposed it was Rin.”"
+msgstr "“Evet, gerçi zar zor. Keyfiniz yerinde gibiydi, ben de Rin olduğunu tahmin ettim.”"
+
+#. ses: CTYEH13_SHI_02000  (Shirou)
+#: 街・特別編-13.ks:121
+msgctxt "page13.2"
+msgid "“Ergh... W-Well it's actually true, but what am I going to do if Saber finds out?”"
+msgstr "“Ah... Ş-Şey, aslında doğru, ama Saber öğrenirse ne yapacağım?”"
+
+#. ses: CTYEH13_RAD_02001  (Rider)
+#: 街・特別編-13.ks:126
+msgctxt "page14.0"
+msgid "“If you are worried about Saber, she seems to have returned to her room."
+msgstr "“Saber için endişeleniyorsanız, odasına dönmüş görünüyor."
+
+#. ses: CTYEH13_RAD_02002  (Rider)
+#: 街・特別編-13.ks:128
+msgctxt "page14.1"
+msgid "Unusually, she appears to have taken to a book I lent her.”"
+msgstr "Alışılmadık şekilde, ona ödünç verdiğim bir kitaba dalmış gibi.”"
+
+#: 街・特別編-13.ks:129
+msgctxt "page14.2"
+msgid "...I see. I guess there's no need to go and talk to her then."
+msgstr "...Anlıyorum. O zaman gidip onunla konuşmaya gerek yok sanırım."
+
+#: 街・特別編-13.ks:130
+msgctxt "page14.3"
+msgid "First, I need to worry about the date with Tohsaka."
+msgstr "Önce Tohsaka'yla randevuyu dert etmeliyim."
+
+#. ses: CTYEH13_RAD_02003  (Rider)
+#: 街・特別編-13.ks:136
+msgctxt "page15.0"
+msgid "“Well then, have a nice date, Shirou."
+msgstr "“O halde iyi eğlenceler Shirou."
+
+#. ses: CTYEH13_RAD_02004  (Rider)
+#: 街・特別編-13.ks:138
+msgctxt "page15.1"
+msgid "Do not concern yourself with the affairs here. I shall inform Sakura that you will be back in the evening.”"
+msgstr "Buradaki işleri merak etmeyin. Sakura'ya akşam döneceğinizi haber veririm.”"
+
+#. ses: CTYEH13_SHI_02005  (Shirou)
+#: 街・特別編-13.ks:140
+msgctxt "page15.2"
+msgid "“...Okay, thanks. See ya.”"
+msgstr "“...Tamam, sağ ol. Görüşürüz.”"
+
+#. ses: CTYEH13_SHI_02006  (Shirou)
+#: 街・特別編-13.ks:152
+msgctxt "page16.0"
+msgid "“...? Tohsaka must be running late.”"
+msgstr "“...? Tohsaka gecikiyor galiba.”"
+
+#: 街・特別編-13.ks:153
+msgctxt "page16.1"
+msgid "It's just about eleven o'clock."
+msgstr "Saat neredeyse on bir."
+
+#: 街・特別編-13.ks:154
+msgctxt "page16.2"
+msgid "It's difficult to contact each other once we've both gone out."
+msgstr "İkimiz de evden çıktıktan sonra birbirimize ulaşmak zor."
+
+#: 街・特別編-13.ks:155
+msgctxt "page16.3"
+msgid "There's nothing I can do except wait for her to arrive, but it's times like these that I really wish I had a cellphone."
+msgstr "Gelmesini beklemekten başka yapabileceğim bir şey yok, ama böyle zamanlarda keşke bir cep telefonum olsa diyorum."
+
+#. ses: CTYEH13_SHI_02007  (Shirou)
+#: 街・特別編-13.ks:159
+msgctxt "page17.0"
+msgid "“Well, it can't be helped if she's a little late.”"
+msgstr "“Eh, biraz gecikmesi elde değil.”"
+
+#: 街・特別編-13.ks:160
+msgctxt "page17.1"
+msgid "She seemed pretty half-hearted about it over the phone, so I guess I shouldn't be too surprised that she'd make me wait."
+msgstr "Telefonda pek isteksiz gibiydi, o yüzden beni bekletmesine fazla şaşırmamalıyım."
+
+#: 街・特別編-13.ks:161
+msgctxt "page17.2"
+msgid "I'll use the time to plan out what we should do."
+msgstr "Bu zamanı ne yapacağımızı planlayarak geçireyim."
+
+#. ses: CTYEH13_SHI_02008  (Shirou)
+#: 街・特別編-13.ks:165
+msgctxt "page18.0"
+msgid "“What movies are out... \"Fate/Zero\" and \"Tiger Dojo - The Movie.\" What the heck, are they really screening that?”"
+msgstr "“Vizyonda ne varmış... “Fate/Zero” ve “Kaplan Dojo - Film”. Yok artık, bunu gerçekten gösteriyorlar mı?”"
+
+#: 街・特別編-13.ks:167
+msgctxt "page18.1"
+msgid "Let's see what else is there to do."
+msgstr "Bakalım başka ne yapılır."
+
+#: 街・特別編-13.ks:168
+msgctxt "page18.2"
+msgid "We'll watch a movie, have lunch... and maybe head over to the beachside park afterwards?"
+msgstr "Film izleriz, öğle yemeği yeriz... sonra da belki sahildeki parka gideriz?"
+
+#: 街・特別編-13.ks:169
+msgctxt "page18.3"
+msgid "It would be nice if there were better picnic spots or amusement parks in the area, but I can't think of any others."
+msgstr "Çevrede daha güzel piknik yerleri ya da lunaparklar olsa iyi olurdu, ama aklıma başka bir şey gelmiyor."
+
+#. ses: CTYEH13_SHI_02009  (Shirou)
+#: 街・特別編-13.ks:179
+msgctxt "page19.0"
+msgid "“...Wait, twenty minutes already?”"
+msgstr "“...Dur, yirmi dakika olmuş mu?”"
+
+#: 街・特別編-13.ks:180
+msgctxt "page19.1"
+msgid "...Now she's just late."
+msgstr "...Artık düpedüz geç kaldı."
+
+#: 街・特別編-13.ks:181
+msgctxt "page19.2"
+msgid "I'll call my place just to make sure. Maybe she left a message for me?"
+msgstr "Emin olmak için evi arayayım. Belki bana mesaj bırakmıştır?"
+
+#. ses: CTYEH13_SHI_0200a  (Shirou)
+#: 街・特別編-13.ks:188
+msgctxt "page20.0"
+msgid "“Oh, they've gotten rid of some of the pay phones. Those are getting hard to find lately...”"
+msgstr "“Oh, ankesörlü telefonların bazılarını kaldırmışlar. Son zamanlarda bulmak iyice zorlaştı...”"
+
+#: 街・特別編-13.ks:189
+msgctxt "page20.1"
+msgid "I manage to locate a phone booth."
+msgstr "Bir telefon kulübesi bulmayı başarıyorum."
+
+#. ses: CTYEH13_SAK_0200b  (Sakura)
+#: 街・特別編-13.ks:201
+msgctxt "page21.0"
+msgid "《Yes, this is the Emiya residence.》"
+msgstr "《Evet, burası Emiya evi.》"
+
+#. ses: CTYEH13_SHI_0200c  (Shirou)
+#: 街・特別編-13.ks:203
+msgctxt "page21.1"
+msgid "“Ah. Sakura? It's me.”"
+msgstr "“Ah. Sakura? Benim.”"
+
+#. ses: CTYEH13_SAK_0200d  (Sakura)
+#: 街・特別編-13.ks:205
+msgctxt "page21.2"
+msgid "《Eh... Is that you, Senpai? I thought you had gone out, what happened?》"
+msgstr "《E... Senpai, sen misin? Dışarı çıktın sanıyordum, ne oldu?》"
+
+#. ses: CTYEH13_SHI_0200e  (Shirou)
+#: 街・特別編-13.ks:209
+msgctxt "page22.0"
+msgid "“No, I'm just checking up on something."
+msgstr "“Yok, sadece bir şeyi teyit ediyorum."
+
+#. ses: CTYEH13_SHI_0200f  (Shirou)
+#: 街・特別編-13.ks:211
+msgctxt "page22.1"
+msgid "You haven't heard anything from Tohsaka, by chance, have you?”"
+msgstr "Tohsaka'dan tesadüfen bir haber almadın, değil mi?”"
+
+#. ses: CTYEH13_SAK_02010  (Sakura)
+#: 街・特別編-13.ks:213
+msgctxt "page22.2"
+msgid "《...No, I haven't had any word from Nee-san. Shouldn't she still be at home?》"
+msgstr "《...Hayır, Nee-san'dan hiçbir haber gelmedi. Hala evde olması gerekmiyor mu?》"
+
+#. ses: CTYEH13_SHI_02011  (Shirou)
+#: 街・特別編-13.ks:215
+msgctxt "page22.3"
+msgid "“I see... Okay, sorry for bothering you.”"
+msgstr "“Anlıyorum... Peki, rahatsız ettiğim için kusura bakma.”"
+
+#: 街・特別編-13.ks:217
+msgctxt "page22.4"
+msgid "I return the receiver to its cradle."
+msgstr "Ahizeyi yerine koyuyorum."
+
+#: 街・特別編-13.ks:218
+msgctxt "page22.5"
+msgid "Nobody's heard from Tohsaka... At this point, I might as well call her house again."
+msgstr "Tohsaka'dan kimse haber almamış... Bu durumda evini bir daha arasam fena olmaz."
+
+#: 街・特別編-13.ks:223
+msgctxt "page23.0"
+msgid "If I can't get ahold of her, I suppose I can take it to mean she's already on her way. In that house, something as sensible as an answering machine would be... Actually, I think she does have one."
+msgstr "Ona ulaşamazsam çoktan yola çıktığı anlamına gelir sanırım. O evde telesekreter gibi makul bir şey olmaz... Aslında galiba bir tane var."
+
+#: 街・特別編-13.ks:224
+msgctxt "page23.1"
+msgid "I can leave her a message, so that way, even if we end up missing each other[line len=3]"
+msgstr "Ona bir mesaj bırakabilirim, böylece birbirimizi kaçırsak bile[line len=3]"
+
+#. ses: CTYEH13_RIN_02012  (Rin)
+#: 街・特別編-13.ks:232
+msgctxt "page24.0"
+msgid "《......Yes, this is Tohsaka.》"
+msgstr "《......Evet, burası Tohsaka.》"
+
+#. ses: CTYEH13_SHI_02013  (Shirou)
+#: 街・特別編-13.ks:235
+msgctxt "page24.1"
+msgid "“.................................Wait.”"
+msgstr "“.................................Dur.”"
+
+#: 街・特別編-13.ks:236
+msgctxt "page24.2"
+msgid "How could she be picking up the phone?"
+msgstr "Telefonu nasıl açabilir ki?"
+
+#. ses: CTYEH13_SHI_02014  (Shirou)
+#: 街・特別編-13.ks:240
+msgctxt "page25.0"
+msgid "“Hello, this is Emiya... You're Tohsaka, right?”"
+msgstr "“Alo, ben Emiya... Sen Tohsaka'sın, değil mi?”"
+
+#. ses: CTYEH13_RIN_02015  (Rin)
+#: 街・特別編-13.ks:242
+msgctxt "page25.1"
+msgid "《Of course. Who else do you think... would answer my phone?》"
+msgstr "《Tabii ki. Benim telefonuma... başka kimin cevap vereceğini sanıyorsun?》"
+
+#. ses: CTYEH13_SHI_02016  (Shirou)
+#: 街・特別編-13.ks:244
+msgctxt "page25.2"
+msgid "“Well, that's true... Look, Tohsaka, what time is it over there?”"
+msgstr "“Eh, doğru... Bak Tohsaka, orada saat kaç?”"
+
+#. ses: CTYEH13_RIN_02017  (Rin)
+#: 街・特別編-13.ks:246
+msgctxt "page25.3"
+msgid "《11:25...》"
+msgstr "《11.25...》"
+
+#. ses: CTYEH13_SHI_02018  (Shirou)
+#: 街・特別編-13.ks:248
+msgctxt "page25.4"
+msgid "“We were supposed to be meeting at 11 in Shinto.”"
+msgstr "“On birde Shinto'da buluşacaktık.”"
+
+#: 街・特別編-13.ks:251
+msgctxt "page26.0"
+msgid "...I hear a faint intake of breath."
+msgstr "...Hafifçe nefesini tuttuğunu duyuyorum."
+
+#: 街・特別編-13.ks:252
+msgctxt "page26.1"
+msgid "That's weird... Her breathing sounds ragged..."
+msgstr "Tuhaf... Nefesi düzensiz geliyor..."
+
+#. ses: CTYEH13_RIN_02019  (Rin)
+#: 街・特別編-13.ks:256
+msgctxt "page27.0"
+msgid "《Oh... The clocks in my house aren't very... accurate...》"
+msgstr "《Oh... Evimdeki saatler pek... doğru değil...》"
+
+#. ses: CTYEH13_SHI_0201a  (Shirou)
+#: 街・特別編-13.ks:258
+msgctxt "page27.1"
+msgid "“Hey, are you alright, Tohsaka? You sound strange. Is something wrong?”"
+msgstr "“Hey, iyi misin Tohsaka? Sesin tuhaf geliyor. Bir sorun mu var?”"
+
+#. ses: CTYEH13_RIN_0201b  (Rin)
+#: 街・特別編-13.ks:260
+msgctxt "page27.2"
+msgid "《Strange? No, it's nothing like that. I[line len=3]ah...》"
+msgstr "《Tuhaf mı? Yok, öyle bir şey değil. Ben[line len=3]ah...》"
+
+#: 街・特別編-13.ks:265
+msgctxt "page28.0"
+msgid "Just then, I hear the sound of something collapsing."
+msgstr "Tam o sırada bir şeyin yere yığılma sesini duyuyorum."
+
+#: 街・特別編-13.ks:266
+msgctxt "page28.1"
+msgid "A chill goes down my spine, and churns my stomach."
+msgstr "Sırtımdan aşağı bir ürperti iniyor, midem altüst oluyor."
+
+#. ses: CTYEH13_SHI_0201c  (Shirou)
+#: 街・特別編-13.ks:270
+msgctxt "page29.0"
+msgid "“[shock vmax=20 time=300 count=-2]Hey, Tohsaka!? Are you okay!?”"
+msgstr "“[shock vmax=20 time=300 count=-2]Hey, Tohsaka!? İyi misin!?”"
+
+#. ses: CTYEH13_RIN_0201d  (Rin)
+#: 街・特別編-13.ks:272
+msgctxt "page29.1"
+msgid "《I'm fine... I just fell, no big... nnn...》"
+msgstr "《İyiyim... Sadece düştüm, büyük bir şey değ... nnn...》"
+
+#: 街・特別編-13.ks:273
+msgctxt "page29.2"
+msgid "Tohsaka's voice on the line grows fainter and fainter, until suddenly I hear a sharp thud."
+msgstr "Tohsaka'nın hattaki sesi gitgide kısılıyor, derken aniden sert bir pat sesi duyuyorum."
+
+#: 街・特別編-13.ks:274
+msgctxt "page29.3"
+msgid "Did Tohsaka drop the receiver[line len=3]?"
+msgstr "Tohsaka ahizeyi mi düşürdü[line len=3]?"
+
+#. ses: CTYEH13_SHI_0201e  (Shirou)
+#: 街・特別編-13.ks:278
+msgctxt "page30.0"
+msgid "“Tohsaka! Hey, say something! What happened!?”"
+msgstr "“Tohsaka! Hey, bir şey söyle! Ne oldu!?”"
+
+#. ses: CTYEH13_RIN_0201f  (Rin)
+#: 街・特別編-13.ks:281
+msgctxt "page30.1"
+msgid "There's nothing but silence on the other end."
+msgstr "Karşı uçta sessizlikten başka bir şey yok."
+
+#. ses: CTYEH13_SHI_02020  (Shirou)
+#: 街・特別編-13.ks:283
+msgctxt "page30.2"
+msgid "“Damn it!”"
+msgstr "“Kahretsin!”"
+
+#: 街・特別編-13.ks:284
+msgctxt "page30.3"
+msgid "I don't know what's going on, but it sounds like Tohsaka's fainted at home. That much is certain."
+msgstr "Neler oluyor bilmiyorum, ama Tohsaka evde bayılmış gibi. Orası kesin."
+
+#: 街・特別編-13.ks:286
+msgctxt "page30.4"
+msgid "I hate to think about it, but if she's been attacked by someone[line len=3]"
+msgstr "Düşünmek bile istemiyorum, ama biri ona saldırdıysa[line len=3]"
+
+#: 街・特別編-13.ks:298
+msgctxt "page31.0"
+msgid "I slam down the receiver and run to the bus stop."
+msgstr "Ahizeyi küt diye kapatıp otobüs durağına koşuyorum."
+
+#: 街・特別編-13.ks:299
+msgctxt "page31.1"
+msgid "Before I have time to think about it, my body moves on its own."
+msgstr "Düşünmeye vakit bulamadan bedenim kendiliğinden harekete geçiyor."
+
+#: 街・特別編-13.ks:307
+msgctxt "page32.0"
+msgid "I impatiently drop the bus fare into the coin slot before jumping off and running at full tilt towards Tohsaka's house."
+msgstr "Sabırsızca otobüs ücretini kumbaraya atıyor, inince de Tohsaka'nın evine doğru var gücümle koşuyorum."
+
+#. ses: CTYEH13_SHI_02021  (Shirou)
+#: 街・特別編-13.ks:315
+msgctxt "page33.0"
+msgid "In the worst-case scenario, I'll probably have to call an ambulance."
+msgstr "En kötü ihtimalle ambulans çağırmam gerekecek."
+
+#: 街・特別編-13.ks:316
+msgctxt "page33.1"
+msgid "No, since her house also serves as her workshop, she really wouldn't want outsiders in there."
+msgstr "Yok, evi aynı zamanda atölyesi olduğundan orada yabancıları kesinlikle istemez."
+
+#: 街・特別編-13.ks:317
+msgctxt "page33.2"
+msgid "If it's more than I can handle on my own, I'll have to call Sakura or Saber for backup."
+msgstr "Tek başıma altından kalkamayacağım bir şeyse Sakura'yı ya da Saber'ı yardıma çağırmalıyım."
+
+#: 街・特別編-13.ks:325
+msgctxt "page34.0"
+msgid "I run up the hill."
+msgstr "Yokuşu koşarak çıkıyorum."
+
+#: 街・特別編-13.ks:326
+msgctxt "page34.1"
+msgid "I haven't trained enough. I'm already out of breath."
+msgstr "Yeterince antrenman yapmamışım. Daha şimdiden nefesim kesildi."
+
+#: 街・特別編-13.ks:327
+msgctxt "page34.2"
+msgid "Tohsaka's voice sounded odd this morning. If only I had noticed it sooner...!"
+msgstr "Tohsaka'nın sesi bu sabah tuhaftı. Keşke daha önce fark etseydim...!"
+
+#. ses: CTYEH13_SHI_02022  (Shirou)
+#: 街・特別編-13.ks:339
+msgctxt "page35.0"
+msgid "A terrible image crosses my mind."
+msgstr "Aklımdan korkunç bir görüntü geçiyor."
+
+#. ses: CTYEH13_SHI_02023  (Shirou)
+#: 街・特別編-13.ks:342
+msgctxt "page35.1"
+msgid "“...What am I thinking...!?”"
+msgstr "“...Neler düşünüyorum ben...!?”"
+
+#: 街・特別編-13.ks:343
+msgctxt "page35.2"
+msgid "I don't need more things to worry about."
+msgstr "Endişelenecek daha fazla şeye ihtiyacım yok."
+
+#: 街・特別編-13.ks:344
+msgctxt "page35.3"
+msgid "For now I should hurry to see whether she is safe."
+msgstr "Şimdilik güvende olup olmadığını görmek için acele etmeliyim."
+
+#: 街・特別編-13.ks:353
+msgctxt "page36.0"
+msgid "I'm finally here."
+msgstr "Sonunda geldim."
+
+#. ses: CTYEH13_SHI_02024  (Shirou)
+#: 街・特別編-13.ks:355
+msgctxt "page36.1"
+msgid "“Tohsaka! I'm coming in!”"
+msgstr "“Tohsaka! İçeri giriyorum!”"
+
+#: 街・特別編-13.ks:358
+msgctxt "page36.2"
+msgid "I force the door open."
+msgstr "Kapıyı zorlayıp açıyorum."
+
+#: 街・特別編-13.ks:359
+msgctxt "page36.3"
+msgid "With all the noise I'm making, she should come out and pummel me with angry words[line len=3]or not."
+msgstr "Bu kadar gürültü çıkardığıma göre ortaya çıkıp beni öfkeli sözlerle pataklaması lazım[line len=3]ya da lazım değil."
+
+#: 街・特別編-13.ks:360
+msgctxt "page36.4"
+msgid "I made it inside without having to break the front door down. Practically falling through the open doorway ahead of me, I rush inside."
+msgstr "Ön kapıyı kırmak zorunda kalmadan içeri girebildim. Açık kapıdan neredeyse yuvarlanarak içeri dalıyorum."
+
+#: 街・特別編-13.ks:366
+msgctxt "page37.0"
+msgid "The phone's receiver is dangling on the floor."
+msgstr "Telefon ahizesi yere sarkmış."
+
+#. ses: CTYEH13_SHI_02025  (Shirou)
+#: 街・特別編-13.ks:368
+msgctxt "page37.1"
+msgid "“[line len=4]Tohsaka...”"
+msgstr "“[line len=4]Tohsaka...”"
+
+#: 街・特別編-13.ks:370
+msgctxt "page37.2"
+msgid "The red furniture creates a momentary illusion that everything is covered in blood. I scan the room."
+msgstr "Kırmızı mobilyalar bir anlığına her yer kanla kaplıymış gibi bir yanılsama yaratıyor. Odayı tarıyorum."
+
+#: 街・特別編-13.ks:371
+msgctxt "page37.3"
+msgid "[line len=3]There she is. She's lying on her back on the sofa in the center of the room."
+msgstr "[line len=3]İşte orada. Odanın ortasındaki kanepede sırtüstü yatıyor."
+
+#. ses: CTYEH13_SHI_02026  (Shirou)
+#: 街・特別編-13.ks:376
+msgctxt "page38.0"
+msgid "First, I check for obvious bleeding or injures."
+msgstr "Önce gözle görülür bir kanama ya da yara var mı diye bakıyorum."
+
+#: 街・特別編-13.ks:377
+msgctxt "page38.1"
+msgid "There are no noticeable wounds, but just in case there are any internal traumas, I should be careful moving her."
+msgstr "Belirgin bir yara yok, ama iç organlarda bir hasar olabilir diye onu dikkatli hareket ettirmeliyim."
+
+#: 街・特別編-13.ks:378
+msgctxt "page38.2"
+msgid "No, is she even conscious to begin with?"
+msgstr "Yok, bir kere bilinci yerinde mi?"
+
+#. ses: CTYEH13_SHI_02027  (Shirou)
+#: 街・特別編-13.ks:385
+msgctxt "page39.0"
+msgid "“...Hey, Tohsaka.”"
+msgstr "“...Hey, Tohsaka.”"
+
+#: 街・特別編-13.ks:386
+msgctxt "page39.1"
+msgid "I timidly call out to her."
+msgstr "Çekine çekine ona sesleniyorum."
+
+#: 街・特別編-13.ks:387
+msgctxt "page39.2"
+msgid "Emergency first aid dictates that I should call her loudly to check for a verbal response, maintain her airway, and quickly call for an ambulance[line len=3]"
+msgstr "İlk yardım kuralları, sözlü tepki alıp almadığını anlamak için yüksek sesle seslenmemi, hava yolunu açık tutmamı ve hemen ambulans çağırmamı söylüyor[line len=3]"
+
+#. ses: CTYEH13_RIN_02028  (Rin)
+#: 街・特別編-13.ks:395
+msgctxt "page40.0"
+msgid "“...nn... ah, huh?”"
+msgstr "“...nn... ah, ha?”"
+
+#: 街・特別編-13.ks:396
+msgctxt "page40.1"
+msgid "As if my voice woke her, Tohsaka raises her head and tries to get up."
+msgstr "Sesim onu uyandırmış gibi Tohsaka başını kaldırıp doğrulmaya çalışıyor."
+
+#: 街・特別編-13.ks:397
+msgctxt "page40.2"
+msgid "But all her strength leaves her again before she can, and she drops back onto the sofa."
+msgstr "Ama doğrulamadan bütün gücü yine çekiliyor ve kanepeye geri yığılıyor."
+
+#. ses: CTYEH13_RIN_02029  (Rin)
+#: 街・特別編-13.ks:404
+msgctxt "page41.0"
+msgid "“Emiya-kun, what are you doing... here?”"
+msgstr "“Emiya-kun, sen burada... ne yapıyorsun?”"
+
+#. ses: CTYEH13_SHI_0202a  (Shirou)
+#: 街・特別編-13.ks:406
+msgctxt "page41.1"
+msgid "“Because you collapsed in the middle of a phone call, for heaven's sake! Don't you remember?”"
+msgstr "“Telefonun ortasında yığıldın da ondan, Allah aşkına! Hatırlamıyor musun?”"
+
+#. ses: CTYEH13_RIN_0202b  (Rin)
+#: 街・特別編-13.ks:409
+msgctxt "page41.2"
+msgid "“Ah... Right."
+msgstr "“Ah... Doğru."
+
+#. ses: CTYEH13_RIN_0202c  (Rin)
+#: 街・特別編-13.ks:412
+msgctxt "page41.3"
+msgid "I was getting ready to go out, you know, but I came back for a second to... [waitvoice time=4163][chgfg time=300 storage=凛私服08b頬(中) textoff=0]I...”"
+msgstr "Çıkmaya hazırlanıyordum, biliyor musun, ama bir anlığına geri döndüm... [waitvoice time=4163][chgfg time=300 storage=凛私服08b頬(中) textoff=0]Ben...”"
+
+#: 街・特別編-13.ks:415
+msgctxt "page42.0"
+msgid "...She's barely a shadow of her usual assertive self."
+msgstr "...Her zamanki iddialı halinin gölgesi bile değil."
+
+#: 街・特別編-13.ks:416
+msgctxt "page42.1"
+msgid "Her replies are faint and inarticulate, as if a severe bout of memory loss had overtaken her."
+msgstr "Ağır bir hafıza kaybına uğramış gibi cevapları cılız ve anlaşılmaz."
+
+#. ses: CTYEH13_RIN_0202d  (Rin)
+#: 街・特別編-13.ks:422
+msgctxt "page43.0"
+msgid "“Thanks for coming to pick... me up. We'd better get going, or we'll be late.”"
+msgstr "“Beni... almaya geldiğin için sağ ol. Gitsek iyi olur, yoksa geç kalacağız.”"
+
+#: 街・特別編-13.ks:423
+msgctxt "page43.1"
+msgid "Tohsaka makes another attempt to get up, but I can see her arm trembling as she tries to push herself up."
+msgstr "Tohsaka kalkmak için bir kez daha deniyor, ama kendini yukarı itmeye çalışırken kolunun titrediğini görüyorum."
+
+#: 街・特別編-13.ks:424
+msgctxt "page43.2"
+msgid "This isn't good. She can't even stand up."
+msgstr "Bu iyi değil. Ayakta bile duramıyor."
+
+#: 街・特別編-13.ks:427
+msgctxt "page43.3"
+msgid "I lean close to Tohsaka and put one hand on her forehead."
+msgstr "Tohsaka'ya eğilip elimi alnına koyuyorum."
+
+#. ses: CTYEH13_SHI_0202e  (Shirou)
+#: 街・特別編-13.ks:431
+msgctxt "page44.0"
+msgid "“...I thought so. You're still not well, are you?”"
+msgstr "“...Tahmin ettiğim gibi. Hala iyi değilsin, değil mi?”"
+
+#: 街・特別編-13.ks:434
+msgctxt "page44.1"
+msgid "As I expected, her forehead is hot."
+msgstr "Beklediğim gibi, alnı sıcak."
+
+#: 街・特別編-13.ks:435
+msgctxt "page44.2"
+msgid "With a fever this bad, it's no wonder she'd pass out once she pushed herself too far."
+msgstr "Bu kadar kötü bir ateşle, kendini fazla zorlayınca bayılmasına şaşmamalı."
+
+#: 街・特別編-13.ks:436
+msgctxt "page44.3"
+msgid "And since she fainted at school once before this, I'm sure she's feeling pretty bad. It must have happened again today since she was walking around in this chill."
+msgstr "Zaten bundan önce okulda da bir kez bayıldığı için kendini epey kötü hissediyor olmalı. Bugün bu soğukta dolaşırken yine aynısı olmuş olmalı."
+
+#: 街・特別編-13.ks:439
+msgctxt "page45.0"
+msgid "...But it looks as though she's feeling better."
+msgstr "...Ama kendini daha iyi hissediyor gibi görünüyor."
+
+#: 街・特別編-13.ks:440
+msgctxt "page45.1"
+msgid "It's just a fever then, and although Tohsaka would probably get mad at me for saying that, I'm glad that it's not a really nasty illness or some kind of injury[line len=3]"
+msgstr "Demek sadece ateş; bunu söylediğim için Tohsaka herhalde kızar ama gerçekten kötü bir hastalık ya da bir yaralanma olmadığına seviniyorum[line len=3]"
+
+#. ses: CTYEH13_RIN_0202f  (Rin)
+#: 街・特別編-13.ks:447
+msgctxt "page46.0"
+msgid "“...Emiya-kun? What are you sighing for...?”"
+msgstr "“...Emiya-kun? Neye iç çekiyorsun...?”"
+
+#. ses: CTYEH13_SHI_02030  (Shirou)
+#: 街・特別編-13.ks:449
+msgctxt "page46.1"
+msgid "“No, just feeling relieved. All the way here, I was praying that you hadn't been attacked in your home.”"
+msgstr "“Yok, sadece içim rahatladı. Buraya gelene kadar evinde saldırıya uğramamış olman için dua ediyordum.”"
+
+#. ses: CTYEH13_RIN_02031  (Rin)
+#: 街・特別編-13.ks:452
+msgctxt "page46.2"
+msgid "“I swear I was fine this morning... [waitvoice time=2682][chgfg time=300 storage=凛私服12a頬(近) textoff=0]I should be able to just shake off something like this.”"
+msgstr "“Yemin ederim bu sabah iyiydim... [waitvoice time=2682][chgfg time=300 storage=凛私服12a頬(近) textoff=0]Böyle bir şeyi silkeleyip atabilmem lazım.”"
+
+#: 街・特別編-13.ks:457
+msgctxt "page47.0"
+msgid "For the third time, Tohsaka tries to get up."
+msgstr "Tohsaka üçüncü kez kalkmaya çalışıyor."
+
+#: 街・特別編-13.ks:459
+msgctxt "page47.1"
+msgid "A stubborn, sick patient insisting that she's in perfect health...[chgfg time=300 storage=凛私服12c(中) textoff=0] That's what she is."
+msgstr "Turp gibi olduğunda ısrar eden inatçı bir hasta...[chgfg time=300 storage=凛私服12c(中) textoff=0] İşte tam olarak bu."
+
+#. ses: CTYEH13_SHI_02032  (Shirou)
+#: 街・特別編-13.ks:465
+msgctxt "page48.0"
+msgid "“If that were true, you wouldn't be in this state. Tohsaka, you have a cold."
+msgstr "“Öyle olsaydı bu halde olmazdın. Tohsaka, üşütmüşsün."
+
+#. ses: CTYEH13_SHI_02033  (Shirou)
+#: 街・特別編-13.ks:467
+msgctxt "page48.1"
+msgid "Never mind the date for today.”"
+msgstr "Bugünkü randevuyu boş ver.”"
+
+#. ses: CTYEH13_RIN_02034  (Rin)
+#: 街・特別編-13.ks:470
+msgctxt "page48.2"
+msgid "“But...... I couldn't possibly cancel it after you went out of your way to invite me, Emiya-kun...”"
+msgstr "“Ama...... Beni davet etmek için onca zahmete girmişken iptal edemem ki Emiya-kun...”"
+
+#. ses: CTYEH13_SHI_02035  (Shirou)
+#: 街・特別編-13.ks:474
+msgctxt "page49.0"
+msgid "“Don't worry about that."
+msgstr "“Onu dert etme."
+
+#. ses: CTYEH13_SHI_02036  (Shirou)
+#: 街・特別編-13.ks:476
+msgctxt "page49.1"
+msgid "I'll play nurse for you today instead. How about it?”"
+msgstr "Onun yerine bugün sana hemşirelik yaparım. Ne dersin?”"
+
+#: 街・特別編-13.ks:481
+msgctxt "page50.0"
+msgid "Even if she's sick, I originally planned to spend the day with Tohsaka."
+msgstr "Hasta olsa da, zaten günü Tohsaka'yla geçirmeyi planlamıştım."
+
+#: 街・特別編-13.ks:482
+msgctxt "page50.1"
+msgid "I don't know what her own stubbornness will lead her to do if I leave her alone, so I'd better keep close."
+msgstr "Onu yalnız bırakırsam inadı yüzünden ne yapar bilemem, o yüzden yakınında kalsam iyi olur."
+
+#. ses: CTYEH13_RIN_02037  (Rin)
+#: 街・特別編-13.ks:489
+msgctxt "page51.0"
+msgid "“All right. I'll rest for today, so, Emiya-kun, you can...”"
+msgstr "“Peki. Bugün dinleneceğim, o yüzden Emiya-kun, sen artık...”"
+
+#. ses: CTYEH13_SHI_02038  (Shirou)
+#: 街・特別編-13.ks:491
+msgctxt "page51.1"
+msgid "“Then we're agreed. Now, you can't walk, can you? I'll get you to bed.”"
+msgstr "“O zaman anlaştık. Yürüyemiyorsun, değil mi? Seni yatağa götüreyim.”"
+
+#: 街・特別編-13.ks:499
+msgctxt "page51.2"
+msgid "I slide my hands under Tohsaka's body."
+msgstr "Ellerimi Tohsaka'nın bedeninin altına kaydırıyorum."
+
+#: 街・特別編-13.ks:500
+msgctxt "page51.3"
+msgid "Then, like I did at school last time, I lift her up in my arms."
+msgstr "Sonra geçen sefer okulda yaptığım gibi onu kucağıma alıyorum."
+
+#. ses: CTYEH13_RIN_02039  (Rin)
+#: 街・特別編-13.ks:506
+msgctxt "page52.0"
+msgid "“W-W-[waitvoice time=1163][shock vmax=20 time=400 count=-4]What are you doing, Shirou!?”"
+msgstr "“N-N-[waitvoice time=1163][shock vmax=20 time=400 count=-4]Ne yapıyorsun Shirou!?”"
+
+#. ses: CTYEH13_SHI_0203a  (Shirou)
+#: 街・特別編-13.ks:508
+msgctxt "page52.1"
+msgid "“Can't you see I'm carrying you? It's not like this is the first time I've done it.”"
+msgstr "“Seni taşıdığımı görmüyor musun? İlk kez yapmıyorum ya.”"
+
+#: 街・特別編-13.ks:512
+msgctxt "page53.0"
+msgid "Last time, it was in front of what felt like half the school, too... That was pretty embarrassing."
+msgstr "Geçen sefer üstelik okulun yarısı gibi gelen bir kalabalığın önündeydi... Epey utanç vericiydi."
+
+#: 街・特別編-13.ks:513
+msgctxt "page53.1"
+msgid "Compared to that, doing this in Tohsaka's house, far from the public eye, is no big deal... Until I consider that I'm taking her into her bedroom."
+msgstr "Onun yanında bunu Tohsaka'nın evinde, gözlerden uzakta yapmak hiçbir şey... Ta ki onu yatak odasına götürdüğümü düşünene kadar."
+
+#. ses: CTYEH13_RIN_0203b  (Rin)
+#: 街・特別編-13.ks:517
+msgctxt "page54.0"
+msgid "“...Mmmh.”"
+msgstr "“...Mmmh.”"
+
+#. ses: CTYEH13_SHI_0203c  (Shirou)
+#: 街・特別編-13.ks:521
+msgctxt "page54.1"
+msgid "I feel like a newlywed carrying his bride over the threshold."
+msgstr "Gelinini kucağında eşikten geçiren yeni evli gibi hissediyorum."
+
+#. ses: CTYEH13_RIN_0203d  (Rin)
+#: 街・特別編-13.ks:527
+msgctxt "page55.0"
+msgid "“What's with that look, Emiya-kun?”"
+msgstr "“O bakış da ne öyle Emiya-kun?”"
+
+#. ses: CTYEH13_SHI_0203e  (Shirou)
+#: 街・特別編-13.ks:529
+msgctxt "page55.1"
+msgid "“...Um, nothing.”"
+msgstr "“...Şey, hiç.”"
+
+#: 街・特別編-13.ks:532
+msgctxt "page55.2"
+msgid "Holding Tohsaka in my arms, I carefully make my way through the house."
+msgstr "Tohsaka kollarımda, evin içinde dikkatle ilerliyorum."
+
+#: 街・特別編-13.ks:533
+msgctxt "page55.3"
+msgid "Still nervous, my hand ends up at her neck."
+msgstr "Hala gergin olduğumdan elim boynuna gidiyor."
+
+#: 街・特別編-13.ks:534
+msgctxt "page55.4"
+msgid "...The fevered blush on Tohsaka's face makes her look embarrassed, which only heightens my tension."
+msgstr "...Tohsaka'nın yüzündeki ateşli kızarıklık onu utanmış gibi gösteriyor, bu da gerginliğimi daha da artırıyor."
+
+#. ses: CTYEH13_SHI_0203f  (Shirou)
+#: 街・特別編-13.ks:541
+msgctxt "page56.0"
+msgid "“There we are. You okay, Tohsaka?”"
+msgstr "“İşte geldik. İyi misin Tohsaka?”"
+
+#. ses: CTYEH13_RIN_02040  (Rin)
+#: 街・特別編-13.ks:544
+msgctxt "page56.1"
+msgid "“Mm...”"
+msgstr "“Mm...”"
+
+#: 街・特別編-13.ks:548
+msgctxt "page57.0"
+msgid "I set her on the bed."
+msgstr "Onu yatağa yatırıyorum."
+
+#: 街・特別編-13.ks:549
+msgctxt "page57.1"
+msgid "While I'm at it, I take off her shoes and leave them by the side."
+msgstr "Hazır yeri gelmişken ayakkabılarını çıkarıp kenara bırakıyorum."
+
+#: 街・特別編-13.ks:550
+msgctxt "page57.2"
+msgid "So she wears her shoes inside the house here... Talk about Western-style. But let's save the gawking for later."
+msgstr "Demek burada evin içinde ayakkabıyla dolaşıyor... Batı tarzı dediğin bu. Ama ağzım açık bakmayı sonraya bırakalım."
+
+#. ses: CTYEH13_SHI_02041  (Shirou)
+#: 街・特別編-13.ks:556
+msgctxt "page58.0"
+msgid "“Do you think you can sleep? If you don't feel well, I think that'd be for the best.”"
+msgstr "“Uyuyabilecek misin? Kendini iyi hissetmiyorsan en iyisi bu olur.”"
+
+#. ses: CTYEH13_RIN_02042  (Rin)
+#: 街・特別編-13.ks:559
+msgctxt "page58.1"
+msgid "“...I just need to lie down a for a little, then I'll be... fine...”"
+msgstr "“...Biraz uzanmam yeter, sonra... bir şeyim kalmaz...”"
+
+#. ses: CTYEH13_SHI_02043  (Shirou)
+#: 街・特別編-13.ks:561
+msgctxt "page58.2"
+msgid "“Is it your crest again?”"
+msgstr "“Yine mührün yüzünden mi?”"
+
+#: 街・特別編-13.ks:568
+msgctxt "page59.0"
+msgid "When she collapsed at school, she told me her Magic Crest was the cause, but this time seems to be different."
+msgstr "Okulda yığıldığında sebebin Büyü Mührü olduğunu söylemişti, ama bu seferki farklı gibi."
+
+#: 街・特別編-13.ks:569
+msgctxt "page59.1"
+msgid "I don't think it's just the crest this time."
+msgstr "Bu sefer yalnızca mühür olduğunu sanmıyorum."
+
+#. ses: CTYEH13_RIN_02044  (Rin)
+#: 街・特別編-13.ks:578
+msgctxt "page60.0"
+msgid "“This time I just feel under the weather... The crest would be easier to deal with than this, though.”"
+msgstr "“Bu sefer sadece kırgınlık hissediyorum... Gerçi mühürle başa çıkmak bundan kolay olurdu.”"
+
+#. ses: CTYEH13_SHI_02045  (Shirou)
+#: 街・特別編-13.ks:580
+msgctxt "page60.1"
+msgid "“The stress from all that traveling must have caught up with you... You've had a lot on your plate since you came home.”"
+msgstr "“Onca koşturmacanın stresi sonunda seni yakalamış olmalı... Eve döndüğünden beri başında bir sürü iş var.”"
+
+#. ses: CTYEH13_RIN_02046  (Rin)
+#: 街・特別編-13.ks:586
+msgctxt "page61.0"
+msgid "“Aagh dammit all... This the second time I've fainted in front of you, too. How pathetic.”"
+msgstr "“Aah, lanet olsun... Üstelik senin önünde ikinci bayılışım bu. Ne acınası.”"
+
+#. ses: CTYEH13_SHI_02047  (Shirou)
+#: 街・特別編-13.ks:588
+msgctxt "page61.1"
+msgid "“But aren't you glad that it was me you fainted in front of? Think of it as a silver lining.”"
+msgstr "“Ama benim önümde bayıldığına sevinmiyor musun? İşin iyi tarafı diye düşün.”"
+
+#. ses: CTYEH13_RIN_02048  (Rin)
+#: 街・特別編-13.ks:591
+msgctxt "page61.2"
+msgid "“[line len=3]What do you mean?”"
+msgstr "“[line len=3]Ne demek istiyorsun?”"
+
+#. ses: CTYEH13_SHI_02049  (Shirou)
+#: 街・特別編-13.ks:593
+msgctxt "page61.3"
+msgid "“If it were Sakura or Saber, they'd have worried themselves to death.”"
+msgstr "“Sakura ya da Saber olsaydı meraktan helak olurlardı.”"
+
+#: 街・特別編-13.ks:599
+msgctxt "page62.0"
+msgid "Either of those two would have gotten so upset that they'd only make the situation worse."
+msgstr "İkisinden biri öyle telaşlanırdı ki durumu daha beter hale getirirdi."
+
+#: 街・特別編-13.ks:601
+msgctxt "page62.1"
+msgid "\"I guess,\" Tohsaka manages a weak smile in agreement."
+msgstr "Tohsaka “Herhalde,” diyerek cılız bir gülümsemeyle onaylıyor."
+
+#. ses: CTYEH13_RIN_0204a  (Rin)
+#: 街・特別編-13.ks:606
+msgctxt "page63.0"
+msgid "“If it had been Ryuudou-kun who'd seen me faint, I'd be done for.”"
+msgstr "“Bayıldığımı gören Ryuudou-kun olsaydı işim bitmişti.”"
+
+#. ses: CTYEH13_SHI_0204b  (Shirou)
+#: 街・特別編-13.ks:608
+msgctxt "page63.1"
+msgid "“Come on, that's mean. Issei would take care of you just as well.”"
+msgstr "“Yapma, ayıp oluyor. Issei de sana aynı şekilde bakardı.”"
+
+#. ses: CTYEH13_RIN_0204c  (Rin)
+#: 街・特別編-13.ks:611
+msgctxt "page63.2"
+msgid "“I suppose I could count on him to at least say a sutra for me. Well, it'd still be better than showing any weakness in front of Shinji. That'd be really awful.”"
+msgstr "“En azından benim için bir sutra okuyacağına güvenebilirim sanırım. Eh, yine de Shinji'nin önünde zayıflık göstermekten iyidir. O gerçekten berbat olurdu.”"
+
+#: 街・特別編-13.ks:616
+msgctxt "page64.0"
+msgid "She's playing tough, but I can hear the fatigue in her voice."
+msgstr "Güçlü görünmeye çalışıyor, ama sesindeki yorgunluğu duyabiliyorum."
+
+#: 街・特別編-13.ks:617
+msgctxt "page64.1"
+msgid "Just idly chatting like this has tired her out."
+msgstr "Böyle havadan sudan konuşmak bile onu yormuş."
+
+#. ses: CTYEH13_SHI_0204d  (Shirou)
+#: 街・特別編-13.ks:621
+msgctxt "page65.0"
+msgid "“...I think you'd better go to sleep, Tohsaka.”"
+msgstr "“...Bence uyusan iyi olur Tohsaka.”"
+
+#. ses: CTYEH13_RIN_0204e  (Rin)
+#: 街・特別編-13.ks:624
+msgctxt "page65.1"
+msgid "“I hardly need you to tell me that... [waitvoice time=3869]Emiya-kun, [waitvoice time=5351][chgfg time=300 storage=凛私服08b頬(中) textoff=0]um, I...”"
+msgstr "“Bunu bana söylemene gerek yok... [waitvoice time=3869]Emiya-kun, [waitvoice time=5351][chgfg time=300 storage=凛私服08b頬(中) textoff=0]şey, ben...”"
+
+#: 街・特別編-13.ks:626
+msgctxt "page65.2"
+msgid "The way she's looking at me with her face all red... and lying on the bed fully dressed on top of that... Oh, now I see. If she's going to sleep, she'll need to get changed first."
+msgstr "Kıpkırmızı bir yüzle bana bakışı... üstelik yatakta sokak kıyafetleriyle yatıyor... Ha, şimdi anladım. Uyuyacaksa önce üstünü değiştirmesi lazım."
+
+#. ses: CTYEH13_SHI_0204f  (Shirou)
+#: 街・特別編-13.ks:633
+msgctxt "page66.0"
+msgid "“...Do you need me to help you... change, or anything?”"
+msgstr "“...Üstünü değiştirmene falan... yardım etmemi ister misin?”"
+
+#: 街・特別編-13.ks:634
+msgctxt "page66.1"
+msgid "Helping a weakened Tohsaka change clothes."
+msgstr "Bitkin düşmüş Tohsaka'ya üstünü değiştirmesinde yardım etmek."
+
+#: 街・特別編-13.ks:635
+msgctxt "page66.2"
+msgid "Assuming she has indeed weakened that far, taking off her clothes would be overly stimulating, and her complete lack of resistance would make this so suggestive that it'd be very bad for me[line len=3]"
+msgstr "Gerçekten o kadar bitkin düştüyse, kıyafetlerini çıkarmak aşırı uyarıcı olur ve hiç direnmemesi de durumu benim için çok sakıncalı olacak kadar imalı bir hale getirir[line len=3]"
+
+#. ses: CTYEH13_RIN_02050  (Rin)
+#: 街・特別編-13.ks:642
+msgctxt "page67.0"
+msgid "“Wha...[waitvoice time=641][shock vmax=10 time=400 count=-3] What are you thinking, Shirou!?”"
+msgstr "“Ne...[waitvoice time=641][shock vmax=10 time=400 count=-3] Aklından neler geçiyor Shirou!?”"
+
+#. ses: CTYEH13_SHI_02051  (Shirou)
+#: 街・特別編-13.ks:644
+msgctxt "page67.1"
+msgid "“Y-You're right, we need another girl for this. I'd better go call Sakura or one of the others.”"
+msgstr "“H-Haklısın, bunun için başka bir kız lazım. Gidip Sakura'yı ya da diğerlerinden birini çağırayım.”"
+
+#. ses: CTYEH13_RIN_02052  (Rin)
+#: 街・特別編-13.ks:650
+msgctxt "page68.0"
+msgid "A sudden silence descends upon the room."
+msgstr "Odaya aniden bir sessizlik çöküyor."
+
+#: 街・特別編-13.ks:651
+msgctxt "page68.1"
+msgid "Sakura's her sister, after all. We can count on her at a time like this."
+msgstr "Ne de olsa Sakura onun kız kardeşi. Böyle zamanlarda ona güvenebiliriz."
+
+#. ses: CTYEH13_RIN_02053  (Rin)
+#: 街・特別編-13.ks:657
+msgctxt "page69.0"
+msgid "“...I'm fine, no need to call Sakura."
+msgstr "“...İyiyim, Sakura'yı çağırmana gerek yok."
+
+#. ses: CTYEH13_RIN_02054  (Rin)
+#: 街・特別編-13.ks:659
+msgctxt "page69.1"
+msgid "Not for something as simple as changing and wiping the sweat down.”"
+msgstr "Üst değiştirip teri silmek gibi basit bir şey için olmaz.”"
+
+#. ses: CTYEH13_SHI_02055  (Shirou)
+#: 街・特別編-13.ks:661
+msgctxt "page69.2"
+msgid "“Oh, good... [waitvoice time=1167][shock vmax=15 time=400 count=-3]Wait, that's not good at all, but, ah geez, either way it's a bad idea for me to be in this room right now!”"
+msgstr "“Oh, iyi... [waitvoice time=1167][shock vmax=15 time=400 count=-3]Dur, hiç de iyi değil, ama of ya, her halükarda şu an bu odada bulunmam kötü fikir!”"
+
+#: 街・特別編-13.ks:666
+msgctxt "page70.0"
+msgid "I can't think of a good excuse for making that suggestion."
+msgstr "Bu teklifi yapmış olmama iyi bir bahane bulamıyorum."
+
+#: 街・特別編-13.ks:667
+msgctxt "page70.1"
+msgid "Flustered, I stand up from my chair, filling my head with a list of things I'll need to do to care for Tohsaka."
+msgstr "Telaşla sandalyeden kalkıyor, kafamı Tohsaka'ya bakmak için yapmam gerekenlerin listesiyle dolduruyorum."
+
+#. ses: CTYEH13_SHI_02056  (Shirou)
+#: 街・特別編-13.ks:673
+msgctxt "page71.0"
+msgid "“I-I'll go get some water and a basin from downstairs.”"
+msgstr "“B-Ben aşağıdan su ve bir leğen getireyim.”"
+
+#. ses: CTYEH13_RIN_02057  (Rin)
+#: 街・特別編-13.ks:676
+msgctxt "page71.1"
+msgid "“...Okay. And there's an ice pack in that dresser over there.”"
+msgstr "“...Tamam. Şuradaki şifonyerde de buz torbası var.”"
+
+#: 街・特別編-13.ks:680
+msgctxt "page72.0"
+msgid "I open the drawer she indicates to find a rubber-insulated ice pack inside."
+msgstr "Gösterdiği çekmeceyi açınca içinde kauçuk kaplı bir buz torbası buluyorum."
+
+#: 街・特別編-13.ks:681
+msgctxt "page72.1"
+msgid "I hope she'll be done by the time I fill it with ice."
+msgstr "İnşallah ben torbayı buzla doldurana kadar işi biter."
+
+#: 街・特別編-13.ks:682
+msgctxt "page72.2"
+msgid "Looking at the time, I see that it's past noon."
+msgstr "Saate bakınca öğleni geçtiğini görüyorum."
+
+#. ses: CTYEH13_SHI_02058  (Shirou)
+#: 街・特別編-13.ks:686
+msgctxt "page73.0"
+msgid "“...Oh, it's just about lunchtime."
+msgstr "“...Ha, neredeyse öğle yemeği vakti."
+
+#. ses: CTYEH13_SHI_02059  (Shirou)
+#: 街・特別編-13.ks:688
+msgctxt "page73.1"
+msgid "Tohsaka, do you feel like eating anything?”"
+msgstr "Tohsaka, bir şeyler yemek ister misin?”"
+
+#. ses: CTYEH13_RIN_0205a  (Rin)
+#: 街・特別編-13.ks:691
+msgctxt "page73.2"
+msgid "“Maybe just a little, [waitvoice time=1675][chgfg time=300 storage=凛私服11a頬(中) textoff=0]though I don't think I could stomach anything greasy...”"
+msgstr "“Belki azıcık, [waitvoice time=1675][chgfg time=300 storage=凛私服11a頬(中) textoff=0]ama yağlı bir şeyi midem kaldırmaz sanırım...”"
+
+#. ses: CTYEH13_SHI_0205b  (Shirou)
+#: 街・特別編-13.ks:693
+msgctxt "page73.3"
+msgid "“Then I'll borrow your kitchen for a bit. I'll make you something light.”"
+msgstr "“O zaman mutfağını biraz ödünç alayım. Sana hafif bir şeyler yaparım.”"
+
+#: 街・特別編-13.ks:702
+msgctxt "page74.0"
+msgid "[line len=3]Well then."
+msgstr "[line len=3]Pekala."
+
+#: 街・特別編-13.ks:703
+msgctxt "page74.1"
+msgid "I use Tohsaka's kitchen and make her lunch, then return to her room with the things I'll need to care for her in hand."
+msgstr "Tohsaka'nın mutfağını kullanıp ona öğle yemeği hazırlıyor, sonra ona bakmak için gereken şeylerle odasına dönüyorum."
+
+#. ses: CTYEH13_SHI_0205c  (Shirou)
+#: 街・特別編-13.ks:707
+msgctxt "page75.0"
+msgid "“I'm coming in, Tohsaka.”"
+msgstr "“Giriyorum Tohsaka.”"
+
+#. ses: CTYEH13_RIN_0205d  (Rin)
+#: 街・特別編-13.ks:709
+msgctxt "page75.1"
+msgid "“...Go ahead. I'm done changing.”"
+msgstr "“...Gel. Üstümü değiştirdim.”"
+
+#. ses: CTYEH13_SHI_0205e  (Shirou)
+#: 街・特別編-13.ks:717
+msgctxt "page76.0"
+msgid "My breath catches ever so slightly in my throat."
+msgstr "Nefesim boğazımda hafifçe düğümleniyor."
+
+#: 街・特別編-13.ks:718
+msgctxt "page76.1"
+msgid "The unusual sight of her pajama-clad figure before me is making my heart pound."
+msgstr "Onu karşımda alışık olmadığım bir halde, pijamayla görmek kalbimi küt küt attırıyor."
+
+#. ses: CTYEH13_SHI_0205f  (Shirou)
+#: 街・特別編-13.ks:722
+msgctxt "page77.0"
+msgid "“...Umm... So, how're you feeling?”"
+msgstr "“...Şey... Ee, nasıl hissediyorsun?”"
+
+#. ses: CTYEH13_RIN_02060  (Rin)
+#: 街・特別編-13.ks:725
+msgctxt "page77.1"
+msgid "“A little better than before."
+msgstr "“Biraz öncekinden iyiyim."
+
+#. ses: CTYEH13_RIN_02061  (Rin)
+#: 街・特別編-13.ks:727
+msgctxt "page77.2"
+msgid "You've got quite a load there.”"
+msgstr "Bayağı yüklü gelmişsin.”"
+
+#: 街・特別編-13.ks:731
+msgctxt "page78.0"
+msgid "I have the ice pack jammed under my arm, since my hands are occupied by the tray with her lunch on it. I don't see any other way I could've carried it."
+msgstr "Ellerim öğle yemeği tepsisiyle dolu olduğundan buz torbasını koltuğumun altına sıkıştırmışım. Başka nasıl taşıyabilirdim bilmiyorum."
+
+#: 街・特別編-13.ks:732
+msgctxt "page78.1"
+msgid "Tohsaka is sitting on the bed and looking across the room at me."
+msgstr "Tohsaka yatakta oturmuş, odanın öbür ucundan bana bakıyor."
+
+#: 街・特別編-13.ks:733
+msgctxt "page78.2"
+msgid "...She doesn't look like she's feeling any better yet."
+msgstr "...Henüz daha iyi hissediyor gibi görünmüyor."
+
+#. ses: CTYEH13_SHI_02062  (Shirou)
+#: 街・特別編-13.ks:737
+msgctxt "page79.0"
+msgid "“Here's your ice pack[line len=3]Oh, and I didn't bring any cold medicine. Should I run out and get some?”"
+msgstr "“Buz torban[line len=3]Ha, soğuk algınlığı ilacı getirmedim. Koşup alayım mı?”"
+
+#. ses: CTYEH13_RIN_02063  (Rin)
+#: 街・特別編-13.ks:740
+msgctxt "page79.1"
+msgid "“Ah, no need for that. I already made some of my family's traditional stuff.”"
+msgstr "“Ah, gerek yok. Ailemin geleneksel ilacından hazırladım bile.”"
+
+#: 街・特別編-13.ks:741
+msgctxt "page79.2"
+msgid "Geh. Tohsaka mentioning homemade medicine brings to mind..."
+msgstr "Iyy. Tohsaka'nın ev yapımı ilaçtan bahsetmesi aklıma..."
+
+#: 街・特別編-13.ks:745
+msgctxt "page79.3"
+msgid "...a rather gruesome scene."
+msgstr "...epey tüyler ürpertici bir sahne getiriyor."
+
+#. ses: CTYEH13_RIN_02064  (Rin)
+#: 街・特別編-13.ks:752
+msgctxt "page80.0"
+msgid "“Taking that and then resting for the remainder of the day will cure me of pretty much any cold. Furthermore, I'm accustomed to the earth of this estate, so if worse comes to worst, I can always go down into the basement and[line len=3]”"
+msgstr "“Onu alıp günün kalanında dinlendim mi hemen her soğuk algınlığı geçer. Üstelik bu arazinin toprağına alışığım, iş iyice sarpa sararsa bodruma inip[line len=3]”"
+
+#. ses: CTYEH13_SHI_02065  (Shirou)
+#: 街・特別編-13.ks:755
+msgctxt "page80.1"
+msgid "“That means you'd better get proper nutrition. Will you have some?”"
+msgstr "“Demek ki doğru dürüst beslensen iyi olur. Biraz yer misin?”"
+
+#: 街・特別編-13.ks:756
+msgctxt "page80.2"
+msgid "Hoping to cut off a potentially disturbing description of what she plans to do down there, I offer her the tray."
+msgstr "Aşağıda neler yapmayı planladığına dair rahatsız edici olabilecek tarifin önünü kesmek umuduyla tepsiyi uzatıyorum."
+
+#: 街・特別編-13.ks:761
+msgctxt "page81.0"
+msgid "Tohsaka eyes me dubiously[line len=3]as if wondering what on Earth I put on this tray."
+msgstr "Tohsaka bana şüpheyle bakıyor[line len=3]sanki bu tepsiye ne halt koyduğumu merak ediyor."
+
+#. ses: CTYEH13_RIN_02066  (Rin)
+#: 街・特別編-13.ks:767
+msgctxt "page82.0"
+msgid "“Emiya-kun, what's this stuff you made?”"
+msgstr "“Emiya-kun, bu yaptığın şey ne?”"
+
+#. ses: CTYEH13_SHI_02067  (Shirou)
+#: 街・特別編-13.ks:769
+msgctxt "page82.1"
+msgid "“Oatmeal.”"
+msgstr "“Yulaf lapası.”"
+
+#: 街・特別編-13.ks:771
+msgctxt "page82.2"
+msgid "Just as I feared, she immediately frowns in displeasure."
+msgstr "Tam korktuğum gibi, hemen hoşnutsuzlukla yüzünü buruşturuyor."
+
+#: 街・特別編-13.ks:772
+msgctxt "page82.3"
+msgid "So the standard formula of \"oatmeal prepared for the sick = tasteless\" is one known even to Tohsaka."
+msgstr "Demek “hastaya yapılan yulaf lapası = tatsız” formülünü Tohsaka bile biliyor."
+
+#. ses: CTYEH13_RIN_02068  (Rin)
+#: 街・特別編-13.ks:778
+msgctxt "page83.0"
+msgid "“Ugh... You wouldn't mean haferflockensuppe, by chance, would you?”"
+msgstr "“Ih... Haferflockensuppe'yi kastetmiyorsun, değil mi?”"
+
+#. ses: CTYEH13_SHI_02069  (Shirou)
+#: 街・特別編-13.ks:780
+msgctxt "page83.1"
+msgid "“You mean oatmeal porridge with a milk base? I thought about it, figured you wouldn't like it, and made something a little different."
+msgstr "“Süt bazlı yulaf lapasını mı diyorsun? Düşündüm, hoşuna gitmeyeceğini tahmin ettim ve biraz farklı bir şey yaptım."
+
+#. ses: CTYEH13_SHI_0206a  (Shirou)
+#: 街・特別編-13.ks:782
+msgctxt "page83.2"
+msgid "I tried adding turnip and green onions, making it something closer to a porridge consommé.”"
+msgstr "Şalgamla taze soğan ekleyip lapalı konsomeye yakın bir şeye çevirmeye çalıştım.”"
+
+#: 街・特別編-13.ks:786
+msgctxt "page84.0"
+msgid "I confidently present my dish to Tohsaka."
+msgstr "Yemeğimi Tohsaka'ya kendimden emin sunuyorum."
+
+#: 街・特別編-13.ks:787
+msgctxt "page84.1"
+msgid "The gentle aroma of the consommé, subtly different from oatmeal, fills the air. It's clear from a glance that it's a grain porridge."
+msgstr "Yulaf lapasından hafifçe farklı olan konsomenin tatlı kokusu havaya yayılıyor. Bunun bir tahıl lapası olduğu ilk bakışta belli."
+
+#: 街・特別編-13.ks:792
+msgctxt "page85.0"
+msgid "Taking the spoon in her hand, Tohsaka stares hard at the dish."
+msgstr "Tohsaka kaşığı eline alıp yemeğe dik dik bakıyor."
+
+#: 街・特別編-13.ks:793
+msgctxt "page85.1"
+msgid "Is there some kind of oatmeal-related trauma in her past, or is she just wary of foods she's never tried before?"
+msgstr "Geçmişinde yulafla ilgili bir travma mı var, yoksa sadece daha önce denemediği yemeklere karşı temkinli mi?"
+
+#. ses: CTYEH13_RIN_0206b  (Rin)
+#: 街・特別編-13.ks:796
+msgctxt "page85.2"
+msgid "“Ah... om......”"
+msgstr "“Ah... am......”"
+
+#: 街・特別編-13.ks:805
+msgctxt "page86.0"
+msgid "Bringing the spoon to her mouth, Tohsaka sends intermittent looks my way as she swallows the porridge."
+msgstr "Tohsaka kaşığı ağzına götürüp lapayı yutarken ara ara bana bakıyor."
+
+#. ses: CTYEH13_RIN_0206c  (Rin)
+#: 街・特別編-13.ks:811
+msgctxt "page87.0"
+msgid "“Hmm... This is pretty good...”"
+msgstr "“Hmm... Bayağı güzelmiş...”"
+
+#. ses: CTYEH13_SHI_0206d  (Shirou)
+#: 街・特別編-13.ks:813
+msgctxt "page87.1"
+msgid "“Sorry, it's just something I whipped up at random. It's not as nourishing as milk-based porridge would be, but... it is supposed to aid your digestion.”"
+msgstr "“Kusura bakma, öylesine uydurduğum bir şey. Sütlü lapa kadar besleyici değil, ama... sindirime iyi gelmesi lazım.”"
+
+#: 街・特別編-13.ks:817
+msgctxt "page88.0"
+msgid "Alone together and bickering over oatmeal."
+msgstr "Baş başa, yulaf lapası yüzünden atışıyoruz."
+
+#: 街・特別編-13.ks:818
+msgctxt "page88.1"
+msgid "Who'd have thought our lunch date would go like this?"
+msgstr "Öğle yemeği randevumuzun böyle geçeceğini kim tahmin ederdi?"
+
+#: 街・特別編-13.ks:820
+msgctxt "page88.2"
+msgid "Well, I suppose that eating homemade porridge served in your own bedroom is more soothing than a meal at a Shinto restaurant."
+msgstr "Eh, kendi yatak odanda sunulan ev yapımı lapa, Shinto'daki bir restoranda yenen yemekten daha huzur verici herhalde."
+
+#. ses: CTYEH13_RIN_0206e  (Rin)
+#: 街・特別編-13.ks:826
+msgctxt "page89.0"
+msgid "“...Fine. I'll acknowledge your cooking skills this time, Emiya-kun."
+msgstr "“...Peki. Bu sefer aşçılığını kabul ediyorum Emiya-kun."
+
+#. ses: CTYEH13_RIN_0206f  (Rin)
+#: 街・特別編-13.ks:829
+msgctxt "page89.1"
+msgid "Just you wait. The next time you catch a cold, I'll be the one to surprise you with my ability.”"
+msgstr "Bekle sen. Bir dahaki sefere sen üşüttüğünde maharetimle seni şaşırtan ben olacağım.”"
+
+#. ses: CTYEH13_SHI_02070  (Shirou)
+#: 街・特別編-13.ks:831
+msgctxt "page89.2"
+msgid "“...Your ability to make oatmeal?”"
+msgstr "“...Yulaf lapası yapma maharetinle mi?”"
+
+#. ses: CTYEH13_RIN_02071  (Rin)
+#: 街・特別編-13.ks:836
+msgctxt "page90.0"
+msgid "“Shut up about oatmeal already. [waitvoice time=2936]When you get sick, I'll show you how the three thousand years of history behind Chinese food makes it the best for an ill person! That's where the saying \"medicine and proper diet are the essentials for a healthy body\" will come to Shirou's rescue, and[line len=3][waitvoice time=10919][chgfg time=300 storage=凛パジャマ_髪下ろし02g頬(中) textoff=0]haah...”"
+msgstr "“Yeter artık şu yulaf lapası. [waitvoice time=2936]Sen hastalandığında, üç bin yıllık tarihiyle Çin mutfağının bir hasta için neden en iyisi olduğunu göstereceğim sana! İşte “ilaç ve doğru beslenme sağlıklı bir bedenin temelidir” sözü o zaman Shirou'nun imdadına yetişecek ve[line len=3][waitvoice time=10919][chgfg time=300 storage=凛パジャマ_髪下ろし02g頬(中) textoff=0]haah...”"
+
+#: 街・特別編-13.ks:840
+msgctxt "page91.0"
+msgid "And just when I thought her great plan for revenge had her fired up..."
+msgstr "Tam da büyük intikam planı onu coşturmuş sanmışken..."
+
+#: 街・特別編-13.ks:841
+msgctxt "page91.1"
+msgid "Tohsaka's spoon clinks against the nearly empty dish as she sets it down. I might have made too much for her to finish."
+msgstr "Tohsaka kaşığını neredeyse boşalmış tabağa bırakınca tıkırtı çıkıyor. Bitiremeyeceği kadar çok yapmış olabilirim."
+
+#. ses: CTYEH13_RIN_02072  (Rin)
+#: 街・特別編-13.ks:847
+msgctxt "page92.0"
+msgid "“...Thanks for the meal, Emiya-kun.”"
+msgstr "“...Yemek için teşekkürler Emiya-kun.”"
+
+#. ses: CTYEH13_SHI_02073  (Shirou)
+#: 街・特別編-13.ks:849
+msgctxt "page92.1"
+msgid "“I'm glad you enjoyed it. Sorry for using up the stuff in your kitchen.”"
+msgstr "“Beğenmene sevindim. Mutfağındaki malzemeleri harcadığım için kusura bakma.”"
+
+#. ses: CTYEH13_RIN_02074  (Rin)
+#: 街・特別編-13.ks:852
+msgctxt "page92.2"
+msgid "“That's okay. I'm the one who got to eat it, after all...”"
+msgstr "“Sorun değil. Ne de olsa yiyen de bendim...”"
+
+#: 街・特別編-13.ks:859
+msgctxt "page93.0"
+msgid "After I tidy away her dish and utensils, I seat myself at the side of the bed."
+msgstr "Tabağı ve takımları toplayıp yatağın kenarına oturuyorum."
+
+#: 街・特別編-13.ks:860
+msgctxt "page93.1"
+msgid "...Well then, she'll probably be in the mood for a cup of tea after that."
+msgstr "...Eh, bunun üstüne canı herhalde bir fincan çay çeker."
+
+#. ses: CTYEH13_SHI_02075  (Shirou)
+#: 街・特別編-13.ks:862
+msgctxt "page93.2"
+msgid "“Guess I'll go make some tea now. I'll be borrowing your kitchen again, Tohsaka.”"
+msgstr "“Ben gidip çay yapayım. Mutfağını yine ödünç alacağım Tohsaka.”"
+
+#. ses: CTYEH13_RIN_02076  (Rin)
+#: 街・特別編-13.ks:867
+msgctxt "page93.3"
+msgid "“Ah, in that case, please make it chamomile tea, Emiya-kun.”"
+msgstr "“Ah, o zaman papatya çayı yap lütfen Emiya-kun.”"
+
+#: 街・特別編-13.ks:872
+msgctxt "page94.0"
+msgid "\"Got it,\" I say as I stand and pick up her tableware."
+msgstr "“Tamam,” deyip ayağa kalkıyor, sofra takımını alıyorum."
+
+#: 街・特別編-13.ks:873
+msgctxt "page94.1"
+msgid "Maybe some of this gallantry is rubbing off on me as I take care of Tohsaka here[line len=3]Well, not that this is much different from what I usually do."
+msgstr "Tohsaka'ya bakarken bu centilmenlik bana da bulaşıyor galiba[line len=3]Gerçi her zaman yaptığımdan pek farklı değil."
+
+#: 街・特別編-13.ks:874
+msgctxt "page94.2"
+msgid "Just hearing that she had a cold put me in a completely different mental state."
+msgstr "Üşüttüğünü duymak bile beni bambaşka bir ruh haline soktu."
+
+#: 街・特別編-13.ks:875
+msgctxt "page94.3"
+msgid "It could be my paternal instincts coming to the forefront, or it could be that Tohsaka's helplessness makes her seem so cute[line len=3]"
+msgstr "Babalık içgüdülerim öne çıkıyor olabilir, ya da Tohsaka'nın çaresizliği onu öyle sevimli gösteriyor ki[line len=3]"
+
+#. ses: CTYEH13_SHI_02077  (Shirou)
+#: 街・特別編-13.ks:879
+msgctxt "page95.0"
+msgid "“...If her cold continued on forever, she would... No, no way.”"
+msgstr "“...Üşütmesi sonsuza kadar sürseydi o da... Yok, asla olmaz.”"
+
+#: 街・特別編-13.ks:881
+msgctxt "page95.1"
+msgid "Having Tohsaka stay sweet and modest would definitely not be good."
+msgstr "Tohsaka'nın hep tatlı ve uslu kalması kesinlikle iyi olmazdı."
+
+#. ses: CTYEH13_SHI_02078  (Shirou)
+#: 街・特別編-13.ks:885
+msgctxt "page96.0"
+msgid "“...Asking for chamomile must mean she wants to rest.”"
+msgstr "“...Papatya çayı istemesi dinlenmek istediğini gösteriyor.”"
+
+#: 街・特別編-13.ks:886
+msgctxt "page96.1"
+msgid "I recall the knowledge of herbs she'd taught me as I get out a light blue teacup."
+msgstr "Açık mavi bir çay fincanı çıkarırken bana öğrettiği şifalı ot bilgisini hatırlıyorum."
+
+#: 街・特別編-13.ks:887
+msgctxt "page96.2"
+msgid "Once Tohsaka's asleep, I'll have Sakura come take my place. Having a man around getting in the way when her various nightly affairs need tending to would be a bad idea."
+msgstr "Tohsaka uyuyunca yerime Sakura'yı çağırırım. Gece bakımı gereken türlü işlerde etrafta ayak altında dolaşan bir erkek olması kötü fikir olur."
+
+#. ses: CTYEH13_SHI_02079  (Shirou)
+#: 街・特別編-13.ks:893
+msgctxt "page97.0"
+msgid "“...I'm coming in, Tohsaka[line len=3]”"
+msgstr "“...Giriyorum Tohsaka[line len=3]”"
+
+#. ses: CTYEH13_RIN_0207a  (Rin)
+#: 街・特別編-13.ks:896
+msgctxt "page97.1"
+msgid "Tohsaka doesn't answer. Maybe she dozed off."
+msgstr "Tohsaka cevap vermiyor. Belki dalmıştır."
+
+#: 街・特別編-13.ks:899
+msgctxt "page97.2"
+msgid "I slowly push the door open, only to be met with Tohsaka's flushed face[line len=3]Has she taken a turn for the worse?"
+msgstr "Kapıyı yavaşça itiyorum ve Tohsaka'nın al al olmuş yüzüyle karşılaşıyorum[line len=3]Daha mı kötüleşti?"
+
+#. ses: CTYEH13_RIN_0207b  (Rin)
+#: 街・特別編-13.ks:905
+msgctxt "page98.0"
+msgid "“Ah... Thanks, Emiya-kun.”"
+msgstr "“Ah... Sağ ol Emiya-kun.”"
+
+#. ses: CTYEH13_SHI_0207c  (Shirou)
+#: 街・特別編-13.ks:907
+msgctxt "page98.1"
+msgid "“Here you go... After you've drank it, how about getting some sleep? I'll stay here with you until then.”"
+msgstr "“Buyur... İçtikten sonra biraz uyusan nasıl olur? O zamana kadar burada yanında kalırım.”"
+
+#: 街・特別編-13.ks:908
+msgctxt "page98.2"
+msgid "\"I'll watch over you until you fall asleep\"[line len=3]saying that to the normal Tohsaka would only earn me a reply of, \"What the heck?\", right before she'd burst out laughing."
+msgstr "“Uyuyana kadar başında beklerim”[line len=3]bunu her zamanki Tohsaka'ya söylesem, kahkahayı patlatmadan hemen önce alacağım tek cevap “Ne diyorsun be?” olurdu."
+
+#: 街・特別編-13.ks:913
+msgctxt "page99.0"
+msgid "She gulps down her herbal tea."
+msgstr "Bitki çayını yudum yudum içiyor."
+
+#: 街・特別編-13.ks:914
+msgctxt "page99.1"
+msgid "...The cold may be sapping her strength today, but I'm sure by this time tomorrow she'll be back to her usual fearless, confident, energetic self."
+msgstr "...Bugün soğuk algınlığı gücünü emiyor olabilir, ama eminim yarın bu saatlerde her zamanki korkusuz, özgüvenli, enerjik haline dönmüş olacak."
+
+#. ses: CTYEH13_SHI_0207d  (Shirou)
+#: 街・特別編-13.ks:916
+msgctxt "page99.2"
+msgid "“...Maaan, it's really too bad.”"
+msgstr "“...Vaaay, çok yazık gerçekten.”"
+
+#. ses: CTYEH13_RIN_0207e  (Rin)
+#: 街・特別編-13.ks:921
+msgctxt "page99.3"
+msgid "“Emiya-kun, you prefer ladylike girls, don't you?”"
+msgstr "“Emiya-kun, sen hanım hanımcık kızları tercih ediyorsun, değil mi?”"
+
+#: 街・特別編-13.ks:925
+msgctxt "page100.0"
+msgid "...Tohsaka's uncannily sharp remark completely takes me by surprise."
+msgstr "...Tohsaka'nın tüyler ürpertici derecede keskin bu lafı beni tamamen hazırlıksız yakalıyor."
+
+#: 街・特別編-13.ks:926
+msgctxt "page100.1"
+msgid "But of course. She may look weak, but Tohsaka is still Tohsaka."
+msgstr "Ama tabii. Güçsüz görünebilir, ama Tohsaka yine Tohsaka."
+
+#. ses: CTYEH13_RIN_0207f  (Rin)
+#: 街・特別編-13.ks:932
+msgctxt "page101.0"
+msgid "“You have a weakness for girly girls, like Sakura and Illya. [waitvoice time=6100][chgfg time=300 storage=凛パジャマ_髪下ろし02h頬(中) textoff=0]Could it be because of your paternal instincts?”"
+msgstr "“Sakura ve Illya gibi kız kız tiplere karşı zaafın var. [waitvoice time=6100][chgfg time=300 storage=凛パジャマ_髪下ろし02h頬(中) textoff=0]Yoksa babalık içgüdülerin yüzünden mi?”"
+
+#. ses: CTYEH13_SHI_02080  (Shirou)
+#: 街・特別編-13.ks:934
+msgctxt "page101.1"
+msgid "“...You might be right about that, normally. But I prefer you when you're well to how you are now, Tohsaka.”"
+msgstr "“...Normalde bu konuda haklı olabilirsin. Ama seni şu anki halinden çok sağlıklıyken tercih ederim Tohsaka.”"
+
+#: 街・特別編-13.ks:938
+msgctxt "page102.0"
+msgid "I speak honestly from the heart."
+msgstr "İçimden geldiği gibi dürüstçe söylüyorum."
+
+#: 街・特別編-13.ks:939
+msgctxt "page102.1"
+msgid "Ladylike, she says... Anyway, forget that. What kind of jerk would take pleasure in seeing someone else sick?"
+msgstr "Hanım hanımcık diyor... Neyse, boş ver. Nasıl bir pislik başkasını hasta görmekten keyif alır?"
+
+#: 街・特別編-13.ks:940
+msgctxt "page102.2"
+msgid "Even once she's back to normal and working me so hard that today seems like a day off by comparison, seeing Tohsaka in sound health will make me a lot happier."
+msgstr "Normale dönüp beni, bugünü yanında tatil gibi gösterecek kadar çalıştırsa bile Tohsaka'yı sapasağlam görmek beni çok daha mutlu eder."
+
+#. ses: CTYEH13_RIN_02081  (Rin)
+#: 街・特別編-13.ks:946
+msgctxt "page103.0"
+msgid "“Hmm? So you're satisfied with just that, Emiya-kun?”"
+msgstr "“Hmm? Yani bu kadarıyla yetiniyor musun Emiya-kun?”"
+
+#: 街・特別編-13.ks:947
+msgctxt "page103.1"
+msgid "Tohsaka's slightly reddened face is turned this way, her eyes watching me attentively."
+msgstr "Tohsaka hafifçe kızarmış yüzünü bana çevirmiş, gözleriyle beni dikkatle izliyor."
+
+#: 街・特別編-13.ks:948
+msgctxt "page103.2"
+msgid "The room fills with both silence and the aroma of the herbal tea we've been drinking."
+msgstr "Oda hem sessizlikle hem de içtiğimiz bitki çayının kokusuyla doluyor."
+
+#. ses: CTYEH13_RIN_02082  (Rin)
+#: 街・特別編-13.ks:954
+msgctxt "page104.0"
+msgid "“...Well, I suppose I'll have to get better right away so we can go out tomorrow.”"
+msgstr "“...Eh, yarın çıkabilmemiz için hemen iyileşmem gerekecek sanırım.”"
+
+#. ses: CTYEH13_SHI_02083  (Shirou)
+#: 街・特別編-13.ks:956
+msgctxt "page104.1"
+msgid "“Sure, if you'd spend the time with me."
+msgstr "“Tabii, vaktini benimle geçireceksen."
+
+#. ses: CTYEH13_SHI_02084  (Shirou)
+#: 街・特別編-13.ks:958
+msgctxt "page104.2"
+msgid "...But it'd be nice if you didn't give me reason to panic like today ever again. It's bad for my heart.”"
+msgstr "...Ama bir daha bana bugünkü gibi panikleyecek sebep vermesen iyi olur. Kalbime zarar.”"
+
+#. ses: CTYEH13_RIN_02085  (Rin)
+#: 街・特別編-13.ks:964
+msgctxt "page105.0"
+msgid "“You're right about that. I'm in your debt again, too[line len=3][waitvoice time=4114][chgfg time=300 storage=凛パジャマ_髪下ろし02b頬(中) textoff=0]This isn't good. Borrowing has to be done systematically...”"
+msgstr "“Bunda haklısın. Sana yine borçlandım[line len=3][waitvoice time=4114][chgfg time=300 storage=凛パジャマ_髪下ろし02b頬(中) textoff=0]Bu iyi değil. Borçlanma planlı yapılmalı...”"
+
+#: 街・特別編-13.ks:968
+msgctxt "page106.0"
+msgid "Time passes slowly as we sit quietly, intermittently raising the cups to our lips. This stuff really works... Looks like the herbs Tohsaka has at her house really work to make you... *yawn* sleepy."
+msgstr "Sessizce oturup arada bir fincanları dudaklarımıza götürürken zaman ağır ağır geçiyor. Bu şey gerçekten işe yarıyor... Tohsaka'nın evindeki otlar insanın gerçekten... *esneme* uykusunu getiriyor."
+
+#. ses: CTYEH13_RIN_02086  (Rin)
+#: 街・特別編-13.ks:974
+msgctxt "page107.0"
+msgid "“*yawn*... Emiya-kun, thank you so much... for today.”"
+msgstr "“*esneme*... Emiya-kun, çok teşekkür ederim... bugün için.”"
+
+#. ses: CTYEH13_SHI_02087  (Shirou)
+#: 街・特別編-13.ks:976
+msgctxt "page107.1"
+msgid "“It was nothing. You don't need to worry about returning the favor or anything like that either."
+msgstr "“Lafı bile olmaz. İyiliğe karşılık vermeyi falan da dert etme."
+
+#. ses: CTYEH13_SHI_02088  (Shirou)
+#: 街・特別編-13.ks:978
+msgctxt "page107.2"
+msgid "...You going to sleep now?”"
+msgstr "...Artık uyuyacak mısın?”"
+
+#. ses: CTYEH13_RIN_02089  (Rin)
+#: 街・特別編-13.ks:981
+msgctxt "page107.3"
+msgid "“Yeah.”"
+msgstr "“Evet.”"
+
+#: 街・特別編-13.ks:985
+msgctxt "page108.0"
+msgid "I get up to my feet and pull the blanket over her."
+msgstr "Ayağa kalkıp battaniyeyi üstüne çekiyorum."
+
+#: 街・特別編-13.ks:986
+msgctxt "page108.1"
+msgid "Her head is turned sideways, looking in my direction."
+msgstr "Başı yana dönük, bana doğru bakıyor."
+
+#: 街・特別編-13.ks:987
+msgctxt "page108.2"
+msgid "I know Tohsaka is stealing glances this way[line len=3]Although her eyes are downcast, I can feel them on me."
+msgstr "Tohsaka'nın bana kaçamak bakışlar attığını biliyorum[line len=3]Gözleri yere dönük olsa da üzerimde olduklarını hissedebiliyorum."
+
+#. ses: CTYEH13_SHI_0208a  (Shirou)
+#: 街・特別編-13.ks:995
+msgctxt "page109.0"
+msgid "“...What's wrong, Tohsaka?”"
+msgstr "“...Ne oldu Tohsaka?”"
+
+#. ses: CTYEH13_RIN_0208b  (Rin)
+#: 街・特別編-13.ks:997
+msgctxt "page109.1"
+msgid "“Well... You've already done so much to help me out today, Emiya-kun, so... [waitvoice time=5805][fadein time=400 storage=fd26 textoff=0]this will be my last request.”"
+msgstr "“Şey... Bugün bana zaten o kadar çok yardım ettin ki Emiya-kun, o yüzden... [waitvoice time=5805][fadein time=400 storage=fd26 textoff=0]bu son ricam olacak.”"
+
+#: 街・特別編-13.ks:1001
+msgctxt "page110.0"
+msgid "Those words make my heart throb."
+msgstr "Bu sözler kalbimi küt küt attırıyor."
+
+#: 街・特別編-13.ks:1002
+msgctxt "page110.1"
+msgid "That murmur of \"last request\" falls from her lips, shining wetly in the reddened face cradled by her pillow."
+msgstr "O “son rica” mırıltısı, yastığa gömülü kızarmış yüzünde nemle parlayan dudaklarından dökülüyor."
+
+#. ses: CTYEH13_SHI_0208c  (Shirou)
+#: 街・特別編-13.ks:1006
+msgctxt "page111.0"
+msgid "“...Well, I don't suppose I can turn it down if it's your last one.”"
+msgstr "“...Eh, sonuncusuysa geri çeviremem sanırım.”"
+
+#. ses: CTYEH13_RIN_0208d  (Rin)
+#: 街・特別編-13.ks:1014
+msgctxt "page111.1"
+msgid "“Then... Can you give me[line len=6]a goodnight kiss?”"
+msgstr "“O zaman... Bana[line len=6]bir iyi geceler öpücüğü verir misin?”"
+
+#: 街・特別編-13.ks:1019
+msgctxt "page112.0"
+msgid "Wait, that's all?"
+msgstr "Dur, bu kadar mı?"
+
+#: 街・特別編-13.ks:1020
+msgctxt "page112.1"
+msgid "A goodnight kiss is just a momentary peck on the forehead or cheek. That's hardly even worth making a request for[line len=3]Wait, did Tohsaka just ask me to kiss her...?"
+msgstr "İyi geceler öpücüğü dediğin alna ya da yanağa kondurulan anlık bir buse. Bunun için rica etmeye bile değmez[line len=3]Dur, Tohsaka az önce benden onu öpmemi mi istedi...?"
+
+#. ses: CTYEH13_SHI_0208e  (Shirou)
+#: 街・特別編-13.ks:1026
+msgctxt "page113.0"
+msgid "“Um, well... Are you sure?”"
+msgstr "“Şey, yani... Emin misin?”"
+
+#. ses: CTYEH13_RIN_0208f  (Rin)
+#: 街・特別編-13.ks:1028
+msgctxt "page113.1"
+msgid "“But... even though I've given you one before... you've never kissed me, Emiya-kun.”"
+msgstr "“Ama... ben seni daha önce öpmüş olsam da... sen beni hiç öpmedin Emiya-kun.”"
+
+#. ses: CTYEH13_SHI_02090  (Shirou)
+#: 街・特別編-13.ks:1030
+msgctxt "page113.2"
+msgid "“[line len=3]Yeah, but...”"
+msgstr "“[line len=3]Evet, ama...”"
+
+#: 街・特別編-13.ks:1034
+msgctxt "page114.0"
+msgid "The times when Tohsaka's kissed me were almost all surprise, if not to say rather violent, attacks. I've never kissed her myself... My heart is throbbing so hard now it's nearly painful."
+msgstr "Tohsaka'nın beni öptüğü zamanların neredeyse hepsi, epey sert demesek bile, sürpriz saldırılardı. Ben onu hiç öpmedim... Kalbim şimdi öyle hızlı atıyor ki neredeyse acıyor."
+
+#: 街・特別編-13.ks:1042
+msgctxt "page115.0"
+msgid "It's not as if this is as stressful as magecraft."
+msgstr "Bu büyücülük kadar stresli bir şey değil sonuçta."
+
+#: 街・特別編-13.ks:1043
+msgctxt "page115.1"
+msgid "Unlike that particular art, there's no chance I'll die a horrible death if I get this one wrong... Although I wouldn't make a mistake in the first place."
+msgstr "O sanatın aksine, bunu yanlış yaparsam korkunç bir şekilde ölme ihtimalim yok... Zaten en başta hata yapmazdım da."
+
+#: 街・特別編-13.ks:1044
+msgctxt "page115.2"
+msgid "But if I kiss Tohsaka, I somehow feel like I might have a different sort of near-death experience."
+msgstr "Ama Tohsaka'yı öpersem nedense bambaşka türden bir ölüm tehlikesi yaşayacakmışım gibi geliyor."
+
+#. ses: CTYEH13_SHI_02091  (Shirou)
+#: 街・特別編-13.ks:1053
+msgctxt "page116.0"
+msgid "“...Got it... Here goes.”"
+msgstr "“...Tamam... Başlıyorum.”"
+
+#: 街・特別編-13.ks:1054
+msgctxt "page116.1"
+msgid "I've somehow gone stiff as a board."
+msgstr "Nedense odun gibi kaskatı kesildim."
+
+#: 街・特別編-13.ks:1055
+msgctxt "page116.2"
+msgid "A strange tension suddenly overtakes me, making my movements jerky."
+msgstr "Birden üstüme tuhaf bir gerginlik çöküyor, hareketlerim tutuklaşıyor."
+
+#: 街・特別編-13.ks:1060
+msgctxt "page117.0"
+msgid "Now that it's come to this, it'd be best to just close my eyes[line len=3]and just let my lips kiss Tohsaka anywhere."
+msgstr "İş bu noktaya geldiğine göre, en iyisi gözlerimi kapayıp[line len=3]dudaklarımı Tohsaka'nın herhangi bir yerine kondurmak."
+
+#: 街・特別編-13.ks:1061
+msgctxt "page117.1"
+msgid "Even if it were on her lips, that would be fine."
+msgstr "Dudaklarına denk gelse bile sorun olmaz."
+
+#. ses: CTYEH13_SHI_02092  (Shirou)
+#: 街・特別編-13.ks:1081
+msgctxt "page118.0"
+msgid "I open my eyes just a crack, letting a ray of light penetrate the darkness."
+msgstr "Gözlerimi azıcık aralayıp karanlığın içine bir ışık huzmesinin sızmasına izin veriyorum."
+
+#: 街・特別編-13.ks:1082
+msgctxt "page118.1"
+msgid "Into my field of vision leaps Tohsaka's face, and even as the tension threatens to suffocate me, I bring my lips ever closer."
+msgstr "Görüş alanıma Tohsaka'nın yüzü atlıyor; gerginlik beni boğacak gibi olsa da dudaklarımı gitgide yaklaştırıyorum."
+
+#. ses: CTYEH13_RIN_02093  (Rin)
+#: 街・特別編-13.ks:1088
+msgctxt "page119.0"
+msgid "“Mmm...............”"
+msgstr "“Mmm...............”"
+
+#: 街・特別編-13.ks:1097
+msgctxt "page119.1"
+msgid "They softly brush her skin, ever so slightly tinged with sweat."
+msgstr "Dudaklarım hafifçe terlemiş teni üzerinden yumuşacık geçiyor."
+
+#: 街・特別編-13.ks:1098
+msgctxt "page119.2"
+msgid "I break away immediately. Letting that kiss linger wouldn't be good."
+msgstr "Hemen geri çekiliyorum. O öpücüğü uzatmak iyi olmazdı."
+
+#. ses: CTYEH13_SHI_02094  (Shirou)
+#: 街・特別編-13.ks:1104
+msgctxt "page120.0"
+msgid "“......All done, Tohsaka.”"
+msgstr "“......Bitti Tohsaka.”"
+
+#. ses: CTYEH13_RIN_02095  (Rin)
+#: 街・特別編-13.ks:1107
+msgctxt "page120.1"
+msgid "“[line len=3]I give it a 6.5.”"
+msgstr "“[line len=3]10 üzerinden 6,5 veriyorum.”"
+
+#: 街・特別編-13.ks:1108
+msgctxt "page120.2"
+msgid "Eeeh!?"
+msgstr "Neee!?"
+
+#: 街・特別編-13.ks:1110
+msgctxt "page120.3"
+msgid "Tohsaka raises her face to sternly inform me of my score."
+msgstr "Tohsaka yüzünü kaldırıp bana notumu sert sert bildiriyor."
+
+#. ses: CTYEH13_RIN_02096  (Rin)
+#: 街・特別編-13.ks:1116
+msgctxt "page121.0"
+msgid "“Don't close your eyes when you do it. I had no idea where you were trying to kiss me at first."
+msgstr "“Öperken gözlerini kapatma. Başta neremi öpmeye çalıştığını hiç anlayamadım."
+
+#. ses: CTYEH13_RIN_02097  (Rin)
+#: 街・特別編-13.ks:1119
+msgctxt "page121.1"
+msgid "And it feels really weird if you bring your face close to someone else's with your teeth chattering that way.”"
+msgstr "Hem dişlerin öyle takırdarken yüzünü birininkine yaklaştırman çok tuhaf hissettiriyor.”"
+
+#. ses: CTYEH13_SHI_02098  (Shirou)
+#: 街・特別編-13.ks:1123
+msgctxt "page122.0"
+msgid "“Easy for you to say. Weren't you trembling yourself?”"
+msgstr "“Sen söyleyince kolay. Sen de titremiyor muydun?”"
+
+#. ses: CTYEH13_RIN_02099  (Rin)
+#: 街・特別編-13.ks:1134
+msgctxt "page122.1"
+msgid "“...I probably was. This was my first, after all.”"
+msgstr "“...Herhalde titriyordum. Ne de olsa bu benim ilkimdi.”"
+
+#: 街・特別編-13.ks:1138
+msgctxt "page123.0"
+msgid "...First kiss with me as the initiator, she means."
+msgstr "...Benim başlattığım ilk öpücük demek istiyor."
+
+#: 街・特別編-13.ks:1139
+msgctxt "page123.1"
+msgid "I fight the urge to rub my lips with my fingers. I feel like her taste must still be lingering there."
+msgstr "Parmaklarımla dudaklarımı ovalama isteğine karşı koyuyorum. Tadı sanki hala orada duruyor."
+
+#. ses: CTYEH13_SHI_0209a  (Shirou)
+#: 街・特別編-13.ks:1143
+msgctxt "page124.0"
+msgid "“...Geez, if you're this energetic you must be nearly back to normal already. I feel like a fool for getting so worried about you.”"
+msgstr "“...Of, bu kadar enerjin varsa neredeyse normale dönmüşsün bile. Senin için o kadar endişelendiğime aptal gibi hissediyorum.”"
+
+#. ses: CTYEH13_RIN_0209b  (Rin)
+#: 街・特別編-13.ks:1146
+msgctxt "page124.1"
+msgid "“I suppose having you here to make fun of helped bring my vitality back[line len=3][waitvoice time=3838][fadein time=400 storage=fd26b textoff=0]Good night, Emiya-kun."
+msgstr "“Sanırım burada dalga geçebileceğim biri olman canlılığımı geri getirdi[line len=3][waitvoice time=3838][fadein time=400 storage=fd26b textoff=0]İyi geceler Emiya-kun."
+
+#. ses: CTYEH13_RIN_0209c  (Rin)
+#: 街・特別編-13.ks:1148
+msgctxt "page124.2"
+msgid "Try for a higher score the next time you do it.”"
+msgstr "Bir dahaki sefere daha yüksek not almaya çalış.”"
+
+#: 街・特別編-13.ks:1153
+msgctxt "page125.0"
+msgid "She smiles up at me from the bed."
+msgstr "Yataktan bana gülümsüyor."
+
+#: 街・特別編-13.ks:1154
+msgctxt "page125.1"
+msgid "......Oh well."
+msgstr "......Neyse ne."
+
+#: 街・特別編-13.ks:1155
+msgctxt "page125.2"
+msgid "I already knew that I'm no match for Tohsaka in matters like this."
+msgstr "Böyle konularda Tohsaka'nın karşısında şansım olmadığını zaten biliyordum."
+
+#. ses: CTYEH13_SHI_0209d  (Shirou)
+#: 街・特別編-13.ks:1161
+msgctxt "page126.0"
+msgid "“Then I'll come check on you one more time after I'm done washing the dishes[line len=3]”"
+msgstr "“O zaman bulaşıkları yıkadıktan sonra bir kez daha gelip bakarım[line len=3]”"
+
+#. ses: CTYEH13_RIN_0209e  (Rin)
+#: 街・特別編-13.ks:1163
+msgctxt "page126.1"
+msgid "“I'll try and sleep until nightfall, so... you can go home now. Don't worry about it.”"
+msgstr "“Akşama kadar uyumaya çalışacağım, yani... artık evine gidebilirsin. Merak etme.”"
+
+#. ses: CTYEH13_SHI_0209f  (Shirou)
+#: 街・特別編-13.ks:1165
+msgctxt "page126.2"
+msgid "“Well, if you need help tonight, I'll call for Saber or Sakura.”"
+msgstr "“Peki, bu gece yardıma ihtiyacın olursa Saber'ı ya da Sakura'yı çağırırım.”"
+
+#: 街・特別編-13.ks:1169
+msgctxt "page127.0"
+msgid "\"No, I'll be fine,\" Tohsaka replies."
+msgstr "Tohsaka “Hayır, gerek yok,” diye cevap veriyor."
+
+#: 街・特別編-13.ks:1170
+msgctxt "page127.1"
+msgid "Judging by how she looks now, a little rest should be enough to have her back in perfect health."
+msgstr "Şu anki görünüşüne bakılırsa biraz dinlenmek onu yine sapasağlam yapmaya yeter."
+
+#: 街・特別編-13.ks:1171
+msgctxt "page127.2"
+msgid "As she's dozing off, I add one last remark."
+msgstr "O uykuya dalarken son bir şey daha ekliyorum."
+
+#. ses: CTYEH13_SHI_020a0  (Shirou)
+#: 街・特別編-13.ks:1175
+msgctxt "page128.0"
+msgid "“...Consider your debt settled with that last kiss.”"
+msgstr "“...Borcunu o son öpücükle ödenmiş say.”"
+
+#. ses: CTYEH13_RIN_020a1  (Rin)
+#: 街・特別編-13.ks:1178
+msgctxt "page128.1"
+msgid "“That's all right. What you did for me this time all falls under the heading of special privileges for the sick[waitvoice time=7223][fadein time=400 storage=fd26d textoff=0][line len=3]so we'll settle it some other time.”"
+msgstr "“Olmaz. Bu sefer benim için yaptıkların hastalara tanınan özel ayrıcalıklara giriyor[waitvoice time=7223][fadein time=400 storage=fd26d textoff=0][line len=3]o yüzden onu başka zaman hallederiz.”"
+
+#: 街・特別編-13.ks:1183
+msgctxt "page129.0"
+msgid "With a sigh, Tohsaka's breaths fall slow and silent."
+msgstr "Bir iç çekişle Tohsaka'nın nefesleri yavaşlayıp sessizleşiyor."
+
+#: 街・特別編-13.ks:1184
+msgctxt "page129.1"
+msgid "Already asleep... Or pretending to be in order to reassure me. It's fine either way. I stand up and, with one last backward glance at Tohsaka, head back to the kitchen."
+msgstr "Çoktan uyumuş... Ya da içim rahat etsin diye uyuyor numarası yapıyor. İkisi de olur. Ayağa kalkıp Tohsaka'ya son bir kez dönüp bakarak mutfağa dönüyorum."
+
+#: 街・特別編-13.ks:1192
+msgctxt "page130.0"
+msgid "I stayed in Tohsaka's living room until dusk."
+msgstr "Alacakaranlığa kadar Tohsaka'nın oturma odasında kaldım."
+
+#: 街・特別編-13.ks:1193
+msgctxt "page130.1"
+msgid "I left behind a note telling her to contact me if anything should happen."
+msgstr "Bir şey olursa bana haber vermesini söyleyen bir not bıraktım."
+
+#. ses: CTYEH13_SHI_020a2  (Shirou)
+#: 街・特別編-13.ks:1197
+msgctxt "page131.0"
+msgid "“Goodnight, Tohsaka. I'll see you tomorrow[line len=3]Or tonight, if you'd prefer.”"
+msgstr "“İyi geceler Tohsaka. Yarın görüşürüz[line len=3]Ya da istersen bu gece.”"
+
+#: 街・特別編-13.ks:1199
+msgctxt "page131.1"
+msgid "With that parting remark, I leave the house."
+msgstr "Bu veda sözüyle evden çıkıyorum."
+
+#: 街・特別編-13.ks:1200
+msgctxt "page131.2"
+msgid "It'd be nice if we could go on a real date next time, without any accidents like this."
+msgstr "Bir dahaki sefere böyle kazalar olmadan gerçek bir randevuya çıkabilsek güzel olur."
+

@@ -1,0 +1,305 @@
+# Fate/hollow ataraxia - 花札-story4.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story4.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST4_RIN_1816  (Rin)
+#: 花札-story4.ks:8
+msgctxt "page0.0"
+msgid "「The strongest combo in both name and reality, Tohsaka Rin and her Servant Archer[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST4_RIN_1817 splitpart=2] have arrived!」"
+msgstr "「Hem adıyla hem gerçekte en güçlü ikili, Tohsaka Rin ve Hizmetkarı Archer[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST4_RIN_1817 splitpart=2] geldi!」"
+
+#. ses: HST4_RIN_1818  (Rin)
+#: 花札-story4.ks:12
+msgctxt "page1.0"
+msgid "「Come, it is time to start the real show!"
+msgstr "「Hadi, asıl şovu başlatma vakti!"
+
+#. ses: HST4_RIN_1820  (Rin)
+#: 花札-story4.ks:14
+msgctxt "page1.1"
+msgid "I'll make sure to say the last rites for you!」"
+msgstr "Son duanı bizzat ben okuyacağım!」"
+
+#. ses: HST4_RIN_1822  (Rin)
+#: 花札-story4.ks:17
+msgctxt "page1.2"
+msgid "「...Wait, [hfwaitvoice canskip=1][hfwww layer=0][hfsay storage=HST4_RIN_1823 splitpart=2]what the hell are you doing, Archer?"
+msgstr "「...Dur, [hfwaitvoice canskip=1][hfwww layer=0][hfsay storage=HST4_RIN_1823 splitpart=2]sen ne halt ediyorsun, Archer?"
+
+#. ses: HST4_RIN_1824  (Rin)
+#: 花札-story4.ks:19
+msgctxt "page1.3"
+msgid "We practiced this. Come on, the trademark pose.」"
+msgstr "Bunun provasını yaptık. Hadi, imza pozunu ver.」"
+
+#. ses: HST4_ARC_1796  (Archer)
+#: 花札-story4.ks:23
+msgctxt "page1.4"
+msgid "「R-Right... A star in Heaven, a purgatory on Earth."
+msgstr "「P-Peki... Gökte bir yıldız, yerde bir araf."
+
+#. ses: HST4_ARC_1797  (Archer)
+#: 花札-story4.ks:25
+msgctxt "page1.5"
+msgid "Gallantly reforming delinquent neighborhoods, the red cyclone.」"
+msgstr "Serseri mahallelerini yiğitçe ıslah eden kızıl kasırga.」"
+
+#. ses: HST4_ARC_1799  (Archer)
+#: 花札-story4.ks:29
+msgctxt "page2.0"
+msgid "「...Aah, answering someone's call, Fuyuki's guardian deity, has now... [hfwaitvoice canskip=1][wait canskip=0 time=300][hffacechg chara=アーチャー face=哀 layer=0 time=200][hfsay storage=HST4_ARC_1800 splitpart=2]arrived?」"
+msgstr "「...Aah, birinin çağrısına kulak veren Fuyuki'nin koruyucu tanrısı artık... [hfwaitvoice canskip=1][wait canskip=0 time=300][hffacechg chara=アーチャー face=哀 layer=0 time=200][hfsay storage=HST4_ARC_1800 splitpart=2]geldi mi?」"
+
+#. ses: HST4_DIR_1806  (Illya (Dojo))
+#: 花札-story4.ks:32
+msgctxt "page2.1"
+msgid "「(Weak...!)」"
+msgstr "「(Sönük...!)」"
+
+#. ses: HST4_RIN_1825  (Rin)
+#: 花札-story4.ks:38
+msgctxt "page2.2"
+msgid "「You lack spirit!"
+msgstr "「Sende hiç ruh yok!"
+
+#. ses: HST4_RIN_1826  (Rin)
+#: 花札-story4.ks:40
+msgctxt "page2.3"
+msgid "Like this, your right hand as if piercing the heavens, your glance as if piercing right through the enemy!」"
+msgstr "Şöyle, sağ elin göğü deler gibi, bakışın da düşmanı delip geçer gibi!」"
+
+#. ses: HST4_RIN_1828  (Rin)
+#: 花札-story4.ks:46
+msgctxt "page2.4"
+msgid "「And since you're in a high spot already, think about the effect of looking down on them, too[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST4_RIN_1829 splitpart=2]! Your eyes a little low, the chin aimed at the base of the neck is best!」"
+msgstr "「Hazır yüksekteyken, onlara tepeden bakmanın etkisini de düşün[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST4_RIN_1829 splitpart=2]! Gözler hafif aşağıda, çene de boynun köküne doğru, en iyisi bu!」"
+
+#. ses: HST4_ARC_1801  (Archer)
+#: 花札-story4.ks:50
+msgctxt "page2.5"
+msgid "「......Sorry, Master. As far as my character goes, I'm doing my best.」"
+msgstr "「......Üzgünüm, Efendim. Karakterimin elverdiği kadarıyla elimden geleni yapıyorum.」"
+
+#. ses: HST4_RIN_1831  (Rin)
+#: 花札-story4.ks:53
+msgctxt "page2.6"
+msgid "「Guh. [hfwaitvoice canskip=1][hfwww layer=0][hfsay storage=HST4_RIN_1832 splitpart=2]Alright, just do it like that gilded guy, self-importantly.」"
+msgstr "「Gıh. [hfwaitvoice canskip=1][hfwww layer=0][hfsay storage=HST4_RIN_1832 splitpart=2]İyi, o yaldızlı herif gibi yap işte, kendini beğenmiş beğenmiş.」"
+
+#. ses: HST4_RIN_1834  (Rin)
+#: 花札-story4.ks:56
+msgctxt "page2.7"
+msgid "「And so, [hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST4_RIN_1835 splitpart=2]a do-over[line len=3]」"
+msgstr "「Ve şimdi, [hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST4_RIN_1835 splitpart=2]baştan alıyoruz[line len=3]」"
+
+#. ses: HST4_RIN_1836  (Rin)
+#: 花札-story4.ks:62
+msgctxt "page2.8"
+msgid "「A red flash that cuts through the dark night!"
+msgstr "「Karanlık geceyi yaran kızıl bir parıltı!"
+
+#. ses: HST4_RIN_1837  (Rin)
+#: 花札-story4.ks:72
+msgctxt "page2.9"
+msgid "Legendary guardians of the stormy Fuyuki, coming to collect on the debts of your heart, the allies of money!」"
+msgstr "Fırtınalı Fuyuki'nin efsanevi muhafızları, kalbinin borçlarını tahsile gelen paranın dostları!」"
+
+#. ses: HST4_RIN_1839  (Rin)
+#: 花札-story4.ks:83
+msgctxt "page3.0"
+msgid "「The ones people call the wandering misers, [hfwaitvoice canskip=1][wm canskip=0][wm canskip=0][movefg textoff=0 opacity=255 left=398 top=27 time=400 accel=3 layer=4][se storage=se084.wav][movefg textoff=0 opacity=255 left=-198 top=33 time=400 accel=3 layer=2][se storage=se085.wav][hfsay storage=HST4_RIN_1840 splitpart=2]CuRin' Mix [hfwaitvoice canskip=1][wm canskip=0][wm canskip=0][wait canskip=0 time=200][move textoff=0 spread=1 mx=541 magnify=1 time=300 my=605 path=(522,548,255,2) layer=5 accel=-2][move textoff=0 spread=1 mx=541 magnify=1 time=300 my=605 path=(522,548,0,2) layer=4 accel=-2][movefg textoff=0 opacity=0 left=-198 top=33 time=300 accel=3 layer=2][movefg textoff=0 opacity=255 left=-198 top=33 time=300 accel=0 layer=3][se storage=se086.wav][hfsay storage=HST4_RIN_1841 splitpart=3]Remi[hfwaitvoice canskip=1][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wait canskip=0 time=200][move textoff=0 spread=1 mx=185 magnify=1 time=600 my=320 path=(340,506,255,2) layer=3 accel=3][move textoff=0 spread=1 mx=517 magnify=1 time=150 my=563 path=(523,508,255,0.95)(600,339,255,0.6)(604,490,255,0.55)(635,335,255,0.5) layer=5 accel=2 spline=1][se storage=se087.wav][se storage=se088.wav][hfsay storage=HST4_RIN_1842 splitpart=4]x...!!!!!」"
+msgstr "「Herkesin gezgin cimriler dediği, [hfwaitvoice canskip=1][wm canskip=0][wm canskip=0][movefg textoff=0 opacity=255 left=398 top=27 time=400 accel=3 layer=4][se storage=se084.wav][movefg textoff=0 opacity=255 left=-198 top=33 time=400 accel=3 layer=2][se storage=se085.wav][hfsay storage=HST4_RIN_1840 splitpart=2]CuRin' Mix [hfwaitvoice canskip=1][wm canskip=0][wm canskip=0][wait canskip=0 time=200][move textoff=0 spread=1 mx=541 magnify=1 time=300 my=605 path=(522,548,255,2) layer=5 accel=-2][move textoff=0 spread=1 mx=541 magnify=1 time=300 my=605 path=(522,548,0,2) layer=4 accel=-2][movefg textoff=0 opacity=0 left=-198 top=33 time=300 accel=3 layer=2][movefg textoff=0 opacity=255 left=-198 top=33 time=300 accel=0 layer=3][se storage=se086.wav][hfsay storage=HST4_RIN_1841 splitpart=3]Remi[hfwaitvoice canskip=1][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wait canskip=0 time=200][move textoff=0 spread=1 mx=185 magnify=1 time=600 my=320 path=(340,506,255,2) layer=3 accel=3][move textoff=0 spread=1 mx=517 magnify=1 time=150 my=563 path=(523,508,255,0.95)(600,339,255,0.6)(604,490,255,0.55)(635,335,255,0.5) layer=5 accel=2 spline=1][se storage=se087.wav][se storage=se088.wav][hfsay storage=HST4_RIN_1842 splitpart=4]x...!!!!!」"
+
+#. ses: HST4_RIN_1843  (Rin)
+#: 花札-story4.ks:102
+msgctxt "page4.0"
+msgid "「...Hey."
+msgstr "「...Hey."
+
+#. ses: HST4_RIN_1844  (Rin)
+#: 花札-story4.ks:104
+msgctxt "page4.1"
+msgid "Say something, you two.」"
+msgstr "Bir şey söylesenize, siz ikiniz.」"
+
+#. ses: HST4_DTG_1855  (Taiga (Dojo))
+#: 花札-story4.ks:107
+msgctxt "page4.2"
+msgid "「...Eh? Ah, [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST4_DTG_1856 splitpart=2]oh no, my mind went blank all of a sudden.」"
+msgstr "「...Ha? Ah, [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST4_DTG_1856 splitpart=2]eyvah, birden kafam bomboş kaldı.」"
+
+#. ses: HST4_DTG_1857  (Taiga (Dojo))
+#: 花札-story4.ks:110
+msgctxt "page4.3"
+msgid "「Umm, watch out, Illya-chan, Tohsaka-san is kind of weird today, could even be a totally different person...!」"
+msgstr "「Şey, dikkat et Illya-chan, Tohsaka-san bugün bir tuhaf, bambaşka biri bile olabilir...!」"
+
+#. ses: HST4_DTG_1858  (Taiga (Dojo))
+#: 花札-story4.ks:114
+msgctxt "page4.4"
+msgid "「W-We're no match for her even when she's sober!」"
+msgstr "「Ayıkken bile baş edemiyoruz biz bununla!」"
+
+#. ses: HST4_DIR_1807  (Illya (Dojo))
+#: 花札-story4.ks:118
+msgctxt "page4.5"
+msgid "「...I thought you could put up a good fight, too, Taiga... Well, it's true that Rin is somehow unharaki[ruby text=\"harakiki = suicide by disembowelment\"]ristically hyper.」"
+msgstr "「...Senin de dişli bir rakip olacağını sanmıştım Taiga... Gerçi Rin'de bugün harakiri[ruby text=\"harakiri = karnını deşerek intihar\"]terine aykırı bir coşku olduğu doğru.」"
+
+#. ses: HST4_DIR_1808  (Illya (Dojo))
+#: 花札-story4.ks:121
+msgctxt "page4.6"
+msgid "「What, you didn't get enough screentime in the original story, so you came here to attempt a remake?」"
+msgstr "「Ne o, asıl hikayede yeterince sahne alamadın da yeniden çevrim denemeye mi geldin?」"
+
+#. ses: HST4_DTG_1859  (Taiga (Dojo))
+#: 花札-story4.ks:125
+msgctxt "page4.7"
+msgid "「Ahaha. Illya-chan, that's \"uncharacteristically.\" Well, you're not that far off!」"
+msgstr "「Ahaha. Illya-chan, doğrusu “karakterine aykırı”. Neyse, çok da yanlış sayılmazsın!」"
+
+#. ses: HST4_DTG_1860  (Taiga (Dojo))
+#: 花札-story4.ks:128
+msgctxt "page4.8"
+msgid "「Tohsaka-san, it's no good to rush things just because you got pushed back as a heroine.」"
+msgstr "「Tohsaka-san, kadın kahramanlık sırasında geriye itildin diye acele etmek hiç iyi değil.」"
+
+#. ses: HST4_RIN_1845  (Rin)
+#: 花札-story4.ks:132
+msgctxt "page4.9"
+msgid "「That's not it!"
+msgstr "「Ondan değil!"
+
+#. ses: HST4_RIN_1846  (Rin)
+#: 花札-story4.ks:134
+msgctxt "page4.10"
+msgid "We came here simply to beat you up, as a Master and Servant!」"
+msgstr "Buraya sırf Efendi ve Hizmetkar olarak sizi pataklamaya geldik!」"
+
+#. ses: HST4_RIN_1847  (Rin)
+#: 花札-story4.ks:137
+msgctxt "page4.11"
+msgid "「I-It's not like I'm thinking of using the Grail's power to screw up the London scenes or anything!」"
+msgstr "「K-Kasenin gücünü kullanıp Londra sahnelerini mahvetmeyi falan düşünüyor değilim ya!」"
+
+#. ses: HST4_DTG_1861  (Taiga (Dojo))
+#: 花札-story4.ks:140
+msgctxt "page4.12"
+msgid "「Oh dear. Tohsaka-san sure is selfless. I'm moved.」"
+msgstr "「Ay ay. Tohsaka-san ne kadar da fedakarmış. Duygulandım.」"
+
+#. ses: HST4_DIR_1809  (Illya (Dojo))
+#: 花札-story4.ks:143
+msgctxt "page4.13"
+msgid "「No way, that wouldn't be Rin if her desires could fit within the whole of Fuyuki. Right, Archer?」"
+msgstr "「Yok canım, hırsları koca Fuyuki'ye sığsaydı o Rin olmazdı. Değil mi, Archer?」"
+
+#. ses: HST4_ARC_1802  (Archer)
+#: 花札-story4.ks:146
+msgctxt "page4.14"
+msgid "「Oh no, no harm done if she keeps those to herself.」"
+msgstr "「Yo, onları kendine sakladığı sürece zararı yok.」"
+
+#. ses: HST4_ARC_1803  (Archer)
+#: 花札-story4.ks:149
+msgctxt "page4.15"
+msgid "「Well, even if she does, slipping up right in the very end is her trait. There is no way she would be able to thrust Fuyuki into chaos.」"
+msgstr "「Gerçi saklamasa da, tam en sonda çuvallamak onun huyudur. Fuyuki'yi kaosa sürüklemesi imkansız.」"
+
+#. ses: HST4_DIR_1810  (Illya (Dojo))
+#: 花札-story4.ks:153
+msgctxt "page4.16"
+msgid "「Aha, that's Archer for you. You sure know Rin well.」"
+msgstr "「Aha, işte Archer bu. Rin'i amma da iyi tanıyorsun.」"
+
+#. ses: HST4_RIN_1848  (Rin)
+#: 花札-story4.ks:158
+msgctxt "page4.17"
+msgid "「You there, don't let the enemy talk you down!」"
+msgstr "「Sen, düşmanın ağzına laf verdirme!」"
+
+#. ses: HST4_RIN_1849  (Rin)
+#: 花札-story4.ks:162
+msgctxt "page5.0"
+msgid "「[line len=3]Heh, the chit-chat stops right here. I now have a good idea of your ability.」"
+msgstr "「[line len=3]Heh, gevezelik burada biter. Artık gücünüz hakkında iyi bir fikrim var.」"
+
+#. ses: HST4_RIN_1850  (Rin)
+#: 花札-story4.ks:166
+msgctxt "page5.1"
+msgid "「You brought a weird Servant along, but when it comes to Reality Marbles, winning against my Archer is unthinkable.」"
+msgstr "「Yanında tuhaf bir Hizmetkar getirmişsin, ama iş Gerçeklik Küresine gelince Archer'ımı yenmen düşünülemez.」"
+
+#. ses: HST4_DTG_1862  (Taiga (Dojo))
+#: 花札-story4.ks:169
+msgctxt "page5.2"
+msgid "「Mm. Now that she mentions it, somehow, the affection...」"
+msgstr "「Mm. Lafı açılınca, nedense, o sevecenlik...」"
+
+#. ses: HST4_DTG_1863  (Taiga (Dojo))
+#: 花札-story4.ks:173
+msgctxt "page6.0"
+msgid "「...Hmm, feels like I've seen him before, who could it be? Have I met that dark-skinned guy before?」"
+msgstr "「...Hmm, sanki onu daha önce görmüşüm, kim olabilir ki? O esmer adamla daha önce tanışmış mıydım?」"
+
+#. ses: HST4_ARC_1804  (Archer)
+#: 花札-story4.ks:176
+msgctxt "page6.1"
+msgid "「Alright, seeing as you can't remember, we would then be unacquainted. Must be just a chance resemblance, don't worry and just come at me.」"
+msgstr "「Pekala, hatırlayamadığına göre tanışmıyoruz demektir. Rastgele bir benzerlik olsa gerek, takma kafana ve üstüme gel.」"
+
+#. ses: HST4_DIR_1811  (Illya (Dojo))
+#: 花札-story4.ks:179
+msgctxt "page6.2"
+msgid "「...Huh, Archer is nice to Taiga, after all.」"
+msgstr "「...Hah, demek Archer Taiga'ya iyi davranıyormuş.」"
+
+#. ses: HST4_DIR_1813  (Illya (Dojo))
+#: 花札-story4.ks:182
+msgctxt "page6.3"
+msgid "「I know. [hfwaitvoice canskip=1][hfpop layer=1][hfsay storage=HST4_DIR_1814 splitpart=2]After running away from Caster in Rin's route, he asks, \"Is she safe?\" Just who is this \"she,\" I wonder?」"
+msgstr "「Biliyorum. [hfwaitvoice canskip=1][hfpop layer=1][hfsay storage=HST4_DIR_1814 splitpart=2]Rin'in rotasında Caster'dan kaçtıktan sonra “O kız güvende mi?” diye soruyor. Kim bu “o kız”, merak ediyorum?」"
+
+#. ses: HST4_ARC_1805  (Archer)
+#: 花札-story4.ks:185
+msgctxt "page6.4"
+msgid "「Who knows. I'll leave it to your imagination.」"
+msgstr "「Kim bilir. Hayal gücüne bırakıyorum.」"
+
+#. ses: HST4_RIN_1851  (Rin)
+#: 花札-story4.ks:189
+msgctxt "page6.5"
+msgid "「I told you, don't talk to them!"
+msgstr "「Sana onlarla konuşma dedim!"
+
+#. ses: HST4_RIN_1852  (Rin)
+#: 花札-story4.ks:191
+msgctxt "page6.6"
+msgid "Saber and Sakura dropped out, Emiya-kun's on the ground over there, and you're the only one left, Illya.」"
+msgstr "Saber ile Sakura elendi, Emiya-kun şurada yerde yatıyor, geriye bir tek sen kaldın Illya.」"
+
+#. ses: HST4_RIN_1853  (Rin)
+#: 花札-story4.ks:195
+msgctxt "page6.7"
+msgid "「I shall demonstrate to you who's the strongest at the Emiya residence, here and now!」"
+msgstr "「Emiya evinde en güçlü kimmiş, şimdi burada göstereceğim sana!」"
+
+#. ses: HST4_DTG_1865  (Taiga (Dojo))
+#: 花札-story4.ks:198
+msgctxt "page6.8"
+msgid "「That's the way[line len=3][hfwaitvoice canskip=1 time=2043][hffacechg chara=藤ねえ face=うーん layer=1 time=200][hfchance layer=1][hfsay storage=HST4_DTG_1866 splitpart=2]Wait, what about me!?"
+msgstr "「İşte böyle[line len=3][hfwaitvoice canskip=1 time=2043][hffacechg chara=藤ねえ face=うーん layer=1 time=200][hfchance layer=1][hfsay storage=HST4_DTG_1866 splitpart=2]Dur, ya ben ne olacağım!?"
+
+#. ses: HST4_DTG_1868  (Taiga (Dojo))
+#: 花札-story4.ks:200
+msgctxt "page6.9"
+msgid "Why don't I count for a rival heroine, Tohsaka-saaaan!?」"
+msgstr "Beni niye rakip kadın kahramandan saymıyorsun, Tohsaka-saaaan!?」"
+

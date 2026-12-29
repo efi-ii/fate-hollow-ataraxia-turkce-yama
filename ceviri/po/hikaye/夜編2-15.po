@@ -1,0 +1,181 @@
+# Fate/hollow ataraxia - 夜編2-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編2-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編2-15.ks:5
+msgctxt "page0.0"
+msgid "There aren't that many people in front of the station."
+msgstr "İstasyonun önünde o kadar da çok insan yok."
+
+#: 夜編2-15.ks:6
+msgctxt "page0.1"
+msgid "Evening rush hour is long since over."
+msgstr "Akşam iş çıkışı saati çoktan geçti."
+
+#: 夜編2-15.ks:7
+msgctxt "page0.2"
+msgid "From what I've seen, no more than one person exits the station every half hour."
+msgstr "Gördüğüm kadarıyla istasyondan yarım saatte en fazla bir kişi çıkıyor."
+
+#: 夜編2-15.ks:8
+msgctxt "page0.3"
+msgid "But even though there aren't many of them, pedestrians do pass by, and that's the problem."
+msgstr "Ama sayıları az da olsa yayalar geçiyor, sorun da bu zaten."
+
+#. ses: NGH0215_SAV_00878  (Saber)
+#: 夜編2-15.ks:14
+msgctxt "page1.0"
+msgid "“Shirou? Is something bothering you? You keep pressing your hand to your forehead when you look at me.”"
+msgstr "“Shirou? Canını sıkan bir şey mi var? Bana bakarken elini durmadan alnına bastırıyorsun.”"
+
+#: 夜編2-15.ks:15
+msgctxt "page1.1"
+msgid "What worries me is this."
+msgstr "Beni endişelendiren şu."
+
+#: 夜編2-15.ks:16
+msgctxt "page1.2"
+msgid "Luckily, there was hardly anyone out in Miyama, but in front of the station, an outfit like this stands out too much, after all."
+msgstr "Neyse ki Miyama'da dışarıda neredeyse kimse yoktu, ama istasyonun önünde böyle bir kıyafet fazlasıyla göze batıyor."
+
+#. ses: NGH0215_SHI_00879  (Shirou)
+#: 夜編2-15.ks:20
+msgctxt "page2.0"
+msgid "“Never mind. There doesn't seem to be anything unusual here. Let's go somewhere else.”"
+msgstr "“Boş ver. Burada olağandışı bir şey yok gibi. Başka bir yere gidelim.”"
+
+#. ses: NGH0215_SAV_0087a  (Saber)
+#: 夜編2-15.ks:23
+msgctxt "page2.1"
+msgid "“But we have only just arrived. In the past, we would have patrolled through the office districts and even gone as far as the factories."
+msgstr "“Ama daha yeni geldik. Eskiden ofis semtlerinde devriye gezer, fabrikalara kadar giderdik."
+
+#. ses: NGH0215_SAV_0087b  (Saber)
+#: 夜編2-15.ks:26
+msgctxt "page2.2"
+msgid "It isn't like you to be so lax in investigating, Shirou. What happened to your usual, almost neurotic thoroughness?”"
+msgstr "Araştırmada bu kadar gevşek olmak sana göre değil, Shirou. O her zamanki, neredeyse takıntılı titizliğine ne oldu?”"
+
+#. ses: NGH0215_SHI_0087c  (Shirou)
+#: 夜編2-15.ks:30
+msgctxt "page3.0"
+msgid "“Mm... I mean, you're right, but...”"
+msgstr "“Mm... Yani, haklısın ama...”"
+
+#: 夜編2-15.ks:31
+msgctxt "page3.1"
+msgid "I know it's not like me."
+msgstr "Bunun bana göre olmadığını biliyorum."
+
+#: 夜編2-15.ks:32
+msgctxt "page3.2"
+msgid "But it's hard to feel motivated to go out and search to find out what it is we're supposed to be searching for."
+msgstr "Ama neyi aramamız gerektiğini bulmak için dışarı çıkıp aramaya heves duymak zor."
+
+#: 夜編2-15.ks:33
+msgctxt "page3.3"
+msgid "I wonder what Saber thinks of that."
+msgstr "Saber bu konuda ne düşünüyor acaba."
+
+#. ses: NGH0215_SHI_0087d  (Shirou)
+#: 夜編2-15.ks:37
+msgctxt "page4.0"
+msgid "“Say, Saber. What do you think of these patrols?”"
+msgstr "“Baksana, Saber. Bu devriyeler hakkında ne düşünüyorsun?”"
+
+#. ses: NGH0215_SAV_0087e  (Saber)
+#: 夜編2-15.ks:40
+msgctxt "page4.1"
+msgid "“I do not think of them. I work to help you above all else. I do have my worries about the anomalies in the city, but I do not think it is one that bears the city itself ill will."
+msgstr "“Onlar hakkında bir şey düşünmüyorum. Her şeyden önce sana yardım etmek için çalışıyorum. Şehirdeki anormallikler konusunda endişelerim var, ama bunun şehrin kendisine karşı kötü niyet besleyen bir şey olduğunu sanmıyorum."
+
+#. ses: NGH0215_SAV_0087f  (Saber)
+#: 夜編2-15.ks:43
+msgctxt "page4.2"
+msgid "Rather, these anomalies are all[line len=3]”"
+msgstr "Daha doğrusu, bu anormalliklerin hepsi[line len=3]”"
+
+#: 夜編2-15.ks:45
+msgctxt "page4.3"
+msgid "And..."
+msgstr "Ve..."
+
+#: 夜編2-15.ks:46
+msgctxt "page4.4"
+msgid "She says no more, but lapses into a meaningful silence."
+msgstr "Başka bir şey söylemiyor, anlamlı bir sessizliğe gömülüyor."
+
+#. ses: NGH0215_SHI_00880  (Shirou)
+#: 夜編2-15.ks:50
+msgctxt "page5.0"
+msgid "“Saber? Oh come on, tell me. You're not Tohsaka. Don't just stop there out of spite.”"
+msgstr "“Saber? Hadi ama, söylesene. Sen Tohsaka değilsin. İnadına orada kesme.”"
+
+#. ses: NGH0215_SAV_00881  (Saber)
+#: 夜編2-15.ks:55
+msgctxt "page6.0"
+msgid "“...No, that was not my intention... Say there is an enemy, and one bearing a tangible ill will[line len=3]I cannot help but feel that it is directed entirely at you, Shirou."
+msgstr "“...Hayır, niyetim o değildi... Diyelim ki bir düşman var, üstelik elle tutulur bir kötü niyet taşıyan bir düşman[line len=3]bunun tamamen sana yöneldiğini hissetmeden edemiyorum, Shirou."
+
+#. ses: NGH0215_SAV_00882  (Saber)
+#: 夜編2-15.ks:57
+msgctxt "page6.1"
+msgid "Just as Archer shot at you, I believe the other Servants may target you, as well.”"
+msgstr "Nasıl Archer sana ok attıysa, diğer Hizmetkarların da seni hedef alabileceğine inanıyorum.”"
+
+#. ses: NGH0215_SHI_00883  (Shirou)
+#: 夜編2-15.ks:61
+msgctxt "page7.0"
+msgid "“Geh. I mean, that'd be frightening, but you do know I already talked to the others, right? Most of them said they don't want to fight, so I think I should be safe."
+msgstr "“Geh. Yani, korkutucu olurdu, ama diğerleriyle zaten konuştuğumu biliyorsun, değil mi? Çoğu savaşmak istemediğini söyledi, o yüzden güvende olmalıyım bence."
+
+#. ses: NGH0215_SHI_00884  (Shirou)
+#: 夜編2-15.ks:63
+msgctxt "page7.1"
+msgid "Well, the only exception was Archer. It seemed like he was hostile to me alone.”"
+msgstr "Gerçi tek istisna Archer'dı. Yalnızca bana düşmanca davranıyor gibiydi.”"
+
+#. ses: NGH0215_SAV_00885  (Saber)
+#: 夜編2-15.ks:68
+msgctxt "page8.0"
+msgid "“...I see. So Archer viewed only you as an enemy.”"
+msgstr "“...Anlıyorum. Demek Archer yalnızca seni düşman görüyor.”"
+
+#: 夜編2-15.ks:69
+msgctxt "page8.1"
+msgid "Saber is briefly lost in thought."
+msgstr "Saber kısa bir süre düşüncelere dalıyor."
+
+#. ses: NGH0215_SAV_00886  (Saber)
+#: 夜編2-15.ks:75
+msgctxt "page9.0"
+msgid "“Shirou, we must proceed with our investigation. We found no anomaly in Miyama, but there must be somewhere in Shinto where the seams have frayed.”"
+msgstr "“Shirou, araştırmamıza devam etmeliyiz. Miyama'da bir anormallik bulamadık, ama Shinto'da dikişlerin attığı bir yer mutlaka vardır.”"
+
+#: 夜編2-15.ks:79
+msgctxt "page10.0"
+msgid "And with that said, Saber marches off towards the plaza, her steps suddenly a lot more determined."
+msgstr "Bunu der demez Saber birden çok daha kararlı adımlarla meydana doğru yürümeye başlıyor."
+
+#: 夜編2-15.ks:80
+msgctxt "page10.1"
+msgid "An assertive Saber is a scary sight, but having her walk around looking like that is just as frightening."
+msgstr "Atak bir Saber ürkütücü bir manzara, ama o halde ortalıkta dolaşması da bir o kadar korkutucu."
+
+#: 夜編2-15.ks:81
+msgctxt "page10.2"
+msgid "To stop her when she's in that state would take a Herculean effort."
+msgstr "Bu haldeyken onu durdurmak Herkülce bir çaba gerektirir."
+
+#: 夜編2-15.ks:82
+msgctxt "page10.3"
+msgid "Oh well. I might as well get down to business and take a look around the office district."
+msgstr "Eh, ne yapalım. Ben de işe koyulup ofis semtine bir göz atayım."
+

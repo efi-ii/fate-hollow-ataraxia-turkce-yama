@@ -1,0 +1,119 @@
+# Fate/hollow ataraxia - 花札-normal士郎ed.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal士郎ed.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HSHIE_SAV_1129  (Saber)
+#: 花札-normal士郎ed.ks:9
+msgctxt "page0.0"
+msgid "「Shirou, are these... hot spring-boiled eggs?」"
+msgstr "「Shirou, bunlar... kaplıcada haşlanmış yumurta mı?」"
+
+#. ses: HSHIE_SHI_1141  (Shirou)
+#: 花札-normal士郎ed.ks:13
+msgctxt "page0.1"
+msgid "「Yep.」"
+msgstr "「Evet.」"
+
+#. ses: HSHIE_SAV_1130  (Saber)
+#: 花札-normal士郎ed.ks:16
+msgctxt "page0.2"
+msgid "「So, I suppose it is also a popular practice to draw faces on the eggs like this before boiling them, then?」"
+msgstr "「O halde haşlamadan önce yumurtalara böyle yüz çizmek de yaygın bir adet sanırım?」"
+
+#. ses: HSHIE_SHI_1142  (Shirou)
+#: 花札-normal士郎ed.ks:19
+msgctxt "page0.3"
+msgid "「Hmm, I don't know about that. They might do it in some places, but I don't know if I'd call it popular.」"
+msgstr "「Hmm, onu bilmiyorum. Bazı yerlerde yapıyor olabilirler ama yaygın der miyim bilmem.」"
+
+#. ses: HSHIE_SAV_1131  (Saber)
+#: 花札-normal士郎ed.ks:23
+msgctxt "page0.4"
+msgid "「I see. Nevertheless... I am dismayed. A strange object like this does not whet my appetite, and it seems a shame to crack open something so cute.」"
+msgstr "「Anlıyorum. Yine de... Üzgünüm. Böyle tuhaf bir nesne iştahımı açmıyor, bu kadar tatlı bir şeyi kırmak da yazık gibi.」"
+
+#. ses: HSHIE_SHI_1143  (Shirou)
+#: 花札-normal士郎ed.ks:26
+msgctxt "page0.5"
+msgid "「I see what you mean. Doesn't this one kind of look like Sakura?」"
+msgstr "「Ne demek istediğini anlıyorum. Bu biraz Sakura'ya benzemiyor mu?」"
+
+#. ses: HSHIE_SAV_1132  (Saber)
+#: 花札-normal士郎ed.ks:29
+msgctxt "page0.6"
+msgid "「It certainly does[line len=2]And this one rather resembles Taiga.」"
+msgstr "「Gerçekten benziyor[line len=2]Şu da Taiga'yı andırıyor.」"
+
+#. ses: HSHIE_SHI_1144  (Shirou)
+#: 花札-normal士郎ed.ks:32
+msgctxt "page0.7"
+msgid "「Wow, you're right. That simpleminded expression on its face is just like hers.」"
+msgstr "「Vay, haklısın. Yüzündeki o saf ifade tıpkı onunki.」"
+
+#. ses: HSHIE_SAV_1133  (Saber)
+#: 花札-normal士郎ed.ks:35
+msgctxt "page0.8"
+msgid "「Fufu. Shirou, may I repeat that comment to Taiga herself?」"
+msgstr "「Fufu. Shirou, bu yorumu Taiga'nın kendisine iletebilir miyim?」"
+
+#. ses: HSHIE_SHI_1145  (Shirou)
+#: 花札-normal士郎ed.ks:39
+msgctxt "page0.9"
+msgid "「Uuu, I'd really rather you didn't. She's a handful when she starts sulking.」"
+msgstr "「Uuu, iletmesen çok sevinirim. Surat asmaya başladı mı baş edilmiyor.」"
+
+#. ses: HSHIE_SAV_1134  (Saber)
+#: 花札-normal士郎ed.ks:42
+msgctxt "page0.10"
+msgid "「I understand... Still, it really is a pity we have to break these to eat them.」"
+msgstr "「Anlıyorum... Yine de yemek için bunları kırmak zorunda olmamız gerçekten yazık.」"
+
+#. ses: HSHIE_SHI_1146  (Shirou)
+#: 花札-normal士郎ed.ks:45
+msgctxt "page0.11"
+msgid "「Oh well, just think of it as the way the dish is served and don't worry about it. I don't know if this makes up for it, but you can eat as many of these as you want.」"
+msgstr "「Neyse, yemeğin sunuluş şekli say, takma kafana. Bunu telafi eder mi bilmem ama istediğin kadar yiyebilirsin.」"
+
+#. ses: HSHIE_SAV_1135  (Saber)
+#: 花札-normal士郎ed.ks:48
+msgctxt "page0.12"
+msgid "「Hmm... I see. Then I shall start with this one that resembles a cat.」"
+msgstr "「Hmm... Anladım. O halde kediye benzeyen bununla başlayacağım.」"
+
+#. ses: HSHIE_SHI_1147  (Shirou)
+#: 花札-normal士郎ed.ks:51
+msgctxt "page0.13"
+msgid "「And I'll take this one[line len=2]」"
+msgstr "「Ben de bunu alayım[line len=2]」"
+
+#. ses: HSHIE_SAV_1136  (Saber)
+#: 花札-normal士郎ed.ks:54
+msgctxt "page0.14"
+msgid "「Oh? Shirou, you're going to eat Sakura?」"
+msgstr "「Aa? Shirou, Sakura'yı mı yiyeceksin?」"
+
+#. ses: HSHIE_SAV_1138  (Saber)
+#: 花札-normal士郎ed.ks:58
+msgctxt "page1.0"
+msgid "「Fufu. Somehow, if it were Shirou, I don't think Sakura would object[line len=2][hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=セイバー face=驚 layer=1 time=200][hfsay storage=HSHIE_SAV_1139 splitpart=2]What is it? Why did you gulp all of a sudden?」"
+msgstr "「Fufu. Nedense Shirou olursa Sakura'nın itiraz edeceğini sanmıyorum[line len=2][hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=セイバー face=驚 layer=1 time=200][hfsay storage=HSHIE_SAV_1139 splitpart=2]Ne oldu? Neden birden yutkundun?」"
+
+#. ses: HSHIE_SHI_1148  (Shirou)
+#: 花札-normal士郎ed.ks:63
+msgctxt "page1.1"
+msgid "「Geez, it's nothing! You've cracked yours, so hurry up and eat it before it gets cold!」"
+msgstr "「Of, bir şey yok! Seninkini kırdın, soğumadan hemen ye!」"
+
+#. ses: HSHIE_SAV_1140  (Saber)
+#: 花札-normal士郎ed.ks:66
+msgctxt "page1.2"
+msgid "「Yes, let us eat[line len=2]」"
+msgstr "「Evet, yiyelim[line len=2]」"
+

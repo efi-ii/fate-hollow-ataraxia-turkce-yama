@@ -1,0 +1,53 @@
+# Fate/hollow ataraxia - 絵馬007.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬007.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__07_ARC_0000  (Archer)
+#: 絵馬007.ks:5
+msgctxt "page0.0"
+msgid "“\"Rider's\" swimsuit, and the style of the clothes she wears at the antique shop?”"
+msgstr "““Rider”ın mayosu ve antikacıda giydiği kıyafetlerin tarzı mı?”"
+
+#. ses: EMA__07_ARC_0010  (Archer)
+#: 絵馬007.ks:10
+msgctxt "page1.0"
+msgid "“There's not much more that needs to be said about such an alluring figure.[br]　The sunglasses version (Center) ended up unused and was shelved.”"
+msgstr "“Bu kadar cezbedici bir fizik hakkında söylenecek pek fazla şey yok.[br]　Güneş gözlüklü versiyon (Ortadaki) kullanılmadan rafa kaldırıldı.”"
+
+#. ses: EMA__07_RIN_0000  (Rin)
+#: 絵馬007.ks:15
+msgctxt "page2.0"
+msgid "“That's because I made her some prototype Mystic Eye sealing contacts.[br][chgfg time=300 storage=凛巫女服01a(中)]　They're just the 24-hour disposable kind, though. It was surprisingly simple, given the material.”"
+msgstr "“Çünkü ona Mistik Gözleri mühürleyen prototip lensler yaptım.[br][chgfg time=300 storage=凛巫女服01a(中)]　Gerçi sadece 24 saatlik, kullan-at cinsinden. Malzeme düşünülünce şaşırtıcı derecede kolaydı.”"
+
+#. ses: EMA__07_ARC_0020  (Archer)
+#: 絵馬007.ks:20
+msgctxt "page3.0"
+msgid "“I see.[br]　So, you used leaded glass, or crystals?”"
+msgstr "“Anlıyorum.[br]　Kurşunlu cam mı kullandın, yoksa kristal mi?”"
+
+#. ses: EMA__07_RIN_0010  (Rin)
+#: 絵馬007.ks:25
+msgctxt "page4.0"
+msgid "“Nope, emeralds.[br]　They had to be entrusted to the artisan gem cutters of Bruges for many years of polishing due to the peculiarities of processing such a gemstone.”"
+msgstr "“Yok, zümrüt.[br]　Böyle bir mücevheri işlemenin kendine has zorlukları yüzünden yıllarca cilalanması için Bruges'deki zanaatkar mücevher kesicilerine emanet edilmeleri gerekti.”"
+
+#. ses: EMA__07_ARC_0030  (Archer)
+#: 絵馬007.ks:31
+msgctxt "page5.0"
+msgid "“...And these were disposable?”"
+msgstr "“...Ve bunlar kullan-at mıydı?”"
+
+#. ses: EMA__07_RIN_0020  (Rin)
+#: 絵馬007.ks:35
+msgctxt "page6.0"
+msgid "“...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=200]...[wait canskip=0 time=800][move spread=1 mx=510 magnify=1 time=100 my=117 path=(497,119,255,1.464)(510,117,255,1) storage=ガーンa accel=0 textoff=0][wm canskip=0][se storage=se203.wav][talk chara=凛 no=EMA__07_RIN_0020][shock vmax=20 time=300 count=2][chgfg time=200 storage=凛巫女服01f頬(中) textoff=0]AH!”"
+msgstr "“...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=200]...[wait canskip=0 time=800][move spread=1 mx=510 magnify=1 time=100 my=117 path=(497,119,255,1.464)(510,117,255,1) storage=ガーンa accel=0 textoff=0][wm canskip=0][se storage=se203.wav][talk chara=凛 no=EMA__07_RIN_0020][shock vmax=20 time=300 count=2][chgfg time=200 storage=凛巫女服01f頬(中) textoff=0]AAH!”"
+

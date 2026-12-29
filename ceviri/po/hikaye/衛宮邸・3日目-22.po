@@ -1,0 +1,2522 @@
+# Fate/hollow ataraxia - 衛宮邸・3日目-22.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・3日目-22.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・3日目-22.ks:5
+msgctxt "page0.0"
+msgid "Perhaps I should pop into the storehouse for a moment and see how things look."
+msgstr "Belki bir an depoya uğrayıp durum ne halde bir bakayım."
+
+#: 衛宮邸・3日目-22.ks:6
+msgctxt "page0.1"
+msgid "All I've been doing in here lately is organizing the place, so I thought I'd try fixing some of the broken things I had set aside for a change."
+msgstr "Son zamanlarda orada tek yaptığım ortalığı düzenlemek, o yüzden değişiklik olsun diye kenara ayırdığım bozuk eşyalardan bazılarını tamir etmeyi deneyeyim dedim."
+
+#. ses: EMI0322_RAD_039a2  (Rider)
+#: 衛宮邸・3日目-22.ks:14
+msgctxt "page1.0"
+msgid "“Shirou, do you have a moment?”"
+msgstr "“Shirou, bir dakikanız var mı?”"
+
+#. ses: EMI0322_SHI_039a3  (Shirou)
+#: 衛宮邸・3日目-22.ks:16
+msgctxt "page1.1"
+msgid "“Hmm? What is...[waitvoice time=445][clfg][fg left=0 index=1000 top=0 storage=o土蔵前(秋)-(昼)][fg index=2000 pos=c storage=ライダー私服02a(近)][dash textoff=0 page=back mx=0 opacity=255 layer=all irot=-0.0 cx=400 imag=2 time=800 cy=595 mag=1.8 my=0 rot=-0.0 accel=-2][shock vmax=20 time=1000 count=-5][playstop time=200 nowait=1][se storage=se025.wav][se storage=se042.wav][transex textoff=0 time=200] Gah!”"
+msgstr "“Hmm? Ne var...[waitvoice time=445][clfg][fg left=0 index=1000 top=0 storage=o土蔵前(秋)-(昼)][fg index=2000 pos=c storage=ライダー私服02a(近)][dash textoff=0 page=back mx=0 opacity=255 layer=all irot=-0.0 cx=400 imag=2 time=800 cy=595 mag=1.8 my=0 rot=-0.0 accel=-2][shock vmax=20 time=1000 count=-5][playstop time=200 nowait=1][se storage=se025.wav][se storage=se042.wav][transex textoff=0 time=200] Gah!”"
+
+#. ses: EMI0322_RAD_039a4  (Rider)
+#: 衛宮邸・3日目-22.ks:29
+msgctxt "page2.0"
+msgid "“Shirou? Its condition is poor, so I wanted to ask you to take a look."
+msgstr "“Shirou? Durumu kötü, o yüzden bir bakmanızı rica edecektim."
+
+#. ses: EMI0322_RAD_039a5  (Rider)
+#: 衛宮邸・3日目-22.ks:31
+msgctxt "page2.1"
+msgid "Something is loose somewhere. Even when I just press on it with my hand it feels unsteady. With just a slight touch, the tension here becomes weak, maybe because I have been treating it as roughly as I like up until now.”"
+msgstr "Bir yerinde bir şey gevşemiş. Elimle bastırdığımda bile sallantılı geliyor. En ufak dokunuşta buradaki gerginlik zayıflıyor, belki de şimdiye kadar istediğim gibi hoyratça kullandığım içindir.”"
+
+#: 衛宮邸・3日目-22.ks:44
+msgctxt "page3.0"
+msgid "O-O-Oh, so this huge chest barrier was Rider... No, that's not it!"
+msgstr "H-H-Haa, demek bu kocaman göğüs duvarı Rider'mış... Yok, mesele o değil!"
+
+#. ses: EMI0322_SHI_039a6  (Shirou)
+#: 衛宮邸・3日目-22.ks:46
+msgctxt "page3.1"
+msgid "“F-F-[waitvoice time=732][shock vmax=15 time=400 count=-3]Fix what...!?"
+msgstr "“N-N-[waitvoice time=732][shock vmax=15 time=400 count=-3]Neyi tamir edeyim...!?"
+
+#. ses: EMI0322_SHI_039a7  (Shirou)
+#: 衛宮邸・3日目-22.ks:49
+msgctxt "page3.2"
+msgid "Impossible, fixing something like that is definitely impossible, and I'm the last person you should be asking...!”"
+msgstr "İmkansız, öyle bir şeyi tamir etmek kesinlikle imkansız, hem bunu sorman gereken en son kişi benim...!”"
+
+#. ses: EMI0322_SHI_039a9  (Shirou)
+#: 衛宮邸・3日目-22.ks:56
+msgctxt "page4.0"
+msgid "“Look, for these kinds of issues, Saber... wouldn't have a clue, so Tohsaka... is definitely a no-go.”"
+msgstr "“Bak, bu tür meseleler için Saber... hiçbir şey bilmez, Tohsaka... kesinlikle olmaz.”"
+
+#. ses: EMI0322_SHI_039ab  (Shirou)
+#: 衛宮邸・3日目-22.ks:61
+msgctxt "page4.1"
+msgid "“Right,[waitvoice time=534][shock vmax=15 time=400 count=-3] Sakura! Sakura will understand, I'm sure!"
+msgstr "“Evet,[waitvoice time=534][shock vmax=15 time=400 count=-3] Sakura! Sakura anlar, eminim!"
+
+#. ses: EMI0322_SHI_039ac  (Shirou)
+#: 衛宮邸・3日目-22.ks:63
+msgctxt "page4.2"
+msgid "Right now, Sakura is the one I can count on...! Aah, only Sakura will do, go find Sakura!”"
+msgstr "Şu an güvenebileceğim kişi Sakura...! Aah, ancak Sakura olur, git Sakura'yı bul!”"
+
+#. ses: EMI0322_RAD_039ad  (Rider)
+#: 衛宮邸・3日目-22.ks:69
+msgctxt "page5.0"
+msgid "“......It is about the bicycle."
+msgstr "“......Bisikletle ilgili."
+
+#. ses: EMI0322_RAD_039ae  (Rider)
+#: 衛宮邸・3日目-22.ks:71
+msgctxt "page5.1"
+msgid "Shirou, are you busy right now?”"
+msgstr "Shirou, şu an meşgul müsünüz?”"
+
+#. ses: EMI0322_SHI_039af  (Shirou)
+#: 衛宮邸・3日目-22.ks:74
+msgctxt "page5.2"
+msgid "“...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ......[waitvoice time=1035][se storage=se247.wav][clfg][dash textoff=0 page=back mx=0 opacity=200 layer=base irot=-0.0 cx=722 imag=2.7 time=8000 cy=308 mag=2.7 my=-85 storage=o土蔵前(秋)-(昼) rot=-0.0 accel=0][transex textoff=0 time=400]No, not as busy as Sakura is.”"
+msgstr "“...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ......[waitvoice time=1035][se storage=se247.wav][clfg][dash textoff=0 page=back mx=0 opacity=200 layer=base irot=-0.0 cx=722 imag=2.7 time=8000 cy=308 mag=2.7 my=-85 storage=o土蔵前(秋)-(昼) rot=-0.0 accel=0][transex textoff=0 time=400]Yok, Sakura kadar meşgul değilim.”"
+
+#. ses: EMI0322_RAD_039b0  (Rider)
+#: 衛宮邸・3日目-22.ks:90
+msgctxt "page6.0"
+msgid "“It certainly is starting to get cold outside, Shirou.”"
+msgstr "“Dışarısı gerçekten serinlemeye başladı, Shirou.”"
+
+#: 衛宮邸・3日目-22.ks:91
+msgctxt "page6.1"
+msgid "...Damn this height difference."
+msgstr "...Şu boy farkı yok mu."
+
+#: 衛宮邸・3日目-22.ks:92
+msgctxt "page6.2"
+msgid "If I were another head taller, I wouldn't have lost face in that misunderstanding."
+msgstr "Bir kafa daha uzun olsaydım o yanlış anlamada rezil olmazdım."
+
+#: 衛宮邸・3日目-22.ks:96
+msgctxt "page7.0"
+msgid "Even walking beside her is just..."
+msgstr "Yanında yürümek bile..."
+
+#. ses: EMI0322_RAD_039b1  (Rider)
+#: 衛宮邸・3日目-22.ks:99
+msgctxt "page7.1"
+msgid "“Shirou, is it not the time to start wearing something warm that will cover your neck? The bloodsucking teeth marks are...[chgfg textoff=0 time=200 storage=ライダー私服01f(中)] I mean,[chgfg textoff=0 time=200 storage=ライダー私服02d(中)] it certainly is starting to get cold outside.”"
+msgstr "“Shirou, boynunuzu örtecek sıcak bir şeyler giymeye başlama vakti gelmedi mi? Kan emen diş izleri...[chgfg textoff=0 time=200 storage=ライダー私服01f(中)] Yani,[chgfg textoff=0 time=200 storage=ライダー私服02d(中)] dışarısı gerçekten serinlemeye başlıyor.”"
+
+#: 衛宮邸・3日目-22.ks:101
+msgctxt "page7.2"
+msgid "Hearing those words coming from so far above makes me feel like a kindergartener being spoken to by a teacher. The height difference is weighing on my mind whether I like it or not."
+msgstr "Bu sözlerin o kadar yukarıdan gelmesi kendimi öğretmeni tarafından konuşulan bir anaokulu çocuğu gibi hissettiriyor. Boy farkı, istesem de istemesem de aklımı kurcalıyor."
+
+#. ses: EMI0322_SHI_039b2  (Shirou)
+#: 衛宮邸・3日目-22.ks:108
+msgctxt "page8.0"
+msgid "“Rider, you sure are tall.”"
+msgstr "“Rider, gerçekten çok uzunsun.”"
+
+#. ses: EMI0322_RAD_039b3  (Rider)
+#: 衛宮邸・3日目-22.ks:113
+msgctxt "page8.1"
+msgid "“...Yes.”"
+msgstr "“...Evet.”"
+
+#. ses: EMI0322_SHI_039b4  (Shirou)
+#: 衛宮邸・3日目-22.ks:119
+msgctxt "page8.2"
+msgid "“Hey, I really envy you. I wish I were a bit taller.”"
+msgstr "“Hey, sana gerçekten imreniyorum. Keşke ben de biraz daha uzun olsaydım.”"
+
+#. ses: EMI0322_SHI_039b5  (Shirou)
+#: 衛宮邸・3日目-22.ks:127
+msgctxt "page9.0"
+msgid "“You look dignified, like a model. And you have the kind of charm that attracts everyone's attention as soon as you appear.”"
+msgstr "“Manken gibi vakur duruyorsun. Ortaya çıkar çıkmaz herkesin dikkatini çeken bir cazibe var sende.”"
+
+#. ses: EMI0322_RAD_039b6  (Rider)
+#: 衛宮邸・3日目-22.ks:133
+msgctxt "page10.0"
+msgid "“But...”"
+msgstr "“Ama...”"
+
+#. ses: EMI0322_SHI_039b7  (Shirou)
+#: 衛宮邸・3日目-22.ks:135
+msgctxt "page10.1"
+msgid "“Oh?”"
+msgstr "“Ne?”"
+
+#. ses: EMI0322_RAD_039b8  (Rider)
+#: 衛宮邸・3日目-22.ks:137
+msgctxt "page10.2"
+msgid "“But...[chgfg textoff=0 time=200 storage=ライダー私服04c(中)] It is simply not cute.”"
+msgstr "“Ama...[chgfg textoff=0 time=200 storage=ライダー私服04c(中)] Sevimli değil işte.”"
+
+#. ses: EMI0322_SHI_039b9  (Shirou)
+#: 衛宮邸・3日目-22.ks:142
+msgctxt "page10.3"
+msgid "...Cute?"
+msgstr "...Sevimli mi?"
+
+#. ses: EMI0322_RAD_039ba  (Rider)
+#: 衛宮邸・3日目-22.ks:148
+msgctxt "page11.0"
+msgid "“A petite body is the very premise of being cute. In this regard, I am hopeless.”"
+msgstr "“Minyon bir beden sevimli olmanın ön şartıdır. Bu konuda benden hayır yok.”"
+
+#: 衛宮邸・3日目-22.ks:149
+msgctxt "page11.1"
+msgid "...True, \"cute\" tends to be used to praise something small and delicate, and Rider has just the opposite qualities."
+msgstr "...Doğru, “sevimli” daha çok küçük ve narin şeyleri övmek için kullanılır, Rider'da ise tam tersi nitelikler var."
+
+#. ses: EMI0322_SHI_039bb  (Shirou)
+#: 衛宮邸・3日目-22.ks:153
+msgctxt "page12.0"
+msgid "“...So you want to be thought of as cute.”"
+msgstr "“...Demek sevimli görülmek istiyorsun.”"
+
+#: 衛宮邸・3日目-22.ks:155
+msgctxt "page12.1"
+msgid "What would a cute Rider look like?"
+msgstr "Sevimli bir Rider nasıl görünürdü?"
+
+#: 衛宮邸・3日目-22.ks:156
+msgctxt "page12.2"
+msgid "Clutching a plushie that she always talks to[line len=3]"
+msgstr "Sürekli konuştuğu bir peluşa sarılmış halde[line len=3]"
+
+#: 衛宮邸・3日目-22.ks:157
+msgctxt "page12.3"
+msgid "Playing video games and getting so absorbed in them that she'd move along with the characters, hitting her head on the coffee table and knocking herself out[line len=3]"
+msgstr "Video oyunu oynarken kendini o kadar kaptırır ki karakterlerle birlikte hareket eder, başını sehpaya çarpıp bayılır[line len=3]"
+
+#: 衛宮邸・3日目-22.ks:158
+msgctxt "page12.4"
+msgid "Peeking at the teacakes that Issei shared with me, saying, \"Fufu, what shall we do with these, Shirou?\" and grinning ear-to-ear[line len=3]"
+msgstr "Issei'nin benimle paylaştığı çay keklerine göz ucuyla bakıp, “Fufu, bunları ne yapalım, Shirou?” diyerek ağzı kulaklarında sırıtır[line len=3]"
+
+#: 衛宮邸・3日目-22.ks:163
+msgctxt "page13.0"
+msgid "...I think all those positions are already filled."
+msgstr "...Bence o kadroların hepsi dolu."
+
+#: 衛宮邸・3日目-22.ks:164
+msgctxt "page13.1"
+msgid "People yearn for what they do not have, and apparently even Rider, who looks like a faultless beauty to me, is no exception."
+msgstr "İnsan sahip olmadığına özenir; bana kusursuz bir güzellik gibi görünen Rider bile anlaşılan istisna değil."
+
+#. ses: EMI0322_SHI_039bc  (Shirou)
+#: 衛宮邸・3日目-22.ks:173
+msgctxt "page14.0"
+msgid "“But there's not much you can do about that..."
+msgstr "“Ama bu konuda yapabileceğin pek bir şey yok..."
+
+#. ses: EMI0322_SHI_039bd  (Shirou)
+#: 衛宮邸・3日目-22.ks:175
+msgctxt "page14.1"
+msgid "Oh, right. Looking at it from the other side, what are the benefits of being tall?”"
+msgstr "Ha, doğru ya. Öbür taraftan bakarsak, uzun boylu olmanın faydaları neler?”"
+
+#. ses: EMI0322_RAD_039be  (Rider)
+#: 衛宮邸・3日目-22.ks:178
+msgctxt "page14.2"
+msgid "“There are none.”"
+msgstr "“Hiç yok.”"
+
+#. ses: EMI0322_SHI_039bf  (Shirou)
+#: 衛宮邸・3日目-22.ks:180
+msgctxt "page14.3"
+msgid "“Hmm... Then what about being able to reach even the highest shelf at a store, or being easy to find when meeting someone in a crowd?”"
+msgstr "“Hmm... Peki ya bir dükkanda en üst rafa bile uzanabilmek, ya da kalabalıkta biriyle buluşurken kolayca bulunmak?”"
+
+#. ses: EMI0322_RAD_039c0  (Rider)
+#: 衛宮邸・3日目-22.ks:183
+msgctxt "page14.4"
+msgid "“If you subtract the disadvantages, it will definitely end up negative.”"
+msgstr "“Dezavantajları çıkarırsanız, sonuç kesinlikle eksiye düşer.”"
+
+#. ses: EMI0322_SHI_039c1  (Shirou)
+#: 衛宮邸・3日目-22.ks:187
+msgctxt "page15.0"
+msgid "“Disadvantages...?”"
+msgstr "“Dezavantajlar mı...?”"
+
+#: 衛宮邸・3日目-22.ks:194
+msgctxt "page16.0"
+msgid "What are the disadvantages?"
+msgstr "Dezavantajları neler ki?"
+
+#: 衛宮邸・3日目-22.ks:195
+msgctxt "page16.1"
+msgid "She has a pensive, melancholic look, as if she is deep in thought. Looking up at her, I get the impression that she's really distressed on the inside."
+msgstr "Derin düşüncelere dalmış gibi dalgın, hüzünlü bir hali var. Ona aşağıdan bakınca içten içe gerçekten sıkıntılı olduğu izlenimine kapılıyorum."
+
+#: 衛宮邸・3日目-22.ks:196
+msgctxt "page16.2"
+msgid "Perhaps there's lots of filth I end up not seeing due to my height, but Rider has in plain view."
+msgstr "Belki de boyum yüzünden benim göremediğim ama Rider'ın gözünün önünde duran bir sürü pislik vardır."
+
+#: 衛宮邸・3日目-22.ks:203
+msgctxt "page17.0"
+msgid "Even so, I'm still envious of tall people."
+msgstr "Yine de uzun boylu insanlara imreniyorum."
+
+#: 衛宮邸・3日目-22.ks:204
+msgctxt "page17.1"
+msgid "They can forget the minor stuff, and let their feelings become grand."
+msgstr "Ufak tefek şeyleri unutup duygularını büyütebiliyorlar."
+
+#. ses: EMI0322_IRI_039c3  (Illya)
+#: 衛宮邸・3日目-22.ks:209
+msgctxt "page17.2"
+msgid "“Yoo-hoooooo!”"
+msgstr "“Yu-huuuuuuu!”"
+
+#: 衛宮邸・3日目-22.ks:211
+msgctxt "page17.3"
+msgid "...Yeah, that's right. Climbing up to a high place makes you feel so grand that you just want to yell at the top of your lungs."
+msgstr "...Evet, doğru. Yüksek bir yere tırmanmak insanı öyle büyük hissettirir ki avazın çıktığı kadar bağırmak istersin."
+
+#: 衛宮邸・3日目-22.ks:212
+msgctxt "page17.4"
+msgid "Isn't that nice, being in up high... by virtue of being so tall..."
+msgstr "Ne güzel, o kadar uzun olduğun için... yüksekte olmak..."
+
+#. ses: EMI0322_SHI_039c4  (Shirou)
+#: 衛宮邸・3日目-22.ks:216
+msgctxt "page18.0"
+msgid "“...Wait, \"yoo-hoo\"...?”"
+msgstr "“...Dur, “yu-hu” mu...?”"
+
+#: 衛宮邸・3日目-22.ks:218
+msgctxt "page18.1"
+msgid "Who would go around yelling \"yoo-hoo\" at my age? Nobody in their right mind, that's for sure."
+msgstr "Benim yaşımda kim “yu-hu” diye bağırarak dolaşır ki? Aklı başında kimse, orası kesin."
+
+#. ses: EMI0322_SHI_039c5  (Shirou)
+#: 衛宮邸・3日目-22.ks:225
+msgctxt "page18.2"
+msgid "“No, this \"yoo-hoo\" is...”"
+msgstr "“Yok, bu “yu-hu”...”"
+
+#. ses: EMI0322_IRI_039c6  (Illya)
+#: 衛宮邸・3日目-22.ks:242
+msgctxt "page19.0"
+msgid "“Yoo-hoooooooo!”[rf]"
+msgstr "“Yu-huuuuuuuu!”[rf]"
+
+#. ses: EMI0322_SHI_039c7  (Shirou)
+#: 衛宮邸・3日目-22.ks:244
+msgctxt "page19.1"
+msgid "“Wha...”"
+msgstr "“Ne...”"
+
+#: 衛宮邸・3日目-22.ks:245
+msgctxt "page19.2"
+msgid "Illya!?"
+msgstr "Illya!?"
+
+#: 衛宮邸・3日目-22.ks:246
+msgctxt "page19.3"
+msgid "Coming from high up, watch out...!"
+msgstr "Yukarılardan geliyor, dikkat...!"
+
+#. ses: EMI0322_IRI_039c8  (Illya)
+#: 衛宮邸・3日目-22.ks:252
+msgctxt "page20.0"
+msgid "“Ooooooooo...”[rf]"
+msgstr "“Ooooooooo...”[rf]"
+
+#: 衛宮邸・3日目-22.ks:255
+msgctxt "page20.1"
+msgid "Flying → falling."
+msgstr "Uçmak → düşmek."
+
+#: 衛宮邸・3日目-22.ks:256
+msgctxt "page20.2"
+msgid "That is an inevitable law of physics, and not even Illya is above it."
+msgstr "Bu kaçınılmaz bir fizik yasasıdır ve Illya bile bunun üstünde değil."
+
+#. ses: EMI0322_IRI_039c9  (Illya)
+#: 衛宮邸・3日目-22.ks:266
+msgctxt "page21.0"
+msgid "“niiiiii...iiiiiiii...”[rf]"
+msgstr "“niiiiii...iiiiiiii...”[rf]"
+
+#. ses: EMI0322_SHI_039ca  (Shirou)
+#: 衛宮邸・3日目-22.ks:268
+msgctxt "page21.1"
+msgid "“! ...gh.”"
+msgstr "“! ...gh.”"
+
+#: 衛宮邸・3日目-22.ks:270
+msgctxt "page21.2"
+msgid "However..."
+msgstr "Ancak..."
+
+#: 衛宮邸・3日目-22.ks:271
+msgctxt "page21.3"
+msgid "Why is it that creatures that cannot fly in the sky always try to do so?"
+msgstr "Gökte uçamayan varlıklar neden hep bunu denemeye kalkar?"
+
+#: 衛宮邸・3日目-22.ks:272
+msgctxt "page21.4"
+msgid "The real reason might be that falling is more fun than flying."
+msgstr "Asıl sebep, düşmenin uçmaktan daha eğlenceli olması olabilir."
+
+#. ses: EMI0322_IRI_039cb  (Illya)
+#: 衛宮邸・3日目-22.ks:283
+msgctxt "page22.0"
+msgid "“iiiiiiiiiiiiiii-chaaaaaaaaaaaaaa...[waitvoice time=3924][shock vmax=10 time=2000 count=45]nnnnnnnnnnnnnnnnn!!!!!!!!!”[rf]"
+msgstr "“iiiiiiiiiiiiiii-chaaaaaaaaaaaaaa...[waitvoice time=3924][shock vmax=10 time=2000 count=45]nnnnnnnnnnnnnnnnn!!!!!!!!!”[rf]"
+
+#. ses: EMI0322_SHI_039cc  (Shirou)
+#: 衛宮邸・3日目-22.ks:297
+msgctxt "page23.0"
+msgid "“I, made it...!”"
+msgstr "“Y-Yetiştim...!”"
+
+#: 衛宮邸・3日目-22.ks:298
+msgctxt "page23.1"
+msgid "She dives, keeping herself in a basic arched stance, and I execute a perfect catch!"
+msgstr "Temel kavisli duruşunu bozmadan dalışa geçiyor, ben de kusursuz bir yakalayış gerçekleştiriyorum!"
+
+#: 衛宮邸・3日目-22.ks:299
+msgctxt "page23.2"
+msgid "But..."
+msgstr "Ama..."
+
+#. ses: EMI0322_SHI_039cd  (Shirou)
+#: 衛宮邸・3日目-22.ks:305
+msgctxt "page23.3"
+msgid "“Ooowaaaaaa[se storage=se079.wav]aa!”"
+msgstr "“Ooovaaaaaa[se storage=se079.wav]aa!”"
+
+#: 衛宮邸・3日目-22.ks:306
+msgctxt "page23.4"
+msgid "I couldn't cancel out[se storage=se075.wav] the[se storage=se079.wav] kinetic energy."
+msgstr "Kinetik enerjiyi [se storage=se075.wav]bir türlü [se storage=se079.wav]sönümleyemedim."
+
+#: 衛宮邸・3日目-22.ks:307
+msgctxt "page23.5"
+msgid "In my rush to protect Illya,[se storage=se205.wav] I end up[se storage=se206.wav] tumbling[se storage=se153.wav] magnificently[se storage=se140.wav] to the ground[line len=3]!"
+msgstr "Illya'yı korumaya çalışırken, [se storage=se205.wav]kendimi [se storage=se206.wav]muhteşem bir şekilde [se storage=se153.wav]yere [se storage=se140.wav]yuvarlanırken buluyorum[line len=3]!"
+
+#. ses: EMI0322_IRI_039ce  (Illya)
+#: 衛宮邸・3日目-22.ks:328
+msgctxt "page24.0"
+msgid "“Ah, are you alright, Shirou?”"
+msgstr "“Ah, iyi misin, Shirou?”"
+
+#. ses: EMI0322_SHI_039cf  (Shirou)
+#: 衛宮邸・3日目-22.ks:330
+msgctxt "page24.1"
+msgid "“Ouch,[se storage=se045.wav] that prank was too much...”"
+msgstr "“Ah, [se storage=se045.wav]bu şaka fazlaydı...”"
+
+#: 衛宮邸・3日目-22.ks:335
+msgctxt "page24.2"
+msgid "Illya seems to be alright."
+msgstr "Illya iyi görünüyor."
+
+#: 衛宮邸・3日目-22.ks:336
+msgctxt "page24.3"
+msgid "Although my now-battered body is another story."
+msgstr "Benim hırpalanmış bedenim ise ayrı mesele."
+
+#. ses: EMI0322_SHI_039d0  (Shirou)
+#: 衛宮邸・3日目-22.ks:342
+msgctxt "page25.0"
+msgid "“Honestly, this place is such a junk heap that it's downright dangerous. If it were to collapse on you, no way you'd get out uninjured.”"
+msgstr "“Cidden, burası o kadar hurda yığını ki resmen tehlikeli. Üstüne bir yıkılsa sağ salim çıkman imkansız.”"
+
+#: 衛宮邸・3日目-22.ks:343
+msgctxt "page25.1"
+msgid "That's why I want to be taller."
+msgstr "İşte bu yüzden daha uzun olmak istiyorum."
+
+#: 衛宮邸・3日目-22.ks:344
+msgctxt "page25.2"
+msgid "I could have caught her easily just now."
+msgstr "Az önce onu kolayca yakalayabilirdim."
+
+#. ses: EMI0322_IRI_039d1  (Illya)
+#: 衛宮邸・3日目-22.ks:349
+msgctxt "page26.0"
+msgid "“Ahaha, you worry too much, Shirou."
+msgstr "“Ahaha, fazla evhamlısın, Shirou."
+
+#. ses: EMI0322_IRI_039d2  (Illya)
+#: 衛宮邸・3日目-22.ks:354
+msgctxt "page26.1"
+msgid "Eh, kyaah...!?”"
+msgstr "Ha, kyaa...!?”"
+
+#. ses: EMI0322_SHI_039d3  (Shirou)
+#: 衛宮邸・3日目-22.ks:358
+msgctxt "page26.2"
+msgid "I stiffen, thinking she may have gotten caught on something."
+msgstr "Bir yere takılmış olabilir diye kaskatı kesiliyorum."
+
+#: 衛宮邸・3日目-22.ks:360
+msgctxt "page26.3"
+msgid "I look back[line len=3]"
+msgstr "Arkama bakıyorum[line len=3]"
+
+#: 衛宮邸・3日目-22.ks:363
+msgctxt "page26.4"
+msgid "The bicycle Rider was pushing has fallen down."
+msgstr "Rider'ın ittiği bisiklet devrilmiş."
+
+#. ses: EMI0322_SHI_039d4  (Shirou)
+#: 衛宮邸・3日目-22.ks:368
+msgctxt "page27.0"
+msgid "Rider has frozen stiff, her arms held out in the air as if still holding the handlebars."
+msgstr "Rider, gidonu hala tutuyormuş gibi kolları havada, donup kalmış."
+
+#. ses: EMI0322_SHI_039d5  (Shirou)
+#: 衛宮邸・3日目-22.ks:370
+msgctxt "page27.1"
+msgid "“...Rider?”"
+msgstr "“...Rider?”"
+
+#: 衛宮邸・3日目-22.ks:374
+msgctxt "page28.0"
+msgid "She hasn't even noticed that the bicycle is down."
+msgstr "Bisikletin devrildiğini fark etmemiş bile."
+
+#: 衛宮邸・3日目-22.ks:376
+msgctxt "page28.1"
+msgid "I look over at her to see what might be wrong, and realize that the pupils of her eyes behind her Mystic Eye-killing glasses aren't focusing."
+msgstr "Neyi var diye bakınca Mistik Göz engelleyici gözlüğünün ardındaki gözbebeklerinin odaklanmadığını fark ediyorum."
+
+#. ses: EMI0322_SHI_039d6  (Shirou)
+#: 衛宮邸・3日目-22.ks:380
+msgctxt "page29.0"
+msgid "“Rider, are you okay?”"
+msgstr "“Rider, iyi misin?”"
+
+#. ses: EMI0322_RAD_039d7  (Rider)
+#: 衛宮邸・3日目-22.ks:384
+msgctxt "page29.1"
+msgid "“Yes, Elder Sister!”"
+msgstr "“Evet, Abla!”"
+
+#: 衛宮邸・3日目-22.ks:389
+msgctxt "page29.2"
+msgid "........................[wait canskip=0 time=800]So I was her elder sister."
+msgstr "........................[wait canskip=0 time=800]Demek onun ablasıymışım."
+
+#: 衛宮邸・3日目-22.ks:395
+msgctxt "page30.0"
+msgid "Come to think of it, every time Rider's with me, she is always considerate, stepping aside and acting with particular respect."
+msgstr "Düşününce, Rider benimleyken hep saygılıdır, kenara çekilir, bilhassa hürmetli davranır."
+
+#: 衛宮邸・3日目-22.ks:396
+msgctxt "page30.1"
+msgid "Honestly, I don't mind her reserved demeanor, but I had been struggling to find the words to describe that kind of distance between us[line len=3]I see, so I was her elder sister."
+msgstr "Doğrusu, o çekingen tavrına bir itirazım yok, ama aramızdaki o mesafeyi tarif edecek söz bulmakta zorlanıyordum[line len=3]anladım, demek ablasıymışım."
+
+#: 衛宮邸・3日目-22.ks:398
+msgctxt "page30.2"
+msgid "[large]Like hell I am.[rf]"
+msgstr "[large]Yok artık.[rf]"
+
+#. ses: EMI0322_RAD_039d8  (Rider)
+#: 衛宮邸・3日目-22.ks:406
+msgctxt "page31.0"
+msgid "“N...[waitvoice time=1580] No, it is...[waitvoice time=2730][chgfg textoff=0 time=300 storage=ライダー私服01e(遠)] nothing,[waitvoice time=4003][chgfg textoff=0 time=300 storage=ライダー私服04f(遠)] Shirou."
+msgstr "“Ş...[waitvoice time=1580] Hayır,[waitvoice time=2730][chgfg textoff=0 time=300 storage=ライダー私服01e(遠)] bir şey yok,[waitvoice time=4003][chgfg textoff=0 time=300 storage=ライダー私服04f(遠)] Shirou."
+
+#. ses: EMI0322_RAD_039d9  (Rider)
+#: 衛宮邸・3日目-22.ks:408
+msgctxt "page31.1"
+msgid "Please pretend that did not happen.”"
+msgstr "Lütfen olmamış gibi davranın.”"
+
+#: 衛宮邸・3日目-22.ks:410
+msgctxt "page31.2"
+msgid "Rider looks around awkwardly."
+msgstr "Rider mahcup mahcup etrafına bakınıyor."
+
+#: 衛宮邸・3日目-22.ks:411
+msgctxt "page31.3"
+msgid "She's behaving really suspiciously."
+msgstr "Cidden çok şüpheli davranıyor."
+
+#. ses: EMI0322_RAD_039da  (Rider)
+#: 衛宮邸・3日目-22.ks:417
+msgctxt "page32.0"
+msgid "“O-Oh right, I wanted to ask you to have a look at the bike. It is not functioning properly."
+msgstr "“H-Ha, doğru ya, bisiklete bir bakmanızı rica edecektim. Düzgün çalışmıyor."
+
+#. ses: EMI0322_RAD_039db  (Rider)
+#: 衛宮邸・3日目-22.ks:420
+msgctxt "page32.1"
+msgid "Something is loose somewhere. Even when I just press on it with my hand, it feels unsteady."
+msgstr "Bir yerinde bir şey gevşemiş. Elimle bastırdığımda bile sallantılı geliyor."
+
+#. ses: EMI0322_RAD_039dc  (Rider)
+#: 衛宮邸・3日目-22.ks:423
+msgctxt "page32.2"
+msgid "It may be because I have been treating it as roughly as I like up until now. Nevertheless, I would like to request your help in repairing it, if possible.”"
+msgstr "Belki de şimdiye kadar istediğim gibi hoyratça kullandığım içindir. Yine de, mümkünse tamirinde yardımınızı rica ederim.”"
+
+#. ses: EMI0322_SHI_039dd  (Shirou)
+#: 衛宮邸・3日目-22.ks:429
+msgctxt "page33.0"
+msgid "“Yeah, I heard you mention that just a bit ago."
+msgstr "“Evet, az önce bahsettiğini duydum."
+
+#. ses: EMI0322_SHI_039de  (Shirou)
+#: 衛宮邸・3日目-22.ks:431
+msgctxt "page33.1"
+msgid "And that's actually not a bike, but a Cat Thrill Tower that every feline loves."
+msgstr "Hem o aslında bisiklet değil, her kedinin bayıldığı bir Kedi Macera Kulesi."
+
+#. ses: EMI0322_SHI_039df  (Shirou)
+#: 衛宮邸・3日目-22.ks:433
+msgctxt "page33.2"
+msgid "A multi-purpose jungle gym in which cats can climb, sharpen their claws and take care of their business. Fuji-nee picked it up from somewhere and stuck it in this storeroom.”"
+msgstr "Kedilerin tırmanabileceği, tırnaklarını bileyebileceği ve tuvaletini yapabileceği çok amaçlı bir oyun parkuru. Fuji-nee bir yerden bulup bu depoya tıkmış.”"
+
+#. ses: EMI0322_RAD_039e0  (Rider)
+#: 衛宮邸・3日目-22.ks:440
+msgctxt "page34.0"
+msgid "The bike is still down there."
+msgstr "Bisiklet hala yerde yatıyor."
+
+#. ses: EMI0322_IRI_039e1  (Illya)
+#: 衛宮邸・3日目-22.ks:452
+msgctxt "page35.0"
+msgid "“YaaaaahaaAAAAAAA!”[rf]"
+msgstr "“YaaaaahaaAAAAAAA!”[rf]"
+
+#. ses: EMI0322_SHI_039e2  (Shirou)
+#: 衛宮邸・3日目-22.ks:456
+msgctxt "page35.1"
+msgid "“Wha...!?”"
+msgstr "“Ne...!?”"
+
+#: 衛宮邸・3日目-22.ks:457
+msgctxt "page35.2"
+msgid "As if to break through the awkward silence, the white one dives again."
+msgstr "Tuhaf sessizliği yarmak istercesine beyazlı olan yine dalışa geçiyor."
+
+#: 衛宮邸・3日目-22.ks:458
+msgctxt "page35.3"
+msgid "Aah, I can't take my eyes off this little Berserker for an instant!!"
+msgstr "Aah, bu küçük Berserker'dan gözümü bir an bile ayıramıyorum!!"
+
+#: 衛宮邸・3日目-22.ks:459
+msgctxt "page35.4"
+msgid "This time the comet is heading straight for Rider!"
+msgstr "Bu sefer kuyruklu yıldız dosdoğru Rider'a gidiyor!"
+
+#. ses: EMI0322_SHI_039e3  (Shirou)
+#: 衛宮邸・3日目-22.ks:465
+msgctxt "page36.0"
+msgid "“Rider, please!”[rf]"
+msgstr "“Rider, lütfen!”[rf]"
+
+#. ses: EMI0322_RAD_039e4  (Rider)
+#: 衛宮邸・3日目-22.ks:468
+msgctxt "page36.1"
+msgid "“Eeh, aah, yes![waitvoice time=1981][movefg textoff=0 opacity=0 time=300 pos=c accel=3 storage=ライダー私服02b(遠)] ..............[waitvoice time=2671][small]eiigh!?”[rf]"
+msgstr "“Eee, aa, evet![waitvoice time=1981][movefg textoff=0 opacity=0 time=300 pos=c accel=3 storage=ライダー私服02b(遠)] ..............[waitvoice time=2671][small]iiyy!?”[rf]"
+
+#: 衛宮邸・3日目-22.ks:469
+msgctxt "page36.2"
+msgid "She'll be fine[line len=3]"
+msgstr "Bir şeyi olmaz[line len=3]"
+
+#: 衛宮邸・3日目-22.ks:470
+msgctxt "page36.3"
+msgid "With her tall stature and supernatural strength, she can catch Illya easily!"
+msgstr "O uzun boyu ve doğaüstü gücüyle Illya'yı kolayca yakalar!"
+
+#: 衛宮邸・3日目-22.ks:476
+msgctxt "page37.0"
+msgid "How nice it is to be tall."
+msgstr "Uzun boylu olmak ne güzel."
+
+#: 衛宮邸・3日目-22.ks:477
+msgctxt "page37.1"
+msgid "Look, she doesn't even flinch after catching Illya."
+msgstr "Bak, Illya'yı yakaladıktan sonra kılı bile kıpırdamıyor."
+
+#: 衛宮邸・3日目-22.ks:478
+msgctxt "page37.2"
+msgid "She doesn't flinch, but..."
+msgstr "Kılı kıpırdamıyor ama..."
+
+#. ses: EMI0322_SHI_039e5  (Shirou)
+#: 衛宮邸・3日目-22.ks:485
+msgctxt "page37.3"
+msgid "“Why?”"
+msgstr "“Neden?”"
+
+#: 衛宮邸・3日目-22.ks:490
+msgctxt "page37.4"
+msgid "Dumbstruck, Rider has turned into a statue."
+msgstr "Dili tutulan Rider heykele dönmüş."
+
+#. ses: EMI0322_RAD_039e6  (Rider)
+#: 衛宮邸・3日目-22.ks:510
+msgctxt "page38.0"
+msgid "“[line len=3]Ya, [waitvoice time=2437][se storage=se045.wav]Hie[small]ee[rf]...!”"
+msgstr "“[line len=3]Ya, [waitvoice time=2437][se storage=se045.wav]Hi[small]ii[rf]...!”"
+
+#. ses: EMI0322_SHI_039e7  (Shirou)
+#: 衛宮邸・3日目-22.ks:512
+msgctxt "page38.1"
+msgid "“R-Rider!?”"
+msgstr "“R-Rider!?”"
+
+#. ses: EMI0322_IRI_039e8  (Illya)
+#: 衛宮邸・3日目-22.ks:521
+msgctxt "page38.2"
+msgid "“Wow! Rider is actually scared, ahahahaaaa!”"
+msgstr "“Vay! Rider cidden korkuyor, ahahahaaaa!”"
+
+#. ses: EMI0322_RAD_039e9  (Rider)
+#: 衛宮邸・3日目-22.ks:544
+msgctxt "page38.3"
+msgid "“Kya,[waitvoice time=1098][wm canskip=0][stoplquake][chgfg textoff=0 time=300 storage=イリヤ06d(遠) last=イリヤ05d(遠)] kyaaaa!”[rf]"
+msgstr "“Kya,[waitvoice time=1098][wm canskip=0][stoplquake][chgfg textoff=0 time=300 storage=イリヤ06d(遠) last=イリヤ05d(遠)] kyaaaa!”[rf]"
+
+#: 衛宮邸・3日目-22.ks:550
+msgctxt "page39.0"
+msgid "Rider, of all people, is shrieking in terror."
+msgstr "Herkes bir yana, Rider dehşet içinde çığlık atıyor."
+
+#: 衛宮邸・3日目-22.ks:551
+msgctxt "page39.1"
+msgid "All the while attempting to shake off Illya, who is clinging onto her. There are some serious psychological issues at play here, no doubt."
+msgstr "Bir yandan da üstüne yapışan Illya'yı silkip atmaya çalışıyor. Burada ciddi psikolojik meseleler söz konusu, hiç şüphesiz."
+
+#. ses: EMI0322_RAD_039ea  (Rider)
+#: 衛宮邸・3日目-22.ks:559
+msgctxt "page40.0"
+msgid "“Ah, ah, aah...! [waitvoice time=2988][chgfg opacity=0 textoff=0 time=100 storage=イリヤ07b(近)]No! Shirou, please hurry up and get her off of me!”"
+msgstr "“Ah, ah, aah...! [waitvoice time=2988][chgfg opacity=0 textoff=0 time=100 storage=イリヤ07b(近)]Hayır! Shirou, lütfen çabuk olun da şunu üstümden alın!”"
+
+#. ses: EMI0322_IRI_039eb  (Illya)
+#: 衛宮邸・3日目-22.ks:566
+msgctxt "page40.1"
+msgid "“You're so rude. Treating a Fräulein like a caterpillar. Because you said that,[waitvoice time=5798][chgfg textoff=0 time=300 storage=イリヤ03b(近)] I will do this to you!”"
+msgstr "“Ne kadar kabasın. Bir Fräulein'a tırtıl muamelesi yapıyorsun. Madem öyle dedin,[waitvoice time=5798][chgfg textoff=0 time=300 storage=イリヤ03b(近)] sana bunu yapacağım!”"
+
+#: 衛宮邸・3日目-22.ks:577
+msgctxt "page40.2"
+msgid "Hugging her neck, Illya rubs her cheek against Rider's face."
+msgstr "Boynuna sarılan Illya yanağını Rider'ın yüzüne sürtüyor."
+
+#. ses: EMI0322_RAD_039ec  (Rider)
+#: 衛宮邸・3日目-22.ks:588
+msgctxt "page41.0"
+msgid "“KyaaaaAAAAAAAAA!”"
+msgstr "“KyaaaaAAAAAAAAA!”"
+
+#. ses: EMI0322_SHI_039ed  (Shirou)
+#: 衛宮邸・3日目-22.ks:591
+msgctxt "page41.1"
+msgid "What a strange reaction."
+msgstr "Ne tuhaf bir tepki."
+
+#: 衛宮邸・3日目-22.ks:592
+msgctxt "page41.2"
+msgid "Don't tell me there are secrets to Rider which we are not yet aware of...?"
+msgstr "Yoksa Rider'ın henüz haberimiz olmayan sırları mı var...?"
+
+#: 衛宮邸・3日目-22.ks:601
+msgctxt "page42.0"
+msgid "There are indeed."
+msgstr "Gerçekten de var."
+
+#: 衛宮邸・3日目-22.ks:603
+msgctxt "page42.1"
+msgid "Now, let us tell the tale of a distant, foreign country."
+msgstr "Şimdi uzak, yabancı bir ülkenin masalını anlatalım."
+
+#: 衛宮邸・3日目-22.ks:604
+msgctxt "page42.2"
+msgid "It is a dark tale, tainted with fresh blood."
+msgstr "Taze kana bulanmış karanlık bir masal."
+
+#: 衛宮邸・3日目-22.ks:605
+msgctxt "page42.3"
+msgid "The story of a female monster the mere mention of which makes one tremble in fear, the legend of Medusa."
+msgstr "Adının anılması bile insanı korkudan titreten dişi bir canavarın hikayesi, Medusa efsanesi."
+
+#: 衛宮邸・3日目-22.ks:621
+msgctxt "page43.0"
+msgid "It takes place in a foreign land known as the Shapeless Isle."
+msgstr "Şekilsiz Ada diye bilinen yabancı bir diyarda geçer."
+
+#: 衛宮邸・3日目-22.ks:622
+msgctxt "page43.1"
+msgid "A faraway island that lies beyond the Okeanos, known to no one but the three gray witches, the Graeae."
+msgstr "Okeanos'un ötesinde, üç gri cadıdan, Graiai'den başka kimsenin bilmediği uzak bir ada."
+
+#: 衛宮邸・3日目-22.ks:623
+msgctxt "page43.2"
+msgid "It is said that a fallen goddess that transformed into the terrible Gorgon lived there."
+msgstr "Söylenir ki korkunç Gorgon'a dönüşen düşmüş bir tanrıça orada yaşarmış."
+
+#: 衛宮邸・3日目-22.ks:628
+msgctxt "page44.0"
+msgid "Many warriors reached this temple, shrouded in mystery."
+msgstr "Nice savaşçı, esrarla örtülü bu tapınağa ulaştı."
+
+#: 衛宮邸・3日目-22.ks:631
+msgctxt "page44.1"
+msgid "Some went to confirm the legend of the Gorgon..."
+msgstr "Kimi Gorgon efsanesini doğrulamaya gitti..."
+
+#: 衛宮邸・3日目-22.ks:632
+msgctxt "page44.2"
+msgid "Others went to claim the glory of slaying the Gorgon..."
+msgstr "Kimi Gorgon'u öldürmenin şanını kazanmaya gitti..."
+
+#: 衛宮邸・3日目-22.ks:633
+msgctxt "page44.3"
+msgid "Some were dispatched to the island with an oracle's dazzling prophecy..."
+msgstr "Kimi bir kehanetin göz kamaştıran sözüyle adaya gönderildi..."
+
+#: 衛宮邸・3日目-22.ks:634
+msgctxt "page44.4"
+msgid "Yet others equipped themselves with swords, spears, bows and arrows and traveled there with nary a word spoken to anyone else."
+msgstr "Kimiyse kılıçlar, mızraklar, yaylar ve oklar kuşanıp kimseye tek söz etmeden oraya yola çıktı."
+
+#: 衛宮邸・3日目-22.ks:640
+msgctxt "page45.0"
+msgid "Yet none of them still breathe."
+msgstr "Ama hiçbiri hala nefes almıyor."
+
+#: 衛宮邸・3日目-22.ks:641
+msgctxt "page45.1"
+msgid "Not a single one escaped the island alive."
+msgstr "Tek biri bile adadan sağ kurtulamadı."
+
+#: 衛宮邸・3日目-22.ks:643
+msgctxt "page45.2"
+msgid "They did not die and return to the earth, either."
+msgstr "Ölüp toprağa da dönmediler."
+
+#: 衛宮邸・3日目-22.ks:644
+msgctxt "page45.3"
+msgid "Turned into stone alive, their lives simply ended there."
+msgstr "Diri diri taşa dönüşüp ömürleri orada öylece son buldu."
+
+#: 衛宮邸・3日目-22.ks:654
+msgctxt "page46.0"
+msgid "The owner of Cybele, the Mystic Eyes of Petrification, walks through the temple."
+msgstr "Kibele'nin, yani Taşlaştıran Mistik Gözlerin sahibi tapınakta dolaşıyor."
+
+#: 衛宮邸・3日目-22.ks:655
+msgctxt "page46.1"
+msgid "Her hair is like silk of the Far East, and her skin is white like freshly fallen snow."
+msgstr "Saçları Uzak Doğu ipeği gibi, teni yeni yağmış kar gibi beyaz."
+
+#: 衛宮邸・3日目-22.ks:656
+msgctxt "page46.2"
+msgid "And yet, she is drier than the desert of Nubia, and more vicious than a sandstorm."
+msgstr "Ama yine de Nubia çölünden daha kurak, bir kum fırtınasından daha zalim."
+
+#: 衛宮邸・3日目-22.ks:661
+msgctxt "page47.0"
+msgid "She gazes at the stone statues of the petrified heroes, taking special notice of one of them."
+msgstr "Taşa dönmüş kahramanların heykellerine bakıyor, içlerinden birine özel bir dikkatle."
+
+#: 衛宮邸・3日目-22.ks:662
+msgctxt "page47.1"
+msgid "The statue of a huge man carrying a spear."
+msgstr "Elinde mızrak taşıyan dev bir adamın heykeli."
+
+#: 衛宮邸・3日目-22.ks:663
+msgctxt "page47.2"
+msgid "His bulging sinews remind her of the great physical strength he had while he was still alive."
+msgstr "Şişkin kas lifleri, adamın hayattayken sahip olduğu büyük beden gücünü hatırlatıyor."
+
+#: 衛宮邸・3日目-22.ks:669
+msgctxt "page47.3"
+msgid "As the temple's queen looks over the stone figure, her lips curve slightly[line len=3]"
+msgstr "Tapınağın kraliçesi taş heykeli incelerken dudakları hafifçe kıvrılıyor[line len=3]"
+
+#: 衛宮邸・3日目-22.ks:673
+msgctxt "page47.4"
+msgid "She raises her strange-looking dagger overhead in front of the pitiful man."
+msgstr "Zavallı adamın önünde tuhaf görünümlü hançerini başının üstüne kaldırıyor."
+
+#: 衛宮邸・3日目-22.ks:680
+msgctxt "page48.0"
+msgid "Pulling the chain, attached to the double-edged dagger now sticking out from the statue, she wraps it around another statue."
+msgstr "Heykele saplanmış iki ağızlı hançere bağlı zinciri çekip başka bir heykelin etrafına doluyor."
+
+#: 衛宮邸・3日目-22.ks:681
+msgctxt "page48.1"
+msgid "Standing in front of the chain now stretched between the two figures, she bends down to the basket at her feet[line len=3]"
+msgstr "İki figür arasında gerilen zincirin önünde durup ayaklarının dibindeki sepete eğiliyor[line len=3]"
+
+#: 衛宮邸・3日目-22.ks:690
+msgctxt "page48.2"
+msgid "And picks up a heap of laundry."
+msgstr "Ve bir yığın çamaşır alıyor."
+
+#. ses: EMI0322_RAD_039ee  (Rider)
+#: 衛宮邸・3日目-22.ks:700
+msgctxt "page49.0"
+msgid "“Ah... How cute... This is so nice.”"
+msgstr "“Ah... Ne şirin... Bu çok güzel.”"
+
+#: 衛宮邸・3日目-22.ks:702
+msgctxt "page49.1"
+msgid "In the basket are a multitude of clothes made from expensive silk and linen, decorated with laces and ribbons."
+msgstr "Sepette pahalı ipek ve ketenden yapılmış, dantel ve kurdelelerle süslenmiş bir sürü giysi var."
+
+#: 衛宮邸・3日目-22.ks:703
+msgctxt "page49.2"
+msgid "She washes them all diligently, rinsing in the river and then hanging them up on the chains, one by one."
+msgstr "Hepsini özenle yıkıyor, ırmakta duruluyor, sonra birer birer zincirlere asıyor."
+
+#: 衛宮邸・3日目-22.ks:709
+msgctxt "page50.0"
+msgid "Stoically, she labors on."
+msgstr "Metanetle çalışmaya devam ediyor."
+
+#: 衛宮邸・3日目-22.ks:710
+msgctxt "page50.1"
+msgid "The moment it falls into her hands, a spear turns into a clothesline, a sword into a hanger, and a helmet into a shoe-drying rack."
+msgstr "Eline düştüğü anda mızrak çamaşır ipine, kılıç askıya, miğfer de ayakkabı kurutma rafına dönüşüyor."
+
+#: 衛宮邸・3日目-22.ks:715
+msgctxt "page51.0"
+msgid "Thus having finished [se volume=70 storage=se140.wav]hanging up the laundry, she notices a single statue casting a shadow on the clothes, and proceeds to kick it down."
+msgstr "Böylece çamaşırları [se volume=70 storage=se140.wav]asmayı bitirince bir heykelin giysilerin üstüne gölge düşürdüğünü fark edip onu tekmeleyip deviriyor."
+
+#: 衛宮邸・3日目-22.ks:720
+msgctxt "page51.1"
+msgid "Her work is finally completed."
+msgstr "İşi nihayet tamamlandı."
+
+#: 衛宮邸・3日目-22.ks:721
+msgctxt "page51.2"
+msgid "The owner of the Mystic Eyes looks at the statues scattered throughout the temple,"
+msgstr "Mistik Gözlerin sahibi tapınağın dört bir yanına dağılmış heykellere bakıyor,"
+
+#. ses: EMI0322_RAD_039ef  (Rider)
+#: 衛宮邸・3日目-22.ks:724
+msgctxt "page51.3"
+msgid "“[line len=3]Phew. It sure would be nice if no one came today.”"
+msgstr "“[line len=3]Oh be. Bugün kimse gelmese ne güzel olurdu.”"
+
+#: 衛宮邸・3日目-22.ks:726
+msgctxt "page51.4"
+msgid "She sighs listlessly."
+msgstr "Bitkin bitkin iç çekiyor."
+
+#. ses: EMI0322_RAD_039f0  (Rider)
+#: 衛宮邸・3日目-22.ks:730
+msgctxt "page52.0"
+msgid "“Now then. Time to rest.”"
+msgstr "“Neyse. Dinlenme vakti.”"
+
+#: 衛宮邸・3日目-22.ks:732
+msgctxt "page52.1"
+msgid "She sits down on the statue of a man trying to crawl away to escape."
+msgstr "Kaçmak için sürünerek uzaklaşmaya çalışan bir adamın heykelinin üstüne oturuyor."
+
+#: 衛宮邸・3日目-22.ks:734
+msgctxt "page52.2"
+msgid "Under the pleasantly warm sunlight, a dry wind breezes through her hair and the laundry."
+msgstr "Tatlı tatlı ısıtan güneşin altında kuru bir rüzgar saçlarının ve çamaşırların arasından esiyor."
+
+#. ses: EMI0322_RAD_039f1  (Rider)
+#: 衛宮邸・3日目-22.ks:742
+msgctxt "page53.0"
+msgid "“That was quite a load that got piled up. It is good that the weather has finally gotten nice.”"
+msgstr "“Epey çamaşır birikmişti. Havanın nihayet güzelleşmesi iyi oldu.”"
+
+#: 衛宮邸・3日目-22.ks:744
+msgctxt "page53.1"
+msgid "Bathed by the rays of sunlight, she gazes at the sun absentmindedly."
+msgstr "Güneş ışınlarında yıkanırken dalgın dalgın güneşe bakıyor."
+
+#: 衛宮邸・3日目-22.ks:745
+msgctxt "page53.2"
+msgid "Right now, she is neither a goddess worshiped by many, nor a monster which shakes the earth, but a young woman enjoying the tranquility."
+msgstr "Şu an ne çokların taptığı bir tanrıça ne de yeri sarsan bir canavar; sadece huzurun tadını çıkaran genç bir kadın."
+
+#. ses: EMI0322_EUR_039f2  (Euryale)
+#: 衛宮邸・3日目-22.ks:751
+msgctxt "page54.0"
+msgid "“Found you, Medusa...!”"
+msgstr "“Seni buldum, Medusa...!”"
+
+#. ses: EMI0322_RAD_039f3  (Rider)
+#: 衛宮邸・3日目-22.ks:757
+msgctxt "page54.1"
+msgid "Suddenly, a voice filled with anger echoes in the temple."
+msgstr "Birden öfke dolu bir ses tapınakta yankılanıyor."
+
+#: 衛宮邸・3日目-22.ks:759
+msgctxt "page54.2"
+msgid "[line len=3]Not that this is a rare occurrence on this island."
+msgstr "[line len=3]Gerçi bu adada nadir bir olay değil."
+
+#: 衛宮邸・3日目-22.ks:761
+msgctxt "page54.3"
+msgid "Seeking the glory of exterminating the snake-witch, many people come day and night to kill her."
+msgstr "Yılan cadıyı yok etmenin şanını arayan pek çok kişi gece gündüz onu öldürmeye gelir."
+
+#: 衛宮邸・3日目-22.ks:762
+msgctxt "page54.4"
+msgid "As a result, it seems that there will be one more clothes hanger to join this cemetery of bizarre stone statues..."
+msgstr "Sonuç olarak bu tuhaf taş heykel mezarlığına bir askılık daha katılacak gibi görünüyor..."
+
+#. ses: EMI0322_RAD_039f4  (Rider)
+#: 衛宮邸・3日目-22.ks:770
+msgctxt "page55.0"
+msgid "“Ah, ah, ah, ah[line len=3]”"
+msgstr "“Ah, ah, ah, ah[line len=3]”"
+
+#: 衛宮邸・3日目-22.ks:772
+msgctxt "page55.1"
+msgid "[line len=3]However..."
+msgstr "[line len=3]Ne var ki..."
+
+#: 衛宮邸・3日目-22.ks:773
+msgctxt "page55.2"
+msgid "The owner of the Mystic Eyes, who was supposed to smack her lips at her new sacrifice, cowers as if meeting the end of the world."
+msgstr "Yeni kurbanı karşısında dudaklarını yalaması gereken Mistik Gözlerin sahibi, dünyanın sonuyla karşılaşmış gibi siniyor."
+
+#. ses: EMI0322_EUR_039f5  (Euryale)
+#: 衛宮邸・3日目-22.ks:783
+msgctxt "page56.0"
+msgid "“I can't believe it... Why...? Why!?”"
+msgstr "“İnanamıyorum... Neden...? Neden!?”"
+
+#: 衛宮邸・3日目-22.ks:785
+msgctxt "page56.1"
+msgid "Appearing on the top of the stairs overlooking the forest of stone statues,"
+msgstr "Taş heykel ormanına tepeden bakan merdivenlerin başında beliren,"
+
+#: 衛宮邸・3日目-22.ks:798
+msgctxt "page56.2"
+msgid "[line len=3]is only a single girl in a dazzling outfit."
+msgstr "[line len=3]yalnızca göz alıcı bir kıyafet içinde tek bir kız."
+
+#. ses: EMI0322_EUR_039f6  (Euryale)
+#: 衛宮邸・3日目-22.ks:815
+msgctxt "page57.0"
+msgid "“You... What have you done!?”"
+msgstr "“Sen... Ne yaptın sen!?”"
+
+#. ses: EMI0322_RAD_039f7  (Rider)
+#: 衛宮邸・3日目-22.ks:818
+msgctxt "page57.1"
+msgid "“But...”"
+msgstr "“Ama...”"
+
+#. ses: EMI0322_EUR_039f8  (Euryale)
+#: 衛宮邸・3日目-22.ks:824
+msgctxt "page57.2"
+msgid "“Didn't I tell you not to use that rusty, smelly chain to dry the laundry!?”"
+msgstr "“Sana çamaşır kurutmak için o paslı, leş kokulu zinciri kullanma demedim mi!?”"
+
+#. ses: EMI0322_RAD_039f9  (Rider)
+#: 衛宮邸・3日目-22.ks:831
+msgctxt "page58.0"
+msgid "“P... Please forgive me, Elder Sister. Um, since it was convenient, I...”"
+msgstr "“L... Lütfen affet, Abla. Şey, kullanışlı olduğu için ben...”"
+
+#. ses: EMI0322_EUR_039fa  (Euryale)
+#: 衛宮邸・3日目-22.ks:834
+msgctxt "page58.1"
+msgid "“Be quiet. Ahhh, my nice clothes have uneven chain marks on them! They're ruined!"
+msgstr "“Sus. Ahhh, güzelim giysilerimin üstünde eğri büğrü zincir izleri var! Mahvolmuşlar!"
+
+#. ses: EMI0322_EUR_039fb  (Euryale)
+#: 衛宮邸・3日目-22.ks:836
+msgctxt "page58.2"
+msgid "You scrub them with those gorilla arms of yours and end up removing not only the dirt, but also all of their divinity...[waitvoice time=7027][chgfg time=300 storage=ゴルゴン次女01d(中)] Look here, the garments adorning my body are in no way similar to the crude rags you wear! Just because you're built like a behemoth doesn't mean you have to mess up everywhere you possibly can!”"
+msgstr "O goril kollarınla bir ovalıyorsun, kiri çıkarmakla kalmayıp ilahiliklerini de sıyırıyorsun...[waitvoice time=7027][chgfg time=300 storage=ゴルゴン次女01d(中)] Bana bak, bedenimi süsleyen giysiler senin giydiğin kaba paçavralara hiç benzemez! Sırf dev gibi yapılısın diye her fırsatta her şeyi berbat etmen gerekmiyor!”"
+
+#. ses: EMI0322_RAD_039fc  (Rider)
+#: 衛宮邸・3日目-22.ks:842
+msgctxt "page59.0"
+msgid "“Yes... I am deeply sorry.”"
+msgstr "“Evet... Çok özür dilerim.”"
+
+#. ses: EMI0322_EUR_039fd  (Euryale)
+#: 衛宮邸・3日目-22.ks:845
+msgctxt "page59.1"
+msgid "“And my [waitvoice time=1332][se storage=se054 nowait=1][shock vmax=20 time=300 count=-3]shoes![waitvoice time=2749] Why on Earth would you put them on such an ugly man's face? This was my favorite pair, and now they're going to be too gross to even put on."
+msgstr "“Bir de [waitvoice time=1332][se storage=se054 nowait=1][shock vmax=20 time=300 count=-3]ayakkabılarım![waitvoice time=2749] Allah aşkına onları neden öyle çirkin bir adamın suratının üstüne koyuyorsun? En sevdiğim çiftti, artık giyemeyeceğim kadar iğrenç olacaklar."
+
+#. ses: EMI0322_EUR_039fe  (Euryale)
+#: 衛宮邸・3日目-22.ks:848
+msgctxt "page59.2"
+msgid "I understand a huge body being a bit slow on the uptake, but it looks like you have no grace nor any sense of beauty either.”"
+msgstr "Koca bir bedenin biraz ağır kavramasını anlarım ama sende ne zarafet ne de en ufak bir güzellik duygusu var.”"
+
+#. ses: EMI0322_RAD_039ff  (Rider)
+#: 衛宮邸・3日目-22.ks:850
+msgctxt "page59.3"
+msgid "“Yes... You are absolutely right.”"
+msgstr "“Evet... Kesinlikle haklısın.”"
+
+#. ses: EMI0322_EUR_03a00  (Euryale)
+#: 衛宮邸・3日目-22.ks:866
+msgctxt "page60.0"
+msgid "“Kyaa! Those clothes cannot be dried under direct sunlight!"
+msgstr "“Kyaa! Bu giysiler doğrudan güneş altında kurutulamaz!"
+
+#. ses: EMI0322_EUR_03a01  (Euryale)
+#: 衛宮邸・3日目-22.ks:868
+msgctxt "page60.1"
+msgid "Ahhh, the colors are all faded... Arrgh, not only can you not wash clothes properly, you've spoiled them all!"
+msgstr "Ahhh, renkler hep solmuş... Arrgh, çamaşır yıkamayı beceremediğin gibi hepsini de mahvetmişsin!"
+
+#. ses: EMI0322_EUR_03a02  (Euryale)
+#: 衛宮邸・3日目-22.ks:871
+msgctxt "page60.2"
+msgid "I can't believe it, are you the worst jinx ever!?[waitvoice time=4508][wm canskip=0][move textoff=0 time=100 path=(467,178,255)(467,166,255) storage=ゴルゴン次女01c(遠) accel=0] Or are you the just best good-for-nothing!?"
+msgstr "İnanamıyorum, sen dünyanın en uğursuzu musun!?[waitvoice time=4508][wm canskip=0][move textoff=0 time=100 path=(467,178,255)(467,166,255) storage=ゴルゴン次女01c(遠) accel=0] Yoksa sadece en işe yaramazı mısın!?"
+
+#. ses: EMI0322_EUR_03a03  (Euryale)
+#: 衛宮邸・3日目-22.ks:873
+msgctxt "page60.3"
+msgid "Well!? Answer me, Meduseless!”"
+msgstr "Eee!? Cevap ver, Medu-beceriksiz!”"
+
+#. ses: EMI0322_RAD_03a04  (Rider)
+#: 衛宮邸・3日目-22.ks:876
+msgctxt "page60.4"
+msgid "“T-That, um... Sister, I will be careful next time[line len=3]”"
+msgstr "“Ş-Şey... Abla, bir dahaki sefere dikkatli olacağım[line len=3]”"
+
+#. ses: EMI0322_EUR_03a05  (Euryale)
+#: 衛宮邸・3日目-22.ks:890
+msgctxt "page61.0"
+msgid "“[waitvoice time=200][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0]You[waitvoice time=550][wm canskip=0][wait canskip=0 time=70][waitvoice time=800][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0] sti[wm canskip=0][waitvoice time=1050][wait canskip=0 time=70][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0]ll[waitvoice time=1200][wm canskip=0][wait canskip=0 time=70][waitvoice time=1400][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0] do[wm canskip=0][waitvoice time=1550][wait canskip=0 time=70][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0]-n't[waitvoice time=1700][wm canskip=0][wait canskip=0 time=70][waitvoice time=1850][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0] ge[wm canskip=0][waitvoice time=2100][wait canskip=0 time=70][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0]-t[wm canskip=0][wait canskip=0 time=70][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0] i[wm canskip=0][wait canskip=0 time=70][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0]-t,[wm canskip=0][wait canskip=0 time=70][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0] do you...!?[rf]"
+msgstr "“[waitvoice time=200][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0]Sen[waitvoice time=550][wm canskip=0][wait canskip=0 time=70][waitvoice time=800][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0] ha[wm canskip=0][waitvoice time=1050][wait canskip=0 time=70][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0]la[waitvoice time=1200][wm canskip=0][wait canskip=0 time=70][waitvoice time=1400][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0] an[wm canskip=0][waitvoice time=1550][wait canskip=0 time=70][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0]-la[waitvoice time=1700][wm canskip=0][wait canskip=0 time=70][waitvoice time=1850][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0]-mı[wm canskip=0][waitvoice time=2100][wait canskip=0 time=70][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0]-yor[wm canskip=0][wait canskip=0 time=70][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0] mu[wm canskip=0][wait canskip=0 time=70][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0]-sun,[wm canskip=0][wait canskip=0 time=70][move textoff=0 time=100 path=(437,133,255)(437,117,255) storage=ゴルゴン次女01d(近) accel=0] ha sen...!?[rf]"
+
+#. ses: EMI0322_EUR_03a06  (Euryale)
+#: 衛宮邸・3日目-22.ks:893
+msgctxt "page61.1"
+msgid "There won't be a next time for you![waitvoice time=3248][chgfg textoff=0 time=300 storage=ゴルゴン次女01e(近)] Aarghh, for gods' sake! What am I supposed to wear tomorrow!?[waitvoice time=8539][chgfg time=200 index=3000 textoff=0 storage=ゴルゴン次女01d(近)] Are you telling me to dress as naked and shamelessly as you!?”"
+msgstr "Senin için bir dahaki sefer yok![waitvoice time=3248][chgfg textoff=0 time=300 storage=ゴルゴン次女01e(近)] Aarghh, tanrılar aşkına! Ben yarın ne giyeceğim!?[waitvoice time=8539][chgfg time=200 index=3000 textoff=0 storage=ゴルゴン次女01d(近)] Senin gibi çıplak ve utanmazca mı giyineyim yani!?”"
+
+#. ses: EMI0322_RAD_03a07  (Rider)
+#: 衛宮邸・3日目-22.ks:900
+msgctxt "page62.0"
+msgid "“...But, these were your clothes...”"
+msgstr "“...Ama bunlar senin giysilerindi...”"
+
+#. ses: EMI0322_EUR_03a08  (Euryale)
+#: 衛宮邸・3日目-22.ks:912
+msgctxt "page62.1"
+msgid "“What, you got a problem? Our hand-me-downs should be plenty for you.”"
+msgstr "“Ne o, bir sorunun mu var? Bizim eskilerimiz sana yeter de artar.”"
+
+#: 衛宮邸・3日目-22.ks:914
+msgctxt "page62.2"
+msgid "This beautiful woman was told off completely by a girl with a height lower than her chest."
+msgstr "Bu güzel kadın, boyu göğsünün altında kalan bir kız tarafından adamakıllı paylanmıştı."
+
+#: 衛宮邸・3日目-22.ks:918
+msgctxt "page62.3"
+msgid "It might have looked charming to an observer, but sadly, there's nobody there to watch but wordless stone statues now."
+msgstr "Bir gözlemciye sevimli görünebilirdi ama ne yazık ki artık onu izleyecek dilsiz taş heykellerden başka kimse yok."
+
+#. ses: EMI0322_EUR_03a09  (Euryale)
+#: 衛宮邸・3日目-22.ks:931
+msgctxt "page63.0"
+msgid "“Geez, it's sheer ugliness everywhere I turn. I can't stand these lecherous, vulgar faces anymore."
+msgstr "“Of ya, nereye dönsem sırf çirkinlik. Bu şehvetli, bayağı suratlara artık dayanamıyorum."
+
+#. ses: EMI0322_EUR_03a0a  (Euryale)
+#: 衛宮邸・3日目-22.ks:933
+msgctxt "page63.1"
+msgid "Once a man starts looking like this, that's the end for him.”"
+msgstr "Bir adam böyle bakmaya başladı mı işi bitmiş demektir.”"
+
+#. ses: EMI0322_RAD_03a0b  (Rider)
+#: 衛宮邸・3日目-22.ks:936
+msgctxt "page63.2"
+msgid "“*sigh*...”"
+msgstr "“*of*...”"
+
+#. ses: EMI0322_EUR_03a0c  (Euryale)
+#: 衛宮邸・3日目-22.ks:942
+msgctxt "page63.3"
+msgid "“From now on, use only handsome men for petrification. And these statues with no aesthetic value need to be all smashed by tonight!”"
+msgstr "“Bundan sonra taşlaştırmak için sadece yakışıklı adamları kullan. Estetik değeri olmayan bu heykellerin hepsi bu geceye kadar paramparça edilecek!”"
+
+#. ses: EMI0322_RAD_03a0d  (Rider)
+#: 衛宮邸・3日目-22.ks:945
+msgctxt "page63.4"
+msgid "“E-Eh!? B-But, there are so many of them...”"
+msgstr "“E-Ha!? A-Ama o kadar çoklar ki...”"
+
+#. ses: EMI0322_EUR_03a0e  (Euryale)
+#: 衛宮邸・3日目-22.ks:951
+msgctxt "page64.0"
+msgid "“I'm the older one. If I tell you to do it, then do it. You're a younger sister, ranking lower than a slave on this island."
+msgstr "“Büyük olan benim. Sana yap diyorsam yap. Sen küçük kardeşsin, bu adada köleden bile aşağıdasın."
+
+#. ses: EMI0322_EUR_03a0f  (Euryale)
+#: 衛宮邸・3日目-22.ks:954
+msgctxt "page64.1"
+msgid "And don't you dare cut corners by using Bellerophon to take down them all at once again. You'll leave marks on the temple itself!”"
+msgstr "Sakın bir daha hepsini birden Bellerophon'la devirip kolaya kaçmaya kalkma. Tapınakta iz bırakırsın!”"
+
+#. ses: EMI0322_RAD_03a10  (Rider)
+#: 衛宮邸・3日目-22.ks:959
+msgctxt "page65.0"
+msgid "“Ah... No...”"
+msgstr "“Ah... Hayır...”"
+
+#. ses: EMI0322_EUR_03a11  (Euryale)
+#: 衛宮邸・3日目-22.ks:962
+msgctxt "page65.1"
+msgid "“Geez, thinking that anything's fine as long you don't get caught... Who did you take after, I wonder?”"
+msgstr "“Of ya, yakalanmadığın sürece her şey mubah sanman yok mu... Kime çektin acaba?”"
+
+#. ses: EMI0322_RAD_03a12  (Rider)
+#: 衛宮邸・3日目-22.ks:965
+msgctxt "page65.2"
+msgid "[small]“[line len=6]I think it was you, Sister.”[rf]"
+msgstr "[small]“[line len=6]Galiba sana çektim, abla.”[rf]"
+
+#. ses: EMI0322_EUR_03a13  (Euryale)
+#: 衛宮邸・3日目-22.ks:974
+msgctxt "page66.0"
+msgid "“I heard that, Medusa.”[rf]"
+msgstr "“Duydum onu, Medusa.”[rf]"
+
+#. ses: EMI0322_RAD_03a14  (Rider)
+#: 衛宮邸・3日目-22.ks:978
+msgctxt "page66.1"
+msgid "“E-Ehh!?”"
+msgstr "“H-Haa!?”"
+
+#. ses: EMI0322_EUR_03a15  (Euryale)
+#: 衛宮邸・3日目-22.ks:982
+msgctxt "page66.2"
+msgid "“...Unbelievable. I just said that you are lower than a slave."
+msgstr "“...İnanılmaz. Az önce köleden bile aşağıda olduğunu söyledim."
+
+#. ses: EMI0322_EUR_03a16  (Euryale)
+#: 衛宮邸・3日目-22.ks:987
+msgctxt "page66.3"
+msgid "Have you already forgotten that? Do you dare rebel against your older sister?”"
+msgstr "Hemen unuttun mu? Ablana başkaldırmaya mı cüret ediyorsun?”"
+
+#. ses: EMI0322_RAD_03a17  (Rider)
+#: 衛宮邸・3日目-22.ks:990
+msgctxt "page66.4"
+msgid "“N... No, I don't...”"
+msgstr "“Y... Hayır, etmiyorum...”"
+
+#. ses: EMI0322_EUR_03a18  (Euryale)
+#: 衛宮邸・3日目-22.ks:1011
+msgctxt "page67.0"
+msgid "“Since you have such a bad memory, shall I impart the attitude of absolute servitude [font italic=1]on your body[rf] itself?”"
+msgstr "“Hafızan bu kadar zayıf olduğuna göre mutlak itaat tavrını doğrudan [font italic=1]bedenine[rf] mi öğreteyim?”"
+
+#. ses: EMI0322_EUR_03a1a  (Euryale)
+#: 衛宮邸・3日目-22.ks:1022
+msgctxt "page68.0"
+msgid "“Ah...!"
+msgstr "“Ah...!"
+
+#. ses: EMI0322_EUR_03a1b  (Euryale)
+#: 衛宮邸・3日目-22.ks:1024
+msgctxt "page68.1"
+msgid "I won't let you escape, Medusa!”"
+msgstr "Kaçmana izin vermeyeceğim, Medusa!”"
+
+#: 衛宮邸・3日目-22.ks:1028
+msgctxt "page68.2"
+msgid "Shaking off the restraining voice of her pursuer, the owner of Mystic Eyes dashes off at full speed."
+msgstr "Peşindekinin onu durdurmaya çalışan sesini silkip atan Mistik Gözlerin sahibi tüm hızıyla fırlıyor."
+
+#: 衛宮邸・3日目-22.ks:1037
+msgctxt "page69.0"
+msgid "She's heading for the stable."
+msgstr "Ahıra doğru gidiyor."
+
+#: 衛宮邸・3日目-22.ks:1039
+msgctxt "page69.1"
+msgid "There resides her Pegasus, a gift from the God of the Sea, Poseidon."
+msgstr "Orada Deniz Tanrısı Poseidon'un armağanı olan Pegasus'u duruyor."
+
+#: 衛宮邸・3日目-22.ks:1040
+msgctxt "page69.2"
+msgid "She needs to get on the winged specimen of a phantasmal species and escape to the skies for a while, far away from the reach of her sister's hands."
+msgstr "Bir süreliğine ablasının elinin erişemeyeceği yere, göklere kaçmak için o hayali türün kanatlı örneğine binmesi gerek."
+
+#: 衛宮邸・3日目-22.ks:1043
+msgctxt "page69.3"
+msgid "Then she just has to pray that her sister's mood would change before she returns[line len=3]"
+msgstr "Sonrası dönmeden ablasının keyfinin değişmesi için dua etmekten ibaret[line len=3]"
+
+#. ses: EMI0322_RAD_03a1c  (Rider)
+#: 衛宮邸・3日目-22.ks:1051
+msgctxt "page70.0"
+msgid "“But if I do that, then the cleaning and cooking... But if I stay behind, I shall be punished and will be unable to do it anyway... ahh...”"
+msgstr "“Ama bunu yaparsam temizlik ve yemek... Ama geride kalırsam cezalandırılır ve yine de yapamam... ah...”"
+
+#: 衛宮邸・3日目-22.ks:1054
+msgctxt "page70.1"
+msgid "She laments while fleeing away."
+msgstr "Kaçarken bir yandan da dertleniyor."
+
+#: 衛宮邸・3日目-22.ks:1055
+msgctxt "page70.2"
+msgid "Thanks to her long legs, her sister couldn't catch up to her on foot."
+msgstr "Uzun bacakları sayesinde ablası yaya olarak ona yetişemedi."
+
+#: 衛宮邸・3日目-22.ks:1058
+msgctxt "page70.3"
+msgid "She felt gloomy at the thought that this was the only time that she was thankful for her tall stature."
+msgstr "Uzun boylu olmasına şükrettiği tek anın bu olduğunu düşününce içi karardı."
+
+#. ses: EMI0322_RAD_03a1d  (Rider)
+#: 衛宮邸・3日目-22.ks:1067
+msgctxt "page71.0"
+msgid "“I only wish I could be cute, like my sister...”"
+msgstr "“Keşke ben de ablam gibi şirin olabilseydim...”"
+
+#: 衛宮邸・3日目-22.ks:1069
+msgctxt "page71.1"
+msgid "She opens the door of the stable."
+msgstr "Ahırın kapısını açıyor."
+
+#: 衛宮邸・3日目-22.ks:1070
+msgctxt "page71.2"
+msgid "But[line len=3]"
+msgstr "Ama[line len=3]"
+
+#: 衛宮邸・3日目-22.ks:1080
+msgctxt "page72.0"
+msgid "The owner of the Mystic Eyes stands still in shock."
+msgstr "Mistik Gözlerin sahibi şok içinde donakalıyor."
+
+#. ses: EMI0322_RAD_03a1e  (Rider)
+#: 衛宮邸・3日目-22.ks:1083
+msgctxt "page72.1"
+msgid "“Sister... Why are you here?”"
+msgstr "“Abla... Senin burada ne işin var?”"
+
+#: 衛宮邸・3日目-22.ks:1085
+msgctxt "page72.2"
+msgid "The girl holding the reins to Pegasus laughs lightly."
+msgstr "Pegasus'un dizginlerini tutan kız hafifçe gülüyor."
+
+#. ses: EMI0322_STH_03a1f  (Stheno)
+#: 衛宮邸・3日目-22.ks:1092
+msgctxt "page73.0"
+msgid "“Oh my, I'm ever so sorry, Medusa."
+msgstr "“Aman, çok özür dilerim, Medusa."
+
+#. ses: EMI0322_STH_03a20  (Stheno)
+#: 衛宮邸・3日目-22.ks:1094
+msgctxt "page73.1"
+msgid "I just came back from a long ride with Pegasus, so he is very tired. Well, myself aside, he certainly cannot support someone of a stature and weight as large as yours anymore.”"
+msgstr "Pegasus'la uzun bir gezintiden yeni döndüm, o yüzden çok yorgun. Hem beni bir yana bırakalım, artık senin boyunda ve kilonda birini taşıyamaz.”"
+
+#. ses: EMI0322_RAD_03a21  (Rider)
+#: 衛宮邸・3日目-22.ks:1099
+msgctxt "page74.0"
+msgid "“Eh... No way, You even said you would let him rest this morning...”"
+msgstr "“E... Olamaz, bu sabah onu dinlendireceğini bile söylemiştin...”"
+
+#. ses: EMI0322_STH_03a22  (Stheno)
+#: 衛宮邸・3日目-22.ks:1102
+msgctxt "page74.1"
+msgid "“Do you want to leave the island? You could simply swim. I am certain that with all that fat, your body should be able to float easily."
+msgstr "“Adadan ayrılmak mı istiyorsun? Yüzerek gidebilirsin. Eminim onca yağla bedenin rahatça su üstünde kalır."
+
+#. ses: EMI0322_STH_03a23  (Stheno)
+#: 衛宮邸・3日目-22.ks:1105
+msgctxt "page74.2"
+msgid "Do you understand? As the owner, I forbid you to ride on him today.”"
+msgstr "Anladın mı? Sahibi olarak bugün ona binmeni yasaklıyorum.”"
+
+#. ses: EMI0322_RAD_03a24  (Rider)
+#: 衛宮邸・3日目-22.ks:1108
+msgctxt "page74.3"
+msgid "“Eh... But I was the one who received him...”"
+msgstr "“E... Ama onu bana vermişlerdi...”"
+
+#. ses: EMI0322_STH_03a25  (Stheno)
+#: 衛宮邸・3日目-22.ks:1124
+msgctxt "page75.0"
+msgid "“Fufu, you're a bit slow, Medusa."
+msgstr "“Fufu, biraz ağır kavrıyorsun, Medusa."
+
+#. ses: EMI0322_STH_03a26  (Stheno)
+#: 衛宮邸・3日目-22.ks:1126
+msgctxt "page75.1"
+msgid "The younger sister's things are the older sister's things, and the older sister's things are the older sister's things. How many times do I have to say it before you understand?"
+msgstr "Küçük kardeşin malı ablanındır, ablanın malı da ablanındır. Anlayana kadar kaç kere söyleyeceğim?"
+
+#. ses: EMI0322_STH_03a27  (Stheno)
+#: 衛宮邸・3日目-22.ks:1128
+msgctxt "page75.2"
+msgid "...Really. You must lose this habit of always shirking your duties and trying to ride out on my Pegasus. It saddens me. This indolence of yours... Who did you take after, I wonder?”"
+msgstr "...Cidden. Görevlerinden hep kaytarıp Pegasus'uma binip gitmeye çalışma huyunu bırakmalısın. Beni üzüyor. Bu miskinliğin... Kime çektin acaba?”"
+
+#. ses: EMI0322_STH_03a29  (Stheno)
+#: 衛宮邸・3日目-22.ks:1142
+msgctxt "page76.0"
+msgid "“I heard that, Medusa.[rf]"
+msgstr "“Duydum onu, Medusa.[rf]"
+
+#. ses: EMI0322_STH_03a2a  (Stheno)
+#: 衛宮邸・3日目-22.ks:1157
+msgctxt "page76.1"
+msgid "...Looks like I have no choice. It pains me to do so, but it looks like the older sister must teach the younger one about the consequences of disobedience [font italic=1]with her body[rf].”"
+msgstr "...Başka çarem yok gibi. İçim acısa da abla, küçüğe itaatsizliğin sonuçlarını [font italic=1]bedeniyle[rf] öğretmek zorunda.”"
+
+#. ses: EMI0322_RAD_03a2b  (Rider)
+#: 衛宮邸・3日目-22.ks:1160
+msgctxt "page76.2"
+msgid "“E-Eeek!? I did not say anything this time!”"
+msgstr "“E-Eyvah!? Bu sefer hiçbir şey demedim!”"
+
+#. ses: EMI0322_RAD_03a2c  (Rider)
+#: 衛宮邸・3日目-22.ks:1164
+msgctxt "page77.0"
+msgid "“S-S-S, Sorryyy...!”"
+msgstr "“Ö-Ö-Ö, Özür dileriiim...!”"
+
+#: 衛宮邸・3日目-22.ks:1165
+msgctxt "page77.1"
+msgid "The owner cannot help but dart out of the stable. However..."
+msgstr "Sahip, ahırdan dışarı fırlamadan edemiyor. Ne var ki..."
+
+#. ses: EMI0322_EUR_03a2e  (Euryale)
+#: 衛宮邸・3日目-22.ks:1188
+msgctxt "page78.0"
+msgid "“Ah, you came back to me. That's pretty admirable for someone as sly as you.”"
+msgstr "“Ah, bana geri döndün. Senin kadar kurnaz biri için epey takdire şayan.”"
+
+#. ses: EMI0322_RAD_03a2f  (Rider)
+#: 衛宮邸・3日目-22.ks:1191
+msgctxt "page78.1"
+msgid "“...[font italic=1]Elder Sister![rf]”"
+msgstr "“...[font italic=1]Abla![rf]”"
+
+#. ses: EMI0322_STH_03a30  (Stheno)
+#: 衛宮邸・3日目-22.ks:1198
+msgctxt "page78.2"
+msgid "“My, did you catch Medusa for me?”"
+msgstr "“A, Medusa'yı benim için mi yakaladın?”"
+
+#. ses: EMI0322_RAD_03a31  (Rider)
+#: 衛宮邸・3日目-22.ks:1201
+msgctxt "page78.3"
+msgid "“...[font italic=1]Eldest Sister![rf]”"
+msgstr "“...[font italic=1]Büyük Abla![rf]”"
+
+#: 衛宮邸・3日目-22.ks:1213
+msgctxt "page79.0"
+msgid "[line len=3]This will require some explanation."
+msgstr "[line len=3]Burada biraz açıklama gerekecek."
+
+#: 衛宮邸・3日目-22.ks:1215
+msgctxt "page79.1"
+msgid "The two girls giving Medusa a hard time..."
+msgstr "Medusa'ya hayatı dar eden iki kız..."
+
+#: 衛宮邸・3日目-22.ks:1216
+msgctxt "page79.2"
+msgid "Each one the spitting image of the other, these two are, in fact, Medusa's older sisters."
+msgstr "Biri ötekinin tıpatıp aynısı olan bu ikisi, aslında Medusa'nın ablaları."
+
+#: 衛宮邸・3日目-22.ks:1227
+msgctxt "page80.0"
+msgid "The eldest one is \"Stheno, the Strong.\""
+msgstr "En büyükleri “Güçlü Stheno”."
+
+#: 衛宮邸・3日目-22.ks:1234
+msgctxt "page80.1"
+msgid "The younger one is \"Euryale, the Far-Flier.\""
+msgstr "Küçüğü “Uzaklara Uçan Euryale”."
+
+#: 衛宮邸・3日目-22.ks:1241
+msgctxt "page80.2"
+msgid "Finally, the youngest and tallest, alike yet different, is \"Medusa, the Woman that Dominates.\""
+msgstr "Son olarak en küçük ve en uzunu, hem benzeyen hem farklı olan “Hükmeden Kadın Medusa”."
+
+#: 衛宮邸・3日目-22.ks:1246
+msgctxt "page81.0"
+msgid "These three lovely ladies were the infamous Gorgon sisters."
+msgstr "Bu üç güzel hanım, kötü şöhretli Gorgon kardeşlerdi."
+
+#: 衛宮邸・3日目-22.ks:1247
+msgctxt "page81.1"
+msgid "Exiled to the Shapeless Isle, turning one brave man after another into stone, they were prominent monsters even in the world of Greece...!"
+msgstr "Şekilsiz Ada'ya sürülmüş, birbiri ardına yiğit adamları taşa çeviren bu kardeşler Yunan dünyasında bile namlı canavarlardı...!"
+
+#: 衛宮邸・3日目-22.ks:1254
+msgctxt "page82.0"
+msgid "However..."
+msgstr "Ne var ki..."
+
+#: 衛宮邸・3日目-22.ks:1255
+msgctxt "page82.1"
+msgid "As a side note to avoid any misunderstanding, it was only the youngest sister, Medusa, who struck fear into the hearts of heroes."
+msgstr "Yanlış anlaşılmasın diye not düşelim: kahramanların yüreğine korku salan yalnızca en küçük kardeş, Medusa'ydı."
+
+#: 衛宮邸・3日目-22.ks:1256
+msgctxt "page82.2"
+msgid "That is to say, the two older sisters could not boast of any fighting prowess at all."
+msgstr "Yani iki abla en ufak bir dövüş kabiliyetiyle bile övünemezdi."
+
+#: 衛宮邸・3日目-22.ks:1258
+msgctxt "page82.3"
+msgid "...Or rather, while they had been acquiring an entirely different ill reputation than Medusa, her sisters were revered as goddesses by the nearby men."
+msgstr "...Daha doğrusu, Medusa'nınkinden bambaşka bir kötü şöhret edinirlerken, ablaları yakındaki erkekler tarafından tanrıça diye yüceltiliyordu."
+
+#: 衛宮邸・3日目-22.ks:1268
+msgctxt "page83.0"
+msgid "Originally, they were ancient, indigenous gods of Greece."
+msgstr "Aslında onlar Yunanistan'ın kadim, yerli tanrılarıydı."
+
+#: 衛宮邸・3日目-22.ks:1269
+msgctxt "page83.1"
+msgid "Nevertheless, jealous of their beauty, the goddess Athena took away their faith from the people and exiled them to the \"Shapeless Isle.\""
+msgstr "Ne var ki güzelliklerini kıskanan tanrıça Athena halkın onlara duyduğu inancı söküp aldı ve onları “Şekilsiz Ada”ya sürdü."
+
+#: 衛宮邸・3日目-22.ks:1270
+msgctxt "page83.2"
+msgid "Although only Medusa alone received Athena's ire, out of care for their younger sister, the siblings accompanied her to the isle as well. Since then, rumors about them being monsters started circulating amongst people."
+msgstr "Athena'nın gazabını yalnız Medusa çektiyse de küçük kardeşlerini düşünen ablaları da ona adaya eşlik etti. O zamandan beri insanlar arasında onların canavar olduğu söylentileri dolaşmaya başladı."
+
+#: 衛宮邸・3日目-22.ks:1275
+msgctxt "page84.0"
+msgid "However, a rumor is still only a rumor."
+msgstr "Ama söylenti hala sadece söylentidir."
+
+#: 衛宮邸・3日目-22.ks:1276
+msgctxt "page84.1"
+msgid "They did not become monsters, and merely continued to spend their days like before."
+msgstr "Canavara dönüşmediler, günlerini eskisi gibi geçirmeye devam ettiler."
+
+#: 衛宮邸・3日目-22.ks:1277
+msgctxt "page84.2"
+msgid "The legendary, infamous Medusa aside, the first and second daughters were literally \"perfected\" goddesses."
+msgstr "Efsanevi, kötü şöhretli Medusa bir yana, birinci ve ikinci kız kelimenin tam anlamıyla “kusursuzlaştırılmış” tanrıçalardı."
+
+#: 衛宮邸・3日目-22.ks:1299
+msgctxt "page85.0"
+msgid "[line len=3]The eldest daughter, Stheno."
+msgstr "[line len=3]Büyük kız Stheno."
+
+#: 衛宮邸・3日目-22.ks:1301
+msgctxt "page85.1"
+msgid "A lady with elegant demeanor, overflowing grace, and wisdom in her words and actions."
+msgstr "Zarif tavırlı, inceliği taşan, sözlerinde ve davranışlarında bilgelik olan bir hanım."
+
+#: 衛宮邸・3日目-22.ks:1302
+msgctxt "page85.2"
+msgid "A goddess said to be the ideal woman."
+msgstr "İdeal kadın diye anılan bir tanrıça."
+
+#: 衛宮邸・3日目-22.ks:1303
+msgctxt "page85.3"
+msgid "It is said that merely hearing one's name escape from her lips is enough to make a man lose his senses over the rapturous feeling, and swear eternal loyalty to her."
+msgstr "Kendi adının onun dudaklarından döküldüğünü duymak bile bir erkeğin o mest edici duyguyla aklını kaybedip ona sonsuz sadakat yemini etmesine yetermiş."
+
+#: 衛宮邸・3日目-22.ks:1325
+msgctxt "page86.0"
+msgid "[line len=3]The second daughter, Euryale."
+msgstr "[line len=3]İkinci kız Euryale."
+
+#: 衛宮邸・3日目-22.ks:1327
+msgctxt "page86.1"
+msgid "A lady with carefree demeanor, overflowing smile, and the essence of purity in her words and actions."
+msgstr "Kaygısız tavırlı, gülüşü taşan, sözlerinde ve davranışlarında saflığın özü olan bir hanım."
+
+#: 衛宮邸・3日目-22.ks:1328
+msgctxt "page86.2"
+msgid "A goddess said to be the ideal girl."
+msgstr "İdeal genç kız diye anılan bir tanrıça."
+
+#: 衛宮邸・3日目-22.ks:1329
+msgctxt "page86.3"
+msgid "It is said that merely hearing one's name escape from her lips is enough to make a man tremble all over with honor, and swear to protect her even at the cost of his life."
+msgstr "Kendi adının onun dudaklarından döküldüğünü duymak bile bir erkeğin onurdan tir tir titreyip canı pahasına da olsa onu koruyacağına yemin etmesine yetermiş."
+
+#: 衛宮邸・3日目-22.ks:1342
+msgctxt "page87.0"
+msgid "Unlike Medusa, these two goddesses had neither Mystic Eyes nor supernatural strength."
+msgstr "Medusa'nın aksine bu iki tanrıçada ne Mistik Gözler ne de doğaüstü güç vardı."
+
+#: 衛宮邸・3日目-22.ks:1343
+msgctxt "page87.1"
+msgid "With merely the power of immortality and eternal youth, they were just weak girls."
+msgstr "Sadece ölümsüzlük ve sonsuz gençlik güçleriyle zayıf kızlardan ibarettiler."
+
+#: 衛宮邸・3日目-22.ks:1344
+msgctxt "page87.2"
+msgid "Athena lied about them."
+msgstr "Athena onlar hakkında yalan söyledi."
+
+#: 衛宮邸・3日目-22.ks:1345
+msgctxt "page87.3"
+msgid "That the reason they would never grow old was because they were monsters."
+msgstr "Hiç yaşlanmamalarının sebebinin canavar olmaları olduğunu söyledi."
+
+#: 衛宮邸・3日目-22.ks:1346
+msgctxt "page87.4"
+msgid "That was false."
+msgstr "Bu yalandı."
+
+#: 衛宮邸・3日目-22.ks:1347
+msgctxt "page87.5"
+msgid "Different from the gods of Olympus who needed to consume the golden apples to stop aging, the sisters, especially Stheno and Euryale, were born into this world as \"idols,\" completely immortal."
+msgstr "Yaşlanmayı durdurmak için altın elmaları yemek zorunda olan Olympos tanrılarından farklı olarak bu kardeşler, özellikle de Stheno ile Euryale, dünyaya tamamen ölümsüz “idoller” olarak geldi."
+
+#: 衛宮邸・3日目-22.ks:1354
+msgctxt "page88.0"
+msgid "They were the embodiment of the yearning hearts of men."
+msgstr "Onlar erkeklerin özlem dolu yüreklerinin cisim bulmuş haliydi."
+
+#: 衛宮邸・3日目-22.ks:1355
+msgctxt "page88.1"
+msgid "Although they would never age, they were the weakest beings in this world."
+msgstr "Hiç yaşlanmasalar da bu dünyanın en zayıf varlıklarıydılar."
+
+#: 衛宮邸・3日目-22.ks:1356
+msgctxt "page88.2"
+msgid "With no power to fight, these immortal girls would starve if left alone. They could not live without help from others."
+msgstr "Savaşacak güçleri olmayan bu ölümsüz kızlar kendi hallerine bırakılsa aç kalırlardı. Başkalarının yardımı olmadan yaşayamazlardı."
+
+#: 衛宮邸・3日目-22.ks:1359
+msgctxt "page88.3"
+msgid "That is the \"divine essence\" of these Gorgon sisters."
+msgstr "Gorgon kardeşlerin “ilahi özü” budur."
+
+#: 衛宮邸・3日目-22.ks:1364
+msgctxt "page89.0"
+msgid "From the moment they were created and up until the moment they are destroyed, they will remain the same."
+msgstr "Yaratıldıkları andan yok edildikleri ana kadar aynı kalacaklar."
+
+#: 衛宮邸・3日目-22.ks:1365
+msgctxt "page89.1"
+msgid "Except the youngest, who was a failure from birth."
+msgstr "Daha doğuştan bir başarısızlık olan en küçüğü hariç."
+
+#: 衛宮邸・3日目-22.ks:1378
+msgctxt "page90.0"
+msgid "The youngest daughter, Medusa."
+msgstr "En küçük kız, Medusa."
+
+#: 衛宮邸・3日目-22.ks:1380
+msgctxt "page90.1"
+msgid "Different from her older sisters, she did not have the skills of a \"perfect\" goddess."
+msgstr "Ablalarından farklı olarak “kusursuz” bir tanrıçanın yetenekleri onda yoktu."
+
+#: 衛宮邸・3日目-22.ks:1381
+msgctxt "page90.2"
+msgid "The two older sisters were \"forever young,\" but Medusa's immortality was imperfect."
+msgstr "İki abla “sonsuza dek genç”ti ama Medusa'nın ölümsüzlüğü kusurluydu."
+
+#: 衛宮邸・3日目-22.ks:1382
+msgctxt "page90.3"
+msgid "As a result, in spite of being the younger sister, Medusa grew older and taller than her sisters, and was revered as a monster different from them altogether."
+msgstr "Sonuç olarak küçük kardeş olmasına rağmen Medusa ablalarından daha yaşlı ve uzun oldu ve onlardan bambaşka bir canavar olarak anıldı."
+
+#: 衛宮邸・3日目-22.ks:1387
+msgctxt "page91.0"
+msgid "...As a side note, one ought to mention that she was a great goddess nevertheless."
+msgstr "...Bu arada, yine de büyük bir tanrıça olduğunu da belirtmek gerek."
+
+#: 衛宮邸・3日目-22.ks:1388
+msgctxt "page91.1"
+msgid "The Gorgon sisters were the results of the deification of the same natural phenomena."
+msgstr "Gorgon kardeşler aynı doğa olaylarının tanrılaştırılmasının ürünüydü."
+
+#: 衛宮邸・3日目-22.ks:1389
+msgctxt "page91.2"
+msgid "One could call them copies, or clones."
+msgstr "Onlara kopya, ya da klon denebilir."
+
+#: 衛宮邸・3日目-22.ks:1390
+msgctxt "page91.3"
+msgid "It could have been a mistake during her birth, or there might have been a deeper significance to it, but the youngest sister Medusa was not copied correctly."
+msgstr "Belki doğumunda bir hata oldu, belki daha derin bir anlamı vardı, ama en küçük kardeş Medusa doğru kopyalanmadı."
+
+#: 衛宮邸・3日目-22.ks:1395
+msgctxt "page92.0"
+msgid "The older sisters embodied the concept of \"forever young and immortal,\" yet Medusa received nothing of the sort."
+msgstr "Ablalar “sonsuza dek genç ve ölümsüz” kavramını temsil ediyordu ama Medusa'ya bunun hiçbiri verilmedi."
+
+#: 衛宮邸・3日目-22.ks:1396
+msgctxt "page92.1"
+msgid "Nevertheless, as a compensation, Medusa was endowed with various abilities which her sisters were not."
+msgstr "Yine de telafi olarak Medusa'ya ablalarında olmayan çeşitli yetenekler bahşedildi."
+
+#: 衛宮邸・3日目-22.ks:1398
+msgctxt "page92.2"
+msgid "The Mystic Eyes of Petrification, a supernatural ability to interfere with nature, and excellent physical abilities."
+msgstr "Taşlaştıran Mistik Gözler, doğaya müdahale edebilen doğaüstü bir güç ve mükemmel beden yetenekleri."
+
+#: 衛宮邸・3日目-22.ks:1400
+msgctxt "page92.3"
+msgid "All of these can be said to be divine powers indispensable in protecting her sisters who couldn't live in this world by themselves."
+msgstr "Bunların hepsi, bu dünyada tek başlarına yaşayamayan ablalarını korumak için vazgeçilmez ilahi güçler sayılabilir."
+
+#: 衛宮邸・3日目-22.ks:1405
+msgctxt "page93.0"
+msgid "...However, it was those physical differences that caused the sisters, once united, to become three different individuals."
+msgstr "...Ne var ki bir zamanlar bir olan kardeşlerin üç ayrı birey haline gelmesine yol açan da o bedensel farklar oldu."
+
+#: 衛宮邸・3日目-22.ks:1406
+msgctxt "page93.1"
+msgid "It is not a surprising development for Medusa, different from the start. But in the process of interacting with one such sibling, even the two others, who were meant to be the same, eventually showed slight irregularities."
+msgstr "Baştan beri farklı olan Medusa için bu şaşırtıcı bir gelişme değil. Ama böyle bir kardeşle etkileşim sürecinde, aynı olmaları gereken diğer ikisi bile sonunda hafif düzensizlikler gösterdi."
+
+#: 衛宮邸・3日目-22.ks:1425
+msgctxt "page94.0"
+msgid "The youngest sister, an expert in combat, and her older sisters who perfected themselves as idols."
+msgstr "Dövüşte usta olan en küçük kardeş ve kendilerini idol olarak kusursuzlaştıran ablaları."
+
+#: 衛宮邸・3日目-22.ks:1426
+msgctxt "page94.1"
+msgid "Unlike Medusa, they liked humans very much."
+msgstr "Medusa'nın aksine onlar insanları çok severdi."
+
+#: 衛宮邸・3日目-22.ks:1427
+msgctxt "page94.2"
+msgid "They welcomed the men who visited their island, comforted them, and sent them on a new adventure."
+msgstr "Adalarına gelen erkekleri hoş karşılar, teselli eder ve yeni bir maceraya uğurlarlardı."
+
+#: 衛宮邸・3日目-22.ks:1432
+msgctxt "page95.0"
+msgid "Eternal idols."
+msgstr "Sonsuz idoller."
+
+#: 衛宮邸・3日目-22.ks:1433
+msgctxt "page95.1"
+msgid "The incarnations of the image of a pure maiden."
+msgstr "Saf genç kız imgesinin ete kemiğe bürünmüş hali."
+
+#: 衛宮邸・3日目-22.ks:1434
+msgctxt "page95.2"
+msgid "Idealized, never-aging young girls."
+msgstr "İdealleştirilmiş, hiç yaşlanmayan genç kızlar."
+
+#: 衛宮邸・3日目-22.ks:1435
+msgctxt "page95.3"
+msgid "Twin deities in a class entirely different from that of the haughty goddesses with full curves."
+msgstr "Dolgun hatlı kibirli tanrıçalardan bambaşka bir sınıftaki ikiz ilaheler."
+
+#: 衛宮邸・3日目-22.ks:1440
+msgctxt "page96.0"
+msgid "That's right."
+msgstr "Aynen öyle."
+
+#: 衛宮邸・3日目-22.ks:1441
+msgctxt "page96.1"
+msgid "As goddesses whose purpose was \"just to be loved and spoiled,\" being \"cute\" was their specialty."
+msgstr "Amaçları “sadece sevilmek ve şımartılmak” olan tanrıçalar olarak “şirin olmak” onların uzmanlık alanıydı."
+
+#: 衛宮邸・3日目-22.ks:1442
+msgctxt "page96.2"
+msgid "The ultimate sisters whose beauty would never be matched even by Medusa's best efforts, they were the Snow-White Goth-Loli Idol Duo."
+msgstr "Güzellikleri Medusa en iyi çabasını gösterse bile asla yetişemeyecek nihai kardeşler; onlar Kar Beyazı Goth-Loli İdol İkilisiydi."
+
+#: 衛宮邸・3日目-22.ks:1444
+msgctxt "page96.3"
+msgid "For Stheno and Euryale, that was the meaning of their very existence...!"
+msgstr "Stheno ile Euryale için varoluşlarının anlamı buydu...!"
+
+#: 衛宮邸・3日目-22.ks:1453
+msgctxt "page97.0"
+msgid "...Well..."
+msgstr "...Neyse..."
+
+#: 衛宮邸・3日目-22.ks:1454
+msgctxt "page97.1"
+msgid "That's what the men, observing from afar and oblivious of their true character, said of them."
+msgstr "Uzaktan seyreden ve gerçek karakterlerinden habersiz erkekler onlar hakkında böyle derdi."
+
+#: 衛宮邸・3日目-22.ks:1469
+msgctxt "page98.0"
+msgid "[line len=3]The eldest daughter, Stheno."
+msgstr "[line len=3]Büyük kız Stheno."
+
+#: 衛宮邸・3日目-22.ks:1470
+msgctxt "page98.1"
+msgid "A lady with elegant demeanor, overflowing grace, and wisdom in her words and actions."
+msgstr "Zarif tavırlı, inceliği taşan, sözlerinde ve davranışlarında bilgelik olan bir hanım."
+
+#: 衛宮邸・3日目-22.ks:1471
+msgctxt "page98.2"
+msgid "A goddess said to be the ideal woman."
+msgstr "İdeal kadın diye anılan bir tanrıça."
+
+#: 衛宮邸・3日目-22.ks:1472
+msgctxt "page98.3"
+msgid "It is said that merely hearing one's name escape from her lips is enough to make a man lose his senses over the rapturous feeling, and swear eternal loyalty to her."
+msgstr "Kendi adının onun dudaklarından döküldüğünü duymak bile bir erkeğin o mest edici duyguyla aklını kaybedip ona sonsuz sadakat yemini etmesine yetermiş."
+
+#: 衛宮邸・3日目-22.ks:1474
+msgctxt "page98.4"
+msgid "However..."
+msgstr "Ne var ki..."
+
+#: 衛宮邸・3日目-22.ks:1484
+msgctxt "page98.5"
+msgid "According to a certain younger sister who wishes to remain anonymous, she would say that Stheno was the perfect example of laziness."
+msgstr "Adının açıklanmasını istemeyen belli bir küçük kardeşe göre Stheno tembelliğin mükemmel örneğiydi."
+
+#: 衛宮邸・3日目-22.ks:1485
+msgctxt "page98.6"
+msgid "She had not the slightest interest in things she didn't like. Worse still, this monstrous sister's cruelty towards those she had no interest in would make the watchdogs of hell tremble in fear."
+msgstr "Hoşlanmadığı şeylere en ufak bir ilgisi yoktu. Daha da kötüsü, bu canavar ablanın ilgilenmediği kişilere karşı zulmü cehennemin bekçi köpeklerini korkudan titretirdi."
+
+#: 衛宮邸・3日目-22.ks:1500
+msgctxt "page99.0"
+msgid "[line len=3]The second daughter, Euryale."
+msgstr "[line len=3]İkinci kız Euryale."
+
+#: 衛宮邸・3日目-22.ks:1501
+msgctxt "page99.1"
+msgid "A lady with carefree demeanor, overflowing smile, and the essence of purity in her words and actions."
+msgstr "Kaygısız tavırlı, gülüşü taşan, sözlerinde ve davranışlarında saflığın özü olan bir hanım."
+
+#: 衛宮邸・3日目-22.ks:1502
+msgctxt "page99.2"
+msgid "A goddess said to be the ideal girl."
+msgstr "İdeal genç kız diye anılan bir tanrıça."
+
+#: 衛宮邸・3日目-22.ks:1503
+msgctxt "page99.3"
+msgid "It is said that merely hearing one's name escape from her lips is enough to make a man tremble all over with honor, and swear to protect her even at the cost of his life."
+msgstr "Kendi adının onun dudaklarından döküldüğünü duymak bile bir erkeğin onurdan tir tir titreyip canı pahasına da olsa onu koruyacağına yemin etmesine yetermiş."
+
+#: 衛宮邸・3日目-22.ks:1505
+msgctxt "page99.4"
+msgid "However..."
+msgstr "Ne var ki..."
+
+#: 衛宮邸・3日目-22.ks:1515
+msgctxt "page99.5"
+msgid "According to a certain younger sister who once again wishes to remain anonymous, she would say that Euryale was the ultimate display of mood swings."
+msgstr "Yine adının açıklanmasını istemeyen belli bir küçük kardeşe göre Euryale, ruh hali dalgalanmalarının nihai gösterisiydi."
+
+#: 衛宮邸・3日目-22.ks:1516
+msgctxt "page99.6"
+msgid "On top of that, she was sly as well. \"If I keep quiet, no one will be mad, and if I don't get caught, then there was nothing wrong, hohoho.\" And yet, she would feel just a little guilty later. That's the impish, cowardly second sister."
+msgstr "Üstüne üstlük kurnazdı da. “Sesimi çıkarmazsam kimse kızmaz, yakalanmazsam ortada yanlış bir şey yok, hohoho.” Ama yine de sonradan azıcık suçluluk duyardı. İşte yaramaz, korkak ikinci abla."
+
+#: 衛宮邸・3日目-22.ks:1533
+msgctxt "page100.0"
+msgid "Unlike Medusa, they liked humans very much."
+msgstr "Medusa'nın aksine onlar insanları çok severdi."
+
+#: 衛宮邸・3日目-22.ks:1534
+msgctxt "page100.1"
+msgid "They welcomed the men who visited their island, comforted them, and sent them on a new adventure."
+msgstr "Adalarına gelen erkekleri hoş karşılar, teselli eder ve yeni bir maceraya uğurlarlardı."
+
+#: 衛宮邸・3日目-22.ks:1549
+msgctxt "page101.0"
+msgid "[line len=3]But even that was a gigantic trap."
+msgstr "[line len=3]Ama bu bile devasa bir tuzaktı."
+
+#: 衛宮邸・3日目-22.ks:1551
+msgctxt "page101.1"
+msgid "They loved everything pretty and cute, freely and unconditionally."
+msgstr "Güzel ve şirin olan her şeyi serbestçe ve kayıtsız şartsız severlerdi."
+
+#: 衛宮邸・3日目-22.ks:1552
+msgctxt "page101.2"
+msgid "Indeed, these two devils did love humans."
+msgstr "Gerçekten de bu iki şeytan insanları severdi."
+
+#: 衛宮邸・3日目-22.ks:1553
+msgctxt "page101.3"
+msgid "However, what they loved was not simply humans as living beings, but rather toying with the people they liked, embarrassing and driving them to their ruin[line len=3]In short, watching them struggle. They loved it more than life itself...!"
+msgstr "Ne var ki sevdikleri sadece canlı varlık olarak insanlar değil, hoşlandıkları kişilerle oynamak, onları utandırmak ve felakete sürüklemekti[line len=3]Kısacası, çırpınışlarını seyretmek. Bunu canlarından bile çok severlerdi...!"
+
+#. ses: EMI0322_RAD_03a32  (Rider)
+#: 衛宮邸・3日目-22.ks:1563
+msgctxt "page102.0"
+msgid "“Ummm, Sister. I thought that was the very unsightliness that provokes your unconditional hatred...”"
+msgstr "“Şeyy, Abla. Ben bunun senin kayıtsız şartsız nefretini uyandıran o çirkinliğin ta kendisi olduğunu sanıyordum...”"
+
+#. ses: EMI0322_EUR_03a33  (Euryale)
+#: 衛宮邸・3日目-22.ks:1566
+msgctxt "page102.1"
+msgid "“I'm shocked. Your tastes are terrible to the point of being incurable, Medusa."
+msgstr "“Şok oldum. Zevkin tedavi edilemeyecek kadar berbat, Medusa."
+
+#. ses: EMI0322_EUR_03a34  (Euryale)
+#: 衛宮邸・3日目-22.ks:1569
+msgctxt "page102.2"
+msgid "Now listen here. Pretty things dancing in the most unsightly manner... Now that is true beauty.”"
+msgstr "Şimdi iyi dinle. Güzel şeylerin en çirkin biçimde dans etmesi... İşte gerçek güzellik budur.”"
+
+#: 衛宮邸・3日目-22.ks:1575
+msgctxt "page103.0"
+msgid "...Hence, many brave men became the sisters' sacrifice."
+msgstr "...Böylece nice yiğit adam bu kardeşlere kurban oldu."
+
+#: 衛宮邸・3日目-22.ks:1576
+msgctxt "page103.1"
+msgid "The heroes who came seeking to court them were met with impossible demands, and went back to their countries weeping."
+msgstr "Onlara kur yapmaya gelen kahramanlar imkansız isteklerle karşılaşıp ağlayarak ülkelerine döndü."
+
+#: 衛宮邸・3日目-22.ks:1588
+msgctxt "page104.0"
+msgid "...Alas, the terrifying, devilish three sisters."
+msgstr "...Heyhat, o dehşetli, şeytani üç kardeş."
+
+#: 衛宮邸・3日目-22.ks:1589
+msgctxt "page104.1"
+msgid "Some went to challenge the she-monster Medusa to gain fame, and were petrified."
+msgstr "Kimi şan kazanmak için dişi canavar Medusa'ya meydan okumaya gitti ve taşa döndü."
+
+#: 衛宮邸・3日目-22.ks:1590
+msgctxt "page104.2"
+msgid "Others went to seek the hand of the goddess in marriage, and ended up ridiculed beyond all reason until they met their death."
+msgstr "Kimi tanrıçanın elini istemeye gitti ve ölene kadar akıl almaz biçimde alaya alındı."
+
+#: 衛宮邸・3日目-22.ks:1592
+msgctxt "page104.3"
+msgid "Oh brave warriors, if there are men amongst you, they shall do well to leave this place!"
+msgstr "Ey yiğit savaşçılar, aranızda erkek varsa bu yeri terk etse iyi eder!"
+
+#: 衛宮邸・3日目-22.ks:1593
+msgctxt "page104.4"
+msgid "This is the island at the utmost end of the world. An evil paradise inhabited by women of peerless beauty."
+msgstr "Burası dünyanın en ucundaki ada. Eşsiz güzellikte kadınların yaşadığı şeytani bir cennet."
+
+#: 衛宮邸・3日目-22.ks:1594
+msgctxt "page104.5"
+msgid "Look, pal, I'm telling you for your own good, just don't ever get involved with a goddess. This island practically exists to teach you this lesson, you know...?"
+msgstr "Bak ahbap, senin iyiliğin için söylüyorum, tanrıçalara asla bulaşma. Bu ada resmen sana bu dersi vermek için var, anladın mı...?"
+
+#: 衛宮邸・3日目-22.ks:1604
+msgctxt "page105.0"
+msgid "And that is the rough summary of the story behind the Temple of Darkness."
+msgstr "Karanlık Tapınağı'nın ardındaki hikayenin kaba özeti de işte budur."
+
+#. ses: EMI0322_RAD_03a35  (Rider)
+#: 衛宮邸・3日目-22.ks:1608
+msgctxt "page105.1"
+msgid "“Ah, uh...”"
+msgstr "“Ah, şey...”"
+
+#: 衛宮邸・3日目-22.ks:1610
+msgctxt "page105.2"
+msgid "A peaceful afternoon without any challengers, which was quite rare."
+msgstr "Hiç meydan okuyanın olmadığı, epey nadir, huzurlu bir öğleden sonra."
+
+#: 衛宮邸・3日目-22.ks:1611
+msgctxt "page105.3"
+msgid "As part of the daily ritual, Medusa is being picked on by the two older sisters again."
+msgstr "Günlük ritüelin bir parçası olarak Medusa yine iki ablasının hışmına uğruyor."
+
+#. ses: EMI0322_EUR_03a36  (Euryale)
+#: 衛宮邸・3日目-22.ks:1617
+msgctxt "page106.0"
+msgid "“My, were you trying to run away from the other me, too?”"
+msgstr "“A, öteki benden de mi kaçmaya çalışıyordun?”"
+
+#. ses: EMI0322_STH_03a37  (Stheno)
+#: 衛宮邸・3日目-22.ks:1620
+msgctxt "page106.1"
+msgid "“Hmm, what did you do to the other me? I'd like to hear your answer.”"
+msgstr "“Hmm, öteki bene ne yaptın? Cevabını duymak isterim.”"
+
+#: 衛宮邸・3日目-22.ks:1628
+msgctxt "page107.0"
+msgid "Medusa is caught between the two sisters, each a spitting image of the other."
+msgstr "Medusa, biri ötekinin tıpatıp aynısı olan iki ablasının arasında sıkışıp kalıyor."
+
+#: 衛宮邸・3日目-22.ks:1629
+msgctxt "page107.1"
+msgid "Unlike Medusa, who matures slowly but surely, her older sisters remain forever the same."
+msgstr "Yavaş ama emin adımlarla büyüyen Medusa'nın aksine ablaları sonsuza dek aynı kalır."
+
+#: 衛宮邸・3日目-22.ks:1630
+msgctxt "page107.2"
+msgid "Since the basics of their personalities are the same, they sense the same things as well."
+msgstr "Kişiliklerinin temeli aynı olduğu için aynı şeyleri de hissederler."
+
+#: 衛宮邸・3日目-22.ks:1631
+msgctxt "page107.3"
+msgid "Far surpassing telepathy, they are more like two parts of the same body, each of them feeling everything the other does."
+msgstr "Telepatiyi çok aşan bir şey bu; daha çok aynı bedenin iki parçası gibidirler, her biri ötekinin hissettiği her şeyi hisseder."
+
+#. ses: EMI0322_STH_03a39  (Stheno)
+#: 衛宮邸・3日目-22.ks:1637
+msgctxt "page108.0"
+msgid "“That's right[line len=3]You defied Euryale, didn't you?”"
+msgstr "“Aynen öyle[line len=3]Euryale'ye başkaldırdın, değil mi?”"
+
+#. ses: EMI0322_EUR_03a3a  (Euryale)
+#: 衛宮邸・3日目-22.ks:1640
+msgctxt "page108.1"
+msgid "“Which means you defied Stheno twice.”"
+msgstr "“Bu da Stheno'ya iki kez başkaldırdın demek.”"
+
+#. ses: EMI0322_STH_03a3b  (Stheno)
+#: 衛宮邸・3日目-22.ks:1643
+msgctxt "page108.2"
+msgid "“Indeed, your contempt for Euryale equates to your contempt for me.”"
+msgstr "“Gerçekten de Euryale'yi hor görmen beni hor görmenle aynı şey.”"
+
+#. ses: EMI0322_EUR_03a3c  (Euryale)
+#: 衛宮邸・3日目-22.ks:1646
+msgctxt "page108.3"
+msgid "“Well then, me and myself have no choice but to punish you.”"
+msgstr "“O halde bende ve öteki bende seni cezalandırmaktan başka çare kalmıyor.”"
+
+#. ses: EMI0322_STH_03a3d  (Stheno)
+#: 衛宮邸・3日目-22.ks:1649
+msgctxt "page108.4"
+msgid "“Naturally, disciplining a younger sister is the duty, privilege and[line len=3]a source of amusement for the older sister.”"
+msgstr "“Doğal olarak küçük kardeşi terbiye etmek ablanın görevi, ayrıcalığı ve[line len=3]bir eğlence kaynağıdır.”"
+
+#: 衛宮邸・3日目-22.ks:1660
+msgctxt "page109.0"
+msgid "Solemnly, Euryale turns to a statue standing beside Medusa."
+msgstr "Ciddiyetle Euryale, Medusa'nın yanında duran bir heykele dönüyor."
+
+#: 衛宮邸・3日目-22.ks:1661
+msgctxt "page109.1"
+msgid "A slim and tall warrior raising a huge sword overhead."
+msgstr "Başının üstünde kocaman bir kılıç kaldırmış ince, uzun boylu bir savaşçı."
+
+#. ses: EMI0322_EUR_03a3e  (Euryale)
+#: 衛宮邸・3日目-22.ks:1673
+msgctxt "page110.0"
+msgid "“The face isn't bad... I wonder if this will do.”"
+msgstr "“Yüzü fena değil... Bu iş görür mü acaba.”"
+
+#: 衛宮邸・3日目-22.ks:1675
+msgctxt "page110.1"
+msgid "Holding onto the man's armor, she pulls herself up with all her strength, as if trying to tear the pieces off."
+msgstr "Adamın zırhına tutunup parçaları sökmek istercesine bütün gücüyle kendini yukarı çekiyor."
+
+#. ses: EMI0322_RAD_03a3f  (Rider)
+#: 衛宮邸・3日目-22.ks:1689
+msgctxt "page111.0"
+msgid "“E-Elder Sister!?”"
+msgstr "“A-Abla!?”"
+
+#: 衛宮邸・3日目-22.ks:1691
+msgctxt "page111.1"
+msgid "Flexing her short limbs, Euryale steadily climbs up the man's body."
+msgstr "Kısacık kol ve bacaklarını bükerek Euryale adamın bedeninde istikrarlı bir şekilde tırmanıyor."
+
+#. ses: EMI0322_RAD_03a40  (Rider)
+#: 衛宮邸・3日目-22.ks:1696
+msgctxt "page112.0"
+msgid "“Elder Sister! That is dangerous, please stop...”"
+msgstr "“Abla! Bu tehlikeli, lütfen dur...”"
+
+#. ses: EMI0322_STH_03a41  (Stheno)
+#: 衛宮邸・3日目-22.ks:1699
+msgctxt "page112.1"
+msgid "“Medusa, this is your punishment. Don't move.”"
+msgstr "“Medusa, bu senin cezan. Kıpırdama.”"
+
+#. ses: EMI0322_RAD_03a42  (Rider)
+#: 衛宮邸・3日目-22.ks:1704
+msgctxt "page112.2"
+msgid "“Y-Yes...”"
+msgstr "“P-Peki...”"
+
+#: 衛宮邸・3日目-22.ks:1710
+msgctxt "page113.0"
+msgid "Like a slithering serpent..."
+msgstr "Sürünen bir yılan gibi..."
+
+#: 衛宮邸・3日目-22.ks:1711
+msgctxt "page113.1"
+msgid "With slow and steady movements, she flows towards the top of the statue."
+msgstr "Ağır ve kararlı hareketlerle heykelin tepesine doğru süzülüyor."
+
+#: 衛宮邸・3日目-22.ks:1712
+msgctxt "page113.2"
+msgid "Not able to take her eyes of Euryale, Medusa feels as if all of her own limbs are entangled by a snake, unable to even twitch."
+msgstr "Gözlerini Euryale'den ayıramayan Medusa, sanki bütün uzuvlarına bir yılan dolanmış gibi parmağını bile kıpırdatamıyor."
+
+#. ses: EMI0322_EUR_03a43  (Euryale)
+#: 衛宮邸・3日目-22.ks:1739
+msgctxt "page114.0"
+msgid "“Hmm, what a superb view. Who could have thought it feels so good to look down at other people?”"
+msgstr "“Hmm, ne muhteşem bir manzara. İnsanlara yukarıdan bakmanın bu kadar hoş olduğunu kim bilebilirdi?”"
+
+#. ses: EMI0322_STH_03a44  (Stheno)
+#: 衛宮邸・3日目-22.ks:1743
+msgctxt "page114.1"
+msgid "“Yes, perhaps it was inevitable that our silly Medusa would grow this impudent.”"
+msgstr "“Evet, belki de bizim aptal Medusa'nın bu kadar küstahlaşması kaçınılmazdı.”"
+
+#. ses: EMI0322_RAD_03a45  (Rider)
+#: 衛宮邸・3日目-22.ks:1748
+msgctxt "page114.2"
+msgid "“T-Then... Would you please forgive me?”"
+msgstr "“O-O zaman... Beni affeder misiniz?”"
+
+#. ses: EMI0322_EUR_03a46  (Euryale)
+#: 衛宮邸・3日目-22.ks:1752
+msgctxt "page114.3"
+msgid "“Medusa, just because you're so forgetful, I'll repeat my order one more time for you."
+msgstr "“Medusa, o kadar unutkan olduğun için emrimi senin için bir kez daha tekrarlayacağım."
+
+#. ses: EMI0322_EUR_03a47  (Euryale)
+#: 衛宮邸・3日目-22.ks:1767
+msgctxt "page114.4"
+msgid "[line len=3]Are you listening? Running away is forbidden. Absolutely forbidden.”"
+msgstr "[line len=3]Dinliyor musun? Kaçmak yasak. Kesinlikle yasak.”"
+
+#. ses: EMI0322_RAD_03a48  (Rider)
+#: 衛宮邸・3日目-22.ks:1777
+msgctxt "page115.0"
+msgid "“Eeek...!”"
+msgstr "“Eyvah...!”"
+
+#: 衛宮邸・3日目-22.ks:1779
+msgctxt "page115.1"
+msgid "Her small body dances in the air."
+msgstr "Küçük bedeni havada dans ediyor."
+
+#: 衛宮邸・3日目-22.ks:1780
+msgctxt "page115.2"
+msgid "Which is hardly surprising, given that she is Euryale the Far-Flier."
+msgstr "Uzaklara Uçan Euryale olduğu düşünülürse bunda şaşılacak bir şey yok."
+
+#: 衛宮邸・3日目-22.ks:1781
+msgctxt "page115.3"
+msgid "The flying goddess leaps towards Medusa's snow-white neck, grins wide, opens her mouth and bares her fangs."
+msgstr "Uçan tanrıça Medusa'nın kar beyazı boynuna doğru sıçrıyor, ağzı kulaklarına vararak sırıtıyor, ağzını açıp dişlerini gösteriyor."
+
+#: 衛宮邸・3日目-22.ks:1783
+msgctxt "page115.4"
+msgid "And then[line len=3]delivers an evil kiss."
+msgstr "Ve ardından[line len=3]şeytani bir öpücük konduruyor."
+
+#. ses: EMI0322_RAD_03a49  (Rider)
+#: 衛宮邸・3日目-22.ks:1797
+msgctxt "page116.0"
+msgid "“..., ah...!”"
+msgstr "“..., ah...!”"
+
+#: 衛宮邸・3日目-22.ks:1799
+msgctxt "page116.1"
+msgid "A battle-cry that punches through the skin and pierces the blood vessels below."
+msgstr "Deriyi delip altındaki damarları yaran bir savaş narası."
+
+#. ses: EMI0322_RAD_03a4a  (Rider)
+#: 衛宮邸・3日目-22.ks:1804
+msgctxt "page116.2"
+msgid "“kh... Ah, yahh...!!”"
+msgstr "“kh... Ah, yahh...!!”"
+
+#: 衛宮邸・3日目-22.ks:1806
+msgctxt "page116.3"
+msgid "The sweet music of smacking lips, a dancing tongue and slurping sounds following."
+msgstr "Şapırdayan dudakların tatlı ezgisi, dans eden bir dil ve ardından gelen höpürtüler."
+
+#. ses: EMI0322_RAD_03a4b  (Rider)
+#: 衛宮邸・3日目-22.ks:1809
+msgctxt "page116.4"
+msgid "“Hah[line len=3]ah, aah, ah......!”"
+msgstr "“Hah[line len=3]ah, aah, ah......!”"
+
+#: 衛宮邸・3日目-22.ks:1817
+msgctxt "page116.5"
+msgid "And then, a bloodcurdling scream from Medusa."
+msgstr "Sonra Medusa'dan kan donduran bir çığlık."
+
+#: 衛宮邸・3日目-22.ks:1822
+msgctxt "page117.0"
+msgid "...One wonders what those who came to know of her later would think if they saw her like this."
+msgstr "...Onu sonradan tanıyacak olanlar bu halini görse ne düşünürdü acaba."
+
+#: 衛宮邸・3日目-22.ks:1823
+msgctxt "page117.1"
+msgid "Preying not on individuals, but on an entire city, the demon Medusa sucked the blood of hundreds of people in one night. To think that she was being treated the same by this cute little girl...!"
+msgstr "Kişileri değil, koca bir şehri av edinen iblis Medusa bir gecede yüzlerce insanın kanını emmişti. Bu şirin küçük kızın ona aynısını yaptığını düşünmek...!"
+
+#. ses: EMI0322_RAD_03a4c  (Rider)
+#: 衛宮邸・3日目-22.ks:1838
+msgctxt "page118.0"
+msgid "“U-Ugh...! Elder Sister![waitvoice time=4211][shock vmax=20 time=2000 count=25] It hurts, it hurts, and it tickles...!”"
+msgstr "“U-Ugh...! Abla![waitvoice time=4211][shock vmax=20 time=2000 count=25] Acıyor, acıyor ve gıdıklanıyorum...!”"
+
+#. ses: EMI0322_EUR_03a4d  (Euryale)
+#: 衛宮邸・3日目-22.ks:1840
+msgctxt "page118.1"
+msgid "“Ahahahaha, how pathetic! It always bothered me how the youngest sister ends up looking down on the older ones!”"
+msgstr "“Ahahahaha, ne acınası! En küçük kardeşin ablalarına yukarıdan bakar hale gelmesi beni hep rahatsız etmiştir!”"
+
+#: 衛宮邸・3日目-22.ks:1842
+msgctxt "page118.2"
+msgid "The tall woman trembles in fear, and the cute little girl clings tightly onto her."
+msgstr "Uzun boylu kadın korkudan titriyor, şirin küçük kız ise ona sımsıkı yapışıyor."
+
+#. ses: EMI0322_STH_03a4e  (Stheno)
+#: 衛宮邸・3日目-22.ks:1855
+msgctxt "page119.0"
+msgid "“[line len=3]Perhaps it's too one-sided with only Euryale.”"
+msgstr "“[line len=3]Belki de sadece Euryale olunca fazla tek taraflı oluyor.”"
+
+#: 衛宮邸・3日目-22.ks:1856
+msgctxt "page119.1"
+msgid "Stheno, from the back of Pegasus, licks her lips."
+msgstr "Stheno, Pegasus'un sırtında dudaklarını yalıyor."
+
+#. ses: EMI0322_RAD_03a4f  (Rider)
+#: 衛宮邸・3日目-22.ks:1858
+msgctxt "page119.2"
+msgid "“Eh?”"
+msgstr "“Ha?”"
+
+#. ses: EMI0322_STH_03a50  (Stheno)
+#: 衛宮邸・3日目-22.ks:1860
+msgctxt "page119.3"
+msgid "“...Don't move, Medusa. It'll hurt only if you resist.”"
+msgstr "“...Kıpırdama, Medusa. Yalnızca direnirsen acır.”"
+
+#. ses: EMI0322_RAD_03a51  (Rider)
+#: 衛宮邸・3日目-22.ks:1862
+msgctxt "page119.4"
+msgid "“Ah! Ahhhhh! Eldest Sister!?”"
+msgstr "“Ah! Ahhhhh! Büyük Abla!?”"
+
+#. ses: EMI0322_RAD_03a52  (Rider)
+#: 衛宮邸・3日目-22.ks:1878
+msgctxt "page120.0"
+msgid "“Ah... Hyaa,[shock vmax=12 time=2000 count=26] AAaAAAAHHH...!”"
+msgstr "“Ah... Hyaa,[shock vmax=12 time=2000 count=26] AAaAAAAHHH...!”"
+
+#: 衛宮邸・3日目-22.ks:1880
+msgctxt "page120.1"
+msgid "Her blood plundered from both sides of her nape, Medusa is entranced, standing stock still."
+msgstr "Ensesinin iki yanından kanı yağmalanan Medusa büyülenmiş gibi, kaskatı dikiliyor."
+
+#: 衛宮邸・3日目-22.ks:1881
+msgctxt "page120.2"
+msgid "Like an endless bout of anemia."
+msgstr "Bitmek bilmeyen bir kansızlık nöbeti gibi."
+
+#: 衛宮邸・3日目-22.ks:1882
+msgctxt "page120.3"
+msgid "It is no longer screams that she lets out. The noises now resemble the creaking of some broken mechanism."
+msgstr "Artık ağzından çıkanlar çığlık değil. Sesler bozuk bir mekanizmanın gıcırtısını andırıyor."
+
+#. ses: EMI0322_EUR_03a53  (Euryale)
+#: 衛宮邸・3日目-22.ks:1899
+msgctxt "page121.0"
+msgid "“Haa... Our youngest sister, she's so...”"
+msgstr "“Haa... Bizim en küçük kardeş, öyle...”"
+
+#. ses: EMI0322_STH_03a54  (Stheno)
+#: 衛宮邸・3日目-22.ks:1903
+msgctxt "page121.1"
+msgid "“Fuah... So dull and lazy... Mm...”"
+msgstr "“Fuah... Öyle donuk ve miskin ki... Mm...”"
+
+#. ses: EMI0322_EUR_03a55  (Euryale)
+#: 衛宮邸・3日目-22.ks:1908
+msgctxt "page121.2"
+msgid "“Aha... So imprudent, such a blockhead, and yet...”"
+msgstr "“Aha... Öyle patavatsız, öyle odun kafalı, ama yine de...”"
+
+#. ses: EMI0322_STH_03a56  (Stheno)
+#: 衛宮邸・3日目-22.ks:1910
+msgctxt "page121.3"
+msgid "“...And yet.”"
+msgstr "“...Ama yine de.”"
+
+#. ses: EMI0322_EUR_03a57  (Euryale)
+#: 衛宮邸・3日目-22.ks:1912
+msgctxt "page121.4"
+msgid "“And yet...”"
+msgstr "“Ama yine de...”"
+
+#. ses: EMI0322_EUS_03a58  (EUS)
+#: 衛宮邸・3日目-22.ks:1921
+msgctxt "page121.5"
+msgid "“Her blood alone is just so sweet[line len=3]!”"
+msgstr "“Sadece kanı öyle tatlı ki[line len=3]!”"
+
+#. ses: EMI0322_RAD_03a59  (Rider)
+#: 衛宮邸・3日目-22.ks:1925
+msgctxt "page122.0"
+msgid "“Ah...! Haa, haa, p-please forgive me, Sisters, aaaaaahhhh......!”"
+msgstr "“Ah...! Haa, haa, l-lütfen beni affedin, Ablalar, aaaaaahhhh......!”"
+
+#: 衛宮邸・3日目-22.ks:1927
+msgctxt "page122.1"
+msgid "The two sucking sounds weave with each other in melodious harmony, echoing within the temple."
+msgstr "İki emme sesi ahenkli bir uyumla birbirine karışıp tapınağın içinde yankılanıyor."
+
+#: 衛宮邸・3日目-22.ks:1928
+msgctxt "page122.2"
+msgid "Part of the daily ritual, the youngest sister is being disciplined by the mean sisters today."
+msgstr "Günlük ritüelin bir parçası olarak en küçük kardeş bugün huysuz ablaları tarafından terbiye ediliyor."
+
+#: 衛宮邸・3日目-22.ks:1933
+msgctxt "page123.0"
+msgid "...It shall be said again..."
+msgstr "...Bir kez daha söylemek gerek..."
+
+#: 衛宮邸・3日目-22.ks:1934
+msgctxt "page123.1"
+msgid "That is not a rare occurrence on this island."
+msgstr "Bu adada bu hiç de nadir bir olay değil."
+
+#. ses: EMI0322_SHI_03a5a  (Shirou)
+#: 衛宮邸・3日目-22.ks:1945
+msgctxt "page124.0"
+msgid "“[line len=3]Huh?”"
+msgstr "“[line len=3]Ha?”"
+
+#: 衛宮邸・3日目-22.ks:1946
+msgctxt "page124.1"
+msgid "As I come to, I find myself at the storehouse."
+msgstr "Kendime geldiğimde depodayım."
+
+#: 衛宮邸・3日目-22.ks:1947
+msgctxt "page124.2"
+msgid "The sunlight is now considerably lower. Has it been a whole hour already...?"
+msgstr "Güneş ışığı artık epey alçalmış. Koca bir saat geçmiş olabilir mi...?"
+
+#. ses: EMI0322_SHI_03a5b  (Shirou)
+#: 衛宮邸・3日目-22.ks:1951
+msgctxt "page125.0"
+msgid "“...? How strange. What have I been doing?”"
+msgstr "“...? Ne tuhaf. Ben ne yapıyordum?”"
+
+#: 衛宮邸・3日目-22.ks:1952
+msgctxt "page125.1"
+msgid "I tilt my head."
+msgstr "Başımı yana eğiyorum."
+
+#. ses: EMI0322_IRI_03a5c  (Illya)
+#: 衛宮邸・3日目-22.ks:1955
+msgctxt "page125.2"
+msgid "“Erm... When you and Rider entered the storeroom, I followed behind quietly and...[chgfg textoff=0 time=300 storage=イリヤ06d(中)] huh?”"
+msgstr "“Şey... Sen Rider'la depoya girince ben de sessizce arkanızdan geldim ve...[chgfg textoff=0 time=300 storage=イリヤ06d(中)] ha?”"
+
+#: 衛宮邸・3日目-22.ks:1957
+msgctxt "page125.3"
+msgid "Illya also tilts her head."
+msgstr "Illya da başını yana eğiyor."
+
+#. ses: EMI0322_RAD_03a5d  (Rider)
+#: 衛宮邸・3日目-22.ks:1961
+msgctxt "page125.4"
+msgid "Rider frowns deeply."
+msgstr "Rider derin derin kaşlarını çatıyor."
+
+#. ses: EMI0322_SHI_03a5e  (Shirou)
+#: 衛宮邸・3日目-22.ks:1965
+msgctxt "page126.0"
+msgid "“What's wrong, Rider? You got a headache?"
+msgstr "“Ne oldu Rider? Başın mı ağrıyor?"
+
+#. ses: EMI0322_SHI_03a5f  (Shirou)
+#: 衛宮邸・3日目-22.ks:1967
+msgctxt "page126.1"
+msgid "And what have we been doing all this time?”"
+msgstr "Hem biz bunca zamandır ne yapıyorduk?”"
+
+#. ses: EMI0322_RAD_03a60  (Rider)
+#: 衛宮邸・3日目-22.ks:1970
+msgctxt "page126.2"
+msgid "“...Eh? N-No, nothing much."
+msgstr "“...Ha? Y-Yok, pek bir şey değil."
+
+#. ses: EMI0322_RAD_03a61  (Rider)
+#: 衛宮邸・3日目-22.ks:1973
+msgctxt "page126.3"
+msgid "...You were just saying that you wished you were a little taller, Shirou.”"
+msgstr "...Sadece biraz daha uzun boylu olmayı istediğinizi söylüyordunuz, Shirou.”"
+
+#. ses: EMI0322_SHI_03a62  (Shirou)
+#: 衛宮邸・3日目-22.ks:1977
+msgctxt "page127.0"
+msgid "“Ah.”"
+msgstr "“Ah.”"
+
+#: 衛宮邸・3日目-22.ks:1979
+msgctxt "page127.1"
+msgid "I clap my hands together."
+msgstr "Ellerimi birbirine çarpıyorum."
+
+#: 衛宮邸・3日目-22.ks:1980
+msgctxt "page127.2"
+msgid "Yeah, we did talk about something like that, didn't we?"
+msgstr "Evet, öyle bir şeyden bahsetmiştik, değil mi?"
+
+#: 衛宮邸・3日目-22.ks:1981
+msgctxt "page127.3"
+msgid "...However."
+msgstr "...Ama."
+
+#: 衛宮邸・3日目-22.ks:1982
+msgctxt "page127.4"
+msgid "If that's the case, then what is bike Number Two doing at Rider's feet...?"
+msgstr "Öyleyse İki Numara Rider'ın ayaklarının dibinde ne arıyor...?"
+
+#. ses: EMI0322_SHI_03a63  (Shirou)
+#: 衛宮邸・3日目-22.ks:1986
+msgctxt "page128.0"
+msgid "“Rider, about the Number Two that's just laying on the ground...”"
+msgstr "“Rider, şurada yerde yatan İki Numara hakkında...”"
+
+#. ses: EMI0322_RAD_03a64  (Rider)
+#: 衛宮邸・3日目-22.ks:1989
+msgctxt "page128.1"
+msgid "“I do not know about it. Number Two somehow ended up being left here, and it is absolutely none of my concern as to how."
+msgstr "“Ondan haberim yok. İki Numara bir şekilde burada kalmış ve nasıl olduğu beni hiç mi hiç ilgilendirmiyor."
+
+#. ses: EMI0322_RAD_03a65  (Rider)
+#: 衛宮邸・3日目-22.ks:1991
+msgctxt "page128.2"
+msgid "[line len=3][font italic=1]Isn't that right[rf], Shirou?”"
+msgstr "[line len=3][font italic=1]Öyle değil mi[rf], Shirou?”"
+
+#. ses: EMI0322_SHI_03a66  (Shirou)
+#: 衛宮邸・3日目-22.ks:1993
+msgctxt "page128.3"
+msgid "“[line len=3]Ah[line len=3]T-That's right, Rider just dropped by here. Number Two was, erm...”"
+msgstr "“[line len=3]Ah[line len=3]D-Doğru, Rider sadece buraya uğradı. İki Numara da, şey...”"
+
+#: 衛宮邸・3日目-22.ks:1995
+msgctxt "page128.4"
+msgid "...Despite my mind still being a bit foggy up to that point, with Rider's gaze fixed on me, I start to feel that there's nothing else to it."
+msgstr "...O ana kadar zihnim hala biraz bulanık olsa da Rider'ın bakışı üstüme dikilince bu işte başka bir şey olmadığını hissetmeye başlıyorum."
+
+#. ses: EMI0322_RAD_03a67  (Rider)
+#: 衛宮邸・3日目-22.ks:2000
+msgctxt "page129.0"
+msgid "“Yes. I believe you might have brought it here for repairs."
+msgstr "“Evet. Galiba onu tamir için buraya siz getirmiştiniz."
+
+#. ses: EMI0322_RAD_03a68  (Rider)
+#: 衛宮邸・3日目-22.ks:2002
+msgctxt "page129.1"
+msgid "...I have no major requests, but as far as maintenance goes, I would ask to have the frame and crank reinforced. The tires are perfectly fine.”"
+msgstr "...Büyük bir isteğim yok ama bakım söz konusu olunca kadro ile pedal kolunun güçlendirilmesini rica ederim. Lastikler gayet iyi.”"
+
+#. ses: EMI0322_RAD_03a69  (Rider)
+#: 衛宮邸・3日目-22.ks:2007
+msgctxt "page130.0"
+msgid "“Well then, please excuse me."
+msgstr "“Peki, müsaadenizle."
+
+#. ses: EMI0322_RAD_03a6a  (Rider)
+#: 衛宮邸・3日目-22.ks:2009
+msgctxt "page130.1"
+msgid "And Illyasviel, I am happy to see you this lively, but high places are not somewhere young girls like you should play in."
+msgstr "Illyasviel, seni bu kadar canlı görmek beni mutlu etti ama yüksek yerler senin gibi küçük kızların oyun oynayacağı yerler değildir."
+
+#. ses: EMI0322_RAD_03a6b  (Rider)
+#: 衛宮邸・3日目-22.ks:2012
+msgctxt "page130.2"
+msgid "...Therefore, you should never dive down from the second floor of this storehouse.”"
+msgstr "...O yüzden bu deponun ikinci katından asla atlamamalısın.”"
+
+#. ses: EMI0322_IRI_03a6c  (Illya)
+#: 衛宮邸・3日目-22.ks:2015
+msgctxt "page130.3"
+msgid "“? You're so strange. I wouldn't do that even if you asked me.”"
+msgstr "“? Ne tuhafsın. İstesen de öyle bir şey yapmam zaten.”"
+
+#. ses: EMI0322_RAD_03a6d  (Rider)
+#: 衛宮邸・3日目-22.ks:2021
+msgctxt "page131.0"
+msgid "“That is fine. I am glad to have your understanding, Illya."
+msgstr "“Güzel. Anlayışın beni memnun etti, Illya."
+
+#. ses: EMI0322_RAD_03a6e  (Rider)
+#: 衛宮邸・3日目-22.ks:2023
+msgctxt "page131.1"
+msgid "Then I shall see you again at dinner time.”"
+msgstr "O halde akşam yemeğinde yine görüşürüz.”"
+
+#: 衛宮邸・3日目-22.ks:2025
+msgctxt "page131.2"
+msgid "Flashing an adult-like smile, Rider leaves the storehouse."
+msgstr "Yetişkin bir gülümseme savuran Rider depodan çıkıyor."
+
+#: 衛宮邸・3日目-22.ks:2026
+msgctxt "page131.3"
+msgid "Fascinated by the back of the cool, adult-like figure, I see her off in a daze[line len=3]"
+msgstr "Bu havalı, olgun siluetin sırtına büyülenmiş halde dalgın dalgın onu uğurluyorum[line len=3]"
+
+#. ses: EMI0322_RAD_03a6f  (Rider)
+#: 衛宮邸・3日目-22.ks:2034
+msgctxt "page132.0"
+msgid "“...ghh! ...!”"
+msgstr "“...ghh! ...!”"
+
+#: 衛宮邸・3日目-22.ks:2036
+msgctxt "page132.1"
+msgid "The stylish woman hits her head and crouches down in pain."
+msgstr "Şık kadın başını çarpıp acıdan çömeliyor."
+
+#. ses: EMI0322_SHI_03a70  (Shirou)
+#: 衛宮邸・3日目-22.ks:2040
+msgctxt "page133.0"
+msgid "“R-Rider?”"
+msgstr "“R-Rider?”"
+
+#. ses: EMI0322_RAD_03a71  (Rider)
+#: 衛宮邸・3日目-22.ks:2045
+msgctxt "page133.1"
+msgid "“Please do not worry... And Shirou, as you can see, being tall has hardly any benefits at all.”"
+msgstr "“Lütfen endişelenmeyin... Ve Shirou, gördüğünüz gibi uzun boylu olmanın hemen hemen hiçbir faydası yok.”"
+
+#: 衛宮邸・3日目-22.ks:2048
+msgctxt "page133.2"
+msgid "Tottering, Rider disappears towards the courtyard."
+msgstr "Sendeleyerek Rider avluya doğru gözden kayboluyor."
+
+#: 衛宮邸・3日目-22.ks:2049
+msgctxt "page133.3"
+msgid "...I see."
+msgstr "...Anlaşıldı."
+
+#: 衛宮邸・3日目-22.ks:2050
+msgctxt "page133.4"
+msgid "Being tall is unexpectedly troublesome, huh..."
+msgstr "Uzun boylu olmak beklenmedik şekilde dertli bir şeymiş, ha..."
+

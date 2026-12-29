@@ -1,0 +1,83 @@
+# Fate/hollow ataraxia - 夜編1-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編1-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編1-15.ks:16
+msgctxt "page0.0"
+msgid "The sky is close."
+msgstr "Gökyüzü yakın."
+
+#: 夜編1-15.ks:17
+msgctxt "page0.1"
+msgid "The tallest building in the city. Tonight, the rooftop is once again strikingly lit by the strong moon light."
+msgstr "Şehrin en yüksek binası. Bu gece de çatı, güçlü ay ışığıyla çarpıcı biçimde aydınlanıyor."
+
+#. ses: NGH0115_SHI_0077c  (Shirou)
+#: 夜編1-15.ks:20
+msgctxt "page0.2"
+msgid "I don't really have a reason for coming here."
+msgstr "Buraya gelmek için pek bir sebebim yok."
+
+#: 夜編1-15.ks:25
+msgctxt "page1.0"
+msgid "I'm not looking over the city."
+msgstr "Şehri seyrediyor da değilim."
+
+#: 夜編1-15.ks:26
+msgctxt "page1.1"
+msgid "Instead, my eyes are always directed upward."
+msgstr "Aksine gözlerim hep yukarıya dönük."
+
+#: 夜編1-15.ks:28
+msgctxt "page1.2"
+msgid "The moon is close."
+msgstr "Ay yakın."
+
+#: 夜編1-15.ks:29
+msgctxt "page1.3"
+msgid "The eclipsed shape of the moon somehow looks like a cup."
+msgstr "Tutulan ayın şekli nedense bir kadehe benziyor."
+
+#: 夜編1-15.ks:31
+msgctxt "page1.4"
+msgid "Suddenly, I get the foolish notion that maybe I could reach it from here."
+msgstr "Birden, belki buradan uzanabilirim diye aptalca bir fikre kapılıyorum."
+
+#: 夜編1-15.ks:32
+msgctxt "page1.5"
+msgid "I'd need a rocket to go to the moon."
+msgstr "Aya gitmek için bir rokete ihtiyacım olurdu."
+
+#: 夜編1-15.ks:33
+msgctxt "page1.6"
+msgid "Either that, or a nauseatingly long [font italic=1]ladder.[rf] Without that, I wouldn't be able to get there."
+msgstr "Ya da mide bulandıracak kadar uzun bir [font italic=1]merdivene.[rf] O olmadan oraya ulaşamazdım."
+
+#. ses: NGH0115_SHI_0077d  (Shirou)
+#: 夜編1-15.ks:37
+msgctxt "page2.0"
+msgid "“Might as well go back. Nothing to do here by myself.”"
+msgstr "“Dönsem de olur. Burada tek başıma yapacak bir şey yok.”"
+
+#: 夜編1-15.ks:38
+msgctxt "page2.1"
+msgid "I leave behind the silver thread."
+msgstr "Gümüş ipliği geride bırakıyorum."
+
+#: 夜編1-15.ks:45
+msgctxt "page2.2"
+msgid "This is where the sky, the empty sky, is."
+msgstr "Gökyüzünün, o boş gökyüzünün olduğu yer burası."
+
+#: 夜編1-15.ks:46
+msgctxt "page2.3"
+msgid "Even with this tall a tower, I cannot reach the beginning."
+msgstr "Bu kadar yüksek bir kuleyle bile başlangıca ulaşamıyorum."
+

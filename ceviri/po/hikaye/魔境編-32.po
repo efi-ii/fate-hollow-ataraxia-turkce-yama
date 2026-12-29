@@ -1,0 +1,110 @@
+# Fate/hollow ataraxia - 魔境編-32.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編-32.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 魔境編-32.ks:4
+msgctxt "page0.0"
+msgid "While I'm happy to receive Illya's kind invitation, I'd better be getting back to town."
+msgstr "Illya'nın nazik davetine sevinmiş olsam da artık kasabaya dönsem iyi olacak."
+
+#: 魔境編-32.ks:5
+msgctxt "page0.1"
+msgid "The Holy Grail War has restarted."
+msgstr "Kutsal Kase Savaşı yeniden başladı."
+
+#: 魔境編-32.ks:6
+msgctxt "page0.2"
+msgid "I went out to the castle without telling anyone, and I bet they'll start worrying right about now."
+msgstr "Kimseye haber vermeden şatoya geldim, bahse girerim tam şu sıralar endişelenmeye başlayacaklar."
+
+#. ses: MAKYO32_SHI_04fa0  (Shirou)
+#: 魔境編-32.ks:12
+msgctxt "page1.0"
+msgid "“Thanks, Illya, but I'd better be getting back. I'll stay the night next time I come over.”"
+msgstr "“Sağ ol, Illya, ama artık dönsem iyi olacak. Bir dahaki gelişimde gece kalırım.”"
+
+#. ses: MAKYO32_IRI_04fa1  (Illya)
+#: 魔境編-32.ks:15
+msgctxt "page1.1"
+msgid "“Ehhh? But it'll be difficult to go back this late."
+msgstr "“Haaa? Ama bu kadar geç saatte dönmek zor olur."
+
+#. ses: MAKYO32_IRI_04fa2  (Illya)
+#: 魔境編-32.ks:17
+msgctxt "page1.2"
+msgid "Shirou, why do you worry about Sakura and the others even at times like this?”"
+msgstr "Shirou, neden böyle zamanlarda bile Sakura'yla diğerlerini dert ediyorsun?”"
+
+#. ses: MAKYO32_SER_04fa3  (Sella)
+#: 魔境編-32.ks:23
+msgctxt "page2.0"
+msgid "“Milady, we must not be unreasonable."
+msgstr "“Küçük hanım, mantıksız davranmamalıyız."
+
+#. ses: MAKYO32_SER_04fa4  (Sella)
+#: 魔境編-32.ks:25
+msgctxt "page2.1"
+msgid "Come, Leysritt. Emiya-sama will be leaving now. See him out as far as the forest.”"
+msgstr "Haydi, Leysritt. Emiya-sama artık ayrılıyor. Onu ormana kadar uğurla.”"
+
+#. ses: MAKYO32_RIZ_04fa5  (Leysritt)
+#: 魔境編-32.ks:31
+msgctxt "page2.2"
+msgid "“...Okay. Too bad though. Shirou, going home.”"
+msgstr "“...Tamam. Yazık ama. Shirou, eve gidiyor.”"
+
+#: 魔境編-32.ks:33
+msgctxt "page2.3"
+msgid "That takes care of that."
+msgstr "Bu da hallolduğuna göre."
+
+#: 魔境編-32.ks:34
+msgctxt "page2.4"
+msgid "I really hate to go, but this is it for today."
+msgstr "Gitmeyi hiç istemiyorum ama bugünlük bu kadar."
+
+#. ses: MAKYO32_SHI_04fa6  (Shirou)
+#: 魔境編-32.ks:38
+msgctxt "page3.0"
+msgid "“See you, Illya! I'll be back again!”"
+msgstr "“Görüşürüz, Illya! Yine geleceğim!”"
+
+#: 魔境編-32.ks:39
+msgctxt "page3.1"
+msgid "I wave to her as I say goodbye."
+msgstr "Veda ederken ona el sallıyorum."
+
+#. ses: MAKYO32_IRI_04fa7  (Illya)
+#: 魔境編-32.ks:43
+msgctxt "page3.2"
+msgid "“...Hmph. Fine, but you'd better stay over next time like you said. You'd better do it, Shirou!”"
+msgstr "“...Hıh. Peki, ama dediğin gibi bir dahaki sefere kalsan iyi olur. Kalacaksın, Shirou!”"
+
+#. ses: MAKYO32_SER_04fa8  (Sella)
+#: 魔境編-32.ks:47
+msgctxt "page3.3"
+msgid "“Well done, Emiya-sama. It seems that even you can show moderation at times.”"
+msgstr "“Aferin, Emiya-sama. Görünüşe göre sen bile zaman zaman ölçülü davranabiliyorsun.”"
+
+#: 魔境編-32.ks:52
+msgctxt "page4.0"
+msgid "Liz shows me out of the lobby."
+msgstr "Liz beni lobiden uğurluyor."
+
+#: 魔境編-32.ks:53
+msgctxt "page4.1"
+msgid "It will probably be dark out by the time I get back to the city."
+msgstr "Şehre döndüğümde hava muhtemelen kararmış olacak."
+
+#: 魔境編-32.ks:54
+msgctxt "page4.2"
+msgid "Well then[line len=3]how should I spend the final night...?"
+msgstr "Peki öyleyse[line len=3]son geceyi nasıl geçirmeli...?"
+

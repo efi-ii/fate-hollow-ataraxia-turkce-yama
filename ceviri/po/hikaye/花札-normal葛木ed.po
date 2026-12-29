@@ -1,0 +1,149 @@
+# Fate/hollow ataraxia - 花札-normal葛木ed.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal葛木ed.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HKUZE_CAS_0706  (Caster)
+#: 花札-normal葛木ed.ks:9
+msgctxt "page0.0"
+msgid "「My oh my. What an ordeal that was.」"
+msgstr "「Aman aman. Ne çile oldu ama.」"
+
+#. ses: HKUZE_KUZ_0717  (Kuzuki)
+#: 花札-normal葛木ed.ks:12
+msgctxt "page0.1"
+msgid "「Indeed. Try to act with more restraint in the future.」"
+msgstr "「Gerçekten de. Bundan sonra daha ölçülü davranmaya çalış.」"
+
+#. ses: HKUZE_CAS_0707  (Caster)
+#: 花札-normal葛木ed.ks:15
+msgctxt "page0.2"
+msgid "「Y-Yes!"
+msgstr "「E-Evet!"
+
+#. ses: HKUZE_CAS_0708  (Caster)
+#: 花札-normal葛木ed.ks:17
+msgctxt "page0.3"
+msgid "...Forgive me, Souichirou-sama... I've caused you so much trouble.」"
+msgstr "...Affet beni, Souichirou-sama... Sana o kadar zahmet verdim.」"
+
+#. ses: HKUZE_KUZ_0718  (Kuzuki)
+#: 花札-normal葛木ed.ks:20
+msgctxt "page0.4"
+msgid "「Mmm-hmm.」"
+msgstr "「Mmm-hmm.」"
+
+#. ses: HKUZE_CAS_0709  (Caster)
+#: 花札-normal葛木ed.ks:23
+msgctxt "page0.5"
+msgid "「By the way, err... This is my first time in a mixed bath, so I wouldn't know, but... isn't there something a bit odd about this?」"
+msgstr "「Bu arada, şey... İlk kez karma banyoya giriyorum, o yüzden bilemem, ama... burada bir tuhaflık yok mu?」"
+
+#. ses: HKUZE_KUZ_0719  (Kuzuki)
+#: 花札-normal葛木ed.ks:26
+msgctxt "page0.6"
+msgid "「Yes, about that, Caster. My glasses have fogged and I am unable to see.」"
+msgstr "「Evet, o konuda, Caster. Gözlüklerim buğulandı ve göremiyorum.」"
+
+#. ses: HKUZE_KOJ_0699  (Assassin (Kojirou))
+#: 花札-normal葛木ed.ks:29
+msgctxt "page0.7"
+msgid "「That is a pity. One ought to expect yet something different from the usual kind of nursing in this type of place.」"
+msgstr "「Yazık olmuş. Böyle bir yerde insan yine de her zamanki bakımdan farklı bir şeyler beklemeli.」"
+
+#. ses: HKUZE_CAS_0710  (Caster)
+#: 花札-normal葛木ed.ks:33
+msgctxt "page0.8"
+msgid "「A-Assassin! Why did you have to follow us out here, too!?」"
+msgstr "「A-Assassin! Peşimizden ta buraya kadar neden geldin!?」"
+
+#. ses: HKUZE_KOJ_0700  (Assassin (Kojirou))
+#: 花札-normal葛木ed.ks:36
+msgctxt "page0.9"
+msgid "「You are saying something odd again.」"
+msgstr "「Yine tuhaf bir şey söylüyorsun.」"
+
+#. ses: HKUZE_KOJ_0701  (Assassin (Kojirou))
+#: 花札-normal葛木ed.ks:40
+msgctxt "page1.0"
+msgid "「After being released from the gate, I am now bound to Souichirou's glasses instead, am I not? Thus, I could not go elsewhere even as I desire so.」"
+msgstr "「Kapıdan salıverildikten sonra artık Souichirou'nun gözlüklerine bağlandım, öyle değil mi? Dolayısıyla istesem de başka yere gidemezdim.」"
+
+#. ses: HKUZE_KUZ_0720  (Kuzuki)
+#: 花札-normal葛木ed.ks:43
+msgctxt "page1.1"
+msgid "「Hm.」"
+msgstr "「Hm.」"
+
+#. ses: HKUZE_CAS_0711  (Caster)
+#: 花札-normal葛木ed.ks:47
+msgctxt "page1.2"
+msgid "「Then I'll just take these glasses, and throw them somewhere far[line len=2]」"
+msgstr "「O zaman şu gözlükleri alıp uzak bir yere atayım da[line len=2]」"
+
+#. ses: HKUZE_KOJ_0702  (Assassin (Kojirou))
+#: 花札-normal葛木ed.ks:50
+msgctxt "page1.3"
+msgid "「Oops, would it really be a good idea to move? That cloth you're covering yourself is all too revealing.」"
+msgstr "「Aman, hareket etmek gerçekten iyi fikir olur mu? Üstünü örttüğün o bez fazlasıyla açık veriyor.」"
+
+#. ses: HKUZE_CAS_0712  (Caster)
+#: 花札-normal葛木ed.ks:54
+msgctxt "page1.4"
+msgid "「W-W-W-W-What did you say, you sorry excuse for a samurai!?」"
+msgstr "「N-N-N-N-Ne dedin sen, seni samuray müsveddesi!?」"
+
+#. ses: HKUZE_KOJ_0703  (Assassin (Kojirou))
+#: 花札-normal葛木ed.ks:57
+msgctxt "page1.5"
+msgid "「Besides. While I have no objections to disappearing for a while, I never had much interest in peeping.」"
+msgstr "「Hem zaten. Bir süreliğine ortadan kaybolmaya itirazım yok, ama röntgencilikle pek ilgim de olmadı.」"
+
+#. ses: HKUZE_KOJ_0704  (Assassin (Kojirou))
+#: 花札-normal葛木ed.ks:61
+msgctxt "page2.0"
+msgid "「I offer this act of showing myself as gesture of good faith towards that.」"
+msgstr "「Kendimi göstermemi buna karşı bir iyi niyet göstergesi olarak sunuyorum.」"
+
+#. ses: HKUZE_CAS_0713  (Caster)
+#: 花札-normal葛木ed.ks:64
+msgctxt "page2.1"
+msgid "「......Humph."
+msgstr "「......Hıh."
+
+#. ses: HKUZE_CAS_0714  (Caster)
+#: 花札-normal葛木ed.ks:66
+msgctxt "page2.2"
+msgid "Isn't there a big difference between what you're saying and doing?」"
+msgstr "Söylediğinle yaptığın arasında büyük bir fark yok mu?」"
+
+#. ses: HKUZE_KOJ_0705  (Assassin (Kojirou))
+#: 花札-normal葛木ed.ks:69
+msgctxt "page2.3"
+msgid "「What are you talking about? I did say that I didn't actually want to be here. I wonder who was the one that dragged me along?」"
+msgstr "「Neden bahsediyorsun? Burada olmayı aslında istemediğimi söyledim ya. Beni peşinden sürükleyen kimdi acaba?」"
+
+#. ses: HKUZE_CAS_0715  (Caster)
+#: 花札-normal葛木ed.ks:73
+msgctxt "page2.4"
+msgid "「I-I really can't stand you--!"
+msgstr "「S-Sana gerçekten tahammül edemiyorum--!"
+
+#. ses: HKUZE_CAS_0716  (Caster)
+#: 花札-normal葛木ed.ks:75
+msgctxt "page2.5"
+msgid "Change! Change places with Saber,[hfchance layer=1] you mincing pretty-boy samuraiiiii!」"
+msgstr "Değiştir! Saber'la yer değiştir,[hfchance layer=1] seni kırıtan güzel oğlan samurayııııı!」"
+
+#. ses: HKUZE_KUZ_0721  (Kuzuki)
+#: 花札-normal葛木ed.ks:79
+msgctxt "page2.6"
+msgid "「...Hum. Quite a nice spring, this is.」"
+msgstr "「...Hım. Epey güzel bir kaplıcaymış.」"
+

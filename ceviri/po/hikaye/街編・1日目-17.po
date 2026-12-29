@@ -1,0 +1,617 @@
+# Fate/hollow ataraxia - 街編・1日目-17.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・1日目-17.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・1日目-17.ks:5
+msgctxt "page0.0"
+msgid "Tohsaka's back."
+msgstr "Tohsaka dönmüş."
+
+#: 街編・1日目-17.ks:6
+msgctxt "page0.1"
+msgid "I wonder what she's up to? Maybe I'll go take a peek."
+msgstr "Ne yapıyor acaba? Gidip bir bakayım."
+
+#. ses: CTY0117_SHI_023dd  (Shirou)
+#: 街編・1日目-17.ks:11
+msgctxt "page1.0"
+msgid "“Pardon my intrusion... Huh, she's not here?”"
+msgstr "“Rahatsız ediyorum... Ha, yok mu?”"
+
+#: 街編・1日目-17.ks:12
+msgctxt "page1.1"
+msgid "I haven't heard a response since I came in from the porch."
+msgstr "Verandadan girdiğimden beri hiç cevap alamadım."
+
+#: 街編・1日目-17.ks:13
+msgctxt "page1.2"
+msgid "Maybe she left the doors unlocked in a rush...? Nah, that's one thing she definitely wouldn't do."
+msgstr "Aceleyle kapıları kilitlemeyi mi unuttu acaba...? Yok, onun kesinlikle yapmayacağı bir şey bu."
+
+#. ses: CTY0117_SHI_023de  (Shirou)
+#: 街編・1日目-17.ks:15
+msgctxt "page1.3"
+msgid "“Heeey, Tohsaka～”"
+msgstr "“Hey, Tohsaka～”"
+
+#: 街編・1日目-17.ks:16
+msgctxt "page1.4"
+msgid "I feel signs of human presence on the second floor."
+msgstr "İkinci katta insan izi seziyorum."
+
+#: 街編・1日目-17.ks:17
+msgctxt "page1.5"
+msgid "I head up the stairs to see..."
+msgstr "Merdivenlerden yukarı çıkınca..."
+
+#. ses: CTY0117_RIN_023df  (Rin)
+#: 街編・1日目-17.ks:23
+msgctxt "page2.0"
+msgid "“Huh? Emiya-kun, you came over?”"
+msgstr "“Ha? Emiya-kun, sen mi geldin?”"
+
+#: 街編・1日目-17.ks:25
+msgctxt "page2.1"
+msgid "Ah, she's here after all."
+msgstr "Ha, demek buradaymış."
+
+#: 街編・1日目-17.ks:26
+msgctxt "page2.2"
+msgid "Going up to the second floor, I finally find Tohsaka in her room."
+msgstr "İkinci kata çıkınca sonunda Tohsaka'yı odasında buluyorum."
+
+#. ses: CTY0117_SHI_023e0  (Shirou)
+#: 街編・1日目-17.ks:30
+msgctxt "page3.0"
+msgid "“Sorry, I was yelling but didn't hear a response, so I came in by myself.”"
+msgstr "“Kusura bakma, seslendim ama cevap gelmeyince kendim girdim.”"
+
+#. ses: CTY0117_RIN_023e1  (Rin)
+#: 街編・1日目-17.ks:33
+msgctxt "page3.1"
+msgid "“Hm, I doubt you'd think I just would leave the house like this."
+msgstr "“Hmm, evi böyle bırakıp çıkacağımı düşünmezsin herhalde."
+
+#. ses: CTY0117_RIN_023e2  (Rin)
+#: 街編・1日目-17.ks:36
+msgctxt "page3.2"
+msgid "If you did, you wouldn't have come in, right?”"
+msgstr "Düşünseydin içeri girmezdin, değil mi?”"
+
+#: 街編・1日目-17.ks:37
+msgctxt "page3.3"
+msgid "But of course."
+msgstr "Elbette."
+
+#: 街編・1日目-17.ks:38
+msgctxt "page3.4"
+msgid "...And so, I find myself dumbfounded by the scene in this room."
+msgstr "...Ve böylece bu odadaki manzara karşısında donakalıyorum."
+
+#. ses: CTY0117_SHI_023e3  (Shirou)
+#: 街編・1日目-17.ks:46
+msgctxt "page4.0"
+msgid "“...That's certainly something amazing happening here.”"
+msgstr "“...Burada gerçekten müthiş bir şeyler oluyor.”"
+
+#. ses: CTY0117_RIN_023e4  (Rin)
+#: 街編・1日目-17.ks:49
+msgctxt "page4.1"
+msgid "“That's a week's worth of luggage that was packed in there.”"
+msgstr "“İçine bir haftalık eşya tıkıştırılmıştı.”"
+
+#: 街編・1日目-17.ks:52
+msgctxt "page5.0"
+msgid "There's a wide open trunk."
+msgstr "Ağzı sonuna kadar açık bir sandık var."
+
+#: 街編・1日目-17.ks:53
+msgctxt "page5.1"
+msgid "No matter how I look at it, the contents spread out on the floor don't look like they should fit inside."
+msgstr "Nereden bakarsan bak, yere saçılan içindekiler oraya sığacakmış gibi görünmüyor."
+
+#: 街編・1日目-17.ks:54
+msgctxt "page5.2"
+msgid "It looks like the trunk's was holding roughly twice its volume in luggage."
+msgstr "Sandık hacminin neredeyse iki katı eşya almış gibi."
+
+#. ses: CTY0117_SHI_023e5  (Shirou)
+#: 街編・1日目-17.ks:58
+msgctxt "page6.0"
+msgid "“...Is there some kind of spell on that trunk?”"
+msgstr "“...O sandıkta bir tür büyü mü var?”"
+
+#. ses: CTY0117_RIN_023e6  (Rin)
+#: 街編・1日目-17.ks:61
+msgctxt "page6.1"
+msgid "“The thought did cross my mind. [waitvoice time=3000][chgfg time=300 storage=凛私服06f(中) textoff=0]But the possibility of me messing up the capacity distortion spell and the whole trunk exploding at the airport or something was too embarrassing.”"
+msgstr "“Aklımdan geçmedi değil. [waitvoice time=3000][chgfg time=300 storage=凛私服06f(中) textoff=0]Ama kapasite çarpıtma büyüsünü yüzüme gözüme bulaştırıp sandığın havaalanında falan patlama ihtimali fazla utanç vericiydi.”"
+
+#: 街編・1日目-17.ks:71
+msgctxt "page7.0"
+msgid "It certainly would be embarrassing. [wm canskip=0][movefg textoff=0 opacity=0 left=280 top=230 time=200 accel=0 storage=021a_rinnpon][move textoff=0 time=120 path=(211,-20,255)(212,14,255)(213,27,255)(214,18,255) storage=021b_rinnpon accel=0][move textoff=0 time=150 path=(71,262,180)(48,301,180) storage=022d_人影 accel=0][move textoff=0 time=110 path=(562,232,180)(588,296,180)(598,263,180) storage=022e_人影 accel=0 spline=1][move textoff=0 time=140 path=(655,58,160)(670,79,160)(674,67,160)(682,70,160) storage=022b_人影 accel=0][move textoff=0 time=450 path=(115,-7,120) storage=022a_人影 accel=-2][move textoff=0 time=120 path=(-3,-36,160)(3,100,160)(3,100,160)(3,100,160)(-12,67,160)(-22,94,160) storage=022c_人影 accel=0][sestop time=700 nowait=true]But more than avoiding shame, [se storage=se240.wav][sestop time=1500 nowait=true][se storage=se300.wav]it's of utmost importance to prevent magic from being exposed to public eyes."
+msgstr "Kesinlikle utanç verici olurdu. [wm canskip=0][movefg textoff=0 opacity=0 left=280 top=230 time=200 accel=0 storage=021a_rinnpon][move textoff=0 time=120 path=(211,-20,255)(212,14,255)(213,27,255)(214,18,255) storage=021b_rinnpon accel=0][move textoff=0 time=150 path=(71,262,180)(48,301,180) storage=022d_人影 accel=0][move textoff=0 time=110 path=(562,232,180)(588,296,180)(598,263,180) storage=022e_人影 accel=0 spline=1][move textoff=0 time=140 path=(655,58,160)(670,79,160)(674,67,160)(682,70,160) storage=022b_人影 accel=0][move textoff=0 time=450 path=(115,-7,120) storage=022a_人影 accel=-2][move textoff=0 time=120 path=(-3,-36,160)(3,100,160)(3,100,160)(3,100,160)(-12,67,160)(-22,94,160) storage=022c_人影 accel=0][sestop time=700 nowait=true]Ama utançtan kaçınmaktan çok, [se storage=se240.wav][sestop time=1500 nowait=true][se storage=se300.wav]büyünün halkın gözüne açığa çıkmasını engellemek son derece önemli."
+
+#: 街編・1日目-17.ks:77
+msgctxt "page7.1"
+msgid "One careless mistake like that could be enough to get the Association going after you."
+msgstr "Böyle dikkatsiz tek bir hata, Birliğin peşine düşmesine yetebilir."
+
+#. ses: CTY0117_RIN_023e7  (Rin)
+#: 街編・1日目-17.ks:82
+msgctxt "page8.0"
+msgid "“There's a technique to packing, too. I'm sure this much could fit in there no problem.”"
+msgstr "“Toplanmanın da bir tekniği var. Eminim bu kadarı rahatça sığar.”"
+
+#. ses: CTY0117_SHI_023e8  (Shirou)
+#: 街編・1日目-17.ks:84
+msgctxt "page8.1"
+msgid "“...Now that I think of it, my old man was also good at that.”"
+msgstr "“...Düşününce, babalık da bunda iyiydi.”"
+
+#: 街編・1日目-17.ks:85
+msgctxt "page8.2"
+msgid "Kiritsugu used to travel with a small bag, but he always managed to stuff a disproportionately large amount of luggage in it."
+msgstr "Kiritsugu küçük bir çantayla seyahat ederdi ama içine orantısız derecede çok eşya tıkıştırmayı hep becerirdi."
+
+#: 街編・1日目-17.ks:86
+msgctxt "page8.3"
+msgid "The special skill of a wayfarer, I guess."
+msgstr "Sanırım gezginin özel yeteneği."
+
+#. ses: CTY0117_SHI_023e9  (Shirou)
+#: 街編・1日目-17.ks:90
+msgctxt "page9.0"
+msgid "“Just imagine rolling this huge trunk from train to train, or on a stone path. Traveling abroad really is troublesome.”"
+msgstr "“Bu koca sandığı trenden trene ya da taş döşeli yolda sürüklediğini bir düşün. Yurt dışına çıkmak cidden zahmetli iş.”"
+
+#: 街編・1日目-17.ks:91
+msgctxt "page9.1"
+msgid "Having suddenly come into this room, with things she probably doesn't want me to see, I inadvertently turn my eyes towards the window."
+msgstr "Görmemi istemeyeceği şeylerle dolu bu odaya birden dalmış olduğum için gözlerimi istemsizce pencereye çeviriyorum."
+
+#: 街編・1日目-17.ks:92
+msgctxt "page9.2"
+msgid "...Or I planned to, anyway. My indiscretion immediately discovered, Tohsaka starts poking my cheek, as if to say she doesn't really mind."
+msgstr "...Ya da öyle yapacaktım. Patavatsızlığım anında fark ediliyor; Tohsaka, aslında umursamadığını söylercesine yanağımı dürtmeye başlıyor."
+
+#. ses: CTY0117_RIN_023ea  (Rin)
+#: 街編・1日目-17.ks:97
+msgctxt "page10.0"
+msgid "“Going there is one thing, but coming back... I got this much sent back by courier[line len=3]And just when I thought I was finally done...”"
+msgstr "“Oraya gitmek başka, ama dönmek... Bu kadarını kargoyla geri göndertmiştim[line len=3]Tam bitti dediğim anda...”"
+
+#: 街編・1日目-17.ks:98
+msgctxt "page10.1"
+msgid "...That's true. After a fun trip, getting your luggage sorted out can be a real pain."
+msgstr "...Doğru. Eğlenceli bir geziden sonra eşyaları yerleştirmek gerçekten baş ağrısı olabiliyor."
+
+#: 街編・1日目-17.ks:99
+msgctxt "page10.2"
+msgid "That's even more true after a trip you didn't enjoy. Especially for girls, who also have to deal with an immeasurable amount of clothes."
+msgstr "Keyif almadığın bir geziden sonra bu daha da geçerli. Özellikle sayısız kıyafetle de uğraşmak zorunda olan kızlar için."
+
+#: 街編・1日目-17.ks:100
+msgctxt "page10.3"
+msgid "And then, I can also see a few items wrapped up in nice paper..."
+msgstr "Bir de güzel kağıtlara sarılmış birkaç şey görüyorum..."
+
+#. ses: CTY0117_RIN_023eb  (Rin)
+#: 街編・1日目-17.ks:105
+msgctxt "page11.0"
+msgid "“I wasn't going sightseeing, so I thought I'd have less luggage on the way back, but I was wrong.”"
+msgstr "“Gezmeye gitmiyordum, o yüzden dönüşte daha az eşyam olur sanmıştım ama yanılmışım.”"
+
+#. ses: CTY0117_SHI_023ec  (Shirou)
+#: 街編・1日目-17.ks:107
+msgctxt "page11.1"
+msgid "“Ah, so you actually got some souvenirs, Tohsaka.”"
+msgstr "“Ha, demek gerçekten birkaç hediyelik almışsın, Tohsaka.”"
+
+#: 街編・1日目-17.ks:108
+msgctxt "page11.2"
+msgid "The best I've ever gotten from her as a souvenir was an assortment of some hot-spring manju."
+msgstr "Ondan hediye olarak aldığım en iyi şey kaplıca manjularından bir karışımdı."
+
+#: 街編・1日目-17.ks:109
+msgctxt "page11.3"
+msgid "Still... I fear this place is going to look like a disaster zone until someone works up the courage to sort out this ever-expanding mountain of luggage."
+msgstr "Yine de... Biri bu durmadan büyüyen eşya dağını toplamaya cesaret edene kadar buranın afet bölgesine döneceğinden korkuyorum."
+
+#: 街編・1日目-17.ks:113
+msgctxt "page12.0"
+msgid "I'll be blunt. Tohsaka is no good at tidying things up. The state of her room at my house is proof enough of that."
+msgstr "Açık söyleyeyim. Tohsaka toparlanma konusunda hiç iyi değil. Benim evimdeki odasının hali bunun yeterli kanıtı."
+
+#. ses: CTY0117_SHI_023ed  (Shirou)
+#: 街編・1日目-17.ks:115
+msgctxt "page12.1"
+msgid "“I'll help you then.”"
+msgstr "“O zaman sana yardım edeyim.”"
+
+#. ses: CTY0117_RIN_023ee  (Rin)
+#: 街編・1日目-17.ks:121
+msgctxt "page13.0"
+msgid "“Yeah, sorry.”"
+msgstr "“Evet, kusura bakma.”"
+
+#: 街編・1日目-17.ks:122
+msgctxt "page13.1"
+msgid "Tohsaka smiles bitterly."
+msgstr "Tohsaka acı acı gülümsüyor."
+
+#: 街編・1日目-17.ks:123
+msgctxt "page13.2"
+msgid "[line len=3]So..."
+msgstr "[line len=3]Yani..."
+
+#. ses: CTY0117_SHI_023ef  (Shirou)
+#: 街編・1日目-17.ks:127
+msgctxt "page14.0"
+msgid "“......Oh?”"
+msgstr "“......Oh?”"
+
+#: 街編・1日目-17.ks:129
+msgctxt "page14.1"
+msgid "This white and smooth cloth I feel must be[line len=3]"
+msgstr "Elime gelen bu beyaz, pürüzsüz kumaş olsa olsa[line len=3]"
+
+#. ses: CTY0117_RIN_023f0  (Rin)
+#: 街編・1日目-17.ks:159
+msgctxt "page14.2"
+msgid "“That area's off limits!”[rf]"
+msgstr "“Orası yasak bölge!”[rf]"
+
+#. ses: CTY0117_SHI_023f1  (Shirou)
+#: 街編・1日目-17.ks:161
+msgctxt "page14.3"
+msgid "“[line len=3]My bad.”"
+msgstr "“[line len=3]Benim hatam.”"
+
+#: 街編・1日目-17.ks:162
+msgctxt "page14.4"
+msgid "I get scolded by Tohsaka after getting knocked head over heels into the corner."
+msgstr "Tepetaklak köşeye savrulduktan sonra Tohsaka'dan azar işitiyorum."
+
+#: 街編・1日目-17.ks:163
+msgctxt "page14.5"
+msgid "...Just what did she hit me with? Gandr? Or was that some forbidden technique from the martial arts she used to practice?"
+msgstr "...Bana neyle vurdu acaba? Gandr mı? Yoksa eskiden çalıştığı dövüş sanatlarından yasaklı bir teknik mi?"
+
+#. ses: CTY0117_RIN_023f2  (Rin)
+#: 街編・1日目-17.ks:170
+msgctxt "page15.0"
+msgid "“How long do you plan to stay upside down, Shirou?”"
+msgstr "“Ne kadar daha baş aşağı durmayı düşünüyorsun, Shirou?”"
+
+#. ses: CTY0117_SHI_023f3  (Shirou)
+#: 街編・1日目-17.ks:172
+msgctxt "page15.1"
+msgid "“...You're the one who flipped me over, aren't you?"
+msgstr "“...Beni ters çeviren sendin, değil mi?"
+
+#. ses: CTY0117_SHI_023f4  (Shirou)
+#: 街編・1日目-17.ks:174
+msgctxt "page15.2"
+msgid "It's just underwe[line len=3]”"
+msgstr "Alt tarafı iç çamaşı[line len=3]”"
+
+#: 街編・1日目-17.ks:175
+msgctxt "page15.3"
+msgid "I feel like I might get shot again if I say it."
+msgstr "Söylersem bir daha vurulacakmışım gibi geliyor."
+
+#: 街編・1日目-17.ks:180
+msgctxt "page15.4"
+msgid "Okay, that area's off limits."
+msgstr "Tamam, orası yasak bölge."
+
+#. ses: CTY0117_RIN_023f5  (Rin)
+#: 街編・1日目-17.ks:187
+msgctxt "page16.0"
+msgid "“...Why did you happen to grab that, of all things? And so crudely.”"
+msgstr "“...Onca şey arasından neden onu kaptın? Hem de öyle kaba saba.”"
+
+#. ses: CTY0117_SHI_023f6  (Shirou)
+#: 街編・1日目-17.ks:189
+msgctxt "page16.1"
+msgid "“I just randomly took it out, that's all.”"
+msgstr "“Sadece rastgele çıkardım, o kadar.”"
+
+#. ses: CTY0117_RIN_023f7  (Rin)
+#: 街編・1日目-17.ks:194
+msgctxt "page17.0"
+msgid "“Fine, fine, I'll just have to hide the stuff I don't want you to find from now on."
+msgstr "“Peki peki, bundan sonra bulmanı istemediğim şeyleri saklamam gerekecek."
+
+#. ses: CTY0117_RIN_023f8  (Rin)
+#: 街編・1日目-17.ks:201
+msgctxt "page17.1"
+msgid "Ah, and there's also all this laundry... I guess it would have been better to send this over to your place, Shirou.”"
+msgstr "Ha, bir de bunca çamaşır var... Sanırım bunları senin eve göndersem daha iyi olurdu, Shirou.”"
+
+#: 街編・1日目-17.ks:202
+msgctxt "page17.2"
+msgid "The laundry situation at our house is already quite grave, and now she wants to add more to it."
+msgstr "Bizim evdeki çamaşır durumu zaten yeterince vahim, o ise üstüne bir de ekleme yapmak istiyor."
+
+#: 街編・1日目-17.ks:203
+msgctxt "page17.3"
+msgid "Sakura and Rider might not be able to handle a week's worth of clothes on top of the regular workload."
+msgstr "Sakura ile Rider olağan iş yükünün üstüne bir haftalık kıyafeti kaldıramayabilir."
+
+#. ses: CTY0117_SHI_023f9  (Shirou)
+#: 街編・1日目-17.ks:207
+msgctxt "page18.0"
+msgid "“So why didn't you?”"
+msgstr "“Peki neden göndermedin?”"
+
+#. ses: CTY0117_RIN_023fa  (Rin)
+#: 街編・1日目-17.ks:210
+msgctxt "page18.1"
+msgid "“I wonder. Maybe what I wanted was a clear distinction between the beginning and end of a trip[line len=3]Or at least that's the kind of useless junk floating in my mind. [waitvoice time=9000][chgfg storage=凛私服01e(中) time=300 textoff=0]A person's way of life really is an unending journey.”"
+msgstr "“Bilmem. Belki de istediğim, bir yolculuğun başıyla sonu arasında net bir ayrımdı[line len=3]Ya da aklımda dolaşan işe yaramaz döküntü böyle bir şey en azından. [waitvoice time=9000][chgfg storage=凛私服01e(中) time=300 textoff=0]Bir insanın yaşam biçimi gerçekten de bitmek bilmeyen bir yolculuk.”"
+
+#: 街編・1日目-17.ks:214
+msgctxt "page19.0"
+msgid "As I thought, it's hard for Tohsaka to separate herself from this mansion."
+msgstr "Tahmin ettiğim gibi, Tohsaka'nın kendini bu konaktan koparması zor."
+
+#: 街編・1日目-17.ks:215
+msgctxt "page19.1"
+msgid "For one reason or another she's basically settled at my place, but this is where her heart is[line len=3]Knowing that, this formal mansion has a different atmosphere about it."
+msgstr "Şu ya da bu nedenle aslında benim eve yerleşmiş durumda ama gönlü burada[line len=3]Bunu bilince bu resmi konakta farklı bir hava seziliyor."
+
+#: 街編・1日目-17.ks:217
+msgctxt "page19.2"
+msgid "She exhales while looking at the mountain of luggage and says[line len=3]"
+msgstr "Eşya dağına bakarken iç çekip diyor ki[line len=3]"
+
+#. ses: CTY0117_RIN_023fb  (Rin)
+#: 街編・1日目-17.ks:223
+msgctxt "page20.0"
+msgid "“I'll sort out this luggage myself, after all. If I have to keep hitting you, I'll just wear myself out.”"
+msgstr "“Bu eşyaları yine de kendim toplayacağım. Sana vurup durmak zorunda kalırsam kendimi yorarım sadece.”"
+
+#. ses: CTY0117_SHI_023fc  (Shirou)
+#: 街編・1日目-17.ks:225
+msgctxt "page20.1"
+msgid "“...Sorry. As an apology, I'll go make some tea.”"
+msgstr "“...Kusura bakma. Özür olarak gidip çay yapayım.”"
+
+#. ses: CTY0117_RIN_023fd  (Rin)
+#: 街編・1日目-17.ks:228
+msgctxt "page20.2"
+msgid "“Huh? It's fine, it'll get cold by the time I'm done anyway, and that'd be a waste.”"
+msgstr "“Ha? Gerek yok, ben bitirene kadar soğur zaten, o da israf olur.”"
+
+#: 街編・1日目-17.ks:229
+msgctxt "page20.3"
+msgid "That is true."
+msgstr "Orası doğru."
+
+#: 街編・1日目-17.ks:230
+msgctxt "page20.4"
+msgid "It'd be weird if I just sit here sipping tea while she's sorting all this out."
+msgstr "O bunları toplarken ben burada oturup çay yudumlasam tuhaf olur."
+
+#. ses: CTY0117_SHI_023fe  (Shirou)
+#: 街編・1日目-17.ks:234
+msgctxt "page21.0"
+msgid "“Is there anything I can do? Like cleaning or making lunch?”"
+msgstr "“Yapabileceğim bir şey var mı? Temizlik ya da öğle yemeği hazırlamak gibi?”"
+
+#. ses: CTY0117_RIN_023ff  (Rin)
+#: 街編・1日目-17.ks:237
+msgctxt "page21.1"
+msgid "“If I need you for something I'll call you[line len=3]Right now... This looks like it may take me a while.”"
+msgstr "“Sana bir şey için ihtiyacım olursa çağırırım[line len=3]Şu an... Bu biraz sürecek gibi görünüyor.”"
+
+#: 街編・1日目-17.ks:239
+msgctxt "page21.2"
+msgid "...In that case, there's no reason for me to stay here."
+msgstr "...O halde burada kalmam için bir sebep yok."
+
+#: 街編・1日目-17.ks:240
+msgctxt "page21.3"
+msgid "That's fine, I can come back to check on her another time."
+msgstr "Sorun değil, başka bir zaman gelip nasıl olduğuna bakarım."
+
+#. ses: CTY0117_SHI_02400  (Shirou)
+#: 街編・1日目-17.ks:244
+msgctxt "page22.0"
+msgid "“Alright, I'll head out. Are you sure there's nothing I can help with?”"
+msgstr "“Peki, ben gidiyorum. Yardım edebileceğim hiçbir şey olmadığına emin misin?”"
+
+#. ses: CTY0117_RIN_02401  (Rin)
+#: 街編・1日目-17.ks:247
+msgctxt "page22.1"
+msgid "“You sure don't seem to trust me much. Whose scheming is this, I wonder[line len=3]”"
+msgstr "“Bana pek güvenmiyor gibisin. Bu kimin tezgahı acaba[line len=3]”"
+
+#: 街編・1日目-17.ks:248
+msgctxt "page22.2"
+msgid "Despite her suspicions, I'm pretty sure the only one scheming anything is Tohsaka herself. \"Good grief,\" I think with a shrug."
+msgstr "Onun şüphelerine rağmen, ortada bir tezgah kuran varsa bunun Tohsaka'nın ta kendisi olduğundan eminim. “Ne yapalım,” diye omuz silkiyorum."
+
+#: 街編・1日目-17.ks:250
+msgctxt "page22.3"
+msgid "And[line len=3]"
+msgstr "Ve[line len=3]"
+
+#. ses: CTY0117_RIN_02402  (Rin)
+#: 街編・1日目-17.ks:256
+msgctxt "page23.0"
+msgid "“Ah, right, I forgot. It's a good thing you're here, Shirou.”"
+msgstr "“Ha, doğru ya, unutmuştum. İyi ki buradasın, Shirou.”"
+
+#. ses: CTY0117_SHI_02403  (Shirou)
+#: 街編・1日目-17.ks:258
+msgctxt "page23.1"
+msgid "“...As I thought."
+msgstr "“...Tam tahmin ettiğim gibi."
+
+#. ses: CTY0117_SHI_02404  (Shirou)
+#: 街編・1日目-17.ks:260
+msgctxt "page23.2"
+msgid "Sure enough, I knew it'd end up like this.”"
+msgstr "Beklendiği gibi, işin böyle biteceğini biliyordum.”"
+
+#: 街編・1日目-17.ks:262
+msgctxt "page23.3"
+msgid "[line len=3]As I prepare myself for what's coming, [se storage=se422.wav]Tohsaka dives back into the pile of luggage saying \"is this it? No, not that, maybe here\" as she searches."
+msgstr "[line len=3]Geleceklere kendimi hazırlarken [se storage=se422.wav]Tohsaka “bu mu? Hayır, o değil, belki şurada” diye arayarak yeniden eşya yığınına dalıyor."
+
+#. ses: CTY0117_SHI_02405  (Shirou)
+#: 街編・1日目-17.ks:266
+msgctxt "page24.0"
+msgid "“So, what is it?”"
+msgstr "“Ee, neymiş?”"
+
+#. ses: CTY0117_RIN_02406  (Rin)
+#: 街編・1日目-17.ks:271
+msgctxt "page24.1"
+msgid "“Ah! Found it, found it. [waitvoice time=2100][chgfg storage=凛私服03c(中) time=300 textoff=0]Yes, here you go.”"
+msgstr "“Ah! Buldum, buldum. [waitvoice time=2100][chgfg storage=凛私服03c(中) time=300 textoff=0]Evet, al bakalım.”"
+
+#. ses: CTY0117_SHI_02407  (Shirou)
+#: 街編・1日目-17.ks:274
+msgctxt "page24.2"
+msgid "I'm worried by this light paper bag I've been handed."
+msgstr "Elime tutuşturulan bu hafif kağıt torba beni endişelendiriyor."
+
+#: 街編・1日目-17.ks:275
+msgctxt "page24.3"
+msgid "It's in fancy department store wrapping. Just what kind of job awaits me?"
+msgstr "Şık bir büyük mağaza ambalajında. Beni acaba nasıl bir iş bekliyor?"
+
+#. ses: CTY0117_RIN_02408  (Rin)
+#: 街編・1日目-17.ks:281
+msgctxt "page25.0"
+msgid "“Don't make a face like that, it's just a souvenir.”"
+msgstr "“Öyle surat yapma, sadece bir hediyelik.”"
+
+#. ses: CTY0117_SHI_02409  (Shirou)
+#: 街編・1日目-17.ks:283
+msgctxt "page25.1"
+msgid "“...For me?"
+msgstr "“...Bana mı?"
+
+#. ses: CTY0117_SHI_0240a  (Shirou)
+#: 街編・1日目-17.ks:285
+msgctxt "page25.2"
+msgid "Oh, umm, o-okay. Thank you. Alright.”"
+msgstr "Ha, şey, p-peki. Teşekkür ederim. Tamam.”"
+
+#: 街編・1日目-17.ks:286
+msgctxt "page25.3"
+msgid "I want to just escape with this in my arms. With a surprise attack like this, [chgfg time=300 storage=凛私服11e(中) textoff=0]how am I supposed to show my thanks?"
+msgstr "Bunu kollarımın arasına alıp sıvışasım geliyor. Böyle bir sürpriz saldırı karşısında [chgfg time=300 storage=凛私服11e(中) textoff=0]minnetimi nasıl göstereceğim?"
+
+#: 街編・1日目-17.ks:287
+msgctxt "page25.4"
+msgid "However, as I stand there contemplating, Tohsaka glares at me in displeasure."
+msgstr "Ne var ki ben orada düşünüp dururken Tohsaka bana hoşnutsuzca dik dik bakıyor."
+
+#. ses: CTY0117_RIN_0240b  (Rin)
+#: 街編・1日目-17.ks:293
+msgctxt "page26.0"
+msgid "“There aren't any purse snatchers here or anything, so open it and check it out.”"
+msgstr "“Burada kapkaççı falan yok, aç da bir bak.”"
+
+#. ses: CTY0117_SHI_0240c  (Shirou)
+#: 街編・1日目-17.ks:295
+msgctxt "page26.1"
+msgid "“That kind of thing only happens in movies or... No, I get it. I'm ready.”"
+msgstr "“Öyle şeyler sadece filmlerde olur ya da... Yok, anladım. Hazırım.”"
+
+#: 街編・1日目-17.ks:296
+msgctxt "page26.2"
+msgid "So, in an overly dramatic way that doesn't harm the wrapping, I break the seal and check out the contents."
+msgstr "Ve ambalaja zarar vermeyecek şekilde, fazlasıyla teatral bir tavırla mührü açıp içindekine bakıyorum."
+
+#: 街編・1日目-17.ks:298
+msgctxt "page26.3"
+msgid "...A plaid scarf. It's not at all heavy, yet looks quite warm."
+msgstr "...Ekoseli bir atkı. Hiç ağır değil ama bayağı sıcak tutacak gibi görünüyor."
+
+#. ses: CTY0117_SHI_0240d  (Shirou)
+#: 街編・1日目-17.ks:302
+msgctxt "page27.0"
+msgid "“...Is this all right? It wasn't too expensive, was it?”"
+msgstr "“...Bunu alabilir miyim? Çok pahalı değildi, değil mi?”"
+
+#. ses: CTY0117_RIN_0240e  (Rin)
+#: 街編・1日目-17.ks:305
+msgctxt "page27.1"
+msgid "“Why do you want to know the price? It's fine, isn't it? After all, it'll get cold soon.”"
+msgstr "“Fiyatını niye öğrenmek istiyorsun? Güzel işte, değil mi? Nasılsa yakında havalar soğuyacak.”"
+
+#. ses: CTY0117_SHI_0240f  (Shirou)
+#: 街編・1日目-17.ks:307
+msgctxt "page27.2"
+msgid "“That's true, and this looks really warm[line len=3]Hm, it's kind of long, isn't it?”"
+msgstr "“Doğru, bu da cidden sıcak görünüyor[line len=3]Hmm, biraz uzun değil mi?”"
+
+#: 街編・1日目-17.ks:308
+msgctxt "page27.3"
+msgid "It seems big enough to wrap around an extra time."
+msgstr "Fazladan bir tur daha dolanacak kadar büyük görünüyor."
+
+#: 街編・1日目-17.ks:309
+msgctxt "page27.4"
+msgid "However, you can certainly wrap it any way you like when it's this long..."
+msgstr "Gerçi bu kadar uzun olunca istediğin gibi dolayabilirsin..."
+
+#. ses: CTY0117_RIN_02410  (Rin)
+#: 街編・1日目-17.ks:315
+msgctxt "page28.0"
+msgid "“I'll let you decide how to use it... Ah, you can warm Saber up with it or something.”"
+msgstr "“Nasıl kullanacağına sen karar ver... Ha, onunla Saber'ı falan ısıtabilirsin.”"
+
+#. ses: CTY0117_SHI_02411  (Shirou)
+#: 街編・1日目-17.ks:317
+msgctxt "page28.1"
+msgid "“Wha[line len=3]No, I wasn't thinking that. This is a gift from Tohsaka!”"
+msgstr "“Ne[line len=3]Hayır, öyle bir şey düşünmüyordum. Bu Tohsaka'nın hediyesi!”"
+
+#. ses: CTY0117_RIN_02412  (Rin)
+#: 街編・1日目-17.ks:320
+msgctxt "page28.2"
+msgid "“Yes yes, that's why I left how to use it up to you. Use it well.”"
+msgstr "“Evet evet, o yüzden nasıl kullanacağını sana bıraktım. İyi kullan.”"
+
+#: 街編・1日目-17.ks:321
+msgctxt "page28.3"
+msgid "Dumbfounded, I grab the scarf."
+msgstr "Şaşkın şaşkın atkıyı kavrıyorum."
+
+#: 街編・1日目-17.ks:322
+msgctxt "page28.4"
+msgid "Fuyuki's autumn isn't cold enough to use this yet."
+msgstr "Fuyuki'de sonbahar bunu kullanacak kadar soğuk değil henüz."
+
+#: 街編・1日目-17.ks:323
+msgctxt "page28.5"
+msgid "...Kuh, when the time comes, I'll show her a thing or two."
+msgstr "...Kuh, zamanı gelince ona gösteririm ben."
+
+#. ses: CTY0117_SHI_02413  (Shirou)
+#: 街編・1日目-17.ks:327
+msgctxt "page29.0"
+msgid "“[line len=3]I'm repeating myself, but thanks again.”"
+msgstr "“[line len=3]Tekrar olacak ama yine sağ ol.”"
+
+#. ses: CTY0117_RIN_02414  (Rin)
+#: 街編・1日目-17.ks:330
+msgctxt "page29.1"
+msgid "“You're very welcome, Shirou.”"
+msgstr "“Rica ederim, Shirou.”"
+

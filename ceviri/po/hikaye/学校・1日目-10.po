@@ -1,0 +1,547 @@
+# Fate/hollow ataraxia - 学校・1日目-10.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・1日目-10.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・1日目-10.ks:5
+msgctxt "page0.0"
+msgid "I stop by the archery dojo."
+msgstr "Okçuluk salonuna uğruyorum."
+
+#: 学校・1日目-10.ks:6
+msgctxt "page0.1"
+msgid "During the lunch break, Sakura does the preparations for club activities here..."
+msgstr "Sakura öğle arasında burada kulüp çalışmaları için hazırlık yapıyor..."
+
+#. ses: SCH0110_SAK_00992  (Sakura)
+#: 学校・1日目-10.ks:12
+msgctxt "page1.0"
+msgid "“Ah, hello, Senpai.”"
+msgstr "“Ah, merhaba, Senpai.”"
+
+#: 学校・1日目-10.ks:13
+msgctxt "page1.1"
+msgid "Just as I thought, the new archery club captain was already hard at work."
+msgstr "Tam düşündüğüm gibi, okçuluk kulübünün yeni kaptanı çoktan işe koyulmuş."
+
+#. ses: SCH0110_SHI_00993  (Shirou)
+#: 学校・1日目-10.ks:17
+msgctxt "page2.0"
+msgid "“Yo. On the job, even at lunchtime?”"
+msgstr "“Selam. Öğle vakti bile iş başında mısın?”"
+
+#. ses: SCH0110_SAK_00994  (Sakura)
+#: 学校・1日目-10.ks:20
+msgctxt "page2.1"
+msgid "“Eh? Ah, no, not really. I only came here to eat lunch today.”"
+msgstr "“Ha? Yok, pek sayılmaz. Bugün buraya sadece öğle yemeği yemeye geldim.”"
+
+#. ses: SCH0110_SHI_00995  (Shirou)
+#: 学校・1日目-10.ks:22
+msgctxt "page2.2"
+msgid "“I see. I thought it's about time for the upcoming tournament practice.”"
+msgstr "“Anladım. Ben de yaklaşan turnuva antrenmanının zamanı geldi sanmıştım.”"
+
+#: 学校・1日目-10.ks:27
+msgctxt "page3.0"
+msgid "I've heard that at the champion schools, even at lunchtime[line len=3]they take their bows and try to fill up the training logs."
+msgstr "Şampiyon okullarda öğle arasında bile[line len=3]yaylarını alıp antrenman defterlerini doldurmaya çalıştıklarını duymuştum."
+
+#: 学校・1日目-10.ks:28
+msgctxt "page3.1"
+msgid "The archery club at Homurahara isn't normally that strict, but that can't be said about this season."
+msgstr "Homurahara'nın okçuluk kulübü normalde o kadar katı değil ama bu mevsim için aynı şey söylenemez."
+
+#. ses: SCH0110_SAK_00996  (Sakura)
+#: 学校・1日目-10.ks:34
+msgctxt "page4.0"
+msgid "“That's right, it's about time for the fall tournament.”"
+msgstr "“Doğru, sonbahar turnuvasının vakti geliyor.”"
+
+#. ses: SCH0110_SHI_00997  (Shirou)
+#: 学校・1日目-10.ks:36
+msgctxt "page4.1"
+msgid "“Mitsuzuri told me a lot about it last year too, like how we weren't sufficiently represented.”"
+msgstr "“Mitsuzuri geçen yıl da bu konuda bana çok şey anlatmıştı, yeterince temsil edilemediğimizi falan.”"
+
+#. ses: SCH0110_SAK_00998  (Sakura)
+#: 学校・1日目-10.ks:39
+msgctxt "page4.2"
+msgid "“We certainly could have done better, but I think we're set to go pretty far this year. The freshmen do have some skill among them.”"
+msgstr "“Kesinlikle daha iyisini yapabilirdik ama bu yıl epey ileri gideceğimizi düşünüyorum. Birinci sınıflar arasında yetenekli olanlar var.”"
+
+#: 学校・1日目-10.ks:40
+msgctxt "page4.3"
+msgid "From the rumors I've heard, she's probably talking about Mitsuzuri's younger brother."
+msgstr "Duyduğum dedikodulara bakılırsa büyük ihtimalle Mitsuzuri'nin erkek kardeşinden bahsediyor."
+
+#: 学校・1日目-10.ks:41
+msgctxt "page4.4"
+msgid "At any rate, Sakura's smile looks promising."
+msgstr "Neyse ne, Sakura'nın gülümsemesi umut vaat ediyor."
+
+#. ses: SCH0110_SHI_00999  (Shirou)
+#: 学校・1日目-10.ks:45
+msgctxt "page5.0"
+msgid "“Oh, by the way, do you always eat lunch here?”"
+msgstr "“Ha, bu arada, öğle yemeğini hep burada mı yersin?”"
+
+#. ses: SCH0110_SAK_0099a  (Sakura)
+#: 学校・1日目-10.ks:48
+msgctxt "page5.1"
+msgid "“Yes, managing the dojo is my job."
+msgstr "“Evet, dojoyla ilgilenmek benim işim."
+
+#. ses: SCH0110_SAK_0099b  (Sakura)
+#: 学校・1日目-10.ks:50
+msgctxt "page5.2"
+msgid "Besides, I also keep the key.”"
+msgstr "Ayrıca anahtar da bende.”"
+
+#. ses: SCH0110_SHI_0099c  (Shirou)
+#: 学校・1日目-10.ks:52
+msgctxt "page5.3"
+msgid "“Good job. So...”"
+msgstr "“Kolay gelsin. Yani...”"
+
+#: 学校・1日目-10.ks:53
+msgctxt "page5.4"
+msgid "Sakura's lunchbox is[line len=3]Well, that sure is an awful lot of food for just one person."
+msgstr "Sakura'nın beslenme kutusu[line len=3]Eh, tek kişi için hakikaten fena halde çok yemek."
+
+#. ses: SCH0110_SAK_0099d  (Sakura)
+#: 学校・1日目-10.ks:59
+msgctxt "page6.0"
+msgid "“Why don't you come in and join me for lunch, Senpai?”"
+msgstr "“Senpai, içeri gelip öğle yemeğini benimle yemek ister misin?”"
+
+#. ses: SCH0110_SHI_0099e  (Shirou)
+#: 学校・1日目-10.ks:61
+msgctxt "page6.1"
+msgid "“Is that alright? Did you bring enough for me, too?”"
+msgstr "“Olur mu? Bana yetecek kadar getirdin mi?”"
+
+#. ses: SCH0110_SAK_0099f  (Sakura)
+#: 学校・1日目-10.ks:72
+msgctxt "page6.2"
+msgid "“Yes, I prepared enough for you as well."
+msgstr "“Evet, sana da yetecek kadar hazırladım."
+
+#. ses: SCH0110_SAK_009a0  (Sakura)
+#: 学校・1日目-10.ks:74
+msgctxt "page6.3"
+msgid "You came just as I was thinking about inviting you over here, so I'm glad.”"
+msgstr "Tam seni buraya davet etmeyi düşünürken geldin, o yüzden sevindim.”"
+
+#. ses: SCH0110_SHI_009a1  (Shirou)
+#: 学校・1日目-10.ks:78
+msgctxt "page7.0"
+msgid "“That helps... Well then, I'll gladly take up your offer.”"
+msgstr "“Bu iyi oldu... O halde teklifini memnuniyetle kabul ediyorum.”"
+
+#. ses: SCH0110_SAK_009a2  (Sakura)
+#: 学校・1日目-10.ks:81
+msgctxt "page7.1"
+msgid "“Okay! Then please come in.”"
+msgstr "“Tamam! O zaman lütfen içeri gel.”"
+
+#. ses: SCH0110_SAK_009a3  (Sakura)
+#: 学校・1日目-10.ks:91
+msgctxt "page8.0"
+msgid "“It sure is nice and cool here in the fall.”"
+msgstr "“Sonbaharda burası gerçekten serin ve hoş oluyor.”"
+
+#. ses: SCH0110_SHI_009a4  (Shirou)
+#: 学校・1日目-10.ks:93
+msgctxt "page8.1"
+msgid "“Unlike the windswept roof, there are walls on three sides. It's just perfect. Now then...”"
+msgstr "“Rüzgarın savurduğu çatının aksine burada üç tarafta duvar var. Tam ideal. Eh, o zaman...”"
+
+#: 学校・1日目-10.ks:94
+msgctxt "page8.2"
+msgid "I sit on the plank floor at the back of the dojo."
+msgstr "Dojonun arkasındaki tahta zemine oturuyorum."
+
+#: 学校・1日目-10.ks:95
+msgctxt "page8.3"
+msgid "It's my first time having lunch here."
+msgstr "İlk kez burada öğle yemeği yiyorum."
+
+#: 学校・1日目-10.ks:96
+msgctxt "page8.4"
+msgid "Seems that Mitsuzuri and Tohsaka often drink tea here, though."
+msgstr "Gerçi Mitsuzuri ile Tohsaka burada sık sık çay içiyormuş."
+
+#. ses: SCH0110_SAK_009a5  (Sakura)
+#: 学校・1日目-10.ks:103
+msgctxt "page9.0"
+msgid "“Ah, I'll bring a floor cushion.”"
+msgstr "“Ah, sana bir yer minderi getireyim.”"
+
+#. ses: SCH0110_SHI_009a6  (Shirou)
+#: 学校・1日目-10.ks:105
+msgctxt "page9.1"
+msgid "“No, it's fine. A former club member sitting here comfortably on a cushion would certainly get laughed at by Mitsuzuri and the others.”"
+msgstr "“Yok, gerek yok. Kulübün eski bir üyesi burada minderin üstünde keyif yaparsa Mitsuzuri ve diğerleri kesin güler.”"
+
+#. ses: SCH0110_SAK_009a7  (Sakura)
+#: 学校・1日目-10.ks:108
+msgctxt "page9.2"
+msgid "“Oh, alright... But you're a guest, so it should be okay.”"
+msgstr "“Ah, peki... Ama sen misafirsin, o yüzden sorun olmaz.”"
+
+#: 学校・1日目-10.ks:109
+msgctxt "page9.3"
+msgid "Sakura's the current captain, there's no way I'll sit on one while she's around."
+msgstr "Şu anki kaptan Sakura, o yanımdayken mindere oturmam imkansız."
+
+#: 学校・1日目-10.ks:111
+msgctxt "page9.4"
+msgid "Yet she still keeps on fidgeting and won't settle down."
+msgstr "Yine de kıpır kıpır durmaya devam ediyor, bir türlü rahatlayamıyor."
+
+#. ses: SCH0110_SAK_009a8  (Sakura)
+#: 学校・1日目-10.ks:117
+msgctxt "page10.0"
+msgid "“How about the referee seat, Senpai?”"
+msgstr "“Hakem yerine ne dersin, Senpai?”"
+
+#. ses: SCH0110_SHI_009a9  (Shirou)
+#: 学校・1日目-10.ks:119
+msgctxt "page10.1"
+msgid "“It's kind of odd to be having a meal on that tatami, here's fine.”"
+msgstr "“O tatamide yemek yemek biraz tuhaf olur, burası iyi.”"
+
+#. ses: SCH0110_SAK_009aa  (Sakura)
+#: 学校・1日目-10.ks:122
+msgctxt "page10.2"
+msgid "“Right. Well then, let's eat.”"
+msgstr "“Peki. O zaman yiyelim.”"
+
+#: 学校・1日目-10.ks:123
+msgctxt "page10.3"
+msgid "Sitting down on the floor beside me, Sakura passes me the lunchbox."
+msgstr "Yanımda yere oturan Sakura beslenme kutusunu bana uzatıyor."
+
+#: 学校・1日目-10.ks:124
+msgctxt "page10.4"
+msgid "Whoa[line len=3]There's a lot of food in here."
+msgstr "Vay[line len=3]İçinde bayağı yemek var."
+
+#. ses: SCH0110_SHI_009ab  (Shirou)
+#: 学校・1日目-10.ks:128
+msgctxt "page11.0"
+msgid "“Thanks for the lunch. I'm always getting favors from you.”"
+msgstr "“Yemek için sağ ol. Senden hep iyilik görüyorum.”"
+
+#. ses: SCH0110_SAK_009ac  (Sakura)
+#: 学校・1日目-10.ks:131
+msgctxt "page11.1"
+msgid "“Oh no, it's no big deal, really.”"
+msgstr "“Ah, yok canım, cidden büyütülecek bir şey değil.”"
+
+#: 学校・1日目-10.ks:132
+msgctxt "page11.2"
+msgid "Picking up my chopsticks, I open the box."
+msgstr "Çubuklarımı alıp kutuyu açıyorum."
+
+#: 学校・1日目-10.ks:133
+msgctxt "page11.3"
+msgid "Salmon on top of white rice and chicken stew, distinctly Japanese-style."
+msgstr "Beyaz pirincin üstünde somon ve tavuk yahnisi, düpedüz Japon usulü."
+
+#. ses: SCH0110_SAK_009ad  (Sakura)
+#: 学校・1日目-10.ks:139
+msgctxt "page12.0"
+msgid "“Sorry, there were a lot of leftover ingredients after breakfast.”"
+msgstr "“Kusura bakma, kahvaltıdan sonra epey malzeme artmıştı.”"
+
+#. ses: SCH0110_SHI_009ae  (Shirou)
+#: 学校・1日目-10.ks:141
+msgctxt "page12.1"
+msgid "“Oh no, that's only to be expected, seeing how busy you are. Wouldn't be the first time I'm eating the same thing for breakfast and lunch, either.”"
+msgstr "“Yok canım, ne kadar meşgul olduğuna bakılırsa bu çok normal. Kahvaltıda ve öğlende aynı şeyi yediğim de ilk kez olmuyor zaten.”"
+
+#: 学校・1日目-10.ks:142
+msgctxt "page12.2"
+msgid "After getting off my part-time job, I was exhausted and usually didn't have the energy to fix something different for lunch."
+msgstr "Yarı zamanlı işten dönünce bitkin düşerdim, genelde öğle yemeğine farklı bir şey hazırlayacak enerjim kalmazdı."
+
+#: 学校・1日目-10.ks:143
+msgctxt "page12.3"
+msgid "All of that changed when Sakura came."
+msgstr "Sakura gelince bunların hepsi değişti."
+
+#. ses: SCH0110_SHI_009af  (Shirou)
+#: 学校・1日目-10.ks:147
+msgctxt "page13.0"
+msgid "“Fuji-nee probably wouldn't realize she's eating the same thing three times a day.”"
+msgstr "“Fuji-nee günde üç kez aynı şeyi yediğini fark etmezdi bile herhalde.”"
+
+#. ses: SCH0110_SAK_009b0  (Sakura)
+#: 学校・1日目-10.ks:150
+msgctxt "page13.1"
+msgid "“Really? I thought Fujimura-sensei was rather picky about those things.”"
+msgstr "“Sahi mi? Fujimura-sensei'nin böyle şeylerde epey seçici olduğunu sanıyordum.”"
+
+#. ses: SCH0110_SHI_009b1  (Shirou)
+#: 学校・1日目-10.ks:152
+msgctxt "page13.2"
+msgid "“Fuji-nee is mainly concerned about whether she can fill her stomach or not.”"
+msgstr "“Fuji-nee'nin asıl derdi midesini doldurup dolduramayacağı.”"
+
+#. ses: SCH0110_SAK_009b2  (Sakura)
+#: 学校・1日目-10.ks:158
+msgctxt "page14.0"
+msgid "“Oh, right... I should make a lunchbox for her sometime too, shouldn't I?”"
+msgstr "“Ah, doğru... Bir ara ona da beslenme kutusu hazırlasam iyi olur, değil mi?”"
+
+#. ses: SCH0110_SHI_009b3  (Shirou)
+#: 学校・1日目-10.ks:160
+msgctxt "page14.1"
+msgid "“She'd be happy, no doubt, but it's best not to spoil her. If it becomes a habit, the old story might repeat itself.”"
+msgstr "“Sevinir, ona şüphe yok ama onu şımartmamak en iyisi. Alışkanlık olursa eski hikaye tekrar eder.”"
+
+#. ses: SCH0110_SAK_009b4  (Sakura)
+#: 学校・1日目-10.ks:163
+msgctxt "page14.2"
+msgid "“Haah... You have it rough too, don't you, Senpai?”"
+msgstr "“Haah... Senin de işin zor, değil mi Senpai?”"
+
+#: 学校・1日目-10.ks:164
+msgctxt "page14.3"
+msgid "I nodded as I chewed thoroughly on the sweet salmon, still full of flavor despite being chilled. With a Japanese-style lunchbox this good, Sakura's cooking is exceeding all expectations."
+msgstr "Soğumasına rağmen hala lezzetini koruyan tatlı somonu güzelce çiğnerken başımı salladım. Bu kadar iyi bir Japon usulü beslenme kutusuyla Sakura'nın aşçılığı tüm beklentileri aşıyor."
+
+#. ses: SCH0110_SAK_009b5  (Sakura)
+#: 学校・1日目-10.ks:170
+msgctxt "page15.0"
+msgid "“Rider should really learn to make lunch too.”"
+msgstr "“Rider da artık beslenme kutusu hazırlamayı öğrense iyi olur.”"
+
+#. ses: SCH0110_SHI_009b6  (Shirou)
+#: 学校・1日目-10.ks:172
+msgctxt "page15.1"
+msgid "“...I don't know... If I said something, she'd silently do it for me, but it would just be like an obligation and wouldn't seem very fun.”"
+msgstr "“...Bilemiyorum... Bir şey söylesem sessizce yapıverir ama sırf görev gibi olur, pek eğlenceli görünmez.”"
+
+#. ses: SCH0110_SAK_009b7  (Sakura)
+#: 学校・1日目-10.ks:177
+msgctxt "page16.0"
+msgid "“It would be great if Rider could cook with me, but...[waitvoice time=3500][wait canskip=0 time=300][chgfg storage=桜制服05f(中) time=300 textoff=0] Ah, but I do learn the most from you, Senpai!”"
+msgstr "“Rider benimle birlikte yemek yapabilse harika olurdu ama...[waitvoice time=3500][wait canskip=0 time=300][chgfg storage=桜制服05f(中) time=300 textoff=0] Ah, ama en çok şeyi senden öğreniyorum, Senpai!”"
+
+#: 学校・1日目-10.ks:178
+msgctxt "page16.1"
+msgid "Looks like Sakura thought she hurt my feelings and is trying to hide it with a smile."
+msgstr "Anlaşılan Sakura beni kırdığını sanmış, bunu gülümseyerek örtmeye çalışıyor."
+
+#: 学校・1日目-10.ks:179
+msgctxt "page16.2"
+msgid "It's fine[line len=3]Even with three people in the kitchen, it'll work out somehow."
+msgstr "Sorun değil[line len=3]Mutfakta üç kişi de olsak bir şekilde hallolur."
+
+#: 学校・1日目-10.ks:183
+msgctxt "page17.0"
+msgid "Continuing to consume our respective lunches, I suddenly notice something."
+msgstr "Kendi payımıza düşenleri yemeye devam ederken birden bir şey fark ediyorum."
+
+#: 学校・1日目-10.ks:184
+msgctxt "page17.1"
+msgid "[line len=3]Could it be?"
+msgstr "[line len=3]Yoksa?"
+
+#. ses: SCH0110_SHI_009b8  (Shirou)
+#: 学校・1日目-10.ks:188
+msgctxt "page18.0"
+msgid "“Sakura, did you mix up the boxes, by chance?”"
+msgstr "“Sakura, kutuları karıştırmış olmayasın?”"
+
+#. ses: SCH0110_SAK_009b9  (Sakura)
+#: 学校・1日目-10.ks:191
+msgctxt "page18.1"
+msgid "“Huh? Really?[waitvoice time=2300][chgfg time=300 storage=桜制服08l(中) textoff=0] But the chopsticks are in there?”"
+msgstr "“Ha? Sahi mi?[waitvoice time=2300][chgfg time=300 storage=桜制服08l(中) textoff=0] Ama çubuklar da içindeydi?”"
+
+#. ses: SCH0110_SHI_009ba  (Shirou)
+#: 学校・1日目-10.ks:193
+msgctxt "page18.2"
+msgid "“Hm, I guess. I just had a feeling that your box is bigger.”"
+msgstr "“Hmm, öyle herhalde. Sadece seninki daha büyükmüş gibi geldi.”"
+
+#: 学校・1日目-10.ks:194
+msgctxt "page18.3"
+msgid "It may be because it was on top of Sakura's small thighs, but her lunchbox looked really large."
+msgstr "Belki de Sakura'nın minik uyluklarının üstünde durduğu içindir ama onun beslenme kutusu gerçekten iri görünüyordu."
+
+#. ses: SCH0110_SAK_009bb  (Sakura)
+#: 学校・1日目-10.ks:200
+msgctxt "page19.0"
+msgid "“But even if I were to mix them up, they're the same.”"
+msgstr "“Ama karıştırmış olsam da aynılar zaten.”"
+
+#. ses: SCH0110_SHI_009bc  (Shirou)
+#: 学校・1日目-10.ks:202
+msgctxt "page19.1"
+msgid "“Both the size and contents?”"
+msgstr "“Hem boyutu hem içindekiler mi?”"
+
+#: 学校・1日目-10.ks:203
+msgctxt "page19.2"
+msgid "Ah, that must be why it looked bigger[line len=3]Wait, but then..."
+msgstr "Ah, demek o yüzden daha büyük görünüyormuş[line len=3]Bir dakika, ama o zaman..."
+
+#. ses: SCH0110_SHI_009bd  (Shirou)
+#: 学校・1日目-10.ks:207
+msgctxt "page20.0"
+msgid "“Ah... I thought you would eat a lot less.”"
+msgstr "“Ha... Ben senin çok daha az yiyeceğini sanmıştım.”"
+
+#. ses: SCH0110_SAK_009be  (Sakura)
+#: 学校・1日目-10.ks:214
+msgctxt "page20.1"
+msgid "“Ah, ahaha... But, if you had the same amount as I did, wouldn't you get hungry in the afternoon? That's why.”"
+msgstr "“Ah, ahaha... Ama sen de benimle aynı miktarı yeseydin öğleden sonra acıkmaz mıydın? Onun için.”"
+
+#. ses: SCH0110_SHI_009bf  (Shirou)
+#: 学校・1日目-10.ks:216
+msgctxt "page20.2"
+msgid "“I see... But even then, isn't that a lot?”"
+msgstr "“Anladım... Ama öyle bile olsa bu çok değil mi?”"
+
+#: 学校・1日目-10.ks:220
+msgctxt "page20.3"
+msgid "Her lunch had at least 80% more than the amount I had."
+msgstr "Onun yemeği benimkinden en az yüzde 80 daha fazlaydı."
+
+#. ses: SCH0110_SAK_009c0  (Sakura)
+#: 学校・1日目-10.ks:226
+msgctxt "page21.0"
+msgid "“I-it's normal, normal! I can totally eat this much!”"
+msgstr "“N-Normal, normal! Bu kadarını rahat rahat yerim!”"
+
+#. ses: SCH0110_SHI_009c1  (Shirou)
+#: 学校・1日目-10.ks:228
+msgctxt "page21.1"
+msgid "“Normal... I see, so that's normal.”"
+msgstr "“Normal... Anladım, demek bu normalmiş.”"
+
+#: 学校・1日目-10.ks:229
+msgctxt "page21.2"
+msgid "I often hear about girls skipping lunch entirely, but..."
+msgstr "Kızların öğle yemeğini tamamen atladığını sık sık duyarım ama..."
+
+#. ses: SCH0110_SAK_009c2  (Sakura)
+#: 学校・1日目-10.ks:235
+msgctxt "page22.0"
+msgid "“Yeah. I guess I'm always exercising, and so I can eat a lot.”"
+msgstr "“Evet. Sanırım sürekli hareket ettiğim için çok yiyebiliyorum.”"
+
+#: 学校・1日目-10.ks:236
+msgctxt "page22.1"
+msgid "Hmm. So the secret to losing weight isn't cutting back on what you eat, but rather using more energy. Wait, but it doesn't seem like Sakura is really worried about that. In fact..."
+msgstr "Hmm. Demek kilo vermenin sırrı yediğini azaltmak değil, daha fazla enerji harcamakmış. Gerçi Sakura bunu pek dert ediyor gibi de görünmüyor. Hatta..."
+
+#. ses: SCH0110_SAK_009c3  (Sakura)
+#: 学校・1日目-10.ks:241
+msgctxt "page23.0"
+msgid "“A-And also, I'm still a growing girl!”"
+msgstr "“A-Ayrıca ben hala büyüme çağındayım!”"
+
+#. ses: SCH0110_SHI_009c4  (Shirou)
+#: 学校・1日目-10.ks:244
+msgctxt "page23.1"
+msgid "...Sakura is still growing."
+msgstr "...Sakura hala büyüyor."
+
+#: 学校・1日目-10.ks:245
+msgctxt "page23.2"
+msgid "When she tells me something like that, it makes me wonder what part of her she's referring to."
+msgstr "Bana böyle bir şey söylediğinde hangi yerinden bahsettiğini merak etmeden duramıyorum."
+
+#: 学校・1日目-10.ks:249
+msgctxt "page24.0"
+msgid "Without realizing it, I stop moving my chopsticks and look down."
+msgstr "Farkına bile varmadan çubuklarımı oynatmayı bırakıp aşağı bakıyorum."
+
+#: 学校・1日目-10.ks:250
+msgctxt "page24.1"
+msgid "[line len=3]This is not good. This fantasy is not appropriate for a sacred archery dojo."
+msgstr "[line len=3]Bu hiç iyi değil. Bu hayal kutsal bir okçuluk salonuna hiç yakışmıyor."
+
+#. ses: SCH0110_SAK_009c5  (Sakura)
+#: 学校・1日目-10.ks:256
+msgctxt "page25.0"
+msgid "“...Senpai, was the salt on the salmon too strong?”"
+msgstr "“...Senpai, somonun tuzu fazla mı kaçmış?”"
+
+#. ses: SCH0110_SHI_009c6  (Shirou)
+#: 学校・1日目-10.ks:258
+msgctxt "page25.1"
+msgid "“Oh no, it's delicious, your cooking is great. I was just thinking a little about what you said, you know, about you still growing."
+msgstr "“Yok canım, çok lezzetli, yemeğin harika. Sadece söylediklerini biraz düşünüyordum, hani hala büyüdüğünü."
+
+#. ses: SCH0110_SHI_009c7  (Shirou)
+#: 学校・1日目-10.ks:260
+msgctxt "page25.2"
+msgid "Um, you know. I was just thinking if you can really get taller at this age.”"
+msgstr "Şey, hani. Bu yaşta gerçekten daha da uzayabilir mi diye düşünüyordum.”"
+
+#. ses: SCH0110_SAK_009c8  (Sakura)
+#: 学校・1日目-10.ks:266
+msgctxt "page26.0"
+msgid "You're a lot taller than you were a long time ago, right, Senpai? So you probably still can, right?”"
+msgstr "Eskiden olduğundan çok daha uzunsun, değil mi Senpai? O yüzden hala uzayabilirsin herhalde, ha?”"
+
+#. ses: SCH0110_SHI_009c9  (Shirou)
+#: 学校・1日目-10.ks:268
+msgctxt "page26.1"
+msgid "“I'd like to be taller... But there's no way to train myself for it, so I guess there's nothing I can do.”"
+msgstr "“Daha uzun olmak isterdim... Ama bunun için antrenman yapmanın yolu yok, elimden bir şey gelmez herhalde.”"
+
+#. ses: SCH0110_SAK_009ca  (Sakura)
+#: 学校・1日目-10.ks:271
+msgctxt "page26.2"
+msgid "“You worry about it too much. Even the way you are right now, you're still reliable. I feel like I can depend on you, Senpai.”"
+msgstr "“Bunu fazla dert ediyorsun. Şu halinle bile güvenilir birisin. Sana yaslanabileceğimi hissediyorum, Senpai.”"
+
+#: 学校・1日目-10.ks:275
+msgctxt "page27.0"
+msgid "It's blatant flattery, but I'm still glad to hear it."
+msgstr "Düpedüz yağcılık ama duymak yine de hoşuma gidiyor."
+
+#: 学校・1日目-10.ks:276
+msgctxt "page27.1"
+msgid "...Right now there's nothing I can do but stay focused. If I become strong enough to lift Sakura up with one arm, maybe I'd be able to accept her compliments sincerely."
+msgstr "...Şu an odaklanmaktan başka yapabileceğim bir şey yok. Sakura'yı tek kolla kaldırabilecek kadar güçlenirsem belki iltifatlarını içtenlikle kabul edebilirim."
+
+#. ses: SCH0110_SAK_009cb  (Sakura)
+#: 学校・1日目-10.ks:282
+msgctxt "page28.0"
+msgid "“Ah, would you like me to pour you some tea?”"
+msgstr "“Ah, sana çay koyayım mı?”"
+
+#. ses: SCH0110_SHI_009cc  (Shirou)
+#: 学校・1日目-10.ks:284
+msgctxt "page28.1"
+msgid "“Oh, yes please."
+msgstr "“Olur, lütfen."
+
+#. ses: SCH0110_SHI_009cd  (Shirou)
+#: 学校・1日目-10.ks:286
+msgctxt "page28.2"
+msgid "We still have time, so why don't we have a short rest before going back?”"
+msgstr "Daha vaktimiz var, dönmeden önce biraz dinlenelim mi?”"
+
+#. ses: SCH0110_SAK_009ce  (Sakura)
+#: 学校・1日目-10.ks:289
+msgctxt "page28.3"
+msgid "“Alright, Senpai.”"
+msgstr "“Olur, Senpai.”"
+

@@ -1,0 +1,233 @@
+# Fate/hollow ataraxia - 花札-story3after.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story3after.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST3E_DTG_1782  (Taiga (Dojo))
+#: 花札-story3after.ks:10
+msgctxt "page0.0"
+msgid "「Nope, no mercy for children nor women!"
+msgstr "「Yoo, çoluk çocuk, kadın demeden merhamet yok!"
+
+#. ses: HST3E_DTG_1783  (Taiga (Dojo))
+#: 花札-story3after.ks:12
+msgctxt "page0.1"
+msgid "It was two weeks too early for you to challenge me in Hanafuda, Sakura-chan!」"
+msgstr "Hanafudada bana meydan okumak için iki hafta erken davrandın, Sakura-chan!」"
+
+#. ses: HST3E_DIR_1751  (Illya (Dojo))
+#: 花札-story3after.ks:15
+msgctxt "page0.2"
+msgid "「You'd still lose even if you trained for two weeks."
+msgstr "「İki hafta antrenman yapsan yine kaybederdin."
+
+#. ses: HST3E_DIR_1752  (Illya (Dojo))
+#: 花札-story3after.ks:17
+msgctxt "page0.3"
+msgid "...Well, the way things are going, I do feel sorry for the now-normal Sakura.」"
+msgstr "...Neyse, gidişata bakılırsa artık normale dönen Sakura'ya gerçekten acıyorum.」"
+
+#. ses: HST3E_DIR_1753  (Illya (Dojo))
+#: 花札-story3after.ks:20
+msgctxt "page0.4"
+msgid "「...I guess it was just a trick of my imagination, after all."
+msgstr "「...Sanırım sonuçta sadece hayal gücümün bir oyunuymuş."
+
+#. ses: HST3E_DIR_1754  (Illya (Dojo))
+#: 花札-story3after.ks:22
+msgctxt "page0.5"
+msgid "I let myself get deceived, and she looked awesome for just a moment...」"
+msgstr "Kendimi kandırmışım, bir anlığına havalı görünmüştü...」"
+
+#. ses: HST3E_SAK_1770  (Sakura)
+#: 花札-story3after.ks:26
+msgctxt "page0.6"
+msgid "「Ouchh... I give up, you win... Sorry for getting carried away.」"
+msgstr "「Ayy... Pes ediyorum, siz kazandınız... Kendimi kaptırdığım için özür dilerim.」"
+
+#. ses: HST3E_DTG_1784  (Taiga (Dojo))
+#: 花札-story3after.ks:29
+msgctxt "page0.7"
+msgid "「Okay, it's good that you are reflecting on your actions."
+msgstr "「Tamam, yaptıklarını düşünmen güzel."
+
+#. ses: HST3E_DTG_1785  (Taiga (Dojo))
+#: 花札-story3after.ks:31
+msgctxt "page0.8"
+msgid "Learn from it, and please try to keep the dark transformations down to around one in four years. It's kinda scary.」"
+msgstr "Bundan ders çıkar ve lütfen karanlık dönüşümleri dört yılda bir civarında tutmaya çalış. Biraz ürkütücü oluyor.」"
+
+#. ses: HST3E_SAK_1771  (Sakura)
+#: 花札-story3after.ks:34
+msgctxt "page0.9"
+msgid "「Yes, I will be careful from now on. I guess not making dinner and being left alone for three days in a row is no excuse for it, after all.」"
+msgstr "「Evet, bundan sonra dikkat edeceğim. Akşam yemeği yapmayıp üç gün üst üste yalnız bırakılmak sonuçta bunun mazereti olamaz.」"
+
+#. ses: HST3E_DTG_1787  (Taiga (Dojo))
+#: 花札-story3after.ks:38
+msgctxt "page0.10"
+msgid "「Ah, that's how it is, [hfwaitvoice canskip=1][hfsigh layer=1][hfsay storage=HST3E_DTG_1788 splitpart=2]so you just transform that easily.」"
+msgstr "「Ah, demek öyle, [hfwaitvoice canskip=1][hfsigh layer=1][hfsay storage=HST3E_DTG_1788 splitpart=2]yani bu kadar kolay dönüşüveriyorsun.」"
+
+#. ses: HST3E_DTG_1789  (Taiga (Dojo))
+#: 花札-story3after.ks:42
+msgctxt "page1.0"
+msgid "「...By the way, any idea when's the next time you're gonna be that high?」"
+msgstr "「...Bu arada, bir dahaki sefere ne zaman o kadar coşacağına dair bir fikrin var mı?」"
+
+#. ses: HST3E_SAK_1772  (Sakura)
+#: 花札-story3after.ks:45
+msgctxt "page1.1"
+msgid "「Umm, I think I may transform upon seeing the latest popularity contest results. With a very high probability.」"
+msgstr "「Hımm, sanırım en son popülerlik anketinin sonuçlarını görünce dönüşebilirim. Büyük ihtimalle.」"
+
+#. ses: HST3E_SAK_1773  (Sakura)
+#: 花札-story3after.ks:49
+msgctxt "page2.0"
+msgid "「Should I lose to Rider in the next one, I can't even tell what I am going to do myself.」"
+msgstr "「Bir sonrakinde Rider'a yenilirsem ne yapacağımı ben bile bilemiyorum.」"
+
+#. ses: HST3E_DTG_1791  (Taiga (Dojo))
+#: 花札-story3after.ks:53
+msgctxt "page2.1"
+msgid "「Uh. [hfwaitvoice canskip=1][wait canskip=0 time=500][hffacechg chara=藤ねえ face=うーん2 layer=1 time=200][hfsay storage=HST3E_DTG_1792 splitpart=2]Your teacher likes you, Sakura, okay? Totally attached to you to the point of no return.」"
+msgstr "「Ee. [hfwaitvoice canskip=1][wait canskip=0 time=500][hffacechg chara=藤ねえ face=うーん2 layer=1 time=200][hfsay storage=HST3E_DTG_1792 splitpart=2]Hocan seni seviyor Sakura, tamam mı? Sana dönüşü olmayacak kadar bağlandım.」"
+
+#. ses: HST3E_DTG_1793  (Taiga (Dojo))
+#: 花札-story3after.ks:56
+msgctxt "page2.2"
+msgid "「However, announcing genocide plans for the whole of humanity with a wide grin is something I can't approve of.」"
+msgstr "「Ancak bütün insanlık için soykırım planlarını ağzın kulaklarında ilan etmeni onaylayamam.」"
+
+#. ses: HST3E_RAD_1763  (Rider)
+#: 花札-story3after.ks:60
+msgctxt "page2.3"
+msgid "「......(nodding)」"
+msgstr "「......(başını sallar)」"
+
+#. ses: HST3E_SAK_1774  (Sakura)
+#: 花札-story3after.ks:63
+msgctxt "page2.4"
+msgid "「I'll be doing nothing of the sort!」"
+msgstr "「Öyle bir şey yapacak falan değilim!」"
+
+#. ses: HST3E_SAK_1775  (Sakura)
+#: 花札-story3after.ks:67
+msgctxt "page3.0"
+msgid "「There'll be a few more weird bad ends in the original story, that's all.」"
+msgstr "「Sadece orijinal hikayede birkaç tuhaf kötü son daha olacak, o kadar.」"
+
+#. ses: HST3E_SAK_1776  (Sakura)
+#: 花札-story3after.ks:70
+msgctxt "page3.1"
+msgid "「Alright. Since we lost, we'll just quietly go home."
+msgstr "「Pekala. Kaybettiğimize göre sessizce evimize dönelim."
+
+#. ses: HST3E_SAK_1777  (Sakura)
+#: 花札-story3after.ks:72
+msgctxt "page3.2"
+msgid "Here, Illya-san, this star is now yours.」"
+msgstr "Al bakalım Illya-san, bu yıldız artık senin.」"
+
+#. ses: HST3E_DIR_1755  (Illya (Dojo))
+#: 花札-story3after.ks:86
+msgctxt "page3.3"
+msgid "「Ah, the second one. No, our own included, it's now the third.」"
+msgstr "「Ah, ikincisi. Hayır, bizimkini de sayarsak artık üçüncü.」"
+
+#. ses: HST3E_SAK_1778  (Sakura)
+#: 花札-story3after.ks:89
+msgctxt "page3.4"
+msgid "「Right. Too bad that we lost, but I can still cheer for you, Illya-san. Gather them all and make a new route, alright?」"
+msgstr "「Evet. Kaybettiğimize yazık oldu ama yine de sana tezahürat edebilirim, Illya-san. Hepsini topla ve yeni bir rota aç, tamam mı?」"
+
+#. ses: HST3E_DIR_1756  (Illya (Dojo))
+#: 花札-story3after.ks:92
+msgctxt "page3.5"
+msgid "「You don't even need to tell me... But is it really alright, Sakura? You'll definitely be the last boss in that one, you know?」"
+msgstr "「Bunu söylemene bile gerek yok... Ama gerçekten sorun yok mu Sakura? O rotada kesin son boss sen olacaksın, biliyor musun?」"
+
+#. ses: HST3E_SAK_1779  (Sakura)
+#: 花札-story3after.ks:95
+msgctxt "page3.6"
+msgid "「Ahaha, I'm prepared.」"
+msgstr "「Ahaha, buna hazırım.」"
+
+#. ses: HST3E_SAK_1780  (Sakura)
+#: 花札-story3after.ks:99
+msgctxt "page4.0"
+msgid "「Although I may require you to return the favor by becoming the sacrifice, Illya-san.」"
+msgstr "「Gerçi karşılığında kurban olarak iyiliğimi ödemeni isteyebilirim, Illya-san.」"
+
+#. ses: HST3E_DIR_1757  (Illya (Dojo))
+#: 花札-story3after.ks:102
+msgctxt "page4.1"
+msgid "「Heh... Well, whatever."
+msgstr "「Heh... Neyse, fark etmez."
+
+#. ses: HST3E_DIR_1758  (Illya (Dojo))
+#: 花札-story3after.ks:104
+msgctxt "page4.2"
+msgid "I shall accept your offer. Should our desires come true, let us meet in the original story next time.」"
+msgstr "Teklifini kabul ediyorum. Dileklerimiz gerçek olursa bir dahaki sefere orijinal hikayede buluşalım.」"
+
+#. ses: HST3E_SAK_1781  (Sakura)
+#: 花札-story3after.ks:107
+msgctxt "page4.3"
+msgid "「Okay then. Take care, you two.」"
+msgstr "「Tamam o zaman. Kendinize iyi bakın.」"
+
+#. ses: HST3E_DTG_1794  (Taiga (Dojo))
+#: 花札-story3after.ks:122
+msgctxt "page4.4"
+msgid "「Off they go... Well then, should we rest for a bit? Two battles in a row is rather tiring, after all.」"
+msgstr "「Gittiler... Peki, biraz dinlenelim mi? Üst üste iki savaş epey yorucu sonuçta.」"
+
+#. ses: HST3E_DIR_1759  (Illya (Dojo))
+#: 花札-story3after.ks:125
+msgctxt "page4.5"
+msgid "「Indeed. How about we go to your house, Taiga?」"
+msgstr "「Gerçekten. Senin evine gidelim mi, Taiga?」"
+
+#. ses: HST3E_DIR_1761  (Illya (Dojo))
+#: 花札-story3after.ks:129
+msgctxt "page5.0"
+msgid "「I'm starving. We can take it easy for the rest of today, and prepare for the next battle[line len=3][hfwaitvoice canskip=1][play storage=bgm22.ogg][hffacechg chara=ブルマイリヤ face=真剣 layer=1 time=200][hfchance layer=1][hfsay storage=HST3E_DIR_1762 splitpart=2]Who's there...!?」"
+msgstr "「Açlıktan ölüyorum. Bugünün geri kalanını rahat geçirip bir sonraki savaşa hazırlana[line len=3][hfwaitvoice canskip=1][play storage=bgm22.ogg][hffacechg chara=ブルマイリヤ face=真剣 layer=1 time=200][hfchance layer=1][hfsay storage=HST3E_DIR_1762 splitpart=2]Kim var orada...!?」"
+
+#. ses: HST3E_RIN_1764  (Rin)
+#: 花札-story3after.ks:133
+msgctxt "page5.1"
+msgid "「...Fu, fu, fu, fu. Good job, Illya. You did well in taking down not just Shirou, but even Sakura. However, your blitzkrieg ends right here.」"
+msgstr "「...Fu, fu, fu, fu. Aferin Illya. Sadece Shirou'yu değil, Sakura'yı bile devirmekle iyi iş çıkardın. Ancak yıldırım harekatın tam burada sona eriyor.」"
+
+#. ses: HST3E_DTG_1795  (Taiga (Dojo))
+#: 花札-story3after.ks:139
+msgctxt "page5.2"
+msgid "「What!? That stupid silhouette striking a pose on top of the fence like a certain goldie, could it be[line len=3]!?」"
+msgstr "「Ne!? Çitin üstünde Altın Çocuk gibi poz kesen o aptal siluet, yoksa[line len=3]!?」"
+
+#. ses: HST3E_RIN_1766  (Rin)
+#: 花札-story3after.ks:144
+msgctxt "page5.3"
+msgid "「Indeed, the strongest combo in both name and reality, Tohsaka Rin and her Servant Archer [hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST3E_RIN_1767 splitpart=2]have arrived!」"
+msgstr "「Aynen öyle, adıyla da gerçekte de en güçlü ikili, Tohsaka Rin ve Hizmetkarı Archer [hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST3E_RIN_1767 splitpart=2]geldi!」"
+
+#. ses: HST3E_RIN_1768  (Rin)
+#: 花札-story3after.ks:148
+msgctxt "page5.4"
+msgid "「Come, it is time to start the real show!"
+msgstr "「Hadi bakalım, asıl gösteri şimdi başlıyor!"
+
+#. ses: HST3E_RIN_1769  (Rin)
+#: 花札-story3after.ks:150
+msgctxt "page5.5"
+msgid "I'll make sure to say the last rites for you!」"
+msgstr "Son duanızı da ben okuyacağım!」"
+

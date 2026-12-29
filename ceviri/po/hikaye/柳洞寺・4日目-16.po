@@ -1,0 +1,420 @@
+# Fate/hollow ataraxia - 柳洞寺・4日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 柳洞寺・4日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 柳洞寺・4日目-16.ks:5
+msgctxt "page0.0"
+msgid "I climb towards the temple gate."
+msgstr "Tapınak kapısına doğru tırmanıyorum."
+
+#: 柳洞寺・4日目-16.ks:6
+msgctxt "page0.1"
+msgid "Actually, I've always been impressed by the fact Issei and Kuzuki-sensei climb up and down these stone steps every day."
+msgstr "Aslında Issei ile Kuzuki-sensei'nin bu taş basamakları her gün inip çıkması beni hep etkilemiştir."
+
+#: 柳洞寺・4日目-16.ks:7
+msgctxt "page0.2"
+msgid "Well, temple monks are said to be generally good walkers. No wonder, living on top of a mountain would certainly give your legs a good workout."
+msgstr "Eh, tapınak keşişlerinin genelde iyi yürüyücü olduğu söylenir. Şaşmamalı, bir dağın tepesinde yaşamak bacakları gayet iyi çalıştırır."
+
+#. ses: RUY0416_SHI_01419  (Shirou)
+#: 柳洞寺・4日目-16.ks:13
+msgctxt "page1.0"
+msgid "“......Huh?”"
+msgstr "“......Ha?”"
+
+#: 柳洞寺・4日目-16.ks:14
+msgctxt "page1.1"
+msgid "I strain my eyes."
+msgstr "Gözlerimi kısıp bakıyorum."
+
+#: 柳洞寺・4日目-16.ks:15
+msgctxt "page1.2"
+msgid "I never thought I'd see this red silhouette here."
+msgstr "Bu kırmızı silueti burada göreceğim hiç aklıma gelmezdi."
+
+#. ses: RUY0416_RIN_0141a  (Rin)
+#: 柳洞寺・4日目-16.ks:19
+msgctxt "page1.3"
+msgid "“Oh, Emiya-kun. Were you going to visit Issei?”"
+msgstr "“Aa, Emiya-kun. Issei'yi ziyarete mi gidiyordun?”"
+
+#. ses: RUY0416_SHI_0141b  (Shirou)
+#: 柳洞寺・4日目-16.ks:21
+msgctxt "page1.4"
+msgid "“How about yourself? Sure is brave of you to go inside enemy territory.”"
+msgstr "“Ya sen? Düşman topraklarına girmek epey cesurca.”"
+
+#: 柳洞寺・4日目-16.ks:22
+msgctxt "page1.5"
+msgid "We exchange appropriate greetings."
+msgstr "Yerli yerinde selamlaşmalarımızı yapıyoruz."
+
+#. ses: RUY0416_RIN_0141c  (Rin)
+#: 柳洞寺・4日目-16.ks:28
+msgctxt "page2.0"
+msgid "“? You're exaggerating. It's not soccer, and I'm not playing an away game.”"
+msgstr "“? Abartıyorsun. Futbol maçı değil bu, deplasmanda da oynamıyorum.”"
+
+#. ses: RUY0416_SHI_0141d  (Shirou)
+#: 柳洞寺・4日目-16.ks:30
+msgctxt "page2.1"
+msgid "“This is Issei's home base. He may be no match for you otherwise, but here, the crowd would be cheering for him.”"
+msgstr "“Burası Issei'nin sahası. Başka yerde seninle boy ölçüşemeyebilir ama burada tribün onu destekler.”"
+
+#: 柳洞寺・4日目-16.ks:31
+msgctxt "page2.2"
+msgid "The temple is Issei's family home. Kuzuki-sensei and Caster are there, too."
+msgstr "Tapınak Issei'nin aile evi. Kuzuki-sensei ile Caster da orada."
+
+#: 柳洞寺・4日目-16.ks:32
+msgctxt "page2.3"
+msgid "Caster and Issei may not get along well, but Tohsaka is still their common enemy."
+msgstr "Caster ile Issei pek anlaşamayabilir ama Tohsaka yine de ikisinin ortak düşmanı."
+
+#. ses: RUY0416_RIN_0141e  (Rin)
+#: 柳洞寺・4日目-16.ks:38
+msgctxt "page3.0"
+msgid "“Entering an enemy magus' stronghold puts you at an overwhelming disadvantage, it's practically a death wish[line len=3][waitvoice time=6500][chgfg storage=凛私服04c(中) time=300 textoff=0]Yep, I guess my lessons really did have an effect on you.”"
+msgstr "“Bir düşman büyücünün kalesine girmek seni ezici bir dezavantaja sokar, resmen ölüme susamaktır[line len=3][waitvoice time=6500][chgfg storage=凛私服04c(中) time=300 textoff=0]Evet, derslerim sahiden sende iz bırakmış galiba.”"
+
+#: 柳洞寺・4日目-16.ks:39
+msgctxt "page3.1"
+msgid "\"Well done!\" Tohsaka nods."
+msgstr "“Aferin!” diyerek Tohsaka başını sallıyor."
+
+#. ses: RUY0416_RIN_0141f  (Rin)
+#: 柳洞寺・4日目-16.ks:45
+msgctxt "page4.0"
+msgid "“Actually, you might have hit the nail on the head."
+msgstr "“Aslında tam üstüne basmış olabilirsin."
+
+#. ses: RUY0416_RIN_01420  (Rin)
+#: 柳洞寺・4日目-16.ks:47
+msgctxt "page4.1"
+msgid "It's not just Ryuudou-kun. It seems the rest of his family doesn't much care for me either. [waitvoice time=5700][chgfg time=300 storage=凛私服11f(中) textoff=0]My father and grandfather seem to have had a hard time dealing with the people of this temple, too.”"
+msgstr "Mesele sadece Ryuudou-kun değil. Ailesinin geri kalanı da benden pek hoşlanmıyor gibi. [waitvoice time=5700][chgfg time=300 storage=凛私服11f(中) textoff=0]Babam ve dedem de bu tapınağın insanlarıyla uğraşırken epey zorlanmış gibi.”"
+
+#. ses: RUY0416_SHI_01421  (Shirou)
+#: 柳洞寺・4日目-16.ks:49
+msgctxt "page4.2"
+msgid "“...Well, that's just how it is, isn't it?”"
+msgstr "“...Eh, işler böyle işte, değil mi?”"
+
+#: 柳洞寺・4日目-16.ks:50
+msgctxt "page4.3"
+msgid "A magus family remaining on good terms with generation after generation of head monks would be unusual."
+msgstr "Bir büyücü ailesinin nesiller boyu baş keşişlerle iyi geçinmesi alışılmadık olurdu."
+
+#. ses: RUY0416_RIN_01422  (Rin)
+#: 柳洞寺・4日目-16.ks:56
+msgctxt "page5.0"
+msgid "“The two of us were like this even before coming to Homurahara. I wonder if this isn't fate that was decided before we were born.”"
+msgstr "“İkimiz Homurahara'ya gelmeden önce bile böyleydik. Bu, daha biz doğmadan yazılmış bir kader mi diye düşünüyorum.”"
+
+#. ses: RUY0416_SHI_01423  (Shirou)
+#: 柳洞寺・4日目-16.ks:58
+msgctxt "page5.1"
+msgid "“Then let's end this ominous cycle of destiny with your generation.”"
+msgstr "“O halde bu uğursuz kader döngüsüne senin neslinde son verelim.”"
+
+#: 柳洞寺・4日目-16.ks:59
+msgctxt "page5.2"
+msgid "I give a warning to Tohsaka, who looks to be getting more serious about her rival. If the Tohsaka vs. Ryuudou feud does become a family affair passed on through generations, she might just try to get a head start now."
+msgstr "Rakibine karşı gitgide daha ciddileşen Tohsaka'yı uyarıyorum. Tohsaka-Ryuudou davası nesilden nesile geçen bir aile meselesine dönüşürse şimdiden öne geçmeye çalışabilir."
+
+#. ses: RUY0416_SHI_01424  (Shirou)
+#: 柳洞寺・4日目-16.ks:63
+msgctxt "page6.0"
+msgid "“Also, it's way unusual to hear you talk about shrines and temples. Weren't you a parishioner of the church in Shinto?”"
+msgstr "“Hem senin tapınaklardan bahsettiğini duymak da pek alışılmadık. Sen Shinto'daki kilisenin cemaatinden değil miydin?”"
+
+#. ses: RUY0416_RIN_01425  (Rin)
+#: 柳洞寺・4日目-16.ks:69
+msgctxt "page6.1"
+msgid "“[line len=3]You're mistaken, Emiya-kun."
+msgstr "“[line len=3]Yanılıyorsun, Emiya-kun."
+
+#. ses: RUY0416_RIN_01426  (Rin)
+#: 柳洞寺・4日目-16.ks:71
+msgctxt "page6.2"
+msgid "Certainly, my fellow senior apprentice under my father was somehow a priest. But the moment I realized he was supposed to become a representative of God, any desire I had to practice religion in that church vaporized instantly.”"
+msgstr "Babamın yanında yetişen kıdemli çırak arkadaşım nedense bir rahipti, doğru. Ama onun Tanrı'nın temsilcisi olacağını anladığım an, o kilisede din adına bir şey yapma isteğim anında buharlaştı.”"
+
+#: 柳洞寺・4日目-16.ks:75
+msgctxt "page7.0"
+msgid "Ahh, I see."
+msgstr "Haa, anlıyorum."
+
+#: 柳洞寺・4日目-16.ks:76
+msgctxt "page7.1"
+msgid "Tohsaka's house is completely Western-style, and so is her lifestyle. Moreover, since she'll even be studying abroad after graduation, I never even thought religion might be different."
+msgstr "Tohsaka'nın evi tamamen Batı tarzı, yaşam biçimi de öyle. Üstelik mezun olunca yurt dışında okuyacağı için dininin farklı olabileceği hiç aklıma gelmemişti."
+
+#: 柳洞寺・4日目-16.ks:77
+msgctxt "page7.2"
+msgid "But if someone like Kotomine was a priest, then yeah, I doubt she would ever enter the faith. Even I'd be hesitant about it."
+msgstr "Ama Kotomine gibi biri rahipse, evet, o dine girmesini beklemem. Ben bile tereddüt ederdim."
+
+#. ses: RUY0416_RIN_01427  (Rin)
+#: 柳洞寺・4日目-16.ks:83
+msgctxt "page8.0"
+msgid "“This line of work certainly doesn't lend itself well to being accepted by any religion to begin with. I don't go around proclaiming to be an atheist though, seeing as it would just attract unwanted attention and distrust.”"
+msgstr "“Zaten bizim meslek hiçbir dinin kucak açacağı türden değil. Yine de ortalıkta ateist olduğumu ilan edip dolaşmıyorum, bu yalnızca istenmeyen ilgi ve güvensizlik çeker.”"
+
+#. ses: RUY0416_SHI_01428  (Shirou)
+#: 柳洞寺・4日目-16.ks:85
+msgctxt "page8.1"
+msgid "“Always best to avoid standing out, huh?”"
+msgstr "“Göze batmamak her zaman en iyisi, ha?”"
+
+#. ses: RUY0416_RIN_01429  (Rin)
+#: 柳洞寺・4日目-16.ks:88
+msgctxt "page8.2"
+msgid "“Fortunately, in this country, it's easy to pretend being a believer of any faith, and no one's going to scold you over it either.”"
+msgstr "“Neyse ki bu ülkede her dine inanıyormuş gibi yapmak kolay, bunun için seni azarlayan da olmaz.”"
+
+#: 柳洞寺・4日目-16.ks:89
+msgctxt "page8.3"
+msgid "Because almost everyone in Japan would just visit a shrine on New Year's, pay respects during Bon and Higan, and yet also celebrate Christmas."
+msgstr "Çünkü Japonya'da neredeyse herkes yılbaşında türbeye gider, Bon ve Higan'da saygısını sunar, yine de Noel'i kutlar."
+
+#. ses: RUY0416_RIN_0142a  (Rin)
+#: 柳洞寺・4日目-16.ks:95
+msgctxt "page9.0"
+msgid "“And also, since truly powerful, skilled in the supernatural Buddhist practitioners that can guess my identity do appear from time to time, being unprepared is not an option.”"
+msgstr "“Üstelik kimliğimi tahmin edebilecek, gerçekten güçlü, doğaüstü işlerde usta Budist pratisyenler de zaman zaman ortaya çıkıyor; hazırlıksız olmak söz konusu bile değil.”"
+
+#. ses: RUY0416_SHI_0142b  (Shirou)
+#: 柳洞寺・4日目-16.ks:97
+msgctxt "page9.1"
+msgid "“Understood, I'll be careful[line len=3]But really, seeing you at a temple...”"
+msgstr "“Anlaşıldı, dikkatli olurum[line len=3]Ama cidden, seni bir tapınakta görmek...”"
+
+#: 柳洞寺・4日目-16.ks:98
+msgctxt "page9.2"
+msgid "Come to think of it, Tohsaka being here is all sorts of wrong."
+msgstr "Düşününce, Tohsaka'nın burada olması her bakımdan ters."
+
+#: 柳洞寺・4日目-16.ks:99
+msgctxt "page9.3"
+msgid "The serene and tranquil look might be more suitable for Sakura or Saber, though."
+msgstr "Gerçi bu sakin ve huzurlu hava Sakura'ya ya da Saber'a daha çok yakışır."
+
+#. ses: RUY0416_RIN_0142c  (Rin)
+#: 柳洞寺・4日目-16.ks:105
+msgctxt "page10.0"
+msgid "“[line len=3]Are you still complaining, Shirou?”"
+msgstr "“[line len=3]Hala söyleniyor musun, Shirou?”"
+
+#. ses: RUY0416_SHI_0142d  (Shirou)
+#: 柳洞寺・4日目-16.ks:107
+msgctxt "page10.1"
+msgid "“Well, I guess it can't be helped...”"
+msgstr "“Eh, elden bir şey gelmiyor galiba...”"
+
+#. ses: RUY0416_RIN_0142e  (Rin)
+#: 柳洞寺・4日目-16.ks:110
+msgctxt "page10.2"
+msgid "“Fufu, it may not look like it, but I'm actually a shrine maiden around New Year's.”"
+msgstr "“Fufu, öyle görünmeyebilirim ama yılbaşlarında aslında tapınak rahibesiyim.”"
+
+#: 柳洞寺・4日目-16.ks:111
+msgctxt "page10.3"
+msgid "......Eh?"
+msgstr "......Ha?"
+
+#: 柳洞寺・4日目-16.ks:112
+msgctxt "page10.4"
+msgid "Tohsaka? A shrine maiden?? That's the first time I've heard of it."
+msgstr "Tohsaka mı? Tapınak rahibesi mi?? Bunu ilk kez duyuyorum."
+
+#. ses: RUY0416_SHI_0142f  (Shirou)
+#: 柳洞寺・4日目-16.ks:116
+msgctxt "page11.0"
+msgid "“Here, at the Ryuudou Temple!?”"
+msgstr "“Burada, Ryuudou Tapınağı'nda mı!?”"
+
+#. ses: RUY0416_RIN_01430  (Rin)
+#: 柳洞寺・4日目-16.ks:121
+msgctxt "page11.1"
+msgid "“What a farce that would be. When Issei sees me as a shrine maiden, he'll think I'm a succubus violating his god's holy precinct! It'll cause a massive uproar. [waitvoice time=11200][wait canskip=0 time=400][chgfg time=300 storage=凛私服03a(中) textoff=0]It's a different shrine within the city limits, of course.”"
+msgstr "“Tam bir komedi olurdu. Issei beni tapınak rahibesi olarak görse, tanrısının kutsal mekanını kirleten bir succubus olduğumu sanır! Büyük bir kıyamet kopar. [waitvoice time=11200][wait canskip=0 time=400][chgfg time=300 storage=凛私服03a(中) textoff=0]Şehir sınırları içindeki başka bir türbe tabii.”"
+
+#: 柳洞寺・4日目-16.ks:122
+msgctxt "page11.2"
+msgid "That's a relief."
+msgstr "İçim rahatladı."
+
+#: 柳洞寺・4日目-16.ks:123
+msgctxt "page11.3"
+msgid "[line len=3]But why a shrine maiden?"
+msgstr "[line len=3]Ama neden tapınak rahibesi?"
+
+#. ses: RUY0416_SHI_01431  (Shirou)
+#: 柳洞寺・4日目-16.ks:127
+msgctxt "page12.0"
+msgid "“With ties to the Tohsaka clan, it's necessary to send someone from the family as a shrine maiden... Is there some kind of tradition like that?”"
+msgstr "“Tohsaka soyuyla bağlantısı olduğundan aileden birinin rahibe olarak gönderilmesi gerekiyor... Öyle bir gelenek falan mı var?”"
+
+#. ses: RUY0416_RIN_01432  (Rin)
+#: 柳洞寺・4日目-16.ks:132
+msgctxt "page12.1"
+msgid "“Sort of like High Priestesses of the Kamo Shrine[line len=3][waitvoice time=3000][wait canskip=0 time=400][chgfg time=300 storage=凛私服13a(中) textoff=0]No, it's just a nice part-time job to make some extra cash around New Year's. They give preferential treatment to those with experience.”"
+msgstr "“Kamo Türbesi'nin Baş Rahibeleri gibi bir şey[line len=3][waitvoice time=3000][wait canskip=0 time=400][chgfg time=300 storage=凛私服13a(中) textoff=0]Hayır, sadece yılbaşlarında üç beş kuruş fazla kazandıran güzel bir yarı zamanlı iş. Deneyimlilere öncelik veriyorlar.”"
+
+#: 柳洞寺・4日目-16.ks:133
+msgctxt "page12.2"
+msgid "I was expecting some grand backstory, so I was a bit crestfallen. It's true though, Issei did tell me that almost all of the shrine maidens you see around New Year's are part-timers."
+msgstr "Büyük bir geçmiş hikayesi beklediğimden biraz hevesim kırıldı. Gerçi doğru, Issei yılbaşında gördüğün tapınak rahibelerinin neredeyse hepsinin yarı zamanlı olduğunu söylemişti."
+
+#. ses: RUY0416_RIN_01433  (Rin)
+#: 柳洞寺・4日目-16.ks:138
+msgctxt "page13.0"
+msgid "“Thus, Shinto shines and Buddhist temples are no big deal to me.”"
+msgstr "“Kısacası Şinto türbeleri de Budist tapınakları da benim için büyütülecek şeyler değil.”"
+
+#. ses: RUY0416_SHI_01434  (Shirou)
+#: 柳洞寺・4日目-16.ks:140
+msgctxt "page13.1"
+msgid "“Hmm... Part-time, eh? I guess even you have it pretty tough.”"
+msgstr "“Hmm... Yarı zamanlı iş, ha? Senin de işin zormuş demek.”"
+
+#: 柳洞寺・4日目-16.ks:141
+msgctxt "page13.2"
+msgid "I just blurted it out without thinking."
+msgstr "Düşünmeden ağzımdan kaçıverdi."
+
+#: 柳洞寺・4日目-16.ks:142
+msgctxt "page13.3"
+msgid "I didn't really mean anything by it, but I think I just saw Tohsaka's eyebrow twitch."
+msgstr "Aslında bir şey kastetmemiştim ama Tohsaka'nın kaşının seğirdiğini gördüm sanırım."
+
+#. ses: RUY0416_RIN_01435  (Rin)
+#: 柳洞寺・4日目-16.ks:148
+msgctxt "page14.0"
+msgid "“I can still manage without getting a full-time job. [waitvoice time=3600][wait canskip=0 time=400][chgfg time=300 storage=凛私服01d(中) textoff=0]Why don't you try it out? A New Year's part-time job, that is.”"
+msgstr "“Tam zamanlı bir işe girmeden de hala idare edebiliyorum. [waitvoice time=3600][wait canskip=0 time=400][chgfg time=300 storage=凛私服01d(中) textoff=0]Neden sen de denemiyorsun? Yılbaşı için yarı zamanlı işi diyorum.”"
+
+#. ses: RUY0416_SHI_01436  (Shirou)
+#: 柳洞寺・4日目-16.ks:150
+msgctxt "page14.1"
+msgid "“Me?”"
+msgstr "“Ben mi?”"
+
+#: 柳洞寺・4日目-16.ks:151
+msgctxt "page14.2"
+msgid "That light blue Shinto priest hakama getup, huh?"
+msgstr "Şu açık mavi Şinto rahibi hakaması kılığı, ha?"
+
+#: 柳洞寺・4日目-16.ks:152
+msgctxt "page14.3"
+msgid "That's not that far from the archery club uniform, so it wouldn't feel that weird to wear[line len=3]In fact, if anything..."
+msgstr "Okçuluk kulübünün forması gibisinden pek uzak sayılmaz, o yüzden giymek o kadar tuhaf gelmez[line len=3]Hatta aslında..."
+
+#. ses: RUY0416_SHI_01437  (Shirou)
+#: 柳洞寺・4日目-16.ks:156
+msgctxt "page15.0"
+msgid "“If I had to choose, I'd say that putting on a jacket, waving an orange stick and acting as a guard or guide for visitors seems like a better fit for me.”"
+msgstr "“Seçmek zorunda kalsam, mont giyip turuncu bir çubuk sallayarak güvenlik görevlisi ya da ziyaretçi rehberi olmak bana daha uygun görünüyor.”"
+
+#. ses: RUY0416_RIN_01438  (Rin)
+#: 柳洞寺・4日目-16.ks:161
+msgctxt "page15.1"
+msgid "“That does sound like it would suit you better. [waitvoice time=2800][wait canskip=0 time=400][chgfg storage=凛私服01e(中) time=300 textoff=0]Leaving that aside, since this place is under my jurisdiction, I can't exactly ignore it. I come here sometimes on patrol.”"
+msgstr "“Bu sana daha çok yakışır gibi. [waitvoice time=2800][wait canskip=0 time=400][chgfg storage=凛私服01e(中) time=300 textoff=0]Onu bir yana bırakırsak, burası benim yetki alanımda olduğundan görmezden gelemem. Bazen devriye için buraya uğrarım.”"
+
+#: 柳洞寺・4日目-16.ks:162
+msgctxt "page15.2"
+msgid "Finally, she tells me the reason for her visit."
+msgstr "Sonunda ziyaretinin sebebini söylüyor."
+
+#: 柳洞寺・4日目-16.ks:163
+msgctxt "page15.3"
+msgid "As she says, this is an important site in the ley lines, so Tohsaka wouldn't be able to neglect it just because there's a temple built on top."
+msgstr "Dediği gibi, burası ley hatlarında önemli bir nokta; Tohsaka sırf üstüne tapınak yapılmış diye orayı ihmal edemez."
+
+#. ses: RUY0416_SHI_01439  (Shirou)
+#: 柳洞寺・4日目-16.ks:167
+msgctxt "page16.0"
+msgid "“I see. How about a prayer while you're here?”"
+msgstr "“Anlıyorum. Gelmişken bir dua etmeye ne dersin?”"
+
+#. ses: RUY0416_RIN_0143a  (Rin)
+#: 柳洞寺・4日目-16.ks:170
+msgctxt "page16.1"
+msgid "“I don't have any business at the main building, I just need to check out the pond in the back and the underground cave... [waitvoice time=5400][wait canskip=0 time=300][chgfg time=300 storage=凛私服03d(中) textoff=0]What are you going to do?”"
+msgstr "“Ana binayla bir işim yok, sadece arkadaki göleti ve yeraltı mağarasını kontrol etmem gerekiyor... [waitvoice time=5400][wait canskip=0 time=300][chgfg time=300 storage=凛私服03d(中) textoff=0]Sen ne yapacaksın?”"
+
+#: 柳洞寺・4日目-16.ks:174
+msgctxt "page17.0"
+msgid "She's inviting me to go with her."
+msgstr "Beni de gelmeye davet ediyor."
+
+#: 柳洞寺・4日目-16.ks:175
+msgctxt "page17.1"
+msgid "But if I do go, I think I'd be a hindrance."
+msgstr "Ama gidersem ayak bağı olurum gibi geliyor."
+
+#: 柳洞寺・4日目-16.ks:176
+msgctxt "page17.2"
+msgid "I shake my head, and Tohsaka doesn't seem to mind."
+msgstr "Başımı iki yana sallıyorum, Tohsaka da pek aldırmıyor gibi."
+
+#. ses: RUY0416_RIN_0143b  (Rin)
+#: 柳洞寺・4日目-16.ks:182
+msgctxt "page18.0"
+msgid "“Ah. Alright, then please go distract Ryuudou-kun so we avoid a clash.”"
+msgstr "“Ha. Peki o zaman, lütfen gidip Ryuudou-kun'u oyala da çatışmayalım.”"
+
+#. ses: RUY0416_SHI_0143c  (Shirou)
+#: 柳洞寺・4日目-16.ks:184
+msgctxt "page18.1"
+msgid "“...Well, if you met with Issei here, yeah, that would definitely cause a clash.”"
+msgstr "“...Eh, burada Issei ile karşılaşırsan, evet, kesin çatışma çıkar.”"
+
+#: 柳洞寺・4日目-16.ks:188
+msgctxt "page18.2"
+msgid "Tohsaka passes under the mountain gate with a bitter smile."
+msgstr "Tohsaka buruk bir gülümsemeyle dağ kapısının altından geçiyor."
+
+#: 柳洞寺・4日目-16.ks:189
+msgctxt "page18.3"
+msgid "Before crossing the grounds, she looks back at me."
+msgstr "Avluyu geçmeden önce dönüp bana bakıyor."
+
+#. ses: RUY0416_RIN_0143d  (Rin)
+#: 柳洞寺・4日目-16.ks:195
+msgctxt "page19.0"
+msgid "“[line len=3]Do you want to see me in my shrine maiden outfit?”"
+msgstr "“[line len=3]Beni tapınak rahibesi kıyafetiyle görmek ister misin?”"
+
+#. ses: RUY0416_SHI_0143e  (Shirou)
+#: 柳洞寺・4日目-16.ks:197
+msgctxt "page19.1"
+msgid "“I'll be honest, it's relevant to my interests.”"
+msgstr "“Dürüst olayım, ilgi alanıma girmiyor değil.”"
+
+#. ses: RUY0416_RIN_0143f  (Rin)
+#: 柳洞寺・4日目-16.ks:200
+msgctxt "page19.2"
+msgid "“Fufufu, then look forward to it.”"
+msgstr "“Fufufu, o zaman dört gözle bekle.”"
+
+#: 柳洞寺・4日目-16.ks:201
+msgctxt "page19.3"
+msgid "Giving a smile that fills me with anticipation, Tohsaka leaves."
+msgstr "Tohsaka beni beklentiyle dolduran bir gülümseme bırakıp gidiyor."
+
+#: 柳洞寺・4日目-16.ks:202
+msgctxt "page19.4"
+msgid "Tohsaka's shrine maiden clothes... I'm definitely interested."
+msgstr "Tohsaka'nın rahibe kıyafeti... Kesinlikle ilgimi çekiyor."
+

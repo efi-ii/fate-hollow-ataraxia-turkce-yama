@@ -1,0 +1,474 @@
+# Fate/hollow ataraxia - 柳洞寺・3日目-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 柳洞寺・3日目-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 柳洞寺・3日目-11.ks:5
+msgctxt "page0.0"
+msgid "The gate at the top of Ryuudou Temple's long, long stairs."
+msgstr "Ryuudou Tapınağı'nın upuzun merdiveninin tepesindeki kapı."
+
+#: 柳洞寺・3日目-11.ks:6
+msgctxt "page0.1"
+msgid "The gatekeeper here, a swordsman from another time, Assassin Kojirou, does not reveal himself."
+msgstr "Buranın kapı bekçisi, başka bir çağdan gelen kılıç ustası Assassin Kojirou ortalıkta görünmüyor."
+
+#: 柳洞寺・3日目-11.ks:8
+msgctxt "page0.2"
+msgid "Instead, the one watching the gate is[line len=3][wait canskip=0 time=600][chgfg time=200 storage=氷室私服02a(中) textoff=0]known as \"Madame\" among friends, a cool-eyed girl."
+msgstr "Onun yerine kapıyı gözleyen kişi[line len=3][wait canskip=0 time=600][chgfg time=200 storage=氷室私服02a(中) textoff=0]arkadaşları arasında “Madam” diye anılan soğuk bakışlı bir kız."
+
+#. ses: RUY0311_HIM_012a5  (Himuro)
+#: 柳洞寺・3日目-11.ks:14
+msgctxt "page1.0"
+msgid "“...Not here yet, as I thought.”"
+msgstr "“...Tahmin ettiğim gibi, henüz gelmemiş.”"
+
+#. ses: RUY0311_SHI_012a6  (Shirou)
+#: 柳洞寺・3日目-11.ks:16
+msgctxt "page1.1"
+msgid "“You mean... Issei?”"
+msgstr "“Yani... Issei mi?”"
+
+#: 柳洞寺・3日目-11.ks:17
+msgctxt "page1.2"
+msgid "Although it just doesn't seem likely that she would have anything other than student council matters with Issei."
+msgstr "Gerçi Issei'yle öğrenci konseyi meseleleri dışında bir işi olacağını pek sanmıyorum."
+
+#. ses: RUY0311_HIM_012a7  (Himuro)
+#: 柳洞寺・3日目-11.ks:23
+msgctxt "page2.0"
+msgid "“Ah, it's you, Emiya. So you're a close friend of the Son of the Temple.”"
+msgstr "“Ah, sen miydin, Emiya. Demek Tapınak Oğlu'nun yakın dostusun.”"
+
+#. ses: RUY0311_SHI_012a8  (Shirou)
+#: 柳洞寺・3日目-11.ks:25
+msgctxt "page2.1"
+msgid "“It's more of an inseparable relationship... Do temples interest you as well, Himuro?”"
+msgstr "“Daha çok ayrılamayan türden bir ilişki... Tapınaklar senin de ilgini mi çekiyor, Himuro?”"
+
+#: 柳洞寺・3日目-11.ks:26
+msgctxt "page2.2"
+msgid "Something on the temple gate she was watching must have piqued her interest."
+msgstr "Gözlediği tapınak kapısındaki bir şey merakını uyandırmış olmalı."
+
+#: 柳洞寺・3日目-11.ks:27
+msgctxt "page2.3"
+msgid "Perhaps that Aun statue is the work of the famous Buddhist image maker of the Kamakura period... Is that what she's thinking?"
+msgstr "Şu A-un heykeli belki de Kamakura döneminin meşhur Budist heykeltıraşının eseridir... Aklından geçen bu mu acaba?"
+
+#. ses: RUY0311_HIM_012a9  (Himuro)
+#: 柳洞寺・3日目-11.ks:33
+msgctxt "page3.0"
+msgid "“Yukika did say that she saw him.”"
+msgstr "“Yukika onu gördüğünü söyledi.”"
+
+#. ses: RUY0311_SHI_012aa  (Shirou)
+#: 柳洞寺・3日目-11.ks:35
+msgctxt "page3.1"
+msgid "“Saw?”"
+msgstr "“Gördüğünü mü?”"
+
+#. ses: RUY0311_HIM_012ab  (Himuro)
+#: 柳洞寺・3日目-11.ks:38
+msgctxt "page3.2"
+msgid "“A person that looked like a samurai[line len=3]Makidera thought it was a ghost and got scared. Something odd.”"
+msgstr "“Samuraya benzer bir kişiyi[line len=3]Makidera hayalet sanıp korktu. Tuhaf bir şey.”"
+
+#: 柳洞寺・3日目-11.ks:39
+msgctxt "page3.3"
+msgid "...That would be Kojirou."
+msgstr "...Bu Kojirou olmalı."
+
+#: 柳洞寺・3日目-11.ks:40
+msgctxt "page3.4"
+msgid "It's not like I can tell her, but calling him a \"ghost\" isn't that far off."
+msgstr "Ona söyleyecek halim yok ama ona “hayalet” demek pek de yanlış sayılmaz."
+
+#: 柳洞寺・3日目-11.ks:41
+msgctxt "page3.5"
+msgid "But why would Saegusa be able to see him...?"
+msgstr "Ama Saegusa onu nasıl görebildi ki...?"
+
+#. ses: RUY0311_HIM_012ac  (Himuro)
+#: 柳洞寺・3日目-11.ks:47
+msgctxt "page4.0"
+msgid "“However, I cannot imagine a ghost inhabiting a temple gate. But if there is one, wouldn't that mean this temple has a severe lack of virtue?”"
+msgstr "“Ne var ki bir tapınak kapısında hayaletin yaşadığını tasavvur edemiyorum. Eğer varsa bu tapınağın feci bir erdem eksikliği olduğu anlamına gelmez mi?”"
+
+#. ses: RUY0311_SHI_012ad  (Shirou)
+#: 柳洞寺・3日目-11.ks:49
+msgctxt "page4.1"
+msgid "“It would mean it's not their specialty. That prayers and exorcism are their weak points.”"
+msgstr "“Bu işin onların uzmanlık alanı olmadığı anlamına gelir. Dua ve cin çıkarma zayıf noktaları demektir.”"
+
+#. ses: RUY0311_HIM_012ae  (Himuro)
+#: 柳洞寺・3日目-11.ks:52
+msgctxt "page4.2"
+msgid "“I don't know about sects, but had there been a monk of high virtue, he'd clean up any mischievous apparitions in no time.”"
+msgstr "“Mezhepleri bilmem ama yüksek erdem sahibi bir keşiş olsaydı her türlü yaramaz hortlağı bir çırpıda temizlerdi.”"
+
+#. ses: RUY0311_SHI_012af  (Shirou)
+#: 柳洞寺・3日目-11.ks:54
+msgctxt "page4.3"
+msgid "“Shouldn't ghosts be only visible at night, though?”"
+msgstr "“Ama hayaletlerin sadece geceleri görünmesi gerekmiyor mu?”"
+
+#. ses: RUY0311_HIM_012b0  (Himuro)
+#: 柳洞寺・3日目-11.ks:59
+msgctxt "page5.0"
+msgid "“It's the opposite. You can easily mistake some other illusion for a ghost when it's dark out."
+msgstr "“Tam tersi. Hava karanlıkken başka bir yanılsamayı hayalet sanmak kolaydır."
+
+#. ses: RUY0311_HIM_012b1  (Himuro)
+#: 柳洞寺・3日目-11.ks:61
+msgctxt "page5.1"
+msgid "Whereas in broad daylight, you'd easily see what might have confused you at night[line len=3][waitvoice time=5500][chgfg storage=氷室私服02a(中) time=300 textoff=0]a ghost might end up being just some withered pampas grass.”"
+msgstr "Oysa güpegündüz, gece seni şaşırtmış olabilecek şeyi rahatça görürsün[line len=3][waitvoice time=5500][chgfg storage=氷室私服02a(中) time=300 textoff=0]hayalet, sonunda solmuş bir tutam pampa otundan ibaret çıkabilir.”"
+
+#: 柳洞寺・3日目-11.ks:62
+msgctxt "page5.2"
+msgid "I see, that's the voice of reason."
+msgstr "Anladım, akıl konuşuyor."
+
+#: 柳洞寺・3日目-11.ks:63
+msgctxt "page5.3"
+msgid "Unfortunately for an intellectual like Himuro, there actually is a ghost here."
+msgstr "Himuro gibi bir entelektüel için ne yazık ki burada gerçekten bir hayalet var."
+
+#: 柳洞寺・3日目-11.ks:64
+msgctxt "page5.4"
+msgid "Himuro is looking around the temple gate once again[line len=3]"
+msgstr "Himuro tapınak kapısını yeniden süzüyor[line len=3]"
+
+#. ses: RUY0311_HIM_012b2  (Himuro)
+#: 柳洞寺・3日目-11.ks:70
+msgctxt "page6.0"
+msgid "“Except, there wasn't anything to mistake for it.[waitvoice time=3700][chgfg storage=氷室私服01a(中) time=300 textoff=0] A puzzle, indeed.”"
+msgstr "“Şu var ki onunla karıştırılabilecek hiçbir şey de yoktu.[waitvoice time=3700][chgfg storage=氷室私服01a(中) time=300 textoff=0] Gerçekten bir bilmece.”"
+
+#: 柳洞寺・3日目-11.ks:71
+msgctxt "page6.1"
+msgid "Thus,[chgfg time=300 storage=氷室私服02d(中) textoff=0] being unable to find a logical explanation for this phenomenon bothers her."
+msgstr "Böylece,[chgfg time=300 storage=氷室私服02d(中) textoff=0] bu olguya mantıklı bir açıklama bulamamak canını sıkıyor."
+
+#. ses: RUY0311_SHI_012b3  (Shirou)
+#: 柳洞寺・3日目-11.ks:75
+msgctxt "page7.0"
+msgid "“Maybe there is one after all. Legends of desperate defeated soldiers fleeing to the temple and whatnot.”"
+msgstr "“Belki de gerçekten vardır. Çaresiz yenik askerlerin tapınağa kaçtığına dair efsaneler falan.”"
+
+#. ses: RUY0311_HIM_012b4  (Himuro)
+#: 柳洞寺・3日目-11.ks:78
+msgctxt "page7.1"
+msgid "“Are you the kind of person that believes in such things, Emiya[line len=3]?”"
+msgstr "“Sen böyle şeylere inanan biri misin, Emiya[line len=3]?”"
+
+#. ses: RUY0311_SHI_012b5  (Shirou)
+#: 柳洞寺・3日目-11.ks:80
+msgctxt "page7.2"
+msgid "“You can't really prove they don't exist, either.”"
+msgstr "“Var olmadıklarını da pek kanıtlayamazsın.”"
+
+#: 柳洞寺・3日目-11.ks:81
+msgctxt "page7.3"
+msgid "Illya or Tohsaka could probably give you a ton of model evidence that they do, in fact."
+msgstr "Illya ya da Tohsaka sana var olduklarına dair bir yığın örnek kanıt sunabilirdi herhalde."
+
+#: 柳洞寺・3日目-11.ks:82
+msgctxt "page7.4"
+msgid "I get a feeling that she would try to bring all magic under one grand unified Himuro theory."
+msgstr "Bana öyle geliyor ki o, bütün büyüyü tek bir büyük birleşik Himuro teorisi altında toplamaya çalışır."
+
+#. ses: RUY0311_SHI_012b6  (Shirou)
+#: 柳洞寺・3日目-11.ks:86
+msgctxt "page8.0"
+msgid "“You probably think they don't. I guess you're an atheist, or rather, a materialist?”"
+msgstr "“Sen herhalde yok olduklarını düşünüyorsundur. Sanırım ateistsin, daha doğrusu materyalist?”"
+
+#. ses: RUY0311_HIM_012b7  (Himuro)
+#: 柳洞寺・3日目-11.ks:89
+msgctxt "page8.1"
+msgid "“That's mean. I simply need a reason why they would exist[line len=3]"
+msgstr "“Bu haksızlık. Sadece neden var olsunlar, onun için bir sebebe ihtiyacım var[line len=3]"
+
+#. ses: RUY0311_HIM_012b8  (Himuro)
+#: 柳洞寺・3日目-11.ks:91
+msgctxt "page8.2"
+msgid "saying it's the gods' will isn't good enough.”"
+msgstr "tanrıların iradesi demek yeterli değil.”"
+
+#: 柳洞寺・3日目-11.ks:95
+msgctxt "page9.0"
+msgid "I listen to her in amazement."
+msgstr "Onu hayretle dinliyorum."
+
+#: 柳洞寺・3日目-11.ks:96
+msgctxt "page9.1"
+msgid "As if being lectured by a chemistry or physics teacher, my head drops."
+msgstr "Kimya ya da fizik hocasından azar yiyormuşum gibi başım öne düşüyor."
+
+#: 柳洞寺・3日目-11.ks:97
+msgctxt "page9.2"
+msgid "No man should be able to match wits with her."
+msgstr "Hiçbir erkek onunla laf yarışına giremez."
+
+#: 柳洞寺・3日目-11.ks:98
+msgctxt "page9.3"
+msgid "Well, we do have pretty deep conversations sometimes."
+msgstr "Gerçi bazen epey derin sohbetlerimiz olur."
+
+#. ses: RUY0311_HIM_012b9  (Himuro)
+#: 柳洞寺・3日目-11.ks:103
+msgctxt "page10.0"
+msgid "“Assuming this ghost does exist, someone from local history or the Ryuudou Temple's death registry would be my first guess.”"
+msgstr "“Bu hayaletin var olduğunu kabul edersek ilk tahminim yerel tarihten ya da Ryuudou Tapınağı'nın ölüm kayıtlarından biri olur.”"
+
+#. ses: RUY0311_SHI_012ba  (Shirou)
+#: 柳洞寺・3日目-11.ks:105
+msgctxt "page10.1"
+msgid "“So if you find a matching historical figure, that would be it?”"
+msgstr "“Yani uyan bir tarihi şahsiyet bulursan iş biter mi?”"
+
+#. ses: RUY0311_HIM_012bb  (Himuro)
+#: 柳洞寺・3日目-11.ks:108
+msgctxt "page10.2"
+msgid "“It would certainly make me feel a bit better if I did.”"
+msgstr "“Bulabilsem içim kesinlikle biraz rahatlardı.”"
+
+#: 柳洞寺・3日目-11.ks:109
+msgctxt "page10.3"
+msgid "I see[line len=3]it's the lack of certainty that makes her anxious."
+msgstr "Anlıyorum[line len=3]onu huzursuz eden kesinlik olmaması."
+
+#. ses: RUY0311_HIM_012bc  (Himuro)
+#: 柳洞寺・3日目-11.ks:115
+msgctxt "page11.0"
+msgid "“As Yukika said, it's a mystery, after all. Disappointing.”"
+msgstr "“Yukika'nın dediği gibi, ne de olsa bir muamma. Hayal kırıklığı.”"
+
+#: 柳洞寺・3日目-11.ks:116
+msgctxt "page11.1"
+msgid "Saegusa's report isn't one she can just dismiss, it seems."
+msgstr "Saegusa'nın anlattıklarını öylece geçiştiremiyor gibi."
+
+#: 柳洞寺・3日目-11.ks:117
+msgctxt "page11.2"
+msgid "But what will Himuro do if Makidera starts acting up?"
+msgstr "Peki Makidera huysuzluk etmeye başlarsa Himuro ne yapacak?"
+
+#. ses: RUY0311_SHI_012bd  (Shirou)
+#: 柳洞寺・3日目-11.ks:121
+msgctxt "page12.0"
+msgid "“Say you do discover a ghost. What then?”"
+msgstr "“Diyelim ki hayaleti buldun. Sonra?”"
+
+#. ses: RUY0311_HIM_012be  (Himuro)
+#: 柳洞寺・3日目-11.ks:124
+msgctxt "page12.1"
+msgid "“...I have not thought that far yet.”"
+msgstr "“...O kadarını henüz düşünmedim.”"
+
+#: 柳洞寺・3日目-11.ks:125
+msgctxt "page12.2"
+msgid "...Presume that you're about to meet an unknown something that may or may not exist... Is that too tall of an order?"
+msgstr "...Var olup olmadığı belli olmayan, bilinmez bir şeyle karşılaşmak üzere olduğunu varsaymak... Bu fazla mı büyük bir istek?"
+
+#: 柳洞寺・3日目-11.ks:126
+msgctxt "page12.3"
+msgid "Himuro appears to be considering her options."
+msgstr "Himuro seçeneklerini tartıyor gibi."
+
+#. ses: RUY0311_HIM_012bf  (Himuro)
+#: 柳洞寺・3日目-11.ks:132
+msgctxt "page13.0"
+msgid "“No, it'd be worrisome, but not a problem."
+msgstr "“Hayır, endişe verici olur ama mesele değil."
+
+#. ses: RUY0311_HIM_012c0  (Himuro)
+#: 柳洞寺・3日目-11.ks:134
+msgctxt "page13.1"
+msgid "That's when we turn it over to the specialists.”"
+msgstr "O zaman işi uzmanlara havale ederiz.”"
+
+#. ses: RUY0311_SHI_012c1  (Shirou)
+#: 柳洞寺・3日目-11.ks:136
+msgctxt "page13.2"
+msgid "“Like Tohsaka?”"
+msgstr "“Tohsaka gibi mi?”"
+
+#. ses: RUY0311_HIM_012c2  (Himuro)
+#: 柳洞寺・3日目-11.ks:139
+msgctxt "page13.3"
+msgid "“What are you saying? There are experts right over here[line len=3]should a ghost appear out of nowhere, they'll figure it out.”"
+msgstr "“Ne diyorsun sen? Uzmanlar tam burada[line len=3]bir hayalet birdenbire ortaya çıkarsa onlar çaresini bulur.”"
+
+#: 柳洞寺・3日目-11.ks:143
+msgctxt "page14.0"
+msgid "I see, so that's how."
+msgstr "Anladım, demek yöntem buymuş."
+
+#: 柳洞寺・3日目-11.ks:144
+msgctxt "page14.1"
+msgid "Did no one tell her that there's no abilities resembling the \"power of Buddha\" in the Ryuudou family?"
+msgstr "Ryuudou ailesinde “Buda'nın gücü”ne benzer bir yeteneğin zerresinin olmadığını ona kimse söylemedi mi?"
+
+#: 柳洞寺・3日目-11.ks:145
+msgctxt "page14.2"
+msgid "Tohsaka's talent runs in the family, at least."
+msgstr "Hiç değilse Tohsaka'nın yeteneği aileden geliyor."
+
+#. ses: RUY0311_HIM_012c3  (Himuro)
+#: 柳洞寺・3日目-11.ks:151
+msgctxt "page15.0"
+msgid "“Alright, I will go have a look around the temple grounds. If I see the Son of the Temple, I'll be sure to make him talk.”"
+msgstr "“Peki, ben tapınak avlusuna bir göz atacağım. Tapınak Oğlu'nu görürsem onu mutlaka konuşturacağım.”"
+
+#. ses: RUY0311_SHI_012c4  (Shirou)
+#: 柳洞寺・3日目-11.ks:153
+msgctxt "page15.1"
+msgid "“I don't think Issei knows about the ghost, though.”"
+msgstr "“Issei'nin hayaletten haberi olduğunu sanmıyorum ama.”"
+
+#. ses: RUY0311_HIM_012c5  (Himuro)
+#: 柳洞寺・3日目-11.ks:159
+msgctxt "page16.0"
+msgid "“Cannot see the forest for the trees, perhaps. If that's the case, I might as well just quietly have a prayer while I'm here.”"
+msgstr "“Belki de ağaçlardan ormanı göremiyordur. Öyleyse buraya gelmişken sessizce bir dua edeyim bari.”"
+
+#. ses: RUY0311_SHI_012c6  (Shirou)
+#: 柳洞寺・3日目-11.ks:162
+msgctxt "page16.1"
+msgid "“Like, for academic success and stuff?”"
+msgstr "“Hani, okulda başarı falan için mi?”"
+
+#: 柳洞寺・3日目-11.ks:163
+msgctxt "page16.2"
+msgid "Someone as determined as Himuro is has gotta wish for something to that effect."
+msgstr "Himuro gibi kararlı biri o tarz bir şey dilemeden edemez."
+
+#: 柳洞寺・3日目-11.ks:164
+msgctxt "page16.3"
+msgid "However, turning around suddenly[line len=3]"
+msgstr "Ama birden arkasını dönüyor[line len=3]"
+
+#. ses: RUY0311_HIM_012c7  (Himuro)
+#: 柳洞寺・3日目-11.ks:169
+msgctxt "page17.0"
+msgid "“[line len=3]For true love.”"
+msgstr "“[line len=3]Gerçek aşk için.”"
+
+#. ses: RUY0311_SHI_012c8  (Shirou)
+#: 柳洞寺・3日目-11.ks:171
+msgctxt "page17.1"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: 柳洞寺・3日目-11.ks:172
+msgctxt "page17.2"
+msgid "Words I couldn't imagine hearing came out."
+msgstr "Ondan duymayı hayal bile edemeyeceğim sözler çıktı ağzından."
+
+#: 柳洞寺・3日目-11.ks:173
+msgctxt "page17.3"
+msgid "Love? Himuro? I mean, who?"
+msgstr "Aşk mı? Himuro? Yani, kime?"
+
+#. ses: RUY0311_HIM_012c9  (Himuro)
+#: 柳洞寺・3日目-11.ks:179
+msgctxt "page18.0"
+msgid "“You seem to be surprised again, Emiya."
+msgstr "“Yine şaşırmış görünüyorsun, Emiya."
+
+#. ses: RUY0311_HIM_012ca  (Himuro)
+#: 柳洞寺・3日目-11.ks:181
+msgctxt "page18.1"
+msgid "Does the fact that I desire a good match offend you?”"
+msgstr "İyi bir kısmet dilemem seni rahatsız mı ediyor?”"
+
+#. ses: RUY0311_SHI_012cb  (Shirou)
+#: 柳洞寺・3日目-11.ks:183
+msgctxt "page18.2"
+msgid "“Well, of course not, but...”"
+msgstr "“Tabii ki hayır ama...”"
+
+#. ses: RUY0311_HIM_012cc  (Himuro)
+#: 柳洞寺・3日目-11.ks:188
+msgctxt "page19.0"
+msgid "“That time in the park, when I spoke about a love affair, you seemed to have thought it strange, too. What do you really think?”"
+msgstr "“O gün parkta bir aşk macerasından söz ettiğimde de bunu tuhaf bulmuş gibiydin. Cidden ne düşünüyorsun?”"
+
+#: 柳洞寺・3日目-11.ks:189
+msgctxt "page19.1"
+msgid "It's just that it was completely out of the blue."
+msgstr "Sadece tamamen beklenmedik bir şeydi."
+
+#: 柳洞寺・3日目-11.ks:191
+msgctxt "page19.2"
+msgid "I mean, much like the one now."
+msgstr "Yani, şimdiki gibi."
+
+#. ses: RUY0311_HIM_012cd  (Himuro)
+#: 柳洞寺・3日目-11.ks:197
+msgctxt "page20.0"
+msgid "“...I do not want you to take this the wrong way. Even if I am asking such questions, it is not like I'm particularly interested in you.”"
+msgstr "“...Bunu yanlış anlamanı istemem. Böyle sorular soruyorsam da seninle özellikle ilgilendiğimden değil.”"
+
+#. ses: RUY0311_SHI_012ce  (Shirou)
+#: 柳洞寺・3日目-11.ks:199
+msgctxt "page20.1"
+msgid "“It's alright. Essentially, you mean I have neither charm nor looks, I get it.”"
+msgstr "“Sorun değil. Yani aslında ne cazibem var ne de tipim, demek istiyorsun, anladım.”"
+
+#. ses: RUY0311_HIM_012cf  (Himuro)
+#: 柳洞寺・3日目-11.ks:205
+msgctxt "page21.0"
+msgid "“You have it all wrong."
+msgstr "“Tamamen yanlış anladın."
+
+#. ses: RUY0311_HIM_012d0  (Himuro)
+#: 柳洞寺・3日目-11.ks:207
+msgctxt "page21.1"
+msgid "Oh well. Ghosts, love, same thing. Unexplored, unseen things are what captivate me."
+msgstr "Her neyse. Hayalet, aşk, ikisi de aynı. Beni büyüleyen keşfedilmemiş, görülmemiş şeyler."
+
+#. ses: RUY0311_HIM_012d1  (Himuro)
+#: 柳洞寺・3日目-11.ks:210
+msgctxt "page21.2"
+msgid "Because both are picture perfect.”"
+msgstr "Çünkü ikisi de resmedilmeye değer.”"
+
+#. ses: RUY0311_HIM_012d3  (Himuro)
+#: 柳洞寺・3日目-11.ks:217
+msgctxt "page22.0"
+msgid "“Do not ask."
+msgstr "“Sorma."
+
+#. ses: RUY0311_HIM_012d4  (Himuro)
+#: 柳洞寺・3日目-11.ks:219
+msgctxt "page22.1"
+msgid "Even if I do wish for true love at this temple, it's for the good of the sweethearts I'm watching over[line len=3]I have not yet thought about my own love.[waitvoice time=10700][chgfg time=300 storage=氷室私服01a(中) textoff=0] Well then, come and pray for a good match with me, Emiya.”"
+msgstr "Bu tapınakta gerçek aşk diliyor olsam bile gözettiğim sevdalıların iyiliği için[line len=3]kendi aşkımı henüz düşünmedim.[waitvoice time=10700][chgfg time=300 storage=氷室私服01a(中) textoff=0] Hadi, gel benimle birlikte iyi bir kısmet için dua et, Emiya.”"
+
+#: 柳洞寺・3日目-11.ks:220
+msgctxt "page22.2"
+msgid "Having left me with those words, she sets off towards the gate at a brisk pace."
+msgstr "Bana bu sözleri bırakıp hızlı adımlarla kapıya doğru yürüyor."
+
+#. ses: RUY0311_SHI_012d5  (Shirou)
+#: 柳洞寺・3日目-11.ks:226
+msgctxt "page23.0"
+msgid "What can I say?"
+msgstr "Ne diyeyim?"
+
+#: 柳洞寺・3日目-11.ks:227
+msgctxt "page23.1"
+msgid "At our school... some people live in a different world."
+msgstr "Bizim okulda... bazı insanlar bambaşka bir dünyada yaşıyor."
+

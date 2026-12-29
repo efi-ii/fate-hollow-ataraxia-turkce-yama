@@ -1,0 +1,201 @@
+# Fate/hollow ataraxia - 魔境編.fcf
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編.fcf\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. sahne adi
+msgctxt "0.baslik"
+msgid "To the Einzbern forest"
+msgstr "Einzbern ormanına"
+
+#. sahne adi
+msgctxt "1.baslik"
+msgid "No Trespassing"
+msgstr "Girilmez"
+
+#. sahne adi
+msgctxt "2.baslik"
+msgid "Ranraiken"
+msgstr "Ranraiken"
+
+#. secim basligi
+msgctxt "4.baslik"
+msgid "Quiz ogre"
+msgstr "Yarışma Canavarı"
+
+#. secenek
+msgctxt "4.0"
+msgid "Show me your best"
+msgstr "Göster hünerini"
+
+#. secenek
+msgctxt "4.1"
+msgid "Elementary"
+msgstr "Kolay"
+
+#. secenek
+msgctxt "4.2"
+msgid "Moderate"
+msgstr "Orta"
+
+#. sahne adi
+msgctxt "6.baslik"
+msgid "Ghost Gossip"
+msgstr "Hayalet Dedikodusu"
+
+#. sahne adi
+msgctxt "7.baslik"
+msgid "Memory"
+msgstr "Anı"
+
+#. secim basligi
+msgctxt "8.baslik"
+msgid "Hotel Einzbern"
+msgstr "Einzbern Oteli"
+
+#. secenek
+msgctxt "8.0"
+msgid "Quietly go to sleep"
+msgstr "Sessizce uyu"
+
+#. secenek
+msgctxt "8.1"
+msgid "Go to sleep cursing Sella"
+msgstr "Sella’ya sövüp uyu"
+
+#. secenek
+msgctxt "8.2"
+msgid "Try my best...?"
+msgstr "Elimden geleni...?"
+
+#. secenek
+msgctxt "8.3"
+msgid "That’s right, the ruins"
+msgstr "Doğru ya, harabeler"
+
+#. secim basligi
+msgctxt "9.baslik"
+msgid "Twilight castle"
+msgstr "Alacakaranlık şatosu"
+
+#. secenek
+msgctxt "9.0"
+msgid "Stay for the night"
+msgstr "Geceyi burada geçir"
+
+#. secenek
+msgctxt "9.1"
+msgid "Go back"
+msgstr "Geri dön"
+
+#. sahne adi
+msgctxt "12.baslik"
+msgid "Giving up"
+msgstr "Vazgeçiyorum"
+
+#. sahne adi
+msgctxt "13.baslik"
+msgid "Ghost Gossip Glamorous"
+msgstr "Görkemli Hayalet Dedikodusu"
+
+#. sahne adi
+msgctxt "14.baslik"
+msgid "Quiz tiger’s counterattack"
+msgstr "Yarışma kaplanının karşı saldırısı"
+
+#. sahne adi
+msgctxt "15.baslik"
+msgid "Heaven’s dress"
+msgstr "Cennet Elbisesi"
+
+#. sahne adi
+msgctxt "16.baslik"
+msgid "Leave it to the quiz tiger"
+msgstr "Yarışma kaplanına bırak"
+
+#. secim basligi
+msgctxt "17.baslik"
+msgid "Just before the finale"
+msgstr "Finalden hemen önce"
+
+#. secenek
+msgctxt "17.0"
+msgid "Talk about the Holy Grail"
+msgstr "Kutsal Kaseden konuş"
+
+#. secenek
+msgctxt "17.1"
+msgid "What should I talk about...?"
+msgstr "Ne hakkında konuşsam...?"
+
+#. sahne adi
+msgctxt "18.baslik"
+msgid "Good night - winter"
+msgstr "İyi geceler - kış"
+
+#. sahne adi
+msgctxt "20.baslik"
+msgid "Holy Grail"
+msgstr "Kutsal Kase"
+
+#. sahne adi
+msgctxt "21.baslik"
+msgid "Not yet"
+msgstr "Henüz değil"
+
+#. sahne adi
+msgctxt "22.baslik"
+msgid "Elementary level edition"
+msgstr "İlkokul seviyesi bölümü"
+
+#. sahne adi
+msgctxt "23.baslik"
+msgid "Medium level edition"
+msgstr "Orta seviye bölümü"
+
+#. sahne adi
+msgctxt "25.baslik"
+msgid "Good night - Illya"
+msgstr "İyi geceler - Illya"
+
+#. sahne adi
+msgctxt "27.baslik"
+msgid "M A D A M A D A D A N E"
+msgstr "D A H A  Ç O K  T O Y S U N"
+
+#. sahne adi
+msgctxt "28.baslik"
+msgid "Forest alcohol, more|Forest juice, more"
+msgstr "Orman içkisi, daha fazla|Orman suyu, daha fazla"
+
+#. sahne adi
+msgctxt "30.baslik"
+msgid "Kikokugaii"
+msgstr "Kikokugaii"
+
+#. sahne adi
+msgctxt "31.baslik"
+msgid "Forest bath=present"
+msgstr "Orman banyosu=hediye"
+
+#. sahne adi
+msgctxt "32.baslik"
+msgid "Back on the street"
+msgstr "Yine sokakta"
+
+#. sahne adi
+msgctxt "33.baslik"
+msgid "Operation Illya’s Castle"
+msgstr "Harekat: Illya’nın Şatosu"
+
+#. sahne adi
+msgctxt "34.baslik"
+msgid "Arrival"
+msgstr "Varış"
+

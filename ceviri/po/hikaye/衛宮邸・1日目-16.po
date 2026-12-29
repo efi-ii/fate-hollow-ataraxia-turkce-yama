@@ -1,0 +1,249 @@
+# Fate/hollow ataraxia - 衛宮邸・1日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・1日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMI0116_TIG_0346b  (Taiga)
+#: 衛宮邸・1日目-16.ks:7
+msgctxt "page0.0"
+msgid "“We're home! ♪”"
+msgstr "“Biz geldik! ♪”"
+
+#. ses: EMI0116_SAV_0346c  (Saber)
+#: 衛宮邸・1日目-16.ks:10
+msgctxt "page0.1"
+msgid "“We have returned, Shirou.”"
+msgstr "“Döndük, Shirou.”"
+
+#. ses: EMI0116_SHI_0346d  (Shirou)
+#: 衛宮邸・1日目-16.ks:12
+msgctxt "page0.2"
+msgid "“Oh, welcome back.”"
+msgstr "“Ha, hoş geldiniz.”"
+
+#: 衛宮邸・1日目-16.ks:13
+msgctxt "page0.3"
+msgid "Our two gluttons have come back in high spirits."
+msgstr "İki obur, keyifleri yerinde geri döndü."
+
+#: 衛宮邸・1日目-16.ks:14
+msgctxt "page0.4"
+msgid "...They're carrying an unfamiliar paper bag."
+msgstr "...Yabancı bir kağıt torba taşıyorlar."
+
+#. ses: EMI0116_SAV_0346e  (Saber)
+#: 衛宮邸・1日目-16.ks:20
+msgctxt "page1.0"
+msgid "“We went all the way to Shinto.”"
+msgstr "“Ta Shinto'ya kadar gittik.”"
+
+#. ses: EMI0116_TIG_0346f  (Taiga)
+#: 衛宮邸・1日目-16.ks:23
+msgctxt "page1.1"
+msgid "“Yep, bringing Saber-chan to all sorts of places was totally worth it! Everyone gave us extra stuff.”"
+msgstr "“Aynen, Saber-chan'i her yere götürmek cidden değdi! Herkes bize fazladan bir şeyler verdi.”"
+
+#. ses: EMI0116_SHI_03470  (Shirou)
+#: 衛宮邸・1日目-16.ks:25
+msgctxt "page1.2"
+msgid "“You dragged Saber someplace weird again, didn't you?”"
+msgstr "“Saber'ı yine tuhaf bir yere sürükledin, değil mi?”"
+
+#. ses: EMI0116_TIG_03471  (Taiga)
+#: 衛宮邸・1日目-16.ks:31
+msgctxt "page2.0"
+msgid "“What's with that tone?"
+msgstr "“O ne biçim ton öyle?"
+
+#. ses: EMI0116_TIG_03472  (Taiga)
+#: 衛宮邸・1日目-16.ks:33
+msgctxt "page2.1"
+msgid "It sounds like you want to say everything good is because of Saber-chan, and everything bad is because of me.”"
+msgstr "İyi olan her şey Saber-chan sayesinde, kötü olan her şey de benim yüzümden demek istiyorsun sanki.”"
+
+#. ses: EMI0116_TIG_03473  (Taiga)
+#: 衛宮邸・1日目-16.ks:39
+msgctxt "page3.0"
+msgid "“Hmph! Let's go, Saber-chan."
+msgstr "“Hıh! Hadi gidelim, Saber-chan."
+
+#. ses: EMI0116_TIG_03474  (Taiga)
+#: 衛宮邸・1日目-16.ks:41
+msgctxt "page3.1"
+msgid "Shirou, who doesn't understand a woman's heart, should just stay there, sweeping until the sun sets.”"
+msgstr "Kadın kalbinden anlamayan Shirou orada kalıp güneş batana kadar süpürsün.”"
+
+#. ses: EMI0116_SAV_03475  (Saber)
+#: 衛宮邸・1日目-16.ks:49
+msgctxt "page3.2"
+msgid "“Um, Taiga... Shirou? We, um...”"
+msgstr "“Şey, Taiga... Shirou? Biz, şey...”"
+
+#. ses: EMI0116_SHI_03476  (Shirou)
+#: 衛宮邸・1日目-16.ks:58
+msgctxt "page4.0"
+msgid "“...Fine by me. But what were they doing in Shinto?”"
+msgstr "“...Bana uyar. Ama Shinto'da ne yapıyorlardı?”"
+
+#: 衛宮邸・1日目-16.ks:59
+msgctxt "page4.1"
+msgid "That bag has really piqued my interest."
+msgstr "O torba fena halde merakımı cezbetti."
+
+#: 衛宮邸・1日目-16.ks:60
+msgctxt "page4.2"
+msgid "Once I'm done cleaning up the entranceway, should I try asking about it, indirectly...?"
+msgstr "Giriş kapısını temizlemeyi bitirince dolaylı yoldan sormayı denesem mi...?"
+
+#. ses: EMI0116_SHI_03477  (Shirou)
+#: 衛宮邸・1日目-16.ks:71
+msgctxt "page5.0"
+msgid "“There's only one way to get someone to talk.”"
+msgstr "“Birini konuşturmanın tek bir yolu vardır.”"
+
+#: 衛宮邸・1日目-16.ks:72
+msgctxt "page5.1"
+msgid "A small, poorly-lit room with a single desk and a \"gift\" of fried pork cutlet, broiled eel, or ramen."
+msgstr "Tek masası olan, loş küçük bir oda ve “hediye” olarak domuz pirzolası, ızgara yılan balığı ya da ramen."
+
+#: 衛宮邸・1日目-16.ks:73
+msgctxt "page5.2"
+msgid "But since lunch is already over, I decide to prepare tea with chocolate truffles instead."
+msgstr "Ama öğle yemeği çoktan bittiği için onun yerine çikolatalı trüfle çay hazırlamaya karar veriyorum."
+
+#: 衛宮邸・1日目-16.ks:79
+msgctxt "page6.0"
+msgid "The two of them should be in Saber's room."
+msgstr "İkisi de Saber'ın odasında olmalı."
+
+#: 衛宮邸・1日目-16.ks:80
+msgctxt "page6.1"
+msgid "For some reason, they were in a real hurry to get there."
+msgstr "Nedense oraya gitmek için pek acele ediyorlardı."
+
+#. ses: EMI0116_SAK_03478  (Sakura)
+#: 衛宮邸・1日目-16.ks:86
+msgctxt "page7.0"
+msgid "“We're back.”"
+msgstr "“Biz döndük.”"
+
+#. ses: EMI0116_RAD_03479  (Rider)
+#: 衛宮邸・1日目-16.ks:88
+msgctxt "page7.1"
+msgid "“Excuse me.”"
+msgstr "“Müsaadenizle.”"
+
+#: 衛宮邸・1日目-16.ks:89
+msgctxt "page7.2"
+msgid "Ah, Sakura and Rider came back."
+msgstr "Ha, Sakura ile Rider dönmüş."
+
+#: 衛宮邸・1日目-16.ks:90
+msgctxt "page7.3"
+msgid "There's not enough tea for two more... Oh well, I'll have them wait."
+msgstr "İki kişilik daha çay yetmez... Neyse, onları bekletirim."
+
+#. ses: EMI0116_SHI_0347a  (Shirou)
+#: 衛宮邸・1日目-16.ks:97
+msgctxt "page8.0"
+msgid "“Hey, you two, the tea is ready.”"
+msgstr "“Hey, ikiniz, çay hazır.”"
+
+#: 衛宮邸・1日目-16.ks:102
+msgctxt "page8.1"
+msgid "The door slides open."
+msgstr "Kapı kayarak açılıyor."
+
+#: 衛宮邸・1日目-16.ks:103
+msgctxt "page8.2"
+msgid "I come in and shut the door behind me, like always."
+msgstr "Her zamanki gibi içeri girip kapıyı arkamdan kapatıyorum."
+
+#. ses: EMI0116_SAV_0347b  (Saber)
+#: 衛宮邸・1日目-16.ks:118
+msgctxt "page9.0"
+msgid "The fact that I managed to hold on to the tray is nothing short of a miracle."
+msgstr "Tepsiyi elimde tutmayı başarmış olmam mucizeden başka bir şey değil."
+
+#. ses: EMI0116_SHI_0347c  (Shirou)
+#: 衛宮邸・1日目-16.ks:136
+msgctxt "page10.0"
+msgid "“[line len=3]Oops. Sorry, Saber, my bad.”"
+msgstr "“[line len=3]Ay. Kusura bakma, Saber, benim hatam.”"
+
+#: 衛宮邸・1日目-16.ks:137
+msgctxt "page10.1"
+msgid "My thoughts freeze for a moment, and I produce a mechanical response."
+msgstr "Düşüncelerim bir an donuyor ve mekanik bir yanıt veriyorum."
+
+#. ses: EMI0116_SAV_0347d  (Saber)
+#: 衛宮邸・1日目-16.ks:142
+msgctxt "page10.2"
+msgid "Doing my best not to drop the tray..."
+msgstr "Tepsiyi düşürmemek için elimden geleni yapıyorum..."
+
+#: 衛宮邸・1日目-16.ks:143
+msgctxt "page10.3"
+msgid "As calmly as I can, I promptly reach for the door handle."
+msgstr "Olabildiğince sakin, hemen kapının koluna uzanıyorum."
+
+#. ses: EMI0116_SHI_0347e  (Shirou)
+#: 衛宮邸・1日目-16.ks:151
+msgctxt "page11.0"
+msgid "“I should have knocked. I'll be gone in a flash.”"
+msgstr "“Kapıyı çalmalıydım. Göz açıp kapayana kadar yok olurum.”"
+
+#. ses: EMI0116_SAV_0347f  (Saber)
+#: 衛宮邸・1日目-16.ks:153
+msgctxt "page11.1"
+msgid "“Wait, um..."
+msgstr "“Dur, şey..."
+
+#. ses: EMI0116_SAV_03480  (Saber)
+#: 衛宮邸・1日目-16.ks:155
+msgctxt "page11.2"
+msgid "...The swimsuit, I thought I would try it on...”"
+msgstr "...Mayoyu bir deneyeyim demiştim...”"
+
+#. ses: EMI0116_SAV_03481  (Saber)
+#: 衛宮邸・1日目-16.ks:159
+msgctxt "page12.0"
+msgid "“We went to Shinto to buy a swimsuit, actually."
+msgstr "“Aslında Shinto'ya mayo almaya gittik."
+
+#. ses: EMI0116_SAV_03482  (Saber)
+#: 衛宮邸・1日目-16.ks:161
+msgctxt "page12.1"
+msgid "Taiga kindly helped me select a few, and even the store clerk said that it really suits me... But I still was not sure, and I thought I would see it myself in the mirror.”"
+msgstr "Taiga sağ olsun birkaç tane seçmeme yardım etti, tezgahtar bile bana çok yakıştığını söyledi... Ama yine de emin olamadım ve aynada kendim göreyim istedim.”"
+
+#. ses: EMI0116_SHI_03483  (Shirou)
+#: 衛宮邸・1日目-16.ks:169
+msgctxt "page13.0"
+msgid "“O-Oh. Sorry about that. I'll make sure I knock from now.”"
+msgstr "“Ha, öyle mi. Bunun için kusura bakma. Bundan sonra mutlaka kapıyı çalarım.”"
+
+#. ses: EMI0116_SAV_03484  (Saber)
+#: 衛宮邸・1日目-16.ks:171
+msgctxt "page13.1"
+msgid "“...And thus..."
+msgstr "“...Ve böylece..."
+
+#. ses: EMI0116_SAV_03485  (Saber)
+#: 衛宮邸・1日目-16.ks:173
+msgctxt "page13.2"
+msgid "Shirou, I would like you to have a look and comment, as well.”"
+msgstr "Shirou, senin de bakıp yorum yapmanı isterim.”"
+
+#. ses: EMI0116_SHI_03486  (Shirou)
+#: 衛宮邸・1日目-16.ks:175
+msgctxt "page13.3"
+msgid "“Y[line len=3]Yeah, sure. Tell me when you're done changing...!”"
+msgstr "“T[line len=3]Tamam, olur. Giyinmen bitince haber ver...!”"
+

@@ -1,0 +1,2390 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-20.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-20.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜マップ-20.ks:5
+msgctxt "page0.0"
+msgid "[line len=3]Alright."
+msgstr "[line len=3]Pekala."
+
+#: 衛宮邸・夜マップ-20.ks:6
+msgctxt "page0.1"
+msgid "There's a lot going on, but even so, let's take a bath!"
+msgstr "Olup biten çok şey var ama yine de banyoya girelim!"
+
+#. ses: EMIMP20_SHI_04041  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:14
+msgctxt "page1.0"
+msgid "“Whew, finally a break[line len=3]”"
+msgstr "“Of, nihayet bir mola[line len=3]”"
+
+#: 衛宮邸・夜マップ-20.ks:15
+msgctxt "page1.1"
+msgid "It's good to rest a tired body at the end of the day."
+msgstr "Günün sonunda yorgun bedeni dinlendirmek güzel."
+
+#: 衛宮邸・夜マップ-20.ks:16
+msgctxt "page1.2"
+msgid "It's already been half a year since the number of female occupants in my home dramatically increased."
+msgstr "Evimdeki kadın sakinlerin sayısı birdenbire artalı yarım yıl oldu bile."
+
+#: 衛宮邸・夜マップ-20.ks:17
+msgctxt "page1.3"
+msgid "Every day's been really lively and fun, but there are times when I just want to unwind and relax by myself as well."
+msgstr "Her gün sahiden cıvıl cıvıl ve eğlenceli geçiyor ama tek başıma kafa dinleyip rahatlamak istediğim zamanlar da oluyor."
+
+#. ses: EMIMP20_RAD_04042  (Rider)
+#: 衛宮邸・夜マップ-20.ks:29
+msgctxt "page2.0"
+msgid "“Oh, Shirou?”"
+msgstr "“Aa, Shirou?”"
+
+#. ses: EMIMP20_SHI_04043  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:35
+msgctxt "page2.1"
+msgid "“[line len=4]Eh?”"
+msgstr "“[line len=4]Eh?”"
+
+#. ses: EMIMP20_SHI_04044  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:41
+msgctxt "page3.0"
+msgid "“S-Sorry!”"
+msgstr "“Ö-Özür dilerim!”"
+
+#: 衛宮邸・夜マップ-20.ks:42
+msgctxt "page3.1"
+msgid "I-I-I-I wasn't paying attention...!"
+msgstr "D-D-D-Dikkat etmiyordum...!"
+
+#: 衛宮邸・夜マップ-20.ks:43
+msgctxt "page3.2"
+msgid "Even though I'm usually careful about this, I'm repeating the same mistakes!"
+msgstr "Normalde bu konuda dikkatli olduğum halde yine aynı hataları yapıyorum!"
+
+#. ses: EMIMP20_RAD_04045  (Rider)
+#: 衛宮邸・夜マップ-20.ks:49
+msgctxt "page4.0"
+msgid "“...I apologize."
+msgstr "“...Özür dilerim."
+
+#. ses: EMIMP20_RAD_04046  (Rider)
+#: 衛宮邸・夜マップ-20.ks:51
+msgctxt "page4.1"
+msgid "I am not sure what we are apologizing for, but as you can see, I am occupied right now.”"
+msgstr "Neden özür dilediğimizden emin değilim ama gördüğünüz gibi şu an meşgulüm.”"
+
+#. ses: EMIMP20_SHI_04047  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:53
+msgctxt "page4.2"
+msgid "“No, I didn't see anything! I can't see anything other than the outline of your body because of the bubbles, so it's still entirely, totally, completely safe!”"
+msgstr "“Hayır, hiçbir şey görmedim! Köpükler yüzünden vücudunuzun dış hatlarından başka bir şey göremiyorum, yani hala tamamen, büsbütün, komple güvendeyiz!”"
+
+#. ses: EMIMP20_RAD_04048  (Rider)
+#: 衛宮邸・夜マップ-20.ks:57
+msgctxt "page5.0"
+msgid "“Of course, that is why if your business with me is not urgent, it would be preferable for it to wait until after I am finished.”"
+msgstr "“Elbette, işte bu yüzden benimle işiniz acil değilse bitirmemi beklemeniz tercih edilir.”"
+
+#. ses: EMIMP20_SHI_04049  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:59
+msgctxt "page5.1"
+msgid "“Right! What I mean is, this was not on purpose!”"
+msgstr "“Peki! Demek istediğim, bunu bile bile yapmadım!”"
+
+#. ses: EMIMP20_RAD_0404a  (Rider)
+#: 衛宮邸・夜マップ-20.ks:61
+msgctxt "page5.2"
+msgid "“Is that so?”"
+msgstr "“Öyle mi?”"
+
+#. ses: EMIMP20_SHI_0404b  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:64
+msgctxt "page5.3"
+msgid "“It is! Thank god you understand...!”"
+msgstr "“Öyle! Tanrı'ya şükür anladınız...!”"
+
+#: 衛宮邸・夜マップ-20.ks:67
+msgctxt "page6.0"
+msgid "I shout out in joy."
+msgstr "Sevinçle haykırıyorum."
+
+#: 衛宮邸・夜マップ-20.ks:68
+msgctxt "page6.1"
+msgid "Thank god, if my follow-up had been a second later, I would have gone straight for a dead end...!"
+msgstr "Tanrı'ya şükür; arkasını bir saniye geç getirseydim doğruca çıkmaza girmiştim...!"
+
+#. ses: EMIMP20_RAD_0404c  (Rider)
+#: 衛宮邸・夜マップ-20.ks:72
+msgctxt "page7.0"
+msgid "“...I am sorry that I did not understand well.”"
+msgstr "“...İyi anlayamadığım için özür dilerim.”"
+
+#. ses: EMIMP20_SHI_0404d  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:74
+msgctxt "page7.1"
+msgid "“No, no, it's just that I didn't know that you'd gone in first.”"
+msgstr "“Yok, yok, sadece senin önce girdiğini bilmiyordum.”"
+
+#. ses: EMIMP20_RAD_0404e  (Rider)
+#: 衛宮邸・夜マップ-20.ks:76
+msgctxt "page7.2"
+msgid "“If you simply observe the hamper, I believe it should be immediately clear, though.”"
+msgstr "“Gerçi çamaşır sepetine bir bakmanız yeter, hemen belli olurdu sanırım.”"
+
+#. ses: EMIMP20_SHI_0404f  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:81
+msgctxt "page7.3"
+msgid "“...uwaah.”"
+msgstr "“...vaaah.”"
+
+#: 衛宮邸・夜マップ-20.ks:85
+msgctxt "page8.0"
+msgid "Even though we're both naked, she's still so calm at a time like this."
+msgstr "İkimiz de çıplak olduğumuz halde böyle bir anda hala o kadar sakin ki."
+
+#: 衛宮邸・夜マップ-20.ks:86
+msgctxt "page8.1"
+msgid "I'm still dealing with the shock on various levels."
+msgstr "Ben hala çeşitli düzeylerde şoku atlatmaya çalışıyorum."
+
+#. ses: EMIMP20_SHI_04050  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:90
+msgctxt "page9.0"
+msgid "“S-Sorry for not checking. I'll leave now.”"
+msgstr "“K-Kontrol etmediğim için kusura bakma. Şimdi çıkıyorum.”"
+
+#: 衛宮邸・夜マップ-20.ks:91
+msgctxt "page9.1"
+msgid "I'm just lucky it wasn't Sakura or Tohsaka."
+msgstr "Sakura ya da Tohsaka olmadığı için şanslıyım."
+
+#: 衛宮邸・夜マップ-20.ks:92
+msgctxt "page9.2"
+msgid "If that were the case, it would probably turn into utter chaos, with loud screaming and lightning shooting everywhere."
+msgstr "Öyle olsaydı büyük ihtimalle çığlıkların koptuğu, her yana yıldırımların yağdığı tam bir kıyamete dönerdi."
+
+#. ses: EMIMP20_SHI_04051  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:96
+msgctxt "page10.0"
+msgid "“W-Well then, I'll apologize properly later.”"
+msgstr "“P-Pekala, sonra düzgünce özür dilerim.”"
+
+#: 衛宮邸・夜マップ-20.ks:98
+msgctxt "page10.1"
+msgid "I awkwardly turn back."
+msgstr "Beceriksizce geri dönüyorum."
+
+#. ses: EMIMP20_SHI_04052  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:102
+msgctxt "page10.2"
+msgid "“...kh!?”"
+msgstr "“...kh!?”"
+
+#: 衛宮邸・夜マップ-20.ks:103
+msgctxt "page10.3"
+msgid "Only my upper body moved."
+msgstr "Yalnızca üst gövdem döndü."
+
+#: 衛宮邸・夜マップ-20.ks:105
+msgctxt "page10.4"
+msgid "For some reason, my legs didn't follow."
+msgstr "Nedense bacaklarım peşinden gelmedi."
+
+#. ses: EMIMP20_RAD_04053  (Rider)
+#: 衛宮邸・夜マップ-20.ks:109
+msgctxt "page11.0"
+msgid "“Shirou?”"
+msgstr "“Shirou?”"
+
+#: 衛宮邸・夜マップ-20.ks:110
+msgctxt "page11.1"
+msgid "Feeling my balance collapse, my body instinctively stiffens at the incoming shock from impact on the hard tiles."
+msgstr "Dengemin dağıldığını hissedince vücudum sert fayanslara çarpmanın sarsıntısını bekleyerek içgüdüyle kaskatı kesiliyor."
+
+#: 衛宮邸・夜マップ-20.ks:111
+msgctxt "page11.2"
+msgid "However, I didn't fall over, as if my feet were stuck to the floor[line len=3]"
+msgstr "Gelgelelim, ayaklarım yere yapışmış gibi düşmedim[line len=3]"
+
+#. ses: EMIMP20_SHI_04054  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:115
+msgctxt "page12.0"
+msgid "“No... way...”"
+msgstr "“Ola...maz...”"
+
+#: 衛宮邸・夜マップ-20.ks:116
+msgctxt "page12.1"
+msgid "No, they really were stuck."
+msgstr "Hayır, sahiden yapışmışlar."
+
+#: 衛宮邸・夜マップ-20.ks:121
+msgctxt "page12.2"
+msgid "I couldn't feel my body from the waist down. It felt as though my body was part of the ground."
+msgstr "Belden aşağımı hissedemiyorum. Vücudum sanki zeminin bir parçası olmuş."
+
+#. ses: EMIMP20_RAD_04055  (Rider)
+#: 衛宮邸・夜マップ-20.ks:125
+msgctxt "page13.0"
+msgid "“Shirou, what is the matter?”"
+msgstr "“Shirou, neyiniz var?”"
+
+#. ses: EMIMP20_SHI_04056  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:148
+msgctxt "page14.0"
+msgid "“Rider...[wait canskip=0 time=400]...[waitvoice time=1189][wait canskip=0 time=400] where are your glasses?”"
+msgstr "“Rider...[wait canskip=0 time=400]...[waitvoice time=1189][wait canskip=0 time=400] gözlüğün nerede?”"
+
+#. ses: EMIMP20_RAD_04057  (Rider)
+#: 衛宮邸・夜マップ-20.ks:150
+msgctxt "page14.1"
+msgid "“Ah, you mean the Mystic Eye Killers?”"
+msgstr "“Ah, Mistik Göz Kapatıcıları mı kastediyorsunuz?”"
+
+#. ses: EMIMP20_SHI_04058  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:152
+msgctxt "page14.2"
+msgid "“Right, those.”"
+msgstr "“Evet, onları.”"
+
+#. ses: EMIMP20_RAD_04059  (Rider)
+#: 衛宮邸・夜マップ-20.ks:154
+msgctxt "page14.3"
+msgid "“They fog up from the steam, so I left them outside.”"
+msgstr "“Buhardan buğulandıkları için dışarıda bıraktım.”"
+
+#. ses: EMIMP20_SHI_0405a  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:158
+msgctxt "page15.0"
+msgid "“Yeah... That's only natural."
+msgstr "“Evet... Gayet doğal."
+
+#. ses: EMIMP20_SHI_0405b  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:160
+msgctxt "page15.1"
+msgid "It's not like she's nearsighted, and there really isn't anyone who would wear glasses in the bath.”"
+msgstr "Miyop falan değil ki, banyoda gözlük takan biri de pek olmaz zaten.”"
+
+#. ses: EMIMP20_RAD_0405c  (Rider)
+#: 衛宮邸・夜マップ-20.ks:166
+msgctxt "page16.0"
+msgid "“Right, and there's no one here to see my Mystic Eyes either. So there's no need to worry about an accident even if I release them here.”"
+msgstr "“Doğru, hem burada Mistik Gözlerimi görecek kimse de yok. O yüzden burada onları serbest bıraksam da bir kaza olacağından endişelenmeye gerek yok.”"
+
+#: 衛宮邸・夜マップ-20.ks:167
+msgctxt "page16.1"
+msgid "Hahaha. Well, that's only if there aren't any idiot intruders like me."
+msgstr "Hahaha. Eh, tabii benim gibi davetsiz giren salaklar yoksa."
+
+#. ses: EMIMP20_SHI_0405d  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:171
+msgctxt "page17.0"
+msgid "“...Uuu. So I wasn't the only one who wanted to relax in the bath?”"
+msgstr "“...Uuu. Demek banyoda rahatlamak isteyen tek ben değilmişim?”"
+
+#. ses: EMIMP20_RAD_0405e  (Rider)
+#: 衛宮邸・夜マップ-20.ks:178
+msgctxt "page17.1"
+msgid "“Mystic Eyes[wait canskip=0 time=400]...[wait canskip=0 time=400]... Ah, [movefg opacity=255 time=400 pos=c accel=0 storage=white textoff=0 rule=円形(中から外へ)][wm canskip=0][se storage=se132.wav][wait canskip=0 time=600][stopdash][fadein time=800 storage=fd21f]Shirou!?”"
+msgstr "“Mistik Gözler[wait canskip=0 time=400]...[wait canskip=0 time=400]... Ah, [movefg opacity=255 time=400 pos=c accel=0 storage=white textoff=0 rule=円形(中から外へ)][wm canskip=0][se storage=se132.wav][wait canskip=0 time=600][stopdash][fadein time=800 storage=fd21f]Shirou!?”"
+
+#: 衛宮邸・夜マップ-20.ks:179
+msgctxt "page17.2"
+msgid "The calm woman widens her eyes in a rare loss of composure."
+msgstr "Sakin kadın nadir görülen bir soğukkanlılık kaybıyla gözlerini kocaman açıyor."
+
+#. ses: EMIMP20_SHI_0405f  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:192
+msgctxt "page17.3"
+msgid "“Idi... gh! Just wait a little, don't look, Rider!”"
+msgstr "“Apta... ghh! Biraz bekle, bakma, Rider!”"
+
+#: 衛宮邸・夜マップ-20.ks:197
+msgctxt "page18.0"
+msgid "There was no point in closing my eyes."
+msgstr "Gözlerimi kapatmamın bir anlamı yoktu."
+
+#: 衛宮邸・夜マップ-20.ks:198
+msgctxt "page18.1"
+msgid "Because I had already received the curse of petrification from seeing Rider just now."
+msgstr "Çünkü az önce Rider'ı gördüğüm anda taşlaşma lanetine çoktan yakalanmıştım."
+
+#. ses: EMIMP20_RAD_04060  (Rider)
+#: 衛宮邸・夜マップ-20.ks:204
+msgctxt "page19.0"
+msgid "“[line len=3]No, it is too late."
+msgstr "“[line len=3]Hayır, artık çok geç."
+
+#. ses: EMIMP20_RAD_04061  (Rider)
+#: 衛宮邸・夜マップ-20.ks:206
+msgctxt "page19.1"
+msgid "When it has gone this far, the petrified part will not return to normal even if I close my eyes.”"
+msgstr "İş bu noktaya vardıktan sonra ben gözlerimi kapatsam bile taşlaşan kısım eski haline dönmez.”"
+
+#. ses: EMIMP20_SHI_04062  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:208
+msgctxt "page19.2"
+msgid "“No way...!”"
+msgstr "“Olamaz...!”"
+
+#. ses: EMIMP20_RAD_04063  (Rider)
+#: 衛宮邸・夜マップ-20.ks:211
+msgctxt "page19.3"
+msgid "“...I would prefer if you did not raise your voice too much."
+msgstr "“...Sesinizi fazla yükseltmemenizi tercih ederim."
+
+#. ses: EMIMP20_RAD_04064  (Rider)
+#: 衛宮邸・夜マップ-20.ks:213
+msgctxt "page19.4"
+msgid "If Sakura were to come in, there would surely be a misunderstanding.”"
+msgstr "Sakura içeri girecek olursa mutlaka bir yanlış anlaşılma olur.”"
+
+#. ses: EMIMP20_SHI_04065  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:219
+msgctxt "page20.0"
+msgid "“Ah, I see...[waitvoice time=1825] What the,[waitvoice time=2278][shock vmax=20 time=600 count=-3] it's already up to my waist!"
+msgstr "“Ha, anladım...[waitvoice time=1825] Ne oluyor yahu,[waitvoice time=2278][shock vmax=20 time=600 count=-3] şimdiden belime kadar gelmiş!"
+
+#. ses: EMIMP20_SHI_04066  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:221
+msgctxt "page20.1"
+msgid "Even the towel I had on before is turning to stone... Just what kind of logic is this supposed to follow?”"
+msgstr "Daha önce belime sardığım havlu bile taşa dönüyor... Bunun ne tür bir mantığı var ki?”"
+
+#. ses: EMIMP20_RAD_04067  (Rider)
+#: 衛宮邸・夜マップ-20.ks:224
+msgctxt "page20.2"
+msgid "“Do not worry, although there are individual differences, that kind of change is a normal phenomenon that happens to everyone."
+msgstr "“Endişelenmeyin; kişisel farklılıklar olsa da bu tür bir değişim herkesin başına gelen normal bir fenomendir."
+
+#. ses: EMIMP20_RAD_04068  (Rider)
+#: 衛宮邸・夜マップ-20.ks:227
+msgctxt "page20.3"
+msgid "Not knowing the mechanism behind it probably makes you feel uneasy. But since this is a natural phenomenon, there is no need to be embarrassed or worried even if you are teased.”"
+msgstr "Arkasındaki mekanizmayı bilmemek muhtemelen sizi huzursuz ediyordur. Ama bu doğal bir fenomen olduğundan, dalga geçilse bile utanmanıza ya da endişelenmenize gerek yok.”"
+
+#. ses: EMIMP20_SHI_04069  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:233
+msgctxt "page21.0"
+msgid "“What are you talking about!? Anyway, help me out here, please!”"
+msgstr "“Neden bahsediyorsun sen!? Neyse, lütfen kurtar beni şuradan!”"
+
+#. ses: EMIMP20_RAD_0406a  (Rider)
+#: 衛宮邸・夜マップ-20.ks:236
+msgctxt "page21.1"
+msgid "“I see, then there is no other choice.”"
+msgstr "“Anladım, o halde başka çare yok.”"
+
+#: 衛宮邸・夜マップ-20.ks:245
+msgctxt "page21.2"
+msgid "Rider shakes her head, making her hair flow like a river of purple, and turns to face the mirror on the wall."
+msgstr "Rider başını sallayıp saçlarını mor bir nehir gibi savuruyor ve duvardaki aynaya doğru dönüyor."
+
+#. ses: EMIMP20_RAD_0406b  (Rider)
+#: 衛宮邸・夜マップ-20.ks:261
+msgctxt "page22.0"
+msgid "“I am a bit reluctant to do this, since I do not like mirrors, but...”"
+msgstr "“Aynalardan hoşlanmadığım için bunu yapmaya biraz isteksizim ama...”"
+
+#: 衛宮邸・夜マップ-20.ks:274
+msgctxt "page22.1"
+msgid "The eyes reflected in the mirror were stained crimson, as if bloodshot."
+msgstr "Aynaya yansıyan gözler kan çanağına dönmüş gibi kıpkırmızı kesildi."
+
+#: 衛宮邸・夜マップ-20.ks:275
+msgctxt "page22.2"
+msgid "And then, the vine-like encroachment climbing up my body stopped as though it had been cut off at the root."
+msgstr "Ve ardından vücudumda sarmaşık gibi tırmanan o yayılma, kökünden kesilmişçesine durdu."
+
+#. ses: EMIMP20_SHI_0406c  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:287
+msgctxt "page23.0"
+msgid "“Whew... You saved me, Rider.”"
+msgstr "“Ohh... Beni kurtardın, Rider.”"
+
+#. ses: EMIMP20_RAD_0406d  (Rider)
+#: 衛宮邸・夜マップ-20.ks:290
+msgctxt "page23.1"
+msgid "“It was still in its initial stages, so it should clear away soon with your body's magic resistance. If it had reached your heart it would have been dangerous[line len=3][waitvoice time=8482][wait canskip=0 time=400][fadein time=400 storage=fd21c]Shirou?”"
+msgstr "“Henüz başlangıç aşamasındaydı, bu yüzden vücudunuzun büyü direnciyle yakında dağılır. Kalbinize ulaşsaydı tehlikeli olurdu[line len=3][waitvoice time=8482][wait canskip=0 time=400][fadein time=400 storage=fd21c]Shirou?”"
+
+#: 衛宮邸・夜マップ-20.ks:291
+msgctxt "page23.2"
+msgid "Rider restlessly surveyed her surroundings and stood up nervously."
+msgstr "Rider huzursuzca etrafına bakındı ve tedirgin bir şekilde ayağa kalktı."
+
+#. ses: EMIMP20_SHI_0406e  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:297
+msgctxt "page24.0"
+msgid "“What's wrong?”"
+msgstr "“Ne oldu?”"
+
+#. ses: EMIMP20_RAD_0406f  (Rider)
+#: 衛宮邸・夜マップ-20.ks:299
+msgctxt "page24.1"
+msgid "“...It is nothing to worry about. I will be getting out fir[line len=3]”"
+msgstr "“...Endişelenecek bir şey yok. Önce ben çıkacağ[line len=3]”"
+
+#. ses: EMIMP20_RAD_04070  (Rider)
+#: 衛宮邸・夜マップ-20.ks:303
+msgctxt "page24.2"
+msgid "“...gh!”"
+msgstr "“...gh!”"
+
+#. ses: EMIMP20_SHI_04071  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:307
+msgctxt "page24.3"
+msgid "“Whoa, be carefu...!”"
+msgstr "“Hey, dikkat e...!”"
+
+#: 衛宮邸・夜マップ-20.ks:309
+msgctxt "page24.4"
+msgid "Her soap-covered foot stepped on a bucket[line len=3]and so a fully naked Rider fell against me."
+msgstr "Sabunla kaplı ayağı bir kovaya bastı[line len=3]ve böylece çırılçıplak Rider üzerime düştü."
+
+#. ses: EMIMP20_SHI_04072  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:321
+msgctxt "page25.0"
+msgid "“...ah.”"
+msgstr "“...ah.”"
+
+#: 衛宮邸・夜マップ-20.ks:325
+msgctxt "page25.1"
+msgid "Flushed and dizzy, Rider clings herself to the upper part of my body which had not been petrified and retained sensation."
+msgstr "Kızarmış ve başı dönmüş halde Rider, vücudumun taşlaşmamış ve hislerini koruyan üst kısmına tutunuyor."
+
+#: 衛宮邸・夜マップ-20.ks:326
+msgctxt "page25.2"
+msgid "Her bountiful chest, much like water balloons packed to their limits with hot water, were squished and distorted in the space between our bodies."
+msgstr "Sıcak suyla ağzına kadar doldurulmuş su balonlarına benzeyen dolgun göğüsleri, bedenlerimizin arasındaki boşlukta ezilip şekil değiştirdi."
+
+#. ses: EMIMP20_SHI_04073  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:330
+msgctxt "page26.0"
+msgid "“ghh...”"
+msgstr "“ghh...”"
+
+#: 衛宮邸・夜マップ-20.ks:332
+msgctxt "page26.1"
+msgid "My heart was about to burst from the excitement, and the blood pushed back from my petrified lower half rushed through my head twice as fast."
+msgstr "Heyecandan kalbim patlayacak gibiydi ve taşlaşmış bel altımdan geri itilen kan başıma iki kat hızlı hücum ediyordu."
+
+#. ses: EMIMP20_RAD_04074  (Rider)
+#: 衛宮邸・夜マップ-20.ks:341
+msgctxt "page27.0"
+msgid "“Pardon me, Shirou.”"
+msgstr "“Affedersiniz, Shirou.”"
+
+#. ses: EMIMP20_SHI_04075  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:345
+msgctxt "page27.1"
+msgid "“Th... That's a mirror! What you're leaning on is me!”"
+msgstr "“O... O ayna! Yaslandığın şey benim!”"
+
+#. ses: EMIMP20_RAD_04076  (Rider)
+#: 衛宮邸・夜マップ-20.ks:354
+msgctxt "page27.2"
+msgid "“Your petrified body has collapsed... Hmm, the texture is unusual.”"
+msgstr "“Taşlaşmış bedeniniz çökmüş... Hmm, dokusu sıra dışı.”"
+
+#. ses: EMIMP20_SHI_04077  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:358
+msgctxt "page27.3"
+msgid "“Th-That's the bathtub. More importantly your chest is, uwawah!”"
+msgstr "“O-O küvet. Daha da önemlisi göğüslerin, uvavah!”"
+
+#. ses: EMIMP20_RAD_04078  (Rider)
+#: 衛宮邸・夜マップ-20.ks:367
+msgctxt "page27.4"
+msgid "“Yes, I am aware of that. You should really calm down, Shirou.”"
+msgstr "“Evet, bunun farkındayım. Gerçekten sakinleşmelisiniz, Shirou.”"
+
+#. ses: EMIMP20_SHI_04079  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:371
+msgctxt "page27.5"
+msgid "“That was clearly...[wait canskip=0 time=400]...[waitvoice time=1294][wait canskip=0 time=400] not on purpose?”"
+msgstr "“Bu açıkça...[wait canskip=0 time=400]...[waitvoice time=1294][wait canskip=0 time=400] bilerek değil miydi?”"
+
+#: 衛宮邸・夜マップ-20.ks:378
+msgctxt "page28.0"
+msgid "Being careful not to look at her defenseless naked body, I grasp her thin hand."
+msgstr "Savunmasız çıplak bedenine bakmamaya özen göstererek ince elini kavrıyorum."
+
+#: 衛宮邸・夜マップ-20.ks:379
+msgctxt "page28.1"
+msgid "Rider squinted her eyes at me, but the direction she was looking was a bit off."
+msgstr "Rider gözlerini kısarak bana baktı ama baktığı yön biraz sapmıştı."
+
+#. ses: EMIMP20_SHI_0407a  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:385
+msgctxt "page29.0"
+msgid "“Rider, how many fingers am I holding up?”"
+msgstr "“Rider, kaç parmak gösteriyorum?”"
+
+#. ses: EMIMP20_RAD_0407b  (Rider)
+#: 衛宮邸・夜マップ-20.ks:388
+msgctxt "page29.1"
+msgid "“...Two... Five...?”"
+msgstr "“...İki... Beş...?”"
+
+#. ses: EMIMP20_SHI_0407c  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:390
+msgctxt "page29.2"
+msgid "“As I thought, you can't see?”"
+msgstr "“Tahmin ettiğim gibi, göremiyor musun?”"
+
+#. ses: EMIMP20_RAD_0407d  (Rider)
+#: 衛宮邸・夜マップ-20.ks:395
+msgctxt "page30.0"
+msgid "“...Yes. I sealed off my magical energy with Breaker Gorgon in order to suppress my Mystic Eyes, however, losing my eyesight as well was a miscalculation.”"
+msgstr "“...Evet. Mistik Gözlerimi bastırmak için Breaker Gorgon ile Büyü Enerjimi mühürledim, ancak görme yetimi de kaybetmem yanlış bir hesaplamaydı.”"
+
+#. ses: EMIMP20_SHI_0407e  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:397
+msgctxt "page30.1"
+msgid "“I see, it's because of me.”"
+msgstr "“Anladım, benim yüzümden.”"
+
+#. ses: EMIMP20_RAD_0407f  (Rider)
+#: 衛宮邸・夜マップ-20.ks:403
+msgctxt "page31.0"
+msgid "“There is no need to worry. When I release Breaker Gorgon, my eyesight will be restored."
+msgstr "“Endişelenmenize gerek yok. Breaker Gorgon'u çözdüğümde görme yetim geri gelecektir."
+
+#. ses: EMIMP20_RAD_04080  (Rider)
+#: 衛宮邸・夜マップ-20.ks:406
+msgctxt "page31.1"
+msgid "Shirou, I am sorry to trouble you, but could you guide me to the dressing room?”"
+msgstr "Shirou, sizi zahmete soktuğum için üzgünüm ama bana soyunma odasına kadar rehberlik edebilir misiniz?”"
+
+#. ses: EMIMP20_SHI_04081  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:408
+msgctxt "page31.2"
+msgid "“You can't tell, even though the bathroom's so small?”"
+msgstr "“Banyo bu kadar küçükken bile yönünü bulamıyor musun?”"
+
+#: 衛宮邸・夜マップ-20.ks:409
+msgctxt "page31.3"
+msgid "Seeing her like this, lacking any sense of direction, makes the way she moved around in her Servant outfit while wearing that blindfold seem like a lie."
+msgstr "Onu böyle yön duygusundan tamamen yoksun görmek, Hizmetkar kıyafetiyle o göz bandını takarken nasıl hareket ettiğini yalan gibi gösteriyor."
+
+#. ses: EMIMP20_SHI_04082  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:413
+msgctxt "page32.0"
+msgid "“No, wait. Don't you still have shampoo in your hair?"
+msgstr "“Yok, dur. Saçında hala şampuan yok mu?"
+
+#. ses: EMIMP20_SHI_04083  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:415
+msgctxt "page32.1"
+msgid "You got in first, so you should finish your bath properly. I can shut my eyes.”"
+msgstr "Önce sen girdin, o yüzden banyonu düzgünce bitirmelisin. Ben gözlerimi kapatabilirim.”"
+
+#. ses: EMIMP20_RAD_04084  (Rider)
+#: 衛宮邸・夜マップ-20.ks:418
+msgctxt "page32.2"
+msgid "“I thank you for your offer, but I cannot wash my hair while my eyes are unable to see.”"
+msgstr "“Teklifiniz için teşekkür ederim ama gözlerim göremezken saçımı yıkayamam.”"
+
+#: 衛宮邸・夜マップ-20.ks:420
+msgctxt "page32.3"
+msgid "......Rider, if you're that clumsy then how have you been able to... No, that's not important right now."
+msgstr "......Rider, bu kadar sakarsan şimdiye kadar nasıl... Yok, şu an bunun sırası değil."
+
+#. ses: EMIMP20_RAD_04085  (Rider)
+#: 衛宮邸・夜マップ-20.ks:426
+msgctxt "page33.0"
+msgid "“However, Shirou, as long as you are unable to leave here under your own strength, there is no other choice but for me to leave.”"
+msgstr "“Ancak, Shirou, siz buradan kendi gücünüzle çıkamadığınız sürece benim çıkmamdan başka çare yok.”"
+
+#. ses: EMIMP20_SHI_04086  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:428
+msgctxt "page33.1"
+msgid "“...No. I was the one who interrupted you."
+msgstr "“...Hayır. Seni bölen bendim."
+
+#. ses: EMIMP20_SHI_04087  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:430
+msgctxt "page33.2"
+msgid "This isn't an apology for before, but since you were in the middle of washing, I'll wash your hair for you.”"
+msgstr "Deminki için özür sayılmaz ama madem yıkamanın ortasındaydın, saçını ben yıkarım.”"
+
+#. ses: EMIMP20_RAD_04088  (Rider)
+#: 衛宮邸・夜マップ-20.ks:438
+msgctxt "page34.0"
+msgid "“You would... do that for me?”"
+msgstr "“Benim için... bunu yapar mısınız?”"
+
+#: 衛宮邸・夜マップ-20.ks:439
+msgctxt "page34.1"
+msgid "\"Yeah,\" I nod."
+msgstr "“Evet,” diye başımı sallıyorum."
+
+#: 衛宮邸・夜マップ-20.ks:440
+msgctxt "page34.2"
+msgid "I can't move my lower half, but I can still use both my arms perfectly well."
+msgstr "Bel altımı oynatamıyorum ama iki kolumu da gayet iyi kullanabiliyorum."
+
+#. ses: EMIMP20_RAD_04089  (Rider)
+#: 衛宮邸・夜マップ-20.ks:447
+msgctxt "page35.0"
+msgid "“...That is true, washing this hair by myself is quite time consuming. Then, may I ask for your assistance?”"
+msgstr "“...Doğru, bu saçı tek başıma yıkamak epey zaman alıyor. O halde yardımınızı rica edebilir miyim?”"
+
+#. ses: EMIMP20_SHI_0408a  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:449
+msgctxt "page35.1"
+msgid "“Great. Then Rider, come sit here. And make sure to have your back to me.”"
+msgstr "“Harika. O zaman Rider, gel şuraya otur. Sırtın bana dönük olsun mutlaka.”"
+
+#. ses: EMIMP20_RAD_0408b  (Rider)
+#: 衛宮邸・夜マップ-20.ks:452
+msgctxt "page35.2"
+msgid "“Nnn[wait canskip=0 time=400]...[waitvoice time=1810][wait canskip=0 time=400][se storage=se190.wav]... ah, there is a chair here.”"
+msgstr "“Nnn[wait canskip=0 time=400]...[waitvoice time=1810][wait canskip=0 time=400][se storage=se190.wav]... ah, burada bir tabure var.”"
+
+#. ses: EMIMP20_SHI_0408c  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:467
+msgctxt "page36.0"
+msgid "“No, wait, that's a washbasin...[waitvoice time=1821][wait canskip=0 time=400] You're stuck!?”"
+msgstr "“Yok, dur, o leğen...[waitvoice time=1821][wait canskip=0 time=400] Sıkıştın mı!?”"
+
+#. ses: EMIMP20_RAD_0408d  (Rider)
+#: 衛宮邸・夜マップ-20.ks:469
+msgctxt "page36.1"
+msgid "“...khh! How misleading.”"
+msgstr "“...khh! Ne kadar yanıltıcı.”"
+
+#. ses: EMIMP20_SHI_0408e  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:476
+msgctxt "page36.2"
+msgid "“If you use too much force you'll break it.”"
+msgstr "“Çok güç kullanırsan kıracaksın.”"
+
+#. ses: EMIMP20_RAD_0408f  (Rider)
+#: 衛宮邸・夜マップ-20.ks:486
+msgctxt "page37.0"
+msgid "“Well, then I shall use my nails to tear the flesh from my bottom out of it.”"
+msgstr "“Pekala, o halde tırnaklarımla popomun etini koparıp çıkaracağım.”"
+
+#. ses: EMIMP20_SHI_04090  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:489
+msgctxt "page37.1"
+msgid "“Why!?”"
+msgstr "“Niye!?”"
+
+#. ses: EMIMP20_RAD_04091  (Rider)
+#: 衛宮邸・夜マップ-20.ks:497
+msgctxt "page37.2"
+msgid "“There is no other way.”"
+msgstr "“Başka yolu yok.”"
+
+#. ses: EMIMP20_SHI_04092  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:500
+msgctxt "page37.3"
+msgid "“S-S-S-S-Stop that, think it over more!"
+msgstr "“D-D-D-D-Dur öyle şey yapma, biraz daha düşün!"
+
+#. ses: EMIMP20_SHI_04093  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:502
+msgctxt "page37.4"
+msgid "R-Right! You can use soap to slide out!”"
+msgstr "D-Doğru ya! Kayıp çıkmak için sabun kullanabilirsin!”"
+
+#. ses: EMIMP20_RAD_04094  (Rider)
+#: 衛宮邸・夜マップ-20.ks:519
+msgctxt "page38.0"
+msgid "“Would it not be faster to cut myself?”"
+msgstr "“Kendimi kesmem daha çabuk olmaz mı?”"
+
+#. ses: EMIMP20_SHI_04095  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:521
+msgctxt "page38.1"
+msgid "“You can't cut your neck or your butt! Cutting yourself isn't cool!”"
+msgstr "“Boynunu da poponu da kesemezsin! Kendini kesmek havalı değil!”"
+
+#. ses: EMIMP20_RAD_04096  (Rider)
+#: 衛宮邸・夜マップ-20.ks:529
+msgctxt "page38.2"
+msgid "“Whew.”"
+msgstr "“Ohh.”"
+
+#. ses: EMIMP20_SHI_04097  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:531
+msgctxt "page38.3"
+msgid "“Is your butt okay, Rider?”"
+msgstr "“Popon iyi mi, Rider?”"
+
+#. ses: EMIMP20_RAD_04098  (Rider)
+#: 衛宮邸・夜マップ-20.ks:537
+msgctxt "page39.0"
+msgid "“Thanks to your quick thinking, it is unharmed."
+msgstr "“Hızlı düşünceniz sayesinde zarar görmedi."
+
+#. ses: EMIMP20_RAD_04099  (Rider)
+#: 衛宮邸・夜マップ-20.ks:539
+msgctxt "page39.1"
+msgid "...Ah, this shape, this is definitely a chair this time.”"
+msgstr "...Ah, bu şekil; bu seferki kesinlikle bir tabure.”"
+
+#. ses: EMIMP20_SHI_0409a  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:541
+msgctxt "page39.2"
+msgid "“That's right...[waitvoice time=989] Wait,[wait canskip=0 time=400][shock vmax=10 time=400 count=2] Wah! [waitvoice time=2252]Don't turn this way![waitvoice time=3626] Don't open your legs! [waitvoice time=4027][wait canskip=0 time=400][shock vmax=10 time=600 count=5] Back, back! Other way!”"
+msgstr "“Öyle...[waitvoice time=989] Dur,[wait canskip=0 time=400][shock vmax=10 time=400 count=2] Vah! [waitvoice time=2252]Bu tarafa dönme![waitvoice time=3626] Bacaklarını açma! [waitvoice time=4027][wait canskip=0 time=400][shock vmax=10 time=600 count=5] Arkanı, arkanı dön! Öbür tarafa!”"
+
+#. ses: EMIMP20_RAD_0409b  (Rider)
+#: 衛宮邸・夜マップ-20.ks:547
+msgctxt "page40.0"
+msgid "“Sure, though I don't mind either way.”"
+msgstr "“Elbette, gerçi benim için iki türlü de fark etmez.”"
+
+#. ses: EMIMP20_SHI_0409c  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:550
+msgctxt "page40.1"
+msgid "“I mind! ...Just turn your back this way."
+msgstr "“Benim için fark eder! ...Sadece sırtını bu tarafa dön."
+
+#. ses: EMIMP20_SHI_0409d  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:553
+msgctxt "page40.2"
+msgid "Okay then...... ummm?”"
+msgstr "Pekala o zaman...... ımm?”"
+
+#: 衛宮邸・夜マップ-20.ks:557
+msgctxt "page41.0"
+msgid "Her hand wanders above the forest of bottles."
+msgstr "Eli şişe ormanının üzerinde geziniyor."
+
+#: 衛宮邸・夜マップ-20.ks:558
+msgctxt "page41.1"
+msgid "Saber, Tohsaka, and Sakura each have their own shampoo. And even Illya and Fuji-nee, who aren't even living here, have their own bottles in this confusing mess."
+msgstr "Saber, Tohsaka ve Sakura'nın her birinin kendi şampuanı var. Burada yaşamayan Illya'nın ve Fuji-nee'nin bile bu karmakarışık yığında kendi şişeleri bulunuyor."
+
+#. ses: EMIMP20_RAD_0409e  (Rider)
+#: 衛宮邸・夜マップ-20.ks:562
+msgctxt "page42.0"
+msgid "“Mine is the beige one.”"
+msgstr "“Benimki bej olan.”"
+
+#. ses: EMIMP20_SHI_0409f  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:564
+msgctxt "page42.1"
+msgid "“The one that's third from the right?”"
+msgstr "“Sağdan üçüncü olan mı?”"
+
+#. ses: EMIMP20_RAD_040a0  (Rider)
+#: 衛宮邸・夜マップ-20.ks:566
+msgctxt "page42.2"
+msgid "“Is this... it?”"
+msgstr "“Bu... mu?”"
+
+#. ses: EMIMP20_SHI_040a1  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:568
+msgctxt "page42.3"
+msgid "“No, further left, over two more, is that it...?”"
+msgstr "“Hayır, daha sola, iki tane daha öteye, o mu...?”"
+
+#. ses: EMIMP20_RAD_040a2  (Rider)
+#: 衛宮邸・夜マップ-20.ks:570
+msgctxt "page42.4"
+msgid "“Hm, it feels like this is it[se storage=se713.wav]... here.”"
+msgstr "“Hm, bu gibi hissediyorum[se storage=se713.wav]... buyurun.”"
+
+#: 衛宮邸・夜マップ-20.ks:571
+msgctxt "page42.5"
+msgid "Somehow, it kinda feels like steering by remote control."
+msgstr "Nedense uzaktan kumandayla yönlendiriyormuşum gibi hissediyorum."
+
+#. ses: EMIMP20_SHI_040a3  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:577
+msgctxt "page43.0"
+msgid "“Alright then... I'm a bit nervous.”"
+msgstr "“Pekala o zaman... Biraz gerginim.”"
+
+#: 衛宮邸・夜マップ-20.ks:578
+msgctxt "page43.1"
+msgid "As I add water to her silky smooth hair, it sparkles like silver threads weaved together."
+msgstr "İpek gibi pürüzsüz saçlarına su döktükçe, birlikte dokunmuş gümüş iplikler gibi parıldıyor."
+
+#: 衛宮邸・夜マップ-20.ks:582
+msgctxt "page44.0"
+msgid "They say a woman's hair is her life. In that case, isn't it only natural to obsess over the best shampoo to make it shine?"
+msgstr "Kadının saçı canıdır derler. Öyleyse onu parlatacak en iyi şampuana takıntılı olmak doğal değil mi?"
+
+#: 衛宮邸・夜マップ-20.ks:583
+msgctxt "page44.1"
+msgid "Fussing over things like scalp care, water retention, 100% all natural or drug-free coating."
+msgstr "Saç derisi bakımı, nem tutma, %100 tamamen doğal ya da katkısız kaplama gibi şeylere kafa yormak."
+
+#: 衛宮邸・夜マップ-20.ks:584
+msgctxt "page44.2"
+msgid "Probably all the more so for Rider, since her hair is so long and pretty."
+msgstr "Saçları bu kadar uzun ve güzel olduğuna göre Rider için muhtemelen daha da öyledir."
+
+#. ses: EMIMP20_RAD_040a4  (Rider)
+#: 衛宮邸・夜マップ-20.ks:588
+msgctxt "page45.0"
+msgid "“Is something the matter, Shirou?”"
+msgstr "“Bir sorun mu var, Shirou?”"
+
+#. ses: EMIMP20_SHI_040a5  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:590
+msgctxt "page45.1"
+msgid "“Ugh, stupid, stupid, don't get self-conscious... Hm, isn't this body soap?”"
+msgstr "“Öf, aptal, aptal, gereksiz yere kasılma... Hm, bu vücut şampuanı değil mi?”"
+
+#. ses: EMIMP20_RAD_040a6  (Rider)
+#: 衛宮邸・夜マップ-20.ks:593
+msgctxt "page45.2"
+msgid "“Yes, I use that one for everything.”"
+msgstr "“Evet, her şey için onu kullanıyorum.”"
+
+#: 衛宮邸・夜マップ-20.ks:597
+msgctxt "page45.3"
+msgid "...That's crazily sports-minded."
+msgstr "...Bu çılgınca sportif bir yaklaşım."
+
+#. ses: EMIMP20_SHI_040a7  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:603
+msgctxt "page46.0"
+msgid "“What are you using to wash your hair!?”"
+msgstr "“Saçını neyle yıkıyorsun sen!?”"
+
+#. ses: EMIMP20_RAD_040a8  (Rider)
+#: 衛宮邸・夜マップ-20.ks:606
+msgctxt "page46.1"
+msgid "“I believe that it should be sufficient for being around the house, but... is there something wrong with that?”"
+msgstr "“Ev içinde dolaşmak için yeterli olması gerektiğini düşünüyorum ama... bunda bir yanlış mı var?”"
+
+#: 衛宮邸・夜マップ-20.ks:607
+msgctxt "page46.2"
+msgid "There should be a limit to how roughly you treat yourself."
+msgstr "İnsanın kendine bu kadar özensiz davranmasının da bir sınırı olmalı."
+
+#: 衛宮邸・夜マップ-20.ks:608
+msgctxt "page46.3"
+msgid "Her hair is already so nice, it's a waste to treat it like this!"
+msgstr "Saçları zaten bu kadar güzelken, onlara böyle davranmak israf!"
+
+#. ses: EMIMP20_SHI_040a9  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:612
+msgctxt "page47.0"
+msgid "“...For goodness' sake."
+msgstr "“...Aşk olsun ya."
+
+#. ses: EMIMP20_SHI_040aa  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:614
+msgctxt "page47.1"
+msgid "Rider, can you grab the third and fourth bottles from the left?”"
+msgstr "Rider, soldan üçüncü ve dördüncü şişeleri alabilir misin?”"
+
+#. ses: EMIMP20_RAD_040ab  (Rider)
+#: 衛宮邸・夜マップ-20.ks:617
+msgctxt "page47.2"
+msgid "“This belongs to Rin, does it not?”"
+msgstr "“Bu Rin'e ait değil mi?”"
+
+#. ses: EMIMP20_SHI_040ac  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:619
+msgctxt "page47.3"
+msgid "“As landlord, I will permit you to borrow it for today.”"
+msgstr "“Ev sahibi olarak bugünlük ödünç almana izin veriyorum.”"
+
+#: 衛宮邸・夜マップ-20.ks:620
+msgctxt "page47.4"
+msgid "For just this one time, I will thoroughly wash Rider's hair using Tohsaka's expensive looking shampoo."
+msgstr "Sadece bu seferlik, Tohsaka'nın pahalı görünen şampuanıyla Rider'ın saçlarını iyice yıkayacağım."
+
+#: 衛宮邸・夜マップ-20.ks:625
+msgctxt "page48.0"
+msgid "I squirt the liquid into my palm."
+msgstr "Sıvıyı avucuma sıkıyorum."
+
+#: 衛宮邸・夜マップ-20.ks:626
+msgctxt "page48.1"
+msgid "Considering that she has such long hair, I wonder how much shampoo I should use[line len=3]"
+msgstr "Bu kadar uzun saçları olduğunu düşünürsek, acaba ne kadar şampuan kullanmalıyım[line len=3]"
+
+#: 衛宮邸・夜マップ-20.ks:631
+msgctxt "page48.2"
+msgid "Well, using too much shouldn't be a problem."
+msgstr "Neyse, fazla kullanmak sorun olmaz herhalde."
+
+#. ses: EMIMP20_SHI_040ad  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:640
+msgctxt "page49.0"
+msgid "“Alright, I'm gonna start from the scalp.”"
+msgstr "“Tamamdır, saç derisinden başlıyorum.”"
+
+#. ses: EMIMP20_RAD_040ae  (Rider)
+#: 衛宮邸・夜マップ-20.ks:642
+msgctxt "page49.1"
+msgid "“I will leave it to you...[waitvoice time=1136][se storage=se063.wav][shock vmax=15 time=400 count=2][fadein time=400 storage=fd21b][stopdash]... nnh.”"
+msgstr "“Size bırakıyorum...[waitvoice time=1136][se storage=se063.wav][shock vmax=15 time=400 count=2][fadein time=400 storage=fd21b][stopdash]... nnh.”"
+
+#: 衛宮邸・夜マップ-20.ks:643
+msgctxt "page49.2"
+msgid "Rider stiffens her body. Did the feeling of the cool shampoo startle her?"
+msgstr "Rider vücudunu kasıyor. Soğuk şampuanın hissi onu ürküttü mü acaba?"
+
+#: 衛宮邸・夜マップ-20.ks:644
+msgctxt "page49.3"
+msgid "The shampoo spreads out as it permeates into her hair and begins to foam at my fingers."
+msgstr "Şampuan saçlarına işleyerek yayılıyor ve parmaklarımın arasında köpürmeye başlıyor."
+
+#. ses: EMIMP20_SHI_040af  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:650
+msgctxt "page50.0"
+msgid "“When I see it in my hands like this, you really do have an amazing amount of hair.”"
+msgstr "“Elimde böyle görünce, sahiden inanılmaz miktarda saçın varmış.”"
+
+#. ses: EMIMP20_RAD_040b0  (Rider)
+#: 衛宮邸・夜マップ-20.ks:653
+msgctxt "page50.1"
+msgid "“Indeed, and the weight increases as it absorbs water."
+msgstr "“Öyledir, üstelik suyu emdikçe ağırlığı da artar."
+
+#. ses: EMIMP20_RAD_040b1  (Rider)
+#: 衛宮邸・夜マップ-20.ks:656
+msgctxt "page50.2"
+msgid "Would it be easier to understand if I said it was like having another person clinging to your head?”"
+msgstr "Başınıza başka bir insan yapışmış gibi olduğunu söylesem anlaması daha kolay olur mu?”"
+
+#. ses: EMIMP20_SHI_040b2  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:662
+msgctxt "page51.0"
+msgid "“Wow, that's surreal. Washing this by yourself would take a while right?”"
+msgstr "“Vay canına, ne gerçeküstü. Bunu tek başına yıkamak epey sürüyordur, değil mi?”"
+
+#. ses: EMIMP20_RAD_040b3  (Rider)
+#: 衛宮邸・夜マップ-20.ks:665
+msgctxt "page51.1"
+msgid "“Well yes... I do not mind if you are a bit rougher, by the way."
+msgstr "“Yani evet... Bu arada, biraz daha sert olmanızda sakınca yok."
+
+#. ses: EMIMP20_RAD_040b4  (Rider)
+#: 衛宮邸・夜マップ-20.ks:668
+msgctxt "page51.2"
+msgid "You may also stop midway if your hands get tired. Since you have to wait for the petrification to wear off.”"
+msgstr "Elleriniz yorulursa yarıda da bırakabilirsiniz. Ne de olsa taşlaşmanın geçmesini beklemeniz gerekiyor.”"
+
+#. ses: EMIMP20_SHI_040b5  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:672
+msgctxt "page52.0"
+msgid "“Idiot. If I did that we'd both catch colds.”"
+msgstr "“Aptal. Öyle yaparsam ikimiz de üşütürüz.”"
+
+#. ses: EMIMP20_RAD_040b6  (Rider)
+#: 衛宮邸・夜マップ-20.ks:675
+msgctxt "page52.1"
+msgid "“I will not catch a cold. As you can see, this body is made differently from a normal human's.”"
+msgstr "“Ben üşütmem. Gördüğünüz gibi bu beden normal bir insanınkinden farklı yapılmıştır.”"
+
+#. ses: EMIMP20_SHI_040b7  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:682
+msgctxt "page53.0"
+msgid "“Uwhaaaa!?”"
+msgstr "“Uvaaaa!?”"
+
+#. ses: EMIMP20_RAD_040b8  (Rider)
+#: 衛宮邸・夜マップ-20.ks:685
+msgctxt "page53.1"
+msgid "“That was a joke, my body's outward appearance is no different from that of a human.”"
+msgstr "“Şakaydı, bedenimin dış görünüşü bir insanınkinden farksızdır.”"
+
+#. ses: EMIMP20_SHI_040b9  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:687
+msgctxt "page53.2"
+msgid "“I-I get it, you don't have to show me.”"
+msgstr "“A-Anladım, göstermek zorunda değilsin.”"
+
+#. ses: EMIMP20_RAD_040bb  (Rider)
+#: 衛宮邸・夜マップ-20.ks:696
+msgctxt "page54.0"
+msgid "Is my body really so unsightly?”"
+msgstr "Bedenim gerçekten o kadar çirkin mi?”"
+
+#. ses: EMIMP20_SHI_040bc  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:698
+msgctxt "page54.1"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#. ses: EMIMP20_RAD_040bd  (Rider)
+#: 衛宮邸・夜マップ-20.ks:702
+msgctxt "page54.2"
+msgid "“No, it is nothing."
+msgstr "“Hayır, bir şey yok."
+
+#. ses: EMIMP20_RAD_040be  (Rider)
+#: 衛宮邸・夜マップ-20.ks:705
+msgctxt "page54.3"
+msgid "I just thought that as an apology, I would do something to please you.”"
+msgstr "Sadece özür niyetine sizi memnun edecek bir şey yapayım diye düşünmüştüm.”"
+
+#. ses: EMIMP20_SHI_040bf  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:711
+msgctxt "page55.0"
+msgid "“You don't have to worry so much about it."
+msgstr "“Bunu bu kadar dert etmene gerek yok."
+
+#. ses: EMIMP20_SHI_040c0  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:713
+msgctxt "page55.1"
+msgid "Since this is my fault to begin with, it feels weird to receive an apology.”"
+msgstr "Başından beri benim hatam olduğu için özür dilemen tuhaf geliyor.”"
+
+#. ses: EMIMP20_RAD_040c1  (Rider)
+#: 衛宮邸・夜マップ-20.ks:716
+msgctxt "page55.2"
+msgid "“But...”"
+msgstr "“Ama...”"
+
+#. ses: EMIMP20_SHI_040c2  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:718
+msgctxt "page55.3"
+msgid "“Besides, washing your hair is pretty fun for me.”"
+msgstr "“Hem saçını yıkamak benim için epey eğlenceli.”"
+
+#. ses: EMIMP20_RAD_040c3  (Rider)
+#: 衛宮邸・夜マップ-20.ks:721
+msgctxt "page55.4"
+msgid "“Washing my hair?[line len=3][waitvoice time=1881][wait canskip=0 time=200][fadein time=300 storage=fd21b textoff=0]nngh.”"
+msgstr "“Saçımı yıkamak mı?[line len=3][waitvoice time=1881][wait canskip=0 time=200][fadein time=300 storage=fd21b textoff=0]nngh.”"
+
+#: 衛宮邸・夜マップ-20.ks:722
+msgctxt "page55.5"
+msgid "This is my first time washing someone else's hair, and washing this much hair has merit in and of itself."
+msgstr "İlk kez bir başkasının saçını yıkıyorum ve bu kadar çok saçı yıkamanın kendi içinde bir tadı var."
+
+#. ses: EMIMP20_SHI_040c4  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:726
+msgctxt "page56.0"
+msgid "“Rider, what about you?”"
+msgstr "“Peki ya sen, Rider?”"
+
+#. ses: EMIMP20_RAD_040c5  (Rider)
+#: 衛宮邸・夜マップ-20.ks:729
+msgctxt "page56.1"
+msgid "“Eh?”"
+msgstr "“Ha?”"
+
+#. ses: EMIMP20_SHI_040c6  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:731
+msgctxt "page56.2"
+msgid "“Doesn't it feel good to have someone else wash your hair?”"
+msgstr "“Başkasının saçını yıkaması hoşuna gitmiyor mu?”"
+
+#. ses: EMIMP20_RAD_040c7  (Rider)
+#: 衛宮邸・夜マップ-20.ks:733
+msgctxt "page56.3"
+msgid "“That is... [waitvoice time=3560]ugh...[waitvoice time=5427][wait canskip=0 time=200][fadein time=300 storage=fd21b textoff=0] mmm...”"
+msgstr "“Yani... [waitvoice time=3560]ıh...[waitvoice time=5427][wait canskip=0 time=200][fadein time=300 storage=fd21b textoff=0] mmm...”"
+
+#: 衛宮邸・夜マップ-20.ks:738
+msgctxt "page57.0"
+msgid "While listening to Rider's voice leak out close by, I gently rub her scalp with the pads of my fingers."
+msgstr "Yakınımdan sızan Rider'ın sesini dinlerken parmak uçlarımla saç derisini nazikçe ovuyorum."
+
+#: 衛宮邸・夜マップ-20.ks:739
+msgctxt "page57.1"
+msgid "I change the tempo of my fingers as if petting a cat, amusing myself with Rider's reactions."
+msgstr "Bir kediyi okşar gibi parmaklarımın temposunu değiştiriyor, Rider'ın tepkileriyle eğleniyorum."
+
+#. ses: EMIMP20_RAD_040c8  (Rider)
+#: 衛宮邸・夜マップ-20.ks:745
+msgctxt "page58.0"
+msgid "“Indeed... Having my hair washed by you feels good.”"
+msgstr "“Doğrusu... Saçımın sizin tarafınızdan yıkanması hoşuma gidiyor.”"
+
+#. ses: EMIMP20_SHI_040c9  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:747
+msgctxt "page58.1"
+msgid "“I see, that's good then.”"
+msgstr "“Anladım, o zaman iyi.”"
+
+#. ses: EMIMP20_RAD_040ca  (Rider)
+#: 衛宮邸・夜マップ-20.ks:750
+msgctxt "page58.2"
+msgid "“Mm... fufufu...”"
+msgstr "“Mm... fufufu...”"
+
+#: 衛宮邸・夜マップ-20.ks:757
+msgctxt "page59.0"
+msgid "Twisting my upper body, I scoop up the hair that's flowing onto the floor."
+msgstr "Üst bedenimi bükerek yere doğru akan saçlarını avuçlayıp topluyorum."
+
+#: 衛宮邸・夜マップ-20.ks:758
+msgctxt "page59.1"
+msgid "Hanging her hair on my left arm, I worked up a lather by combing it out repeatedly with my fingers."
+msgstr "Saçlarını sol koluma asarak parmaklarımla tekrar tekrar tarayıp köpürttüm."
+
+#: 衛宮邸・夜マップ-20.ks:759
+msgctxt "page59.2"
+msgid "Like handling a loom, I kept weaving the magical satin threads."
+msgstr "Bir dokuma tezgahını kullanır gibi, büyülü saten iplikleri dokuyup durdum."
+
+#: 衛宮邸・夜マップ-20.ks:763
+msgctxt "page60.0"
+msgid "Since the foam was soaked up quickly, I would add more shampoo from time to time."
+msgstr "Köpük çabucak emildiği için ara sıra biraz daha şampuan ekliyordum."
+
+#: 衛宮邸・夜マップ-20.ks:764
+msgctxt "page60.1"
+msgid "I feel like I've used quite a bit of Tohsaka's shampoo, but since there's so much hair it can't be helped."
+msgstr "Tohsaka'nın şampuanından epey harcamışım gibi geliyor ama bu kadar çok saç olunca elde değil."
+
+#. ses: EMIMP20_SHI_040cb  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:770
+msgctxt "page61.0"
+msgid "“Are there any places that itch, madam?”"
+msgstr "“Kaşınan bir yer var mı, hanımefendi?”"
+
+#. ses: EMIMP20_RAD_040cc  (Rider)
+#: 衛宮邸・夜マップ-20.ks:775
+msgctxt "page61.1"
+msgid "“No, not in particular.[waitvoice time=2378][wait canskip=0 time=200][fadein time=300 storage=fd21h textoff=0].. Fufu, you are like a beautician.”"
+msgstr "“Hayır, özellikle yok.[waitvoice time=2378][wait canskip=0 time=200][fadein time=300 storage=fd21h textoff=0].. Fufu, bir kuaför gibisiniz.”"
+
+#. ses: EMIMP20_SHI_040cd  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:777
+msgctxt "page61.2"
+msgid "“Yeah. I've managed to get the hang of this.”"
+msgstr "“Evet. İşin püf noktasını kaptım sayılır.”"
+
+#. ses: EMIMP20_RAD_040ce  (Rider)
+#: 衛宮邸・夜マップ-20.ks:780
+msgctxt "page61.3"
+msgid "“What about you Shirou, does your waist hurt with such a posture?”"
+msgstr "“Peki ya siz Shirou, bu duruşta beliniz ağrımıyor mu?”"
+
+#. ses: EMIMP20_SHI_040cf  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:782
+msgctxt "page61.4"
+msgid "“It's fine, my bottom half is firmly rooted in place. It's kind of like I'm just sitting down.”"
+msgstr "“Sorun değil, bel altım yere sapasağlam kök salmış durumda. Sadece oturuyormuşum gibi bir şey.”"
+
+#. ses: EMIMP20_RAD_040d0  (Rider)
+#: 衛宮邸・夜マップ-20.ks:784
+msgctxt "page61.5"
+msgid "“Is that so...?[waitvoice time=1958][fadein time=300 storage=fd21b textoff=0] Fuah...[waitvoice time=4245] mm...”"
+msgstr "“Öyle mi...?[waitvoice time=1958][fadein time=300 storage=fd21b textoff=0] Fuah...[waitvoice time=4245] mm...”"
+
+#. ses: EMIMP20_RAD_040d1  (Rider)
+#: 衛宮邸・夜マップ-20.ks:792
+msgctxt "page62.0"
+msgid "“Mm... fu... fufu...”"
+msgstr "“Mm... fu... fufu...”"
+
+#: 衛宮邸・夜マップ-20.ks:794
+msgctxt "page62.1"
+msgid "Before I knew it, the weaving loom suddenly changes into a music box."
+msgstr "Daha ben ne olduğunu anlamadan, dokuma tezgahı birden bir müzik kutusuna dönüşüyor."
+
+#: 衛宮邸・夜マップ-20.ks:795
+msgctxt "page62.2"
+msgid "Rider's hair seemed to stretch on forever, and the music seemed to last just as long."
+msgstr "Rider'ın saçları sonsuza dek uzanıyor gibiydi, müzik de bir o kadar uzun sürecek gibiydi."
+
+#. ses: EMIMP20_SHI_040d2  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:801
+msgctxt "page63.0"
+msgid "“Hm?”"
+msgstr "“Hm?”"
+
+#: 衛宮邸・夜マップ-20.ks:802
+msgctxt "page63.1"
+msgid "Something tickles the palm of my hand."
+msgstr "Avucumun içini bir şey gıdıklıyor."
+
+#: 衛宮邸・夜マップ-20.ks:803
+msgctxt "page63.2"
+msgid "The foam-covered hair slipped from my fingers, and I saw unexpected movement."
+msgstr "Köpük kaplı saçlar parmaklarımın arasından kaydı ve beklenmedik bir hareket gördüm."
+
+#. ses: EMIMP20_SHI_040d3  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:811
+msgctxt "page64.0"
+msgid "“...Huh?”"
+msgstr "“...Ha?”"
+
+#: 衛宮邸・夜マップ-20.ks:812
+msgctxt "page64.1"
+msgid "Following some kind of rhythm, the hair finally flows off from my arms."
+msgstr "Bir tür ritmi takip eden saçlar sonunda kollarımdan akıp gidiyor."
+
+#: 衛宮邸・夜マップ-20.ks:814
+msgctxt "page64.2"
+msgid "Reluctantly, I stop the performance and stretch out my hands as if to gather the sounds that fell."
+msgstr "İsteksizce performansı durdurup yere düşen notaları toplarmış gibi ellerimi uzatıyorum."
+
+#. ses: EMIMP20_SHI_040d4  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:826
+msgctxt "page65.0"
+msgid "“Eh? Oh[line len=3]”"
+msgstr "“Ha? Aa[line len=3]”"
+
+#: 衛宮邸・夜マップ-20.ks:827
+msgctxt "page65.1"
+msgid "However, the hair continues to squirm away as if it had suddenly come to life."
+msgstr "Ancak saçlar birden canlanmış gibi kıvrılarak kaçmaya devam ediyor."
+
+#: 衛宮邸・夜マップ-20.ks:830
+msgctxt "page65.2"
+msgid "I chase after the hair as it moves from right to left and back again."
+msgstr "Sağdan sola, sonra yeniden geriye hareket eden saçların peşinden koşuyorum."
+
+#: 衛宮邸・夜マップ-20.ks:867
+msgctxt "page66.0"
+msgid "[line len=3]Then I noticed, it wasn't just the one bundle of hair."
+msgstr "[line len=3]Sonra fark ettim ki, bunu yapan tek bir tutam saç değildi."
+
+#: 衛宮邸・夜マップ-20.ks:868
+msgctxt "page66.1"
+msgid "Around me, all of the hair was dancing."
+msgstr "Etrafımda bütün saçlar dans ediyordu."
+
+#. ses: EMIMP20_RAD_040d5  (Rider)
+#: 衛宮邸・夜マップ-20.ks:878
+msgctxt "page67.0"
+msgid "“Kufufu, that tickles. Shirou, I can wash my own body.”"
+msgstr "“Kufufu, gıdıklanıyorum. Shirou, kendi vücudumu yıkayabilirim.”"
+
+#. ses: EMIMP20_SHI_040d6  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:880
+msgctxt "page67.1"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#. ses: EMIMP20_RAD_040d7  (Rider)
+#: 衛宮邸・夜マップ-20.ks:888
+msgctxt "page67.2"
+msgid "“Mm... Haah, you are pretty bold to touch even there.”"
+msgstr "“Mm... Haah, oraya bile dokunacak kadar cüretkarsınız.”"
+
+#. ses: EMIMP20_SHI_040d8  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:892
+msgctxt "page67.3"
+msgid "“W-W-Whaaa!?"
+msgstr "“N-N-Neee!?"
+
+#. ses: EMIMP20_SHI_040d9  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:894
+msgctxt "page67.4"
+msgid "I-I'm not! Aah, just where is this perverted hair going!?”"
+msgstr "B-Ben değilim! Aah, bu sapık saçlar nereye gidiyor böyle!?”"
+
+#: 衛宮邸・夜マップ-20.ks:898
+msgctxt "page68.0"
+msgid "It's like trying to grab eels."
+msgstr "Yılan balığı yakalamaya çalışmak gibi."
+
+#: 衛宮邸・夜マップ-20.ks:899
+msgctxt "page68.1"
+msgid "No matter how much I grab it, her hair always wriggles free."
+msgstr "Ne kadar tutarsam tutayım, saçları hep kıvrılıp elimden kurtuluyor."
+
+#: 衛宮邸・夜マップ-20.ks:900
+msgctxt "page68.2"
+msgid "Ah, wasn't Medusa's hair..."
+msgstr "Ah, Medusa'nın saçları zaten..."
+
+#. ses: EMIMP20_RAD_040da  (Rider)
+#: 衛宮邸・夜マップ-20.ks:905
+msgctxt "page69.0"
+msgid "“Ah... So they were startled because of the shampoo?”"
+msgstr "“Ah... Demek şampuan yüzünden ürkmüşler?”"
+
+#. ses: EMIMP20_SHI_040db  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:907
+msgctxt "page69.1"
+msgid "“Eh? What the, aaah, oooh......?”"
+msgstr "“Ha? Ne oluyor, aaah, oooh......?”"
+
+#. ses: EMIMP20_RAD_040dc  (Rider)
+#: 衛宮邸・夜マップ-20.ks:910
+msgctxt "page69.2"
+msgid "“No, perhaps they are embarrassed to have Shirou touching them so tenderly?”"
+msgstr "“Hayır, belki de Shirou'nun onlara bu kadar şefkatle dokunmasından utanmışlardır?”"
+
+#: 衛宮邸・夜マップ-20.ks:913
+msgctxt "page70.0"
+msgid "Rider smiles and giggles in a good mood."
+msgstr "Rider keyifli bir halde gülümseyip kıkırdıyor."
+
+#: 衛宮邸・夜マップ-20.ks:914
+msgctxt "page70.1"
+msgid "I, on the other hand, am busy grabbing at the slithering hair with both hands not having a clue of what to do here. I'm literally eating foam."
+msgstr "Bense ne yapacağımı hiç bilmeden iki elimle kıvrılıp duran saçları yakalamakla meşgulüm. Resmen köpük yutuyorum."
+
+#. ses: EMIMP20_SHI_040dd  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:918
+msgctxt "page71.0"
+msgid "“*gurgle* Rider?"
+msgstr "“*gurgul* Rider?"
+
+#. ses: EMIMP20_SHI_040de  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:920
+msgctxt "page71.1"
+msgid "Sorry, but this is a little[line len=3]”"
+msgstr "Kusura bakma ama bu biraz[line len=3]”"
+
+#. ses: EMIMP20_RAD_040df  (Rider)
+#: 衛宮邸・夜マップ-20.ks:923
+msgctxt "page71.2"
+msgid "“Well, what should I do? After all, I cannot see anything.”"
+msgstr "“Peki, ne yapayım? Ne de olsa hiçbir şey göremiyorum.”"
+
+#. ses: EMIMP20_SHI_040e0  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:925
+msgctxt "page71.3"
+msgid "“Aren't you the one controlling all this, Rider?”"
+msgstr "“Bütün bunları kontrol eden sen değil misin, Rider?”"
+
+#. ses: EMIMP20_RAD_040e1  (Rider)
+#: 衛宮邸・夜マップ-20.ks:933
+msgctxt "page72.0"
+msgid "“No, of course not."
+msgstr "“Hayır, elbette değilim."
+
+#. ses: EMIMP20_RAD_040e2  (Rider)
+#: 衛宮邸・夜マップ-20.ks:935
+msgctxt "page72.1"
+msgid "In truth, Shirou, aren't you just using my hair as an excuse to touch me?”"
+msgstr "Doğrusunu söylemek gerekirse, Shirou, saçlarımı bana dokunmak için bahane olarak kullanmıyor musunuz?”"
+
+#. ses: EMIMP20_SHI_040e3  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:937
+msgctxt "page72.2"
+msgid "“Wha...aa!?”"
+msgstr "“Ne...ee!?”"
+
+#: 衛宮邸・夜マップ-20.ks:938
+msgctxt "page72.3"
+msgid "Even though I understand, that's still so cruel."
+msgstr "Anlasam da, bu yine de çok acımasızca."
+
+#. ses: EMIMP20_SHI_040e4  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:949
+msgctxt "page73.0"
+msgid "“Well whatever, muh, huf, hah...”"
+msgstr "“Neyse ne, muh, huf, hah...”"
+
+#: 衛宮邸・夜マップ-20.ks:950
+msgctxt "page73.1"
+msgid "I'm slowly getting the hang of it."
+msgstr "Yavaş yavaş işin tekniğini kapıyorum."
+
+#: 衛宮邸・夜マップ-20.ks:951
+msgctxt "page73.2"
+msgid "I extend my arm in the direction her hair escapes to, but instead of grabbing,[movefg opacity=255 left=0 top=0 time=2500 accel=0 storage=white textoff=0] I lift it. And then, when it is just about to slip away, I quickly grab it and lift it once more with my entire arm."
+msgstr "Kolumu saçlarının kaçtığı yöne uzatıyorum ama yakalamak yerine,[movefg opacity=255 left=0 top=0 time=2500 accel=0 storage=white textoff=0] yukarı kaldırıyorum. Sonra tam kayıp gidecekken hızla yakalayıp bütün kolumla bir kez daha kaldırıyorum."
+
+#: 衛宮邸・夜マップ-20.ks:952
+msgctxt "page73.3"
+msgid "Basically, it's like handling snakes."
+msgstr "Kısacası, yılan tutmak gibi bir şey."
+
+#. ses: EMIMP20_SHI_040e5  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:962
+msgctxt "page74.0"
+msgid "“Humph,[waitvoice time=583][wait canskip=0 time=400][se storage=se063.wav][shock vmax=15 hmax=5 time=500 count=3] umph,[waitvoice time=1677][wait canskip=0 time=400][se storage=se063.wav][shock vmax=-15 hmax=10 time=600 count=3] ooh,[waitvoice time=2260][wait canskip=0 time=400][se storage=se063.wav][shock vmax=20 time=700 count=3] there[waitvoice time=2787][wait canskip=0 time=600][se storage=se063.wav][shock vmax=25 time=800 count=4]...[waitvoice time=4122] How's that?”"
+msgstr "“Hımp,[waitvoice time=583][wait canskip=0 time=400][se storage=se063.wav][shock vmax=15 hmax=5 time=500 count=3] ımp,[waitvoice time=1677][wait canskip=0 time=400][se storage=se063.wav][shock vmax=-15 hmax=10 time=600 count=3] ooh,[waitvoice time=2260][wait canskip=0 time=400][se storage=se063.wav][shock vmax=20 time=700 count=3] işte[waitvoice time=2787][wait canskip=0 time=600][se storage=se063.wav][shock vmax=25 time=800 count=4]...[waitvoice time=4122] Nasıl?”"
+
+#: 衛宮邸・夜マップ-20.ks:963
+msgctxt "page74.1"
+msgid "As my arms are insufficient, I provide my back as a destination for the hair as well."
+msgstr "Kollarım yetersiz kalınca saçlara hedef olarak sırtımı da sunuyorum."
+
+#: 衛宮邸・夜マップ-20.ks:964
+msgctxt "page74.2"
+msgid "Whenever the hair stops moving, I stop as well."
+msgstr "Saçlar durduğunda ben de duruyorum."
+
+#: 衛宮邸・夜マップ-20.ks:965
+msgctxt "page74.3"
+msgid "I dubiously twist my body like a snake-charmer and do my best to get used to the sensation of touching it."
+msgstr "Bir yılan oynatıcısı gibi kuşkuyla bedenimi kıvırıyor ve ona dokunma hissine alışmak için elimden geleni yapıyorum."
+
+#: 衛宮邸・夜マップ-20.ks:966
+msgctxt "page74.4"
+msgid "...But how am I supposed to start washing her hair again like this?"
+msgstr "...Ama bu haldeyken saçını yıkamaya nasıl devam edeceğim ben?"
+
+#. ses: EMIMP20_RAD_040e6  (Rider)
+#: 衛宮邸・夜マップ-20.ks:972
+msgctxt "page75.0"
+msgid "“Fufufu...”"
+msgstr "“Fufufu...”"
+
+#: 衛宮邸・夜マップ-20.ks:973
+msgctxt "page75.1"
+msgid "Perhaps from finally realizing the struggles I was facing, Rider's body shakes from the laughter she is restraining."
+msgstr "Belki de yaşadığım zorluğu nihayet fark ettiğinden, Rider'ın bedeni tutmaya çalıştığı kahkahayla sarsılıyor."
+
+#. ses: EMIMP20_SHI_040e7  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:977
+msgctxt "page76.0"
+msgid "“Can you really not see anything?”"
+msgstr "“Gerçekten hiçbir şey göremiyor musun?”"
+
+#. ses: EMIMP20_RAD_040e8  (Rider)
+#: 衛宮邸・夜マップ-20.ks:980
+msgctxt "page76.1"
+msgid "“Yes, that is why I will not notice no matter which part of me you look at.”"
+msgstr "“Evet, o yüzden hangi tarafıma bakarsanız bakın fark etmem.”"
+
+#. ses: EMIMP20_SHI_040e9  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:983
+msgctxt "page76.2"
+msgid "“Idi...! I-I'm telling you I'm not looking!”"
+msgstr "“Apt...! B-Bakmıyorum diyorum sana!”"
+
+#. ses: EMIMP20_RAD_040ea  (Rider)
+#: 衛宮邸・夜マップ-20.ks:986
+msgctxt "page76.3"
+msgid "“Heh, I know.”"
+msgstr "“Heh, biliyorum.”"
+
+#: 衛宮邸・夜マップ-20.ks:993
+msgctxt "page77.0"
+msgid "The hair escapes from my fingers and changes direction, this time aiming for my shoulders."
+msgstr "Saçlar parmaklarımdan kurtulup yön değiştiriyor, bu kez omuzlarıma doğru ilerliyor."
+
+#. ses: EMIMP20_SHI_040eb  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1009
+msgctxt "page78.0"
+msgid "“Ugh[line len=3]ah.”"
+msgstr "“Ih[line len=3]ah.”"
+
+#: 衛宮邸・夜マップ-20.ks:1010
+msgctxt "page78.1"
+msgid "The hair covered in shampoo feels less like snakes, and more like long tentacles as they lick against my skin."
+msgstr "Şampuan kaplı saçlar yılandan çok, tenimi yalayan uzun dokunaçlar gibi hissettiriyor."
+
+#: 衛宮邸・夜マップ-20.ks:1011
+msgctxt "page78.2"
+msgid "Before I knew it, my whole arm was wrapped by hair."
+msgstr "Daha ben ne olduğunu anlamadan, bütün kolum saçlarla sarıldı."
+
+#. ses: EMIMP20_SHI_040ec  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1015
+msgctxt "page79.0"
+msgid "“Rider, I can't wash your hair like this.”"
+msgstr "“Rider, böyleyken saçını yıkayamam.”"
+
+#: 衛宮邸・夜マップ-20.ks:1016
+msgctxt "page79.1"
+msgid "The waterlogged hair was heavy, it couldn't move up my arm very far."
+msgstr "Suyla ağırlaşan saçlar kolumda pek yukarı çıkamadı."
+
+#: 衛宮邸・夜マップ-20.ks:1017
+msgctxt "page79.2"
+msgid "Instead, it has been twining and coiling around my abdomen and chest."
+msgstr "Onun yerine karnımın ve göğsümün etrafına dolanıp sarılmaya başladı."
+
+#. ses: EMIMP20_SHI_040ed  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1024
+msgctxt "page80.0"
+msgid "“gh...!”"
+msgstr "“gh...!”"
+
+#: 衛宮邸・夜マップ-20.ks:1025
+msgctxt "page80.1"
+msgid "My body involuntarily bends back."
+msgstr "Vücudum istemsizce geriye doğru yaylanıyor."
+
+#: 衛宮邸・夜マップ-20.ks:1029
+msgctxt "page80.2"
+msgid "Suddenly, an indescribably pleasant feeling bursts forth from the center of my body."
+msgstr "Aniden, bedenimin merkezinden tarif edilemez derecede hoş bir his patlak veriyor."
+
+#: 衛宮邸・夜マップ-20.ks:1030
+msgctxt "page80.3"
+msgid "Rider's hair was softly dashing against me, licking along my spine."
+msgstr "Rider'ın saçları yumuşakça bana sürtünüyor, omurgam boyunca yalayıp geçiyordu."
+
+#. ses: EMIMP20_RAD_040ee  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1036
+msgctxt "page81.0"
+msgid "“Fuu, that's odd... I feel as though I am drunk.”"
+msgstr "“Fuu, ne tuhaf... Sarhoş olmuş gibi hissediyorum.”"
+
+#. ses: EMIMP20_SHI_040ef  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1038
+msgctxt "page81.1"
+msgid "“Ehh?”"
+msgstr "“Haa?”"
+
+#: 衛宮邸・夜マップ-20.ks:1040
+msgctxt "page81.2"
+msgid "While I'm unable to move with my top half sealed by hair and the bottom half by stone, Rider leans her back against me."
+msgstr "Üst yarım saçlarla, alt yarım taşla mühürlenmiş halde kıpırdayamazken, Rider sırtını bana yaslıyor."
+
+#. ses: EMIMP20_RAD_040f0  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1046
+msgctxt "page82.0"
+msgid "“I should not become tipsy or drunk no matter how much alcohol I drink though...”"
+msgstr "“Oysa ne kadar içki içersem içeyim çakırkeyif bile olmamam gerekir...”"
+
+#. ses: EMIMP20_SHI_040f1  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1048
+msgctxt "page82.1"
+msgid "“I see... Maybe it's because of Tohsaka?”"
+msgstr "“Anladım... Belki de Tohsaka yüzündendir?”"
+
+#. ses: EMIMP20_RAD_040f2  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1051
+msgctxt "page82.2"
+msgid "“Um, did Rin do something?”"
+msgstr "“Şey, Rin bir şey mi yaptı?”"
+
+#. ses: EMIMP20_SHI_040f3  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1055
+msgctxt "page83.0"
+msgid "“I used Tohsaka's shampoo in your hair."
+msgstr "“Saçında Tohsaka'nın şampuanını kullandım."
+
+#. ses: EMIMP20_SHI_040f4  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1057
+msgctxt "page83.1"
+msgid "She once told me that the hair of a female magus is their final trump card.”"
+msgstr "Bir keresinde bana kadın bir büyücünün saçının son kozu olduğunu söylemişti.”"
+
+#: 衛宮邸・夜マップ-20.ks:1058
+msgctxt "page83.2"
+msgid "And also that the ribbons used to tie it are suitable magical artifacts."
+msgstr "Ayrıca onu bağlamak için kullanılan kurdelelerin de elverişli büyülü eserler olduğunu."
+
+#. ses: EMIMP20_SHI_040f5  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1062
+msgctxt "page84.0"
+msgid "“So, Tohsaka's shampoo might have something special in...[waitvoice time=4893][se storage=se063.wav][shock vmax=30 time=400 count=3] Wawaah.”"
+msgstr "“Yani, Tohsaka'nın şampuanında özel bir şey olab...[waitvoice time=4893][se storage=se063.wav][shock vmax=30 time=400 count=3] Vavaah.”"
+
+#: 衛宮邸・夜マップ-20.ks:1063
+msgctxt "page84.1"
+msgid "The ends of Rider's hair start to peck at the recess of my armpits and nip at my sides."
+msgstr "Rider'ın saç uçları koltuk altlarımın çukurunu gagalayıp yanlarımı çimdiklemeye başlıyor."
+
+#: 衛宮邸・夜マップ-20.ks:1064
+msgctxt "page84.2"
+msgid "They're slimy and ticklish, it feels so good that I'm getting excited."
+msgstr "Kaygan ve gıdıklayıcılar; o kadar hoş hissettiriyor ki heyecanlanmaya başlıyorum."
+
+#: 衛宮邸・夜マップ-20.ks:1065
+msgctxt "page84.3"
+msgid "I'm relieved that it didn't cause any embarrassing physiological phenomenon, thanks to the fact that my lower half had been turned to stone."
+msgstr "Alt yarımın taşa dönmüş olması sayesinde utandırıcı herhangi bir fizyolojik tepkiye yol açmadığı için rahatlıyorum."
+
+#. ses: EMIMP20_RAD_040f6  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1071
+msgctxt "page85.0"
+msgid "“I see～, that is... a good idea.”"
+msgstr "“Anladııım, bu... iyi bir fikir.”"
+
+#. ses: EMIMP20_SHI_040f7  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1073
+msgctxt "page85.1"
+msgid "“Uuah... What is?”"
+msgstr "“Uuah... Ne iyi fikir?”"
+
+#. ses: EMIMP20_RAD_040f8  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1076
+msgctxt "page85.2"
+msgid "“Instead of doing nothing... while you are washing my hair... I will wash your body... It is two birds with one stone.”"
+msgstr "“Siz benim saçımı yıkarken... hiçbir şey yapmadan durmak yerine... ben de sizin vücudunuzu yıkayayım... Bir taşla iki kuş.”"
+
+#: 衛宮邸・夜マップ-20.ks:1077
+msgctxt "page85.3"
+msgid "That's crazily sports-minded... Or maybe not."
+msgstr "Bu çılgınca sportif bir yaklaşım... Ya da belki değil."
+
+#. ses: EMIMP20_SHI_040f9  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1079
+msgctxt "page85.4"
+msgid "“Wait, that's too...[waitvoice time=1774][wait canskip=0 time=300][se storage=se063.wav][shock vmax=25 time=400 count=3] Aah!”"
+msgstr "“Dur, bu fazla...[waitvoice time=1774][wait canskip=0 time=300][se storage=se063.wav][shock vmax=25 time=400 count=3] Aah!”"
+
+#: 衛宮邸・夜マップ-20.ks:1086
+msgctxt "page86.0"
+msgid "The tightly packed flesh-like hair was stuffing it's cheeks with my fingers, licking between them, swallowing them deeply and spitting them out."
+msgstr "Sıkıca örülü etimsi saçlar parmaklarımı yanaklarına dolduruyor, aralarını yalıyor, derince yutup geri çıkarıyordu."
+
+#: 衛宮邸・夜マップ-20.ks:1087
+msgctxt "page86.1"
+msgid "...This is bad. I feel like something forbidden is occurring here..."
+msgstr "...Bu kötü. Burada yasak bir şey yaşanıyormuş gibi hissediyorum..."
+
+#. ses: EMIMP20_RAD_040fa  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1099
+msgctxt "page87.0"
+msgid "“Fufu... Please let me hear more, Shirou.”"
+msgstr "“Fufu... Lütfen biraz daha duyayım, Shirou.”"
+
+#: 衛宮邸・夜マップ-20.ks:1101
+msgctxt "page87.1"
+msgid "The music box and cylinder exchange roles."
+msgstr "Müzik kutusuyla silindir rollerini değiştiriyor."
+
+#. ses: EMIMP20_SHI_040fb  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1109
+msgctxt "page88.0"
+msgid "“Uwa... aah...”"
+msgstr "“Uva... aah...”"
+
+#: 衛宮邸・夜マップ-20.ks:1110
+msgctxt "page88.1"
+msgid "The gears keep moving."
+msgstr "Dişliler dönmeye devam ediyor."
+
+#: 衛宮邸・夜マップ-20.ks:1111
+msgctxt "page88.2"
+msgid "My entire body is covered by comb teeth, with a caress that fully stimulates the tips of my nerves scattered throughout, drawing out immodest sounds from me."
+msgstr "Bütün vücudum tarak dişleriyle kaplanıyor; dört bir yana dağılmış sinir uçlarımı sonuna kadar uyaran bu okşayış, benden edepsiz sesler çıkarıyor."
+
+#. ses: EMIMP20_SHI_040fc  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1117
+msgctxt "page89.0"
+msgid "“This is so... ugh... nngh...”"
+msgstr "“Bu çok... ıh... nngh...”"
+
+#: 衛宮邸・夜マップ-20.ks:1118
+msgctxt "page89.1"
+msgid "The gears keep moving."
+msgstr "Dişliler dönmeye devam ediyor."
+
+#: 衛宮邸・夜マップ-20.ks:1119
+msgctxt "page89.2"
+msgid "In this bathroom shrouded in steam, I discover sounds from a place inside me I had never known, and my mind goes blank from the shame and excitement."
+msgstr "Buhara bürünmüş bu banyoda, içimde daha önce hiç bilmediğim bir yerden çıkan sesler keşfediyorum ve utançla heyecandan zihnim bomboş kalıyor."
+
+#. ses: EMIMP20_RAD_040fd  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1125
+msgctxt "page90.0"
+msgid "“Fuu, not yet, just your voice is not enough..."
+msgstr "“Fuu, yetmez, sadece sesiniz yetmez..."
+
+#. ses: EMIMP20_RAD_040fe  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1127
+msgctxt "page90.1"
+msgid "Show me more of your face... Shirou.”"
+msgstr "Yüzünüzü de daha çok gösterin bana... Shirou.”"
+
+#: 衛宮邸・夜マップ-20.ks:1131
+msgctxt "page90.2"
+msgid "Is Rider also feeling more drunk from improved blood circulation?"
+msgstr "Kan dolaşımı hızlandığı için Rider da mı daha çok sarhoş hissediyor?"
+
+#: 衛宮邸・夜マップ-20.ks:1132
+msgctxt "page90.3"
+msgid "My eyes narrow comfortably as my head falls against Rider."
+msgstr "Başım Rider'a doğru düşerken gözlerim keyifle kısılıyor."
+
+#. ses: EMIMP20_RAD_040ff  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1143
+msgctxt "page91.0"
+msgid "“Mmm... fuah... Shirou, that is... my...”"
+msgstr "“Mmm... fuah... Shirou, orası... benim...”"
+
+#: 衛宮邸・夜マップ-20.ks:1144
+msgctxt "page91.1"
+msgid "I reach out my hand to support myself as I start losing consciousness, but my fingers unintentionally arrive at something soft."
+msgstr "Bilincimi kaybetmeye başlarken kendime destek olmak için elimi uzatıyorum, ama parmaklarım istemeden yumuşak bir şeye denk geliyor."
+
+#: 衛宮邸・夜マップ-20.ks:1145
+msgctxt "page91.2"
+msgid "Reaching out to anything I could, my unstable fingers dig into that soft something."
+msgstr "Tutunabileceğim ne varsa ona uzanan titrek parmaklarım o yumuşak şeye gömülüyor."
+
+#. ses: EMIMP20_RAD_04100  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1151
+msgctxt "page92.0"
+msgid "“Shirou...[waitvoice time=2988][se storage=se712.wav] Shirou[line len=3]”"
+msgstr "“Shirou...[waitvoice time=2988][se storage=se712.wav] Shirou[line len=3]”"
+
+#: 衛宮邸・夜マップ-20.ks:1153
+msgctxt "page92.1"
+msgid "Is Rider looking for an anchor to tether her consciousness to as well?[se storage=se063.wav] She rubs my head, swaying it from side to side."
+msgstr "Rider da mı bilincini bağlayacak bir çapa arıyor?[se storage=se063.wav] Başımı okşayarak iki yana sallıyor."
+
+#: 衛宮邸・夜マップ-20.ks:1155
+msgctxt "page92.2"
+msgid "Dyed faintly pink, her white throat bends back defenselessly, exposing the undulation of the skin there as if lusting after even the smallest amount of air."
+msgstr "Hafifçe pembeye boyanmış beyaz boğazı savunmasızca geriye bükülüyor; en ufak bir nefes için bile yanıp tutuşurcasına oradaki tenin dalgalanışını gözler önüne seriyor."
+
+#: 衛宮邸・夜マップ-20.ks:1162
+msgctxt "page93.0"
+msgid "My reasoning blanks out completely."
+msgstr "Aklım tamamen boşalıyor."
+
+#: 衛宮邸・夜マップ-20.ks:1163
+msgctxt "page93.1"
+msgid "If this continues[line len=3]"
+msgstr "Bu böyle devam ederse[line len=3]"
+
+#. ses: EMIMP20_RAD_04101  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1172
+msgctxt "page94.0"
+msgid "“Fufu[line len=3]mmm.”"
+msgstr "“Fufu[line len=3]mmm.”"
+
+#: 衛宮邸・夜マップ-20.ks:1175
+msgctxt "page94.1"
+msgid "Rider takes over and starts applying the shampoo herself."
+msgstr "Rider kontrolü devralıp şampuanı kendi sürmeye başlıyor."
+
+#: 衛宮邸・夜マップ-20.ks:1176
+msgctxt "page94.2"
+msgid "Lubricated, the snakes now seductively writhe with even more sensuality."
+msgstr "Kayganlaşan yılanlar şimdi daha da şehvetle, baştan çıkarıcı bir şekilde kıvrılıyor."
+
+#. ses: EMIMP20_RAD_04102  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1186
+msgctxt "page95.0"
+msgid "“[line len=3]gh, ah... uu, uu... gh!”"
+msgstr "“[line len=3]gh, ah... uu, uu... gh!”"
+
+#: 衛宮邸・夜マップ-20.ks:1187
+msgctxt "page95.1"
+msgid "Although so soft, the pleasure is so intense it feels as though it could tear my entire body apart."
+msgstr "Ne kadar yumuşak olsa da, verdiği haz o kadar yoğun ki sanki bütün bedenimi parçalayacakmış gibi."
+
+#: 衛宮邸・夜マップ-20.ks:1193
+msgctxt "page95.2"
+msgid "All my body's senses sharpen,[movefg opacity=255 time=4000 pos=c accel=0 storage=white textoff=0] to the extent that I even feel her hair rubbing my inner thigh, despite that I should have no feeling there due to the petrification."
+msgstr "Bütün duyularım öyle keskinleşiyor ki,[movefg opacity=255 time=4000 pos=c accel=0 storage=white textoff=0] taşlaşma yüzünden orada hiçbir şey hissetmemem gerekmesine rağmen saçlarının iç uyluğuma sürtündüğünü bile hissediyorum."
+
+#. ses: EMIMP20_SHI_04103  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1202
+msgctxt "page96.0"
+msgid "“kh, ugh[line len=3]!”"
+msgstr "“kh, ıh[line len=3]!”"
+
+#: 衛宮邸・夜マップ-20.ks:1203
+msgctxt "page96.1"
+msgid "I grit my teeth to the point of grinding them down."
+msgstr "Dişlerimi aşındıracak kadar sıkıyorum."
+
+#: 衛宮邸・夜マップ-20.ks:1204
+msgctxt "page96.2"
+msgid "My mind continues to blank out, and as though being boiled, my brain feels like it's evaporating. At this rate[line len=3]"
+msgstr "Zihnim boşalmaya devam ediyor ve kaynıyormuş gibi beynim buharlaşıyormuş hissine kapılıyorum. Bu gidişle[line len=3]"
+
+#: 衛宮邸・夜マップ-20.ks:1207
+msgctxt "page96.3"
+msgid "Abruptly, and shamefully, I lose consciousness."
+msgstr "Ansızın ve utanç verici bir şekilde bilincimi kaybediyorum."
+
+#. ses: EMIMP20_SHI_04104  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1216
+msgctxt "page97.0"
+msgid "“...gh.”"
+msgstr "“...gh.”"
+
+#: 衛宮邸・夜マップ-20.ks:1218
+msgctxt "page97.1"
+msgid "Awakened by the sound of the water, I realize that I had fallen onto the floor."
+msgstr "Su sesiyle uyanınca yere yığılmış olduğumu fark ediyorum."
+
+#: 衛宮邸・夜マップ-20.ks:1219
+msgctxt "page97.2"
+msgid "I had been freed from the clutches of her hair at some point without realizing it."
+msgstr "Farkına bile varmadan bir ara saçlarının pençesinden kurtulmuşum."
+
+#. ses: EMIMP20_RAD_04105  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1231
+msgctxt "page98.0"
+msgid "“Have you regained consciousness, Shirou?”"
+msgstr "“Bilinciniz yerine geldi mi, Shirou?”"
+
+#. ses: EMIMP20_SHI_04106  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1234
+msgctxt "page98.1"
+msgid "“Eh...?”"
+msgstr "“Ha...?”"
+
+#. ses: EMIMP20_RAD_04107  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1237
+msgctxt "page98.2"
+msgid "“My eyesight has recovered.”"
+msgstr "“Görme yetim geri geldi.”"
+
+#. ses: EMIMP20_SHI_04108  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1239
+msgctxt "page98.3"
+msgid "“I see... So, will my petrification continue too?”"
+msgstr "“Anladım... O zaman taşlaşmam da devam mı edecek?”"
+
+#. ses: EMIMP20_RAD_04109  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1245
+msgctxt "page99.0"
+msgid "“No, Breaker Gorgon is still active. My loss of eyesight was only temporary."
+msgstr "“Hayır, Breaker Gorgon hala etkin. Görme kaybım yalnızca geçiciydi."
+
+#. ses: EMIMP20_RAD_0410a  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1248
+msgctxt "page99.1"
+msgid "You should recover from your state of petrification soon as well.”"
+msgstr "Sizin de taşlaşma haliniz yakında geçecektir.”"
+
+#: 衛宮邸・夜マップ-20.ks:1252
+msgctxt "page100.0"
+msgid "Just as Rider says, I can feel my senses returning around my knees."
+msgstr "Tam Rider'ın dediği gibi, dizlerimin etrafında hislerimin geri dönmeye başladığını hissedebiliyorum."
+
+#: 衛宮邸・夜マップ-20.ks:1253
+msgctxt "page100.1"
+msgid "I still can't move them, but at this rate I should be able to walk soon."
+msgstr "Hala oynatamıyorum ama bu gidişle yakında yürüyebilecek hale gelirim."
+
+#. ses: EMIMP20_SHI_0410b  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1257
+msgctxt "page101.0"
+msgid "“Aah... Sorry, I stopped while washing your hair halfway.”"
+msgstr "“Aah... Kusura bakma, saçını yıkarken yarıda bıraktım.”"
+
+#. ses: EMIMP20_RAD_0410c  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1260
+msgctxt "page101.1"
+msgid "“No, I took the joke too far as well...[waitvoice time=4352][fadein time=300 storage=fd21f] but, umm, Shirou?”"
+msgstr "“Hayır, ben de şakayı fazla ileri götürdüm...[waitvoice time=4352][fadein time=300 storage=fd21f] ama, şey, Shirou?”"
+
+#: 衛宮邸・夜マップ-20.ks:1261
+msgctxt "page101.2"
+msgid "Rider averts her eyes in embarrassment."
+msgstr "Rider utanarak gözlerini kaçırıyor."
+
+#: 衛宮邸・夜マップ-20.ks:1262
+msgctxt "page101.3"
+msgid "I look down, and the lower part of my body which has returned to normal is now[line len=3]"
+msgstr "Aşağı bakıyorum ve normale dönmüş olan bel altım şimdi[line len=3]"
+
+#. ses: EMIMP20_SHI_0410d  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1269
+msgctxt "page102.0"
+msgid "“UWAAAAAAah!”"
+msgstr "“UVAAAAAAah!”"
+
+#: 衛宮邸・夜マップ-20.ks:1270
+msgctxt "page102.1"
+msgid "I quickly cover myself with a nearby pail."
+msgstr "Yakındaki bir kovayla hemen önümü kapatıyorum."
+
+#. ses: EMIMP20_SHI_0410e  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1275
+msgctxt "page103.0"
+msgid "But the pail was filled with cold water."
+msgstr "Ama kova soğuk suyla doluydu."
+
+#: 衛宮邸・夜マップ-20.ks:1276
+msgctxt "page103.1"
+msgid "The strain of the thermal contraction covered me in fissures all the way to my brain, and everything in front of me turns pure white at the sudden sensation of recovery."
+msgstr "Ani soğuma büzülmesinin gerilimi beni beynime kadar çatlaklarla kapladı ve ani ayılma hissiyle gözümün önü bembeyaz kesildi."
+
+#: 衛宮邸・夜マップ-20.ks:1277
+msgctxt "page103.2"
+msgid "I sure have been acting pathetically this whole time."
+msgstr "Bütün bu zaman boyunca gerçekten acınası davrandım."
+
+#. ses: EMIMP20_SHI_0410f  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1283
+msgctxt "page104.0"
+msgid "“[line len=3]No, that's not it!”"
+msgstr "“[line len=3]Hayır, öyle değil!”"
+
+#. ses: EMIMP20_RAD_04110  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1286
+msgctxt "page104.1"
+msgid "“Um...?”"
+msgstr "“Şey...?”"
+
+#. ses: EMIMP20_SHI_04111  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1289
+msgctxt "page104.2"
+msgid "“This, umm, this part of mine becomes like that just by being touched!”"
+msgstr "“Bu, şey, buram sadece dokunulunca bile böyle oluyor!”"
+
+#. ses: EMIMP20_RAD_04112  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1291
+msgctxt "page104.3"
+msgid "“Okay...”"
+msgstr "“Peki...”"
+
+#. ses: EMIMP20_SHI_04113  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1295
+msgctxt "page105.0"
+msgid "“So, it's not that I'm responding specifically to you, okay?”"
+msgstr "“Yani, özellikle sana tepki verdiğimden değil, tamam mı?”"
+
+#. ses: EMIMP20_RAD_04114  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1298
+msgctxt "page105.1"
+msgid "“Umm... It is troubling for me if you keep staring at my body like that.”"
+msgstr "“Şey... Bedenime öyle dik dik bakmaya devam etmeniz beni zor durumda bırakıyor.”"
+
+#. ses: EMIMP20_SHI_04115  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1301
+msgctxt "page105.2"
+msgid "“Uwawaa, s-sorry!”"
+msgstr "“Uvavaa, k-kusura bakma!”"
+
+#. ses: EMIMP20_RAD_04116  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1303
+msgctxt "page105.3"
+msgid "“No, it is fine...”"
+msgstr "“Hayır, sorun değil...”"
+
+#. ses: EMIMP20_SHI_04117  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1307
+msgctxt "page106.0"
+msgid "“Hm, but Rider, you don't seem to mind even if I see you...”"
+msgstr "“Hm, ama Rider, seni görsem bile aldırmıyormuş gibi duruyordun...”"
+
+#. ses: EMIMP20_RAD_04118  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1310
+msgctxt "page106.1"
+msgid "“[line len=3]No, whether human or a Heroic Spirit, in the end, as long as I am trapped in the body of a woman it is difficult to overcome the nature and honor of my karma.”"
+msgstr "“[line len=3]Hayır, ister insan ister Kahraman Ruh olsun, sonuçta bir kadının bedenine hapsolduğum sürece karmamın doğasını ve onurunu aşmak zor.”"
+
+#. ses: EMIMP20_SHI_04119  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1312
+msgctxt "page106.2"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#. ses: EMIMP20_RAD_0411a  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1315
+msgctxt "page106.3"
+msgid "“Because you treated me so well, I recalled something like that.”"
+msgstr "“Bana o kadar iyi davrandığınız için böyle bir şeyi hatırladım.”"
+
+#. ses: EMIMP20_SHI_0411b  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1325
+msgctxt "page107.0"
+msgid "“[line len=3]Eh, that's...”"
+msgstr "“[line len=3]Ha, yani...”"
+
+#. ses: EMIMP20_SHI_0411d  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1329
+msgctxt "page107.1"
+msgid "“What kind of, thing?”"
+msgstr "“Ne tür bir şey?”"
+
+#. ses: EMIMP20_RAD_0411f  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1338
+msgctxt "page108.0"
+msgid "“........................Shirou, you perv.”"
+msgstr "“........................Shirou, seni sapık.”"
+
+#. ses: EMIMP20_SHI_04120  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1342
+msgctxt "page108.1"
+msgid "“[line len=6]gh!?”"
+msgstr "“[line len=6]gh!?”"
+
+#: 衛宮邸・夜マップ-20.ks:1343
+msgctxt "page108.2"
+msgid "My mouth hangs agape at her unexpected reply."
+msgstr "Beklenmedik cevabı karşısında ağzım açık kalıyor."
+
+#. ses: EMIMP20_RAD_04121  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1350
+msgctxt "page109.0"
+msgid "“[line len=3]Thank you for everything today. If there is a chance in the future, let us do this again.”"
+msgstr "“[line len=3]Bugün her şey için teşekkür ederim. İleride fırsat olursa bunu tekrar yapalım.”"
+
+#: 衛宮邸・夜マップ-20.ks:1354
+msgctxt "page109.1"
+msgid "After drying her hair, Rider quickly stands up."
+msgstr "Saçlarını kuruladıktan sonra Rider hızla ayağa kalkıyor."
+
+#: 衛宮邸・夜マップ-20.ks:1355
+msgctxt "page109.2"
+msgid "She smoothly passes by me with her magnificently balanced limbs swishing back and forth like snakes, while I watch her with dumbstruck eyes."
+msgstr "Muhteşem orantılı uzuvları yılanlar gibi bir o yana bir bu yana salınarak yanımdan akıcı bir şekilde geçip gidiyor; ben de onu şaşkın gözlerle izliyorum."
+
+#. ses: EMIMP20_SHI_04122  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1361
+msgctxt "page109.3"
+msgid "Her long and wet hair following behind her brushed my shoulder in farewell."
+msgstr "Arkasından süzülen uzun ve ıslak saçları veda eder gibi omzuma sürtündü."
+
+#: 衛宮邸・夜マップ-20.ks:1377
+msgctxt "page110.0"
+msgid "[line len=3]A few minutes later, I recover completely from the petrification."
+msgstr "[line len=3]Birkaç dakika sonra taşlaşmadan tamamen kurtuluyorum."
+
+#. ses: EMIMP20_SHI_04123  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1381
+msgctxt "page110.1"
+msgid "“Hmm... That's strange.”"
+msgstr "“Hmm... Bu tuhaf.”"
+
+#: 衛宮邸・夜マップ-20.ks:1382
+msgctxt "page110.2"
+msgid "Maybe because Rider's hair caressed my entire body, or possibly because of Tohsaka's shampoo, somehow there's a strange itchy sensation lingering on my body."
+msgstr "Belki Rider'ın saçları bütün vücudumu okşadığı için, belki de Tohsaka'nın şampuanı yüzünden, nedense vücudumda tuhaf bir kaşıntı hissi kalmış."
+
+#: 衛宮邸・夜マップ-20.ks:1383
+msgctxt "page110.3"
+msgid "The mere touch of my shirt on my skin gives me an odd sensation."
+msgstr "Gömleğimin tenime değmesi bile garip bir his veriyor."
+
+#. ses: EMIMP20_SAK_04124  (Sakura)
+#: 衛宮邸・夜マップ-20.ks:1389
+msgctxt "page111.0"
+msgid "“Ah, Senpai. Have you finished your bath?”"
+msgstr "“Aa, Senpai. Banyonuz bitti mi?”"
+
+#. ses: EMIMP20_SHI_04125  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1399
+msgctxt "page111.1"
+msgid "“Ahyaaaugh!”"
+msgstr "“Ahyaaaah!”"
+
+#: 衛宮邸・夜マップ-20.ks:1400
+msgctxt "page111.2"
+msgid "Just by lightly grazing my shoulder, it felt like countless ants ran through my body from that spot."
+msgstr "Omzuma hafifçe dokunmasıyla bile o noktadan bütün vücuduma sayısız karınca hücum etmiş gibi hissettim."
+
+#. ses: EMIMP20_SHI_04126  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1404
+msgctxt "page112.0"
+msgid "“...khh!?”"
+msgstr "“...khh!?”"
+
+#: 衛宮邸・夜マップ-20.ks:1405
+msgctxt "page112.1"
+msgid "I involuntarily squat down and hug my body to restrain the innumerable legs wriggling under my skin."
+msgstr "Derimin altında kıpırdayan sayısız bacağı bastırmak için istemsizce çömelip kendime sarılıyorum."
+
+#. ses: EMIMP20_SAK_04127  (Sakura)
+#: 衛宮邸・夜マップ-20.ks:1411
+msgctxt "page113.0"
+msgid "“Senpai...?”"
+msgstr "“Senpai...?”"
+
+#. ses: EMIMP20_SHI_04128  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1430
+msgctxt "page113.1"
+msgid "“uHiaOUOUuuu!?”"
+msgstr "“uHiaOUOUuuu!?”"
+
+#: 衛宮邸・夜マップ-20.ks:1431
+msgctxt "page113.2"
+msgid "Sakura places the palm of her hand on my back, and I feel an electric shock so strong my spine was about to break out into a dance."
+msgstr "Sakura avucunu sırtıma koyunca, omurgamı dans ettirecek kadar güçlü bir elektrik çarpması hissediyorum."
+
+#: 衛宮邸・夜マップ-20.ks:1432
+msgctxt "page113.3"
+msgid "I instantly swerved my body back like a toy with a spring coil."
+msgstr "Yaylı bir oyuncak gibi vücudumu anında geriye fırlattım."
+
+#. ses: EMIMP20_SHI_0412a  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1444
+msgctxt "page114.0"
+msgid "“Haa, Haa...gh!?”"
+msgstr "“Haa, haa... gh!?”"
+
+#: 衛宮邸・夜マップ-20.ks:1445
+msgctxt "page114.1"
+msgid "Sakura slid her finger[shock vmax=30 time=800 count=2][se storage=se042.wav] along the top of my chest[line len=3]"
+msgstr "Sakura parmağını[shock vmax=30 time=800 count=2][se storage=se042.wav] göğsümün üstünden kaydırdı[line len=3]"
+
+#. ses: EMIMP20_SHI_0412b  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1466
+msgctxt "page114.2"
+msgid "“Uahyaaaa![waitvoice time=856][wait canskip=0 time=400] Shakuryaaa!”"
+msgstr "“Uahyaaaa![waitvoice time=856][wait canskip=0 time=400] Şakuryaaa!”"
+
+#: 衛宮邸・夜マップ-20.ks:1467
+msgctxt "page114.3"
+msgid "A hysteric scream is squeezed out unconsciously from my throat by the itchiness that was gradually tearing my body in half."
+msgstr "Vücudumu giderek ikiye bölen o kaşıntı yüzünden boğazımdan istem dışı histerik bir çığlık kopuyor."
+
+#. ses: EMIMP20_SHI_0412c  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1473
+msgctxt "page115.0"
+msgid "“Haa, haa, Sakura, don't touch me yet.”"
+msgstr "“Haa, haa, Sakura, bana henüz dokunma.”"
+
+#. ses: EMIMP20_SAK_0412d  (Sakura)
+#: 衛宮邸・夜マップ-20.ks:1476
+msgctxt "page115.1"
+msgid "“O-Okay...”"
+msgstr "“T-Tamam...”"
+
+#. ses: EMIMP20_SHI_0412e  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1478
+msgctxt "page115.2"
+msgid "“Hiie, hiie, my skin is super-sensitive...”"
+msgstr "“Hiie, hiie, tenim aşırı hassaslaşmış...”"
+
+#. ses: EMIMP20_SAK_0412f  (Sakura)
+#: 衛宮邸・夜マップ-20.ks:1481
+msgctxt "page115.3"
+msgid "“S-Sorry about that.”"
+msgstr "“Ö-Özür dilerim.”"
+
+#. ses: EMIMP20_SHI_04130  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1483
+msgctxt "page115.4"
+msgid "“Haa, fuu, no it's alright, fuu.”"
+msgstr "“Haa, fuu, yok sorun değil, fuu.”"
+
+#. ses: EMIMP20_SAK_04131  (Sakura)
+#: 衛宮邸・夜マップ-20.ks:1489
+msgctxt "page116.0"
+msgid "“Umm... Can I ask what happened?”"
+msgstr "“Şey... Ne olduğunu sorabilir miyim?”"
+
+#. ses: EMIMP20_SHI_04132  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1491
+msgctxt "page116.1"
+msgid "“Haa, um... Yeah, I guess my skin didn't mix well with the new soap I bought? Something like that.”"
+msgstr "“Haa, şey... Evet, galiba yeni aldığım sabun tenime iyi gelmedi? Öyle bir şey işte.”"
+
+#. ses: EMIMP20_SAK_04133  (Sakura)
+#: 衛宮邸・夜マップ-20.ks:1494
+msgctxt "page116.2"
+msgid "“...I see.”"
+msgstr "“...Anlıyorum.”"
+
+#. ses: EMIMP20_SHI_04134  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1496
+msgctxt "page116.3"
+msgid "“Haa... If I just rest a bit more, haa...”"
+msgstr "“Haa... Biraz daha dinlenirsem, haa...”"
+
+#. ses: EMIMP20_SAK_04135  (Sakura)
+#: 衛宮邸・夜マップ-20.ks:1504
+msgctxt "page116.4"
+msgid "“Senpai...”"
+msgstr "“Senpai...”"
+
+#. ses: EMIMP20_SHI_04136  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1506
+msgctxt "page116.5"
+msgid "“Haa, haa, hm?”"
+msgstr "“Haa, haa, hm?”"
+
+#. ses: EMIMP20_SAK_04137  (Sakura)
+#: 衛宮邸・夜マップ-20.ks:1512
+msgctxt "page117.0"
+msgid "“Senpai... No way... How interesting.”"
+msgstr "“Senpai... Yok artık... Ne kadar ilginç.”"
+
+#: 衛宮邸・夜マップ-20.ks:1525
+msgctxt "page117.1"
+msgid "I catch a glimpse of something like a wicked expression on Sakura."
+msgstr "Sakura'nın yüzünde haince bir ifadeye benzer bir şey yakalıyorum."
+
+#. ses: EMIMP20_SHI_04138  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1535
+msgctxt "page118.0"
+msgid "“Uwah... G-Good night, Sakura!”"
+msgstr "“Uvah... İ-İyi geceler, Sakura!”"
+
+#. ses: EMIMP20_SAK_04139  (Sakura)
+#: 衛宮邸・夜マップ-20.ks:1537
+msgctxt "page118.1"
+msgid "“Senpaiii[line len=3]!?”"
+msgstr "“Senpaiii[line len=3]!?”"
+
+#. ses: EMIMP20_TIG_0413a  (Taiga)
+#: 衛宮邸・夜マップ-20.ks:1550
+msgctxt "page119.0"
+msgid "“*sniff* *sniff* What a nice smell. It really stirs up my sadistic side."
+msgstr "“*kokla* *kokla* Ne hoş bir koku. İçimdeki sadist yanı iyice kabartıyor."
+
+#. ses: EMIMP20_TIG_0413b  (Taiga)
+#: 衛宮邸・夜マップ-20.ks:1553
+msgctxt "page119.1"
+msgid "It makes me remember the dream from that day when Grandfather, on his deathbed,[rep fliplr=0 tops=136,, storages=イリヤ06c(中),藤fd特殊03_右構えb(中),藤fd特殊03_右ジャブb(中) time=300 flipud=0 lefts=598,, poss=,c,c bg=i衛宮邸_渡り廊下-(夜) indexes=1000,2000,3000 opacities=0,255,0][waitvoice time=1647][move time=140 path=(215,93,255)(215,61,255)(215,93,255)(215,61,255) storage=藤fd特殊03_右構えb(中) accel=-2][wm canskip=0][rep fliplr=0 tops=136,, storages=イリヤ06c(中),藤fd特殊03_右構えb(中),藤fd特殊03_右ジャブb(中) time=100 flipud=0 lefts=598,, poss=,c,c bg=i衛宮邸_渡り廊下-(夜) indexes=1000,2000,3000 opacities=0,0,255][se storage=se101.wav][move time=100 path=(-50,61,255)(16,61,255)(4,61,0) storage=藤fd特殊03_右ジャブb(中) accel=-2][wait canskip=0 time=100][rep fliplr=0 tops=136,, storages=イリヤ06c(中),藤fd特殊03_右構えb(中),藤fd特殊03_右ジャブb(中) time=100 flipud=0 lefts=598,, poss=,c,c bg=i衛宮邸_渡り廊下-(夜) indexes=1000,2000,3000 opacities=0,255,0][wm canskip=0][rep fliplr=0 tops=136,, storages=イリヤ06c(中),藤fd特殊03_右構えb(中),藤fd特殊03_右ジャブb(中) time=100 flipud=0 lefts=598,, poss=,c,c bg=i衛宮邸_渡り廊下-(夜) indexes=1000,2000,3000 opacities=0,0,255][se storage=se101.wav][move time=150 path=(-50,61,255)(16,61,255)(4,61,0) storage=藤fd特殊03_右ジャブb(中) accel=-2][wait canskip=0 time=100][rep fliplr=0 tops=136,, storages=イリヤ06c(中),藤fd特殊03_右構えb(中),藤fd特殊03_右ジャブb(中) time=100 flipud=0 lefts=598,, poss=,c,c bg=i衛宮邸_渡り廊下-(夜) indexes=1000,2000,3000 opacities=0,255,0][wm canskip=0][move time=180 path=(215,93,255)(215,61,255)(215,93,255)(215,61,255) storage=藤fd特殊03_右構えb(中) accel=-2][wm canskip=0][wait canskip=0 time=400][se storage=se325.wav][shock vmax=25 time=600 count=4][rep fliplr=0 tops=,136, storages=藤fd特殊02c(中),イリヤ06c(中),white time=300 flipud=0 lefts=,593,c poss=c,, bg=i衛宮邸_渡り廊下-(夜) indexes=1000,2000,3000 opacities=255,0,0] left me a strange bequest to \"lead the world around by its nose!\"”"
+msgstr "Bana büyükbabamın ölüm döşeğindeyken,[rep fliplr=0 tops=136,, storages=イリヤ06c(中),藤fd特殊03_右構えb(中),藤fd特殊03_右ジャブb(中) time=300 flipud=0 lefts=598,, poss=,c,c bg=i衛宮邸_渡り廊下-(夜) indexes=1000,2000,3000 opacities=0,255,0][waitvoice time=1647][move time=140 path=(215,93,255)(215,61,255)(215,93,255)(215,61,255) storage=藤fd特殊03_右構えb(中) accel=-2][wm canskip=0][rep fliplr=0 tops=136,, storages=イリヤ06c(中),藤fd特殊03_右構えb(中),藤fd特殊03_右ジャブb(中) time=100 flipud=0 lefts=598,, poss=,c,c bg=i衛宮邸_渡り廊下-(夜) indexes=1000,2000,3000 opacities=0,0,255][se storage=se101.wav][move time=100 path=(-50,61,255)(16,61,255)(4,61,0) storage=藤fd特殊03_右ジャブb(中) accel=-2][wait canskip=0 time=100][rep fliplr=0 tops=136,, storages=イリヤ06c(中),藤fd特殊03_右構えb(中),藤fd特殊03_右ジャブb(中) time=100 flipud=0 lefts=598,, poss=,c,c bg=i衛宮邸_渡り廊下-(夜) indexes=1000,2000,3000 opacities=0,255,0][wm canskip=0][rep fliplr=0 tops=136,, storages=イリヤ06c(中),藤fd特殊03_右構えb(中),藤fd特殊03_右ジャブb(中) time=100 flipud=0 lefts=598,, poss=,c,c bg=i衛宮邸_渡り廊下-(夜) indexes=1000,2000,3000 opacities=0,0,255][se storage=se101.wav][move time=150 path=(-50,61,255)(16,61,255)(4,61,0) storage=藤fd特殊03_右ジャブb(中) accel=-2][wait canskip=0 time=100][rep fliplr=0 tops=136,, storages=イリヤ06c(中),藤fd特殊03_右構えb(中),藤fd特殊03_右ジャブb(中) time=100 flipud=0 lefts=598,, poss=,c,c bg=i衛宮邸_渡り廊下-(夜) indexes=1000,2000,3000 opacities=0,255,0][wm canskip=0][move time=180 path=(215,93,255)(215,61,255)(215,93,255)(215,61,255) storage=藤fd特殊03_右構えb(中) accel=-2][wm canskip=0][wait canskip=0 time=400][se storage=se325.wav][shock vmax=25 time=600 count=4][rep fliplr=0 tops=,136, storages=藤fd特殊02c(中),イリヤ06c(中),white time=300 flipud=0 lefts=,593,c poss=c,, bg=i衛宮邸_渡り廊下-(夜) indexes=1000,2000,3000 opacities=255,0,0] bana “dünyayı burnundan tutup sürükle!” diye tuhaf bir vasiyet bıraktığı o günkü rüyamı hatırlatıyor!”"
+
+#. ses: EMIMP20_IRI_0413c  (Illya)
+#: 衛宮邸・夜マップ-20.ks:1564
+msgctxt "page120.0"
+msgid "“Bing![waitvoice time=323][se storage=se717.wav][movefg opacity=0 time=200 pos=r accel=0 storage=イリヤ刻印01c(中) textoff=0][wm canskip=0][movefg opacity=180 time=300 pos=r accel=0 storage=イリヤ刻印01c(中) textoff=0][wm canskip=0] Wheeewww,[waitvoice time=1083][wait canskip=0 time=600][clfg time=300 storage=イリヤ刻印01c(中) textoff=0] I caught Shirou's screams on my radar like the sound of tearing silk.[waitvoice time=5058][chgfg time=300 storage=イリヤ06f(中)][move time=195 path=(422,167,255)(459,136,255)(494,167,255)(459,136,255) storage=イリヤ06f(中) accel=0 spline=1 textoff=0] What happened, what happened?”"
+msgstr "“Bing![waitvoice time=323][se storage=se717.wav][movefg opacity=0 time=200 pos=r accel=0 storage=イリヤ刻印01c(中) textoff=0][wm canskip=0][movefg opacity=180 time=300 pos=r accel=0 storage=イリヤ刻印01c(中) textoff=0][wm canskip=0] Vayyy,[waitvoice time=1083][wait canskip=0 time=600][clfg time=300 storage=イリヤ刻印01c(中) textoff=0] Shirou'nun yırtılan ipek sesi gibi çığlıklarını radarıma yakaladım.[waitvoice time=5058][chgfg time=300 storage=イリヤ06f(中)][move time=195 path=(422,167,255)(459,136,255)(494,167,255)(459,136,255) storage=イリヤ06f(中) accel=0 spline=1 textoff=0] Ne oldu, ne oldu?”"
+
+#. ses: EMIMP20_SHI_0413d  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1587
+msgctxt "page120.1"
+msgid "“What's with this uneven combination!? Ahyah!”"
+msgstr "“Bu dengesiz ikili de neyin nesi!? Ahyah!”"
+
+#. ses: EMIMP20_IRI_0413e  (Illya)
+#: 衛宮邸・夜マップ-20.ks:1594
+msgctxt "page121.0"
+msgid "“Eh, what?"
+msgstr "“Ha, ne?"
+
+#. ses: EMIMP20_IRI_0413f  (Illya)
+#: 衛宮邸・夜マップ-20.ks:1597
+msgctxt "page121.1"
+msgid "[line len=3]Ahaha![waitvoice time=678][chgfg time=300 storage=イリヤ03b(中)][move time=120 path=(350,20,255)(350,0,255)(350,28,255)(350,0,255) storage=イリヤ03b(中) accel=0 textoff=0][wm canskip=0][chgfg time=300 storage=イリヤ03b(近) textoff=0][shock vmax=30 time=600 count=3][se storage=se040.wav] Shirou! Catch me!”"
+msgstr "[line len=3]Ahaha![waitvoice time=678][chgfg time=300 storage=イリヤ03b(中)][move time=120 path=(350,20,255)(350,0,255)(350,28,255)(350,0,255) storage=イリヤ03b(中) accel=0 textoff=0][wm canskip=0][chgfg time=300 storage=イリヤ03b(近) textoff=0][shock vmax=30 time=600 count=3][se storage=se040.wav] Shirou! Yakala beni!”"
+
+#. ses: EMIMP20_SHI_04140  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1620
+msgctxt "page121.2"
+msgid "“Illya! S-Sto-aaaaah!”"
+msgstr "“Illya! D-Du-aaaaah!”"
+
+#. ses: EMIMP20_TIG_04141  (Taiga)
+#: 衛宮邸・夜マップ-20.ks:1626
+msgctxt "page122.0"
+msgid "“W-What was that, Shirou!?"
+msgstr "“O-O da neydi öyle, Shirou!?"
+
+#. ses: EMIMP20_TIG_04142  (Taiga)
+#: 衛宮邸・夜マップ-20.ks:1635
+msgctxt "page122.1"
+msgid "Your big sis has no memories of raising you to be that kind of kid!”"
+msgstr "Ablan seni böyle bir çocuk olarak yetiştirdiğini hiç hatırlamıyor!”"
+
+#. ses: EMIMP20_SHI_04143  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1657
+msgctxt "page122.2"
+msgid "“Uhyauh! Fuj-ngaarh!?”"
+msgstr "“Uhyauh! Fuj-ngaarh!?”"
+
+#. ses: EMIMP20_SAK_04144  (Sakura)
+#: 衛宮邸・夜マップ-20.ks:1669
+msgctxt "page123.0"
+msgid "“Aah, Senpai!?”"
+msgstr "“Aah, Senpai!?”"
+
+#. ses: EMIMP20_SHI_04145  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1672
+msgctxt "page123.1"
+msgid "“Ahya, Sakura, kufu, these two...”"
+msgstr "“Ahya, Sakura, kufu, bu ikisi...”"
+
+#. ses: EMIMP20_SAK_04146  (Sakura)
+#: 衛宮邸・夜マップ-20.ks:1678
+msgctxt "page123.2"
+msgid "“Unfair, me too!”"
+msgstr "“Haksızlık, ben de!”"
+
+#. ses: EMIMP20_SHI_04147  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1708
+msgctxt "page123.3"
+msgid "“Whyyyy!?”"
+msgstr "“Niyeeee!?”"
+
+#. ses: EMIMP20_SHI_04149  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1719
+msgctxt "page124.0"
+msgid "“Rider! Rider! Help!”"
+msgstr "“Rider! Rider! İmdat!”"
+
+#. ses: EMIMP20_RAD_0414a  (Rider)
+#: 衛宮邸・夜マップ-20.ks:1724
+msgctxt "page124.1"
+msgid "“...I have nothing to do with this.”"
+msgstr "“...Benim bununla hiçbir ilgim yok.”"
+
+#. ses: EMIMP20_SHI_0414b  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1729
+msgctxt "page124.2"
+msgid "“Aaah, my lifeguard is...!”"
+msgstr "“Aaah, cankurtaranım da...!”"
+
+#. ses: EMIMP20_TIG_0414c  (Taiga)
+#: 衛宮邸・夜マップ-20.ks:1746
+msgctxt "page125.0"
+msgid "“Huhu, you won't get away, Shirou. Get ready to fireee!!”"
+msgstr "“Huhu, kaçamazsın, Shirou. Ateş etmeye hazırlanınnn!!”"
+
+#. ses: EMIMP20_IRI_0414d  (Illya)
+#: 衛宮邸・夜マップ-20.ks:1748
+msgctxt "page125.1"
+msgid "“You mean that, Taiga? Alrighty!”"
+msgstr "“Ciddi misin, Taiga? Harika!”"
+
+#. ses: EMIMP20_TIG_0414e  (Taiga)
+#: 衛宮邸・夜マップ-20.ks:1777
+msgctxt "page126.0"
+msgid "“The killing technique of the archery club! Top Einzbern!”"
+msgstr "“Okçuluk kulübünün ölümcül tekniği! Top Einzbern!”"
+
+#. ses: EMIMP20_IRI_0414f  (Illya)
+#: 衛宮邸・夜マップ-20.ks:1796
+msgctxt "page126.1"
+msgid "“Yahooo! Oniiii-chaaan---!”"
+msgstr "“Yahuuu! Oniiii-chaaan---!”"
+
+#: 衛宮邸・夜マップ-20.ks:1801
+msgctxt "page126.2"
+msgid "After Fuji-nee grabs Illya's ankles, she spins her around and releases her like shot from a hammer throw."
+msgstr "Fuji-nee, Illya'nın ayak bileklerinden yakaladıktan sonra onu kendi etrafında döndürüp çekiç atar gibi fırlatıyor."
+
+#: 衛宮邸・夜マップ-20.ks:1802
+msgctxt "page126.3"
+msgid "[line len=3]That has nothing to do with archeryyy!"
+msgstr "[line len=3]Bunun okçulukla hiçbir alakası yooook!"
+
+#. ses: EMIMP20_SHI_04150  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1834
+msgctxt "page127.0"
+msgid "“Ahyahyahahahaahoooo---!”"
+msgstr "“Ahyahyahahahaahoooo---!”"
+
+#. ses: EMIMP20_IRI_04151  (Illya)
+#: 衛宮邸・夜マップ-20.ks:1840
+msgctxt "page127.1"
+msgid "“I got Shirou![waitvoice time=1716][chgfg time=300 storage=イリヤ04b(近)][move time=150 path=(176,174,255)(145,156,255)(176,174,255)(208,156,255)(239,175,255)(271,157,255)(239,175,255)(208,156,255) storage=イリヤ04b(近) accel=0 spline=1 textoff=0] Look! Look!”"
+msgstr "“Shirou'yu yakaladım![waitvoice time=1716][chgfg time=300 storage=イリヤ04b(近)][move time=150 path=(176,174,255)(145,156,255)(176,174,255)(208,156,255)(239,175,255)(271,157,255)(239,175,255)(208,156,255) storage=イリヤ04b(近) accel=0 spline=1 textoff=0] Bakın! Bakın!”"
+
+#. ses: EMIMP20_SHI_04152  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1862
+msgctxt "page127.2"
+msgid "“Ahyahyahya, stop, hyahyahya, already...”"
+msgstr "“Ahyahyahya, dur, hyahyahya, yeter artık...”"
+
+#. ses: EMIMP20_TIG_04153  (Taiga)
+#: 衛宮邸・夜マップ-20.ks:1872
+msgctxt "page128.0"
+msgid "“Why?”"
+msgstr "“Neden?”"
+
+#. ses: EMIMP20_IRI_04154  (Illya)
+#: 衛宮邸・夜マップ-20.ks:1877
+msgctxt "page128.1"
+msgid "“Why!”"
+msgstr "“Neden!”"
+
+#. ses: EMIMP20_SHI_04155  (Shirou)
+#: 衛宮邸・夜マップ-20.ks:1899
+msgctxt "page128.2"
+msgid "“Don't imitate meeee! AhyahyahyahyahyahyahyaAAAAAaaa--!”"
+msgstr "“Taklidimi yapmayııın! AhyahyahyahyahyahyahyaAAAAAaaa--!”"
+
+#: 衛宮邸・夜マップ-20.ks:1906
+msgctxt "page128.3"
+msgid "Carried away, Illya[wm canskip=0][wm canskip=0][wm canskip=0][wait canskip=0 time=300][movefg opacity=200 left=-90 top=-268 time=1500 accel=-2 storage=シネスコw1000a textoff=0][movefg opacity=200 left=-94 top=370 time=1500 accel=-2 storage=シネスコw1000b textoff=0][movefg opacity=180 left=-160 top=0 time=1000 accel=0 storage=特殊白2a textoff=0] mounts me like a horse, and[wm canskip=0][wm canskip=0][wm canskip=0][wait canskip=0 time=300] Tickle![wait canskip=0 time=100] Tickle![movefg opacity=255 left=-103 top=-200 time=2000 accel=-2 storage=シネスコw1000a textoff=0][movefg opacity=255 left=-94 top=300 time=2000 accel=-2 storage=シネスコw1000b textoff=0][movefg opacity=255 left=-160 top=0 time=1000 accel=0 storage=特殊白2a textoff=0][wait canskip=0 time=300][line len=3]I[wait canskip=0 time=200] can't[wait canskip=0 time=200] take[wait canskip=0 time=300] any[wait canskip=0 time=200] more[wait canskip=0 time=200]!"
+msgstr "Kendinden geçen Illya[wm canskip=0][wm canskip=0][wm canskip=0][wait canskip=0 time=300][movefg opacity=200 left=-90 top=-268 time=1500 accel=-2 storage=シネスコw1000a textoff=0][movefg opacity=200 left=-94 top=370 time=1500 accel=-2 storage=シネスコw1000b textoff=0][movefg opacity=180 left=-160 top=0 time=1000 accel=0 storage=特殊白2a textoff=0] üstüme at gibi biniyor ve[wm canskip=0][wm canskip=0][wm canskip=0][wait canskip=0 time=300] Gıdıkla![wait canskip=0 time=100] Gıdıkla![movefg opacity=255 left=-103 top=-200 time=2000 accel=-2 storage=シネスコw1000a textoff=0][movefg opacity=255 left=-94 top=300 time=2000 accel=-2 storage=シネスコw1000b textoff=0][movefg opacity=255 left=-160 top=0 time=1000 accel=0 storage=特殊白2a textoff=0][wait canskip=0 time=300][line len=3]Artık[wait canskip=0 time=200] daha[wait canskip=0 time=200] fazla[wait canskip=0 time=300] dayana[wait canskip=0 time=200]mıyorum[wait canskip=0 time=200]!"
+
+#. ses: EMIMP20_SAK_04156  (Sakura)
+#: 衛宮邸・夜マップ-20.ks:1917
+msgctxt "page129.0"
+msgid "“Ah...[waitvoice time=1097][wait canskip=0 time=400] Senpai isn't moving anymore.”"
+msgstr "“Ah...[waitvoice time=1097][wait canskip=0 time=400] Senpai artık kıpırdamıyor.”"
+
+#. ses: EMIMP20_IRI_04157  (Illya)
+#: 衛宮邸・夜マップ-20.ks:1920
+msgctxt "page129.1"
+msgid "“Oohh, Shirou, KO by fainting! How shameful!”"
+msgstr "“Oohh, Shirou bayılıp nakavt oldu! Ne utanç verici!”"
+

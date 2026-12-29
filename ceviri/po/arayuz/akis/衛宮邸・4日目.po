@@ -1,0 +1,51 @@
+# Fate/hollow ataraxia - 衛宮邸・4日目.fcf
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・4日目.fcf\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. sahne adi
+msgctxt "0.baslik"
+msgid "4日目開始"
+msgstr "4. gün başlıyor"
+
+#. sahne adi
+msgctxt "4.baslik"
+msgid "Dragon trance military history (??)"
+msgstr "Ejder transı savaş tarihi (??)"
+
+#. sahne adi
+msgctxt "5.baslik"
+msgid "Level up?"
+msgstr "Seviye atladı mı?"
+
+#. sahne adi
+msgctxt "8.baslik"
+msgid "Penguin-shaped shaved ice machine"
+msgstr "Penguen şeklinde buz rendeleme makinesi"
+
+#. sahne adi
+msgctxt "15.baslik"
+msgid "Tohsaka exploration party"
+msgstr "Tohsaka keşif ekibi"
+
+#. sahne adi
+msgctxt "20.baslik"
+msgid "Pool and the Mystic Eyes seal"
+msgstr "Havuz ve Mistik Gözler mührü"
+
+#. sahne adi
+msgctxt "35.baslik"
+msgid "The secret to finger pressure massage is devotion."
+msgstr "Parmak basıncı masajının sırrı adanmışlıktır."
+
+#. sahne adi
+msgctxt "41.baslik"
+msgid "Dreaming cooking Caster"
+msgstr "Hayallere dalmış yemek yapan Caster"
+

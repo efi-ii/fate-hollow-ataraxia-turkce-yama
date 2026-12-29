@@ -1,0 +1,419 @@
+# Fate/hollow ataraxia - 街編・3日目-08.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・3日目-08.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: CTY0308_SHI_02b24  (Shirou)
+#: 街編・3日目-08.ks:6
+msgctxt "page0.0"
+msgid "“Eh, Tohsaka?”"
+msgstr "“Aa, Tohsaka?”"
+
+#: 街編・3日目-08.ks:10
+msgctxt "page1.0"
+msgid "Out for a walk by the harbor, I see Tohsaka."
+msgstr "Liman boyunda yürüyüşe çıkmışken Tohsaka'yı görüyorum."
+
+#: 街編・3日目-08.ks:11
+msgctxt "page1.1"
+msgid "Tohsaka on a wharf, that's an unusual sight."
+msgstr "Tohsaka'nın iskelede olması alışılmadık bir manzara."
+
+#. ses: CTY0308_SHI_02b25  (Shirou)
+#: 街編・3日目-08.ks:15
+msgctxt "page2.0"
+msgid "“Hey Tohsaka[line len=3]Waiting for someone?”"
+msgstr "“Hey Tohsaka[line len=3]Birini mi bekliyorsun?”"
+
+#. ses: CTY0308_RIN_02b26  (Rin)
+#: 街編・3日目-08.ks:20
+msgctxt "page2.1"
+msgid "“...Provided your luck is excellent, the person you're waiting for must come, sooner or later.”"
+msgstr "“...Şansın çok yaver giderse beklediğin kişi er ya da geç gelir.”"
+
+#. ses: CTY0308_SHI_02b27  (Shirou)
+#: 街編・3日目-08.ks:22
+msgctxt "page2.2"
+msgid "“Wuh?”"
+msgstr "“Ha?”"
+
+#. ses: CTY0308_RIN_02b28  (Rin)
+#: 街編・3日目-08.ks:25
+msgctxt "page2.3"
+msgid "“Ah, nothing, never mind.[waitvoice time=2940][chgfg time=300 storage=凛私服05d(中) textoff=0] Good afternoon, Emiya-kun. What made you think I was waiting for someone?”"
+msgstr "“A, bir şey değil, boş ver.[waitvoice time=2940][chgfg time=300 storage=凛私服05d(中) textoff=0] İyi günler, Emiya-kun. Birini beklediğimi nereden çıkardın?”"
+
+#: 街編・3日目-08.ks:26
+msgctxt "page2.4"
+msgid "Tohsaka muttered something that sounded like a fortune[ruby text=omikuji]-reading for a second there."
+msgstr "Tohsaka bir an sanki fal[ruby text=omikuji] okuyormuş gibi bir şeyler mırıldandı."
+
+#. ses: CTY0308_SHI_02b29  (Shirou)
+#: 街編・3日目-08.ks:30
+msgctxt "page3.0"
+msgid "“Well, it's you, and at the harbor, right? So I thought you must be waiting on some luggage or some visitor or something.”"
+msgstr "“Şey, sen limandasın, değil mi? O yüzden bir kargo ya da misafir falan bekliyorsundur dedim.”"
+
+#. ses: CTY0308_RIN_02b2a  (Rin)
+#: 街編・3日目-08.ks:33
+msgctxt "page3.1"
+msgid "“This isn't a regional port. You won't see regular tourists here.”"
+msgstr "“Burası yerel bir liman değil. Burada öyle sıradan turist göremezsin.”"
+
+#: 街編・3日目-08.ks:34
+msgctxt "page3.2"
+msgid "That's true... But still."
+msgstr "Orası doğru... Ama yine de."
+
+#. ses: CTY0308_SHI_02b2b  (Shirou)
+#: 街編・3日目-08.ks:40
+msgctxt "page4.0"
+msgid "“This is where Kiritsugu used to leave from for his trips abroad.”"
+msgstr "“Kiritsugu yurt dışına giderken buradan yola çıkardı.”"
+
+#. ses: CTY0308_RIN_02b2c  (Rin)
+#: 街編・3日目-08.ks:43
+msgctxt "page4.1"
+msgid "“...No way, what was your father thinking...[waitvoice time=4561][chgfg storage=凛私服08a(中) time=300 textoff=0] Ah, I see.”"
+msgstr "“...Yok artık, baban ne düşünüyordu...[waitvoice time=4561][chgfg storage=凛私服08a(中) time=300 textoff=0] Ha, anladım.”"
+
+#. ses: CTY0308_RIN_02b2d  (Rin)
+#: 街編・3日目-08.ks:49
+msgctxt "page5.0"
+msgid "“Your father...[waitvoice time=1703][chgfg storage=凛私服06f(中) time=300 textoff=0] Yeah, [waitvoice time=3247]going to an international airport would be just asking to get caught, so he basically smuggled himself to get around.”"
+msgstr "“Baban...[waitvoice time=1703][chgfg storage=凛私服06f(中) time=300 textoff=0] Evet, [waitvoice time=3247]uluslararası havalimanına gitse yakalanmaya davetiye çıkarırdı, yani dolaşabilmek için kendini kaçak olarak yolluyordu.”"
+
+#. ses: CTY0308_SHI_02b2e  (Shirou)
+#: 街編・3日目-08.ks:51
+msgctxt "page5.1"
+msgid "“...This conversation suddenly took a dangerous turn. I always thought he just liked boats.”"
+msgstr "“...Bu muhabbet birden tehlikeli bir yere kaydı. Ben hep sadece tekneleri sevdiğini sanırdım.”"
+
+#. ses: CTY0308_RIN_02b2f  (Rin)
+#: 街編・3日目-08.ks:56
+msgctxt "page6.0"
+msgid "“No, a magus never does things without a reason. Even if it looks meaningless, there's a reason...[waitvoice time=7410][chgfg storage=凛私服06b(中) time=300 textoff=0] Yeah, now that I think of it, I could use this port too.”"
+msgstr "“Hayır, bir büyücü hiçbir şeyi sebepsiz yapmaz. Anlamsız görünse de bir sebebi vardır...[waitvoice time=7410][chgfg storage=凛私服06b(中) time=300 textoff=0] Evet, şimdi düşününce, bu limanı ben de kullanabilirim.”"
+
+#: 街編・3日目-08.ks:57
+msgctxt "page6.1"
+msgid "Tohsaka nods as if she's just discovered something very interesting."
+msgstr "Tohsaka çok ilginç bir şey keşfetmiş gibi başını sallıyor."
+
+#: 街編・3日目-08.ks:58
+msgctxt "page6.2"
+msgid "I'm going to end up seeing someone off from this port again, aren't I?"
+msgstr "Yine bu limandan birini uğurlayacağım galiba, değil mi?"
+
+#. ses: CTY0308_RIN_02b30  (Rin)
+#: 街編・3日目-08.ks:66
+msgctxt "page7.0"
+msgid "“Right... Airfare is too expensive nowadays.”"
+msgstr "“Doğru... Bu devirde uçak bileti çok pahalı.”"
+
+#. ses: CTY0308_SHI_02b31  (Shirou)
+#: 街編・3日目-08.ks:68
+msgctxt "page7.1"
+msgid "“...Huh?”"
+msgstr "“...Ha?”"
+
+#. ses: CTY0308_RIN_02b32  (Rin)
+#: 街編・3日目-08.ks:71
+msgctxt "page7.2"
+msgid "“AIRFARE, understand?"
+msgstr "“UÇAK BİLETİ, anladın mı?"
+
+#. ses: CTY0308_RIN_02b33  (Rin)
+#: 街編・3日目-08.ks:73
+msgctxt "page7.3"
+msgid "A roundtrip to London is really expensive, and even reserving a discount flight isn't enough.[waitvoice time=7130][chgfg time=300 storage=凛私服05d(中) textoff=0] If I could, I'd get a low season touring package, then just disappear from the group at the right time.”"
+msgstr "Londra'ya gidiş dönüş cidden pahalı, indirimli uçuş ayarlamak bile yetmiyor.[waitvoice time=7130][chgfg time=300 storage=凛私服05d(中) textoff=0] Elimden gelse düşük sezonda bir tur paketi alır, sonra tam vaktinde gruptan sıvışırdım.”"
+
+#: 街編・3日目-08.ks:76
+msgctxt "page8.0"
+msgid "Hearing Tohsaka's disturbing travel plans leaves me speechless."
+msgstr "Tohsaka'nın rahatsız edici seyahat planlarını duyunca dilim tutuluyor."
+
+#: 街編・3日目-08.ks:77
+msgctxt "page8.1"
+msgid "I can totally see her trying it, too. Her penny pinching obsession is frightening."
+msgstr "Üstelik bunu denediğini de rahatlıkla gözümde canlandırabiliyorum. Kuruş hesabı saplantısı korkutucu."
+
+#. ses: CTY0308_SHI_02b34  (Shirou)
+#: 街編・3日目-08.ks:81
+msgctxt "page9.0"
+msgid "“You shouldn't be causing trouble for people like that.”"
+msgstr "“İnsanlara böyle dert çıkarmamalısın.”"
+
+#: 街編・3日目-08.ks:82
+msgctxt "page9.1"
+msgid "The tour guide would surely cry."
+msgstr "Tur rehberi herhalde ağlardı."
+
+#. ses: CTY0308_RIN_02b35  (Rin)
+#: 街編・3日目-08.ks:85
+msgctxt "page9.2"
+msgid "“Yeah, yeah, I know. I get mileage points for flying that far anyway. I was just seeing how far I could take that idea...[waitvoice time=8940][chgfg time=200 storage=凛私服07a腕b(中) textoff=0][chgfg time=300 storage=凛私服07a腕a(中) textoff=0] That's all!”"
+msgstr "“Evet, evet, biliyorum. O kadar uzağa uçunca mil puanı kazanıyorsun zaten. Sadece bu fikri nereye kadar götürebilirim diye bakıyordum...[waitvoice time=8940][chgfg time=200 storage=凛私服07a腕b(中) textoff=0][chgfg time=300 storage=凛私服07a腕a(中) textoff=0] Hepsi bu!”"
+
+#: 街編・3日目-08.ks:86
+msgctxt "page9.3"
+msgid "Troubled, she stops just short of calling it a really awesome idea."
+msgstr "Sıkıntılı bir halde, buna cidden harika bir fikir demeye ramak kala duruyor."
+
+#. ses: CTY0308_RIN_02b36  (Rin)
+#: 街編・3日目-08.ks:92
+msgctxt "page10.0"
+msgid "“But still, I wonder if it'd be cheaper to go on a boat from here, for instance.”"
+msgstr "“Ama yine de mesela buradan gemiyle gitsek daha ucuza mı gelir acaba?”"
+
+#. ses: CTY0308_SHI_02b37  (Shirou)
+#: 街編・3日目-08.ks:94
+msgctxt "page10.1"
+msgid "“...Tohsaka. Using a passenger boat is usually much more expensive than an airplane.”"
+msgstr "“...Tohsaka. Yolcu gemisi kullanmak genelde uçaktan çok daha pahalıdır.”"
+
+#: 街編・3日目-08.ks:96
+msgctxt "page10.2"
+msgid "Seeing as it does take way more time."
+msgstr "Ne de olsa çok daha uzun sürüyor."
+
+#: 街編・3日目-08.ks:97
+msgctxt "page10.3"
+msgid "Furthermore, traveling by a passenger boat is a luxury nowadays."
+msgstr "Üstelik yolcu gemisiyle yolculuk günümüzde bir lüks."
+
+#. ses: CTY0308_RIN_02b38  (Rin)
+#: 街編・3日目-08.ks:103
+msgctxt "page11.0"
+msgid "“Ahh... Is that so...?”"
+msgstr "“Haa... Öyle mi...?”"
+
+#. ses: CTY0308_SHI_02b39  (Shirou)
+#: 街編・3日目-08.ks:105
+msgctxt "page11.1"
+msgid "“Besides, the old man used fishing boats or freighters.”"
+msgstr "“Hem bizim ihtiyar balıkçı teknesi ya da yük gemisi kullanırdı.”"
+
+#. ses: CTY0308_RIN_02b3a  (Rin)
+#: 街編・3日目-08.ks:108
+msgctxt "page11.2"
+msgid "“...[waitvoice time=2533][wait canskip=0 time=400][chgfg time=300 storage=凛私服10c(中) textoff=0][say name=凛]That's a great idea.[chgfg storage=凛私服08a(中) time=300 textoff=0] If you worked on a fishing boat to London, Shirou, that'd kill two birds with one stone...”"
+msgstr "“...[waitvoice time=2533][wait canskip=0 time=400][chgfg time=300 storage=凛私服10c(中) textoff=0][say name=凛]Bu harika bir fikir.[chgfg storage=凛私服08a(中) time=300 textoff=0] Londra'ya giden bir balıkçı teknesinde çalışsan, Shirou, bir taşla iki kuş vurmuş olurduk...”"
+
+#. ses: CTY0308_SHI_02b3b  (Shirou)
+#: 街編・3日目-08.ks:110
+msgctxt "page11.3"
+msgid "“Wait a minute. That won't work.”"
+msgstr "“Dur bir dakika. O olmaz.”"
+
+#: 街編・3日目-08.ks:111
+msgctxt "page11.4"
+msgid "I'd like you to stop talking about volunteering me for long term employment on a fishing boat as if you're doing me a service."
+msgstr "Sanki bana bir iyilik yapıyormuşsun gibi beni balıkçı teknesinde uzun süreli işe gönüllü yazmaktan bahsetmeyi bırakmanı istiyorum."
+
+#: 街編・3日目-08.ks:112
+msgctxt "page11.5"
+msgid "And I'd also like you to stop looking so serious about it."
+msgstr "Bir de bu kadar ciddi ciddi bakmayı bırakmanı istiyorum."
+
+#. ses: CTY0308_RIN_02b3c  (Rin)
+#: 街編・3日目-08.ks:117
+msgctxt "page12.0"
+msgid "“No way!? And here I was thinking what a great idea it was!”"
+msgstr "“Yok artık!? Ben de ne harika fikir diye düşünüyordum!”"
+
+#. ses: CTY0308_SHI_02b3d  (Shirou)
+#: 街編・3日目-08.ks:119
+msgctxt "page12.1"
+msgid "“...I'm the one who should be shocked."
+msgstr "“...Şok olması gereken benim."
+
+#. ses: CTY0308_SHI_02b3e  (Shirou)
+#: 街編・3日目-08.ks:121
+msgctxt "page12.2"
+msgid "And anyways, if we do that, it'll take no less than half a year to get to the destination, would it not?”"
+msgstr "Hem öyle yaparsak gideceğimiz yere varmamız en az altı ay sürmez mi?”"
+
+#. ses: CTY0308_RIN_02b3f  (Rin)
+#: 街編・3日目-08.ks:128
+msgctxt "page13.0"
+msgid "“...My mistake. Then, we can try stowing away aboard a freighter...”"
+msgstr "“...Hata bende. O zaman bir yük gemisine kaçak binmeyi deneyebiliriz...”"
+
+#. ses: CTY0308_SHI_02b40  (Shirou)
+#: 街編・3日目-08.ks:130
+msgctxt "page13.1"
+msgid "“I'm begging you, stop with the smuggling. If we go somewhere together I want to go normally. I can save up cash from my part-time job for my own plane ticket at least.”"
+msgstr "“Yalvarırım, şu kaçakçılığı bırak. Birlikte bir yere gideceksek normal yoldan gitmek istiyorum. En azından kendi uçak biletim için yarı zamanlı işimden para biriktirebilirim.”"
+
+#. ses: CTY0308_RIN_02b42  (Rin)
+#: 街編・3日目-08.ks:138
+msgctxt "page14.0"
+msgid "I withdraw my previous comments, I'll pay for all the travel expenses."
+msgstr "Az önce söylediklerimi geri alıyorum, bütün yol masraflarını ben karşılayacağım."
+
+#. ses: CTY0308_RIN_02b43  (Rin)
+#: 街編・3日目-08.ks:140
+msgctxt "page14.1"
+msgid "I'm the one taking you along with me after all, I'd be a pathetic teacher if I couldn't do at least this much.”"
+msgstr "Sonuçta seni yanımda götüren benim, bu kadarını bile yapamazsam zavallı bir öğretmen olurum.”"
+
+#. ses: CTY0308_SHI_02b44  (Shirou)
+#: 街編・3日目-08.ks:145
+msgctxt "page15.0"
+msgid "Where did that come from?"
+msgstr "Bu da nereden çıktı şimdi?"
+
+#: 街編・3日目-08.ks:146
+msgctxt "page15.1"
+msgid "...Huh. It looks like I tugged at her heartstrings."
+msgstr "...Vay. Görünüşe göre onun can damarına dokunmuşum."
+
+#. ses: CTY0308_RIN_02b45  (Rin)
+#: 街編・3日目-08.ks:151
+msgctxt "page16.0"
+msgid "“...I was thoughtless."
+msgstr "“...Düşüncesizlik ettim."
+
+#. ses: CTY0308_RIN_02b46  (Rin)
+#: 街編・3日目-08.ks:153
+msgctxt "page16.1"
+msgid "Let's leave inquiries into extreme measures like that for emergencies. Even though it'll be more expensive.”"
+msgstr "Böyle aşırı önlemleri araştırmayı acil durumlara bırakalım. Daha pahalıya gelecek olsa bile.”"
+
+#. ses: CTY0308_SHI_02b47  (Shirou)
+#: 街編・3日目-08.ks:155
+msgctxt "page16.2"
+msgid "“Yes, please. Rather than stowing aboard a fishing boat or a freighter, I'd like a normal, or if possible, extravagant trip.”"
+msgstr "“Evet, lütfen. Balıkçı teknesine ya da yük gemisine kaçak binmektense normal, hatta mümkünse şatafatlı bir yolculuk isterim.”"
+
+#: 街編・3日目-08.ks:156
+msgctxt "page16.3"
+msgid "...Albeit if we go to London, we'll probably have no choice but to be crammed into economy class."
+msgstr "...Gerçi Londra'ya gidersek herhalde ekonomi sınıfına tıkışmaktan başka çaremiz olmayacak."
+
+#: 街編・3日目-08.ks:157
+msgctxt "page16.4"
+msgid "First class, let alone business class, is just a dream at this point..."
+msgstr "Business bile değil, first class şu aşamada sadece bir hayal..."
+
+#. ses: CTY0308_RIN_02b48  (Rin)
+#: 街編・3日目-08.ks:162
+msgctxt "page17.0"
+msgid "“...Yeah, if only we could just, say, win a lottery and splurge a bit.”"
+msgstr "“...Evet, keşke mesela piyangodan bir şeyler çıksa da biraz savurganlık yapsak.”"
+
+#: 街編・3日目-08.ks:163
+msgctxt "page17.1"
+msgid "Saying that, Tohsaka makes some excited gestures[line len=3]"
+msgstr "Bunu söylerken Tohsaka heyecanlı heyecanlı el kol hareketleri yapıyor[line len=3]"
+
+#. ses: CTY0308_RIN_02b49  (Rin)
+#: 街編・3日目-08.ks:167
+msgctxt "page17.2"
+msgid "“It wouldn't be bad for just the two of us to go cruising, would it?”"
+msgstr "“İkimiz baş başa bir gemi turuna çıksak fena olmazdı, ne dersin?”"
+
+#. ses: CTY0308_SHI_02b4a  (Shirou)
+#: 街編・3日目-08.ks:169
+msgctxt "page17.3"
+msgid "“That's a luxury. Might be setting the sights a bit high, huh?”"
+msgstr "“O lüks olur. Hedefi biraz yüksek tutmuyor muyuz?”"
+
+#. ses: CTY0308_RIN_02b4b  (Rin)
+#: 街編・3日目-08.ks:175
+msgctxt "page18.0"
+msgid "“Maybe. Until then, we'll just have to tighten our belts and live frugally."
+msgstr "“Belki. O zamana kadar kemerleri sıkıp tutumlu yaşamak zorundayız."
+
+#. ses: CTY0308_RIN_02b4c  (Rin)
+#: 街編・3日目-08.ks:177
+msgctxt "page18.1"
+msgid "\"On a seat with my leg falling asleep, some day we'll play under the Caribbean sun!\" Thinking like that all the time.”"
+msgstr "“Bacağım uyuşmuş bir koltukta, bir gün Karayip güneşinin altında eğleneceğiz!” Hep böyle düşünerek.”"
+
+#: 街編・3日目-08.ks:178
+msgctxt "page18.2"
+msgid "It's a dream."
+msgstr "Bu bir hayal."
+
+#: 街編・3日目-08.ks:179
+msgctxt "page18.3"
+msgid "An extravagant cruise, with sailing on a yacht and a resort... Honestly, it's so luxurious I have trouble imagining it."
+msgstr "Yatla yelken açmalı, tatil köylü şatafatlı bir gemi turu... Açıkçası o kadar lüks ki hayal etmekte bile zorlanıyorum."
+
+#. ses: CTY0308_RIN_02b4d  (Rin)
+#: 街編・3日目-08.ks:187
+msgctxt "page19.0"
+msgid "“We have to work hard towards that goal, starting from today, Emiya-kun.”"
+msgstr "“Bu hedefe doğru bugünden itibaren sıkı çalışmamız gerek, Emiya-kun.”"
+
+#. ses: CTY0308_SHI_02b4e  (Shirou)
+#: 街編・3日目-08.ks:189
+msgctxt "page19.1"
+msgid "“Understood. I'll work hard so I can go with you on a holiday vacation.”"
+msgstr "“Anlaşıldı. Seninle bir tatile çıkabilmek için sıkı çalışacağım.”"
+
+#. ses: CTY0308_RIN_02b4f  (Rin)
+#: 街編・3日目-08.ks:192
+msgctxt "page19.2"
+msgid "“Well, it looks like I'll be the one taking you though.”"
+msgstr "“Gerçi görünüşe göre seni götüren ben olacağım.”"
+
+#: 街編・3日目-08.ks:193
+msgctxt "page19.3"
+msgid "It'll be a difficult challenge, but with effort comes results[line len=3]huh?"
+msgstr "Zorlu bir mücadele olacak ama emek verince sonuç gelir[line len=3]ha?"
+
+#: 街編・3日目-08.ks:194
+msgctxt "page19.4"
+msgid "While we talked about our dream, the seabreeze started blowing at our backs."
+msgstr "Biz hayalimizden konuşurken deniz meltemi arkamızdan esmeye başladı."
+
+#. ses: CTY0308_RIN_02b50  (Rin)
+#: 街編・3日目-08.ks:201
+msgctxt "page20.0"
+msgid "“The wind is picking up."
+msgstr "“Rüzgar sertleşiyor."
+
+#. ses: CTY0308_RIN_02b51  (Rin)
+#: 街編・3日目-08.ks:203
+msgctxt "page20.1"
+msgid "...I just wandered here, but what about you? Did you come to fish?”"
+msgstr "...Ben buraya öylesine geldim, peki sen? Balık tutmaya mı geldin?”"
+
+#. ses: CTY0308_SHI_02b52  (Shirou)
+#: 街編・3日目-08.ks:205
+msgctxt "page20.2"
+msgid "“Nah, I didn't come here for a reason either. Want to head back to Shinto?”"
+msgstr "“Yok, benim de belli bir sebebim yoktu. Shinto'ya dönelim mi?”"
+
+#. ses: CTY0308_RIN_02b53  (Rin)
+#: 街編・3日目-08.ks:208
+msgctxt "page20.3"
+msgid "“Is that so... Ah! I almost forgot, I have some shopping to do.[waitvoice time=3820][chgfg storage=凛私服03g(中) time=300 textoff=0] Come with me for a bit, Emiya-kun.”"
+msgstr "“Öyle mi... Ah! Az kalsın unutuyordum, alışveriş yapmam gerek.[waitvoice time=3820][chgfg storage=凛私服03g(中) time=300 textoff=0] Biraz benimle gel, Emiya-kun.”"
+
+#: 街編・3日目-08.ks:211
+msgctxt "page21.0"
+msgid "Come with her, meaning carry her bags all the way from Shinto, huh?"
+msgstr "Benimle gel demek, Shinto'dan beri torbalarını taşı demek, ha?"
+
+#: 街編・3日目-08.ks:212
+msgctxt "page21.1"
+msgid "Just that much is easy."
+msgstr "O kadarı kolay."
+
+#. ses: CTY0308_SHI_02b54  (Shirou)
+#: 街編・3日目-08.ks:215
+msgctxt "page21.2"
+msgid "“Got it, [waitvoice time=1142][chgfg time=300 storage=凛私服01b(中) textoff=0]I'll follow you till the ends of the earth[line len=3]”"
+msgstr "“Anlaşıldı, [waitvoice time=1142][chgfg time=300 storage=凛私服01b(中) textoff=0]dünyanın öbür ucuna kadar peşinden gelirim[line len=3]”"
+

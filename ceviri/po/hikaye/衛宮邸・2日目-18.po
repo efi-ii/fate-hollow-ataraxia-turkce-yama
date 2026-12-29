@@ -1,0 +1,209 @@
+# Fate/hollow ataraxia - 衛宮邸・2日目-18.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・2日目-18.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMI0218_SHI_03686  (Shirou)
+#: 衛宮邸・2日目-18.ks:7
+msgctxt "page0.0"
+msgid "“Hey, Saber... oh, she's not here?”"
+msgstr "“Hey, Saber... aa, burada değil mi?”"
+
+#: 衛宮邸・2日目-18.ks:8
+msgctxt "page0.1"
+msgid "Strange... I followed her all the way here from the living room. She should be here."
+msgstr "Tuhaf... Oturma odasından buraya kadar peşinden geldim. Burada olması lazım."
+
+#. ses: EMI0218_SHI_03687  (Shirou)
+#: 衛宮邸・2日目-18.ks:12
+msgctxt "page1.0"
+msgid "“...Hm...?”"
+msgstr "“...Hm...?”"
+
+#: 衛宮邸・2日目-18.ks:14
+msgctxt "page1.1"
+msgid "As I hold my chin to think, I think I hear a voice coming from inside...?"
+msgstr "Çenemi tutup düşünürken içeriden bir ses duyar gibi oluyorum...?"
+
+#. ses: EMI0218_SAV_03688  (Saber)
+#: 衛宮邸・2日目-18.ks:20
+msgctxt "page2.0"
+msgid "“[line len=3]hehehe.”[rf]"
+msgstr "“[line len=3]hihihi.”[rf]"
+
+#: 衛宮邸・2日目-18.ks:21
+msgctxt "page2.1"
+msgid "Giggling can be heard from the other side of the screen door."
+msgstr "Sürgülü kapının öbür tarafından kıkırdama geliyor."
+
+#. ses: EMI0218_SHI_03689  (Shirou)
+#: 衛宮邸・2日目-18.ks:23
+msgctxt "page2.2"
+msgid "“Hey, so you are there. I'm coming in, Saber. Say something if you don't want me to.”"
+msgstr "“Hey, demek oradasın. Giriyorum, Saber. İstemiyorsan söyle.”"
+
+#: 衛宮邸・2日目-18.ks:35
+msgctxt "page3.0"
+msgid "Having warned her, I slide the door open. As I thought, she was there all along."
+msgstr "Uyardıktan sonra kapıyı kaydırıp açıyorum. Düşündüğüm gibi, baştan beri oradaymış."
+
+#: 衛宮邸・2日目-18.ks:36
+msgctxt "page3.1"
+msgid "She's standing up straight, yet wearing an expression several times more gentle than normal while holding the plushie I bought for her a while back."
+msgstr "Dimdik ayakta duruyor, ama bir süre önce ona aldığım peluşu kucağında tutarken yüzünde normalden kat kat daha yumuşak bir ifade var."
+
+#: 衛宮邸・2日目-18.ks:37
+msgctxt "page3.2"
+msgid "It seems like Saber didn't notice me entering. She's still smiling at the plushie."
+msgstr "Saber içeri girdiğimi fark etmemiş gibi. Hala peluşa gülümsüyor."
+
+#. ses: EMI0218_SHI_0368a  (Shirou)
+#: 衛宮邸・2日目-18.ks:41
+msgctxt "page4.0"
+msgid "“Saber.”"
+msgstr "“Saber.”"
+
+#: 衛宮邸・2日目-18.ks:87
+msgctxt "page6.0"
+msgid "Since it seemed like she hadn't noticed me,[movefg textoff=0 both=1 opacity=255 left=160 top=390 time=10 accel=0 storage=ぬいぐるみ(後)][chgfg time=100 pos=c storage=セイバー私服09b(遠) textoff=0] I called out to her the second time.[movefg textoff=0 both=1 opacity=255 left=290 top=420 time=10 accel=0 storage=ぬいぐるみ(後)][chgfg time=100 pos=rc storage=セイバー私服01e頬(遠) textoff=0] Then, an expression of pure shock appeared on her face,[movefg both=1 textoff=0 opacity=255 left=360 top=410 time=10 accel=0 storage=ぬいぐるみ(後)][chgfg time=100 pos=r storage=セイバー私服04c頬(遠) textoff=0] and she began to panic."
+msgstr "Beni fark etmemiş gibiydi,[movefg textoff=0 both=1 opacity=255 left=160 top=390 time=10 accel=0 storage=ぬいぐるみ(後)][chgfg time=100 pos=c storage=セイバー私服09b(遠) textoff=0] ben de ona ikinci kez seslendim.[movefg textoff=0 both=1 opacity=255 left=290 top=420 time=10 accel=0 storage=ぬいぐるみ(後)][chgfg time=100 pos=rc storage=セイバー私服01e頬(遠) textoff=0] O an yüzünde tam bir şok ifadesi belirdi,[movefg both=1 textoff=0 opacity=255 left=360 top=410 time=10 accel=0 storage=ぬいぐるみ(後)][chgfg time=100 pos=r storage=セイバー私服04c頬(遠) textoff=0] ve paniğe kapıldı."
+
+#: 衛宮邸・2日目-18.ks:113
+msgctxt "page7.0"
+msgid "For reasons unknown to me, Saber hurriedly searches around her.[se storage=se216.wav] She then stuffs the plushie into the futon beside her and, taking a deep breath, finally faces towards me."
+msgstr "Bilmediğim bir sebeple Saber aceleyle etrafına bakınıyor.[se storage=se216.wav] Sonra peluşu yanındaki futonun içine tıkıştırıp derin bir nefes alıyor ve nihayet bana dönüyor."
+
+#: 衛宮邸・2日目-18.ks:116
+msgctxt "page7.1"
+msgid "By now, she has returned to the regular Saber."
+msgstr "Artık her zamanki Saber'a geri döndü."
+
+#. ses: EMI0218_SAV_0368c  (Saber)
+#: 衛宮邸・2日目-18.ks:120
+msgctxt "page8.0"
+msgid "“[line len=3]Yes? Do you need something, Shirou?”"
+msgstr "“[line len=3]Evet? Bir şeye mi ihtiyacın var, Shirou?”"
+
+#. ses: EMI0218_SHI_0368d  (Shirou)
+#: 衛宮邸・2日目-18.ks:122
+msgctxt "page8.1"
+msgid "“Ahh... No, yeah... umm[line len=3]About that... What were you doing just now?”"
+msgstr "“Ahh... Yok, yani... şey[line len=3]O mesele... Az önce ne yapıyordun?”"
+
+#. ses: EMI0218_SAV_0368e  (Saber)
+#: 衛宮邸・2日目-18.ks:124
+msgctxt "page8.2"
+msgid "“Nothing, nothing in particular.”"
+msgstr "“Hiçbir şey, özel bir şey yok.”"
+
+#: 衛宮邸・2日目-18.ks:128
+msgctxt "page9.0"
+msgid "She answers right away."
+msgstr "Anında cevap veriyor."
+
+#: 衛宮邸・2日目-18.ks:130
+msgctxt "page9.1"
+msgid "No, it really didn't look like nothing, and on top of that, didn't she just hide the plushie?"
+msgstr "Hayır, hiç de öyle görünmüyordu; üstelik az önce peluşu saklamadı mı?"
+
+#. ses: EMI0218_SHI_0368f  (Shirou)
+#: 衛宮邸・2日目-18.ks:132
+msgctxt "page9.2"
+msgid "“But...”"
+msgstr "“Ama...”"
+
+#. ses: EMI0218_SAV_03690  (Saber)
+#: 衛宮邸・2日目-18.ks:138
+msgctxt "page10.0"
+msgid "“But what, Shirou.[waitvoice time=2276][wait canskip=false time=200][chgfg time=200 storage=セイバー私服02b(中) textoff=0] Are you saying you saw something?”"
+msgstr "“Ama ne, Shirou.[waitvoice time=2276][wait canskip=false time=200][chgfg time=200 storage=セイバー私服02b(中) textoff=0] Bir şey gördüğünü mü söylüyorsun?”"
+
+#: 衛宮邸・2日目-18.ks:139
+msgctxt "page10.1"
+msgid "Her restless eyes are asking, \"You didn't see anything strange just now, did you?\""
+msgstr "Kaçamak bakışları “Az önce tuhaf bir şey görmedin, değil mi?” diye soruyor."
+
+#. ses: EMI0218_SHI_03691  (Shirou)
+#: 衛宮邸・2日目-18.ks:144
+msgctxt "page11.0"
+msgid "...Alright then."
+msgstr "...Peki o zaman."
+
+#: 衛宮邸・2日目-18.ks:145
+msgctxt "page11.1"
+msgid "If that's the case, I'm going to tease her. Just a little bit."
+msgstr "Madem öyle, onunla dalga geçeceğim. Sadece birazcık."
+
+#. ses: EMI0218_SHI_03692  (Shirou)
+#: 衛宮邸・2日目-18.ks:149
+msgctxt "page12.0"
+msgid "“Nope, didn't see anything. [waitvoice time=2467]Like Saber smiling at the plushie,[waitvoice time=6143][chgfg time=200 storage=セイバー私服12g(中) textoff=0] making it dance around, [waitvoice time=8410]talking to it as if it was a little kid, or anything like that.”"
+msgstr "“Yok, hiçbir şey görmedim. [waitvoice time=2467]Mesela Saber'ın peluşa gülümsediğini,[waitvoice time=6143][chgfg time=200 storage=セイバー私服12g(中) textoff=0] onu dans ettirdiğini, [waitvoice time=8410]küçük bir çocukmuş gibi onunla konuştuğunu falan.”"
+
+#. ses: EMI0218_SAV_03693  (Saber)
+#: 衛宮邸・2日目-18.ks:153
+msgctxt "page12.1"
+msgid "“[line len=3]Wha...”"
+msgstr "“[line len=3]Ne...”"
+
+#. ses: EMI0218_SHI_03694  (Shirou)
+#: 衛宮邸・2日目-18.ks:157
+msgctxt "page13.0"
+msgid "“Yeah, it's okay. I won't tell everyone about Saber sleeping with the plushie either.”"
+msgstr "“Evet, sorun yok. Saber'ın peluşla uyuduğunu da kimseye söylemeyeceğim.”"
+
+#: 衛宮邸・2日目-18.ks:159
+msgctxt "page13.1"
+msgid "Of course, I've never seen her doing that. But it seems like it hit the mark."
+msgstr "Tabii ki bunu yaparken hiç görmedim. Ama tam hedefi vurmuş gibiyim."
+
+#: 衛宮邸・2日目-18.ks:161
+msgctxt "page13.2"
+msgid "Did I push it too much? I'll go on just a bit further."
+msgstr "Fazla mı ileri gittim? Biraz daha devam edeyim."
+
+#. ses: EMI0218_SHI_03695  (Shirou)
+#: 衛宮邸・2日目-18.ks:165
+msgctxt "page14.0"
+msgid "“Oh, no, there's nothing strange about talking to dolls or plushies. It's proof of one's kind nature. It shows you're in touch with your inner child, too."
+msgstr "“Ha, yok, bebeklerle ya da peluşlarla konuşmakta hiçbir tuhaflık yok. İyi kalpli olduğunun kanıtı. İçindeki çocukla bağını koruduğunu gösterir."
+
+#. ses: EMI0218_SHI_03696  (Shirou)
+#: 衛宮邸・2日目-18.ks:169
+msgctxt "page14.1"
+msgid "A grown adult collecting dolls and taking care of them like they're alive could even be considered a high class hobby[waitvoice time=6804][seloop time=1000 storage=se264.wav]... [waitvoice time=7799]W-What...?”"
+msgstr "Yetişkin birinin bebek biriktirip onlara canlıymış gibi bakması üst düzey bir hobi bile sayılabilir[waitvoice time=6804][seloop time=1000 storage=se264.wav]... [waitvoice time=7799]N-Ne oluyor...?”"
+
+#: 衛宮邸・2日目-18.ks:173
+msgctxt "page14.2"
+msgid "[line len=3]For some unknown reason, wind started to blow from within the room."
+msgstr "[line len=3]Bilinmeyen bir sebeple odanın içinden rüzgar esmeye başladı."
+
+#. ses: EMI0218_SAV_03697  (Saber)
+#: 衛宮邸・2日目-18.ks:179
+msgctxt "page15.0"
+msgid "“Is that so, Shirou?”"
+msgstr "“Öyle mi, Shirou?”"
+
+#: 衛宮邸・2日目-18.ks:180
+msgctxt "page15.1"
+msgid "There's a faint smile on Saber's face."
+msgstr "Saber'ın yüzünde hafif bir gülümseme var."
+
+#: 衛宮邸・2日目-18.ks:181
+msgctxt "page15.2"
+msgid "The wind seems to be coming from the direction where Saber is standing."
+msgstr "Rüzgar, Saber'ın durduğu yönden geliyor gibi."
+
+#. ses: EMI0218_SHI_03698  (Shirou)
+#: 衛宮邸・2日目-18.ks:183
+msgctxt "page15.3"
+msgid "“...S-Saber?”"
+msgstr "“...S-Saber?”"
+

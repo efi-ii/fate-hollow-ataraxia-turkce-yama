@@ -1,0 +1,150 @@
+# Fate/hollow ataraxia - 衛宮邸・1日目-21.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・1日目-21.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMI0121_SHI_034af  (Shirou)
+#: 衛宮邸・1日目-21.ks:7
+msgctxt "page0.0"
+msgid "“Hey, Tohsaka. I have something to ask you.”"
+msgstr "“Hey, Tohsaka. Sana soracağım bir şey var.”"
+
+#. ses: EMI0121_RIN_034b0  (Rin)
+#: 衛宮邸・1日目-21.ks:10
+msgctxt "page0.1"
+msgid "Though there's some kind of response, I can't really make out what it is."
+msgstr "Bir tür cevap geliyor ama ne dediği pek anlaşılmıyor."
+
+#. ses: EMI0121_SHI_034b1  (Shirou)
+#: 衛宮邸・1日目-21.ks:14
+msgctxt "page1.0"
+msgid "“Sorry, what was that?”"
+msgstr "“Pardon, ne dedin?”"
+
+#. ses: EMI0121_RIN_034b2  (Rin)
+#: 衛宮邸・1日目-21.ks:16
+msgctxt "page1.1"
+msgid "“Ah, geez! What is it? The door isn't locked.”"
+msgstr "“Ah, off! Ne var? Kapı kilitli değil.”"
+
+#: 衛宮邸・1日目-21.ks:17
+msgctxt "page1.2"
+msgid "As I raise my voice, an annoyed response comes from inside the room."
+msgstr "Sesimi yükseltince odanın içinden sinirli bir cevap geliyor."
+
+#: 衛宮邸・1日目-21.ks:21
+msgctxt "page2.0"
+msgid "For some reason, Tohsaka seems to be in a bad mood."
+msgstr "Nedense Tohsaka'nın keyfi yerinde değil gibi."
+
+#: 衛宮邸・1日目-21.ks:22
+msgctxt "page2.1"
+msgid "Is it really safe to open the door?"
+msgstr "Kapıyı açmak gerçekten güvenli mi?"
+
+#: 衛宮邸・1日目-21.ks:23
+msgctxt "page2.2"
+msgid "But, if I slip away after calling out to her, I don't want to think about what would happen to me afterwards."
+msgstr "Ama seslendikten sonra sıvışırsam başıma neler geleceğini düşünmek bile istemiyorum."
+
+#. ses: EMI0121_SHI_034b3  (Shirou)
+#: 衛宮邸・1日目-21.ks:31
+msgctxt "page3.0"
+msgid "“[shock vmax=10 time=300 count=-3]Wow. What a mess.”"
+msgstr "“[shock vmax=10 time=300 count=-3]Vay. Ne dağınıklık ama.”"
+
+#: 衛宮邸・1日目-21.ks:33
+msgctxt "page3.1"
+msgid "Without exaggeration, Tohsaka's room is so messy that there isn't anywhere to stand."
+msgstr "Abartısız, Tohsaka'nın odası o kadar dağınık ki adım atacak yer yok."
+
+#: 衛宮邸・1日目-21.ks:34
+msgctxt "page3.2"
+msgid "Considering the number of days she's been back, this is truly astonishing."
+msgstr "Döneli kaç gün olduğu düşünülünce bu gerçekten hayret verici."
+
+#. ses: EMI0121_RIN_034b4  (Rin)
+#: 衛宮邸・1日目-21.ks:40
+msgctxt "page4.0"
+msgid "“What, did you come here to lecture me about it?”"
+msgstr "“Ne, buraya bunun için nutuk çekmeye mi geldin?”"
+
+#: 衛宮邸・1日目-21.ks:41
+msgctxt "page4.1"
+msgid "Under Tohsaka's glare, I can tell that she's really in a foul mood."
+msgstr "Tohsaka'nın dik bakışları altında keyfinin gerçekten berbat olduğunu anlıyorum."
+
+#. ses: EMI0121_SHI_034b5  (Shirou)
+#: 衛宮邸・1日目-21.ks:43
+msgctxt "page4.2"
+msgid "“No, that's not it.”"
+msgstr "“Yok, o değil.”"
+
+#. ses: EMI0121_RIN_034b6  (Rin)
+#: 衛宮邸・1日目-21.ks:49
+msgctxt "page5.0"
+msgid "“Well, then what is it? As you can see, I'm busy tidying up.”"
+msgstr "“Peki ne o zaman? Gördüğün gibi ortalığı toplamakla meşgulüm.”"
+
+#. ses: EMI0121_SHI_034b7  (Shirou)
+#: 衛宮邸・1日目-21.ks:58
+msgctxt "page6.0"
+msgid "“...Tidying up?”"
+msgstr "“...Toplamak mı?”"
+
+#. ses: EMI0121_RIN_034b8  (Rin)
+#: 衛宮邸・1日目-21.ks:66
+msgctxt "page7.0"
+msgid "“[line len=3]Well, what could you possibly be trying to say, Emiya-kun?”"
+msgstr "“[line len=3]Peki, sen acaba ne demeye çalışıyor olabilirsin, Emiya-kun?”"
+
+#: 衛宮邸・1日目-21.ks:67
+msgctxt "page7.1"
+msgid "Oops, I just blurted out what was on my mind."
+msgstr "Eyvah, aklımdan geçeni ağzımdan kaçırıverdim."
+
+#: 衛宮邸・1日目-21.ks:68
+msgctxt "page7.2"
+msgid "Right before me stands a red devil, smiling sweetly, wearing the mask of Tohsaka Rin, the honor student."
+msgstr "Tam karşımda, onur öğrencisi Tohsaka Rin maskesini takmış, tatlı tatlı gülümseyen bir kızıl şeytan duruyor."
+
+#. ses: EMI0121_SHI_034b9  (Shirou)
+#: 衛宮邸・1日目-21.ks:72
+msgctxt "page8.0"
+msgid "“No, it's nothing. [waitvoice time=2073][chgfg time=300 storage=凛私服05b(中) textoff=0]It was just a small matter anyway.”"
+msgstr "“Yok, bir şey değil. [waitvoice time=2073][chgfg time=300 storage=凛私服05b(中) textoff=0]Zaten ufak bir meseleydi.”"
+
+#. ses: EMI0121_RIN_034ba  (Rin)
+#: 衛宮邸・1日目-21.ks:76
+msgctxt "page8.1"
+msgid "“Oh. In that case, could you leave it for later?”"
+msgstr "“Ha. O halde sonraya bırakabilir misin?”"
+
+#. ses: EMI0121_SHI_034bb  (Shirou)
+#: 衛宮邸・1日目-21.ks:78
+msgctxt "page8.2"
+msgid "“Yeah. Sorry for disturbing you then.”"
+msgstr "“Tabii. Rahatsız ettiğim için kusura bakma.”"
+
+#: 衛宮邸・1日目-21.ks:81
+msgctxt "page8.3"
+msgid "I back away, making sure not to lose eye contact, and close the door."
+msgstr "Gözlerimi ondan ayırmamaya özen göstererek geri geri çekilip kapıyı kapatıyorum."
+
+#. ses: EMI0121_SHI_034bc  (Shirou)
+#: 衛宮邸・1日目-21.ks:85
+msgctxt "page9.0"
+msgid "“But, ah...”"
+msgstr "“Ama, ah...”"
+
+#: 衛宮邸・1日目-21.ks:86
+msgctxt "page9.1"
+msgid "The ability to make that much of a mess while trying to tidy up, and still manage it in the end, is really a talent."
+msgstr "Toplamaya çalışırken bu kadar dağınıklık yaratabilmek ve sonunda yine de üstesinden gelmek gerçekten bir yetenek."
+

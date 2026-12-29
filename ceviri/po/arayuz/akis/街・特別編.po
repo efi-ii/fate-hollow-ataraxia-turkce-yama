@@ -1,0 +1,191 @@
+# Fate/hollow ataraxia - 街・特別編.fcf
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街・特別編.fcf\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. secim basligi
+msgctxt "0.baslik"
+msgid "Go out with...?"
+msgstr "Kiminle çıkmalı...?"
+
+#. secenek
+msgctxt "0.0"
+msgid "With Saber"
+msgstr "Saber ile"
+
+#. secenek
+msgctxt "0.1"
+msgid "With Sakura"
+msgstr "Sakura ile"
+
+#. secenek
+msgctxt "0.2"
+msgid "With Tohsaka"
+msgstr "Tohsaka ile"
+
+#. secenek
+msgctxt "0.3"
+msgid "With Illya"
+msgstr "Illya ile"
+
+#. secenek
+msgctxt "0.4"
+msgid "Go back"
+msgstr "Geri dön"
+
+#. secim basligi
+msgctxt "1.baslik"
+msgid "What kind of a date?"
+msgstr "Nasıl bir randevu?"
+
+#. secenek
+msgctxt "1.0"
+msgid "To the school"
+msgstr "Okula"
+
+#. secenek
+msgctxt "1.1"
+msgid "To the pool"
+msgstr "Havuza"
+
+#. secenek
+msgctxt "1.2"
+msgid "Some other place"
+msgstr "Başka bir yere"
+
+#. sahne adi
+msgctxt "2.baslik"
+msgid "Sisters’ summer (lemon)"
+msgstr "Kız kardeşlerin yazı (limon)"
+
+#. secim basligi
+msgctxt "3.baslik"
+msgid "What kind of a date?"
+msgstr "Nasıl bir randevu?"
+
+#. secenek
+msgctxt "3.0"
+msgid "To the pool"
+msgstr "Havuza"
+
+#. secenek
+msgctxt "3.1"
+msgid "Go shopping"
+msgstr "Alışverişe git"
+
+#. secenek
+msgctxt "3.2"
+msgid "Some other place"
+msgstr "Başka bir yere"
+
+#. sahne adi
+msgctxt "4.baslik"
+msgid "A siblings’ game"
+msgstr "Kardeşlerin oyunu"
+
+#. sahne adi
+msgctxt "5.baslik"
+msgid "Quartet"
+msgstr "Dörtlü"
+
+#. sahne adi
+msgctxt "6.baslik"
+msgid "13th trial"
+msgstr "13. sınav"
+
+#. sahne adi
+msgctxt "7.baslik"
+msgid "Waterfront king"
+msgstr "Kıyı kralı"
+
+#. sahne adi
+msgctxt "8.baslik"
+msgid "Wish."
+msgstr "Dilek."
+
+#. sahne adi
+msgctxt "9.baslik"
+msgid "None (date branches)"
+msgstr "Yok (randevu dalları)"
+
+#. sahne adi
+msgctxt "10.baslik"
+msgid "Final day"
+msgstr "Son gün"
+
+#. sahne adi
+msgctxt "13.baslik"
+msgid "Medical medicine"
+msgstr "Tıbbi ilaç"
+
+#. sahne adi
+msgctxt "14.baslik"
+msgid "Sisters’ summer (apple)"
+msgstr "Kız kardeşlerin yazı (elma)"
+
+#. secim basligi
+msgctxt "16.baslik"
+msgid "What kind of a date?"
+msgstr "Nasıl bir randevu?"
+
+#. secenek
+msgctxt "16.0"
+msgid "Go to Shinto"
+msgstr "Shinto’ya git"
+
+#. secenek
+msgctxt "16.1"
+msgid "To the pool"
+msgstr "Havuza"
+
+#. secenek
+msgctxt "16.2"
+msgid "Some other place"
+msgstr "Başka bir yere"
+
+#. secim basligi
+msgctxt "17.baslik"
+msgid "What kind of a date?"
+msgstr "Nasıl bir randevu?"
+
+#. secenek
+msgctxt "17.0"
+msgid "Suddenly, the phone rings!"
+msgstr "Birden telefon çalıyor!"
+
+#. secenek
+msgctxt "17.1"
+msgid "...Speaking of that..."
+msgstr "...Ondan bahsetmişken..."
+
+#. secenek
+msgctxt "17.2"
+msgid "Some other place"
+msgstr "Başka bir yere"
+
+#. secim basligi
+msgctxt "23.baslik"
+msgid "Choice. Go out,"
+msgstr "Seçim. Dışarı çık,"
+
+#. secenek
+msgctxt "23.0"
+msgid "With someone"
+msgstr "Biriyle"
+
+#. secenek
+msgctxt "23.1"
+msgid "Alone"
+msgstr "Yalnız"
+
+#. sahne adi
+msgctxt "24.baslik"
+msgid "Conditional branch"
+msgstr "Koşullu dal"
+

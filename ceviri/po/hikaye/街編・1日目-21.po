@@ -1,0 +1,501 @@
+# Fate/hollow ataraxia - 街編・1日目-21.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・1日目-21.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: CTY0121_SHI_02569  (Shirou)
+#: 街編・1日目-21.ks:6
+msgctxt "page0.0"
+msgid "“Hm, I guess that should be all.”"
+msgstr "“Hmm, sanırım hepsi bu kadar.”"
+
+#: 街編・1日目-21.ks:7
+msgctxt "page0.1"
+msgid "Once again, I check the note that had been given to me against the bags that I'm holding."
+msgstr "Elime tutuşturulan notu taşıdığım torbalarla bir kez daha karşılaştırıyorum."
+
+#: 街編・1日目-21.ks:8
+msgctxt "page0.2"
+msgid "Since I have to go to Shinto for work on occasion, Sakura and Rider tasked me with some shopping along the way."
+msgstr "Ara sıra iş için Shinto'ya gitmem gerektiğinden, Sakura ile Rider yol üstünde birkaç alışverişi bana havale etti."
+
+#: 街編・1日目-21.ks:9
+msgctxt "page0.3"
+msgid "There is a bottle of spices with a purpose completely unknown to me and a hardcover book inside the bag."
+msgstr "Torbanın içinde ne işe yaradığını hiç bilmediğim bir baharat şişesiyle ciltli bir kitap var."
+
+#. ses: CTY0121_SHI_0256a  (Shirou)
+#: 街編・1日目-21.ks:13
+msgctxt "page1.0"
+msgid "“...Half of this looks more like Tohsaka's ingredients than Sakura's.”"
+msgstr "“...Bunların yarısı Sakura'nın değil de Tohsaka'nın malzemelerine benziyor.”"
+
+#: 街編・1日目-21.ks:16
+msgctxt "page1.1"
+msgid "Sure enough, it's all stuff that doesn't look particularly suitable for cooking (not sure if it's even edible to begin with) and bottles with nothing but kanji on them."
+msgstr "Gerçekten de hepsi yemek yapmaya pek uygun görünmeyen şeyler (zaten yenip yenmediğinden bile emin değilim) ve üzerlerinde kanjiden başka bir şey olmayan şişeler."
+
+#: 街編・1日目-21.ks:25
+msgctxt "page1.2"
+msgid "Well, Sakura has been learning from Tohsaka a lot lately, and this might be some kind of Chinese food cook-off."
+msgstr "Neyse, Sakura son zamanlarda Tohsaka'dan çok şey öğreniyor, bu da bir tür Çin yemeği kapışması olabilir."
+
+#: 街編・1日目-21.ks:26
+msgctxt "page1.3"
+msgid "If that's the case, my Japanese food advantage could be in danger. I might have to try asking Sella and friends for some German cuisine tips[line len=3]"
+msgstr "Öyleyse Japon mutfağındaki üstünlüğüm tehlikede olabilir. Sella ve arkadaşlarından Alman mutfağı için birkaç püf noktası istesem iyi olacak[line len=3]"
+
+#: 街編・1日目-21.ks:32
+msgctxt "page2.0"
+msgid "Still walking with thoughts like these, I suddenly get a feeling that I just saw somebody familiar."
+msgstr "Aklımda bu tür düşüncelerle yürürken birden az önce tanıdık birini gördüğüm hissine kapılıyorum."
+
+#: 街編・1日目-21.ks:40
+msgctxt "page2.1"
+msgid "Turning around, I discover a woman walking out of a foreign clothing store."
+msgstr "Arkamı dönünce yabancı giysiler satan bir dükkandan çıkan bir kadın görüyorum."
+
+#: 街編・1日目-21.ks:41
+msgctxt "page2.2"
+msgid "Loaded with heavy bags, she is not entirely steady on her feet."
+msgstr "Ağır torbalarla yüklü, adımları pek de sağlam değil."
+
+#: 街編・1日目-21.ks:42
+msgctxt "page2.3"
+msgid "[line len=3]Now, I've definitely met her somewhere before, but who is she?"
+msgstr "[line len=3]Onunla kesinlikle bir yerde tanıştım ama kimdi bu?"
+
+#. ses: CTY0121_CAS_0256b  (Caster)
+#: 街編・1日目-21.ks:48
+msgctxt "page3.0"
+msgid "“Oh my, it's Saber's boy.”"
+msgstr "“Aa, Saber'ın yanındaki çocuk.”"
+
+#. ses: CTY0121_SHI_0256c  (Shirou)
+#: 街編・1日目-21.ks:67
+msgctxt "page4.0"
+msgid "“...Huh?[waitvoice time=1300][shock vmax=10 time=300 count=-3] Caster!?”"
+msgstr "“...Ha?[waitvoice time=1300][shock vmax=10 time=300 count=-3] Caster mı!?”"
+
+#. ses: CTY0121_CAS_0256d  (Caster)
+#: 街編・1日目-21.ks:69
+msgctxt "page4.1"
+msgid "“? What's with that face?”"
+msgstr "“? O surat da ne öyle?”"
+
+#. ses: CTY0121_SHI_0256e  (Shirou)
+#: 街編・1日目-21.ks:71
+msgctxt "page4.2"
+msgid "“Oh, I mean...”"
+msgstr "“Ah, yani...”"
+
+#: 街編・1日目-21.ks:72
+msgctxt "page4.3"
+msgid "Caster is supposed to be, you know, someone with a hood and robe, with nothing but mouth and hands in plain sight. No, trivial details aside,"
+msgstr "Caster'ın, bilirsin, sadece ağzı ve elleri görünen, kapüşonlu ve cüppeli biri olması lazım. Yok, ufak ayrıntılar bir yana,"
+
+#. ses: CTY0121_SHI_0256f  (Shirou)
+#: 街編・1日目-21.ks:76
+msgctxt "page5.0"
+msgid "“...What a surprise. It turns out you're quite a beauty.”"
+msgstr "“...Ne sürpriz. Meğer bayağı güzelmişsin.”"
+
+#. ses: CTY0121_CAS_02570  (Caster)
+#: 街編・1日目-21.ks:79
+msgctxt "page5.1"
+msgid "“[line len=3]W-What's that all of a sudden?”"
+msgstr "“[line len=3]B-Bu da nereden çıktı birdenbire?”"
+
+#. ses: CTY0121_SHI_02571  (Shirou)
+#: 街編・1日目-21.ks:81
+msgctxt "page5.2"
+msgid "“Well, not that it really matters.”"
+msgstr "“Gerçi pek de önemli değil.”"
+
+#. ses: CTY0121_CAS_02572  (Caster)
+#: 街編・1日目-21.ks:87
+msgctxt "page5.3"
+msgid "...Oops. I really gotta fix this habit of thinking out loud."
+msgstr "...Eyvah. Şu sesli düşünme alışkanlığımı gerçekten düzeltmem gerek."
+
+#. ses: CTY0121_SHI_02573  (Shirou)
+#: 街編・1日目-21.ks:91
+msgctxt "page6.0"
+msgid "“At any rate, that's some load you have there. Do you really intend to carry it all the way back by yourself?”"
+msgstr "“Her neyse, taşıdığın da bayağı yük. Gerçekten hepsini tek başına eve kadar götürmeyi mi düşünüyorsun?”"
+
+#. ses: CTY0121_CAS_02574  (Caster)
+#: 街編・1日目-21.ks:94
+msgctxt "page6.1"
+msgid "“And what if I do?”"
+msgstr "“Götürürsem ne olacak?”"
+
+#. ses: CTY0121_SHI_02575  (Shirou)
+#: 街編・1日目-21.ks:96
+msgctxt "page6.2"
+msgid "“Oh, I was just thinking it would be quite a challenge.”"
+msgstr "“Yok, sadece epey zorlanırsın diye düşündüm.”"
+
+#: 街編・1日目-21.ks:100
+msgctxt "page7.0"
+msgid "In fact, a lot of those look pretty unwieldy."
+msgstr "Nitekim çoğu pek hantal görünüyor."
+
+#: 街編・1日目-21.ks:101
+msgctxt "page7.1"
+msgid "Nah, Caster's a Servant, they must be light as a feather to her... I guess?"
+msgstr "Yok canım, Caster bir Hizmetkar, bunlar ona tüy gibi hafif gelir... değil mi?"
+
+#: 街編・1日目-21.ks:102
+msgctxt "page7.2"
+msgid "Well, she did lose to Tohsaka in close combat. Actually, other than magic, I wonder if she isn't just a regular girl?"
+msgstr "Gerçi yakın dövüşte Tohsaka'ya yenilmişti. Aslında büyü dışında, sıradan bir kızdan farkı yok mu acaba?"
+
+#. ses: CTY0121_CAS_02576  (Caster)
+#: 街編・1日目-21.ks:108
+msgctxt "page8.0"
+msgid "“...Hmph. And if I said that it is, you wouldn't be kind enough to help me, would you?”"
+msgstr "“...Hıh. Öyle desem bile bana yardım edecek kadar nazik olmazsın, değil mi?”"
+
+#. ses: CTY0121_SHI_02577  (Shirou)
+#: 街編・1日目-21.ks:110
+msgctxt "page8.1"
+msgid "“Why not? I was about to go home anyway.”"
+msgstr "“Neden olmayayım? Zaten eve dönmek üzereydim.”"
+
+#: 街編・1日目-21.ks:111
+msgctxt "page8.2"
+msgid "I hold out a hand to take some of the bags, but Caster keeps eyeing me with suspicion."
+msgstr "Torbalardan birkaçını almak için elimi uzatıyorum ama Caster bana şüpheyle bakmayı sürdürüyor."
+
+#. ses: CTY0121_SHI_02578  (Shirou)
+#: 街編・1日目-21.ks:115
+msgctxt "page9.0"
+msgid "“Hm? I bet it is pretty difficult to carry all those yourself, after all.”"
+msgstr "“Hmm? Sonuçta hepsini kendin taşımak epey zor olmalı.”"
+
+#. ses: CTY0121_CAS_02579  (Caster)
+#: 街編・1日目-21.ks:118
+msgctxt "page9.1"
+msgid "“[line len=3]Well, yes. Alright, if you will.”"
+msgstr "“[line len=3]Şey, evet. Peki, madem istiyorsun.”"
+
+#: 街編・1日目-21.ks:120
+msgctxt "page9.2"
+msgid "She passes me one of a paper bags with cord handles."
+msgstr "Bana kordon saplı kağıt torbalardan birini veriyor."
+
+#: 街編・1日目-21.ks:124
+msgctxt "page9.3"
+msgid "This is a lot heavier than I expected. The handle is digging deeply into my palm."
+msgstr "Bu beklediğimden çok daha ağır. Sapı avucuma fena halde batıyor."
+
+#. ses: CTY0121_SHI_0257a  (Shirou)
+#: 街編・1日目-21.ks:128
+msgctxt "page10.0"
+msgid "“Whoa. This is surprisingly heavy.”"
+msgstr "“Vay. Bu şaşırtıcı derecede ağır.”"
+
+#. ses: CTY0121_CAS_0257b  (Caster)
+#: 街編・1日目-21.ks:131
+msgctxt "page10.1"
+msgid "“Nevermind the trivial. Aren't you a man, boy?”"
+msgstr "“Ufak şeylere takılma. Erkek değil misin, çocuk?”"
+
+#. ses: CTY0121_SHI_0257c  (Shirou)
+#: 街編・1日目-21.ks:133
+msgctxt "page10.2"
+msgid "“Ugh...”"
+msgstr "“Ih...”"
+
+#: 街編・1日目-21.ks:134
+msgctxt "page10.3"
+msgid "I can't argue with that."
+msgstr "Buna diyecek lafım yok."
+
+#: 街編・1日目-21.ks:135
+msgctxt "page10.4"
+msgid "...Come to think of it, it's unusual for Caster to be this familiar."
+msgstr "...Aklıma gelmişken, Caster'ın bu kadar samimi olması alışılmadık."
+
+#. ses: CTY0121_SHI_0257d  (Shirou)
+#: 街編・1日目-21.ks:139
+msgctxt "page11.0"
+msgid "“Anyhow, you really should have asked somebody to come along if you were planning on buying this much."
+msgstr "“Neyse, bu kadar çok şey almayı düşünüyorduysan birini de yanında getirmeliydin aslında."
+
+#. ses: CTY0121_SHI_0257e  (Shirou)
+#: 街編・1日目-21.ks:141
+msgctxt "page11.1"
+msgid "Like Issei, or maybe Kuzuki-sensei.”"
+msgstr "Mesela Issei'yi ya da Kuzuki-sensei'yi.”"
+
+#. ses: CTY0121_CAS_0257f  (Caster)
+#: 街編・1日目-21.ks:144
+msgctxt "page11.2"
+msgid "“Today was hobby shopping."
+msgstr "“Bugünkü hobi alışverişiydi."
+
+#. ses: CTY0121_CAS_02580  (Caster)
+#: 街編・1日目-21.ks:146
+msgctxt "page11.3"
+msgid "I wouldn't want to bother Souichirou-sama with it, and I doubt Issei would help.”"
+msgstr "Souichirou-sama'yı bununla rahatsız etmek istemem, Issei'nin de yardım edeceğini sanmam.”"
+
+#. ses: CTY0121_SHI_02581  (Shirou)
+#: 街編・1日目-21.ks:148
+msgctxt "page11.4"
+msgid "“Hm.”"
+msgstr "“Hmm.”"
+
+#: 街編・1日目-21.ks:153
+msgctxt "page12.0"
+msgid "Sounds like Issei-Caster relations are as delicate as ever."
+msgstr "Görünüşe göre Issei-Caster ilişkileri her zamanki gibi hassas."
+
+#: 街編・1日目-21.ks:154
+msgctxt "page12.1"
+msgid "That is, they wouldn't start a fight, but they do regard each other in a fairly reserved manner."
+msgstr "Yani kavga etmezler ama birbirlerine oldukça mesafeli davranırlar."
+
+#: 街編・1日目-21.ks:155
+msgctxt "page12.2"
+msgid "...It's definitely a problem."
+msgstr "...Bu kesinlikle bir sorun."
+
+#: 街編・1日目-21.ks:156
+msgctxt "page12.3"
+msgid "Even though, unlike at our place, they may not meet one-on-one very often, with all the monks living at Ryuudou Temple and all."
+msgstr "Gerçi bizim evdekinin aksine pek sık baş başa kalmıyor olabilirler; Ryuudou Tapınağı'nda bir sürü keşiş yaşadığı için falan."
+
+#. ses: CTY0121_SHI_02582  (Shirou)
+#: 街編・1日目-21.ks:160
+msgctxt "page13.0"
+msgid "“...Alright, I guess it's none of my business, after all."
+msgstr "“...Peki, sanırım sonuçta beni ilgilendirmez."
+
+#. ses: CTY0121_SHI_02583  (Shirou)
+#: 街編・1日目-21.ks:162
+msgctxt "page13.1"
+msgid "That aside, you said you have a hobby?”"
+msgstr "Onu bir yana bırakırsak, bir hobin olduğunu mu söyledin?”"
+
+#. ses: CTY0121_CAS_02584  (Caster)
+#: 街編・1日目-21.ks:165
+msgctxt "page13.2"
+msgid "“W-What of it? A Servant without entertainment would have to be somebody like Berserker, probably.”"
+msgstr "“N-Ne varmış bunda? Eğlencesi olmayan bir Hizmetkar ancak Berserker gibi biri olurdu herhalde.”"
+
+#. ses: CTY0121_SHI_02585  (Shirou)
+#: 街編・1日目-21.ks:167
+msgctxt "page13.3"
+msgid "“So that's how it is...”"
+msgstr "“Demek öyle...”"
+
+#: 街編・1日目-21.ks:172
+msgctxt "page14.0"
+msgid "Now that I look at it, Saber does have a preoccupation with consuming food, while Rider seems to have taken a liking to reading books."
+msgstr "Şimdi düşününce, Saber'ın yemek yemeye kafayı taktığı doğru, Rider da kitap okumaktan hoşlanmaya başlamış gibi."
+
+#: 街編・1日目-21.ks:173
+msgctxt "page14.1"
+msgid "The other guys must have something they enjoy as well. And had Berserker been summoned into a different class, even he would probably have some kind of hobby."
+msgstr "Ötekilerin de keyif aldığı bir şeyler olmalı. Berserker başka bir sınıfa çağrılmış olsaydı onun bile bir hobisi olurdu herhalde."
+
+#. ses: CTY0121_SHI_02586  (Shirou)
+#: 街編・1日目-21.ks:177
+msgctxt "page15.0"
+msgid "“So what's in this, anyway?”"
+msgstr "“Peki bunun içinde ne var?”"
+
+#. ses: CTY0121_CAS_02587  (Caster)
+#: 街編・1日目-21.ks:180
+msgctxt "page15.1"
+msgid "“Tools for making a ship in a bottle, actually.”"
+msgstr "“Şişe içinde gemi yapma aletleri, aslında.”"
+
+#. ses: CTY0121_SHI_02588  (Shirou)
+#: 街編・1日目-21.ks:182
+msgctxt "page15.2"
+msgid "“Hm.”"
+msgstr "“Hmm.”"
+
+#: 街編・1日目-21.ks:183
+msgctxt "page15.3"
+msgid "Ship in a bottle, ship in a bottle..."
+msgstr "Şişe içinde gemi, şişe içinde gemi..."
+
+#: 街編・1日目-21.ks:184
+msgctxt "page15.4"
+msgid "Now where have I seen one recently[line len=3]"
+msgstr "Bunlardan birini yakın zamanda nerede gördüm ben[line len=3]"
+
+#. ses: CTY0121_SHI_02589  (Shirou)
+#: 街編・1日目-21.ks:188
+msgctxt "page16.0"
+msgid "“Wait a second, that decoration at Issei's place, were you the one who made it?! I did think that it was a strange choice of decor for a temple's entrance.”"
+msgstr "“Bir dakika, Issei'lerin oradaki süsü sen mi yaptın?! Bir tapınağın girişi için garip bir dekor seçimi olduğunu düşünmüştüm zaten.”"
+
+#. ses: CTY0121_CAS_0258a  (Caster)
+#: 街編・1日目-21.ks:191
+msgctxt "page16.1"
+msgid "“H-How rude! The head monk wanted to put it there, so[line len=3]”"
+msgstr "“N-Ne kabalık! Başrahip onu oraya koymak istedi, o yüzden[line len=3]”"
+
+#. ses: CTY0121_SHI_0258b  (Shirou)
+#: 街編・1日目-21.ks:193
+msgctxt "page16.2"
+msgid "“[line len=3]You mean Issei's father?”"
+msgstr "“[line len=3]Issei'nin babasını mı diyorsun?”"
+
+#. ses: CTY0121_CAS_0258c  (Caster)
+#: 街編・1日目-21.ks:196
+msgctxt "page16.3"
+msgid "“Who else would it be?”"
+msgstr "“Başka kim olacak?”"
+
+#: 街編・1日目-21.ks:200
+msgctxt "page17.0"
+msgid "...I see. A stout man, his father's looks are nowhere near Issei's, almost to the point of a mystery."
+msgstr "...Anladım. Issei'nin babası tıknaz bir adam; dış görünüşü Issei'ninkine hiç benzemiyor, neredeyse bir muamma sayılacak kadar."
+
+#: 街編・1日目-21.ks:201
+msgctxt "page17.1"
+msgid "If it was him, I wouldn't be surprised if a suspicious-looking Caster-made bottle-ship ended up as decoration, be it a temple or anywhere else... Oh, that's right."
+msgstr "O olunca, Caster yapımı şüpheli görünen bir şişe içi geminin, tapınakta olsun başka yerde olsun, dekor niyetine konmasına şaşırmam... Ha, doğru ya."
+
+#. ses: CTY0121_SHI_0258d  (Shirou)
+#: 街編・1日目-21.ks:205
+msgctxt "page18.0"
+msgid "“I just remembered something. Caster, please stop sending us strange stuff, it bothers Saber.”"
+msgstr "“Aklıma bir şey geldi. Caster, lütfen bize tuhaf şeyler göndermeyi bırak, Saber rahatsız oluyor.”"
+
+#: 街編・1日目-21.ks:207
+msgctxt "page18.1"
+msgid "I don't know exactly what it was, but for some reason, Tohsaka kept grinning when she got it."
+msgstr "Tam olarak neydi bilmiyorum, ama nedense Tohsaka eline alınca sırıtıp duruyordu."
+
+#: 街編・1日目-21.ks:208
+msgctxt "page18.2"
+msgid "At that time..."
+msgstr "O sırada..."
+
+#. ses: CTY0121_RIN_0258e  (Rin)
+#: 街編・1日目-21.ks:216
+msgctxt "page18.3"
+msgid "“It was sent by Caster. I'll check it over, just in case.”"
+msgstr "“Bunu Caster göndermiş. Ne olur ne olmaz, bir bakayım.”"
+
+#: 街編・1日目-21.ks:225
+msgctxt "page19.0"
+msgid "And so she took it away."
+msgstr "Ve alıp götürdü."
+
+#: 街編・1日目-21.ks:226
+msgctxt "page19.1"
+msgid "Tohsaka then called for Saber, and after that, all I know is that something had upset her."
+msgstr "Tohsaka sonra Saber'ı çağırdı; ondan sonrasında tek bildiğim, bir şeyin onu sinirlendirdiği."
+
+#. ses: CTY0121_CAS_0258f  (Caster)
+#: 街編・1日目-21.ks:234
+msgctxt "page20.0"
+msgid "“Ah, but it looked so great on her.”"
+msgstr "“Ah, ama üstünde ne güzel durmuştu.”"
+
+#: 街編・1日目-21.ks:235
+msgctxt "page20.1"
+msgid "\"Looked great,\" she says. I wonder just what kind of clothes and stuff were in those packages?"
+msgstr "“Güzel durmuştu,” diyor. O paketlerde nasıl kıyafetler falan vardı acaba?"
+
+#. ses: CTY0121_SHI_02590  (Shirou)
+#: 街編・1日目-21.ks:239
+msgctxt "page21.0"
+msgid "“...But you wouldn't wear something that Saber asked you to, would you?”"
+msgstr "“...Ama Saber senden bir şey giymeni istese sen giymezdin, değil mi?”"
+
+#. ses: CTY0121_CAS_02591  (Caster)
+#: 街編・1日目-21.ks:242
+msgctxt "page21.1"
+msgid "“I'm offended. Getting someone to wear nice clothing, especially that well-fitting, is something I enjoy greatly.”"
+msgstr "“Gücendim. Birine güzel, hele ki üstüne tam oturan kıyafetler giydirmek çok keyif aldığım bir şeydir.”"
+
+#. ses: CTY0121_SHI_02592  (Shirou)
+#: 街編・1日目-21.ks:244
+msgctxt "page21.2"
+msgid "“I see... Unfortunately, Saber isn't willing to.”"
+msgstr "“Anladım... Ne yazık ki Saber buna razı değil.”"
+
+#: 街編・1日目-21.ks:245
+msgctxt "page21.3"
+msgid "I also think that the pretty clothes Caster bought for her suit Saber well, but she must hate them herself."
+msgstr "Caster'ın ona aldığı güzel kıyafetlerin Saber'a yakıştığını ben de düşünüyorum, ama kendisi onlardan nefret ediyor olmalı."
+
+#. ses: CTY0121_CAS_02593  (Caster)
+#: 街編・1日目-21.ks:251
+msgctxt "page22.0"
+msgid "“What a pity.”"
+msgstr "“Ne yazık.”"
+
+#. ses: CTY0121_SHI_02594  (Shirou)
+#: 街編・1日目-21.ks:253
+msgctxt "page22.1"
+msgid "“So what about all of these? You bought this much, yet no one is going to wear them? What a waste.”"
+msgstr "“Peki ya bunlar? Bu kadar şey aldın ama kimse giymeyecek mi? Ne israf.”"
+
+#. ses: CTY0121_CAS_02595  (Caster)
+#: 街編・1日目-21.ks:256
+msgctxt "page22.2"
+msgid "“Oh well, it's too bad there isn't a young kid I could dress up at the temple.”"
+msgstr "“Ah, neyse; tapınakta giydirebileceğim küçük bir çocuk olmaması ne kötü.”"
+
+#. ses: CTY0121_SHI_02596  (Shirou)
+#: 街編・1日目-21.ks:258
+msgctxt "page22.3"
+msgid "“For starters, Issei could fill in as one of those.”"
+msgstr "“Yeni başlayanlar için Issei o işi görebilir.”"
+
+#. ses: CTY0121_CAS_02597  (Caster)
+#: 街編・1日目-21.ks:264
+msgctxt "page23.0"
+msgid "“Yes, that's right. He wouldn't be a bad choice, actually. Although I would prefer a girl[line len=3]”"
+msgstr "“Evet, doğru. Aslında fena bir seçim olmazdı. Gerçi ben kız tercih ederim[line len=3]”"
+
+#. ses: CTY0121_SHI_02598  (Shirou)
+#: 街編・1日目-21.ks:266
+msgctxt "page23.1"
+msgid "“Though if you asked him, I'm sure he would refuse.”"
+msgstr "“Ama ona sorarsan eminim reddeder.”"
+
+#. ses: CTY0121_CAS_02599  (Caster)
+#: 街編・1日目-21.ks:269
+msgctxt "page23.2"
+msgid "“Yes, but... even then[line len=3]”"
+msgstr "“Evet, ama... öyle olsa bile[line len=3]”"
+
+#: 街編・1日目-21.ks:270
+msgctxt "page23.3"
+msgid "A distant look in Caster's eyes."
+msgstr "Caster'ın gözlerinde uzaklara dalan bir bakış."
+
+#: 街編・1日目-21.ks:271
+msgctxt "page23.4"
+msgid "...Issei in a frilly dress?"
+msgstr "...Issei fırfırlı bir elbiseyle mi?"
+
+#. ses: CTY0121_SHI_0259a  (Shirou)
+#: 街編・1日目-21.ks:287
+msgctxt "page25.0"
+msgid "“Give me a break...”"
+msgstr "“Yapma Allah aşkına...”"
+
+#: 街編・1日目-21.ks:288
+msgctxt "page25.1"
+msgid "That was all I could say."
+msgstr "Söyleyebildiğim tek şey bu oldu."
+

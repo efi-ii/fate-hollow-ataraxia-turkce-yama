@@ -1,0 +1,91 @@
+# Fate/hollow ataraxia - ランサー港.fcf
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha ランサー港.fcf\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. sahne adi
+msgctxt "0.baslik"
+msgid "Street map - harbor - afternoon"
+msgstr "Şehir haritası - liman - öğleden sonra"
+
+#. secim basligi
+msgctxt "1.baslik"
+msgid "Lancer"
+msgstr "Lancer"
+
+#. secenek
+msgctxt "1.0"
+msgid "About the Holy Grail War"
+msgstr "Kutsal Kase Savaşı hakkında"
+
+#. secenek
+msgctxt "1.1"
+msgid "Any regrets about the past?"
+msgstr "Geçmişe dair pişmanlık?"
+
+#. secenek
+msgctxt "1.2"
+msgid "Asking for cooperation"
+msgstr "İş birliği isteme"
+
+#. secenek
+msgctxt "1.3"
+msgid "Ask for cooperation"
+msgstr "İş birliği iste"
+
+#. secenek
+msgctxt "1.4"
+msgid "...What is he doing?"
+msgstr "...Ne yapıyor bu?"
+
+#. secenek
+msgctxt "1.5"
+msgid "...What is he doing?"
+msgstr "...Ne yapıyor bu?"
+
+#. secenek
+msgctxt "1.6"
+msgid "...What is he doing?"
+msgstr "...Ne yapıyor bu?"
+
+#. sahne adi
+msgctxt "3.baslik"
+msgid "Warrior’s knowledge"
+msgstr "Savaşçı bilgisi"
+
+#. sahne adi
+msgctxt "4.baslik"
+msgid "That past is already"
+msgstr "O geçmiş çoktan"
+
+#. sahne adi
+msgctxt "6.baslik"
+msgid "Horn (no echo)"
+msgstr "Boru (yankısız)"
+
+#. sahne adi
+msgctxt "7.baslik"
+msgid "Horn (definitely)"
+msgstr "Boru (kesin)"
+
+#. sahne adi
+msgctxt "8.baslik"
+msgid "Lancer’s Heaven I"
+msgstr "Lancer’ın Cenneti I"
+
+#. sahne adi
+msgctxt "9.baslik"
+msgid "Lancer’s Heaven II"
+msgstr "Lancer’ın Cenneti II"
+
+#. sahne adi
+msgctxt "10.baslik"
+msgid "Lancer’s Heaven III"
+msgstr "Lancer’ın Cenneti III"
+

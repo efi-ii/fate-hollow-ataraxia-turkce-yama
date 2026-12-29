@@ -1,0 +1,928 @@
+# Fate/hollow ataraxia - 夜編2-08.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編2-08.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編2-08.ks:5
+msgctxt "page0.0"
+msgid "When we come down the hill, the town has completely changed."
+msgstr "Yokuştan indiğimizde kasaba tamamen değişmiş."
+
+#: 夜編2-08.ks:6
+msgctxt "page0.1"
+msgid "The lights have died out, and there's no sign of any human activity."
+msgstr "Işıklar sönmüş, hiçbir insan hareketi belirtisi yok."
+
+#: 夜編2-08.ks:7
+msgctxt "page0.2"
+msgid "Even still, this uninhabited town is full of breathing."
+msgstr "Buna rağmen bu ıssız kasaba soluk sesleriyle dolu."
+
+#: 夜編2-08.ks:21
+msgctxt "page2.0"
+msgid "It's an uncomfortable frequency, almost like a whisper."
+msgstr "Neredeyse fısıltı gibi, rahatsız edici bir frekans."
+
+#. ses: NGH0208_SHI_00825  (Shirou)
+#: 夜編2-08.ks:24
+msgctxt "page2.1"
+msgid "Meaningless hatred arises within me."
+msgstr "İçimde anlamsız bir nefret yükseliyor."
+
+#: 夜編2-08.ks:25
+msgctxt "page2.2"
+msgid "It must be the bestial scent in the air."
+msgstr "Havadaki o hayvani koku yüzünden olmalı."
+
+#: 夜編2-08.ks:26
+msgctxt "page2.3"
+msgid "I feel strong anger at this enemy I have yet to see."
+msgstr "Henüz görmediğim bu düşmana karşı güçlü bir öfke duyuyorum."
+
+#. ses: NGH0208_SAV_00826  (Saber)
+#: 夜編2-08.ks:31
+msgctxt "page3.0"
+msgid "“...Shirou, there is no one inside these houses."
+msgstr "“...Shirou, bu evlerin içinde kimse yok."
+
+#. ses: NGH0208_SAV_00827  (Saber)
+#: 夜編2-08.ks:33
+msgctxt "page3.1"
+msgid "Anything with a human form has disappeared completely from Fuyuki.”"
+msgstr "İnsan şeklinde her ne varsa Fuyuki'den tamamen kaybolmuş.”"
+
+#: 夜編2-08.ks:35
+msgctxt "page3.2"
+msgid "Not mass slaughter, but disappearance."
+msgstr "Toplu katliam değil, kayboluş."
+
+#: 夜編2-08.ks:36
+msgctxt "page3.3"
+msgid "It seems what Saber saw was corpseless, bloodless murder scenes."
+msgstr "Görünüşe göre Saber'ın gördüğü şey, cesetsiz ve kansız cinayet mahalleriydi."
+
+#. ses: NGH0208_SAV_00828  (Saber)
+#: 夜編2-08.ks:52
+msgctxt "page5.0"
+msgid "“This is truly an enigma. Perhaps this is the work of whoever restarted the Holy Grail War.”"
+msgstr "“Bu gerçekten bir muamma. Belki de Kutsal Kase Savaşı'nı yeniden başlatan her kimse onun işidir.”"
+
+#. ses: NGH0208_SHI_00829  (Shirou)
+#: 夜編2-08.ks:54
+msgctxt "page5.1"
+msgid "“Yeah, probably. None of the other Servants would do this... But, more importantly... Saber, what do you think of these voices?”"
+msgstr "“Evet, herhalde. Diğer Hizmetkarların hiçbiri bunu yapmaz... Ama daha önemlisi... Saber, bu sesler hakkında ne düşünüyorsun?”"
+
+#. ses: NGH0208_SAV_0082a  (Saber)
+#: 夜編2-08.ks:59
+msgctxt "page6.0"
+msgid "“Voices? I am not sure what[line len=3]"
+msgstr "“Sesler mi? Neden bahsettiğinden emin[line len=3]"
+
+#. ses: NGH0208_SAV_0082b  (Saber)
+#: 夜編2-08.ks:62
+msgctxt "page6.1"
+msgid "No, indeed I can hear something. Is this... the barking of a dog?”"
+msgstr "Yo, sahiden de bir şey duyabiliyorum. Bu... köpek havlaması mı?”"
+
+#: 夜編2-08.ks:66
+msgctxt "page7.0"
+msgid "She narrows her eyes, trying to focus on the harsh sound."
+msgstr "Sert sese odaklanmaya çalışarak gözlerini kısıyor."
+
+#: 夜編2-08.ks:79
+msgctxt "page9.0"
+msgid "The voices become louder and louder."
+msgstr "Sesler giderek yükseliyor."
+
+#: 夜編2-08.ks:80
+msgctxt "page9.1"
+msgid "The shrill sounds reverberate between my skull and my brain, stimulating my instincts."
+msgstr "Tiz sesler kafatasımla beynim arasında yankılanıp içgüdülerimi dürtüyor."
+
+#. ses: NGH0208_SAV_0082c  (Saber)
+#: 夜編2-08.ks:86
+msgctxt "page10.0"
+msgid "“Shirou, what is wrong? Your face is pale. Could it be that there is poison in the air...!?”"
+msgstr "“Shirou, neyin var? Yüzün solgun. Yoksa havada zehir mi var...!?”"
+
+#: 夜編2-08.ks:99
+msgctxt "page12.0"
+msgid "Yeah."
+msgstr "Evet."
+
+#: 夜編2-08.ks:100
+msgctxt "page12.1"
+msgid "Now that she mentions it, these voices are nothing other than poison."
+msgstr "Madem lafını etti, bu sesler zehirden başka bir şey değil."
+
+#. ses: NGH0208_SAV_0082d  (Saber)
+#: 夜編2-08.ks:105
+msgctxt "page13.0"
+msgid "“I have some resistance to poison due to my armor, but Shirou, you are defenseless."
+msgstr "“Zırhım sayesinde zehre karşı biraz dayanıklıyım ama Shirou, sen savunmasızsın."
+
+#. ses: NGH0208_SAV_0082e  (Saber)
+#: 夜編2-08.ks:107
+msgctxt "page13.1"
+msgid "...Let us retreat back to the estate for now. I believe there should be no major trouble as Rider is there, but I am still worried.”"
+msgstr "...Şimdilik konağa çekilelim. Rider orada olduğuna göre büyük bir sorun çıkmayacağına inanıyorum ama yine de endişeliyim.”"
+
+#. ses: NGH0208_SHI_0082f  (Shirou)
+#: 夜編2-08.ks:111
+msgctxt "page14.0"
+msgid "“Don't worry, I'm fine. I'd rather do something about these voices. There's only 2 hours left before the day ends. Let's find the source before the date changes.”"
+msgstr "“Merak etme, iyiyim. Bu sesler için bir şeyler yapmayı tercih ederim. Günün bitmesine yalnızca 2 saat var. Tarih değişmeden kaynağını bulalım.”"
+
+#. ses: NGH0208_SAV_00830  (Saber)
+#: 夜編2-08.ks:116
+msgctxt "page15.0"
+msgid "“Shirou, I understand how you feel, but there are no clues."
+msgstr "“Shirou, ne hissettiğini anlıyorum ama hiç ipucu yok."
+
+#. ses: NGH0208_SAV_00831  (Saber)
+#: 夜編2-08.ks:118
+msgctxt "page15.1"
+msgid "Is it not wiser to retreat?”"
+msgstr "Geri çekilmek daha akıllıca değil mi?”"
+
+#: 夜編2-08.ks:119
+msgctxt "page15.2"
+msgid "This isn't like Saber."
+msgstr "Bu Saber'a hiç benzemiyor."
+
+#: 夜編2-08.ks:120
+msgctxt "page15.3"
+msgid "I've been hearing the clues all this time, up to the point of blatancy."
+msgstr "Ben bunca zamandır ipuçlarını duyuyorum, hem de göze batacak kadar açık."
+
+#. ses: NGH0208_SHI_00832  (Shirou)
+#: 夜編2-08.ks:126
+msgctxt "page16.0"
+msgid "“[line len=3]Let's leave home defense to Rider."
+msgstr "“[line len=3]Ev savunmasını Rider'a bırakalım."
+
+#. ses: NGH0208_SHI_00833  (Shirou)
+#: 夜編2-08.ks:128
+msgctxt "page16.1"
+msgid "Right now, I want to track these voices.”"
+msgstr "Şu an ben bu seslerin izini sürmek istiyorum.”"
+
+#. ses: NGH0208_SAV_00834  (Saber)
+#: 夜編2-08.ks:133
+msgctxt "page16.2"
+msgid "“S-Shirou!”"
+msgstr "“Sh-Shirou!”"
+
+#: 夜編2-08.ks:135
+msgctxt "page16.3"
+msgid "I run ahead of her. My sense of balance is getting destroyed by the breathing of these beasts swirling inside of my ears."
+msgstr "Onun önünde koşuyorum. Kulaklarımın içinde dönen bu canavarların solukları denge duyumu mahvediyor."
+
+#: 夜編2-08.ks:150
+msgctxt "page18.0"
+msgid "They can't be too far off."
+msgstr "Çok uzakta olamazlar."
+
+#: 夜編2-08.ks:151
+msgctxt "page18.1"
+msgid "Tonight, Saber's with me."
+msgstr "Bu gece Saber yanımda."
+
+#: 夜編2-08.ks:152
+msgctxt "page18.2"
+msgid "I shouldn't lose no matter who I fight[line len=3]"
+msgstr "Kimle dövüşürsem dövüşeyim kaybetmemem lazım[line len=3]"
+
+#: 夜編2-08.ks:160
+msgctxt "page19.0"
+msgid "The howling changed into roaring."
+msgstr "Ulumalar kükremeye dönüştü."
+
+#. ses: NGH0208_SAV_00835  (Saber)
+#: 夜編2-08.ks:166
+msgctxt "page19.1"
+msgid "At this point, there is no need for me to say anything to Saber."
+msgstr "Bu noktada Saber'a bir şey söylememe gerek yok."
+
+#: 夜編2-08.ks:169
+msgctxt "page20.0"
+msgid "That's because the \"enemy\" is in front of us."
+msgstr "Çünkü “düşman” karşımızda."
+
+#: 夜編2-08.ks:170
+msgctxt "page20.1"
+msgid "The things that wiped out all of the people in this city,"
+msgstr "Bu şehirdeki bütün insanları silip süpüren şeyler"
+
+#: 夜編2-08.ks:195
+msgctxt "page20.2"
+msgid "are all here, flocking to a girl I've never seen before."
+msgstr "hepsi burada, daha önce hiç görmediğim bir kızın çevresine üşüşmüş."
+
+#. ses: NGH0208_SHI_00836  (Shirou)
+#: 夜編2-08.ks:199
+msgctxt "page21.0"
+msgid "“They... I've[line len=3]”"
+msgstr "“Bunlar... Ben bunları[line len=3]”"
+
+#: 夜編2-08.ks:203
+msgctxt "page21.1"
+msgid "I know I've seen them before, yet my memory fails me."
+msgstr "Onları daha önce gördüğümü biliyorum ama hafızam beni yarı yolda bırakıyor."
+
+#: 夜編2-08.ks:206
+msgctxt "page21.2"
+msgid "Just a little more. If the clock strikes midnight, or somebody tells me, I will remember..."
+msgstr "Az kaldı. Saat gece yarısını vurursa ya da biri bana söylerse hatırlayacağım..."
+
+#: 夜編2-08.ks:225
+msgctxt "page23.0"
+msgid "They howled, making jarring sounds of movement."
+msgstr "Kulak tırmalayan hareket sesleri çıkararak uludular."
+
+#: 夜編2-08.ks:226
+msgctxt "page23.1"
+msgid "A frequency outside of my hearing range. The herd informs me with certainty, with voices that no human could ever make out."
+msgstr "İşitme aralığımın dışında bir frekans. Sürü, hiçbir insanın asla seçemeyeceği seslerle bana kesin bir dille bildiriyor."
+
+#: 夜編2-08.ks:238
+msgctxt "page24.0"
+msgid "\"[line len=3]I'LL KILL YOU\"[rf]"
+msgstr "“[line len=3]SENİ ÖLDÜRECEĞİM”[rf]"
+
+#: 夜編2-08.ks:241
+msgctxt "page25.0"
+msgid "A beast raises its head."
+msgstr "Bir canavar başını kaldırıyor."
+
+#: 夜編2-08.ks:242
+msgctxt "page25.1"
+msgid "Ringing its claws, it rushes at me as if it was crawling."
+msgstr "Pençelerini çınlatarak sürünür gibi üstüme atılıyor."
+
+#. ses: NGH0208_SAV_00837  (Saber)
+#: 夜編2-08.ks:254
+msgctxt "page26.0"
+msgid "“Shirou, stay back[line len=3]!”"
+msgstr "“Shirou, geride dur[line len=3]!”"
+
+#: 夜編2-08.ks:255
+msgctxt "page26.1"
+msgid "Saber moves forward in a flash."
+msgstr "Saber bir anda ileri atılıyor."
+
+#: 夜編2-08.ks:306
+msgctxt "page27.0"
+msgid "She cuts through the mysterious beasts."
+msgstr "Esrarengiz canavarları biçip geçiyor."
+
+#: 夜編2-08.ks:307
+msgctxt "page27.1"
+msgid "I don't know what force moves these monsters, but it's obvious that they are no match for Saber."
+msgstr "Bu yaratıkları hangi gücün harekete geçirdiğini bilmiyorum ama Saber'ın dengi olmadıkları apaçık."
+
+#: 夜編2-08.ks:308
+msgctxt "page27.2"
+msgid "She should be able to clear them out without any problem."
+msgstr "Onları hiç sorun yaşamadan temizleyebilmeli."
+
+#. ses: NGH0208_SHI_00838  (Shirou)
+#: 夜編2-08.ks:316
+msgctxt "page28.0"
+msgid "“In that case[line len=3]”"
+msgstr "“Madem öyle[line len=3]”"
+
+#: 夜編2-08.ks:317
+msgctxt "page28.1"
+msgid "I'll catch that girl watching us from deeper inside of the park."
+msgstr "Ben de parkın derinliklerinden bizi izleyen o kızı yakalayacağım."
+
+#: 夜編2-08.ks:318
+msgctxt "page28.2"
+msgid "She's got to be the one behind this real-life Twilight Zone if she's in charge of these beasts...!"
+msgstr "Bu canavarların başında o varsa, gerçek hayattaki bu Alacakaranlık Kuşağı'nın ardındaki de kesin odur...!"
+
+#: 夜編2-08.ks:326
+msgctxt "page29.0"
+msgid "I slip past the monsters that are being thinned out by Saber."
+msgstr "Saber'ın seyrelttiği canavarların arasından sıyrılıp geçiyorum."
+
+#. ses: NGH0208_SAV_00839  (Saber)
+#: 夜編2-08.ks:331
+msgctxt "page29.1"
+msgid "“Wh, where are you going, Shirou...!?"
+msgstr "“N-Nereye gidiyorsun, Shirou...!?"
+
+#. ses: NGH0208_SAV_0083a  (Saber)
+#: 夜編2-08.ks:333
+msgctxt "page29.2"
+msgid "Stop, you must not move away from me...!”"
+msgstr "Dur, benden uzaklaşmamalısın...!”"
+
+#: 夜編2-08.ks:359
+msgctxt "page30.0"
+msgid "The monsters keep attacking her."
+msgstr "Canavarlar ona saldırmayı sürdürüyor."
+
+#: 夜編2-08.ks:360
+msgctxt "page30.1"
+msgid "They swarm around Saber desperately, probably having instinctively realized who is the most powerful being in this area."
+msgstr "Muhtemelen bu bölgedeki en güçlü varlığın kim olduğunu içgüdüyle anladıklarından Saber'ın çevresine umutsuzca üşüşüyorlar."
+
+#: 夜編2-08.ks:361
+msgctxt "page30.2"
+msgid "I don't like leaving Saber behind, but this is my chance."
+msgstr "Saber'ı geride bırakmak hoşuma gitmiyor ama fırsat bu fırsat."
+
+#: 夜編2-08.ks:362
+msgctxt "page30.3"
+msgid "They will never be able to outmatch her, no matter how many of them attack together. The best they can do is buy time."
+msgstr "Kaç tanesi birden saldırırsa saldırsın onu asla alt edemezler. Ellerinden gelen en fazla şey zaman kazanmak."
+
+#: 夜編2-08.ks:363
+msgctxt "page30.4"
+msgid "I can use this chance to go after their master."
+msgstr "Bu fırsatı kullanıp efendilerinin peşine düşebilirim."
+
+#: 夜編2-08.ks:369
+msgctxt "page31.0"
+msgid "All this time, the girl has been simply watching us without running away."
+msgstr "Bunca zamandır kız kaçmadan öylece bizi izliyor."
+
+#: 夜編2-08.ks:372
+msgctxt "page31.1"
+msgid "[line len=3]I can do this."
+msgstr "[line len=3]Bunu başarabilirim."
+
+#: 夜編2-08.ks:373
+msgctxt "page31.2"
+msgid "I don't feel any threat coming from that girl."
+msgstr "O kızdan gelen hiçbir tehdit hissetmiyorum."
+
+#: 夜編2-08.ks:374
+msgctxt "page31.3"
+msgid "I already know that I'll be able to catch her by myself."
+msgstr "Onu tek başıma yakalayabileceğimi daha şimdiden biliyorum."
+
+#. ses: NGH0208_KAR_0083b  (Caren)
+#: 夜編2-08.ks:385
+msgctxt "page32.0"
+msgid "“[line len=3]You're quite the Master."
+msgstr "“[line len=3]Sen de ne Efendisin ama."
+
+#. ses: NGH0208_KAR_0083c  (Caren)
+#: 夜編2-08.ks:387
+msgctxt "page32.1"
+msgid "I would have never expected you to leave Saber to fend off those monsters by herself.”"
+msgstr "O canavarları savuşturması için Saber'ı yalnız bırakacağını hiç beklemezdim.”"
+
+#: 夜編2-08.ks:390
+msgctxt "page33.0"
+msgid "A voice lacking any emotion."
+msgstr "Hiçbir duygu barındırmayan bir ses."
+
+#: 夜編2-08.ks:391
+msgctxt "page33.1"
+msgid "Her clothes remind me of a lifeless doll."
+msgstr "Kıyafeti bana cansız bir bebeği hatırlatıyor."
+
+#. ses: NGH0208_SHI_0083d  (Shirou)
+#: 夜編2-08.ks:396
+msgctxt "page34.0"
+msgid "I'll save the chitchat for later."
+msgstr "Gevezeliği sonraya saklayacağım."
+
+#: 夜編2-08.ks:397
+msgctxt "page34.1"
+msgid "Right now, I'm going to catch this girl in front of me...!"
+msgstr "Şimdi karşımdaki bu kızı yakalayacağım...!"
+
+#: 夜編2-08.ks:407
+msgctxt "page35.0"
+msgid "I grab her arm."
+msgstr "Kolunu kavrıyorum."
+
+#. ses: NGH0208_SHI_0083e  (Shirou)
+#: 夜編2-08.ks:409
+msgctxt "page35.1"
+msgid "“Got you...! Hey, who the hell are you...!?"
+msgstr "“Yakaladım...! Hey, sen de kimsin yahu...!?"
+
+#. ses: NGH0208_SHI_0083f  (Shirou)
+#: 夜編2-08.ks:411
+msgctxt "page35.2"
+msgid "No, stop these guys first. If you won't stop them, I'll[line len=3]”"
+msgstr "Yok, önce şunları durdur. Durdurmazsan seni[line len=3]”"
+
+#: 夜編2-08.ks:412
+msgctxt "page35.3"
+msgid "I was about to say I would use force on her. However,"
+msgstr "Ona güç kullanacağımı söylemek üzereydim. Ancak"
+
+#. ses: NGH0208_KAR_00840  (Caren)
+#: 夜編2-08.ks:417
+msgctxt "page36.0"
+msgid "“You'll rape me violently?"
+msgstr "“Bana zorla mı sahip olacaksın?"
+
+#. ses: NGH0208_KAR_00841  (Caren)
+#: 夜編2-08.ks:419
+msgctxt "page36.1"
+msgid "I don't mind[line len=3]except that kind of thinking is awfully unlike you, don't you agree, Emiya Shirou?”"
+msgstr "Benim için sakıncası yok[line len=3]ama böyle bir düşünce sana hiç yakışmıyor, öyle değil mi Emiya Shirou?”"
+
+#: 夜編2-08.ks:422
+msgctxt "page36.2"
+msgid "She sees through me and replies with heavy words that I have tasted once before."
+msgstr "İçimi okuyup, daha önce bir kez tattığım ağır sözlerle karşılık veriyor."
+
+#. ses: NGH0208_SHI_00842  (Shirou)
+#: 夜編2-08.ks:426
+msgctxt "page37.0"
+msgid "“You know me[line len=3][waitvoice time=2700][shock vmax=30 time=400 count=-2]so you were the one that restarted the Holy Grail War...!”"
+msgstr "“Beni tanıyorsun[line len=3][waitvoice time=2700][shock vmax=30 time=400 count=-2]demek Kutsal Kase Savaşı'nı yeniden başlatan sensin...!”"
+
+#. ses: NGH0208_KAR_00843  (Caren)
+#: 夜編2-08.ks:432
+msgctxt "page38.0"
+msgid "“[line len=3]Yes, I was the one that restarted it in this form. If you wish to resolve it, you should catch me."
+msgstr "“[line len=3]Evet, onu bu biçimde yeniden başlatan bendim. Bunu çözmek istiyorsan beni yakalamalısın."
+
+#. ses: NGH0208_KAR_00844  (Caren)
+#: 夜編2-08.ks:435
+msgctxt "page38.1"
+msgid "...However, this time it was a failure. We were not meant to meet here.”"
+msgstr "...Ne var ki bu seferki bir başarısızlık oldu. Burada karşılaşmamamız gerekiyordu.”"
+
+#. ses: NGH0208_SHI_00845  (Shirou)
+#: 夜編2-08.ks:439
+msgctxt "page39.0"
+msgid "“[line len=4], wha...”"
+msgstr "“[line len=4], ne...”"
+
+#: 夜編2-08.ks:440
+msgctxt "page39.1"
+msgid "My vision flickers, and in an instant,"
+msgstr "Görüşüm titriyor ve bir anda"
+
+#. ses: NGH0208_KAR_00846  (Caren)
+#: 夜編2-08.ks:450
+msgctxt "page40.0"
+msgid "“[line len=6][font italic=1]\"Noli Me Tangere\"[rf][line len=6]”"
+msgstr "“[line len=6][font italic=1]“Noli Me Tangere”[rf][line len=6]”"
+
+#. ses: NGH0208_SHI_00847  (Shirou)
+#: 夜編2-08.ks:479
+msgctxt "page41.0"
+msgid "“Gu, gaah...!?”"
+msgstr "“Ghh, ghaah...!?”"
+
+#: 夜編2-08.ks:480
+msgctxt "page41.1"
+msgid "My limbs are restrained by a cloth with a will of its own."
+msgstr "Kendi iradesi olan bir kumaş kollarımı bacaklarımı zapt ediyor."
+
+#. ses: NGH0208_SHI_00848  (Shirou)
+#: 夜編2-08.ks:490
+msgctxt "page42.0"
+msgid "“Hah, guh[line len=3]what the, hell[line len=3]!?”"
+msgstr "“Hah, ghh[line len=3]bu da, ne böyle[line len=3]!?”"
+
+#: 夜編2-08.ks:492
+msgctxt "page42.1"
+msgid "I can't move."
+msgstr "Kımıldayamıyorum."
+
+#: 夜編2-08.ks:493
+msgctxt "page42.2"
+msgid "The cloth is only restraining my arms and legs, and all that's pulling on it is that girl's slender arm, so why the hell am I having trouble even breathing...!?"
+msgstr "Kumaş yalnızca kollarımı ve bacaklarımı bağlıyor, onu çeken de o kızın incecik kolundan ibaret; öyleyse neden nefes almakta bile zorlanıyorum...!?"
+
+#. ses: NGH0208_KAR_00849  (Caren)
+#: 夜編2-08.ks:501
+msgctxt "page43.0"
+msgid "“Resistance is futile."
+msgstr "“Direnmek boşuna."
+
+#. ses: NGH0208_KAR_0084a  (Caren)
+#: 夜編2-08.ks:503
+msgctxt "page43.1"
+msgid "It is impossible for a man to tear the Holy Cloth of Magdala.”"
+msgstr "Bir erkeğin Magdala'nın Kutsal Kefenini yırtması imkansızdır.”"
+
+#: 夜編2-08.ks:513
+msgctxt "page44.0"
+msgid "My body creaks."
+msgstr "Vücudum gıcırdıyor."
+
+#: 夜編2-08.ks:514
+msgctxt "page44.1"
+msgid "Thankfully, the restraint that's holding my entire body doesn't seem to have enough power to tear me apart."
+msgstr "Neyse ki bütün bedenimi tutan bağın beni parçalayacak kadar gücü yok gibi."
+
+#: 夜編2-08.ks:515
+msgctxt "page44.2"
+msgid "...In fact, this seems like a Mystic Code that specializes only in \"restraining\" its target."
+msgstr "...Hatta bu, yalnızca hedefini “zapt etmekte” uzmanlaşmış bir Mistik Kod gibi görünüyor."
+
+#. ses: NGH0208_KAR_0084b  (Caren)
+#: 夜編2-08.ks:519
+msgctxt "page45.0"
+msgid "“I have no intention of killing you. Since this meeting was a failure, all we need to[line len=3], kh...!”"
+msgstr "“Seni öldürmek gibi bir niyetim yok. Madem bu karşılaşma başarısız oldu, tek yapmamız gereken[line len=3], kh...!”"
+
+#: 夜編2-08.ks:523
+msgctxt "page45.1"
+msgid "The girl's face starts convulsing."
+msgstr "Kızın yüzü seğirmeye başlıyor."
+
+#: 夜編2-08.ks:524
+msgctxt "page45.2"
+msgid "I hear a quiet sound."
+msgstr "Hafif bir ses duyuyorum."
+
+#: 夜編2-08.ks:526
+msgctxt "page45.3"
+msgid "The sound of flesh being torn apart, and the smell of blood drifting through the air."
+msgstr "Parçalanan et sesi ve havada süzülen kan kokusu."
+
+#. ses: NGH0208_KAR_0084c  (Caren)
+#: 夜編2-08.ks:530
+msgctxt "page46.0"
+msgid "“gh, nn[line len=3]...!”"
+msgstr "“ghh, nn[line len=3]...!”"
+
+#: 夜編2-08.ks:535
+msgctxt "page46.1"
+msgid "Her face distorts in pain."
+msgstr "Yüzü acıyla çarpılıyor."
+
+#: 夜編2-08.ks:536
+msgctxt "page46.2"
+msgid "[line len=3]What's going on?"
+msgstr "[line len=3]Neler oluyor?"
+
+#: 夜編2-08.ks:537
+msgctxt "page46.3"
+msgid "Nobody could have hurt her, yet there is blood trickling down her body."
+msgstr "Kimse ona zarar vermiş olamaz, yine de vücudundan aşağı kan süzülüyor."
+
+#. ses: NGH0208_SHI_0084d  (Shirou)
+#: 夜編2-08.ks:541
+msgctxt "page47.0"
+msgid "“Hey...[waitvoice time=1000][se storage=se202.wav][shock vmax=20 time=300 count=-3] y-you okay there? That's definitely not normal.”"
+msgstr "“Hey...[waitvoice time=1000][se storage=se202.wav][shock vmax=20 time=300 count=-3] i-iyi misin sen? Bu kesinlikle normal değil.”"
+
+#: 夜編2-08.ks:542
+msgctxt "page47.1"
+msgid "I'm the one tied up, but whatever that girl is going through sure looks a lot worse."
+msgstr "Bağlı olan benim ama o kızın başına gelen her neyse çok daha beter görünüyor."
+
+#. ses: NGH0208_SHI_0084e  (Shirou)
+#: 夜編2-08.ks:546
+msgctxt "page48.0"
+msgid "“Oh for god's sake,[waitvoice time=1300][shock vmax=20 time=300 count=-3][se storage=se202.wav] just get this thing off me! You're suffering, right? I won't do anything, so just take it easy...[waitvoice time=6000][shock vmax=20 time=300 count=-3]!”"
+msgstr "“Yahu Allah aşkına,[waitvoice time=1300][shock vmax=20 time=300 count=-3][se storage=se202.wav] şu şeyi üstümden al artık! Acı çekiyorsun, değil mi? Bir şey yapmayacağım, o yüzden sakin ol...[waitvoice time=6000][shock vmax=20 time=300 count=-3]!”"
+
+#: 夜編2-08.ks:551
+msgctxt "page49.0"
+msgid "I wonder how much of that she believed."
+msgstr "Acaba bunun ne kadarına inandı."
+
+#: 夜編2-08.ks:552
+msgctxt "page49.1"
+msgid "The girl slowly moves her collapsing body,"
+msgstr "Kız yığılmakta olan bedenini yavaşça kıpırdatıyor,"
+
+#. ses: NGH0208_KAR_0084f  (Caren)
+#: 夜編2-08.ks:556
+msgctxt "page49.2"
+msgid "“...How could I become possessed so quickly...? I knew it. You are...”"
+msgstr "“...Nasıl bu kadar çabuk musallata uğrayabilirim...? Biliyordum. Sen...”"
+
+#: 夜編2-08.ks:559
+msgctxt "page49.3"
+msgid "Leaving that interesting remark behind, she staggers away."
+msgstr "Bu ilginç sözü ardında bırakıp sendeleye sendeleye uzaklaşıyor."
+
+#. ses: NGH0208_SHI_00850  (Shirou)
+#: 夜編2-08.ks:563
+msgctxt "page50.0"
+msgid "“kh[line len=3][waitvoice time=900][shock vmax=20 time=300 count=-3][se storage=se202.wav]Stop moving around when you're hurt, you idiot! And if you're going to run away, get this damn cloth off me![waitvoice time=4700][shock vmax=20 time=300 count=-3]”"
+msgstr "“kh[line len=3][waitvoice time=900][shock vmax=20 time=300 count=-3][se storage=se202.wav]Yaralıyken oraya buraya kıpırdanma, salak! Madem kaçacaksın, şu lanet kumaşı da üstümden al![waitvoice time=4700][shock vmax=20 time=300 count=-3]”"
+
+#: 夜編2-08.ks:566
+msgctxt "page51.0"
+msgid "The red cloth is doing its job even with its master gone."
+msgstr "Kırmızı kumaş, sahibi gitmiş olsa da işini yapmayı sürdürüyor."
+
+#: 夜編2-08.ks:570
+msgctxt "page51.1"
+msgid "I can't move, can't breathe too well, and just as I'm about to pass out..."
+msgstr "Kımıldayamıyorum, doğru dürüst nefes alamıyorum ve tam bayılmak üzereyken..."
+
+#. ses: NGH0208_SAV_00851  (Saber)
+#: 夜編2-08.ks:586
+msgctxt "page52.0"
+msgid "“Are you all right, Shirou?”"
+msgstr "“İyi misin, Shirou?”"
+
+#: 夜編2-08.ks:587
+msgctxt "page52.1"
+msgid "Saber's sword cuts through the red cloth."
+msgstr "Saber'ın kılıcı kırmızı kumaşı kesiyor."
+
+#: 夜編2-08.ks:592
+msgctxt "page53.0"
+msgid "...The horde of monsters is still all around us."
+msgstr "...Canavar sürüsü hala dört bir yanımızda."
+
+#: 夜編2-08.ks:593
+msgctxt "page53.1"
+msgid "She came to save me in the midst of her own battle, no doubt. Not letting her guard down, Saber keeps her sword pointed at the beasts."
+msgstr "Kuşkusuz kendi savaşının ortasında beni kurtarmaya geldi. Saber gardını indirmeden kılıcını canavarlara doğrultuyor."
+
+#. ses: NGH0208_SAV_00852  (Saber)
+#: 夜編2-08.ks:599
+msgctxt "page54.0"
+msgid "“What was that cloth?"
+msgstr "“O kumaş neydi?"
+
+#. ses: NGH0208_SAV_00853  (Saber)
+#: 夜編2-08.ks:602
+msgctxt "page54.1"
+msgid "These monsters do not have such an ability[line len=3]”"
+msgstr "Bu canavarların böyle bir yeteneği yok[line len=3]”"
+
+#. ses: NGH0208_SHI_00854  (Shirou)
+#: 夜編2-08.ks:605
+msgctxt "page54.2"
+msgid "“I don't really know either."
+msgstr "“Ben de pek bilmiyorum."
+
+#. ses: NGH0208_SHI_00855  (Shirou)
+#: 夜編2-08.ks:607
+msgctxt "page54.3"
+msgid "Anyway, nothing is going to make any sense until I save... I mean, capture that girl.”"
+msgstr "Her neyse, o kızı kurtarana... yani yakalayana kadar hiçbir şeyin anlamı olmayacak.”"
+
+#. ses: NGH0208_SAV_00856  (Saber)
+#: 夜編2-08.ks:612
+msgctxt "page55.0"
+msgid "“What? Did you say \"girl\"?”"
+msgstr "“Ne? “Kız” mı dedin?”"
+
+#. ses: NGH0208_SHI_00857  (Shirou)
+#: 夜編2-08.ks:614
+msgctxt "page55.1"
+msgid "“She went that way. I should still be able to catch up to her. Sorry, Saber. Please take care of these guys for me...!”"
+msgstr "“O tarafa gitti. Hala ona yetişebilmem lazım. Kusura bakma Saber. Lütfen şunlarla benim yerime sen ilgilen...!”"
+
+#: 夜編2-08.ks:621
+msgctxt "page56.0"
+msgid "Leaving Saber to cover my back, I run off."
+msgstr "Arkamı kollamayı Saber'a bırakıp koşuyorum."
+
+#: 夜編2-08.ks:622
+msgctxt "page56.1"
+msgid "I don't know the cause, but that girl was injured. I want to know who she really is, but first, those wounds have to be treated...!"
+msgstr "Sebebini bilmiyorum ama o kız yaralandı. Gerçekte kim olduğunu öğrenmek istiyorum ama önce o yaraların tedavi edilmesi lazım...!"
+
+#: 夜編2-08.ks:630
+msgctxt "page57.0"
+msgid "The trail of blood continues onto the tufts of grass on the riverbank."
+msgstr "Kan izi nehir kıyısındaki ot öbeklerine doğru devam ediyor."
+
+#: 夜編2-08.ks:631
+msgctxt "page57.1"
+msgid "She's lost a lot of blood. If something isn't done soon, she could lose her life."
+msgstr "Çok kan kaybetti. Kısa sürede bir şey yapılmazsa hayatını kaybedebilir."
+
+#. ses: NGH0208_KAR_00858  (Caren)
+#: 夜編2-08.ks:634
+msgctxt "page57.2"
+msgid "“...gh... Kuh, ...nh, aa[line len=3]!”"
+msgstr "“...ghh... Khh, ...nh, aa[line len=3]!”"
+
+#: 夜編2-08.ks:636
+msgctxt "page57.3"
+msgid "...A voice of suppressed agony."
+msgstr "...Bastırılmış bir ıstırabın sesi."
+
+#: 夜編2-08.ks:637
+msgctxt "page57.4"
+msgid "The girl is lying in the tall grass to hide herself."
+msgstr "Kız gizlenmek için uzun otların arasında yatıyor."
+
+#. ses: NGH0208_SHI_00859  (Shirou)
+#: 夜編2-08.ks:641
+msgctxt "page58.0"
+msgid "“Hey, you're in there, aren't you...? Don't run away, I'm not going to do anything to you. I just have some things I want to ask you, but I'll do that after I patch you up.”"
+msgstr "“Hey, oradasın, değil mi...? Kaçma, sana hiçbir şey yapmayacağım. Sana sormak istediğim bazı şeyler var ama onu yaralarını sardıktan sonra yaparım.”"
+
+#. ses: NGH0208_KAR_0085a  (Caren)
+#: 夜編2-08.ks:643
+msgctxt "page58.1"
+msgid "“...gh... Sto...... run, away......!”"
+msgstr "“...ghh... Du...... kaç, git......!”"
+
+#: 夜編2-08.ks:644
+msgctxt "page58.2"
+msgid "I hear the sharp sound of ripping flesh again."
+msgstr "Yırtılan etin keskin sesini yine duyuyorum."
+
+#. ses: NGH0208_SHI_0085b  (Shirou)
+#: 夜編2-08.ks:650
+msgctxt "page59.0"
+msgid "This isn't the time to be worrying about traps or a counter attack."
+msgstr "Tuzak ya da karşı saldırı diye kaygılanmanın sırası değil."
+
+#: 夜編2-08.ks:651
+msgctxt "page59.1"
+msgid "Urged on by the smell of blood, I step into the grass."
+msgstr "Kan kokusunun dürtüsüyle otların arasına adım atıyorum."
+
+#. ses: NGH0208_KAR_0085c  (Caren)
+#: 夜編2-08.ks:661
+msgctxt "page60.0"
+msgid "“Ha[line len=3]uah, ah, yah......!”"
+msgstr "“Ha[line len=3]uah, ah, yah......!”"
+
+#: 夜編2-08.ks:663
+msgctxt "page60.1"
+msgid "The girl's injury has worsened."
+msgstr "Kızın yarası ağırlaşmış."
+
+#: 夜編2-08.ks:664
+msgctxt "page60.2"
+msgid "I don't know what happened, no, what's going to happen, but I keep walking closer, unable to let things go on like this."
+msgstr "Ne olduğunu, hayır, ne olacağını bilmiyorum ama işleri böyle bırakamayıp yaklaşmayı sürdürüyorum."
+
+#. ses: NGH0208_KAR_0085d  (Caren)
+#: 夜編2-08.ks:668
+msgctxt "page61.0"
+msgid "“kh[line len=3]Sto...p[line len=3]don't... look[line len=3]!”"
+msgstr "“kh[line len=3]Du...r[line len=3]bak...ma[line len=3]!”"
+
+#: 夜編2-08.ks:670
+msgctxt "page61.1"
+msgid "Her agony intensifies."
+msgstr "Istırabı şiddetleniyor."
+
+#: 夜編2-08.ks:671
+msgctxt "page61.2"
+msgid "Every step I take, it gets worse."
+msgstr "Attığım her adımda daha da beterleşiyor."
+
+#. ses: NGH0208_KAR_0085e  (Caren)
+#: 夜編2-08.ks:679
+msgctxt "page62.0"
+msgid "“Haah, ah, naah, aah...!”"
+msgstr "“Haah, ah, naah, aah...!”"
+
+#: 夜編2-08.ks:681
+msgctxt "page62.1"
+msgid "It seems almost sexual, somehow."
+msgstr "Nedense neredeyse şehvani bir hava var."
+
+#: 夜編2-08.ks:682
+msgctxt "page62.2"
+msgid "The gasps of pain grow hotter, bit by bit."
+msgstr "Acı dolu solukları azar azar daha da hararetleniyor."
+
+#: 夜編2-08.ks:683
+msgctxt "page62.3"
+msgid "With each step, I dig deeper into her body."
+msgstr "Her adımımda bedeninin daha da derinine iniyorum."
+
+#: 夜編2-08.ks:684
+msgctxt "page62.4"
+msgid "Little by little, I expose her body."
+msgstr "Yavaş yavaş bedenini açığa çıkarıyorum."
+
+#: 夜編2-08.ks:687
+msgctxt "page62.5"
+msgid "If that's the case, the moment I reach her, she will climax."
+msgstr "Eğer durum buysa, ona ulaştığım an doruğa ulaşacak."
+
+#. ses: NGH0208_KAR_0085f  (Caren)
+#: 夜編2-08.ks:691
+msgctxt "page63.0"
+msgid "“Hnnngh, hah, aauuh, hn...!”"
+msgstr "“Hnnngh, hah, aauuh, hn...!”"
+
+#: 夜編2-08.ks:693
+msgctxt "page63.1"
+msgid "One more step."
+msgstr "Bir adım daha."
+
+#: 夜編2-08.ks:694
+msgctxt "page63.2"
+msgid "A part of me thinks I could treat her body, and then..."
+msgstr "Bir yanım bedenini tedavi edebileceğimi, sonra da... diye düşünüyor."
+
+#. ses: NGH0208_KAR_00860  (Caren)
+#: 夜編2-08.ks:698
+msgctxt "page64.0"
+msgid "“No[line len=3]don't! Don't come clos...er...!”"
+msgstr "“Hayır[line len=3]yapma! Daha fazla yaklaş...ma...!”"
+
+#: 夜編2-08.ks:700
+msgctxt "page64.1"
+msgid "Another part of me doesn't want to approach, knowing I'll die."
+msgstr "İçimdeki bir başka yan, öleceğimi bilerek yaklaşmak istemiyor."
+
+#. ses: NGH0208_SHI_00861  (Shirou)
+#: 夜編2-08.ks:716
+msgctxt "page65.0"
+msgid "“Bbu[line len=3]......[waitvoice time=1100][wait canskip=false time=1500] what is, this?”"
+msgstr "“Bbu[line len=3]......[waitvoice time=1100][wait canskip=false time=1500] bu da, ne?”"
+
+#: 夜編2-08.ks:718
+msgctxt "page65.1"
+msgid "Red liquid backed up, pouring out of my mouth."
+msgstr "Geri tepen kırmızı bir sıvı ağzımdan boşalıyor."
+
+#: 夜編2-08.ks:719
+msgctxt "page65.2"
+msgid "I look down at the sinister weapon that penetrated my stomach."
+msgstr "Karnımı delip geçen o uğursuz silaha bakıyorum."
+
+#. ses: NGH0208_SHI_00862  (Shirou)
+#: 夜編2-08.ks:723
+msgctxt "page66.0"
+msgid "“Hah, ah, [line len=3]yeah, that'll definitely...”"
+msgstr "“Hah, ah, [line len=3]evet, bu kesinlikle...”"
+
+#: 夜編2-08.ks:725
+msgctxt "page66.1"
+msgid "I've seen many things up until now, but none of them ever lived up to the horror in front of me."
+msgstr "Şimdiye dek çok şey gördüm ama hiçbiri karşımdaki dehşetin yanına bile yaklaşamaz."
+
+#: 夜編2-08.ks:739
+msgctxt "page67.0"
+msgid "[line len=3]Huge claws are coming out of her slender body."
+msgstr "[line len=3]İncecik bedeninden kocaman pençeler çıkıyor."
+
+#: 夜編2-08.ks:741
+msgctxt "page67.1"
+msgid "So that wound came from the inside?"
+msgstr "Demek o yara içeriden açılmış?"
+
+#: 夜編2-08.ks:742
+msgctxt "page67.2"
+msgid "While gasping in heat, the girl formed that monster and impaled me as I got close."
+msgstr "Kız solukları kesilerek o canavarı meydana getirdi ve yaklaştığım anda beni şişe geçirdi."
+
+#: 夜編2-08.ks:748
+msgctxt "page68.0"
+msgid "...I'm fading out."
+msgstr "...Silinip gidiyorum."
+
+#: 夜編2-08.ks:749
+msgctxt "page68.1"
+msgid "I will die here, not even needing to wait until the next hour."
+msgstr "Burada öleceğim, bir sonraki saati beklemeye bile gerek kalmadan."
+
+#: 夜編2-08.ks:750
+msgctxt "page68.2"
+msgid "But still, the knowledge I gained is tremendous."
+msgstr "Yine de edindiğim bilgi muazzam."
+
+#: 夜編2-08.ks:751
+msgctxt "page68.3"
+msgid "[font italic=1]This was not the right place.[rf]"
+msgstr "[font italic=1]Burası doğru yer değildi.[rf]"
+
+#: 夜編2-08.ks:752
+msgctxt "page68.4"
+msgid "I cannot meet her here."
+msgstr "Onunla burada karşılaşamam."
+
+#: 夜編2-08.ks:753
+msgctxt "page68.5"
+msgid "To learn her name, it has to happen at a place closer to the source."
+msgstr "Adını öğrenmek için bunun kaynağa daha yakın bir yerde olması gerek."
+
+#: 夜編2-08.ks:757
+msgctxt "page69.0"
+msgid "Engraving only that onto my memory, I release the consciousness that I kept linked to my body."
+msgstr "Yalnızca bunu hafızama kazıyıp bedenime bağlı tuttuğum bilincimi serbest bırakıyorum."
+
+#: 夜編2-08.ks:760
+msgctxt "page69.1"
+msgid "...And on the verge of death..."
+msgstr "...Ve ölümün eşiğinde..."
+
+#: 夜編2-08.ks:766
+msgctxt "page69.2"
+msgid "Looking at the figure of the girl that gave birth to this weapon, I suddenly remember a demon from a fairy tale."
+msgstr "Bu silahı doğuran kızın siluetine bakarken birden aklıma masallardaki bir iblis geliyor."
+

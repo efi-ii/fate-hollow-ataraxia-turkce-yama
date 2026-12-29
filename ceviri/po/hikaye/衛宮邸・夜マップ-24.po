@@ -1,0 +1,510 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-24.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-24.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜マップ-24.ks:5
+msgctxt "page0.0"
+msgid "*yawn～*..."
+msgstr "*esner～*..."
+
+#: 衛宮邸・夜マップ-24.ks:6
+msgctxt "page0.1"
+msgid "Another long, tiring day. Just a normal day as always, but all the events really tired me out."
+msgstr "Uzun, yorucu bir gün daha. Her zamanki gibi sıradan bir gündü ama bütün olanlar beni fena yordu."
+
+#: 衛宮邸・夜マップ-24.ks:7
+msgctxt "page0.2"
+msgid "I take a bath and brush my teeth."
+msgstr "Banyo yapıp dişlerimi fırçalıyorum."
+
+#: 衛宮邸・夜マップ-24.ks:8
+msgctxt "page0.3"
+msgid "I turn down the gas, lock the doors, and that should be it."
+msgstr "Gazı kısıp kapıları kilitleyince iş tamamdır."
+
+#. ses: EMIMP24_SHI_04450  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:12
+msgctxt "page1.0"
+msgid "“Huh? I wonder if Fuji-nee went home.”"
+msgstr "“Ha? Fuji-nee eve gitti mi acaba?”"
+
+#: 衛宮邸・夜マップ-24.ks:13
+msgctxt "page1.1"
+msgid "It'd be bad if I locked everything up while she's still here."
+msgstr "O hala buradayken her yeri kilitlersem fena olur."
+
+#: 衛宮邸・夜マップ-24.ks:14
+msgctxt "page1.2"
+msgid "...No, wait, she has the house key, and it's not like she'd leave everything wide open when going home."
+msgstr "...Yo, dur, onda evin anahtarı var; hem eve giderken her yeri ardına kadar açık bırakacak hali de yok."
+
+#: 衛宮邸・夜マップ-24.ks:18
+msgctxt "page2.0"
+msgid "Escort her home...? Nah, she has a scooter now, that'd be pretty hard."
+msgstr "Eve kadar eşlik etsem mi...? Yok, artık scooter'ı var, bu epey zor olur."
+
+#: 衛宮邸・夜マップ-24.ks:19
+msgctxt "page2.1"
+msgid "Besides, the Fujimura Group members might come to greet her on the way. If so, she should be well protected."
+msgstr "Hem Fujimura Grubu üyeleri yolda onu karşılamaya çıkabilir. O durumda gayet iyi korunur."
+
+#. ses: EMIMP24_SHI_04451  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:23
+msgctxt "page3.0"
+msgid "“It's okay, let's just go to bed...”"
+msgstr "“Sorun yok, hadi yatalım...”"
+
+#: 衛宮邸・夜マップ-24.ks:32
+msgctxt "page3.1"
+msgid "Good night, may tomorrow be another good day..."
+msgstr "İyi geceler, yarın da güzel bir gün olsun..."
+
+#: 衛宮邸・夜マップ-24.ks:41
+msgctxt "page4.0"
+msgid "What?"
+msgstr "Ne?"
+
+#: 衛宮邸・夜マップ-24.ks:42
+msgctxt "page4.1"
+msgid "Poltergeist?"
+msgstr "Poltergeist mi?"
+
+#: 衛宮邸・夜マップ-24.ks:43
+msgctxt "page4.2"
+msgid "Did we ever have such fun things in this house?"
+msgstr "Bu evde hiç böyle eğlenceli şeyler olmuş muydu?"
+
+#. ses: EMIMP24_TIG_04452  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:54
+msgctxt "page5.0"
+msgid "“Hiyaaaaaaa!”"
+msgstr "“Hiyaaaaaaa!”"
+
+#: 衛宮邸・夜マップ-24.ks:59
+msgctxt "page5.1"
+msgid "Agh!"
+msgstr "Ghh!"
+
+#: 衛宮邸・夜マップ-24.ks:60
+msgctxt "page5.2"
+msgid "W-Who is it all of a sudden!?"
+msgstr "P-Pat diye bu da kim!?"
+
+#. ses: EMIMP24_TIG_04453  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:66
+msgctxt "page6.0"
+msgid "“Why are you sleeping so peacefully, Shirooou～!?”"
+msgstr "“Ne diye öyle huzurla uyuyorsun, Shirooou～!?”"
+
+#. ses: EMIMP24_SHI_04454  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:69
+msgctxt "page6.1"
+msgid "“Ouch! You're Fuji-nee, aren't you!?”"
+msgstr "“Ah! Sen Fuji-nee'sin, değil mi!?”"
+
+#. ses: EMIMP24_TIG_04455  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:78
+msgctxt "page7.0"
+msgid "“Ahaa～, you thought Saber-chan would do something like this? Don't say that, Shirou. It's been three hours since the pizza and I'm hungry!”"
+msgstr "“Ahaa～, bunu Saber-chan yapar sandın, ha? Öyle deme, Shirou. Pizzanın üstünden üç saat geçti, açım!”"
+
+#. ses: EMIMP24_SHI_04456  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:81
+msgctxt "page7.1"
+msgid "“Don't act so proud of yourself! Not even Tohsaka would kneedrop me as I'm sleeping...! Wait, you haven't gone home yet?”"
+msgstr "“Bir de böbürlenme! Uyurken Tohsaka bile üstüme dizle atlamaz...! Dur, daha eve gitmedin mi?”"
+
+#. ses: EMIMP24_TIG_04457  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:84
+msgctxt "page7.2"
+msgid "“Not yet. The night is still young～”"
+msgstr "“Daha değil. Gece daha genç～”"
+
+#: 衛宮邸・夜マップ-24.ks:88
+msgctxt "page8.0"
+msgid "...The clock says it's not quite 10 pm yet."
+msgstr "...Saat daha gecenin onu olmamış bile diyor."
+
+#: 衛宮邸・夜マップ-24.ks:89
+msgctxt "page8.1"
+msgid "To say by that time everyone's sleeping, would be overly wholesome."
+msgstr "Bu saatte herkesin uyuyor olduğunu söylemek fazla nizami bir hayat olurdu."
+
+#: 衛宮邸・夜マップ-24.ks:90
+msgctxt "page8.2"
+msgid "However, at least one person is up until the date changes."
+msgstr "Neyse ki en azından bir kişi tarih değişene kadar ayakta."
+
+#. ses: EMIMP24_TIG_04458  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:99
+msgctxt "page9.0"
+msgid "“Everyone's falling asleep already, Onee-chan is bored～”"
+msgstr "“Herkes daha şimdiden uyuyor, Onee-chan sıkıldı～”"
+
+#. ses: EMIMP24_SHI_04459  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:101
+msgctxt "page9.1"
+msgid "“Sakura's been busy with the club, Rider and Saber need to rest out of necessity, and everyone's tired. I am too...”"
+msgstr "“Sakura kulüple meşguldü, Rider ile Saber'ın mecburen dinlenmesi gerekiyor, herkes yorgun. Ben de öyle...”"
+
+#. ses: EMIMP24_TIG_0445a  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:110
+msgctxt "page9.2"
+msgid "“Boring boooring～”"
+msgstr "“Sıkıldım sıkıldıııım～”"
+
+#: 衛宮邸・夜マップ-24.ks:113
+msgctxt "page10.0"
+msgid "...We've got a spoiled brat here."
+msgstr "...Karşımızda şımarık bir velet var."
+
+#: 衛宮邸・夜マップ-24.ks:114
+msgctxt "page10.1"
+msgid "I wish she would focus this chaotic energy of hers on school or at least the archery club."
+msgstr "Keşke bu kaotik enerjisini okula, ya da en azından okçuluk kulübüne yöneltse."
+
+#. ses: EMIMP24_SHI_0445b  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:118
+msgctxt "page11.0"
+msgid "“Nah, Fuji-nee couldn't focus her energy like that."
+msgstr "“Yok, Fuji-nee enerjisini öyle yönlendiremezdi."
+
+#. ses: EMIMP24_SHI_0445c  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:120
+msgctxt "page11.1"
+msgid "Um. Yeah, anyway, Fuji-nee, just go home and go to sleep already.”"
+msgstr "Iı. Evet, neyse Fuji-nee, git evine de yat artık.”"
+
+#. ses: EMIMP24_TIG_0445d  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:123
+msgctxt "page11.2"
+msgid "“Mm～,[waitvoice time=767][wait canskip=false time=400][chgfg time=300 storage=藤02e腕b(中) textoff=0] I'll go home if Shirou plays with me.”"
+msgstr "“Mm～,[waitvoice time=767][wait canskip=false time=400][chgfg time=300 storage=藤02e腕b(中) textoff=0] Shirou benimle oynarsa giderim.”"
+
+#. ses: EMIMP24_SHI_0445e  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:127
+msgctxt "page12.0"
+msgid "“...Play what with you? You want to play cards?”"
+msgstr "“...Ne oynayalım? İskambil mi oynamak istiyorsun?”"
+
+#: 衛宮邸・夜マップ-24.ks:128
+msgctxt "page12.1"
+msgid "I'm drowsy, but I'm not so sleepy that I can't endure this."
+msgstr "Uykum var ama dayanamayacak kadar da değil."
+
+#: 衛宮邸・夜マップ-24.ks:129
+msgctxt "page12.2"
+msgid "A midnight game with the two of us, I'm not sure if it makes me feel nostalgic or lonely."
+msgstr "İkimiz arasında bir gece yarısı oyunu... İçimde nostalji mi uyandırıyor yoksa yalnızlık mı, emin değilim."
+
+#. ses: EMIMP24_TIG_0445f  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:134
+msgctxt "page13.0"
+msgid "“Mmmmmh... Is that stirring you up?”"
+msgstr "“Mmmmmh... İçini mi kıpırdatıyor?”"
+
+#. ses: EMIMP24_SHI_04460  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:136
+msgctxt "page13.1"
+msgid "“Anything is fine, but it needs to be doable with just two players... Poker or Speed?”"
+msgstr "“Ne olursa olur ama iki kişiyle oynanabilmeli... Poker mi, Speed mi?”"
+
+#. ses: EMIMP24_TIG_04461  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:139
+msgctxt "page13.2"
+msgid "“Mm～... There's still a better chance of winning at Speed.”"
+msgstr "“Mm～... Speed'de kazanma şansım yine de daha yüksek.”"
+
+#. ses: EMIMP24_SHI_04462  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:141
+msgctxt "page13.3"
+msgid "“I guess Doubt was never your thing.”"
+msgstr "“Blöf zaten hiç senlik olmadı.”"
+
+#: 衛宮邸・夜マップ-24.ks:145
+msgctxt "page14.0"
+msgid "I can tell a lie as soon as a card is dealt, after all."
+msgstr "Ne de olsa kart dağıtıldığı anda yalan söylediğini anlayabiliyorum."
+
+#: 衛宮邸・夜マップ-24.ks:146
+msgctxt "page14.1"
+msgid "Tohsaka and Sakura are also both surprisingly good at that game, they're able to escape sticky situations quite well."
+msgstr "Tohsaka ile Sakura da o oyunda şaşırtıcı derecede iyiler, zor durumlardan gayet güzel sıyrılabiliyorlar."
+
+#: 衛宮邸・夜マップ-24.ks:147
+msgctxt "page14.2"
+msgid "...Well, that aside."
+msgstr "...Neyse, o bir yana."
+
+#. ses: EMIMP24_TIG_04463  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:152
+msgctxt "page15.0"
+msgid "“Mm～, I'm not that interested in it.”"
+msgstr "“Mm～, pek ilgimi çekmiyor.”"
+
+#. ses: EMIMP24_SHI_04464  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:154
+msgctxt "page15.1"
+msgid "“Yeah... Saber and Sakura would get fired up if they were here, but they're both sleeping.”"
+msgstr "“Aynen... Saber ile Sakura burada olsa ateşlenirlerdi ama ikisi de uyuyor.”"
+
+#: 衛宮邸・夜マップ-24.ks:155
+msgctxt "page15.2"
+msgid "Going to wake them up would be too awkward."
+msgstr "Gidip onları uyandırmak fazla ayıp olur."
+
+#: 衛宮邸・夜マップ-24.ks:156
+msgctxt "page15.3"
+msgid "I can't say that it's because Fuji-nee is feeling lonely with a straight face[line len=3]"
+msgstr "Ciddi bir suratla bunun Fuji-nee kendini yalnız hissettiği için olduğunu söyleyemem[line len=3]"
+
+#. ses: EMIMP24_TIG_04465  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:161
+msgctxt "page16.0"
+msgid "“It's been a long time since the two of us have talked about what's on our minds.”"
+msgstr "“İkimiz baş başa içimizdekileri konuşmayalı epey oldu.”"
+
+#. ses: EMIMP24_SHI_04466  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:163
+msgctxt "page16.1"
+msgid "“...There's something you want to talk to me about?”"
+msgstr "“...Benimle konuşmak istediğin bir şey mi var?”"
+
+#. ses: EMIMP24_TIG_04467  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:166
+msgctxt "page16.2"
+msgid "“Various things,[waitvoice time=1567][chgfg storage=藤08e(中) time=300 textoff=0] topics you've been avoiding, like your future.”"
+msgstr "“Çeşit çeşit şey,[waitvoice time=1567][chgfg storage=藤08e(中) time=300 textoff=0] kaçıp durduğun konular, mesela geleceğin.”"
+
+#: 衛宮邸・夜マップ-24.ks:171
+msgctxt "page17.0"
+msgid "Ah... Fuji-nee touches on a painful spot."
+msgstr "Ah... Fuji-nee yaralı bir yere dokundu."
+
+#: 衛宮邸・夜マップ-24.ks:172
+msgctxt "page17.1"
+msgid "That's right, Fuji-nee is worried about my public and private matters, so I can't handle this sloppily."
+msgstr "Aynen öyle, Fuji-nee hem resmi hem özel işlerim için endişeleniyor, bunu baştan savma geçiştiremem."
+
+#. ses: EMIMP24_SHI_04468  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:176
+msgctxt "page18.0"
+msgid "“...Understood. I realize that we need to talk about it eventually, so go ahead.”"
+msgstr "“...Anlaşıldı. Eninde sonunda konuşmamız gerektiğinin farkındayım, buyur.”"
+
+#. ses: EMIMP24_TIG_04469  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:179
+msgctxt "page18.1"
+msgid "“It'd be difficult to talk about in front of Saber-chan or Sakura-chan, and you don't come to the guidance counseling office when called.”"
+msgstr "“Saber-chan ya da Sakura-chan'ın yanında konuşmak zor olurdu, rehberlik odasına çağrıldığında da gelmiyorsun.”"
+
+#. ses: EMIMP24_SHI_0446a  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:181
+msgctxt "page18.2"
+msgid "“First of all, I don't think I've ever been called there... Okay.”"
+msgstr "“Her şeyden önce, oraya hiç çağrıldığımı sanmıyorum... Peki.”"
+
+#: 衛宮邸・夜マップ-24.ks:188
+msgctxt "page19.0"
+msgid "I stand up from the futon."
+msgstr "Yataktan kalkıyorum."
+
+#: 衛宮邸・夜マップ-24.ks:190
+msgctxt "page19.1"
+msgid "\"Huh?\" she looks up at me with confusion..."
+msgstr "“Ha?” diye şaşkınlıkla bana bakıyor..."
+
+#. ses: EMIMP24_TIG_0446b  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:193
+msgctxt "page19.2"
+msgid "“Hm? What's wrong, Shirou?”"
+msgstr "“Hm? Ne oldu, Shirou?”"
+
+#. ses: EMIMP24_SHI_0446c  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:195
+msgctxt "page19.3"
+msgid "“I'm going to make some tea. Is genmaicha alright?”"
+msgstr "“Çay demleyeceğim. Genmaicha olur mu?”"
+
+#. ses: EMIMP24_TIG_0446d  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:198
+msgctxt "page19.4"
+msgid "“Sure sure, and bring my cup, please～”"
+msgstr "“Tabii tabii, bardağımı da getiriver lütfen～”"
+
+#: 衛宮邸・夜マップ-24.ks:199
+msgctxt "page19.5"
+msgid "When a conversation starts getting long, it's best to have some tea."
+msgstr "Sohbet uzamaya başladığında yanında çay olması en iyisi."
+
+#: 衛宮邸・夜マップ-24.ks:218
+msgctxt "page20.0"
+msgid "Ah... Right, the hot water in the pot's already cooled off."
+msgstr "Ah... Doğru, termostaki sıcak su çoktan soğumuş."
+
+#: 衛宮邸・夜マップ-24.ks:219
+msgctxt "page20.1"
+msgid "I can't make tea unless I boil it again."
+msgstr "Yeniden kaynatmazsam çay demleyemem."
+
+#. ses: EMIMP24_SHI_0446e  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:225
+msgctxt "page21.0"
+msgid "“I could boil it quickly in a kettle...”"
+msgstr "“Çaydanlıkta çabucak kaynatabilirim...”"
+
+#: 衛宮邸・夜マップ-24.ks:227
+msgctxt "page21.1"
+msgid "I was going to be quick, but it took longer than I expected. My apologies to Fuji-nee for the wait."
+msgstr "Çabuk olacaktım ama beklediğimden uzun sürdü. Beklettiğim için Fuji-nee'den özür dilerim."
+
+#. ses: EMIMP24_SHI_0446f  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:231
+msgctxt "page22.0"
+msgid "“...It was my idea in the first place. Well, I won't get smacked for making her wait a bit.”"
+msgstr "“...Zaten benim fikrimdi. Neyse, biraz bekledi diye tokat yemem herhalde.”"
+
+#: 衛宮邸・夜マップ-24.ks:233
+msgctxt "page22.1"
+msgid "In addition, she suddenly showed up tonight and woke me up with a kneedrop. I certainly wish she'd done that a little differently."
+msgstr "Üstelik bu gece pat diye ortaya çıkıp beni dizle atlayarak uyandırdı. Keşke bunu biraz daha farklı yapsaydı."
+
+#: 衛宮邸・夜マップ-24.ks:234
+msgctxt "page22.2"
+msgid "...That would be a luxury, Fuji-nee has acted that way since way back when, and she'll continue to be like that."
+msgstr "...O da lüks olurdu; Fuji-nee ta eskiden beri böyle davranıyor, böyle davranmaya da devam edecek."
+
+#. ses: EMIMP24_SHI_04470  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:240
+msgctxt "page23.0"
+msgid "“...But back then, I used to retaliate.”"
+msgstr "“...Ama o zamanlar ben de karşılık verirdim.”"
+
+#: 衛宮邸・夜マップ-24.ks:241
+msgctxt "page23.1"
+msgid "So we had pretend martial arts, and you didn't win until the other tapped out from an armlock."
+msgstr "Dövüş sanatları oyunu oynardık, karşındaki kol kilidinden pes edene dek kazanmış sayılmazdın."
+
+#: 衛宮邸・夜マップ-24.ks:242
+msgctxt "page23.2"
+msgid "Back then Fuji-nee was bigger than me. I wonder who would win if I went at her with all I have now."
+msgstr "O zamanlar Fuji-nee benden iriydi. Şimdi bütün gücümle üstüne gitsem kim kazanır acaba?"
+
+#: 衛宮邸・夜マップ-24.ks:243
+msgctxt "page23.3"
+msgid "...Nah."
+msgstr "...Yok."
+
+#: 衛宮邸・夜マップ-24.ks:244
+msgctxt "page23.4"
+msgid "Even though I've gotten taller, that doesn't mean I could beat her now."
+msgstr "Boyum uzadı diye artık onu yenebileceğim anlamına gelmez."
+
+#: 衛宮邸・夜マップ-24.ks:249
+msgctxt "page24.0"
+msgid "While I was thinking about Fuji-nee, the water got to the boiling point."
+msgstr "Fuji-nee'yi düşünürken su kaynadı."
+
+#: 衛宮邸・夜マップ-24.ks:250
+msgctxt "page24.1"
+msgid "I quickly prepare the genmaicha, pouring it into Fuji-nee's tiger-striped cup and mine."
+msgstr "Çabucak genmaicha'yı demleyip Fuji-nee'nin kaplan desenli bardağıyla kendiminkine dolduruyorum."
+
+#. ses: EMIMP24_SHI_04471  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:256
+msgctxt "page25.0"
+msgid "“Now then, let's see how patient she was.”"
+msgstr "“Bakalım ne kadar sabretmiş.”"
+
+#: 衛宮邸・夜マップ-24.ks:257
+msgctxt "page25.1"
+msgid "If she sneaked into Saber's room in the meantime, it would sure be a relief, but it could become problematic."
+msgstr "Bu arada gizlice Saber'ın odasına süzüldüyse sahiden rahatlardım ama sorun da çıkabilir."
+
+#. ses: EMIMP24_SHI_04472  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:276
+msgctxt "page26.0"
+msgid "“Hey Fuji-nee, the tea...”"
+msgstr "“Hey Fuji-nee, çay...”"
+
+#: 衛宮邸・夜マップ-24.ks:277
+msgctxt "page26.1"
+msgid "I start to say, but stop myself."
+msgstr "Demeye başlayıp kendimi tutuyorum."
+
+#: 衛宮邸・夜マップ-24.ks:278
+msgctxt "page26.2"
+msgid "While I was getting the tea, she has already dozed off. And right on top of my futon, no less."
+msgstr "Ben çayı hazırlarken o çoktan uyuyakalmış. Hem de tam yatağımın üstünde."
+
+#. ses: EMIMP24_SHI_04473  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:282
+msgctxt "page27.0"
+msgid "“......*sigh*”"
+msgstr "“......*of*”"
+
+#: 衛宮邸・夜マップ-24.ks:284
+msgctxt "page27.1"
+msgid "I went through the trouble of making this tea, only to see it go to waste."
+msgstr "Onca zahmetle çay yaptım, ziyan olup gidiyor."
+
+#: 衛宮邸・夜マップ-24.ks:285
+msgctxt "page27.2"
+msgid "She came into my room uninvited, said she wanted to talk, then when I take my eyes off of her, she falls asleep."
+msgstr "Davetsizce odama geldi, konuşmak istediğini söyledi, sonra gözümü üstünden ayırır ayırmaz uyuyakaldı."
+
+#. ses: EMIMP24_SHI_04474  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:289
+msgctxt "page28.0"
+msgid "“...Truly. This big sister of mine just can't be helped.”"
+msgstr "“...Cidden. Bu ablam hiç adam olmayacak.”"
+
+#: 衛宮邸・夜マップ-24.ks:293
+msgctxt "page28.1"
+msgid "I put a blanket over her so she doesn't get cold."
+msgstr "Üşümesin diye üstüne bir battaniye örtüyorum."
+
+#: 衛宮邸・夜マップ-24.ks:294
+msgctxt "page28.2"
+msgid "And the tea... Since I brought it here, I'll help myself to it."
+msgstr "Çaya gelince... Madem buraya getirdim, kendime ikram edeyim."
+
+#: 衛宮邸・夜マップ-24.ks:297
+msgctxt "page29.0"
+msgid "My bed is now occupied. I'll have to suck it up, take a blanket and go sleep on a cushion in the living room or something."
+msgstr "Yatağım artık işgal altında. Katlanıp bir battaniye alacak ve oturma odasında bir minderin üstünde falan uyuyacağım."
+
+#. ses: EMIMP24_TIG_04475  (Taiga)
+#: 衛宮邸・夜マップ-24.ks:301
+msgctxt "page30.0"
+msgid "“Mm... mmmm, Shirou... mu～nya～nya～...”"
+msgstr "“Mm... mmmm, Shirou... mu～nya～nya～...”"
+
+#: 衛宮邸・夜マップ-24.ks:303
+msgctxt "page30.1"
+msgid "Fuji-nee talks in her sleep happily."
+msgstr "Fuji-nee uykusunda mutlu mutlu sayıklıyor."
+
+#. ses: EMIMP24_SHI_04476  (Shirou)
+#: 衛宮邸・夜マップ-24.ks:307
+msgctxt "page30.2"
+msgid "“...See you then. Good night, Fuji-nee.”"
+msgstr "“...Görüşürüz. İyi geceler, Fuji-nee.”"
+
+#: 衛宮邸・夜マップ-24.ks:308
+msgctxt "page30.3"
+msgid "See you tomorrow."
+msgstr "Yarın görüşürüz."
+
+#: 衛宮邸・夜マップ-24.ks:309
+msgctxt "page30.4"
+msgid "Tonight, I'll probably have a nostalgic dream."
+msgstr "Bu gece herhalde nostaljik bir rüya göreceğim."
+

@@ -1,0 +1,1280 @@
+# Fate/hollow ataraxia - 夜編2-21.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編2-21.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編2-21.ks:11
+msgctxt "page0.0"
+msgid "[line len=3]I had a feeling..."
+msgstr "[line len=3]İçime doğmuştu..."
+
+#: 夜編2-21.ks:12
+msgctxt "page0.1"
+msgid "That by doing this, things could finally begin."
+msgstr "Bunu yaparsam her şeyin nihayet başlayabileceği."
+
+#: 夜編2-21.ks:26
+msgctxt "page1.0"
+msgid "...I am walking up this familiar hill."
+msgstr "...Bu tanıdık yokuşu tırmanıyorum."
+
+#: 夜編2-21.ks:27
+msgctxt "page1.1"
+msgid "Looking up at the sharp moonlight, I'm almost blinded."
+msgstr "Keskin ay ışığına bakınca neredeyse gözlerim kamaşıyor."
+
+#: 夜編2-21.ks:28
+msgctxt "page1.2"
+msgid "It might be because the stars are dark tonight, or maybe the moon just happened to be close."
+msgstr "Belki bu gece yıldızlar sönük olduğundandır, belki de ay tesadüfen yakındadır."
+
+#: 夜編2-21.ks:30
+msgctxt "page1.3"
+msgid "Below the tranquil empty sky, so close that I could touch it if I stretched my arm out, two silhouettes await our arrival."
+msgstr "Kolumu uzatsam dokunacağım kadar yakın duran o dingin, boş göğün altında iki siluet gelişimizi bekliyor."
+
+#. ses: NGH0221_SAV_0088e  (Saber)
+#: 夜編2-21.ks:39
+msgctxt "page2.0"
+msgid "“[line len=3]A Servant[line len=3]”"
+msgstr "“[line len=3]Bir Hizmetkar[line len=3]”"
+
+#: 夜編2-21.ks:42
+msgctxt "page2.1"
+msgid "Saber reacts instantly. She runs out in front to guard me, and raises her invisible sword. I..."
+msgstr "Saber anında tepki veriyor. Beni korumak için öne fırlayıp görünmez kılıcını kaldırıyor. Ben..."
+
+#. ses: NGH0221_BAZ_0088f  (Bazett)
+#: 夜編2-21.ks:46
+msgctxt "page2.2"
+msgid "“We meet again, Saber."
+msgstr "“Yine karşılaştık, Saber."
+
+#. ses: NGH0221_BAZ_00890  (Bazett)
+#: 夜編2-21.ks:48
+msgctxt "page2.3"
+msgid "[line len=3]No, I suppose this would be the first time for you.”"
+msgstr "[line len=3]Yo, sanırım senin için bu ilk olacak.”"
+
+#: 夜編2-21.ks:60
+msgctxt "page2.4"
+msgid "I stare fixedly at the magus, utterly stunned."
+msgstr "Tamamen afallamış halde gözlerimi büyücüye dikip kalıyorum."
+
+#. ses: NGH0221_BAZ_00891  (Bazett)
+#: 夜編2-21.ks:68
+msgctxt "page3.0"
+msgid "“...Were you the only one to come? I have no idea of your intentions, but dealing with one Servant is all the better for us."
+msgstr "“...Gelen bir tek sen misin? Niyetin ne bilmiyorum ama tek bir Hizmetkarla uğraşmak bizim için daha da iyi."
+
+#. ses: NGH0221_BAZ_00892  (Bazett)
+#: 夜編2-21.ks:70
+msgctxt "page3.1"
+msgid "I have already defeated the other Servants. Now, I shall defeat you and check the king.”"
+msgstr "Diğer Hizmetkarları çoktan yendim. Şimdi seni de yenip krala şah çekeceğim.”"
+
+#. ses: NGH0221_SAV_00893  (Saber)
+#: 夜編2-21.ks:81
+msgctxt "page4.0"
+msgid "Sparks run through Saber's body."
+msgstr "Saber'ın bedeninde kıvılcımlar çakıyor."
+
+#: 夜編2-21.ks:82
+msgctxt "page4.1"
+msgid "Her fighting spirit has flared up. She must know that what this magus says is true."
+msgstr "Savaş ruhu alevlendi. Bu büyücünün söylediklerinin doğru olduğunu biliyor olmalı."
+
+#. ses: NGH0221_SAV_00894  (Saber)
+#: 夜編2-21.ks:88
+msgctxt "page5.0"
+msgid "“You... defeated the other Servants?”"
+msgstr "“Sen... diğer Hizmetkarları mı yendin?”"
+
+#. ses: NGH0221_BAZ_00895  (Bazett)
+#: 夜編2-21.ks:91
+msgctxt "page5.1"
+msgid "“...No. You and your Master, as well as the Einzbern Master and her Servant, still remain."
+msgstr "“...Hayır. Sen ve Efendin ile Einzbern Efendisi ve Hizmetkarı hala duruyorsunuz."
+
+#. ses: NGH0221_BAZ_00896  (Bazett)
+#: 夜編2-21.ks:93
+msgctxt "page5.2"
+msgid "Once I defeat you, I will attack the Einzbern castle and obtain the Holy Grail.”"
+msgstr "Seni yener yenmez Einzbern şatosuna saldırıp Kutsal Kaseyi ele geçireceğim.”"
+
+#: 夜編2-21.ks:97
+msgctxt "page6.0"
+msgid "Saber's readiness to fight has changed to open hostility."
+msgstr "Saber'ın savaşmaya hazır oluşu açık bir düşmanlığa dönüştü."
+
+#: 夜編2-21.ks:99
+msgctxt "page6.1"
+msgid "She sees the woman before her as nothing but an enemy, and is now waiting for me, standing behind her, to give the order."
+msgstr "Karşısındaki kadını düşmandan başka bir şey olarak görmüyor ve şimdi arkasında duran benim emir vermemi bekliyor."
+
+#: 夜編2-21.ks:102
+msgctxt "page6.2"
+msgid "[line len=3]Namely, \"destroy our foe.\""
+msgstr "[line len=3]Yani “düşmanımızı yok et.”"
+
+#: 夜編2-21.ks:107
+msgctxt "page7.0"
+msgid "But surprise has forced the gears in my head to a standstill."
+msgstr "Ama şaşkınlık kafamdaki çarkları tamamen durdurdu."
+
+#: 夜編2-21.ks:108
+msgctxt "page7.1"
+msgid "Forgetting even to breathe, I take in the scene before me."
+msgstr "Nefes almayı bile unutup önümdeki manzarayı içime çekiyorum."
+
+#: 夜編2-21.ks:117
+msgctxt "page8.0"
+msgid "So there really was another Master we never knew about."
+msgstr "Demek gerçekten de hiç bilmediğimiz bir Efendi daha vardı."
+
+#: 夜編2-21.ks:118
+msgctxt "page8.1"
+msgid "So there really was someone trying to continue this war."
+msgstr "Demek gerçekten de bu savaşı sürdürmeye çalışan biri vardı."
+
+#: 夜編2-21.ks:119
+msgctxt "page8.2"
+msgid "So[line len=3]she really was in this city."
+msgstr "Demek[line len=3]o gerçekten de bu şehirdeymiş."
+
+#: 夜編2-21.ks:123
+msgctxt "page9.0"
+msgid "She definitely isn't an illusion."
+msgstr "Kesinlikle bir hayal değil."
+
+#: 夜編2-21.ks:124
+msgctxt "page9.1"
+msgid "But it doesn't make sense for her to not be. This doesn't add up. There are too many contradictions."
+msgstr "Ama onun hayal olmaması mantıklı değil. Hesap tutmuyor. Çok fazla çelişki var."
+
+#: 夜編2-21.ks:125
+msgctxt "page9.2"
+msgid "Yes, that's right, and furthermore[line len=3]if that woman really exists, then standing beside her..."
+msgstr "Evet, aynen öyle, üstelik[line len=3]o kadın gerçekten varsa, yanında duran..."
+
+#. ses: NGH0221_ANR_00897  (Avenger)
+#: 夜編2-21.ks:136
+msgctxt "page10.0"
+msgid "“...Finally my turn to shine, huh?"
+msgstr "“...Nihayet parlama sırası bende, ha?"
+
+#. ses: NGH0221_ANR_00898  (Avenger)
+#: 夜編2-21.ks:138
+msgctxt "page10.1"
+msgid "Time for a rematch. Let's give it everything we've got, Master.”"
+msgstr "Rövanş vakti. Elimizden geleni ardımıza koymayalım, Efendim.”"
+
+#: 夜編2-21.ks:140
+msgctxt "page10.2"
+msgid "[line len=3]there must be, an, eighth Servant."
+msgstr "[line len=3]bir, sekizinci Hizmetkar, olmalı."
+
+#. ses: NGH0221_SAV_00899  (Saber)
+#: 夜編2-21.ks:148
+msgctxt "page11.0"
+msgid "“Wha[line len=3]you, are you... a Servant...?”"
+msgstr "“Ne[line len=3]sen, sen bir... Hizmetkar mısın...?”"
+
+#: 夜編2-21.ks:149
+msgctxt "page11.1"
+msgid "Saber's surprise is warranted."
+msgstr "Saber'ın şaşkınlığı yersiz değil."
+
+#: 夜編2-21.ks:155
+msgctxt "page11.2"
+msgid "The Servant that appeared isn't a somebody, but rather a \"something.\""
+msgstr "Beliren Hizmetkar birisi değil, daha ziyade “bir şey”."
+
+#: 夜編2-21.ks:156
+msgctxt "page11.3"
+msgid "Its presence is unnaturally powerful, and its reality is unnaturally lacking."
+msgstr "Varlığı doğaya aykırı derecede güçlü, gerçekliği ise doğaya aykırı derecede eksik."
+
+#: 夜編2-21.ks:157
+msgctxt "page11.4"
+msgid "...Just looking at it is revolting."
+msgstr "...Ona bakmak bile mide bulandırıcı."
+
+#: 夜編2-21.ks:168
+msgctxt "page11.5"
+msgid "To speak to that \"thing,\" to be together with that \"thing,\" much less trust in that \"thing,\" isn't humanly possible."
+msgstr "O “şey” ile konuşmak, o “şey” ile birlikte olmak, hele o “şeye” güvenmek insan için mümkün değil."
+
+#. ses: NGH0221_BAZ_0089a  (Bazett)
+#: 夜編2-21.ks:177
+msgctxt "page12.0"
+msgid "“Allow us to introduce ourselves."
+msgstr "“İzninle kendimizi tanıtalım."
+
+#. ses: NGH0221_BAZ_0089b  (Bazett)
+#: 夜編2-21.ks:179
+msgctxt "page12.1"
+msgid "I am the Master dispatched by the Association, Bazett Fraga McRemitz."
+msgstr "Ben Birlik tarafından gönderilen Efendi, Bazett Fraga McRemitz."
+
+#. ses: NGH0221_BAZ_0089c  (Bazett)
+#: 夜編2-21.ks:181
+msgctxt "page12.2"
+msgid "And this is my Servant, Avenger.”"
+msgstr "Bu da benim Hizmetkarım, Avenger.”"
+
+#: 夜編2-21.ks:195
+msgctxt "page13.0"
+msgid "The faceless, featureless silhouette grins."
+msgstr "Yüzü olmayan, hatları olmayan siluet sırıtıyor."
+
+#: 夜編2-21.ks:196
+msgctxt "page13.1"
+msgid "Even without a face, the expression of his emotions is clear."
+msgstr "Yüzü olmasa bile duygularının ifadesi apaçık."
+
+#. ses: NGH0221_ANR_0089d  (Avenger)
+#: 夜編2-21.ks:200
+msgctxt "page14.0"
+msgid "“So a mano-a-womano fight it'll be. Don't get in the way, Master."
+msgstr "“Demek teke tek, erkek kadına bir dövüş olacak. Sen araya girme, Efendim."
+
+#. ses: NGH0221_ANR_0089e  (Avenger)
+#: 夜編2-21.ks:202
+msgctxt "page14.1"
+msgid "I've got good chemistry with Saber. I can handle this all on my lonesome without your support, thanks ever so much.”"
+msgstr "Saber'la kimyam iyi tutar. Senin desteğin olmadan bunu tek başıma halledebilirim, yine de çok sağ ol.”"
+
+#. ses: NGH0221_BAZ_0089f  (Bazett)
+#: 夜編2-21.ks:207
+msgctxt "page15.0"
+msgid "“[line len=3]Very well, but be sure to pull back when the time is right. It is impossible for you to finish off Saber. Give me a good fight. [waitvoice time=8700][se volume=70 storage=se149.wav]At the very least, get her to the point where she has to use her Noble Phantasm.”"
+msgstr "“[line len=3]Pekala, ama vakti gelince geri çekilmeyi unutma. Saber'ın işini bitirmen imkansız. Bana iyi bir dövüş ver. [waitvoice time=8700][se volume=70 storage=se149.wav]En azından onu Asil İmgesini kullanmak zorunda kalacağı noktaya getir.”"
+
+#: 夜編2-21.ks:210
+msgctxt "page16.0"
+msgid "A thunk resounds by Bazett's feet."
+msgstr "Bazett'in ayaklarının dibinde bir tok ses yankılanıyor."
+
+#: 夜編2-21.ks:212
+msgctxt "page16.1"
+msgid "She has dropped the container she was carrying,"
+msgstr "Taşıdığı tüpü yere bırakmış,"
+
+#: 夜編2-21.ks:214
+msgctxt "page16.2"
+msgid "and a leaden sphere rolls out."
+msgstr "içinden kurşuni bir küre yuvarlanıp çıkıyor."
+
+#: 夜編2-21.ks:226
+msgctxt "page17.0"
+msgid "That thing, which I can't see as being a weapon no matter how I look at it, floats off the ground and into a diagonal orbit around Bazett."
+msgstr "Nereden bakarsam bakayım silah olarak göremediğim o şey yerden havalanıp Bazett'in çevresinde eğik bir yörüngeye giriyor."
+
+#: 夜編2-21.ks:227
+msgctxt "page17.1"
+msgid "Should we take it for some type of defensive Mystic Code against Servants?"
+msgstr "Bunu Hizmetkarlara karşı bir tür savunma amaçlı Mistik Kod mu saymalıyız?"
+
+#: 夜編2-21.ks:228
+msgctxt "page17.2"
+msgid "The crystal circles around Bazett as if to protect her, glowing with a dim light."
+msgstr "Kristal, onu korurcasına Bazett'in etrafında dönerek soluk bir ışıkla parlıyor."
+
+#. ses: NGH0221_BAZ_008a0  (Bazett)
+#: 夜編2-21.ks:239
+msgctxt "page18.0"
+msgid "“Let the battle commence. Ready your sword, Saber."
+msgstr "“Savaş başlasın. Kılıcını hazırla, Saber."
+
+#. ses: NGH0221_BAZ_008a1  (Bazett)
+#: 夜編2-21.ks:241
+msgctxt "page18.1"
+msgid "This time, my Servant and I will defeat you.”"
+msgstr "Bu sefer Hizmetkarım ve ben seni yeneceğiz.”"
+
+#: 夜編2-21.ks:244
+msgctxt "page19.0"
+msgid "Leaving her Servant to the front line, Bazett steps back."
+msgstr "Ön safı Hizmetkarına bırakıp Bazett geri çekiliyor."
+
+#. ses: NGH0221_SHI_008a2  (Shirou)
+#: 夜編2-21.ks:247
+msgctxt "page19.1"
+msgid "“[line len=3]Huh?”"
+msgstr "“[line len=3]Ha?”"
+
+#: 夜編2-21.ks:249
+msgctxt "page19.2"
+msgid "That's not right."
+msgstr "Bu doğru değil."
+
+#: 夜編2-21.ks:250
+msgctxt "page19.3"
+msgid "Her combat style isn't supposed to be like this[line len=3]"
+msgstr "Onun dövüş tarzının böyle olmaması gerek[line len=3]"
+
+#. ses: NGH0221_SHI_008a3  (Shirou)
+#: 夜編2-21.ks:254
+msgctxt "page20.0"
+msgid "“[line len=3]Hold on. Saber, that's...”"
+msgstr "“[line len=3]Dur bir. Saber, bu...”"
+
+#. ses: NGH0221_ANR_008a4  (Avenger)
+#: 夜編2-21.ks:261
+msgctxt "page20.1"
+msgid "“HAH. AHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHA!”"
+msgstr "“HAH. AHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHA!”"
+
+#: 夜編2-21.ks:266
+msgctxt "page20.2"
+msgid "As if to obliterate the sound of my voice, no, to do exactly that, Avenger rends the air with an exaggerated war cry."
+msgstr "Sesimi yok etmek istercesine, hayır, tam da bunun için Avenger abartılı bir savaş narasıyla havayı yırtıyor."
+
+#: 夜編2-21.ks:267
+msgctxt "page20.3"
+msgid "Holding a pair of brutish swords in a reverse grip, he rushes at us."
+msgstr "Kaba saba bir çift kılıcı ters tutuşla kavrayıp üstümüze atılıyor."
+
+#. ses: NGH0221_SAV_008a5  (Saber)
+#: 夜編2-21.ks:279
+msgctxt "page21.0"
+msgid "“...! I'm moving in, Shirou! Stay back...!”"
+msgstr "“...! Ben dalıyorum, Shirou! Geride dur...!”"
+
+#: 夜編2-21.ks:283
+msgctxt "page21.1"
+msgid "Saber responds to the charge of the silhouette."
+msgstr "Saber siluetin hücumuna karşılık veriyor."
+
+#: 夜編2-21.ks:289
+msgctxt "page21.2"
+msgid "With no time to stop them, the battle between the two Servants begins."
+msgstr "Onları durdurmaya vakit kalmadan iki Hizmetkar arasındaki savaş başlıyor."
+
+#: 夜編2-21.ks:315
+msgctxt "page22.0"
+msgid "Saber and Avenger."
+msgstr "Saber ve Avenger."
+
+#: 夜編2-21.ks:316
+msgctxt "page22.1"
+msgid "The struggle between the two is more like watching a warrior grapple with a beast than the elegant meeting of blades."
+msgstr "İkisinin mücadelesi, kılıçların zarif buluşmasından çok bir savaşçının bir canavarla boğuşmasını izlemeye benziyor."
+
+#: 夜編2-21.ks:317
+msgctxt "page22.2"
+msgid "The warrior is Saber. The beast is Avenger."
+msgstr "Savaşçı Saber. Canavar Avenger."
+
+#: 夜編2-21.ks:320
+msgctxt "page23.0"
+msgid "A battle without Noble Phantasms or magic, where pure physical attack and defense will determine the victor."
+msgstr "Asil İmge ya da büyü olmayan, galibi salt fiziksel saldırı ve savunmanın belirleyeceği bir dövüş."
+
+#: 夜編2-21.ks:324
+msgctxt "page23.1"
+msgid "The short swords Avenger holds are closer to fangs than blades."
+msgstr "Avenger'ın tuttuğu kısa kılıçlar bıçaktan çok dişe benziyor."
+
+#: 夜編2-21.ks:327
+msgctxt "page23.2"
+msgid "They are a pair. The two weapons, so great the variance in their size and shape, press in on Saber."
+msgstr "Bir çift bunlar. Boyutları ve biçimleri arasında büyük fark olan iki silah Saber'ı sıkıştırıyor."
+
+#. ses: NGH0221_ANR_008a6  (Avenger)
+#: 夜編2-21.ks:352
+msgctxt "page24.0"
+msgid "“Sha, haaaaaa[line len=3]!”"
+msgstr "“Şa, haaaaaa[line len=3]!”"
+
+#: 夜編2-21.ks:354
+msgctxt "page24.1"
+msgid "A furious, whirling dance of swords, where blows fly like shrapnel."
+msgstr "Darbelerin şarapnel gibi savrulduğu, öfkeli, fırıl fırıl bir kılıç dansı."
+
+#: 夜編2-21.ks:355
+msgctxt "page24.2"
+msgid "For every strike of Saber's sword, Avenger makes three or four. The beast, unable to match her strength, compensates with its speed."
+msgstr "Saber'ın kılıcının her darbesine karşılık Avenger üç dört darbe indiriyor. Gücüne yetişemeyen canavar bunu hızıyla telafi ediyor."
+
+#: 夜編2-21.ks:403
+msgctxt "page25.0"
+msgid "A uniquely bizarre and haunting scene."
+msgstr "Eşine rastlanmaz derecede tuhaf ve ürpertici bir manzara."
+
+#: 夜編2-21.ks:404
+msgctxt "page25.1"
+msgid "Avenger's speed is far from slow."
+msgstr "Avenger hiç de yavaş değil."
+
+#: 夜編2-21.ks:405
+msgctxt "page25.2"
+msgid "His footwork is dizzyingly nimble and quick as he unceasingly swings the pair of fangs he wields."
+msgstr "Salladığı o bir çift dişi durmaksızın savururken ayak hareketleri baş döndürücü derecede çevik ve hızlı."
+
+#: 夜編2-21.ks:438
+msgctxt "page26.0"
+msgid "As though delirious from fever, he fights, his only purpose to attack."
+msgstr "Ateşten sayıklıyormuş gibi, tek amacı saldırmak olacak şekilde dövüşüyor."
+
+#: 夜編2-21.ks:439
+msgctxt "page26.1"
+msgid "He's more than fast enough for her already."
+msgstr "Onun için daha şimdiden fazlasıyla hızlı."
+
+#: 夜編2-21.ks:440
+msgctxt "page26.2"
+msgid "But then comes the next attack, and the next after it, and I see Avenger raise that speed."
+msgstr "Ama sonra bir sonraki saldırı, ardından bir sonraki geliyor ve Avenger'ın o hızı artırdığını görüyorum."
+
+#. ses: NGH0221_ANR_008a7  (Avenger)
+#: 夜編2-21.ks:469
+msgctxt "page27.0"
+msgid "“Haa, haa, haa, ha[line len=3]!”"
+msgstr "“Haa, haa, haa, ha[line len=3]!”"
+
+#: 夜編2-21.ks:471
+msgctxt "page27.1"
+msgid "His eyes are bloodshot. His breath comes in ragged pants from the lack of oxygen. His body screams that anything more than this will be impossible."
+msgstr "Gözleri kan çanağı. Oksijensizlikten soluğu hırıltılı kesintilerle çıkıyor. Vücudu bundan fazlasının imkansız olduğunu haykırıyor."
+
+#: 夜編2-21.ks:472
+msgctxt "page27.2"
+msgid "And yet Avenger ignores it all completely and immerses himself in the battle."
+msgstr "Yine de Avenger bunların hepsini büsbütün yok sayıp kendini savaşa gömüyor."
+
+#: 夜編2-21.ks:490
+msgctxt "page28.0"
+msgid "Stronger. If she blocks this attack, he has to hit her even stronger."
+msgstr "Daha güçlü. Bu saldırıyı savuşturursa daha da güçlü vurmalı."
+
+#: 夜編2-21.ks:506
+msgctxt "page28.1"
+msgid "Faster. If she can throw that strike aside, he has to do it faster."
+msgstr "Daha hızlı. O darbeyi bir kenara atabiliyorsa daha hızlı yapmalı."
+
+#: 夜編2-21.ks:507
+msgctxt "page28.2"
+msgid "His body is without limits. No, it's just that he doesn't care about the limits."
+msgstr "Bedeninin sınırı yok. Yo, sınırları umursamıyor sadece."
+
+#: 夜編2-21.ks:508
+msgctxt "page28.3"
+msgid "He is..."
+msgstr "O..."
+
+#: 夜編2-21.ks:523
+msgctxt "page29.0"
+msgid "...A beast, stricken with a madness that drives him not to heed the exhaustion searing his brain."
+msgstr "...Beynini dağlayan yorgunluğa aldırmamaya iten bir deliliğe tutulmuş bir canavar."
+
+#. ses: NGH0221_SHI_008a8  (Shirou)
+#: 夜編2-21.ks:534
+msgctxt "page30.0"
+msgid "“[line len=5]What?”"
+msgstr "“[line len=5]Ne?”"
+
+#: 夜編2-21.ks:536
+msgctxt "page30.1"
+msgid "I rub my eyes."
+msgstr "Gözlerimi ovuşturuyorum."
+
+#: 夜編2-21.ks:541
+msgctxt "page30.2"
+msgid "...That's this Servant's style, huh?"
+msgstr "...Demek bu Hizmetkarın tarzı bu, ha?"
+
+#: 夜編2-21.ks:542
+msgctxt "page30.3"
+msgid "...Murderous rage seethes from him like vapor, turning his physical outline vague."
+msgstr "...Öldürme hırsı ondan buhar gibi fışkırıyor, bedeninin hatlarını bulanıklaştırıyor."
+
+#: 夜編2-21.ks:543
+msgctxt "page30.4"
+msgid "His distorted and inflamed desire to kill becomes a mirage that envelops his entire body."
+msgstr "Çarpık ve körüklenmiş öldürme arzusu bütün vücudunu saran bir seraba dönüşüyor."
+
+#. ses: NGH0221_ANR_008a9  (Avenger)
+#: 夜編2-21.ks:567
+msgctxt "page31.0"
+msgid "“Ha, ha, ga, hahi, hi, ha[line len=3]!”"
+msgstr "“Ha, ha, ga, hahi, hi, ha[line len=3]!”"
+
+#: 夜編2-21.ks:569
+msgctxt "page31.1"
+msgid "The speed at which Avenger's short swords strike their foe has already increased countlessly, a hundredfold or more, since the battle began."
+msgstr "Avenger'ın kısa kılıçlarının düşmana inme hızı, savaş başladığından beri sayısız kat, yüz katı ya da daha fazla arttı bile."
+
+#: 夜編2-21.ks:570
+msgctxt "page31.2"
+msgid "A ceaseless torrent of swords rains upon his foe. However..."
+msgstr "Düşmanının üstüne durmak bilmez bir kılıç seli yağıyor. Ne var ki..."
+
+#: 夜編2-21.ks:597
+msgctxt "page31.3"
+msgid "Saber's blade deflected them, each and every one."
+msgstr "Saber'ın kılıcı hepsini, tek tek savuşturdu."
+
+#: 夜編2-21.ks:601
+msgctxt "page32.0"
+msgid "Ordinarily, no human can stand up to a huge carnivore."
+msgstr "Normalde hiçbir insan koca bir etçile karşı koyamaz."
+
+#: 夜編2-21.ks:602
+msgctxt "page32.1"
+msgid "But in this case, the tables have been turned."
+msgstr "Ama bu durumda roller tersine dönmüş."
+
+#: 夜編2-21.ks:604
+msgctxt "page32.2"
+msgid "The human, Saber, is the one with the overwhelming advantage."
+msgstr "Ezici üstünlüğe sahip olan, insan olan Saber."
+
+#: 夜編2-21.ks:605
+msgctxt "page32.3"
+msgid "No matter how fast Avenger goes, his swords won't reach Saber in the end."
+msgstr "Avenger ne kadar hızlanırsa hızlansın, sonunda kılıçları Saber'a erişemeyecek."
+
+#: 夜編2-21.ks:609
+msgctxt "page33.0"
+msgid "From the start, the gap between their raw abilities was too wide."
+msgstr "En baştan ham yetenekleri arasındaki uçurum fazla büyüktü."
+
+#: 夜編2-21.ks:610
+msgctxt "page33.1"
+msgid "To Avenger, Saber is as impregnable as a man-made fortress."
+msgstr "Avenger için Saber insan eliyle yapılmış bir kale kadar zapt edilemez."
+
+#: 夜編2-21.ks:613
+msgctxt "page33.2"
+msgid "Even with the excessive speed he wagered his life for, Avenger doesn't stand a chance against Saber."
+msgstr "Hayatını ortaya koyduğu aşırı hıza rağmen Avenger'ın Saber karşısında hiç şansı yok."
+
+#. ses: NGH0221_ANR_008aa  (Avenger)
+#: 夜編2-21.ks:634
+msgctxt "page34.0"
+msgid "“GA[line len=3]AAAAAAAAAAAAAAAAAAAA!!!!”"
+msgstr "“GA[line len=3]AAAAAAAAAAAAAAAAAAAA!!!!”"
+
+#: 夜編2-21.ks:636
+msgctxt "page34.1"
+msgid "The beast roars."
+msgstr "Canavar kükrüyor."
+
+#: 夜編2-21.ks:637
+msgctxt "page34.2"
+msgid "Knowing that he won't reach her, that he's no match for her, he continues his charge towards destruction."
+msgstr "Ona erişemeyeceğini, onun dengi olmadığını bile bile yıkıma doğru hücumunu sürdürüyor."
+
+#: 夜編2-21.ks:649
+msgctxt "page35.0"
+msgid "Saber remained on the defensive not because she was waiting for Avenger to burn himself out, but to see how he would play his hand."
+msgstr "Saber savunmada kalmaya devam etti; Avenger'ın kendini tüketmesini beklediğinden değil, elini nasıl oynayacağını görmek için."
+
+#: 夜編2-21.ks:650
+msgctxt "page35.1"
+msgid "...There is a purpose to this rampage."
+msgstr "...Bu kudurmuşluğun bir amacı var."
+
+#: 夜編2-21.ks:651
+msgctxt "page35.2"
+msgid "Our enemy is also a Servant. If his basic stats are low, what we need to watch out for is his Noble Phantasm. Knowing that, she was gauging Avenger's power, but that too is now at an end."
+msgstr "Düşmanımız da bir Hizmetkar. Temel güçleri düşükse dikkat etmemiz gereken şey onun Asil İmgesi. Bunu bildiği için Avenger'ın gücünü tartıyordu, ama o da artık sona erdi."
+
+#: 夜編2-21.ks:652
+msgctxt "page35.3"
+msgid "Judging that Avenger has no trump card, Saber begins her counterattack."
+msgstr "Avenger'ın bir kozu olmadığına hükmeden Saber karşı saldırıya başlıyor."
+
+#: 夜編2-21.ks:657
+msgctxt "page36.0"
+msgid "...But what interests me is the Master."
+msgstr "...Ama benim ilgimi çeken Efendi."
+
+#: 夜編2-21.ks:665
+msgctxt "page36.1"
+msgid "She's monitoring the fight from a distance, just like I am."
+msgstr "Tıpkı benim gibi dövüşü uzaktan izliyor."
+
+#: 夜編2-21.ks:666
+msgctxt "page36.2"
+msgid "She's an excellent magus."
+msgstr "Kusursuz bir büyücü."
+
+#: 夜編2-21.ks:667
+msgctxt "page36.3"
+msgid "There are plenty of ways she could be supporting her Servant, so why is she only looking on?"
+msgstr "Hizmetkarını destekleyebileceği pek çok yol varken neden yalnızca seyrediyor?"
+
+#: 夜編2-21.ks:669
+msgctxt "page36.4"
+msgid "What[line len=3]is that sphere floating behind her?"
+msgstr "Arkasında süzülen o küre de[line len=3]ne?"
+
+#. ses: NGH0221_SAV_008ab  (Saber)
+#: 夜編2-21.ks:688
+msgctxt "page37.0"
+msgid "“Ha[line len=3]!”"
+msgstr "“Ha[line len=3]!”"
+
+#: 夜編2-21.ks:690
+msgctxt "page37.1"
+msgid "Saber's sword flashes."
+msgstr "Saber'ın kılıcı şimşek gibi parlıyor."
+
+#: 夜編2-21.ks:691
+msgctxt "page37.2"
+msgid "With one swing of her sword, she will perform the last rites to end this rampage."
+msgstr "Kılıcının tek bir savruluşuyla bu kudurmuşluğa son verecek son ayini yerine getirecek."
+
+#: 夜編2-21.ks:705
+msgctxt "page37.3"
+msgid "And as she brings it down, the malformed blades of his short swords catch it."
+msgstr "Ve onu indirirken kısa kılıçlarının biçimsiz ağızları onu yakalıyor."
+
+#. ses: NGH0221_SHI_008ac  (Shirou)
+#: 夜編2-21.ks:709
+msgctxt "page38.0"
+msgid "“...A swordbreaker...!?”"
+msgstr "“...Kılıç kıran mı...!?”"
+
+#: 夜編2-21.ks:711
+msgctxt "page38.1"
+msgid "Short swords like those are usually used for that purpose."
+msgstr "Bunun gibi kısa kılıçlar genellikle o amaçla kullanılır."
+
+#: 夜編2-21.ks:712
+msgctxt "page38.2"
+msgid "A weapon designed not to rend, but to stop the blade of the attacker's weapon."
+msgstr "Parçalamak için değil, saldıranın silahının ağzını durdurmak için tasarlanmış bir silah."
+
+#. ses: NGH0221_ANR_008ad  (Avenger)
+#: 夜編2-21.ks:725
+msgctxt "page39.0"
+msgid "“Ha, you finally took the bait, you moron[line len=3]!”"
+msgstr "“Ha, sonunda oltaya geldin, salak[line len=3]!”"
+
+#: 夜編2-21.ks:727
+msgctxt "page39.1"
+msgid "He laughs derisively at the game that has just entered his trap."
+msgstr "Tuzağına yeni düşen ava alayla gülüyor."
+
+#: 夜編2-21.ks:728
+msgctxt "page39.2"
+msgid "Avenger, whose left dagger halted Saber's sword, brings its mate up from the right to cut Saber..."
+msgstr "Sol hançeriyle Saber'ın kılıcını durduran Avenger, onu biçmek için eşini sağdan yukarı savuruyor..."
+
+#. ses: NGH0221_ANR_008ae  (Avenger)
+#: 夜編2-21.ks:749
+msgctxt "page40.0"
+msgid "“[line len=3], ha?”"
+msgstr "“[line len=3], ha?”"
+
+#: 夜編2-21.ks:751
+msgctxt "page40.1"
+msgid "The fangs are pulverized, shattering without a trace."
+msgstr "Dişler un ufak oluyor, iz bırakmadan paramparça."
+
+#: 夜編2-21.ks:752
+msgctxt "page40.2"
+msgid "The lefthand sword that held hers,"
+msgstr "Onunkini tutan sol kılıç"
+
+#: 夜編2-21.ks:753
+msgctxt "page40.3"
+msgid "and the righthand one aiming to slash at her armor,"
+msgstr "ve zırhını yarmayı hedefleyen sağdaki,"
+
+#: 夜編2-21.ks:754
+msgctxt "page40.4"
+msgid "Saber obliterated them both in the blink of an eye."
+msgstr "Saber ikisini de göz açıp kapayana dek yok etti."
+
+#. ses: NGH0221_SAV_008af  (Saber)
+#: 夜編2-21.ks:764
+msgctxt "page41.0"
+msgid "Saber's sword descends."
+msgstr "Saber'ın kılıcı iniyor."
+
+#. ses: NGH0221_ANR_008b0  (Avenger)
+#: 夜編2-21.ks:776
+msgctxt "page41.1"
+msgid "“Wha[line len=3]What the hell kind of a bullshit magic burst was that, you bitc[line len=3]!!?”"
+msgstr "“Ne[line len=3]O nasıl saçma sapan bir büyü enerjisi patlamasıydı öyle, seni kalta[line len=3]!!?”"
+
+#: 夜編2-21.ks:778
+msgctxt "page41.2"
+msgid "He jumps back, shrieking in anger, but all too late."
+msgstr "Öfkeyle çığlık atarak geriye sıçrıyor ama çok geç."
+
+#. ses: NGH0221_ANR_008b1  (Avenger)
+#: 夜編2-21.ks:792
+msgctxt "page42.0"
+msgid "“Gi[line len=3]!”"
+msgstr "“Gi[line len=3]!”"
+
+#: 夜編2-21.ks:801
+msgctxt "page42.1"
+msgid "Even after being dealt a mortal wound, the beast sneers."
+msgstr "Ölümcül bir yara aldıktan sonra bile canavar sırıtıyor."
+
+#: 夜編2-21.ks:802
+msgctxt "page42.2"
+msgid "Her last blow laid him open from his right shoulder to his waist,"
+msgstr "Saber'ın son darbesi onu sağ omzundan beline kadar yardı;"
+
+#: 夜編2-21.ks:803
+msgctxt "page42.3"
+msgid "a wound that would bring him to the verge of death, rendering him completely incapable of further combat..."
+msgstr "onu ölümün eşiğine getirecek, dövüşmeye devam etmesini büsbütün imkansız kılacak bir yara..."
+
+#. ses: NGH0221_ANR_008b2  (Avenger)
+#: 夜編2-21.ks:810
+msgctxt "page43.0"
+msgid "“Gya, gaa, HIA, A[line len=6]!”"
+msgstr "“Gya, gaa, HIA, A[line len=6]!”"
+
+#. ses: NGH0221_ANR_008b3  (Avenger)
+#: 夜編2-21.ks:822
+msgctxt "page43.1"
+msgid "\"VE[ruby text=\"False Copy  \"]RG\""
+msgstr "“VE[ruby text=\"Kazınmış Yaratılışın  \"]RG”"
+
+#. ses: NGH0221_ANR_008b4  (Avenger)
+#: 夜編2-21.ks:834
+msgctxt "page43.2"
+msgid "“A[line len=3]Gi, GI GI, HI HAHAAHAHAHA HA HA HA HAHAHAHAHAHAHA...!!”"
+msgstr "“A[line len=3]Gi, GI GI, HI HAHAAHAHAHA HA HA HA HAHAHAHAHAHAHA...!!”"
+
+#. ses: NGH0221_ANR_008b5  (Avenger)
+#: 夜編2-21.ks:846
+msgctxt "page43.3"
+msgid "\"AVE[ruby text=\"of Inscribed Creation  \"]STA...!\""
+msgstr "“AVE[ruby text=\"Sahte Kopyası  \"]STA...!”"
+
+#: 夜編2-21.ks:848
+msgctxt "page43.4"
+msgid "And activating his Noble Phantasm."
+msgstr "Ve Asil İmgesini etkinleştiriyor."
+
+#. ses: NGH0221_SAV_008b6  (Saber)
+#: 夜編2-21.ks:870
+msgctxt "page44.0"
+msgid "“...!? Ha, gu...!?”"
+msgstr "“...!? Ha, ghh...!?”"
+
+#: 夜編2-21.ks:872
+msgctxt "page44.1"
+msgid "As she cuts down Avenger, Saber crumples to the ground."
+msgstr "Avenger'ı biçtiği anda Saber yere yığılıyor."
+
+#: 夜編2-21.ks:873
+msgctxt "page44.2"
+msgid "...Like mirrors facing one another."
+msgstr "...Karşılıklı duran iki ayna gibi."
+
+#: 夜編2-21.ks:874
+msgctxt "page44.3"
+msgid "Saber, without a single visible wound, clutches desperately at her torso just like the fatally wounded Avenger[line len=3]!?"
+msgstr "Görünürde tek bir yarası olmayan Saber, tıpkı ölümcül yara almış Avenger gibi umutsuzca gövdesine sarılıyor[line len=3]!?"
+
+#. ses: NGH0221_SAV_008b7  (Saber)
+#: 夜編2-21.ks:884
+msgctxt "page45.0"
+msgid "“This... is a curse[line len=3]A primal curse of shared pain!”"
+msgstr "“Bu... bir lanet[line len=3]Acıyı paylaştıran ilkel bir lanet!”"
+
+#: 夜編2-21.ks:891
+msgctxt "page45.1"
+msgid "Saber struggles to stay on her feet."
+msgstr "Saber ayakta kalmaya uğraşıyor."
+
+#. ses: NGH0221_ANR_008b8  (Avenger)
+#: 夜編2-21.ks:895
+msgctxt "page46.0"
+msgid "“Hah. Just what I'd expect from a prim and proper li'l Heroic Spirit like you. Not too slow on the uptake, are you?"
+msgstr "“Hah. Senin gibi edepli, hanım hanımcık bir Kahraman Ruh'tan da bunu beklerdim. Kavrayışın hiç de kıt değilmiş, ha?"
+
+#. ses: NGH0221_ANR_008b9  (Avenger)
+#: 夜編2-21.ks:897
+msgctxt "page46.1"
+msgid "As you've surely deduced by now, this here's the most simple curse in the whole wide world. All it does is take the wound you gave the other guy and throw it right back at ya."
+msgstr "Mutlaka çoktan çıkarmışsındır; bu, koca dünyadaki en basit lanet. Tek yaptığı, karşındakine verdiğin yarayı alıp doğruca sana geri fırlatmak."
+
+#. ses: NGH0221_ANR_008ba  (Avenger)
+#: 夜編2-21.ks:899
+msgctxt "page46.2"
+msgid "I call it \"Verg [ruby text=\"False Copy of Inscribed Creation\"]Avesta.\" A shitty third-rate Noble Phantasm that can't do anything until I eat damage.”"
+msgstr "Ben ona “Verg [ruby text=\"Kazınmış Yaratılışın Sahte Kopyası\"]Avesta” diyorum. Hasar yemeden hiçbir halta yaramayan, boktan, üçüncü sınıf bir Asil İmge.”"
+
+#. ses: NGH0221_SAV_008bb  (Saber)
+#: 夜編2-21.ks:903
+msgctxt "page47.0"
+msgid "“Avesta...? Using the Book of Zoroaster as a Noble Phantasm...!?”"
+msgstr "“Avesta mı...? Asil İmge olarak Zerdüşt'ün Kitabı'nı mı kullanıyorsun...!?”"
+
+#. ses: NGH0221_ANR_008bc  (Avenger)
+#: 夜編2-21.ks:905
+msgctxt "page47.1"
+msgid "“Oh no no, just a worthless copy, ma'am."
+msgstr "“Yok yok, hanımefendi, sadece beş para etmez bir kopyası."
+
+#. ses: NGH0221_ANR_008bd  (Avenger)
+#: 夜編2-21.ks:907
+msgctxt "page47.2"
+msgid "...Eh, it's not near as great as one of those damage-multiplying scriptures, but I have to admit that it has its advantages."
+msgstr "...Eh, hasarı katlayan o kutsal metinlerin yanına yaklaşamaz ama itiraf etmeliyim ki kendine göre avantajları var."
+
+#. ses: NGH0221_ANR_008be  (Avenger)
+#: 夜編2-21.ks:914
+msgctxt "page47.3"
+msgid "Get what I'm saying, Saber? That wound's written on your soul. Your standard oh-so-proper healing won't do a thing to it. Until my wound heals, your pain isn't going anywhere.”"
+msgstr "Ne demek istediğimi anladın mı, Saber? O yara ruhuna yazıldı. Senin o pek düzgün, standart iyileştirmen ona zerre işlemez. Benim yaram iyileşmedikçe acın hiçbir yere gitmiyor.”"
+
+#: 夜編2-21.ks:923
+msgctxt "page48.0"
+msgid "The silhouette snickers."
+msgstr "Siluet kıkırdıyor."
+
+#: 夜編2-21.ks:924
+msgctxt "page48.1"
+msgid "Bearing his fatal wound, the Servant, his life reduced to the span of a few minutes more, moves away from us."
+msgstr "Ölümcül yarasını taşıyan, ömrü birkaç dakikaya inmiş Hizmetkar bizden uzaklaşıyor."
+
+#. ses: NGH0221_ANR_008bf  (Avenger)
+#: 夜編2-21.ks:928
+msgctxt "page49.0"
+msgid "“Then again, thanks to you, I've only got a few more minutes left, tops."
+msgstr "“Gerçi sayende en fazla birkaç dakikam kaldı."
+
+#. ses: NGH0221_ANR_008c0  (Avenger)
+#: 夜編2-21.ks:930
+msgctxt "page49.1"
+msgid "On the other hand, you're not going to bite the dust from the likes of this. You'll be A-OK, so long as you don't move until after I die... but[line len=3]”"
+msgstr "Öte yandan sen böyle bir şeyle tahtalıköyü boylayacak değilsin. Ben ölene kadar kıpırdamazsan turp gibi olursun... ama[line len=3]”"
+
+#: 夜編2-21.ks:934
+msgctxt "page49.2"
+msgid "Bazett, who'd been watching the whole time, makes her move."
+msgstr "Bunca zamandır izleyen Bazett harekete geçiyor."
+
+#: 夜編2-21.ks:939
+msgctxt "page49.3"
+msgid "With a spare efficiency in her movements, she slips both her hands into leather gloves."
+msgstr "Hareketlerinde sade bir verimlilikle iki elini de deri eldivenlere geçiriyor."
+
+#. ses: NGH0221_ANR_008c1  (Avenger)
+#: 夜編2-21.ks:945
+msgctxt "page50.0"
+msgid "“[line len=3]You don't exactly have the time to stand around catching flies, either."
+msgstr "“[line len=3]Senin de öyle dikilip sinek avlayacak vaktin pek yok."
+
+#. ses: NGH0221_ANR_008c2  (Avenger)
+#: 夜編2-21.ks:947
+msgctxt "page50.1"
+msgid "If I were you, Saber, I wouldn't hold back. My Master's not the forgiving type where her job is concerned, even towards little kids."
+msgstr "Yerinde olsam kendimi tutmazdım, Saber. Efendim iş söz konusu oldu mu küçük çocuklara karşı bile bağışlayıcı biri değildir."
+
+#. ses: NGH0221_ANR_008c3  (Avenger)
+#: 夜編2-21.ks:949
+msgctxt "page50.2"
+msgid "...So once you're dead, the kid over there is next. You get me?”"
+msgstr "...Yani sen ölünce sırada şuradaki çocuk var. Anladın mı?”"
+
+#: 夜編2-21.ks:956
+msgctxt "page51.0"
+msgid "Strength returns to Saber's body."
+msgstr "Saber'ın bedenine güç geri dönüyor."
+
+#: 夜編2-21.ks:957
+msgctxt "page51.1"
+msgid "It might have been Avenger's taunting that did it, or maybe it was because she noticed me trying to run towards her."
+msgstr "Belki Avenger'ın sataşması yaptı bunu, belki de ona doğru koşmaya çalıştığımı fark ettiği için."
+
+#. ses: NGH0221_SAV_008c4  (Saber)
+#: 夜編2-21.ks:965
+msgctxt "page52.0"
+msgid "“[line len=3]Do not underestimate me. Do you really believe a wound like this would be enough to stop me, Avenger?”"
+msgstr "“[line len=3]Beni hafife alma. Böyle bir yaranın beni durdurmaya yeteceğine gerçekten inanıyor musun, Avenger?”"
+
+#: 夜編2-21.ks:977
+msgctxt "page52.1"
+msgid "Saber's sword reveals itself."
+msgstr "Saber'ın kılıcı kendini gösteriyor."
+
+#: 夜編2-21.ks:978
+msgctxt "page52.2"
+msgid "Her enemies number only two. The distance between them is sufficient."
+msgstr "Düşmanları yalnızca iki kişi. Aralarındaki mesafe yeterli."
+
+#: 夜編2-21.ks:979
+msgctxt "page52.3"
+msgid "From this position, the church will also be mowed down along with them, but she already has confirmed that no people are inside."
+msgstr "Bu konumdan onlarla birlikte kilise de biçilip gidecek ama içeride kimse olmadığını çoktan teyit etti."
+
+#. ses: NGH0221_SAV_008c5  (Saber)
+#: 夜編2-21.ks:990
+msgctxt "page53.0"
+msgid "“Shirou, I request permission to use my Noble Phantasm[line len=3]!"
+msgstr "“Shirou, Asil İmgemi kullanmak için izin istiyorum[line len=3]!"
+
+#. ses: NGH0221_SAV_008c6  (Saber)
+#: 夜編2-21.ks:992
+msgctxt "page53.1"
+msgid "Please hurry, the enemy Master is making her move...!”"
+msgstr "Lütfen acele et, düşman Efendi harekete geçiyor...!”"
+
+#: 夜編2-21.ks:1005
+msgctxt "page54.0"
+msgid "The sphere floating behind Bazett is being charged with electricity."
+msgstr "Bazett'in arkasında süzülen küre elektrik yüklüyor."
+
+#: 夜編2-21.ks:1006
+msgctxt "page54.1"
+msgid "I don't know what she's trying to do, but that magus looks like she's going to attack Saber from over there."
+msgstr "Ne yapmaya çalıştığını bilmiyorum ama o büyücü Saber'a oradan saldıracak gibi görünüyor."
+
+#: 夜編2-21.ks:1007
+msgctxt "page54.2"
+msgid "[line len=3]But, with that?"
+msgstr "[line len=3]Ama onunla mı?"
+
+#: 夜編2-21.ks:1008
+msgctxt "page54.3"
+msgid "That's like using a pebble to attack a tidal wave."
+msgstr "Bu, bir çakıl taşıyla dev dalgaya saldırmaya benziyor."
+
+#. ses: NGH0221_SHI_008c7  (Shirou)
+#: 夜編2-21.ks:1012
+msgctxt "page55.0"
+msgid "“[line len=3]Saber, it's up to you...! Just try to limit the output as much as you can...!”"
+msgstr "“[line len=3]Saber, sana bırakıyorum...! Yalnızca çıkış gücünü elinden geldiğince sınırlamaya çalış...!”"
+
+#: 夜編2-21.ks:1026
+msgctxt "page55.1"
+msgid "The activation itself happened in an instant."
+msgstr "Etkinleştirme bir anda gerçekleşti."
+
+#: 夜編2-21.ks:1027
+msgctxt "page55.2"
+msgid "She has to hold back the output as well, but the deployment of the Noble Phantasm doesn't even take a second."
+msgstr "Çıkış gücünü de kısması gerekiyor ama Asil İmgenin devreye girmesi bir saniye bile sürmüyor."
+
+#: 夜編2-21.ks:1034
+msgctxt "page56.0"
+msgid "Once activated, its speed and power are unrivaled by any other."
+msgstr "Bir kez etkinleşti mi hızı ve gücü hiçbir şeyle kıyaslanamaz."
+
+#: 夜編2-21.ks:1035
+msgctxt "page56.1"
+msgid "In a contest of pure power between Noble Phantasms, only Ea, the Sword of Rupture held by the King of Heroes, can match Saber's holy blade."
+msgstr "Asil İmgeler arasında salt güç yarışında Saber'ın kutsal kılıcıyla yalnızca Kahramanlar Kralı'nın elindeki Yarılma Kılıcı Ea boy ölçüşebilir."
+
+#: 夜編2-21.ks:1038
+msgctxt "page56.2"
+msgid "Having been struck directly by that sword, no human magic, whatever the kind, can hope to match it[line len=3]!"
+msgstr "O kılıcın doğrudan darbesini yedikten sonra, ne türden olursa olsun hiçbir insan büyüsü onunla boy ölçüşmeyi umamaz[line len=3]!"
+
+#. ses: NGH0221_SAV_008c8  (Saber)
+#: 夜編2-21.ks:1050
+msgctxt "page57.0"
+msgid "“\"E[ruby text=\"Sword  \"]x[line len=3]”"
+msgstr "“\"E[ruby text=\"Zafer Vaat  \"]x[line len=3]”"
+
+#: 夜編2-21.ks:1052
+msgctxt "page57.1"
+msgid "The golden sword she raises above her head."
+msgstr "Başının üstüne kaldırdığı altın kılıç."
+
+#: 夜編2-21.ks:1053
+msgctxt "page57.2"
+msgid "In the face of its radiance,"
+msgstr "Onun ışıltısı karşısında,"
+
+#. ses: NGH0221_BAZ_008c9  (Bazett)
+#: 夜編2-21.ks:1088
+msgctxt "page57.3"
+msgid "“\"Answ[ruby text=\"That Which Comes Later Cuts First\"]erer\"”"
+msgstr "““Answ[ruby text=\"Sonradan Gelen İlk Keser\"]erer””"
+
+#: 夜編2-21.ks:1090
+msgctxt "page57.4"
+msgid "The magus let out a breath against her right fist, as if whispering to it."
+msgstr "Büyücü sağ yumruğuna fısıldar gibi bir nefes üfledi."
+
+#. ses: NGH0221_SAV_008ca  (Saber)
+#: 夜編2-21.ks:1107
+msgctxt "page58.0"
+msgid "“[line len=3]cal[ruby text=\"of Promised Victory\"]ibur[line len=3]!\"”"
+msgstr "“[line len=3]cal[ruby text=\"Eden Kılıç\"]ibur[line len=3]!\"”"
+
+#: 夜編2-21.ks:1111
+msgctxt "page58.1"
+msgid "A sword of light that bisects and vaporizes all it touches."
+msgstr "Dokunduğu her şeyi ikiye bölüp buharlaştıran bir ışık kılıcı."
+
+#: 夜編2-21.ks:1112
+msgctxt "page58.2"
+msgid "And after its head start, though it obviously came later..."
+msgstr "Ve önden başlamasının ardından, açıkça sonradan gelmiş olmasına rağmen..."
+
+#. ses: NGH0221_BAZ_008cb  (Bazett)
+#: 夜編2-21.ks:1131
+msgctxt "page58.3"
+msgid "“\"Frag[ruby text=\"Sword of the Gorging War God\"]arach[line len=3]!!\"”"
+msgstr "““Frag[ruby text=\"Kesip Oyan Savaş Tanrısının Kılıcı\"]arach[line len=3]!!””"
+
+#: 夜編2-21.ks:1133
+msgctxt "page58.4"
+msgid "Bazett Fraga McRemitz's Noble Phantasm is activated."
+msgstr "Bazett Fraga McRemitz'in Asil İmgesi etkinleşiyor."
+
+#: 夜編2-21.ks:1172
+msgctxt "page59.0"
+msgid "The clank of falling iron rings out."
+msgstr "Düşen demirin şangırtısı yankılanıyor."
+
+#: 夜編2-21.ks:1173
+msgctxt "page59.1"
+msgid "Saber is still standing."
+msgstr "Saber hala ayakta."
+
+#: 夜編2-21.ks:1174
+msgctxt "page59.2"
+msgid "But the landscape around her, which should have been reduced to embers, is still standing as well."
+msgstr "Ama çevresinde küle dönmüş olması gereken manzara da hala ayakta."
+
+#. ses: NGH0221_SAV_008cc  (Saber)
+#: 夜編2-21.ks:1180
+msgctxt "page60.0"
+msgid "Saber, her sword still held as though she'd just brought it down in a strike, glares savagely at her distant enemy."
+msgstr "Kılıcı, darbeyi az önce indirmiş gibi tuttuğu halde Saber uzaktaki düşmanına vahşice bakıyor."
+
+#: 夜編2-21.ks:1187
+msgctxt "page60.1"
+msgid "...No promised victory meets her eyes."
+msgstr "...Gözlerine vaat edilen hiçbir zafer görünmüyor."
+
+#: 夜編2-21.ks:1188
+msgctxt "page60.2"
+msgid "She stares up in blank amazement at the dark expanse of the empty sky."
+msgstr "Boş göğün karanlık enginliğine boş bir şaşkınlıkla bakakalıyor."
+
+#: 夜編2-21.ks:1201
+msgctxt "page61.0"
+msgid "A single hole has been opened in her armor."
+msgstr "Zırhında tek bir delik açılmış."
+
+#: 夜編2-21.ks:1202
+msgctxt "page61.1"
+msgid "With all energy focused into it, the smallest possible fatal wound."
+msgstr "Bütün enerjinin ona odaklandığı, mümkün olan en küçük ölümcül yara."
+
+#: 夜編2-21.ks:1203
+msgctxt "page61.2"
+msgid "A wound no greater in diameter than a pebble, like a cigarette burn on a reel of film."
+msgstr "Çapı bir çakıl taşından büyük olmayan bir yara, film makarasındaki bir sigara yanığı gibi."
+
+#: 夜編2-21.ks:1205
+msgctxt "page61.3"
+msgid "That was the wound that killed Saber."
+msgstr "Saber'ı öldüren yara buydu."
+
+#. ses: NGH0221_BAZ_008cd  (Bazett)
+#: 夜編2-21.ks:1209
+msgctxt "page62.0"
+msgid "“kh, it burns[line len=3]”"
+msgstr "“khh, yanıyor[line len=3]”"
+
+#: 夜編2-21.ks:1213
+msgctxt "page62.1"
+msgid "...My gaze returns to the enemy Master."
+msgstr "...Bakışlarım düşman Efendiye dönüyor."
+
+#: 夜編2-21.ks:1214
+msgctxt "page62.2"
+msgid "The attack has burned her leather gloves away. Grimacing in pain, the magus licks the back of her right hand."
+msgstr "Saldırı deri eldivenlerini yakıp kül etmiş. Büyücü acıyla yüzünü buruşturup sağ elinin tersini yalıyor."
+
+#: 夜編2-21.ks:1215
+msgctxt "page62.3"
+msgid "Probably because the sphere was a single-use weapon, it lost its metallic color once fired."
+msgstr "Muhtemelen küre tek kullanımlık bir silah olduğu için, ateşlenir ateşlenmez metalik rengini kaybetti."
+
+#: 夜編2-21.ks:1225
+msgctxt "page63.0"
+msgid "[line len=3]Fragarach."
+msgstr "[line len=3]Fragarach."
+
+#: 夜編2-21.ks:1229
+msgctxt "page63.1"
+msgid "The short sword of the war god Lugh, told of in Celtic mythology."
+msgstr "Kelt mitolojisinde anlatılan savaş tanrısı Lugh'un kısa kılıcı."
+
+#: 夜編2-21.ks:1230
+msgctxt "page63.2"
+msgid "The legend tells of a sword that would launch itself from its sheath without its user having to touch it, and cut down all opposing it before their swords could be drawn."
+msgstr "Efsane, kullanıcısı dokunmadan kınından kendiliğinden fırlayan ve karşısındakileri daha kılıçlarını çekemeden biçen bir kılıçtan söz eder."
+
+#: 夜編2-21.ks:1242
+msgctxt "page64.0"
+msgid "Saber's Noble Phantasm, which had struck first, and the sword of light which followed it."
+msgstr "İlk vuran Saber'ın Asil İmgesi ve onu izleyen ışık kılıcı."
+
+#: 夜編2-21.ks:1243
+msgctxt "page64.1"
+msgid "The victory should have been Saber's."
+msgstr "Zafer Saber'ın olmalıydı."
+
+#: 夜編2-21.ks:1247
+msgctxt "page64.2"
+msgid "But Fragarach was fired at a speed even faster than that of Excalibur, and didn't just defeat Saber, but canceled Excalibur's light."
+msgstr "Ama Fragarach, Excalibur'dan bile daha hızlı ateşlendi ve Saber'ı yenmekle kalmadı, Excalibur'un ışığını da iptal etti."
+
+#: 夜編2-21.ks:1251
+msgctxt "page65.0"
+msgid "...Unfathomable."
+msgstr "...Akıl almaz."
+
+#: 夜編2-21.ks:1252
+msgctxt "page65.1"
+msgid "Whatever magic theory could craft this miracle is far beyond human understanding."
+msgstr "Bu mucizeyi yaratabilecek büyü teorisi her neyse insan kavrayışının çok ötesinde."
+
+#: 夜編2-21.ks:1253
+msgctxt "page65.2"
+msgid "Only one thing is clear."
+msgstr "Açık olan tek bir şey var."
+
+#: 夜編2-21.ks:1256
+msgctxt "page65.3"
+msgid "That Mystic Code is a match for the Noble Phantasm of a Servant, able to cut them down head-on, the ultimate counter Code[line len=3]!"
+msgstr "O Mistik Kod, bir Hizmetkarın Asil İmgesiyle boy ölçüşebiliyor, onları cepheden biçebiliyor; nihai karşı Kod[line len=3]!"
+
+#: 夜編2-21.ks:1286
+msgctxt "page66.0"
+msgid "Without a single wound, no, with only a single wound, no more than a pinprick... Saber's body disappears."
+msgstr "Tek bir yara bile almadan, hayır, iğne ucundan büyük olmayan tek bir yarayla... Saber'ın bedeni yok oluyor."
+
+#: 夜編2-21.ks:1293
+msgctxt "page67.0"
+msgid "...The magus is walking over to me."
+msgstr "...Büyücü bana doğru yürüyor."
+
+#: 夜編2-21.ks:1294
+msgctxt "page67.1"
+msgid "I am[line len=3]too filled with regret over the loss of Saber to move."
+msgstr "Saber'ı yitirmenin pişmanlığıyla öyle[line len=3]doluyum ki kımıldayamıyorum."
+
+#: 夜編2-21.ks:1303
+msgctxt "page68.0"
+msgid "The enemy is right in front of me."
+msgstr "Düşman tam karşımda."
+
+#: 夜編2-21.ks:1304
+msgctxt "page68.1"
+msgid "Hoping at least to land one final blow on her before I die, I ball my hand into a fist, and,"
+msgstr "Ölmeden önce hiç değilse ona son bir darbe indirebilmeyi umarak elimi yumruk yapıyorum ve,"
+
+#. ses: NGH0221_SHI_008ce  (Shirou)
+#: 夜編2-21.ks:1307
+msgctxt "page68.2"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: 夜編2-21.ks:1308
+msgctxt "page68.3"
+msgid "The female magus strides right past, as if she has no interest in the likes of me."
+msgstr "Kadın büyücü, benim gibilerle hiç ilgilenmiyormuş gibi yanımdan geçip gidiyor."
+
+#. ses: NGH0221_SHI_008cf  (Shirou)
+#: 夜編2-21.ks:1314
+msgctxt "page69.0"
+msgid "“Wha[line len=6]”"
+msgstr "“Ne[line len=6]”"
+
+#: 夜編2-21.ks:1315
+msgctxt "page69.1"
+msgid "I turn instinctively."
+msgstr "İçgüdüyle dönüyorum."
+
+#: 夜編2-21.ks:1316
+msgctxt "page69.2"
+msgid "And there,"
+msgstr "Ve orada,"
+
+#. ses: NGH0221_ANR_008d0  (Avenger)
+#: 夜編2-21.ks:1326
+msgctxt "page69.3"
+msgid "“Howdy, loser.”"
+msgstr "“Selam, ezik.”"
+
+#: 夜編2-21.ks:1328
+msgctxt "page69.4"
+msgid "the black Servant is standing."
+msgstr "siyah Hizmetkar duruyor."
+
+#: 夜編2-21.ks:1344
+msgctxt "page70.0"
+msgid "The first slash rips me open at the shoulder. Then the blade swings back to its original position, severing my neck with it."
+msgstr "İlk kesik beni omzumdan yarıyor. Sonra bıçak eski konumuna geri savrulurken boynumu da koparıyor."
+
+#: 夜編2-21.ks:1345
+msgctxt "page70.1"
+msgid "The sound of something rolling on the ground enters my ears."
+msgstr "Yerde bir şeyin yuvarlanma sesi kulaklarıma giriyor."
+
+#: 夜編2-21.ks:1346
+msgctxt "page70.2"
+msgid "The earth's surface nears me, and then I tumble, rolling and rolling and rolling, over and over again."
+msgstr "Yerin yüzü bana yaklaşıyor, sonra yuvarlanıyorum, yuvarlanıyorum, yuvarlanıyorum, tekrar tekrar."
+
+#. ses: NGH0221_ANR_008d1  (Avenger)
+#: 夜編2-21.ks:1360
+msgctxt "page71.0"
+msgid "“Pick a different partner and try again."
+msgstr "“Başka bir ortak seç de tekrar dene."
+
+#. ses: NGH0221_ANR_008d2  (Avenger)
+#: 夜編2-21.ks:1362
+msgctxt "page71.1"
+msgid "Next time, try to get someone that knows this lady's trump card a little better.”"
+msgstr "Bir dahaki sefere bu hanımın kozunu biraz daha iyi bilen birini bulmaya çalış.”"
+
+#: 夜編2-21.ks:1364
+msgctxt "page71.2"
+msgid "The black Servant didn't speak in mockery. His words were straightforward advice."
+msgstr "Siyah Hizmetkar alay ederek konuşmadı. Sözleri dobra bir tavsiyeydi."
+
+#: 夜編2-21.ks:1365
+msgctxt "page71.3"
+msgid "It's as if he's the one who really wants to kill her."
+msgstr "Sanki onu asıl öldürmek isteyen kendisiymiş gibi."
+
+#: 夜編2-21.ks:1380
+msgctxt "page72.0"
+msgid "......Aaah, I'm blacking out."
+msgstr "......Aaah, kendimden geçiyorum."
+
+#: 夜編2-21.ks:1381
+msgctxt "page72.1"
+msgid "The moon is revolving like a skull."
+msgstr "Ay bir kafatası gibi dönüyor."
+
+#: 夜編2-21.ks:1384
+msgctxt "page72.2"
+msgid "And thus, the error-riddled Holy Grail War,"
+msgstr "Ve böylece hatalarla dolu Kutsal Kase Savaşı,"
+
+#: 夜編2-21.ks:1387
+msgctxt "page72.3"
+msgid "without ending, sends out the next runner."
+msgstr "bitmeden, sıradaki koşucuyu yola salıyor."
+

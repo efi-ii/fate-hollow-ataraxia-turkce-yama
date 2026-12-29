@@ -1,0 +1,777 @@
+# Fate/hollow ataraxia - 柳洞寺・3日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 柳洞寺・3日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 柳洞寺・3日目-02.ks:5
+msgctxt "page0.0"
+msgid "Ryuudou Temple, Fuyuki mountain."
+msgstr "Ryuudou Tapınağı, Fuyuki dağı."
+
+#: 柳洞寺・3日目-02.ks:6
+msgctxt "page0.1"
+msgid "I once asked Issei about its history. He produced a list of mysterious names, befitting a famous temple, and left me even more confused."
+msgstr "Bir keresinde Issei'ye tarihini sormuştum. Ünlü bir tapınağa yaraşır şekilde bir sürü esrarengiz isim saydı ve kafamı iyice karıştırdı."
+
+#: 柳洞寺・3日目-02.ks:7
+msgctxt "page0.2"
+msgid "...Well, most of the town's population couldn't care less about these things, but for the New Year and other events, the temple still gathers believers atop the mountain."
+msgstr "...Neyse, kasaba halkının çoğunun bu işler umurunda bile değildir ama yılbaşı ve diğer etkinliklerde tapınak yine de dağın tepesine inananları toplar."
+
+#: 柳洞寺・3日目-02.ks:9
+msgctxt "page0.3"
+msgid "So, here's one of these pilgrims."
+msgstr "İşte o ziyaretçilerden biri."
+
+#. ses: RUY0302_SHI_01220  (Shirou)
+#: 柳洞寺・3日目-02.ks:13
+msgctxt "page1.0"
+msgid "“Did you just come for fun, Fuji-nee?”"
+msgstr "“Sadece eğlenmeye mi geldin Fuji-nee?”"
+
+#. ses: RUY0302_TIG_01221  (Taiga)
+#: 柳洞寺・3日目-02.ks:16
+msgctxt "page1.1"
+msgid "“Hmph, what's the fun in climbing a long flight of stone steps?”"
+msgstr "“Hıh, upuzun bir taş merdiveni tırmanmanın neresi eğlenceli?”"
+
+#: 柳洞寺・3日目-02.ks:17
+msgctxt "page1.2"
+msgid "The stone steps keep going all the way from the base of the mountain to the temple gate."
+msgstr "Taş basamaklar dağın eteğinden tapınak kapısına kadar uzayıp gidiyor."
+
+#: 柳洞寺・3日目-02.ks:18
+msgctxt "page1.3"
+msgid "Must have taken her a fair amount of effort. Climbing up here isn't exactly a one-step affair."
+msgstr "Epey emek harcamış olmalı. Buraya tırmanmak pek tek adımlık iş değil."
+
+#. ses: RUY0302_TIG_01222  (Taiga)
+#: 柳洞寺・3日目-02.ks:24
+msgctxt "page2.0"
+msgid "“That's right, after bunny-hopping all the way up and down ten times even you must feel refreshed, Shirou.”"
+msgstr "“Doğru ya, on kere tavşan gibi zıplaya zıplaya çıkıp indikten sonra sen bile ferahlarsın, Shirou.”"
+
+#. ses: RUY0302_SHI_01223  (Shirou)
+#: 柳洞寺・3日目-02.ks:26
+msgctxt "page2.1"
+msgid "“My knees would give out before I'm done with that.”"
+msgstr "“Ben onu bitirmeden dizlerim pes eder.”"
+
+#. ses: RUY0302_TIG_01224  (Taiga)
+#: 柳洞寺・3日目-02.ks:29
+msgctxt "page2.2"
+msgid "“Eh? Youngsters don't do it with a spare tire and iron sandals these days, do they?”"
+msgstr "“Ha? Şimdiki gençler bunu yedek lastik ve demir takunyayla yapmıyor mu?”"
+
+#: 柳洞寺・3日目-02.ks:30
+msgctxt "page2.3"
+msgid "Iron sandals? Where the heck would you even get those...? Wait, probably from the Fujimura Group."
+msgstr "Demir takunya mı? Onu nereden bulacaksın ki...? Dur, büyük ihtimalle Fujimura Grubu'ndan."
+
+#: 柳洞寺・3日目-02.ks:31
+msgctxt "page2.4"
+msgid "Old man Raiga has been seen strutting around in single-tooth tall sandals, I believe."
+msgstr "İhtiyar Raiga'nın tek dişli yüksek takunyayla caka sata sata dolaştığı görülmüştü galiba."
+
+#. ses: RUY0302_TIG_01225  (Taiga)
+#: 柳洞寺・3日目-02.ks:37
+msgctxt "page3.0"
+msgid "“So, did you come just for fun, too? Big sis will be worried if a healthy young man says that his hobby is mountains, you know?"
+msgstr "“Peki sen de sadece eğlenmeye mi geldin? Sağlıklı bir delikanlı hobim dağlar derse ablan endişelenir, biliyor musun?"
+
+#. ses: RUY0302_TIG_01226  (Taiga)
+#: 柳洞寺・3日目-02.ks:39
+msgctxt "page3.1"
+msgid "Like, how did I raise you with such gloomy interests?”"
+msgstr "Hani, ben seni nasıl yetiştirdim de böyle kasvetli ilgi alanların oldu?”"
+
+#. ses: RUY0302_SHI_01227  (Shirou)
+#: 柳洞寺・3日目-02.ks:41
+msgctxt "page3.2"
+msgid "“Worry not, your education policy did not include anything even close to such bland activities, Fuji-nee.”"
+msgstr "“Endişelenme Fuji-nee, eğitim politikanda böyle sönük uğraşlara benzer hiçbir şey yoktu.”"
+
+#. ses: RUY0302_TIG_01228  (Taiga)
+#: 柳洞寺・3日目-02.ks:44
+msgctxt "page3.3"
+msgid "“That's right, it didn't. Okay, let's visit the shrine.”"
+msgstr "“Doğru, yoktu. Tamam, hadi tapınağı gezelim.”"
+
+#: 柳洞寺・3日目-02.ks:45
+msgctxt "page3.4"
+msgid "We walk over to the temple grounds and get some purifying water."
+msgstr "Tapınak avlusuna doğru yürüyüp arınma suyu alıyoruz."
+
+#: 柳洞寺・3日目-02.ks:49
+msgctxt "page4.0"
+msgid "It's been a while since we visited a shrine together."
+msgstr "Birlikte tapınağa gitmeyeli epey oldu."
+
+#: 柳洞寺・3日目-02.ks:50
+msgctxt "page4.1"
+msgid "Since New Year's, I guess."
+msgstr "Yılbaşından beri sanırım."
+
+#: 柳洞寺・3日目-02.ks:51
+msgctxt "page4.2"
+msgid "Every year, Fuji-nee dresses up in a really profound-looking kimono, but that's another story."
+msgstr "Fuji-nee her yıl pek ağırbaşlı görünümlü bir kimono giyer ama o başka bir hikaye."
+
+#. ses: RUY0302_SHI_01229  (Shirou)
+#: 柳洞寺・3日目-02.ks:55
+msgctxt "page5.0"
+msgid "“How about an offering?”"
+msgstr "“Adak parası vereceğiz, değil mi?”"
+
+#. ses: RUY0302_TIG_0122a  (Taiga)
+#: 柳洞寺・3日目-02.ks:58
+msgctxt "page5.1"
+msgid "“...I-It's about fate, so five yen.”"
+msgstr "“...K-Kader işi bu, o yüzden beş yen.”"
+
+#. ses: RUY0302_SHI_0122b  (Shirou)
+#: 柳洞寺・3日目-02.ks:60
+msgctxt "page5.2"
+msgid "“Can't you do five hundred?”"
+msgstr "“Beş yüz veremez misin?”"
+
+#. ses: RUY0302_TIG_0122c  (Taiga)
+#: 柳洞寺・3日目-02.ks:65
+msgctxt "page5.3"
+msgid "“F-F-Fifty five!”"
+msgstr "“E-E-Elli beş!”"
+
+#: 柳洞寺・3日目-02.ks:66
+msgctxt "page5.4"
+msgid "We're coming up one order of magnitude short, sadly."
+msgstr "Ne yazık ki bir basamak eksik kalıyoruz."
+
+#: 柳洞寺・3日目-02.ks:67
+msgctxt "page5.5"
+msgid "Of course, even if we do, putting in paper bills would be unheard of."
+msgstr "Tabii eksik kalmasak bile kağıt para atmak duyulmamış şey olurdu."
+
+#: 柳洞寺・3日目-02.ks:68
+msgctxt "page5.6"
+msgid "Faith is what matters[line len=3]that's what I'd like to believe."
+msgstr "Önemli olan inanç[line len=3]ben buna inanmak istiyorum."
+
+#. ses: RUY0302_SHI_0122d  (Shirou)
+#: 柳洞寺・3日目-02.ks:75
+msgctxt "page6.0"
+msgid "Alright, so what should I pray for?"
+msgstr "Peki, ne için dua etsem?"
+
+#: 柳洞寺・3日目-02.ks:76
+msgctxt "page6.1"
+msgid "Household well-being, road safety, academic success."
+msgstr "Aile huzuru, yol güvenliği, okulda başarı."
+
+#: 柳洞寺・3日目-02.ks:77
+msgctxt "page6.2"
+msgid "Wondering what Fuji-nee's wishing for, I take a sideways glance."
+msgstr "Fuji-nee ne diliyor diye merak edip yan yan bakıyorum."
+
+#. ses: RUY0302_TIG_0122e  (Taiga)
+#: 柳洞寺・3日目-02.ks:84
+msgctxt "page7.0"
+msgid "“...Let Shirou grow up strong and healthy...”"
+msgstr "“...Shirou güçlü ve sağlıklı büyüsün...”"
+
+#: 柳洞寺・3日目-02.ks:86
+msgctxt "page7.1"
+msgid "...Crap, I wasn't ready for that. I'm touched."
+msgstr "...Vay, buna hazır değildim. Duygulandım."
+
+#: 柳洞寺・3日目-02.ks:87
+msgctxt "page7.2"
+msgid "Does she really worry about me this much?"
+msgstr "Benim için gerçekten bu kadar endişeleniyor mu?"
+
+#. ses: RUY0302_TIG_0122f  (Taiga)
+#: 柳洞寺・3日目-02.ks:93
+msgctxt "page8.0"
+msgid "“...And also, please let me get a hot boyfriend.”"
+msgstr "“...Ve ayrıca, lütfen bana yakışıklı bir sevgili ver.”"
+
+#: 柳洞寺・3日目-02.ks:96
+msgctxt "page8.1"
+msgid "...Ah... As I was praying for her safety and well-being, that thought crossed my mind too."
+msgstr "...Ah... Onun güvenliği ve sağlığı için dua ederken bu da aklımdan geçmişti."
+
+#: 柳洞寺・3日目-02.ks:97
+msgctxt "page8.2"
+msgid "But you know, Fuji-nee... You're making an awfully common request."
+msgstr "Ama biliyor musun Fuji-nee... Pek sıradan bir istekte bulunuyorsun."
+
+#. ses: RUY0302_TIG_01230  (Taiga)
+#: 柳洞寺・3日目-02.ks:103
+msgctxt "page9.0"
+msgid "“...And please save the Siberian tiger from extinction[waitvoice time=4400][chgfg time=300 storage=藤10b(近) textoff=0]... The Bengal tiger is in danger of becoming extinct, too...”"
+msgstr "“...Ve lütfen Sibirya kaplanını yok olmaktan koru[waitvoice time=4400][chgfg time=300 storage=藤10b(近) textoff=0]... Bengal kaplanının da soyu tükenme tehlikesinde...”"
+
+#: 柳洞寺・3日目-02.ks:105
+msgctxt "page9.1"
+msgid "Gradually running out of material, we get to the tigers..."
+msgstr "Malzeme yavaş yavaş tükenince sıra kaplanlara geliyor..."
+
+#: 柳洞寺・3日目-02.ks:106
+msgctxt "page9.2"
+msgid "So the prayer for my adulthood is lumped together with other material. My feelings are now mixed."
+msgstr "Yani büyümem için edilen dua başka malzemelerle aynı torbaya atıldı. Artık duygularım karışık."
+
+#. ses: RUY0302_TIG_01231  (Taiga)
+#: 柳洞寺・3日目-02.ks:112
+msgctxt "page10.0"
+msgid "“So, what did you wish for, Shirou?”"
+msgstr "“Eee, sen ne diledin Shirou?”"
+
+#. ses: RUY0302_SHI_01232  (Shirou)
+#: 柳洞寺・3日目-02.ks:114
+msgctxt "page10.1"
+msgid "“...For world peace.”"
+msgstr "“...Dünya barışı.”"
+
+#. ses: RUY0302_TIG_01233  (Taiga)
+#: 柳洞寺・3日目-02.ks:117
+msgctxt "page10.2"
+msgid "“Yours is always the same, isn't it?[waitvoice time=2200][chgfg storage=藤06b(近) time=300 textoff=0] Don't you ever go more like, \"A girl, now!\" and stuff?”"
+msgstr "“Seninki hep aynı, değil mi?[waitvoice time=2200][chgfg storage=藤06b(近) time=300 textoff=0] Hiç “Hemen bir kız gelsin!” falan demez misin sen?”"
+
+#: 柳洞寺・3日目-02.ks:118
+msgctxt "page10.3"
+msgid "If I did, the deity would probably be quite troubled."
+msgstr "Deseydim tanrı herhalde epey zor durumda kalırdı."
+
+#: 柳洞寺・3日目-02.ks:119
+msgctxt "page10.4"
+msgid "I'm pretty sure this mountain isn't oriented towards marriages."
+msgstr "Bu dağın pek evlilik işleriyle ilgilendiğini sanmıyorum."
+
+#: 柳洞寺・3日目-02.ks:123
+msgctxt "page11.0"
+msgid "And besides, marital success... with whom?"
+msgstr "Hem evlilikte başarı... kiminle?"
+
+#: 柳洞寺・3日目-02.ks:124
+msgctxt "page11.1"
+msgid "My train of thought is interrupted by a familiar voice."
+msgstr "Tanıdık bir ses düşüncelerimi bölüyor."
+
+#. ses: RUY0302_REI_01234  (Reikan)
+#: 柳洞寺・3日目-02.ks:133
+msgctxt "page12.0"
+msgid "“Oh, look. It's been ages since we met, Shirou-kun."
+msgstr "“Aa, şuna bak. Görüşmeyeli asırlar oldu, Shirou-kun."
+
+#. ses: RUY0302_REI_01235  (Reikan)
+#: 柳洞寺・3日目-02.ks:135
+msgctxt "page12.1"
+msgid "Morning. Really nice weather today, isn't it?”"
+msgstr "Günaydın. Bugün hava ne güzel, değil mi?”"
+
+#. ses: RUY0302_ISE_01236  (Issei)
+#: 柳洞寺・3日目-02.ks:139
+msgctxt "page12.2"
+msgid "“Good morning, Fujimura-sensei."
+msgstr "“Günaydın, Fujimura-sensei."
+
+#. ses: RUY0302_ISE_01237  (Issei)
+#: 柳洞寺・3日目-02.ks:141
+msgctxt "page12.3"
+msgid "Morning, Emiya.”"
+msgstr "Günaydın, Emiya.”"
+
+#: 柳洞寺・3日目-02.ks:145
+msgctxt "page13.0"
+msgid "The two that just came out from the main hall are Issei and his older brother, Reikan."
+msgstr "Ana salondan az önce çıkan ikili Issei ile ağabeyi Reikan."
+
+#: 柳洞寺・3日目-02.ks:146
+msgctxt "page13.1"
+msgid "We've been making quite a bit of noise, and they probably came to check it out."
+msgstr "Epey gürültü yaptık, herhalde bakmaya gelmişler."
+
+#. ses: RUY0302_SHI_01238  (Shirou)
+#: 柳洞寺・3日目-02.ks:150
+msgctxt "page14.0"
+msgid "“Greetings. Good morning.”"
+msgstr "“Selamlar. Günaydın.”"
+
+#. ses: RUY0302_TIG_01239  (Taiga)
+#: 柳洞寺・3日目-02.ks:153
+msgctxt "page14.1"
+msgid "“Ah, Rei-chan and Ryuudou-kun, hello.”"
+msgstr "“A, Rei-chan ve Ryuudou-kun, merhaba.”"
+
+#: 柳洞寺・3日目-02.ks:154
+msgctxt "page14.2"
+msgid "Fuji-nee waves at them with a smile."
+msgstr "Fuji-nee gülümseyerek onlara el sallıyor."
+
+#: 柳洞寺・3日目-02.ks:155
+msgctxt "page14.3"
+msgid "Rei-chan is Reikan-san. Just making sure."
+msgstr "Rei-chan dediği Reikan-san. Yanlış anlaşılmasın diye söylüyorum."
+
+#. ses: RUY0302_REI_0123a  (Reikan)
+#: 柳洞寺・3日目-02.ks:161
+msgctxt "page15.0"
+msgid "“Hahaha, good to see you in high spirits, as always."
+msgstr "“Hahaha, her zamanki gibi keyfin yerinde, ne güzel."
+
+#. ses: RUY0302_REI_0123b  (Reikan)
+#: 柳洞寺・3日目-02.ks:163
+msgctxt "page15.1"
+msgid "By the looks of it, you're here to pay homage to our temple. Indeed, we are delighted to have you visit today."
+msgstr "Görünüşe bakılırsa tapınağımıza saygılarını sunmaya gelmişsiniz. Bugün sizi ağırlamaktan gerçekten memnunuz."
+
+#. ses: RUY0302_REI_0123c  (Reikan)
+#: 柳洞寺・3日目-02.ks:165
+msgctxt "page15.2"
+msgid "Also, we have been indebted greatly by the Fujimura house this summer. I will thank you in my father's stead. Before long, the high priest himself will be paying you a visit.”"
+msgstr "Ayrıca bu yaz Fujimura hanesine çok borçlandık. Babam adına teşekkür ederim. Çok geçmeden başrahip bizzat ziyaretinize gelecek.”"
+
+#. ses: RUY0302_TIG_0123d  (Taiga)
+#: 柳洞寺・3日目-02.ks:170
+msgctxt "page16.0"
+msgid "“Ah, don't worry about it, really!"
+msgstr "“A, hiç dert etmeyin, cidden!"
+
+#. ses: RUY0302_TIG_0123e  (Taiga)
+#: 柳洞寺・3日目-02.ks:172
+msgctxt "page16.1"
+msgid "Is the honorable preceptor doing well?”"
+msgstr "Muhterem hocamız iyiler mi?”"
+
+#. ses: RUY0302_REI_0123f  (Reikan)
+#: 柳洞寺・3日目-02.ks:175
+msgctxt "page16.2"
+msgid "“He is well, quite well. Although the ten years of service do weigh on him."
+msgstr "“İyi, gayet iyi. Gerçi on yıllık görev ona ağır geliyor."
+
+#. ses: RUY0302_REI_01240  (Reikan)
+#: 柳洞寺・3日目-02.ks:177
+msgctxt "page16.3"
+msgid "This month, claiming pursuit of knowledge, he went to another mountain temple. \"Lose not to the Fujimura Senior,\" those were his spirited words.”"
+msgstr "Bu ay ilim peşine düştüğünü söyleyip başka bir dağ tapınağına gitti. “Fujimura Büyüğü'ne yenilme,” bunlar onun hararetli sözleriydi.”"
+
+#. ses: RUY0302_TIG_01241  (Taiga)
+#: 柳洞寺・3日目-02.ks:182
+msgctxt "page17.0"
+msgid "“The old man used to say that too, actually."
+msgstr "“Aslında ihtiyar da aynısını söylerdi."
+
+#. ses: RUY0302_TIG_01242  (Taiga)
+#: 柳洞寺・3日目-02.ks:184
+msgctxt "page17.1"
+msgid "\"This New Year's eve, I will not be outdone by that Ryuudou geezer! Save up lots and hold tight!\" or something like that.”"
+msgstr "“Bu yılbaşı gecesi o Ryuudou moruğuna alt olmayacağım! Bol bol para biriktir, sıkı dur!” falan gibi.”"
+
+#. ses: RUY0302_REI_01243  (Reikan)
+#: 柳洞寺・3日目-02.ks:187
+msgctxt "page17.2"
+msgid "“That sounds promising. That desire for money runs a little deeper than most people's. We are definitely looking forward to getting sliced and diced by the Senior.”"
+msgstr "“Kulağa umut verici geliyor. O para hırsı çoğu insanınkinden biraz daha derine iner. İhtiyar Fujimura'nın bizi doğramasını dört gözle bekliyoruz.”"
+
+#: 柳洞寺・3日目-02.ks:191
+msgctxt "page18.0"
+msgid "\"Hahaha,\" a pleasant laughing voice resounds throughout the temple grounds."
+msgstr "“Hahaha,” hoş bir gülüş sesi tapınak avlusunda yankılanıyor."
+
+#: 柳洞寺・3日目-02.ks:192
+msgctxt "page18.1"
+msgid "...Issei's father and old man Raiga's relationship is downright murderous."
+msgstr "...Issei'nin babasıyla ihtiyar Raiga'nın ilişkisi resmen kanlı bıçaklı."
+
+#: 柳洞寺・3日目-02.ks:193
+msgctxt "page18.2"
+msgid "Furthermore, Fuji-nee, Reikan, and Neko-san were all classmates."
+msgstr "Üstelik Fuji-nee, Reikan ve Neko-san sınıf arkadaşıydı."
+
+#: 柳洞寺・3日目-02.ks:194
+msgctxt "page18.3"
+msgid "There must be a connection to the little-known ruling sect of the Miyama town...!"
+msgstr "Miyama kasabasının pek bilinmeyen o hakim tarikatıyla mutlaka bir bağlantı var...!"
+
+#. ses: RUY0302_ISE_01244  (Issei)
+#: 柳洞寺・3日目-02.ks:200
+msgctxt "page19.0"
+msgid "“...Why are you trembling, Emiya?”"
+msgstr "“...Niye titriyorsun, Emiya?”"
+
+#. ses: RUY0302_SHI_01245  (Shirou)
+#: 柳洞寺・3日目-02.ks:202
+msgctxt "page19.1"
+msgid "“I-It's kind of chilly and stuff.”"
+msgstr "“H-Hava biraz serin de.”"
+
+#. ses: RUY0302_TIG_01246  (Taiga)
+#: 柳洞寺・3日目-02.ks:205
+msgctxt "page19.2"
+msgid "“Both our old man and even Rei-chan's father are fond of Shirou."
+msgstr "“Bizim ihtiyar da, Rei-chan'ın babası da Shirou'ya bayılır."
+
+#. ses: RUY0302_TIG_01247  (Taiga)
+#: 柳洞寺・3日目-02.ks:207
+msgctxt "page19.3"
+msgid "Yep, so we'd like you guys to teach us.”"
+msgstr "Evet evet, o yüzden siz bize öğretin istiyoruz.”"
+
+#. ses: RUY0302_SHI_01248  (Shirou)
+#: 柳洞寺・3日目-02.ks:210
+msgctxt "page19.4"
+msgid "Teach what, exactly!?"
+msgstr "Tam olarak neyi öğretecekler ki!?"
+
+#: 柳洞寺・3日目-02.ks:211
+msgctxt "page19.5"
+msgid "Chivalry and meditation, no, maybe gambling and praying!?"
+msgstr "Şövalyelik ve meditasyon mu, yok, belki de kumar ve dua mı!?"
+
+#. ses: RUY0302_REI_01249  (Reikan)
+#: 柳洞寺・3日目-02.ks:217
+msgctxt "page20.0"
+msgid "“Oh no, there's no need for it, Junior."
+msgstr "“Yo hayır, buna gerek yok, Küçük Fujimura."
+
+#. ses: RUY0302_REI_0124a  (Reikan)
+#: 柳洞寺・3日目-02.ks:219
+msgctxt "page20.1"
+msgid "Shirou-kun will turn out quite well, I'm sure. Accomplished in both literary and martial arts and excelling at chivalry. A fine fellow, I'd say.”"
+msgstr "Shirou-kun'un gayet iyi biri olacağından eminim. Hem kalemde hem kılıçta usta, mertlikte de üstün. Bence efendi bir delikanlı.”"
+
+#. ses: RUY0302_TIG_0124b  (Taiga)
+#: 柳洞寺・3日目-02.ks:224
+msgctxt "page21.0"
+msgid "“Huh, I wonder about that."
+msgstr "“Hıı, ondan pek emin değilim."
+
+#. ses: RUY0302_TIG_0124c  (Taiga)
+#: 柳洞寺・3日目-02.ks:226
+msgctxt "page21.1"
+msgid "He's alright now, but I'd really like him to be awesome like Rei-chan and stuff.”"
+msgstr "Şu an fena değil ama Rei-chan gibi müthiş biri olmasını çok isterdim.”"
+
+#. ses: RUY0302_SHI_0124d  (Shirou)
+#: 柳洞寺・3日目-02.ks:228
+msgctxt "page21.2"
+msgid "“No way. A student like me can never have the composure that Reikan-san always does.”"
+msgstr "“Mümkün değil. Benim gibi bir öğrenci Reikan-san'ın o her zamanki soğukkanlılığına asla erişemez.”"
+
+#. ses: RUY0302_TIG_0124e  (Taiga)
+#: 柳洞寺・3日目-02.ks:233
+msgctxt "page22.0"
+msgid "“Sure you can."
+msgstr "“Erişirsin tabii."
+
+#. ses: RUY0302_TIG_0124f  (Taiga)
+#: 柳洞寺・3日目-02.ks:235
+msgctxt "page22.1"
+msgid "Rei-chan, remember back when we were at Homurahara? You'd get surrounded by guys from our school, and still keep laughing."
+msgstr "Rei-chan, Homurahara'dayken hatırlıyor musun? Bizim okuldan bir sürü herif etrafını sarardı, sen yine de gülmeye devam ederdin."
+
+#. ses: RUY0302_TIG_01250  (Taiga)
+#: 柳洞寺・3日目-02.ks:238
+msgctxt "page22.2"
+msgid "Well, you did get beaten up in the end though.”"
+msgstr "Gerçi sonunda dayağı yerdin.”"
+
+#. ses: RUY0302_REI_01251  (Reikan)
+#: 柳洞寺・3日目-02.ks:243
+msgctxt "page23.0"
+msgid "“Ah, but that was a while ago."
+msgstr "“Ah, ama o eskidendi."
+
+#. ses: RUY0302_REI_01252  (Reikan)
+#: 柳洞寺・3日目-02.ks:245
+msgctxt "page23.1"
+msgid "And before I came to realize my fate, Taiga-kun had already tended to my wounds!"
+msgstr "Ben kaderimi fark etmeden önce bile Taiga-kun yaralarımı sarmıştı!"
+
+#. ses: RUY0302_REI_01253  (Reikan)
+#: 柳洞寺・3日目-02.ks:247
+msgctxt "page23.2"
+msgid "Oh, a word of welcome for the clumsy and inexperienced monk. Taiga-kun's sole companionship!”"
+msgstr "Ah, acemi ve toy keşişe bir hoş geldin sözü: Taiga-kun'un biricik yoldaşlığı!”"
+
+#: 柳洞寺・3日目-02.ks:251
+msgctxt "page24.0"
+msgid "\"Hahaha,\" they laugh, a tiger and a wandering monk."
+msgstr "“Hahaha,” diye gülüyorlar; bir kaplanla bir gezgin keşiş."
+
+#: 柳洞寺・3日目-02.ks:253
+msgctxt "page24.1"
+msgid "...Amazing."
+msgstr "...İnanılmaz."
+
+#: 柳洞寺・3日目-02.ks:254
+msgctxt "page24.2"
+msgid "I mean, I'm actually looking at a man that is more than able to talk back to Fuji-nee, in ways more than one."
+msgstr "Yani, karşımda Fuji-nee'ye her anlamda laf yetiştirebilen bir adam duruyor."
+
+#. ses: RUY0302_SHI_01254  (Shirou)
+#: 柳洞寺・3日目-02.ks:258
+msgctxt "page25.0"
+msgid "“...You are amazing, Reikan-san. Like, just awesome.”"
+msgstr "“...Siz inanılmazsınız Reikan-san. Yani resmen harikasınız.”"
+
+#: 柳洞寺・3日目-02.ks:260
+msgctxt "page25.1"
+msgid "A mind this broad that can keep company with Fuji-nee must be the stuff of legends."
+msgstr "Fuji-nee'ye arkadaşlık edebilecek kadar geniş bir zihin efsanelere konu olur."
+
+#. ses: RUY0302_ISE_01255  (Issei)
+#: 柳洞寺・3日目-02.ks:265
+msgctxt "page26.0"
+msgid "“Brother Reikan is my role model."
+msgstr "“Reikan ağabeyim benim örnek aldığım kişidir."
+
+#. ses: RUY0302_ISE_01256  (Issei)
+#: 柳洞寺・3日目-02.ks:268
+msgctxt "page26.1"
+msgid "How about it, Emiya? Come to the mountain. Let's pursue this ideal together.”"
+msgstr "Ne dersin Emiya? Dağa gel. Bu ideale birlikte erişelim.”"
+
+#: 柳洞寺・3日目-02.ks:272
+msgctxt "page27.0"
+msgid "Before I knew it, Issei starts persuading me too."
+msgstr "Farkına varmadan Issei de beni ikna etmeye başlıyor."
+
+#: 柳洞寺・3日目-02.ks:273
+msgctxt "page27.1"
+msgid "At this rate, Fuji-nee may well end up selling me off to them."
+msgstr "Bu gidişle Fuji-nee beni onlara satıp gidebilir."
+
+#: 柳洞寺・3日目-02.ks:274
+msgctxt "page27.2"
+msgid "Although, I must admit, I do find the monk lifestyle somewhat appealing... hm?"
+msgstr "Gerçi itiraf etmeliyim, keşiş hayatı bana biraz cazip geliyor... hm?"
+
+#: 柳洞寺・3日目-02.ks:277
+msgctxt "page27.3"
+msgid "Issei, who had been laughing, \"Come to the mountain,\" suddenly straightens himself."
+msgstr "“Dağa gel,” diye gülen Issei birden toparlanıyor."
+
+#. ses: RUY0302_ISE_01257  (Issei)
+#: 柳洞寺・3日目-02.ks:290
+msgctxt "page28.0"
+msgid "“Brother Souichirou, what brings you here?”"
+msgstr "“Souichirou ağabey, sizi buraya ne getirdi?”"
+
+#. ses: RUY0302_KUZ_01258  (Kuzuki)
+#: 柳洞寺・3日目-02.ks:293
+msgctxt "page28.1"
+msgid "“I have been asked to deliver a message to your older brother.."
+msgstr "“Ağabeyine bir mesaj iletmem istendi.."
+
+#. ses: RUY0302_KUZ_01259  (Kuzuki)
+#: 柳洞寺・3日目-02.ks:296
+msgctxt "page28.2"
+msgid "[line len=3]Good morning, Fujimura-sensei, Emiya.”"
+msgstr "[line len=3]Günaydın, Fujimura-sensei, Emiya.”"
+
+#. ses: RUY0302_SHI_0125a  (Shirou)
+#: 柳洞寺・3日目-02.ks:298
+msgctxt "page28.3"
+msgid "“Ah.”"
+msgstr "“Ah.”"
+
+#: 柳洞寺・3日目-02.ks:299
+msgctxt "page28.4"
+msgid "Right, Kuzuki-sensei lives here too."
+msgstr "Doğru ya, Kuzuki-sensei de burada yaşıyor."
+
+#: 柳洞寺・3日目-02.ks:300
+msgctxt "page28.5"
+msgid "Whenever his lean figure is around, it's as if one's entire body is being oppressed, making it difficult to even open your mouth."
+msgstr "Onun o ince silueti etraftayken insanın bütün bedeni eziliyormuş gibi oluyor, ağzını açmak bile zorlaşıyor."
+
+#. ses: RUY0302_TIG_0125b  (Taiga)
+#: 柳洞寺・3日目-02.ks:306
+msgctxt "page29.0"
+msgid "“Hello, Kuzuki-sensei.”"
+msgstr "“Merhaba, Kuzuki-sensei.”"
+
+#. ses: RUY0302_SHI_0125c  (Shirou)
+#: 柳洞寺・3日目-02.ks:308
+msgctxt "page29.1"
+msgid "“Thank you for your help, as always.”"
+msgstr "“Her zamanki yardımınız için teşekkür ederim.”"
+
+#. ses: RUY0302_KUZ_0125d  (Kuzuki)
+#: 柳洞寺・3日目-02.ks:310
+msgctxt "page29.2"
+msgid "“Here, too, your help is appreciated every day. Please take your time."
+msgstr "“Burada da her gün yardımınız takdir ediliyor. Rahatınıza bakın."
+
+#. ses: RUY0302_KUZ_0125e  (Kuzuki)
+#: 柳洞寺・3日目-02.ks:313
+msgctxt "page29.3"
+msgid "Reikan, your father is on the phone.”"
+msgstr "Reikan, baban telefonda.”"
+
+#. ses: RUY0302_REI_0125f  (Reikan)
+#: 柳洞寺・3日目-02.ks:318
+msgctxt "page30.0"
+msgid "“Right, my apologies."
+msgstr "“Ha, kusura bakmayın."
+
+#. ses: RUY0302_REI_01260  (Reikan)
+#: 柳洞寺・3日目-02.ks:320
+msgctxt "page30.1"
+msgid "See you later, Shirou-kun, Junior. Have a nice day."
+msgstr "Sonra görüşürüz, Shirou-kun, Küçük Fujimura. İyi günler."
+
+#. ses: RUY0302_REI_01261  (Reikan)
+#: 柳洞寺・3日目-02.ks:322
+msgctxt "page30.2"
+msgid "You come too, Issei. In case there will be a particularly difficult question again. I may not manage alone.”"
+msgstr "Sen de gel Issei. Yine pek zor bir soru çıkarsa diye. Tek başıma üstesinden gelemeyebilirim.”"
+
+#. ses: RUY0302_ISE_01262  (Issei)
+#: 柳洞寺・3日目-02.ks:325
+msgctxt "page30.3"
+msgid "“O-Okay, to the extent of my abilities."
+msgstr "“T-Tamam, gücüm yettiğince."
+
+#. ses: RUY0302_ISE_01263  (Issei)
+#: 柳洞寺・3日目-02.ks:328
+msgctxt "page30.4"
+msgid "W-Well then, please excuse me too.”"
+msgstr "Ş-Şey, o halde ben de müsaadenizi isteyeyim.”"
+
+#: 柳洞寺・3日目-02.ks:331
+msgctxt "page30.5"
+msgid "Bowing respectfully, the two of them leave."
+msgstr "İkisi saygıyla eğilip gidiyorlar."
+
+#. ses: RUY0302_SHI_01264  (Shirou)
+#: 柳洞寺・3日目-02.ks:335
+msgctxt "page31.0"
+msgid "“[line len=3]Whew.”"
+msgstr "“[line len=3]Oh be.”"
+
+#: 柳洞寺・3日目-02.ks:336
+msgctxt "page31.1"
+msgid "Unconsciously, I relax a little."
+msgstr "Farkında olmadan biraz gevşiyorum."
+
+#: 柳洞寺・3日目-02.ks:337
+msgctxt "page31.2"
+msgid "No matter how sociable Reikan might be, he still has an air of strictness about him."
+msgstr "Reikan ne kadar cana yakın olursa olsun, yine de üstünde bir sertlik havası var."
+
+#: 柳洞寺・3日目-02.ks:338
+msgctxt "page31.3"
+msgid "Issei, Reikan, Kuzuki-sensei... Do these types of people tend to gather at temples?"
+msgstr "Issei, Reikan, Kuzuki-sensei... Bu tip insanlar tapınaklarda mı toplanıyor acaba?"
+
+#. ses: RUY0302_TIG_01265  (Taiga)
+#: 柳洞寺・3日目-02.ks:344
+msgctxt "page32.0"
+msgid "“Well, we'd better get going as well.”"
+msgstr "“Neyse, biz de gidelim artık.”"
+
+#. ses: RUY0302_KUZ_01266  (Kuzuki)
+#: 柳洞寺・3日目-02.ks:346
+msgctxt "page32.1"
+msgid "“...Sorry for putting you off like this."
+msgstr "“...Sizi böyle savuşturduğum için kusura bakmayın."
+
+#. ses: RUY0302_KUZ_01267  (Kuzuki)
+#: 柳洞寺・3日目-02.ks:348
+msgctxt "page32.2"
+msgid "It was not fated to happen today, but please don't hesitate to visit next time. Issei will also be glad to see you.”"
+msgstr "Bugün kısmet değilmiş ama bir dahaki sefere çekinmeden uğrayın. Issei de sizi gördüğüne sevinecektir.”"
+
+#. ses: RUY0302_SHI_01268  (Shirou)
+#: 柳洞寺・3日目-02.ks:350
+msgctxt "page32.3"
+msgid "“Alright, until next time.”"
+msgstr "“Tamam, bir dahaki sefere görüşmek üzere.”"
+
+#: 柳洞寺・3日目-02.ks:352
+msgctxt "page32.4"
+msgid "Leaving the main building behind, I follow Fuji-nee across the temple grounds."
+msgstr "Ana binayı arkamızda bırakıp Fuji-nee'nin peşinden tapınak avlusunu geçiyorum."
+
+#. ses: RUY0302_TIG_01269  (Taiga)
+#: 柳洞寺・3日目-02.ks:363
+msgctxt "page33.0"
+msgid "“Ah... That sure was a surprise."
+msgstr "“Ah... Bu cidden sürpriz oldu."
+
+#. ses: RUY0302_TIG_0126a  (Taiga)
+#: 柳洞寺・3日目-02.ks:365
+msgctxt "page33.1"
+msgid "Turns out Kuzuki-sensei lives here, too.”"
+msgstr "Meğer Kuzuki-sensei de burada yaşıyormuş.”"
+
+#. ses: RUY0302_SHI_0126b  (Shirou)
+#: 柳洞寺・3日目-02.ks:367
+msgctxt "page33.2"
+msgid "“Yeah. The three of them are pretty much like brothers, don't you think?”"
+msgstr "“Evet. Üçü de resmen kardeş gibi, sence de öyle değil mi?”"
+
+#. ses: RUY0302_TIG_0126c  (Taiga)
+#: 柳洞寺・3日目-02.ks:370
+msgctxt "page33.3"
+msgid "“I know! Oh, but I wonder if we look like siblings too?”"
+msgstr "“Di mi! Ay, acaba biz de kardeş gibi görünüyor muyuz?”"
+
+#: 柳洞寺・3日目-02.ks:374
+msgctxt "page34.0"
+msgid "...It'd be nice if we did."
+msgstr "...Öyle görünsek güzel olurdu."
+
+#: 柳洞寺・3日目-02.ks:375
+msgctxt "page34.1"
+msgid "We've been living like brother and sister since forever."
+msgstr "Kendimizi bildik bileli abla kardeş gibi yaşıyoruz."
+
+#: 柳洞寺・3日目-02.ks:376
+msgctxt "page34.2"
+msgid "I'd even be kind of proud to have others see us that way."
+msgstr "Başkalarının bizi öyle görmesinden gurur bile duyardım."
+
+#. ses: RUY0302_TIG_0126d  (Taiga)
+#: 柳洞寺・3日目-02.ks:382
+msgctxt "page35.0"
+msgid "“Alright, I'll drop in the back for a bit."
+msgstr "“Tamam, ben biraz arka tarafa uğrayacağım."
+
+#. ses: RUY0302_TIG_0126e  (Taiga)
+#: 柳洞寺・3日目-02.ks:384
+msgctxt "page35.1"
+msgid "What about you, Shirou?”"
+msgstr "Sen ne yapacaksın Shirou?”"
+
+#. ses: RUY0302_SHI_0126f  (Shirou)
+#: 柳洞寺・3日目-02.ks:386
+msgctxt "page35.2"
+msgid "“I'll be back after a stroll. I'd like to go to the hills behind the temple for a bit.”"
+msgstr "“Bir tur atıp dönerim. Tapınağın arkasındaki tepelere biraz gitmek istiyorum.”"
+
+#. ses: RUY0302_TIG_01270  (Taiga)
+#: 柳洞寺・3日目-02.ks:389
+msgctxt "page35.3"
+msgid "“Mm, okay. You don't worry about lunch for me then.”"
+msgstr "“Hmm, tamam. O zaman benim öğle yemeğimi dert etme.”"
+
+#: 柳洞寺・3日目-02.ks:394
+msgctxt "page36.0"
+msgid "Parting with Fuji-nee, I leave the temple grounds."
+msgstr "Fuji-nee'den ayrılıp tapınak avlusundan çıkıyorum."
+
+#: 柳洞寺・3日目-02.ks:395
+msgctxt "page36.1"
+msgid "Well then, what should I do next[line len=3]"
+msgstr "Peki, şimdi ne yapsam[line len=3]"
+

@@ -1,0 +1,209 @@
+# Fate/hollow ataraxia - 花札-story1after.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story1after.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST1E_SIW_1498  (SIW)
+#: 花札-story1after.ks:10
+msgctxt "page0.0"
+msgid "「Gobee～～～!!!!????"
+msgstr "「Gobee～～～!!!!????"
+
+#. ses: HST1E_SIW_1499  (SIW)
+#: 花札-story1after.ks:12
+msgctxt "page0.1"
+msgid "I have but a scratch on me,[hfquake layer=message0 time=800 wait=0 hmax=5 vmax=5] yet my heart hurts so much～～!?」"
+msgstr "Üstümde bir çizik bile yok,[hfquake layer=message0 time=800 wait=0 hmax=5 vmax=5] ama kalbim öyle acıyor ki～～!?」"
+
+#. ses: HST1E_SIW_1500  (SIW)
+#: 花札-story1after.ks:16
+msgctxt "page0.2"
+msgid "「Hey, you useless teacher!"
+msgstr "「Hey, seni işe yaramaz hoca!"
+
+#. ses: HST1E_SIW_1501  (SIW)
+#: 花札-story1after.ks:18
+msgctxt "page0.3"
+msgid "What the hell's happening, all I did was lose at Hanafuda, didn't I!?」"
+msgstr "Neler oluyor be, yaptığım tek şey Hanafudada kaybetmekti, değil mi!?」"
+
+#. ses: HST1E_DTG_1512  (Taiga (Dojo))
+#: 花札-story1after.ks:22
+msgctxt "page0.4"
+msgid "「Fu, fu, fu. You yourself caused that damage because of the weakness of your heart.」"
+msgstr "「Fu, fu, fu. O hasara kalbinin zayıflığı yüzünden kendin sebep oldun.」"
+
+#. ses: HST1E_DTG_1513  (Taiga (Dojo))
+#: 花札-story1after.ks:26
+msgctxt "page1.0"
+msgid "「The connection between the body and soul is mystic, not organic. Something like that.」"
+msgstr "「Bedenle ruh arasındaki bağ organik değil, mistiktir. Onun gibi bir şey.」"
+
+#. ses: HST1E_DTG_1514  (Taiga (Dojo))
+#: 花札-story1after.ks:29
+msgctxt "page1.1"
+msgid "「In other words, let your heart break and your spine will follow.」"
+msgstr "「Yani kalbin kırılırsa omurgan da peşinden gelir.」"
+
+#. ses: HST1E_DIR_1493  (Illya (Dojo))
+#: 花札-story1after.ks:32
+msgctxt "page1.2"
+msgid "「Wow... I don't really get it, but you sure did well, Taiga. I mean, to knock down an opponent without even using your shinai...」"
+msgstr "「Vay... Pek anlamadım ama iyi iş çıkardın Taiga. Yani shinai'ni bile kullanmadan rakibi yere sermek...」"
+
+#. ses: HST1E_DTG_1515  (Taiga (Dojo))
+#: 花札-story1after.ks:35
+msgctxt "page1.3"
+msgid "「Oh no. Fighting's not just about violence!」"
+msgstr "「Ah hayır. Dövüşmek sadece şiddetten ibaret değildir!」"
+
+#. ses: HST1E_DTG_1517  (Taiga (Dojo))
+#: 花札-story1after.ks:38
+msgctxt "page1.4"
+msgid "「I mean, second to none in strength as I am, [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=楽2 layer=1 time=200][hffeelgood layer=1][hfsay storage=HST1E_DTG_1518 splitpart=2]it'd still be a waste to not show some intelligence as an adult once in a while!」"
+msgstr "「Yani güçte kimse elime su dökemese de, [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=楽2 layer=1 time=200][hffeelgood layer=1][hfsay storage=HST1E_DTG_1518 splitpart=2]arada bir yetişkin olarak biraz zeka göstermemek de israf olur!」"
+
+#. ses: HST1E_SIW_1502  (SIW)
+#: 花札-story1after.ks:42
+msgctxt "page1.5"
+msgid "「That's it! Losing to Fujimura in an intellectual game, that's the biggest shock...!」"
+msgstr "「İşte bu! Zeka oyununda Fujimura'ya kaybetmek, en büyük şok bu...!」"
+
+#. ses: HST1E_SIW_1503  (SIW)
+#: 花札-story1after.ks:46
+msgctxt "page2.0"
+msgid "「W-W-W-What has gotten wrong with my head...!?」"
+msgstr "「K-K-K-Kafama ne olmuş benim...!?」"
+
+#. ses: HST1E_DIR_1494  (Illya (Dojo))
+#: 花札-story1after.ks:50
+msgctxt "page2.1"
+msgid "「Ah."
+msgstr "「Aa."
+
+#. ses: HST1E_DIR_1495  (Illya (Dojo))
+#: 花札-story1after.ks:52
+msgctxt "page2.2"
+msgid "Look, this game still has luck involved. It seems to be not so much intelligence as intuition, I thi...」"
+msgstr "Bak, bu oyunda yine de şans payı var. Zekadan çok sezgi işi gibi geliyor bana, bence...」"
+
+#. ses: HST1E_SIW_1504  (SIW)
+#: 花札-story1after.ks:56
+msgctxt "page2.3"
+msgid "「It's an intellectual game! You use your head! You don't win by just clicking randomly!」"
+msgstr "「Bu bir zeka oyunu! Kafanı kullanırsın! Rastgele tıklayarak kazanılmaz!」"
+
+#. ses: HST1E_SIW_1505  (SIW)
+#: 花札-story1after.ks:59
+msgctxt "page2.4"
+msgid "「Damn, had I been a little nicer to the old man who wanted to play Hanafuda every New Year[line len=3]」"
+msgstr "「Kahretsin, her yılbaşı Hanafuda oynamak isteyen ihtiyara biraz daha iyi davransaydım[line len=3]」"
+
+#. ses: HST1E_SIW_1507  (SIW)
+#: 花札-story1after.ks:63
+msgctxt "page3.0"
+msgid "「Had I gathered enough experience,[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST1E_SIW_1508 splitpart=2] even I could have landed a hit or two...!」"
+msgstr "「Yeterince tecrübe biriktirseydim,[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST1E_SIW_1508 splitpart=2] ben bile bir iki darbe indirebilirdim...!」"
+
+#. ses: HST1E_DTG_1519  (Taiga (Dojo))
+#: 花札-story1after.ks:67
+msgctxt "page3.1"
+msgid "「Ha, ha, ha, the loser sure can whine!"
+msgstr "「Ha, ha, ha, mızmızlanmak da mağluplara düşer tabii!"
+
+#. ses: HST1E_DTG_1521  (Taiga (Dojo))
+#: 花札-story1after.ks:69
+msgctxt "page3.2"
+msgid "Like,」"
+msgstr "Mesela,」"
+
+#. ses: HST1E_DTG_1522  (Taiga (Dojo))
+#: 花札-story1after.ks:73
+msgctxt "page3.3"
+msgid "「\"Nee-san, this guy's too strong, we can't win! Come on, let's run, go home, read Bet[ruby text=\"a shojo manga\"]suma and go to bed already!\"」"
+msgstr "「“Nee-san, bu herif çok güçlü, yenemeyiz! Hadi kaçalım, eve gidelim, Bet[ruby text=\"bir shojo manga\"]suma okuyup yatalım artık!”」"
+
+#. ses: HST1E_DTG_1523  (Taiga (Dojo))
+#: 花札-story1after.ks:77
+msgctxt "page3.4"
+msgid "「Cry some more and go away, whitey.」"
+msgstr "「Biraz daha ağla da defol git, beyaz şey.」"
+
+#. ses: HST1E_SIW_1509  (SIW)
+#: 花札-story1after.ks:82
+msgctxt "page3.5"
+msgid "「Forget about the color!」"
+msgstr "「Rengi karıştırma!」"
+
+#. ses: HST1E_SIW_1510  (SIW)
+#: 花札-story1after.ks:86
+msgctxt "page4.0"
+msgid "「...Feh, I will retreat for today! I'll remember this! Next time, I'll really learn the rules...!」"
+msgstr "「...Cık, bugünlük geri çekiliyorum! Bunu unutmayacağım! Bir dahaki sefere kuralları gerçekten öğreneceğim...!」"
+
+#. ses: HST1E_SIW_1511  (SIW)
+#: 花札-story1after.ks:89
+msgctxt "page4.1"
+msgid "「And also, I am of the Han[ruby text=\"  another shojo manga\"]aYume school,[hfchance layer=0] you pleb!」"
+msgstr "「Ayrıca ben Han[ruby text=\"  bir shojo manga daha\"]aYume ekolündenim,[hfchance layer=0] seni ayaktakımı!」"
+
+#. ses: HST1E_DTG_1524  (Taiga (Dojo))
+#: 花札-story1after.ks:118
+msgctxt "page4.2"
+msgid "「A narrow mind leads to a quick downfall.」"
+msgstr "「Dar kafa çabuk çöküşe götürür.」"
+
+#. ses: HST1E_DTG_1525  (Taiga (Dojo))
+#: 花札-story1after.ks:123
+msgctxt "page4.3"
+msgid "「Well then, that's it for the appetizers.」"
+msgstr "「Eh, başlangıç yemekleri bu kadardı.」"
+
+#. ses: HST1E_DTG_1526  (Taiga (Dojo))
+#: 花札-story1after.ks:127
+msgctxt "page5.0"
+msgid "「Ready, Illya-chan?"
+msgstr "「Hazır mısın, Illya-chan?"
+
+#. ses: HST1E_DTG_1527  (Taiga (Dojo))
+#: 花札-story1after.ks:129
+msgctxt "page5.1"
+msgid "Cry as much as you like, but there's no return from this bloody road. Should you choose to turn back, now's the only chance.」"
+msgstr "İstediğin kadar ağla ama bu kanlı yoldan dönüş yok. Geri dönmek istiyorsan tek şansın şimdi.」"
+
+#. ses: HST1E_DIR_1496  (Illya (Dojo))
+#: 花札-story1after.ks:132
+msgctxt "page5.2"
+msgid "「What a silly question. Victory is what we came to this town for. I have no other goal.」"
+msgstr "「Ne saçma soru. Bu kasabaya zafer için geldik. Başka hiçbir amacım yok.」"
+
+#. ses: HST1E_DIR_1497  (Illya (Dojo))
+#: 花札-story1after.ks:135
+msgctxt "page5.3"
+msgid "「And besides, there is nowhere for me to go back to.」"
+msgstr "「Üstelik dönecek bir yerim de yok.」"
+
+#. ses: HST1E_DTG_1528  (Taiga (Dojo))
+#: 花札-story1after.ks:138
+msgctxt "page5.4"
+msgid "「...? I don't know what you mean, but I like the spirit!」"
+msgstr "「...? Ne demek istediğini anlamadım ama bu ruhu sevdim!」"
+
+#. ses: HST1E_DTG_1529  (Taiga (Dojo))
+#: 花札-story1after.ks:144
+msgctxt "page6.0"
+msgid "「Alright, now for the first round!"
+msgstr "「Pekala, şimdi ilk raunt!"
+
+#. ses: HST1E_DTG_1530  (Taiga (Dojo))
+#: 花札-story1after.ks:146
+msgctxt "page6.1"
+msgid "We're going to beat up that lovey-dovey couple till neither of them can stand!」"
+msgstr "O cıvık cıvık çifti ikisi de ayakta duramayana kadar pataklayacağız!」"
+

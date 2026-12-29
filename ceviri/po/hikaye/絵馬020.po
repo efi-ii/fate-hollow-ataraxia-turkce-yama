@@ -1,0 +1,59 @@
+# Fate/hollow ataraxia - 絵馬020.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬020.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__20_ARC_0000  (Archer)
+#: 絵馬020.ks:5
+msgctxt "page0.0"
+msgid "“...Magical Girl Kaleido \"Ruby\" (Left)[br]　Zhuge Rin (Right)”"
+msgstr "“...Sihirli Kız Kaleido “Ruby” (Solda)[br]　Zhuge Rin (Sağda)”"
+
+#. ses: EMA__20_ARC_0010  (Archer)
+#: 絵馬020.ks:14
+msgctxt "page2.0"
+msgid "“...Should we go to the next one?”"
+msgstr "“...Sıradakine geçelim mi?”"
+
+#. ses: EMA__20_RIN_0010  (Rin)
+#: 絵馬020.ks:19
+msgctxt "page3.0"
+msgid "“...Yeah.”"
+msgstr "“...Evet.”"
+
+#. ses: EMA__20_ARC_0020  (Archer)
+#: 絵馬020.ks:24
+msgctxt "page4.0"
+msgid "“...Or so I thought, but turns out there is a comment.”"
+msgstr "“...Ya da ben öyle sanmıştım, ama meğer bir yorum varmış.”"
+
+#. ses: EMA__20_RIN_0020  (Rin)
+#: 絵馬020.ks:33
+msgctxt "page5.0"
+msgid "“Kill me.”"
+msgstr "“Öldür beni.”"
+
+#. ses: EMA__20_ARC_0030  (Archer)
+#: 絵馬020.ks:40
+msgctxt "page6.0"
+msgid "“The person in charge says,"
+msgstr "“Sorumlu kişi diyor ki:"
+
+#. ses: EMA__20_ARC_0031  (Archer)
+#: 絵馬020.ks:42
+msgctxt "page6.1"
+msgid "\"I feel like Rin's becoming the most 'colorful' character.\"”"
+msgstr "“Rin sanki en ‘renkli’ karaktere dönüşüyor gibi.””"
+
+#. ses: EMA__20_RIN_0030  (Rin)
+#: 絵馬020.ks:48
+msgctxt "page7.0"
+msgid "“..................Co[wait canskip=0 time=400]...lor[wait canskip=0 time=400]......[movefg textoff=0 opacity=0 left=454 top=309 time=2000 accel=0 storage=凛巫女服01f頬(中)]lor......[wait canskip=0 time=400]lor...”"
+msgstr "“..................Ren[wait canskip=0 time=400]...kli[wait canskip=0 time=400]......[movefg textoff=0 opacity=0 left=454 top=309 time=2000 accel=0 storage=凛巫女服01f頬(中)]kli......[wait canskip=0 time=400]kli...”"
+

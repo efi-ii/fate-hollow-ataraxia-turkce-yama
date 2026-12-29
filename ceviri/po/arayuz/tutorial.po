@@ -1,0 +1,523 @@
+# Fate/hollow ataraxia - tutorial.txt
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha tutorial.txt\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. egitmen
+msgctxt "before_oya.0"
+msgid ""
+"....Are you ready?\n"
+"Let's begin the tutorial."
+msgstr ""
+"....Hazır mısın?\n"
+"Eğitime başlayalım."
+
+#. ogrenci
+msgctxt "before_oya.1"
+msgid "Yep."
+msgstr "Hı hı."
+
+#. egitmen
+msgctxt "before_oya.2"
+msgid ""
+"Please pick one card\n"
+"from the table in the middle."
+msgstr ""
+"Lütfen ortadaki masadan\n"
+"bir kart seç."
+
+#. ogrenci
+msgctxt "before_oya.3"
+msgid "I will."
+msgstr "Seçiyorum."
+
+#. egitmen
+msgctxt "before_oya.4"
+msgid ""
+"The player that picks an earlier\n"
+"month becomes the dealer."
+msgstr ""
+"Daha erken ayı seçen oyuncu\n"
+"dağıtıcı olur."
+
+#. egitmen
+msgctxt "after_oya.0"
+msgid ""
+"%oya% the dealer.\n"
+"The cards will now be dealt."
+msgstr ""
+"Dağıtıcı: %oya%.\n"
+"Şimdi kartlar dağıtılacak."
+
+#. egitmen
+msgctxt "roundstart.0"
+msgid ""
+"The game is set up.%tefuda%%bafuda%\n"
+"It is now %oya2% turn."
+msgstr ""
+"Oyun kuruldu.%tefuda%%bafuda%\n"
+"Şimdi oynama sırası %oya2%."
+
+#. egitmen
+msgctxt "samemon3.0"
+msgid ""
+"If there are 3 cards of the same month on the table,\n"
+"they'll be put together."
+msgstr ""
+"Masada aynı aydan 3 kart varsa\n"
+"bir araya toplanır."
+
+#. ogrenci
+msgctxt "samemon3.1"
+msgid "Pile up?"
+msgstr "Üst üste mi?"
+
+#. egitmen
+msgctxt "samemon3.2"
+msgid ""
+"Whoever puts another card of the same month\n"
+"on the table, picks up all 3."
+msgstr ""
+"Aynı aydan bir kart daha\n"
+"masaya koyan, 3 kartın hepsini alır."
+
+#. ogrenci
+msgctxt "samemon3.3"
+msgid "So you get 4 cards total."
+msgstr "Yani toplam 4 kart alırsın."
+
+#. egitmen
+msgctxt "plte.0"
+msgid ""
+"Please pick one card from your hand.\n"
+"%tefuda%Then pick one from the table.%bafuda%"
+msgstr ""
+"Lütfen elinden bir kart seç.\n"
+"%tefuda%Sonra masadan bir tane seç.%bafuda%"
+
+#. ogrenci
+msgctxt "plte.1"
+msgid "Okay. But which one?"
+msgstr "Peki. Ama hangisini?"
+
+#. egitmen
+msgctxt "plte.2"
+msgid ""
+"The ones you can pick\n"
+"will have a blue border around them."
+msgstr ""
+"Seçebileceklerinin\n"
+"çevresinde mavi bir çerçeve olur."
+
+#. ogrenci
+msgctxt "plte.3"
+msgid "You're right!"
+msgstr "Sahiden öyle!"
+
+#. egitmen
+msgctxt "plte.4"
+msgid ""
+"Point at one with your mouse,\n"
+"and all the cards of that month will start blinking."
+msgstr ""
+"Fareyle birinin üstüne gel,\n"
+"o aya ait bütün kartlar yanıp sönmeye başlar."
+
+#. egitmen
+msgctxt "plte_none.0"
+msgid ""
+"There are no cards on the table that match\n"
+"the months in your hand, sadly.\n"
+"You still have to pick one card and\n"
+"place it on the table, however."
+msgstr ""
+"Ne yazık ki masada elindeki aylarla\n"
+"eşleşen kart yok.\n"
+"Yine de bir kart seçip\n"
+"masaya koyman gerekiyor."
+
+#. ogrenci
+msgctxt "plte_none.1"
+msgid "Aww~. Which one, I wonder?"
+msgstr "Ya~. Hangisini koysam acaba?"
+
+#. egitmen
+msgctxt "plte_none.2"
+msgid ""
+"For the time being,\n"
+"a Dreg card would be a safe choice."
+msgstr ""
+"Şimdilik\n"
+"bir Posa kartı güvenli bir seçim olur."
+
+#. ogrenci
+msgctxt "plte_none.3"
+msgid "The least valuable one?"
+msgstr "En değersiz olanı mı?"
+
+#. egitmen
+msgctxt "plte_none.4"
+msgid ""
+"Once you grasp the relationship between\n"
+"cards and yaku, I'm sure you will become\n"
+"quite adept at choosing cards that need\n"
+"to be left behind, as well."
+msgstr ""
+"Kartlarla yaku arasındaki ilişkiyi\n"
+"kavradığında, elde bırakılmaması gereken\n"
+"kartları seçmekte de eminim\n"
+"epey ustalaşacaksın."
+
+#. egitmen
+msgctxt "plte1.0"
+msgid ""
+"Have you noticed?\n"
+"There is a matching month on the table."
+msgstr ""
+"Fark ettin mi?\n"
+"Masada eşleşen bir ay var."
+
+#. ogrenci
+msgctxt "plte1.1"
+msgid "Yeah."
+msgstr "Evet."
+
+#. egitmen
+msgctxt "plte2.0"
+msgid ""
+"There are two cards that have a matching month\n"
+"on the table. Please pick one.%bafuda%"
+msgstr ""
+"Masada ayı eşleşen iki kart var.\n"
+"Lütfen birini seç.%bafuda%"
+
+#. ogrenci
+msgctxt "plte2.1"
+msgid "Okay."
+msgstr "Tamam."
+
+#. egitmen
+msgctxt "plte3.0"
+msgid ""
+"These cards are now yours.\n"
+"Please take them."
+msgstr ""
+"Bu kartlar artık senin.\n"
+"Lütfen al onları."
+
+#. ogrenci
+msgctxt "plte3.1"
+msgid "Got it."
+msgstr "Anladım."
+
+#. egitmen
+msgctxt "plte4.0"
+msgid ""
+"There is no matching month,\n"
+"and the card remains on the table."
+msgstr ""
+"Eşleşen ay yok,\n"
+"kart masada kalıyor."
+
+#. ogrenci
+msgctxt "plte4.1"
+msgid "Aw, can't take it....."
+msgstr "Of, alamıyorum....."
+
+#. egitmen
+msgctxt "plte5.0"
+msgid ""
+"There are 2 cards in your hand that match the\n"
+"month of the card you picked. Pick one of them.%tefuda%"
+msgstr ""
+"Elinde seçtiğin kartın ayıyla eşleşen\n"
+"2 kart var. Birini seç.%tefuda%"
+
+#. ogrenci
+msgctxt "plte5.1"
+msgid "This one."
+msgstr "Bunu."
+
+#. egitmen
+msgctxt "plyama.0"
+msgid ""
+"One more card will now be drawn from the deck.%yamafuda%\n"
+"This card will always be placed on the table first."
+msgstr ""
+"Şimdi desteden bir kart daha çekilecek.%yamafuda%\n"
+"Bu kart her zaman önce masaya konur."
+
+#. egitmen
+msgctxt "plyama1.0"
+msgid ""
+"One of cards on the table has the same month\n"
+"as the card that was just drawn."
+msgstr ""
+"Masadaki kartlardan biri,\n"
+"az önce çekilen kartla aynı aydan."
+
+#. egitmen
+msgctxt "plyama2.0"
+msgid ""
+"Two of the cards on the table have the same month\n"
+"as the card that was just drawn. Please pick one."
+msgstr ""
+"Masadaki kartlardan ikisi, az önce çekilen\n"
+"kartla aynı aydan. Lütfen birini seç."
+
+#. ogrenci
+msgctxt "plyama2.1"
+msgid "This one."
+msgstr "Bunu."
+
+#. egitmen
+msgctxt "plyama3.0"
+msgid "These cards are now yours."
+msgstr "Bu kartlar artık senin."
+
+#. ogrenci
+msgctxt "plyama3.1"
+msgid "Okay."
+msgstr "Tamam."
+
+#. egitmen
+msgctxt "plyama4.0"
+msgid ""
+"Looks like there are no cards with a matching month.\n"
+"Therefore, this card will stay on the table."
+msgstr ""
+"Ayı eşleşen kart yok gibi.\n"
+"Bu yüzden bu kart masada kalacak."
+
+#. ogrenci
+msgctxt "plyama4.1"
+msgid "Can't take it....."
+msgstr "Alamıyorum....."
+
+#. egitmen
+msgctxt "plend.0"
+msgid ""
+"Is it all right?\n"
+"Your turn is about to end."
+msgstr ""
+"Emin misin?\n"
+"Sıran bitmek üzere."
+
+#. ogrenci
+msgctxt "plend.1"
+msgid "Yep."
+msgstr "Hı hı."
+
+#. egitmen
+msgctxt "plend.2"
+msgid ""
+"If you happen to forget the types of cards,\n"
+"or the yaku they can form, please feel free\n"
+"to click on these buttons to view the reference list.%list%"
+msgstr ""
+"Kart türlerini ya da oluşturabilecekleri\n"
+"yaku'ları unutursan, referans listesini görmek\n"
+"için bu düğmelere tıklayabilirsin.%list%"
+
+#. ogrenci
+msgctxt "plend.3"
+msgid "Roger."
+msgstr "Anlaşıldı."
+
+#. egitmen
+msgctxt "tenpai.0"
+msgid "%player% need just one more card to form a yaku."
+msgstr "%player%: yaku yapmak için tek bir kart eksik."
+
+#. ogrenci
+msgctxt "tenpai.1"
+msgid "The yaku icon came on."
+msgstr "Yaku simgesi yandı."
+
+#. egitmen
+msgctxt "tenpai.2"
+msgid ""
+"If you right-click on the yaku icon underneath the cards,\n"
+"you can see which card is needed.\n"
+"Go ahead and try it."
+msgstr ""
+"Kartların altındaki yaku simgesine sağ tıklarsan\n"
+"hangi kartın gerektiğini görebilirsin.\n"
+"Haydi bir dene."
+
+#. ogrenci
+msgctxt "tenpai.3"
+msgid "Thanks."
+msgstr "Teşekkürler."
+
+#. egitmen
+msgctxt "cpuyaku.0"
+msgid "I now have a yaku formed among the cards I have."
+msgstr "Artık kartlarımda oluşmuş bir yaku'm var."
+
+#. ogrenci
+msgctxt "cpuyaku.1"
+msgid "Eh?"
+msgstr "Ha?"
+
+#. egitmen
+msgctxt "cpukoikoi.0"
+msgid ""
+"However, I am not quite satisfied with it.\n"
+"I believe I can form another one.\n"
+"Therefore, I declare \"Koi-Koi\" and continue the game."
+msgstr ""
+"Ancak bu beni tam tatmin etmiyor.\n"
+"Bir tane daha yapabileceğime inanıyorum.\n"
+"Bu yüzden “Koi-Koi” ilan edip oyuna devam ediyorum."
+
+#. ogrenci
+msgctxt "cpukoikoi.1"
+msgid "Ohh....."
+msgstr "Ooo....."
+
+#. egitmen
+msgctxt "cpuagari.0"
+msgid "Having formed a yaku, I can now declare \"game\"."
+msgstr "Yaku yaptığıma göre artık “maç” ilan edebilirim."
+
+#. ogrenci
+msgctxt "cpuagari.1"
+msgid "Can you?"
+msgstr "Edebilir misin?"
+
+#. egitmen
+msgctxt "plyaku.0"
+msgid ""
+"Once you form a yaku,\n"
+"you can choose whether to call \"Koi-Koi\" or \"Game\"."
+msgstr ""
+"Bir yaku oluşturunca\n"
+"“Koi-Koi” ya da “Maç” demeyi seçebilirsin."
+
+#. ogrenci
+msgctxt "plyaku.1"
+msgid "Ummm......"
+msgstr "Ummm......"
+
+#. egitmen
+msgctxt "plyaku.2"
+msgid ""
+"If you feel you can still form another,\n"
+"or if you are not satisfied with the score,\n"
+"you can declare \"Koi-Koi\" and continue playing."
+msgstr ""
+"Bir tane daha yapabileceğini düşünüyorsan\n"
+"ya da puandan memnun değilsen,\n"
+"“Koi-Koi” deyip oynamaya devam edebilirsin."
+
+#. ogrenci
+msgctxt "plyaku.3"
+msgid "Hm."
+msgstr "Hm."
+
+#. egitmen
+msgctxt "plyaku.4"
+msgid ""
+"Declare \"Game\" if you would rather settle\n"
+"with what you have."
+msgstr ""
+"Elindekiyle yetinmeyi tercih ediyorsan\n"
+"“Maç” ilan et."
+
+#. ogrenci
+msgctxt "plyaku.5"
+msgid "Hm, hm."
+msgstr "Hm, hm."
+
+#. egitmen
+msgctxt "kachimake.0"
+msgid ""
+"Once \"Game\" is declared, the total value of all\n"
+"formed yaku is subtracted from the opponent's score."
+msgstr ""
+"“Maç” ilan edilince, oluşturulan tüm yaku'ların\n"
+"toplam değeri rakibin puanından düşülür."
+
+#. ogrenci
+msgctxt "kachimake.1"
+msgid "Ohh."
+msgstr "Ooo."
+
+#. egitmen
+msgctxt "kachimake.2"
+msgid ""
+"The player that won will\n"
+"become the dealer in the next round."
+msgstr ""
+"Kazanan oyuncu\n"
+"sonraki elde dağıtıcı olur."
+
+#. egitmen
+msgctxt "hikiwake.0"
+msgid ""
+"If both players run out of cards before forming a yaku,\n"
+"or the player that called \"Koi-Koi\" was unable\n"
+"to form another one, the game ends in a draw."
+msgstr ""
+"İki oyuncunun da yaku yapamadan kartları biterse\n"
+"ya da “Koi-Koi” diyen oyuncu yeni bir yaku\n"
+"yapamazsa, oyun berabere biter."
+
+#. ogrenci
+msgctxt "hikiwake.1"
+msgid "Too bad."
+msgstr "Yazık."
+
+#. egitmen
+msgctxt "hikiwake.2"
+msgid ""
+"Other player becomes the dealer,\n"
+"but neither of them lose points."
+msgstr ""
+"Diğer oyuncu dağıtıcı olur\n"
+"ama ikisi de puan kaybetmez."
+
+#. egitmen
+msgctxt "finish.0"
+msgid ""
+"The tutorial is only one round,\n"
+"but the actual game will continue until the score is\n"
+"reduced to zero.%cpupoint%"
+msgstr ""
+"Eğitim yalnızca bir eldir,\n"
+"ama asıl oyun puan sıfıra inene kadar\n"
+"sürer.%cpupoint%"
+
+#. ogrenci
+msgctxt "finish.1"
+msgid "I see."
+msgstr "Anlıyorum."
+
+#. egitmen
+msgctxt "finish.2"
+msgid ""
+"It may be a little difficult to understand at first,\n"
+"but please try to have fun while memorizing\n"
+"the cards and yakus."
+msgstr ""
+"İlk başta anlaması biraz zor olabilir ama\n"
+"kartları ve yaku'ları ezberlerken\n"
+"eğlenmeye bak."
+
+#. ogrenci
+msgctxt "finish.3"
+msgid "Okay."
+msgstr "Peki."
+
+#. egitmen
+msgctxt "finish.4"
+msgid "---Good luck."
+msgstr "---İyi şanslar."
+

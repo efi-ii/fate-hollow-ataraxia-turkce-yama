@@ -1,0 +1,76 @@
+# Fate/hollow ataraxia - 夜編2.fcf
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編2.fcf\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. sahne adi
+msgctxt "0.baslik"
+msgid "Streets at night (battle)"
+msgstr "Gece sokakları (çatışma)"
+
+#. sahne adi
+msgctxt "2.baslik"
+msgid "Temple guardian"
+msgstr "Tapınak muhafızı"
+
+#. sahne adi
+msgctxt "3.baslik"
+msgid "Peace and quiet (I)"
+msgstr "Huzur ve sükunet (I)"
+
+#. sahne adi
+msgctxt "4.baslik"
+msgid "Peace and quiet (II)"
+msgstr "Huzur ve sükunet (II)"
+
+#. sahne adi
+msgctxt "5.baslik"
+msgid "Peace and quiet (III)"
+msgstr "Huzur ve sükunet (III)"
+
+#. sahne adi
+msgctxt "6.baslik"
+msgid "Return of the wise man"
+msgstr "Bilgenin dönüşü"
+
+#. sahne adi
+msgctxt "8.baslik"
+msgid "Haunted Night"
+msgstr "Perili gece"
+
+#. sahne adi
+msgctxt "14.baslik"
+msgid "Dead Bridge (II)"
+msgstr "Ölü Köprü (II)"
+
+#. sahne adi
+msgctxt "15.baslik"
+msgid "Peaceful Shinto"
+msgstr "Huzurlu Shinto"
+
+#. sahne adi
+msgctxt "17.baslik"
+msgid "The shore where he stayed"
+msgstr "Kaldığı kıyı"
+
+#. sahne adi
+msgctxt "20.baslik"
+msgid "Finale"
+msgstr "Final"
+
+#. sahne adi
+msgctxt "21.baslik"
+msgid "Confrontation"
+msgstr "Yüzleşme"
+
+#. sahne adi
+msgctxt "26.baslik"
+msgid "Decisive battle"
+msgstr "Belirleyici dövüş"
+

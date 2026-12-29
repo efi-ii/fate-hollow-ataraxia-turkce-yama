@@ -1,0 +1,426 @@
+# Fate/hollow ataraxia - 夜編2-14.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編2-14.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編2-14.ks:9
+msgctxt "page0.0"
+msgid "Crossing the bridge, we head over to Shinto."
+msgstr "Köprüyü geçip Shinto'ya yöneliyoruz."
+
+#: 夜編2-14.ks:10
+msgctxt "page0.1"
+msgid "There's nobody on the pedestrian walkway at this hour."
+msgstr "Bu saatte yaya yolunda kimse yok."
+
+#: 夜編2-14.ks:11
+msgctxt "page0.2"
+msgid "Tonight, with no cars on the roadway, the sound of the breeze from the sea echoes around us."
+msgstr "Bu gece yolda araba da olmayınca, denizden esen rüzgarın sesi etrafımızda yankılanıyor."
+
+#. ses: NGH0214_SHI_00863  (Shirou)
+#: 夜編2-14.ks:15
+msgctxt "page1.0"
+msgid "“[line len=3]This brings back memories. Back then, we went to the church together just like this, didn't we?”"
+msgstr "“[line len=3]Bu bana eski günleri hatırlattı. O zaman da tıpkı böyle birlikte kiliseye gitmiştik, değil mi?”"
+
+#. ses: NGH0214_SAV_00864  (Saber)
+#: 夜編2-14.ks:20
+msgctxt "page2.0"
+msgid "“Yes. Shirou, who still had not understood what it meant to be a Master; I, who had not yet become your Servant; and Rin, who had still been our enemy."
+msgstr "“Evet. Efendi olmanın ne demek olduğunu henüz anlamamış Shirou; henüz senin Hizmetkarın olmamış ben; ve hala düşmanımız olan Rin."
+
+#. ses: NGH0214_SAV_00865  (Saber)
+#: 夜編2-14.ks:22
+msgctxt "page2.1"
+msgid "Looking back on it again, we truly were an odd trio, weren't we?”"
+msgstr "Şimdi dönüp bakınca, gerçekten tuhaf bir üçlüymüşüz, değil mi?”"
+
+#: 夜編2-14.ks:26
+msgctxt "page3.0"
+msgid "Saber chuckles."
+msgstr "Saber kıkırdıyor."
+
+#: 夜編2-14.ks:27
+msgctxt "page3.1"
+msgid "Both of us are laughing from the memories of that night half a year ago."
+msgstr "İkimiz de altı ay önceki o gecenin anılarına gülüyoruz."
+
+#: 夜編2-14.ks:29
+msgctxt "page3.2"
+msgid "I remember it even now... No, I'll remember it for the rest of my life."
+msgstr "Onu hala hatırlıyorum... Hayır, ömrümün sonuna kadar hatırlayacağım."
+
+#: 夜編2-14.ks:32
+msgctxt "page3.3"
+msgid "That night was special."
+msgstr "O gece özeldi."
+
+#: 夜編2-14.ks:33
+msgctxt "page3.4"
+msgid "All of the the time I spent with Saber during the Holy Grail War was special, but that night was the beginning of it all."
+msgstr "Kutsal Kase Savaşı boyunca Saber'la geçirdiğim her an özeldi, ama her şeyin başlangıcı o geceydi."
+
+#. ses: NGH0214_SHI_00866  (Shirou)
+#: 夜編2-14.ks:39
+msgctxt "page4.0"
+msgid "“But Saber, you were in a pretty sour mood."
+msgstr "“Ama Saber, o gün epey asık suratlıydın."
+
+#. ses: NGH0214_SHI_00867  (Shirou)
+#: 夜編2-14.ks:41
+msgctxt "page4.1"
+msgid "Granted, having just met, we couldn't talk that much, but you were totally silent all the way to the church, you know.”"
+msgstr "Tamam, daha yeni tanışmıştık, çok da konuşamazdık, ama kiliseye kadar hiç ağzını açmadın, biliyor musun.”"
+
+#. ses: NGH0214_SAV_00868  (Saber)
+#: 夜編2-14.ks:46
+msgctxt "page5.0"
+msgid "“Of course I would be. Now that it is over, I can tell you. The way I had been treated was infuriating."
+msgstr "“Tabii açmam. Artık geride kaldığına göre söyleyebilirim. Gördüğüm muamele sinir bozucuydu."
+
+#. ses: NGH0214_SAV_00869  (Saber)
+#: 夜編2-14.ks:49
+msgctxt "page5.1"
+msgid "If you were going to disguise me, there ought to have been a better way of doing so.”"
+msgstr "Beni gizleyecekseniz bunun daha iyi bir yolu olmalıydı.”"
+
+#: 夜編2-14.ks:59
+msgctxt "page6.0"
+msgid "I see. Milady Saber was displeased by the yellow raincoat, hmm?"
+msgstr "Anlıyorum. Saber Hanımefendi sarı yağmurluktan hoşnut kalmamış demek, hmm?"
+
+#: 夜編2-14.ks:60
+msgctxt "page6.1"
+msgid "Then again, she's using it quite often. Is that some type of silent protest against me?"
+msgstr "Gerçi onu sık sık kullanıyor. Bu bana karşı bir tür sessiz protesto mu?"
+
+#. ses: NGH0214_SAV_0086a  (Saber)
+#: 夜編2-14.ks:69
+msgctxt "page7.0"
+msgid "“Hmph, it appears that you have something to say.[waitvoice time=4300][move textoff=0 both=1 opacity=0 base=027_アチャ光点 cx=55 layer=&no py=189 px=280 affine=(280,189,-45,0.5,55,55,55)(280,189,-90,0.6,155,55,55)(280,189,-135,0.7,0,55,55)(280,189,-180,0.7,200,55,55)(280,189,-225,0.7,155,55,55) time=1200 cy=55 mag=0.4 deg=+0.0 accel=-2] Very well, as your apology for that incident, let us settle this no[line len=3][waitvoice time=8500][wait canskip=0 time=500][chgfg textoff=0 time=200 storage=セイバー鎧08a(中)]Shirou...!”"
+msgstr "“Hmph, söyleyecek bir şeyin varmış gibi görünüyor.[waitvoice time=4300][move textoff=0 both=1 opacity=0 base=027_アチャ光点 cx=55 layer=&no py=189 px=280 affine=(280,189,-45,0.5,55,55,55)(280,189,-90,0.6,155,55,55)(280,189,-135,0.7,0,55,55)(280,189,-180,0.7,200,55,55)(280,189,-225,0.7,155,55,55) time=1200 cy=55 mag=0.4 deg=+0.0 accel=-2] Pekala, o olayın özrü olarak bunu şimdi halledel[line len=3][waitvoice time=8500][wait canskip=0 time=500][chgfg textoff=0 time=200 storage=セイバー鎧08a(中)]Shirou...!”"
+
+#. ses: NGH0214_SHI_0086b  (Shirou)
+#: 夜編2-14.ks:92
+msgctxt "page8.0"
+msgid "“Wha[line len=3]”"
+msgstr "“Ne[line len=3]”"
+
+#: 夜編2-14.ks:93
+msgctxt "page8.1"
+msgid "Sword bounces against light."
+msgstr "Kılıç ışığa çarpıp geri sekiyor."
+
+#: 夜編2-14.ks:94
+msgctxt "page8.2"
+msgid "The aftershock causes the air and the bridge supports to vibrate."
+msgstr "Artçı sarsıntı havayı da köprünün ayaklarını da titretiyor."
+
+#. ses: NGH0214_SAV_0086c  (Saber)
+#: 夜編2-14.ks:103
+msgctxt "page9.0"
+msgid "“Stay back...! A hostile Servant is attacking...!”"
+msgstr "“Geride dur...! Düşman bir Hizmetkar saldırıyor...!”"
+
+#: 夜編2-14.ks:130
+msgctxt "page9.1"
+msgid "The second shot...!"
+msgstr "İkinci atış...!"
+
+#: 夜編2-14.ks:131
+msgctxt "page9.2"
+msgid "I can't grasp what's happening."
+msgstr "Ne olduğunu kavrayamıyorum."
+
+#: 夜編2-14.ks:132
+msgctxt "page9.3"
+msgid "Saber stands in front of me, repelling the incoming bolts of light with her sword. Where they are coming from, I can't tell."
+msgstr "Saber önümde durmuş, gelen ışık oklarını kılıcıyla püskürtüyor. Nereden geldiklerini anlayamıyorum."
+
+#. ses: NGH0214_SHI_0086d  (Shirou)
+#: 夜編2-14.ks:136
+msgctxt "page10.0"
+msgid "“A hostile Servant...!?"
+msgstr "“Düşman bir Hizmetkar mı...!?"
+
+#. ses: NGH0214_SHI_0086e  (Shirou)
+#: 夜編2-14.ks:138
+msgctxt "page10.1"
+msgid "Shit, who the hell[line len=3]”"
+msgstr "Lanet olsun, kim bu[line len=3]”"
+
+#: 夜編2-14.ks:151
+msgctxt "page10.2"
+msgid "The third shot."
+msgstr "Üçüncü atış."
+
+#: 夜編2-14.ks:152
+msgctxt "page10.3"
+msgid "Saber once again deflects the bolt of light."
+msgstr "Saber ışık okunu bir kez daha saptırıyor."
+
+#: 夜編2-14.ks:153
+msgctxt "page10.4"
+msgid "...This is not good. That one was definitely more powerful than before."
+msgstr "...Bu iyi değil. Bu seferki kesinlikle öncekinden güçlüydü."
+
+#: 夜編2-14.ks:154
+msgctxt "page10.5"
+msgid "She managed to defend against the last shot, but if the rest keep increasing in force, how long will Saber be able to hold out?"
+msgstr "Son atışı savuşturmayı başardı, ama kalanlar gücünü artırmaya devam ederse Saber ne kadar dayanabilecek?"
+
+#: 夜編2-14.ks:158
+msgctxt "page11.0"
+msgid "If Saber were alone, she would move forward while deflecting the bolts and could probably take the sniper down before she is defeated."
+msgstr "Saber yalnız olsaydı, okları saptırarak ilerler ve büyük ihtimalle yenilmeden önce keskin nişancıyı indirebilirdi."
+
+#: 夜編2-14.ks:159
+msgctxt "page11.1"
+msgid "But the one being targeted is me."
+msgstr "Ama hedef alınan benim."
+
+#: 夜編2-14.ks:160
+msgctxt "page11.2"
+msgid "The moment Saber moves away, I will be pierced right through."
+msgstr "Saber yerinden kıpırdadığı anda delik deşik edileceğim."
+
+#: 夜編2-14.ks:161
+msgctxt "page11.3"
+msgid "As long as Saber is protecting me, she can't move forward."
+msgstr "Saber beni koruduğu sürece ilerleyemez."
+
+#: 夜編2-14.ks:162
+msgctxt "page11.4"
+msgid "[line len=3]No."
+msgstr "[line len=3]Hayır."
+
+#: 夜編2-14.ks:163
+msgctxt "page11.5"
+msgid "In the worst case, we may not even be able to retreat to Miyama, and because of me, one of the shots will[line len=3]"
+msgstr "En kötü ihtimalle Miyama'ya geri çekilemeyiz bile ve benim yüzümden atışlardan biri[line len=3]"
+
+#. ses: NGH0214_SAV_0086f  (Saber)
+#: 夜編2-14.ks:214
+msgctxt "page12.0"
+msgid "“Shirou, I will block these attacks...! For now, do not move...!”"
+msgstr "“Shirou, bu saldırıları ben engelleyeceğim...! Şimdilik kıpırdama...!”"
+
+#: 夜編2-14.ks:215
+msgctxt "page12.1"
+msgid "The fourth shot."
+msgstr "Dördüncü atış."
+
+#: 夜編2-14.ks:217
+msgctxt "page12.2"
+msgid "There is urgency in her voice."
+msgstr "Sesinde bir aciliyet var."
+
+#: 夜編2-14.ks:218
+msgctxt "page12.3"
+msgid "The enemy knows that I am her weakness. Saber takes an unreasonable posture as she deflects the bolts of light raining down on a wide open Emiya Shirou."
+msgstr "Düşman, zayıf noktasının ben olduğumu biliyor. Saber, apaçık ortada kalan Emiya Shirou'ya yağan ışık oklarını saptırmak için mantıksız bir duruş alıyor."
+
+#. ses: NGH0214_SHI_00870  (Shirou)
+#: 夜編2-14.ks:224
+msgctxt "page13.0"
+msgid "[line len=3]At this rate, Saber is going to lose."
+msgstr "[line len=3]Böyle giderse Saber kaybedecek."
+
+#: 夜編2-14.ks:225
+msgctxt "page13.1"
+msgid "I know what needs to be done."
+msgstr "Ne yapılması gerektiğini biliyorum."
+
+#: 夜編2-14.ks:226
+msgctxt "page13.2"
+msgid "In short, defending myself is my own responsibility."
+msgstr "Kısacası, kendimi savunmak benim sorumluluğum."
+
+#: 夜編2-14.ks:232
+msgctxt "page14.0"
+msgid "I focus my nerves."
+msgstr "Sinirlerimi odaklıyorum."
+
+#: 夜編2-14.ks:233
+msgctxt "page14.1"
+msgid "I could see the incoming shots. And if they can be seen, they can be stopped."
+msgstr "Gelen atışları görebiliyorum. Görülebiliyorlarsa durdurulabilirler de."
+
+#: 夜編2-14.ks:234
+msgctxt "page14.2"
+msgid "The old me may not be capable of it."
+msgstr "Eski ben bunu yapacak güçte olmayabilir."
+
+#: 夜編2-14.ks:235
+msgctxt "page14.3"
+msgid "But the Emiya Shirou that survived through the Holy Grail War must have the experience and ability to make that possible."
+msgstr "Ama Kutsal Kase Savaşı'ndan sağ çıkan Emiya Shirou'da bunu mümkün kılacak tecrübe ve yetenek olmalı."
+
+#: 夜編2-14.ks:282
+msgctxt "page15.0"
+msgid "And then, the fifth and final shot."
+msgstr "Ve sonra, beşinci ve son atış."
+
+#. ses: NGH0214_SAV_00871  (Saber)
+#: 夜編2-14.ks:289
+msgctxt "page15.1"
+msgid "“Khh...!!!”"
+msgstr "“Khh...!!!”"
+
+#: 夜編2-14.ks:290
+msgctxt "page15.2"
+msgid "Saber is knocked off her feet."
+msgstr "Saber'ın ayakları yerden kesiliyor."
+
+#: 夜編2-14.ks:291
+msgctxt "page15.3"
+msgid "[line len=3]No doubt about it."
+msgstr "[line len=3]Hiç şüphe yok."
+
+#: 夜編2-14.ks:292
+msgctxt "page15.4"
+msgid "These bolts of light are long-range shots using Noble Phantasms."
+msgstr "Bu ışık okları, Asil İmgeler kullanan uzun menzilli atışlar."
+
+#: 夜編2-14.ks:297
+msgctxt "page16.0"
+msgid "No matter how powerful she may be, Saber cannot defend against long-range sharpshooting where each bullet is a \"Noble Phantasm.\""
+msgstr "Ne kadar güçlü olursa olsun, Saber her mermisi bir “Asil İmge” olan uzun menzilli keskin nişancılığa karşı savunma yapamaz."
+
+#: 夜編2-14.ks:298
+msgctxt "page16.1"
+msgid "If Saber were alone, she could have avoided any number of them, without having to deflect them with her sword...!"
+msgstr "Saber yalnız olsaydı, kılıcıyla saptırmak zorunda kalmadan istediği kadarından kaçabilirdi...!"
+
+#. ses: NGH0214_SHI_00872  (Shirou)
+#: 夜編2-14.ks:304
+msgctxt "page17.0"
+msgid "“...! Saber, watch out...!”"
+msgstr "“...! Saber, dikkat et...!”"
+
+#. ses: NGH0214_SAV_00873  (Saber)
+#: 夜編2-14.ks:310
+msgctxt "page17.1"
+msgid "“Kuh, Shirou, wait! I can take one hit[line len=3]!”"
+msgstr "“Kuh, Shirou, dur! Bir darbeyi kaldırabili[line len=3]!”"
+
+#: 夜編2-14.ks:311
+msgctxt "page17.2"
+msgid "No, you can't."
+msgstr "Hayır, kaldıramazsın."
+
+#: 夜編2-14.ks:312
+msgctxt "page17.3"
+msgid "Saber will be defeated by the sixth shot. That is the conclusion drawn from this method of defense."
+msgstr "Saber altıncı atışla yenilecek. Bu savunma yönteminden çıkan sonuç bu."
+
+#. ses: NGH0214_SHI_00874  (Shirou)
+#: 夜編2-14.ks:316
+msgctxt "page18.0"
+msgid "“Don't underestimate me[line len=3]!”"
+msgstr "“Beni hafife alma[line len=3]!”"
+
+#: 夜編2-14.ks:317
+msgctxt "page18.1"
+msgid "I can watch my own back."
+msgstr "Kendi arkamı kendim kollayabilirim."
+
+#: 夜編2-14.ks:324
+msgctxt "page18.2"
+msgid "I glare at our attacker."
+msgstr "Saldırganımıza dik dik bakıyorum."
+
+#: 夜編2-14.ks:325
+msgctxt "page18.3"
+msgid "I see the light being fired, aimed at my forehead."
+msgstr "Alnıma nişan alınmış ışığın ateşlendiğini görüyorum."
+
+#: 夜編2-14.ks:326
+msgctxt "page18.4"
+msgid "I see it. Now that I see it, next I[line len=3]"
+msgstr "Görüyorum. Gördüğüme göre, şimdi ben[line len=3]"
+
+#. ses: NGH0214_SHI_00875  (Shirou)
+#: 夜編2-14.ks:331
+msgctxt "page18.5"
+msgid "“[line len=6]Huh?”"
+msgstr "“[line len=6]Ha?”"
+
+#: 夜編2-14.ks:333
+msgctxt "page18.6"
+msgid "I totally forgot."
+msgstr "Tamamen unuttum."
+
+#: 夜編2-14.ks:334
+msgctxt "page18.7"
+msgid "What was I supposed to do next?"
+msgstr "Sırada ne yapacaktım?"
+
+#. ses: NGH0214_SAV_00876  (Saber)
+#: 夜編2-14.ks:371
+msgctxt "page19.0"
+msgid "...I screwed up."
+msgstr "...Batırdım."
+
+#: 夜編2-14.ks:372
+msgctxt "page19.1"
+msgid "What was it, what did I do wrong?"
+msgstr "Neydi, neyi yanlış yaptım?"
+
+#: 夜編2-14.ks:373
+msgctxt "page19.2"
+msgid "Was I forgetting something, or have I not learned something yet?"
+msgstr "Bir şeyi mi unutuyordum, yoksa henüz öğrenmediğim bir şey mi vardı?"
+
+#: 夜編2-14.ks:374
+msgctxt "page19.3"
+msgid "Where had I missed the fundamental part of the skills possessed by the man named Emiya Shirou?"
+msgstr "Emiya Shirou denen adamın sahip olduğu yeteneklerin temel kısmını nerede kaçırmıştım?"
+
+#: 夜編2-14.ks:376
+msgctxt "page19.4"
+msgid "My brain comes oozing out from the hole in my forehead."
+msgstr "Alnımdaki delikten beynim dışarı sızıyor."
+
+#: 夜編2-14.ks:388
+msgctxt "page21.0"
+msgid "I can't really hear what she is saying."
+msgstr "Ne dediğini pek duyamıyorum."
+
+#: 夜編2-14.ks:389
+msgctxt "page21.1"
+msgid "What should have been done, what was it that I forgot?"
+msgstr "Ne yapılmalıydı, unuttuğum neydi?"
+
+#: 夜編2-14.ks:390
+msgctxt "page21.2"
+msgid "My mind is becoming distant."
+msgstr "Zihnim uzaklaşıyor."
+
+#: 夜編2-14.ks:391
+msgctxt "page21.3"
+msgid "I drop out of the race without even reaching the fourth day."
+msgstr "Daha dördüncü güne varamadan yarıştan düşüyorum."
+
+#: 夜編2-14.ks:392
+msgctxt "page21.4"
+msgid "This still wasn't enough."
+msgstr "Bu hala yeterli değildi."
+
+#: 夜編2-14.ks:393
+msgctxt "page21.5"
+msgid "Perhaps I couldn't use it because I hadn't tried it, and just took knowing it for granted."
+msgstr "Belki de hiç denemediğim ve sadece biliyor olmayı kanıksadığım için kullanamadım."
+
+#: 夜編2-14.ks:403
+msgctxt "page22.0"
+msgid "Now[line len=3]where do I go to fully grasp the fundamental abilities of Emiya Shirou...?"
+msgstr "Şimdi[line len=3]Emiya Shirou'nun temel yeteneklerini tam anlamıyla kavramak için nereye gideceğim...?"
+

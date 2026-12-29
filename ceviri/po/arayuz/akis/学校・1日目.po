@@ -1,0 +1,106 @@
+# Fate/hollow ataraxia - 学校・1日目.fcf
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・1日目.fcf\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. sahne adi
+msgctxt "2.baslik"
+msgid "The student council chairman is still going strong."
+msgstr "Öğrenci konseyi başkanı hala dimdik ayakta."
+
+#. sahne adi
+msgctxt "9.baslik"
+msgid "Rider and the sandwich"
+msgstr "Rider ve sandviç"
+
+#. sahne adi
+msgctxt "10.baslik"
+msgid "Sakura and deluxe lunchbox"
+msgstr "Sakura ve lüks bento kutusu"
+
+#. secim basligi
+msgctxt "12.baslik"
+msgid "At work. Today,"
+msgstr "İş başında. Bugün,"
+
+#. secenek
+msgctxt "12.0"
+msgid "Good work today"
+msgstr "Bugün eline sağlık"
+
+#. secenek
+msgctxt "12.1"
+msgid "Let’s stay for overtime"
+msgstr "Mesaiye kalalım"
+
+#. secenek
+msgctxt "12.2"
+msgid "Just a normal day"
+msgstr "Sıradan bir gün işte"
+
+#. sahne adi
+msgctxt "13.baslik"
+msgid "Illya strikes back!"
+msgstr "Illya’nın karşı saldırısı!"
+
+#. sahne adi
+msgctxt "14.baslik"
+msgid "Educational guidance"
+msgstr "Rehberlik görüşmesi"
+
+#. sahne adi
+msgctxt "15.baslik"
+msgid "Sisters’ lunch"
+msgstr "Kız kardeşlerin öğle yemeği"
+
+#. sahne adi
+msgctxt "16.baslik"
+msgid "The light on the way home"
+msgstr "Eve dönüş yolundaki ışık"
+
+#. sahne adi
+msgctxt "18.baslik"
+msgid "Cat-tiger family rampage"
+msgstr "Kedigil ailesi azıttı"
+
+#. sahne adi
+msgctxt "44.baslik"
+msgid "Caster’s delivery"
+msgstr "Caster’ın teslimatı"
+
+#. sahne adi
+msgctxt "47.baslik"
+msgid "How about a training camp?"
+msgstr "Antrenman kampına ne dersin?"
+
+#. sahne adi
+msgctxt "48.baslik"
+msgid "Great problem at the archery club"
+msgstr "Okçuluk kulübünde büyük sorun"
+
+#. sahne adi
+msgctxt "49.baslik"
+msgid "Fuji-nee’s teacher form"
+msgstr "Fuji-nee’nin öğretmen hali"
+
+#. sahne adi
+msgctxt "50.baslik"
+msgid "Rin and Mitsuzuri on campus"
+msgstr "Rin ve Mitsuzuri kampüste"
+
+#. sahne adi
+msgctxt "52.baslik"
+msgid "Let’s go for lunch!"
+msgstr "Hadi öğle yemeğine gidelim!"
+
+#. sahne adi
+msgctxt "53.baslik"
+msgid "Crest fever"
+msgstr "Mühür ateşi"
+

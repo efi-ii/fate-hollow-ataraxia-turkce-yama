@@ -1,0 +1,515 @@
+# Fate/hollow ataraxia - 街編・3日目-19.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・3日目-19.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・3日目-19.ks:5
+msgctxt "page0.0"
+msgid "Well, I just had lunch, so I guess I'll go for a walk."
+msgstr "Eh, öğle yemeğini daha yeni yedim, o halde bir yürüyüşe çıkayım."
+
+#: 街編・3日目-19.ks:6
+msgctxt "page0.1"
+msgid "The number one recreational spot in the city, the beachfront park."
+msgstr "Şehrin bir numaralı eğlence yeri, sahil parkı."
+
+#: 街編・3日目-19.ks:7
+msgctxt "page0.2"
+msgid "A must-see location for dating couples."
+msgstr "Flört eden çiftlerin mutlaka görmesi gereken yer."
+
+#: 街編・3日目-19.ks:11
+msgctxt "page1.0"
+msgid "...Date? Couples?"
+msgstr "...Flört mü? Çift mi?"
+
+#: 街編・3日目-19.ks:12
+msgctxt "page1.1"
+msgid "No, no, not when I finally get some solitary time. I'll throw the frivolous thoughts away and just take it easy for a while."
+msgstr "Yok, yok, nihayet kendimle baş başa kalmışken olmaz. Bu boş düşünceleri atıp bir süre keyfime bakayım."
+
+#: 街編・3日目-19.ks:13
+msgctxt "page1.2"
+msgid "It's a sunny day, perfect for taking a nap, but should you stay out late in the afternoon, a chilly breeze is bound to remind you of the season. Ah, the joy of lazily wasting away this valuable time[line len=3]"
+msgstr "Güneşli bir gün; şekerleme yapmak için birebir ama öğleden sonraya sarkarsan serin bir rüzgar mevsimi hatırlatıverir. Ah, bu değerli vakti tembelce harcamanın keyfi[line len=3]"
+
+#. ses: CTY0319_MIT_02c24  (Ayako)
+#: 街編・3日目-19.ks:20
+msgctxt "page2.0"
+msgid "“Oh, Emiya. What a coincidence.”"
+msgstr "“A, Emiya. Ne tesadüf.”"
+
+#: 街編・3日目-19.ks:21
+msgctxt "page2.1"
+msgid "A familiar voice."
+msgstr "Tanıdık bir ses."
+
+#. ses: CTY0319_SHI_02c25  (Shirou)
+#: 街編・3日目-19.ks:25
+msgctxt "page3.0"
+msgid "“Mitsuzuri? Are you skipping?”"
+msgstr "“Mitsuzuri? Asıyor musun?”"
+
+#. ses: CTY0319_MIT_02c26  (Ayako)
+#: 街編・3日目-19.ks:28
+msgctxt "page3.1"
+msgid "“What? Club activities? You say that as if I was some kind of club freak."
+msgstr "“Neyi? Kulüp faaliyetini mi? Sanki kulüp manyağıymışım gibi konuşuyorsun."
+
+#. ses: CTY0319_MIT_02c27  (Ayako)
+#: 街編・3日目-19.ks:30
+msgctxt "page3.2"
+msgid "That said, you have to admit that you used to be a far more devoted member than I ever will be.”"
+msgstr "Yine de kabul et, sen eskiden benim olabileceğimden çok daha bağlı bir üyeydin.”"
+
+#. ses: CTY0319_SHI_02c28  (Shirou)
+#: 街編・3日目-19.ks:32
+msgctxt "page3.3"
+msgid "“And so you did your best to keep up with me, didn't you?”"
+msgstr "“Sen de bana yetişmek için elinden geleni yapmıştın, değil mi?”"
+
+#: 街編・3日目-19.ks:33
+msgctxt "page3.4"
+msgid "Did I really try that hard? Frankly, my part-time job and house chores kept me so busy that my memories of the archery club are getting quite thin."
+msgstr "Sahiden o kadar çabalamış mıydım? Açıkçası yarı zamanlı işim ve ev işleri beni o kadar meşgul etti ki okçuluk kulübüne dair anılarım epey silikleşiyor."
+
+#. ses: CTY0319_MIT_02c29  (Ayako)
+#: 街編・3日目-19.ks:38
+msgctxt "page4.0"
+msgid "“Did I? Well, even now, I don't think any regular members go to the range more than you or me."
+msgstr "“Öyle mi yaptım? Eh, şimdi bile hiçbir asıl üyenin senden ya da benden daha sık atış sahasına gittiğini sanmıyorum."
+
+#. ses: CTY0319_MIT_02c2a  (Ayako)
+#: 街編・3日目-19.ks:40
+msgctxt "page4.1"
+msgid "You had your part-time job and even helped the student council for whatever reason. I always wondered, when did you actually have fun?”"
+msgstr "Senin yarı zamanlı işin vardı, bir de nedense öğrenci konseyine yardım ediyordun. Hep merak ederdim, ne zaman eğleniyordun acaba?”"
+
+#. ses: CTY0319_SHI_02c2b  (Shirou)
+#: 街編・3日目-19.ks:44
+msgctxt "page5.0"
+msgid "“I was thinking the same of you.”"
+msgstr "“Ben de senin için aynısını düşünüyordum.”"
+
+#. ses: CTY0319_MIT_02c2c  (Ayako)
+#: 街編・3日目-19.ks:47
+msgctxt "page5.1"
+msgid "“I keep work and play strictly separate. I do get my share of entertainment when no one's looking.[wsay canskip=1][waitvoice time=5928][chgfg storage=美綴私服01a(中) time=300 textoff=0]”"
+msgstr "“Ben işle eğlenceyi kesin olarak ayırırım. Kimse bakmıyorken ben de nasibimi alıyorum.[wsay canskip=1][waitvoice time=5928][chgfg storage=美綴私服01a(中) time=300 textoff=0]”"
+
+#. ses: CTY0319_SHI_02c2d  (Shirou)
+#: 街編・3日目-19.ks:51
+msgctxt "page6.0"
+msgid "“I also distinguish between studying, work and leisure time.”"
+msgstr "“Ben de ders, iş ve boş zamanı ayırırım.”"
+
+#. ses: CTY0319_MIT_02c2e  (Ayako)
+#: 街編・3日目-19.ks:54
+msgctxt "page6.1"
+msgid "“I wonder."
+msgstr "“Acaba."
+
+#. ses: CTY0319_MIT_02c2f  (Ayako)
+#: 街編・3日目-19.ks:56
+msgctxt "page6.2"
+msgid "Rather than \"on-off,\" you seem more like \"on-on-on.\"”"
+msgstr "“Aç-kapa”dan çok “aç-aç-aç” gibisin sen.”"
+
+#: 街編・3日目-19.ks:58
+msgctxt "page6.3"
+msgid "She lets out a refreshing laugh."
+msgstr "Ferahlatıcı bir kahkaha atıyor."
+
+#: 街編・3日目-19.ks:59
+msgctxt "page6.4"
+msgid "While I did say that I try to live a full life, in reality, I'm not that good at it. Rest, work... I can't really tell[line len=3]"
+msgstr "Dolu dolu yaşamaya çalıştığımı söylesem de aslında bunu pek beceremiyorum. Dinlenmek, çalışmak... pek ayırt edemiyorum[line len=3]"
+
+#. ses: CTY0319_MIT_02c30  (Ayako)
+#: 街編・3日目-19.ks:65
+msgctxt "page7.0"
+msgid "“Or so I thought, but[line len=3]here I see Emiya, idling around as if he had a change of heart. What are you up to, a date? Meeting? Hm?”"
+msgstr "“Ben de öyle sanırdım ama[line len=3]bak Emiya fikrini değiştirmiş gibi aylaklık ediyor. Neyin peşindesin, randevu mu? Buluşma mı? Hm?”"
+
+#. ses: CTY0319_SHI_02c31  (Shirou)
+#: 街編・3日目-19.ks:67
+msgctxt "page7.1"
+msgid "“Mmph.”"
+msgstr "“Mmf.”"
+
+#: 街編・3日目-19.ks:68
+msgctxt "page7.2"
+msgid "Her perceptiveness is as futile as ever."
+msgstr "Sezgisi her zamanki gibi boşuna."
+
+#: 街編・3日目-19.ks:69
+msgctxt "page7.3"
+msgid "A date though? Well, it's not like I wouldn't, but..."
+msgstr "Randevu mu? Yok, istemez değilim ama..."
+
+#. ses: CTY0319_SHI_02c32  (Shirou)
+#: 街編・3日目-19.ks:73
+msgctxt "page8.0"
+msgid "“Wait. You make it sound as if I'm Shinji or something.”"
+msgstr "“Dur. Sanki Shinji'ymişim gibi konuşuyorsun.”"
+
+#. ses: CTY0319_MIT_02c33  (Ayako)
+#: 街編・3日目-19.ks:76
+msgctxt "page8.1"
+msgid "“Hahaha. He plays around way too much."
+msgstr "“Hahaha. O fazla gezip tozuyor."
+
+#. ses: CTY0319_MIT_02c34  (Ayako)
+#: 街編・3日目-19.ks:78
+msgctxt "page8.2"
+msgid "Although I would feel better if you were a little more like him.”"
+msgstr "Gerçi biraz ona benzesen içim daha rahat ederdi.”"
+
+#: 街編・3日目-19.ks:79
+msgctxt "page8.3"
+msgid "There's a thin line between plain shock and relief."
+msgstr "Düpedüz şaşkınlık ile rahatlama arasında ince bir çizgi var."
+
+#: 街編・3日目-19.ks:80
+msgctxt "page8.4"
+msgid "...Wait a moment, she's actually alone as well."
+msgstr "...Dur bir saniye, o da yalnız aslında."
+
+#. ses: CTY0319_SHI_02c35  (Shirou)
+#: 街編・3日目-19.ks:84
+msgctxt "page9.0"
+msgid "“Then I guess you're still waiting for your date?”"
+msgstr "“O zaman sen hala randevunu bekliyorsun galiba?”"
+
+#. ses: CTY0319_MIT_02c36  (Ayako)
+#: 街編・3日目-19.ks:87
+msgctxt "page9.1"
+msgid "“Me? With whom? And where?”"
+msgstr "“Ben mi? Kiminle? Nerede?”"
+
+#. ses: CTY0319_SHI_02c37  (Shirou)
+#: 街編・3日目-19.ks:89
+msgctxt "page9.2"
+msgid "“...So you don't have anyone cute[line len=3]who could stand up against you?”"
+msgstr "“...Yani sana kafa tutabilecek[line len=3]sevimli biri yok mu?”"
+
+#. ses: CTY0319_MIT_02c38  (Ayako)
+#: 街編・3日目-19.ks:95
+msgctxt "page10.0"
+msgid "“What is this, your former self would have just nodded and left it at that.[waitvoice time=5982][chgfg storage=美綴私服02b(中) time=300 textoff=0] Now it sounds like, \"I just looove seeing a girl on her way to a date!\" or something lovey-dovey like that.”"
+msgstr "“Bu da ne, eski halin başını sallayıp geçerdi.[waitvoice time=5982][chgfg storage=美綴私服02b(中) time=300 textoff=0] Şimdiyse “Randevuya giden bir kız görmeye baaayılıyorum!” falan gibi yılışık bir şey gibi geliyor kulağa.”"
+
+#. ses: CTY0319_SHI_02c39  (Shirou)
+#: 街編・3日目-19.ks:97
+msgctxt "page10.1"
+msgid "“...That doesn't even make sense. Anyway, does that mean you're all alone too?”"
+msgstr "“...Hiç mantığı yok bunun. Neyse, yani sen de yapayalnızsın, öyle mi?”"
+
+#. ses: CTY0319_MIT_02c3a  (Ayako)
+#: 街編・3日目-19.ks:100
+msgctxt "page10.2"
+msgid "“Just like you. But... hmm...”"
+msgstr "“Tıpkı senin gibi. Ama... hmm...”"
+
+#: 街編・3日目-19.ks:101
+msgctxt "page10.3"
+msgid "Mitsuzuri nods a few times."
+msgstr "Mitsuzuri birkaç kez başını sallıyor."
+
+#: 街編・3日目-19.ks:102
+msgctxt "page10.4"
+msgid "And finally, as if having decided something[line len=3]CLAP!"
+msgstr "Sonunda bir şeye karar vermiş gibi[line len=3]ŞAK!"
+
+#. ses: CTY0319_MIT_02c3b  (Ayako)
+#: 街編・3日目-19.ks:108
+msgctxt "page11.0"
+msgid "“Alright, as this is such a chance meeting, go out with me instead of Tohsaka.”"
+msgstr "“Tamam, madem böyle bir tesadüf oldu, Tohsaka yerine benimle çık.”"
+
+#. ses: CTY0319_SHI_02c3c  (Shirou)
+#: 街編・3日目-19.ks:110
+msgctxt "page11.1"
+msgid "“Eh...? A d-date with you?”"
+msgstr "“Eh...? Seninle r-randevu mu?”"
+
+#. ses: CTY0319_MIT_02c3d  (Ayako)
+#: 街編・3日目-19.ks:113
+msgctxt "page11.2"
+msgid "“Go shopping with me, at least.[waitvoice time=2586][chgfg storage=美綴私服01b(中) time=300 textoff=0] Well, it's not often that I get to see you, and having a bonehead companion ought to be alright once in a while.”"
+msgstr "“En azından benimle alışverişe gel.[waitvoice time=2586][chgfg storage=美綴私服01b(中) time=300 textoff=0] Eh, seni öyle sık göremiyorum; arada bir kalın kafalı bir yoldaşım olsun, fena olmaz.”"
+
+#: 街編・3日目-19.ks:117
+msgctxt "page12.0"
+msgid "The response to my jumbled muttering is very much a manly answer. Actually, just like a genderbent Issei."
+msgstr "Karmakarışık mırıltılarıma verilen karşılık tam erkek işi. Hatta cinsiyeti tersine çevrilmiş bir Issei."
+
+#: 街編・3日目-19.ks:118
+msgctxt "page12.1"
+msgid "As I attempt to grasp the situation, Mitsuzuri puffs up her cheeks in dissatisfaction."
+msgstr "Durumu kavramaya çalışırken Mitsuzuri hoşnutsuzlukla yanaklarını şişiriyor."
+
+#. ses: CTY0319_MIT_02c3e  (Ayako)
+#: 街編・3日目-19.ks:124
+msgctxt "page13.0"
+msgid "“[line len=3]What, am I not good enough?”"
+msgstr "“[line len=3]Ne, ben yeterli değil miyim yani?”"
+
+#. ses: CTY0319_SHI_02c3f  (Shirou)
+#: 街編・3日目-19.ks:126
+msgctxt "page13.1"
+msgid "“No one said that.”"
+msgstr "“Kimse öyle demedi.”"
+
+#. ses: CTY0319_MIT_02c40  (Ayako)
+#: 街編・3日目-19.ks:129
+msgctxt "page13.2"
+msgid "“It must be so... There's always Matou or Saber-san or Tohsaka... I guess I'm not up to par. Emiya, you've been spoiled too much. Do you even realize that? I've already lost.”"
+msgstr "“Öyle olmalı... Hep Matou ya da Saber-san ya da Tohsaka var... Galiba ben o seviyede değilim. Emiya, fazla şımartılmışsın. Bunun farkında mısın? Çoktan kaybettim.”"
+
+#. ses: CTY0319_SHI_02c41  (Shirou)
+#: 街編・3日目-19.ks:133
+msgctxt "page14.0"
+msgid "“If you're more into the beautiful type, should I introduce you to Rider?”"
+msgstr "“Güzel tipler hoşuna gidiyorsa seni Rider'la tanıştırayım mı?”"
+
+#. ses: CTY0319_MIT_02c42  (Ayako)
+#: 街編・3日目-19.ks:137
+msgctxt "page14.1"
+msgid "“Wahhh.”"
+msgstr "“Vaaah.”"
+
+#: 街編・3日目-19.ks:138
+msgctxt "page14.2"
+msgid "As soon as I mention Mitsuzuri's one weakness, she goes quiet."
+msgstr "Mitsuzuri'nin tek zaafından bahsettiğim anda susuyor."
+
+#: 街編・3日目-19.ks:139
+msgctxt "page14.3"
+msgid "Perhaps I should mention that Rider has been wanting to \"rent\" out Mitsuzuri."
+msgstr "Belki de Rider'ın Mitsuzuri'yi “kiralamak” istediğini söylemeliyim."
+
+#. ses: CTY0319_MIT_02c43  (Ayako)
+#: 街編・3日目-19.ks:145
+msgctxt "page15.0"
+msgid "“I-It's okay... A-And besides, isn't Rider-san closer to Matou than you?”"
+msgstr "“S-Sorun yok... H-Hem Rider-san Matou'ya senden daha yakın değil mi?”"
+
+#. ses: CTY0319_SHI_02c44  (Shirou)
+#: 街編・3日目-19.ks:147
+msgctxt "page15.1"
+msgid "“I'm sure Sakura wouldn't mind."
+msgstr "“Sakura aldırmaz eminim."
+
+#. ses: CTY0319_SHI_02c45  (Shirou)
+#: 街編・3日目-19.ks:149
+msgctxt "page15.2"
+msgid "But, back on topic, what's the plan for today? Date. Where?”"
+msgstr "Neyse, konuya dönelim, bugünkü plan ne? Randevu. Nereye?”"
+
+#: 街編・3日目-19.ks:150
+msgctxt "page15.3"
+msgid "The conversation is taking a strange turn, and needs to be forced back on track."
+msgstr "Konuşma tuhaf bir yöne sapıyor, zorla yoluna sokulması lazım."
+
+#. ses: CTY0319_MIT_02c46  (Ayako)
+#: 街編・3日目-19.ks:155
+msgctxt "page16.0"
+msgid "“Alright, let's see, you ought to have had a bite already, so take me out for tea. Next, to the CD shop to check out some new songs, and then to the game center.”"
+msgstr "“Peki, bakalım; bir şeyler atıştırmışsındır herhalde, o halde beni çaya götür. Sonra yeni şarkılara bakmak için CD dükkanına, ardından da oyun salonuna.”"
+
+#. ses: CTY0319_SHI_02c47  (Shirou)
+#: 街編・3日目-19.ks:157
+msgctxt "page16.1"
+msgid "“Er, you do realize I'm not accustomed to all the hustle and bustle of a game place, right?”"
+msgstr "“Eee, oyun salonlarının curcunasına alışık olmadığımın farkındasın, değil mi?”"
+
+#: 街編・3日目-19.ks:158
+msgctxt "page16.2"
+msgid "My gaming is limited to stuff like UNO or President, at best... With a hint of uneasiness, Mitsuzuri lets out a theatrical sigh."
+msgstr "Benim oyun dağarcığım en fazla UNO ya da Başkan oyunu gibi şeylerle sınırlı... Mitsuzuri hafif bir tedirginlikle tiyatral bir iç çekiyor."
+
+#. ses: CTY0319_MIT_02c48  (Ayako)
+#: 街編・3日目-19.ks:164
+msgctxt "page17.0"
+msgid "“Ughhh. Good grief, anachronisms like you and Tohsaka shouldn't exist in this age. Even Matou is more or less...”"
+msgstr "“Öfff. Aman yarabbi, sen ve Tohsaka gibi çağ dışı tipler bu devirde var olmamalı. Matou bile az çok...”"
+
+#. ses: CTY0319_SHI_02c49  (Shirou)
+#: 街編・3日目-19.ks:166
+msgctxt "page17.1"
+msgid "“...Oh no, Tohsaka is old-fashioned to a degree I can never hope to achieve.”"
+msgstr "“...Ah hayır, Tohsaka benim asla ulaşamayacağım derecede eski kafalı.”"
+
+#: 街編・3日目-19.ks:167
+msgctxt "page17.2"
+msgid "I try to object."
+msgstr "İtiraz etmeye çalışıyorum."
+
+#: 街編・3日目-19.ks:168
+msgctxt "page17.3"
+msgid "Wouldn't my very practical ability to strip any machine down to bare metal for any repairs more than compensate for not being familiar with some consumer electronics?"
+msgstr "Onarım için herhangi bir makineyi çıplak metale kadar sökebilme gibi çok pratik bir becerim, kimi tüketici elektroniğine aşina olmayışımı fazlasıyla telafi etmez mi?"
+
+#. ses: CTY0319_MIT_02c4a  (Ayako)
+#: 街編・3日目-19.ks:174
+msgctxt "page18.0"
+msgid "“Say that after you've at least gotten a cellphone. Though I can't imagine Emiya texting, either.”"
+msgstr "“En azından bir cep telefonu aldıktan sonra söyle. Gerçi Emiya'yı mesaj atarken de hayal edemiyorum.”"
+
+#: 街編・3日目-19.ks:175
+msgctxt "page18.1"
+msgid "I concur."
+msgstr "Katılıyorum."
+
+#. ses: CTY0319_SHI_02c4b  (Shirou)
+#: 街編・3日目-19.ks:179
+msgctxt "page19.0"
+msgid "“...Mmm. I guess I should get one after all. Neko-san always tells me that whenever I see her too.”"
+msgstr "“...Mmm. Sanırım sonunda bir tane almam lazım. Neko-san da beni her gördüğünde bunu söylüyor.”"
+
+#: 街編・3日目-19.ks:181
+msgctxt "page19.1"
+msgid "\"Neko-san?\" Mitsuzuri looks at me quizzically."
+msgstr "“Neko-san mı?” Mitsuzuri bana merakla bakıyor."
+
+#. ses: CTY0319_SHI_02c4c  (Shirou)
+#: 街編・3日目-19.ks:185
+msgctxt "page20.0"
+msgid "“The person I work for. Fuji-nee's old classmate.”"
+msgstr "“Yanında çalıştığım kişi. Fuji-nee'nin eski sınıf arkadaşı.”"
+
+#. ses: CTY0319_MIT_02c4d  (Ayako)
+#: 街編・3日目-19.ks:188
+msgctxt "page20.1"
+msgid "“Aaah, that lady from \"Copenhagen.\" Yeah, wouldn't you need one to keep in touch over shifts and things like that?”"
+msgstr "“Aaa, “Kopenhag”daki o kadın. Evet, vardiyalar falan için haberleşmek üzere bir tane lazım değil mi?”"
+
+#. ses: CTY0319_SHI_02c4e  (Shirou)
+#: 街編・3日目-19.ks:190
+msgctxt "page20.2"
+msgid "“Though I would probably end up being called to help with all sorts of stuff outside of work.”"
+msgstr "“Gerçi büyük ihtimalle iş dışında her türlü şeye yardıma çağrılırdım.”"
+
+#: 街編・3日目-19.ks:191
+msgctxt "page20.3"
+msgid "Maybe it's better if I don't..."
+msgstr "Belki almasam daha iyi..."
+
+#. ses: CTY0319_MIT_02c4f  (Ayako)
+#: 街編・3日目-19.ks:197
+msgctxt "page21.0"
+msgid "“Well, it's all up to you...[waitvoice time=3619][chgfg storage=美綴私服01b(中) time=300 textoff=0] Just a matter of time, I bet.”"
+msgstr "“Eh, sana kalmış...[waitvoice time=3619][chgfg storage=美綴私服01b(中) time=300 textoff=0] Zaten an meselesi, bahse girerim.”"
+
+#: 街編・3日目-19.ks:198
+msgctxt "page21.1"
+msgid "Mitsuzuri laughs heartily. She really seems to enjoy laughing. So[line len=3]"
+msgstr "Mitsuzuri içtenlikle gülüyor. Gülmeyi sahiden seviyor galiba. O yüzden[line len=3]"
+
+#. ses: CTY0319_MIT_02c50  (Ayako)
+#: 街編・3日目-19.ks:201
+msgctxt "page21.2"
+msgid "“I'll make sure to teach you all about that. Be sure to bring Tohsaka along, too.”"
+msgstr "“O işi sana baştan sona öğretmeyi ihmal etmeyeceğim. Tohsaka'yı da mutlaka getir.”"
+
+#. ses: CTY0319_SHI_02c51  (Shirou)
+#: 街編・3日目-19.ks:203
+msgctxt "page21.3"
+msgid "“...She'll get away, no doubt.”"
+msgstr "“...Kaçar gider, şüphen olmasın.”"
+
+#: 街編・3日目-19.ks:207
+msgctxt "page22.0"
+msgid "If Tohsaka were to see Coach Mitsuzuri's knowledgeable face... she'd be grumbling about it the whole day."
+msgstr "Tohsaka, Koç Mitsuzuri'nin bilmiş suratını görse... bütün gün söylenip dururdu."
+
+#. ses: CTY0319_MIT_02c52  (Ayako)
+#: 街編・3日目-19.ks:213
+msgctxt "page23.0"
+msgid "“Right. I'll teach you and Saber-san first, and then I'll say that she's the only one who's not up to date with technology. That would probably work... and then...”"
+msgstr "“Doğru. Önce sana ve Saber-san'a öğreteceğim, sonra da teknolojiye ayak uyduramayan bir tek onun kaldığını söyleyeceğim. Herhalde işe yarar... sonra da...”"
+
+#: 街編・3日目-19.ks:214
+msgctxt "page23.1"
+msgid "She lays out her brainwashing strategy, grinning broadly. Nonetheless, defeating Tohsaka's stubbornness... I can only wish her luck. Not something I would try myself."
+msgstr "Kocaman sırıtarak beyin yıkama stratejisini sıralıyor. Yine de Tohsaka'nın inadını kırmak... ona ancak şans dileyebilirim. Kendim deneyeceğim bir şey değil."
+
+#. ses: CTY0319_MIT_02c53  (Ayako)
+#: 街編・3日目-19.ks:220
+msgctxt "page24.0"
+msgid "“Well, that's that, but for now, let's head over to the game center."
+msgstr "“Eh, o iş öyle; şimdilik oyun salonuna gidelim."
+
+#. ses: CTY0319_MIT_02c54  (Ayako)
+#: 街編・3日目-19.ks:222
+msgctxt "page24.1"
+msgid "First-person games should be okay, yeah.”"
+msgstr "Birinci şahıs oyunları olur herhalde, evet.”"
+
+#: 街編・3日目-19.ks:223
+msgctxt "page24.2"
+msgid "We're back to that again... First-person?"
+msgstr "Yine oraya döndük... Birinci şahıs mı?"
+
+#: 街編・3日目-19.ks:224
+msgctxt "page24.3"
+msgid "Something that we could both enjoy at the game center would probably be..."
+msgstr "Oyun salonunda ikimizin de keyif alabileceği bir şey herhalde..."
+
+#. ses: CTY0319_SHI_02c55  (Shirou)
+#: 街編・3日目-19.ks:228
+msgctxt "page25.0"
+msgid "“Those shooting ones?”"
+msgstr "“O ateş etmeli olanlar mı?”"
+
+#. ses: CTY0319_MIT_02c56  (Ayako)
+#: 街編・3日目-19.ks:231
+msgctxt "page25.1"
+msgid "“Great, you ought to be fine there. Who knows, maybe we won't even need the continue button?"
+msgstr "“Harika, onda bir sorun yaşamazsın. Kim bilir, devam tuşuna bile ihtiyaç duymayız belki?"
+
+#. ses: CTY0319_MIT_02c57  (Ayako)
+#: 街編・3日目-19.ks:233
+msgctxt "page25.2"
+msgid "Off to the station, I'll treat you to some tea.”"
+msgstr "İstasyona, sana çay ısmarlayacağım.”"
+
+#. ses: CTY0319_SHI_02c58  (Shirou)
+#: 街編・3日目-19.ks:235
+msgctxt "page25.3"
+msgid "“...Ah, we should at least split the bill...”"
+msgstr "“...Ah, hesabı en azından bölüşelim...”"
+
+#: 街編・3日目-19.ks:239
+msgctxt "page26.0"
+msgid "Mitsuzuri sets off at a brisk pace, and I have to chase after."
+msgstr "Mitsuzuri tempolu adımlarla yola koyuluyor, ben de peşinden yetişmek zorunda kalıyorum."
+
+#: 街編・3日目-19.ks:240
+msgctxt "page26.1"
+msgid "...This really is a date, isn't it? Not that I mind[line len=3]maybe I should I just keep quiet."
+msgstr "...Bu sahiden bir randevu, değil mi? Aldırdığımdan değil[line len=3]belki de sadece sesimi çıkarmamalıyım."
+
+#. ses: CTY0319_MIT_02c59  (Ayako)
+#: 街編・3日目-19.ks:246
+msgctxt "page27.0"
+msgid "“Now, now, Emiya. Cheer up! And it's the first time I'm going to the game center with a guy! Oh, I know! Gotta go test punch strength, definitely!”"
+msgstr "“Hadi ama Emiya. Neşelen! Hem bir erkekle ilk kez oyun salonuna gidiyorum! Ha, biliyorum! Yumruk gücü testine kesin gitmeli!”"
+
+#: 街編・3日目-19.ks:248
+msgctxt "page27.1"
+msgid "\"I can't help it, I'm too excited,\" she keeps urging me on."
+msgstr "“Elimde değil, çok heyecanlıyım,” diye beni dürtüp duruyor."
+
+#: 街編・3日目-19.ks:249
+msgctxt "page27.2"
+msgid "...Perhaps calling it a \"date\" was a bit of a stretch."
+msgstr "...Belki buna “randevu” demek biraz abartı olmuş."
+

@@ -1,0 +1,451 @@
+# Fate/hollow ataraxia - 花札-normalカレン3.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normalカレン3.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 花札-normalカレン3.ks:10
+msgctxt "page0.0"
+msgid "「Hah?"
+msgstr "「Ha?"
+
+#: 花札-normalカレン3.ks:11
+msgctxt "page0.1"
+msgid "Now hold on, hot spring's in the mountains. Ain't got nothing to do with a temple.」"
+msgstr "Dur bakalım, kaplıca dağda. Tapınakla falan alakası yok.」"
+
+#: 花札-normalカレン3.ks:13
+msgctxt "page0.2"
+msgid "「No. As important as the hot spring matter may be, I cannot overlook this, either.」"
+msgstr "「Hayır. Kaplıca meselesi ne kadar önemli olsa da bunu da görmezden gelemem.」"
+
+#: 花札-normalカレン3.ks:16
+msgctxt "page0.3"
+msgid "「Lancer, Archer, you will take your next opponent down with particular thoroughness.」"
+msgstr "「Lancer, Archer, bir sonraki rakibinizi özellikle etraflıca alaşağı edeceksiniz.」"
+
+#: 花札-normalカレン3.ks:22
+msgctxt "page1.0"
+msgid "「Is there a problem?」"
+msgstr "「Bir sorun mu var?」"
+
+#: 花札-normalカレン3.ks:25
+msgctxt "page1.1"
+msgid "「Nah, not like ya got weird in the head only now, not even gonna ask."
+msgstr "「Yok be, kafayı bir tek şimdi sıyırmış değilsin ya, sormayacağım bile."
+
+#: 花札-normalカレン3.ks:26
+msgctxt "page1.2"
+msgid "So what's that about being extra thorough?」"
+msgstr "Ee, şu ekstra etraflıca olayı ne?」"
+
+#: 花札-normalカレン3.ks:28
+msgctxt "page1.3"
+msgid "「I see. That is only because they looked particularly happy lately.」"
+msgstr "「Anlıyorum. Sırf son zamanlarda pek mutlu göründükleri için.」"
+
+#: 花札-normalカレン3.ks:30
+msgctxt "page1.4"
+msgid "「Ah, so that's how it is."
+msgstr "「Ha, demek mesele bu."
+
+#: 花札-normalカレン3.ks:31
+msgctxt "page1.5"
+msgid "...Man, ain't you a real devil, ya bastard.」"
+msgstr "...Vay be, sen harbiden şeytanın tekisin, şerefsiz.」"
+
+#: 花札-normalカレン3.ks:42
+msgctxt "page2.0"
+msgid "「Souichirou-sama[line len=3]Um, would you still be at work once the holidays begin...?」"
+msgstr "「Souichirou-sama[line len=3]Şey, tatil başladığında yine de işe gidecek misiniz...?」"
+
+#: 花札-normalカレン3.ks:44
+msgctxt "page2.1"
+msgid "「Yes. As requested by the principal. It would seem he wants me at work for a while during the winter holidays.」"
+msgstr "「Evet. Müdürün ricasıyla. Kış tatilinde bir süre çalışmamı istiyor anlaşılan.」"
+
+#: 花札-normalカレン3.ks:46
+msgctxt "page2.2"
+msgid "「I-[wait canskip=0 time=300]I see...[wait canskip=0 time=200][hffacechg chara=キャスター face=喜 layer=0 time=200] Y-Yes, [hfsweat layer=0]I understand, of course! [hfwww leyer=0]As a proper wife, I have absolutely no objection whatsoever!」"
+msgstr "「B-[wait canskip=0 time=300]Anlıyorum...[wait canskip=0 time=200][hffacechg chara=キャスター face=喜 layer=0 time=200] E-Evet, [hfsweat layer=0]elbette anlıyorum! [hfwww leyer=0]Düzgün bir eş olarak en ufak bir itirazım yok!」"
+
+#: 花札-normalカレン3.ks:48
+msgctxt "page2.3"
+msgid "「While Souichirou-sama's presence is required at the workplace, I, as a wife,[hfchance layer=0] will everything I can to support, [wait canskip=0 time=300][hffacechg chara=キャスター face=哀 layer=0 time=200][hfsigh layer=0]to support, [wait canskip=0 time=500][hffacechg chara=キャスター face=哀2 layer=0 time=200][se storage=se422.wav][hfangry layer=0]Ueeeeeeh...!」"
+msgstr "「Souichirou-sama'nın iş yerinde bulunması gerekirken ben, bir eş olarak,[hfchance layer=0] destek olmak için elimden gelen her şeyi, [wait canskip=0 time=300][hffacechg chara=キャスター face=哀 layer=0 time=200][hfsigh layer=0]destek olmak için, [wait canskip=0 time=500][hffacechg chara=キャスター face=哀2 layer=0 time=200][se storage=se422.wav][hfangry layer=0]Ueeeeeeh...!」"
+
+#: 花札-normalカレン3.ks:53
+msgctxt "page2.4"
+msgid "「Hm, hm. You sure did mature a little, Caster.」"
+msgstr "「Hm, hm. Epey olgunlaşmışsın, Caster.」"
+
+#: 花札-normalカレン3.ks:55
+msgctxt "page2.5"
+msgid "「Just this summer, you were full of vigor, ready to flatten the whole school at the drop of a hat, but you're way composed now. Looks like the principal's going to get away with nothing but a curse, doesn't it, Souichirou?」"
+msgstr "「Daha bu yaz enerji doluydun, en ufak bahanede bütün okulu dümdüz etmeye hazırdın ama şimdi gayet sakinsin. Müdür bir lanetle paçayı kurtaracak gibi, değil mi Souichirou?」"
+
+#: 花札-normalカレン3.ks:58
+msgctxt "page2.6"
+msgid "Indeed. Well, shall we get on with one already?」"
+msgstr "Gerçekten de. Peki, artık bir tanesine başlayalım mı?」"
+
+#: 花札-normalカレン3.ks:60
+msgctxt "page2.7"
+msgid "「Please have a look here, Master. I've been acquiring some Oriental-style spells lately, you see?」"
+msgstr "「Lütfen şuna bir bakın, Efendim. Son zamanlarda Doğu tarzı birkaç büyü edindim, gördünüz mü?」"
+
+#: 花札-normalカレン3.ks:63
+msgctxt "page2.8"
+msgid "「First, write the name of the person [se storage=se048.wav][se storage=se313.wav]that annoys you on this straw doll...」"
+msgstr "「Önce, sizi [se storage=se048.wav][se storage=se313.wav]rahatsız eden kişinin adını bu saman bebeğe yazın...」"
+
+#: 花札-normalカレン3.ks:67
+msgctxt "page2.9"
+msgid "「Hm? So there are ones like these, too... How unusual."
+msgstr "「Hm? Demek böyleleri de varmış... Ne alışılmadık."
+
+#: 花札-normalカレン3.ks:68
+msgctxt "page2.10"
+msgid "Souichirou, I would like to have the principal's name...」"
+msgstr "Souichirou, müdürün adını rica edeceğim...」"
+
+#: 花札-normalカレン3.ks:71
+msgctxt "page2.11"
+msgid "「Right, all done."
+msgstr "「Tamam, bitti."
+
+#: 花札-normalカレン3.ks:73
+msgctxt "page2.12"
+msgid "Here we go, [wait canskip=0 time=200][hffacechg chara=キャスター face=やっておしまい layer=0 time=200][se storage=se041.wav][se storage=se150.wav][se storage=se265.wav][hfstamp layer=0]heaven's wrath!」"
+msgstr "İşte geliyor, [wait canskip=0 time=200][hffacechg chara=キャスター face=やっておしまい layer=0 time=200][se storage=se041.wav][se storage=se150.wav][se storage=se265.wav][hfstamp layer=0]göklerin gazabı!」"
+
+#: 花札-normalカレン3.ks:80
+msgctxt "page2.13"
+msgid "「Tsudakojirou!」"
+msgstr "「Tsudakojirou!」"
+
+#: 花札-normalカレン3.ks:83
+msgctxt "page2.14"
+msgid "「Oh my, I'm sorry. Having mastered Japanese curses, my Japanese could still be improved. Unfortunately, I have made a mistake in one of the characters.」"
+msgstr "「Ay, çok özür dilerim. Japon lanetlerini öğrendim ama Japoncam hala geliştirilebilir. Maalesef karakterlerden birinde hata yapmışım.」"
+
+#: 花札-normalカレン3.ks:87
+msgctxt "page2.15"
+msgid "「...Caster. There is more."
+msgstr "「...Caster. Dahası var."
+
+#: 花札-normalカレン3.ks:88
+msgctxt "page2.16"
+msgid "It was tempting, but I refused.」"
+msgstr "Cazipti ama reddettim.」"
+
+#: 花札-normalカレン3.ks:91
+msgctxt "page2.17"
+msgid "「Eh? Souichirou...-sama...?」"
+msgstr "「Ha? Souichirou...-sama...?」"
+
+#: 花札-normalカレン3.ks:93
+msgctxt "page2.18"
+msgid "「I'm saying that I refused the principal's offer."
+msgstr "「Müdürün teklifini reddettiğimi söylüyorum."
+
+#: 花札-normalカレン3.ks:94
+msgctxt "page2.19"
+msgid "I would presume there are very few students at school at the end of the year. My absence will not be a big issue.」"
+msgstr "Yıl sonunda okulda çok az öğrenci olacağını tahmin ediyorum. Yokluğum büyük sorun olmaz.」"
+
+#: 花札-normalカレン3.ks:96
+msgctxt "page2.20"
+msgid "「It has already been approved.」"
+msgstr "「Zaten onaylandı.」"
+
+#: 花札-normalカレン3.ks:99
+msgctxt "page3.0"
+msgid "「When I mentioned that I will be spending the time with my wife, he was kind enough to recommend a good traditional inn.」"
+msgstr "「Vaktimi eşimle geçireceğimi söyleyince bana güzel bir geleneksel han önerme nezaketi gösterdi.」"
+
+#: 花札-normalカレン3.ks:101
+msgctxt "page3.1"
+msgid "「We are already set to go to Hokuriku. Is it alright?」"
+msgstr "「Hokuriku'ya gidişimiz ayarlandı bile. Sorun olur mu?」"
+
+#: 花札-normalカレン3.ks:104
+msgctxt "page3.2"
+msgid "「Y-Ye-Yes...!"
+msgstr "「E-Ev-Evet...!"
+
+#: 花札-normalカレン3.ks:105
+msgctxt "page3.3"
+msgid "It's a success! [hfpop layer=0]I'm so sorry for cursing you, Principal Goromaru-san!」"
+msgstr "Başardım! [hfpop layer=0]Sizi lanetlediğim için çok özür dilerim, Müdür Goromaru-san!」"
+
+#: 花札-normalカレン3.ks:108
+msgctxt "page3.4"
+msgid "「Hehe, hehehe[line len=3]One character, missing.」"
+msgstr "「Hehe, hehehe[line len=3]Bir karakter eksik.」"
+
+#: 花札-normalカレン3.ks:116
+msgctxt "page3.5"
+msgid "「[line len=3]Wait."
+msgstr "「[line len=3]Bekle."
+
+#: 花札-normalカレン3.ks:117
+msgctxt "page3.6"
+msgid "Caster, outside.」"
+msgstr "Caster, dışarıda.」"
+
+#: 花札-normalカレン3.ks:122
+msgctxt "page3.7"
+msgid "「...gh!"
+msgstr "「...gh!"
+
+#: 花札-normalカレン3.ks:123
+msgctxt "page3.8"
+msgid "(On such a good note...! What's this straight-out-of-a-ghost-tale gloomy intruding aura...!?)」"
+msgstr "(Tam da işler bu kadar güzel giderken...! Hayalet hikayesinden fırlamış gibi bu kasvetli, davetsiz aura da ne...!?)」"
+
+#: 花札-normalカレン3.ks:126
+msgctxt "page3.9"
+msgid "「WHO!?"
+msgstr "「KİM O!?"
+
+#: 花札-normalカレン3.ks:128
+msgctxt "page3.10"
+msgid "If it's a newspaper, we have plenty!」"
+msgstr "Gazeteciyse bizde bol bol var!」"
+
+#: 花札-normalカレン3.ks:134
+msgctxt "page4.0"
+msgid "「[line len=3]I am but a humble servant without a name."
+msgstr "「[line len=3]Ben adsız, mütevazı bir hizmetkardan ibaretim."
+
+#: 花札-normalカレン3.ks:135
+msgctxt "page4.1"
+msgid "If you must, consider me as a mere debt collector. Today, I come to collect on your happiness.」"
+msgstr "İlla istiyorsanız beni basit bir tahsildar sayın. Bugün mutluluğunuzu tahsil etmeye geldim.」"
+
+#: 花札-normalカレン3.ks:138
+msgctxt "page5.0"
+msgid "「Now, Lancer, Archer."
+msgstr "「Şimdi, Lancer, Archer."
+
+#: 花札-normalカレン3.ks:139
+msgctxt "page5.1"
+msgid "There is no need to hold back. Work together and finish it once and for all.」"
+msgstr "Kendinizi tutmanıza gerek yok. Birlikte çalışın ve bu işi temelli bitirin.」"
+
+#: 花札-normalカレン3.ks:151
+msgctxt "page6.0"
+msgid "「Oh look, if it isn't the devil's spawn from the church."
+msgstr "「Aa, kiliseden gelen şeytan yavrusu değil miymiş."
+
+#: 花札-normalカレン3.ks:152
+msgctxt "page6.1"
+msgid "[line len=3]Nobody called for you.」"
+msgstr "[line len=3]Seni çağıran olmadı.」"
+
+#: 花札-normalカレン3.ks:155
+msgctxt "page6.2"
+msgid "「The likes of you, wraiths that drain LUK just by being near, look a lot better locked up at an underground altar, no?」"
+msgstr "「Sadece yakınında durmakla bile LUK emen senin gibi hortlaklar, yeraltındaki bir sunakta kilitliyken çok daha iyi görünüyor, değil mi?」"
+
+#: 花札-normalカレン3.ks:157
+msgctxt "page6.3"
+msgid "「Sheesh, Caster-san."
+msgstr "「Öf, Caster-san."
+
+#: 花札-normalカレン3.ks:158
+msgctxt "page6.4"
+msgid "She's not that pretty, actually. Not so much a wraith but a ri[line len=3]」"
+msgstr "Aslında o kadar da güzel değil. Hortlaktan çok bir ri[line len=3]」"
+
+#: 花札-normalカレン3.ks:169
+msgctxt "page7.0"
+msgid "「[line len=3]What a pity."
+msgstr "「[line len=3]Yazık."
+
+#: 花札-normalカレン3.ks:170
+msgctxt "page7.1"
+msgid "You sure look cowardly, Caster.」"
+msgstr "Gerçekten de korkak görünüyorsun, Caster.」"
+
+#: 花札-normalカレン3.ks:172
+msgctxt "page7.2"
+msgid "「A wish-granting hot spring is right there, yet you let yourself get distracted with a little temporary fortune."
+msgstr "「Dilek gerçekleştiren kaplıca tam şuracıkta, sen ise gelip geçici bir küçük talih yüzünden dikkatinin dağılmasına izin veriyorsun."
+
+#: 花札-normalカレン3.ks:173
+msgctxt "page7.3"
+msgid "The witches must be all weeping.」"
+msgstr "Cadılar hüngür hüngür ağlıyordur.」"
+
+#: 花札-normalカレン3.ks:175
+msgctxt "page7.4"
+msgid "「...Hmph. I will repeat myself just for you.」"
+msgstr "「...Hıh. Sırf senin için tekrar edeyim.」"
+
+#: 花札-normalカレン3.ks:178
+msgctxt "page7.5"
+msgid "「You see, young lady, I have [hfwww layer=0]gotten over it already. Do me a favor and leave the drama to the lonely single people, please.」"
+msgstr "「Bak küçük hanım, ben onu [hfwww layer=0]çoktan aştım. Bana bir iyilik yap, dramayı da yalnız bekarlara bırak lütfen.」"
+
+#: 花札-normalカレン3.ks:180
+msgctxt "page7.6"
+msgid "「Besides, I have nothing to wish for anymore. [hfpop layer=0]Things like magic and wars, I have no need for them now.」"
+msgstr "「Hem artık dileyecek bir şeyim yok. [hfpop layer=0]Büyü, savaş gibi şeylere artık ihtiyacım yok.」"
+
+#: 花札-normalカレン3.ks:182
+msgctxt "page7.7"
+msgid "「Well, that sure is a surprise."
+msgstr "「Vay, bu gerçekten sürpriz."
+
+#: 花札-normalカレン3.ks:183
+msgctxt "page7.8"
+msgid "Kuzuki. Is it by her own volition that your Servant is no longer using magic?」"
+msgstr "Kuzuki. Hizmetkarının artık büyü kullanmaması kendi iradesiyle mi?」"
+
+#: 花札-normalカレン3.ks:185
+msgctxt "page7.9"
+msgid "「It would appear so. I have not expressly forbidden it. But if that's what Caster decided herself, I see no reason to force her.」"
+msgstr "「Öyle görünüyor. Açıkça yasaklamadım. Ama Caster buna kendisi karar verdiyse onu zorlamak için sebep görmüyorum.」"
+
+#: 花札-normalカレン3.ks:187
+msgctxt "page7.10"
+msgid "「I see."
+msgstr "「Anlıyorum."
+
+#: 花札-normalカレン3.ks:188
+msgctxt "page7.11"
+msgid "[line len=3]So you have not told Kuzuki about THAT, have you?」"
+msgstr "[line len=3]Demek Kuzuki'ye ŞUNDAN bahsetmedin, ha?」"
+
+#: 花札-normalカレン3.ks:193
+msgctxt "page7.12"
+msgid "「Wha...!?"
+msgstr "「Ne...!?"
+
+#: 花札-normalカレン3.ks:194
+msgctxt "page7.13"
+msgid "W-What could you possibly mean, \"that\"?」"
+msgstr "N-Neyi kastediyor olabilirsin ki, “şu” derken?」"
+
+#: 花札-normalカレン3.ks:196
+msgctxt "page7.14"
+msgid "「Card."
+msgstr "「Kart."
+
+#: 花札-normalカレン3.ks:197
+msgctxt "page7.15"
+msgid "One-time payment."
+msgstr "Tek çekim."
+
+#: 花札-normalカレン3.ks:198
+msgctxt "page7.16"
+msgid "Over limit.」"
+msgstr "Limit aşımı.」"
+
+#: 花札-normalカレン3.ks:201
+msgctxt "page7.17"
+msgid "「Wha-wha-wha-wha...!?」"
+msgstr "「Ne-ne-ne-ne...!?」"
+
+#: 花札-normalカレン3.ks:208
+msgctxt "page7.18"
+msgid "「How do you know that[se storage=se251.wav]!?」"
+msgstr "「Bunu nereden biliyorsun[se storage=se251.wav]!?」"
+
+#: 花札-normalカレン3.ks:210
+msgctxt "page7.19"
+msgid "「Well, Caster-san, you do mostly shop at my company, you know.」"
+msgstr "「Eh, Caster-san, çoğunlukla benim şirketimden alışveriş yapıyorsun da.」"
+
+#: 花札-normalカレン3.ks:213
+msgctxt "page7.20"
+msgid "「So this month, it was an all-new product spree. Bored as you may be during the day to buy them all, there were some pretty amazing designer ones.」"
+msgstr "「Bu ay da yepyeni ürün çılgınlığı vardı. Gündüzleri canın sıkılıp hepsini alacak kadar, içlerinde bayağı şahane tasarımcı ürünleri de vardı.」"
+
+#: 花札-normalカレン3.ks:217
+msgctxt "page7.21"
+msgid "「It[line len=3]I-It's a secret."
+msgstr "「Bu[line len=3]B-Bu bir sır."
+
+#: 花札-normalカレン3.ks:219
+msgctxt "page7.22"
+msgid "I'll listen to whatever you say, just keep [wait canskip=0 time=600]it.」"
+msgstr "Ne dersen dinlerim, yeter ki [wait canskip=0 time=600]onu sakla.」"
+
+#: 花札-normalカレン3.ks:221
+msgctxt "page7.23"
+msgid "「[line len=3]You really did lose your touch, Caster."
+msgstr "「[line len=3]Gerçekten de paslanmışsın, Caster."
+
+#: 花札-normalカレン3.ks:223
+msgctxt "page7.24"
+msgid "Do I look like the kind of woman that would keep such a delicious story to herself?」"
+msgstr "Ben böyle leziz bir hikayeyi kendine saklayacak bir kadına benziyor muyum?」"
+
+#: 花札-normalカレン3.ks:226
+msgctxt "page7.25"
+msgid "「Guh...! Seems like I have no choice but to shut you up by force...!」"
+msgstr "「Gıh...! Seni zorla susturmaktan başka çarem yok galiba...!」"
+
+#: 花札-normalカレン3.ks:228
+msgctxt "page7.26"
+msgid "「Only 20,000 yen left to pay off!"
+msgstr "「Ödemesi kalan yalnız 20.000 yen!"
+
+#: 花札-normalカレン3.ks:230
+msgctxt "page7.27"
+msgid "All I need to do now is blow you to bits and there won't BE a problem!」"
+msgstr "Tek yapmam gereken seni paramparça etmek, o zaman sorun diye bir şey KALMAZ!」"
+
+#: 花札-normalカレン3.ks:233
+msgctxt "page7.28"
+msgid "「Coming from the countryside and being unaccustomed to credit cards is not that rare. Next time, I'll know how to shop even better!」"
+msgstr "「Taşradan gelip kredi kartına alışık olmamak o kadar da nadir değil. Bir dahaki sefere daha da akıllı alışveriş yapmayı bileceğim!」"
+
+#: 花札-normalカレン3.ks:237
+msgctxt "page7.29"
+msgid "「A bit too late for you, I reckon.」"
+msgstr "「Bence senin için biraz geç.」"
+
+#: 花札-normalカレン3.ks:240
+msgctxt "page7.30"
+msgid "「You worthless excuse of a samurai...!"
+msgstr "「Seni işe yaramaz samuray müsveddesi...!"
+
+#: 花札-normalカレン3.ks:242
+msgctxt "page7.31"
+msgid "It's your fault for not doing your job as a guard in the first place!」"
+msgstr "En başta bekçilik görevini yapmaman senin suçun!」"
+
+#: 花札-normalカレン3.ks:244
+msgctxt "page7.32"
+msgid "「Ah, about that, boss."
+msgstr "「Ha, ona gelince, patron."
+
+#: 花札-normalカレン3.ks:245
+msgctxt "page7.33"
+msgid "How shall I put it... Having taken a ridiculous spell in the chest, I was out of commission for a while.」"
+msgstr "Nasıl desem... Göğsüme saçma sapan bir büyü yiyince bir süre devre dışı kaldım.」"
+
+#: 花札-normalカレン3.ks:248
+msgctxt "page7.34"
+msgid "「Feh, this is why good-looking men...!」"
+msgstr "「Öff, yakışıklı erkekler işte bu yüzden...!」"
+
+#: 花札-normalカレン3.ks:251
+msgctxt "page7.35"
+msgid "「[line len=3]Very well. I accept your challenge, you amateur of a witch.」"
+msgstr "「[line len=3]Pekala. Meydan okumanı kabul ediyorum, seni acemi cadı.」"
+
+#: 花札-normalカレン3.ks:254
+msgctxt "page7.36"
+msgid "「Better prepare yourself. One mistake after another, and you'll be tasting poison-flavored bubuzuke in a flash...!」"
+msgstr "「Hazırlan. Art arda hatalar yapınca bir anda zehir aromalı bubuzuke tadarsın...!」"
+

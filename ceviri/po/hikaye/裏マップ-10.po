@@ -1,0 +1,3226 @@
+# Fate/hollow ataraxia - 裏マップ-10.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 裏マップ-10.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: MAPEC10_SHI_0477b  (Shirou)
+#: 裏マップ-10.ks:14
+msgctxt "page0.0"
+msgid "“We're hooome.”"
+msgstr "“Biz geldiiik.”"
+
+#. ses: MAPEC10_SAV_0477c  (Saber)
+#: 裏マップ-10.ks:20
+msgctxt "page1.0"
+msgid "“We have returned.”"
+msgstr "“Döndük.”"
+
+#: 裏マップ-10.ks:24
+msgctxt "page2.0"
+msgid "We just got back from the shopping district."
+msgstr "Alışveriş mahallesinden daha yeni döndük."
+
+#: 裏マップ-10.ks:25
+msgctxt "page2.1"
+msgid "It's almost 3 o'clock. Good timing to have tea with everyone."
+msgstr "Saat neredeyse 3. Herkesle çay içmek için tam zamanı."
+
+#. ses: MAPEC10_SHI_0477d  (Shirou)
+#: 裏マップ-10.ks:34
+msgctxt "page3.0"
+msgid "“Heeey, Sakura, Tohsaka. I'm making tea.”"
+msgstr "“Heeey, Sakura, Tohsaka. Çay demliyorum.”"
+
+#: 裏マップ-10.ks:38
+msgctxt "page4.0"
+msgid "I call out towards their rooms as I head to the living room."
+msgstr "Oturma odasına giderken odalarına doğru sesleniyorum."
+
+#: 裏マップ-10.ks:39
+msgctxt "page4.1"
+msgid "I'll set up for tea with Saber first."
+msgstr "Önce Saber'la çay için hazırlık yapacağım."
+
+#: 裏マップ-10.ks:48
+msgctxt "page5.0"
+msgid "And..."
+msgstr "Ve..."
+
+#. ses: MAPEC10_BAZ_0477e  (Bazett)
+#: 裏マップ-10.ks:54
+msgctxt "page6.0"
+msgid "“Welcome home. I have already been served tea.”"
+msgstr "“Hoş geldiniz. Bana çay çoktan ikram edildi.”"
+
+#: 裏マップ-10.ks:58
+msgctxt "page7.0"
+msgid "Bazett calmly places a teacup onto the table."
+msgstr "Bazett sakince bir çay fincanını masaya koyuyor."
+
+#. ses: MAPEC10_SAV_0477f  (Saber)
+#: 裏マップ-10.ks:69
+msgctxt "page8.0"
+msgid "“[line len=3], wha...”"
+msgstr "“[line len=3], ne...”"
+
+#. ses: MAPEC10_SHI_04780  (Shirou)
+#: 裏マップ-10.ks:82
+msgctxt "page9.0"
+msgid "“WHA[line len=5][waitvoice time=900][quake vmax=10 hmax=0]TTTT......!!!!?”"
+msgstr "“NEEE[line len=5][waitvoice time=900][quake vmax=10 hmax=0]EEEE......!!!!?”"
+
+#. ses: MAPEC10_SAV_04783  (Saber)
+#: 裏マップ-10.ks:111
+msgctxt "page12.0"
+msgid "“(...Shirou. If I may ask, why is she here? Do you have some kind of personal relationship?)”"
+msgstr "“(...Shirou. Sorabilirsem, neden burada? Onunla bir tür kişisel ilişkiniz mi var?)”"
+
+#. ses: MAPEC10_SHI_04784  (Shirou)
+#: 裏マップ-10.ks:115
+msgctxt "page13.0"
+msgid "“(...No, that's what I'd like to ask. This is pretty much our first time meeting, but... somehow, she doesn't feel like a stranger...)”"
+msgstr "“(...Yo, asıl ben bunu sormak isterdim. Neredeyse ilk kez karşılaşıyoruz ama... nedense hiç yabancı gibi gelmiyor...)”"
+
+#. ses: MAPEC10_BAZ_04786  (Bazett)
+#: 裏マップ-10.ks:129
+msgctxt "page15.0"
+msgid "“Sakura-san. May I have another cup of tea?”"
+msgstr "“Sakura-san. Bir fincan daha çay alabilir miyim?”"
+
+#. ses: MAPEC10_SAK_04787  (Sakura)
+#: 裏マップ-10.ks:137
+msgctxt "page16.0"
+msgid "“Y-Yes! I-I'll prepare it right away...!”"
+msgstr "“E-Evet! H-Hemen hazırlıyorum...!”"
+
+#. ses: MAPEC10_BAZ_04788  (Bazett)
+#: 裏マップ-10.ks:146
+msgctxt "page17.0"
+msgid "“[line len=3]Well then, an introduction is in order."
+msgstr "“[line len=3]Peki o halde, bir tanışma gerekiyor."
+
+#: 裏マップ-10.ks:147
+msgctxt "page17.1"
+msgid "I am Bazett Fraga McRemitz. I was a member of the Mage's Association, but am now a freelance magus.”"
+msgstr "Ben Bazett Fraga McRemitz. Büyücüler Birliği'nin üyesiydim ama artık serbest çalışan bir büyücüyüm.”"
+
+#. ses: MAPEC10_SHI_04789  (Shirou)
+#: 裏マップ-10.ks:153
+msgctxt "page18.0"
+msgid "“Ah, nice to meet you. I'm Emiya Shirou, and this is Saber.[r]"
+msgstr "“Ah, memnun oldum. Ben Emiya Shirou, bu da Saber.[r]"
+
+#: 裏マップ-10.ks:154
+msgctxt "page18.1"
+msgid "...Um, though I'm not exactly a member...”"
+msgstr "...Eee, gerçi ben tam olarak üye sayılmam...”"
+
+#. ses: MAPEC10_BAZ_0478a  (Bazett)
+#: 裏マップ-10.ks:160
+msgctxt "page19.0"
+msgid "“I am aware that you are independent.”"
+msgstr "“Bağımsız olduğunun farkındayım.”"
+
+#. ses: MAPEC10_BAZ_0478b  (Bazett)
+#: 裏マップ-10.ks:166
+msgctxt "page20.0"
+msgid "“Ah, that's right. If I had to guess, the owner of this estate... would be you?”"
+msgstr "“Ah, doğru. Tahmin etmem gerekirse, bu malikanenin sahibi... sen misin?”"
+
+#. ses: MAPEC10_SAV_0478c  (Saber)
+#: 裏マップ-10.ks:178
+msgctxt "page21.0"
+msgid "“Well said. That is correct, magus.”"
+msgstr "“İyi söyledin. Doğru, büyücü.”"
+
+#. ses: MAPEC10_BAZ_0478d  (Bazett)
+#: 裏マップ-10.ks:184
+msgctxt "page22.0"
+msgid "“That's promising. If Saber gives me her approval, then my perception appears to have been correct.”"
+msgstr "“Bu umut verici. Saber onaylıyorsa sezgim doğruymuş demek.”"
+
+#. ses: MAPEC10_SAV_0478e  (Saber)
+#: 裏マップ-10.ks:190
+msgctxt "page23.0"
+msgid "“There is no mistake."
+msgstr "“Yanılmıyorsun."
+
+#: 裏マップ-10.ks:191
+msgctxt "page23.1"
+msgid "Shirou is the head of this household. I would prefer it no other way.”"
+msgstr "Bu evin reisi Shirou'dur. Başka türlüsünü de istemezdim.”"
+
+#: 裏マップ-10.ks:201
+msgctxt "page24.0"
+msgid "Bazett-san is having a peaceful conversation with Saber."
+msgstr "Bazett-san, Saber'la huzur içinde sohbet ediyor."
+
+#: 裏マップ-10.ks:202
+msgctxt "page24.1"
+msgid "...But somehow, the image I had of her was more... frightening...?"
+msgstr "...Ama nedense kafamdaki görüntüsü daha... korkutucuydu...?"
+
+#. ses: MAPEC10_SHI_0478f  (Shirou)
+#: 裏マップ-10.ks:209
+msgctxt "page25.0"
+msgid "“Aah, thank you."
+msgstr "“Aa, teşekkür ederim."
+
+#: 裏マップ-10.ks:210
+msgctxt "page25.1"
+msgid "So Bazett-san, what's your business here today?”"
+msgstr "Peki Bazett-san, bugün seni buraya getiren ne?”"
+
+#. ses: MAPEC10_RIN_04790  (Rin)
+#: 裏マップ-10.ks:219
+msgctxt "page26.0"
+msgid "“Could you wait just a moment, Miss Bazett?”"
+msgstr "“Bir dakika bekleyebilir misiniz, Bayan Bazett?”"
+
+#. ses: MAPEC10_RIN_04791  (Rin)
+#: 裏マップ-10.ks:225
+msgctxt "page27.0"
+msgid "“Emiya-kun, this way.”"
+msgstr "“Emiya-kun, bu tarafa.”"
+
+#: 裏マップ-10.ks:232
+msgctxt "page28.0"
+msgid "My arm is being pulled before I have a chance to argue."
+msgstr "Daha itiraz edemeden kolumdan çekiliyorum."
+
+#: 裏マップ-10.ks:233
+msgctxt "page28.1"
+msgid "Catching onto Tohsaka's intent, I leave my seat without objecting."
+msgstr "Tohsaka'nın niyetini anlayıp karşı çıkmadan yerimden kalkıyorum."
+
+#. ses: MAPEC10_SHI_04792  (Shirou)
+#: 裏マップ-10.ks:237
+msgctxt "page29.0"
+msgid "“Sorry, I have to leave for a bit."
+msgstr "“Kusura bakma, biraz uzaklaşmam gerek."
+
+#: 裏マップ-10.ks:238
+msgctxt "page29.1"
+msgid "Saber, keep Bazett-san company.”"
+msgstr "Saber, Bazett-san'a eşlik et.”"
+
+#. ses: MAPEC10_SAV_04793  (Saber)
+#: 裏マップ-10.ks:245
+msgctxt "page30.0"
+msgid "“Yes.”"
+msgstr "“Peki.”"
+
+#. ses: MAPEC10_SHI_04795  (Shirou)
+#: 裏マップ-10.ks:258
+msgctxt "page32.0"
+msgid "“So, what's this about, Tohsaka?"
+msgstr "“Eee, olay ne, Tohsaka?"
+
+#: 裏マップ-10.ks:259
+msgctxt "page32.1"
+msgid "...I have a vague idea, but is this a risky situation?”"
+msgstr "...Aşağı yukarı tahminim var ama tehlikeli bir durum mu bu?”"
+
+#. ses: MAPEC10_RIN_04796  (Rin)
+#: 裏マップ-10.ks:265
+msgctxt "page33.0"
+msgid "“You could say that. It just doesn't make sense."
+msgstr "“Öyle denebilir. Hiç mantıklı değil."
+
+#: 裏マップ-10.ks:266
+msgctxt "page33.1"
+msgid "I mean, isn't she a Sealing Designation Enforcer!?”"
+msgstr "Yani o bir Mühürleme Emri Uygulayıcısı, değil mi!?”"
+
+#. ses: MAPEC10_RIN_04797  (Rin)
+#: 裏マップ-10.ks:272
+msgctxt "page34.0"
+msgid "“At the Mage's Association they even say that number one is Gazamy the Wraith, number two are Sealing Designations, and number three are Enforcers in terms of disaster ranking!”"
+msgstr "“Büyücüler Birliği'nde, felaket sıralamasında bir numara Hayalet Gazamy, iki numara Mühürleme Emirleri, üç numara da Uygulayıcılardır derler!”"
+
+#. ses: MAPEC10_RIN_04798  (Rin)
+#: 裏マップ-10.ks:279
+msgctxt "page35.0"
+msgid "“Get it!? If that person feels like it, ten minutes from now we'll have been massacred, and as a bonus we'll be stuffed into a punching bag!”"
+msgstr "“Anladın mı!? O kişinin canı isterse on dakika sonra katledilmiş oluruz, üstüne bonus olarak da bir kum torbasının içine tıkılırız!”"
+
+#. ses: MAPEC10_SHI_04799  (Shirou)
+#: 裏マップ-10.ks:283
+msgctxt "page36.0"
+msgid "“...You're right, that doesn't make sense."
+msgstr "“...Haklısın, mantıklı değil."
+
+#: 裏マップ-10.ks:284
+msgctxt "page36.1"
+msgid "But, is she that dangerous? Wasn't she smiling normally?”"
+msgstr "Ama o kadar tehlikeli mi? Normal normal gülümsemiyor muydu?”"
+
+#. ses: MAPEC10_RIN_0479a  (Rin)
+#: 裏マップ-10.ks:290
+msgctxt "page37.0"
+msgid "“No way. How did she look to you?”"
+msgstr "“Yok artık. Sana nasıl göründü ki?”"
+
+#. ses: MAPEC10_SHI_0479b  (Shirou)
+#: 裏マップ-10.ks:299
+msgctxt "page38.0"
+msgid "“Um... [waitvoice time=300][wait canskip=0 time=400][rep opacities=255,0 fliplr=0 tops=,22 storages=バゼットイヤリング02c頬(中),凛私服17a(近) time=800 flipud=0 lefts=,-276 poss=c, bg=black indexes=1000,2000][stopdash]Like this?”"
+msgstr "“Eee... [waitvoice time=300][wait canskip=0 time=400][rep opacities=255,0 fliplr=0 tops=,22 storages=バゼットイヤリング02c頬(中),凛私服17a(近) time=800 flipud=0 lefts=,-276 poss=c, bg=black indexes=1000,2000][stopdash]Böyle?”"
+
+#. ses: MAPEC10_RIN_0479c  (Rin)
+#: 裏マップ-10.ks:306
+msgctxt "page39.0"
+msgid "“You're joking! [waitvoice time=600][wait canskip=0 time=400][chgfg time=300 storage=凛私服14c(近),バゼットイヤリング02d(中)]In my case, [waitvoice time=1780][wait canskip=0 time=400][movefg opacity=0 left=538 top=20 time=300 accel=2 storage=凛私服14c(近)]I could only see her like this!”"
+msgstr "“Şaka yapıyorsun! [waitvoice time=600][wait canskip=0 time=400][chgfg time=300 storage=凛私服14c(近),バゼットイヤリング02d(中)]Ben ise [waitvoice time=1780][wait canskip=0 time=400][movefg opacity=0 left=538 top=20 time=300 accel=2 storage=凛私服14c(近)]onu ancak böyle görebildim!”"
+
+#. ses: MAPEC10_SHI_0479d  (Shirou)
+#: 裏マップ-10.ks:315
+msgctxt "page40.0"
+msgid "“Ugh... No, even so, saying we'll be massacred is...”"
+msgstr "“Uh... Yo, öyle olsa bile katledileceğimizi söylemek...”"
+
+#. ses: MAPEC10_RIN_0479e  (Rin)
+#: 裏マップ-10.ks:321
+msgctxt "page41.0"
+msgid "“She'd do it.[waitvoice time=1000][wait canskip=0 time=400] Sealing Designation Enforcers are beyond our understanding."
+msgstr "“Yapar.[waitvoice time=1000][wait canskip=0 time=400] Mühürleme Emri Uygulayıcıları bizim kavrayışımızın ötesinde."
+
+#: 裏マップ-10.ks:324
+msgctxt "page41.1"
+msgid "Look, see for yourself.”"
+msgstr "Bak, kendi gözlerinle gör.”"
+
+#. ses: MAPEC10_SAK_0479f  (Sakura)
+#: 裏マップ-10.ks:331
+msgctxt "page42.0"
+msgid "“Here, your tea...”"
+msgstr "“Buyurun, çayınız...”"
+
+#. ses: MAPEC10_BAZ_047a0  (Bazett)
+#: 裏マップ-10.ks:337
+msgctxt "page43.0"
+msgid "“Thank you.[waitvoice time=1400][wait canskip=0 time=400] Naturally, I refuse to eat or drink in enemy territory. However, this is not enemy territory."
+msgstr "“Teşekkür ederim.[waitvoice time=1400][wait canskip=0 time=400] Doğal olarak düşman toprağında yemek yemeyi ya da bir şey içmeyi reddederim. Ama burası düşman toprağı değil."
+
+#: 裏マップ-10.ks:340
+msgctxt "page43.1"
+msgid "So, as proof of that[line len=3]”"
+msgstr "Öyleyse bunun kanıtı olarak[line len=3]”"
+
+#. ses: MAPEC10_SAK_047a1  (Sakura)
+#: 裏マップ-10.ks:357
+msgctxt "page44.0"
+msgid "“Eek,[waitvoice time=600][wait canskip=0 time=400] in one gulp...!?”"
+msgstr "“Aa,[waitvoice time=600][wait canskip=0 time=400] tek dikişte mi...!?”"
+
+#. ses: MAPEC10_SAK_047a3  (Sakura)
+#: 裏マップ-10.ks:377
+msgctxt "page46.0"
+msgid "“U-Um, did it not suit your tastes!?"
+msgstr "“E-Eee, damak zevkinize uymadı mı!?"
+
+#: 裏マップ-10.ks:378
+msgctxt "page46.1"
+msgid "B-Before you get mad, I'm sorry!”"
+msgstr "S-Sinirlenmeden önce söyleyeyim, özür dilerim!”"
+
+#. ses: MAPEC10_BAZ_047a4  (Bazett)
+#: 裏マップ-10.ks:384
+msgctxt "page47.0"
+msgid "“? No, it was tea.”"
+msgstr "“? Yo, çaydı işte.”"
+
+#. ses: MAPEC10_SAK_047a5  (Sakura)
+#: 裏マップ-10.ks:390
+msgctxt "page48.0"
+msgid "“Eh...? Um, that's not what I mean... It didn't taste good, right?”"
+msgstr "“Ee...? Şey, onu demek istemiyorum... Güzel olmamış, değil mi?”"
+
+#. ses: MAPEC10_BAZ_047a6  (Bazett)
+#: 裏マップ-10.ks:396
+msgctxt "page49.0"
+msgid "“? Surely there is no good or bad when it comes to tea."
+msgstr "“? Çayın iyisi kötüsü olmaz ki."
+
+#: 裏マップ-10.ks:397
+msgctxt "page49.1"
+msgid "If it tastes like tea, then isn't it unmistakably tea?”"
+msgstr "Çay tadı veriyorsa su götürmez biçimde çaydır, değil mi?”"
+
+#. ses: MAPEC10_SAV_047a7  (Saber)
+#: 裏マップ-10.ks:405
+msgctxt "page50.0"
+msgid "“Hoho. So that's how you see it.”"
+msgstr "“Hoho. Demek sen öyle görüyorsun.”"
+
+#. ses: MAPEC10_RIN_047a8  (Rin)
+#: 裏マップ-10.ks:412
+msgctxt "page51.0"
+msgid "“See? That's her true nature."
+msgstr "“Gördün mü? Gerçek yüzü bu."
+
+#: 裏マップ-10.ks:413
+msgctxt "page51.1"
+msgid "Everything is just zeros and ones to an Enforcer!”"
+msgstr "Bir Uygulayıcı için her şey sıfır ve birden ibaret!”"
+
+#. ses: MAPEC10_RIN_047a9  (Rin)
+#: 裏マップ-10.ks:419
+msgctxt "page52.0"
+msgid "“For example, meals aren't delicious or awful."
+msgstr "“Mesela yemekler lezzetli ya da berbat değildir."
+
+#: 裏マップ-10.ks:420
+msgctxt "page52.1"
+msgid "Taste is secondary. She's a killing machine that only cares whether she finishes eating in five minutes or thirty!”"
+msgstr "Tat ikinci planda. O, yemeğini beş dakikada mı otuz dakikada mı bitirdiğiyle ilgilenen bir ölüm makinesi!”"
+
+#. ses: MAPEC10_SHI_047aa  (Shirou)
+#: 裏マップ-10.ks:424
+msgctxt "page53.0"
+msgid "“...Well, whatever. I only got that she's the polar opposite of Saber.”"
+msgstr "“...Neyse, boş ver. Tek anladığım Saber'ın tam zıttı olduğu.”"
+
+#: 裏マップ-10.ks:428
+msgctxt "page54.0"
+msgid "And also, I understood that Tohsaka dislikes Bazett-san... No, rather than dislike, is it just that she doesn't respect her, or...?"
+msgstr "Bir de, Tohsaka'nın Bazett-san'dan hoşlanmadığını anladım... Yo, hoşlanmamaktan çok, sadece saygı duymuyor mu, yoksa...?"
+
+#. ses: MAPEC10_SHI_047ab  (Shirou)
+#: 裏マップ-10.ks:430
+msgctxt "page54.1"
+msgid "“If that's the case, what are you saying we do?"
+msgstr "“Öyleyse ne yapalım diyorsun?"
+
+#: 裏マップ-10.ks:431
+msgctxt "page54.2"
+msgid "Are you saying she's like a human bomb, so try your best not to set her off?”"
+msgstr "İnsan bombası gibi, onu patlatmamak için elimizden geleni yapalım mı diyorsun?”"
+
+#. ses: MAPEC10_RIN_047ac  (Rin)
+#: 裏マップ-10.ks:437
+msgctxt "page55.0"
+msgid "“That's right, but......[waitvoice time=1600][wait canskip=0 time=400][chgfg time=200 storage=凛私服14b(中)] Huh?”"
+msgstr "“Öyle ama......[waitvoice time=1600][wait canskip=0 time=400][chgfg time=200 storage=凛私服14b(中)] Ha?”"
+
+#. ses: MAPEC10_RIN_047ad  (Rin)
+#: 裏マップ-10.ks:443
+msgctxt "page56.0"
+msgid "“I wonder why she came here in the first place...?”"
+msgstr "“En başta buraya neden geldi ki acaba...?”"
+
+#. ses: MAPEC10_SHI_047ae  (Shirou)
+#: 裏マップ-10.ks:447
+msgctxt "page57.0"
+msgid "“...Maybe we shouldn't continue without that cleared up."
+msgstr "“...Bunu netleştirmeden devam etmeyelim belki."
+
+#: 裏マップ-10.ks:448
+msgctxt "page57.1"
+msgid "Alright. Tohsaka, ask Rider for help. For a [font italic=1]cool[rf] person like that, we'll call on the coolest person in the house.”"
+msgstr "Tamam. Tohsaka, Rider'dan yardım iste. Öyle [font italic=1]havalı[rf] biri için evdeki en havalı kişiyi çağıralım.”"
+
+#. ses: MAPEC10_RIN_047af  (Rin)
+#: 裏マップ-10.ks:454
+msgctxt "page58.0"
+msgid "“I'd have done that already if I could."
+msgstr "“Yapabilseydim çoktan yapmıştım."
+
+#: 裏マップ-10.ks:455
+msgctxt "page58.1"
+msgid "Rider's at her part-time job at the antique shop. She won't be back until 5 pm.”"
+msgstr "Rider antikacıdaki yarı zamanlı işinde. Akşam 5'ten önce dönmez.”"
+
+#. ses: MAPEC10_SHI_047b0  (Shirou)
+#: 裏マップ-10.ks:459
+msgctxt "page59.0"
+msgid "“Geh... So there's no choice but to somehow handle this on our own...?”"
+msgstr "“Öf... Yani bunu kendimiz halletmekten başka çare yok, ha...?”"
+
+#. ses: MAPEC10_RIN_047b1  (Rin)
+#: 裏マップ-10.ks:465
+msgctxt "page60.0"
+msgid "“Exactly."
+msgstr "“Aynen."
+
+#: 裏マップ-10.ks:468
+msgctxt "page60.1"
+msgid "Even so, it'll work out one way or another, won't it? For some reason she seems to trust you.”"
+msgstr "Yine de bir şekilde halledilir, değil mi? Nedense sana güveniyor gibi.”"
+
+#. ses: MAPEC10_SHI_047b2  (Shirou)
+#: 裏マップ-10.ks:472
+msgctxt "page61.0"
+msgid "“W-Why!?"
+msgstr "“N-Neden!?"
+
+#: 裏マップ-10.ks:473
+msgctxt "page61.1"
+msgid "I don't remember doing anything to cause that!?”"
+msgstr "Buna sebep olacak bir şey yaptığımı hatırlamıyorum!?”"
+
+#. ses: MAPEC10_RIN_047b3  (Rin)
+#: 裏マップ-10.ks:479
+msgctxt "page62.0"
+msgid "“Well I don't know. But she wouldn't have come all this way here otherwise. Earlier, she even insisted that she couldn't speak until you returned.”"
+msgstr "“Valla bilmem. Ama yoksa buraya kadar gelmezdi. Demin de sen dönene kadar konuşamayacağında diretti.”"
+
+#. ses: MAPEC10_RIN_047b4  (Rin)
+#: 裏マップ-10.ks:485
+msgctxt "page63.0"
+msgid "“Perhaps, she thinks of you as a little brother?"
+msgstr "“Belki seni küçük kardeşi gibi görüyordur?"
+
+#: 裏マップ-10.ks:486
+msgctxt "page63.1"
+msgid "From the viewpoint of someone proper like that, you might seem like a rambunctious younger brother-type.”"
+msgstr "O kadar düzgün birinin gözünde sen yaramaz küçük kardeş tipi gibi görünebilirsin.”"
+
+#. ses: MAPEC10_SHI_047b5  (Shirou)
+#: 裏マップ-10.ks:490
+msgctxt "page64.0"
+msgid "“...I'm starting to understand less and less... I've barely even spoken to this person."
+msgstr "“...Giderek daha da anlamamaya başlıyorum... Bu insanla neredeyse hiç konuşmadım bile."
+
+#: 裏マップ-10.ks:491
+msgctxt "page64.1"
+msgid "What about you, Tohsaka?”"
+msgstr "Peki ya sen, Tohsaka?”"
+
+#. ses: MAPEC10_RIN_047b6  (Rin)
+#: 裏マップ-10.ks:497
+msgctxt "page65.0"
+msgid "“I suppose this is the second time for Sakura and myself."
+msgstr "“Sanırım Sakura ve benim için bu ikinci karşılaşma."
+
+#: 裏マップ-10.ks:498
+msgctxt "page65.1"
+msgid "She came to the Tohsaka and Matou households to say she'd be living in Fuyuki City for a while, but had no interest in fighting over territory.”"
+msgstr "Tohsaka ve Matou hanelerine gelip bir süre Fuyuki şehrinde yaşayacağını, ama toprak kavgasıyla ilgilenmediğini söylemişti.”"
+
+#. ses: MAPEC10_SHI_047b7  (Shirou)
+#: 裏マップ-10.ks:502
+msgctxt "page66.0"
+msgid "“......Is that how magi greet each other?"
+msgstr "“......Büyücüler böyle mi selamlaşıyor?"
+
+#: 裏マップ-10.ks:503
+msgctxt "page66.1"
+msgid "But anyway, I wonder why she would come here now? It'd be one thing if my old man was around, but...”"
+msgstr "Her neyse, buraya niye şimdi geldiğini merak ediyorum. Babalık hayatta olsa neyse de...”"
+
+#. ses: MAPEC10_RIN_047b8  (Rin)
+#: 裏マップ-10.ks:509
+msgctxt "page67.0"
+msgid "“I guess there's no choice but to speak with her."
+msgstr "“Galiba onunla konuşmaktan başka çare yok."
+
+#: 裏マップ-10.ks:510
+msgctxt "page67.1"
+msgid "The truth is that I want to run away, but Sakura and I will support you from the other side of the living room.”"
+msgstr "Aslında kaçmak istiyorum ama Sakura'yla ben oturma odasının öbür ucundan sana destek olacağız.”"
+
+#. ses: MAPEC10_RIN_047b9  (Rin)
+#: 裏マップ-10.ks:516
+msgctxt "page68.0"
+msgid "“...Pray that somehow she leaves peacefully without having her fuse lit, Emiya-kun.”"
+msgstr "“...Fitili ateşlenmeden huzurla gitsin diye dua et, Emiya-kun.”"
+
+#. ses: MAPEC10_SAV_047bb  (Saber)
+#: 裏マップ-10.ks:533
+msgctxt "page70.0"
+msgid "“In other words, your Mystic Code reacts not to \"Noble Phantasms,\" but to the opponent's \"trump card.\"”"
+msgstr "“Başka bir deyişle, Mistik Kodun “Asil İmgelere” değil, rakibin “kozuna” tepki veriyor.”"
+
+#. ses: MAPEC10_BAZ_047bc  (Bazett)
+#: 裏マップ-10.ks:539
+msgctxt "page71.0"
+msgid "“Yes. I can use it at my own discretion even if the opponent isn't resisting, but in that case, Fragarach's special ability won't activate. It will be treated as simply a C or D rank Noble Phantasm.”"
+msgstr "“Evet. Rakip direnmese bile kendi takdirime göre kullanabilirim ama o durumda Fragarach'ın özel yeteneği etkinleşmez. Sadece C ya da D seviyesinde bir Asil İmge muamelesi görür.”"
+
+#. ses: MAPEC10_SAV_047bd  (Saber)
+#: 裏マップ-10.ks:545
+msgctxt "page72.0"
+msgid "“...I see. It is no wonder you have trained yourself. To fulfill that requirement, you must corner the enemy yourself. With inferior underlying ability, that prized sword of legend would fall to an insignificant one.”"
+msgstr "“...Anlıyorum. Kendini bu kadar eğitmiş olmana şaşmamalı. O şartı yerine getirmek için düşmanı kendin köşeye sıkıştırman gerekiyor. Temel yeteneğin yetersiz olsa o övülen efsanevi kılıç önemsiz birine yenik düşerdi.”"
+
+#. ses: MAPEC10_SAV_047be  (Saber)
+#: 裏マップ-10.ks:549
+msgctxt "page73.0"
+msgid "“Incidentally..."
+msgstr "“Bu arada..."
+
+#: 裏マップ-10.ks:550
+msgctxt "page73.1"
+msgid "Can a Noble Phantasm be intercepted if it is used at point-blank range?”"
+msgstr "Bir Asil İmge burun buruna mesafeden kullanılırsa karşılanabilir mi?”"
+
+#. ses: MAPEC10_BAZ_047bf  (Bazett)
+#: 裏マップ-10.ks:556
+msgctxt "page74.0"
+msgid "“Of course. That is what hand-to-hand combat is for.”"
+msgstr "“Tabii ki. Yakın dövüş bunun için var.”"
+
+#. ses: MAPEC10_BAZ_047c0  (Bazett)
+#: 裏マップ-10.ks:560
+msgctxt "page75.0"
+msgid "“Fragarach is a projectile, but even if not thrown, I would surely match any short range attack with my fist. No, even if I were to be caught, [font italic=1]my attack will strike first[rf].”"
+msgstr "“Fragarach bir fırlatma silahı ama fırlatılmasa bile yakın mesafeden gelen her saldırıya yumruğumla mutlaka karşılık veririm. Yo, yakalansam bile [font italic=1]ilk vuran benim saldırım olur[rf].”"
+
+#: 裏マップ-10.ks:568
+msgctxt "page77.0"
+msgid "What's this? An incredible bloodlust suddenly fills the air."
+msgstr "Bu da ne? Hava birden inanılmaz bir kan arzusuyla doluyor."
+
+#: 裏マップ-10.ks:569
+msgctxt "page77.1"
+msgid "Saber and Bazett continue to sit politely as sparks scatter."
+msgstr "Saber ve Bazett, kıvılcımlar saçılırken kibarca oturmaya devam ediyor."
+
+#. ses: MAPEC10_SAK_047c2  (Sakura)
+#: 裏マップ-10.ks:576
+msgctxt "page78.0"
+msgid "“S-Senpaaaiiii...!"
+msgstr "“S-Senpaaaiiii...!"
+
+#: 裏マップ-10.ks:577
+msgctxt "page78.1"
+msgid "I-It's no use, I can't do anythiiing!”"
+msgstr "O-Olmuyor, hiçbir şey yapamıyoruuum!”"
+
+#. ses: MAPEC10_SHI_047c3  (Shirou)
+#: 裏マップ-10.ks:581
+msgctxt "page79.0"
+msgid "“...Sorry to keep you waiting, Sakura. I'll take it from here, just watch from as far away as possible.”"
+msgstr "“...Beklettiğim için kusura bakma, Sakura. Buradan sonrasını ben hallederim, sen olabildiğince uzaktan izle.”"
+
+#: 裏マップ-10.ks:587
+msgctxt "page80.0"
+msgid "Or should I say, prepare for the worst. Even if it's by herself, I want Sakura to survive."
+msgstr "Daha doğrusu, en kötüsüne hazırlan. Tek başına kalsa bile Sakura'nın hayatta kalmasını istiyorum."
+
+#. ses: MAPEC10_SHI_047c4  (Shirou)
+#: 裏マップ-10.ks:594
+msgctxt "page81.0"
+msgid "“Ahem. Um... I'm sorry to have kept you waiting."
+msgstr "“Öhöm. Eee... Beklettiğim için özür dilerim."
+
+#: 裏マップ-10.ks:595
+msgctxt "page81.1"
+msgid "So, what's your business today?”"
+msgstr "Peki, bugün seni buraya getiren ne?”"
+
+#. ses: MAPEC10_SHI_047c6  (Shirou)
+#: 裏マップ-10.ks:603
+msgctxt "page83.0"
+msgid "“Uhm... Hello?”"
+msgstr "“Ehm... Alo?”"
+
+#. ses: MAPEC10_SHI_047c8  (Shirou)
+#: 裏マップ-10.ks:615
+msgctxt "page85.0"
+msgid "“...Bazett-san?”"
+msgstr "“...Bazett-san?”"
+
+#. ses: MAPEC10_BAZ_047c9  (Bazett)
+#: 裏マップ-10.ks:621
+msgctxt "page86.0"
+msgid "“That's it.[waitvoice time=1400][wait canskip=0 time=400] I have felt uncomfortable for a little while now, but the cause is your tone, Shirou-kun.”"
+msgstr "“İşte o.[waitvoice time=1400][wait canskip=0 time=400] Bir süredir rahatsızlık duyuyorum, sebebi senin konuşma tarzın, Shirou-kun.”"
+
+#. ses: MAPEC10_BAZ_047ca  (Bazett)
+#: 裏マップ-10.ks:627
+msgctxt "page87.0"
+msgid "“Really now, there is no need to make such a fool of me."
+msgstr "“Cidden, beni bu kadar aptal yerine koymana gerek yok."
+
+#: 裏マップ-10.ks:628
+msgctxt "page87.1"
+msgid "Where has your usual insensitivity gone? It's fine to call me \"Bazett\" without the honorific.”"
+msgstr "Her zamanki duyarsızlığın nereye gitti? Bana saygı eki olmadan “Bazett” diyebilirsin.”"
+
+#. ses: MAPEC10_SHI_047cb  (Shirou)
+#: 裏マップ-10.ks:632
+msgctxt "page88.0"
+msgid "“Huh!?”"
+msgstr "“Ha!?”"
+
+#: 裏マップ-10.ks:636
+msgctxt "page89.0"
+msgid "A shocking new fact has just been revealed!"
+msgstr "Şok edici yeni bir gerçek ortaya çıktı!"
+
+#: 裏マップ-10.ks:637
+msgctxt "page89.1"
+msgid "I was on a first-name basis with Miss Bazett!"
+msgstr "Bayan Bazett'le senli benliymişim meğer!"
+
+#. ses: MAPEC10_RIN_047cc  (Rin)
+#: 裏マップ-10.ks:649
+msgctxt "page90.0"
+msgid "“E[waitvoice time=10][wait canskip=0 time=120]ee[waitvoice time=680][wait canskip=0 time=120]mi[waitvoice time=1010][wait canskip=0 time=120]ii[waitvoice time=1080][wait canskip=0 time=120]ya[waitvoice time=1210][wait canskip=0 time=120]-[waitvoice time=1480][wait canskip=0 time=120]ku[waitvoice time=1610][wait canskip=0 time=120]u[waitvoice time=2280][wait canskip=0 time=120]n[waitvoice time=2410][wait canskip=0 time=120]?[waitvoice time=3080][wait canskip=0 time=120] Didn't you even just say this was your first time meeting Bazett-saaan?”"
+msgstr "“E[waitvoice time=10][wait canskip=0 time=120]ee[waitvoice time=680][wait canskip=0 time=120]mi[waitvoice time=1010][wait canskip=0 time=120]ii[waitvoice time=1080][wait canskip=0 time=120]ya[waitvoice time=1210][wait canskip=0 time=120]-[waitvoice time=1480][wait canskip=0 time=120]ku[waitvoice time=1610][wait canskip=0 time=120]u[waitvoice time=2280][wait canskip=0 time=120]n[waitvoice time=2410][wait canskip=0 time=120]?[waitvoice time=3080][wait canskip=0 time=120] Daha demin Bazett-saaan'la ilk kez karşılaştığını söylememiş miydin?”"
+
+#. ses: MAPEC10_SAK_047cd  (Sakura)
+#: 裏マップ-10.ks:661
+msgctxt "page91.0"
+msgid "“Fufufu. [large]\"Usual\"[rf], was it? That sounds a bit like a close relationship, doesn't it, Senpai?”"
+msgstr "“Fufufu. [large]“Her zamanki”[rf], öyle mi? Bu biraz yakın bir ilişki gibi geliyor kulağa, değil mi Senpai?”"
+
+#. ses: MAPEC10_SHI_047cf  (Shirou)
+#: 裏マップ-10.ks:680
+msgctxt "page93.0"
+msgid "“Wait, don't accuse me unfairly!"
+msgstr "“Dur, beni haksız yere suçlama!"
+
+#: 裏マップ-10.ks:681
+msgctxt "page93.1"
+msgid "This really is the first time I've met Bazett...-san! Y-You there, don't make this even worse!”"
+msgstr "Bazett...-san'la gerçekten ilk kez karşılaşıyorum! S-Sen orada, işi daha da kötüleştirme!”"
+
+#. ses: MAPEC10_BAZ_047d0  (Bazett)
+#: 裏マップ-10.ks:689
+msgctxt "page94.0"
+msgid "“Ah... I-I see.”"
+msgstr "“Ah... A-Anlıyorum.”"
+
+#. ses: MAPEC10_BAZ_047d1  (Bazett)
+#: 裏マップ-10.ks:695
+msgctxt "page95.0"
+msgid "“Ahem... Just now was a misunderstanding. Forget about it."
+msgstr "“Öhöm... Az önceki bir yanlış anlamaydı. Unut gitsin."
+
+#: 裏マップ-10.ks:696
+msgctxt "page95.1"
+msgid "In exchange, I will allow you to just call me \"Bazett.\" It shall be my punishment.”"
+msgstr "Karşılığında bana sadece “Bazett” demene izin veriyorum. Bu da benim cezam olsun.”"
+
+#: 裏マップ-10.ks:704
+msgctxt "page96.0"
+msgid "The situation continues to deteriorate by the minute."
+msgstr "Durum dakika dakika kötüleşmeye devam ediyor."
+
+#: 裏マップ-10.ks:705
+msgctxt "page96.1"
+msgid "The older sister's trust level, minus 100."
+msgstr "Ablanın güven seviyesi: eksi 100."
+
+#: 裏マップ-10.ks:706
+msgctxt "page96.2"
+msgid "The younger sister's condition, plus 100 towards the breaking point."
+msgstr "Küçük kardeşin durumu: patlama noktasına doğru artı 100."
+
+#: 裏マップ-10.ks:714
+msgctxt "page98.0"
+msgid "...For the time being, I'll deal with the problem in front of me."
+msgstr "...Şimdilik önümdeki sorunla ilgileneceğim."
+
+#: 裏マップ-10.ks:715
+msgctxt "page98.1"
+msgid "If I can call her \"Bazett,\" things will feel more relaxed."
+msgstr "Ona “Bazett” diyebilirsem ortam daha rahat hissettirecek."
+
+#. ses: MAPEC10_SHI_047d3  (Shirou)
+#: 裏マップ-10.ks:724
+msgctxt "page99.0"
+msgid "“So, once again, let's start over from the beginning."
+msgstr "“Neyse, bir kez daha baştan başlayalım."
+
+#: 裏マップ-10.ks:725
+msgctxt "page99.1"
+msgid "Ba-Baz...ett, what's your business here?”"
+msgstr "Ba-Baz...ett, burada ne işin var?”"
+
+#. ses: MAPEC10_BAZ_047d4  (Bazett)
+#: 裏マップ-10.ks:731
+msgctxt "page100.0"
+msgid "“Yes. In truth, I have two matters I earnestly wish to consult about."
+msgstr "“Evet. Aslında içtenlikle danışmak istediğim iki mesele var."
+
+#: 裏マップ-10.ks:732
+msgctxt "page100.1"
+msgid "I came here because I believe you may be suitable.”"
+msgstr "Uygun olabileceğine inandığım için buraya geldim.”"
+
+#. ses: MAPEC10_RIN_047d5  (Rin)
+#: 裏マップ-10.ks:738
+msgctxt "page101.0"
+msgid "“Huh, matters to consult...?”"
+msgstr "“Ha, danışılacak meseleler mi...?”"
+
+#. ses: MAPEC10_SAK_047d6  (Sakura)
+#: 裏マップ-10.ks:744
+msgctxt "page102.0"
+msgid "“S-Someone from the Mage's Association wants to consult with Senpai?”"
+msgstr "“B-Büyücüler Birliği'nden biri Senpai'ye mi danışmak istiyor?”"
+
+#. ses: MAPEC10_BAZ_047d7  (Bazett)
+#: 裏マップ-10.ks:750
+msgctxt "page103.0"
+msgid "“I no longer have any relation to the Mage's Association."
+msgstr "“Büyücüler Birliği'yle artık hiçbir ilişiğim yok."
+
+#: 裏マップ-10.ks:751
+msgctxt "page103.1"
+msgid "The matter this time is ultimately a personal problem...[wait canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング01g(中)] Or rather, it is what's necessary to establish myself as an individual.”"
+msgstr "Bu seferki mesele nihayetinde kişisel bir sorun...[wait canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング01g(中)] Ya da daha doğrusu, kendimi bir birey olarak ayakta tutmam için gereken şey.”"
+
+#. ses: MAPEC10_SHI_047d8  (Shirou)
+#: 裏マップ-10.ks:755
+msgctxt "page104.0"
+msgid "“...? Sounds like something important. Fine, I don't know if I can help, but I'll listen to your story.”"
+msgstr "“...? Önemli bir şeye benziyor. Peki, yardımcı olabilir miyim bilmiyorum ama hikayeni dinlerim.”"
+
+#. ses: MAPEC10_BAZ_047d9  (Bazett)
+#: 裏マップ-10.ks:761
+msgctxt "page105.0"
+msgid "“...I appreciate it."
+msgstr "“...Minnettarım."
+
+#: 裏マップ-10.ks:762
+msgctxt "page105.1"
+msgid "Now then, the first matter is[line len=3]”"
+msgstr "Pekala, ilk mesele şu[line len=3]”"
+
+#: 裏マップ-10.ks:774
+msgctxt "page106.0"
+msgid "A gulp resounds from each person of the Emiya estate."
+msgstr "Emiya malikanesindeki herkesten bir yutkunma sesi yankılanıyor."
+
+#: 裏マップ-10.ks:775
+msgctxt "page106.1"
+msgid "Bazett nervously straightens her tie, and..."
+msgstr "Bazett gergince kravatını düzeltiyor ve..."
+
+#. ses: MAPEC10_BAZ_047da  (Bazett)
+#: 裏マップ-10.ks:783
+msgctxt "page107.0"
+msgid "“[line len=3]The truth is, I am unemployed.”"
+msgstr "“[line len=3]Gerçek şu ki, işsizim.”"
+
+#. ses: MAPEC10_SHI_047db  (Shirou)
+#: 裏マップ-10.ks:789
+msgctxt "page108.0"
+msgid "“........................Come again?”"
+msgstr "“........................Efendim?”"
+
+#. ses: MAPEC10_BAZ_047dc  (Bazett)
+#: 裏マップ-10.ks:795
+msgctxt "page109.0"
+msgid "“You do not understand?"
+msgstr "“Anlamıyor musun?"
+
+#: 裏マップ-10.ks:796
+msgctxt "page109.1"
+msgid "I have no place of employment. [wait canskip=0 time=400]I have no income. [wait canskip=0 time=400]I have no way to fulfill my urge to work!”"
+msgstr "Çalıştığım bir yer yok. [wait canskip=0 time=400]Gelirim yok. [wait canskip=0 time=400]Çalışma dürtümü tatmin etmenin hiçbir yolu yok!”"
+
+#: 裏マップ-10.ks:811
+msgctxt "page111.0"
+msgid "...I guess I must have had a really idealistic view of the Mage's Association... Somehow, this is starting to feel really depressing."
+msgstr "...Galiba Büyücüler Birliği hakkında fazla idealist bir görüşüm varmış... Bu iş nedense cidden iç karartıcı gelmeye başladı."
+
+#. ses: MAPEC10_SAK_047de  (Sakura)
+#: 裏マップ-10.ks:824
+msgctxt "page112.0"
+msgid "“Um... So in other words, you want references for places to work?”"
+msgstr "“Eee... Yani kısacası çalışılacak yerler için tavsiye mi istiyorsunuz?”"
+
+#. ses: MAPEC10_BAZ_047df  (Bazett)
+#: 裏マップ-10.ks:830
+msgctxt "page113.0"
+msgid "“To put it simply, yes."
+msgstr "“Basitçe söylersek, evet."
+
+#: 裏マップ-10.ks:831
+msgctxt "page113.1"
+msgid "I want suitable advice.”"
+msgstr "Uygun bir öneri istiyorum.”"
+
+#. ses: MAPEC10_RIN_047e0  (Rin)
+#: 裏マップ-10.ks:837
+msgctxt "page114.0"
+msgid "“What are you on about? Couldn't you just pick up any old part-time job, like Emiya-kun?”"
+msgstr "“Ne diyorsun sen? Emiya-kun gibi herhangi bir yarı zamanlı işe giremez misin?”"
+
+#. ses: MAPEC10_BAZ_047e1  (Bazett)
+#: 裏マップ-10.ks:843
+msgctxt "page115.0"
+msgid "“I would have done so already if I could.”"
+msgstr "“Girebilseydim çoktan girmiştim.”"
+
+#. ses: MAPEC10_BAZ_047e2  (Bazett)
+#: 裏マップ-10.ks:849
+msgctxt "page116.0"
+msgid "“But...[waitvoice time=900][wait canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング03c(中)] I am, that is...[waitvoice time=3100][wait canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング04g(中)] The kind of occupation someone like myself is suited for,[waitvoice time=5550][se storage=se023.wav][wait canskip=0 time=200][fadein time=50 storage=white][shock vmax=30 time=400 count=4][rep fliplr=0 tops=133,132,144,6 storages=セイバー私服12g(遠),桜私服05f(遠),凛私服03f(遠),バゼットイヤリング06c(近) time=200 flipud=0 lefts=612,487,-11,181 bg=i衛宮邸居間(fd) indexes=1000,2000,3000,4000] I don't even know in the slightest...!”"
+msgstr "“Ama...[waitvoice time=900][wait canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング03c(中)] Ben, yani...[waitvoice time=3100][wait canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング04g(中)] Benim gibi birine ne tür bir meslek uyar,[waitvoice time=5550][se storage=se023.wav][wait canskip=0 time=200][fadein time=50 storage=white][shock vmax=30 time=400 count=4][rep fliplr=0 tops=133,132,144,6 storages=セイバー私服12g(遠),桜私服05f(遠),凛私服03f(遠),バゼットイヤリング06c(近) time=200 flipud=0 lefts=612,487,-11,181 bg=i衛宮邸居間(fd) indexes=1000,2000,3000,4000] en ufak bir fikrim bile yok...!”"
+
+#. ses: MAPEC10_SHI_047e3  (Shirou)
+#: 裏マップ-10.ks:853
+msgctxt "page117.0"
+msgid "“...No kidding. You're pretty awkward, after all.”"
+msgstr "“...Şaka yapmıyorsun. Sen epey sakarsın zaten.”"
+
+#: 裏マップ-10.ks:858
+msgctxt "page118.0"
+msgid "...Somehow, the atmosphere became friendlier all at once."
+msgstr "...Nedense ortam bir anda daha dostane bir hal aldı."
+
+#: 裏マップ-10.ks:860
+msgctxt "page118.1"
+msgid "Even Sakura, who had been so afraid before, looks as though she is watching a close friend."
+msgstr "Daha önce o kadar korkan Sakura bile sanki yakın bir arkadaşını izliyormuş gibi bakıyor."
+
+#. ses: MAPEC10_SHI_047e4  (Shirou)
+#: 裏マップ-10.ks:864
+msgctxt "page119.0"
+msgid "“Um... Hmm, why not something standard like a bodyguard?"
+msgstr "“Eee... Hmm, koruma gibi standart bir şey olmaz mı?"
+
+#: 裏マップ-10.ks:865
+msgctxt "page119.1"
+msgid "I can give you an introduction if you're fine with the Fujimura Group.”"
+msgstr "Fujimura Grubu sana uyarsa seni tanıştırabilirim.”"
+
+#. ses: MAPEC10_BAZ_047e5  (Bazett)
+#: 裏マップ-10.ks:871
+msgctxt "page120.0"
+msgid "“I decline."
+msgstr "“Reddediyorum."
+
+#: 裏マップ-10.ks:872
+msgctxt "page120.1"
+msgid "I looked into it for a few days, but that organization is averse to conflict. It's full of cowards.”"
+msgstr "Birkaç gün araştırdım ama o teşkilat çatışmadan kaçınıyor. Korkaklarla dolu.”"
+
+#. ses: MAPEC10_BAZ_047e6  (Bazett)
+#: 裏マップ-10.ks:878
+msgctxt "page121.0"
+msgid "“I would do poorly at a place where I could not make use of my skills.”"
+msgstr "“Yeteneklerimi kullanamayacağım bir yerde başarılı olamam.”"
+
+#. ses: MAPEC10_SAV_047e7  (Saber)
+#: 裏マップ-10.ks:884
+msgctxt "page122.0"
+msgid "“...How about being a teacher at Shirou's school?"
+msgstr "“...Shirou'nun okulunda öğretmenlik yapsan?"
+
+#: 裏マップ-10.ks:885
+msgctxt "page122.1"
+msgid "Could you not teach all kinds of sports?”"
+msgstr "Her türden sporu öğretemez misin?”"
+
+#. ses: MAPEC10_BAZ_047e8  (Bazett)
+#: 裏マップ-10.ks:891
+msgctxt "page123.0"
+msgid "“...I have also thought about it, but I wouldn't be good at teaching others... It's that, my hand comes out before an explanation.”"
+msgstr "“...Bunu da düşündüm ama başkalarına bir şey öğretmekte iyi olmam... Açıklamadan önce elim kalkıyor.”"
+
+#. ses: MAPEC10_SHI_047e9  (Shirou)
+#: 裏マップ-10.ks:895
+msgctxt "page124.0"
+msgid "“Yeah, I agree. There's no place for a violent teacher nowadays.”"
+msgstr "“Evet, katılıyorum. Günümüzde şiddet uygulayan öğretmene yer yok.”"
+
+#: 裏マップ-10.ks:899
+msgctxt "page125.0"
+msgid "Well, we could use your fists these days for that very reason."
+msgstr "Gerçi tam da bu yüzden şu günlerde yumruklarına ihtiyaç duyabiliriz."
+
+#. ses: MAPEC10_SAK_047ea  (Sakura)
+#: 裏マップ-10.ks:905
+msgctxt "page126.0"
+msgid "“Ah, then how about something like a professional boxer!?"
+msgstr "“Ah, o zaman profesyonel boksörlük gibi bir şeye ne dersiniz!?"
+
+#: 裏マップ-10.ks:906
+msgctxt "page126.1"
+msgid "I'm sure Bazett-san could aim for the world title.[wait canskip=0 time=200][chgfg time=300 storage=桜私服06c(遠)] As for her gender... Because she dresses like a man, she could try and trick them some way or another, and...”"
+msgstr "Bazett-san'ın dünya şampiyonluğunu hedefleyebileceğine eminim.[wait canskip=0 time=200][chgfg time=300 storage=桜私服06c(遠)] Cinsiyetine gelince... Erkek gibi giyindiği için bir şekilde onları kandırmayı deneyebilir ve...”"
+
+#. ses: MAPEC10_BAZ_047eb  (Bazett)
+#: 裏マップ-10.ks:918
+msgctxt "page127.0"
+msgid "“Sakura-san."
+msgstr "“Sakura-san."
+
+#: 裏マップ-10.ks:919
+msgctxt "page127.1"
+msgid "If you make fun of me too much, I will blow you away.”"
+msgstr "Benimle fazla dalga geçersen seni havaya uçururum.”"
+
+#. ses: MAPEC10_SHI_047ec  (Shirou)
+#: 裏マップ-10.ks:935
+msgctxt "page128.0"
+msgid "“...Bazett looks flashy, but she's actually pretty plain.”"
+msgstr "“...Bazett gösterişli duruyor ama aslında epey sade biri.”"
+
+#. ses: MAPEC10_SHI_047ed  (Shirou)
+#: 裏マップ-10.ks:939
+msgctxt "page129.0"
+msgid "“Wouldn't she make a surprisingly good librarian? It has physical labor, courtesy is required, and she can read books in her free time.”"
+msgstr "“Şaşırtıcı derecede iyi bir kütüphaneci olmaz mıydı? Bedensel emek de var, nezaket gerekiyor, boş vaktinde de kitap okuyabilir.”"
+
+#. ses: MAPEC10_RIN_047ef  (Rin)
+#: 裏マップ-10.ks:953
+msgctxt "page131.0"
+msgid "“...You're surprisingly well-informed about Bazett-san, aren't you, Emiya-kun?”"
+msgstr "“...Bazett-san hakkında şaşırtıcı derecede bilgilisin, değil mi Emiya-kun?”"
+
+#. ses: MAPEC10_SHI_047f0  (Shirou)
+#: 裏マップ-10.ks:959
+msgctxt "page132.0"
+msgid "“Eh? Ah, no, I just thought that for some reason... Why is that?”"
+msgstr "“Ha? Ah, yo, nedense öyle düşündüm işte... Niye acaba?”"
+
+#: 裏マップ-10.ks:963
+msgctxt "page133.0"
+msgid "Well, setting that minor issue aside..."
+msgstr "Neyse, o küçük meseleyi bir kenara bırakalım..."
+
+#: 裏マップ-10.ks:964
+msgctxt "page133.1"
+msgid "Bazett's worries about wanting to find employment are normal for a person to have, but..."
+msgstr "Bazett'in iş bulmak istemesiyle ilgili kaygıları bir insan için gayet normal ama..."
+
+#. ses: MAPEC10_SHI_047f1  (Shirou)
+#: 裏マップ-10.ks:968
+msgctxt "page134.0"
+msgid "“Why are you looking for work in the first place?”"
+msgstr "“En başta niye iş arıyorsun ki?”"
+
+#. ses: MAPEC10_SHI_047f2  (Shirou)
+#: 裏マップ-10.ks:972
+msgctxt "page135.0"
+msgid "“You're rich, right?"
+msgstr "“Zengin değil misin?"
+
+#: 裏マップ-10.ks:973
+msgctxt "page135.1"
+msgid "I heard something about you having three metal suitcases full of cash.”"
+msgstr "Üç metal valiz dolusu nakdin olduğunu falan duymuştum.”"
+
+#: 裏マップ-10.ks:978
+msgctxt "page136.0"
+msgid "I heard the story from Lancer."
+msgstr "Hikayeyi Lancer'dan duydum."
+
+#: 裏マップ-10.ks:979
+msgctxt "page136.1"
+msgid "As the enforcement of Sealing Designations is such a big job, the compensation is absurd."
+msgstr "Mühürleme Emirlerini uygulamak çok büyük iş olduğundan karşılığı da akıl almaz oluyor."
+
+#. ses: MAPEC10_BAZ_047f3  (Bazett)
+#: 裏マップ-10.ks:985
+msgctxt "page137.0"
+msgid "“...That is irrelevant."
+msgstr "“...Bunun konuyla ilgisi yok."
+
+#: 裏マップ-10.ks:986
+msgctxt "page137.1"
+msgid "Without employment, I cannot be called a Master.”"
+msgstr "İşim olmadan bana Efendi denemez.”"
+
+#. ses: MAPEC10_SHI_047f4  (Shirou)
+#: 裏マップ-10.ks:990
+msgctxt "page138.0"
+msgid "“? What do you mean by that?”"
+msgstr "“? Bununla ne demek istiyorsun?”"
+
+#. ses: MAPEC10_BAZ_047f5  (Bazett)
+#: 裏マップ-10.ks:996
+msgctxt "page139.0"
+msgid "“What I am speaking of is the relationship between a Master and Servant."
+msgstr "“Bahsettiğim şey Efendi ile Hizmetkar arasındaki ilişki."
+
+#: 裏マップ-10.ks:997
+msgctxt "page139.1"
+msgid "The Master employs the Servant. Therefore, it is natural that they must prepare all the necessities of life.”"
+msgstr "Efendi Hizmetkarı istihdam eder. Dolayısıyla hayatın tüm gerekliliklerini onun sağlaması doğaldır.”"
+
+#. ses: MAPEC10_BAZ_047f6  (Bazett)
+#: 裏マップ-10.ks:1003
+msgctxt "page140.0"
+msgid "“A Master must support their Servant."
+msgstr "“Bir Efendi Hizmetkarına bakmak zorundadır."
+
+#: 裏マップ-10.ks:1004
+msgctxt "page140.1"
+msgid "I cannot remain unemployed and require my Servant to do things like work to cover his own travel expenses.”"
+msgstr "İşsiz kalıp da Hizmetkarımdan kendi yol masrafını çıkarmak için çalışmak gibi şeyler yapmasını isteyemem.”"
+
+#. ses: MAPEC10_SHI_047f7  (Shirou)
+#: 裏マップ-10.ks:1008
+msgctxt "page141.0"
+msgid "“Ah... I see, so you're saying the Master provides or the Servant works?"
+msgstr "“Ah... Anladım, yani ya Efendi sağlayacak ya da Hizmetkar çalışacak mı diyorsun?"
+
+#: 裏マップ-10.ks:1009
+msgctxt "page141.1"
+msgid "Then, even having them help with things like housework is out of the question?”"
+msgstr "O zaman ev işi gibi şeylerde yardım etmesi bile söz konusu olamaz mı?”"
+
+#. ses: MAPEC10_BAZ_047f8  (Bazett)
+#: 裏マップ-10.ks:1015
+msgctxt "page142.0"
+msgid "“Of course. One who serves as a Master must manage their own life.”"
+msgstr "“Tabii ki. Efendilik yapan kişi kendi hayatını çekip çevirmeli.”"
+
+#. ses: MAPEC10_BAZ_047f9  (Bazett)
+#: 裏マップ-10.ks:1021
+msgctxt "page143.0"
+msgid "“The only thing to ask of a Servant is the management of oneself, and maximum combat power in an emergency. Would not having them work, including household chores, be the sign of a third-rate Master?”"
+msgstr "“Bir Hizmetkardan istenecek tek şey kendine bakması ve acil durumda azami savaş gücüdür. Onu ev işleri de dahil çalıştırmak üçüncü sınıf bir Efendinin göstergesi olmaz mı?”"
+
+#. ses: MAPEC10_SAV_047fa  (Saber)
+#: 裏マップ-10.ks:1039
+msgctxt "page144.0"
+msgid "“Splendid. That is absolutely true."
+msgstr "“Harika. Tamamen doğru."
+
+#: 裏マップ-10.ks:1040
+msgctxt "page144.1"
+msgid "It seems we will get along, magus. I completely understand why you are relying on Shirou.”"
+msgstr "Görünüşe göre anlaşacağız, büyücü. Neden Shirou'ya güvendiğini tamamen anlıyorum.”"
+
+#. ses: MAPEC10_SHI_047fb  (Shirou)
+#: 裏マップ-10.ks:1046
+msgctxt "page145.0"
+msgid "“...So that's your philosophy on Masters."
+msgstr "“...Demek Efendilere bakışın bu."
+
+#: 裏マップ-10.ks:1047
+msgctxt "page145.1"
+msgid "But whatever. You're not a Master in the first place, are you? You don't have a Servant, after all.”"
+msgstr "Neyse, boş ver. Sen zaten baştan beri Efendi değilsin, değil mi? Ne de olsa bir Hizmetkarın yok.”"
+
+#: 裏マップ-10.ks:1057
+msgctxt "page146.0"
+msgid "Everyone nods in agreement."
+msgstr "Herkes başıyla onaylıyor."
+
+#. ses: MAPEC10_BAZ_047fc  (Bazett)
+#: 裏マップ-10.ks:1063
+msgctxt "page147.0"
+msgid "“You are mistaken."
+msgstr "“Yanılıyorsun."
+
+#: 裏マップ-10.ks:1064
+msgctxt "page147.1"
+msgid "My Servant is just on loan for the time being and the borrower is merely reluctant to return him.”"
+msgstr "Hizmetkarım şimdilik ödünç verilmiş durumda, ödünç alan da geri vermeye yanaşmıyor, o kadar.”"
+
+#. ses: MAPEC10_SAK_047fd  (Sakura)
+#: 裏マップ-10.ks:1070
+msgctxt "page148.0"
+msgid "“Eh, is that right?"
+msgstr "“Ee, öyle mi?"
+
+#: 裏マップ-10.ks:1071
+msgctxt "page148.1"
+msgid "Then, you and Lancer-san...”"
+msgstr "O zaman Lancer-san'la siz...”"
+
+#. ses: MAPEC10_BAZ_047fe  (Bazett)
+#: 裏マップ-10.ks:1077
+msgctxt "page149.0"
+msgid "“The contract is still intact."
+msgstr "“Sözleşme hala geçerli."
+
+#: 裏マップ-10.ks:1080
+msgctxt "page149.1"
+msgid "If only that rotten woman would relinquish the Command Spells, then at any time[line len=3]”"
+msgstr "O çürük kadın Komut Büyülerinden bir vazgeçse, her an[line len=3]”"
+
+#. ses: MAPEC10_UNO_047ff  (UNO)
+#: 裏マップ-10.ks:1088
+msgctxt "page150.0"
+msgid "“...How disappointing."
+msgstr "“...Ne hayal kırıklığı."
+
+#: 裏マップ-10.ks:1089
+msgctxt "page150.1"
+msgid "Isn't that a cruel thing to say to the one who saved your life, Bazett?"
+msgstr "Hayatını kurtaran kişiye söylenecek söz mü bu, Bazett?"
+
+#: 裏マップ-10.ks:1090
+msgctxt "page150.2"
+msgid "With that, I am feeling less and less inclined to return him.”"
+msgstr "Bunu duyunca onu geri vermeye giderek daha az hevesleniyorum.”"
+
+#: 裏マップ-10.ks:1099
+msgctxt "page152.0"
+msgid "Everyone turns toward the unexpected voice."
+msgstr "Herkes beklenmedik sese doğru dönüyor."
+
+#. ses: MAPEC10_KAR_04800  (Caren)
+#: 裏マップ-10.ks:1110
+msgctxt "page153.0"
+msgid "“Good day."
+msgstr "“İyi günler."
+
+#: 裏マップ-10.ks:1111
+msgctxt "page153.1"
+msgid "It seems that you all were having quite an amusing conversation.”"
+msgstr "Görünüşe göre hepiniz pek eğlenceli bir sohbet ediyordunuz.”"
+
+#: 裏マップ-10.ks:1119
+msgctxt "page154.0"
+msgid "...A peaceful moment in the early afternoon."
+msgstr "...Öğleden sonranın başında huzurlu bir an."
+
+#: 裏マップ-10.ks:1120
+msgctxt "page154.1"
+msgid "The chaos continued to increase as yet a third stranger appeared."
+msgstr "Üçüncü bir yabancı daha ortaya çıkınca kaos artmaya devam etti."
+
+#. ses: MAPEC10_KAR_04801  (Caren)
+#: 裏マップ-10.ks:1132
+msgctxt "page155.0"
+msgid "“Please, do not mind me and continue with your meeting."
+msgstr "“Lütfen beni dert etmeyin, toplantınıza devam edin."
+
+#: 裏マップ-10.ks:1133
+msgctxt "page155.1"
+msgid "You were discussing something like taking Bazett to the Employment Service Center?”"
+msgstr "Bazett'i İş Kurumu'na götürmek gibi bir şeyi mi tartışıyordunuz?”"
+
+#. ses: MAPEC10_BAZ_04802  (Bazett)
+#: 裏マップ-10.ks:1139
+msgctxt "page156.0"
+msgid "“...The topic isn't that I don't have employment, but a consultation on finding the right type of occupation for me."
+msgstr "“...Konu işimin olmaması değil, bana uygun meslek türünü bulma konusunda bir danışma."
+
+#: 裏マップ-10.ks:1140
+msgctxt "page156.1"
+msgid "Aside from that, Caren. Were you eavesdropping on our conversation?”"
+msgstr "Onu bir yana bırakalım, Caren. Konuşmamızı mı dinliyordun?”"
+
+#. ses: MAPEC10_KAR_04803  (Caren)
+#: 裏マップ-10.ks:1146
+msgctxt "page157.0"
+msgid "“...It is truly regrettable, but you may misunderstand it that way if I only state the facts.”"
+msgstr "“...Gerçekten çok üzücü ama yalnızca gerçekleri söylersem beni öyle yanlış anlayabilirsin.”"
+
+#. ses: MAPEC10_KAR_04804  (Caren)
+#: 裏マップ-10.ks:1152
+msgctxt "page158.0"
+msgid "“I had been restraining myself as I was sure you would have self-destructed had I simply left you alone a while longer, but I could not withstand such verbal abuse and my mouth moved on its own.”"
+msgstr "“Seni biraz daha kendi haline bıraksam kendi kendini mahvedeceğinden emin olduğum için kendimi tutuyordum ama bu kadar sözlü tacize dayanamadım, ağzım kendiliğinden kımıldadı.”"
+
+#: 裏マップ-10.ks:1157
+msgctxt "page159.0"
+msgid "\"Seems I don't have enough discipline,\" Caren added."
+msgstr "“Galiba yeterince disiplinli değilim,” diye ekledi Caren."
+
+#: 裏マップ-10.ks:1158
+msgctxt "page159.1"
+msgid "After briefly experiencing harmony, the atmosphere of the living room becomes tense once more."
+msgstr "Kısa bir uyum anı yaşadıktan sonra oturma odasının havası bir kez daha geriliyor."
+
+#. ses: MAPEC10_RIN_04806  (Rin)
+#: 裏マップ-10.ks:1171
+msgctxt "page161.0"
+msgid "“..................She came."
+msgstr "“..................Geldi."
+
+#: 裏マップ-10.ks:1172
+msgctxt "page161.1"
+msgid "The person I least want to run across in this town just came.”"
+msgstr "Bu şehirde en son karşılaşmak istediğim kişi geldi işte.”"
+
+#. ses: MAPEC10_SAK_04807  (Sakura)
+#: 裏マップ-10.ks:1181
+msgctxt "page162.0"
+msgid "“Oh no, Nee-san... You always say these hard-to-say things so openly.”"
+msgstr "“Ay olamaz, Nee-san... Böyle söylenmesi zor şeyleri hep çat diye söylüyorsun.”"
+
+#: 裏マップ-10.ks:1185
+msgctxt "page163.0"
+msgid "Sparks scatter between Bazett and Caren, whereas behind them, two friendly sisters whisper to each other."
+msgstr "Bazett ile Caren arasında kıvılcımlar saçılırken, arkalarında iki samimi kız kardeş birbirine fısıldıyor."
+
+#. ses: MAPEC10_SHI_04808  (Shirou)
+#: 裏マップ-10.ks:1189
+msgctxt "page164.0"
+msgid "“...Tohsaka, Sakura, are both of you acquaintances of Caren?”"
+msgstr "“...Tohsaka, Sakura, ikiniz de Caren'ı tanıyor musunuz?”"
+
+#. ses: MAPEC10_SAK_04809  (Sakura)
+#: 裏マップ-10.ks:1195
+msgctxt "page165.0"
+msgid "“That's right. She came by to greet us when she was appointed as the church's acting priest.”"
+msgstr "“Evet. Kilisenin vekil rahibi olarak atandığında bizi selamlamaya gelmişti.”"
+
+#. ses: MAPEC10_RIN_0480a  (Rin)
+#: 裏マップ-10.ks:1201
+msgctxt "page166.0"
+msgid "“Yeah. Ever since then, we've come face to face quite frequently. Well, we had been getting behind on communications with the church, but still...”"
+msgstr "“Evet. O zamandan beri sık sık yüz yüze geliyoruz. Gerçi kiliseyle iletişimde biraz geri kalmıştık ama yine de...”"
+
+#. ses: MAPEC10_KAR_0480b  (Caren)
+#: 裏マップ-10.ks:1212
+msgctxt "page167.0"
+msgid "“Well then, I want a regular report every Saturday from now on."
+msgstr "“O halde bundan sonra her cumartesi düzenli bir rapor istiyorum."
+
+#: 裏マップ-10.ks:1213
+msgctxt "page167.1"
+msgid "To ensure that Tohsaka Rin does not neglect her obligations as an administrator of Fuyuki.”"
+msgstr "Tohsaka Rin'in Fuyuki'nin yöneticisi olarak yükümlülüklerini ihmal etmemesi için.”"
+
+#. ses: MAPEC10_KAR_0480c  (Caren)
+#: 裏マップ-10.ks:1219
+msgctxt "page168.0"
+msgid "“Also, Matou Sakura will attend as much as possible as Tohsaka Rin's capable collaborator."
+msgstr "“Ayrıca Matou Sakura da Tohsaka Rin'in yetenekli iş ortağı olarak mümkün olduğunca katılacak."
+
+#: 裏マップ-10.ks:1223
+msgctxt "page168.1"
+msgid "[line len=3]Do you have any questions?”"
+msgstr "[line len=3]Sorunuz var mı?”"
+
+#. ses: MAPEC10_RIN_0480d  (Rin)
+#: 裏マップ-10.ks:1230
+msgctxt "page169.0"
+msgid "“...I have no objections to the arrangement itself."
+msgstr "“...Düzenlemenin kendisine bir itirazım yok."
+
+#: 裏マップ-10.ks:1231
+msgctxt "page169.1"
+msgid "But are you okay with this report? There are some essential parts omitted. Like Kotomine and the Holy Grail.”"
+msgstr "Ama bu rapor sana uyar mı? Atlanan bazı temel kısımlar var. Kotomine ve Kutsal Kase gibi.”"
+
+#. ses: MAPEC10_KAR_0480e  (Caren)
+#: 裏マップ-10.ks:1237
+msgctxt "page170.0"
+msgid "“That is true. However, because I am an unrelated party, verifying the authenticity will take time.”"
+msgstr "“Doğru. Ancak ben dışarıdan biri olduğum için doğruluğunu teyit etmem zaman alacak.”"
+
+#. ses: MAPEC10_KAR_0480f  (Caren)
+#: 裏マップ-10.ks:1241
+msgctxt "page171.0"
+msgid "“It may only be provisional, but your verbal report will be submitted as truth.”"
+msgstr "“Geçici de olsa sözlü raporunuz gerçek olarak iletilecek.”"
+
+#. ses: MAPEC10_RIN_04810  (Rin)
+#: 裏マップ-10.ks:1247
+msgctxt "page172.0"
+msgid "“...I see. So you're giving us a loan?”"
+msgstr "“...Anlıyorum. Yani bize borç mu veriyorsun?”"
+
+#. ses: MAPEC10_KAR_04811  (Caren)
+#: 裏マップ-10.ks:1255
+msgctxt "page173.0"
+msgid "“To call something of this level a loan... You have quite a strong sense of duty, don't you, Rin?”"
+msgstr "“Bu kadarcık bir şeye borç demek... Epey güçlü bir görev duygun var, değil mi Rin?”"
+
+#. ses: MAPEC10_KAR_04812  (Caren)
+#: 裏マップ-10.ks:1261
+msgctxt "page174.0"
+msgid "“[line len=3]However, isn't this all truth? If so, there is nothing to lend."
+msgstr "“[line len=3]Hem bunların hepsi gerçek değil mi? Öyleyse borç verilecek bir şey yok."
+
+#: 裏マップ-10.ks:1262
+msgctxt "page174.1"
+msgid "Isn't that right, Sakura-san?”"
+msgstr "Değil mi, Sakura-san?”"
+
+#. ses: MAPEC10_SAK_04813  (Sakura)
+#: 裏マップ-10.ks:1268
+msgctxt "page175.0"
+msgid "“Y-Yes... It's just as Caren-san says.”"
+msgstr "“E-Evet... Tam da Caren-san'ın dediği gibi.”"
+
+#. ses: MAPEC10_KAR_04814  (Caren)
+#: 裏マップ-10.ks:1272
+msgctxt "page176.0"
+msgid "“See? Even if some details are not reported, these are just facts we are unaware of. There is nothing to be considered false testimony.”"
+msgstr "“Gördün mü? Bazı ayrıntılar bildirilmese bile bunlar sadece haberdar olmadığımız gerçekler. Yalancı tanıklık sayılacak bir şey yok.”"
+
+#. ses: MAPEC10_KAR_04815  (Caren)
+#: 裏マップ-10.ks:1276
+msgctxt "page177.0"
+msgid "“That's right... If we say that the Holy Grail War has ended, we would not be lying. I think it's called... sharing a common secret?”"
+msgstr "“Doğru ya... Kutsal Kase Savaşı'nın bittiğini söylersek yalan söylemiş olmayız. Sanırım buna... ortak bir sır paylaşmak deniyordu?”"
+
+#. ses: MAPEC10_RIN_04816  (Rin)
+#: 裏マップ-10.ks:1282
+msgctxt "page178.0"
+msgid "“...Meaning, we are accomplices."
+msgstr "“...Yani suç ortağıyız."
+
+#: 裏マップ-10.ks:1283
+msgctxt "page178.1"
+msgid "It sounds like you have something you're feeling guilty about as well, Caren Ortensia.”"
+msgstr "Senin de suçluluk duyduğun bir şeyler var gibi, Caren Ortensia.”"
+
+#. ses: MAPEC10_KAR_04817  (Caren)
+#: 裏マップ-10.ks:1289
+msgctxt "page179.0"
+msgid "“Yes. After all, I am sending a report so blatantly full of holes like this. They will not pardon omissions, so there is no way they would call me back as it stands.”"
+msgstr "“Evet. Ne de olsa böyle apaçık deliklerle dolu bir rapor gönderiyorum. Eksiklikleri affetmezler, yani bu haliyle beni geri çağırmaları imkansız.”"
+
+#. ses: MAPEC10_SAK_04818  (Sakura)
+#: 裏マップ-10.ks:1295
+msgctxt "page180.0"
+msgid "“U-Um... Then, where does that leave you?”"
+msgstr "“E-Eee... O zaman bu seni ne duruma sokuyor?”"
+
+#. ses: MAPEC10_KAR_04819  (Caren)
+#: 裏マップ-10.ks:1301
+msgctxt "page181.0"
+msgid "“Rest assured, Sakura-san. Though I am merely a temporary representative, I am sure I will be entrusted with this church for some time to come.”"
+msgstr "“İçin rahat olsun, Sakura-san. Yalnızca geçici bir temsilciyim ama bu kilisenin bir süre daha bana emanet edileceğinden eminim.”"
+
+#. ses: MAPEC10_KAR_0481a  (Caren)
+#: 裏マップ-10.ks:1307
+msgctxt "page182.0"
+msgid "“...Hehe. This as well is thanks to you. Something like a living imitation of the Holy Grail, I wonder how many years it will take to verify its authenticity.”"
+msgstr "“...Hehe. Bu da sizin sayenizde. Kutsal Kasenin canlı bir taklidi gibi bir şeyin gerçekliğini doğrulamaları kaç yıl sürer acaba.”"
+
+#. ses: MAPEC10_RIN_0481b  (Rin)
+#: 裏マップ-10.ks:1313
+msgctxt "page183.0"
+msgid "“...What an outrageous brat. In other words, you use Fuyuki City to become a priest and control us through the Church's authority.”"
+msgstr "“...Ne küstah velet. Yani Fuyuki'yi kullanarak rahibe olacaksın ve Kilise'nin otoritesiyle bizi kontrol edeceksin.”"
+
+#. ses: MAPEC10_RIN_0481c  (Rin)
+#: 裏マップ-10.ks:1319
+msgctxt "page184.0"
+msgid "“That means the main force of the Church will turn up if someone opposes you even slightly, right?”"
+msgstr "“Bu, biri sana azıcık karşı çıksa Kilise'nin ana gücü kapımıza dayanacak demek, değil mi?”"
+
+#. ses: MAPEC10_KAR_0481d  (Caren)
+#: 裏マップ-10.ks:1325
+msgctxt "page185.0"
+msgid "“I suppose that sort of outcome is possible as well."
+msgstr "“Sanırım öyle bir sonuç da mümkün."
+
+#: 裏マップ-10.ks:1326
+msgctxt "page185.1"
+msgid "Nevertheless, it will be two years at most. I am appointed to a post for a maximum of two years. Despite appearances, my rare talents are in high demand.”"
+msgstr "Yine de en fazla iki yıl sürer. Bir göreve azami iki yıllığına atanırım. Görünüşümün aksine nadir yeteneklerime talep yüksek.”"
+
+#. ses: MAPEC10_RIN_0481e  (Rin)
+#: 裏マップ-10.ks:1332
+msgctxt "page186.0"
+msgid "“...I see."
+msgstr "“...Anlıyorum."
+
+#: 裏マップ-10.ks:1333
+msgctxt "page186.1"
+msgid "Well then, I will do my best to find your weakness before then.”"
+msgstr "Peki, o zamana kadar zayıf noktanı bulmak için elimden geleni yapacağım.”"
+
+#. ses: MAPEC10_RIN_0481f  (Rin)
+#: 裏マップ-10.ks:1339
+msgctxt "page187.0"
+msgid "“In order to defeat you without question when the time comes.”"
+msgstr "“Vakti gelince seni tartışmasız yenmek için.”"
+
+#. ses: MAPEC10_KAR_04820  (Caren)
+#: 裏マップ-10.ks:1345
+msgctxt "page188.0"
+msgid "“That's right[line len=3]We seem to think alike, Rin."
+msgstr "“Aynen[line len=3]Galiba aynı kafadayız, Rin."
+
+#: 裏マップ-10.ks:1346
+msgctxt "page188.1"
+msgid "Please do struggle like a cat to the best of your ability.”"
+msgstr "Lütfen elinden geldiğince bir kedi gibi çırpın.”"
+
+#. ses: MAPEC10_RIN_04821  (Rin)
+#: 裏マップ-10.ks:1352
+msgctxt "page189.0"
+msgid "“...Are we done talking? If so, we're going home."
+msgstr "“...Konuşmamız bitti mi? Bittiyse biz eve gidiyoruz."
+
+#: 裏マップ-10.ks:1353
+msgctxt "page189.1"
+msgid "Let's go, Sakura.”"
+msgstr "Gidelim Sakura.”"
+
+#. ses: MAPEC10_SAK_04822  (Sakura)
+#: 裏マップ-10.ks:1359
+msgctxt "page190.0"
+msgid "“Y-Yes... Caren-san, I look forward to working with you from now on.”"
+msgstr "“E-Evet... Caren-san, bundan sonra seninle çalışmayı dört gözle bekliyorum.”"
+
+#. ses: MAPEC10_KAR_04823  (Caren)
+#: 裏マップ-10.ks:1365
+msgctxt "page191.0"
+msgid "“I should be the one to say that. Really, it seems like this is going to be fun."
+msgstr "“Asıl ben bunu söylemeliyim. Cidden, eğlenceli olacak gibi görünüyor."
+
+#: 裏マップ-10.ks:1366
+msgctxt "page191.1"
+msgid "Let's get along then, Senpais?”"
+msgstr "O zaman iyi geçinelim, Senpailer?”"
+
+#. ses: MAPEC10_RIN_04824  (Rin)
+#: 裏マップ-10.ks:1377
+msgctxt "page192.0"
+msgid "“...While Bazett-san is a formidable opponent that uses power, Caren is the type that uses intelligence.”"
+msgstr "“...Bazett-san güç kullanan zorlu bir rakipse, Caren de zekasını kullanan tip.”"
+
+#. ses: MAPEC10_RIN_04825  (Rin)
+#: 裏マップ-10.ks:1384
+msgctxt "page193.0"
+msgid "“Even for you, Shirou. If you're caught off-guard, it could be checkmate before you know it.”"
+msgstr "“Senin için bile Shirou. Gafil avlanırsan daha ne olduğunu anlamadan şah mat olabilirsin.”"
+
+#. ses: MAPEC10_SAK_04826  (Sakura)
+#: 裏マップ-10.ks:1390
+msgctxt "page194.0"
+msgid "“...Yes, but Caren-san truly thinks of us as senpais. I can tell she has good will towards us, but...”"
+msgstr "“...Evet ama Caren-san bizi gerçekten senpai olarak görüyor. Bize karşı iyi niyetli olduğunu anlayabiliyorum ama...”"
+
+#. ses: MAPEC10_RIN_04827  (Rin)
+#: 裏マップ-10.ks:1396
+msgctxt "page195.0"
+msgid "“I'm telling you, her \"good will\" is ill will."
+msgstr "“Diyorum sana, onun “iyi niyeti” kötü niyettir."
+
+#: 裏マップ-10.ks:1397
+msgctxt "page195.1"
+msgid "She is the same as that fake priest. Don't be fooled, Sakura.”"
+msgstr "O sahte rahiple aynı. Kanma Sakura.”"
+
+#: 裏マップ-10.ks:1405
+msgctxt "page197.0"
+msgid "...The church's new priest seems like a terrible villain."
+msgstr "...Kilisenin yeni rahibi korkunç bir kötü karaktere benziyor."
+
+#: 裏マップ-10.ks:1406
+msgctxt "page197.1"
+msgid "And, that villain is engaged face-to-face in an argument with Bazett."
+msgstr "Ve o kötü karakter, Bazett'le yüz yüze bir tartışmaya tutuşmuş."
+
+#. ses: MAPEC10_BAZ_04829  (Bazett)
+#: 裏マップ-10.ks:1421
+msgctxt "page198.0"
+msgid "“To begin with, you were not chosen as a Master, correct? The Holy Grail War has ended. A supervisor has no authority.”"
+msgstr "“En başta sen Efendi olarak seçilmedin, değil mi? Kutsal Kase Savaşı bitti. Bir gözetmenin hiçbir yetkisi yok.”"
+
+#. ses: MAPEC10_KAR_0482a  (Caren)
+#: 裏マップ-10.ks:1427
+msgctxt "page199.0"
+msgid "“It is not some kind of lost property, so there is no reason it must be returned to its original owner.”"
+msgstr "“Bu kayıp eşya gibi bir şey değil, yani asıl sahibine iade edilmesi için bir sebep yok.”"
+
+#. ses: MAPEC10_KAR_0482b  (Caren)
+#: 裏マップ-10.ks:1433
+msgctxt "page200.0"
+msgid "“While you were indulging in rest, the church provided nourishment. It is only appropriate that the Master's rights are transferred to that place.”"
+msgstr "“Sen istirahat keyfi sürerken onun beslenmesini kilise sağladı. Efendinin haklarının o yere devredilmesi gayet yerinde.”"
+
+#. ses: MAPEC10_BAZ_0482c  (Bazett)
+#: 裏マップ-10.ks:1439
+msgctxt "page201.0"
+msgid "“\"Transferred\"[line len=3]You just took them away without permission. How dare you steal them through a sneak attack and then...”"
+msgstr "““Devredildi”[line len=3]İzinsizce alıp götürdün işte. Nasıl baskınla onları çalmaya cüret edersin, sonra da...”"
+
+#. ses: MAPEC10_KAR_0482d  (Caren)
+#: 裏マップ-10.ks:1445
+msgctxt "page202.0"
+msgid "“Oh?[waitvoice time=1100][wait canskip=0 time=400] And what \"sneak attack\" would that be? I do not know the circumstances in which you lost your Command Spells. Would you please elaborate if possible?”"
+msgstr "“Aa?[waitvoice time=1100][wait canskip=0 time=400] Peki bu nasıl bir “baskın”mış? Komut Büyülerini hangi şartlarda kaybettiğini bilmiyorum. Mümkünse ayrıntılı anlatır mısın?”"
+
+#. ses: MAPEC10_BAZ_0482e  (Bazett)
+#: 裏マップ-10.ks:1451
+msgctxt "page203.0"
+msgid "“Kh...!”"
+msgstr "“Kh...!”"
+
+#. ses: MAPEC10_KAR_0482f  (Caren)
+#: 裏マップ-10.ks:1457
+msgctxt "page204.0"
+msgid "“Grow up already, Bazett."
+msgstr "“Artık büyü, Bazett."
+
+#: 裏マップ-10.ks:1458
+msgctxt "page204.1"
+msgid "I am saying that I will relinquish them if you accept my condition.”"
+msgstr "Şartımı kabul edersen onlardan vazgeçeceğimi söylüyorum.”"
+
+#. ses: MAPEC10_KAR_04830  (Caren)
+#: 裏マップ-10.ks:1464
+msgctxt "page205.0"
+msgid "“You, please entrust to me that left arm."
+msgstr "“Sen, lütfen o sol kolu bana emanet et."
+
+#: 裏マップ-10.ks:1465
+msgctxt "page205.1"
+msgid "As one who serves the Lord, I cannot overlook you carrying a demonic possessed arm with such care.”"
+msgstr "Rabbe hizmet eden biri olarak, iblis musallatı altındaki bir kolu böyle özenle taşımana göz yumamam.”"
+
+#. ses: MAPEC10_BAZ_04831  (Bazett)
+#: 裏マップ-10.ks:1471
+msgctxt "page206.0"
+msgid "“I refuse. This is my arm.”"
+msgstr "“Reddediyorum. Bu benim kolum.”"
+
+#. ses: MAPEC10_KAR_04832  (Caren)
+#: 裏マップ-10.ks:1477
+msgctxt "page207.0"
+msgid "“........................But it's only an artificial arm."
+msgstr "“........................Ama o sadece bir protez kol."
+
+#: 裏マップ-10.ks:1478
+msgctxt "page207.1"
+msgid "Surely you could acquire as many replacements as you like.”"
+msgstr "İstediğin kadar yedeğini edinebilirsin herhalde.”"
+
+#. ses: MAPEC10_BAZ_04833  (Bazett)
+#: 裏マップ-10.ks:1484
+msgctxt "page208.0"
+msgid "“Sorry, but I am pleased with this artificial arm. I do not intend to part with it so easily.”"
+msgstr "“Üzgünüm ama bu protez koldan memnunum. Ondan o kadar kolay ayrılmaya niyetim yok.”"
+
+#. ses: MAPEC10_KAR_04834  (Caren)
+#: 裏マップ-10.ks:1490
+msgctxt "page209.0"
+msgid "“...Well then, I do not intend to part with him either."
+msgstr "“...O halde benim de ondan ayrılmaya niyetim yok."
+
+#: 裏マップ-10.ks:1491
+msgctxt "page209.1"
+msgid "I do not like him at all, but he is incredibly useful.”"
+msgstr "Onu hiç sevmiyorum ama inanılmaz işe yarıyor.”"
+
+#: 裏マップ-10.ks:1506
+msgctxt "page210.0"
+msgid "...They'll never agree."
+msgstr "...Asla anlaşamayacaklar."
+
+#: 裏マップ-10.ks:1507
+msgctxt "page210.1"
+msgid "Bazett wants to take back the Servant from Caren,"
+msgstr "Bazett, Hizmetkarı Caren'dan geri almak istiyor,"
+
+#: 裏マップ-10.ks:1508
+msgctxt "page210.2"
+msgid "and Caren wants Bazett's left arm."
+msgstr "Caren ise Bazett'in sol kolunu."
+
+#: 裏マップ-10.ks:1512
+msgctxt "page211.0"
+msgid "However, both of them want all of the above, and so they argue."
+msgstr "Ama ikisi de her şeyi istiyor, o yüzden de tartışıyorlar."
+
+#. ses: MAPEC10_SAV_04836  (Saber)
+#: 裏マップ-10.ks:1525
+msgctxt "page213.0"
+msgid "“May I ask one thing, magus?”"
+msgstr "“Bir şey sorabilir miyim, büyücü?”"
+
+#. ses: MAPEC10_BAZ_04837  (Bazett)
+#: 裏マップ-10.ks:1531
+msgctxt "page214.0"
+msgid "“? Sure, what is it?”"
+msgstr "“? Tabii, nedir?”"
+
+#. ses: MAPEC10_SAV_04838  (Saber)
+#: 裏マップ-10.ks:1537
+msgctxt "page215.0"
+msgid "“You were Lancer's Master."
+msgstr "“Sen Lancer'ın Efendisiydin."
+
+#: 裏マップ-10.ks:1538
+msgctxt "page215.1"
+msgid "But... judging from your personality, it does not seems like you would have a good affinity with him.”"
+msgstr "Ama... kişiliğine bakılırsa onunla pek uyuşacakmışsın gibi görünmüyor.”"
+
+#. ses: MAPEC10_SAV_04839  (Saber)
+#: 裏マップ-10.ks:1544
+msgctxt "page216.0"
+msgid "“However, you are insistent on being Lancer's Master. Just what is it that you so prize about Lancer?”"
+msgstr "“Yine de Lancer'ın Efendisi olmakta ısrarcısın. Lancer'da bu kadar değer verdiğin şey tam olarak ne?”"
+
+#. ses: MAPEC10_BAZ_0483a  (Bazett)
+#: 裏マップ-10.ks:1550
+msgctxt "page217.0"
+msgid "“I am neither being insistent nor prizing him."
+msgstr "“Ne ısrar ediyorum ne de ona değer veriyorum."
+
+#: 裏マップ-10.ks:1551
+msgctxt "page217.1"
+msgid "He is a Servant that I have summoned. It is only natural that I take responsibility until the end.”"
+msgstr "Benim çağırdığım bir Hizmetkar o. Sonuna kadar sorumluluğunu almam gayet doğal.”"
+
+#. ses: MAPEC10_BAZ_0483d  (Bazett)
+#: 裏マップ-10.ks:1567
+msgctxt "page220.0"
+msgid "“......You don't believe me at all, do you?"
+msgstr "“......Bana hiç inanmıyorsun, değil mi?"
+
+#: 裏マップ-10.ks:1568
+msgctxt "page220.1"
+msgid "Fine then. It is unpleasant, but I shall explain how difficult he was to deal with as a Servant.”"
+msgstr "Peki öyleyse. Hoş değil ama bir Hizmetkar olarak onunla başa çıkmanın ne kadar zor olduğunu anlatacağım.”"
+
+#: 裏マップ-10.ks:1576
+msgctxt "page221.0"
+msgid "On January 23rd, I summoned that Heroic Spirit."
+msgstr "23 Ocak'ta o Kahraman Ruhu çağırdım."
+
+#: 裏マップ-10.ks:1577
+msgctxt "page221.1"
+msgid "I had absolute confidence and trust."
+msgstr "Mutlak bir özgüvenim ve itimadım vardı."
+
+#: 裏マップ-10.ks:1578
+msgctxt "page221.2"
+msgid "I believed that if I could truly call him forth, then there would be no need to fear anything."
+msgstr "Onu gerçekten çağırabilirsem hiçbir şeyden korkmama gerek kalmayacağına inanıyordum."
+
+#: 裏マップ-10.ks:1583
+msgctxt "page222.0"
+msgid "But..."
+msgstr "Ama..."
+
+#: 裏マップ-10.ks:1588
+msgctxt "page222.1"
+msgid "Each day, something would smear away that innocent dream."
+msgstr "Her geçen gün bir şeyler o masum hayali kirletiyordu."
+
+#. ses: MAPEC10_BAZ_0483e  (Bazett)
+#: 裏マップ-10.ks:1599
+msgctxt "page222.2"
+msgid "“You are too inept."
+msgstr "“Çok beceriksizsin."
+
+#: 裏マップ-10.ks:1600
+msgctxt "page222.3"
+msgid "I believe I ordered you to eliminate him, Lancer.”"
+msgstr "Onu ortadan kaldırmanı emrettiğimi sanıyorum, Lancer.”"
+
+#. ses: MAPEC10_RAN_0483f  (Lancer)
+#: 裏マップ-10.ks:1611
+msgctxt "page223.0"
+msgid "“You sure are a picky Master."
+msgstr "“Amma titiz bir Efendisin."
+
+#: 裏マップ-10.ks:1612
+msgctxt "page223.1"
+msgid "Ain't it fine? I chased him away. That guy won't be coming back again.”"
+msgstr "Ne var ki? Kovaladım işte. O herif bir daha dönmez.”"
+
+#: 裏マップ-10.ks:1619
+msgctxt "page224.0"
+msgid "Our first battle."
+msgstr "İlk savaşımız."
+
+#: 裏マップ-10.ks:1620
+msgctxt "page224.1"
+msgid "We got rid of the magus from the Association that shadowed us as my observer."
+msgstr "Gözlemcim olarak peşimize düşen Birlik büyücüsünden kurtulduk."
+
+#: 裏マップ-10.ks:1624
+msgctxt "page225.0"
+msgid "I gave the order to kill."
+msgstr "Öldürme emri verdim."
+
+#: 裏マップ-10.ks:1625
+msgctxt "page225.1"
+msgid "However, he continued to make mistakes and ultimately the observer magus escaped."
+msgstr "Ama o hata üstüne hata yaptı ve sonunda gözlemci büyücü kaçtı."
+
+#: 裏マップ-10.ks:1629
+msgctxt "page226.0"
+msgid "...Well, since it was reported as a problematic act when I made a move on the observer, his judgment to drive him back rather than killing ended up saving me later, but that is another story."
+msgstr "...Gerçi gözlemciye dokunmam sorunlu bir davranış olarak rapor edildiği için, onu öldürmek yerine geri püskürtme kararı sonradan beni kurtardı, ama o ayrı bir hikaye."
+
+#. ses: MAPEC10_BAZ_04840  (Bazett)
+#: 裏マップ-10.ks:1638
+msgctxt "page227.0"
+msgid "“...I'm astounded. I did tell you to have some self-restraint until information on all the Masters had been gathered, but... how can you carelessly go out shopping like that?”"
+msgstr "“...Hayret ediyorum. Bütün Efendiler hakkında bilgi toplanana kadar biraz kendini tutmanı söylemiştim ama... nasıl böyle pervasızca alışverişe çıkabiliyorsun?”"
+
+#. ses: MAPEC10_RAN_04841  (Lancer)
+#: 裏マップ-10.ks:1647
+msgctxt "page228.0"
+msgid "“I won't slip up and get us caught."
+msgstr "“Çuvallayıp yakalanacak değilim."
+
+#: 裏マップ-10.ks:1648
+msgctxt "page228.1"
+msgid "Come on, you eat some too, Bazett. You won't grow if ya just eat canned stuff.”"
+msgstr "Hadi, sen de ye biraz, Bazett. Sırf konserveyle büyüyemezsin.”"
+
+#. ses: MAPEC10_BAZ_04842  (Bazett)
+#: 裏マップ-10.ks:1655
+msgctxt "page229.0"
+msgid "“...I'll accept because you mean well, but..."
+msgstr "“...İyi niyetli olduğun için kabul ediyorum ama..."
+
+#: 裏マップ-10.ks:1656
+msgctxt "page229.1"
+msgid "In the future, take care to act only after consulting with me.”"
+msgstr "Bundan sonra ancak bana danıştıktan sonra harekete geçmeye dikkat et.”"
+
+#: 裏マップ-10.ks:1660
+msgctxt "page230.0"
+msgid "I was stressed the first three days or so."
+msgstr "İlk üç gün kadar gergindim."
+
+#: 裏マップ-10.ks:1661
+msgctxt "page230.1"
+msgid "The image of an ideal hero collapsed quickly, followed soon after[line len=3]by seven days of dizzying grief."
+msgstr "İdeal kahraman imgesi hızla yıkıldı, ardından da[line len=3]yedi günlük baş döndürücü bir yas geldi."
+
+#: 裏マップ-10.ks:1667
+msgctxt "page231.0"
+msgid "The Holy Grail War hadn't yet begun, but there were many battles even in the preparatory stages."
+msgstr "Kutsal Kase Savaşı henüz başlamamıştı ama hazırlık aşamasında bile çok çarpışma oldu."
+
+#: 裏マップ-10.ks:1671
+msgctxt "page232.0"
+msgid "Eliminating the observer from the Mage's Association, understanding the layout of Fuyuki City, and skirmishes against the witch at Ryuudou Temple."
+msgstr "Büyücüler Birliği'nin gözlemcisini savmak, Fuyuki şehrinin düzenini öğrenmek ve Ryuudou Tapınağı'ndaki cadıyla çatışmalar."
+
+#: 裏マップ-10.ks:1672
+msgctxt "page232.1"
+msgid "Lacking skills in anything other than fighting, I stumbled many times."
+msgstr "Dövüşmekten başka hiçbir beceriden nasibini almamış biri olarak defalarca tökezledim."
+
+#: 裏マップ-10.ks:1676
+msgctxt "page233.0"
+msgid "Each time[line len=3]"
+msgstr "Her seferinde[line len=3]"
+
+#. ses: MAPEC10_RAN_04843  (Lancer)
+#: 裏マップ-10.ks:1680
+msgctxt "page234.0"
+msgid "\"Well, I guess that's how it is.\""
+msgstr "“Neyse, hayat işte.”"
+
+#: 裏マップ-10.ks:1684
+msgctxt "page235.0"
+msgid "Even when we failed, even when we succeeded."
+msgstr "Başarısız olsak da, başarsak da."
+
+#: 裏マップ-10.ks:1685
+msgctxt "page235.1"
+msgid "Truly undisciplined and shiftless, he was aloof to the world and avoided me."
+msgstr "Gerçekten disiplinsiz ve tembeldi, dünyaya karşı kayıtsız davranır, benden kaçardı."
+
+#. ses: MAPEC10_BAZ_04844  (Bazett)
+#: 裏マップ-10.ks:1689
+msgctxt "page236.0"
+msgid "“...Good grief, You're way too bad at planning ahead.”"
+msgstr "“...Aman be, ileriyi düşünmekte berbatsın.”"
+
+#. ses: MAPEC10_RAN_04845  (Lancer)
+#: 裏マップ-10.ks:1695
+msgctxt "page237.0"
+msgid "“I guess. But hey, don't ya think we balance each other out in a way?”"
+msgstr "“Herhalde. Ama hey, bir bakıma birbirimizi dengelemiyor muyuz sence?”"
+
+#: 裏マップ-10.ks:1699
+msgctxt "page238.0"
+msgid "He took a neutral stance towards friend and foe alike."
+msgstr "Dosta da düşmana da aynı tarafsız tavrı takınırdı."
+
+#: 裏マップ-10.ks:1700
+msgctxt "page238.1"
+msgid "Even I am no exception."
+msgstr "Ben bile bir istisna değildim."
+
+#: 裏マップ-10.ks:1701
+msgctxt "page238.2"
+msgid "When I asked him why, he laughed and said it was just his nature."
+msgstr "Sebebini sorduğumda güldü, yaradılışının böyle olduğunu söyledi."
+
+#. ses: MAPEC10_RAN_04846  (Lancer)
+#: 裏マップ-10.ks:1707
+msgctxt "page239.0"
+msgid "“In my country, everybody's like that. It's common for yesterday's friend to be tomorrow's enemy. They choose either side depending on the mood, but remain neutral at heart.”"
+msgstr "“Benim ülkemde herkes böyledir. Dünkü dostun yarınki düşman olması olağandır. Keyiflerine göre tarafını seçerler ama gönülleri tarafsız kalır.”"
+
+#. ses: MAPEC10_BAZ_04847  (Bazett)
+#: 裏マップ-10.ks:1711
+msgctxt "page240.0"
+msgid "“...Even when betrayed, you don't hate them?”"
+msgstr "“...İhanete uğrasan bile onlardan nefret etmiyor musun?”"
+
+#. ses: MAPEC10_RAN_04848  (Lancer)
+#: 裏マップ-10.ks:1715
+msgctxt "page241.0"
+msgid "“Yeah. I like who I like, even if they're enemy warriors, and if someone I like has to be defeated I'll simply defeat them.”"
+msgstr "“Evet. Sevdiğimi severim, düşman savaşçısı olsa bile; sevdiğim biri yenilmesi gerekiyorsa da yenerim, o kadar.”"
+
+#: 裏マップ-10.ks:1725
+msgctxt "page242.0"
+msgid "Except..."
+msgstr "Yalnız..."
+
+#: 裏マップ-10.ks:1726
+msgctxt "page242.1"
+msgid "He complained that in his case, whenever he decides he likes someone, he ends up on the opposing side and must defeat them."
+msgstr "Kendi durumunda, birini sevdiğine karar verdiği her seferde karşı tarafa düşüp onu yenmek zorunda kaldığından yakınırdı."
+
+#. ses: MAPEC10_RAN_04849  (Lancer)
+#: 裏マップ-10.ks:1737
+msgctxt "page243.0"
+msgid "“Well, that was surprising for us both."
+msgstr "“Eh, bu ikimiz için de sürprizdi."
+
+#: 裏マップ-10.ks:1738
+msgctxt "page243.1"
+msgid "Who could imagine, I never thought I'd team up with someone I could trust my back to.”"
+msgstr "Kim düşünürdü, sırtımı emanet edebileceğim biriyle takım olacağımı hiç sanmazdım.”"
+
+#. ses: MAPEC10_BAZ_0484a  (Bazett)
+#: 裏マップ-10.ks:1744
+msgctxt "page244.0"
+msgid "“...Yeah."
+msgstr "“...Evet."
+
+#: 裏マップ-10.ks:1745
+msgctxt "page244.1"
+msgid "I'll do my best to make you dislike me as well. It would be unbearable to switch to the side that must be defeated at the last moment.”"
+msgstr "Senin de benden hoşlanmaman için elimden geleni yapacağım. Son anda yenilmesi gereken tarafa geçmen katlanılmaz olurdu.”"
+
+#: 裏マップ-10.ks:1749
+msgctxt "page245.0"
+msgid "\"That's harsh,\" he said while laughing."
+msgstr "“Çok ağır oldu,” dedi gülerek."
+
+#: 裏マップ-10.ks:1750
+msgctxt "page245.1"
+msgid "That innocent laughter alone[line len=3]was the laughter of the boy under the hazel tree I had imagined in my childhood."
+msgstr "Sırf o masum kahkaha[line len=3]çocukluğumda hayal ettiğim, fındık ağacının altındaki oğlanın kahkahasıydı."
+
+#. ses: MAPEC10_BAZ_0484b  (Bazett)
+#: 裏マップ-10.ks:1762
+msgctxt "page246.0"
+msgid "“...That is all."
+msgstr "“...Hepsi bu."
+
+#: 裏マップ-10.ks:1763
+msgctxt "page246.1"
+msgid "You should be able to understand now that our teamwork was the worst.”"
+msgstr "Artık takım çalışmamızın en berbat düzeyde olduğunu anlayabiliyor olmalısınız.”"
+
+#. ses: MAPEC10_BAZ_0484e  (Bazett)
+#: 裏マップ-10.ks:1780
+msgctxt "page249.0"
+msgid "“...What's with that face, Caren, Shirou-kun?”"
+msgstr "“...O yüzler de ne, Caren, Shirou-kun?”"
+
+#. ses: MAPEC10_KAR_0484f  (Caren)
+#: 裏マップ-10.ks:1786
+msgctxt "page250.0"
+msgid "“Nothing much.[waitvoice time=1800][wait canskip=0 time=400][chgfg time=300 storage=カレン修道服無帽01h(中)][play storage=bgm143.ogg]..... You always staaab ♪”"
+msgstr "“Hiiç.[waitvoice time=1800][wait canskip=0 time=400][chgfg time=300 storage=カレン修道服無帽01h(中)][play storage=bgm143.ogg]..... Hep bıçaklarsııın ♪”"
+
+#. ses: MAPEC10_SHI_04850  (Shirou)
+#: 裏マップ-10.ks:1790
+msgctxt "page251.0"
+msgid "“Yeah, nothing much.[waitvoice time=1900][wait canskip=0 time=400]..... The one you looove ♪”"
+msgstr "“Evet, hiiç.[waitvoice time=1900][wait canskip=0 time=400]..... Sevdiğiiiniii ♪”"
+
+#. ses: MAPEC10_BAZ_04851  (Bazett)
+#: 裏マップ-10.ks:1796
+msgctxt "page252.0"
+msgid "“...Listen."
+msgstr "“...Dinleyin."
+
+#: 裏マップ-10.ks:1797
+msgctxt "page252.1"
+msgid "I couldn't care less about a loose man like that. He is just troublesome.”"
+msgstr "Öyle serseri bir adam zerre umurumda değil. Sadece baş belası.”"
+
+#. ses: MAPEC10_KAR_04852  (Caren)
+#: 裏マップ-10.ks:1803
+msgctxt "page253.0"
+msgid "“...But you like those kinds of things (mumble)”"
+msgstr "“...Ama sen öyle şeyleri seversin (mırıl mırıl)”"
+
+#. ses: MAPEC10_BAZ_04853  (Bazett)
+#: 裏マップ-10.ks:1811
+msgctxt "page254.0"
+msgid "“Kh...!”"
+msgstr "“Kh...!”"
+
+#. ses: MAPEC10_BAZ_04854  (Bazett)
+#: 裏マップ-10.ks:1821
+msgctxt "page255.0"
+msgid "“[line len=3]By the way..."
+msgstr "“[line len=3]Bu arada..."
+
+#: 裏マップ-10.ks:1822
+msgctxt "page255.1"
+msgid "Why did you come here, Caren? It can't be that you just came to get in my way?”"
+msgstr "Sen buraya niye geldin, Caren? Sırf bana ayak bağı olmaya gelmiş olamazsın herhalde?”"
+
+#. ses: MAPEC10_KAR_04855  (Caren)
+#: 裏マップ-10.ks:1828
+msgctxt "page256.0"
+msgid "“...I do not have that much free time."
+msgstr "“...O kadar boş vaktim yok."
+
+#: 裏マップ-10.ks:1829
+msgctxt "page256.1"
+msgid "I too have a topic needing consultation, but... you seem to have arrived before me. Please go ahead.”"
+msgstr "Benim de danışılması gereken bir konum var ama... görünüşe göre benden önce gelmişsin. Lütfen devam et.”"
+
+#. ses: MAPEC10_BAZ_04856  (Bazett)
+#: 裏マップ-10.ks:1835
+msgctxt "page257.0"
+msgid "“...That's right, we got a bit off-topic. Let's begin the second consultation."
+msgstr "“...Doğru, biraz konudan saptık. İkinci danışmaya başlayalım."
+
+#: 裏マップ-10.ks:1836
+msgctxt "page257.1"
+msgid "Here lies the main issue[line len=3]”"
+msgstr "Asıl mesele burada yatıyor[line len=3]”"
+
+#: 裏マップ-10.ks:1842
+msgctxt "page258.0"
+msgid "Once again, a resounding gulp can be heard from every direction in the Emiya estate."
+msgstr "Emiya malikanesinin her köşesinden bir kez daha yankılanan bir yutkunma sesi duyuluyor."
+
+#: 裏マップ-10.ks:1843
+msgctxt "page258.1"
+msgid "Bazett imposingly straightens her tie as though ready to make a decisive announcement, and..."
+msgstr "Bazett kesin bir açıklama yapmaya hazırmış gibi heybetle kravatını düzeltiyor ve..."
+
+#. ses: MAPEC10_BAZ_04857  (Bazett)
+#: 裏マップ-10.ks:1849
+msgctxt "page259.0"
+msgid "“The one necessity of life I am missing is shelter."
+msgstr "“Hayatın eksik kalan tek gerekliliği barınma."
+
+#: 裏マップ-10.ks:1850
+msgctxt "page259.1"
+msgid "Frankly speaking, because I have no place to stay, will you rent a room to me?”"
+msgstr "Açıkçası kalacak yerim olmadığı için bana bir oda kiralar mısın?”"
+
+#. ses: MAPEC10_RIN_04858  (Rin)
+#: 裏マップ-10.ks:1863
+msgctxt "page260.0"
+msgid "“What,”"
+msgstr "“Ne,”"
+
+#. ses: MAPEC10_SAK_04859  (Sakura)
+#: 裏マップ-10.ks:1875
+msgctxt "page261.0"
+msgid "“in,”"
+msgstr "“oluyor,”"
+
+#. ses: MAPEC10_SHI_0485a  (Shirou)
+#: 裏マップ-10.ks:1883
+msgctxt "page262.0"
+msgid "“the,”"
+msgstr "“be,”"
+
+#. ses: MAPEC10_SRS_0485b  (SRS)
+#: 裏マップ-10.ks:1892
+msgctxt "page263.0"
+msgid "“heeEEEEEELL[quake vmax=10 hmax=0][line len=3]!!!!!?”"
+msgstr "“burADAAAAAAA[quake vmax=10 hmax=0][line len=3]!!!!!?”"
+
+#. ses: MAPEC10_BAZ_0485c  (Bazett)
+#: 裏マップ-10.ks:1903
+msgctxt "page264.0"
+msgid "“...I don't think it's anything to make a fuss about."
+msgstr "“...Bence yaygara koparılacak bir şey yok."
+
+#: 裏マップ-10.ks:1907
+msgctxt "page264.1"
+msgid "Isn't this the refuge for Masters I have heard about?”"
+msgstr "Duyduğum Efendiler için sığınak burası değil mi?”"
+
+#. ses: MAPEC10_SAK_0485d  (Sakura)
+#: 裏マップ-10.ks:1914
+msgctxt "page265.0"
+msgid "“T-That's impossible! It's true we still have lots of empty rooms left, but they're all for men or something along those liiiiines!”"
+msgstr "“B-Bu imkansız! Daha bir sürü boş odamız olduğu doğru ama hepsi erkekler için falan gibi bir şeeeeey!”"
+
+#. ses: MAPEC10_RIN_0485e  (Rin)
+#: 裏マップ-10.ks:1921
+msgctxt "page266.0"
+msgid "“...I feel the same way. I don't want to interfere in the lodging matters of others, but the ratio of magi is too high. As an administrator of Fuyuki, I won't concentrate forces in one location.”"
+msgstr "“...Ben de aynı fikirdeyim. Başkalarının barınma işine karışmak istemem ama büyücü oranı fazla yüksek. Fuyuki'nin yöneticisi olarak güçleri tek bir yerde toplamayacağım.”"
+
+#. ses: MAPEC10_KAR_0485f  (Caren)
+#: 裏マップ-10.ks:1927
+msgctxt "page267.0"
+msgid "“Oh? If that's the case, I wonder if Rin or Sakura-san should go back home?”"
+msgstr "“Aa? Öyleyse Rin ya da Sakura-san evlerine dönse mi acaba?”"
+
+#. ses: MAPEC10_RIN_04860  (Rin)
+#: 裏マップ-10.ks:1939
+msgctxt "page268.0"
+msgid "“S-Sakura and I are fine!"
+msgstr "“S-Sakura'yla bizim durumumuzda sorun yok!"
+
+#: 裏マップ-10.ks:1940
+msgctxt "page268.1"
+msgid "We return home every second day, and pay rent and food expenses too!”"
+msgstr "İki günde bir evimize dönüyoruz, üstelik kira ve yemek masraflarını da ödüyoruz!”"
+
+#. ses: MAPEC10_BAZ_04861  (Bazett)
+#: 裏マップ-10.ks:1946
+msgctxt "page269.0"
+msgid "“I will also pay my share of lodging expenses."
+msgstr "“Ben de barınma masrafından payımı ödeyeceğim."
+
+#: 裏マップ-10.ks:1947
+msgctxt "page269.1"
+msgid "...Let's see, how about 30,000 yen a night?”"
+msgstr "...Bakalım, gecesi 30.000 yen olsa?”"
+
+#. ses: MAPEC10_RIN_04862  (Rin)
+#: 裏マップ-10.ks:1955
+msgctxt "page270.0"
+msgid "“Kuhh...[waitvoice time=500][wait canskip=0 time=400] So that's your move? This is bad. This offer is too attractive... I almost want to recommend her to my house[waitvoice time=9400][wait canskip=0 time=600][chgfg time=300 storage=凛私服06e(遠)]... Wait. Hey, Saber, why have you been silent this whole time?”"
+msgstr "“Kuhh...[waitvoice time=500][wait canskip=0 time=400] Demek hamlen bu? Bu fena. Bu teklif fazla cazip... Neredeyse onu kendi evime tavsiye etmek istiyorum[waitvoice time=9400][wait canskip=0 time=600][chgfg time=300 storage=凛私服06e(遠)]... Dur. Hey Saber, sen baştan beri niye susuyorsun?”"
+
+#. ses: MAPEC10_RIN_04863  (Rin)
+#: 裏マップ-10.ks:1961
+msgctxt "page271.0"
+msgid "“Aren't you also going to adamantly oppose this?”"
+msgstr "“Sen de buna kesinlikle karşı çıkmayacak mısın?”"
+
+#. ses: MAPEC10_SAV_04864  (Saber)
+#: 裏マップ-10.ks:1967
+msgctxt "page272.0"
+msgid "“...Hmm. I do not really mind."
+msgstr "“...Hmm. Pek de umurumda değil."
+
+#: 裏マップ-10.ks:1971
+msgctxt "page272.1"
+msgid "There are rooms available and if even Shirou approves, should we not then provide the basic necessities of life?”"
+msgstr "Boş oda var ve Shirou da onaylıyorsa hayatın temel gerekliliklerini sağlamamız gerekmez mi?”"
+
+#. ses: MAPEC10_RIN_04865  (Rin)
+#: 裏マップ-10.ks:1977
+msgctxt "page273.0"
+msgid "“...You know, Saber."
+msgstr "“...Bak Saber."
+
+#: 裏マップ-10.ks:1978
+msgctxt "page273.1"
+msgid "If she lives here, it's certain that her profession...”"
+msgstr "Burada yaşarsa mesleği kesinlikle...”"
+
+#. ses: MAPEC10_BAZ_04866  (Bazett)
+#: 裏マップ-10.ks:1988
+msgctxt "page274.0"
+msgid "“...I see. Being Shirou's bodyguard is suitable for me. He does not seem to have any shortage of conflict.”"
+msgstr "“...Anlıyorum. Shirou'nun koruması olmak bana uygun. Çatışma sıkıntısı çeker gibi görünmüyor.”"
+
+#. ses: MAPEC10_SAV_04867  (Saber)
+#: 裏マップ-10.ks:2004
+msgctxt "page275.0"
+msgid "“I am against this, Shirou![waitvoice time=2100][lquake vmax=5 hmax=5 storage=saberガビーン] There is no room for newcomers to intrude in this house!”"
+msgstr "“Buna karşıyım, Shirou![waitvoice time=2100][lquake vmax=5 hmax=5 storage=saberガビーン] Bu evde yeni gelenlerin araya sızacağı yer yok!”"
+
+#: 裏マップ-10.ks:2012
+msgctxt "page276.0"
+msgid "A firestorm sweeps through."
+msgstr "Ortalığı bir ateş fırtınası kasıp kavuruyor."
+
+#: 裏マップ-10.ks:2013
+msgctxt "page276.1"
+msgid "Even Saber joined the discussion. Bazett's proposed occupancy is hitting rough weather."
+msgstr "Saber bile tartışmaya katıldı. Bazett'in taşınma teklifi dalgalı sulara girdi."
+
+#. ses: MAPEC10_BAZ_04868  (Bazett)
+#: 裏マップ-10.ks:2020
+msgctxt "page277.0"
+msgid "“...I understand your opinions."
+msgstr "“...Görüşlerinizi anlıyorum."
+
+#: 裏マップ-10.ks:2024
+msgctxt "page277.1"
+msgid "But the landlord here is Shirou. The decision rests with him.[wait canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング02a(中)] You should also be aware of that, right, Saber?”"
+msgstr "Ama buranın ev sahibi Shirou. Karar onun.[wait canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング02a(中)] Bunu sen de biliyor olmalısın, değil mi Saber?”"
+
+#. ses: MAPEC10_BAZ_04869  (Bazett)
+#: 裏マップ-10.ks:2050
+msgctxt "page278.0"
+msgid "“I am aware that you are independent."
+msgstr "“Bağımsız olduğunun farkındayım."
+
+#. ses: MAPEC10_BAZ_0486a  (Bazett)
+#: 裏マップ-10.ks:2058
+msgctxt "page279.0"
+msgid "Ah, that's right. If I had to guess, the owner of this estate... would be you?”"
+msgstr "Ah, doğru. Tahmin etmem gerekirse, bu malikanenin sahibi... sen misin?”"
+
+#. ses: MAPEC10_SAV_0486b  (Saber)
+#: 裏マップ-10.ks:2065
+msgctxt "page280.0"
+msgid "[large]“Well said. That is correct, magus.”[rf]"
+msgstr "[large]“İyi söyledin. Doğru, büyücü.”[rf]"
+
+#. ses: MAPEC10_SAV_0486c  (Saber)
+#: 裏マップ-10.ks:2076
+msgctxt "page281.0"
+msgid "“Gack... (wobble)”"
+msgstr "“Gak... (sendeliyor)”"
+
+#. ses: MAPEC10_KAR_0486d  (Caren)
+#: 裏マップ-10.ks:2085
+msgctxt "page282.0"
+msgid "“Aah, how could this be?"
+msgstr "“Ah, bu nasıl olabilir?"
+
+#: 裏マップ-10.ks:2086
+msgctxt "page282.1"
+msgid "If Saber-san, the only one who can win against Bazett in power, accepts her defeat, my Senpais no longer have a chance.”"
+msgstr "Bazett'i güçle yenebilecek tek kişi olan Saber-san yenilgiyi kabul ederse Senpailerimin artık hiç şansı kalmaz.”"
+
+#: 裏マップ-10.ks:2090
+msgctxt "page283.0"
+msgid "Caren is praying in sorrow."
+msgstr "Caren kederle dua ediyor."
+
+#: 裏マップ-10.ks:2091
+msgctxt "page283.1"
+msgid "Meanwhile, a rather happy laugh escapes her lips."
+msgstr "Bu arada dudaklarından epey mutlu bir kahkaha kaçıyor."
+
+#. ses: MAPEC10_SAK_0486e  (Sakura)
+#: 裏マップ-10.ks:2100
+msgctxt "page284.0"
+msgid "“No way... S-Senpai, what are you going to do...?”"
+msgstr "“Olamaz... S-Senpai, ne yapacaksın...?”"
+
+#: 裏マップ-10.ks:2108
+msgctxt "page286.0"
+msgid "...It's a difficult question."
+msgstr "...Zor bir soru."
+
+#: 裏マップ-10.ks:2109
+msgctxt "page286.1"
+msgid "Taking Fuji-nee into consideration, I should refuse. That, and if we lodge any more people the neighbors will start spreading rumors."
+msgstr "Fuji-nee'yi hesaba katarsak reddetmem lazım. Bir de, evde daha fazla kişi barındırırsak komşular dedikodu yaymaya başlar."
+
+#: 裏マップ-10.ks:2113
+msgctxt "page287.0"
+msgid "However[line len=3]"
+msgstr "Ama[line len=3]"
+
+#. ses: MAPEC10_KAR_04870  (Caren)
+#: 裏マップ-10.ks:2119
+msgctxt "page288.0"
+msgid "“Oh my. You are abandoning someone in need?”"
+msgstr "“Aman aman. Yardıma muhtaç birini terk mi ediyorsun?”"
+
+#. ses: MAPEC10_SHI_04871  (Shirou)
+#: 裏マップ-10.ks:2125
+msgctxt "page289.0"
+msgid "“Guh.”"
+msgstr "“Guh.”"
+
+#: 裏マップ-10.ks:2129
+msgctxt "page290.0"
+msgid "...That's it."
+msgstr "...İşte bu."
+
+#: 裏マップ-10.ks:2130
+msgctxt "page290.1"
+msgid "It's true that Bazett has no place to live, she isn't familiar with the area, and if she doesn't have a relationship with the Mage's Association anymore..."
+msgstr "Bazett'in yaşayacak yeri olmadığı, çevreyi bilmediği doğru; Büyücüler Birliği'yle de artık bir ilişiği yoksa..."
+
+#. ses: MAPEC10_RIN_04872  (Rin)
+#: 裏マップ-10.ks:2139
+msgctxt "page291.0"
+msgid "“Time out. Give me around 10 minutes for this topic."
+msgstr "“Mola. Bu konu için bana 10 dakika kadar verin."
+
+#: 裏マップ-10.ks:2140
+msgctxt "page291.1"
+msgid "Sakura, Saber, come with me for a bit.”"
+msgstr "Sakura, Saber, biraz benimle gelin.”"
+
+#. ses: MAPEC10_RIN_04873  (Rin)
+#: 裏マップ-10.ks:2146
+msgctxt "page292.0"
+msgid "“Emiya-kun, until we come back, absoluuuutely do not come to a decision!”"
+msgstr "“Emiya-kun, biz dönene kadar asla ama asla karar verme!”"
+
+#. ses: MAPEC10_SHI_04874  (Shirou)
+#: 裏マップ-10.ks:2152
+msgctxt "page293.0"
+msgid "“Wh[line len=3]Hey, Tohsaka!?”"
+msgstr "“Ne[line len=3]Hey, Tohsaka!?”"
+
+#. ses: MAPEC10_RIN_04875  (Rin)
+#: 裏マップ-10.ks:2160
+msgctxt "page294.0"
+msgid "“Do you best for now, Emiya-kun!"
+msgstr "“Şimdilik elinden geleni yap, Emiya-kun!"
+
+#: 裏マップ-10.ks:2161
+msgctxt "page294.1"
+msgid "Ten minutes, just ten minutes!”"
+msgstr "On dakika, sadece on dakika!”"
+
+#: 裏マップ-10.ks:2167
+msgctxt "page295.0"
+msgid "Their footsteps can be heard running towards the dojo."
+msgstr "Dojoya doğru koşan ayak sesleri duyuluyor."
+
+#. ses: MAPEC10_SHI_04876  (Shirou)
+#: 裏マップ-10.ks:2173
+msgctxt "page296.0"
+msgid "[small]“...heeey...”[rf]"
+msgstr "[small]“...heeey...”[rf]"
+
+#. ses: MAPEC10_KAR_04877  (Caren)
+#: 裏マップ-10.ks:2179
+msgctxt "page297.0"
+msgid "“...It looks like a strategy meeting."
+msgstr "“...Strateji toplantısı gibi."
+
+#: 裏マップ-10.ks:2180
+msgctxt "page297.1"
+msgid "I had thought to press you for an answer, but it seems the opportunity has escaped.”"
+msgstr "Seni bir cevap vermen için sıkıştırmayı düşünmüştüm ama görünüşe göre fırsat kaçtı.”"
+
+#. ses: MAPEC10_BAZ_04878  (Bazett)
+#: 裏マップ-10.ks:2186
+msgctxt "page298.0"
+msgid "“...It seems that way, but what brought this on?"
+msgstr "“...Öyle görünüyor ama bunu ne tetikledi?"
+
+#: 裏マップ-10.ks:2187
+msgctxt "page298.1"
+msgid "I can't believe you would act as my ally, Caren.”"
+msgstr "Benim müttefikim gibi davranacağına inanamıyorum, Caren.”"
+
+#. ses: MAPEC10_KAR_04879  (Caren)
+#: 裏マップ-10.ks:2193
+msgctxt "page299.0"
+msgid "“That is because I am always an ally of the weak.”"
+msgstr "“Çünkü ben her zaman zayıfların müttefikiyim.”"
+
+#. ses: MAPEC10_SHI_0487a  (Shirou)
+#: 裏マップ-10.ks:2197
+msgctxt "page300.0"
+msgid "“Liar. I'm clearly the weak one here."
+msgstr "“Yalancı. Burada zayıf olan apaçık benim."
+
+#: 裏マップ-10.ks:2198
+msgctxt "page300.1"
+msgid "Any idiot could see that you guys are the attackers.”"
+msgstr "Saldıranın siz olduğunuzu her salak görür.”"
+
+#: 裏マップ-10.ks:2202
+msgctxt "page301.0"
+msgid "I sit on the floor grasping my knees while grumbling."
+msgstr "Yere oturup dizlerimi kavrayarak homurdanıyorum."
+
+#: 裏マップ-10.ks:2203
+msgctxt "page301.1"
+msgid "I've been taken advantage of this whole time, so I'm desperate enough to want to make some cynical remarks."
+msgstr "Baştan beri istismar edildiğim için artık iğneleyici laflar etmek isteyecek kadar çaresizim."
+
+#. ses: MAPEC10_SHI_0487d  (Shirou)
+#: 裏マップ-10.ks:2217
+msgctxt "page304.0"
+msgid "“...Hey, what is it? Don't go looking at me like you just saw a ghost. Scaring me won't work anymore. I've already been plenty frightened earlier.”"
+msgstr "“...Hey, ne var? Bana hayalet görmüş gibi bakmayın. Korkutmak artık işe yaramaz. Zaten demin yeterince korktum.”"
+
+#. ses: MAPEC10_BAZ_0487e  (Bazett)
+#: 裏マップ-10.ks:2223
+msgctxt "page305.0"
+msgid "“...Caren. There is something I would like to propose...”"
+msgstr "“...Caren. Bir teklifim var...”"
+
+#. ses: MAPEC10_KAR_0487f  (Caren)
+#: 裏マップ-10.ks:2229
+msgctxt "page306.0"
+msgid "“Let's do it. I'll handle the restraints.”"
+msgstr "“Yapalım. Bağlama işi bende.”"
+
+#. ses: MAPEC10_SHI_04880  (Shirou)
+#: 裏マップ-10.ks:2233
+msgctxt "page307.0"
+msgid "“[line len=3]Huh?”"
+msgstr "“[line len=3]Ha?”"
+
+#: 裏マップ-10.ks:2240
+msgctxt "page308.0"
+msgid "They communicate something with each other through eye contact."
+msgstr "Göz göze gelerek aralarında bir şeyler konuşuyorlar."
+
+#: 裏マップ-10.ks:2241
+msgctxt "page308.1"
+msgid "I [wait canskip=0 time=200]get [wait canskip=0 time=200]a [wait canskip=0 time=200]bad [wait canskip=0 time=200]feeling[wait canskip=0 time=200].[wait canskip=0 time=800][sestop time=1000 nowait=1][se storage=se093.wav][se storage=se085.wav][fadein time=200 rule=走る感じ(右から) storage=black][stophaze][rep opacities=0 rule=走る感じ(右から) fliplr=0 tops=-556 storages=49カレン聖骸布による捕縛(オブジェクト1) time=200 flipud=0 lefts=598 bg=i縁側(窓開)(秋) indexes=1000] I flee towards the garden in a flash."
+msgstr "İçime [wait canskip=0 time=200]kötü [wait canskip=0 time=200]bir [wait canskip=0 time=200]his [wait canskip=0 time=200]doğuyor[wait canskip=0 time=200].[wait canskip=0 time=800][sestop time=1000 nowait=1][se storage=se093.wav][se storage=se085.wav][fadein time=200 rule=走る感じ(右から) storage=black][stophaze][rep opacities=0 rule=走る感じ(右から) fliplr=0 tops=-556 storages=49カレン聖骸布による捕縛(オブジェクト1) time=200 flipud=0 lefts=598 bg=i縁側(窓開)(秋) indexes=1000] Bir anda bahçeye doğru kaçıyorum."
+
+#. ses: MAPEC10_KAR_04881  (Caren)
+#: 裏マップ-10.ks:2245
+msgctxt "page309.0"
+msgid "“...Gotcha.”"
+msgstr "“...Yakaladım.”"
+
+#: 裏マップ-10.ks:2258
+msgctxt "page310.0"
+msgid "It was useless."
+msgstr "Nafileydi."
+
+#: 裏マップ-10.ks:2259
+msgctxt "page310.1"
+msgid "I was instantly defeated."
+msgstr "Anında yenildim."
+
+#: 裏マップ-10.ks:2260
+msgctxt "page310.2"
+msgid "Like I was a toy."
+msgstr "Oyuncak gibi."
+
+#. ses: MAPEC10_SHI_04882  (Shirou)
+#: 裏マップ-10.ks:2268
+msgctxt "page311.0"
+msgid "“Hey, waaait!"
+msgstr "“Hey, duruuun!"
+
+#: 裏マップ-10.ks:2269
+msgctxt "page311.1"
+msgid "You caught me, I surrender, but why are you undressing me!?”"
+msgstr "Yakaladınız, teslim oluyorum, ama neden beni soyuyorsunuz!?”"
+
+#. ses: MAPEC10_KAR_04883  (Caren)
+#: 裏マップ-10.ks:2275
+msgctxt "page312.0"
+msgid "“I have his hands and feet. Bazett?”"
+msgstr "“Ellerini ve ayaklarını tutuyorum. Bazett?”"
+
+#. ses: MAPEC10_BAZ_04884  (Bazett)
+#: 裏マップ-10.ks:2279
+msgctxt "page313.0"
+msgid "“Leave it to me. Drawing abstract designs are my specialty.”"
+msgstr "“Bana bırak. Soyut desen çizmek benim uzmanlık alanımdır.”"
+
+#. ses: MAPEC10_SHI_04885  (Shirou)
+#: 裏マップ-10.ks:2285
+msgctxt "page314.0"
+msgid "“Wrong, that's not a specialty! It's graffiti! Just graffiti!”"
+msgstr "“Yanlış, bu uzmanlık falan değil! Duvar karalaması bu! Düpedüz karalama!”"
+
+#. ses: MAPEC10_KAR_04886  (Caren)
+#: 裏マップ-10.ks:2291
+msgctxt "page315.0"
+msgid "“...Quiet, please."
+msgstr "“...Sessiz ol lütfen."
+
+#: 裏マップ-10.ks:2292
+msgctxt "page315.1"
+msgid "Even Bazett is not a demon. I'm sure she is using a water-soluble pen.”"
+msgstr "Bazett bile o kadar zalim değil. Eminim suda çıkan bir kalem kullanıyordur.”"
+
+#. ses: MAPEC10_BAZ_04887  (Bazett)
+#: 裏マップ-10.ks:2298
+msgctxt "page316.0"
+msgid "“Eh?”"
+msgstr "“Ha?”"
+
+#. ses: MAPEC10_SHI_04888  (Shirou)
+#: 裏マップ-10.ks:2306
+msgctxt "page317.0"
+msgid "“You boxing idiot!"
+msgstr "“Seni boks manyağı!"
+
+#: 裏マップ-10.ks:2308
+msgctxt "page317.1"
+msgid "What is \"eh\" [waitvoice time=2400][se storage=se040.wav]supposed to meeeeeeEEEEAN...!?”"
+msgstr "O “ha” da [waitvoice time=2400][se storage=se040.wav]ne demeeeEEEEK...!?”"
+
+#: 裏マップ-10.ks:2318
+msgctxt "page318.0"
+msgid "[line len=3]So, one minute later."
+msgstr "[line len=3]Ve bir dakika sonra."
+
+#. ses: MAPEC10_KAR_04889  (Caren)
+#: 裏マップ-10.ks:2328
+msgctxt "page319.0"
+msgid "“Oh my.”"
+msgstr "“Aman.”"
+
+#. ses: MAPEC10_BAZ_0488a  (Bazett)
+#: 裏マップ-10.ks:2335
+msgctxt "page320.0"
+msgid "“Ohh?”"
+msgstr "“Ooo?”"
+
+#. ses: MAPEC10_SHI_0488b  (Shirou)
+#: 裏マップ-10.ks:2342
+msgctxt "page321.0"
+msgid "“......This is a psychological attack.”"
+msgstr "“......Bu psikolojik saldırı.”"
+
+#: 裏マップ-10.ks:2346
+msgctxt "page322.0"
+msgid "I stood dumbfounded with wild drawings all over my body."
+msgstr "Her yanım karmakarışık çizimlerle kaplı halde donakaldım."
+
+#. ses: MAPEC10_KAR_0488c  (Caren)
+#: 裏マップ-10.ks:2352
+msgctxt "page323.0"
+msgid "“...What a surprise. I thought they looked similar, but to look so much like him...”"
+msgstr "“...Ne sürpriz. Benzediklerini düşünüyordum ama ona bu kadar benzeyeceği...”"
+
+#. ses: MAPEC10_SHI_0488d  (Shirou)
+#: 裏マップ-10.ks:2358
+msgctxt "page324.0"
+msgid "“...Yeah, yeah."
+msgstr "“...Evet, evet."
+
+#: 裏マップ-10.ks:2359
+msgctxt "page324.1"
+msgid "That's great, though I have no idea who the hell you're talking about.”"
+msgstr "Ne güzel, gerçi kimden bahsettiğiniz hakkında en ufak bir fikrim yok.”"
+
+#. ses: MAPEC10_SHI_0488e  (Shirou)
+#: 裏マップ-10.ks:2365
+msgctxt "page325.0"
+msgid "“Now then, may I change my clothes?"
+msgstr "“Peki, artık üstümü değiştirebilir miyim?"
+
+#: 裏マップ-10.ks:2366
+msgctxt "page325.1"
+msgid "I'll be cut down by Saber if I'm dressed like this.”"
+msgstr "Bu halde görürse Saber beni doğrar.”"
+
+#. ses: MAPEC10_BAZ_0488f  (Bazett)
+#: 裏マップ-10.ks:2372
+msgctxt "page326.0"
+msgid "“...Please wait."
+msgstr "“...Lütfen bekle."
+
+#: 裏マップ-10.ks:2373
+msgctxt "page326.1"
+msgid "Can't you say that in a rougher tone?”"
+msgstr "Bunu daha sert bir tonla söyleyemez misin?”"
+
+#. ses: MAPEC10_KAR_04890  (Caren)
+#: 裏マップ-10.ks:2379
+msgctxt "page327.0"
+msgid "“Right. Say it more desperately, like some minion of a third-rate villain.”"
+msgstr "“Evet. Üçüncü sınıf bir kötü adamın yamağı gibi, daha çaresizce söyle.”"
+
+#. ses: MAPEC10_SHI_04891  (Shirou)
+#: 裏マップ-10.ks:2385
+msgctxt "page328.0"
+msgid "“........................Very well."
+msgstr "“........................Pekala."
+
+#: 裏マップ-10.ks:2389
+msgctxt "page328.1"
+msgid "You two are out of your freakin' minds, ain't ya?”"
+msgstr "Siz ikiniz kafayı yemişsiniz be, ha?”"
+
+#. ses: -  (Both)
+#: 裏マップ-10.ks:2399
+msgctxt "page329.0"
+msgid "[large]“Thaaat's it!”[rf]"
+msgstr "[large]“İşte buuu!”[rf]"
+
+#: 裏マップ-10.ks:2400
+msgctxt "page329.1"
+msgid "[large]“Thaaat's it!”[rf]"
+msgstr "[large]“İşte buuu!”[rf]"
+
+#. ses: MAPEC10_SHI_04893  (Shirou)
+#: 裏マップ-10.ks:2406
+msgctxt "page330.0"
+msgid "“......So... dizzy......”"
+msgstr "“......Başım... dönüyor......”"
+
+#. ses: MAPEC10_SHI_04894  (Shirou)
+#: 裏マップ-10.ks:2416
+msgctxt "page331.0"
+msgid "“...Aah, that was a horrible experience...”"
+msgstr "“...Aah, korkunç bir deneyimdi...”"
+
+#: 裏マップ-10.ks:2420
+msgctxt "page332.0"
+msgid "I wipe my body with a towel soaked in hot water and change into some decent clothes."
+msgstr "Sıcak suya batırılmış havluyla vücudumu silip adam gibi bir şeyler giyiyorum."
+
+#: 裏マップ-10.ks:2424
+msgctxt "page333.0"
+msgid "The drawings made with permanent ink remain and my hair is still unkempt as well, but this will do for now."
+msgstr "Silinmeyen kalemle çizilenler kaldı, saçım da hala darmadağın ama şimdilik idare eder."
+
+#. ses: MAPEC10_KAR_04895  (Caren)
+#: 裏マップ-10.ks:2430
+msgctxt "page334.0"
+msgid "“...It looked good on you, too...”"
+msgstr "“...Sana yakışmıştı da...”"
+
+#. ses: MAPEC10_BAZ_04896  (Bazett)
+#: 裏マップ-10.ks:2436
+msgctxt "page335.0"
+msgid "“I completely agree."
+msgstr "“Tamamen katılıyorum."
+
+#: 裏マップ-10.ks:2437
+msgctxt "page335.1"
+msgid "Since you naturally have those traits, you should blow off some steam every now and then.”"
+msgstr "Madem doğuştan bu özelliklere sahipsin, arada bir deşarj olmalısın.”"
+
+#. ses: MAPEC10_SHI_04897  (Shirou)
+#: 裏マップ-10.ks:2441
+msgctxt "page336.0"
+msgid "“Shut up. Be quiet, you sado-maso.”"
+msgstr "“Kapa çeneni. Susun, sizi sado-mazo ikilisi.”"
+
+#. ses: MAPEC10_KAR_04898  (Caren)
+#: 裏マップ-10.ks:2450
+msgctxt "page337.0"
+msgid "“(He really is a wolf... Since he was originally him, I suppose it is only natural... I'd even like to make him fall to the dark side.)”"
+msgstr "“(Gerçekten de tam bir kurt... Aslında o olduğuna göre bu doğal sanırım... Hatta karanlık tarafa düşmesini isterdim.)”"
+
+#. ses: MAPEC10_BAZ_04899  (Bazett)
+#: 裏マップ-10.ks:2456
+msgctxt "page338.0"
+msgid "“(I'm against letting that kind of rage loose into the world, though."
+msgstr "“(Ben o tür bir öfkeyi dünyaya salmaya karşıyım."
+
+#: 裏マップ-10.ks:2457
+msgctxt "page338.1"
+msgid "...More importantly, wouldn't now be a good time to investigate which is which?)”"
+msgstr "...Daha önemlisi, hangisinin hangisi olduğunu araştırmanın tam zamanı değil mi?)”"
+
+#: 裏マップ-10.ks:2461
+msgctxt "page339.0"
+msgid "The duo whispers in the middle of the room."
+msgstr "İkili odanın ortasında fısıldaşıyor."
+
+#: 裏マップ-10.ks:2462
+msgctxt "page339.1"
+msgid "The dizziness is making my headache worse."
+msgstr "Baş dönmesi ağrımı daha da artırıyor."
+
+#: 裏マップ-10.ks:2463
+msgctxt "page339.2"
+msgid "The psychological bullying seems to be continuing."
+msgstr "Psikolojik zorbalık devam ediyor gibi."
+
+#. ses: MAPEC10_SHI_0489a  (Shirou)
+#: 裏マップ-10.ks:2467
+msgctxt "page340.0"
+msgid "“That's right. Speaking of bullying..."
+msgstr "“Aynen. Zorbalık demişken..."
+
+#: 裏マップ-10.ks:2468
+msgctxt "page340.1"
+msgid "Hey, Caren. Don't pick on Tohsaka and Sakura so much.”"
+msgstr "Hey, Caren. Tohsaka'yla Sakura'ya o kadar yüklenme.”"
+
+#. ses: MAPEC10_KAR_0489b  (Caren)
+#: 裏マップ-10.ks:2476
+msgctxt "page341.0"
+msgid "“How rude. That is simply the way we communicate.”"
+msgstr "“Ne ayıp. Biz sadece bu şekilde iletişim kuruyoruz.”"
+
+#. ses: MAPEC10_KAR_0489c  (Caren)
+#: 裏マップ-10.ks:2482
+msgctxt "page342.0"
+msgid "“It is certain that I cannot compete when those girls get serious. I know my limits.”"
+msgstr "“O kızlar işi ciddiye alırsa baş edemeyeceğim kesin. Haddimi bilirim.”"
+
+#. ses: MAPEC10_BAZ_0489d  (Bazett)
+#: 裏マップ-10.ks:2488
+msgctxt "page343.0"
+msgid "“What calm reasoning. It's the correct decision.”"
+msgstr "“Ne soğukkanlı bir muhakeme. Doğru karar.”"
+
+#. ses: MAPEC10_KAR_0489e  (Caren)
+#: 裏マップ-10.ks:2494
+msgctxt "page344.0"
+msgid "“Of course. I would not adore someone as a senpai if they were weaker than me."
+msgstr "“Elbette. Benden zayıf olsalardı birine senpai diye hayranlık duymazdım."
+
+#: 裏マップ-10.ks:2497
+msgctxt "page344.1"
+msgid "...Besides, little jabs are the proper way to have fun with those types.”"
+msgstr "...Ayrıca o tiplerle eğlenmenin doğru yolu küçük iğnelemelerdir.”"
+
+#: 裏マップ-10.ks:2502
+msgctxt "page345.0"
+msgid "\"I see,\" Bazett chimes in."
+msgstr "Bazett “Anlıyorum,” diye araya giriyor."
+
+#: 裏マップ-10.ks:2503
+msgctxt "page345.1"
+msgid "For people who talk about not liking each other, these two sure are hitting it off."
+msgstr "Birbirini sevmediğinden bahseden insanlar için bu ikisi bayağı iyi anlaşıyor."
+
+#. ses: MAPEC10_SHI_0489f  (Shirou)
+#: 裏マップ-10.ks:2507
+msgctxt "page346.0"
+msgid "“......You know, somehow..."
+msgstr "“......Biliyor musunuz, nedense..."
+
+#: 裏マップ-10.ks:2508
+msgctxt "page346.1"
+msgid "I feel the two of you are very similar.”"
+msgstr "İkiniz birbirinize çok benziyorsunuz gibi geliyor.”"
+
+#. ses: MAPEC10_BAZ_048a1  (Bazett)
+#: 裏マップ-10.ks:2520
+msgctxt "page348.0"
+msgid "“How so?”"
+msgstr "“Ne bakımdan?”"
+
+#. ses: MAPEC10_SHI_048a2  (Shirou)
+#: 裏マップ-10.ks:2524
+msgctxt "page349.0"
+msgid "“How so you say? It's difficult to put into words...”"
+msgstr "“Ne bakımdan mı? Kelimelere dökmesi zor...”"
+
+#: 裏マップ-10.ks:2529
+msgctxt "page350.0"
+msgid "They don't seem like heroines?"
+msgstr "Kadın kahramana benzemiyorlar mı desem?"
+
+#. ses: MAPEC10_SHI_048a3  (Shirou)
+#: 裏マップ-10.ks:2556
+msgctxt "page350.1"
+msgid "“See? You're not suited for that kind of stuff, right?”"
+msgstr "“Gördünüz mü? Siz o tür işlere uygun değilsiniz, değil mi?”"
+
+#: 裏マップ-10.ks:2569
+msgctxt "page352.0"
+msgid "Bazett nods silently with Caren,[se storage=se598.wav] then stands up while squeezing her glove."
+msgstr "Bazett, Caren'la birlikte sessizce başını sallıyor,[se storage=se598.wav] sonra eldivenini sıkarak ayağa kalkıyor."
+
+#. ses: MAPEC10_BAZ_048a5  (Bazett)
+#: 裏マップ-10.ks:2579
+msgctxt "page353.0"
+msgid "“It's sudden, but let's play a simple game."
+msgstr "“Biraz ani oldu ama basit bir oyun oynayalım."
+
+#: 裏マップ-10.ks:2580
+msgctxt "page353.1"
+msgid "If I win, you shall take back those words.”"
+msgstr "Ben kazanırsam o sözlerini geri alacaksın.”"
+
+#. ses: MAPEC10_KAR_048a6  (Caren)
+#: 裏マップ-10.ks:2586
+msgctxt "page354.0"
+msgid "“You should confess to what you were just imagining as well.”"
+msgstr "“Az önce hayal ettiğin şeyi de itiraf etmelisin.”"
+
+#. ses: MAPEC10_KAR_048a7  (Caren)
+#: 裏マップ-10.ks:2592
+msgctxt "page355.0"
+msgid "“...A mere mongrel going up against its master."
+msgstr "“...Efendisine karşı gelen basit bir melez."
+
+#: 裏マップ-10.ks:2593
+msgctxt "page355.1"
+msgid "You should be castrated for that, you premature ejaculator.”"
+msgstr "Bunun için hadım edilmelisin, seni erken boşalan.”"
+
+#. ses: MAPEC10_SHI_048a8  (Shirou)
+#: 裏マップ-10.ks:2600
+msgctxt "page356.0"
+msgid "“[line len=3]Wait.[waitvoice time=400][wait canskip=0 time=400] Just now, didn't the sister over there make a horribly troubling remark!?”"
+msgstr "“[line len=3]Bir dakika.[waitvoice time=400][wait canskip=0 time=400] Az önce şuradaki rahibe abla korkunç derecede sorunlu bir laf etmedi mi!?”"
+
+#. ses: MAPEC10_KAR_048a9  (Caren)
+#: 裏マップ-10.ks:2606
+msgctxt "page357.0"
+msgid "“Ah.”"
+msgstr "“Ah.”"
+
+#. ses: MAPEC10_KAR_048aa  (Caren)
+#: 裏マップ-10.ks:2612
+msgctxt "page358.0"
+msgid "“No, please do not pay it any heed."
+msgstr "“Hayır, lütfen aldırma."
+
+#: 裏マップ-10.ks:2613
+msgctxt "page358.1"
+msgid "That is just how I truly feel.”"
+msgstr "Sadece gerçekten hissettiğim buydu.”"
+
+#: 裏マップ-10.ks:2618
+msgctxt "page359.0"
+msgid "Apologetically, Caren follows up just now by saying it shouldn't bother me because it's true. Amazing. This extent of abuse seems to be her default level."
+msgstr "Caren özür dilercesine, az önce söylediği doğru olduğu için kafama takmamam gerektiğini ekliyor. İnanılmaz. Bu seviyede hakaret onun varsayılan ayarı galiba."
+
+#. ses: MAPEC10_BAZ_048ab  (Bazett)
+#: 裏マップ-10.ks:2624
+msgctxt "page360.0"
+msgid "“I am not saying there are no stakes involved."
+msgstr "“Ortada bir bahis yok demiyorum."
+
+#: 裏マップ-10.ks:2625
+msgctxt "page360.1"
+msgid "If Shirou-kun wins, then for today I will leave obediently. Don't you consider this an attractive condition?”"
+msgstr "Shirou-kun kazanırsa bugünlük uslu uslu gideceğim. Sence de cazip bir teklif değil mi?”"
+
+#. ses: MAPEC10_SHI_048ac  (Shirou)
+#: 裏マップ-10.ks:2629
+msgctxt "page361.0"
+msgid "“...Attractive, huh?”"
+msgstr "“...Cazip, ha?”"
+
+#: 裏マップ-10.ks:2633
+msgctxt "page362.0"
+msgid "I can't really call it an \"attractive condition\" when a punch will come flying at me the moment I decline."
+msgstr "Reddettiğim an suratıma bir yumruk ineceği düşünülürse buna pek “cazip teklif” denemez."
+
+#. ses: MAPEC10_SHI_048ad  (Shirou)
+#: 裏マップ-10.ks:2637
+msgctxt "page363.0"
+msgid "“...Fine, I get the general idea."
+msgstr "“...Tamam, ana fikri anladım."
+
+#: 裏マップ-10.ks:2638
+msgctxt "page363.1"
+msgid "In short, it's death for the loser, I guess?”"
+msgstr "Kısacası kaybeden ölür, öyle mi?”"
+
+#: 裏マップ-10.ks:2642
+msgctxt "page364.0"
+msgid "What harsh conditions."
+msgstr "Ne ağır şartlar."
+
+#. ses: MAPEC10_SHI_048ae  (Shirou)
+#: 裏マップ-10.ks:2646
+msgctxt "page365.0"
+msgid "“Oh well, having you two leave if I win is an exceptional condition. All right, I accept. As for the game... Hanafuda as always, I suppose?”"
+msgstr "“Neyse, kazanırsam ikinizin gitmesi müstesna bir şart. Pekala, kabul ediyorum. Oyun da... Her zamanki gibi hanafuda, herhalde?”"
+
+#. ses: MAPEC10_BAZ_048af  (Bazett)
+#: 裏マップ-10.ks:2652
+msgctxt "page366.0"
+msgid "“Meh... I do not like tedious games...”"
+msgstr "“Öf... Sıkıcı oyunları sevmem...”"
+
+#. ses: MAPEC10_KAR_048b0  (Caren)
+#: 裏マップ-10.ks:2658
+msgctxt "page367.0"
+msgid "“Rin and the others will come back if we do something like that."
+msgstr "“Öyle bir şey oynarsak Rin ve diğerleri geri döner."
+
+#: 裏マップ-10.ks:2661
+msgctxt "page367.1"
+msgid "...That's right. How about a one-game match of rock-paper-scissors, like magi?”"
+msgstr "...Evet. Büyücüler gibi tek el taş-kağıt-makasa ne dersin?”"
+
+#. ses: MAPEC10_SHI_048b1  (Shirou)
+#: 裏マップ-10.ks:2665
+msgctxt "page368.0"
+msgid "“..................There are many things I want to say about that, but it doesn't matter to me. How about you, Bazett?”"
+msgstr "“..................Buna dair söylemek istediğim çok şey var ama benim için fark etmez. Sen ne dersin, Bazett?”"
+
+#. ses: MAPEC10_BAZ_048b2  (Bazett)
+#: 裏マップ-10.ks:2671
+msgctxt "page369.0"
+msgid "“...I-I have no objection. This is somewhat disadvantageous for me, but let it be a handicap.”"
+msgstr "“...B-Benim bir itirazım yok. Benim için biraz dezavantajlı ama bu da sana avans olsun.”"
+
+#. ses: MAPEC10_SHI_048b3  (Shirou)
+#: 裏マップ-10.ks:2675
+msgctxt "page370.0"
+msgid "“Oh, so it's not just men you don't have any luck with?"
+msgstr "“Aa, demek şanssız olduğun tek konu erkekler değilmiş?"
+
+#: 裏マップ-10.ks:2679
+msgctxt "page370.1"
+msgid "But I won't go easy on you."
+msgstr "Ama sana acımayacağım."
+
+#: 裏マップ-10.ks:2681
+msgctxt "page370.2"
+msgid "Oh, I'll definitely use paper though.”"
+msgstr "Ha, kesinlikle kağıt yapacağım, haberin olsun.”"
+
+#. ses: MAPEC10_BAZ_048b4  (Bazett)
+#: 裏マップ-10.ks:2689
+msgctxt "page371.0"
+msgid "“Tch... So you're waging psychological warfare."
+msgstr "“Cık... Demek psikolojik savaş açıyorsun."
+
+#: 裏マップ-10.ks:2690
+msgctxt "page371.1"
+msgid "Doesn't look like I can go easy this time.”"
+msgstr "Bu sefer alttan alamayacağım anlaşılan.”"
+
+#. ses: MAPEC10_SHI_048b5  (Shirou)
+#: 裏マップ-10.ks:2694
+msgctxt "page372.0"
+msgid "“Fufufu."
+msgstr "“Fufufu."
+
+#: 裏マップ-10.ks:2695
+msgctxt "page372.1"
+msgid "I'll say this just in case, but waiting to see your opponent's hand and going after will result in an instant loss, no exceptions.”"
+msgstr "Ne olur ne olmaz söyleyeyim, rakibin elini görmeyi bekleyip sonra oynayan istisnasız anında kaybeder.”"
+
+#. ses: MAPEC10_KAR_048b6  (Caren)
+#: 裏マップ-10.ks:2708
+msgctxt "page373.0"
+msgid "“Is everybody fine with this?"
+msgstr "“Herkes bunu kabul ediyor mu?"
+
+#: 裏マップ-10.ks:2709
+msgctxt "page373.1"
+msgid "Then, I will assume the role of judge."
+msgstr "O halde hakemliği ben üstleneceğim."
+
+#: 裏マップ-10.ks:2711
+msgctxt "page373.2"
+msgid "Are you prepared? [wait canskip=0 time=400][clfg][fg index=1000 pos=c storage=バゼットイヤリング02f(中)][dash storage=i衛宮邸居間(fd) page=back textoff=0 mx=-34 opacity=255 layer=all irot=-0.0 cx=768 imag=2.4 time=800 cy=521 mag=2.1 my=-42 rot=-0.0 accel=3][transex time=200 textoff=0]Ready, and... [wdash canskip=0][se storage=se091.wav][wait canskip=0 time=800][fadein textoff=0 time=100 rule=走る感じ(右から) storage=white][clfg][fg index=1000 pos=c storage=バゼットイヤリング02f(中)][dash storage=i衛宮邸居間(fd) page=back textoff=0 mx=44 opacity=255 layer=all irot=-0.0 cx=95 imag=2.4 time=800 cy=236 mag=2.1 my=0 rot=-0.0 accel=3][transex time=200 textoff=0]Rock-Paper-”"
+msgstr "Hazır mısınız? [wait canskip=0 time=400][clfg][fg index=1000 pos=c storage=バゼットイヤリング02f(中)][dash storage=i衛宮邸居間(fd) page=back textoff=0 mx=-34 opacity=255 layer=all irot=-0.0 cx=768 imag=2.4 time=800 cy=521 mag=2.1 my=-42 rot=-0.0 accel=3][transex time=200 textoff=0]Hazır ve... [wdash canskip=0][se storage=se091.wav][wait canskip=0 time=800][fadein textoff=0 time=100 rule=走る感じ(右から) storage=white][clfg][fg index=1000 pos=c storage=バゼットイヤリング02f(中)][dash storage=i衛宮邸居間(fd) page=back textoff=0 mx=44 opacity=255 layer=all irot=-0.0 cx=95 imag=2.4 time=800 cy=236 mag=2.1 my=0 rot=-0.0 accel=3][transex time=200 textoff=0]Taş-Kağıt-”"
+
+#. ses: MAPEC10_SHI_048b7  (Shirou)
+#: 裏マップ-10.ks:2725
+msgctxt "page374.0"
+msgid "“Scissors!”"
+msgstr "“Makas!”"
+
+#: 裏マップ-10.ks:2734
+msgctxt "page375.0"
+msgid "Just as I had declared, I used paper."
+msgstr "Söylediğim gibi kağıt yaptım."
+
+#: 裏マップ-10.ks:2735
+msgctxt "page375.1"
+msgid "Bazett... had read three steps ahead and used rock...!"
+msgstr "Bazett ise... üç hamle sonrasını okuyup taş yapmış...!"
+
+#: 裏マップ-10.ks:2739
+msgctxt "page376.0"
+msgid "As expected, Bazett worries over things too much. [fadein time=800 storage=fd10_ts textoff=0][stopdash]I knew she wouldn't take it at face value[wait canskip=0 time=200] and[wait canskip=0 time=200] try[wait canskip=0 time=200] to[wait canskip=0 time=200] use[wait canskip=0 time=200] scissors[fadein time=800 storage=fd10c_ts textoff=0][sestop time=1000 nowait=1][se storage=se727.wav][wait canskip=0 time=400]... Huh?"
+msgstr "Beklediğim gibi, Bazett her şeyi fazla kafaya takıyor. [fadein time=800 storage=fd10_ts textoff=0][stopdash]Sözümü olduğu gibi kabul etmeyeceğini[wait canskip=0 time=200] ve[wait canskip=0 time=200] makas[wait canskip=0 time=200] kullanmaya[wait canskip=0 time=200] çalışacağını[wait canskip=0 time=200] biliyordum[fadein time=800 storage=fd10c_ts textoff=0][sestop time=1000 nowait=1][se storage=se727.wav][wait canskip=0 time=400]... Ha?"
+
+#. ses: MAPEC10_BAZ_048b8  (Bazett)
+#: 裏マップ-10.ks:2743
+msgctxt "page377.0"
+msgid "“[line len=3]\"A[wait canskip=0 time=50]n[wait canskip=0 time=50]s[wait canskip=0 time=50]w[wait canskip=0 time=50][ruby text=\"That Which Comes Later Cuts First\"]e[wait canskip=0 time=50]r[wait canskip=0 time=50]e[wait canskip=0 time=50]r\"[line len=3]”"
+msgstr "“[line len=3]“A[wait canskip=0 time=50]n[wait canskip=0 time=50]s[wait canskip=0 time=50]w[wait canskip=0 time=50][ruby text=\"Sonradan Gelen İlk Keser\"]e[wait canskip=0 time=50]r[wait canskip=0 time=50]e[wait canskip=0 time=50]r”[line len=3]”"
+
+#: 裏マップ-10.ks:2751
+msgctxt "page378.0"
+msgid "Wait,[wait canskip=0 time=400] what is this human weapon muttering...?"
+msgstr "Dur,[wait canskip=0 time=400] bu insan silahı ne mırıldanıyor...?"
+
+#. ses: MAPEC10_BAZ_048b9  (Bazett)
+#: 裏マップ-10.ks:2758
+msgctxt "page379.0"
+msgid "“Gotcha[line len=3]!"
+msgstr "“Yakaladım[line len=3]!"
+
+#: 裏マップ-10.ks:2760
+msgctxt "page379.1"
+msgid "Rock, paper, [waitvoice time=2000][dash textoff=0 mx=0 opacity=255 layer=base irot=-0.0 cx=725 imag=1 time=800 cy=1 mag=4.7 my=0 storage=fd10c_ts rot=-0.0 accel=2][wdash canskip=0][se storage=se088.wav][dash textoff=0 mx=733 opacity=60 layer=base irot=0.011 cx=35 imag=3.9 flipud=1 time=200 cy=576 mag=3.4 my=-331 storage=r01ボディーブロウ rot=-0.0 accel=0][wdash canskip=0][dash textoff=0 mx=739 opacity=255 layer=base irot=0.011 cx=35 imag=3.9 flipud=1 time=200 cy=576 mag=1.3 my=-108 storage=r01ボディーブロウ rot=-0.0 accel=2]diiie...!”"
+msgstr "Taş, kağıt, [waitvoice time=2000][dash textoff=0 mx=0 opacity=255 layer=base irot=-0.0 cx=725 imag=1 time=800 cy=1 mag=4.7 my=0 storage=fd10c_ts rot=-0.0 accel=2][wdash canskip=0][se storage=se088.wav][dash textoff=0 mx=733 opacity=60 layer=base irot=0.011 cx=35 imag=3.9 flipud=1 time=200 cy=576 mag=3.4 my=-331 storage=r01ボディーブロウ rot=-0.0 accel=0][wdash canskip=0][dash textoff=0 mx=739 opacity=255 layer=base irot=0.011 cx=35 imag=3.9 flipud=1 time=200 cy=576 mag=1.3 my=-108 storage=r01ボディーブロウ rot=-0.0 accel=2]geberrr...!”"
+
+#. ses: MAPEC10_BAZ_048ba  (Bazett)
+#: 裏マップ-10.ks:2810
+msgctxt "page380.0"
+msgid "“...Hm. It is my win, Shirou-kun."
+msgstr "“...Hm. Ben kazandım, Shirou-kun."
+
+#: 裏マップ-10.ks:2811
+msgctxt "page380.1"
+msgid "Because, details aside, you did wait until after I went.”"
+msgstr "Çünkü ayrıntılar bir yana, benim oynamamı gerçekten bekledin.”"
+
+#: 裏マップ-10.ks:2816
+msgctxt "page381.0"
+msgid "...Seems like that's the case."
+msgstr "...Durum bu galiba."
+
+#: 裏マップ-10.ks:2817
+msgctxt "page381.1"
+msgid "That thing does end up going first even as it goes last, after all."
+msgstr "Ne de olsa o şey en son hamle yapsa bile ilk sırada iniyor."
+
+#. ses: MAPEC10_KAR_048bb  (Caren)
+#: 裏マップ-10.ks:2826
+msgctxt "page382.0"
+msgid "“...Using any means in order to win. That way of fighting really is like you, Bazett.”"
+msgstr "“...Kazanmak için her yolu kullanmak. Bu dövüş tarzı tam senlik, Bazett.”"
+
+#. ses: MAPEC10_KAR_048bc  (Caren)
+#: 裏マップ-10.ks:2832
+msgctxt "page383.0"
+msgid "“But... I think you should have restrained yourself from yelling \"die\" at the end of \"rock, paper, scissors.\"”"
+msgstr "“Ama... “taş, kağıt, makas”ın sonunda “geber” diye bağırmaktan kendini alıkoymalıydın bence.”"
+
+#. ses: MAPEC10_SHI_048bd  (Shirou)
+#: 裏マップ-10.ks:2838
+msgctxt "page384.0"
+msgid "“Fu,[waitvoice time=200][wait canskip=0 time=400] fufu[waitvoice time=1200][wait canskip=0 time=400]... More importantly,[waitvoice time=2100][wait canskip=0 time=400] rock-paper-scissors isn't that kind of game,[waitvoice time=4800][wait canskip=0 time=400] you know[waitvoice time=5800][wait canskip=0 time=400] (faints)”"
+msgstr "“Fu,[waitvoice time=200][wait canskip=0 time=400] fufu[waitvoice time=1200][wait canskip=0 time=400]... Daha önemlisi,[waitvoice time=2100][wait canskip=0 time=400] taş-kağıt-makas öyle bir oyun değil,[waitvoice time=4800][wait canskip=0 time=400] biliyor musun[waitvoice time=5800][wait canskip=0 time=400] (bayılır)”"
+
+#. ses: MAPEC10_RIN_048be  (Rin)
+#: 裏マップ-10.ks:2851
+msgctxt "page385.0"
+msgid "“Sorry for the wait!"
+msgstr "“Beklettiğim için kusura bakmayın!"
+
+#: 裏マップ-10.ks:2854
+msgctxt "page385.1"
+msgid "Um, huh? Emiya-kun, you're not sulking or something are you?”"
+msgstr "Şey, ha? Emiya-kun, surat asmıyorsun ya da öyle bir şey yapmıyorsun, değil mi?”"
+
+#. ses: MAPEC10_SHI_048bf  (Shirou)
+#: 裏マップ-10.ks:2858
+msgctxt "page386.0"
+msgid "“...I was sulking earlier."
+msgstr "“...Demin asıyordum."
+
+#: 裏マップ-10.ks:2859
+msgctxt "page386.1"
+msgid "I've pulled myself together now, I'm fine. Don't worry about me so much, just hurry up and get this over with.”"
+msgstr "Kendimi toparladım, iyiyim. Beni bu kadar dert etmeyin, şu işi bir an önce bitirin.”"
+
+#. ses: MAPEC10_RIN_048c0  (Rin)
+#: 裏マップ-10.ks:2865
+msgctxt "page387.0"
+msgid "“Yeah, I'll respond to her request.”"
+msgstr "“Evet, onun ricasına karşılık vereceğim.”"
+
+#. ses: MAPEC10_RIN_048c1  (Rin)
+#: 裏マップ-10.ks:2871
+msgctxt "page388.0"
+msgid "“Well then, Bazett."
+msgstr "“Peki o halde, Bazett."
+
+#: 裏マップ-10.ks:2872
+msgctxt "page388.1"
+msgid "We've come to a conclusion, we agree with your proposed stay here. It's the right thing to do.”"
+msgstr "Bir sonuca vardık, burada kalma teklifini kabul ediyoruz. Doğrusu bu.”"
+
+#. ses: MAPEC10_SHI_048c2  (Shirou)
+#: 裏マップ-10.ks:2879
+msgctxt "page389.0"
+msgid "“Geeeh...!"
+msgstr "“Geeeh...!"
+
+#: 裏マップ-10.ks:2880
+msgctxt "page389.1"
+msgid "W-W-W-What the hell, what kind of strategy meeting was thaaat!?”"
+msgstr "N-N-N-N-Neydi o, o nasıl bir strateji toplantısıydııı!?”"
+
+#: 裏マップ-10.ks:2884
+msgctxt "page390.0"
+msgid "She's gone from calling her \"Bazett-san\" to just \"Bazett\", too. When Tohsaka doesn't add the honorific to the end of someone's name, it means she's decided to fight them head on."
+msgstr "“Bazett-san” demeyi de bırakıp düz “Bazett”e geçmiş. Tohsaka birinin adının sonundaki saygı ekini atıyorsa, onunla kafa kafaya dövüşmeye karar verdi demektir."
+
+#. ses: MAPEC10_SHI_048c3  (Shirou)
+#: 裏マップ-10.ks:2888
+msgctxt "page391.0"
+msgid "“Stop right there. That person is seriously a human weapon.”"
+msgstr "“Orada dur. O insan düpedüz bir insan silahı.”"
+
+#. ses: MAPEC10_RIN_048c4  (Rin)
+#: 裏マップ-10.ks:2894
+msgctxt "page392.0"
+msgid "“It'll be fine, hear me out to the end.”"
+msgstr "“Bir şey olmaz, sonuna kadar dinle.”"
+
+#. ses: MAPEC10_RIN_048c5  (Rin)
+#: 裏マップ-10.ks:2900
+msgctxt "page393.0"
+msgid "“Bazett."
+msgstr "“Bazett."
+
+#: 裏マップ-10.ks:2901
+msgctxt "page393.1"
+msgid "You're a foreigner with no friends to rely on and on top of that, the visa and identification nonsense would make getting a residence impossible.”"
+msgstr "Yabancısın, güvenebileceğin bir arkadaşın yok, üstelik vize, kimlik gibi saçmalıklar yüzünden bir ev tutman imkansız.”"
+
+#. ses: MAPEC10_BAZ_048c6  (Bazett)
+#: 裏マップ-10.ks:2907
+msgctxt "page394.0"
+msgid "“That's correct. Now that I don't have any backing from the Association, I can't even check into a hotel.”"
+msgstr "“Doğru. Artık arkamda Birlik desteği olmadığından bir otele bile giriş yapamıyorum.”"
+
+#. ses: MAPEC10_RIN_048c7  (Rin)
+#: 裏マップ-10.ks:2913
+msgctxt "page395.0"
+msgid "“For that reason..."
+msgstr "“O yüzden..."
+
+#: 裏マップ-10.ks:2914
+msgctxt "page395.1"
+msgid "As an exception, I will permit your stay at the Emiya residence for a single week. Afterward you are on your own, how does that sound?”"
+msgstr "Bir istisna yapıp Emiya evinde bir hafta kalmana izin vereceğim. Sonrası sana kalmış, nasıl?”"
+
+#. ses: MAPEC10_BAZ_048c8  (Bazett)
+#: 裏マップ-10.ks:2920
+msgctxt "page396.0"
+msgid "“[line len=3]In other words, I am to find my own residence in one week, is that right?”"
+msgstr "“[line len=3]Yani bir hafta içinde kendime ev bulacağım, öyle mi?”"
+
+#. ses: MAPEC10_RIN_048c9  (Rin)
+#: 裏マップ-10.ks:2926
+msgctxt "page397.0"
+msgid "“Right. Although you wouldn't get into a normal property if they do a background check, there are ways around that with properties that have shady histories.”"
+msgstr "“Aynen. Geçmiş araştırması yaparlarsa normal bir mülke giremezsin ama şaibeli geçmişi olan evlerde bunun yolları var.”"
+
+#. ses: MAPEC10_RIN_048ca  (Rin)
+#: 裏マップ-10.ks:2932
+msgctxt "page398.0"
+msgid "“For the time being, how about the Western-style house in the forest nearby? The owner won't come by so long as a natural disaster doesn't occur. It's even clean and in good condition. Though, you'd be there without permission.”"
+msgstr "“Şimdilik yakındaki ormandaki Batı tarzı eve ne dersin? Sahibi bir doğal afet olmadıkça uğramaz. Üstelik temiz ve bakımlı. Gerçi izinsiz kalmış olursun.”"
+
+#. ses: MAPEC10_BAZ_048cb  (Bazett)
+#: 裏マップ-10.ks:2938
+msgctxt "page399.0"
+msgid "“...Let's see."
+msgstr "“...Bakalım."
+
+#: 裏マップ-10.ks:2939
+msgctxt "page399.1"
+msgid "That would be a good compromise. I would certainly like to have my own place if possible.”"
+msgstr "Bu iyi bir orta yol. Mümkünse kendime ait bir yerim olmasını kesinlikle isterim.”"
+
+#. ses: MAPEC10_SAK_048cc  (Sakura)
+#: 裏マップ-10.ks:2954
+msgctxt "page400.0"
+msgid "“Hooray, then it's decided!”"
+msgstr "“Yaşasın, o zaman karar verildi!”"
+
+#: 裏マップ-10.ks:2962
+msgctxt "page401.0"
+msgid "\"Yaay!\" Sakura rejoices.[fadein time=400 storage=white textoff=0][clfg][fg index=3000 pos=c storage=凛私服04c(近)][dash storage=i衛宮邸居間(fd) textoff=0 page=back mx=-247 opacity=255 layer=all irot=-0.0 cx=630 imag=1.4 time=3000 cy=230 mag=1.4 my=0 rot=-0.0 accel=0][transex textoff=0 time=300] \"Hmhm\" Tohsaka is nodding happily."
+msgstr "Sakura “Yaşasın!” diye seviniyor.[fadein time=400 storage=white textoff=0][clfg][fg index=3000 pos=c storage=凛私服04c(近)][dash storage=i衛宮邸居間(fd) textoff=0 page=back mx=-247 opacity=255 layer=all irot=-0.0 cx=630 imag=1.4 time=3000 cy=230 mag=1.4 my=0 rot=-0.0 accel=0][transex textoff=0 time=300] Tohsaka “Hıh hıh” diye memnuniyetle başını sallıyor."
+
+#: 裏マップ-10.ks:2963
+msgctxt "page401.1"
+msgid "Saber had been readied to react instantly for battle if Bazett objected."
+msgstr "Bazett itiraz ederse Saber anında dövüşe geçmeye hazır bekliyordu."
+
+#: 裏マップ-10.ks:2971
+msgctxt "page402.0"
+msgid "And I, the landlord, am completely out of the loop."
+msgstr "Ve ev sahibi olan benim hiçbir şeyden haberim yok."
+
+#. ses: MAPEC10_BAZ_048cd  (Bazett)
+#: 裏マップ-10.ks:2982
+msgctxt "page403.0"
+msgid "“Well then, thank you for looking after me this next week."
+msgstr "“O halde bu hafta boyunca bana göz kulak olacağınız için teşekkür ederim."
+
+#: 裏マップ-10.ks:2985
+msgctxt "page403.1"
+msgid "I will not ask for luxury, but at the very least, I would like my room to be suite class.”"
+msgstr "Lüks istemeyeceğim ama en azından odamın süit sınıfı olmasını rica ederim.”"
+
+#. ses: MAPEC10_RIN_048ce  (Rin)
+#: 裏マップ-10.ks:2992
+msgctxt "page404.0"
+msgid "“Ahaha, listen to that, Emiya-kun."
+msgstr "“Ahaha, duyuyor musun, Emiya-kun."
+
+#: 裏マップ-10.ks:2996
+msgctxt "page404.1"
+msgid "Ummm, if there's a suite here, I guess it'd be the storehouse?”"
+msgstr "Şeyy, bu evde süit varsa, depo oluyor herhalde?”"
+
+#: 裏マップ-10.ks:3007
+msgctxt "page405.0"
+msgid "A noisy, peaceful atmosphere."
+msgstr "Gürültülü, huzurlu bir hava."
+
+#: 裏マップ-10.ks:3008
+msgctxt "page405.1"
+msgid "The conflict of Tohsaka vs. Bazett is simmering beneath the surface."
+msgstr "Tohsaka'yla Bazett arasındaki çekişme için için kaynıyor."
+
+#: 裏マップ-10.ks:3009
+msgctxt "page405.2"
+msgid "...It's alright, it's only one week."
+msgstr "...Sorun yok, alt tarafı bir hafta."
+
+#: 裏マップ-10.ks:3013
+msgctxt "page406.0"
+msgid "There is one more thing to worry about now, but if it's just Bazett, I should be able to pull through."
+msgstr "Artık dert edilecek bir şey daha var ama sadece Bazett'se bir şekilde atlatırım."
+
+#. ses: MAPEC10_KAR_048cf  (Caren)
+#: 裏マップ-10.ks:3022
+msgctxt "page407.0"
+msgid "“That's good. With this, one matter is settled.”"
+msgstr "“Çok iyi. Böylece bir mesele halloldu.”"
+
+#: 裏マップ-10.ks:3027
+msgctxt "page408.0"
+msgid "Caren breathes a sigh of relief."
+msgstr "Caren rahat bir nefes alıyor."
+
+#: 裏マップ-10.ks:3028
+msgctxt "page408.1"
+msgid "Even though they are on bad terms, looks like she is glad that Bazett has found a place to stay."
+msgstr "Araları kötü olsa da Bazett'in kalacak bir yer bulmasına sevinmiş görünüyor."
+
+#. ses: MAPEC10_SHI_048d0  (Shirou)
+#: 裏マップ-10.ks:3032
+msgctxt "page409.0"
+msgid "“I was worried what would happen for a bit, but I'm glad it worked out somehow."
+msgstr "“Bir ara ne olacak diye endişelendim ama bir şekilde hallolmasına sevindim."
+
+#: 裏マップ-10.ks:3033
+msgctxt "page409.1"
+msgid "Oh. That reminds me, what did you want a consultation for?”"
+msgstr "Ha. Aklıma geldi, sen ne için akıl danışmak istiyordun?”"
+
+#. ses: MAPEC10_KAR_048d1  (Caren)
+#: 裏マップ-10.ks:3039
+msgctxt "page410.0"
+msgid "“Oh my. You remembered about that?”"
+msgstr "“Aman. Onu hatırlıyor muydun?”"
+
+#. ses: MAPEC10_SHI_048d2  (Shirou)
+#: 裏マップ-10.ks:3043
+msgctxt "page411.0"
+msgid "“I promised I would listen after I finished talking with Bazett."
+msgstr "“Bazett'le konuşmam bitince dinleyeceğime söz vermiştim."
+
+#: 裏マップ-10.ks:3044
+msgctxt "page411.1"
+msgid "So, what did you want to talk about?”"
+msgstr "Ee, ne konuşmak istiyordun?”"
+
+#: 裏マップ-10.ks:3055
+msgctxt "page412.0"
+msgid "[line len=3]At that moment."
+msgstr "[line len=3]İşte o an."
+
+#: 裏マップ-10.ks:3057
+msgctxt "page412.1"
+msgid "For only an instant, I caught a glimpse of a true demon's smile."
+msgstr "Bir anlığına gerçek bir iblisin gülümsemesini yakaladım."
+
+#: 裏マップ-10.ks:3062
+msgctxt "page413.0"
+msgid "Then, this demon, with timing that couldn't be any more perfect,"
+msgstr "Ardından bu iblis, bundan daha kusursuz olamayacak bir zamanlamayla,"
+
+#. ses: MAPEC10_KAR_048d3  (Caren)
+#: 裏マップ-10.ks:3068
+msgctxt "page414.0"
+msgid "“Yes. Actually, it is time for the church to be renovated."
+msgstr "“Evet. Aslında kilisenin yenilenme vakti geldi."
+
+#: 裏マップ-10.ks:3069
+msgctxt "page414.1"
+msgid "Therefore, about my place of residence until renovations are complete[line len=3]”"
+msgstr "Dolayısıyla yenileme bitene kadar kalacağım yer konusunda[line len=3]”"
+

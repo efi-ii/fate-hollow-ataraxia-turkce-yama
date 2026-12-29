@@ -1,0 +1,62 @@
+# Fate/hollow ataraxia - 合宿編-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 合宿編-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 合宿編-11.ks:5
+msgctxt "page0.0"
+msgid "[line len=3]Never mind."
+msgstr "[line len=3]Boş ver."
+
+#: 合宿編-11.ks:6
+msgctxt "page0.1"
+msgid "It's probably a monk or somebody from the temple."
+msgstr "Muhtemelen tapınaktan bir keşiş ya da başka biridir."
+
+#: 合宿編-11.ks:7
+msgctxt "page0.2"
+msgid "We aren't the only ones here at the Ryuudou Temple."
+msgstr "Ryuudou Tapınağı'ndaki tek kişiler biz değiliz."
+
+#: 合宿編-11.ks:8
+msgctxt "page0.3"
+msgid "Moreover, I really shouldn't be worried by random people around the temple."
+msgstr "Hem tapınağın etrafındaki rastgele insanları dert etmemem gerekir zaten."
+
+#: 合宿編-11.ks:10
+msgctxt "page0.4"
+msgid "If I did, it would mean the end of the training camp we're all enjoying so much, wouldn't it?"
+msgstr "Dert edersem hepimizin bu kadar keyif aldığı antrenman kampının sonu olur, değil mi?"
+
+#. ses: CAMPH11_SHI_00743  (Shirou)
+#: 合宿編-11.ks:14
+msgctxt "page1.0"
+msgid "“...That's right. But more importantly, the bathroom.”"
+msgstr "“...Doğru. Ama daha önemlisi, tuvalet.”"
+
+#: 合宿編-11.ks:17
+msgctxt "page1.1"
+msgid "I increase my pace and jog down the hallway."
+msgstr "Adımlarımı hızlandırıp koridorda koşuyorum."
+
+#: 合宿編-11.ks:19
+msgctxt "page1.2"
+msgid "We've just started telling ghost stories."
+msgstr "Hayalet hikayelerine daha yeni başladık."
+
+#: 合宿編-11.ks:20
+msgctxt "page1.3"
+msgid "A long story is about to begin."
+msgstr "Uzun bir hikaye başlamak üzere."
+
+#: 合宿編-11.ks:22
+msgctxt "page1.4"
+msgid "Therefore, right now,[wait canskip=0 time=400] without worrying about anything,[wait canskip=0 time=400] let's continue immersing ourselves in this long night[line len=3]"
+msgstr "O yüzden şimdi,[wait canskip=0 time=400] hiçbir şeyi dert etmeden,[wait canskip=0 time=400] bu uzun gecenin içine dalmaya devam edelim[line len=3]"
+

@@ -1,0 +1,287 @@
+# Fate/hollow ataraxia - 街編・1日目-23.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・1日目-23.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・1日目-23.ks:8
+msgctxt "page0.0"
+msgid "I head towards the residential area with neat rows of Western-style buildings."
+msgstr "Batı tarzı binaların düzgün sıralar halinde dizildiği yerleşim bölgesine doğru gidiyorum."
+
+#: 街編・1日目-23.ks:9
+msgctxt "page0.1"
+msgid "Going uphill, I make a detour around Tohsaka's familiar house into the woods."
+msgstr "Yokuş yukarı çıkarken Tohsaka'nın tanıdık evinin etrafından dolanıp ormana sapıyorum."
+
+#: 街編・1日目-23.ks:10
+msgctxt "page0.2"
+msgid "The glaring sunlight blinds me."
+msgstr "Göz alıcı güneş ışığı beni kör ediyor."
+
+#: 街編・1日目-23.ks:11
+msgctxt "page0.3"
+msgid "I find the house I was looking for much sooner than I expected."
+msgstr "Aradığım evi beklediğimden çok daha çabuk buluyorum."
+
+#. ses: CTY0123_SHI_0259b  (Shirou)
+#: 街編・1日目-23.ks:18
+msgctxt "page1.0"
+msgid "So this is the other of the \"Twin Houses\"."
+msgstr "Demek “İkiz Konak”ın öbürü bu."
+
+#: 街編・1日目-23.ks:19
+msgctxt "page1.1"
+msgid "The two Western-style buildings look too much alike."
+msgstr "İki batı tarzı bina birbirine fazlasıyla benziyor."
+
+#: 街編・1日目-23.ks:20
+msgctxt "page1.2"
+msgid "It makes me feel like I've suddenly teleported to Shinto with a single step even though having just been in Miyama."
+msgstr "Daha az önce Miyama'dayken sanki tek adımda birden Shinto'ya ışınlanmışım gibi hissettiriyor."
+
+#: 街編・1日目-23.ks:21
+msgctxt "page1.3"
+msgid "But if you look carefully, you'll notice that it's different from the one in Shinto."
+msgstr "Ama dikkatle bakınca Shinto'dakinden farklı olduğunu fark ediyorsun."
+
+#: 街編・1日目-23.ks:22
+msgctxt "page1.4"
+msgid "...The image of this place at night, one that I have no memory of ever seeing."
+msgstr "...Buranın gece hali, hiç görmüş olduğumu hatırlamadığım bir görüntü."
+
+#: 街編・1日目-23.ks:23
+msgctxt "page1.5"
+msgid "This is unmistakably the place where the lady magus and her Servant were hiding out."
+msgstr "Burası, o kadın büyücü ile Hizmetkarının saklandığı yerin ta kendisi, şüphe yok."
+
+#. ses: CTY0123_SHI_0259c  (Shirou)
+#: 街編・1日目-23.ks:39
+msgctxt "page2.0"
+msgid "“...It's empty... [waitvoice time=1600]I think.”"
+msgstr "“...Boş... [waitvoice time=1600]galiba.”"
+
+#: 街編・1日目-23.ks:40
+msgctxt "page2.1"
+msgid "Was I too late?"
+msgstr "Geç mi kaldım?"
+
+#: 街編・1日目-23.ks:41
+msgctxt "page2.2"
+msgid "The second floor is too quiet."
+msgstr "İkinci kat fazla sessiz."
+
+#: 街編・1日目-23.ks:42
+msgctxt "page2.3"
+msgid "If I had arrived at this mansion a little earlier, that magus might have been sleeping on that sofa right about now."
+msgstr "Bu konağa biraz daha erken gelseydim, o büyücü şu sıralar şu kanepede uyuyor olabilirdi."
+
+#. ses: CTY0123_SHI_0259d  (Shirou)
+#: 街編・1日目-23.ks:46
+msgctxt "page3.0"
+msgid "“No, that's not right. There's no sign that anyone has used this room.”"
+msgstr "“Hayır, öyle değil. Bu odayı kimsenin kullandığına dair hiçbir iz yok.”"
+
+#: 街編・1日目-23.ks:47
+msgctxt "page3.1"
+msgid "I search around the room."
+msgstr "Odanın etrafını arıyorum."
+
+#: 街編・1日目-23.ks:48
+msgctxt "page3.2"
+msgid "I spot three differences from the mansion in Shinto."
+msgstr "Shinto'daki konakla arasında üç fark gözüme çarpıyor."
+
+#: 街編・1日目-23.ks:51
+msgctxt "page4.0"
+msgid "There is a bloodstain that was splattered on the floor half a year ago,"
+msgstr "Yarım yıl önce yere sıçramış bir kan lekesi var,"
+
+#: 街編・1日目-23.ks:52
+msgctxt "page4.1"
+msgid "an accessory lying near the bloodstain,"
+msgstr "kan lekesinin yakınında duran bir aksesuar,"
+
+#: 街編・1日目-23.ks:53
+msgctxt "page4.2"
+msgid "and a 16-puzzle has been left on the table."
+msgstr "ve masanın üstünde bırakılmış 16'lık bir kaydırmalı bulmaca."
+
+#. ses: CTY0123_SHI_0259e  (Shirou)
+#: 街編・1日目-23.ks:58
+msgctxt "page5.0"
+msgid "The magus named Bazett isn't here, but there are definitely bloodstains."
+msgstr "Bazett adındaki büyücü burada yok ama kan lekeleri kesinlikle var."
+
+#: 街編・1日目-23.ks:59
+msgctxt "page5.1"
+msgid "There are two possibilities that I can think of."
+msgstr "Aklıma iki ihtimal geliyor."
+
+#: 街編・1日目-23.ks:60
+msgctxt "page5.2"
+msgid "Either that magus is a ghost that doesn't know she's already dead[line len=3]"
+msgstr "Ya o büyücü öldüğünün farkında olmayan bir hayalet[line len=3]"
+
+#. ses: CTY0123_SHI_0259f  (Shirou)
+#: 街編・1日目-23.ks:64
+msgctxt "page6.0"
+msgid "“Or this isn't her real stronghold.”"
+msgstr "“Ya da burası onun asıl karargahı değil.”"
+
+#: 街編・1日目-23.ks:66
+msgctxt "page6.1"
+msgid "The real coffin must be someplace else."
+msgstr "Asıl tabut başka bir yerde olmalı."
+
+#: 街編・1日目-23.ks:67
+msgctxt "page6.2"
+msgid "This is just the place where she comes falling down in the very beginning."
+msgstr "Burası sadece en başta düşüp geldiği yer."
+
+#: 街編・1日目-23.ks:78
+msgctxt "page7.0"
+msgid "Someone's wish."
+msgstr "Birinin dileği."
+
+#: 街編・1日目-23.ks:79
+msgctxt "page7.1"
+msgid "A method to reproduce the Holy Grail War."
+msgstr "Kutsal Kase Savaşı'nı yeniden üretmenin bir yolu."
+
+#: 街編・1日目-23.ks:80
+msgctxt "page7.2"
+msgid "It's not enough to only gather the components."
+msgstr "Sadece bileşenleri bir araya getirmek yetmez."
+
+#: 街編・1日目-23.ks:81
+msgctxt "page7.3"
+msgid "Just gathering the parts won't make the world move."
+msgstr "Sırf parçaları toplamakla dünya dönmeye başlamaz."
+
+#: 街編・1日目-23.ks:82
+msgctxt "page7.4"
+msgid "If normal days were all they wanted, a stagnant world would have been good enough."
+msgstr "İstedikleri tek şey sıradan günler olsaydı, durağan bir dünya yeterdi."
+
+#: 街編・1日目-23.ks:83
+msgctxt "page7.5"
+msgid "But if they wanted to reproduce the war, the one at the center of it all would have to keep moving, or the conflict would not reappear."
+msgstr "Ama savaşı yeniden üretmek istiyorlarsa, her şeyin merkezindeki kişinin hareket etmeye devam etmesi gerekir, yoksa çatışma yeniden ortaya çıkmaz."
+
+#: 街編・1日目-23.ks:92
+msgctxt "page8.0"
+msgid "[font color=0x999999]　　[line len=3]You must discover the meaning of your existence.[rf]"
+msgstr "[font color=0x999999]　　[line len=3]Varoluşunun anlamını keşfetmelisin.[rf]"
+
+#: 街編・1日目-23.ks:96
+msgctxt "page9.0"
+msgid "For that purpose[line len=3]the one granting the wish disguised himself as someone who can keep the world turning."
+msgstr "Bu amaçla[line len=3]dileği gerçekleştiren, dünyayı döndürmeyi sürdürebilecek biri kılığına girdi."
+
+#: 街編・1日目-23.ks:97
+msgctxt "page9.1"
+msgid "Or maybe he just borrowed this person's point of view."
+msgstr "Ya da belki sadece o kişinin bakış açısını ödünç aldı."
+
+#: 街編・1日目-23.ks:98
+msgctxt "page9.2"
+msgid "If he keeps the normal days moving, the fake Holy Grail War will keep moving as well."
+msgstr "O sıradan günleri yürütmeyi sürdürdükçe sahte Kutsal Kase Savaşı da yürümeye devam edecek."
+
+#: 街編・1日目-23.ks:99
+msgctxt "page9.3"
+msgid "Though the day and night don't line up, they are definitely linked by that momentum alone."
+msgstr "Gündüz ile gece birbirine oturmasa da, yalnızca bu ivme sayesinde kesinlikle birbirine bağlılar."
+
+#: 街編・1日目-23.ks:102
+msgctxt "page10.0"
+msgid "And it's because these four days still exist that Bazett Fraga McRemitz is able to continue her war."
+msgstr "Ve bu dört gün hala var olduğu için Bazett Fraga McRemitz savaşını sürdürebiliyor."
+
+#: 街編・1日目-23.ks:103
+msgctxt "page10.1"
+msgid "Or, conversely, as long as the nighttime war keeps repeating, the observation of these four days can perpetuate as well."
+msgstr "Ya da tersine, gece savaşı tekrarlanmaya devam ettiği sürece bu dört günün gözlenmesi de sürüp gidebiliyor."
+
+#: 街編・1日目-23.ks:112
+msgctxt "page11.0"
+msgid "[font color=0x999999]　　　　[line len=3]No, what's fake is only one person.[rf]"
+msgstr "[font color=0x999999]　　　　[line len=3]Hayır, sahte olan yalnızca tek bir kişi.[rf]"
+
+#: 街編・1日目-23.ks:118
+msgctxt "page12.0"
+msgid "Though, he did make one mistake."
+msgstr "Yine de bir hata yaptı."
+
+#: 街編・1日目-23.ks:119
+msgctxt "page12.1"
+msgid "It was a routine that consisted only of keeping the days turning."
+msgstr "Bu, sadece günleri döndürmeyi sürdürmekten ibaret bir rutindi."
+
+#: 街編・1日目-23.ks:120
+msgctxt "page12.2"
+msgid "A simple task of spending the same old worn four days, without the need to cause any changes whatsoever."
+msgstr "Hiçbir değişikliğe yol açmaya gerek kalmadan, aynı eski yıpranmış dört günü geçirmekten ibaret basit bir iş."
+
+#: 街編・1日目-23.ks:123
+msgctxt "page13.0"
+msgid "On some impulse, he wound up finding it enjoyable. He intervened on purpose."
+msgstr "Bir dürtüyle bunu eğlenceli bulmaya başladı. Kasten müdahale etti."
+
+#: 街編・1日目-23.ks:126
+msgctxt "page13.1"
+msgid "As long as it remains incomplete and full of holes, it will never be destroyed."
+msgstr "Eksik ve delik deşik kaldığı sürece asla yok edilmeyecek."
+
+#: 街編・1日目-23.ks:127
+msgctxt "page13.2"
+msgid "But because he wants to see new boring, ordinary days, he's filling those holes of his own volition."
+msgstr "Ama yeni, sıkıcı, sıradan günler görmek istediği için o delikleri kendi isteğiyle dolduruyor."
+
+#. ses: CTY0123_SHI_025a0  (Shirou)
+#: 街編・1日目-23.ks:161
+msgctxt "page14.0"
+msgid "“Well, whatever. Now that I've confirmed who was the Master here, all that's left is to set up the counterattack.”"
+msgstr "“Neyse, her neyse. Buradaki Efendinin kim olduğunu teyit ettiğime göre, geriye karşı saldırıyı kurmak kalıyor.”"
+
+#: 街編・1日目-23.ks:163
+msgctxt "page14.1"
+msgid "Fortunately, there's already a Servant much more knowledgeable about this magus than someone like myself."
+msgstr "Neyse ki bu büyücü hakkında benim gibi birinden çok daha bilgili bir Hizmetkar zaten var."
+
+#: 街編・1日目-23.ks:164
+msgctxt "page14.2"
+msgid "Shattering the God of War's blade is job for the Hound's spear."
+msgstr "Savaş Tanrısı'nın kılıcını parçalamak Tazı'nın mızrağının işi."
+
+#: 街編・1日目-23.ks:170
+msgctxt "page15.0"
+msgid "I'll leave the house for now."
+msgstr "Şimdilik evden ayrılacağım."
+
+#: 街編・1日目-23.ks:171
+msgctxt "page15.1"
+msgid "My spoils for conquering this little hideout will be the accessory that fell on the floor."
+msgstr "Bu küçük sığınağı fethetmemin ganimeti, yere düşmüş aksesuar olacak."
+
+#: 街編・1日目-23.ks:176
+msgctxt "page15.2"
+msgid "As I turn to leave, my eyes stop on the table once again."
+msgstr "Gitmek için arkamı dönerken gözlerim bir kez daha masaya takılıyor."
+
+#: 街編・1日目-23.ks:183
+msgctxt "page16.0"
+msgid "I see a mixed-up, neglected picture."
+msgstr "Karmakarışık, ihmal edilmiş bir resim görüyorum."
+
+#: 街編・1日目-23.ks:184
+msgctxt "page16.1"
+msgid "With just a little more, the puzzle that was never meant to be finished is about to be complete."
+msgstr "Hiç bitirilmesi düşünülmemiş bulmaca, az bir şey daha kalsa tamamlanmak üzere."
+

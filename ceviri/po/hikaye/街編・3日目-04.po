@@ -1,0 +1,332 @@
+# Fate/hollow ataraxia - 街編・3日目-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・3日目-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・3日目-04.ks:5
+msgctxt "page0.0"
+msgid "I left the lunch arrangements to Sakura and went shopping."
+msgstr "Öğle yemeği işini Sakura'ya bırakıp alışverişe çıktım."
+
+#: 街編・3日目-04.ks:6
+msgctxt "page0.1"
+msgid "Now then, what shall we do for dinner tonight? It's already fall, and it would be real nice to have the taste of the season."
+msgstr "Peki, bu akşam yemekte ne yapsak? Artık sonbahar geldi, mevsimin tadını almak pek güzel olurdu."
+
+#. ses: CTY0304_SHI_02b05  (Shirou)
+#: 街編・3日目-04.ks:8
+msgctxt "page0.2"
+msgid "“Yeah, like chestnut rice or something.”"
+msgstr "“Evet, kestaneli pilav gibi bir şey.”"
+
+#: 街編・3日目-04.ks:13
+msgctxt "page1.0"
+msgid "Walking around like that, I come upon Caster."
+msgstr "Böyle dolaşırken Caster'a rastlıyorum."
+
+#: 街編・3日目-04.ks:14
+msgctxt "page1.1"
+msgid "Probably buying groceries, same as me."
+msgstr "Herhalde o da benim gibi mutfak alışverişinde."
+
+#: 街編・3日目-04.ks:15
+msgctxt "page1.2"
+msgid "She's holding a tote bag and looking at a store front. No need to call out to her, I guess."
+msgstr "Elinde bez çantayla bir dükkanın vitrinine bakıyor. Seslenmeme gerek yok sanırım."
+
+#: 街編・3日目-04.ks:16
+msgctxt "page1.3"
+msgid "I'll just quickly finish my own shopping[line len=3]"
+msgstr "Ben de kendi alışverişimi çabucak bitireyim[line len=3]"
+
+#: 街編・3日目-04.ks:23
+msgctxt "page2.0"
+msgid "All done. Mackerel pike was on sale, so that's what today's main dish is going to be."
+msgstr "Bitti. Sonbahar turnası indirimdeydi, o yüzden bugünün ana yemeği o olacak."
+
+#: 街編・3日目-04.ks:24
+msgctxt "page2.1"
+msgid "The mushrooms were looking good too, so that will go with the rice."
+msgstr "Mantarlar da iyi görünüyordu, onlar da pilava girecek."
+
+#: 街編・3日目-04.ks:29
+msgctxt "page3.0"
+msgid "Thinking how to put those together, I notice Caster again."
+msgstr "Bunları nasıl birleştireceğimi düşünürken Caster'ı yine fark ediyorum."
+
+#: 街編・3日目-04.ks:30
+msgctxt "page3.1"
+msgid "Since we seem to have arrived at the same time, she must have already bought stuff and is about to go back[line len=3][l]but it doesn't look like it."
+msgstr "Aşağı yukarı aynı anda geldiğimize göre o da bir şeyler almış ve dönmek üzeredir[line len=3][l]ama pek öyle görünmüyor."
+
+#: 街編・3日目-04.ks:31
+msgctxt "page3.2"
+msgid "There isn't a lot of stuff in her bag, and she's still looking at store fronts."
+msgstr "Çantasında fazla bir şey yok ve hala vitrinlere bakıyor."
+
+#. ses: CTY0304_SHI_02b06  (Shirou)
+#: 街編・3日目-04.ks:38
+msgctxt "page4.0"
+msgid "Now that I've realized it, I can't just pass by."
+msgstr "Bunu fark ettikten sonra öylece geçip gidemem."
+
+#: 街編・3日目-04.ks:39
+msgctxt "page4.1"
+msgid "I go greet her, as a fellow housewife."
+msgstr "Ev hanımlığındaki meslektaşı olarak yanına gidip selam veriyorum."
+
+#. ses: CTY0304_SHI_02b07  (Shirou)
+#: 街編・3日目-04.ks:43
+msgctxt "page5.0"
+msgid "“Hey, Caster. What are you up to?”"
+msgstr "“Hey Caster. Ne yapıyorsun?”"
+
+#. ses: CTY0304_CAS_02b08  (Caster)
+#: 街編・3日目-04.ks:46
+msgctxt "page5.1"
+msgid "“[line len=3]Oh my. The boy from Saber's place.”"
+msgstr "“[line len=3]Aman. Saber'ın oradaki çocuk.”"
+
+#: 街編・3日目-04.ks:49
+msgctxt "page5.2"
+msgid "She didn't notice me until I actually got a lot closer and called out to her."
+msgstr "Epey yaklaşıp seslenene kadar beni fark etmedi."
+
+#: 街編・3日目-04.ks:50
+msgctxt "page5.3"
+msgid "I guess she was lost in thought?"
+msgstr "Herhalde düşüncelere dalmıştı."
+
+#. ses: CTY0304_CAS_02b09  (Caster)
+#: 街編・3日目-04.ks:56
+msgctxt "page6.0"
+msgid "“What about you, boy? I wonder what are you doing here.”"
+msgstr "“Peki sen, çocuk? Senin burada ne işin var acaba?”"
+
+#. ses: CTY0304_SHI_02b0a  (Shirou)
+#: 街編・3日目-04.ks:58
+msgctxt "page6.1"
+msgid "“As you can see, I'm grocery shopping. You are too, right?”"
+msgstr "“Gördüğün gibi yiyecek alışverişi yapıyorum. Sen de öylesin, değil mi?”"
+
+#. ses: CTY0304_CAS_02b0b  (Caster)
+#: 街編・3日目-04.ks:61
+msgctxt "page6.2"
+msgid "“Yes[line len=3]”"
+msgstr "“Evet[line len=3]”"
+
+#: 街編・3日目-04.ks:62
+msgctxt "page6.3"
+msgid "With that, she looks at my shopping bags."
+msgstr "Bunu derken alışveriş torbalarıma bakıyor."
+
+#: 街編・3日目-04.ks:63
+msgctxt "page6.4"
+msgid "No wonder, some of the ingredients I just bought are still moving."
+msgstr "Haksız değil, az önce aldığım malzemelerin bir kısmı hala kıpırdıyor."
+
+#. ses: CTY0304_CAS_02b0c  (Caster)
+#: 街編・3日目-04.ks:69
+msgctxt "page7.0"
+msgid "“[line len=3]Could it be that you can actually cook?”"
+msgstr "“[line len=3]Yoksa sen gerçekten yemek yapabiliyor musun?”"
+
+#. ses: CTY0304_SHI_02b0d  (Shirou)
+#: 街編・3日目-04.ks:71
+msgctxt "page7.1"
+msgid "“I sure can. I'm pretty much in charge of all housework. Aren't you, Caster?”"
+msgstr "“Tabii ki yapabilirim. Evin bütün işi neredeyse benim üstümde. Sen öyle değil misin Caster?”"
+
+#. ses: CTY0304_CAS_02b0e  (Caster)
+#: 街編・3日目-04.ks:74
+msgctxt "page7.2"
+msgid "“Yes, well[line len=3]”"
+msgstr "“Evet, yani[line len=3]”"
+
+#: 街編・3日目-04.ks:75
+msgctxt "page7.3"
+msgid "That reply sounds a bit evasive."
+msgstr "Cevabı biraz kaçamak geldi."
+
+#. ses: CTY0304_SHI_02b0f  (Shirou)
+#: 街編・3日目-04.ks:79
+msgctxt "page8.0"
+msgid "“Anyway, it looked like you were wandering around. Are you looking for something?”"
+msgstr "“Neyse, dolaşıp duruyor gibiydin. Bir şey mi arıyorsun?”"
+
+#. ses: CTY0304_CAS_02b10  (Caster)
+#: 街編・3日目-04.ks:82
+msgctxt "page8.1"
+msgid "“[line len=3]I wonder if you haven't been watching me all this time, boy.”"
+msgstr "“[line len=3]Yoksa bunca zamandır beni mi gözetliyorsun, çocuk?”"
+
+#. ses: CTY0304_SHI_02b11  (Shirou)
+#: 街編・3日目-04.ks:84
+msgctxt "page8.2"
+msgid "“No way, I don't have that much spare time. I went shopping and you happened to be here, that's all.”"
+msgstr "“Yok artık, o kadar boş vaktim yok. Alışverişe çıktım, sen de tesadüfen buradaydın, o kadar.”"
+
+#. ses: CTY0304_CAS_02b12  (Caster)
+#: 街編・3日目-04.ks:89
+msgctxt "page9.0"
+msgid "“[line len=3]I see.”"
+msgstr "“[line len=3]Anlıyorum.”"
+
+#. ses: CTY0304_SHI_02b13  (Shirou)
+#: 街編・3日目-04.ks:91
+msgctxt "page9.1"
+msgid "“If you're looking for something, perhaps I could help? You're not familiar with the area yet, right?”"
+msgstr "“Bir şey arıyorsan belki yardım edebilirim? Henüz buraları pek bilmiyorsun, değil mi?”"
+
+#. ses: CTY0304_CAS_02b14  (Caster)
+#: 街編・3日目-04.ks:94
+msgctxt "page9.2"
+msgid "“Yes, that is so, but[line len=3]”"
+msgstr "“Evet, öyle ama[line len=3]”"
+
+#: 街編・3日目-04.ks:95
+msgctxt "page9.3"
+msgid "Her response is pretty vague."
+msgstr "Verdiği cevap epey belirsiz."
+
+#. ses: CTY0304_SHI_02b15  (Shirou)
+#: 街編・3日目-04.ks:99
+msgctxt "page10.0"
+msgid "“If I'm bothering you, I'll just go home.”"
+msgstr "“Rahatsız ediyorsam eve döneyim.”"
+
+#. ses: CTY0304_CAS_02b16  (Caster)
+#: 街編・3日目-04.ks:102
+msgctxt "page10.1"
+msgid "“...That's not it, boy."
+msgstr "“...Öyle değil, çocuk."
+
+#. ses: CTY0304_CAS_02b17  (Caster)
+#: 街編・3日目-04.ks:104
+msgctxt "page10.2"
+msgid "I simply don't know what to make in the first place.”"
+msgstr "Ben aslında ne pişireceğimi bilmiyorum.”"
+
+#. ses: CTY0304_SHI_02b18  (Shirou)
+#: 街編・3日目-04.ks:106
+msgctxt "page10.3"
+msgid "“Um, I'm not sure how to interpret that.”"
+msgstr "“Şey, bunu nasıl anlamam gerektiğini bilemedim.”"
+
+#: 街編・3日目-04.ks:107
+msgctxt "page10.4"
+msgid "She hangs her head a bit and lets out a sigh."
+msgstr "Başını biraz öne eğip iç çekiyor."
+
+#. ses: CTY0304_CAS_02b19  (Caster)
+#: 街編・3日目-04.ks:113
+msgctxt "page11.0"
+msgid "“What I'm trying to say is, I don't know what to do with the foodstuffs in this country.”"
+msgstr "“Demek istediğim şu: bu ülkedeki yiyeceklerle ne yapacağımı bilmiyorum.”"
+
+#. ses: CTY0304_SHI_02b1a  (Shirou)
+#: 街編・3日目-04.ks:115
+msgctxt "page11.1"
+msgid "“Ah, yeah.”"
+msgstr "“Ha, evet.”"
+
+#: 街編・3日目-04.ks:116
+msgctxt "page11.2"
+msgid "I see, so that's what it was. Come to think of it, Rider said something along the lines of not knowing what to buy and how, too."
+msgstr "Anladım, demek mesele buymuş. Düşününce, Rider da neyi nasıl alacağını bilmediği gibi bir şeyler söylemişti."
+
+#: 街編・3日目-04.ks:117
+msgctxt "page11.3"
+msgid "[line len=3]Well, no, the situation was a little different there."
+msgstr "[line len=3]Yok, aslında oradaki durum biraz farklıydı."
+
+#. ses: CTY0304_SHI_02b1b  (Shirou)
+#: 街編・3日目-04.ks:121
+msgctxt "page12.0"
+msgid "“So just tell me what you want to make, and I'll give you an idea of what to buy."
+msgstr "“O zaman ne yapmak istediğini söyle, ne alman gerektiğine dair bir fikir vereyim."
+
+#. ses: CTY0304_SHI_02b1c  (Shirou)
+#: 街編・3日目-04.ks:123
+msgctxt "page12.1"
+msgid "The kind of food that Kuzuki-sensei likes, for example[line len=3]”"
+msgstr "Mesela Kuzuki-sensei'nin sevdiği türden bir yemek[line len=3]”"
+
+#. ses: CTY0304_CAS_02b1d  (Caster)
+#: 街編・3日目-04.ks:128
+msgctxt "page12.2"
+msgid "“Souichirou-sama eats whatever I cook for him. I tried asking him, and he told me that anything I make is fine.”"
+msgstr "“Souichirou-sama ne pişirirsem yer. Sormayı denedim, ne yaparsam yapayım olur dedi.”"
+
+#: 街編・3日目-04.ks:129
+msgctxt "page12.3"
+msgid "She sounds awfully happy all of a sudden, like some sort of strange switch just flipped on inside her."
+msgstr "Birden sesi müthiş mutlu çıkmaya başlıyor, sanki içinde tuhaf bir düğmeye basılmış gibi."
+
+#. ses: CTY0304_SHI_02b1e  (Shirou)
+#: 街編・3日目-04.ks:133
+msgctxt "page13.0"
+msgid "“Okay. If your beloved one is all you want to talk about, I'll be going now.”"
+msgstr "“Tamam. Konuşmak istediğin tek şey sevdiceğinse ben gidiyorum.”"
+
+#. ses: CTY0304_CAS_02b1f  (Caster)
+#: 街編・3日目-04.ks:139
+msgctxt "page13.1"
+msgid "“Stop right there, boy! That's not what it is!”"
+msgstr "“Dur orada, çocuk! Mesele o değil!”"
+
+#: 街編・3日目-04.ks:141
+msgctxt "page13.2"
+msgid "Great."
+msgstr "Harika."
+
+#: 街編・3日目-04.ks:142
+msgctxt "page13.3"
+msgid "I'll die of embarrassment if we get mistaken for newlyweds in the middle of the shopping district."
+msgstr "Çarşının ortasında bizi yeni evli sanırlarsa utancımdan ölürüm."
+
+#. ses: CTY0304_SHI_02b20  (Shirou)
+#: 街編・3日目-04.ks:146
+msgctxt "page14.0"
+msgid "“Then how about you just make what you can, Caster?”"
+msgstr "“O zaman neden yapabildiğin bir şeyi yapmıyorsun Caster?”"
+
+#. ses: CTY0304_CAS_02b21  (Caster)
+#: 街編・3日目-04.ks:149
+msgctxt "page14.1"
+msgid "“But Souichirou-sama seems to like this country's cuisine[line len=3][waitvoice time=4610][wait canskip=0 time=400][chgfg time=300 storage=キャスター私服03a(中) textoff=0]And besides, it's a temple we live in.”"
+msgstr "“Ama Souichirou-sama bu ülkenin mutfağını seviyor gibi[line len=3][waitvoice time=4610][wait canskip=0 time=400][chgfg time=300 storage=キャスター私服03a(中) textoff=0]Hem sonuçta tapınakta yaşıyoruz.”"
+
+#: 街編・3日目-04.ks:150
+msgctxt "page14.2"
+msgid "...Are those really the words of the witch that entrenched herself in that temple to suck up energy from the population of an entire town?"
+msgstr "...Bütün bir şehrin halkından enerji emmek için o tapınağa kazık çakmış cadının sözleri bunlar mı gerçekten?"
+
+#. ses: CTY0304_SHI_02b22  (Shirou)
+#: 街編・3日目-04.ks:154
+msgctxt "page15.0"
+msgid "“Well, whatever... Just tell me what you're planning to make already.”"
+msgstr "“Her neyse... Ne yapmayı planladığını söyle artık.”"
+
+#. ses: CTY0304_CAS_02b23  (Caster)
+#: 街編・3日目-04.ks:157
+msgctxt "page15.1"
+msgid "“[line len=3]Let's see...”"
+msgstr "“[line len=3]Bakalım...”"
+
+#: 街編・3日目-04.ks:162
+msgctxt "page16.0"
+msgid "Caster is happily blabbering away about her Kuzuki-sensei. I can't bring myself to abandon her, and I eventually end up accompanying her for her whole shopping trip."
+msgstr "Caster mutlu mutlu Kuzuki-sensei'sini anlatıp duruyor. Onu yüzüstü bırakmaya gönlüm razı olmuyor ve sonunda bütün alışveriş boyunca ona eşlik ediyorum."
+
+#: 街編・3日目-04.ks:164
+msgctxt "page16.1"
+msgid "...But unbeknownst to me, this is just the beginning of a lot of trouble."
+msgstr "...Ama haberim yok ki bu, bir sürü derdin yalnızca başlangıcı."
+

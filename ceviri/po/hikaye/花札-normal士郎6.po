@@ -1,0 +1,209 @@
+# Fate/hollow ataraxia - 花札-normal士郎6.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal士郎6.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HSHI6_KOT_1098  (Kotomine)
+#: 花札-normal士郎6.ks:10
+msgctxt "page0.0"
+msgid "「I've been waiting, Emiya Shirou.」"
+msgstr "「Seni bekliyordum, Emiya Shirou.」"
+
+#. ses: HSHI6_SHI_1119  (Shirou)
+#: 花札-normal士郎6.ks:14
+msgctxt "page0.1"
+msgid "「Kotomine!? What are you doing here?」"
+msgstr "「Kotomine!? Burada ne işin var?」"
+
+#. ses: HSHI6_KOT_1099  (Kotomine)
+#: 花札-normal士郎6.ks:17
+msgctxt "page0.2"
+msgid "「I am but a man, just as you are. Is it not perfectly ordinary for me to go to a hot spring along with my Servants?」"
+msgstr "「Ben de tıpkı senin gibi sadece bir insanım. Hizmetkarlarımla birlikte bir kaplıcaya gitmem gayet olağan değil mi?」"
+
+#. ses: HSHI6_SHI_1120  (Shirou)
+#: 花札-normal士郎6.ks:20
+msgctxt "page0.3"
+msgid "「...No, it really isn't.」"
+msgstr "「...Hayır, hiç de değil.」"
+
+#. ses: HSHI6_SAV_1112  (Saber)
+#: 花札-normal士郎6.ks:23
+msgctxt "page0.4"
+msgid "「Shirou, there is no need to associate any further with the likes of him. Let us hurry.」"
+msgstr "「Shirou, böyle biriyle daha fazla muhatap olmaya gerek yok. Acele edelim.」"
+
+#. ses: HSHI6_KOT_1100  (Kotomine)
+#: 花札-normal士郎6.ks:26
+msgctxt "page0.5"
+msgid "「Weren't you listening? I've been waiting for you. I never said anything about letting you pass.」"
+msgstr "「Dinlemiyor muydun? Seni bekliyordum dedim. Geçmene izin vereceğime dair bir şey söylemedim.」"
+
+#. ses: HSHI6_SHI_1121  (Shirou)
+#: 花札-normal士郎6.ks:30
+msgctxt "page0.6"
+msgid "「Why the heck does everyone try to get in our way?! All I wanted was to go eat some hot spring-boiled eggs with Saber!」"
+msgstr "「Niye herkes yolumuza çıkmaya çalışıyor ki?! Tek istediğim Saber ile kaplıcada haşlanmış yumurta yemekti!」"
+
+#. ses: HSHI6_KOT_1101  (Kotomine)
+#: 花札-normal士郎6.ks:33
+msgctxt "page0.7"
+msgid "「Ha, ha, ha."
+msgstr "「Ha, ha, ha."
+
+#. ses: HSHI6_KOT_1102  (Kotomine)
+#: 花札-normal士郎6.ks:35
+msgctxt "page0.8"
+msgid "Such a simple question. I hinder you because I enjoy doing so, and nothing more.」"
+msgstr "Ne basit bir soru. Sana engel oluyorum, çünkü bundan zevk alıyorum, o kadar.」"
+
+#. ses: HSHI6_SAV_1113  (Saber)
+#: 花札-normal士郎6.ks:39
+msgctxt "page0.9"
+msgid "「Rotten to the core, aren't you?」"
+msgstr "「İliklerine kadar çürümüşsün, değil mi?」"
+
+#. ses: HSHI6_KOT_1103  (Kotomine)
+#: 花札-normal士郎6.ks:42
+msgctxt "page0.10"
+msgid "「I am glad we understand each other."
+msgstr "「Birbirimizi anlamamıza sevindim."
+
+#. ses: HSHI6_KOT_1104  (Kotomine)
+#: 花札-normal士郎6.ks:44
+msgctxt "page0.11"
+msgid "Accept it, and be dismayed...!」"
+msgstr "Bunu kabullen ve dehşete kapıl...!」"
+
+#. ses: HSHI6_SHI_1123  (Shirou)
+#: 花札-normal士郎6.ks:48
+msgctxt "page0.12"
+msgid "「Y-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HSHI6_SHI_1124 splitpart=2]You rotten priest!」"
+msgstr "「S-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HSHI6_SHI_1124 splitpart=2]Seni çürük rahip!」"
+
+#. ses: HSHI6_KOT_1105  (Kotomine)
+#: 花札-normal士郎6.ks:51
+msgctxt "page0.13"
+msgid "「Ha, ha, ha, why, thank you very much.」"
+msgstr "「Ha, ha, ha, vay, çok teşekkür ederim.」"
+
+#. ses: HSHI6_KOT_1106  (Kotomine)
+#: 花札-normal士郎6.ks:55
+msgctxt "page1.0"
+msgid "「To be able to crush the hopes of the son of Kiritsugu and the King of Knights both, and to see them fall into despondency, is a rare treat indeed. An indulgence as rich as the finest wine[line len=2]」"
+msgstr "「Hem Kiritsugu'nun oğlunun hem de Şövalyeler Kralı'nın umutlarını ezebilmek ve onların umutsuzluğa düşüşünü görmek gerçekten de ender bir ziyafet. En nefis şarap kadar zengin bir keyif[line len=2]」"
+
+#. ses: HSHI6_GIL_1094  (Gilgamesh)
+#: 花札-normal士郎6.ks:58
+msgctxt "page1.1"
+msgid "「That's not the deal we had, Kotomine.」"
+msgstr "「Anlaşmamız bu değildi, Kotomine.」"
+
+#. ses: HSHI6_SAV_1114  (Saber)
+#: 花札-normal士郎6.ks:62
+msgctxt "page1.2"
+msgid "「Gilgamesh[line len=2]!」"
+msgstr "「Gilgamesh[line len=2]!」"
+
+#. ses: HSHI6_KOT_1107  (Kotomine)
+#: 花札-normal士郎6.ks:65
+msgctxt "page1.3"
+msgid "「Hmph. However, you may set your mind at ease, boy. I shall not crush those hopes of yours.」"
+msgstr "「Hıh. Yine de için rahat olabilir, çocuk. Senin o umutlarını ezmeyeceğim.」"
+
+#. ses: HSHI6_SHI_1125  (Shirou)
+#: 花札-normal士郎6.ks:69
+msgctxt "page1.4"
+msgid "「What're you talking about?」"
+msgstr "「Neden bahsediyorsun?」"
+
+#. ses: HSHI6_GIL_1095  (Gilgamesh)
+#: 花札-normal士郎6.ks:72
+msgctxt "page1.5"
+msgid "「Still don't understand, you mongrel? I'm the one who'll be taking Saber the rest of the way. By my hands, you shall have hot spring eggs beyond your wildest dreams there.」"
+msgstr "「Hala anlamadın mı, melez? Yolun kalanında Saber'ı ben götüreceğim. Orada benim ellerimden, en uçuk hayallerinin bile ötesinde kaplıca yumurtaları yiyecek.」"
+
+#. ses: HSHI6_SAV_1115  (Saber)
+#: 花札-normal士郎6.ks:75
+msgctxt "page1.6"
+msgid "「Wha[line len=2]」"
+msgstr "「Ne[line len=2]」"
+
+#. ses: HSHI6_GIL_1096  (Gilgamesh)
+#: 花札-normal士郎6.ks:78
+msgctxt "page1.7"
+msgid "「That's how it's going to be, mongrel. I shall show her delights undreamed of by the likes of you. Now step aside like a good little boy.」"
+msgstr "「İş böyle olacak, melez. Ona senin gibilerin hayal bile edemeyeceği zevkler göstereceğim. Şimdi uslu bir çocuk gibi kenara çekil.」"
+
+#. ses: HSHI6_SHI_1126  (Shirou)
+#: 花札-normal士郎6.ks:81
+msgctxt "page1.8"
+msgid "「Rrrrrrgh...」"
+msgstr "「Grrrrrr...」"
+
+#. ses: HSHI6_KOT_1108  (Kotomine)
+#: 花札-normal士郎6.ks:84
+msgctxt "page1.9"
+msgid "「That should do for a summary. Whether your road ends in victory or defeat, Saber shall attain what she desires. Though I have no way of knowing if that is indeed what you hope for.」"
+msgstr "「Özet olarak bu yeter. Yolun ister zaferle ister yenilgiyle bitsin, Saber arzuladığına kavuşacak. Gerçi senin de sahiden bunu umup ummadığını bilmemin bir yolu yok.」"
+
+#. ses: HSHI6_RAN_1110  (Lancer)
+#: 花札-normal士郎6.ks:87
+msgctxt "page1.10"
+msgid "「...Hey, ya know, the kids made it all the way here by themselves. Just let 'em have some eggs, at least.」"
+msgstr "「...Hey, baksana, çocuklar buraya kadar kendi başlarına gelmiş. Bari birkaç yumurta yemelerine izin verin.」"
+
+#. ses: HSHI6_GIL_1097  (Gilgamesh)
+#: 花札-normal士郎6.ks:90
+msgctxt "page1.11"
+msgid "「Silence, Lancer, or else it's Kotomine's mapo tofu for you again.」"
+msgstr "「Sus, Lancer, yoksa yine Kotomine'nin mapo tofusunu yersin.」"
+
+#. ses: HSHI6_RAN_1111  (Lancer)
+#: 花札-normal士郎6.ks:93
+msgctxt "page1.12"
+msgid "「...I guess that's how it is. I really have nothing against ya two, but ya'd better prepare yourselves.」"
+msgstr "「...Demek iş böyle. Sizinle cidden bir derdim yok, ama hazır olsanız iyi edersiniz.」"
+
+#. ses: HSHI6_SHI_1127  (Shirou)
+#: 花札-normal士郎6.ks:97
+msgctxt "page1.13"
+msgid "「...Y-Yeah...」"
+msgstr "「...E-Evet...」"
+
+#. ses: HSHI6_SAV_1116  (Saber)
+#: 花札-normal士郎6.ks:101
+msgctxt "page1.14"
+msgid "「Shirou. Undertaking a contest like this is meaningless from the start.」"
+msgstr "「Shirou. Böyle bir müsabakaya girişmek baştan anlamsız.」"
+
+#. ses: HSHI6_KOT_1109  (Kotomine)
+#: 花札-normal士郎6.ks:104
+msgctxt "page1.15"
+msgid "「Oho? You speak as though you've lost already, Saber.」"
+msgstr "「Oho? Çoktan kaybetmiş gibi konuşuyorsun, Saber.」"
+
+#. ses: HSHI6_SAV_1117  (Saber)
+#: 花札-normal士郎6.ks:108
+msgctxt "page1.16"
+msgid "「[line len=2]Kuh.」"
+msgstr "「[line len=2]Kuh.」"
+
+#. ses: HSHI6_SHI_1128  (Shirou)
+#: 花札-normal士郎6.ks:111
+msgctxt "page1.17"
+msgid "「Saber, there's no use talking to these guys. We'll fight it out!」"
+msgstr "「Saber, bu heriflerle konuşmanın faydası yok. Dövüşüp halledeceğiz!」"
+
+#. ses: HSHI6_SAV_1118  (Saber)
+#: 花札-normal士郎6.ks:114
+msgctxt "page1.18"
+msgid "「[line len=2]Yes, there seems to be no other way!」"
+msgstr "「[line len=2]Evet, başka yol yok gibi görünüyor!」"
+

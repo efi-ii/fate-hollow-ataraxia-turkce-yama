@@ -1,0 +1,349 @@
+# Fate/hollow ataraxia - 街編・3日目-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・3日目-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: CTY0309_IRI_02b55  (Illya)
+#: 街編・3日目-09.ks:6
+msgctxt "page0.0"
+msgid "“[line len=3]Wooow.”"
+msgstr "“[line len=3]Vaaay.”"
+
+#: 街編・3日目-09.ks:9
+msgctxt "page0.1"
+msgid "No later than she produced that joyful utterance,[clfg textoff=0 rule=シャッター左から time=300 pos=all] Illya dashed into the shop."
+msgstr "O sevinç nidasını koparır koparmaz[clfg textoff=0 rule=シャッター左から time=300 pos=all] Illya dükkana daldı."
+
+#. ses: CTY0309_SHI_02b56  (Shirou)
+#: 街編・3日目-09.ks:11
+msgctxt "page0.2"
+msgid "“Illya, don't run or you'll trip.”"
+msgstr "“Illya, koşma, düşeceksin.”"
+
+#: 街編・3日目-09.ks:12
+msgctxt "page0.3"
+msgid "My voice can no longer reach her."
+msgstr "Sesim artık ona ulaşmıyor."
+
+#: 街編・3日目-09.ks:16
+msgctxt "page1.0"
+msgid "Well then, it seems I've been left all alone at the storefront, but..."
+msgstr "Eh, dükkanın önünde yapayalnız kaldım galiba, ama..."
+
+#. ses: CTY0309_SHI_02b57  (Shirou)
+#: 街編・3日目-09.ks:19
+msgctxt "page1.1"
+msgid "I am pierced by all kinds of stares from around me. This is a boys-prohibited fancy shop, and the discomfort is nothing to joke about."
+msgstr "Etrafımdaki her türlü bakış beni delip geçiyor. Burası erkeklerin giremeyeceği bir süslü eşya dükkanı ve rahatsızlığım hiç şakaya gelir gibi değil."
+
+#: 街編・3日目-09.ks:20
+msgctxt "page1.2"
+msgid "An urge to flee takes over me for a brief moment, but I can't just leave Illya behind."
+msgstr "Bir an kaçma isteği beni sarıyor ama Illya'yı öylece bırakıp gidemem."
+
+#. ses: CTY0309_SHI_02b58  (Shirou)
+#: 街編・3日目-09.ks:24
+msgctxt "page2.0"
+msgid "“*sigh*...”"
+msgstr "“*of*...”"
+
+#. ses: CTY0309_IRI_02b59  (Illya)
+#: 街編・3日目-09.ks:30
+msgctxt "page2.1"
+msgid "“Shirou, you're still here?[waitvoice time=2952][move textoff=0 time=120 path=(441,95,255)(440,71,255)(438,90,255)(438,77,255) storage=イリヤ03a(遠) accel=0 spline=1] You're slow!”"
+msgstr "“Shirou, hala burada mısın?[waitvoice time=2952][move textoff=0 time=120 path=(441,95,255)(440,71,255)(438,90,255)(438,77,255) storage=イリヤ03a(遠) accel=0 spline=1] Amma yavaşsın!”"
+
+#: 街編・3日目-09.ks:31
+msgctxt "page2.2"
+msgid "Illya returned to lead me inside by the hand. Only with that did the stares from around me soften up a bit."
+msgstr "Illya geri dönüp elimden tutarak beni içeri götürdü. Ancak o zaman etraftaki bakışlar biraz yumuşadı."
+
+#: 街編・3日目-09.ks:37
+msgctxt "page3.0"
+msgid "[line len=3]To begin with, we're here simply because she asked."
+msgstr "[line len=3]En başta, buraya sırf o istediği için geldik."
+
+#: 街編・3日目-09.ks:46
+msgctxt "page4.0"
+msgid "During one of her raids, Illya saw Saber with her usual stuffed lion."
+msgstr "Baskınlarından biri sırasında Illya, Saber'ı her zamanki peluş aslanıyla görmüş."
+
+#: 街編・3日目-09.ks:48
+msgctxt "page4.1"
+msgid "And after teasing Saber for a while,"
+msgstr "Saber'la bir süre dalga geçtikten sonra,"
+
+#. ses: CTY0309_IRI_02b5a  (Illya)
+#: 街編・3日目-09.ks:52
+msgctxt "page4.2"
+msgid "“I want one, too.”[rf]"
+msgstr "“Ben de bir tane istiyorum.”[rf]"
+
+#: 街編・3日目-09.ks:63
+msgctxt "page5.0"
+msgid "...And thus we're here to buy Illya a stuffed toy."
+msgstr "...Ve işte Illya'ya peluş almak için buradayız."
+
+#: 街編・3日目-09.ks:64
+msgctxt "page5.1"
+msgid "Saber's lion is a unique item. Fuji-nee won it at a game center, I can't get another one like that."
+msgstr "Saber'ın aslanı tek parça. Fuji-nee onu bir oyun salonunda kazanmıştı, aynısından bir tane daha bulamam."
+
+#: 街編・3日目-09.ks:65
+msgctxt "page5.2"
+msgid "So instead, I'm going to buy Illya a stuffed animal she likes."
+msgstr "O yüzden onun yerine Illya'ya beğendiği bir peluş alacağım."
+
+#. ses: CTY0309_IRI_02b5b  (Illya)
+#: 街編・3日目-09.ks:72
+msgctxt "page6.0"
+msgid "“Hmmm, which one...”"
+msgstr "“Hımmm, hangisi...”"
+
+#: 街編・3日目-09.ks:73
+msgctxt "page6.1"
+msgid "Well, leaving that aside."
+msgstr "Neyse, onu bir kenara bırakırsak."
+
+#: 街編・3日目-09.ks:74
+msgctxt "page6.2"
+msgid "She does look charming in her own way as she examines all the various toys."
+msgstr "Türlü oyuncakları incelerken kendine has bir sevimliliği var."
+
+#. ses: CTY0309_IRI_02b5c  (Illya)
+#: 街編・3日目-09.ks:80
+msgctxt "page7.0"
+msgid "“Say, Shirou, I wonder what kind of relationship it looks like we have.”"
+msgstr "“Söylesene Shirou, acaba dışarıdan aramızda nasıl bir ilişki var gibi görünüyoruz?”"
+
+#. ses: CTY0309_SHI_02b5d  (Shirou)
+#: 街編・3日目-09.ks:82
+msgctxt "page7.1"
+msgid "“What kind...? Well, let's see...”"
+msgstr "“Nasıl mı...? Şey, bakalım...”"
+
+#: 街編・3日目-09.ks:83
+msgctxt "page7.2"
+msgid "Siblings would be impossible. Our hair and eye colors are completely different, and we look nothing alike."
+msgstr "Kardeş olamayız. Saç ve göz rengimiz tamamen farklı, zerre kadar benzemiyoruz."
+
+#: 街編・3日目-09.ks:84
+msgctxt "page7.3"
+msgid "We're too close in age to be parent and child. Well, going with the most appropriate[line len=3]"
+msgstr "Anne-baba ile çocuk olmak için yaşımız fazla yakın. Eh, en uygun olanı seçersek[line len=3]"
+
+#. ses: CTY0309_SHI_02b5e  (Shirou)
+#: 街編・3日目-09.ks:88
+msgctxt "page8.0"
+msgid "“With such a cute girl, don't I look like an older brother looking after you?”"
+msgstr "“Böyle sevimli bir kızla, sana göz kulak olan bir ağabey gibi görünmüyor muyum?”"
+
+#. ses: CTY0309_IRI_02b5f  (Illya)
+#: 街編・3日目-09.ks:91
+msgctxt "page8.1"
+msgid "“Eh, cute?[waitvoice time=1454][chgfg time=300 storage=イリヤ08h(中) textoff=0] Really?”"
+msgstr "“Ha, sevimli mi?[waitvoice time=1454][chgfg time=300 storage=イリヤ08h(中) textoff=0] Cidden mi?”"
+
+#. ses: CTY0309_SHI_02b60  (Shirou)
+#: 街編・3日目-09.ks:93
+msgctxt "page8.2"
+msgid "“Yep, I do think you're cute.”"
+msgstr "“Evet, bence sevimlisin.”"
+
+#: 街編・3日目-09.ks:94
+msgctxt "page8.3"
+msgid "Flattery or not, I think Illya is cute just the way she is."
+msgstr "İltifat olsun olmasın, bence Illya olduğu haliyle sevimli."
+
+#: 街編・3日目-09.ks:101
+msgctxt "page9.0"
+msgid "[line len=3]But then, that doesn't extend to the part about Berserker and saying things like, \"I'll just kill you.\""
+msgstr "[line len=3]Ama bu, Berserker meselesine ve “Seni öldürüvereceğim” gibi sözler söylemesine kadar uzanmıyor."
+
+#: 街編・3日目-09.ks:102
+msgctxt "page9.1"
+msgid "That's where terror surpasses it by a wide margin."
+msgstr "Orada dehşet, sevimliliği fersah fersah geçiyor."
+
+#. ses: CTY0309_IRI_02b61  (Illya)
+#: 街編・3日目-09.ks:111
+msgctxt "page10.0"
+msgid "“Hmm, then escorting such a cute girl around must be quite troublesome for you, too.”"
+msgstr "“Hmm, o zaman böyle sevimli bir kıza eşlik etmek senin için de epey zahmetli olmalı.”"
+
+#. ses: CTY0309_SHI_02b62  (Shirou)
+#: 街編・3日目-09.ks:113
+msgctxt "page10.1"
+msgid "“How so?”"
+msgstr "“Nasıl yani?”"
+
+#. ses: CTY0309_IRI_02b63  (Illya)
+#: 街編・3日目-09.ks:116
+msgctxt "page10.2"
+msgid "“Uh, what was it? People could mistake you for the kind of guy that likes little girls like me?"
+msgstr "“Ee, neydi? İnsanlar seni benim gibi küçük kızlardan hoşlanan tiplerden sanabilir mi?"
+
+#. ses: CTY0309_IRI_02b64  (Illya)
+#: 街編・3日目-09.ks:118
+msgctxt "page10.3"
+msgid "Rin said something like that, but I forgot.”"
+msgstr "Rin öyle bir şey demişti ama unuttum.”"
+
+#: 街編・3日目-09.ks:119
+msgctxt "page10.4"
+msgid "[line len=3]Oh great. What on Earth did Tohsaka teach her?"
+msgstr "[line len=3]Harika. Tohsaka ona neler öğretmiş böyle?"
+
+#: 街編・3日目-09.ks:123
+msgctxt "page11.0"
+msgid "...On the other hand, it's a perfectly logical assumption after seeing me walk around places like these together with Illya."
+msgstr "...Öte yandan, böyle yerlerde Illya'yla dolaştığımı görünce son derece mantıklı bir varsayım."
+
+#: 街編・3日目-09.ks:124
+msgctxt "page11.1"
+msgid "If I get spotted by a classmate, who knows what misunderstandings will happen?"
+msgstr "Bir sınıf arkadaşım görürse kim bilir ne yanlış anlaşılmalar çıkar?"
+
+#: 街編・3日目-09.ks:125
+msgctxt "page11.2"
+msgid "Well, a rumor with no basis to it will stay just that, a baseless rumor, so I should maintain my dignity."
+msgstr "Neyse, aslı astarı olmayan söylenti aslı astarı olmayan söylenti olarak kalır, o yüzden ağırbaşlılığımı korumalıyım."
+
+#. ses: CTY0309_IRI_02b65  (Illya)
+#: 街編・3日目-09.ks:135
+msgctxt "page12.0"
+msgid "“Or, maybe you can really become mine?”"
+msgstr "“Ya da belki gerçekten benim olabilirsin?”"
+
+#: 街編・3日目-09.ks:137
+msgctxt "page12.1"
+msgid "Illya clings tightly to my arm."
+msgstr "Illya koluma sıkıca yapışıyor."
+
+#: 街編・3日目-09.ks:138
+msgctxt "page12.2"
+msgid "...I take back what I said. There's no way to do this in a dignified manner."
+msgstr "...Sözümü geri alıyorum. Bunu ağırbaşlı bir şekilde yapmanın yolu yok."
+
+#. ses: CTY0309_SHI_02b66  (Shirou)
+#: 街編・3日目-09.ks:142
+msgctxt "page13.0"
+msgid "“N-No, that's impossible! B-Besides, it's wrong for humans to be the property of others!”"
+msgstr "“H-Hayır, bu imkansız! H-Hem, insanların başkasının malı olması yanlış!”"
+
+#: 街編・3日目-09.ks:143
+msgctxt "page13.1"
+msgid "As gently as I can, I shake her off my arm, staying as discreet as possible."
+msgstr "Olabildiğince dikkat çekmeden, onu nazikçe kolumdan silkiyorum."
+
+#. ses: CTY0309_IRI_02b67  (Illya)
+#: 街編・3日目-09.ks:149
+msgctxt "page14.0"
+msgid "“Hmph, fine."
+msgstr "“Hıh, peki."
+
+#. ses: CTY0309_IRI_02b68  (Illya)
+#: 街編・3日目-09.ks:151
+msgctxt "page14.1"
+msgid "Sooner or later, you're going to wish you became mine, and you'll regret this.”"
+msgstr "Er ya da geç benim olmayı dileyeceksin, bu dediğine de pişman olacaksın.”"
+
+#. ses: CTY0309_SHI_02b69  (Shirou)
+#: 街編・3日目-09.ks:153
+msgctxt "page14.2"
+msgid "“Haha. If that happens, good.”"
+msgstr "“Haha. Öyle olursa iyi.”"
+
+#: 街編・3日目-09.ks:154
+msgctxt "page14.3"
+msgid "Apparently dissatisfied with my answer, she puffs her cheeks and goes back to looking at stuffed animals."
+msgstr "Cevabımdan memnun kalmamış olacak ki yanaklarını şişirip peluşlara bakmaya geri dönüyor."
+
+#: 街編・3日目-09.ks:155
+msgctxt "page14.4"
+msgid "Eventually, she finds something cat-like and turns back towards me."
+msgstr "Sonunda kediye benzer bir şey bulup bana dönüyor."
+
+#. ses: CTY0309_IRI_02b6a  (Illya)
+#: 街編・3日目-09.ks:161
+msgctxt "page15.0"
+msgid "“Hey, Shirou, how's this one?”"
+msgstr "“Hey Shirou, bu nasıl?”"
+
+#: 街編・3日目-09.ks:162
+msgctxt "page15.1"
+msgid "Would you call that a catman or something? At any rate, that's the toy she's holding out in front of me."
+msgstr "Buna kedi adam mı denir, ne denir? Her neyse, önüme uzattığı oyuncak bu."
+
+#. ses: CTY0309_SHI_02b6b  (Shirou)
+#: 街編・3日目-09.ks:166
+msgctxt "page16.0"
+msgid "“...All I see is one lazy cat."
+msgstr "“...Gördüğüm tek şey tembel bir kedi."
+
+#. ses: CTY0309_SHI_02b6c  (Shirou)
+#: 街編・3日目-09.ks:168
+msgctxt "page16.1"
+msgid "I really don't know what makes a stuffed animal good. But if you like it, then shouldn't it be fine?”"
+msgstr "Bir peluşu neyin iyi yaptığını gerçekten bilmiyorum. Ama beğendiysen sorun yok herhalde?”"
+
+#. ses: CTY0309_IRI_02b6d  (Illya)
+#: 街編・3日目-09.ks:173
+msgctxt "page17.0"
+msgid "“What are you talking about? This will be your new body, shouldn't you take it seriously?”"
+msgstr "“Neden bahsediyorsun? Bu senin yeni bedenin olacak, ciddiye alman gerekmez mi?”"
+
+#: 街編・3日目-09.ks:175
+msgctxt "page17.1"
+msgid "[line len=4]Come again?"
+msgstr "[line len=4]Pardon, ne?"
+
+#: 街編・3日目-09.ks:176
+msgctxt "page17.2"
+msgid "What did she say just now?"
+msgstr "Az önce ne dedi o?"
+
+#. ses: CTY0309_SHI_02b6e  (Shirou)
+#: 街編・3日目-09.ks:183
+msgctxt "page18.0"
+msgid "“Illya, wait a minute. Um, what was that supposed to mean?”"
+msgstr "“Illya, bir dakika. Şey, o ne demekti şimdi?”"
+
+#. ses: CTY0309_IRI_02b6f  (Illya)
+#: 街編・3日目-09.ks:186
+msgctxt "page18.1"
+msgid "“Secret, secret.[waitvoice time=2082][chgfg time=300 storage=イリヤ06f(中) textoff=0] Ah, this one's cute, too～♪ It's like it's teasing me～♪”"
+msgstr "“Sır, sır.[waitvoice time=2082][chgfg time=300 storage=イリヤ06f(中) textoff=0] Ah, bu da çok tatlı～♪ Sanki bana takılıyor gibi～♪”"
+
+#: 街編・3日目-09.ks:188
+msgctxt "page18.2"
+msgid "Her eyes happily move on to the next toy."
+msgstr "Gözleri neşeyle bir sonraki oyuncağa kayıyor."
+
+#. ses: CTY0309_SHI_02b70  (Shirou)
+#: 街編・3日目-09.ks:192
+msgctxt "page19.0"
+msgid "“........................Perhaps it's time to make a run for it.”"
+msgstr "“........................Belki de tüyme vakti geldi.”"
+
+#: 街編・3日目-09.ks:194
+msgctxt "page19.1"
+msgid "I already hate myself for thinking that I couldn't leave Illya behind just a moment ago."
+msgstr "Daha az önce Illya'yı bırakıp gidemeyeceğimi düşündüğüm için şimdiden kendimden nefret ediyorum."
+
+#: 街編・3日目-09.ks:195
+msgctxt "page19.2"
+msgid "N-No, that surely was a joke, for sure!"
+msgstr "H-Hayır, kesin şakaydı, kesinlikle!"
+
+#: 街編・3日目-09.ks:196
+msgctxt "page19.3"
+msgid "......But to be on the safe side, I'd better splurge on some dessert on the way home, just to curry her favor, hahaha..."
+msgstr "......Ama ne olur ne olmaz, dönüş yolunda gönlünü almak için tatlıya para saçsam iyi olacak, hahaha..."
+

@@ -1,0 +1,446 @@
+# Fate/hollow ataraxia - 花札-normalバゼット1.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normalバゼット1.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 花札-normalバゼット1.ks:14
+msgctxt "page0.0"
+msgid "「Heya. What's up, Master? How's the new job going?"
+msgstr "「Selam. N'aber Efendim? Yeni iş nasıl gidiyor?"
+
+#: 花札-normalバゼット1.ks:15
+msgctxt "page0.1"
+msgid "Is it fun? [hfpop layer=0]Working hard? Any cuties around?」"
+msgstr "Eğlenceli mi? [hfpop layer=0]Sıkı çalışıyor musun? Etrafta fıstık var mı?」"
+
+#: 花札-normalバゼット1.ks:18
+msgctxt "page0.2"
+msgid "「[line len=3]Welcome."
+msgstr "「[line len=3]Hoş geldiniz."
+
+#: 花札-normalバゼット1.ks:19
+msgctxt "page0.3"
+msgid "May I take your order?[seloop storage=se253 time=1500 nowait=1]」"
+msgstr "Siparişinizi alabilir miyim?[seloop storage=se253 time=1500 nowait=1]」"
+
+#: 花札-normalバゼット1.ks:22
+msgctxt "page0.4"
+msgid "「..................This is some place you've got here."
+msgstr "「..................Burası da ne yermiş ama."
+
+#: 花札-normalバゼット1.ks:23
+msgctxt "page0.5"
+msgid "Naked apron? Nope, naked cranium!"
+msgstr "Çıplak önlük mü? Yok, çıplak kafatası!"
+
+#: 花札-normalバゼット1.ks:24
+msgctxt "page0.6"
+msgid "Smash a youngster's dream into tiny bits, it does.」"
+msgstr "Bir gencin hayallerini tuzla buz ediyor, valla.」"
+
+#: 花札-normalバゼット1.ks:28
+msgctxt "page0.7"
+msgid "「I am greatly honored by your words of praise."
+msgstr "「Övgü dolu sözlerinizle büyük onur duydum."
+
+#: 花札-normalバゼット1.ks:29
+msgctxt "page0.8"
+msgid "For myself to be the recipient of such attention, you must have quite an expert eye.」"
+msgstr "Şahsım böyle bir ilgiye mazhar olduğuna göre epey uzman bir gözünüz olmalı.」"
+
+#: 花札-normalバゼット1.ks:31
+msgctxt "page0.9"
+msgid "「Yeah. Not like there are any other waitresses around."
+msgstr "「Evet. Etrafta başka garson kız yok da ondan."
+
+#: 花札-normalバゼット1.ks:32
+msgctxt "page0.10"
+msgid "So, where's my Master, oh Sir Hassan?」"
+msgstr "Ee, benim Efendim nerede, ey Sör Hassan?」"
+
+#: 花札-normalバゼット1.ks:34
+msgctxt "page0.11"
+msgid "「If you happen to be looking for Miss Bazett, she has already retired from her position."
+msgstr "「Bayan Bazett'i arıyorsanız, görevinden çoktan ayrıldı."
+
+#: 花札-normalバゼット1.ks:35
+msgctxt "page0.12"
+msgid "After turning our manager's prized German kitchen into the Poseidon Adventure in three minutes flat, that is.」"
+msgstr "Müdürümüzün gözü gibi baktığı Alman mutfağını tam üç dakikada Poseidon Macerası'na çevirdikten sonra elbette.」"
+
+#: 花札-normalバゼット1.ks:38
+msgctxt "page0.13"
+msgid "「......Dammit, can't she hold out for even half a day?"
+msgstr "「......Kahretsin, yarım gün bile dayanamaz mı?"
+
+#: 花札-normalバゼット1.ks:39
+msgctxt "page0.14"
+msgid "Assuming she ran away, guess it's off to the park. No end to our troubles, is there? See ya.」"
+msgstr "Kaçtığını varsayarsak parka gitmiştir herhalde. Dertlerimizin sonu yok, ha? Görüşürüz.」"
+
+#: 花札-normalバゼット1.ks:48
+msgctxt "page0.15"
+msgid "「It's cool."
+msgstr "「Sıkıntı yok."
+
+#: 花札-normalバゼット1.ks:49
+msgctxt "page0.16"
+msgid "We humbly await your next visit.」"
+msgstr "Bir sonraki ziyaretinizi saygıyla bekliyoruz.」"
+
+#: 花札-normalバゼット1.ks:63
+msgctxt "page1.0"
+msgid "「...I wonder why it is that I was born...」"
+msgstr "「...Acaba neden doğdum ben...」"
+
+#: 花札-normalバゼット1.ks:66
+msgctxt "page2.0"
+msgid "「Training nothing but my physical strength, unable to cook, wash, or even work as a waitress...」"
+msgstr "「Beden gücümden başka hiçbir şeyi eğitmemişim; yemek yapamam, çamaşır yıkayamam, garsonluk bile edemem...」"
+
+#: 花札-normalバゼット1.ks:70
+msgctxt "page2.1"
+msgid "「It's already half a year since I came to this town... [wm canskip=0][move textoff=0 time=60 path=(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255) storage=hf_600m accel=0]And yet my abysmal income still consists of nothing but winnings from arm wrestling competitions...」"
+msgstr "「Bu kasabaya geleli yarım yıl oldu bile... [wm canskip=0][move textoff=0 time=60 path=(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255) storage=hf_600m accel=0]Ve yine de içler acısı gelirim bilek güreşi turnuvalarında kazandıklarımdan ibaret...」"
+
+#: 花札-normalバゼット1.ks:73
+msgctxt "page2.2"
+msgid "「...Oh, what a failure of a human being... No wonder even Angra treats me as a guy...」"
+msgstr "「...Ah, ne başarısız bir insan... Angra'nın bile bana erkek muamelesi yapmasına şaşmamalı...」"
+
+#: 花札-normalバゼット1.ks:76
+msgctxt "page2.3"
+msgid "「...No, cancel that. Let me try changing my character. Rather, a beauty in men's clothing, [hfwww layer=0]how'd that work...? [se storage=se668.wav]Hehe, hehehe, a woman working in a host club, hehehehehe...」"
+msgstr "「...Hayır, iptal. Karakterimi değiştirmeyi deneyeyim. Daha doğrusu erkek kıyafeti giymiş bir güzel, [hfwww layer=0]bu nasıl olur ki...? [se storage=se668.wav]Hehe, hehehe, host kulübünde çalışan bir kadın, hehehehehe...」"
+
+#: 花札-normalバゼット1.ks:79
+msgctxt "page2.4"
+msgid "「You, stop right there. Let's not crush public property in a middle of a disturbing monologue, 'mmkay? It's a pain to clean up, you know.」"
+msgstr "「Sen, dur bakalım. Rahatsız edici bir monologun ortasında kamu malını ezmeyelim, olur mu? Temizlemesi dert, biliyorsun.」"
+
+#: 花札-normalバゼット1.ks:82
+msgctxt "page2.5"
+msgid "「A-Angra...!?"
+msgstr "「A-Angra...!?"
+
+#: 花札-normalバゼット1.ks:83
+msgctxt "page2.6"
+msgid "Wha...!? [wait canskip=0 time=400]W-When did the sign [hfwww layer=0][se storage=se579.wav]get bent into an \"L\"!? [se storage=se579.wav][hfsweat layer=0][wait canskip=0 time=400]O-Ooo[wait canskip=0 time=400]ps...[quake time=600 vmax=30 hmax=20][se storage=se163.wav]!?」"
+msgstr "Ne...!? [wait canskip=0 time=400]T-Tabela ne ara [hfwww layer=0][se storage=se579.wav]“L” gibi büküldü!? [se storage=se579.wav][hfsweat layer=0][wait canskip=0 time=400]E-Eyv[wait canskip=0 time=400]ah...[quake time=600 vmax=30 hmax=20][se storage=se163.wav]!?」"
+
+#: 花札-normalバゼット1.ks:85
+msgctxt "page2.7"
+msgid "「...And so it breaks in two as she hurries to fix it... Come on, just what kind of a girl is it that tears signposts apart...?」"
+msgstr "「...Ve düzelteyim derken ikiye ayrılıyor... Yahu tabela direğini yırtan kız nasıl bir kız olur...?」"
+
+#: 花札-normalバゼット1.ks:89
+msgctxt "page2.8"
+msgid "「W-What are you doing here? And in broad daylight, too."
+msgstr "「S-Sen burada ne yapıyorsun? Hem de güpegündüz."
+
+#: 花札-normalバゼット1.ks:90
+msgctxt "page2.9"
+msgid "Shouldn't you still be sleeping in the mansion at this hour?」"
+msgstr "Bu saatte hala konakta uyuyor olman gerekmez mi?」"
+
+#: 花札-normalバゼット1.ks:92
+msgctxt "page2.10"
+msgid "「Nah, I thought I'd go tease my Master at work. It's a simple job, so should be fine this time... Isn't that what you said?」"
+msgstr "「Yok, gidip Efendimle işinde dalga geçeyim dedim. Basit bir iş, bu sefer bir şey olmaz... Öyle dememiş miydin?」"
+
+#: 花札-normalバゼット1.ks:94
+msgctxt "page2.11"
+msgid "「Ah... A-About that."
+msgstr "「Ah... O-O konu."
+
+#: 花札-normalバゼット1.ks:95
+msgctxt "page2.12"
+msgid "I couldn't get used to the clothes, so my skirt caught on something at the kitchen, and then...」"
+msgstr "Kıyafete alışamadım, mutfakta eteğim bir yere takıldı, sonra da...」"
+
+#: 花札-normalバゼット1.ks:97
+msgctxt "page2.13"
+msgid "「Hm? Then what?」"
+msgstr "「Hm? Sonra ne oldu?」"
+
+#: 花札-normalバゼット1.ks:99
+msgctxt "page2.14"
+msgid "「In trying to break my fall, I hit the ground with my fist and accidentally destroyed the floor a little."
+msgstr "「Düşüşümü kesmeye çalışırken yumruğumla yere vurdum ve yanlışlıkla zemini birazcık tahrip ettim."
+
+#: 花札-normalバゼット1.ks:104
+msgctxt "page2.15"
+msgid "...Right over a water pipe. So things went pretty badly after that.」"
+msgstr "...Tam su borusunun üstünde. Sonrası epey kötü gitti.」"
+
+#: 花札-normalバゼット1.ks:106
+msgctxt "page2.16"
+msgid "「\"A little,\" she says."
+msgstr "「“Birazcık,” diyor."
+
+#: 花札-normalバゼット1.ks:107
+msgctxt "page2.17"
+msgid "...Good grief. That'd sure scare the crap out of any normal manager.」"
+msgstr "...Aman be. Normal bir müdürün ödünü kesin patlatır bu.」"
+
+#: 花札-normalバゼット1.ks:111
+msgctxt "page2.18"
+msgid "「Hm... But hey, oh well. It's a good thing you escaped when you did, isn't it? Let's find you one where you don't need to wear a skirt next time.」"
+msgstr "「Hm... Ama neyse. Tam zamanında kaçman iyi olmuş, değil mi? Bir dahaki sefere etek giymene gerek olmayan bir iş bulalım.」"
+
+#: 花札-normalバゼット1.ks:113
+msgctxt "page2.19"
+msgid "「Look, at least you're starting to narrow down the list of possible jobs, right? Consider that today's achievement.」"
+msgstr "「Bak, en azından olası işlerin listesini daraltmaya başladın, değil mi? Bugünün başarısı say.」"
+
+#: 花札-normalバゼット1.ks:118
+msgctxt "page3.0"
+msgid "「Angra[line len=3]"
+msgstr "「Angra[line len=3]"
+
+#: 花札-normalバゼット1.ks:120
+msgctxt "page3.1"
+msgid "「No. Just laugh at me, Avenger."
+msgstr "「Hayır. Sadece bana gül, Avenger."
+
+#: 花札-normalバゼット1.ks:121
+msgctxt "page3.2"
+msgid "What I need right now is to be made fun of, just like always.」"
+msgstr "Şu an ihtiyacım olan şey, her zamanki gibi alay edilmek.」"
+
+#: 花札-normalバゼット1.ks:126
+msgctxt "page4.0"
+msgid "[hfu][cm]「...But [hfl]「[hfu]tha[hfl]Huh[hfu]nk [hfl], [hfu]you [hfl]I [hfu]for [hfl]can[hfu]be[hfl], [hfu]ing [hfl]re[hfu]so [hfl]al[hfu]con[hfl]ly[hfu]si[hfl]![hfu]de[hfl]?[hfu][line len=3]」[hfl]"
+msgstr "[hfu][cm]「...Ama [hfl]「[hfu]bu [hfl]Ha[hfu]kadar [hfl], [hfu]dü[hfl]cid[hfu]şün[hfl]den [hfu]celi [hfl]ya[hfu]oldu[hfl]pa[hfu]ğun [hfl]bi[hfu]için [hfl]lir [hfu]teşek[hfl]miyim![hfu]kür[hfl]?[hfu][line len=3]」[hfl]"
+
+#: 花札-normalバゼット1.ks:132
+msgctxt "page4.1"
+msgid "Score! And I was just about to lose it!」"
+msgstr "Süper! Ben de tam dağılacaktım!」"
+
+#: 花札-normalバゼット1.ks:136
+msgctxt "page4.2"
+msgid "「Gyahahahahahahahaha!"
+msgstr "「Gyahahahahahahahaha!"
+
+#: 花札-normalバゼット1.ks:137
+msgctxt "page4.3"
+msgid "I mean, seriously! Unbelievable! A waitress that busts the plumbing with her bare hands? No, a terrorist?」"
+msgstr "Yani cidden! İnanılmaz! Tesisatı çıplak elle patlatan bir garson mu? Yok, terörist mi desem?」"
+
+#: 花札-normalバゼット1.ks:142
+msgctxt "page4.4"
+msgid "「Shouldn't Guinness be taking note? [hfwww layer=1]This isn't some manga we're in. How could you possible get fired from a coffee shop in half a day flat?! How old are you, anywa-[wait canskip=0 time=400][hfangry layer=1][se storage=se604.wav][quake time=600 vmax=20 hmax=10][hfquake time=800 vmax=5 hmax=5 layer=message1 wait=0][move textoff=0 spread=1 mx=112 magnify=2 time=200 my=455 path=(112,455,255,0.8)(112,455,255,1) storage=hf_バッテン accel=0] Augh!?」"
+msgstr "「Guinness'in not alması gerekmez mi? [hfwww layer=1]Manga içinde değiliz ya. Bir kahveciden yarım günde nasıl kovulursun yahu?! Kaç yaşındasın sen kalk-[wait canskip=0 time=400][hfangry layer=1][se storage=se604.wav][quake time=600 vmax=20 hmax=10][hfquake time=800 vmax=5 hmax=5 layer=message1 wait=0][move textoff=0 spread=1 mx=112 magnify=2 time=200 my=455 path=(112,455,255,0.8)(112,455,255,1) storage=hf_バッテン accel=0] Ağğ!?」"
+
+#: 花札-normalバゼット1.ks:146
+msgctxt "page4.5"
+msgid "「Yes. We do get along well, Avenger."
+msgstr "「Evet. İyi anlaşıyoruz, Avenger."
+
+#: 花札-normalバゼット1.ks:147
+msgctxt "page4.6"
+msgid "So to end on a high note, my patience is also reaching its limits.」"
+msgstr "O yüzden güzel bir notla bitirmek adına, sabrım da sınırına dayanıyor.」"
+
+#: 花札-normalバゼット1.ks:152
+msgctxt "page4.7"
+msgid "「Sorrieeeh, hey, wai...!"
+msgstr "「Özürrr dilerim, hey, du...!"
+
+#: 花札-normalバゼット1.ks:153
+msgctxt "page4.8"
+msgid "I'm... floating...!?」"
+msgstr "Ben... havadayım...!?」"
+
+#: 花札-normalバゼット1.ks:155
+msgctxt "page4.9"
+msgid "「[line len=3]You, [wait canskip=0 time=150]are, [wait canskip=0 time=150]one, [wait canskip=0 time=150]obe[wait canskip=0 time=150]dient, [wait canskip=0 time=150]Servant."
+msgstr "「[line len=3]Sen, [wait canskip=0 time=150]çok, [wait canskip=0 time=150]ita[wait canskip=0 time=150]atkar [wait canskip=0 time=150]bir [wait canskip=0 time=150]Hizmetkarsın."
+
+#: 花札-normalバゼット1.ks:156
+msgctxt "page4.10"
+msgid "What a waste to be stuck with someone as unworthy as me.」"
+msgstr "Benim gibi değersiz birine mahkum kalman ne yazık.」"
+
+#: 花札-normalバゼット1.ks:159
+msgctxt "page5.0"
+msgid "「I might just accidentally get rid of you like this.」"
+msgstr "「Yanlışlıkla senden böyle kurtulabilirim.」"
+
+#: 花札-normalバゼット1.ks:165
+msgctxt "page5.1"
+msgid "「Ugyaa.」"
+msgstr "「Ugyaa.」"
+
+#: 花札-normalバゼット1.ks:167
+msgctxt "page5.2"
+msgid "「Um, it hurts. It really does. [se storage=se055.wav]My head's gonna split. Your fingers are [se storage=se055.wav]digging in up to the knuckle already.」"
+msgstr "「Ee, acıyor. Cidden acıyor. [se storage=se055.wav]Kafam yarılacak. Parmakların [se storage=se055.wav]boğumuna kadar gömüldü bile.」"
+
+#: 花札-normalバゼット1.ks:170
+msgctxt "page6.0"
+msgid "「Hey, it's, like, no wonder you'd get fired for this.」"
+msgstr "「Hey, yani bunun için kovulmana şaşmamalı.」"
+
+#: 花札-normalバゼット1.ks:173
+msgctxt "page6.1"
+msgid "「Heh[line len=3][hfburstblood layer=0]You shall be the ketchup!」"
+msgstr "「Heh[line len=3][hfburstblood layer=0]Ketçap olacaksın!」"
+
+#: 花札-normalバゼット1.ks:178
+msgctxt "page6.2"
+msgid "「Aiee!"
+msgstr "「Ayy!"
+
+#: 花札-normalバゼット1.ks:181
+msgctxt "page6.3"
+msgid "S-S-Stop it, Master, don't perform a fatality in publiiic!!!?」"
+msgstr "D-D-Dur, Efendim, insan içinde fatality yapmaaaa!!!?」"
+
+#: 花札-normalバゼット1.ks:196
+msgctxt "page7.0"
+msgid "「...Man, that was awful."
+msgstr "「...Vay be, berbattı."
+
+#: 花札-normalバゼット1.ks:197
+msgctxt "page7.1"
+msgid "Um, look... Just because there'll be more doesn't mean you can do as you please, dontcha think?」"
+msgstr "Ee, bak... Daha fazlası gelecek diye kafana göre davranabilirsin demek değil, sence de?」"
+
+#: 花札-normalバゼット1.ks:200
+msgctxt "page8.0"
+msgid "「Master, aren't you getting kind of short-tempered lately? Gimme a break already. Ain't a more destructive title above \"Miss Walking Weapon\" that I can come up with, you know?」"
+msgstr "「Efendim, son zamanlarda biraz çabuk parlamıyor musun? Rahat bırak beni artık. “Bayan Yürüyen Silah”tan daha yıkıcı bir unvan uyduramam, biliyorsun.」"
+
+#: 花札-normalバゼット1.ks:202
+msgctxt "page8.1"
+msgid "「...You're right. I am reflecting on my actions.」"
+msgstr "「...Haklısın. Davranışlarımı gözden geçiriyorum.」"
+
+#: 花札-normalバゼット1.ks:207
+msgctxt "page9.0"
+msgid "「Ordinary matters do not perturb me in the slightest. However, it would seem I lack immunity against my own incompetence, as well your rash remarks.」"
+msgstr "「Sıradan meseleler beni en ufak rahatsız etmez. Ancak kendi beceriksizliğime ve senin patavatsız sözlerine karşı bağışıklığım yok gibi.」"
+
+#: 花札-normalバゼット1.ks:209
+msgctxt "page9.1"
+msgid "「And so, despite fully realizing it was a joke, being mocked by you was enough to send me flying into a rage...」"
+msgstr "「O yüzden şaka olduğunu gayet bildiğim halde, senin alay etmen beni öfkeye kaptırmaya yetti...」"
+
+#: 花札-normalバゼット1.ks:211
+msgctxt "page9.2"
+msgid "「..................Heh."
+msgstr "「..................Heh."
+
+#: 花札-normalバゼット1.ks:212
+msgctxt "page9.3"
+msgid "I see. Oh, so if that's what is...」"
+msgstr "Anlıyorum. Ha, demek mesele buysa...」"
+
+#: 花札-normalバゼット1.ks:215
+msgctxt "page9.4"
+msgid "「Oh well, shit happens! I always draw the short end of the stick, getting stuck with a cranky Master like you!」"
+msgstr "「Neyse, olur böyle şeyler! Senin gibi huysuz bir Efendiye mahkum olup hep kısa çöpü çeken benim!」"
+
+#: 花札-normalバゼット1.ks:217
+msgctxt "page9.5"
+msgid "「? It would seem you are somehow back in good humor, Avenger.」"
+msgstr "「? Her nasılsa neşen yerine gelmiş gibi, Avenger.」"
+
+#: 花札-normalバゼット1.ks:220
+msgctxt "page9.6"
+msgid "「Hey, it's all good, no problem. You sure are cute, Master."
+msgstr "「Hey, her şey yolunda, sorun yok. Sen cidden tatlısın, Efendim."
+
+#: 花札-normalバゼット1.ks:222
+msgctxt "page9.7"
+msgid "Alright, so how about I give my lovely young lady Master a present?」"
+msgstr "Pekala, güzel genç hanım Efendime bir hediye versem nasıl olur?」"
+
+#: 花札-normalバゼット1.ks:225
+msgctxt "page9.8"
+msgid "「Calling me c-cute and all, surely you are mocking me once again[line len=3]"
+msgstr "「Bana t-tatlı falan diyerek yine benimle alay ediyorsun elbette[line len=3]"
+
+#: 花札-normalバゼット1.ks:228
+msgctxt "page9.9"
+msgid "Hm? What is that paper?」"
+msgstr "Hm? Bu kağıt ne?」"
+
+#: 花札-normalバゼット1.ks:230
+msgctxt "page9.10"
+msgid "「Read it. Sounds legit.」"
+msgstr "「Oku. Sahi gibi duruyor.」"
+
+#: 花札-normalバゼット1.ks:232
+msgctxt "page9.11"
+msgid "「...All your worries resolved. Welcome to the Delusionary Hot Spring. Restricted to one visitor per year. Twenty minutes on foot from the rear of the Ryuudou Temple...」"
+msgstr "「...Bütün dertleriniz çözülür. Hayal Kaplıcası'na hoş geldiniz. Yılda yalnız bir ziyaretçi kabul edilir. Ryuudou Tapınağı'nın arkasından yürüyerek yirmi dakika...」"
+
+#: 花札-normalバゼット1.ks:234
+msgctxt "page9.12"
+msgid "「Surprised? That's the hot spring left behind by the Holy Grail."
+msgstr "「Şaşırdın mı? Bu, Kutsal Kasenin geride bıraktığı kaplıca."
+
+#: 花札-normalバゼット1.ks:235
+msgctxt "page9.13"
+msgid "Now that those other guys are all getting serious, don't you think this would make the perfect diversion?」"
+msgstr "Ötekilerin hepsi ciddiye binmişken bu mükemmel bir oyalanma olmaz mı sence?」"
+
+#: 花札-normalバゼット1.ks:237
+msgctxt "page9.14"
+msgid "「[line len=3]Indeed."
+msgstr "「[line len=3]Gerçekten de."
+
+#: 花札-normalバゼット1.ks:238
+msgctxt "page9.15"
+msgid "Besides, this worrisome brushwork and the evil between the lines is, without a doubt, Caren's doing.」"
+msgstr "Hem bu endişe verici fırça darbeleri ve satır aralarındaki kötülük hiç şüphesiz Caren'ın işi.」"
+
+#: 花札-normalバゼット1.ks:240
+msgctxt "page9.16"
+msgid "「If this is another of her plots, it's likely that she's the one we'll face at the end.」"
+msgstr "「Bu da onun bir başka komplosuysa sonda karşımıza muhtemelen o çıkacaktır.」"
+
+#: 花札-normalバゼット1.ks:243
+msgctxt "page9.17"
+msgid "「Oho. What, a final showdown, just like that?"
+msgstr "「Oho. Ne, hop diye nihai hesaplaşma mı?"
+
+#: 花札-normalバゼット1.ks:244
+msgctxt "page9.18"
+msgid "Excellent. I'm starting to get excited.」"
+msgstr "Harika. Heyecanlanmaya başladım.」"
+
+#: 花札-normalバゼット1.ks:246
+msgctxt "page9.19"
+msgid "「Fighting as the Servant of Bazett, I won't pull no punches... Kekeke, [hfpop layer=1]wonder if I'll get to go crazy on them this time.」"
+msgstr "「Bazett'in Hizmetkarı olarak dövüşürken kendimi tutmam... Kekeke, [hfpop layer=1]acaba bu sefer onlara çıldırarak saldırabilecek miyim.」"
+
+#: 花札-normalバゼット1.ks:248
+msgctxt "page9.20"
+msgid "「Yes. To defeat Caren, and return the Command Spell to my possession!"
+msgstr "「Evet. Caren'ı yenip Komut Büyüsünü geri almak için!"
+
+#: 花札-normalバゼット1.ks:250
+msgctxt "page9.21"
+msgid "And, should we be victorious, to get Lancer back, this time for certain!」"
+msgstr "Ve galip gelirsek, bu sefer Lancer'ı kesin olarak geri almak için!」"
+
+#: 花札-normalバゼット1.ks:252
+msgctxt "page9.22"
+msgid "「Ah, that."
+msgstr "「Ha, o."
+
+#: 花札-normalバゼット1.ks:253
+msgctxt "page9.23"
+msgid "...Tch. Guess I've just dug my own grave...」"
+msgstr "...Cık. Galiba kendi mezarımı kazdım...」"
+

@@ -1,0 +1,1810 @@
+# Fate/hollow ataraxia - 魔境編-13.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編-13.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 魔境編-13.ks:5
+msgctxt "page0.0"
+msgid "It's not like I really have anything to do, but I'll stay up a little while longer."
+msgstr "Yapacak bir işim olduğundan değil ama biraz daha uyanık kalacağım."
+
+#: 魔境編-13.ks:6
+msgctxt "page0.1"
+msgid "After a reception like that, it won't be so easy for me to calm down enough to sleep."
+msgstr "Böyle bir karşılamadan sonra uyuyacak kadar sakinleşmem pek kolay olmayacak."
+
+#: 魔境編-13.ks:7
+msgctxt "page0.2"
+msgid "The time is past 10 pm."
+msgstr "Saat gece 10'u geçiyor."
+
+#: 魔境編-13.ks:8
+msgctxt "page0.3"
+msgid "In defiance of the late hour, I glare at a stain on the wall, which, as I've realized, is shaped not unlike a human corpse."
+msgstr "Geç saate inat duvardaki bir lekeye dik dik bakıyorum; fark ettiğim üzere şekli bir insan cesedine hiç de benzemiyor değil."
+
+#: 魔境編-13.ks:17
+msgctxt "page1.0"
+msgid "I lie on the mattress for an hour."
+msgstr "Bir saattir yatakta yatıyorum."
+
+#: 魔境編-13.ks:18
+msgctxt "page1.1"
+msgid "Having held back indignation at my shabby treatment before, there's nothing to do but suck it up and go to sleep[line len=3]"
+msgstr "Az önceki perişan muameleye karşı öfkemi bastırdıktan sonra, dişimi sıkıp uyumaktan başka yapacak bir şey yok[line len=3]"
+
+#. ses: MAKYO13_SHI_04d02  (Shirou)
+#: 魔境編-13.ks:24
+msgctxt "page1.2"
+msgid "“...It's cold. It hurts. Can't sleep.”"
+msgstr "“...Soğuk. Canım yanıyor. Uyuyamıyorum.”"
+
+#: 魔境編-13.ks:30
+msgctxt "page1.3"
+msgid "Not mentally, I am physically unable to fall asleep."
+msgstr "Ruhen değil, fiziken uykuya dalamıyorum."
+
+#: 魔境編-13.ks:31
+msgctxt "page1.4"
+msgid "Hohohoho, is that supposed to be Sella's terrifying plan to crush the spirit of Emiya Shirou, one who sleeps in a storehouse as part of his daily routine?"
+msgstr "Hohohoho, günlük rutininin bir parçası olarak depoda uyuyan Emiya Shirou'nun maneviyatını kırmak için Sella'nın korkunç planı bu mu yani?"
+
+#. ses: MAKYO13_SHI_04d03  (Shirou)
+#: 魔境編-13.ks:36
+msgctxt "page2.0"
+msgid "“...But seriously, it's getting cold in here... I could use another blanket, at least...”"
+msgstr "“...Ama cidden, burası soğumaya başladı... En azından bir battaniye daha olsaydı...”"
+
+#: 魔境編-13.ks:37
+msgctxt "page2.1"
+msgid "......Oh well."
+msgstr "......Neyse."
+
+#: 魔境編-13.ks:38
+msgctxt "page2.2"
+msgid "An issue I've never given much thought to has become a matter of life or death."
+msgstr "Üzerinde hiç pek durmadığım bir mesele ölüm kalım meselesine dönüştü."
+
+#: 魔境編-13.ks:39
+msgctxt "page2.3"
+msgid "I'll slip out for just a minute and look for something I can use as a blanket[line len=3]"
+msgstr "Bir dakikalığına dışarı sıvışıp battaniye olarak kullanabileceğim bir şey arayacağım[line len=3]"
+
+#. ses: MAKYO13_SHI_04d04  (Shirou)
+#: 魔境編-13.ks:51
+msgctxt "page3.0"
+msgid "My heavy footsteps ring out in the silence of the icy corridor."
+msgstr "Ağır ayak seslerim buz gibi koridorun sessizliğinde yankılanıyor."
+
+#. ses: MAKYO13_SHI_04d05  (Shirou)
+#: 魔境編-13.ks:54
+msgctxt "page3.1"
+msgid "My apprehension grows with every step I take."
+msgstr "Attığım her adımla endişem büyüyor."
+
+#: 魔境編-13.ks:55
+msgctxt "page3.2"
+msgid "I never gave much thought to what a castle at night would be like, but now that I'm here, and all alone at that, I'm starting to feel, unsurprisingly, a little uneasy[line len=3]"
+msgstr "Gece bir şatonun nasıl olacağını hiç pek düşünmemiştim ama şimdi buradayım, üstelik yapayalnız; haliyle biraz huzursuz hissetmeye başlıyorum[line len=3]"
+
+#. ses: MAKYO13_SHI_04d07  (Shirou)
+#: 魔境編-13.ks:75
+msgctxt "page4.0"
+msgid "......Oh, it's just the wind.[waitvoice time=3000][se storage=se271.wav] I am on the fourth floor of the castle, after all. No wonder the wind up here is stronger, hahaha......”"
+msgstr "“......Ah, sadece rüzgarmış.[waitvoice time=3000][se storage=se271.wav] Ne de olsa şatonun dördüncü katındayım. Burada rüzgarın daha sert olması normal, hahaha......”"
+
+#: 魔境編-13.ks:78
+msgctxt "page4.1"
+msgid "...This is bad.[wm canskip=0][movefg textoff=0 rule=右上から左下へ vague=200 opacity=0 left=0 top=0 time=800 accel=0 storage=white] I can feel terror mounting by the second."
+msgstr "...Bu kötü.[wm canskip=0][movefg textoff=0 rule=右上から左下へ vague=200 opacity=0 left=0 top=0 time=800 accel=0 storage=white] Korkunun saniye saniye arttığını hissediyorum."
+
+#: 魔境編-13.ks:79
+msgctxt "page4.2"
+msgid "Forget going down to the lobby. At this rate, I'll end up fleeing back to the storeroom[se storage=se654.wav] before I get to the third floor."
+msgstr "Lobiye inmeyi unut. Bu gidişle üçüncü kata varmadan depo odasına kaçacağım[se storage=se654.wav]."
+
+#: 魔境編-13.ks:80
+msgctxt "page4.3"
+msgid "And the one to blame for all this is, of course[line len=3]"
+msgstr "Ve bütün bunların suçlusu da tabii ki[line len=3]"
+
+#. ses: MAKYO13_SHI_04d08  (Shirou)
+#: 魔境編-13.ks:91
+msgctxt "page5.0"
+msgid "“...That Sella, she sure is thorough, isn't she. Just turning out the lights in the storeroom wasn't good enough for you, huh? I see you didn't rest until the entire hallway was pitch black[line len=3]”"
+msgstr "“...O Sella, amma titiz çalışıyormuş. Depodaki ışıkları söndürmek sana yetmedi ha? Koridorun tamamı zifiri karanlık olana kadar rahat etmemişsin anlaşılan[line len=3]”"
+
+#: 魔境編-13.ks:93
+msgctxt "page5.1"
+msgid "That's right."
+msgstr "Aynen öyle."
+
+#: 魔境編-13.ks:94
+msgctxt "page5.2"
+msgid "The Einzbern castle, which knows no sleep, has gone mysteriously dark tonight."
+msgstr "Uyku bilmeyen Einzbern şatosu bu gece esrarengiz bir şekilde karanlığa gömülmüş."
+
+#: 魔境編-13.ks:95
+msgctxt "page5.3"
+msgid "I'm guessing it's not because they suddenly decided to save on energy costs, either. More than likely, this was done for the sole purpose of harassing me."
+msgstr "Sanırım birdenbire elektrik faturasından tasarruf etmeye karar verdikleri için de değil. Büyük ihtimalle bu, sırf beni taciz etmek amacıyla yapıldı."
+
+#. ses: MAKYO13_SHI_04d09  (Shirou)
+#: 魔境編-13.ks:99
+msgctxt "page6.0"
+msgid "“...Dammit, you think this is all it takes to beat me?[waitvoice time=2700][se volume=40 storage=se654.wav] The fear of a scary castle at night is just the thing to get you to learn magic, or so they say.”"
+msgstr "“...Kahretsin, beni yenmek için bu yeter mi sandın?[waitvoice time=2700][se volume=40 storage=se654.wav] Gece korkunç bir şatonun korkusu insana büyü öğretmek için birebirmiş, öyle derler.”"
+
+#: 魔境編-13.ks:101
+msgctxt "page6.1"
+msgid "Trembling at the sound of my own footsteps, I advance down the hall."
+msgstr "Kendi ayak seslerimden titreyerek koridorda ilerliyorum."
+
+#: 魔境編-13.ks:103
+msgctxt "page6.2"
+msgid "...I'm almost at the stairs."
+msgstr "...Neredeyse merdivenlere geldim."
+
+#: 魔境編-13.ks:104
+msgctxt "page6.3"
+msgid "If I can make it down to the first floor, everything will work out, one way or another."
+msgstr "Birinci kata inebilirsem, her şey bir şekilde yoluna girer."
+
+#: 魔境編-13.ks:105
+msgctxt "page6.4"
+msgid "Most of the doors down there should be locked, but the salon is usually left open."
+msgstr "Aşağıdaki kapıların çoğu kilitli olmalı ama salon genelde açık bırakılır."
+
+#: 魔境編-13.ks:106
+msgctxt "page6.5"
+msgid "Once in there, I should be able to pick up as many makeshift blankets as I like[line len=3]"
+msgstr "İçeri bir girdim mi, istediğim kadar derme çatma battaniye toplayabilirim[line len=3]"
+
+#. ses: MAKYO13_SHI_04d0a  (Shirou)
+#: 魔境編-13.ks:117
+msgctxt "page7.0"
+msgid "“[line len=3]Oh? All right, the lights are on...!”"
+msgstr "“[line len=3]Oh? Harika, ışıklar açık...!”"
+
+#: 魔境編-13.ks:118
+msgctxt "page7.1"
+msgid "I guess not even Sella would go so far as to turn out the lobby lights."
+msgstr "Galiba Sella bile lobinin ışıklarını söndürecek kadar ileri gitmez."
+
+#. ses: MAKYO13_SHI_04d0b  (Shirou)
+#: 魔境編-13.ks:122
+msgctxt "page8.0"
+msgid "“Calm down, calm down. It may be kinda scary since it's so wide open, but after that hallway, this is nothing. Right, let's go.”"
+msgstr "“Sakin ol, sakin ol. Bu kadar geniş ve açık olunca biraz ürkütücü olabilir ama o koridordan sonra bu hiçbir şey. Hadi, gidiyoruz.”"
+
+#: 魔境編-13.ks:123
+msgctxt "page8.1"
+msgid "I feel my steps grow lighter as I head down the central staircase."
+msgstr "Ana merdivenden inerken adımlarımın hafiflediğini hissediyorum."
+
+#: 魔境編-13.ks:124
+msgctxt "page8.2"
+msgid "The salon should be that way. Seeing how bright the lobby is, there should be plenty of light spilling over into the salon too."
+msgstr "Salon şu tarafta olmalı. Lobi bu kadar aydınlık olduğuna göre, salona da bolca ışık sızıyordur."
+
+#. ses: MAKYO13_SHI_04d0c  (Shirou)
+#: 魔境編-13.ks:144
+msgctxt "page9.0"
+msgid "How naive of me."
+msgstr "Ne kadar safmışım."
+
+#: 魔境編-13.ks:145
+msgctxt "page9.1"
+msgid "Something about this place is just unsettling."
+msgstr "Bu yerde insanı huzursuz eden bir şeyler var."
+
+#: 魔境編-13.ks:146
+msgctxt "page9.2"
+msgid "The rococo interior blanketed in darkness is so eerie that I almost expect to see the elegant ghosts of some departed aristocrats waltzing around."
+msgstr "Karanlığa bürünmüş rokoko iç mekan öyle ürkütücü ki, neredeyse vefat etmiş aristokratların zarif hayaletlerini vals yaparken göreceğim."
+
+#. ses: MAKYO13_SHI_04d0d  (Shirou)
+#: 魔境編-13.ks:150
+msgctxt "page10.0"
+msgid "“......Enough of this. I don't care any more. A tablecloth, anything...”"
+msgstr "“......Yeter artık. Umurumda değil. Bir masa örtüsü, herhangi bir şey...”"
+
+#: 魔境編-13.ks:151
+msgctxt "page10.1"
+msgid "As stealthily as I can, I enter the room."
+msgstr "Olabildiğince sinsice odaya giriyorum."
+
+#: 魔境編-13.ks:152
+msgctxt "page10.2"
+msgid "The sound of my footsteps is concealed completely by the plush carpet, but the perfect silence that results is even scarier."
+msgstr "Pelüş halı ayak seslerimi tamamen gizliyor ama sonuçta oluşan kusursuz sessizlik daha da ürkütücü."
+
+#: 魔境編-13.ks:153
+msgctxt "page10.3"
+msgid "If it's this soundless, [se volume=35 storage=se190.wav]there's nothing to warn me if someone were to suddenly appear behind me[line len=3]"
+msgstr "Bu kadar sessizken, [se volume=35 storage=se190.wav]biri aniden arkamda beliriverirse beni uyaracak hiçbir şey yok[line len=3]"
+
+#: 魔境編-13.ks:157
+msgctxt "page11.0"
+msgid "[line len=3]Wait."
+msgstr "[line len=3]Dur."
+
+#: 魔境編-13.ks:158
+msgctxt "page11.1"
+msgid "Did I hear something just now?"
+msgstr "Az önce bir şey mi duydum?"
+
+#: 魔境編-13.ks:169
+msgctxt "page12.0"
+msgid "......That I did."
+msgstr "......Duydum, evet."
+
+#: 魔境編-13.ks:172
+msgctxt "page12.1"
+msgid "In the furthest corner of the room, near the glass-fronted cabinet, something white is moving."
+msgstr "Odanın en uzak köşesinde, camlı dolabın yanında beyaz bir şey kıpırdıyor."
+
+#. ses: MAKYO13_SHI_04d0e  (Shirou)
+#: 魔境編-13.ks:177
+msgctxt "page12.2"
+msgid "“.................., *gulp*”"
+msgstr "“.................., *yutkunur*”"
+
+#: 魔境編-13.ks:178
+msgctxt "page12.3"
+msgid "It seems like all sorts of unwelcome visitors have been appearing in the castle lately."
+msgstr "Anlaşılan son zamanlarda şatoda her türlü istenmeyen ziyaretçi belirir olmuş."
+
+#: 魔境編-13.ks:179
+msgctxt "page12.4"
+msgid "The ghosts that wander through the forest."
+msgstr "Ormanda dolaşan hayaletler."
+
+#: 魔境編-13.ks:180
+msgctxt "page12.5"
+msgid "The monster Illya says she saw in the cellar."
+msgstr "Illya'nın mahzende gördüğünü söylediği canavar."
+
+#: 魔境編-13.ks:181
+msgctxt "page12.6"
+msgid "...And here, lurking in the parlor, where the outside light cannot reach[line len=3]"
+msgstr "...Ve işte, dışarıdaki ışığın ulaşamadığı salonda pusuya yatmış[line len=3]"
+
+#: 魔境編-13.ks:194
+msgctxt "page13.0"
+msgid "I drop into a crouch and slowly creep further into the room."
+msgstr "Çömelip yavaşça odanın içine doğru süzülüyorum."
+
+#: 魔境編-13.ks:195
+msgctxt "page13.1"
+msgid "Using the table as a shield, I try to keep a vantage point that will let me escape at any moment and move closer[line len=3]"
+msgstr "Masayı kalkan gibi kullanarak her an kaçabileceğim bir noktada kalmaya çalışıyor, yaklaşıyorum[line len=3]"
+
+#. ses: MAKYO13_SHI_04d0f  (Shirou)
+#: 魔境編-13.ks:212
+msgctxt "page14.0"
+msgid "“W-Who's back there!?”"
+msgstr "“K-Kim var orada!?”"
+
+#. ses: MAKYO13_SER_04d10  (Sella)
+#: 魔境編-13.ks:214
+msgctxt "page14.1"
+msgid "“A-And who on Earth are you!?”"
+msgstr "“S-Sen de kimsin Allah aşkına!?”"
+
+#. ses: MAKYO13_SSR_04d11  (SSR)
+#: 魔境編-13.ks:224
+msgctxt "page15.0"
+msgid "““...Huh?””"
+msgstr "““...Ha?””"
+
+#: 魔境編-13.ks:225
+msgctxt "page15.1"
+msgid "Like meeting a blind date for the first time, we stare blankly at each other."
+msgstr "Görücü usulü buluşmada ilk kez karşılaşmış gibi birbirimize boş boş bakıyoruz."
+
+#. ses: MAKYO13_SER_04d12  (Sella)
+#: 魔境編-13.ks:236
+msgctxt "page16.0"
+msgid "“...I see. So you were unable to bear the cold and ended up coming down to the first floor in search of a blanket, you say."
+msgstr "“...Anlıyorum. Demek soğuğa dayanamayıp battaniye aramak için birinci kata indiniz, öyle mi?"
+
+#. ses: MAKYO13_SER_04d13  (Sella)
+#: 魔境編-13.ks:239
+msgctxt "page16.1"
+msgid "I must apologize. I forget too easily that those from outside the castle are accustomed to sleeping in warmer environs.”"
+msgstr "Özür dilemeliyim. Şatonun dışından gelenlerin daha sıcak ortamlarda uyumaya alışık olduğunu pek kolay unutuyorum.”"
+
+#. ses: MAKYO13_SHI_04d14  (Shirou)
+#: 魔境編-13.ks:243
+msgctxt "page17.0"
+msgid "“Y-Yeah, that's right. So it'd be great if you would lend me a blanket.”"
+msgstr "“E-Evet, aynen öyle. O yüzden bana bir battaniye verirsen harika olur.”"
+
+#. ses: MAKYO13_SER_04d15  (Sella)
+#: 魔境編-13.ks:246
+msgctxt "page17.1"
+msgid "“Understood. I shall bring one without delay.”"
+msgstr "“Anlaşıldı. Derhal bir tane getireceğim.”"
+
+#: 魔境編-13.ks:247
+msgctxt "page17.2"
+msgid "Sella acknowledges my request without a fight this time."
+msgstr "Sella bu kez isteğimi itiraz etmeden kabul ediyor."
+
+#: 魔境編-13.ks:248
+msgctxt "page17.3"
+msgid "...It almost seems anticlimactic, but as long as I finally get a blanket, I have no complaints."
+msgstr "...Neredeyse hevesim kursağımda kaldı ama sonunda bir battaniyem olduğu sürece şikayetim yok."
+
+#. ses: MAKYO13_SER_04d16  (Sella)
+#: 魔境編-13.ks:254
+msgctxt "page18.0"
+msgid "“...Forgive the sudden change of subject, but I must apologize once again. Even in the darkness of the parlor, late at night, mistaking you for a burglar was inexcusable, Emiya-sama.”"
+msgstr "“...Ani konu değişikliğini bağışlayın ama bir kez daha özür dilemeliyim. Salon karanlık ve vakit gece yarısı olsa da sizi hırsız sanmam affedilemez, Emiya-sama.”"
+
+#. ses: MAKYO13_SHI_04d17  (Shirou)
+#: 魔境編-13.ks:258
+msgctxt "page19.0"
+msgid "“Oh, no problem, I almost did the same. Before I realized you could be down here, I was convinced I'd met a gho[line len=3]”"
+msgstr "“Ah, sorun değil, ben de neredeyse aynısını yapıyordum. Burada senin olabileceğini fark etmeden önce bir haya[line len=3] ile karşılaştığıma emindim.”"
+
+#. ses: MAKYO13_SER_04d18  (Sella)
+#: 魔境編-13.ks:263
+msgctxt "page19.1"
+msgid "“Forgive the sudden change of subject, but will you be taking breakfast tomorrow morning? Am I correct in assuming that you would prefer rice rather than bread?”"
+msgstr "“Ani konu değişikliğini bağışlayın ama yarın sabah kahvaltı edecek misiniz? Ekmekten ziyade pirinci tercih edeceğinizi varsaymakta haklı mıyım?”"
+
+#. ses: MAKYO13_SHI_04d19  (Shirou)
+#: 魔境編-13.ks:267
+msgctxt "page20.0"
+msgid "“Eh...? Oh no, I'd be fine with bread...”"
+msgstr "“Ha...? Yok, ekmek de olur...”"
+
+#. ses: MAKYO13_SER_04d1a  (Sella)
+#: 魔境編-13.ks:270
+msgctxt "page20.1"
+msgid "“Then it is settled. If there is anything else, please kindly inform me now.”"
+msgstr "“O halde karar verildi. Başka bir arzunuz varsa lütfen şimdi bildirin.”"
+
+#: 魔境編-13.ks:271
+msgctxt "page20.2"
+msgid "Sella speaks very briskly."
+msgstr "Sella çok hızlı konuşuyor."
+
+#: 魔境編-13.ks:272
+msgctxt "page20.3"
+msgid "She's certainly living up to her image as the refined, efficient maid, but..."
+msgstr "Zarif, becerikli hizmetçi imajının hakkını veriyor doğrusu, ama..."
+
+#. ses: MAKYO13_SHI_04d1b  (Shirou)
+#: 魔境編-13.ks:276
+msgctxt "page21.0"
+msgid "“No, there's nothing else I need. As soon as I have that blanket, I'll go back to my room, so...”"
+msgstr "“Yok, başka bir şeye ihtiyacım yok. O battaniyeyi alır almaz odama döneceğim, yani...”"
+
+#: 魔境編-13.ks:277
+msgctxt "page21.1"
+msgid "I hold out my hand expectantly."
+msgstr "Beklentiyle elimi uzatıyorum."
+
+#. ses: MAKYO13_SER_04d1c  (Sella)
+#: 魔境編-13.ks:283
+msgctxt "page22.0"
+msgid "“Is there something you need, Emiya-sama?”"
+msgstr "“Bir ihtiyacınız mı var, Emiya-sama?”"
+
+#. ses: MAKYO13_SHI_04d1d  (Shirou)
+#: 魔境編-13.ks:285
+msgctxt "page22.1"
+msgid "“Like I said, the blanket. You don't have to bring it all the way up to the fourth floor for me. I'll just take it here.”"
+msgstr "“Dedim ya, battaniye. Benim için ta dördüncü kata kadar çıkarmana gerek yok. Burada alırım.”"
+
+#. ses: MAKYO13_SER_04d1e  (Sella)
+#: 魔境編-13.ks:292
+msgctxt "page23.0"
+msgid "“Forgive the further sudden change of subject, but at what time will you rise in the morning, Emiya-sama? If you require a wake-up call, I will see to it that one is arranged for you.”"
+msgstr "“Ani konu değişikliğini bir kez daha bağışlayın ama sabah saat kaçta kalkacaksınız, Emiya-sama? Uyandırılmak isterseniz bunun ayarlanmasını sağlarım.”"
+
+#. ses: MAKYO13_SHI_04d1f  (Shirou)
+#: 魔境編-13.ks:295
+msgctxt "page23.1"
+msgid "What worries me is this."
+msgstr "Beni endişelendiren şu."
+
+#: 魔境編-13.ks:296
+msgctxt "page23.2"
+msgid "It really seems like Sella is obstinately refusing to give me the blanket."
+msgstr "Gerçekten de Sella battaniyeyi vermemek için inatla direniyor gibi."
+
+#. ses: MAKYO13_SHI_04d20  (Shirou)
+#: 魔境編-13.ks:300
+msgctxt "page24.0"
+msgid "“......Got it. I'll go back to my room. Bring that blanket up as soon as you can, okay?”"
+msgstr "“......Anlaşıldı. Odama dönüyorum. O battaniyeyi elinden geldiğince çabuk çıkar, tamam mı?”"
+
+#: 魔境編-13.ks:306
+msgctxt "page24.1"
+msgid "Bidding her goodnight with that, I turn to head for the staircase."
+msgstr "Böylece ona iyi geceler dileyip merdivene yöneliyorum."
+
+#. ses: MAKYO13_SER_04d21  (Sella)
+#: 魔境編-13.ks:316
+msgctxt "page25.0"
+msgid "“...Are you free now?”"
+msgstr "“...Şu an boş musunuz?”"
+
+#: 魔境編-13.ks:317
+msgctxt "page25.1"
+msgid "...Only to find a maid blocking my way."
+msgstr "...Ve yolumu kesen bir hizmetçiyle karşılaşıyorum."
+
+#. ses: MAKYO13_SHI_04d22  (Shirou)
+#: 魔境編-13.ks:321
+msgctxt "page26.0"
+msgid "“...Uh?”"
+msgstr "“...Ha?”"
+
+#. ses: MAKYO13_SER_04d23  (Sella)
+#: 魔境編-13.ks:324
+msgctxt "page26.1"
+msgid "“I am asking you if you have time on your hands.”"
+msgstr "“Size boş vaktiniz olup olmadığını soruyorum.”"
+
+#. ses: MAKYO13_SHI_04d24  (Shirou)
+#: 魔境編-13.ks:326
+msgctxt "page26.2"
+msgid "“Did you hear a single word of what I just said?”"
+msgstr "“Az önce söylediklerimin tek kelimesini bile duydun mu?”"
+
+#. ses: MAKYO13_SER_04d25  (Sella)
+#: 魔境編-13.ks:332
+msgctxt "page27.0"
+msgid "“Understood. In that case, I have a task for you. Over to the left of the stairs..."
+msgstr "“Anlaşıldı. O halde size bir görevim var. Merdivenlerin solunda..."
+
+#. ses: MAKYO13_SER_04d26  (Sella)
+#: 魔境編-13.ks:334
+msgctxt "page27.1"
+msgid "Do you see it? [wm canskip=0][wdash canskip=0]Right at the end of that hallway, you will find a staircase leading to the cellar."
+msgstr "Görüyor musunuz? [wm canskip=0][wdash canskip=0]O koridorun tam sonunda mahzene inen bir merdiven bulacaksınız."
+
+#. ses: MAKYO13_SER_04d27  (Sella)
+#: 魔境編-13.ks:336
+msgctxt "page27.2"
+msgid "At the bottom of the stairs, there is a wooden door. Please go through it, make one circuit of the room within, and return here.”"
+msgstr "Merdivenin dibinde ahşap bir kapı var. Lütfen oradan geçip içerideki odayı bir kez dolaşın ve buraya dönün.”"
+
+#. ses: MAKYO13_SHI_04d28  (Shirou)
+#: 魔境編-13.ks:340
+msgctxt "page28.0"
+msgid "“...Hold on. Isn't that the wine cellar you were talking about this afternoon?”"
+msgstr "“...Bir dakika. Bu, öğleden sonra bahsettiğin şarap mahzeni değil mi?”"
+
+#. ses: MAKYO13_SER_04d29  (Sella)
+#: 魔境編-13.ks:345
+msgctxt "page28.1"
+msgid "“Indeed, that is its proper name. What of it?”"
+msgstr "“Nitekim, doğru adı budur. Ne olmuş?”"
+
+#. ses: MAKYO13_SHI_04d2a  (Shirou)
+#: 魔境編-13.ks:347
+msgctxt "page28.2"
+msgid "“So let me get this straight. You're telling me to go find out what's going on for you?”"
+msgstr "“Şunu bir anlayayım. Neler olup bittiğini senin yerine gidip benim öğrenmemi istiyorsun, öyle mi?”"
+
+#. ses: MAKYO13_SER_04d2b  (Sella)
+#: 魔境編-13.ks:350
+msgctxt "page28.3"
+msgid "“I truly regret that I have more pressing matters to attend to at this time, and cannot spare a moment to patrol the wine cellar.”"
+msgstr "“Şu anda ilgilenmem gereken daha acil işlerim olduğu ve şarap mahzeninde devriye gezmeye bir an bile ayıramadığım için gerçekten üzgünüm.”"
+
+#. ses: MAKYO13_SHI_04d2c  (Shirou)
+#: 魔境編-13.ks:357
+msgctxt "page29.0"
+msgid "“...Just so I know, what happens if I refuse?”"
+msgstr "“...Sırf bileyim diye soruyorum, reddedersem ne olur?”"
+
+#. ses: MAKYO13_SER_04d2d  (Sella)
+#: 魔境編-13.ks:363
+msgctxt "page29.1"
+msgid "“In that case, I believe I may not be able to deliver the blanket to your room, Emiya-sama.”"
+msgstr "“O takdirde korkarım battaniyeyi odanıza ulaştıramayabilirim, Emiya-sama.”"
+
+#. ses: MAKYO13_SHI_04d2e  (Shirou)
+#: 魔境編-13.ks:365
+msgctxt "page29.2"
+msgid "“T-[waitvoice time=500][shock vmax=20 time=400 count=-3]That's low! You planned this from the very beginning, you dirty maid!”"
+msgstr "“A-[waitvoice time=500][shock vmax=20 time=400 count=-3]Alçaklık bu! Bunu en başından beri planladın, seni pis hizmetçi!”"
+
+#. ses: MAKYO13_SER_04d2f  (Sella)
+#: 魔境編-13.ks:372
+msgctxt "page30.0"
+msgid "“Why, not at all."
+msgstr "“Aa, ne münasebet."
+
+#. ses: MAKYO13_SER_04d30  (Sella)
+#: 魔境編-13.ks:374
+msgctxt "page30.1"
+msgid "Needless to say, we shall keep this matter private to ourselves."
+msgstr "Söylemeye gerek yok, bu mesele aramızda kalacak."
+
+#. ses: MAKYO13_SER_04d31  (Sella)
+#: 魔境編-13.ks:376
+msgctxt "page30.2"
+msgid "In any case, if one is to state the facts, we have secretly met at night. I do acknowledge that this may be inconvenient for you as well, Emiya-sama.”"
+msgstr "Her halükarda, gerçekleri söylemek gerekirse, gece vakti gizlice buluştuk. Bunun sizin için de sıkıntılı olabileceğini kabul ediyorum, Emiya-sama.”"
+
+#. ses: MAKYO13_SHI_04d32  (Shirou)
+#: 魔境編-13.ks:382
+msgctxt "page31.0"
+msgid "“Grrr[line len=3]”"
+msgstr "“Grrr[line len=3]”"
+
+#: 魔境編-13.ks:383
+msgctxt "page31.1"
+msgid "W-W-What is this? Just what kind of maid are you? You coerce a guest into doing your job and then blackmail him into silence on top of that...!"
+msgstr "N-N-Ne bu? Sen nasıl bir hizmetçisin? Misafiri kendi işini yapmaya zorluyorsun, üstüne bir de susması için şantaj yapıyorsun...!"
+
+#. ses: MAKYO13_SHI_04d33  (Shirou)
+#: 魔境編-13.ks:387
+msgctxt "page32.0"
+msgid "“You want to keep Liz from finding out that badly, don't you?"
+msgstr "“Liz'in öğrenmesini istemiyorsun, öyle değil mi?"
+
+#. ses: MAKYO13_SHI_04d34  (Shirou)
+#: 魔境編-13.ks:389
+msgctxt "page32.1"
+msgid "...Silly. There's no need to act tough. Just come right out and ask. Even Liz probably wouldn't laugh at you for that.”"
+msgstr "...Saçmalama. Sert görünmene gerek yok. Açıkça sor gitsin. Liz bile herhalde bunun için sana gülmezdi.”"
+
+#. ses: MAKYO13_SER_04d35  (Sella)
+#: 魔境編-13.ks:398
+msgctxt "page33.0"
+msgid "“That particular matter is none of your concern, Emiya-sama."
+msgstr "“Bu mesele sizi ilgilendirmez, Emiya-sama."
+
+#. ses: MAKYO13_SER_04d36  (Sella)
+#: 魔境編-13.ks:400
+msgctxt "page33.1"
+msgid "So which shall it be? Will you undertake this task or not?”"
+msgstr "Peki hangisi olacak? Bu görevi üstlenecek misiniz, üstlenmeyecek misiniz?”"
+
+#. ses: MAKYO13_SHI_04d37  (Shirou)
+#: 魔境編-13.ks:402
+msgctxt "page33.2"
+msgid "“I'll do it, I'll do it. But only on one condition. You have to come with me for part of the way. You have to anyway, unless you want to lose face with Liz.”"
+msgstr "“Yapacağım, yapacağım. Ama tek şartla. Yolun bir kısmında benimle geleceksin. Liz'e karşı küçük düşmek istemiyorsan zaten gelmek zorundasın.”"
+
+#. ses: MAKYO13_SER_04d38  (Sella)
+#: 魔境編-13.ks:405
+msgctxt "page33.3"
+msgid "“[line len=3]W-[waitvoice time=600][wait canskip=0 time=400]Why, that is utterly[waitvoice time=1900][wait canskip=0 time=400]... true."
+msgstr "“[line len=3]N-[waitvoice time=600][wait canskip=0 time=400]Bu, tamamen[waitvoice time=1900][wait canskip=0 time=400]... doğru."
+
+#. ses: MAKYO13_SER_04d39  (Sella)
+#: 魔境編-13.ks:407
+msgctxt "page33.4"
+msgid "Will accompanying you as far as halfway down the stairs be satisfactory?”"
+msgstr "Size merdivenin yarısına kadar eşlik etmem yeterli olur mu?”"
+
+#. ses: MAKYO13_SHI_04d3a  (Shirou)
+#: 魔境編-13.ks:411
+msgctxt "page34.0"
+msgid "“That's fine. All right then. Just make sure to bring me that blanket after I'm through, okay?”"
+msgstr "“Olur. Tamam o zaman. İşim bitince o battaniyeyi mutlaka getir, tamam mı?”"
+
+#. ses: MAKYO13_SER_04d3b  (Sella)
+#: 魔境編-13.ks:413
+msgctxt "page34.1"
+msgid "“[line len=3]Yes. [waitvoice time=1000][chgfg textoff=0 time=200 storage=セラ01c(中)]I shall arrange to have one of our finest blankets conveyed to you.”"
+msgstr "“[line len=3]Evet. [waitvoice time=1000][chgfg textoff=0 time=200 storage=セラ01c(中)]Size en iyi battaniyelerimizden birinin ulaştırılmasını sağlayacağım.”"
+
+#: 魔境編-13.ks:414
+msgctxt "page34.2"
+msgid "That takes care of that."
+msgstr "Bu da halloldu."
+
+#: 魔境編-13.ks:416
+msgctxt "page34.3"
+msgid "Then, let's go check out the cellar and get this over with."
+msgstr "O zaman gidip mahzene bakalım da şu işi bitirelim."
+
+#: 魔境編-13.ks:425
+msgctxt "page35.0"
+msgid "We make our way down the stairs."
+msgstr "Merdivenlerden aşağı iniyoruz."
+
+#: 魔境編-13.ks:426
+msgctxt "page35.1"
+msgid "The staircase is wider than I expected it to be. It must be at least two meters across."
+msgstr "Merdiven beklediğimden geniş. En az iki metre genişliğinde olmalı."
+
+#. ses: MAKYO13_SER_04d3c  (Sella)
+#: 魔境編-13.ks:430
+msgctxt "page36.0"
+msgid "“Emiya-sama. I would like to add a condition of my own.”"
+msgstr "“Emiya-sama. Ben de bir şart eklemek istiyorum.”"
+
+#. ses: MAKYO13_SHI_04d3d  (Shirou)
+#: 魔境編-13.ks:432
+msgctxt "page36.1"
+msgid "“Hm? Fine, what is it?”"
+msgstr "“Hm? Peki, neymiş?”"
+
+#. ses: MAKYO13_SER_04d3e  (Sella)
+#: 魔境編-13.ks:434
+msgctxt "page36.2"
+msgid "“Whatever you may encounter down there, speak not a word of it to me afterwards.”"
+msgstr "“Aşağıda neyle karşılaşırsanız karşılaşın, sonradan bana tek kelime bile etmeyin.”"
+
+#: 魔境編-13.ks:436
+msgctxt "page36.3"
+msgid "I turn instinctively."
+msgstr "İçgüdüsel olarak dönüyorum."
+
+#: 魔境編-13.ks:438
+msgctxt "page36.4"
+msgid "...It's too dark for me to see Sella's face from here, but I can tell that she's sticking close behind me as we proceed."
+msgstr "...Buradan Sella'nın yüzünü göremeyecek kadar karanlık ama ilerlerken arkama iyice sokulduğunu anlayabiliyorum."
+
+#: 魔境編-13.ks:439
+msgctxt "page36.5"
+msgid "The way she's clenching the hem of my shirt kind of gave her away."
+msgstr "Gömleğimin eteğine nasıl yapıştığı onu ele verdi sanki."
+
+#. ses: MAKYO13_SHI_04d3f  (Shirou)
+#: 魔境編-13.ks:443
+msgctxt "page37.0"
+msgid "“Oh... So no matter what happens or what I see down there, you don't want to hear about it?”"
+msgstr "“Ooh... Yani aşağıda ne olursa olsun, ne görürsem göreyim, duymak istemiyorsun, öyle mi?”"
+
+#. ses: MAKYO13_SER_04d40  (Sella)
+#: 魔境編-13.ks:445
+msgctxt "page37.1"
+msgid "“Just as you say. Whether anything should happen or not, do not speak a word of what you have seen. A simple statement as to whether you encountered any danger or not will suffice.”"
+msgstr "“Aynen dediğiniz gibi. Bir şey olsun ya da olmasın, gördüklerinizden tek kelime bile etmeyin. Bir tehlikeyle karşılaşıp karşılaşmadığınıza dair kısa bir beyan yeterlidir.”"
+
+#. ses: MAKYO13_SHI_04d41  (Shirou)
+#: 魔境編-13.ks:448
+msgctxt "page37.2"
+msgid "She's being so insistent about this that I've gone past being surprised by it to the point where I almost feel a kinship with her now."
+msgstr "Bunda o kadar ısrarcı ki şaşırmayı geçip artık ona neredeyse yakınlık duyar oldum."
+
+#. ses: MAKYO13_SHI_04d42  (Shirou)
+#: 魔境編-13.ks:452
+msgctxt "page38.0"
+msgid "“As you wish. That's far enough, Sella. You can wait for me here. I'll go down there now and check it out.”"
+msgstr "“Nasıl istersen. Buraya kadar yeter, Sella. Beni burada bekleyebilirsin. Ben şimdi aşağı inip bakacağım.”"
+
+#. ses: MAKYO13_SER_04d43  (Sella)
+#: 魔境編-13.ks:455
+msgctxt "page38.1"
+msgid "“Thank you most graciously. Only remember, Emiya-sama,[waitvoice time=1600][chgfg textoff=0 mono=1 color=0xBB404040 time=300 storage=セラ02d(近)] above all else, keep your lips sealed as to the state of the cellar, and most tightly at that. [waitvoice time=4600][chgfg textoff=0 mono=1 color=0xBB404040 time=300 storage=セラ01a(近)]Silence is golden, as they say.”"
+msgstr "“Çok teşekkür ederim. Yalnız unutmayın, Emiya-sama,[waitvoice time=1600][chgfg textoff=0 mono=1 color=0xBB404040 time=300 storage=セラ02d(近)] her şeyden önce mahzenin durumu konusunda ağzınızı sıkı, hem de sımsıkı tutun. [waitvoice time=4600][chgfg textoff=0 mono=1 color=0xBB404040 time=300 storage=セラ01a(近)]Ne de olsa sükut altındır, derler.”"
+
+#: 魔境編-13.ks:456
+msgctxt "page38.2"
+msgid "Her desperation is starting to show through her speech."
+msgstr "Çaresizliği konuşmasına yansımaya başlıyor."
+
+#: 魔境編-13.ks:463
+msgctxt "page39.0"
+msgid "I leave Sella behind and descend to the bottom of the stairs."
+msgstr "Sella'yı geride bırakıp merdivenin dibine iniyorum."
+
+#. ses: MAKYO13_SHI_04d44  (Shirou)
+#: 魔境編-13.ks:468
+msgctxt "page39.1"
+msgid "“...Now to find the door... This must be it.”"
+msgstr "“...Şimdi kapıyı bulalım... Bu olmalı.”"
+
+#: 魔境編-13.ks:469
+msgctxt "page39.2"
+msgid "My hands fumble through the dark until they come up against the solid wood of the door."
+msgstr "Ellerim karanlıkta el yordamıyla ilerleyip sonunda kapının sağlam ahşabına dayanıyor."
+
+#: 魔境編-13.ks:472
+msgctxt "page39.3"
+msgid "All I have to do now is go through[line len=3]"
+msgstr "Şimdi tek yapmam gereken içeri girmek[line len=3]"
+
+#. ses: MAKYO13_SHI_04d45  (Shirou)
+#: 魔境編-13.ks:474
+msgctxt "page39.4"
+msgid "“...Can't turn back now. Can't learn magic if you're afraid of ghosts, as they say[line len=3]”"
+msgstr "“...Artık geri dönemem. Hayaletlerden korkarsan büyü öğrenemezsin, derler ya[line len=3]”"
+
+#: 魔境編-13.ks:475
+msgctxt "page39.5"
+msgid "Working up some courage as before, I push on the door."
+msgstr "Az önceki gibi biraz cesaret toplayıp kapıyı itiyorum."
+
+#: 魔境編-13.ks:483
+msgctxt "page40.0"
+msgid "...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... [wait canskip=0 time=1000]Nothing out of the ordinary so far."
+msgstr "...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... ...... [wait canskip=0 time=1000]Şimdilik olağandışı bir şey yok."
+
+#: 魔境編-13.ks:484
+msgctxt "page40.1"
+msgid "There's not so much as a speck of dust anywhere."
+msgstr "Hiçbir yerde bir toz zerresi bile yok."
+
+#: 魔境編-13.ks:487
+msgctxt "page40.2"
+msgid "They do quite a thorough job looking after this place."
+msgstr "Burasıyla epey titiz ilgileniyorlar."
+
+#: 魔境編-13.ks:488
+msgctxt "page40.3"
+msgid "The lights are out and I can't get a good look, but the room is packed full with what seem to be wine barrels."
+msgstr "Işıklar kapalı, iyi göremiyorum ama oda şarap fıçısına benzeyen şeylerle tıka basa dolu."
+
+#. ses: MAKYO13_SHI_04d46  (Shirou)
+#: 魔境編-13.ks:494
+msgctxt "page41.0"
+msgid "“...Hmm. I expected it to smell a lot more strongly of alcohol than this...”"
+msgstr "“...Hmm. Bundan çok daha keskin bir alkol kokusu beklemiştim...”"
+
+#: 魔境編-13.ks:496
+msgctxt "page41.1"
+msgid "I take a few slow, careful steps forward."
+msgstr "Birkaç yavaş, dikkatli adımla ilerliyorum."
+
+#: 魔境編-13.ks:497
+msgctxt "page41.2"
+msgid "Sharpening my senses, I probe around the darkness."
+msgstr "Duyularımı keskinleştirip karanlığı yokluyorum."
+
+#: 魔境編-13.ks:498
+msgctxt "page41.3"
+msgid "......Everything's in order."
+msgstr "......Her şey yolunda."
+
+#: 魔境編-13.ks:499
+msgctxt "page41.4"
+msgid "While it's certainly the right atmosphere for a ghost or two to appear, I don't feel any curses, unresolved grudges or anything of the sort in the air, either."
+msgstr "Hayaletin bir iki tanesinin ortaya çıkması için tam uygun bir atmosfer olsa da, havada lanet, çözülmemiş bir kin ya da o tür bir şey de hissetmiyorum."
+
+#: 魔境編-13.ks:502
+msgctxt "page41.5"
+msgid "This is nothing but a perfectly normal and healthy, albeit slightly eerie, wine cellar."
+msgstr "Burası, biraz ürkütücü olsa da, son derece normal ve sağlıklı bir şarap mahzeninden başka bir şey değil."
+
+#. ses: MAKYO13_SHI_04d47  (Shirou)
+#: 魔境編-13.ks:514
+msgctxt "page42.0"
+msgid "“...Ugh. I told her, it's just a regular wine cellaaa...”"
+msgstr "“...Off. Ona söylemiştim, sıradan bir şarap mahzen...”"
+
+#: 魔境編-13.ks:522
+msgctxt "page42.1"
+msgid "Something's there."
+msgstr "Orada bir şey var."
+
+#: 魔境編-13.ks:529
+msgctxt "page42.2"
+msgid "Something dreadful is waiting for me in the dark."
+msgstr "Karanlıkta korkunç bir şey beni bekliyor."
+
+#: 魔境編-13.ks:537
+msgctxt "page42.3"
+msgid "An intimidating aura that sends goosebumps throughout my whole body."
+msgstr "Bütün vücudumda tüylerimi diken diken eden ürkütücü bir aura."
+
+#: 魔境編-13.ks:544
+msgctxt "page42.4"
+msgid "This is no ordinary ghost. What I see is a very real pair of fangs just waiting to get me, a monster that can kill a man in one strike[line len=3]"
+msgstr "Bu sıradan bir hayalet değil. Gördüğüm, beni kapmayı bekleyen gerçek bir çift sivri diş; bir insanı tek hamlede öldürebilecek bir canavar[line len=3]"
+
+#. ses: MAKYO13_SHI_04d48  (Shirou)
+#: 魔境編-13.ks:559
+msgctxt "page42.5"
+msgid "“I-I-I-I-I-It's heeeeeeeeeere?!!!!!!”"
+msgstr "“B-B-B-B-B-Buradaaaaaa?!!!!!!”"
+
+#. ses: MAKYO13_SHI_04d49  (Shirou)
+#: 魔境編-13.ks:569
+msgctxt "page43.0"
+msgid "“Sella, Sella, Sella! [waitvoice time=1000][se storage=se344.wav]It's there, the thing, the one that Illya saw, it's really there...!”"
+msgstr "“Sella, Sella, Sella! [waitvoice time=1000][se storage=se344.wav]Orada, o şey, Illya'nın gördüğü, gerçekten orada...!”"
+
+#. ses: MAKYO13_SER_04d4a  (Sella)
+#: 魔境編-13.ks:572
+msgctxt "page43.1"
+msgid "“W-W-Wah, Emiya-sama, why would you be running this way...!? The promise, remember the promise, please refrain from telling the details! [waitvoice time=8000][se storage=se206.wav]Uphold your word and die with honor...!”"
+msgstr "“V-V-Vah, Emiya-sama, niye bu tarafa koşuyorsunuz...!? Söz, sözü unutmayın, lütfen ayrıntıları anlatmaktan kaçının! [waitvoice time=8000][se storage=se206.wav]Sözünüzü tutun ve onurunuzla ölün...!”"
+
+#. ses: MAKYO13_SHI_04d4b  (Shirou)
+#: 魔境編-13.ks:578
+msgctxt "page44.0"
+msgid "“Stop talking nonsense! It's terrible, like an evil dragon's severed head on legs! [waitvoice time=5800][se storage=se044.wav]Ain't going to face THAT in the dark!”"
+msgstr "“Saçmalamayı kes! Korkunç bir şey, kötü bir ejderhanın bacaklı kesik kafası gibi! [waitvoice time=5800][se storage=se044.wav]Karanlıkta ONUNLA yüzleşmem!”"
+
+#. ses: MAKYO13_SER_04d4c  (Sella)
+#: 魔境編-13.ks:580
+msgctxt "page44.1"
+msgid "“Please do not jest...! There is no way,[waitvoice time=3700][se storage=se045.wav] a creature with a mouth that is a third of its body could not possibly exist!”"
+msgstr "“Lütfen şaka yapmayın...! Olamaz,[waitvoice time=3700][se storage=se045.wav] ağzı vücudunun üçte biri kadar olan bir yaratığın var olması mümkün değil!”"
+
+#. ses: MAKYO13_SHI_04d4d  (Shirou)
+#: 魔境編-13.ks:584
+msgctxt "page45.0"
+msgid "“There's a ton! Fine, I'll bring you to a zoo, you can watch sharks and crocodiles there all day long!”"
+msgstr "“Bir sürü var! Tamam, seni hayvanat bahçesine götürürüm, orada bütün gün köpek balığıyla timsah seyredersin!”"
+
+#. ses: MAKYO13_SER_04d4e  (Sella)
+#: 魔境編-13.ks:587
+msgctxt "page45.1"
+msgid "“Eeeeeek! No, don't come here! The ghost, the ghost is chasing after you, Emiya-sama...!”"
+msgstr "“İiiiik! Hayır, buraya gelmeyin! Hayalet, hayalet sizi kovalıyor, Emiya-sama...!”"
+
+#: 魔境編-13.ks:597
+msgctxt "page46.0"
+msgid "We make it to the ground level alive."
+msgstr "Zemin kata canlı ulaşıyoruz."
+
+#: 魔境編-13.ks:598
+msgctxt "page46.1"
+msgid "Running on sheer willpower, I manage to keep the speed up, despite having Sella firmly attached to my left arm."
+msgstr "Sella sol koluma sımsıkı yapışmış olsa da salt iradeyle koşarak hızımı korumayı başarıyorum."
+
+#. ses: MAKYO13_SHI_04d4f  (Shirou)
+#: 魔境編-13.ks:602
+msgctxt "page47.0"
+msgid "“Eeeek! It's coming after us...!"
+msgstr "“İiiik! Peşimizden geliyor...!"
+
+#. ses: MAKYO13_SHI_04d50  (Shirou)
+#: 魔境編-13.ks:604
+msgctxt "page47.1"
+msgid "Sella, where do we run?!”"
+msgstr "Sella, nereye kaçacağız?!”"
+
+#. ses: MAKYO13_SER_04d51  (Sella)
+#: 魔境編-13.ks:606
+msgctxt "page47.2"
+msgid "“Second floor... Oh no, we must not! We cannot let danger befall Milady!"
+msgstr "“İkinci kat... Ah hayır, olmaz! Hanımefendi'nin tehlikeye düşmesine izin veremeyiz!"
+
+#. ses: MAKYO13_SER_04d52  (Sella)
+#: 魔境編-13.ks:608
+msgctxt "page47.3"
+msgid "Emiya-sama, the outside! There shall be fewer victims if we run outside!”"
+msgstr "Emiya-sama, dışarıya! Dışarı kaçarsak kurban sayısı daha az olur!”"
+
+#. ses: MAKYO13_SHI_04d53  (Shirou)
+#: 魔境編-13.ks:615
+msgctxt "page48.0"
+msgid "“While I would like to know just who it is that you're planning to sacrifice here, let's not get into that now! [waitvoice time=4500][se storage=se101.wav][dash textoff=0 mx=730 opacity=255 layer=base irot=-0.0 cx=18 imag=2 time=300 cy=337 mag=2 my=0 storage=iアインツロビー(fd)-(紫) rot=-0.0 accel=-3]Alright, this should be the way out!”"
+msgstr "“Burada kimi feda etmeyi planladığını bilmek isterdim ama şimdi o konuya girmeyelim! [waitvoice time=4500][se storage=se101.wav][dash textoff=0 mx=730 opacity=255 layer=base irot=-0.0 cx=18 imag=2 time=300 cy=337 mag=2 my=0 storage=iアインツロビー(fd)-(紫) rot=-0.0 accel=-3]Tamam, çıkış bu taraf olmalı!”"
+
+#. ses: MAKYO13_SER_04d54  (Sella)
+#: 魔境編-13.ks:624
+msgctxt "page48.1"
+msgid "“It-is-not! That is the courtyard, end of the way, no-return, in other words, that way is the dead eeeeend!”"
+msgstr "“Orası-değil! Orası avlu, yolun sonu, geri dönüş yok, yani o taraf çıkmaz sokaaaak!”"
+
+#: 魔境編-13.ks:639
+msgctxt "page49.0"
+msgid "But it is already too late."
+msgstr "Ama artık çok geç."
+
+#: 魔境編-13.ks:640
+msgctxt "page49.1"
+msgid "The two of us run out into the courtyard,"
+msgstr "İkimiz avluya fırlıyoruz,"
+
+#: 魔境編-13.ks:643
+msgctxt "page49.2"
+msgid "while the wine cellar monster ends up getting stuck in the doorway."
+msgstr "mahzen canavarı ise kapı aralığına sıkışıp kalıyor."
+
+#. ses: MAKYO13_SHI_04d55  (Shirou)
+#: 魔境編-13.ks:654
+msgctxt "page50.0"
+msgid "“...It's over...”"
+msgstr "“...Bitti bu iş...”"
+
+#. ses: MAKYO13_SER_04d56  (Sella)
+#: 魔境編-13.ks:656
+msgctxt "page50.1"
+msgid "“...Oh... How foolish of me to solicit the help of a human...”"
+msgstr "“...Ah... Bir insandan yardım istemek ne kadar aptalcaymış...”"
+
+#: 魔境編-13.ks:663
+msgctxt "page50.2"
+msgid "We drop on the ground simultaneously."
+msgstr "İkimiz aynı anda yere yığılıyoruz."
+
+#: 魔境編-13.ks:666
+msgctxt "page50.3"
+msgid "...I can hear heavy iron grating against the floor."
+msgstr "...Ağır demirin yere sürtünme sesini duyabiliyorum."
+
+#: 魔境編-13.ks:667
+msgctxt "page50.4"
+msgid "Already resigned to our fate, we turn to face the monster behind our backs..."
+msgstr "Kaderimize razı olmuş halde, arkamızdaki canavarla yüzleşmek için dönüyoruz..."
+
+#. ses: MAKYO13_RIZ_04d57  (Leysritt)
+#: 魔境編-13.ks:689
+msgctxt "page50.5"
+msgid "“Surprised. Shirou and Sella, friends?”"
+msgstr "“Şaşırdım. Shirou ile Sella, arkadaş mı?”"
+
+#: 魔境編-13.ks:692
+msgctxt "page50.6"
+msgid "Three stares meet at one point."
+msgstr "Üç bakış tek bir noktada buluşuyor."
+
+#. ses: MAKYO13_SER_04d58  (Sella)
+#: 魔境編-13.ks:702
+msgctxt "page51.0"
+msgid "“Leysritt...? Could it be that the one seen by Emiya-sama in the wine cellar was none other than you...?”"
+msgstr "“Leysritt...? Emiya-sama'nın şarap mahzeninde gördüğü şey yoksa senden başkası değil miydi...?”"
+
+#. ses: MAKYO13_RIZ_04d59  (Leysritt)
+#: 魔境編-13.ks:705
+msgctxt "page51.1"
+msgid "“...? I was just keeping watch over wine cellar."
+msgstr "“...? Ben sadece şarap mahzeninde nöbet tutuyordum."
+
+#. ses: MAKYO13_RIZ_04d5a  (Leysritt)
+#: 魔境編-13.ks:707
+msgctxt "page51.2"
+msgid "Because someone came in and leave, I chase, here.”"
+msgstr "Biri girip çıktı diye kovaladım, buraya.”"
+
+#. ses: MAKYO13_SER_04d5b  (Sella)
+#: 魔境編-13.ks:715
+msgctxt "page52.0"
+msgid "“......I see. Emiya-sama, do you have anything you would like to add?”"
+msgstr "“......Anlıyorum. Emiya-sama, eklemek istediğiniz bir şey var mı?”"
+
+#. ses: MAKYO13_SHI_04d5c  (Shirou)
+#: 魔境編-13.ks:717
+msgctxt "page52.1"
+msgid "“...Oh no, absolutely nothing. In fact, the truth of the matter is just as you can see.”"
+msgstr "“...Ah yok, kesinlikle hiçbir şey. Aslında işin gerçeği tam gördüğünüz gibi.”"
+
+#: 魔境編-13.ks:718
+msgctxt "page52.2"
+msgid "There's no need to explain."
+msgstr "Açıklamaya gerek yok."
+
+#: 魔境編-13.ks:719
+msgctxt "page52.3"
+msgid "The mysterious shadow down in the wine cellar had been Liz, and, mistaking us for thieves, she ended up chasing us up here."
+msgstr "Mahzendeki esrarengiz gölge Liz'miş; bizi hırsız sanınca da buraya kadar kovalamış."
+
+#. ses: MAKYO13_RIZ_04d5d  (Leysritt)
+#: 魔境編-13.ks:726
+msgctxt "page53.0"
+msgid "“...? You came in wine cellar, Shirou?”"
+msgstr "“...? Sen şarap mahzenine girdin mi, Shirou?”"
+
+#. ses: MAKYO13_SHI_04d5e  (Shirou)
+#: 魔境編-13.ks:728
+msgctxt "page53.1"
+msgid "“That's right. The story I heard earlier today had been bothering me, so I went to check it out... and so, as embarrassing as it sounds, I mistook you for a ghost and ran all the way here.”"
+msgstr "“Evet. Bugün erken saatlerde duyduğum hikaye kafama takılmıştı, ben de bakmaya gittim... ve ne kadar utanç verici olsa da, seni hayalet sanıp ta buraya kadar koştum.”"
+
+#. ses: MAKYO13_RIZ_04d5f  (Leysritt)
+#: 魔境編-13.ks:733
+msgctxt "page53.2"
+msgid "“...I see. But Sella? Why together with Shirou?”"
+msgstr "“...Anladım. Ama Sella? Niye Shirou'yla beraber?”"
+
+#. ses: MAKYO13_SER_04d60  (Sella)
+#: 魔境編-13.ks:739
+msgctxt "page54.0"
+msgid "“Eh? O-Oh no, myself, you see...”"
+msgstr "“Ha? A-Ah hayır, ben, şöyle ki...”"
+
+#. ses: MAKYO13_SHI_04d61  (Shirou)
+#: 魔境編-13.ks:741
+msgctxt "page54.1"
+msgid "“As I was running away, I unexpectedly happened to meet Sella in the lobby."
+msgstr "“Kaçarken lobide beklenmedik şekilde Sella'ya rastladım."
+
+#. ses: MAKYO13_SHI_04d62  (Shirou)
+#: 魔境編-13.ks:743
+msgctxt "page54.2"
+msgid "Seeing me running around, she got mad and went after me, as always.”"
+msgstr "Etrafta koşturduğumu görünce her zamanki gibi sinirlenip peşimden geldi.”"
+
+#. ses: MAKYO13_RIZ_04d63  (Leysritt)
+#: 魔境編-13.ks:749
+msgctxt "page55.0"
+msgid "“Right. Sella, always mad.”"
+msgstr "“Doğru. Sella, hep sinirli.”"
+
+#: 魔境編-13.ks:753
+msgctxt "page56.0"
+msgid "Luckily, she bought my story without a trace of doubt."
+msgstr "Neyse ki hikayemi zerre şüphe duymadan yuttu."
+
+#: 魔境編-13.ks:754
+msgctxt "page56.1"
+msgid "Forgive me, Liz. Unfortunately, the \"don't tell anyone\" promise with Sella was first."
+msgstr "Affet beni, Liz. Ne yazık ki Sella'ya verdiğim “kimseye söyleme” sözü daha önce gelmişti."
+
+#. ses: MAKYO13_SER_04d64  (Sella)
+#: 魔境編-13.ks:760
+msgctxt "page57.0"
+msgid "“...Ahem. Just as Emiya-sama has stated, I had been thinking about visiting the cellar myself. I had not considered the possibility of you being there already."
+msgstr "“...Öhöm. Emiya-sama'nın da belirttiği gibi, mahzene bizzat uğramayı düşünüyordum. Senin zaten orada olabileceğini hesaba katmamıştım."
+
+#. ses: MAKYO13_SER_04d65  (Sella)
+#: 魔境編-13.ks:762
+msgctxt "page57.1"
+msgid "But besides that, Leysritt. Have you discovered anything unusual in the wine cellar?”"
+msgstr "Ama onun dışında, Leysritt. Şarap mahzeninde olağandışı bir şey keşfettin mi?”"
+
+#. ses: MAKYO13_RIZ_04d66  (Leysritt)
+#: 魔境編-13.ks:768
+msgctxt "page58.0"
+msgid "“There was nothing. Just Shirou enter, then leave.”"
+msgstr "“Hiçbir şey yoktu. Sadece Shirou girdi, sonra çıktı.”"
+
+#. ses: MAKYO13_SER_04d67  (Sella)
+#: 魔境編-13.ks:770
+msgctxt "page58.1"
+msgid "“...Is that so? From the words of Lady Illyasviel, who has seen something suspicious, I expected an abnormality to exist...”"
+msgstr "“...Öyle mi? Şüpheli bir şey gören Leydi Illyasviel'in sözlerinden bir anormallik olmasını beklemiştim...”"
+
+#. ses: MAKYO13_RIZ_04d68  (Leysritt)
+#: 魔境編-13.ks:774
+msgctxt "page58.2"
+msgid "“But, nothing there. Ghosts not leaving the forest, not entering the castle, it seems.”"
+msgstr "“Ama orada bir şey yok. Hayaletler ormandan çıkmıyor, şatoya girmiyor, galiba.”"
+
+#. ses: MAKYO13_SER_04d69  (Sella)
+#: 魔境編-13.ks:780
+msgctxt "page59.0"
+msgid "“But of course. It is inconceivable for a low-class spirit to be capable of entering the Einzbern castle."
+msgstr "“Tabii ki. Aşağı sınıf bir ruhun Einzbern şatosuna girebilmesi düşünülemez."
+
+#. ses: MAKYO13_SER_04d6a  (Sella)
+#: 魔境編-13.ks:782
+msgctxt "page59.1"
+msgid "Shall such a phantom exist, it could only be an upper-class, well-known character with a reputation. An apparition that is not much more than a dark shadow is a century too young to even pass under our gate.”"
+msgstr "Böyle bir hayalet var olacaksa, ancak itibarlı, üst sınıf, tanınmış bir şahsiyet olabilir. Kara bir gölgeden öteye geçmeyen bir hortlak, kapımızdan bile geçmek için yüz yıl erken.”"
+
+#. ses: MAKYO13_SHI_04d6b  (Shirou)
+#: 魔境編-13.ks:785
+msgctxt "page59.2"
+msgid "What a mysterious personality."
+msgstr "Ne esrarengiz bir kişilik."
+
+#: 魔境編-13.ks:786
+msgctxt "page59.3"
+msgid "She's clearly afraid of ghosts, yet does not attempt to deny their existence."
+msgstr "Hayaletlerden açıkça korkuyor, yine de varlıklarını inkar etmeye kalkmıyor."
+
+#. ses: MAKYO13_SER_04d6c  (Sella)
+#: 魔境編-13.ks:792
+msgctxt "page60.0"
+msgid "“What might it be, Emiya-sama? It seems that you would like to add something.”"
+msgstr "“Ne oldu, Emiya-sama? Bir şey eklemek istiyor gibisiniz.”"
+
+#. ses: MAKYO13_SHI_04d6d  (Shirou)
+#: 魔境編-13.ks:794
+msgctxt "page60.1"
+msgid "“Oh no, just talking to myself."
+msgstr "“Ah yok, kendi kendime konuşuyorum."
+
+#. ses: MAKYO13_SHI_04d6e  (Shirou)
+#: 魔境編-13.ks:796
+msgctxt "page60.2"
+msgid "That aside, Sella. The ghosts from the forest can't get into the castle, you say...?”"
+msgstr "Onu bir kenara bırakalım da, Sella. Ormandaki hayaletler şatoya giremez diyorsun, öyle mi...?”"
+
+#. ses: MAKYO13_SER_04d6f  (Sella)
+#: 魔境編-13.ks:802
+msgctxt "page61.0"
+msgid "“They cannot. This castle's anti-spirit defenses are flawless. Had it been otherwise, there would be quite a gathering of forest souls here, would there not?”"
+msgstr "“Giremezler. Bu şatonun ruh karşıtı savunmaları kusursuzdur. Öyle olmasaydı burada orman ruhlarından epey bir kalabalık toplanmış olurdu, değil mi?”"
+
+#. ses: MAKYO13_SHI_04d70  (Shirou)
+#: 魔境編-13.ks:804
+msgctxt "page61.1"
+msgid "“Uh-huh. So, back to that shadow that Illya saw in the basement. Oh, and by the way, Liz, how long have you been doing things like that?”"
+msgstr "“Hı hı. O zaman Illya'nın bodrumda gördüğü o gölgeye dönelim. Ha, bu arada Liz, ne zamandır böyle şeyler yapıyorsun?”"
+
+#. ses: MAKYO13_RIZ_04d71  (Leysritt)
+#: 魔境編-13.ks:811
+msgctxt "page62.0"
+msgid "“...Ummm... That is...”"
+msgstr "“...Şeyy... Yani...”"
+
+#. ses: MAKYO13_SER_04d72  (Sella)
+#: 魔境編-13.ks:813
+msgctxt "page62.1"
+msgid "“Once in three days. That is, the two of us take turns."
+msgstr "“Üç günde bir. Yani ikimiz sırayla yapıyoruz."
+
+#. ses: MAKYO13_SER_04d73  (Sella)
+#: 魔境編-13.ks:816
+msgctxt "page62.2"
+msgid "Nevertheless, we do not go down as low as we did tonight. In return for having superior mobility, Leysritt's weakness is a shortened period of activity. Working day after day without rest causes her to collapse, unfortunately.”"
+msgstr "Yine de bu gece olduğu kadar aşağıya inmeyiz. Üstün hareket kabiliyetinin bedeli olarak Leysritt'in zaafı faaliyet süresinin kısalmasıdır. Dinlenmeden her gün çalışmak maalesef yığılıp kalmasına yol açar.”"
+
+#. ses: MAKYO13_RIZ_04d74  (Leysritt)
+#: 魔境編-13.ks:821
+msgctxt "page62.3"
+msgid "“........................Y-Yeah. That is, but...”"
+msgstr "“........................E-Evet. Öyle ama...”"
+
+#. ses: MAKYO13_SER_04d75  (Sella)
+#: 魔境編-13.ks:827
+msgctxt "page63.0"
+msgid "“...Leysritt? Don't tell me...”"
+msgstr "“...Leysritt? Sakın...”"
+
+#. ses: MAKYO13_RIZ_04d76  (Leysritt)
+#: 魔境編-13.ks:831
+msgctxt "page63.1"
+msgid "“...I'm sorry, Sella."
+msgstr "“...Özür dilerim, Sella."
+
+#. ses: MAKYO13_RIZ_04d77  (Leysritt)
+#: 魔境編-13.ks:833
+msgctxt "page63.2"
+msgid "Here, other day, when Illya scared. Was going around everywhere.”"
+msgstr "Burada, geçen gün, Illya korkunca. Her yeri geziyordum.”"
+
+#. ses: MAKYO13_SER_04d78  (Sella)
+#: 魔境編-13.ks:835
+msgctxt "page63.3"
+msgid "“Wha...!? S-So the mysterious shadow that Lady Illyasviel had seen... was you all along!?”"
+msgstr "“N-Ne...!? Y-Yani Leydi Illyasviel'in gördüğü esrarengiz gölge... baştan beri sen miydin!?”"
+
+#. ses: MAKYO13_RIZ_04d79  (Leysritt)
+#: 魔境編-13.ks:839
+msgctxt "page63.4"
+msgid "“...Yeah. Because Shirou afraid and run away, probably.”"
+msgstr "“...Evet. Çünkü Shirou korktu ve kaçtı, herhalde.”"
+
+#: 魔境編-13.ks:843
+msgctxt "page64.0"
+msgid "...I sure did."
+msgstr "...Korktum gerçekten."
+
+#: 魔境編-13.ks:844
+msgctxt "page64.1"
+msgid "Bumping into a huge wicked-looking halberd strolling around in the dead of the night would catch even Illya off-guard."
+msgstr "Gecenin bir vakti devriye gezen, kocaman ve habis görünüşlü bir teberle burun buruna gelmek Illya'yı bile hazırlıksız yakalar."
+
+#. ses: MAKYO13_SER_04d7a  (Sella)
+#: 魔境編-13.ks:850
+msgctxt "page65.0"
+msgid "“Leysritt, you...!”"
+msgstr "“Leysritt, sen...!”"
+
+#: 魔境編-13.ks:851
+msgctxt "page65.1"
+msgid "Sella's anger is understandable. Surely there are more peaceful ways of patrolling at night[line len=3]"
+msgstr "Sella'nın öfkesi anlaşılır. Geceleyin devriye gezmenin elbette daha barışçıl yolları vardır[line len=3]"
+
+#. ses: MAKYO13_SER_04d7b  (Sella)
+#: 魔境編-13.ks:857
+msgctxt "page66.0"
+msgid "“Why would you do something like this?"
+msgstr "“Neden böyle bir şey yapıyorsun?"
+
+#. ses: MAKYO13_SER_04d7c  (Sella)
+#: 魔境編-13.ks:859
+msgctxt "page66.1"
+msgid "Do you not understand the limitations of your body?”"
+msgstr "Bedeninin sınırlarını anlamıyor musun?”"
+
+#. ses: MAKYO13_RIZ_04d7d  (Leysritt)
+#: 魔境編-13.ks:863
+msgctxt "page66.2"
+msgid "“...Yes. But, have to do my best for Illya. [waitvoice time=5700][wait canskip=0 time=400][chgfg time=300 storage=リズ01d(中)]Castle warm, Illya happy.”"
+msgstr "“...Evet. Ama Illya için elimden geleni yapmalıyım. [waitvoice time=5700][wait canskip=0 time=400][chgfg time=300 storage=リズ01d(中)]Şato sıcak, Illya mutlu.”"
+
+#: 魔境編-13.ks:868
+msgctxt "page67.0"
+msgid "What a loyal servant."
+msgstr "Ne sadık bir hizmetkar."
+
+#: 魔境編-13.ks:869
+msgctxt "page67.1"
+msgid "Doing everything to protect Illya's peace of mind, she ends up patrolling the place like this every night."
+msgstr "Illya'nın huzurunu korumak için her şeyi yapıyor, sonunda da her gece buralarda böyle devriye geziyor."
+
+#. ses: MAKYO13_SHI_04d7e  (Shirou)
+#: 魔境編-13.ks:873
+msgctxt "page68.0"
+msgid "“That's admirable. You really are fond of Illya, aren't you?”"
+msgstr "“Takdire şayan bir şey bu. Illya'yı gerçekten seviyorsun, değil mi?”"
+
+#. ses: MAKYO13_RIZ_04d7f  (Leysritt)
+#: 魔境編-13.ks:880
+msgctxt "page68.1"
+msgid "“Yes. Illya happy, me happy too.”"
+msgstr "“Evet. Illya mutlu, ben de mutlu.”"
+
+#: 魔境編-13.ks:881
+msgctxt "page68.2"
+msgid "...Ugh, a truly model maid. I suddenly get an urge to go and pat her on the head."
+msgstr "...Ah, gerçekten örnek bir hizmetçi. Birden gidip başını okşamak istiyorum."
+
+#. ses: MAKYO13_SER_04d80  (Sella)
+#: 魔境編-13.ks:887
+msgctxt "page69.0"
+msgid "“[line len=3]I believe the matter to be clear now. [waitvoice time=2100][chgfg textoff=0 time=300 storage=セラ01c(中)]In light of your devotion to Milady, the events of tonight shall be overlooked.”"
+msgstr "“[line len=3]Sanırım mesele artık açığa kavuştu. [waitvoice time=2100][chgfg textoff=0 time=300 storage=セラ01c(中)]Hanımefendi'ye olan bağlılığın göz önünde tutularak bu gecenin olayları görmezden gelinecek.”"
+
+#. ses: MAKYO13_RIZ_04d81  (Leysritt)
+#: 魔境編-13.ks:892
+msgctxt "page69.1"
+msgid "“...Sella, mad?”"
+msgstr "“...Sella, kızgın mı?”"
+
+#. ses: MAKYO13_SER_04d82  (Sella)
+#: 魔境編-13.ks:897
+msgctxt "page70.0"
+msgid "“But of course. Should you prefer my anger to not develop any further, you shall retreat to your room and have some rest immediately."
+msgstr "“Tabii ki. Öfkemin daha da büyümemesini istiyorsan derhal odana çekilip dinlenirsin."
+
+#. ses: MAKYO13_SER_04d83  (Sella)
+#: 魔境編-13.ks:899
+msgctxt "page70.1"
+msgid "Your body is not yours alone. Do you understand what I am saying, Leysritt?”"
+msgstr "Bedenin yalnızca sana ait değil. Ne dediğimi anlıyor musun, Leysritt?”"
+
+#. ses: MAKYO13_RIZ_04d84  (Leysritt)
+#: 魔境編-13.ks:905
+msgctxt "page71.0"
+msgid "“..................I'm sorry, Sella."
+msgstr "“..................Özür dilerim, Sella."
+
+#. ses: MAKYO13_RIZ_04d85  (Leysritt)
+#: 魔境編-13.ks:907
+msgctxt "page71.1"
+msgid "I go back.”"
+msgstr "Geri dönüyorum.”"
+
+#: 魔境編-13.ks:909
+msgctxt "page71.2"
+msgid "Liz walks out of the courtyard, unsteady on her feet."
+msgstr "Liz sendeleyerek avludan çıkıyor."
+
+#: 魔境編-13.ks:910
+msgctxt "page71.3"
+msgid "From the back, she looks not too unlike a puppy that's just been abandoned."
+msgstr "Arkadan bakınca, az önce terk edilmiş bir yavru köpekten pek farkı yok."
+
+#. ses: MAKYO13_SHI_04d86  (Shirou)
+#: 魔境編-13.ks:914
+msgctxt "page72.0"
+msgid "“...Sella, wasn't that a little overboard?"
+msgstr "“...Sella, biraz fazla olmadı mı?"
+
+#. ses: MAKYO13_SHI_04d87  (Shirou)
+#: 魔境編-13.ks:916
+msgctxt "page72.1"
+msgid "She was working so hard for Illya's sake all this time.”"
+msgstr "Bütün bu zaman Illya için öyle çok çalışıyordu.”"
+
+#. ses: MAKYO13_SER_04d88  (Sella)
+#: 魔境編-13.ks:922
+msgctxt "page73.0"
+msgid "“Therein lies the problem."
+msgstr "“Sorun da zaten orada."
+
+#. ses: MAKYO13_SER_04d89  (Sella)
+#: 魔境編-13.ks:924
+msgctxt "page73.1"
+msgid "Unlike you and me, Liz is unable to change her waking hours whenever she sees fit."
+msgstr "Sizin ve benim aksimize Liz, uyanık kalma saatlerini canının istediği gibi değiştiremez."
+
+#. ses: MAKYO13_SER_04d8a  (Sella)
+#: 魔境編-13.ks:926
+msgctxt "page73.2"
+msgid "Staying up twelve hours per day is no issue for her. As a consequence of exceeding this time, however, her remaining lifespan will be severely affected."
+msgstr "Günde on iki saat ayakta kalmak onun için sorun değil. Ancak bu süreyi aşmasının sonucunda kalan ömrü ciddi şekilde etkilenir."
+
+#. ses: MAKYO13_SER_04d8b  (Sella)
+#: 魔境編-13.ks:928
+msgctxt "page73.3"
+msgid "Knowing this fact, would you still ask me to forgive her actions tonight?”"
+msgstr "Bu gerçeği bildiğiniz halde yine de bu geceki davranışlarını bağışlamamı ister misiniz?”"
+
+#. ses: MAKYO13_SHI_04d8c  (Shirou)
+#: 魔境編-13.ks:932
+msgctxt "page74.0"
+msgid "“[line len=4]I... see."
+msgstr "“[line len=4]Anlıyorum."
+
+#. ses: MAKYO13_SHI_04d8d  (Shirou)
+#: 魔境編-13.ks:934
+msgctxt "page74.1"
+msgid "...My bad. I spoke too soon, not knowing the matter fully.”"
+msgstr "...Benim hatam. Meseleyi tam bilmeden fazla erken konuştum.”"
+
+#. ses: MAKYO13_SER_04d8e  (Sella)
+#: 魔境編-13.ks:937
+msgctxt "page74.2"
+msgid "“Hmph. It appears you have indeed recognized your position as an outsider. Please keep this in mind as a lesson, and kindly refrain from unnecessary remarks in the future.”"
+msgstr "“Hıh. Anlaşılan dışarıdan biri olduğunuzu sahiden kavramışsınız. Bunu bir ders olarak aklınızda tutun ve ileride lüzumsuz sözlerden kaçının lütfen.”"
+
+#: 魔境編-13.ks:938
+msgctxt "page74.3"
+msgid "There's nothing I can reply with."
+msgstr "Verecek bir cevabım yok."
+
+#: 魔境編-13.ks:939
+msgctxt "page74.4"
+msgid "It's true that I've been butting in without much thought to their relationship lately."
+msgstr "Son zamanlarda ilişkilerine pek düşünmeden burnumu soktuğum doğru."
+
+#. ses: MAKYO13_SER_04d8f  (Sella)
+#: 魔境編-13.ks:946
+msgctxt "page75.0"
+msgid "“...Well, perhaps it could not be helped."
+msgstr "“...Eh, belki de elde değildi."
+
+#. ses: MAKYO13_SER_04d90  (Sella)
+#: 魔境編-13.ks:948
+msgctxt "page75.1"
+msgid "That is, you were not entirely aware of our abilities, Emiya-sama."
+msgstr "Yani, yeteneklerimizin tam olarak farkında değildiniz, Emiya-sama."
+
+#. ses: MAKYO13_SER_04d91  (Sella)
+#: 魔境編-13.ks:950
+msgctxt "page75.2"
+msgid "While there is nothing to be done about your lack of talent, with great effort, your ignorance can still be overcome. Should you apologize and direct those feelings towards learning, I would be most delighted.”"
+msgstr "Yeteneksizliğiniz için yapılabilecek bir şey yok ama büyük bir gayretle cehaletiniz yine de aşılabilir. Özür dileyip o duygularınızı öğrenmeye yöneltirseniz çok memnun olurum.”"
+
+#: 魔境編-13.ks:954
+msgctxt "page76.0"
+msgid "I can't feel the usual sarcasm in her bitter tone."
+msgstr "Acı ses tonunda her zamanki alayı hissedemiyorum."
+
+#: 魔境編-13.ks:955
+msgctxt "page76.1"
+msgid "If you set the norm to be 100, the one just now was only 10 thorns."
+msgstr "Normu 100 kabul edersek, az önceki sadece 10 dikenlikti."
+
+#: 魔境編-13.ks:956
+msgctxt "page76.2"
+msgid "You could even say that instead of outright hatred, I'm being subjected to a mere scolding."
+msgstr "Hatta düpedüz nefret yerine basit bir azara maruz kaldığım bile söylenebilir."
+
+#. ses: MAKYO13_SHI_04d92  (Shirou)
+#: 魔境編-13.ks:960
+msgctxt "page77.0"
+msgid "“...I'll do my best."
+msgstr "“...Elimden geleni yapacağım."
+
+#. ses: MAKYO13_SHI_04d93  (Shirou)
+#: 魔境編-13.ks:962
+msgctxt "page77.1"
+msgid "So, what about you, Sella? Will you be alright? You told Liz to have some rest, but I bet you've been up just as long. Although you did say something about being different...”"
+msgstr "Peki ya sen, Sella? Sen iyi olacak mısın? Liz'e dinlenmesini söyledin ama bahse girerim sen de onun kadar uzun süredir ayaktasın. Gerçi farklı olduğuna dair bir şeyler demiştin...”"
+
+#. ses: MAKYO13_SER_04d94  (Sella)
+#: 魔境編-13.ks:968
+msgctxt "page78.0"
+msgid "“...I did request that you learn from it, yet still, all of a sudden..."
+msgstr "“...Bundan ders çıkarmanızı istemiştim, yine de birdenbire..."
+
+#. ses: MAKYO13_SER_04d95  (Sella)
+#: 魔境編-13.ks:970
+msgctxt "page78.1"
+msgid "Well, no matter. Being as close to Milady as you are, there are some matters you should be aware of.”"
+msgstr "Neyse, önemi yok. Hanımefendi'ye bu kadar yakın olduğunuza göre, bilmeniz gereken bazı meseleler var.”"
+
+#. ses: MAKYO13_SER_04d96  (Sella)
+#: 魔境編-13.ks:978
+msgctxt "page79.0"
+msgid "“Leysritt and myself are much like sisters... No, despite being a pair of Homunculi created from the same specimen, we each have a different purpose."
+msgstr "“Leysritt ile ben kardeş gibiyiz... Hayır, aynı örnekten yaratılmış bir çift Homunkulus olmamıza rağmen, her birimizin farklı bir amacı var."
+
+#. ses: MAKYO13_SER_04d97  (Sella)
+#: 魔境編-13.ks:980
+msgctxt "page79.1"
+msgid "While my own body has been made simply as an artificial human, Leysritt is also a Mystic Code made for Illya's use."
+msgstr "Benim bedenim yalnızca yapay bir insan olarak yapılmışken, Leysritt aynı zamanda Illya'nın kullanımı için yapılmış bir Mistik Kod."
+
+#. ses: MAKYO13_SER_04d98  (Sella)
+#: 魔境編-13.ks:984
+msgctxt "page79.2"
+msgid "Whereas I am but a servant maid, Leysritt is literally a part of Milady.”"
+msgstr "Ben yalnızca bir hizmetçiyim; Leysritt ise kelimenin tam anlamıyla Hanımefendi'nin bir parçası.”"
+
+#. ses: MAKYO13_SHI_04d99  (Shirou)
+#: 魔境編-13.ks:988
+msgctxt "page80.0"
+msgid "“Part of Illya...? By \"Mystic Code,\" you wouldn't mean...”"
+msgstr "“Illya'nın bir parçası mı...? “Mistik Kod” derken yoksa...”"
+
+#: 魔境編-13.ks:996
+msgctxt "page80.1"
+msgid "The Dress of Heaven."
+msgstr "Cennet Elbisesi."
+
+#: 魔境編-13.ks:997
+msgctxt "page80.2"
+msgid "The external circuit built up over a span of a thousand years by the Einzbern family to obtain the Third Sorcery."
+msgstr "Einzbern ailesinin Üçüncü Gerçek Büyüyü elde etmek için bin yıllık bir süre boyunca inşa ettiği harici devre."
+
+#: 魔境編-13.ks:998
+msgctxt "page80.3"
+msgid "Illya, who was created as the Lesser Grail, functions as \"the original and complete\" Illyasviel when she wears the dress."
+msgstr "Küçük Kase olarak yaratılan Illya, elbiseyi giydiğinde “özgün ve eksiksiz” Illyasviel olarak işlev görür."
+
+#. ses: MAKYO13_SER_04d9a  (Sella)
+#: 魔境編-13.ks:1007
+msgctxt "page81.0"
+msgid "“Leysritt is a homunculus that exists for the purpose of letting Milady wear the Dress of Heaven. Therefore, as a homunculus, she lacks some of the basic abilities."
+msgstr "“Leysritt, Hanımefendi'nin Cennet Elbisesini giyebilmesi amacıyla var olan bir homunkulus. Bu yüzden bir homunkulus olarak bazı temel yeteneklerden yoksundur."
+
+#. ses: MAKYO13_SER_04d9b  (Sella)
+#: 魔境編-13.ks:1009
+msgctxt "page81.1"
+msgid "You could, perhaps, say that she is an Einzbern-made pseudo-Servant."
+msgstr "Belki de onun Einzbern yapımı bir sahte Hizmetkar olduğu söylenebilir."
+
+#. ses: MAKYO13_SER_04d9c  (Sella)
+#: 魔境編-13.ks:1011
+msgctxt "page81.2"
+msgid "In return for her excellent combat ability as a familiar, Leysritt has not been endowed with the entirety of the five senses. Her awareness of her own self is rather weak, as well.”"
+msgstr "Bir yoldaş olarak üstün savaş yeteneğinin bedeli olarak, Leysritt'e beş duyunun tamamı bahşedilmemiştir. Kendi benliğinin farkındalığı da oldukça zayıftır.”"
+
+#. ses: MAKYO13_SHI_04d9d  (Shirou)
+#: 魔境編-13.ks:1016
+msgctxt "page82.0"
+msgid "...So, the difficulty Liz has with spoken language isn't due to being unfamiliar with Japanese, but rather[line len=3]"
+msgstr "...Demek Liz'in konuşma dilinde zorlanması Japoncaya alışık olmamasından değil, aksine[line len=3]"
+
+#. ses: MAKYO13_SER_04d9e  (Sella)
+#: 魔境編-13.ks:1023
+msgctxt "page83.0"
+msgid "“Emiya-sama. Let us not fall victim to misunderstanding."
+msgstr "“Emiya-sama. Yanlış anlamaya kurban gitmeyelim."
+
+#. ses: MAKYO13_SER_04d9f  (Sella)
+#: 魔境編-13.ks:1025
+msgctxt "page83.1"
+msgid "Leysritt is by no means behind any one of us. Just the same as Milady, they are crystals of Einzbern knowledge, a \"showcase of success,\" if you will."
+msgstr "Leysritt hiçbir açıdan hiçbirimizden geri değildir. Tıpkı Hanımefendi gibi onlar da Einzbern bilgisinin kristalleri, deyim yerindeyse bir “başarı vitrini”dir."
+
+#. ses: MAKYO13_SER_04da0  (Sella)
+#: 魔境編-13.ks:1027
+msgctxt "page83.2"
+msgid "...If there is anything to regret, it is Master's superiority in the matter."
+msgstr "...Üzülecek bir şey varsa, o da Efendinin bu konudaki üstünlüğüdür."
+
+#. ses: MAKYO13_SER_04da1  (Sella)
+#: 魔境編-13.ks:1029
+msgctxt "page83.3"
+msgid "That is, a clump of ether, meant to be but an aid in materialization of the original Dress of Heaven, has been given a soul, imperfect as it may be.”"
+msgstr "Yani, asıl Cennet Elbisesinin maddeleşmesine yalnızca yardımcı olması amaçlanan bir eter kütlesine, kusurlu da olsa bir ruh verilmiştir.”"
+
+#. ses: MAKYO13_SER_04da2  (Sella)
+#: 魔境編-13.ks:1035
+msgctxt "page84.0"
+msgid "“It's been around two years since myself and Leysritt have been cast."
+msgstr "“Leysritt ile ben döküleli yaklaşık iki yıl oldu."
+
+#. ses: MAKYO13_SER_04da3  (Sella)
+#: 魔境編-13.ks:1037
+msgctxt "page84.1"
+msgid "Going by the years, Leysritt would still be a child. There is no concept of age to homunculi, however."
+msgstr "Yıllara bakılırsa Leysritt hala bir çocuk sayılır. Ne var ki homunkuluslar için yaş kavramı diye bir şey yoktur."
+
+#. ses: MAKYO13_SER_04da4  (Sella)
+#: 魔境編-13.ks:1039
+msgctxt "page84.2"
+msgid "All the necessary knowledge and the purpose of our existence had been given to us since the moment we were born. Unlike humans such as yourself, we do not require many years to be pointlessly spent growing to adulthood.”"
+msgstr "Gereken bütün bilgi ve varoluş amacımız doğduğumuz andan itibaren bize verilmiştir. Sizin gibi insanların aksine, yetişkinliğe büyümek için yıllarca boş yere vakit harcamamız gerekmez.”"
+
+#. ses: MAKYO13_SHI_04da5  (Shirou)
+#: 魔境編-13.ks:1048
+msgctxt "page85.0"
+msgid "There is no growth mechanism, is what Sella is saying."
+msgstr "Sella'nın dediği, bir büyüme mekanizması olmadığı."
+
+#: 魔境編-13.ks:1049
+msgctxt "page85.1"
+msgid "That is, they will not mature any more after this point."
+msgstr "Yani bu noktadan sonra daha fazla olgunlaşmayacaklar."
+
+#. ses: MAKYO13_SHI_04da6  (Shirou)
+#: 魔境編-13.ks:1053
+msgctxt "page85.2"
+msgid "“...Hold on. But Illya's definitely[line len=3]”"
+msgstr "“...Bir dakika. Ama Illya kesinlikle[line len=3]”"
+
+#. ses: MAKYO13_SER_04da7  (Sella)
+#: 魔境編-13.ks:1059
+msgctxt "page86.0"
+msgid "“Milady is a child born from Emiya Kiritsugu's sperm and Lady Irisviel's egg."
+msgstr "“Hanımefendi, Emiya Kiritsugu'nun spermiyle Leydi Irisviel'in yumurtasından doğan bir çocuk."
+
+#. ses: MAKYO13_SER_04da8  (Sella)
+#: 魔境編-13.ks:1061
+msgctxt "page86.1"
+msgid "Indeed, she started off the same as a human baby. However, her growth has stopped at the present stage.”"
+msgstr "Nitekim başlangıçta bir insan bebeğiyle aynıydı. Ancak büyümesi şimdiki aşamada durdu.”"
+
+#. ses: MAKYO13_SER_04da9  (Sella)
+#: 魔境編-13.ks:1071
+msgctxt "page87.0"
+msgid "“Staying human yet being a homunculus, she is a higher-order being one step above both."
+msgstr "“İnsan kalarak aynı zamanda homunkulus olan o, her ikisinin de bir basamak üstünde, yüksek mertebeden bir varlık."
+
+#. ses: MAKYO13_SER_04daa  (Sella)
+#: 魔境編-13.ks:1073
+msgctxt "page87.1"
+msgid "From our point of view as homunculi, her existence is no less than a miracle. The Lady that may not be touched by the primitive, impure beings known as the original humans.”"
+msgstr "Homunkulus olarak bizim bakış açımızdan varlığı bir mucizeden aşağı değil. Asıl insanlar denen ilkel, saf olmayan yaratıkların el süremeyeceği bir Leydi.”"
+
+#: 魔境編-13.ks:1077
+msgctxt "page88.0"
+msgid "There is a hint of intoxication in Sella's voice."
+msgstr "Sella'nın sesinde bir sarhoşluk izi var."
+
+#: 魔境編-13.ks:1078
+msgctxt "page88.1"
+msgid "...So that's where all the attacks come from. It's not that she's being protective of Illya as the Einzbern young lady. Instead, it's genuine pride and the resulting prejudice against me."
+msgstr "...Demek bütün saldırılar buradan geliyor. Illya'yı Einzbern'lerin genç hanımı diye kolladığından değil. Aksine, bu gerçek bir gurur ve onun sonucu olarak bana karşı duyulan önyargı."
+
+#. ses: MAKYO13_SHI_04dab  (Shirou)
+#: 魔境編-13.ks:1087
+msgctxt "page89.0"
+msgid "“[line len=3]Wait, two years?"
+msgstr "“[line len=3]Dur, iki yıl mı?"
+
+#. ses: MAKYO13_SHI_04dac  (Shirou)
+#: 魔境編-13.ks:1089
+msgctxt "page89.1"
+msgid "That means you and Liz are my juniors... Doesn't it?”"
+msgstr "O zaman sen ve Liz benden küçüksünüz... Öyle değil mi?”"
+
+#. ses: MAKYO13_SER_04dad  (Sella)
+#: 魔境編-13.ks:1095
+msgctxt "page90.0"
+msgid "“As I have already mentioned, the concept of age does not apply to us."
+msgstr "“Daha önce de belirttiğim gibi, yaş kavramı bizim için geçerli değil."
+
+#. ses: MAKYO13_SER_04dae  (Sella)
+#: 魔境編-13.ks:1097
+msgctxt "page90.1"
+msgid "We are forever older yet younger than you are."
+msgstr "Biz sonsuza dek sizden hem yaşlı hem gencizdir."
+
+#. ses: MAKYO13_SER_04daf  (Sella)
+#: 魔境編-13.ks:1099
+msgctxt "page90.2"
+msgid "A perfect homunculus is a touch of nature manifested with a human hand. For as long as this planet remains green, as long as there is mana to be found in the air, there is nothing to threaten our lifespan.”"
+msgstr "Kusursuz bir homunkulus, insan eliyle tezahür ettirilmiş bir doğa dokunuşudur. Bu gezegen yeşil kaldığı, havada mana bulunduğu sürece ömrümüzü tehdit eden hiçbir şey yoktur.”"
+
+#. ses: MAKYO13_SHI_04db0  (Shirou)
+#: 魔境編-13.ks:1101
+msgctxt "page90.3"
+msgid "“Wow. Forever young and immortal...?”"
+msgstr "“Vay. Sonsuza dek genç ve ölümsüz mü...?”"
+
+#. ses: MAKYO13_SER_04db1  (Sella)
+#: 魔境編-13.ks:1107
+msgctxt "page91.0"
+msgid "“Should the body be destroyed, we will vanish, I'm afraid. In exchange for this greatly extended lifespan, however, our strength as lifeforms is vastly inferior, as well."
+msgstr "“Beden yok edilirse korkarım biz de yok oluruz. Ne var ki, bu büyük ölçüde uzamış ömrün karşılığında yaşam formu olarak gücümüz de çok daha düşüktür."
+
+#. ses: MAKYO13_SER_04db2  (Sella)
+#: 魔境編-13.ks:1110
+msgctxt "page91.1"
+msgid "...Leysritt is the one who has overcome this issue, but... she is far too strongly attuned to Milady's self. Should Milady cease living as she does, Leysritt will most likely follow suit.”"
+msgstr "...Bu meseleyi aşan Leysritt'tir ama... o, Hanımefendi'nin benliğine fazlasıyla güçlü şekilde uyumlanmıştır. Hanımefendi yaşamayı bırakırsa Leysritt de büyük ihtimalle onu izleyecektir.”"
+
+#. ses: MAKYO13_SHI_04db3  (Shirou)
+#: 魔境編-13.ks:1114
+msgctxt "page92.0"
+msgid "“...You mean, if Illya dies, so does Liz?”"
+msgstr "“...Yani Illya ölürse Liz de mi ölecek?”"
+
+#. ses: MAKYO13_SER_04db4  (Sella)
+#: 魔境編-13.ks:1119
+msgctxt "page92.1"
+msgid "“That is correct. Leysritt is a part of Milady, a tool for her own use. Thus, like an arm that no longer lives when the body ceases function, she is bound by the same effect.”"
+msgstr "“Doğru. Leysritt, Hanımefendi'nin bir parçası, onun kullanımına ait bir alet. Dolayısıyla beden işlevini yitirdiğinde artık yaşamayan bir kol gibi, aynı etkiye tabidir.”"
+
+#. ses: MAKYO13_SER_04db5  (Sella)
+#: 魔境編-13.ks:1125
+msgctxt "page93.0"
+msgid "“Nevertheless, there is a positive side, too."
+msgstr "“Yine de olumlu bir yanı da var."
+
+#. ses: MAKYO13_SER_04db6  (Sella)
+#: 魔境編-13.ks:1127
+msgctxt "page93.1"
+msgid "For Leysritt, whose sense of self-awareness was weak, the link with Milady allowed her to gain reason.”"
+msgstr "Benlik bilinci zayıf olan Leysritt için Hanımefendi'yle kurulan bağ, akla kavuşmasını sağladı.”"
+
+#. ses: MAKYO13_SER_04db7  (Sella)
+#: 魔境編-13.ks:1132
+msgctxt "page94.0"
+msgid "“She said it herself not too long ago, did she not? When Milady is happy, she is happy too."
+msgstr "“Az önce kendisi de söylemedi mi? Hanımefendi mutlu olunca o da mutlu olur."
+
+#. ses: MAKYO13_SER_04db8  (Sella)
+#: 魔境編-13.ks:1134
+msgctxt "page94.1"
+msgid "That is completely true."
+msgstr "Bu tamamen doğru."
+
+#. ses: MAKYO13_SER_04db9  (Sella)
+#: 魔境編-13.ks:1136
+msgctxt "page94.2"
+msgid "Her own sense of self being weak, by projecting Milady's self onto her own, she takes form of a pseudo-human.”"
+msgstr "Kendi benlik duygusu zayıf olduğu için, Hanımefendi'nin benliğini kendi üzerine yansıtarak sahte insan biçimini alır.”"
+
+#. ses: MAKYO13_SER_04dba  (Sella)
+#: 魔境編-13.ks:1140
+msgctxt "page95.0"
+msgid "“...The treasured Milady that she must protect is also her own self. [waitvoice time=5000][wait canskip=0 time=800][chgfg textoff=0 time=200 storage=セラ01c汗(中)]And moreover, she does tend to forget about her own body in the process.”"
+msgstr "“...Koruması gereken kıymetli Hanımefendi, aynı zamanda kendi benliğidir. [waitvoice time=5000][wait canskip=0 time=800][chgfg textoff=0 time=200 storage=セラ01c汗(中)]Üstelik bu arada kendi bedenini unutma eğilimi de var.”"
+
+#: 魔境編-13.ks:1143
+msgctxt "page96.0"
+msgid "\"It is akin to putting the cart before the horse!\" exclaims Sella with amazement."
+msgstr "“Bu, arabayı atın önüne koşmaya benzer!” diye hayretle haykırıyor Sella."
+
+#. ses: MAKYO13_SHI_04dbb  (Shirou)
+#: 魔境編-13.ks:1146
+msgctxt "page96.1"
+msgid "So that is why Liz works so hard for Illya's sake."
+msgstr "Demek Liz'in Illya için bu kadar çok çalışmasının sebebi bu."
+
+#: 魔境編-13.ks:1147
+msgctxt "page96.2"
+msgid "...Unable to grasp her own self."
+msgstr "...Kendi benliğini kavrayamayan biri."
+
+#: 魔境編-13.ks:1148
+msgctxt "page96.3"
+msgid "Protecting the hope that is Illya, the one that grants what she lacked within herself from the start."
+msgstr "Umudun ta kendisi olan Illya'yı, başından beri kendinde eksik olan şeyi ona bahşeden kişiyi koruyor."
+
+#. ses: MAKYO13_SHI_04dbc  (Shirou)
+#: 魔境編-13.ks:1152
+msgctxt "page97.0"
+msgid "“...Say. You said that Liz will share Illya's fate should she fall in danger, right?"
+msgstr "“...Söylesene. Illya tehlikeye düşerse Liz de onun kaderini paylaşacak demiştin, değil mi?"
+
+#. ses: MAKYO13_SHI_04dbd  (Shirou)
+#: 魔境編-13.ks:1154
+msgctxt "page97.1"
+msgid "So what about you, Sella? Being a homunculus all the same[line len=3]”"
+msgstr "Peki ya sen, Sella? Sen de sonuçta bir homunkulussun[line len=3]”"
+
+#. ses: MAKYO13_SER_04dbe  (Sella)
+#: 魔境編-13.ks:1160
+msgctxt "page98.0"
+msgid "“My connection with Milady does not extend that far."
+msgstr "“Benim Hanımefendi'yle bağım o kadar ileri gitmez."
+
+#. ses: MAKYO13_SER_04dbf  (Sella)
+#: 魔境編-13.ks:1162
+msgctxt "page98.1"
+msgid "Whereas the casting of Leysritt is a mystery known only to the Einzbern, I am a product of a hundred kinds of alchemy myself."
+msgstr "Leysritt'in dökümü yalnızca Einzbern'lerin bildiği bir sırken, ben yüz çeşit simyanın ürünüyüm."
+
+#. ses: MAKYO13_SER_04dc0  (Sella)
+#: 魔境編-13.ks:1165
+msgctxt "page98.2"
+msgid "While I am perfectly able as a homunculus, I could not possibly approach the miracles that Milady and Leysritt are. Once they head for their place in heaven, remaining to rot here is my assigned role.”"
+msgstr "Bir homunkulus olarak son derece yetenekli olsam da Hanımefendi ve Leysritt gibi mucizelere yaklaşmam mümkün değil. Onlar cennetteki yerlerine doğru yola çıktıklarında, burada kalıp çürümek bana verilen roldür.”"
+
+#. ses: MAKYO13_SER_04dc2  (Sella)
+#: 魔境編-13.ks:1176
+msgctxt "page99.0"
+msgid "“Now what would that expression of yours be? Sympathy from the likes of mere humans is not something I recall ever seeing."
+msgstr "“Yüzünüzdeki o ifade de ne oluyor? Sıradan insanlardan merhamet gördüğümü hiç hatırlamıyorum."
+
+#. ses: MAKYO13_SER_04dc3  (Sella)
+#: 魔境編-13.ks:1179
+msgctxt "page99.1"
+msgid "While I do not intend to boast, despite lacking in physical ability, my magic circuits are a one-of-a-kind creation. Receiving pity from a human, let alone the one known as Emiya Shirou, who is but half a magus, is simply unthinkable.”"
+msgstr "Övünmek gibi olmasın ama fiziksel yeteneğim eksik olsa da büyü devrelerim eşi benzeri olmayan bir yaratıdır. Bir insandan, hele ki yarım bir büyücü olan Emiya Shirou denen kişiden acınma görmek düpedüz akıl alır gibi değil.”"
+
+#: 魔境編-13.ks:1183
+msgctxt "page100.0"
+msgid "...Sella is Illya's teacher as well as magecraft instructor, it would seem."
+msgstr "...Anlaşılan Sella, Illya'nın hem öğretmeni hem de büyücülük hocası."
+
+#: 魔境編-13.ks:1184
+msgctxt "page100.1"
+msgid "A maid specializing in teaching magic to someone like Illya..."
+msgstr "Illya gibi birine büyü öğretmekte uzmanlaşmış bir hizmetçi..."
+
+#: 魔境編-13.ks:1185
+msgctxt "page100.2"
+msgid "I can certainly see myself being a pretty pathetic specimen of the human race in her eyes[line len=3]"
+msgstr "Onun gözünde insan ırkının epey acınası bir örneği olduğumu rahatlıkla görebiliyorum[line len=3]"
+
+#. ses: MAKYO13_SHI_04dc4  (Shirou)
+#: 魔境編-13.ks:1189
+msgctxt "page101.0"
+msgid "“...Half a magus, is it? And I've been training pretty hard, too. I guess I'm still like a featherless chick in your eyes.”"
+msgstr "“...Yarım büyücü, öyle mi? Oysa epey sıkı antrenman da yapıyorum. Galiba senin gözünde hala tüysüz bir civcivim.”"
+
+#. ses: MAKYO13_SER_04dc5  (Sella)
+#: 魔境編-13.ks:1193
+msgctxt "page101.1"
+msgid "“Please. A chick that has barely learned to move is what you still are, Emiya-sama. I could not possibly entrust Milady to your care yet.”"
+msgstr "“Rica ederim. Siz daha kımıldamayı yeni öğrenmiş bir civcivsiniz, Emiya-sama. Hanımefendi'yi henüz size emanet edemem.”"
+
+#: 魔境編-13.ks:1198
+msgctxt "page102.0"
+msgid "\"Hmph,\" she turns away."
+msgstr "“Hıh,” deyip yüzünü çeviriyor."
+
+#: 魔境編-13.ks:1199
+msgctxt "page102.1"
+msgid "I guess even talking me down, she's still in good mood. I wonder if something good happened?"
+msgstr "Galiba beni küçümserken bile keyfi yerinde. Acaba güzel bir şey mi oldu?"
+
+#: 魔境編-13.ks:1200
+msgctxt "page102.2"
+msgid "Somehow, I think I saw a hint of a smile on her profile."
+msgstr "Nedense profilinde hafif bir gülümseme gördüm sanki."
+
+#. ses: MAKYO13_SER_04dc6  (Sella)
+#: 魔境編-13.ks:1211
+msgctxt "page103.0"
+msgid "“Oh, that reminds me. As I have promised, a blanket has been arranged for you. I trust it will have been delivered to your room by the time you return.”"
+msgstr "“Ah, bu arada. Söz verdiğim gibi sizin için bir battaniye ayarlandı. Döndüğünüzde odanıza ulaştırılmış olacağına eminim.”"
+
+#. ses: MAKYO13_SHI_04dc7  (Shirou)
+#: 魔境編-13.ks:1213
+msgctxt "page103.1"
+msgid "“Ah... I see, thanks. With Liz here, I totally forgot.”"
+msgstr "“Ah... Anladım, teşekkürler. Liz çıkınca tamamen unutmuşum.”"
+
+#. ses: MAKYO13_SER_04dc8  (Sella)
+#: 魔境編-13.ks:1217
+msgctxt "page103.2"
+msgid "“In that case, please excuse me as I take my leave here."
+msgstr "“O halde izninizle burada ayrılayım."
+
+#. ses: MAKYO13_SER_04dc9  (Sella)
+#: 魔境編-13.ks:1219
+msgctxt "page103.3"
+msgid "You have my gratitude for the wine cellar and the courtyard... Shall there be anything you require, I will respond in kind.”"
+msgstr "Şarap mahzeni ve avlu için minnettarım... Bir şeye ihtiyacınız olursa karşılığını vereceğim.”"
+
+#: 魔境編-13.ks:1229
+msgctxt "page104.0"
+msgid "Her back straight as a broom handle, Sella briskly walks away."
+msgstr "Sella, sırtı süpürge sapı gibi dimdik, hızlı adımlarla uzaklaşıyor."
+
+#. ses: MAKYO13_SHI_04dca  (Shirou)
+#: 魔境編-13.ks:1231
+msgctxt "page104.1"
+msgid "“......Alright then.”"
+msgstr "“......Peki o zaman.”"
+
+#: 魔境編-13.ks:1232
+msgctxt "page104.2"
+msgid "I guess I should go back to my room too."
+msgstr "Galiba ben de odama dönmeliyim."
+
+#: 魔境編-13.ks:1233
+msgctxt "page104.3"
+msgid "After all that happened, body and mind tired, I ought to fall asleep in no time[line len=3]"
+msgstr "Bunca olaydan sonra bedenim de zihnim de yorgun; göz açıp kapayıncaya kadar uyumam lazım[line len=3]"
+

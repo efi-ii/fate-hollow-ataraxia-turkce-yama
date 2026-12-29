@@ -1,0 +1,1577 @@
+# Fate/hollow ataraxia - カレン-12.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha カレン-12.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: カレン-12.ks:12
+msgctxt "page0.0"
+msgid "I've got a lot to ask her about."
+msgstr "Ona soracağım çok şey var."
+
+#: カレン-12.ks:13
+msgctxt "page0.1"
+msgid "I don't know anything about the person I'm about to meet."
+msgstr "Karşılaşmak üzere olduğum kişi hakkında hiçbir şey bilmiyorum."
+
+#: カレン-12.ks:14
+msgctxt "page0.2"
+msgid "All I know is her name and the tense atmosphere that surrounded her."
+msgstr "Bildiğim tek şey adı ve çevresini saran o gergin hava."
+
+#: カレン-12.ks:18
+msgctxt "page0.3"
+msgid "Caren."
+msgstr "Caren."
+
+#: カレン-12.ks:19
+msgctxt "page0.4"
+msgid "The sound of that name is like a delicate piece of glasswork, reminiscent of her figure."
+msgstr "Bu ismin tınısı, onun siluetini andıran narin bir cam işi gibi."
+
+#: カレン-12.ks:70
+msgctxt "page1.0"
+msgid "[line len=3]I open the door."
+msgstr "[line len=3]Kapıyı açıyorum."
+
+#: カレン-12.ks:71
+msgctxt "page1.1"
+msgid "The sunlight from the windows on the ceiling whites out my vision, blinding me."
+msgstr "Tavandaki pencerelerden süzülen güneş ışığı görüşümü bembeyaz edip gözlerimi kamaştırıyor."
+
+#: カレン-12.ks:72
+msgctxt "page1.2"
+msgid "An uninhabited chapel."
+msgstr "Boş bir şapel."
+
+#: カレン-12.ks:73
+msgctxt "page1.3"
+msgid "There..."
+msgstr "Orada..."
+
+#: カレン-12.ks:80
+msgctxt "page1.4"
+msgid "I can see a nun, affectionately playing a melody on the organ."
+msgstr "Orgda sevgiyle bir ezgi çalan bir rahibe görüyorum."
+
+#. ses: KAREN12_ANR_002dd  (Avenger)
+#: カレン-12.ks:85
+msgctxt "page2.0"
+msgid "Did she not notice my arrival? She does not pause in her performance, nor play a single wrong note."
+msgstr "Geldiğimi fark etmedi mi? Ne çalışına ara veriyor ne de tek bir yanlış nota basıyor."
+
+#: カレン-12.ks:86
+msgctxt "page2.1"
+msgid "Without rising to greet her visitor, the woman remains dutifully at her task."
+msgstr "Ziyaretçisini karşılamak için ayağa kalkmadan, işine sadakatle devam ediyor."
+
+#: カレン-12.ks:102
+msgctxt "page2.2"
+msgid "...A slight dizziness comes over me."
+msgstr "...Hafif bir baş dönmesi hissediyorum."
+
+#: カレン-12.ks:103
+msgctxt "page2.3"
+msgid "Is it because of the high ceiling? The music of the organ reverberates throughout the chapel, filling the space with sound."
+msgstr "Tavan yüksek olduğu için mi? Orgun müziği şapelde yankılanıp her yeri sesle dolduruyor."
+
+#. ses: KAREN12_ANR_002de  (Avenger)
+#: カレン-12.ks:108
+msgctxt "page3.0"
+msgid "I was about to walk up to the organ, but then had a sudden change of heart."
+msgstr "Orga doğru yürüyecektim ama birden fikrimi değiştirdim."
+
+#: カレン-12.ks:109
+msgctxt "page3.1"
+msgid "I sit down in the very back of the rows of pews."
+msgstr "Sıraların en arkasına oturuyorum."
+
+#: カレン-12.ks:110
+msgctxt "page3.2"
+msgid "It will be over soon anyway."
+msgstr "Nasılsa birazdan bitecek."
+
+#: カレン-12.ks:111
+msgctxt "page3.3"
+msgid "It doesn't seem like it's one of those performances that lasts for hours. I can just wait for it to end."
+msgstr "Saatlerce süren o performanslardan birine benzemiyor. Bitmesini bekleyebilirim."
+
+#: カレン-12.ks:130
+msgctxt "page4.0"
+msgid "The tedium of the piece dulls my ability to think."
+msgstr "Parçanın tekdüzeliği düşünme yetimi köreltiyor."
+
+#: カレン-12.ks:131
+msgctxt "page4.1"
+msgid "It's so peaceful it's making me sleepy. As I sit there dozing off, I surrender myself to the music worked by the woman's fingers."
+msgstr "O kadar huzurlu ki uykumu getiriyor. Orada pineklerken kendimi kadının parmaklarının ördüğü müziğe bırakıyorum."
+
+#: カレン-12.ks:133
+msgctxt "page4.2"
+msgid "It's just an ordinary hymn, nothing noteworthy about it."
+msgstr "Sıradan bir ilahi sadece, dikkat çekecek bir yanı yok."
+
+#: カレン-12.ks:134
+msgctxt "page4.3"
+msgid "There's nothing special about her finger work, nor is her performance imbued with any emotion."
+msgstr "Ne parmak tekniğinde özel bir şey var ne de çalışında bir duygu."
+
+#: カレン-12.ks:135
+msgctxt "page4.4"
+msgid "She simply plays."
+msgstr "Sadece çalıyor."
+
+#: カレン-12.ks:136
+msgctxt "page4.5"
+msgid "It's as if she's performing a daily chore."
+msgstr "Sanki günlük bir işini yapıyor."
+
+#: カレン-12.ks:143
+msgctxt "page4.6"
+msgid "This performance, it's[line len=3][wait canskip=0 time=1000]as though she's praying."
+msgstr "Bu çalış, sanki[line len=3][wait canskip=0 time=1000]dua ediyor gibi."
+
+#. ses: KAREN12_ANR_002df  (Avenger)
+#: カレン-12.ks:148
+msgctxt "page5.0"
+msgid "So this is what those who come to worship are so touched by."
+msgstr "Demek ibadete gelenleri bu kadar etkileyen şey bu."
+
+#: カレン-12.ks:149
+msgctxt "page5.1"
+msgid "The house of God, built by the hands of men,"
+msgstr "İnsan eliyle inşa edilmiş Tanrı'nın evi,"
+
+#: カレン-12.ks:150
+msgctxt "page5.2"
+msgid "and a song of glory in His name, written by a pen held in a human hand."
+msgstr "ve insan elinin tuttuğu kalemle yazılmış, O'nun adını yücelten bir şarkı."
+
+#: カレン-12.ks:151
+msgctxt "page5.3"
+msgid "The men of centuries past must have endeavored to express something sacred by way of performances like this."
+msgstr "Geçmiş yüzyılların insanları, böyle performanslarla kutsal bir şeyi ifade etmeye çalışmış olmalı."
+
+#: カレン-12.ks:157
+msgctxt "page5.4"
+msgid "In order to believe, and to make others believe as well, they gathered to create these spaces, so far removed from those familiar in daily life."
+msgstr "İnanmak ve başkalarını da inandırmak için bir araya gelip, gündelik hayatta tanıdık olanlardan bu kadar uzak mekanlar yarattılar."
+
+#: カレン-12.ks:161
+msgctxt "page6.0"
+msgid "The cornerstone of a shared illusion."
+msgstr "Ortak bir yanılsamanın temel taşı."
+
+#: カレン-12.ks:162
+msgctxt "page6.1"
+msgid "The crystallization of prayer, for tranquility and forgiveness of daily trespasses."
+msgstr "Huzur ve günlük günahların bağışlanması için edilen duaların kristalleşmiş hali."
+
+#: カレン-12.ks:164
+msgctxt "page6.2"
+msgid "From that point of view, this place could be called an appropriate boundary for the eyes of God to rest upon."
+msgstr "Bu açıdan bakınca, burası Tanrı'nın gözlerinin üzerine inmesine uygun bir sınır sayılabilir."
+
+#: カレン-12.ks:165
+msgctxt "page6.3"
+msgid "Even nonbelievers should be able to feel a divine presence in here."
+msgstr "İnanmayanlar bile burada ilahi bir varlık hissedebilmeli."
+
+#: カレン-12.ks:170
+msgctxt "page7.0"
+msgid "However..."
+msgstr "Ama..."
+
+#: カレン-12.ks:171
+msgctxt "page7.1"
+msgid "I'm afraid I feel nothing holy in this place."
+msgstr "Korkarım ben bu yerde kutsal hiçbir şey hissetmiyorum."
+
+#: カレン-12.ks:173
+msgctxt "page7.2"
+msgid "The image it brings to mind is that of a ruin, nothing more."
+msgstr "Aklıma getirdiği görüntü bir harabeden ibaret."
+
+#: カレン-12.ks:174
+msgctxt "page7.3"
+msgid "What can I compare it to but a wasteland, devoid of human life?"
+msgstr "İnsan hayatından yoksun bir çorak arazi dışında neye benzetebilirim ki?"
+
+#. ses: KAREN12_ANR_002e0  (Avenger)
+#: カレン-12.ks:183
+msgctxt "page8.0"
+msgid "“...Ahh, I'm gonna throw up.”"
+msgstr "“...Of, kusacağım.”"
+
+#: カレン-12.ks:185
+msgctxt "page8.1"
+msgid "I prop my head up with both hands and remain seated, waiting in a daze for the hymn to end."
+msgstr "Başımı iki elimle destekleyip oturmaya devam ediyor, ilahinin bitmesini sersem bir halde bekliyorum."
+
+#: カレン-12.ks:186
+msgctxt "page8.2"
+msgid "...God and ruins, huh?"
+msgstr "...Tanrı ve harabeler, ha?"
+
+#: カレン-12.ks:187
+msgctxt "page8.3"
+msgid "Well, whichever it may be, both of them are hollow."
+msgstr "Eh, hangisi olursa olsun, ikisi de içi boş."
+
+#: カレン-12.ks:196
+msgctxt "page9.0"
+msgid "The performance that grated on my ears is over."
+msgstr "Kulaklarımı tırmalayan performans sona erdi."
+
+#: カレン-12.ks:203
+msgctxt "page9.1"
+msgid "The woman rises from the bench, and the pipe organ disappears from the chapel."
+msgstr "Kadın taburesinden kalkıyor ve borulu org şapelden kayboluyor."
+
+#: カレン-12.ks:204
+msgctxt "page9.2"
+msgid "...That's right. This church never had such an exquisite organ in it in the first place."
+msgstr "...Doğru ya. Bu kilisede en başından beri böyle zarif bir org yoktu."
+
+#: カレン-12.ks:205
+msgctxt "page9.3"
+msgid "It's probably something she had brought here."
+msgstr "Muhtemelen kendi getirttiği bir şey."
+
+#: カレン-12.ks:206
+msgctxt "page9.4"
+msgid "A woman with the ability to bring something that huge and make it disappear is right up there with Caster in terms of mysteriousness."
+msgstr "O kadar kocaman bir şeyi getirip ortadan kaybedebilen bir kadın, gizemlilikte Caster'la yarışır."
+
+#: カレン-12.ks:210
+msgctxt "page10.0"
+msgid "Not at all surprised by my presence, she walks briskly towards the pew where I sit."
+msgstr "Varlığıma hiç şaşırmadan, oturduğum sıraya doğru hızlı adımlarla yürüyor."
+
+#: カレン-12.ks:211
+msgctxt "page10.1"
+msgid "I thought she hadn't noticed me, but it looks like she knew all along that I was here."
+msgstr "Beni fark etmediğini sanmıştım ama görünüşe bakılırsa baştan beri burada olduğumu biliyormuş."
+
+#. ses: KAREN02_KAR_00006  (Caren)
+#: カレン-12.ks:218
+msgctxt "page11.0"
+msgid "“Welcome, Emiya Shirou. Although our house of worship is quite dilapidated, as you can see, I will do my utmost to make you feel at home."
+msgstr "“Hoş geldin, Emiya Shirou. Gördüğün gibi ibadethanemiz epey harap ama kendini evinde hissetmen için elimden geleni yapacağım."
+
+#. ses: KAREN02_KAR_00007  (Caren)
+#: カレン-12.ks:221
+msgctxt "page11.1"
+msgid "If memory serves me correctly...[waitvoice time=902][chgfg textoff=0 time=300 storage=カレン修道服無帽04b(中)] Ah, that's right. If you're thirsty, shall I prepare refreshments?”"
+msgstr "Yanlış hatırlamıyorsam...[waitvoice time=902][chgfg textoff=0 time=300 storage=カレン修道服無帽04b(中)] Ah, doğru ya. Susadıysan ikram hazırlayayım mı?”"
+
+#. ses: KAREN12_ANR_002e1  (Avenger)
+#: カレン-12.ks:223
+msgctxt "page11.2"
+msgid "“No thanks. I didn't come here to have tea.”"
+msgstr "“Yok, sağ ol. Buraya çay içmeye gelmedim.”"
+
+#. ses: KAREN02_KAR_00009  (Caren)
+#: カレン-12.ks:231
+msgctxt "page12.0"
+msgid "“...Is that so? I know of no other way to welcome you, so if there is something you require, please tell me of it.”"
+msgstr "“...Öyle mi? Seni başka nasıl ağırlayacağımı bilmiyorum, bir ihtiyacın varsa lütfen söyle.”"
+
+#: カレン-12.ks:233
+msgctxt "page12.1"
+msgid "She's acting almost as if her feelings have been hurt."
+msgstr "Sanki kırılmış gibi davranıyor."
+
+#: カレン-12.ks:234
+msgctxt "page12.2"
+msgid "...This girl. She said she was welcoming me, but, is this her first time greeting a visitor?"
+msgstr "...Bu kız. Beni ağırladığını söylüyor ama acaba ilk kez mi bir misafir karşılıyor?"
+
+#. ses: KAREN02_KAR_0000a  (Caren)
+#: カレン-12.ks:239
+msgctxt "page13.0"
+msgid "“Then allow me to introduce myself. I already know that you are the Master of Saber, so there is no need for further introductions from you."
+msgstr "“O halde kendimi tanıtayım. Saber'ın Efendisi olduğunu zaten biliyorum, o yüzden kendini tanıtmana gerek yok."
+
+#. ses: KAREN02_KAR_0000b  (Caren)
+#: カレン-12.ks:242
+msgctxt "page13.1"
+msgid "What about you? Do you wish to hear my name?”"
+msgstr "Peki ya sen? Adımı duymak ister misin?”"
+
+#. ses: KAREN12_ANR_002e2  (Avenger)
+#: カレン-12.ks:246
+msgctxt "page14.0"
+msgid "“No, that's fine. I already know that much."
+msgstr "“Yok, gerek yok. O kadarını zaten biliyorum."
+
+#. ses: KAREN12_ANR_002e3  (Avenger)
+#: カレン-12.ks:248
+msgctxt "page14.1"
+msgid "I'll leave as soon as I've heard what I need, so there's no use for introductions.”"
+msgstr "İhtiyacım olanı duyar duymaz gideceğim, o yüzden tanışma faslına gerek yok.”"
+
+#: カレン-12.ks:252
+msgctxt "page15.0"
+msgid "I answer her concisely."
+msgstr "Kısaca cevap veriyorum."
+
+#: カレン-12.ks:253
+msgctxt "page15.1"
+msgid "Perhaps she is surprised by something, as our conversation suddenly stops."
+msgstr "Belki bir şeye şaşırdığı için sohbetimiz birden kesiliyor."
+
+#. ses: KAREN12_ANR_002e4  (Avenger)
+#: カレン-12.ks:257
+msgctxt "page16.0"
+msgid "“...Hey, is it okay if I speak?”"
+msgstr "“...Hey, konuşabilir miyim?”"
+
+#. ses: KAREN02_KAR_0000f  (Caren)
+#: カレン-12.ks:262
+msgctxt "page17.0"
+msgid "“...Yes. If you have questions, please just go ahead and ask."
+msgstr "“...Evet. Soracakların varsa lütfen çekinmeden sor."
+
+#. ses: KAREN02_KAR_00010  (Caren)
+#: カレン-12.ks:264
+msgctxt "page17.1"
+msgid "I have no questions for you."
+msgstr "Benim sana soracağım bir şey yok."
+
+#. ses: KAREN02_KAR_00011  (Caren)
+#: カレン-12.ks:266
+msgctxt "page17.2"
+msgid "...No, I do have one now, but it's not that important.”"
+msgstr "...Yo, aslında şimdi bir tane var ama o kadar da önemli değil.”"
+
+#. ses: KAREN12_ANR_002e5  (Avenger)
+#: カレン-12.ks:270
+msgctxt "page18.0"
+msgid "“Is that so. Then let's get this over with. Too many things I've been wondering about for too long.”"
+msgstr "“Öyle mi. O zaman şu işi bitirelim. Uzun zamandır aklımı kurcalayan çok fazla şey var.”"
+
+#: カレン-12.ks:273
+msgctxt "page18.1"
+msgid "There are three things I intend to ask. I start with the first."
+msgstr "Sormak istediğim üç şey var. İlkinden başlıyorum."
+
+#. ses: KAREN12_ANR_002e6  (Avenger)
+#: カレン-12.ks:277
+msgctxt "page19.0"
+msgid "“So, my first question."
+msgstr "“Neyse, ilk sorum."
+
+#. ses: KAREN12_ANR_002e7  (Avenger)
+#: カレン-12.ks:279
+msgctxt "page19.1"
+msgid "You said your name is Caren. Who are you?"
+msgstr "Adının Caren olduğunu söyledin. Sen kimsin?"
+
+#. ses: KAREN12_ANR_002e8  (Avenger)
+#: カレン-12.ks:281
+msgctxt "page19.2"
+msgid "Where did you come from, and why are you here in Fuyuki? And don't try to claim that you're just here to take in the sights.”"
+msgstr "Nereden geldin ve Fuyuki'de ne işin var? Sakın sadece gezmeye geldiğini falan söyleme.”"
+
+#. ses: KAREN02_KAR_00016  (Caren)
+#: カレン-12.ks:288
+msgctxt "page20.0"
+msgid "“I am the successor of this church. Ordinarily, such a job would not have been entrusted to someone of my level, but in light of the current circumstances, I was temporarily appointed as its caretaker."
+msgstr "“Ben bu kilisenin halefiyim. Normalde benim seviyemde birine böyle bir görev emanet edilmezdi ama mevcut şartlar göz önüne alınarak geçici olarak buranın bakıcılığına atandım."
+
+#. ses: KAREN02_KAR_00017  (Caren)
+#: カレン-12.ks:290
+msgctxt "page20.1"
+msgid "I suppose a magus like you would call me an agent of your enemy, the Church.”"
+msgstr "Senin gibi bir büyücü herhalde bana düşmanın Kilise'nin bir ajanı derdi.”"
+
+#. ses: KAREN12_ANR_002e9  (Avenger)
+#: カレン-12.ks:294
+msgctxt "page21.0"
+msgid "“By agent, you mean a part of the Church's army? A hitman who passes arbitrary judgment on heretics and magi, and eliminates them?”"
+msgstr "“Ajan derken Kilise ordusunun bir parçasını mı kastediyorsun? Sapkınlar ve büyücüler hakkında keyfi hüküm verip onları ortadan kaldıran bir tetikçi mi?”"
+
+#. ses: KAREN02_KAR_00019  (Caren)
+#: カレン-12.ks:299
+msgctxt "page22.0"
+msgid "“No, I am more like an executor in the legal sense. I do not possess the abilities of a true Executor."
+msgstr "“Hayır, ben daha çok hukuki anlamda bir yürütücü gibiyim. Gerçek bir İnfazcının yeteneklerine sahip değilim."
+
+#. ses: KAREN02_KAR_0001a  (Caren)
+#: カレン-12.ks:301
+msgctxt "page22.1"
+msgid "It seems this church's previous caretaker was one, and of some repute at that. However, I myself have neither the authority nor the ability to pass judgment on heretics."
+msgstr "Görünüşe göre bu kilisenin önceki bakıcısı öyleymiş, üstelik hatırı sayılır bir şöhreti varmış. Ama benim sapkınlar hakkında hüküm verme ne yetkim var ne de yeteneğim."
+
+#. ses: KAREN02_KAR_0001b  (Caren)
+#: カレン-12.ks:303
+msgctxt "page22.2"
+msgid "I am merely an apprentice acting on the orders of the Church, here to observe this city.”"
+msgstr "Ben yalnızca Kilise'nin emriyle hareket eden bir çırağım, bu şehri gözlemlemek için buradayım.”"
+
+#. ses: KAREN12_ANR_002ea  (Avenger)
+#: カレン-12.ks:307
+msgctxt "page23.0"
+msgid "“An apprentice, huh? Is the Church so low on manpower that they'd leave someone like that in charge?"
+msgstr "“Çırak, ha? Kilise o kadar mı adam sıkıntısı çekiyor ki başa böyle birini koyuyor?"
+
+#. ses: KAREN12_ANR_002eb  (Avenger)
+#: カレン-12.ks:310
+msgctxt "page23.1"
+msgid "...Well, I guess it does depend on the mission, but if yours is just to look around, even a dog would be able to[line len=3]!?”"
+msgstr "...Gerçi göreve bağlı tabii, ama seninki sadece etrafa bakmaksa bir köpek bile[line len=3]!?”"
+
+#. ses: KAREN02_KAR_0001e  (Caren)
+#: カレン-12.ks:319
+msgctxt "page24.0"
+msgid "“The right person in the right place, as they say. I am indeed just an ordinary nun, but I was sent here because I am qualified for the job."
+msgstr "“Dedikleri gibi, doğru yere doğru insan. Gerçekten de sıradan bir rahibeyim ama bu iş için yeterli olduğumdan buraya gönderildim."
+
+#. ses: KAREN02_KAR_0001f  (Caren)
+#: カレン-12.ks:321
+msgctxt "page24.1"
+msgid "The assignment the church gave me is to investigate the reappearance of the Holy Grail."
+msgstr "Kilise'nin bana verdiği görev Kutsal Kasenin yeniden ortaya çıkışını araştırmak."
+
+#. ses: KAREN02_KAR_00020  (Caren)
+#: カレン-12.ks:323
+msgctxt "page24.2"
+msgid "To investigate firsthand whether or not the Holy Grail that was destroyed in the fifth Holy Grail War is present. Not everyone can accomplish this.”"
+msgstr "Beşinci Kutsal Kase Savaşı'nda yok edilen Kutsal Kasenin mevcut olup olmadığını yerinde incelemek. Bunu herkes başaramaz.”"
+
+#. ses: KAREN12_ANR_002ec  (Avenger)
+#: カレン-12.ks:327
+msgctxt "page25.0"
+msgid "“[line len=3]Okay. So, you're an apprentice, but you're a promising apprentice, right?"
+msgstr "“[line len=3]Tamam. Yani çıraksın ama gelecek vaat eden bir çıraksın, öyle mi?"
+
+#. ses: KAREN12_ANR_002ed  (Avenger)
+#: カレン-12.ks:329
+msgctxt "page25.1"
+msgid "...I understand now, so could you let go?”"
+msgstr "...Anladım artık, bırakır mısın?”"
+
+#. ses: KAREN02_KAR_00023  (Caren)
+#: カレン-12.ks:334
+msgctxt "page26.0"
+msgid "“Your tone is rather irritating, but getting rid of your doubts over this issue is a good thing...[waitvoice time=6736][chgfg textoff=0 time=300 storage=カレン修道服無帽04k(近)] Very well, you shall be forgiven.”"
+msgstr "“Ses tonun epey sinir bozucu ama bu konudaki şüphelerini gidermen iyi bir şey...[waitvoice time=6736][chgfg textoff=0 time=300 storage=カレン修道服無帽04k(近)] Pekala, affedildin.”"
+
+#: カレン-12.ks:339
+msgctxt "page27.0"
+msgid "She quickly lowers her hands and takes a step back."
+msgstr "Ellerini hızla indirip bir adım geri çekiliyor."
+
+#: カレン-12.ks:340
+msgctxt "page27.1"
+msgid "That really came out of the blue."
+msgstr "Bu gerçekten hiç beklemediğim yerden geldi."
+
+#: カレン-12.ks:341
+msgctxt "page27.2"
+msgid "That woman, with nary an expression on her face, just walked right up to me and used both hands to squeeze my face."
+msgstr "Yüzünde neredeyse hiçbir ifade olmayan o kadın, dosdoğru yanıma gelip iki eliyle yanaklarımı sıkıştırdı."
+
+#: カレン-12.ks:342
+msgctxt "page27.3"
+msgid "Had I continued to make fun of her in that position, I daresay she might have headbutted me."
+msgstr "O haldeyken onunla dalga geçmeye devam etseydim, bana kafa bile atabilirdi sanırım."
+
+#. ses: KAREN12_ANR_002ee  (Avenger)
+#: カレン-12.ks:346
+msgctxt "page28.0"
+msgid "“Observing the Holy Grail... Well, I guess those are Church matters, so I won't ask about that."
+msgstr "“Kutsal Kaseyi gözlemlemek... Neyse, o Kilise'nin işi, sormayacağım."
+
+#. ses: KAREN12_ANR_002ef  (Avenger)
+#: カレン-12.ks:348
+msgctxt "page28.1"
+msgid "The point is that you've been dispatched here. That means there is solid evidence of the Grail's reappearance, right?"
+msgstr "Mesele şu ki seni buraya göndermişler. Demek Kasenin yeniden ortaya çıktığına dair sağlam kanıt var, değil mi?"
+
+#. ses: KAREN12_ANR_002f0  (Avenger)
+#: カレン-12.ks:350
+msgctxt "page28.2"
+msgid "...So, did you find it? The Grail, that is.”"
+msgstr "...Peki, buldun mu? Kaseyi yani.”"
+
+#. ses: KAREN02_KAR_00027  (Caren)
+#: カレン-12.ks:355
+msgctxt "page29.0"
+msgid "“I can confirm something that appears to be a Grail in function, although I am not able to secure it."
+msgstr "“İşlev olarak Kaseye benzeyen bir şeyin varlığını doğrulayabilirim ama onu ele geçiremiyorum."
+
+#. ses: KAREN02_KAR_00028  (Caren)
+#: カレン-12.ks:357
+msgctxt "page29.1"
+msgid "My task is only to investigate. I'd be crossing the boundary of my assignment if I delve any deeper.”"
+msgstr "Benim görevim yalnızca araştırmak. Daha derine inersem görevimin sınırını aşmış olurum.”"
+
+#. ses: KAREN12_ANR_002f1  (Avenger)
+#: カレン-12.ks:361
+msgctxt "page30.0"
+msgid "“Hm... So you don't intend to steal the Grail and take it with you."
+msgstr "“Hmm... Demek Kaseyi çalıp yanında götürmek niyetinde değilsin."
+
+#. ses: KAREN12_ANR_002f2  (Avenger)
+#: カレン-12.ks:363
+msgctxt "page30.1"
+msgid "Huh? Wait, if it's only to confirm its existence, hasn't your purpose already been met?”"
+msgstr "Ha? Dur, sadece varlığını doğrulamaksa amacın çoktan yerine gelmedi mi?”"
+
+#. ses: KAREN02_KAR_0002b  (Caren)
+#: カレン-12.ks:368
+msgctxt "page31.0"
+msgid "“I have fulfilled the mission that I was sent here for."
+msgstr "“Buraya gönderilme sebebim olan görevi yerine getirdim."
+
+#. ses: KAREN02_KAR_0002c  (Caren)
+#: カレン-12.ks:370
+msgctxt "page31.1"
+msgid "But technically, I was assigned here to act as an agent of this church."
+msgstr "Ama teknik olarak buraya bu kilisenin temsilcisi olarak atandım."
+
+#. ses: KAREN02_KAR_0002d  (Caren)
+#: カレン-12.ks:373
+msgctxt "page31.2"
+msgid "If there is something wrong with Fuyuki, it must be resolved.”"
+msgstr "Fuyuki'de bir terslik varsa çözülmesi gerekir.”"
+
+#. ses: KAREN12_ANR_002f3  (Avenger)
+#: カレン-12.ks:377
+msgctxt "page32.0"
+msgid "“...You're contradicting yourself."
+msgstr "“...Kendinle çelişiyorsun."
+
+#. ses: KAREN12_ANR_002f4  (Avenger)
+#: カレン-12.ks:379
+msgctxt "page32.1"
+msgid "You have no intention of taking the Grail, but you want to resolve the incident it caused?”"
+msgstr "Kaseyi alma niyetin yok ama yol açtığı olayı çözmek mi istiyorsun?”"
+
+#. ses: KAREN02_KAR_00030  (Caren)
+#: カレン-12.ks:386
+msgctxt "page33.0"
+msgid "“Not to the extent that you do."
+msgstr "“Senin istediğin ölçüde değil."
+
+#. ses: KAREN02_KAR_00031  (Caren)
+#: カレン-12.ks:388
+msgctxt "page33.1"
+msgid "For the record, I ended up taking on two roles at the same time."
+msgstr "Belirteyim, sonunda aynı anda iki rol üstlenmek zorunda kaldım."
+
+#. ses: KAREN02_KAR_00032  (Caren)
+#: カレン-12.ks:390
+msgctxt "page33.2"
+msgid "That is, investigating the Holy Grail, and acting as the priest in this city."
+msgstr "Yani hem Kutsal Kaseyi araştırmak hem de bu şehirde rahiplik yapmak."
+
+#. ses: KAREN02_KAR_00033  (Caren)
+#: カレン-12.ks:392
+msgctxt "page33.3"
+msgid "For as long as I am entrusted with both, I have no choice but to fulfill them at the same time.”"
+msgstr "İkisi de bana emanet olduğu sürece ikisini birden yürütmekten başka seçeneğim yok.”"
+
+#. ses: KAREN12_ANR_002f5  (Avenger)
+#: カレン-12.ks:396
+msgctxt "page34.0"
+msgid "“Oh, so you're just doing your job, huh? And then you found me."
+msgstr "“Ha, sadece işini yapıyorsun yani. Sonra da beni buldun."
+
+#. ses: KAREN12_ANR_002f6  (Avenger)
+#: カレン-12.ks:398
+msgctxt "page34.1"
+msgid "Great, I do appreciate a business-like approach. Far better than some cheap sense of justice."
+msgstr "Harika, işine bakan bir yaklaşımı takdir ederim. Ucuz bir adalet duygusundan çok daha iyi."
+
+#. ses: KAREN12_ANR_002f7  (Avenger)
+#: カレン-12.ks:400
+msgctxt "page34.2"
+msgid "...So, where's the Holy Grail? You already know, right?”"
+msgstr "...Peki Kutsal Kase nerede? Zaten biliyorsun, değil mi?”"
+
+#. ses: KAREN02_KAR_00037  (Caren)
+#: カレン-12.ks:405
+msgctxt "page35.0"
+msgid "“I feel the presence of evil in those words.[waitvoice time=4002][chgfg textoff=0 time=300 storage=カレン修道服無帽05e(中)] I shall not divulge it to you.”"
+msgstr "“Bu sözlerde kötülüğün varlığını seziyorum.[waitvoice time=4002][chgfg textoff=0 time=300 storage=カレン修道服無帽05e(中)] Sana açıklamayacağım.”"
+
+#: カレン-12.ks:408
+msgctxt "page35.1"
+msgid "She turns away from me."
+msgstr "Benden yüz çeviriyor."
+
+#: カレン-12.ks:409
+msgctxt "page35.2"
+msgid "Looks like she isn't impressed."
+msgstr "Belli ki etkilenmedi."
+
+#. ses: KAREN12_ANR_002f8  (Avenger)
+#: カレン-12.ks:413
+msgctxt "page36.0"
+msgid "“...Well, whatever."
+msgstr "“...Neyse, boş ver."
+
+#. ses: KAREN12_ANR_002f9  (Avenger)
+#: カレン-12.ks:415
+msgctxt "page36.1"
+msgid "Second question then."
+msgstr "O zaman ikinci soru."
+
+#. ses: KAREN12_ANR_002fa  (Avenger)
+#: カレン-12.ks:417
+msgctxt "page36.2"
+msgid "What's with those monsters? The Grail's reappearance and the abnormalities in the city gotta have something to do with them, right?”"
+msgstr "O canavarların olayı ne? Kasenin yeniden ortaya çıkmasıyla şehirdeki anormalliklerin onlarla bir ilgisi olmalı, değil mi?”"
+
+#. ses: KAREN02_KAR_0003b  (Caren)
+#: カレン-12.ks:422
+msgctxt "page37.0"
+msgid "“...That I can not tell you, for I have made a promise."
+msgstr "“...Onu sana söyleyemem, çünkü söz verdim."
+
+#. ses: KAREN02_KAR_0003c  (Caren)
+#: カレン-12.ks:425
+msgctxt "page37.1"
+msgid "Furthermore, if I did tell you, it would damage your pride.”"
+msgstr "Üstelik söylersem gururunu incitmiş olurum.”"
+
+#. ses: KAREN12_ANR_002fb  (Avenger)
+#: カレン-12.ks:430
+msgctxt "page38.0"
+msgid "Well, I really don't value my pride that much."
+msgstr "Valla gururuma o kadar da değer vermiyorum."
+
+#: カレン-12.ks:432
+msgctxt "page38.1"
+msgid "Besides, my pride would already be hurt the moment I asked the question. In other words, I'm prepared to cheat if that's what it takes to get full marks."
+msgstr "Hem zaten soruyu sorduğum anda gururum incinmiş olur. Yani tam puan almak için kopya çekmeye de razıyım."
+
+#. ses: KAREN02_KAR_0003e  (Caren)
+#: カレン-12.ks:438
+msgctxt "page39.0"
+msgid "“...It appears you are not pleased. Will you use force to obtain the answer?”"
+msgstr "“...Memnun kalmamışa benziyorsun. Cevabı almak için güç mü kullanacaksın?”"
+
+#. ses: KAREN12_ANR_002fc  (Avenger)
+#: カレン-12.ks:440
+msgctxt "page39.1"
+msgid "“I told you already, you don't interest me at all. \"Force\" makes it sound like, well...”"
+msgstr "“Dedim ya, seninle hiç ilgilenmiyorum. “Güç” deyince, yani...”"
+
+#: カレン-12.ks:442
+msgctxt "page39.2"
+msgid "Like I want to violate her out of anger and hatred."
+msgstr "Sanki öfke ve nefretle ona saldırmak istiyormuşum gibi oluyor."
+
+#. ses: KAREN12_ANR_002fd  (Avenger)
+#: カレン-12.ks:446
+msgctxt "page40.0"
+msgid "“Nevermind, I won't push it."
+msgstr "“Neyse, zorlamayacağım."
+
+#. ses: KAREN12_ANR_002fe  (Avenger)
+#: カレン-12.ks:448
+msgctxt "page40.1"
+msgid "But what in the world are those things? Didn't one of those monsters come out from your body?”"
+msgstr "Ama o şeyler de neyin nesi? O canavarlardan biri senin bedeninden çıkmadı mı?”"
+
+#: カレン-12.ks:453
+msgctxt "page41.0"
+msgid "I don't know about it, but it must have happened at least once."
+msgstr "Bilmiyorum ama en az bir kez olmuş olmalı."
+
+#: カレン-12.ks:454
+msgctxt "page41.1"
+msgid "...Come to think of it, something's up with her."
+msgstr "...Düşününce, onda bir tuhaflık var."
+
+#: カレン-12.ks:455
+msgctxt "page41.2"
+msgid "She's not scared of the monsters, she gets hurt for no apparent reason, and she even makes monsters appear."
+msgstr "Canavarlardan korkmuyor, ortada bir sebep yokken yaralanıyor, hatta canavar ortaya çıkarıyor."
+
+#: カレン-12.ks:456
+msgctxt "page41.3"
+msgid "Maybe she's more like a stage magician than a magus?"
+msgstr "Büyücüden çok sahne sihirbazı olmasın?"
+
+#. ses: KAREN02_KAR_00042  (Caren)
+#: カレン-12.ks:464
+msgctxt "page42.0"
+msgid "“You are mistaken."
+msgstr "“Yanılıyorsun."
+
+#. ses: KAREN02_KAR_00043  (Caren)
+#: カレン-12.ks:466
+msgctxt "page42.1"
+msgid "Emiya Shirou. Have you ever heard of the term \"demonic possession\"?”"
+msgstr "Emiya Shirou. “İblis musallatı” tabirini hiç duydun mu?”"
+
+#. ses: KAREN12_ANR_002ff  (Avenger)
+#: カレン-12.ks:468
+msgctxt "page42.2"
+msgid "“Demonic possession...?”"
+msgstr "“İblis musallatı mı...?”"
+
+#: カレン-12.ks:473
+msgctxt "page43.0"
+msgid "I've heard of it."
+msgstr "Duymuşluğum var."
+
+#: カレン-12.ks:474
+msgctxt "page43.1"
+msgid "It's a kind of spiritual damage that's well-known in the western world. The Japanese equivalent would be something like being possessed by a fox or dog spirit."
+msgstr "Batı dünyasında iyi bilinen bir tür ruhsal hasar. Japonya'daki karşılığı tilki ya da köpek ruhuna tutulmak gibi bir şey."
+
+#: カレン-12.ks:475
+msgctxt "page43.2"
+msgid "A non-human \"something\" invades a human and starts destroying them from the inside, similar to a curse."
+msgstr "İnsan olmayan bir “şey” insanın içine girip, lanete benzer biçimde, onu içten içe yok etmeye başlıyor."
+
+#: カレン-12.ks:479
+msgctxt "page44.0"
+msgid "The symptoms are too numerous to describe, but in the western world, they are all caused by the concept of \"demons.\""
+msgstr "Belirtileri anlatmakla bitmeyecek kadar çok, ama batı dünyasında hepsinin sebebi “iblis” kavramı."
+
+#: カレン-12.ks:480
+msgctxt "page44.1"
+msgid "For reasons unknown to humankind, demons tend to possess people who are considered virtuous."
+msgstr "İnsanlığın bilmediği sebeplerle iblisler, erdemli sayılan insanlara musallat olma eğilimindedir."
+
+#: カレン-12.ks:481
+msgctxt "page44.2"
+msgid "Compared to the Japanese concept of possession which is based on the will of the \"curse-caster\", the western one has no will at all. It's a phenomenon that occurs similar to a traffic accident."
+msgstr "“Lanet edenin” iradesine dayanan Japon tutulma anlayışının aksine, batıdakinde hiçbir irade yoktur. Trafik kazasına benzer şekilde gerçekleşen bir olgudur."
+
+#: カレン-12.ks:486
+msgctxt "page45.0"
+msgid "Those who are possessed are often ordinary virtuous men. Their minds are eroded by the demons who enter them, they disparage morality and the teachings of God, and they terrorize those around them."
+msgstr "Musallat olunanlar çoğunlukla sıradan erdemli insanlardır. Zihinleri içlerine giren iblisler tarafından aşındırılır, ahlakı ve Tanrı'nın öğretilerini küçümserler ve çevrelerindekilere dehşet saçarlar."
+
+#: カレン-12.ks:487
+msgctxt "page45.1"
+msgid "Not by direct violence, but by showing them what raw, ugly creatures humans become just by being stripped of reason."
+msgstr "Doğrudan şiddetle değil, insanların sırf akıllarından soyulunca ne kadar çiğ ve çirkin yaratıklara dönüştüğünü göstererek."
+
+#: カレン-12.ks:493
+msgctxt "page46.0"
+msgid "Those are only the initial symptoms, however."
+msgstr "Ama bunlar yalnızca ilk belirtilerdir."
+
+#: カレン-12.ks:494
+msgctxt "page46.1"
+msgid "Those who have been afflicted for a while won't be corrupted on the mental level alone."
+msgstr "Bir süredir bu dertten mustarip olanlarda bozulma sadece zihinsel düzeyde kalmaz."
+
+#: カレン-12.ks:498
+msgctxt "page47.0"
+msgid "A severe case of \"possession\" causes a change even in outward appearance."
+msgstr "Ağır bir “musallat” vakası dış görünüşte bile değişime yol açar."
+
+#: カレン-12.ks:499
+msgctxt "page47.1"
+msgid "...The formless \"thing\" that possessed the victim will try to project itself upon the human body."
+msgstr "...Kurbanı ele geçiren şekilsiz “şey”, kendini insan bedenine yansıtmaya çalışır."
+
+#: カレン-12.ks:500
+msgctxt "page47.2"
+msgid "The change begins from developing the level of body control that is unthinkable for a normal human being, and ends with mutation of body parts."
+msgstr "Değişim, normal bir insan için akla sığmayacak bir beden kontrolü gelişmesiyle başlar, uzuvların mutasyona uğramasıyla biter."
+
+#: カレン-12.ks:501
+msgctxt "page47.3"
+msgid "The changes depend on the class of the \"thing.\" The stronger the demon is, the further away from human the victim transforms."
+msgstr "Değişimler “şeyin” sınıfına bağlıdır. İblis ne kadar güçlüyse kurban insanlıktan o kadar uzaklaşarak dönüşür."
+
+#: カレン-12.ks:505
+msgctxt "page48.0"
+msgid "...But fortunately, a demon cannot be resurrected in a human body."
+msgstr "...Ama neyse ki bir iblis insan bedeninde dirilemez."
+
+#: カレン-12.ks:507
+msgctxt "page48.1"
+msgid "A person who is possessed will be forced into an unnatural transformation and simply die as a result."
+msgstr "Musallat olunan kişi doğaya aykırı bir dönüşüme zorlanır ve sonunda ölüp gider."
+
+#: カレン-12.ks:509
+msgctxt "page48.2"
+msgid "The western depicted demons all look rather weird."
+msgstr "Batıda tasvir edilen iblislerin hepsi epey tuhaf görünür."
+
+#: カレン-12.ks:510
+msgctxt "page48.3"
+msgid "Two heads, hooves, or limbs arranged into the shape of a hexagram. Definitely not something a human with only one set of arms and legs could imitate."
+msgstr "İki kafa, toynaklar ya da altıgen yıldız biçiminde dizilmiş uzuvlar. Yalnızca bir çift kolu bacağı olan bir insanın taklit edebileceği bir şey kesinlikle değil."
+
+#. ses: KAREN12_ANR_00300  (Avenger)
+#: カレン-12.ks:516
+msgctxt "page49.0"
+msgid "However..."
+msgstr "Ama..."
+
+#: カレン-12.ks:517
+msgctxt "page49.1"
+msgid "They say there are some rare cases of humans who can resist the transformation."
+msgstr "Söylenene göre dönüşüme direnebilen insanların nadir örnekleri de varmış."
+
+#: カレン-12.ks:518
+msgctxt "page49.2"
+msgid "It's similar to how magi that crave knowledge can become vampires."
+msgstr "Bilgiye susamış büyücülerin vampire dönüşebilmesine benziyor."
+
+#: カレン-12.ks:519
+msgctxt "page49.3"
+msgid "There are apparently heretics who extend their lifespan by making use of the \"thing\" that continues to devour the blueprint known as their soul."
+msgstr "Ruh denen taslaklarını yemeye devam eden “şeyden” yararlanarak ömrünü uzatan sapkınlar varmış."
+
+#: カレン-12.ks:521
+msgctxt "page49.4"
+msgid "Then, this woman..."
+msgstr "O zaman bu kadın..."
+
+#. ses: KAREN02_KAR_00046  (Caren)
+#: カレン-12.ks:526
+msgctxt "page50.0"
+msgid "“...That, too, is a misunderstanding. While it is irrelevant to the matter at hand, I used to serve as an exorcist's assistant."
+msgstr "“...Bu da bir yanlış anlama. Konumuzla ilgisi yok ama eskiden bir şeytan kovucunun yardımcılığını yapardım."
+
+#. ses: KAREN02_KAR_00047  (Caren)
+#: カレン-12.ks:528
+msgctxt "page50.1"
+msgid "I was never possessed, and I do not believe I ever will be."
+msgstr "Bana hiç musallat olunmadı ve olunacağına da inanmıyorum."
+
+#. ses: KAREN02_KAR_00048  (Caren)
+#: カレン-12.ks:530
+msgctxt "page50.2"
+msgid "A demon requires a healthy body. They cannot take root in mine.”"
+msgstr "İblis sağlıklı bir beden ister. Benimkine kök salamazlar.”"
+
+#. ses: KAREN12_ANR_00301  (Avenger)
+#: カレン-12.ks:534
+msgctxt "page51.0"
+msgid "“? Then why did you bring it up in the first place?"
+msgstr "“? O zaman konuyu niye açtın?"
+
+#. ses: KAREN12_ANR_00302  (Avenger)
+#: カレン-12.ks:536
+msgctxt "page51.1"
+msgid "...I could certainly see your body acting like that if it was possessed.”"
+msgstr "...Musallat olunsa bedeninin öyle davrandığını gayet iyi hayal edebilirim.”"
+
+#. ses: KAREN02_KAR_0004b  (Caren)
+#: カレン-12.ks:544
+msgctxt "page52.0"
+msgid "“...[font italic=1]Porca miseria[rf].”"
+msgstr "“...[font italic=1]Porca miseria[rf].”"
+
+#. ses: KAREN12_ANR_00303  (Avenger)
+#: カレン-12.ks:546
+msgctxt "page52.1"
+msgid "“Uh. Did you just say something really mean?”"
+msgstr "“Eee. Az önce çok fena bir şey mi dedin?”"
+
+#. ses: KAREN02_KAR_0004d  (Caren)
+#: カレン-12.ks:549
+msgctxt "page52.2"
+msgid "“I just said, \"What an impatient person.\""
+msgstr "“Sadece “Ne sabırsız bir insan” dedim."
+
+#. ses: KAREN02_KAR_0004e  (Caren)
+#: カレン-12.ks:551
+msgctxt "page52.3"
+msgid "...We shall get to the real issue right after this. Just listen, please.”"
+msgstr "...Asıl meseleye hemen bundan sonra geleceğiz. Sadece dinle, lütfen.”"
+
+#. ses: KAREN02_KAR_0004f  (Caren)
+#: カレン-12.ks:556
+msgctxt "page53.0"
+msgid "“Being possessed will produce many forms of supernatural symptoms."
+msgstr "“Musallat olunmak pek çok türde doğaüstü belirti doğurur."
+
+#. ses: KAREN02_KAR_00050  (Caren)
+#: カレン-12.ks:558
+msgctxt "page53.1"
+msgid "Like knocking sounds that are associated with a poltergeist disturbing its surroundings, or interference with the host's body."
+msgstr "Çevreyi rahatsız eden bir poltergeistle ilişkilendirilen tıkırtı sesleri ya da konağın bedenine müdahale gibi."
+
+#. ses: KAREN02_KAR_00051  (Caren)
+#: カレン-12.ks:561
+msgctxt "page53.2"
+msgid "...You could say it's a disease that only affects the host. It is a poison that does not spread to others like a virus would.”"
+msgstr "...Yalnızca konağı etkileyen bir hastalık diyebilirsin. Virüs gibi başkalarına yayılmayan bir zehirdir.”"
+
+#. ses: KAREN12_ANR_00304  (Avenger)
+#: カレン-12.ks:563
+msgctxt "page53.3"
+msgid "“No kidding. If you could catch demons like a cold, I doubt there'd be any normal humans left by now.”"
+msgstr "“Şaka gibi. İblisler nezle gibi bulaşsaydı şimdiye tek bir normal insan kalmazdı herhalde.”"
+
+#. ses: KAREN02_KAR_00053  (Caren)
+#: カレン-12.ks:568
+msgctxt "page54.0"
+msgid "“That's probably true."
+msgstr "“Muhtemelen doğru."
+
+#. ses: KAREN02_KAR_00054  (Caren)
+#: カレン-12.ks:570
+msgctxt "page54.1"
+msgid "However, just as there are people with a high degree of sensitivity towards the supernatural that can sense the presence of evil spirits, there are people that experience the same symptoms just by [font italic=1]being near[rf] victims of possession."
+msgstr "Ancak kötü ruhların varlığını hissedebilen, doğaüstüne karşı hassasiyeti yüksek insanlar olduğu gibi, sırf musallat kurbanlarının [font italic=1]yakınında bulunmakla[rf] aynı belirtileri yaşayan insanlar da vardır."
+
+#. ses: KAREN02_KAR_00055  (Caren)
+#: カレン-12.ks:573
+msgctxt "page54.2"
+msgid "[line len=3]Frankly speaking, I am referring to myself."
+msgstr "[line len=3]Açıkçası, kendimden bahsediyorum."
+
+#. ses: KAREN02_KAR_00056  (Caren)
+#: カレン-12.ks:575
+msgctxt "page54.3"
+msgid "Whenever I get near something that is possessed by what is said to be an \"evil spirit,\" my own body will produce the exact same symptoms that the demon would have caused."
+msgstr "“Kötü ruh” denen şeyin ele geçirdiği herhangi bir şeye yaklaştığımda, kendi bedenim iblisin yol açacağı belirtilerin tıpatıp aynısını gösterir."
+
+#. ses: KAREN02_KAR_00057  (Caren)
+#: カレン-12.ks:577
+msgctxt "page54.4"
+msgid "My master referred to it as masochistic pneumatic automatism diathesis.”"
+msgstr "Ustam buna mazoşist pnömatik otomatizm yatkınlığı derdi.”"
+
+#: カレン-12.ks:582
+msgctxt "page55.0"
+msgid "No pause or hesitation."
+msgstr "Ne bir duraksama ne bir tereddüt."
+
+#: カレン-12.ks:583
+msgctxt "page55.1"
+msgid "Caren has just said something that might send me into a major depression if I think about it too hard."
+msgstr "Caren az önce, üzerinde fazla düşünürsem beni ağır bir bunalıma sokabilecek bir şey söyledi."
+
+#. ses: KAREN12_ANR_00305  (Avenger)
+#: カレン-12.ks:589
+msgctxt "page56.0"
+msgid "“...What? So, basically, you will turn into a demon if you get near one?”"
+msgstr "“...Ne? Yani kısacası bir iblise yaklaşırsan sen de iblise mi dönüşüyorsun?”"
+
+#. ses: KAREN02_KAR_00059  (Caren)
+#: カレン-12.ks:592
+msgctxt "page56.1"
+msgid "“...Although that is an idiotic response, let us say it is correct."
+msgstr "“...Bu aptalca bir tepki ama doğru olduğunu varsayalım."
+
+#. ses: KAREN02_KAR_0005a  (Caren)
+#: カレン-12.ks:594
+msgctxt "page56.2"
+msgid "To be exact, it is an automatic reproduction of spiritual damage of demonic origin.”"
+msgstr "Tam olarak söylersek, iblis kaynaklı ruhsal hasarın otomatik olarak yeniden üretilmesi.”"
+
+#. ses: KAREN02_KAR_0005b  (Caren)
+#: カレン-12.ks:599
+msgctxt "page57.0"
+msgid "“Let us say you got infected with a cold."
+msgstr "“Diyelim ki nezle kaptın."
+
+#. ses: KAREN02_KAR_0005c  (Caren)
+#: カレン-12.ks:601
+msgctxt "page57.1"
+msgid "Assume that it is still during the early stages before the symptoms show, so your body just feels a little heavy."
+msgstr "Henüz belirtilerin ortaya çıkmadığı erken evrede olduğunu varsayalım, bedenin sadece biraz ağır hissediyor."
+
+#. ses: KAREN02_KAR_0005d  (Caren)
+#: カレン-12.ks:603
+msgctxt "page57.2"
+msgid "...Now, if I get near you, the symptoms that will eventually be caused by that disease would appear in me."
+msgstr "...Şimdi, yanına yaklaşırsam o hastalığın ileride yol açacağı belirtiler bende ortaya çıkar."
+
+#. ses: KAREN02_KAR_0005e  (Caren)
+#: カレン-12.ks:605
+msgctxt "page57.3"
+msgid "The number of patients increased to two, so to say.”"
+msgstr "Yani hasta sayısı ikiye çıkmış olur diyebiliriz.”"
+
+#. ses: KAREN02_KAR_0005f  (Caren)
+#: カレン-12.ks:610
+msgctxt "page58.0"
+msgid "“...While it seems it did cause harm to you, it is not, fundamentally, a trait that is a problem to others."
+msgstr "“...Sana zarar vermiş gibi görünse de, aslında başkaları için sorun olacak bir özellik değil."
+
+#. ses: KAREN02_KAR_00060  (Caren)
+#: カレン-12.ks:612
+msgctxt "page58.1"
+msgid "Please, do not worry about it from now on.”"
+msgstr "Lütfen bundan sonra bunu dert etme.”"
+
+#. ses: KAREN12_ANR_00306  (Avenger)
+#: カレン-12.ks:616
+msgctxt "page59.0"
+msgid "“...Even if you say so..."
+msgstr "“...Öyle desen de..."
+
+#. ses: KAREN12_ANR_00307  (Avenger)
+#: カレン-12.ks:618
+msgctxt "page59.1"
+msgid "Well, I wasn't worried in the first place, but no surprise attacks, alright? I just can't shake this feeling that getting close to you will cause a lot of pain.”"
+msgstr "Zaten en başta dert etmiyordum ama sürpriz saldırı yok, tamam mı? Sana yaklaşmanın çok canımı yakacağı hissini bir türlü atamıyorum.”"
+
+#. ses: KAREN02_KAR_00063  (Caren)
+#: カレン-12.ks:623
+msgctxt "page60.0"
+msgid "“You're right. I am frequently under evil influence."
+msgstr "“Haklısın. Sık sık kötü etkiler altında kalırım."
+
+#. ses: KAREN02_KAR_00064  (Caren)
+#: カレン-12.ks:625
+msgctxt "page60.1"
+msgid "Yourself aside, Emiya Shirou, the presence of monsters will have an effect. If you find this prospect frightening, you shall do well by staying away from me whenever they are nearby.”"
+msgstr "Seni bir yana bırakırsak Emiya Shirou, canavarların varlığı bana etki eder. Bu ihtimal seni korkutuyorsa, onlar yakındayken benden uzak durman iyi olur.”"
+
+#: カレン-12.ks:629
+msgctxt "page61.0"
+msgid "I don't understand it, but this is one bit of advice I should probably follow."
+msgstr "Anlamıyorum ama bu tavsiyeye herhalde uymam lazım."
+
+#: カレン-12.ks:630
+msgctxt "page61.1"
+msgid "Alright, unless things get serious, let's try to not get too close."
+msgstr "Tamam, işler ciddileşmedikçe pek yaklaşmamaya çalışalım."
+
+#: カレン-12.ks:631
+msgctxt "page61.2"
+msgid "Randomly hurting each other is no good."
+msgstr "Birbirimize rastgele zarar vermenin alemi yok."
+
+#. ses: KAREN12_ANR_00308  (Avenger)
+#: カレン-12.ks:635
+msgctxt "page62.0"
+msgid "“So, back then...”"
+msgstr "“Yani o zaman...”"
+
+#. ses: KAREN02_KAR_00066  (Caren)
+#: カレン-12.ks:639
+msgctxt "page62.1"
+msgid "“...Most likely, it was the type of symptom caused by those monsters."
+msgstr "“...Büyük ihtimalle o canavarların yol açtığı türden bir belirtiydi."
+
+#. ses: KAREN02_KAR_00067  (Caren)
+#: カレン-12.ks:641
+msgctxt "page62.2"
+msgid "While they rank low, it appears they do have a demonic connection.”"
+msgstr "Sıralamada aşağılarda olsalar da görünüşe göre iblisle bir bağlantıları var.”"
+
+#: カレン-12.ks:644
+msgctxt "page63.0"
+msgid "In other words, if they aren't near, she won't go nuts either?"
+msgstr "Yani yakında değillerse o da çıldırmayacak mı?"
+
+#: カレン-12.ks:646
+msgctxt "page63.1"
+msgid "...If so, would those monsters' symptoms be, \"creation of the same monster\"?"
+msgstr "...Öyleyse o canavarların belirtisi “aynı canavarı yaratmak” mı oluyor?"
+
+#. ses: KAREN02_KAR_00068  (Caren)
+#: カレン-12.ks:652
+msgctxt "page64.0"
+msgid "“We shall leave my traits aside for now. How about we continue with your questions?”"
+msgstr "“Benim özelliklerimi şimdilik bir kenara bırakalım. Sorularına devam etmeye ne dersin?”"
+
+#. ses: KAREN12_ANR_00309  (Avenger)
+#: カレン-12.ks:656
+msgctxt "page65.0"
+msgid "“Ah[line len=3]Yeah, sure. Alright, the third and final question. I want to ask about the city's abnormality."
+msgstr "“Ah[line len=3]Evet, tabii. Tamam, üçüncü ve son soru. Şehrin anormalliğini sormak istiyorum."
+
+#. ses: KAREN12_ANR_0030a  (Avenger)
+#: カレン-12.ks:658
+msgctxt "page65.1"
+msgid "I don't know why, but the Holy Grail has come back."
+msgstr "Sebebini bilmiyorum ama Kutsal Kase geri döndü."
+
+#. ses: KAREN12_ANR_0030b  (Avenger)
+#: カレン-12.ks:660
+msgctxt "page65.2"
+msgid "And so the Holy Grail War has restarted around it... Or so we thought. The battle is vague and somehow odd."
+msgstr "Dolayısıyla onun etrafında Kutsal Kase Savaşı yeniden başladı... Ya da öyle sandık. Savaş belirsiz ve bir şekilde tuhaf."
+
+#. ses: KAREN12_ANR_0030c  (Avenger)
+#: カレン-12.ks:663
+msgctxt "page65.3"
+msgid "Tohsaka said that this wasn't a restart, but rather a reproduction."
+msgstr "Tohsaka bunun yeniden başlama değil, bir yeniden üretim olduğunu söyledi."
+
+#. ses: KAREN12_ANR_0030d  (Avenger)
+#: カレン-12.ks:665
+msgctxt "page65.4"
+msgid "Let's assume[line len=3]Yeah, just for the time being...”"
+msgstr "Diyelim ki[line len=3]Evet, şimdilik...”"
+
+#. ses: KAREN12_ANR_0030e  (Avenger)
+#: カレン-12.ks:674
+msgctxt "page66.0"
+msgid "“For the time being, let's assume that there is a Master who wants the Holy Grail. What could they hope to accomplish by continuing an endless war?”"
+msgstr "“Şimdilik Kutsal Kaseyi isteyen bir Efendi olduğunu varsayalım. Sonu gelmeyen bir savaşı sürdürerek ne elde etmeyi umuyor olabilir?”"
+
+#. ses: KAREN02_KAR_0006f  (Caren)
+#: カレン-12.ks:679
+msgctxt "page67.0"
+msgid "“To continue the fighting, of course."
+msgstr "“Tabii ki savaşmaya devam etmeyi."
+
+#. ses: KAREN02_KAR_00070  (Caren)
+#: カレン-12.ks:681
+msgctxt "page67.1"
+msgid "To continue the fighting that ended with the conclusion of the fifth Holy Grail War. That is the single origin of all abnormality in this town.”"
+msgstr "Beşinci Kutsal Kase Savaşı'nın sona ermesiyle biten çarpışmaya devam etmeyi. Bu şehirdeki tüm anormalliğin tek kökeni bu.”"
+
+#. ses: KAREN02_KAR_00071  (Caren)
+#: カレン-12.ks:686
+msgctxt "page68.0"
+msgid "“Saying that \"something is wrong\" is wrong in itself."
+msgstr "““Bir terslik var” demek bile başlı başına yanlış."
+
+#. ses: KAREN02_KAR_00072  (Caren)
+#: カレン-12.ks:688
+msgctxt "page68.1"
+msgid "Everything in this town is wrong. Because of some person's wish, a false four-day period is being fabricated.”"
+msgstr "Bu şehirdeki her şey yanlış. Birinin dileği yüzünden sahte, dört günlük bir dönem uyduruluyor.”"
+
+#: カレン-12.ks:692
+msgctxt "page69.0"
+msgid "The woman of the church who has come to investigate says it's all because of someone's wish."
+msgstr "Araştırmaya gelen Kilise kadını, hepsinin birinin dileği yüzünden olduğunu söylüyor."
+
+#: カレン-12.ks:693
+msgctxt "page69.1"
+msgid "So the Grail has already been used after all."
+msgstr "Demek Kase çoktan kullanılmış."
+
+#. ses: KAREN12_ANR_0030f  (Avenger)
+#: カレン-12.ks:697
+msgctxt "page70.0"
+msgid "“So, is it all[fadebgm time=200 volume=20] fake, then?”"
+msgstr "“Yani hepsi[fadebgm time=200 volume=20] sahte mi?”"
+
+#: カレン-12.ks:701
+msgctxt "page70.1"
+msgid "For a brief moment, I feel as if I am about to die."
+msgstr "Kısacık bir an, ölmek üzereymişim gibi hissediyorum."
+
+#: カレン-12.ks:703
+msgctxt "page70.2"
+msgid "All fake."
+msgstr "Hepsi sahte."
+
+#: カレン-12.ks:704
+msgctxt "page70.3"
+msgid "The second those words leave my mouth, the despair alone almost kills me."
+msgstr "Bu sözler ağzımdan çıktığı anda, umutsuzluk tek başına neredeyse beni öldürüyor."
+
+#: カレン-12.ks:705
+msgctxt "page70.4"
+msgid "It's as if all the heat in the universe has instantly dissipated."
+msgstr "Sanki evrendeki bütün ısı bir anda dağılıp gitmiş."
+
+#. ses: KAREN02_KAR_00074  (Caren)
+#: カレン-12.ks:713
+msgctxt "page71.0"
+msgid "“No, what's fake is only one person."
+msgstr "“Hayır, sahte olan yalnızca bir kişi."
+
+#. ses: KAREN02_KAR_00075  (Caren)
+#: カレン-12.ks:715
+msgctxt "page71.1"
+msgid "Even if the day-to-day life of these four days is impossible, it could also happen in reality as long as all the characters were present."
+msgstr "Bu dört günün günlük hayatı imkansız olsa da, bütün karakterler mevcut olsaydı gerçekte de yaşanabilirdi."
+
+#. ses: KAREN02_KAR_00076  (Caren)
+#: カレン-12.ks:717
+msgctxt "page71.2"
+msgid "While the premise of a \"restarted war\" is a mistake, the events that occur within it are no illusion.”"
+msgstr "“Yeniden başlayan savaş” önermesi bir hata olsa da, içinde gerçekleşen olaylar yanılsama değil.”"
+
+#. ses: KAREN02_KAR_00077  (Caren)
+#: カレン-12.ks:722
+msgctxt "page72.0"
+msgid "“These days are real."
+msgstr "“Bu günler gerçek."
+
+#. ses: KAREN02_KAR_00078  (Caren)
+#: カレン-12.ks:724
+msgctxt "page72.1"
+msgid "Even if these four days end, your life will continue appropriately. Emiya Shirou will lose nothing.”"
+msgstr "Bu dört gün sona erse bile hayatın olması gerektiği gibi devam edecek. Emiya Shirou hiçbir şey kaybetmeyecek.”"
+
+#. ses: KAREN12_ANR_00310  (Avenger)
+#: カレン-12.ks:733
+msgctxt "page73.0"
+msgid "Who is feeling relieved?"
+msgstr "Rahatlayan kim?"
+
+#: カレン-12.ks:734
+msgctxt "page73.1"
+msgid "Pretty sure it isn't \"me\"."
+msgstr "“Ben” olmadığıma eminim."
+
+#: カレン-12.ks:735
+msgctxt "page73.2"
+msgid "But oh well."
+msgstr "Ama neyse."
+
+#: カレン-12.ks:736
+msgctxt "page73.3"
+msgid "There is no falsehood in her words. It's definitely true."
+msgstr "Sözlerinde yalan yok. Kesinlikle doğru."
+
+#: カレン-12.ks:737
+msgctxt "page73.4"
+msgid "My ready-to-die self has sparked back to life again."
+msgstr "Ölmeye hazır olan benliğim yeniden hayata döndü."
+
+#. ses: KAREN12_ANR_00311  (Avenger)
+#: カレン-12.ks:741
+msgctxt "page74.0"
+msgid "“Is that so? That's great. If this will continue, all there is to do is to get rid of these four days."
+msgstr "“Öyle mi? Harika. Bu devam edecekse, yapılacak tek şey bu dört günden kurtulmak."
+
+#. ses: KAREN12_ANR_00312  (Avenger)
+#: カレン-12.ks:743
+msgctxt "page74.1"
+msgid "[line len=3]So."
+msgstr "[line len=3]Peki."
+
+#. ses: KAREN12_ANR_00313  (Avenger)
+#: カレン-12.ks:745
+msgctxt "page74.2"
+msgid "You don't have any connection to the reproduced Holy Grail War, do you?”"
+msgstr "Yeniden üretilen Kutsal Kase Savaşı ile bir bağlantın yok, değil mi?”"
+
+#. ses: KAREN02_KAR_0007d  (Caren)
+#: カレン-12.ks:750
+msgctxt "page75.0"
+msgid "“I vow unto the Lord."
+msgstr "“Rabbime yemin ederim."
+
+#. ses: KAREN02_KAR_0007e  (Caren)
+#: カレン-12.ks:753
+msgctxt "page75.1"
+msgid "To return to the original topic, my aim and yours are the same."
+msgstr "Asıl konuya dönersek, benim amacımla seninki aynı."
+
+#. ses: KAREN02_KAR_0007f  (Caren)
+#: カレン-12.ks:755
+msgctxt "page75.2"
+msgid "The investigation of the Holy Grail, and Fuyuki's tranquility."
+msgstr "Kutsal Kasenin araştırılması ve Fuyuki'nin huzuru."
+
+#. ses: KAREN02_KAR_00080  (Caren)
+#: カレン-12.ks:757
+msgctxt "page75.3"
+msgid "To complete these two tasks, I will cooperate with you."
+msgstr "Bu iki görevi tamamlamak için seninle iş birliği yapacağım."
+
+#. ses: KAREN02_KAR_00081  (Caren)
+#: カレン-12.ks:759
+msgctxt "page75.4"
+msgid "Of course, cooperation only means providing you with some information."
+msgstr "Tabii iş birliği yalnızca sana biraz bilgi vermek demek."
+
+#. ses: KAREN02_KAR_00082  (Caren)
+#: カレン-12.ks:761
+msgctxt "page75.5"
+msgid "I cannot bring change to this world. The only one who can solve the problem is you, who have participated in the fifth Holy Grail War.”"
+msgstr "Bu dünyaya değişiklik getiremem. Sorunu çözebilecek tek kişi, Beşinci Kutsal Kase Savaşı'na katılmış olan sen.”"
+
+#. ses: KAREN12_ANR_00314  (Avenger)
+#: カレン-12.ks:765
+msgctxt "page76.0"
+msgid "“Why...? Oh, yeah. I know you're not directly involved. I can accept that ending the war falls to those who have participated."
+msgstr "“Neden...? Ha, evet. Doğrudan bulaşmadığını biliyorum. Savaşı bitirmenin katılanlara düştüğünü kabul edebilirim."
+
+#. ses: KAREN12_ANR_00315  (Avenger)
+#: カレン-12.ks:767
+msgctxt "page76.1"
+msgid "But why just me? If Tohsaka or Sakura or another Master wins[line len=3]”"
+msgstr "Ama niye sadece ben? Tohsaka, Sakura ya da başka bir Efendi kazanırsa[line len=3]”"
+
+#. ses: KAREN02_KAR_00085  (Caren)
+#: カレン-12.ks:772
+msgctxt "page77.0"
+msgid "“This battle is a reproduction of the fifth Holy Grail War. You were the victor of the war."
+msgstr "“Bu savaş, Beşinci Kutsal Kase Savaşı'nın yeniden üretimi. Savaşın galibi sendin."
+
+#. ses: KAREN02_KAR_00086  (Caren)
+#: カレン-12.ks:774
+msgctxt "page77.1"
+msgid "Based on that, the one to dominate the battlefield should still be you."
+msgstr "Buna göre savaş meydanına hükmedecek kişi yine sen olmalısın."
+
+#. ses: KAREN02_KAR_00087  (Caren)
+#: カレン-12.ks:776
+msgctxt "page77.2"
+msgid "Only Emiya Shirou can end the fifth Holy Grail War.”"
+msgstr "Beşinci Kutsal Kase Savaşı'nı yalnızca Emiya Shirou bitirebilir.”"
+
+#. ses: KAREN02_KAR_00088  (Caren)
+#: カレン-12.ks:781
+msgctxt "page78.0"
+msgid "“Listen well."
+msgstr "“Beni iyi dinle."
+
+#. ses: KAREN02_KAR_00089  (Caren)
+#: カレン-12.ks:783
+msgctxt "page78.1"
+msgid "If you want to stop this \"reproduction,\" either the one who made the wish must willingly give up the Grail or, like before... you, who emerged victorious, must defeat that person.”"
+msgstr "Bu “yeniden üretimi” durdurmak istiyorsan, ya dileği dileyen Kaseden kendi isteğiyle vazgeçmeli ya da eskisi gibi... galip çıkan sen o kişiyi yenmelisin.”"
+
+#. ses: KAREN12_ANR_00316  (Avenger)
+#: カレン-12.ks:787
+msgctxt "page79.0"
+msgid "“...This feels like a word game. You're saying that since this is a reproduction of the fifth Holy Grail War, it must also end the same way, with me winning?”"
+msgstr "“...Bu kelime oyunu gibi. Yani bu Beşinci Kutsal Kase Savaşı'nın yeniden üretimi olduğu için aynı şekilde, benim kazanmamla mı bitmeli diyorsun?”"
+
+#. ses: KAREN02_KAR_0008b  (Caren)
+#: カレン-12.ks:792
+msgctxt "page80.0"
+msgid "“Yes. This is a conflict between Holy Grails."
+msgstr "“Evet. Bu, Kutsal Kaseler arasında bir çatışma."
+
+#. ses: KAREN02_KAR_0008c  (Caren)
+#: カレン-12.ks:794
+msgctxt "page80.1"
+msgid "High-level magic is a battle between concepts. It is not a question of strength, but rather a test of which one possesses the most sound system of rules.”"
+msgstr "Yüksek seviyeli büyü kavramlar arasında bir savaştır. Güç meselesi değil, hangisinin daha sağlam bir kurallar sistemine sahip olduğunun sınanmasıdır.”"
+
+#. ses: KAREN02_KAR_0008d  (Caren)
+#: カレン-12.ks:799
+msgctxt "page81.0"
+msgid "“...I do not possess sufficient magic to defeat the system known as the Holy Grail."
+msgstr "“...Kutsal Kase denen sistemi alt edecek büyü gücüm yok."
+
+#. ses: KAREN02_KAR_0008e  (Caren)
+#: カレン-12.ks:801
+msgctxt "page81.1"
+msgid "Being a mediator is the best I can do. Even if I wished to join, there are regulations that would stop me.”"
+msgstr "Elimden gelen en iyi şey arabulucu olmak. Katılmak istesem bile beni engelleyecek kurallar var.”"
+
+#: カレン-12.ks:804
+msgctxt "page82.0"
+msgid "...Hmm."
+msgstr "...Hmm."
+
+#: カレン-12.ks:805
+msgctxt "page82.1"
+msgid "Sounds like she's got her hands tied."
+msgstr "Anlaşılan eli kolu bağlı."
+
+#. ses: KAREN12_ANR_00317  (Avenger)
+#: カレン-12.ks:809
+msgctxt "page83.0"
+msgid "“Got it. I'll at least thank you for the time being.[waitvoice time=4652][se storage=se288.wav][shock vmax=20 time=800 count=-2][se storage=se054.wav] I know what to do now.”"
+msgstr "“Anladım. Şimdilik en azından teşekkür edeyim.[waitvoice time=4652][se storage=se288.wav][shock vmax=20 time=800 count=-2][se storage=se054.wav] Ne yapacağımı artık biliyorum.”"
+
+#: カレン-12.ks:811
+msgctxt "page83.1"
+msgid "I stand up."
+msgstr "Ayağa kalkıyorum."
+
+#: カレン-12.ks:812
+msgctxt "page83.2"
+msgid "I've asked enough, and it's about time for me to go. I want to hurry back to the city."
+msgstr "Yeterince soru sordum, gitme vaktim geldi. Bir an önce şehre dönmek istiyorum."
+
+#. ses: KAREN02_KAR_00090  (Caren)
+#: カレン-12.ks:819
+msgctxt "page84.0"
+msgid "“Leaving already...? There must be something else you want to know.”"
+msgstr "“Şimdiden mi gidiyorsun...? Öğrenmek istediğin başka şeyler olmalı.”"
+
+#. ses: KAREN12_ANR_00318  (Avenger)
+#: カレン-12.ks:823
+msgctxt "page85.0"
+msgid "“There sure is, but I doubt you would know. Like where the person who made the wish is, or how to get rid of the monsters."
+msgstr "“Var tabii ama bileceğini sanmıyorum. Mesela dileği dileyen kişi nerede, canavarlardan nasıl kurtulunur."
+
+#. ses: KAREN12_ANR_00319  (Avenger)
+#: カレン-12.ks:825
+msgctxt "page85.1"
+msgid "I'll just look for them myself. I'll get the culprit to spill all the boring details once I find them. I don't have any business with you or the church anymore.”"
+msgstr "Onları kendim arayacağım. Bulunca suçluya bütün sıkıcı ayrıntıları döktürürüm. Seninle de kiliseyle de artık işim yok.”"
+
+#: カレン-12.ks:830
+msgctxt "page86.0"
+msgid "I wave and head out."
+msgstr "El sallayıp çıkışa yöneliyorum."
+
+#: カレン-12.ks:831
+msgctxt "page86.1"
+msgid "This church has always given me a headache."
+msgstr "Bu kilise bende hep baş ağrısı yapmıştır."
+
+#: カレン-12.ks:832
+msgctxt "page86.2"
+msgid "I don't want to stay for too long. Frankly, I don't want to have anything to do with this woman either."
+msgstr "Fazla kalmak istemiyorum. Açıkçası bu kadınla da hiçbir işim olsun istemiyorum."
+
+#. ses: KAREN02_KAR_00093  (Caren)
+#: カレン-12.ks:836
+msgctxt "page87.0"
+msgid "“Wait. There is one question I'd like to ask."
+msgstr "“Bekle. Sormak istediğim bir şey var."
+
+#. ses: KAREN02_KAR_00094  (Caren)
+#: カレン-12.ks:838
+msgctxt "page87.1"
+msgid "I've answered all of yours, so please do answer one of mine.”"
+msgstr "Seninkilerin hepsini cevapladım, sen de benim bir sorumu cevapla.”"
+
+#. ses: KAREN12_ANR_0031a  (Avenger)
+#: カレン-12.ks:840
+msgctxt "page87.2"
+msgid "“Mmph.”"
+msgstr "“Mmph.”"
+
+#: カレン-12.ks:841
+msgctxt "page87.3"
+msgid "How can I possibly refuse?"
+msgstr "Nasıl reddedeyim ki?"
+
+#. ses: KAREN12_ANR_0031b  (Avenger)
+#: カレン-12.ks:846
+msgctxt "page88.0"
+msgid "“Alright, but make it quick.”"
+msgstr "“Peki ama çabuk ol.”"
+
+#: カレン-12.ks:848
+msgctxt "page88.1"
+msgid "...Hey. Why isn't she talking?"
+msgstr "...Hey. Niye konuşmuyor?"
+
+#. ses: KAREN12_ANR_0031c  (Avenger)
+#: カレン-12.ks:852
+msgctxt "page89.0"
+msgid "“Hey. You got a question, right? Spit it out.”"
+msgstr "“Hey. Bir sorun var, değil mi? Söyle artık.”"
+
+#. ses: KAREN02_KAR_00098  (Caren)
+#: カレン-12.ks:855
+msgctxt "page89.1"
+msgid "“......Really, you are so much ruder today than you were the last few times.”"
+msgstr "“......Cidden, bugün son birkaç seferkinden çok daha kabasın.”"
+
+#. ses: KAREN12_ANR_0031d  (Avenger)
+#: カレン-12.ks:857
+msgctxt "page89.2"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: カレン-12.ks:858
+msgctxt "page89.3"
+msgid "My mind goes blank for a moment."
+msgstr "Bir an zihnim bomboş kalıyor."
+
+#: カレン-12.ks:859
+msgctxt "page89.4"
+msgid "Was that her question...?"
+msgstr "Sorusu bu muydu...?"
+
+#. ses: KAREN12_ANR_0031e  (Avenger)
+#: カレン-12.ks:863
+msgctxt "page90.0"
+msgid "“The last few times, meaning when?”"
+msgstr "“Son birkaç sefer derken, ne zaman?”"
+
+#. ses: KAREN02_KAR_0009b  (Caren)
+#: カレン-12.ks:866
+msgctxt "page90.1"
+msgid "“The times we met that you know of."
+msgstr "“Bildiğin o karşılaşmalarımız."
+
+#. ses: KAREN02_KAR_0009c  (Caren)
+#: カレン-12.ks:868
+msgctxt "page90.2"
+msgid "When we happened across each other in the park and on the mountain, you were a little more gentlemanly.”"
+msgstr "Parkta ve dağda birbirimize rastladığımızda biraz daha centilmendin.”"
+
+#: カレン-12.ks:869
+msgctxt "page90.3"
+msgid "It's not a question. She's only complaining."
+msgstr "Soru bile değil. Sadece şikayet ediyor."
+
+#: カレン-12.ks:870
+msgctxt "page90.4"
+msgid "...Not only is there no way of reading her feelings, her thought process is also hard to handle."
+msgstr "...Hem duygularını okumanın yolu yok hem de düşünce tarzıyla başa çıkmak zor."
+
+#. ses: KAREN12_ANR_0031f  (Avenger)
+#: カレン-12.ks:874
+msgctxt "page91.0"
+msgid "“I'm just grumpy today. It's the location that's the problem."
+msgstr "“Bugün sadece huysuzum. Sorun mekanda."
+
+#. ses: KAREN12_ANR_00320  (Avenger)
+#: カレン-12.ks:876
+msgctxt "page91.1"
+msgid "If it were anywhere other than the church, I'd be a little better.”"
+msgstr "Kilise dışında herhangi bir yer olsaydı biraz daha iyi olurdum.”"
+
+#. ses: KAREN02_KAR_0009f  (Caren)
+#: カレン-12.ks:881
+msgctxt "page92.0"
+msgid "“...Is that so? I must remain here during the day."
+msgstr "“...Öyle mi? Gündüzleri burada kalmam gerekiyor."
+
+#. ses: KAREN02_KAR_000a0  (Caren)
+#: カレン-12.ks:883
+msgctxt "page92.1"
+msgid "A meeting during the night can only occur near the end of the four days. It seems like our connection is bound to remain like this.”"
+msgstr "Gece buluşmak ise ancak dört günün sonuna doğru mümkün. Görünüşe göre bağımız böyle kalmaya mahkum.”"
+
+#. ses: KAREN12_ANR_00321  (Avenger)
+#: カレン-12.ks:887
+msgctxt "page93.0"
+msgid "“Oh. Well, don't worry about it. Either way, I won't be coming back here.”"
+msgstr "“Ha. Neyse, dert etme. Her halükarda buraya bir daha gelmeyeceğim.”"
+
+#: カレン-12.ks:897
+msgctxt "page94.0"
+msgid "This time I'm really leaving the church."
+msgstr "Bu sefer gerçekten kiliseden çıkıyorum."
+
+#: カレン-12.ks:898
+msgctxt "page94.1"
+msgid "...Really. I always get halted like this when I'm here."
+msgstr "...Cidden. Buradayken hep böyle durduruluyorum."
+
+#: カレン-12.ks:899
+msgctxt "page94.2"
+msgid "The door closes."
+msgstr "Kapı kapanıyor."
+
+#. ses: KAREN12_ANR_00322  (Avenger)
+#: カレン-12.ks:908
+msgctxt "page95.0"
+msgid "...Ah, that's why I don't want to associate with her."
+msgstr "...Ah, işte bu yüzden onunla muhatap olmak istemiyorum."
+
+#: カレン-12.ks:909
+msgctxt "page95.1"
+msgid "Who the hell asked her to pray for my safety?"
+msgstr "Ona güvende olmam için dua et diyen mi oldu?"
+
+#: カレン-12.ks:911
+msgctxt "page95.2"
+msgid "I mean, look."
+msgstr "Yani, bir baksana."
+
+#: カレン-12.ks:912
+msgctxt "page95.3"
+msgid "If she does that, it makes it seem like I'm out of luck or something."
+msgstr "Öyle yapınca sanki şansım tükenmiş falan gibi oluyor."
+

@@ -1,0 +1,29 @@
+# Fate/hollow ataraxia - おみくじ運勢001.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha おみくじ運勢001.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: KUJI_01_SAV_0000  (Saber)
+#: おみくじ運勢001.ks:5
+msgctxt "page0.0"
+msgid "“Excellent! God is closely watching your daily good deeds.”"
+msgstr "“Mükemmel! Tanrı günlük iyi amellerinizi yakından izliyor.”"
+
+#. ses: KUJI_01_SAV_0010  (Saber)
+#: おみくじ運勢001.ks:10
+msgctxt "page1.0"
+msgid "“It seems as if this country has eight million gods. I pray you will be granted the warm divine protection of these gods as well.[br]　[chgfg time=300 storage=セイバー巫女服01f(中)]Well then, as a shrine maiden would[line len=3]”"
+msgstr "“Görünüşe göre bu ülkede sekiz milyon tanrı varmış. Sizin de bu tanrıların sıcak ilahi korumasına mazhar olmanız için dua ediyorum.[br]　[chgfg time=300 storage=セイバー巫女服01f(中)]Öyleyse, bir tapınak bakiresinin yapacağı gibi[line len=3]”"
+
+#. ses: KUJI_01_SAV_0020  (Saber)
+#: おみくじ運勢001.ks:16
+msgctxt "page2.0"
+msgid "“kashikomi, kashikomi, mousu.”"
+msgstr "“kashikomi, kashikomi, mousu.”"
+

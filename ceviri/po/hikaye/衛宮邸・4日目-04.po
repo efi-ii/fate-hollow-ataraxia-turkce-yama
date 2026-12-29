@@ -1,0 +1,2493 @@
+# Fate/hollow ataraxia - 衛宮邸・4日目-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・4日目-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・4日目-04.ks:9
+msgctxt "page0.0"
+msgid "We've just finished our lunch."
+msgstr "Öğle yemeğimizi az önce bitirdik."
+
+#: 衛宮邸・4日目-04.ks:10
+msgctxt "page0.1"
+msgid "As I relax with a cup of tea,"
+msgstr "Bir fincan çayla keyif yaparken,"
+
+#. ses: EMI0404_RIN_03a72  (Rin)
+#: 衛宮邸・4日目-04.ks:14
+msgctxt "page0.2"
+msgid "“By the way.[waitvoice time=509][wait canskip=0 time=600][chgfg textoff=0 time=300 storage=凛私服05c(中)] Did anything interesting happen while I was gone?”"
+msgstr "“Bu arada.[waitvoice time=509][wait canskip=0 time=600][chgfg textoff=0 time=300 storage=凛私服05c(中)] Ben yokken ilginç bir şey oldu mu?”"
+
+#: 衛宮邸・4日目-04.ks:16
+msgctxt "page0.3"
+msgid "All of a sudden, a question comes up."
+msgstr "Durup dururken bir soru geliveriyor."
+
+#. ses: EMI0404_SHI_03a73  (Shirou)
+#: 衛宮邸・4日目-04.ks:20
+msgctxt "page1.0"
+msgid "“Not really... Wait, didn't Sakura's letter say anything about that?”"
+msgstr "“Pek sayılmaz... Dur, Sakura'nın mektubunda bununla ilgili bir şey yazmıyor muydu?”"
+
+#. ses: EMI0404_RIN_03a74  (Rin)
+#: 衛宮邸・4日目-04.ks:23
+msgctxt "page1.1"
+msgid "“All she wrote down was what you dictated to her, Emiya-kun, and in really exacting detail."
+msgstr "“Yazdığı tek şey senin ona yazdırdıkların, Emiya-kun, hem de gerçekten ince ince ayrıntısıyla."
+
+#. ses: EMI0404_RIN_03a75  (Rin)
+#: 衛宮邸・4日目-04.ks:25
+msgctxt "page1.2"
+msgid "She did write \"everyone's doing well here,\" but that had to be her just sugarcoating everything.”"
+msgstr "“Burada herkes iyi” diye yazmış ama bu kesin her şeyi şekerle kaplamasıydı.”"
+
+#: 衛宮邸・4日目-04.ks:29
+msgctxt "page2.0"
+msgid "...I see. Whatever actually happens, Sakura wouldn't want Tohsaka to worry, and that consideration went into her letter."
+msgstr "...Anlıyorum. Aslında ne olursa olsun, Sakura, Tohsaka'nın endişelenmesini istemez; o düşüncelilik de mektubuna yansımış."
+
+#: 衛宮邸・4日目-04.ks:30
+msgctxt "page2.1"
+msgid "Looks like Tohsaka knows that too."
+msgstr "Görünüşe göre Tohsaka da bunun farkında."
+
+#. ses: EMI0404_RIN_03a76  (Rin)
+#: 衛宮邸・4日目-04.ks:36
+msgctxt "page3.0"
+msgid "“I heard that Sakura wasn't feeling well, but there wasn't anything about that in the letter.[waitvoice time=5582][chgfg textoff=0 storage=凛私服02a(中) time=300] So I got to thinking about it.”"
+msgstr "“Sakura'nın kendini pek iyi hissetmediğini duydum ama mektupta bununla ilgili hiçbir şey yoktu.[waitvoice time=5582][chgfg textoff=0 storage=凛私服02a(中) time=300] Ben de bunu düşünmeye başladım.”"
+
+#. ses: EMI0404_SHI_03a77  (Shirou)
+#: 衛宮邸・4日目-04.ks:40
+msgctxt "page4.0"
+msgid "“Ah... I see."
+msgstr "“Ah... Anladım."
+
+#. ses: EMI0404_SHI_03a78  (Shirou)
+#: 衛宮邸・4日目-04.ks:42
+msgctxt "page4.1"
+msgid "Sakura did catch a slight cold, but everyone else's been just fine."
+msgstr "Sakura hafif bir soğuk algınlığı geçirdi ama onun dışında herkes gayet iyi."
+
+#. ses: EMI0404_SHI_03a79  (Shirou)
+#: 衛宮邸・4日目-04.ks:44
+msgctxt "page4.2"
+msgid "And I've never seen Fuji-nee come down with so much as a runny nose.”"
+msgstr "Fuji-nee'nin ise bir kez olsun burnunun aktığını bile görmedim.”"
+
+#: 衛宮邸・4日目-04.ks:45
+msgctxt "page4.3"
+msgid "That brings to mind the adage about how idiots don't catch colds, but rather than that, it's more like the discipline she subjects herself to every day is on an entirely different level."
+msgstr "Aptallar üşütmez diye bir söz aklıma geliyor ama mesele ondan çok, her gün kendine uyguladığı disiplinin bambaşka bir seviyede olması."
+
+#. ses: EMI0404_SHI_03a7a  (Shirou)
+#: 衛宮邸・4日目-04.ks:49
+msgctxt "page5.0"
+msgid "“So it seems like you want to hear whether Saber or Rider have been feeling unwell, I take it."
+msgstr "“Yani anladığım kadarıyla Saber ya da Rider'ın rahatsızlanıp rahatsızlanmadığını öğrenmek istiyorsun."
+
+#. ses: EMI0404_SHI_03a7b  (Shirou)
+#: 衛宮邸・4日目-04.ks:51
+msgctxt "page5.1"
+msgid "Saber's doing great, actually. She's as hale and hearty as a horse in clover.”"
+msgstr "Saber aslında gayet formunda. Yonca tarlasındaki at kadar turp gibi.”"
+
+#. ses: EMI0404_RIN_03a7c  (Rin)
+#: 衛宮邸・4日目-04.ks:54
+msgctxt "page5.2"
+msgid "“And do she and Sakura have appetites befitting the season?”"
+msgstr "“Peki onunla Sakura'nın mevsime yakışır bir iştahı var mı?”"
+
+#. ses: EMI0404_SHI_03a7d  (Shirou)
+#: 衛宮邸・4日目-04.ks:58
+msgctxt "page6.0"
+msgid "“Both of them eat so much I wonder whether they are gearing up to hibernate during the winter.”"
+msgstr "“İkisi de o kadar çok yiyor ki acaba kış uykusuna mı hazırlanıyorlar diye merak ediyorum.”"
+
+#: 衛宮邸・4日目-04.ks:59
+msgctxt "page6.1"
+msgid "As the one who has to prepare the food for them, it's quite troubling."
+msgstr "Onlara yemek yapmak zorunda olan kişi olarak, bu hayli can sıkıcı."
+
+#: 衛宮邸・4日目-04.ks:60
+msgctxt "page6.2"
+msgid "...Well, even I am bound to have times when I worry about how much rice I have to cook."
+msgstr "...Yani, benim bile ne kadar pirinç pişireceğim diye kaygılandığım zamanlar oluyor."
+
+#. ses: EMI0404_RIN_03a7e  (Rin)
+#: 衛宮邸・4日目-04.ks:66
+msgctxt "page7.0"
+msgid "“Ahaha... [waitvoice time=1465][chgfg textoff=0 storage=凛私服08e(中) time=300]No matter how much of a dragon-type element Saber has, I don't think she'd retreat into her den and hibernate over the winter.”"
+msgstr "“Ahaha... [waitvoice time=1465][chgfg textoff=0 storage=凛私服08e(中) time=300]Saber'da ne kadar ejderha türü element olursa olsun, inine çekilip kışı uyuyarak geçireceğini sanmam.”"
+
+#. ses: EMI0404_SHI_03a7f  (Shirou)
+#: 衛宮邸・4日目-04.ks:68
+msgctxt "page7.1"
+msgid "“[line len=3]Dragon-type?”"
+msgstr "“[line len=3]Ejderha türü mü?”"
+
+#: 衛宮邸・4日目-04.ks:70
+msgctxt "page7.2"
+msgid "She used a term I've never heard before, and it brings a puzzled frown to my face."
+msgstr "Daha önce hiç duymadığım bir tabir kullanınca kaşlarım şaşkınlıkla çatılıyor."
+
+#. ses: EMI0404_RIN_03a80  (Rin)
+#: 衛宮邸・4日目-04.ks:76
+msgctxt "page8.0"
+msgid "“Huh...? Emiya-kun, you didn't know?"
+msgstr "“Ha...? Emiya-kun, bilmiyor muydun?"
+
+#. ses: EMI0404_RIN_03a81  (Rin)
+#: 衛宮邸・4日目-04.ks:78
+msgctxt "page8.1"
+msgid "One of Saber's most important elements is the highest of the illusionary types, the dragon-type.”"
+msgstr "Saber'ın en önemli elementlerinden biri, hayali türlerin en üstünü olan ejderha türüdür.”"
+
+#. ses: EMI0404_SHI_03a82  (Shirou)
+#: 衛宮邸・4日目-04.ks:80
+msgctxt "page8.2"
+msgid "“No, that I know."
+msgstr "“Hayır, onu biliyorum."
+
+#. ses: EMI0404_SHI_03a83  (Shirou)
+#: 衛宮邸・4日目-04.ks:82
+msgctxt "page8.3"
+msgid "Saber is similar to a dragon in some ways, right?”"
+msgstr "Saber bazı yönlerden ejderhaya benziyor, değil mi?”"
+
+#: 衛宮邸・4日目-04.ks:83
+msgctxt "page8.4"
+msgid "Actually, you could say that's the only thing I know."
+msgstr "Aslında bildiğim tek şeyin bu olduğu söylenebilir."
+
+#. ses: EMI0404_RIN_03a84  (Rin)
+#: 衛宮邸・4日目-04.ks:89
+msgctxt "page9.0"
+msgid "“Hmm... Emiya-kun, when you hear the word \"dragon,\" what comes to mind?”"
+msgstr "“Hmm... Emiya-kun, “ejderha” kelimesini duyunca aklına ne geliyor?”"
+
+#. ses: EMI0404_SHI_03a85  (Shirou)
+#: 衛宮邸・4日目-04.ks:91
+msgctxt "page9.1"
+msgid "“Ugh...”"
+msgstr "“Öff...”"
+
+#: 衛宮邸・4日目-04.ks:92
+msgctxt "page9.2"
+msgid "Out of all the creatures in fantasy, the dragon is undoubtedly the one at the top, or so I've heard."
+msgstr "Fantezi dünyasındaki yaratıkların en tepesinde kuşkusuz ejderha var, ya da ben öyle duydum."
+
+#. ses: EMI0404_SHI_03a86  (Shirou)
+#: 衛宮邸・4日目-04.ks:96
+msgctxt "page10.0"
+msgid "“...One thing for sure, it's not something a human can fight against, the king of all animals."
+msgstr "“...Kesin olan bir şey var: bir insanın karşısında savaşabileceği bir şey değil, tüm hayvanların kralı."
+
+#. ses: EMI0404_SHI_03a87  (Shirou)
+#: 衛宮邸・4日目-04.ks:98
+msgctxt "page10.1"
+msgid "Dragons have eyes kinda like a lizard's, whiskers and tusks, they can breathe fire and fly, and they demand sacrifices of young maidens... That sort of thing.”"
+msgstr "Ejderhaların kertenkeleyi andıran gözleri, bıyıkları ve dişleri olur, ateş püskürtüp uçabilirler, bir de genç bakireleri kurban isterler... Öyle şeyler.”"
+
+#. ses: EMI0404_RIN_03a88  (Rin)
+#: 衛宮邸・4日目-04.ks:101
+msgctxt "page10.2"
+msgid "“Fufu. It'd be quite amusing if Saber was really like that.”"
+msgstr "“Fufu. Saber gerçekten öyle olsaydı epey eğlenceli olurdu.”"
+
+#. ses: EMI0404_SHI_03a89  (Shirou)
+#: 衛宮邸・4日目-04.ks:105
+msgctxt "page11.0"
+msgid "“...I can't deny that."
+msgstr "“...Bunu inkar edemem."
+
+#. ses: EMI0404_SHI_03a8a  (Shirou)
+#: 衛宮邸・4日目-04.ks:107
+msgctxt "page11.1"
+msgid "I can certainly imagine Saber spitting out flames whenever Fuji-nee tries to snatch her afternoon snacks.”"
+msgstr "Fuji-nee ikindi atıştırmalıklarını kapmaya kalktığında Saber'ın ağzından alevler püskürdüğünü rahatça hayal edebiliyorum.”"
+
+#. ses: EMI0404_RIN_03a8b  (Rin)
+#: 衛宮邸・4日目-04.ks:110
+msgctxt "page11.2"
+msgid "“So they're still at it, I see."
+msgstr "“Demek hala aynı tas aynı hamam."
+
+#. ses: EMI0404_RIN_03a8c  (Rin)
+#: 衛宮邸・4日目-04.ks:112
+msgctxt "page11.3"
+msgid "I should do an elementary analysis of Fujimura-sensei sometime...[waitvoice time=4941][chgfg textoff=0 storage=凛私服06c(中) time=300] It wouldn't surprise me if she were part fairy...”"
+msgstr "Bir ara Fujimura-sensei üzerinde basit bir analiz yapmalıyım...[waitvoice time=4941][chgfg textoff=0 storage=凛私服06c(中) time=300] Yarı peri çıksa hiç şaşırmam...”"
+
+#: 衛宮邸・4日目-04.ks:116
+msgctxt "page12.0"
+msgid "Were she actually to do that, I don't think I'd be brave enough to look at the results."
+msgstr "Gerçekten yapsa, sonuçlara bakacak cesareti kendimde bulabileceğimi sanmıyorum."
+
+#: 衛宮邸・4日目-04.ks:117
+msgctxt "page12.1"
+msgid "Back to the main topic[line len=3]"
+msgstr "Asıl konuya dönelim[line len=3]"
+
+#. ses: EMI0404_SHI_03a8d  (Shirou)
+#: 衛宮邸・4日目-04.ks:121
+msgctxt "page13.0"
+msgid "“Oh. And dragons also hoard gold and shiny objects.”"
+msgstr "“Ha, bir de ejderhalar altın ve parlak şeyler biriktirir.”"
+
+#. ses: EMI0404_RIN_03a8e  (Rin)
+#: 衛宮邸・4日目-04.ks:124
+msgctxt "page13.1"
+msgid "“Tales of the treasure hordes in dragons' lairs is what lead them to be classified as illusionary[line len=3][waitvoice time=6603][wait canskip=0 time=200][chgfg textoff=0 storage=凛私服03d(中) time=300]but do you recall Saber ever saving up anything?”"
+msgstr "“Ejderha inlerindeki hazine yığınlarının hikayeleri, onların hayali tür sayılmasının sebebi[line len=3][waitvoice time=6603][wait canskip=0 time=200][chgfg textoff=0 storage=凛私服03d(中) time=300]ama Saber'ın bir şeyler biriktirdiğini hiç hatırlıyor musun?”"
+
+#. ses: EMI0404_SHI_03a8f  (Shirou)
+#: 衛宮邸・4日目-04.ks:128
+msgctxt "page14.0"
+msgid "“Hmm, I'm not sure. She does seem to be into personal health and household economizing, so I feel like that might fall in line with her interests.”"
+msgstr "“Hmm, emin değilim. Sağlığına ve ev ekonomisine önem veriyor gibi görünüyor, bence bu da onun ilgi alanına girebilir.”"
+
+#: 衛宮邸・4日目-04.ks:129
+msgctxt "page14.1"
+msgid "But even if she has that in her disposition, I doubt she'd bother to actually start saving."
+msgstr "Ama yatkınlığında bu olsa bile, kalkıp gerçekten para biriktirmeye başlayacağını sanmıyorum."
+
+#. ses: EMI0404_SHI_03a90  (Shirou)
+#: 衛宮邸・4日目-04.ks:133
+msgctxt "page15.0"
+msgid "“Besides that... Living a thousand years in the sea, a thousand years in mountains, swimming up the Yangtze river to leap up the Dragon Gate...”"
+msgstr "“Bunun dışında... Denizde bin yıl, dağlarda bin yıl yaşamak, Ejder Kapısı'ndan atlamak için Yangtze nehrinde akıntıya karşı yüzmek...”"
+
+#. ses: EMI0404_RIN_03a91  (Rin)
+#: 衛宮邸・4日目-04.ks:136
+msgctxt "page15.1"
+msgid "“Clouds rising, a dragon will appear? Is it an oriental dragon this time?”"
+msgstr "“Bulutlar yükselir, bir ejderha belirir mi? Bu sefer Doğu ejderhası mı?”"
+
+#. ses: EMI0404_SHI_03a92  (Shirou)
+#: 衛宮邸・4日目-04.ks:138
+msgctxt "page15.2"
+msgid "“A \"King of Beasts\" and \"God of Beasts\" isn't quite the same thing, is it?"
+msgstr "““Hayvanların Kralı” ile “Hayvanların Tanrısı” tam olarak aynı şey değil, değil mi?"
+
+#. ses: EMI0404_SHI_03a93  (Shirou)
+#: 衛宮邸・4日目-04.ks:140
+msgctxt "page15.3"
+msgid "Other legends of dragons, let me think...”"
+msgstr "Başka ejderha efsaneleri, bir düşüneyim...”"
+
+#. ses: EMI0404_RIN_03a94  (Rin)
+#: 衛宮邸・4日目-04.ks:146
+msgctxt "page16.0"
+msgid "“Saber does have five claws, being a king and all.”"
+msgstr "“Saber'ın beş pençesi var, sonuçta kral.”"
+
+#: 衛宮邸・4日目-04.ks:147
+msgctxt "page16.1"
+msgid "Mmh, I was about to say that. Five dragon claws were the symbol of the emperor in many Chinese dynasties after all."
+msgstr "Hıh, ben de tam onu söyleyecektim. Ne de olsa beş ejder pençesi birçok Çin hanedanında imparatorun simgesiydi."
+
+#: 衛宮邸・4日目-04.ks:148
+msgctxt "page16.2"
+msgid "What else? Oh yeah[line len=3]"
+msgstr "Başka ne vardı? Ha, evet[line len=3]"
+
+#. ses: EMI0404_SHI_03a95  (Shirou)
+#: 衛宮邸・4日目-04.ks:152
+msgctxt "page17.0"
+msgid "“This one concerns the oriental version too."
+msgstr "“Bu da Doğu versiyonuyla ilgili."
+
+#. ses: EMI0404_SHI_03a96  (Shirou)
+#: 衛宮邸・4日目-04.ks:154
+msgctxt "page17.1"
+msgid "It's said that every dragon has one special \"gekirin\" scale.”"
+msgstr "Her ejderhanın özel bir “gekirin” pulu olduğu söylenir.”"
+
+#: 衛宮邸・4日目-04.ks:155
+msgctxt "page17.2"
+msgid "There's always a single scale growing backwards on the dragon's body. Legend says that if you happen to touch it, no matter how gentle the dragon may be, he will lose himself in rage."
+msgstr "Ejderhanın vücudunda her zaman ters yöne doğru büyüyen tek bir pul bulunur. Efsaneye göre, ejderha ne kadar uysal olursa olsun, o pula dokunursan öfkeden gözü döner."
+
+#. ses: EMI0404_RIN_03a97  (Rin)
+#: 衛宮邸・4日目-04.ks:161
+msgctxt "page18.0"
+msgid "“Oh my. Do you suppose Saber has one of those as well?”"
+msgstr "“Aman. Sence Saber'da da onlardan bir tane var mı?”"
+
+#: 衛宮邸・4日目-04.ks:162
+msgctxt "page18.1"
+msgid "I'm let down by her all-too-quick reply."
+msgstr "Fazla hızlı cevabı beni hayal kırıklığına uğratıyor."
+
+#: 衛宮邸・4日目-04.ks:163
+msgctxt "page18.2"
+msgid "Holding the teacup in my hands, I keep staring at Tohsaka."
+msgstr "Fincanı elimde tutarak Tohsaka'ya bakmaya devam ediyorum."
+
+#. ses: EMI0404_RIN_03a98  (Rin)
+#: 衛宮邸・4日目-04.ks:169
+msgctxt "page19.0"
+msgid "“Seeing how well she fared with regards to all the positive qualities, there's no way she's gotten off without inheriting something like a gekirin."
+msgstr "“Tüm olumlu niteliklerinde bu kadar başarılı olduğuna göre, gekirin gibi bir şeyi miras almadan sıyrılmış olması imkansız."
+
+#. ses: EMI0404_RIN_03a99  (Rin)
+#: 衛宮邸・4日目-04.ks:172
+msgctxt "page19.1"
+msgid "It's nothing like an Achilles' heel, but it does restore some sense of balance, doesn't it?”"
+msgstr "Bir Aşil topuğu gibi değil ama bir tür dengeyi yeniden sağlıyor, değil mi?”"
+
+#. ses: EMI0404_SHI_03a9a  (Shirou)
+#: 衛宮邸・4日目-04.ks:176
+msgctxt "page20.0"
+msgid "“An Achilles' heel is a weakness, right?"
+msgstr "“Aşil topuğu dediğin zayıflık, değil mi?"
+
+#. ses: EMI0404_SHI_03a9b  (Shirou)
+#: 衛宮邸・4日目-04.ks:178
+msgctxt "page20.1"
+msgid "No matter how you look at it... a gekirin is more like a fault, or a defect of sorts.”"
+msgstr "Nereden bakarsan bak... gekirin daha çok bir hata, bir tür kusur.”"
+
+#. ses: EMI0404_RIN_03a9c  (Rin)
+#: 衛宮邸・4日目-04.ks:184
+msgctxt "page21.0"
+msgid "“Fault, weakness, and defect are all the same."
+msgstr "“Hata, zayıflık, kusur, hepsi aynı şey."
+
+#. ses: EMI0404_RIN_03a9d  (Rin)
+#: 衛宮邸・4日目-04.ks:186
+msgctxt "page21.1"
+msgid "What I'm talking about isn't Saber's individual balance, but the overall balance of nature."
+msgstr "Benim bahsettiğim Saber'ın kendi içindeki denge değil, doğanın genel dengesi."
+
+#. ses: EMI0404_RIN_03a9e  (Rin)
+#: 衛宮邸・4日目-04.ks:189
+msgctxt "page21.2"
+msgid "If a being that is flawless and eternally invincible is allowed to exist, the cycle will grind to a halt. A being stronger than anyone else will surely have a flaw that is worse than everyone else's.”"
+msgstr "Kusursuz ve sonsuza dek yenilmez bir varlığın var olmasına izin verilirse döngü tıkanıp durur. Herkesten güçlü bir varlığın, herkesinkinden beter bir kusuru mutlaka olacaktır.”"
+
+#. ses: EMI0404_SHI_03a9f  (Shirou)
+#: 衛宮邸・4日目-04.ks:193
+msgctxt "page22.0"
+msgid "“...I get it. Let's see, for example...”"
+msgstr "“...Anladım. Bakalım, mesela...”"
+
+#: 衛宮邸・4日目-04.ks:194
+msgctxt "page22.1"
+msgid "Someone who can master just about everything, but will stumble upon the very last hurdle, making a big mess."
+msgstr "Neredeyse her şeyde ustalaşabilen ama en son engelde tökezleyip ortalığı birbirine katan biri."
+
+#. ses: EMI0404_RIN_03aa0  (Rin)
+#: 衛宮邸・4日目-04.ks:200
+msgctxt "page23.0"
+msgid "“Hey, why are you being quiet all of a sudden?"
+msgstr "“Hey, niye birdenbire sessizleştin?"
+
+#. ses: EMI0404_RIN_03aa1  (Rin)
+#: 衛宮邸・4日目-04.ks:202
+msgctxt "page23.1"
+msgid "Do you have something to say?”"
+msgstr "Söyleyeceğin bir şey mi var?”"
+
+#. ses: EMI0404_SHI_03aa2  (Shirou)
+#: 衛宮邸・4日目-04.ks:204
+msgctxt "page23.2"
+msgid "“No, not really. I was just thinking that you sure did well breaking it all down."
+msgstr "“Hayır, pek sayılmaz. Sadece her şeyi ne güzel parçalarına ayırdığını düşünüyordum."
+
+#. ses: EMI0404_SHI_03aa3  (Shirou)
+#: 衛宮邸・4日目-04.ks:206
+msgctxt "page23.3"
+msgid "That aside, a gekirin, huh...?”"
+msgstr "Neyse, gekirin ha...?”"
+
+#: 衛宮邸・4日目-04.ks:210
+msgctxt "page24.0"
+msgid "...Does Saber really have one?"
+msgstr "...Saber'da gerçekten bir tane var mı?"
+
+#: 衛宮邸・4日目-04.ks:211
+msgctxt "page24.1"
+msgid "If she does, and I just happen to brush against it in public..."
+msgstr "Varsa ve ben de tesadüfen herkesin içinde ona sürtünürsem..."
+
+#: 衛宮邸・4日目-04.ks:253
+msgctxt "page24.2"
+msgid "...Is that what would happen?"
+msgstr "...Olacak şey bu mu?"
+
+#: 衛宮邸・4日目-04.ks:259
+msgctxt "page25.0"
+msgid "..................Uh-oh."
+msgstr "..................Eyvah."
+
+#: 衛宮邸・4日目-04.ks:260
+msgctxt "page25.1"
+msgid "Somehow, it looks kind of fun...?"
+msgstr "Nedense eğlenceli görünüyor...?"
+
+#. ses: EMI0404_RIN_03aa4  (Rin)
+#: 衛宮邸・4日目-04.ks:268
+msgctxt "page26.0"
+msgid "“What's the matter, Emiya-kun? Daydreaming?"
+msgstr "“Ne oldu, Emiya-kun? Dalıp gittin?"
+
+#. ses: EMI0404_RIN_03aa5  (Rin)
+#: 衛宮邸・4日目-04.ks:271
+msgctxt "page26.1"
+msgid "What, did something interesting cross your mind?”"
+msgstr "Ne, aklına ilginç bir şey mi geldi?”"
+
+#. ses: EMI0404_SHI_03aa6  (Shirou)
+#: 衛宮邸・4日目-04.ks:275
+msgctxt "page27.0"
+msgid "“Eh...!? [waitvoice time=752][shock vmax=20 time=200 count=-3]Ah, no, not really, nothing like that!”"
+msgstr "“Ha...!? [waitvoice time=752][shock vmax=20 time=200 count=-3]Ah, hayır, pek sayılmaz, öyle bir şey yok!”"
+
+#: 衛宮邸・4日目-04.ks:276
+msgctxt "page27.1"
+msgid "I cover it up by drinking some tea."
+msgstr "Çay içerek durumu geçiştiriyorum."
+
+#: 衛宮邸・4日目-04.ks:277
+msgctxt "page27.2"
+msgid "...This is bad, real bad."
+msgstr "...Bu kötü, gerçekten kötü."
+
+#: 衛宮邸・4日目-04.ks:278
+msgctxt "page27.3"
+msgid "I've been corrupted by Tohsaka's malice, finding ways to tease and make fun of Saber, what was I thinking!?"
+msgstr "Tohsaka'nın kötü niyeti bana bulaşmış; Saber'la dalga geçip uğraşmanın yollarını arıyorum, aklımdan ne geçiyordu benim!?"
+
+#. ses: EMI0404_RIN_03aa7  (Rin)
+#: 衛宮邸・4日目-04.ks:284
+msgctxt "page28.0"
+msgid "“You are acting way strange today.”"
+msgstr "“Bugün çok tuhaf davranıyorsun.”"
+
+#. ses: EMI0404_SHI_03aa8  (Shirou)
+#: 衛宮邸・4日目-04.ks:287
+msgctxt "page28.1"
+msgid "“Huh!? W-What are you talking about!?”"
+msgstr "“Ha!? N-Neden bahsediyorsun!?”"
+
+#. ses: EMI0404_RIN_03aa9  (Rin)
+#: 衛宮邸・4日目-04.ks:294
+msgctxt "page29.0"
+msgid "“Nothing～. Just my personal observation. So you don't have to worry even a tiny bit about it, okay?"
+msgstr "“Hiiiç～. Sadece kişisel bir gözlem. O yüzden zerre kadar kafana takmana gerek yok, tamam mı?"
+
+#. ses: EMI0404_RIN_03aaa  (Rin)
+#: 衛宮邸・4日目-04.ks:297
+msgctxt "page29.1"
+msgid "I'll be your backstage support and just give you a little push.”"
+msgstr "Ben sahne arkasından destek olup seni hafifçe iteceğim.”"
+
+#. ses: EMI0404_SHI_03aab  (Shirou)
+#: 衛宮邸・4日目-04.ks:299
+msgctxt "page29.2"
+msgid "“So what's that all about!?”"
+msgstr "“Bu da ne demek şimdi!?”"
+
+#: 衛宮邸・4日目-04.ks:301
+msgctxt "page29.3"
+msgid "\"Beats me,\" Tohsaka feigns ignorance as she stands up."
+msgstr "“Ne bileyim ben,” diyerek Tohsaka bilmezlikten gelip ayağa kalkıyor."
+
+#. ses: EMI0404_RIN_03aac  (Rin)
+#: 衛宮邸・4日目-04.ks:307
+msgctxt "page30.0"
+msgid "“Well then, do excuse me."
+msgstr "“Eh, o zaman müsaadenle."
+
+#. ses: EMI0404_RIN_03aad  (Rin)
+#: 衛宮邸・4日目-04.ks:310
+msgctxt "page30.1"
+msgid "It's really none of my business, but I do have some sympathy for you, Emiya-kun."
+msgstr "Aslında beni hiç ilgilendirmez ama sana biraz acıyorum, Emiya-kun."
+
+#. ses: EMI0404_RIN_03aae  (Rin)
+#: 衛宮邸・4日目-04.ks:313
+msgctxt "page30.2"
+msgid "You are a Master, therefore, you have to manage your Servant properly."
+msgstr "Sen bir Efendisin, dolayısıyla Hizmetkarını düzgün idare etmen gerekiyor."
+
+#. ses: EMI0404_RIN_03aaf  (Rin)
+#: 衛宮邸・4日目-04.ks:316
+msgctxt "page30.3"
+msgid "If you come upon something that could possibly invite trouble, then you have to check it out, no matter how unappealing it may be.”"
+msgstr "Başına iş açabilecek bir şeyle karşılaşırsan, ne kadar tatsız olursa olsun, onu araştırman gerekir.”"
+
+#: 衛宮邸・4日目-04.ks:321
+msgctxt "page31.0"
+msgid "\"See ya～,\" Tohsaka disappears into the hallway with a spring to her steps."
+msgstr "“Görüşürüz～,” diyen Tohsaka, seke seke koridorda kayboluyor."
+
+#. ses: EMI0404_SHI_03ab0  (Shirou)
+#: 衛宮邸・4日目-04.ks:324
+msgctxt "page31.1"
+msgid "...M-Master's duty, is it?"
+msgstr "...E-Efendinin görevi, ha?"
+
+#: 衛宮邸・4日目-04.ks:325
+msgctxt "page31.2"
+msgid "I was only a bit curious about this \"gekirin\" business, but she's right. Perhaps I should investigate it a little further..."
+msgstr "Bu “gekirin” işine sadece biraz merak sarmıştım ama haklı. Belki de konuyu biraz daha araştırmalıyım..."
+
+#. ses: EMI0404_SAV_03ab1  (Saber)
+#: 衛宮邸・4日目-04.ks:335
+msgctxt "page32.0"
+msgid "“Shirou, are you heading back to your room?”"
+msgstr "“Shirou, odana mı dönüyorsun?”"
+
+#. ses: EMI0404_SHI_03ab2  (Shirou)
+#: 衛宮邸・4日目-04.ks:337
+msgctxt "page32.1"
+msgid "“Huh, [waitvoice time=614][shock vmax=10 time=400 count=-4]Saber...!?”"
+msgstr "“Ha, [waitvoice time=614][shock vmax=10 time=400 count=-4]Saber...!?”"
+
+#: 衛宮邸・4日目-04.ks:338
+msgctxt "page32.2"
+msgid "What great timing."
+msgstr "Ne zamanlama ama."
+
+#: 衛宮邸・4日目-04.ks:339
+msgctxt "page32.3"
+msgid "Speak of the de[ruby text=\"  Saber\"]vil..."
+msgstr "İti an, ç[ruby text=\"  Saber\"]omağı hazırla..."
+
+#. ses: EMI0404_SHI_03ab3  (Shirou)
+#: 衛宮邸・4日目-04.ks:351
+msgctxt "page33.0"
+msgid "A single scale growing backwards, \"gekirin.\""
+msgstr "Tek bir pul ters yöne doğru büyür, “gekirin.”"
+
+#: 衛宮邸・4日目-04.ks:352
+msgctxt "page33.1"
+msgid "So somewhere around her, there is a spot which will land me into hot soup if I touch it...?"
+msgstr "Demek onun vücudunda bir yerde, dokunursam başımı belaya sokacak bir nokta var...?"
+
+#. ses: EMI0404_SAV_03ab4  (Saber)
+#: 衛宮邸・4日目-04.ks:360
+msgctxt "page34.0"
+msgid "“Is something the matter? You look rather pale.”"
+msgstr "“Bir sorun mu var? Yüzün hayli solgun.”"
+
+#. ses: EMI0404_SHI_03ab5  (Shirou)
+#: 衛宮邸・4日目-04.ks:362
+msgctxt "page34.1"
+msgid "“...Sorry. I was just thinking.”"
+msgstr "“...Kusura bakma. Sadece düşünüyordum.”"
+
+#: 衛宮邸・4日目-04.ks:375
+msgctxt "page35.0"
+msgid "...I can't."
+msgstr "...Yapamıyorum."
+
+#: 衛宮邸・4日目-04.ks:376
+msgctxt "page35.1"
+msgid "It's gotten into my head, and it's no use putting the brakes on it now."
+msgstr "Aklıma bir kez takıldı, artık frene basmanın da faydası yok."
+
+#: 衛宮邸・4日目-04.ks:377
+msgctxt "page35.2"
+msgid "Does Saber have a gekirin? And what is it really? I can't let it go until I find out."
+msgstr "Saber'ın gekirini var mı? Hem aslında nedir o? Öğrenmeden bırakamam."
+
+#. ses: EMI0404_SHI_03ab6  (Shirou)
+#: 衛宮邸・4日目-04.ks:386
+msgctxt "page36.0"
+msgid "“........................Uh."
+msgstr "“........................Şey."
+
+#. ses: EMI0404_SHI_03ab7  (Shirou)
+#: 衛宮邸・4日目-04.ks:388
+msgctxt "page36.1"
+msgid "Saber, can I borrow you for a sec?”"
+msgstr "Saber, bir saniyeni alabilir miyim?”"
+
+#. ses: EMI0404_SAV_03ab8  (Saber)
+#: 衛宮邸・4日目-04.ks:391
+msgctxt "page36.2"
+msgid "“Yes, Shirou?”"
+msgstr "“Efendim, Shirou?”"
+
+#. ses: EMI0404_SHI_03ab9  (Shirou)
+#: 衛宮邸・4日目-04.ks:393
+msgctxt "page36.3"
+msgid "“Your collar is a bit crooked.”"
+msgstr "“Yakan biraz yamulmuş.”"
+
+#: 衛宮邸・4日目-04.ks:396
+msgctxt "page36.4"
+msgid "I reach for Saber's neck."
+msgstr "Saber'ın boynuna uzanıyorum."
+
+#: 衛宮邸・4日目-04.ks:397
+msgctxt "page36.5"
+msgid "My fingers gently touch her silky white skin."
+msgstr "Parmaklarım onun ipeksi beyaz tenine hafifçe değiyor."
+
+#. ses: EMI0404_SAV_03aba  (Saber)
+#: 衛宮邸・4日目-04.ks:405
+msgctxt "page37.0"
+msgid "“...[quake vmax=10 hmax=0 time=500]Shirou!?”"
+msgstr "“...[quake vmax=10 hmax=0 time=500]Shirou!?”"
+
+#. ses: EMI0404_SHI_03abb  (Shirou)
+#: 衛宮邸・4日目-04.ks:407
+msgctxt "page37.1"
+msgid "“Don't move, it's all wrong.”"
+msgstr "“Kıpırdama, her yanı yamuk.”"
+
+#: 衛宮邸・4日目-04.ks:408
+msgctxt "page37.2"
+msgid "Saying that, I caress Saber's neck."
+msgstr "Böyle diyerek Saber'ın boynunu okşuyorum."
+
+#: 衛宮邸・4日目-04.ks:409
+msgctxt "page37.3"
+msgid "I can't feel anything out of place with my fingers... They say that the gekirin grows on the underside of a dragon's chin, but I guess it's not there?"
+msgstr "Parmaklarıma yerinde olmayan bir şey gelmiyor... Gekirinin ejderhanın çenesinin altında bittiği söylenir ama sanırım orada değil?"
+
+#. ses: EMI0404_RIN_03abc  (Rin)
+#: 衛宮邸・4日目-04.ks:424
+msgctxt "page38.0"
+msgid "“You are acting way strange today.”"
+msgstr "“Bugün çok tuhaf davranıyorsun.”"
+
+#: 衛宮邸・4日目-04.ks:429
+msgctxt "page38.1"
+msgid "...Today."
+msgstr "...Bugün."
+
+#: 衛宮邸・4日目-04.ks:430
+msgctxt "page38.2"
+msgid "...Today... doo-dee-day."
+msgstr "...Bugün... bu-bu-gün."
+
+#: 衛宮邸・4日目-04.ks:431
+msgctxt "page38.3"
+msgid "I refrain from any further remarks."
+msgstr "Daha fazla yorum yapmaktan kaçınıyorum."
+
+#. ses: EMI0404_SAV_03abd  (Saber)
+#: 衛宮邸・4日目-04.ks:438
+msgctxt "page39.0"
+msgid "“Ah... Shirou... [waitvoice time=2478][shock vmax=15 time=400 count=-3]Mmh... M-My collar...”"
+msgstr "“Ah... Shirou... [waitvoice time=2478][shock vmax=15 time=400 count=-3]Mmh... Y-Yakam...”"
+
+#. ses: EMI0404_SHI_03abe  (Shirou)
+#: 衛宮邸・4日目-04.ks:440
+msgctxt "page39.1"
+msgid "“Just a little more. Your ribbon is also a bit off.”"
+msgstr "“Azıcık daha. Kurdelen de biraz yamuk.”"
+
+#: 衛宮邸・4日目-04.ks:441
+msgctxt "page39.2"
+msgid "Using straightening her already straight ribbon as an excuse, I touch her nape."
+msgstr "Zaten dümdüz olan kurdelesini düzeltmeyi bahane edip ensesine dokunuyorum."
+
+#. ses: EMI0404_SAV_03abf  (Saber)
+#: 衛宮邸・4日目-04.ks:448
+msgctxt "page40.0"
+msgid "“Ah... ha, ah...”"
+msgstr "“Ah... ha, ah...”"
+
+#: 衛宮邸・4日目-04.ks:449
+msgctxt "page40.1"
+msgid "I gently brush the loosely hanging hair behind her neck, and my heartbeat rises for no apparent reason."
+msgstr "Ensesinde gevşekçe sallanan saçları hafifçe okşuyorum ve kalp atışım hiç yoktan hızlanıyor."
+
+#: 衛宮邸・4日目-04.ks:450
+msgctxt "page40.2"
+msgid "I am just looking for Saber's gekirin, so I don't have to feel guilty[line len=3]do I?"
+msgstr "Ben sadece Saber'ın gekirinini arıyorum, yani suçluluk duymama gerek yok[line len=3]değil mi?"
+
+#: 衛宮邸・4日目-04.ks:451
+msgctxt "page40.3"
+msgid "Sorry, teacher! There's no gekirin in sight, and my sanity won't hold much longer either...!"
+msgstr "Affet beni hocam! Ortada gekirin falan yok ve aklım da daha fazla dayanmayacak...!"
+
+#. ses: EMI0404_RIN_03ac0  (Rin)
+#: 衛宮邸・4日目-04.ks:468
+msgctxt "page41.0"
+msgid "“Ho, ho, ho."
+msgstr "“Ho, ho, ho."
+
+#. ses: EMI0404_RIN_03ac1  (Rin)
+#: 衛宮邸・4日目-04.ks:470
+msgctxt "page41.1"
+msgid "Then you shall aim for her back! When a besieged castle refuses to surrender, call in the heavy artillery!”"
+msgstr "O halde sırtını hedef al! Kuşatılmış bir kale teslim olmayı reddederse ağır topları çağırırsın!”"
+
+#: 衛宮邸・4日目-04.ks:473
+msgctxt "page41.2"
+msgid "W-Wow, she had anticipated this way ahead of time...!"
+msgstr "V-Vay, bunu çok önceden tahmin etmiş...!"
+
+#: 衛宮邸・4日目-04.ks:474
+msgctxt "page41.3"
+msgid "My eternal gratitude to you, oh Grand Master Zhuge Rin!"
+msgstr "Sana sonsuza dek minnettarım, ey Büyük Üstat Zhuge Rin!"
+
+#. ses: EMI0404_SAV_03ac2  (Saber)
+#: 衛宮邸・4日目-04.ks:484
+msgctxt "page42.0"
+msgid "“Shirou, you can't, that place...”"
+msgstr "“Shirou, olmaz, orası...”"
+
+#: 衛宮邸・4日目-04.ks:485
+msgctxt "page42.1"
+msgid "I get closer to her, and graze her standing hair with my face."
+msgstr "Ona iyice yaklaşıyorum ve tepesinde dikilen saça yüzüm sürtünüyor."
+
+#. ses: EMI0404_SHI_03ac3  (Shirou)
+#: 衛宮邸・4日目-04.ks:487
+msgctxt "page42.2"
+msgid "“Ugh, this[line len=3]”"
+msgstr "“Öf, bu[line len=3]”"
+
+#: 衛宮邸・4日目-04.ks:488
+msgctxt "page42.3"
+msgid "This thing is in my way[line len=3]!"
+msgstr "Bu şey yoluma çıkıyor[line len=3]!"
+
+#: 衛宮邸・4日目-04.ks:489
+msgctxt "page42.4"
+msgid "To touch her back, I calmly brush it aside[line len=3]"
+msgstr "Sırtına dokunmak için onu sakince kenara itiyorum[line len=3]"
+
+#. ses: EMI0404_SHI_03ac4  (Shirou)
+#: 衛宮邸・4日目-04.ks:516
+msgctxt "page43.0"
+msgid "“..................Huh?”"
+msgstr "“..................Ha?”"
+
+#: 衛宮邸・4日目-04.ks:517
+msgctxt "page43.1"
+msgid "For some reason, I am lying on my back, facing upwards."
+msgstr "Nedense sırtüstü yatıyorum, yüzüm yukarıda."
+
+#. ses: EMI0404_SAV_03ac5  (Saber)
+#: 衛宮邸・4日目-04.ks:528
+msgctxt "page44.0"
+msgid "“Oh no, are you alright, Shirou!?”"
+msgstr "“Olamaz, iyi misin, Shirou!?”"
+
+#. ses: EMI0404_SHI_03ac6  (Shirou)
+#: 衛宮邸・4日目-04.ks:530
+msgctxt "page44.1"
+msgid "“Eh[line len=3]ah, gh.”"
+msgstr "“Eh[line len=3]ah, gh.”"
+
+#: 衛宮邸・4日目-04.ks:531
+msgctxt "page44.2"
+msgid "I silently assess the damage."
+msgstr "Sessizce hasarı tartıyorum."
+
+#: 衛宮邸・4日目-04.ks:532
+msgctxt "page44.3"
+msgid "Having landed the right way, there are no injuries."
+msgstr "Doğru şekilde yere indiğim için yaralanma yok."
+
+#. ses: EMI0404_SAV_03ac7  (Saber)
+#: 衛宮邸・4日目-04.ks:538
+msgctxt "page45.0"
+msgid "“I am very sorry, I instinctively...”"
+msgstr "“Çok özür dilerim, içgüdüsel olarak...”"
+
+#. ses: EMI0404_SHI_03ac8  (Shirou)
+#: 衛宮邸・4日目-04.ks:540
+msgctxt "page45.1"
+msgid "“Were you the one who tossed me?”"
+msgstr "“Beni fırlatan sen miydin?”"
+
+#. ses: EMI0404_SAV_03ac9  (Saber)
+#: 衛宮邸・4日目-04.ks:543
+msgctxt "page45.2"
+msgid "“...Yes. I held your wrist and tossed you away with all my strength, much like how Lancer does it...”"
+msgstr "“...Evet. Bileğinden tutup tüm gücümle seni fırlattım, tıpkı Lancer'ın yaptığı gibi...”"
+
+#: 衛宮邸・4日目-04.ks:547
+msgctxt "page46.0"
+msgid "I see it now."
+msgstr "Şimdi anlıyorum."
+
+#: 衛宮邸・4日目-04.ks:548
+msgctxt "page46.1"
+msgid "It was a six-meter mega-glide from the veranda to down here."
+msgstr "Verandadan buraya altı metrelik bir mega süzülüştü."
+
+#. ses: EMI0404_SAV_03aca  (Saber)
+#: 衛宮邸・4日目-04.ks:554
+msgctxt "page47.0"
+msgid "“I should have informed you earlier."
+msgstr "“Seni daha önce uyarmalıydım."
+
+#. ses: EMI0404_SAV_03acb  (Saber)
+#: 衛宮邸・4日目-04.ks:556
+msgctxt "page47.1"
+msgid "I have carelessly allowed an old habit to surface, and caused you to get hurt[line len=3]”"
+msgstr "Eski bir alışkanlığımın dikkatsizce yüzeye çıkmasına izin verdim ve canının yanmasına sebep oldum[line len=3]”"
+
+#. ses: EMI0404_SHI_03acc  (Shirou)
+#: 衛宮邸・4日目-04.ks:558
+msgctxt "page47.2"
+msgid "“I'm alright, umm...”"
+msgstr "“Ben iyiyim, şey...”"
+
+#: 衛宮邸・4日目-04.ks:562
+msgctxt "page48.0"
+msgid "Being touched by a man, she became embarrassed and flung me away... No, that's not it."
+msgstr "Bir erkek dokununca utandı da beni fırlattı... Hayır, öyle değil."
+
+#: 衛宮邸・4日目-04.ks:563
+msgctxt "page48.1"
+msgid "The moment I brushed that one strand of hair aside, I was instantly hurled away, as if activating a conditioned reflex."
+msgstr "O tek saç telini kenara ittiğim anda, sanki şartlı refleks devreye girmiş gibi anında savruldum."
+
+#. ses: EMI0404_SAV_03acd  (Saber)
+#: 衛宮邸・4日目-04.ks:569
+msgctxt "page49.0"
+msgid "“Are you able to stand? Let me help...”"
+msgstr "“Ayağa kalkabilecek misin? Yardım edeyim...”"
+
+#. ses: EMI0404_SHI_03ace  (Shirou)
+#: 衛宮邸・4日目-04.ks:573
+msgctxt "page49.1"
+msgid "“I'm fine."
+msgstr "“İyiyim."
+
+#. ses: EMI0404_SHI_03acf  (Shirou)
+#: 衛宮邸・4日目-04.ks:575
+msgctxt "page49.2"
+msgid "You said you should have... ouch, told me something. What is it?”"
+msgstr "Bir şey söyleyecektin... ay, söylemen gerekiyordu demiştin. Neydi o?”"
+
+#. ses: EMI0404_SAV_03ad0  (Saber)
+#: 衛宮邸・4日目-04.ks:582
+msgctxt "page50.0"
+msgid "“...It is about this strand of hair jutting out of my head.”"
+msgstr "“...Başımdan dışarı fırlayan bu saç teliyle ilgili.”"
+
+#. ses: EMI0404_SHI_03ad1  (Shirou)
+#: 衛宮邸・4日目-04.ks:584
+msgctxt "page50.1"
+msgid "“You don't like that to be touched?”"
+msgstr "“Ona dokunulmasından hoşlanmıyor musun?”"
+
+#: 衛宮邸・4日目-04.ks:586
+msgctxt "page50.2"
+msgid "Saber nods deeply."
+msgstr "Saber derince başını sallıyor."
+
+#: 衛宮邸・4日目-04.ks:587
+msgctxt "page50.3"
+msgid "...I've taken a fancy to that strand since a long time ago, but looks like it's important to her as well."
+msgstr "...O tele uzun zaman önce merak sarmıştım ama görünüşe göre onun için de önemliymiş."
+
+#. ses: EMI0404_SAV_03ad2  (Saber)
+#: 衛宮邸・4日目-04.ks:593
+msgctxt "page51.0"
+msgid "“It is a rather long story...”"
+msgstr "“Bu biraz uzun bir hikaye...”"
+
+#. ses: EMI0404_SHI_03ad3  (Shirou)
+#: 衛宮邸・4日目-04.ks:595
+msgctxt "page51.1"
+msgid "“Alright, let's go back to the veranda."
+msgstr "“Peki, verandaya dönelim."
+
+#. ses: EMI0404_SHI_03ad4  (Shirou)
+#: 衛宮邸・4日目-04.ks:597
+msgctxt "page51.2"
+msgid "Ouch, landing on hard ground is no easy experience...”"
+msgstr "Ay, sert zemine inmek hiç kolay iş değil...”"
+
+#. ses: EMI0404_SAV_03ad5  (Saber)
+#: 衛宮邸・4日目-04.ks:609
+msgctxt "page52.0"
+msgid "“This story goes back to before I united all of Britain.”"
+msgstr "“Bu hikaye, tüm Britanya'yı birleştirmemden öncesine uzanır.”"
+
+#. ses: EMI0404_SAV_03ad6  (Saber)
+#: 衛宮邸・4日目-04.ks:617
+msgctxt "page53.0"
+msgid "“During that time, I was engaged in battles against various lords who were opposed to my enthronement as king."
+msgstr "“O sıralar, kral olarak tahta çıkışıma karşı çıkan çeşitli derebeyleriyle savaş halindeydim."
+
+#. ses: EMI0404_SAV_03ad7  (Saber)
+#: 衛宮邸・4日目-04.ks:619
+msgctxt "page53.1"
+msgid "With the good advice of old man Merlin, my teacher, and the divine protection of the Lady of the Lake, I went from one battlefield to the next accompanied by brave, loyal knights, all for the sake of the country and its people.”"
+msgstr "Hocam, ihtiyar Merlin'in iyi öğütleri ve Göl Hanımı'nın ilahi koruması sayesinde, cesur ve sadık şövalyeler eşliğinde, ülke ve halkı uğruna bir savaş meydanından diğerine gittim.”"
+
+#. ses: EMI0404_SAV_03ad8  (Saber)
+#: 衛宮邸・4日目-04.ks:623
+msgctxt "page54.0"
+msgid "“I fought against eleven other kings[line len=3]But in reality, they were all forced to kneel before another powerful monarch."
+msgstr "“On bir krala daha karşı savaştım[line len=3]Ama gerçekte hepsi başka bir güçlü hükümdarın önünde diz çökmeye zorlanmıştı."
+
+#. ses: EMI0404_SAV_03ad9  (Saber)
+#: 衛宮邸・4日目-04.ks:625
+msgctxt "page54.1"
+msgid "His name was King Rience. Together with his younger brother Nero, the powerful king assumed lordship over the northern land.”"
+msgstr "Adı Kral Rience'tı. Küçük kardeşi Nero ile birlikte bu güçlü kral, kuzey topraklarının egemenliğini eline geçirmişti.”"
+
+#: 衛宮邸・4日目-04.ks:630
+msgctxt "page55.0"
+msgid "...Ah."
+msgstr "...Ah."
+
+#: 衛宮邸・4日目-04.ks:631
+msgctxt "page55.1"
+msgid "I know this story."
+msgstr "Bu hikayeyi biliyorum."
+
+#: 衛宮邸・4日目-04.ks:632
+msgctxt "page55.2"
+msgid "Is it the one about the famous King Rience and his robe?"
+msgstr "Ünlü Kral Rience ile kaftanının hikayesi değil mi bu?"
+
+#. ses: EMI0404_SAV_03ada  (Saber)
+#: 衛宮邸・4日目-04.ks:636
+msgctxt "page56.0"
+msgid "“King Rience's messenger arrived at my castle, and declared haughtily,”"
+msgstr "“Kral Rience'ın habercisi kaleme geldi ve kibirle şöyle ilan etti,”"
+
+#: 衛宮邸・4日目-04.ks:641
+msgctxt "page57.0"
+msgid "\"The great King Rience has conquered eleven kings, exacted oaths of fealty from them, cut their beards and used them as decorations for his robe."
+msgstr "“Yüce Kral Rience on bir kralı fethetmiş, onlardan sadakat yemini almış, sakallarını kesip kaftanına süs yapmıştır."
+
+#: 衛宮邸・4日目-04.ks:643
+msgctxt "page57.1"
+msgid "With the last beard his robe will be complete. King Arthur, hand over your beard and swear undying loyalty to the king, or else you shall perish and your entire kingdom shall be destroyed!\""
+msgstr "Son sakalla kaftanı tamamlanacaktır. Kral Arthur, sakalını teslim et ve krala sonsuz sadakat yemini et, yoksa yok olacaksın ve tüm krallığın yerle bir edilecek!”"
+
+#: 衛宮邸・4日目-04.ks:645
+msgctxt "page57.2"
+msgid "...As I thought."
+msgstr "...Tahmin ettiğim gibi."
+
+#: 衛宮邸・4日目-04.ks:646
+msgctxt "page57.3"
+msgid "Yeah, that's not going to work."
+msgstr "Evet, bu işe yaramaz."
+
+#: 衛宮邸・4日目-04.ks:647
+msgctxt "page57.4"
+msgid "Saber can't grow a beard, you see."
+msgstr "Saber sakal bırakamaz ki."
+
+#. ses: EMI0404_SAV_03adb  (Saber)
+#: 衛宮邸・4日目-04.ks:653
+msgctxt "page58.0"
+msgid "“This was my reply to the messenger."
+msgstr "“Haberciye cevabım şuydu."
+
+#. ses: EMI0404_SAV_03adc  (Saber)
+#: 衛宮邸・4日目-04.ks:656
+msgctxt "page58.1"
+msgid "\"I regret to say I have neither a beard in my possession nor a knee that would bend in King Rience's presence."
+msgstr "“Üzülerek söylüyorum ki ne elimde bir sakal var ne de Kral Rience'ın huzurunda bükülecek bir dizim."
+
+#. ses: EMI0404_SAV_03add  (Saber)
+#: 衛宮邸・4日目-04.ks:659
+msgctxt "page58.2"
+msgid "In fact, soon enough King Rience shall bow to me, and it will not be just the beard, but his head that shall be separated from his person.\"”"
+msgstr "Aslında çok yakında Kral Rience benim önümde eğilecek ve bedeninden ayrılacak olan yalnız sakalı değil, başı olacak.””"
+
+#: 衛宮邸・4日目-04.ks:664
+msgctxt "page59.0"
+msgid "Yep, that's definitely Saber."
+msgstr "Evet, bu kesinlikle Saber."
+
+#: 衛宮邸・4日目-04.ks:665
+msgctxt "page59.1"
+msgid "After being told off like that, King Rience would have no choice but to return quietly..."
+msgstr "Böyle haşlandıktan sonra Kral Rience'ın sessizce geri dönmekten başka çaresi kalmaz..."
+
+#. ses: EMI0404_SAV_03ade  (Saber)
+#: 衛宮邸・4日目-04.ks:668
+msgctxt "page59.2"
+msgid "“King Rience was incensed when he heard my reply."
+msgstr "“Kral Rience cevabımı duyunca küplere bindi."
+
+#. ses: EMI0404_SAV_03adf  (Saber)
+#: 衛宮邸・4日目-04.ks:670
+msgctxt "page59.3"
+msgid "And after having my appearance described to him by the messenger, he sent him back with this pompous reply.”"
+msgstr "Haberciden görünüşümü dinledikten sonra da onu şu tumturaklı cevapla geri gönderdi.”"
+
+#: 衛宮邸・4日目-04.ks:678
+msgctxt "page60.0"
+msgid "\"How haughty you are, o King Arthur."
+msgstr "“Ne kadar da kibirlisin, ey Kral Arthur."
+
+#: 衛宮邸・4日目-04.ks:679
+msgctxt "page60.1"
+msgid "Now I shall shave off the hair standing on your head, and use it to adorn my robe!\""
+msgstr "Şimdi başında dikilen saçı kesecek ve onunla kaftanımı süsleyeceğim!”"
+
+#. ses: EMI0404_SHI_03ae0  (Shirou)
+#: 衛宮邸・4日目-04.ks:682
+msgctxt "page60.2"
+msgid "“Pff...!”"
+msgstr "“Pff...!”"
+
+#: 衛宮邸・4日目-04.ks:683
+msgctxt "page60.3"
+msgid "Hold on, isn't it just the beards he was after!!?"
+msgstr "Dur bir dakika, peşinde olduğu şey sadece sakal değil miydi!!?"
+
+#. ses: EMI0404_SHI_03ae1  (Shirou)
+#: 衛宮邸・4日目-04.ks:687
+msgctxt "page61.0"
+msgid "“W-W-Wait a second----!"
+msgstr "“B-B-Bir saniye----!"
+
+#. ses: EMI0404_SHI_03ae2  (Shirou)
+#: 衛宮邸・4日目-04.ks:689
+msgctxt "page61.1"
+msgid "That hair, don't tell me he was referring to THAT strand of hair!?”"
+msgstr "O saç, sakın bana O saç telinden bahsettiğini söyleme!?”"
+
+#. ses: EMI0404_SAV_03ae3  (Saber)
+#: 衛宮邸・4日目-04.ks:696
+msgctxt "page62.0"
+msgid "“Obviously. Is there anything else King Rience could possibly want?"
+msgstr "“Elbette. Kral Rience başka neyi isteyebilir ki?"
+
+#. ses: EMI0404_SAV_03ae4  (Saber)
+#: 衛宮邸・4日目-04.ks:704
+msgctxt "page62.1"
+msgid "Shirou, please do not interrupt my story with trivial questions. This is where things get interesting.”"
+msgstr "Shirou, lütfen önemsiz sorularla hikayemi bölme. Asıl ilginç kısım burada başlıyor.”"
+
+#. ses: EMI0404_SHI_03ae5  (Shirou)
+#: 衛宮邸・4日目-04.ks:706
+msgctxt "page62.2"
+msgid "“O... Okay, sorry. I was distracted.”"
+msgstr "“T... Tamam, kusura bakma. Aklım karıştı.”"
+
+#. ses: EMI0404_SAV_03ae6  (Saber)
+#: 衛宮邸・4日目-04.ks:712
+msgctxt "page63.0"
+msgid "“That is fine."
+msgstr "“Sorun değil."
+
+#. ses: EMI0404_SAV_03ae7  (Saber)
+#: 衛宮邸・4日目-04.ks:715
+msgctxt "page63.1"
+msgid "Well then, after that, a part of our battle became a fight to see whether I could defend my hair or not."
+msgstr "Eh, bundan sonra savaşımızın bir kısmı saçımı savunup savunamayacağımı görme mücadelesine dönüştü."
+
+#. ses: EMI0404_SAV_03ae8  (Saber)
+#: 衛宮邸・4日目-04.ks:718
+msgctxt "page63.2"
+msgid "Since then, my opponents have always provoked me by sneering at my strand of hair, threatening to cut it off, tie a knot with it, decorate it with a ribbon, or even plant a flower on top."
+msgstr "O zamandan beri rakiplerim hep saç telimle alay ederek beni kışkırttı; onu keseceklerini, düğüm atacaklarını, kurdeleyle süsleyeceklerini, hatta tepesine çiçek dikeceklerini söylediler."
+
+#. ses: EMI0404_SAV_03ae9  (Saber)
+#: 衛宮邸・4日目-04.ks:720
+msgctxt "page63.3"
+msgid "Consequently, I had a duty to guard my strand of hair well, for the sake of my country.”"
+msgstr "Dolayısıyla ülkem adına saç telimi iyi korumak benim görevimdi.”"
+
+#. ses: EMI0404_SAV_03aea  (Saber)
+#: 衛宮邸・4日目-04.ks:724
+msgctxt "page64.0"
+msgid "“The battles were long and fierce, but I ended them with a dignified victory."
+msgstr "“Savaşlar uzun ve çetindi ama onları onurlu bir zaferle sona erdirdim."
+
+#. ses: EMI0404_SAV_03aeb  (Saber)
+#: 衛宮邸・4日目-04.ks:726
+msgctxt "page64.1"
+msgid "Ever since then, my hair became a symbol of my kingdom's prestige. It was as important as my life itself. Yes, even the queen herself was not permitted to touch this strand of hair. That was how it was.”"
+msgstr "O günden sonra saçım krallığımın itibarının simgesi oldu. Canım kadar önemliydi. Evet, kraliçenin kendisine bile bu saç teline dokunma izni yoktu. İşte böyleydi.”"
+
+#. ses: EMI0404_SAV_03aec  (Saber)
+#: 衛宮邸・4日目-04.ks:735
+msgctxt "page65.0"
+msgid "“Do you understand now, Shirou?"
+msgstr "“Şimdi anlıyor musun, Shirou?"
+
+#. ses: EMI0404_SAV_03aed  (Saber)
+#: 衛宮邸・4日目-04.ks:737
+msgctxt "page65.1"
+msgid "Because of that, I would like you to not touch my hair.”"
+msgstr "Bu yüzden saçıma dokunmamanı istiyorum.”"
+
+#: 衛宮邸・4日目-04.ks:748
+msgctxt "page66.0"
+msgid "\"Ahem,\" Saber says so proudly."
+msgstr "“Öhöm,” diyor Saber, pek gururlu."
+
+#: 衛宮邸・4日目-04.ks:749
+msgctxt "page66.1"
+msgid "......Let me see, um."
+msgstr "......Bir bakalım, şey."
+
+#: 衛宮邸・4日目-04.ks:750
+msgctxt "page66.2"
+msgid "I was tossed into the air and landed unconscious just now, right?"
+msgstr "Az önce havaya fırlatılıp yere bayılmış halde indim, değil mi?"
+
+#. ses: EMI0404_SAV_03aee  (Saber)
+#: 衛宮邸・4日目-04.ks:757
+msgctxt "page67.0"
+msgid "“...Shirou, what is the matter?”"
+msgstr "“...Shirou, ne oldu?”"
+
+#. ses: EMI0404_SHI_03aef  (Shirou)
+#: 衛宮邸・4日目-04.ks:759
+msgctxt "page67.1"
+msgid "“......Well then, one question."
+msgstr "“......Eh, o halde bir sorum var."
+
+#. ses: EMI0404_SHI_03af0  (Shirou)
+#: 衛宮邸・4日目-04.ks:761
+msgctxt "page67.2"
+msgid "The battles ended with your victory, right?"
+msgstr "Savaşlar senin zaferinle bitti, değil mi?"
+
+#. ses: EMI0404_SHI_03af1  (Shirou)
+#: 衛宮邸・4日目-04.ks:763
+msgctxt "page67.3"
+msgid "If so, did you get even by shaving off King Rience's beard?”"
+msgstr "Öyleyse, Kral Rience'ın sakalını tıraş ederek hesabı eşitledin mi?”"
+
+#. ses: EMI0404_SAV_03af2  (Saber)
+#: 衛宮邸・4日目-04.ks:769
+msgctxt "page68.0"
+msgid "“He was taken prisoner. I wanted to chop off his head but I was stopped by my teacher."
+msgstr "“Esir alındı. Kafasını uçurmak istiyordum ama hocam beni durdurdu."
+
+#. ses: EMI0404_SAV_03af3  (Saber)
+#: 衛宮邸・4日目-04.ks:772
+msgctxt "page68.1"
+msgid "Repaying malice with malice will only deepen the hatred. You should not demand a head for a head, or a beard for a beard."
+msgstr "Kötülüğe kötülükle karşılık vermek nefreti yalnızca derinleştirir. Başa karşı baş, sakala karşı sakal istememelisin."
+
+#. ses: EMI0404_SAV_03af4  (Saber)
+#: 衛宮邸・4日目-04.ks:774
+msgctxt "page68.2"
+msgid "Therefore, I did as my teacher said[line len=3]”"
+msgstr "Ben de hocamın dediğini yaptım[line len=3]”"
+
+#. ses: EMI0404_SHI_03af5  (Shirou)
+#: 衛宮邸・4日目-04.ks:778
+msgctxt "page69.0"
+msgid "“As your teacher said?”"
+msgstr "“Hocanın dediği gibi mi?”"
+
+#. ses: EMI0404_SAV_03af6  (Saber)
+#: 衛宮邸・4日目-04.ks:781
+msgctxt "page69.1"
+msgid "“We used a magic hair-growth formula on King Rience's sideburns and mustache. His younger brother, Nero, was let off after having his eyebrows connected into one."
+msgstr "“Kral Rience'ın favorileriyle bıyığında sihirli bir saç çıkarma iksiri kullandık. Küçük kardeşi Nero da kaşları birleştirilip tek kaş yapılarak serbest bırakıldı."
+
+#. ses: EMI0404_SAV_03af7  (Saber)
+#: 衛宮邸・4日目-04.ks:784
+msgctxt "page69.2"
+msgid "We made sure he would remember the price of his boast every time he looked into a mirror.”"
+msgstr "Aynaya her baktığında böbürlenmesinin bedelini hatırlamasını sağladık.”"
+
+#. ses: EMI0404_SHI_03af8  (Shirou)
+#: 衛宮邸・4日目-04.ks:791
+msgctxt "page70.0"
+msgid "You can call it a bloodless victory, but it is still a very childish solution."
+msgstr "Buna kansız zafer diyebilirsin ama yine de gayet çocukça bir çözüm."
+
+#: 衛宮邸・4日目-04.ks:792
+msgctxt "page70.1"
+msgid "Poor King Rience and his brother Nero must have been made into laughing stocks for the rest of their lives."
+msgstr "Zavallı Kral Rience ile kardeşi Nero ömürlerinin sonuna kadar herkesin maskarası olmuşlardır."
+
+#. ses: EMI0404_SHI_03af9  (Shirou)
+#: 衛宮邸・4日目-04.ks:799
+msgctxt "page71.0"
+msgid "“...I see. I didn't know there was such a deep history to that strand of hair of yours...”"
+msgstr "“...Anladım. Senin o saç telinin arkasında bu kadar derin bir tarih olduğunu bilmiyordum...”"
+
+#. ses: EMI0404_SAV_03afa  (Saber)
+#: 衛宮邸・4日目-04.ks:802
+msgctxt "page71.1"
+msgid "“Yes. So my humble apologies for that[line len=3][waitvoice time=4474][chgfg textoff=0 storage=セイバー私服05a(中) time=300]brief outbreak of an old habit just now.”"
+msgstr "“Evet. O yüzden az önceki[line len=3][waitvoice time=4474][chgfg textoff=0 storage=セイバー私服05a(中) time=300]eski alışkanlığın anlık patlaması için en içten özürlerimi sunarım.”"
+
+#. ses: EMI0404_SHI_03afb  (Shirou)
+#: 衛宮邸・4日目-04.ks:806
+msgctxt "page72.0"
+msgid "“Ah, don't worry about it. I'm the one at fault here anyway.”"
+msgstr "“Ah, dert etme. Zaten burada hata benim.”"
+
+#: 衛宮邸・4日目-04.ks:807
+msgctxt "page72.1"
+msgid "I mean, it's my mistake for carelessly intruding on such a history-laden sensitive spot."
+msgstr "Yani, bu kadar tarih yüklü hassas bir noktaya dikkatsizce el uzatmak benim hatam."
+
+#. ses: EMI0404_SAV_03afc  (Saber)
+#: 衛宮邸・4日目-04.ks:813
+msgctxt "page73.0"
+msgid "“Thank you for your understanding."
+msgstr "“Anlayışın için teşekkür ederim."
+
+#. ses: EMI0404_SAV_03afd  (Saber)
+#: 衛宮邸・4日目-04.ks:816
+msgctxt "page73.1"
+msgid "You can also say that a woman's hair is the symbol of her magic powers."
+msgstr "Bir kadının saçının büyü gücünün simgesi olduğu da söylenebilir."
+
+#. ses: EMI0404_SAV_03afe  (Saber)
+#: 衛宮邸・4日目-04.ks:818
+msgctxt "page73.2"
+msgid "If it is stolen from her due to her carelessness, it is sometimes used in an amulet for curses."
+msgstr "Dikkatsizliği yüzünden saçı çalınırsa, bazen lanet muskasında kullanılır."
+
+#. ses: EMI0404_SAV_03aff  (Saber)
+#: 衛宮邸・4日目-04.ks:821
+msgctxt "page73.3"
+msgid "A curse on the king brings calamities to the kingdom. Consequently, you can say that this piece of hair is doubly important.”"
+msgstr "Krala edilen bir lanet krallığa felaket getirir. Dolayısıyla bu saç parçasının iki kat önemli olduğunu söyleyebilirsin.”"
+
+#. ses: EMI0404_SHI_03b00  (Shirou)
+#: 衛宮邸・4日目-04.ks:828
+msgctxt "page74.0"
+msgid "I see, this is grave indeed."
+msgstr "Anlıyorum, gerçekten ciddi bir meseleymiş."
+
+#: 衛宮邸・4日目-04.ks:829
+msgctxt "page74.1"
+msgid "...Wait a second."
+msgstr "...Bir saniye."
+
+#: 衛宮邸・4日目-04.ks:830
+msgctxt "page74.2"
+msgid "If that's where Saber's weakness is, then don't tell me that..."
+msgstr "Saber'ın zayıf noktası oradaysa, sakın bana..."
+
+#. ses: EMI0404_SAV_03b01  (Saber)
+#: 衛宮邸・4日目-04.ks:833
+msgctxt "page74.3"
+msgid "“[line len=3]Shirou?”"
+msgstr "“[line len=3]Shirou?”"
+
+#: 衛宮邸・4日目-04.ks:834
+msgctxt "page74.4"
+msgid "Hearing my name being called, I look up."
+msgstr "Adımın söylendiğini duyunca başımı kaldırıyorum."
+
+#: 衛宮邸・4日目-04.ks:835
+msgctxt "page74.5"
+msgid "...Huh?"
+msgstr "...Ha?"
+
+#: 衛宮邸・4日目-04.ks:836
+msgctxt "page74.6"
+msgid "Why does Saber look so grim...?"
+msgstr "Saber neden bu kadar asık suratlı...?"
+
+#. ses: EMI0404_SAV_03b02  (Saber)
+#: 衛宮邸・4日目-04.ks:842
+msgctxt "page75.0"
+msgid "“You were kind enough to straighten my ribbon for me... But I do wonder, why would you feel the need to stroke my neck repeatedly as you did so?”"
+msgstr "“Kurdelemi düzeltme nezaketini gösterdin... Ama merak ediyorum, bunu yaparken boynumu defalarca okşama ihtiyacını neden hissettin?”"
+
+#. ses: EMI0404_SHI_03b03  (Shirou)
+#: 衛宮邸・4日目-04.ks:845
+msgctxt "page75.1"
+msgid "Fufufu."
+msgstr "Fufufu."
+
+#: 衛宮邸・4日目-04.ks:846
+msgctxt "page75.2"
+msgid "So that wasn't a very good excuse, was it...?"
+msgstr "Demek pek iyi bir bahane değilmiş, ha...?"
+
+#. ses: EMI0404_SAV_03b04  (Saber)
+#: 衛宮邸・4日目-04.ks:852
+msgctxt "page76.0"
+msgid "“Going as far as the nape... Shirou, what on Earth could be the reasoning behind your actions?”"
+msgstr "“Enseme kadar... Shirou, davranışlarının gerekçesi ne olabilir ki?”"
+
+#. ses: EMI0404_SHI_03b05  (Shirou)
+#: 衛宮邸・4日目-04.ks:854
+msgctxt "page76.1"
+msgid "“N-Nothing really, Saber. My hand slipped a bit, that's all.”"
+msgstr "“Y-Yok bir şey, Saber. Elim azıcık kaydı, hepsi bu.”"
+
+#: 衛宮邸・4日目-04.ks:855
+msgctxt "page76.2"
+msgid "Well, it wasn't really my hand, but my morals that slipped first."
+msgstr "Aslında kayan pek elim değildi, önce ahlakımdı."
+
+#. ses: EMI0404_SAV_03b06  (Saber)
+#: 衛宮邸・4日目-04.ks:861
+msgctxt "page77.0"
+msgid "“Oh really? Shirou, does that mean you would simply stroke around a girl's neck, as if it were nothing at all?”"
+msgstr "“Öyle mi? Shirou, demek hiçbir şeymiş gibi bir kızın boynunu okşayıverirsin, öyle mi?”"
+
+#. ses: EMI0404_SHI_03b07  (Shirou)
+#: 衛宮邸・4日目-04.ks:863
+msgctxt "page77.1"
+msgid "“No, really, there's nothing to it."
+msgstr "“Hayır, gerçekten, önemli bir şey yok."
+
+#. ses: EMI0404_SHI_03b08  (Shirou)
+#: 衛宮邸・4日目-04.ks:865
+msgctxt "page77.2"
+msgid "Oh yeah, I'll bring some snacks and tea over, so just make yourself comfortable here.”"
+msgstr "Ha, ben biraz atıştırmalık ve çay getireyim, sen burada rahatına bak.”"
+
+#. ses: EMI0404_SAV_03b09  (Saber)
+#: 衛宮邸・4日目-04.ks:872
+msgctxt "page78.0"
+msgid "“Please wait."
+msgstr "“Lütfen bekle."
+
+#. ses: EMI0404_SAV_03b0a  (Saber)
+#: 衛宮邸・4日目-04.ks:876
+msgctxt "page78.1"
+msgid "[line len=3]Shirou, I would like to ask you to please look me in the eyes one more time and answer my question.”"
+msgstr "[line len=3]Shirou, bir kez daha gözlerime bakıp soruma cevap vermeni rica ediyorum.”"
+
+#: 衛宮邸・4日目-04.ks:877
+msgctxt "page78.2"
+msgid "I-I have a foreboding of certain doom...!"
+msgstr "K-Kesin bir felaketin geldiğini seziyorum...!"
+
+#: 衛宮邸・4日目-04.ks:878
+msgctxt "page78.3"
+msgid "D-D-Don't tell me that Saber's immune to the allure of afternoon snacks!?"
+msgstr "S-S-Sakın bana Saber'ın ikindi atıştırmalığının cazibesine bağışık olduğunu söyleme!?"
+
+#. ses: EMI0404_SAV_03b0b  (Saber)
+#: 衛宮邸・4日目-04.ks:884
+msgctxt "page79.0"
+msgid "“Shirou, you are averting your eyes and being very quiet. I cannot help but develop some deep suspicions."
+msgstr "“Shirou, gözlerini kaçırıyorsun ve çok sessizsin. Ciddi şüpheler duymaktan kendimi alamıyorum."
+
+#. ses: EMI0404_SAV_03b0c  (Saber)
+#: 衛宮邸・4日目-04.ks:887
+msgctxt "page79.1"
+msgid "Now answer. Why did you do such a thing? Do tell.”"
+msgstr "Şimdi cevap ver. Neden böyle bir şey yaptın? Söyle.”"
+
+#: 衛宮邸・4日目-04.ks:895
+msgctxt "page80.0"
+msgid "The intimidating atmosphere, having developed a tinge of bloodlust, is threatening to suffocate me."
+msgstr "Kana susamışlık tonu taşımaya başlayan o ürkütücü hava beni boğacak gibi."
+
+#: 衛宮邸・4日目-04.ks:896
+msgctxt "page80.1"
+msgid "...Ugh, looks like I'm stuck."
+msgstr "...Öff, sıkışıp kaldım galiba."
+
+#: 衛宮邸・4日目-04.ks:897
+msgctxt "page80.2"
+msgid "Oh Master Zhuge Rin, I do not know what to do."
+msgstr "Ey Üstat Zhuge Rin, ne yapacağımı bilmiyorum."
+
+#: 衛宮邸・4日目-04.ks:898
+msgctxt "page80.3"
+msgid "I don't think I can escape even if I tried. Looks like I have to answer her honestly."
+msgstr "Denesem bile kaçabileceğimi sanmıyorum. Ona dürüstçe cevap vermek zorundayım galiba."
+
+#. ses: EMI0404_SHI_03b0d  (Shirou)
+#: 衛宮邸・4日目-04.ks:905
+msgctxt "page81.0"
+msgid "“...Umm, err. I was looking for a \"gekirin.\"”"
+msgstr "“...Şey, yani. Bir “gekirin” arıyordum.”"
+
+#. ses: EMI0404_SAV_03b0e  (Saber)
+#: 衛宮邸・4日目-04.ks:907
+msgctxt "page81.1"
+msgid "“Ge-ki-rin?”"
+msgstr "“Ge-ki-rin mi?”"
+
+#. ses: EMI0404_SHI_03b0f  (Shirou)
+#: 衛宮邸・4日目-04.ks:909
+msgctxt "page81.2"
+msgid "“Umm, seeing as you're a dragon-type, I thought you might have that one scale on your body that grows backwards...”"
+msgstr "“Şey, ejderha türü olduğuna göre, vücudunda ters yöne büyüyen o pullardan bir tane olabileceğini düşündüm...”"
+
+#: 衛宮邸・4日目-04.ks:910
+msgctxt "page81.3"
+msgid "I steal a glance at Saber."
+msgstr "Saber'a kaçamak bir bakış atıyorum."
+
+#: 衛宮邸・4日目-04.ks:917
+msgctxt "page81.4"
+msgid "...Ugh, an icy look."
+msgstr "...Öff, buz gibi bir bakış."
+
+#. ses: EMI0404_SAV_03b10  (Saber)
+#: 衛宮邸・4日目-04.ks:925
+msgctxt "page82.0"
+msgid "“I see. A scale, is it?”"
+msgstr "“Anlıyorum. Pul, öyle mi?”"
+
+#: 衛宮邸・4日目-04.ks:926
+msgctxt "page82.1"
+msgid "...Ugh, an icy cold voice."
+msgstr "...Öff, buz gibi bir ses."
+
+#. ses: EMI0404_SHI_03b11  (Shirou)
+#: 衛宮邸・4日目-04.ks:930
+msgctxt "page83.0"
+msgid "“T-That's right."
+msgstr "“E-Evet."
+
+#. ses: EMI0404_SHI_03b12  (Shirou)
+#: 衛宮邸・4日目-04.ks:932
+msgctxt "page83.1"
+msgid "Legend says that if one touches it, the dragon will fly into a rage.”"
+msgstr "Efsaneye göre, ona dokunulursa ejderha öfkeden kudurur.”"
+
+#: 衛宮邸・4日目-04.ks:933
+msgctxt "page83.2"
+msgid "Feeling awkward, I try to avert my gaze... But I can't."
+msgstr "Kendimi tuhaf hissedip gözlerimi kaçırmaya çalışıyorum... Ama yapamıyorum."
+
+#: 衛宮邸・4日目-04.ks:935
+msgctxt "page83.3"
+msgid "I think I'll see sparks fly off her any moment now."
+msgstr "Her an üstünden kıvılcımlar saçılacakmış gibi."
+
+#: 衛宮邸・4日目-04.ks:937
+msgctxt "page83.4"
+msgid "[line len=3]Here she comes."
+msgstr "[line len=3]İşte geliyor."
+
+#. ses: EMI0404_SAV_03b13  (Saber)
+#: 衛宮邸・4日目-04.ks:949
+msgctxt "page84.0"
+msgid "“Shirouuuuuu!!!”"
+msgstr "“Shirouuuuuu!!!”"
+
+#. ses: EMI0404_SHI_03b14  (Shirou)
+#: 衛宮邸・4日目-04.ks:951
+msgctxt "page84.1"
+msgid "“Y-Yesssssssssssss!”[rf]"
+msgstr "“E-Eveeeeeeeeeeet!”[rf]"
+
+#. ses: EMI0404_SAV_03b15  (Saber)
+#: 衛宮邸・4日目-04.ks:954
+msgctxt "page84.2"
+msgid "“Who do you think I am...!!?”"
+msgstr "“Beni kim sanıyorsun sen...!!?”"
+
+#. ses: EMI0404_SAV_03b16  (Saber)
+#: 衛宮邸・4日目-04.ks:963
+msgctxt "page85.0"
+msgid "“To catch me, a knight and a swordsman, and check for a scale! There is a limit to how rude you can be!"
+msgstr "“Benim gibi bir şövalyeyi ve kılıç ustasını yakalayıp pul aramak! Küstahlığın da bir sınırı vardır!"
+
+#. ses: EMI0404_SAV_03b17  (Saber)
+#: 衛宮邸・4日目-04.ks:969
+msgctxt "page85.1"
+msgid "During those days, I would thrown down the gauntlet and duel the one who dares to humiliate me in such a way!”"
+msgstr "O günlerde, beni böyle aşağılamaya cüret edene eldivenimi fırlatır, onunla düello ederdim!”"
+
+#: 衛宮邸・4日目-04.ks:970
+msgctxt "page85.2"
+msgid "Her body is shaking."
+msgstr "Bütün vücudu titriyor."
+
+#: 衛宮邸・4日目-04.ks:971
+msgctxt "page85.3"
+msgid "She's mad, mad like never before!"
+msgstr "Deliye dönmüş, hiç olmadığı kadar deliye dönmüş!"
+
+#. ses: EMI0404_SAV_03b18  (Saber)
+#: 衛宮邸・4日目-04.ks:980
+msgctxt "page86.0"
+msgid "“Besides, how could you possibly mistake me for a dragon!"
+msgstr "“Üstelik beni nasıl olur da ejderha sanabilirsin!"
+
+#. ses: EMI0404_SAV_03b19  (Saber)
+#: 衛宮邸・4日目-04.ks:982
+msgctxt "page86.1"
+msgid "Yes, I inherited the element of a dragon, but to treat me as one? I cannot believe you would be so ignorant!"
+msgstr "Evet, ejderha elementini miras aldım ama beni ejderha yerine koymak mı? Bu kadar cahil olabileceğine inanamıyorum!"
+
+#. ses: EMI0404_SAV_03b1a  (Saber)
+#: 衛宮邸・4日目-04.ks:985
+msgctxt "page86.2"
+msgid "Making such a mistake, as a Master, you are pathetic!!”"
+msgstr "Böyle bir hata yapmak... Bir Efendi olarak acınacak haldesin!!”"
+
+#: 衛宮邸・4日目-04.ks:989
+msgctxt "page87.0"
+msgid "A storm rages on."
+msgstr "Fırtına bütün şiddetiyle sürüyor."
+
+#: 衛宮邸・4日目-04.ks:990
+msgctxt "page87.1"
+msgid "Alas, so is this how I'll meet my end, killed while being scolded? Dizziness assails me[line len=3]"
+msgstr "Eyvah, sonum böyle mi olacak, azar işitirken mi can vereceğim? Başım dönüyor[line len=3]"
+
+#. ses: EMI0404_RIN_03b1b  (Rin)
+#: 衛宮邸・4日目-04.ks:998
+msgctxt "page87.2"
+msgid "‘Ha, ha, ha. Do not give up, Emiya-dono, there is still a chance for survival.’"
+msgstr "‘Ha, ha, ha. Pes etme Emiya-dono, hayatta kalma şansı hala var.’"
+
+#: 衛宮邸・4日目-04.ks:1000
+msgctxt "page87.3"
+msgid "[line len=3] No way."
+msgstr "[line len=3] Yok artık."
+
+#: 衛宮邸・4日目-04.ks:1001
+msgctxt "page87.4"
+msgid "I'm still seeing these nasty illusions, even now."
+msgstr "Şimdi bile bu berbat halüsinasyonları görüyorum."
+
+#. ses: EMI0404_SAV_03b1c  (Saber)
+#: 衛宮邸・4日目-04.ks:1010
+msgctxt "page88.0"
+msgid "“Finally, what on Earth possessed you to start amusing yourself by looking for others' peculiarities! Such improper behavior is completely out of line!"
+msgstr "“Son olarak, başkalarının tuhaflıklarını arayarak eğlenmeye başlamak da nereden aklına geldi! Böyle yakışıksız bir davranış tamamen haddini aşmaktır!"
+
+#. ses: EMI0404_SAV_03b1d  (Saber)
+#: 衛宮邸・4日目-04.ks:1016
+msgctxt "page88.1"
+msgid "A sudden transformation after being touched? Do you really think that there is such a dark side to me!?"
+msgstr "Dokunulunca ani bir dönüşüm mü? Gerçekten benim böyle karanlık bir yanım olduğunu mu düşünüyorsun!?"
+
+#. ses: EMI0404_SAV_03b1e  (Saber)
+#: 衛宮邸・4日目-04.ks:1018
+msgctxt "page88.2"
+msgid "I do not hide my personality at all. You should know that very well, Shirou...!”"
+msgstr "Kişiliğimi hiç saklamam. Bunu gayet iyi bilmen gerekir, Shirou...!”"
+
+#: 衛宮邸・4日目-04.ks:1023
+msgctxt "page89.0"
+msgid "Saber's tension keeps rising with no limit in sight."
+msgstr "Saber'ın hiddeti sınır tanımadan yükselmeye devam ediyor."
+
+#: 衛宮邸・4日目-04.ks:1024
+msgctxt "page89.1"
+msgid "At this rate, it won't be long before I'm kneeling for ten hours straight, forced to prepare a Manchu Han Imperial Feast, the grandest meal taken over three days and three nights, for all attendees at once."
+msgstr "Bu gidişle çok geçmeden on saat boyunca diz üstü oturup herkes için üç gün üç gece süren en görkemli sofra olan Mançu-Han İmparatorluk Ziyafeti'ni tek seferde hazırlamak zorunda kalacağım."
+
+#: 衛宮邸・4日目-04.ks:1025
+msgctxt "page89.2"
+msgid "Uuu, do you have a way out of this bind, oh Grand Master...!?"
+msgstr "Uuu, bu çıkmazdan kurtulmanın bir yolu var mı, ey Büyük Üstat...!?"
+
+#. ses: EMI0404_RIN_03b1f  (Rin)
+#: 衛宮邸・4日目-04.ks:1036
+msgctxt "page90.0"
+msgid "‘Aye. The enemy is pushing forward recklessly, neglecting to guard the rear."
+msgstr "‘Elbette. Düşman gözü kara ilerliyor, arkasını korumayı ihmal ediyor."
+
+#. ses: EMI0404_RIN_03b20  (Rin)
+#: 衛宮邸・4日目-04.ks:1038
+msgctxt "page90.1"
+msgid "Sun Tzu once said: \"During battles, use the orthodox to engage, but use the extraordinary to attain victory.\""
+msgstr "Sun Tzu demiş ki: “Savaşta düzenli kuvvetle çarpışırsın, ama zaferi sıra dışı olanla kazanırsın.”"
+
+#. ses: EMI0404_RIN_03b21  (Rin)
+#: 衛宮邸・4日目-04.ks:1040
+msgctxt "page90.2"
+msgid "Basically, if you want to defeat her, you must make her stronger for a while, okay?’"
+msgstr "Kısacası onu yenmek istiyorsan bir süreliğine onu daha da güçlendirmelisin, tamam mı?’"
+
+#. ses: EMI0404_SHI_03b22  (Shirou)
+#: 衛宮邸・4日目-04.ks:1049
+msgctxt "page91.0"
+msgid "“Eh?”"
+msgstr "“Ha?”"
+
+#: 衛宮邸・4日目-04.ks:1050
+msgctxt "page91.1"
+msgid "W-Wait, Grand Master...!"
+msgstr "B-Bekle, Büyük Üstat...!"
+
+#: 衛宮邸・4日目-04.ks:1051
+msgctxt "page91.2"
+msgid "No, you're the reason behind this meeess!"
+msgstr "Hayır, bu rezaletin sebebi sensin!"
+
+#. ses: EMI0404_SAV_03b23  (Saber)
+#: 衛宮邸・4日目-04.ks:1061
+msgctxt "page92.0"
+msgid "“Shirou, are you listening!?”"
+msgstr "“Shirou, dinliyor musun!?”"
+
+#. ses: EMI0404_SHI_03b24  (Shirou)
+#: 衛宮邸・4日目-04.ks:1063
+msgctxt "page92.1"
+msgid "“Y-Yes!”"
+msgstr "“E-Evet!”"
+
+#. ses: EMI0404_SAV_03b25  (Saber)
+#: 衛宮邸・4日目-04.ks:1067
+msgctxt "page92.2"
+msgid "“If you are listening, then I want you to correct your statement. That you made a mistake by assuming such a \"scale\" ever grew on my body, and that I possess no such dark side. Say it!"
+msgstr "“Dinliyorsan, sözünü düzeltmeni istiyorum. Vücudumda böyle bir “pul” bittiğini varsaymakla hata ettiğini ve benim öyle karanlık bir yanım olmadığını söyle. Söyle!"
+
+#. ses: EMI0404_SAV_03b26  (Saber)
+#: 衛宮邸・4日目-04.ks:1069
+msgctxt "page92.3"
+msgid "That you will never aspire to such delusions ever ag[waitvoice time=2763][chgfg time=200 storage=セイバー私服09b頬(近) textoff=0][se storage=se040.wav][move textoff=0 time=120 path=(279,63,255)(296,20,255)(310,50,255)(329,22,255) storage=凛私服04c(近) accel=-2]ai...!?”"
+msgstr "Bir daha asla böyle kuruntulara kapılmayacağını sö[waitvoice time=2763][chgfg time=200 storage=セイバー私服09b頬(近) textoff=0][se storage=se040.wav][move textoff=0 time=120 path=(279,63,255)(296,20,255)(310,50,255)(329,22,255) storage=凛私服04c(近) accel=-2]yle...!?”"
+
+#. ses: EMI0404_RIN_03b27  (Rin)
+#: 衛宮邸・4日目-04.ks:1077
+msgctxt "page93.0"
+msgid "“An openingggg!"
+msgstr "“Açık veriyorsuuun!"
+
+#. ses: EMI0404_RIN_03b28  (Rin)
+#: 衛宮邸・4日目-04.ks:1080
+msgctxt "page93.1"
+msgid "You were far too preoccupied with Emiya-kun, Saber. Hohoho, your back was wide open, hilariously so!”"
+msgstr "Emiya-kun'a fazla daldın, Saber. Hohoho, sırtın gülünç derecede açıktaydı!”"
+
+#. ses: EMI0404_SAV_03b29  (Saber)
+#: 衛宮邸・4日目-04.ks:1087
+msgctxt "page93.2"
+msgid "“R-Rin...!?"
+msgstr "“R-Rin...!?"
+
+#. ses: EMI0404_SAV_03b2a  (Saber)
+#: 衛宮邸・4日目-04.ks:1089
+msgctxt "page93.3"
+msgid "What are you doing? There is a limit, even to pranks...”"
+msgstr "Ne yapıyorsun? Şakanın bile bir sınırı vardır...”"
+
+#. ses: EMI0404_RIN_03b2b  (Rin)
+#: 衛宮邸・4日目-04.ks:1095
+msgctxt "page94.0"
+msgid "“Fuu, nope, that won't do."
+msgstr "“Fuu, yo, o işe yaramaz."
+
+#. ses: EMI0404_RIN_03b2c  (Rin)
+#: 衛宮邸・4日目-04.ks:1098
+msgctxt "page94.1"
+msgid "Emiya-kun, this is your last chance!"
+msgstr "Emiya-kun, bu senin son şansın!"
+
+#. ses: EMI0404_RIN_03b2d  (Rin)
+#: 衛宮邸・4日目-04.ks:1100
+msgctxt "page94.2"
+msgid "Well, I do wonder where Saber's gekirin could lie[line len=3]!”"
+msgstr "Eh, Saber'ın gekirini nerede olabilir acaba[line len=3]!”"
+
+#. ses: EMI0404_SHI_03b2e  (Shirou)
+#: 衛宮邸・4日目-04.ks:1109
+msgctxt "page95.0"
+msgid "Aah, I see. Her gekirin is her weakness. So I just have to imagine a monkey being exhausted after having its tail caught---!"
+msgstr "Aa, anlıyorum. Gekirin onun zayıf noktası. O halde kuyruğu yakalanınca gücü kesilen bir maymun düşünmem yeterli---!"
+
+#. ses: EMI0404_SHI_03b2f  (Shirou)
+#: 衛宮邸・4日目-04.ks:1111
+msgctxt "page95.1"
+msgid "“Needless to say, Saber's gekirin is[line len=3]!”"
+msgstr "“Söylemeye gerek yok, Saber'ın gekirini[line len=3]!”"
+
+#: 衛宮邸・4日目-04.ks:1112
+msgctxt "page95.2"
+msgid "The next instant, I stretch out my hand."
+msgstr "Bir sonraki an elimi uzatıyorum."
+
+#. ses: EMI0404_SAV_03b30  (Saber)
+#: 衛宮邸・4日目-04.ks:1120
+msgctxt "page96.0"
+msgid "“Ah! No! Don't do it, Shirou...!”"
+msgstr "“Ah! Hayır! Yapma, Shirou...!”"
+
+#. ses: EMI0404_RIN_03b31  (Rin)
+#: 衛宮邸・4日目-04.ks:1123
+msgctxt "page96.1"
+msgid "“Go, gooo!"
+msgstr "“Haydi, haydiii!"
+
+#. ses: EMI0404_RIN_03b32  (Rin)
+#: 衛宮邸・4日目-04.ks:1125
+msgctxt "page96.2"
+msgid "I'd love to see a weakened Saber～♪”"
+msgstr "Saber'ın güçten düşmüş halini görmeye bayılırım～♪”"
+
+#: 衛宮邸・4日目-04.ks:1126
+msgctxt "page96.3"
+msgid "Encouraged by the irresponsible cheer, my left hand grasps victory."
+msgstr "Sorumsuzca yapılan tezahüratla cesaretlenen sol elim zaferi kavrıyor."
+
+#. ses: EMI0404_SHI_03b33  (Shirou)
+#: 衛宮邸・4日目-04.ks:1131
+msgctxt "page96.4"
+msgid "“Ug...!”"
+msgstr "“Ug...!”"
+
+#: 衛宮邸・4日目-04.ks:1132
+msgctxt "page96.5"
+msgid "I firmly seize the golden strand of hair."
+msgstr "Altın saç telini sımsıkı yakalıyorum."
+
+#: 衛宮邸・4日目-04.ks:1133
+msgctxt "page96.6"
+msgid "At that moment,"
+msgstr "Tam o anda,"
+
+#. ses: EMI0404_SRN_03b34  (SRN)
+#: 衛宮邸・4日目-04.ks:1138
+msgctxt "page96.7"
+msgid "““[line len=3]Mmph?””"
+msgstr "““[line len=3]Hımm?””"
+
+#: 衛宮邸・4日目-04.ks:1139
+msgctxt "page96.8"
+msgid "An ominous chill courses through my body as if the entire house turned into a freezer."
+msgstr "Bütün ev dondurucuya dönmüş gibi, vücudumda uğursuz bir ürperti dolaşıyor."
+
+#: 衛宮邸・4日目-04.ks:1142
+msgctxt "page97.0"
+msgid "N-No, this is no mere chill, this is the sound of Excalibur being releaseeeed!!!!?"
+msgstr "H-Hayır, bu sıradan bir ürperti değil, bu Excalibur'un serbest bırakılma seseeeesi!!!!?"
+
+#. ses: EMI0404_SHI_03b35  (Shirou)
+#: 衛宮邸・4日目-04.ks:1150
+msgctxt "page97.1"
+msgid "“U-UWAAAaaaaah, Saber...!?”"
+msgstr "“U-UWAAAaaaaah, Saber...!?”"
+
+#. ses: EMI0404_RIN_03b36  (Rin)
+#: 衛宮邸・4日目-04.ks:1152
+msgctxt "page97.2"
+msgid "“KYAAAaaaaaaaaaah, Saber...!?”"
+msgstr "“KYAAAaaaaaaaaaah, Saber...!?”"
+
+#: 衛宮邸・4日目-04.ks:1175
+msgctxt "page97.3"
+msgid "The commoners are being blown away."
+msgstr "Sıradan faniler savrulup gidiyor."
+
+#: 衛宮邸・4日目-04.ks:1176
+msgctxt "page97.4"
+msgid "God was here. He made sure to deliver divine punishment and departed like the wind."
+msgstr "Tanrı buradaydı. İlahi cezayı eksiksiz verdi ve rüzgar gibi çekip gitti."
+
+#. ses: EMI0404_SHI_03b37  (Shirou)
+#: 衛宮邸・4日目-04.ks:1190
+msgctxt "page98.0"
+msgid "“Aah... O-O-Ouchhhhh...”"
+msgstr "“Aah... A-A-Ayyyyyy...”"
+
+#: 衛宮邸・4日目-04.ks:1191
+msgctxt "page98.1"
+msgid "I gingerly lift my body."
+msgstr "Temkinlice doğruluyorum."
+
+#: 衛宮邸・4日目-04.ks:1192
+msgctxt "page98.2"
+msgid "Thanks to Tohsaka's mischief, I was flung into the air again."
+msgstr "Tohsaka'nın muzipliği sayesinde yine havaya savruldum."
+
+#. ses: EMI0404_RIN_03b38  (Rin)
+#: 衛宮邸・4日目-04.ks:1199
+msgctxt "page99.0"
+msgid "“It huuurts, I actually hit my back...[waitvoice time=4839][chgfg time=300 storage=凛fd特殊03a(中) last=凛私服16e(中)] Ughh, that was horrible, what did I do to deserve this?”"
+msgstr "“Acıyooor, resmen sırtımı çarptım...[waitvoice time=4839][chgfg time=300 storage=凛fd特殊03a(中) last=凛私服16e(中)] Off, korkunçtu, bunu hak edecek ne yaptım ben?”"
+
+#. ses: EMI0404_SHI_03b39  (Shirou)
+#: 衛宮邸・4日目-04.ks:1201
+msgctxt "page99.1"
+msgid "“...How can you possibly ask that with a straight face?"
+msgstr "“...Bunu nasıl yüzün kızarmadan sorabiliyorsun?"
+
+#. ses: EMI0404_SHI_03b3a  (Shirou)
+#: 衛宮邸・4日目-04.ks:1203
+msgctxt "page99.2"
+msgid "You definitely reaped what you sowed.”"
+msgstr "Kesinlikle ne ektiysen onu biçtin.”"
+
+#: 衛宮邸・4日目-04.ks:1204
+msgctxt "page99.3"
+msgid "And successfully tricked me into becoming your accomplice."
+msgstr "Bir de beni kandırıp suç ortağı yapmayı başardı."
+
+#. ses: EMI0404_RIN_03b3b  (Rin)
+#: 衛宮邸・4日目-04.ks:1210
+msgctxt "page100.0"
+msgid "“W-What? We did achieve our goal in the end, didn't we?"
+msgstr "“N-Ne? Sonuçta amacımıza ulaştık, değil mi?"
+
+#. ses: EMI0404_RIN_03b3c  (Rin)
+#: 衛宮邸・4日目-04.ks:1213
+msgctxt "page100.1"
+msgid "From what happened, we know without a doubt that Saber's gekirin is that curly strand of hair.”"
+msgstr "Olanlara bakılırsa Saber'ın gekirininin o kıvrık saç teli olduğunu artık kesin olarak biliyoruz.”"
+
+#. ses: EMI0404_SHI_03b3d  (Shirou)
+#: 衛宮邸・4日目-04.ks:1217
+msgctxt "page101.0"
+msgid "“...Mmm.”"
+msgstr "“...Hımm.”"
+
+#: 衛宮邸・4日目-04.ks:1218
+msgctxt "page101.1"
+msgid "That's how it ended up being."
+msgstr "Sonunda öyle oldu işte."
+
+#: 衛宮邸・4日目-04.ks:1219
+msgctxt "page101.2"
+msgid "Saber vehemently denied having anything like a gekirin or flying off the handle because of it, but it turned out to be exactly that."
+msgstr "Saber gekirin gibi bir şeyi olduğunu ya da onun yüzünden çileden çıktığını şiddetle inkar etti ama tam olarak öyle çıktı."
+
+#. ses: EMI0404_SHI_03b3e  (Shirou)
+#: 衛宮邸・4日目-04.ks:1225
+msgctxt "page102.0"
+msgid "“...Looks like it is far from being a weakness though."
+msgstr "“...Ama görünüşe göre zayıflık olmaktan çok uzak."
+
+#. ses: EMI0404_SHI_03b3f  (Shirou)
+#: 衛宮邸・4日目-04.ks:1227
+msgctxt "page102.1"
+msgid "Or rather, it may seem like a fault to the individual, but to the opponents like us, it is the worst strength ever.”"
+msgstr "Daha doğrusu, sahibi için bir kusur gibi görünebilir ama bizim gibi rakipler için dünyanın en beter gücü.”"
+
+#: 衛宮邸・4日目-04.ks:1228
+msgctxt "page102.2"
+msgid "Saber actually blew both of us away indiscriminately."
+msgstr "Saber ikimizi de gözünü bile kırpmadan savurdu."
+
+#. ses: EMI0404_RIN_03b40  (Rin)
+#: 衛宮邸・4日目-04.ks:1234
+msgctxt "page103.0"
+msgid "“That's okay."
+msgstr "“Sorun değil."
+
+#. ses: EMI0404_RIN_03b41  (Rin)
+#: 衛宮邸・4日目-04.ks:1237
+msgctxt "page103.1"
+msgid "One reason why Saber's the best in her class is the ability to remain calm. Getting angered easily means more openings for the enemy to attack.”"
+msgstr "Saber'ın sınıfının en iyisi olmasının bir sebebi soğukkanlı kalabilmesi. Kolay öfkelenmek, düşmanın saldırması için daha çok açık demek.”"
+
+#: 衛宮邸・4日目-04.ks:1238
+msgctxt "page103.2"
+msgid "Yeah, looks like she's itching to take Saber head-on."
+msgstr "Evet, Saber'la kafa kafaya kapışmak için can atıyor gibi."
+
+#. ses: EMI0404_SHI_03b42  (Shirou)
+#: 衛宮邸・4日目-04.ks:1242
+msgctxt "page104.0"
+msgid "“I see. So that's why you wear red, Tohsaka.”"
+msgstr "“Anlıyorum. Demek bu yüzden kırmızı giyiyorsun, Tohsaka.”"
+
+#. ses: EMI0404_RIN_03b43  (Rin)
+#: 衛宮邸・4日目-04.ks:1245
+msgctxt "page104.1"
+msgid "“? Do you gain anything by me wearing red?”"
+msgstr "“? Kırmızı giymemin sana bir faydası mı oluyor?”"
+
+#. ses: EMI0404_SHI_03b44  (Shirou)
+#: 衛宮邸・4日目-04.ks:1247
+msgctxt "page104.2"
+msgid "“It's not so much me gaining as you losing."
+msgstr "“Benim kazancımdan çok senin kaybın oluyor."
+
+#. ses: EMI0404_SHI_03b45  (Shirou)
+#: 衛宮邸・4日目-04.ks:1249
+msgctxt "page104.3"
+msgid "By the way, I thought Saber would have charged towards us by now... But she's being pretty calm.”"
+msgstr "Bu arada, Saber'ın şimdiye kadar üstümüze saldırmış olacağını sanıyordum... Ama gayet sakin.”"
+
+#. ses: EMI0404_RIN_03b46  (Rin)
+#: 衛宮邸・4日目-04.ks:1255
+msgctxt "page105.0"
+msgid "“Now that you mention it..."
+msgstr "“Şimdi sen söyleyince..."
+
+#. ses: EMI0404_RIN_03b47  (Rin)
+#: 衛宮邸・4日目-04.ks:1257
+msgctxt "page105.1"
+msgid "I thought she would definitely come after you in her rage."
+msgstr "Öfkeyle senin peşine düşeceğinden emindim."
+
+#. ses: EMI0404_RIN_03b48  (Rin)
+#: 衛宮邸・4日目-04.ks:1260
+msgctxt "page105.2"
+msgid "...Well, you just touched it, right? I wonder if her gekirin only activates for an instant.”"
+msgstr "...Yani, sadece dokundun, değil mi? Acaba gekirini sadece bir anlığına mı devreye giriyor?”"
+
+#: 衛宮邸・4日目-04.ks:1264
+msgctxt "page106.0"
+msgid "That'd be fortunate of us."
+msgstr "Bizim için şans olurdu."
+
+#: 衛宮邸・4日目-04.ks:1265
+msgctxt "page106.1"
+msgid "It's great that we found the spot we were looking for, but I don't think I can bear with her raging on for the entire day just because her hair was touched."
+msgstr "Aradığımız noktayı bulmamız harika ama saçına dokunuldu diye bütün gün köpürmesine dayanabileceğimi sanmıyorum."
+
+#: 衛宮邸・4日目-04.ks:1266
+msgctxt "page106.2"
+msgid "She'd be switched from Saber to Berserker class."
+msgstr "Saber sınıfından Berserker sınıfına geçmiş olurdu."
+
+#. ses: EMI0404_SHI_03b49  (Shirou)
+#: 衛宮邸・4日目-04.ks:1270
+msgctxt "page107.0"
+msgid "“[line len=3]You're absolutely right."
+msgstr "“[line len=3]Çok haklısın."
+
+#. ses: EMI0404_SHI_03b4a  (Shirou)
+#: 衛宮邸・4日目-04.ks:1272
+msgctxt "page107.1"
+msgid "Saber being mad, the whole time...”"
+msgstr "Sürekli öfkeli bir Saber...”"
+
+#: 衛宮邸・4日目-04.ks:1273
+msgctxt "page107.2"
+msgid "I can't imagine it. If such a king exists, then I really pity the people working for him."
+msgstr "Hayal bile edemiyorum. Böyle bir kral varsa, emrinde çalışanlara gerçekten acırım."
+
+#. ses: EMI0404_SHI_03b4b  (Shirou)
+#: 衛宮邸・4日目-04.ks:1277
+msgctxt "page108.0"
+msgid "“Since we got our answer, let's go back. I bet Saber is still angry. We better apologize to her."
+msgstr "“Cevabımızı aldığımıza göre geri dönelim. Eminim Saber hala kızgındır. Ondan özür dilesek iyi olur."
+
+#. ses: EMI0404_SHI_03b4c  (Shirou)
+#: 衛宮邸・4日目-04.ks:1279
+msgctxt "page108.1"
+msgid "Tohsaka, we'll do it together.”"
+msgstr "Tohsaka, birlikte yapacağız.”"
+
+#. ses: EMI0404_RIN_03b4d  (Rin)
+#: 衛宮邸・4日目-04.ks:1282
+msgctxt "page108.2"
+msgid "“Alright, I get it, I understand the situation perfectly.”"
+msgstr "“Peki, anladım, durumu gayet iyi anlıyorum.”"
+
+#: 衛宮邸・4日目-04.ks:1287
+msgctxt "page109.0"
+msgid "Her rage may have subsided, but her feelings are still hurt, I'm sure."
+msgstr "Öfkesi dinmiş olabilir ama eminim hala kalbi kırıktır."
+
+#: 衛宮邸・4日目-04.ks:1288
+msgctxt "page109.1"
+msgid "I have to make an honest apology and swear to not touch Saber's curly hair in jest ever again."
+msgstr "İçtenlikle özür dilemeli ve Saber'ın kıvrık saçına bir daha asla şaka olsun diye dokunmayacağıma yemin etmeliyim."
+
+#. ses: EMI0404_SHI_03b4e  (Shirou)
+#: 衛宮邸・4日目-04.ks:1295
+msgctxt "page110.0"
+msgid "“Heyyy, Saber?”"
+msgstr "“Heeey, Saber?”"
+
+#: 衛宮邸・4日目-04.ks:1296
+msgctxt "page110.1"
+msgid "I call out to her."
+msgstr "Ona sesleniyorum."
+
+#: 衛宮邸・4日目-04.ks:1297
+msgctxt "page110.2"
+msgid "Saber responds calmly,"
+msgstr "Saber sakince karşılık veriyor,"
+
+#. ses: EMI0404_SAV_03b4f  (Saber)
+#: 衛宮邸・4日目-04.ks:1304
+msgctxt "page110.3"
+msgid "“Shirou, is something the matter?”"
+msgstr "“Shirou, bir sorun mu var?”"
+
+#: 衛宮邸・4日目-04.ks:1309
+msgctxt "page110.4"
+msgid "Huh!? Her dark side is---!!??"
+msgstr "Ha!? Karanlık yanı---!!??"
+
+#: 衛宮邸・4日目-04.ks:1317
+msgctxt "page111.0"
+msgid "The corridor distorts around her."
+msgstr "Koridor onun etrafında eğilip bükülüyor."
+
+#: 衛宮邸・4日目-04.ks:1318
+msgctxt "page111.1"
+msgid "A suppressed killing intent."
+msgstr "Bastırılmış bir öldürme niyeti."
+
+#: 衛宮邸・4日目-04.ks:1319
+msgctxt "page111.2"
+msgid "Her gekirin-induced rage, mistakenly assumed to be her weakness, has subsided... But our Saber ended up undergoing a total killer-style transformation. She icily glares at the prey which foolishly returned to the lion's den."
+msgstr "Yanlışlıkla zayıflığı sandığımız gekirinin tetiklediği öfke dinmiş... Ama bizim Saber sonunda baştan aşağı katil tarzı bir dönüşüm geçirmiş. Aptalca aslan inine geri dönen ava buz gibi bakıyor."
+
+#. ses: EMI0404_RIN_03b50  (Rin)
+#: 衛宮邸・4日目-04.ks:1326
+msgctxt "page112.0"
+msgid "“Ah, ahh, ahhhhhh, Saber...!?”"
+msgstr "“Ah, ahh, ahhhhhh, Saber...!?”"
+
+#. ses: EMI0404_SHI_03b51  (Shirou)
+#: 衛宮邸・4日目-04.ks:1330
+msgctxt "page112.1"
+msgid "“Wa, wahh, wahhhh, Saber...!?”"
+msgstr "“Va, vaa, vaaaa, Saber...!?”"
+
+#: 衛宮邸・4日目-04.ks:1331
+msgctxt "page112.2"
+msgid "We shudder in utter fear."
+msgstr "Dehşet içinde tir tir titriyoruz."
+
+#. ses: EMI0404_SAV_03b52  (Saber)
+#: 衛宮邸・4日目-04.ks:1334
+msgctxt "page112.3"
+msgid "Saber does not twitch a single muscle."
+msgstr "Saber kılını bile kıpırdatmıyor."
+
+#: 衛宮邸・4日目-04.ks:1335
+msgctxt "page112.4"
+msgid "Her doll-like pretty face has turned into something extremely terrifying."
+msgstr "Bebek gibi güzel yüzü korkunç bir şeye dönüşmüş."
+
+#. ses: EMI0404_SHI_03b53  (Shirou)
+#: 衛宮邸・4日目-04.ks:1339
+msgctxt "page113.0"
+msgid "“T-Tohsaka, I-I pass! I can't do it anymore, I really don't know what to do...!”"
+msgstr "“T-Tohsaka, ben pas! Artık yapamıyorum, gerçekten ne yapacağımı bilmiyorum...!”"
+
+#. ses: EMI0404_RIN_03b54  (Rin)
+#: 衛宮邸・4日目-04.ks:1343
+msgctxt "page113.1"
+msgid "“H-H-Hey, that's cheating, Emiya-kun. You're the one saying we should apologize together!”"
+msgstr "“H-H-Hey, bu hile, Emiya-kun. Birlikte özür dileyelim diyen sensin!”"
+
+#: 衛宮邸・4日目-04.ks:1344
+msgctxt "page113.2"
+msgid "The prey goes around in circles."
+msgstr "Av, olduğu yerde dönüp duruyor."
+
+#: 衛宮邸・4日目-04.ks:1347
+msgctxt "page113.3"
+msgid "Finally, after seeing the \"Tohsaka-Shield deployed,\" \"Emiya-Shield deployed\" cycle repeat for the nth time, the lion gets fed up with our antics."
+msgstr "Nihayet “Tohsaka Kalkanı devrede”, “Emiya Kalkanı devrede” döngüsünün bilmem kaçıncı tekrarını gördükten sonra aslan bu maskaralıklarımızdan bıkıyor."
+
+#. ses: EMI0404_SAV_03b55  (Saber)
+#: 衛宮邸・4日目-04.ks:1356
+msgctxt "page114.0"
+msgid "“[line len=3]Shirou, Rin.”"
+msgstr "“[line len=3]Shirou, Rin.”"
+
+#: 衛宮邸・4日目-04.ks:1357
+msgctxt "page114.1"
+msgid "Dark Saber steps in with no hesitation."
+msgstr "Kara Saber hiç tereddüt etmeden öne adım atıyor."
+
+#. ses: EMI0404_RIN_03b56  (Rin)
+#: 衛宮邸・4日目-04.ks:1362
+msgctxt "page114.2"
+msgid "“Eeeeekkkkk, I-I'm going to get eaten!!! I-I'm so sorry Saber, I took the joke too far!”"
+msgstr "“İiiiiiik, b-beni yiyecek!!! Ç-Çok özür dilerim Saber, şakayı fazla ileri götürdüm!”"
+
+#: 衛宮邸・4日目-04.ks:1363
+msgctxt "page114.3"
+msgid "Using Emiya as a shield, Tohsaka flees Saber's view."
+msgstr "Tohsaka, Emiya'yı kalkan yapıp Saber'ın görüş alanından kaçıyor."
+
+#. ses: EMI0404_SAV_03b57  (Saber)
+#: 衛宮邸・4日目-04.ks:1370
+msgctxt "page115.0"
+msgid "“You are annoying, Rin."
+msgstr "“Sinir bozucusun, Rin."
+
+#. ses: EMI0404_SAV_03b58  (Saber)
+#: 衛宮邸・4日目-04.ks:1372
+msgctxt "page115.1"
+msgid "Did something happen to justify such a racket?”"
+msgstr "Böyle bir gürültüyü haklı çıkaracak bir şey mi oldu?”"
+
+#. ses: EMI0404_RIN_03b59  (Rin)
+#: 衛宮邸・4日目-04.ks:1376
+msgctxt "page115.2"
+msgid "“Eh?”"
+msgstr "“Ha?”"
+
+#: 衛宮邸・4日目-04.ks:1377
+msgctxt "page115.3"
+msgid "Saber sounds completely indifferent."
+msgstr "Saber'ın sesi tamamen kayıtsız."
+
+#: 衛宮邸・4日目-04.ks:1378
+msgctxt "page115.4"
+msgid "...Ummmm, the prey exchanges stupefied looks."
+msgstr "...Şey, av takımı birbirine aptal aptal bakıyor."
+
+#. ses: EMI0404_SHI_03b5a  (Shirou)
+#: 衛宮邸・4日目-04.ks:1382
+msgctxt "page116.0"
+msgid "“...Ummm... Saber, about what happened just now...”"
+msgstr "“...Şey... Saber, az önce olanlarla ilgili...”"
+
+#. ses: EMI0404_SAV_03b5b  (Saber)
+#: 衛宮邸・4日目-04.ks:1388
+msgctxt "page116.1"
+msgid "“I do not remember anything. Shirou, do not ask me about it.”"
+msgstr "“Hiçbir şey hatırlamıyorum. Shirou, bunu bana sorma.”"
+
+#: 衛宮邸・4日目-04.ks:1389
+msgctxt "page116.2"
+msgid "She answers plainly."
+msgstr "Düz bir sesle cevap veriyor."
+
+#: 衛宮邸・4日目-04.ks:1390
+msgctxt "page116.3"
+msgid "It is difficult to comprehend, but Saber is not angry in the slightest... Or is she?"
+msgstr "Anlaması zor ama Saber zerre kadar kızgın değil... Yoksa kızgın mı?"
+
+#. ses: EMI0404_RIN_03b5c  (Rin)
+#: 衛宮邸・4日目-04.ks:1397
+msgctxt "page117.0"
+msgid "“S-Saber? C-C-Can I ask you something? What happened to your usual violence, or the usual, umm, color...”"
+msgstr "“S-Saber? S-S-Sana bir şey sorabilir miyim? Her zamanki şiddetin, ya da her zamanki, şey, rengin nereye gitti...”"
+
+#. ses: EMI0404_SAV_03b5d  (Saber)
+#: 衛宮邸・4日目-04.ks:1401
+msgctxt "page117.1"
+msgid "“Are you saying there is something wrong with me?”"
+msgstr "“Bende bir sorun olduğunu mu söylüyorsun?”"
+
+#. ses: EMI0404_RIN_03b5e  (Rin)
+#: 衛宮邸・4日目-04.ks:1405
+msgctxt "page117.2"
+msgid "“N-N-Nope, not at all!! Not the slightest bit out of place. You're the usual Saber!"
+msgstr "“Y-Y-Yok, hiç de bile!! Zerre kadar yerinde olmayan bir şey yok. Her zamanki Saber'sın!"
+
+#. ses: EMI0404_RIN_03b5f  (Rin)
+#: 衛宮邸・4日目-04.ks:1409
+msgctxt "page117.3"
+msgid "I-Isn't that right, Emiya-kun!?”"
+msgstr "Ö-Öyle değil mi, Emiya-kun!?”"
+
+#: 衛宮邸・4日目-04.ks:1414
+msgctxt "page118.0"
+msgid "I frantically nod in agreement."
+msgstr "Deli gibi başımı sallayıp onaylıyorum."
+
+#. ses: EMI0404_SAV_03b60  (Saber)
+#: 衛宮邸・4日目-04.ks:1419
+msgctxt "page118.1"
+msgid "“Then there is nothing to discuss. Let us eat now. I shall change."
+msgstr "“O halde konuşulacak bir şey yok. Artık yemek yiyelim. Ben üstümü değiştireceğim."
+
+#. ses: EMI0404_SAV_03b61  (Saber)
+#: 衛宮邸・4日目-04.ks:1421
+msgctxt "page118.2"
+msgid "Rin, provide a change of clothes for me.”"
+msgstr "Rin, bana değiştirecek giysi ver.”"
+
+#. ses: EMI0404_RIN_03b62  (Rin)
+#: 衛宮邸・4日目-04.ks:1425
+msgctxt "page118.3"
+msgid "“O-Okay...!"
+msgstr "“T-Tamam...!"
+
+#. ses: EMI0404_RIN_03b63  (Rin)
+#: 衛宮邸・4日目-04.ks:1429
+msgctxt "page118.4"
+msgid "W-Would my clothing be acceptable?”"
+msgstr "B-Benim kıyafetlerim uyar mı?”"
+
+#. ses: EMI0404_SAV_03b64  (Saber)
+#: 衛宮邸・4日目-04.ks:1433
+msgctxt "page118.5"
+msgid "“I like your attire, but I shall have some variety today.”"
+msgstr "“Senin giyimini beğeniyorum ama bugün biraz değişiklik yapacağım.”"
+
+#: 衛宮邸・4日目-04.ks:1440
+msgctxt "page119.0"
+msgid "Tohsaka energetically shows Saber the way while making sure to maintain a healthy distance between them."
+msgstr "Tohsaka, aralarında sağlıklı bir mesafe bırakmaya özen göstererek canla başla Saber'a yol gösteriyor."
+
+#. ses: EMI0404_RIN_03b65  (Rin)
+#: 衛宮邸・4日目-04.ks:1449
+msgctxt "page119.1"
+msgid "“Emiya-kun, Emiya-kun, I'll buy us time somehow, just take care of the lunch, please! Give it your all, alright...!?”"
+msgstr "“Emiya-kun, Emiya-kun, bir şekilde bize zaman kazandıracağım, sen yemeği halletsen yeter, lütfen! Elinden geleni yap, tamam mı...!?”"
+
+#. ses: EMI0404_SHI_03b66  (Shirou)
+#: 衛宮邸・4日目-04.ks:1451
+msgctxt "page119.2"
+msgid "“...You have my word. Our lives are at stake here.”"
+msgstr "“...Söz. Burada canımız söz konusu.”"
+
+#. ses: EMI0404_SAV_03b67  (Saber)
+#: 衛宮邸・4日目-04.ks:1461
+msgctxt "page119.3"
+msgid "“Rin.”"
+msgstr "“Rin.”"
+
+#. ses: EMI0404_RIN_03b68  (Rin)
+#: 衛宮邸・4日目-04.ks:1466
+msgctxt "page119.4"
+msgid "“Yes ma'am, I'll be there in a flash!!”"
+msgstr "“Emredersiniz efendim, hemen geliyorum!!”"
+
+#: 衛宮邸・4日目-04.ks:1479
+msgctxt "page119.5"
+msgid "Weeping, Tohsaka assumes the role of Saber's guide."
+msgstr "Tohsaka ağlayarak Saber'ın rehberliği görevini üstleniyor."
+
+#. ses: EMI0404_SHI_03b69  (Shirou)
+#: 衛宮邸・4日目-04.ks:1483
+msgctxt "page120.0"
+msgid "“...I'm counting on you.”"
+msgstr "“...Sana güveniyorum.”"
+
+#: 衛宮邸・4日目-04.ks:1484
+msgctxt "page120.1"
+msgid "No matter how much time I have, I will never be able to cook a meal that would fully satisfy Saber."
+msgstr "Ne kadar vaktim olursa olsun, Saber'ı tam olarak tatmin edecek bir yemek asla pişiremeyeceğim."
+
+#: 衛宮邸・4日目-04.ks:1485
+msgctxt "page120.2"
+msgid "But not even Tohsaka can keep stretching her patience for more than thirty minutes."
+msgstr "Ama Tohsaka bile onun sabrını otuz dakikadan fazla uzatamaz."
+
+#: 衛宮邸・4日目-04.ks:1494
+msgctxt "page121.0"
+msgid "According to a Japanese legend, it was alcohol that an eight-headed giant snake, Yamato no Orochi, was eventually appeased with."
+msgstr "Bir Japon efsanesine göre, sekiz başlı dev yılan Yamato no Orochi sonunda alkolle yatıştırılmış."
+
+#: 衛宮邸・4日目-04.ks:1495
+msgctxt "page121.1"
+msgid "Yeah, that's right. Meat, alcohol, and money are what's always been used on those guys since ancient times."
+msgstr "Evet, aynen öyle. Et, içki ve para, eski çağlardan beri bu tiplerin üzerinde hep kullanılan şeylerdir."
+
+#. ses: EMI0404_SHI_03b6a  (Shirou)
+#: 衛宮邸・4日目-04.ks:1497
+msgctxt "page121.2"
+msgid "“Heh. Hehehehe, he[line len=3]!”"
+msgstr "“Heh. Hehehehe, he[line len=3]!”"
+
+#: 衛宮邸・4日目-04.ks:1498
+msgctxt "page121.3"
+msgid "This has somehow fired me up."
+msgstr "Bu nedense beni ateşledi."
+
+#: 衛宮邸・4日目-04.ks:1499
+msgctxt "page121.4"
+msgid "So my cooking will be used to calm down an angry, giant dragon?"
+msgstr "Demek yemeklerim öfkeli, dev bir ejderhayı sakinleştirmek için kullanılacak?"
+
+#: 衛宮邸・4日目-04.ks:1500
+msgctxt "page121.5"
+msgid "The true worth of my cooking, the skills that I've honed over ten years, everything's being put to test...!"
+msgstr "Aşçılığımın gerçek değeri, on yıldır bilediğim yeteneklerim, her şey sınava giriyor...!"
+
+#. ses: EMI0404_SAV_03b6b  (Saber)
+#: 衛宮邸・4日目-04.ks:1515
+msgctxt "page122.0"
+msgid "“It tastes horrible.[waitvoice time=612][wait canskip=0 time=400][movefg textoff=0 opacity=255 left=-130 top=-425 time=200 accel=0 storage=シネスコw1000a][movefg textoff=0 opacity=255 left=-118 top=525 time=200 accel=0 storage=シネスコw1000b][movefg textoff=0 opacity=255 left=277 top=83 time=200 accel=0 storage=黒セイバー私服01c(近)][wm canskip=0][wm canskip=0][wm canskip=0][movefg textoff=0 opacity=255 left=445 top=83 time=8000 accel=0 storage=黒セイバー私服01c(近)] Shirou, it took less than half a day for your abilities to disintegrate.”"
+msgstr "“Tadı berbat.[waitvoice time=612][wait canskip=0 time=400][movefg textoff=0 opacity=255 left=-130 top=-425 time=200 accel=0 storage=シネスコw1000a][movefg textoff=0 opacity=255 left=-118 top=525 time=200 accel=0 storage=シネスコw1000b][movefg textoff=0 opacity=255 left=277 top=83 time=200 accel=0 storage=黒セイバー私服01c(近)][wm canskip=0][wm canskip=0][wm canskip=0][movefg textoff=0 opacity=255 left=445 top=83 time=8000 accel=0 storage=黒セイバー私服01c(近)] Shirou, yeteneklerinin yerle bir olması yarım gün bile sürmedi.”"
+
+#. ses: EMI0404_SHI_03b6c  (Shirou)
+#: 衛宮邸・4日目-04.ks:1523
+msgctxt "page122.1"
+msgid "“A-Ah!?”"
+msgstr "“A-Ah!?”"
+
+#: 衛宮邸・4日目-04.ks:1524
+msgctxt "page122.2"
+msgid "That was way too harsh."
+msgstr "Bu fazlasıyla acımasızcaydı."
+
+#: 衛宮邸・4日目-04.ks:1525
+msgctxt "page122.3"
+msgid "I don't know what's worse... that my ten years of cooking experience have just been dismissed with a single bite, or that the one who did it was Saber, who always eats with a beaming smile, Saber, of all...!"
+msgstr "Hangisi daha kötü bilmiyorum... on yıllık aşçılık deneyimimin tek lokmayla silinip atılması mı, yoksa bunu yapanın her zaman yüzünde güller açarak yiyen Saber olması mı, hem de Saber...!"
+
+#. ses: EMI0404_RIN_03b6d  (Rin)
+#: 衛宮邸・4日目-04.ks:1532
+msgctxt "page123.0"
+msgid "“Emiya-kun, you're crying. I understand how you feel, but now's not the time. We need to do something fast.”"
+msgstr "“Emiya-kun, ağlıyorsun. Ne hissettiğini anlıyorum ama şimdi sırası değil. Hızlıca bir şeyler yapmalıyız.”"
+
+#. ses: EMI0404_SHI_03b6e  (Shirou)
+#: 衛宮邸・4日目-04.ks:1535
+msgctxt "page123.1"
+msgid "“Oh, leave me alone! Do you have any idea how wonderful the time I spent eating with Saber was...!!? Spare me some sympathy!”"
+msgstr "“Ah, beni rahat bırak! Saber'la yemek yiyerek geçirdiğim zamanın ne kadar harika olduğunu biliyor musun sen...!!? Biraz da acı bana!”"
+
+#. ses: EMI0404_RIN_03b6f  (Rin)
+#: 衛宮邸・4日目-04.ks:1538
+msgctxt "page123.2"
+msgid "“...Ah... It's true, I have no idea."
+msgstr "“...Ah... Doğru, hiçbir fikrim yok."
+
+#. ses: EMI0404_RIN_03b70  (Rin)
+#: 衛宮邸・4日目-04.ks:1540
+msgctxt "page123.3"
+msgid "Alright, alright. Sheesh, just cry all you want.”"
+msgstr "Tamam, tamam. Off, ağla ağlayabildiğin kadar.”"
+
+#. ses: EMI0404_SAV_03b71  (Saber)
+#: 衛宮邸・4日目-04.ks:1554
+msgctxt "page124.0"
+msgid "“Rin. That shoddy food that you never make right."
+msgstr "“Rin. Hani hiç düzgün yapamadığın o derme çatma yemek."
+
+#. ses: EMI0404_SAV_03b72  (Saber)
+#: 衛宮邸・4日目-04.ks:1556
+msgctxt "page124.1"
+msgid "Show it to Shirou.”"
+msgstr "Onu Shirou'ya göster.”"
+
+#: 衛宮邸・4日目-04.ks:1558
+msgctxt "page124.2"
+msgid "The king's command is heard from the living room."
+msgstr "Kralın emri oturma odasından işitiliyor."
+
+#. ses: EMI0404_RIN_03b73  (Rin)
+#: 衛宮邸・4日目-04.ks:1561
+msgctxt "page124.3"
+msgid "“Umm... You don't mean THAT??”"
+msgstr "“Şey... ŞUNU kastetmiyorsun, değil mi??”"
+
+#. ses: EMI0404_SAV_03b74  (Saber)
+#: 衛宮邸・4日目-04.ks:1574
+msgctxt "page124.4"
+msgid "“Obviously. With lots of mustard.”"
+msgstr "“Elbette onu. Bol hardallı.”"
+
+#. ses: EMI0404_SHI_03b75  (Shirou)
+#: 衛宮邸・4日目-04.ks:1587
+msgctxt "page125.0"
+msgid "“Tohsaka, what is \"THAT\"? You can actually make something that Saber likes more than my seafood hotpot?”"
+msgstr "“Tohsaka, “ŞU” dediğin ne? Gerçekten Saber'ın benim deniz ürünlü güvecimden daha çok sevdiği bir şey yapabiliyor musun?”"
+
+#. ses: EMI0404_RIN_03b76  (Rin)
+#: 衛宮邸・4日目-04.ks:1590
+msgctxt "page125.1"
+msgid "“...There's no way she'd like it."
+msgstr "“...Onu sevmesine imkan yok."
+
+#. ses: EMI0404_RIN_03b77  (Rin)
+#: 衛宮邸・4日目-04.ks:1592
+msgctxt "page125.2"
+msgid "Well, I'll teach you the recipe, seeing as that's what she desires. I'm sure you'll have no trouble at all making it.”"
+msgstr "Neyse, madem istediği bu, sana tarifini öğreteyim. Eminim yaparken hiç zorlanmazsın.”"
+
+#: 衛宮邸・4日目-04.ks:1598
+msgctxt "page126.0"
+msgid "Tohsaka opens the refrigerator with a disapproving look on her face."
+msgstr "Tohsaka yüzünde hoşnutsuz bir ifadeyle buzdolabını açıyor."
+
+#: 衛宮邸・4日目-04.ks:1599
+msgctxt "page126.1"
+msgid "The ingredients are ground beef, lettuce, tomatoes, cheese, ketchup and mustard."
+msgstr "Malzemeler kıyma, marul, domates, peynir, ketçap ve hardal."
+
+#. ses: EMI0404_SHI_03b78  (Shirou)
+#: 衛宮邸・4日目-04.ks:1603
+msgctxt "page126.2"
+msgid "“[line len=3]Geh. D-Don't tell me it's a[line len=3]!?”"
+msgstr "“[line len=3]Gıh. S-Sakın bana bu bir[line len=3]!?”"
+
+#: 衛宮邸・4日目-04.ks:1605
+msgctxt "page126.3"
+msgid "A dirt cheap, simple food that fills one's stomach and nothing else. One of the top-three contenders on the list of \"crude\" food that Saber hates the most, it is none other than...!?"
+msgstr "Sudan ucuz, basit, karın doyurmaktan başka işe yaramayan bir yiyecek. Saber'ın en nefret ettiği “kaba saba” yemekler listesinde ilk üçe aday olanlardan biri, başka bir şey değil...!?"
+
+#: 衛宮邸・4日目-04.ks:1617
+msgctxt "page127.0"
+msgid "Munch, munch."
+msgstr "Ham, hum."
+
+#: 衛宮邸・4日目-04.ks:1618
+msgctxt "page127.1"
+msgid "A powerful rhythm echoes around the living room."
+msgstr "Güçlü bir ritim oturma odasında yankılanıyor."
+
+#: 衛宮邸・4日目-04.ks:1623
+msgctxt "page127.2"
+msgid "I made \"THAT,\" exactly as instructed by Tohsaka. Saber does not say anything, but there's an extremely satisfied look on her face."
+msgstr "“ŞUNU” Tohsaka'nın tarif ettiği gibi aynen yaptım. Saber bir şey söylemiyor ama yüzünde son derece memnun bir ifade var."
+
+#. ses: EMI0404_SHI_03b79  (Shirou)
+#: 衛宮邸・4日目-04.ks:1630
+msgctxt "page128.0"
+msgid "Is that what they mean by \"takes a king to know one\"?"
+msgstr "“Kralın halinden kral anlar” dedikleri bu mu?"
+
+#: 衛宮邸・4日目-04.ks:1631
+msgctxt "page128.1"
+msgid "Her Majesty Saber is eating the king of junkfood, a hamburger, as if it were a mere snack."
+msgstr "Majesteleri Saber, abur cuburun kralı olan hamburgeri basit bir atıştırmalıkmış gibi yiyor."
+
+#: 衛宮邸・4日目-04.ks:1633
+msgctxt "page128.2"
+msgid "Munch, munch, munch, munch."
+msgstr "Ham, hum, ham, hum."
+
+#: 衛宮邸・4日目-04.ks:1636
+msgctxt "page128.3"
+msgid "The refrigerator is almost empty now."
+msgstr "Buzdolabı neredeyse boşaldı."
+
+#: 衛宮邸・4日目-04.ks:1637
+msgctxt "page128.4"
+msgid "Grasping the gravity of the situation immediately, Tohsaka brings out her bicycle for a provisioning run."
+msgstr "Durumun ciddiyetini hemen kavrayan Tohsaka, erzak seferi için bisikletini çıkarıyor."
+
+#. ses: EMI0404_SHI_03b7a  (Shirou)
+#: 衛宮邸・4日目-04.ks:1641
+msgctxt "page129.0"
+msgid "“...Uu, is this the punishment for playing along with the devil...? Had Tohsaka not said those words, surely this wouldn't have...”"
+msgstr "“...Uu, şeytana uyup oyununa katılmanın cezası bu mu...? Tohsaka o sözleri söylememiş olsaydı, kesinlikle bunlar...”"
+
+#: 衛宮邸・4日目-04.ks:1642
+msgctxt "page129.1"
+msgid "Still weeping, I continue to make hamburgers."
+msgstr "Hala ağlayarak hamburger yapmaya devam ediyorum."
+
+#: 衛宮邸・4日目-04.ks:1643
+msgctxt "page129.2"
+msgid "I'm glad that Saber's eating my cooking happily, but why hamburgers, of all things...? (sob)"
+msgstr "Saber'ın yemeklerimi keyifle yemesine seviniyorum ama neden onca şey arasından hamburger...? (hıçk)"
+
+#. ses: EMI0404_SAV_03b7b  (Saber)
+#: 衛宮邸・4日目-04.ks:1655
+msgctxt "page130.0"
+msgid "“Shirou, seconds. I want a \"value meal\" next.”"
+msgstr "“Shirou, bir porsiyon daha. Sıradakini “menü” olarak istiyorum.”"
+
+#: 衛宮邸・4日目-04.ks:1657
+msgctxt "page130.1"
+msgid "It really is like Saber to have such vocabulary stick in her mind."
+msgstr "Böyle bir kelimenin aklında yer etmesi tam Saber'lık."
+
+#. ses: EMI0404_SHI_03b7c  (Shirou)
+#: 衛宮邸・4日目-04.ks:1661
+msgctxt "page131.0"
+msgid "“One value meal, coming right up!”"
+msgstr "“Bir menü, hemen geliyor!”"
+
+#: 衛宮邸・4日目-04.ks:1663
+msgctxt "page131.1"
+msgid "I need to smile even as I'm kneading the meat."
+msgstr "Eti yoğururken bile gülümsemem gerekiyor."
+
+#: 衛宮邸・4日目-04.ks:1664
+msgctxt "page131.2"
+msgid "An hour passes."
+msgstr "Bir saat geçiyor."
+
+#: 衛宮邸・4日目-04.ks:1665
+msgctxt "page131.3"
+msgid "Until Saber is full, lunch does not end, and a, \"Smiles: Free!\" policy remains in force at McEmiya's."
+msgstr "Saber doyana kadar öğle yemeği bitmez ve McEmiya'da “Gülümseme: Bedava!” politikası yürürlükte kalır."
+

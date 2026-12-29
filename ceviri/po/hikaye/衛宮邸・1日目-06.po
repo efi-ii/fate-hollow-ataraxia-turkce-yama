@@ -1,0 +1,1930 @@
+# Fate/hollow ataraxia - 衛宮邸・1日目-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・1日目-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・1日目-06.ks:5
+msgctxt "page0.0"
+msgid "I'll go visit Rider."
+msgstr "Gidip Rider'a uğrayacağım."
+
+#: 衛宮邸・1日目-06.ks:6
+msgctxt "page0.1"
+msgid "She's probably reading as usual."
+msgstr "Muhtemelen her zamanki gibi okuyordur."
+
+#. ses: EMI0106_SHI_03214  (Shirou)
+#: 衛宮邸・1日目-06.ks:10
+msgctxt "page1.0"
+msgid "“Hey, Rider, I...”"
+msgstr "“Hey, Rider, ben...”"
+
+#: 衛宮邸・1日目-06.ks:18
+msgctxt "page2.0"
+msgid "Oh, great timing."
+msgstr "Ha, tam zamanında."
+
+#: 衛宮邸・1日目-06.ks:20
+msgctxt "page2.1"
+msgid "\"Are you free right now?\" ...Just as I'm about to ask her that, she slips right by me."
+msgstr "“Şu an boş musun?” ...Tam bunu soracakken yanımdan süzülüp geçiyor."
+
+#. ses: EMI0106_SHI_03216  (Shirou)
+#: 衛宮邸・1日目-06.ks:24
+msgctxt "page3.0"
+msgid "“Huh...?”"
+msgstr "“Ha...?”"
+
+#: 衛宮邸・1日目-06.ks:25
+msgctxt "page3.1"
+msgid "As if she has something to do, she walks by rapidly."
+msgstr "Yapacak bir işi varmış gibi hızlı hızlı geçip gidiyor."
+
+#: 衛宮邸・1日目-06.ks:26
+msgctxt "page3.2"
+msgid "Oh well, so much for that. Maybe I'll just drink some tea by myself."
+msgstr "Neyse, buraya kadarmış. Belki tek başıma çay içerim."
+
+#. ses: EMI0106_RAD_03217  (Rider)
+#: 衛宮邸・1日目-06.ks:34
+msgctxt "page4.0"
+msgid "“Yes... It is about today's appointment... No.”"
+msgstr "“Evet... Bugünkü randevuyla ilgili... Hayır.”"
+
+#: 衛宮邸・1日目-06.ks:38
+msgctxt "page5.0"
+msgid "...I've run into Rider again."
+msgstr "...Yine Rider'a rastladım."
+
+#: 衛宮邸・1日目-06.ks:39
+msgctxt "page5.1"
+msgid "I'll make some tea for her too, just in case."
+msgstr "Ne olur ne olmaz, ona da çay demleyeyim."
+
+#: 衛宮邸・1日目-06.ks:43
+msgctxt "page5.2"
+msgid "Since the teapot's still full of hot water, I quickly brew some roasted green tea."
+msgstr "Demlik hala sıcak su dolu olduğu için hemen kavrulmuş yeşil çay demliyorum."
+
+#. ses: EMI0106_RAD_03218  (Rider)
+#: 衛宮邸・1日目-06.ks:49
+msgctxt "page6.0"
+msgid "“Yes, is there an opening this afternoon?"
+msgstr "“Evet, bu öğleden sonra boş bir yer var mı?"
+
+#. ses: EMI0106_RAD_03219  (Rider)
+#: 衛宮邸・1日目-06.ks:51
+msgctxt "page6.1"
+msgid "As to the stylist... Yes, please tell her I am in her debt."
+msgstr "Kuaföre gelince... Evet, lütfen ona minnettar olduğumu söyleyin."
+
+#. ses: EMI0106_RAD_0321a  (Rider)
+#: 衛宮邸・1日目-06.ks:53
+msgctxt "page6.2"
+msgid "Then, 3 o'clock it is. Thank you.”"
+msgstr "O halde saat 3'te. Teşekkür ederim.”"
+
+#: 衛宮邸・1日目-06.ks:59
+msgctxt "page7.0"
+msgid "Stylist?"
+msgstr "Kuaför mü?"
+
+#: 衛宮邸・1日目-06.ks:60
+msgctxt "page7.1"
+msgid "...I bring the tea into the living room and offer some to Rider."
+msgstr "...Çayı oturma odasına götürüp Rider'a ikram ediyorum."
+
+#. ses: EMI0106_SHI_0321b  (Shirou)
+#: 衛宮邸・1日目-06.ks:66
+msgctxt "page8.0"
+msgid "“Rider, were you on the phone?”"
+msgstr "“Rider, telefonda mıydın?”"
+
+#. ses: EMI0106_RAD_0321c  (Rider)
+#: 衛宮邸・1日目-06.ks:69
+msgctxt "page8.1"
+msgid "“Yes. With the beauty salon.”"
+msgstr "“Evet. Güzellik salonuyla.”"
+
+#. ses: EMI0106_SHI_0321d  (Shirou)
+#: 衛宮邸・1日目-06.ks:74
+msgctxt "page9.0"
+msgid "I'm not sure what I'm so surprised about, but the revelation does drive me into a temporary stupor."
+msgstr "Neye bu kadar şaşırdığımdan emin değilim, ama bu açıklama beni geçici bir sersemliğe sürüklüyor."
+
+#: 衛宮邸・1日目-06.ks:75
+msgctxt "page9.1"
+msgid "...Well, Rider is a woman in her prime after all. It's no surprise she'd go to a salon, but... for a beauty like her to go to the same place in Miyama frequented by Homurahara students...?"
+msgstr "...Eh, Rider sonuçta en güzel çağında bir kadın. Salona gitmesi şaşılacak şey değil, ama... onun gibi bir güzelin, Miyama'da Homurahara öğrencilerinin uğradığı yere gitmesi...?"
+
+#. ses: EMI0106_SHI_0321e  (Shirou)
+#: 衛宮邸・1日目-06.ks:79
+msgctxt "page10.0"
+msgid "“Salon? You mean the one in Miyama?”"
+msgstr "“Salon mu? Miyama'dakini mi diyorsun?”"
+
+#. ses: EMI0106_RAD_0321f  (Rider)
+#: 衛宮邸・1日目-06.ks:82
+msgctxt "page10.1"
+msgid "“Yes. The length of my hair makes it very difficult for me to care for it by myself."
+msgstr "“Evet. Saçımın uzunluğu onu kendi başıma bakımlı tutmayı çok güçleştiriyor."
+
+#. ses: EMI0106_RAD_03220  (Rider)
+#: 衛宮邸・1日目-06.ks:84
+msgctxt "page10.2"
+msgid "I get it done about twice a week.”"
+msgstr "Haftada aşağı yukarı iki kez yaptırıyorum.”"
+
+#. ses: EMI0106_SHI_03221  (Shirou)
+#: 衛宮邸・1日目-06.ks:89
+msgctxt "page11.0"
+msgid "...Rider's hair..."
+msgstr "...Rider'ın saçı..."
+
+#: 衛宮邸・1日目-06.ks:90
+msgctxt "page11.1"
+msgid "Now that I think about it, I suddenly feel like touching her ever waving, smooth strands of hair."
+msgstr "Düşününce, birden o dalga dalga, pürüzsüz saç tellerine dokunmak istiyorum."
+
+#: 衛宮邸・1日目-06.ks:91
+msgctxt "page11.2"
+msgid "...It would be so nice to run my hands through them, just once... No, down boy. That's a good way to get yourself killed."
+msgstr "...Ellerimi bir kez, yalnızca bir kez içlerinden geçirmek ne güzel olurdu... Hayır, otur oturduğun yerde. Bu, kendini öldürtmenin iyi bir yolu."
+
+#. ses: EMI0106_SHI_03222  (Shirou)
+#: 衛宮邸・1日目-06.ks:95
+msgctxt "page12.0"
+msgid "“Mmm? So your hair grows?”"
+msgstr "“Hmm? Demek saçın uzuyor?”"
+
+#. ses: EMI0106_RAD_03223  (Rider)
+#: 衛宮邸・1日目-06.ks:98
+msgctxt "page12.1"
+msgid "“No, but it does become disheveled... And...”"
+msgstr "“Hayır, ama dağılıyor... Ve...”"
+
+#: 衛宮邸・1日目-06.ks:102
+msgctxt "page13.0"
+msgid "Rider sips at her tea."
+msgstr "Rider çayından bir yudum alıyor."
+
+#. ses: EMI0106_RAD_03224  (Rider)
+#: 衛宮邸・1日目-06.ks:107
+msgctxt "page14.0"
+msgid "“When I turn back from spirit to physical form, my hair returns to its original state.”"
+msgstr "“Ruh halinden fiziksel forma döndüğümde saçım eski haline geliyor.”"
+
+#. ses: EMI0106_SHI_03225  (Shirou)
+#: 衛宮邸・1日目-06.ks:109
+msgctxt "page14.1"
+msgid "“Then, why don't you just do tha[line len=2]”"
+msgstr "“O halde neden sadece bunu yapmı[line len=2]”"
+
+#. ses: EMI0106_RAD_03226  (Rider)
+#: 衛宮邸・1日目-06.ks:114
+msgctxt "page15.0"
+msgid "“I do not wish to be a burden on Sakura over something as trivial as hair."
+msgstr "“Saç kadar önemsiz bir şey yüzünden Sakura'ya yük olmak istemiyorum."
+
+#. ses: EMI0106_RAD_03227  (Rider)
+#: 衛宮邸・1日目-06.ks:116
+msgctxt "page15.1"
+msgid "...Therefore, even if it is truly bothersome, I must take care of my hair myself."
+msgstr "...Bu yüzden, gerçekten zahmetli de olsa saçımla kendim ilgilenmek zorundayım."
+
+#. ses: EMI0106_RAD_03228  (Rider)
+#: 衛宮邸・1日目-06.ks:118
+msgctxt "page15.2"
+msgid "Frankly, having it disorganized also puts me in a bad mood.”"
+msgstr "Açıkçası, dağınık olması da keyfimi kaçırıyor.”"
+
+#. ses: EMI0106_SHI_03229  (Shirou)
+#: 衛宮邸・1日目-06.ks:122
+msgctxt "page16.0"
+msgid "“Oh. Being a woman sounds tough in more ways than one.”"
+msgstr "“Ha. Kadın olmak birden fazla yönden zormuş.”"
+
+#. ses: EMI0106_RAD_0322a  (Rider)
+#: 衛宮邸・1日目-06.ks:125
+msgctxt "page16.1"
+msgid "“Thank you for your concern, Shirou."
+msgstr "“İlginiz için teşekkür ederim, Shirou."
+
+#. ses: EMI0106_RAD_0322b  (Rider)
+#: 衛宮邸・1日目-06.ks:127
+msgctxt "page16.2"
+msgid "However, I would like you to put Sakura's well-being ahead of mine. I am merely her Servant and nothing more.”"
+msgstr "Ancak Sakura'nın iyiliğini benimkinden önde tutmanızı isterim. Ben yalnızca onun Hizmetkarıyım, o kadar.”"
+
+#. ses: EMI0106_RAD_0322c  (Rider)
+#: 衛宮邸・1日目-06.ks:133
+msgctxt "page17.0"
+msgid "“Sakura would be happy to have you show concern for her."
+msgstr "“Sakura onunla ilgilendiğinizi görmekten mutlu olur."
+
+#. ses: EMI0106_RAD_0322d  (Rider)
+#: 衛宮邸・1日目-06.ks:135
+msgctxt "page17.1"
+msgid "And I am happy to see you two together.”"
+msgstr "Ben de ikinizi bir arada görmekten mutluyum.”"
+
+#. ses: EMI0106_SHI_0322e  (Shirou)
+#: 衛宮邸・1日目-06.ks:137
+msgctxt "page17.2"
+msgid "“Uh... I-I see... I'll do my best.”"
+msgstr "“Şey... A-Anladım... Elimden geleni yaparım.”"
+
+#. ses: EMI0106_RAD_0322f  (Rider)
+#: 衛宮邸・1日目-06.ks:143
+msgctxt "page18.0"
+msgid "“Yes, I realize it may be even harder than fighting in a battle, but please try your best... On a trivial side note, that is the side of you that I enjoy watching myself, as well.”"
+msgstr "“Evet, bunun bir savaşta dövüşmekten bile zor olabileceğinin farkındayım, ama lütfen elinizden geleni yapın... Önemsiz bir not olarak, sizin o yanınızı izlemekten ben de keyif alıyorum.”"
+
+#. ses: EMI0106_SHI_03230  (Shirou)
+#: 衛宮邸・1日目-06.ks:146
+msgctxt "page18.1"
+msgid "“Gugh.”"
+msgstr "“Gugh.”"
+
+#: 衛宮邸・1日目-06.ks:147
+msgctxt "page18.2"
+msgid "She said something scary a little too easily."
+msgstr "Korkunç bir şeyi biraz fazla kolay söyledi."
+
+#. ses: EMI0106_SHI_03231  (Shirou)
+#: 衛宮邸・1日目-06.ks:151
+msgctxt "page19.0"
+msgid "“U-Um, okay, I'll be extra considerate towards Sakura, then."
+msgstr "“Ş-Şey, tamam, o halde Sakura'ya karşı fazladan düşünceli olurum."
+
+#. ses: EMI0106_SHI_03232  (Shirou)
+#: 衛宮邸・1日目-06.ks:153
+msgctxt "page19.1"
+msgid "So, what about Tohsaka? I wonder if she also visits a salon?”"
+msgstr "Peki ya Tohsaka? Acaba o da salona gidiyor mu?”"
+
+#. ses: EMI0106_RAD_03233  (Rider)
+#: 衛宮邸・1日目-06.ks:156
+msgctxt "page19.2"
+msgid "“I don't believe she needs your concern.”"
+msgstr "“Sizin ilginize ihtiyacı olduğunu sanmıyorum.”"
+
+#: 衛宮邸・1日目-06.ks:157
+msgctxt "page19.3"
+msgid "That was quick."
+msgstr "Çok hızlı geldi."
+
+#. ses: EMI0106_RAD_03234  (Rider)
+#: 衛宮邸・1日目-06.ks:162
+msgctxt "page20.0"
+msgid "“...Please do not take it the wrong way."
+msgstr "“...Lütfen yanlış anlamayın."
+
+#. ses: EMI0106_RAD_03235  (Rider)
+#: 衛宮邸・1日目-06.ks:164
+msgctxt "page20.1"
+msgid "Rin is the type of person who does not like to have her effort seen. Having her beauty-related issues exposed to you, Shirou, would certainly hurt her pride.”"
+msgstr "Rin, emeğinin görülmesinden hoşlanmayan türden biridir. Güzellikle ilgili meselelerinin size, Shirou, açığa çıkması kesinlikle gururunu incitir.”"
+
+#. ses: EMI0106_SHI_03236  (Shirou)
+#: 衛宮邸・1日目-06.ks:166
+msgctxt "page20.2"
+msgid "“Aaah... I see.”"
+msgstr "“Aaah... Anlıyorum.”"
+
+#: 衛宮邸・1日目-06.ks:167
+msgctxt "page20.3"
+msgid "A swan's feet... Is what they say."
+msgstr "Kuğunun ayakları... Derler ya."
+
+#: 衛宮邸・1日目-06.ks:168
+msgctxt "page20.4"
+msgid "As for the remaining members of the women's squad[line len=2]"
+msgstr "Kadınlar takımının geri kalan üyelerine gelince[line len=2]"
+
+#. ses: EMI0106_SHI_03237  (Shirou)
+#: 衛宮邸・1日目-06.ks:172
+msgctxt "page21.0"
+msgid "“Then what about Saber?”"
+msgstr "“Peki ya Saber?”"
+
+#. ses: EMI0106_RAD_03238  (Rider)
+#: 衛宮邸・1日目-06.ks:175
+msgctxt "page21.1"
+msgid "“That is a more delicate situation. If I were to tell her to go, a fight would surely ensue, but she would probably be a lot more open to the suggestion coming from you.”"
+msgstr "“O daha hassas bir durum. Ben ona gitmesini söylesem kesinlikle bir kavga çıkar, ama bu öneri sizden gelirse muhtemelen çok daha açık olur.”"
+
+#: 衛宮邸・1日目-06.ks:176
+msgctxt "page21.2"
+msgid "It is indeed quite difficult to predict how it would unfold."
+msgstr "İşin nasıl gelişeceğini tahmin etmek gerçekten de epey zor."
+
+#: 衛宮邸・1日目-06.ks:177
+msgctxt "page21.3"
+msgid "She would probably say something along the lines of... \"I like this hairstyle,\" or possibly, \"Other hairstyles do not fit me.\""
+msgstr "Muhtemelen şöyle bir şey derdi: “Bu saç modelini seviyorum,” ya da belki “Başka saç modelleri bana yakışmaz.”"
+
+#. ses: EMI0106_SHI_03239  (Shirou)
+#: 衛宮邸・1日目-06.ks:181
+msgctxt "page22.0"
+msgid "“Then how about Fuji-nee...? Haha.”"
+msgstr "“O halde Fuji-nee'ye ne dersin...? Haha.”"
+
+#: 衛宮邸・1日目-06.ks:182
+msgctxt "page22.1"
+msgid "Really, what would that be like?"
+msgstr "Cidden, o nasıl bir şey olurdu?"
+
+#. ses: EMI0106_RAD_0323a  (Rider)
+#: 衛宮邸・1日目-06.ks:185
+msgctxt "page22.2"
+msgid "“She might enjoy it.”"
+msgstr "“Bundan hoşlanabilir.”"
+
+#. ses: EMI0106_SHI_0323b  (Shirou)
+#: 衛宮邸・1日目-06.ks:187
+msgctxt "page22.3"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#. ses: EMI0106_RAD_0323c  (Rider)
+#: 衛宮邸・1日目-06.ks:192
+msgctxt "page23.0"
+msgid "“She might actually enjoy it."
+msgstr "“Aslında hoşuna bile gidebilir."
+
+#. ses: EMI0106_RAD_0323d  (Rider)
+#: 衛宮邸・1日目-06.ks:194
+msgctxt "page23.1"
+msgid "She does not appear to be the kind of person to use much makeup, but she does not seem to dislike it either."
+msgstr "Pek makyaj yapan birine benzemiyor ama makyajdan hoşlanmıyor gibi de görünmüyor."
+
+#. ses: EMI0106_RAD_0323e  (Rider)
+#: 衛宮邸・1日目-06.ks:196
+msgctxt "page23.2"
+msgid "If you wanted to go to the hair salon, I think she would tag along without hesitation.”"
+msgstr "Siz kuaföre gitmek isteseniz sanırım hiç tereddüt etmeden peşinize takılırdı.”"
+
+#. ses: EMI0106_SHI_0323f  (Shirou)
+#: 衛宮邸・1日目-06.ks:201
+msgctxt "page24.0"
+msgid "Wait."
+msgstr "Bir dakika."
+
+#: 衛宮邸・1日目-06.ks:202
+msgctxt "page24.1"
+msgid "Doesn't that imply that I would be the one going for a makeover, and not Fuji-nee?"
+msgstr "Bu, imaj değiştirmeye gidecek olanın Fuji-nee değil de ben olacağım anlamına gelmiyor mu?"
+
+#. ses: EMI0106_SHI_03240  (Shirou)
+#: 衛宮邸・1日目-06.ks:206
+msgctxt "page25.0"
+msgid "“Let's... end our suppositions here."
+msgstr "“Varsayımlarımızı... burada bitirelim."
+
+#. ses: EMI0106_SHI_03241  (Shirou)
+#: 衛宮邸・1日目-06.ks:208
+msgctxt "page25.1"
+msgid "So, Rider, are you going right away?”"
+msgstr "Peki, Rider, hemen mi gidiyorsun?”"
+
+#. ses: EMI0106_RAD_03242  (Rider)
+#: 衛宮邸・1日目-06.ks:211
+msgctxt "page25.2"
+msgid "“Due to other appointments, the salon will only be available in the afternoon. I shall be staying here, idling away until then.”"
+msgstr "“Başka randevular yüzünden salon ancak öğleden sonra müsait olacak. O zamana kadar burada kalıp aylaklık edeceğim.”"
+
+#: 衛宮邸・1日目-06.ks:212
+msgctxt "page25.3"
+msgid "And so she proceeds to set camp in front of the TV."
+msgstr "Ve böylece televizyonun karşısına kamp kuruyor."
+
+#. ses: EMI0106_RAD_03243  (Rider)
+#: 衛宮邸・1日目-06.ks:217
+msgctxt "page26.0"
+msgid "“Although... I am not particularly fond of it.”"
+msgstr "“Gerçi... orayı pek de sevmiyorum.”"
+
+#: 衛宮邸・1日目-06.ks:218
+msgctxt "page26.1"
+msgid "She says softly."
+msgstr "Alçak sesle söylüyor."
+
+#. ses: EMI0106_SHI_03244  (Shirou)
+#: 衛宮邸・1日目-06.ks:220
+msgctxt "page26.2"
+msgid "“Wuh?”"
+msgstr "“Ha?”"
+
+#: 衛宮邸・1日目-06.ks:221
+msgctxt "page26.3"
+msgid "Not fond of what? The beauty salon?"
+msgstr "Neyi sevmiyor? Güzellik salonunu mu?"
+
+#. ses: EMI0106_SHI_03245  (Shirou)
+#: 衛宮邸・1日目-06.ks:225
+msgctxt "page27.0"
+msgid "“Why's that? It looks like you're used to going there.”"
+msgstr "“Neden ki? Oraya gitmeye alışkın gibi görünüyorsun.”"
+
+#. ses: EMI0106_RAD_03246  (Rider)
+#: 衛宮邸・1日目-06.ks:228
+msgctxt "page27.1"
+msgid "“...Yes, but... there are mirrors there.”"
+msgstr "“...Evet, ama... orada aynalar var.”"
+
+#. ses: EMI0106_SHI_03247  (Shirou)
+#: 衛宮邸・1日目-06.ks:230
+msgctxt "page27.2"
+msgid "“Ah.”"
+msgstr "“Ah.”"
+
+#: 衛宮邸・1日目-06.ks:231
+msgctxt "page27.3"
+msgid "There are indeed a lot of mirrors in a hair salon."
+msgstr "Kuaför salonunda gerçekten de çok ayna olur."
+
+#: 衛宮邸・1日目-06.ks:232
+msgctxt "page27.4"
+msgid "Rider's true name is Medusa. Her tale includes a defeat with a mirror-like shield."
+msgstr "Rider'ın gerçek ismi Medusa. Hikayesinde ayna gibi bir kalkanla yenilgiye uğraması da var."
+
+#. ses: EMI0106_SHI_03248  (Shirou)
+#: 衛宮邸・1日目-06.ks:236
+msgctxt "page28.0"
+msgid "“...The legendary shield of mirror, is it?"
+msgstr "“...Efsanevi ayna kalkan yani, öyle mi?"
+
+#. ses: EMI0106_SHI_03249  (Shirou)
+#: 衛宮邸・1日目-06.ks:238
+msgctxt "page28.1"
+msgid "The one that is said to have reflected the petrifying glare.”"
+msgstr "Taşlaştıran bakışı yansıttığı söylenen kalkan.”"
+
+#: 衛宮邸・1日目-06.ks:240
+msgctxt "page28.2"
+msgid "According to the Greek mythology, Medusa had her Mystic Eyes blocked by Perseus' shield, and was defeated by having her head cut off, or something like that."
+msgstr "Yunan mitolojisine göre Perseus'un kalkanı Medusa'nın Mistik Gözlerini engellemiş ve başı kesilerek yenilmiş, ya da öyle bir şeydi."
+
+#: 衛宮邸・1日目-06.ks:242
+msgctxt "page28.3"
+msgid "So does that mean..."
+msgstr "Yani bu demek oluyor ki..."
+
+#. ses: EMI0106_SHI_0324a  (Shirou)
+#: 衛宮邸・1日目-06.ks:246
+msgctxt "page29.0"
+msgid "“Rider, don't you take off your glasses when you get your hair cut?"
+msgstr "“Rider, saçını kestirirken gözlüğünü çıkarmıyor musun?"
+
+#. ses: EMI0106_SHI_0324b  (Shirou)
+#: 衛宮邸・1日目-06.ks:248
+msgctxt "page29.1"
+msgid "Meaning, you would be looking in the mirror... Wouldn't you be petrified?”"
+msgstr "Yani aynaya bakıyor oluyorsun... Taşa dönmez misin?”"
+
+#. ses: EMI0106_RAD_0324c  (Rider)
+#: 衛宮邸・1日目-06.ks:251
+msgctxt "page29.2"
+msgid "“No. I do not get petrified simply by looking in a mirror."
+msgstr "“Hayır. Sırf aynaya bakmakla taşlaşmam."
+
+#. ses: EMI0106_RAD_0324d  (Rider)
+#: 衛宮邸・1日目-06.ks:253
+msgctxt "page29.3"
+msgid "That man relied on the reflection to fight me, to avoid looking directly in my eyes.”"
+msgstr "O adam, doğrudan gözlerime bakmaktan kaçınmak için benimle savaşırken yansımaya güvendi.”"
+
+#. ses: EMI0106_SHI_0324e  (Shirou)
+#: 衛宮邸・1日目-06.ks:257
+msgctxt "page30.0"
+msgid "“Ah, I see.”"
+msgstr "“Ha, anladım.”"
+
+#: 衛宮邸・1日目-06.ks:258
+msgctxt "page30.1"
+msgid "Perseus' shield did not reflect the Mystic Eyes."
+msgstr "Perseus'un kalkanı Mistik Gözleri yansıtmamış."
+
+#: 衛宮邸・1日目-06.ks:259
+msgctxt "page30.2"
+msgid "He merely made them ineffective by avoiding eye contact."
+msgstr "Sadece göz temasından kaçınarak onları etkisiz hale getirmiş."
+
+#. ses: EMI0106_SHI_0324f  (Shirou)
+#: 衛宮邸・1日目-06.ks:263
+msgctxt "page31.0"
+msgid "“Huh...? Then why do you have a problem with mirrors?"
+msgstr "“Ha...? O zaman aynalarla derdin ne?"
+
+#. ses: EMI0106_SHI_03250  (Shirou)
+#: 衛宮邸・1日目-06.ks:265
+msgctxt "page31.1"
+msgid "You weren't specifically beaten by a mirror. I can understand you might dislike them, but avoiding them? Isn't that a bit much?”"
+msgstr "Seni doğrudan bir ayna yenmedi ki. Sevmemeni anlarım da kaçınmak? Bu biraz fazla değil mi?”"
+
+#. ses: EMI0106_RAD_03251  (Rider)
+#: 衛宮邸・1日目-06.ks:268
+msgctxt "page31.2"
+msgid "“...Well, that is not necessarily true, either."
+msgstr "“...Aslında tam olarak öyle de değil."
+
+#. ses: EMI0106_RAD_03252  (Rider)
+#: 衛宮邸・1日目-06.ks:270
+msgctxt "page31.3"
+msgid "Although the goddess's shield could not seal my Mystic Eyes, the thing that defeated me definitely was a \"mirror.\"”"
+msgstr "Tanrıçanın kalkanı Mistik Gözlerimi mühürleyemedi, ama beni yenen şey kesinlikle bir “ayna”ydı.”"
+
+#. ses: EMI0106_SHI_03253  (Shirou)
+#: 衛宮邸・1日目-06.ks:277
+msgctxt "page32.0"
+msgid "It's a mystery."
+msgstr "Tam bir muamma."
+
+#: 衛宮邸・1日目-06.ks:278
+msgctxt "page32.1"
+msgid "It looks like there are some plot holes in the mythology regarding Medusa."
+msgstr "Görünüşe göre Medusa'yla ilgili mitolojide bazı boşluklar var."
+
+#. ses: EMI0106_RAD_03254  (Rider)
+#: 衛宮邸・1日目-06.ks:284
+msgctxt "page33.0"
+msgid "“..................[waitvoice time=1446]Would you like to hear the story, Shirou?”"
+msgstr "“..................[waitvoice time=1446]Hikayeyi dinlemek ister misiniz, Shirou?”"
+
+#. ses: EMI0106_SHI_03255  (Shirou)
+#: 衛宮邸・1日目-06.ks:286
+msgctxt "page33.1"
+msgid "“Eh? Ah, no... It does sound interesting, but...”"
+msgstr "“Ha? Ah, yok... İlginç geliyor kulağa ama...”"
+
+#. ses: EMI0106_RAD_03256  (Rider)
+#: 衛宮邸・1日目-06.ks:289
+msgctxt "page33.2"
+msgid "“Do you insist on it?”"
+msgstr "“Israr mı ediyorsunuz?”"
+
+#. ses: EMI0106_SHI_03257  (Shirou)
+#: 衛宮邸・1日目-06.ks:291
+msgctxt "page33.3"
+msgid "“No, if you ask that way, then[line len=3]”"
+msgstr "“Yok, öyle sorarsan o zaman[line len=3]”"
+
+#: 衛宮邸・1日目-06.ks:296
+msgctxt "page34.0"
+msgid "After all, it's a story concerning Medusa's... No, Rider's fall."
+msgstr "Sonuçta bu, Medusa'nın... Hayır, Rider'ın düşüşüyle ilgili bir hikaye."
+
+#: 衛宮邸・1日目-06.ks:297
+msgctxt "page34.1"
+msgid "I feel as if I shouldn't insist on it..."
+msgstr "Üstelememem gerekiyormuş gibi hissediyorum..."
+
+#. ses: EMI0106_SHI_03258  (Shirou)
+#: 衛宮邸・1日目-06.ks:304
+msgctxt "page34.2"
+msgid "“...Ah, no."
+msgstr "“...Ah, hayır."
+
+#. ses: EMI0106_SHI_03259  (Shirou)
+#: 衛宮邸・1日目-06.ks:306
+msgctxt "page34.3"
+msgid "I'd like to hear it, if you're up for it.”"
+msgstr "Anlatmak istersen dinlemek isterim.”"
+
+#. ses: EMI0106_RAD_0325a  (Rider)
+#: 衛宮邸・1日目-06.ks:314
+msgctxt "page35.0"
+msgid "“Understood."
+msgstr "“Anlaşıldı."
+
+#. ses: EMI0106_RAD_0325b  (Rider)
+#: 衛宮邸・1日目-06.ks:316
+msgctxt "page35.1"
+msgid "I prefer not to reminisce about such things, but if you want to hear about it, then I will tell you."
+msgstr "Böyle şeyleri hatırlamayı tercih etmem ama duymak istiyorsanız anlatacağım."
+
+#. ses: EMI0106_RAD_0325c  (Rider)
+#: 衛宮邸・1日目-06.ks:318
+msgctxt "page35.2"
+msgid "It was after this body of mine had matured into a monster."
+msgstr "Bu bedenim olgunlaşıp bir canavara dönüştükten sonraydı."
+
+#. ses: EMI0106_RAD_0325d  (Rider)
+#: 衛宮邸・1日目-06.ks:320
+msgctxt "page35.3"
+msgid "A story of the last days of a monster that is different from the current me, yet awaits me in the end[line len=3]”"
+msgstr "Şimdiki benden farklı, ama sonunda yine de beni bekleyen bir canavarın son günlerinin hikayesi[line len=3]”"
+
+#: 衛宮邸・1日目-06.ks:325
+msgctxt "page36.0"
+msgid "The peaceful morning air somehow feels a lot more ominous and oppressive."
+msgstr "Sabahın huzurlu havası nedense çok daha uğursuz, çok daha ağır geliyor."
+
+#: 衛宮邸・1日目-06.ks:326
+msgctxt "page36.1"
+msgid "I'm not sure if she is enjoying my frightened reaction, or if it's just a foreshadowing technique."
+msgstr "Korkmuş tepkimden keyif mi alıyor, yoksa bu sadece olacakları sezdirme tekniği mi, emin değilim."
+
+#: 衛宮邸・1日目-06.ks:327
+msgctxt "page36.2"
+msgid "Rider quietly begins the story of her past self's final moments."
+msgstr "Rider sessizce geçmişteki halinin son anlarının hikayesine başlıyor."
+
+#: 衛宮邸・1日目-06.ks:341
+msgctxt "page37.0"
+msgid "\"[line len=3]...If that is so..."
+msgstr "\"[line len=3]...Madem öyle..."
+
+#: 衛宮邸・1日目-06.ks:342
+msgctxt "page37.1"
+msgid "Then I shall bring back the head of the legendary monster, Gorgon[line len=3]\""
+msgstr "O halde efsanevi canavar Gorgon'un başını getireceğim[line len=3]\""
+
+#: 衛宮邸・1日目-06.ks:348
+msgctxt "page38.0"
+msgid "The soon-to-be king of Tiryns,"
+msgstr "Tiryns'in müstakbel kralı,"
+
+#: 衛宮邸・1日目-06.ks:349
+msgctxt "page38.1"
+msgid "and the future king of Mycenae, Perseus, said this at a banquet."
+msgstr "ve Mykene'nin gelecekteki kralı Perseus, bunu bir ziyafette söyledi."
+
+#: 衛宮邸・1日目-06.ks:352
+msgctxt "page38.2"
+msgid "The warrior most favored by the gods in the Greek world."
+msgstr "Yunan dünyasında tanrıların en çok kayırdığı savaşçı."
+
+#: 衛宮邸・1日目-06.ks:353
+msgctxt "page38.3"
+msgid "Perseus, the son of Zeus, the King of the Gods. On the day of the banquet, to prove his bravery and save his mother, he vowed to defeat the monster."
+msgstr "Tanrıların Kralı Zeus'un oğlu Perseus. Ziyafet günü, cesaretini kanıtlamak ve annesini kurtarmak için canavarı yeneceğine ant içti."
+
+#: 衛宮邸・1日目-06.ks:361
+msgctxt "page39.0"
+msgid "...The faraway, solitary island was one of the places where those exiled by the gods lived."
+msgstr "...O uzak, ıssız ada, tanrıların sürgün ettiklerinin yaşadığı yerlerden biriydi."
+
+#: 衛宮邸・1日目-06.ks:362
+msgctxt "page39.1"
+msgid "A hideous monster lurking at the end of the world."
+msgstr "Dünyanın ucunda pusuda bekleyen iğrenç bir canavar."
+
+#: 衛宮邸・1日目-06.ks:363
+msgctxt "page39.2"
+msgid "According to the rumors, it resided in the Titans' ruins, a place resembling the cunning evil of the Sirens, and the chaotic disorder of the Chimeras."
+msgstr "Söylentilere göre Titanların harabelerinde yaşıyordu; Sirenlerin sinsi kötülüğünü ve Kimeraların kargaşalı düzensizliğini andıran bir yerde."
+
+#: 衛宮邸・1日目-06.ks:364
+msgctxt "page39.3"
+msgid "Once a glorious palace of the gods, there was not a trace of its former beauty left on the island. It was now a demonic realm the likes of which cannot be found elsewhere."
+msgstr "Bir zamanlar tanrıların görkemli sarayı olan adada eski güzellikten eser kalmamıştı. Artık benzeri başka hiçbir yerde bulunamayacak bir iblis diyarıydı."
+
+#: 衛宮邸・1日目-06.ks:366
+msgctxt "page39.4"
+msgid "The name of that sacred place was the \"Shapeless Isle.\""
+msgstr "O kutsal yerin adı “Şekilsiz Ada”ydı."
+
+#: 衛宮邸・1日目-06.ks:367
+msgctxt "page39.5"
+msgid "A place not even birds visit. A hell on Earth."
+msgstr "Kuşların bile uğramadığı bir yer. Yeryüzündeki cehennem."
+
+#: 衛宮邸・1日目-06.ks:375
+msgctxt "page40.0"
+msgid "Five Noble Phantasms were given to Perseus."
+msgstr "Perseus'a beş Asil İmge verildi."
+
+#: 衛宮邸・1日目-06.ks:376
+msgctxt "page40.1"
+msgid "A pair of winged sandals so he could fly through the air."
+msgstr "Havada uçabilmesi için bir çift kanatlı sandalet."
+
+#: 衛宮邸・1日目-06.ks:377
+msgctxt "page40.2"
+msgid "A helmet that granted invisibility to its wearer."
+msgstr "Takanı görünmez kılan bir miğfer."
+
+#: 衛宮邸・1日目-06.ks:378
+msgctxt "page40.3"
+msgid "A bronze shield, polished like a mirror, the gift of the goddess Athena."
+msgstr "Tanrıça Athena'nın hediyesi, ayna gibi parlatılmış tunç bir kalkan."
+
+#: 衛宮邸・1日目-06.ks:379
+msgctxt "page40.4"
+msgid "A snake hunter's scythe - Harpe."
+msgstr "Yılan avcısının orağı: Harpe."
+
+#: 衛宮邸・1日目-06.ks:381
+msgctxt "page40.5"
+msgid "And finally, a bag to contain the monster's head, Kibisis."
+msgstr "Ve son olarak, canavarın başını koyacağı bir torba: Kibisis."
+
+#: 衛宮邸・1日目-06.ks:388
+msgctxt "page41.0"
+msgid "No warrior in the history of Greece had ever been given this many Noble Phantasms."
+msgstr "Yunan tarihinde hiçbir savaşçıya bu kadar çok Asil İmge verilmemişti."
+
+#: 衛宮邸・1日目-06.ks:389
+msgctxt "page41.1"
+msgid "Perseus equipped himself to win, and gathered much information to aid him."
+msgstr "Perseus zafer için kuşandı, işine yarayacak bir sürü de bilgi topladı."
+
+#: 衛宮邸・1日目-06.ks:392
+msgctxt "page41.2"
+msgid "A wealth of trustworthy weapons, and a strategy to utilize them."
+msgstr "Güvenilir silahların bolluğu ve onları kullanacak bir strateji."
+
+#: 衛宮邸・1日目-06.ks:393
+msgctxt "page41.3"
+msgid "Although he had neither seen the foe nor ever set foot in the demon's lair, he had not a speck of fear."
+msgstr "Düşmanı hiç görmemiş, iblisin inine hiç ayak basmamış olsa da zerre korkusu yoktu."
+
+#: 衛宮邸・1日目-06.ks:402
+msgctxt "page41.4"
+msgid "Until the day of the battle."
+msgstr "Savaş gününe kadar."
+
+#: 衛宮邸・1日目-06.ks:403
+msgctxt "page41.5"
+msgid "Until the moment he descended to that dark palace."
+msgstr "O karanlık saraya indiği ana kadar."
+
+#: 衛宮邸・1日目-06.ks:417
+msgctxt "page42.0"
+msgid "...The island was drastically different from what he had heard before."
+msgstr "...Ada, daha önce duyduklarından tamamen farklıydı."
+
+#: 衛宮邸・1日目-06.ks:418
+msgctxt "page42.1"
+msgid "The sun did not shine, the air was stale, and all living things melted away."
+msgstr "Güneş parlamıyor, hava küf kokuyor, canlı olan her şey eriyip gidiyordu."
+
+#: 衛宮邸・1日目-06.ks:421
+msgctxt "page42.2"
+msgid "A hell that did not permit the very existence of life, a dark palace stained with blood."
+msgstr "Hayatın var olmasına bile izin vermeyen bir cehennem, kana bulanmış karanlık bir saray."
+
+#: 衛宮邸・1日目-06.ks:423
+msgctxt "page42.3"
+msgid "A place that would trick one into thinking that his time had already come and he had fallen into the afterlife."
+msgstr "İnsanı vaktinin çoktan geldiğine, öbür dünyaya düştüğüne inandıracak bir yer."
+
+#: 衛宮邸・1日目-06.ks:425
+msgctxt "page42.4"
+msgid "Although favored by the gods, Perseus, who had yet to prove himself as a hero, could not bear the sight of it."
+msgstr "Tanrıların kayırdığı ama henüz kahramanlığını kanıtlamamış olan Perseus, bu manzaraya dayanamadı."
+
+#: 衛宮邸・1日目-06.ks:434
+msgctxt "page43.0"
+msgid "Perseus ran deeper into the palace as if he were escaping."
+msgstr "Perseus sanki kaçıyormuş gibi sarayın derinliklerine doğru koştu."
+
+#: 衛宮邸・1日目-06.ks:435
+msgctxt "page43.1"
+msgid "His dreams of slaying the monster gloriously were long gone."
+msgstr "Canavarı şanla yok etme hayalleri çoktan uçup gitmişti."
+
+#: 衛宮邸・1日目-06.ks:436
+msgctxt "page43.2"
+msgid "Any longing for fame had long since left his mind."
+msgstr "Şöhrete duyduğu her özlem zihnini çoktan terk etmişti."
+
+#: 衛宮邸・1日目-06.ks:439
+msgctxt "page43.3"
+msgid "He only wanted one thing: find the monster, take its head, and escape from the island. As quickly as possible."
+msgstr "Tek bir şey istiyordu: canavarı bulmak, başını almak ve adadan kaçmak. Olabildiğince çabuk."
+
+#: 衛宮邸・1日目-06.ks:444
+msgctxt "page44.0"
+msgid "The stale air was burning his skin, and his feet were slowly melting away where they had touched the ground."
+msgstr "Bayat hava derisini yakıyor, ayakları yere değdiği yerlerden yavaş yavaş eriyordu."
+
+#: 衛宮邸・1日目-06.ks:445
+msgctxt "page44.1"
+msgid "Simply stopping would spell certain defeat."
+msgstr "Durması bile kesin yenilgi demekti."
+
+#: 衛宮邸・1日目-06.ks:446
+msgctxt "page44.2"
+msgid "The foolish challenger would perish as the monster slept quietly inside the palace."
+msgstr "Canavar sarayda sessizce uyurken, bu ahmak meydan okuyucu yok olup gidecekti."
+
+#: 衛宮邸・1日目-06.ks:456
+msgctxt "page45.0"
+msgid "Holding his breath, suppressing the scream rising in his throat, Perseus hid in the shadows as he advanced."
+msgstr "Perseus nefesini tutarak, boğazında yükselen çığlığı bastırarak, gölgelerin arasında saklana saklana ilerledi."
+
+#: 衛宮邸・1日目-06.ks:458
+msgctxt "page45.1"
+msgid "The palace was enormous."
+msgstr "Saray devasaydı."
+
+#: 衛宮邸・1日目-06.ks:459
+msgctxt "page45.2"
+msgid "No, it was excessively huge."
+msgstr "Hayır, aşırı derecede büyüktü."
+
+#: 衛宮邸・1日目-06.ks:460
+msgctxt "page45.3"
+msgid "Seemingly enchanted, it had no beginning and no end."
+msgstr "Büyülenmiş gibiydi, ne başı ne sonu vardı."
+
+#: 衛宮邸・1日目-06.ks:461
+msgctxt "page45.4"
+msgid "This terrifying palace only revealed Perseus' own insignificance."
+msgstr "Bu dehşet verici saray, Perseus'a yalnızca kendi önemsizliğini gösteriyordu."
+
+#: 衛宮邸・1日目-06.ks:463
+msgctxt "page45.5"
+msgid "Yes[line len=3]It was not that the palace was grand."
+msgstr "Evet[line len=3]Mesele sarayın ihtişamlı olması değildi."
+
+#: 衛宮邸・1日目-06.ks:464
+msgctxt "page45.6"
+msgid "It was just that Perseus, shivering and alone, was like a tiny insect to its inhabitant."
+msgstr "Titreyen, yapayalnız Perseus'un, sarayın sakini için minicik bir böcekten farksız olmasıydı."
+
+#: 衛宮邸・1日目-06.ks:477
+msgctxt "page46.0"
+msgid "And so..."
+msgstr "Ve böylece..."
+
+#: 衛宮邸・1日目-06.ks:478
+msgctxt "page46.1"
+msgid "A few minutes, no, hours later, the mirrored shield warned Perseus."
+msgstr "Birkaç dakika, hayır, saatler sonra, ayna gibi kalkan Perseus'u uyardı."
+
+#: 衛宮邸・1日目-06.ks:479
+msgctxt "page46.2"
+msgid "The shield reflected the surroundings on its mirror-like surface."
+msgstr "Kalkan, ayna gibi yüzeyinde çevresini yansıtıyordu."
+
+#: 衛宮邸・1日目-06.ks:481
+msgctxt "page46.3"
+msgid "A detector of sorts, the shield shows the dark palace's layout, as well as Perseus' own heartbeat."
+msgstr "Bir tür dedektör olan kalkan, karanlık sarayın planını ve Perseus'un kendi kalp atışlarını gösteriyordu."
+
+#: 衛宮邸・1日目-06.ks:483
+msgctxt "page46.4"
+msgid "...And the heartbeat of a nearby monster, fast approaching..."
+msgstr "...Ve yakındaki, hızla yaklaşan bir canavarın kalp atışlarını..."
+
+#: 衛宮邸・1日目-06.ks:496
+msgctxt "page47.0"
+msgid "...The view distorted."
+msgstr "...Görüntü çarpıldı."
+
+#: 衛宮邸・1日目-06.ks:497
+msgctxt "page47.1"
+msgid "A grotesque creature emerged from the darkness."
+msgstr "Karanlığın içinden grotesk bir yaratık belirdi."
+
+#: 衛宮邸・1日目-06.ks:498
+msgctxt "page47.2"
+msgid "Yet one cannot stare at it directly."
+msgstr "Ama ona doğrudan bakılamazdı."
+
+#: 衛宮邸・1日目-06.ks:499
+msgctxt "page47.3"
+msgid "Perseus used self-suggestion to force himself to look at nothing but the shield until the very end."
+msgstr "Perseus, sonuna kadar kalkandan başka hiçbir şeye bakmamaya kendini telkinle zorladı."
+
+#: 衛宮邸・1日目-06.ks:506
+msgctxt "page48.0"
+msgid "It was already too late to back away. A fight was inevitable."
+msgstr "Geri çekilmek için artık çok geçti. Dövüş kaçınılmazdı."
+
+#: 衛宮邸・1日目-06.ks:507
+msgctxt "page48.1"
+msgid "Seconds later, Perseus flew through the air and issued his challenge to the monster."
+msgstr "Saniyeler sonra Perseus havaya atılıp canavara meydan okudu."
+
+#: 衛宮邸・1日目-06.ks:508
+msgctxt "page48.2"
+msgid "...And then..."
+msgstr "...Ve sonra..."
+
+#: 衛宮邸・1日目-06.ks:509
+msgctxt "page48.3"
+msgid "He suddenly realized that something about the legend was off."
+msgstr "Birden efsanede bir tuhaflık olduğunu fark etti."
+
+#: 衛宮邸・1日目-06.ks:512
+msgctxt "page48.4"
+msgid "This place was inhabited by three beautiful sisters."
+msgstr "Burada üç güzel kız kardeş yaşıyordu."
+
+#: 衛宮邸・1日目-06.ks:513
+msgctxt "page48.5"
+msgid "But the shield showed only two heartbeats, his and the monster's in front of him."
+msgstr "Ama kalkan sadece iki kalp atışı gösteriyordu: kendisininki ve karşısındaki canavarınki."
+
+#: 衛宮邸・1日目-06.ks:514
+msgctxt "page48.6"
+msgid "...Then..."
+msgstr "...O halde..."
+
+#: 衛宮邸・1日目-06.ks:515
+msgctxt "page48.7"
+msgid "The heartbeats of the petrifying snake princess' two sisters... [font italic=1]Just where could they have disappeared to[rf][line len=3]?"
+msgstr "Taşlaştıran yılan prensesin iki kız kardeşinin kalp atışları... [font italic=1]Nereye kaybolmuş olabilirlerdi[rf][line len=3]?"
+
+#: 衛宮邸・1日目-06.ks:531
+msgctxt "page49.0"
+msgid "A gigantic \"something\" came, pulverizing the forest of stone statues in its way."
+msgstr "Devasa bir “şey”, yolundaki taş heykel ormanını un ufak ederek geldi."
+
+#: 衛宮邸・1日目-06.ks:532
+msgctxt "page49.1"
+msgid "That was the Gorgon, the monster Perseus sensed."
+msgstr "Perseus'un sezdiği canavar buydu: Gorgon."
+
+#: 衛宮邸・1日目-06.ks:545
+msgctxt "page50.0"
+msgid "Perseus threw a volley of curses."
+msgstr "Perseus art arda lanetler savurdu."
+
+#: 衛宮邸・1日目-06.ks:546
+msgctxt "page50.1"
+msgid "You damn gods... What use is this glory you promised me?"
+msgstr "Kahrolası tanrılar... Bana vaat ettiğiniz bu şan ne işe yarar?"
+
+#: 衛宮邸・1日目-06.ks:547
+msgctxt "page50.2"
+msgid "There was no victory to be found in this fight from the beginning."
+msgstr "Bu dövüşte en baştan beri zafer diye bir şey yoktu."
+
+#: 衛宮邸・1日目-06.ks:548
+msgctxt "page50.3"
+msgid "The monster has already nearly matured enough to be called an evil god."
+msgstr "Canavar neredeyse kötü tanrı denecek kadar olgunlaşmış."
+
+#: 衛宮邸・1日目-06.ks:549
+msgctxt "page50.4"
+msgid "On this impossible mission, the cleverest of Noble Phantasms were nothing but lifesaving equipment, at best."
+msgstr "Bu imkansız görevde Asil İmgelerin en ustacası bile olsa olsa can kurtaran malzemeydi."
+
+#: 衛宮邸・1日目-06.ks:560
+msgctxt "page51.0"
+msgid "It was not unlike a ship caught in a storm."
+msgstr "Fırtınaya yakalanmış bir gemiden farkı yoktu."
+
+#: 衛宮邸・1日目-06.ks:561
+msgctxt "page51.1"
+msgid "Being toyed with by the raging waves, Perseus was struggling only to survive."
+msgstr "Kudurmuş dalgaların oyuncağı olan Perseus, yalnızca hayatta kalmak için çırpınıyordu."
+
+#: 衛宮邸・1日目-06.ks:562
+msgctxt "page51.2"
+msgid "There was no way to win, no weapons to defeat the enemy."
+msgstr "Kazanmanın yolu yoktu, düşmanı yenecek silah yoktu."
+
+#: 衛宮邸・1日目-06.ks:564
+msgctxt "page51.3"
+msgid "A battle of attrition."
+msgstr "Bir yıpratma savaşı."
+
+#: 衛宮邸・1日目-06.ks:565
+msgctxt "page51.4"
+msgid "It may have been possible for a true hero, but Perseus, who had hoped to become one through his victory here, had no means to destroy the Gorgon."
+msgstr "Gerçek bir kahraman için belki mümkündü, ama buradaki zaferiyle kahraman olmayı uman Perseus'un elinde Gorgon'u yok edecek hiçbir imkan yoktu."
+
+#: 衛宮邸・1日目-06.ks:576
+msgctxt "page52.0"
+msgid "\"...Perseus, who still possesses the nature of a human..."
+msgstr "\"...Hala insan doğasını taşıyan Perseus'un..."
+
+#: 衛宮邸・1日目-06.ks:577
+msgctxt "page52.1"
+msgid "The only way he could slay the Gorgon would be[line len=3]\""
+msgstr "Gorgon'u öldürmesinin tek yolu[line len=3]\""
+
+#: 衛宮邸・1日目-06.ks:591
+msgctxt "page53.0"
+msgid "Perseus continued to avoid fatal hits using his winged sandals."
+msgstr "Perseus kanatlı sandaletleriyle ölümcül darbelerden kaçmayı sürdürdü."
+
+#: 衛宮邸・1日目-06.ks:592
+msgctxt "page53.1"
+msgid "Escaping the petrifying glares, and dodging the blows from the monstrous arms."
+msgstr "Taşlaştıran bakışlardan sıyrılıyor, canavarca kolların darbelerinden kaçıyordu."
+
+#: 衛宮邸・1日目-06.ks:593
+msgctxt "page53.2"
+msgid "But that was all he could do."
+msgstr "Ama elinden gelen sadece buydu."
+
+#: 衛宮邸・1日目-06.ks:602
+msgctxt "page53.3"
+msgid "The monster did not feel threatened by this new offering."
+msgstr "Canavar bu yeni kurbanı tehdit olarak görmedi."
+
+#: 衛宮邸・1日目-06.ks:603
+msgctxt "page53.4"
+msgid "It was no more than a mere nuisance."
+msgstr "Can sıkıcı bir baş belasından öte değildi."
+
+#: 衛宮邸・1日目-06.ks:604
+msgctxt "page53.5"
+msgid "Finally having enough of the fighting, it opened up its own palace."
+msgstr "Sonunda dövüşmekten bıkan canavar, kendi sarayını açtı."
+
+#: 衛宮邸・1日目-06.ks:615
+msgctxt "page54.0"
+msgid "Breaker[ruby text=\"Self Sealing Temple of Darkness\"] Gorgon."
+msgstr "Breaker[ruby text=\"Kendini Mühürleyen Karanlık Tapınağı\"] Gorgon."
+
+#: 衛宮邸・1日目-06.ks:616
+msgctxt "page54.1"
+msgid "A great magical barrier, a complement to the Blood Fort that enveloped the Shapeless Isle."
+msgstr "Şekilsiz Ada'yı saran Bloodfort'u tamamlayan büyük bir büyü bariyeri."
+
+#: 衛宮邸・1日目-06.ks:617
+msgctxt "page54.2"
+msgid "Just as the Blood Fort enveloped the world, the Temple of Darkness sealed it."
+msgstr "Bloodfort nasıl dünyayı sarıyorsa, Karanlık Tapınağı da onu mühürlüyordu."
+
+#: 衛宮邸・1日目-06.ks:618
+msgctxt "page54.3"
+msgid "The person caught inside would have his consciousness imprisoned within the mind of the Gorgon, and would be rid of any abilities he might have had in the outside world."
+msgstr "İçine yakalanan kişinin bilinci Gorgon'un zihnine hapsolur, dış dünyada sahip olduğu bütün yeteneklerden sıyrılırdı."
+
+#: 衛宮邸・1日目-06.ks:619
+msgctxt "page54.4"
+msgid "The Temple of Darkness, unlike the Mystic Eyes, only needed a steady supply of magical energy from the Gorgon to draw one in."
+msgstr "Karanlık Tapınağı, Mistik Gözlerin aksine, birini içine çekmek için yalnızca Gorgon'dan gelen kesintisiz bir Büyü Enerjisi akışına ihtiyaç duyuyordu."
+
+#: 衛宮邸・1日目-06.ks:620
+msgctxt "page54.5"
+msgid "Perseus had no way to avoid it. It had total control over him. The monster, without even focusing on the fight, could[line len=3]"
+msgstr "Perseus'un ondan kaçınmasının yolu yoktu. Onun üzerinde tam bir hakimiyet kurmuştu. Canavar dövüşe odaklanmasa bile[line len=3]"
+
+#: 衛宮邸・1日目-06.ks:632
+msgctxt "page55.0"
+msgid "\"[line len=3]And the only way to fell the monster..."
+msgstr "\"[line len=3]Ve canavarı devirmenin tek yolu..."
+
+#: 衛宮邸・1日目-06.ks:633
+msgctxt "page55.1"
+msgid "...is to let it encage itself[line len=3]\""
+msgstr "...kendi kendini kafeslemesini sağlamaktı[line len=3]\""
+
+#: 衛宮邸・1日目-06.ks:654
+msgctxt "page56.0"
+msgid "Kibisis."
+msgstr "Kibisis."
+
+#: 衛宮邸・1日目-06.ks:655
+msgctxt "page56.1"
+msgid "The bag that is said to have carried Medusa's head."
+msgstr "Medusa'nın başını taşıdığı söylenen torba."
+
+#: 衛宮邸・1日目-06.ks:656
+msgctxt "page56.2"
+msgid "In an instant, it swelled up, turned inside out and swallowed Perseus whole."
+msgstr "Bir anda şişti, tersyüz oldu ve Perseus'u bütün olarak yuttu."
+
+#: 衛宮邸・1日目-06.ks:657
+msgctxt "page56.3"
+msgid "The concepts of the world inverted. The inside of the bag became outside, and the outside became inside."
+msgstr "Dünyanın kavramları tersine döndü. Torbanın içi dışı, dışı da içi oldu."
+
+#: 衛宮邸・1日目-06.ks:658
+msgctxt "page56.4"
+msgid "Now, what was inside wasn't the bag's contents, but, in fact, [font italic=1]the outside.[rf]"
+msgstr "Artık içeride olan torbanın içindekiler değil, aslında [font italic=1]dışarısıydı.[rf]"
+
+#: 衛宮邸・1日目-06.ks:659
+msgctxt "page56.5"
+msgid "The Gorgon's Temple of Darkness was aimed inside itself."
+msgstr "Gorgon'un Karanlık Tapınağı kendi içine yönelmişti."
+
+#: 衛宮邸・1日目-06.ks:660
+msgctxt "page56.6"
+msgid "That prison became a mirror that reflected the Gorgon, who was outside the bag."
+msgstr "O hapishane, torbanın dışında kalan Gorgon'u yansıtan bir aynaya dönüştü."
+
+#: 衛宮邸・1日目-06.ks:673
+msgctxt "page57.0"
+msgid "The monster's movements stopped."
+msgstr "Canavarın hareketleri durdu."
+
+#: 衛宮邸・1日目-06.ks:674
+msgctxt "page57.1"
+msgid "Trapped in the Temple of Darkness created by itself, startled by a nightmare of its inner wounds, the Gorgon suffered as Medusa."
+msgstr "Kendi yarattığı Karanlık Tapınağı'na hapsolan, iç yaralarının kabusuyla irkilen Gorgon, Medusa olarak acı çekti."
+
+#: 衛宮邸・1日目-06.ks:676
+msgctxt "page57.2"
+msgid "A nightmare beyond all nightmares. The monster despaired at the reflection in the mirror of its own self from the time when it still had a sense of self-awareness."
+msgstr "Bütün kabusların ötesinde bir kabus. Canavar, aynadaki yansımasında henüz benlik bilinci olduğu zamanlardaki kendisini görünce umutsuzluğa kapıldı."
+
+#: 衛宮邸・1日目-06.ks:679
+msgctxt "page57.3"
+msgid "[line len=3]And then and there."
+msgstr "[line len=3]Ve işte tam o anda,"
+
+#: 衛宮邸・1日目-06.ks:680
+msgctxt "page57.4"
+msgid "Came the one counterattack."
+msgstr "o tek karşı saldırı geldi."
+
+#: 衛宮邸・1日目-06.ks:689
+msgctxt "page58.0"
+msgid "Immortality-subverting Harpe sliced through the neck of the completely paralyzed snake princess."
+msgstr "Ölümsüzlüğü bozan Harpe, tamamen felç olmuş yılan prensesin boynunu biçip geçti."
+
+#: 衛宮邸・1日目-06.ks:693
+msgctxt "page58.1"
+msgid "The invincible monster became Medusa again due to its own heart, and..."
+msgstr "Yenilmez canavar kendi kalbi yüzünden yeniden Medusa oldu ve..."
+
+#: 衛宮邸・1日目-06.ks:697
+msgctxt "page58.2"
+msgid "as if waking up from a dream, was struck down all too quickly."
+msgstr "bir rüyadan uyanır gibi, fazlasıyla çabuk yere serildi."
+
+#. ses: EMI0106_RAD_0325e  (Rider)
+#: 衛宮邸・1日目-06.ks:710
+msgctxt "page59.0"
+msgid "“[line len=3]That is all."
+msgstr "“[line len=3]Hepsi bu."
+
+#. ses: EMI0106_RAD_0325f  (Rider)
+#: 衛宮邸・1日目-06.ks:713
+msgctxt "page59.1"
+msgid "It is an old story, and as it bears no relation to my current self, I have taken some liberties with the details.”"
+msgstr "Eski bir hikaye; şimdiki benliğimle bir ilgisi olmadığından ayrıntılarda biraz serbest davrandım.”"
+
+#: 衛宮邸・1日目-06.ks:718
+msgctxt "page60.0"
+msgid "She continues sipping her tea."
+msgstr "Çayını yudumlamaya devam ediyor."
+
+#: 衛宮邸・1日目-06.ks:719
+msgctxt "page60.1"
+msgid "She has just recited a story about her own beheading, yet she keeps an unprecedented level of calm."
+msgstr "Az önce kendi başının kesilişini anlattı, yine de görülmemiş bir sakinlik içinde."
+
+#. ses: EMI0106_SHI_03260  (Shirou)
+#: 衛宮邸・1日目-06.ks:723
+msgctxt "page61.0"
+msgid "“...I see. So that's how the story of Medusa's slaying actually went.”"
+msgstr "“...Anladım. Demek Medusa'nın öldürülüş hikayesi aslında böyle.”"
+
+#. ses: EMI0106_RAD_03261  (Rider)
+#: 衛宮邸・1日目-06.ks:726
+msgctxt "page61.1"
+msgid "“Yes. From then on, seeing my own reflection was a somewhat traumatic experience. Needless to say, I have difficulty with mirrors.”"
+msgstr "“Evet. O günden sonra kendi yansımamı görmek bir bakıma travmatik bir deneyim oldu. Aynalarla aramın iyi olmadığını söylemeye gerek yok.”"
+
+#. ses: EMI0106_SHI_03262  (Shirou)
+#: 衛宮邸・1日目-06.ks:728
+msgctxt "page61.2"
+msgid "“...Now I get it. So you don't really take physical damage, but it's mentally difficult, right?”"
+msgstr "“...Şimdi anladım. Yani fiziksel olarak zarar görmüyorsun ama zihinsel olarak zorlanıyorsun, değil mi?”"
+
+#. ses: EMI0106_RAD_03263  (Rider)
+#: 衛宮邸・1日目-06.ks:733
+msgctxt "page62.0"
+msgid "“That is correct."
+msgstr "“Doğru."
+
+#. ses: EMI0106_RAD_03264  (Rider)
+#: 衛宮邸・1日目-06.ks:735
+msgctxt "page62.1"
+msgid "In addition,[waitvoice time=1400 custom=true] having my head used so frivolously by such an... adolescent... [waitvoice time=7800 custom=true] Yes, it angers me greatly.[waitvoice time=11000 custom=true] Mirrors are my sworn enemy, you could say.”"
+msgstr "Üstelik,[waitvoice time=1400 custom=true] başımın öylesine... toy bir ergen tarafından böyle pervasızca kullanılması... [waitvoice time=7800 custom=true] Evet, beni fena halde öfkelendiriyor.[waitvoice time=11000 custom=true] Aynalar can düşmanımdır diyebiliriz.”"
+
+#: 衛宮邸・1日目-06.ks:736
+msgctxt "page62.2"
+msgid "She mutters about having an urge to break every mirror she sees."
+msgstr "Gördüğü her aynayı kırma dürtüsü duyduğunu mırıldanıyor."
+
+#: 衛宮邸・1日目-06.ks:737
+msgctxt "page62.3"
+msgid "...\"Such an adolescent\" is an unusually emotional choice of words for Rider, though."
+msgstr "...Gerçi “toy bir ergen” lafı, Rider için alışılmadık derecede duygusal bir söz seçimi."
+
+#. ses: EMI0106_SHI_03265  (Shirou)
+#: 衛宮邸・1日目-06.ks:741
+msgctxt "page63.0"
+msgid "“The adolescent... You mean Perseus, right...?"
+msgstr "“O ergen derken... Perseus'u kastediyorsun, değil mi...?"
+
+#. ses: EMI0106_SHI_03266  (Shirou)
+#: 衛宮邸・1日目-06.ks:743
+msgctxt "page63.1"
+msgid "Judging from your story, it sounds like he was also a... Well, I can't call him a \"victim,\" but it does sound like he got tricked into it, right?”"
+msgstr "Anlattıklarına bakılırsa o da bir... Yani ona “kurban” diyemem ama kandırılıp bu işe sürüklenmiş gibi görünüyor, değil mi?”"
+
+#. ses: EMI0106_RAD_03267  (Rider)
+#: 衛宮邸・1日目-06.ks:748
+msgctxt "page64.0"
+msgid "“...Yes, I suppose so. He was also fooled by the gods. After all, he was a mere mosquito in my eyes at that time."
+msgstr "“...Evet, sanırım öyle. O da tanrılar tarafından aldatıldı. Ne de olsa o sırada gözümde sinekten farksızdı."
+
+#. ses: EMI0106_RAD_03268  (Rider)
+#: 衛宮邸・1日目-06.ks:750
+msgctxt "page64.1"
+msgid "I may be able to sympathize, and it was not enough to make me hate him, but...”"
+msgstr "Ona acıyabilirim belki, olanlar ondan nefret etmeme yetmedi, ama...”"
+
+#. ses: EMI0106_SHI_03269  (Shirou)
+#: 衛宮邸・1日目-06.ks:754
+msgctxt "page65.0"
+msgid "“But?”"
+msgstr "“Ama?”"
+
+#. ses: EMI0106_RAD_0326a  (Rider)
+#: 衛宮邸・1日目-06.ks:757
+msgctxt "page65.1"
+msgid "“Personally, there is no way I could bring myself to like him."
+msgstr "“Şahsen, ondan hoşlanmam mümkün değil."
+
+#. ses: EMI0106_RAD_0326b  (Rider)
+#: 衛宮邸・1日目-06.ks:759
+msgctxt "page65.2"
+msgid "He did become a fine character afterwards, but even so.”"
+msgstr "Sonradan iyi bir insan oldu gerçi, ama yine de.”"
+
+#. ses: EMI0106_SHI_0326c  (Shirou)
+#: 衛宮邸・1日目-06.ks:761
+msgctxt "page65.3"
+msgid "“Hmm... What sort of a person was he?”"
+msgstr "“Hmm... Nasıl biriydi?”"
+
+#. ses: EMI0106_RAD_0326d  (Rider)
+#: 衛宮邸・1日目-06.ks:769
+msgctxt "page66.0"
+msgid "“Right... To sum it up briefly...”"
+msgstr "“Şöyle... Kısaca özetlemek gerekirse...”"
+
+#: 衛宮邸・1日目-06.ks:770
+msgctxt "page66.1"
+msgid "Rider thinks intently, as if digging up his image from the depths of her memories."
+msgstr "Rider, onun görüntüsünü hafızasının derinliklerinden kazıp çıkarır gibi uzun uzun düşünüyor."
+
+#: 衛宮邸・1日目-06.ks:771
+msgctxt "page66.2"
+msgid "And not long after, she raises her head, seemingly surprised at the answer she came up with herself."
+msgstr "Çok geçmeden, kendi bulduğu cevaba şaşırmış gibi başını kaldırıyor."
+
+#. ses: EMI0106_RAD_0326e  (Rider)
+#: 衛宮邸・1日目-06.ks:776
+msgctxt "page67.0"
+msgid "“To sum it up, he was a successful Shinji.”"
+msgstr "“Özetle, başarılı bir Shinji'ydi.”"
+
+#. ses: EMI0106_SHI_0326f  (Shirou)
+#: 衛宮邸・1日目-06.ks:779
+msgctxt "page67.1"
+msgid "Ah... That conjures up an extremely clear image in my head."
+msgstr "Ah... Bu, kafamda gayet net bir görüntü canlandırıyor."
+
+#. ses: EMI0106_RAD_03270  (Rider)
+#: 衛宮邸・1日目-06.ks:783
+msgctxt "page67.2"
+msgid "“Really, I simply cannot stomach it."
+msgstr "“Gerçekten, onu bir türlü hazmedemiyorum."
+
+#. ses: EMI0106_RAD_03271  (Rider)
+#: 衛宮邸・1日目-06.ks:785
+msgctxt "page67.3"
+msgid "If it weren't for that Kibisis...”"
+msgstr "O Kibisis olmasaydı...”"
+
+#: 衛宮邸・1日目-06.ks:789
+msgctxt "page68.0"
+msgid "Having had the barrier turned inside out by Kibisis, Rider ended up sealed in her own Temple of Darkness."
+msgstr "Kibisis bariyeri tersyüz edince Rider kendi Karanlık Tapınağı'na hapsolmuştu."
+
+#: 衛宮邸・1日目-06.ks:790
+msgctxt "page68.1"
+msgid "Anyone caught in the Temple of Darkness is said to experience a nightmare that has taboo and delight both mixed in it."
+msgstr "Karanlık Tapınağı'na yakalanan herkesin, içinde hem yasağın hem de hazzın karıştığı bir kabus gördüğü söylenir."
+
+#: 衛宮邸・1日目-06.ks:791
+msgctxt "page68.2"
+msgid "...However."
+msgstr "...Gelgelelim."
+
+#: 衛宮邸・1日目-06.ks:792
+msgctxt "page68.3"
+msgid "I wonder what kind of a vision was it that left her with a trauma this deep...?"
+msgstr "Onda bu kadar derin bir travma bırakan nasıl bir görüntüydü acaba...?"
+
+#. ses: EMI0106_SHI_03272  (Shirou)
+#: 衛宮邸・1日目-06.ks:796
+msgctxt "page69.0"
+msgid "“...Say. What did you see, Rider?”"
+msgstr "“...Baksana. Ne gördün, Rider?”"
+
+#. ses: EMI0106_SHI_03274  (Shirou)
+#: 衛宮邸・1日目-06.ks:801
+msgctxt "page69.1"
+msgid "“Ah, no, I'm sorry."
+msgstr "“Ah, hayır, özür dilerim."
+
+#. ses: EMI0106_SHI_03275  (Shirou)
+#: 衛宮邸・1日目-06.ks:803
+msgctxt "page69.2"
+msgid "A nightmare isn't something you'd like to recall, much less talk about it. Sorry for asking something weird.”"
+msgstr "Kabus, anlatmayı bırak, hatırlamak bile istemeyeceğin bir şey. Tuhaf bir şey sorduğum için kusura bakma.”"
+
+#. ses: EMI0106_RAD_03276  (Rider)
+#: 衛宮邸・1日目-06.ks:808
+msgctxt "page70.0"
+msgid "“..................[say storage=EMI0106_RAD_03276]No."
+msgstr "“..................[say storage=EMI0106_RAD_03276]Hayır."
+
+#. ses: EMI0106_RAD_03277  (Rider)
+#: 衛宮邸・1日目-06.ks:810
+msgctxt "page70.1"
+msgid "As far as dreams are concerned, I do owe you. It would not be fair for me to refuse to tell you about mine.”"
+msgstr "Rüyalar söz konusu olunca size borçluyum. Kendi rüyamı anlatmayı reddetmem haksızlık olurdu.”"
+
+#: 衛宮邸・1日目-06.ks:811
+msgctxt "page70.2"
+msgid "Rider straightens her posture once again."
+msgstr "Rider bir kez daha duruşunu dikleştiriyor."
+
+#: 衛宮邸・1日目-06.ks:812
+msgctxt "page70.3"
+msgid "But she still remains hunched over ever so slightly."
+msgstr "Ama yine de hafifçe kambur kalıyor."
+
+#: 衛宮邸・1日目-06.ks:813
+msgctxt "page70.4"
+msgid "...Ack. It must be an ever greater challenge to endure than the story of being beheaded."
+msgstr "...Eyvah. Bu, başının kesilmesi hikayesinden bile daha zor katlanılır bir şey olmalı."
+
+#. ses: EMI0106_RAD_03278  (Rider)
+#: 衛宮邸・1日目-06.ks:815
+msgctxt "page70.5"
+msgid "“...Well, that nightmare...”"
+msgstr "“...Şey, o kabus...”"
+
+#. ses: EMI0106_EUR_03279  (Euryale)
+#: 衛宮邸・1日目-06.ks:839
+msgctxt "page71.0"
+msgid "[hfu]“[hfl]“[hfu]Me[hfl]Me[hfu]du[hfl]du[hfu]sa. [hfl]sa. [hfu]G[hfl]G[hfu]e[hfl]e[hfu]t[hfl]t[hfu] [hfl] [hfu]o[hfl]o[hfu]v[hfl]v[hfu]e[hfl]e[hfu]r[hfl]r[hfu] [hfl] [hfu]h[hfl]h[hfu]e[hfl]e[hfu]r[hfl]r[hfu]e, [hfl]e, [hfu]Me[hfl]Me[hfu]du[hfl]du[hfu]sa!”[hfl]sa!”"
+msgstr "[hfu]“[hfl]“[hfu]Me[hfl]Me[hfu]du[hfl]du[hfu]sa. [hfl]sa. [hfu]B[hfl]B[hfu]u[hfl]u[hfu]r[hfl]r[hfu]a[hfl]a[hfu]y[hfl]y[hfu]a[hfl]a[hfu] [hfl] [hfu]g[hfl]g[hfu]e[hfl]e[hfu]l[hfl]l[hfu], [hfl], [hfu]M[hfl]M[hfu]e[hfl]e[hfu]d[hfl]d[hfu]u[hfl]u[hfu]sa!”[hfl]sa!”"
+
+#. ses: EMI0106_RAD_0327a  (Rider)
+#: 衛宮邸・1日目-06.ks:845
+msgctxt "page72.0"
+msgid "“...Y-Yes, here I am."
+msgstr "“...E-Evet, buradayım."
+
+#. ses: EMI0106_RAD_0327b  (Rider)
+#: 衛宮邸・1日目-06.ks:847
+msgctxt "page72.1"
+msgid "What is it, Eldest Sister, Elder Sister?”"
+msgstr "Ne oldu, Büyük Abla, Abla?”"
+
+#. ses: EMI0106_EUR_0327c  (Euryale)
+#: 衛宮邸・1日目-06.ks:852
+msgctxt "page72.2"
+msgid "“\"What is it,\" she says."
+msgstr "““Ne oldu” diyor bir de."
+
+#. ses: EMI0106_EUR_0327d  (Euryale)
+#: 衛宮邸・1日目-06.ks:854
+msgctxt "page72.3"
+msgid "You are aware that the two of us shall be attending Lord Poseidon's banquet this evening, are you not?”"
+msgstr "Bu akşam ikimizin Lord Poseidon'un ziyafetine katılacağını biliyorsun, değil mi?”"
+
+#. ses: EMI0106_RAD_0327e  (Rider)
+#: 衛宮邸・1日目-06.ks:857
+msgctxt "page72.4"
+msgid "“...Yes. I am aware that you both had been invited by the Sea King, but... what of it?”"
+msgstr "“...Evet. İkinizin de Deniz Kralı tarafından davet edildiğinizi biliyorum ama... ne olmuş?”"
+
+#. ses: EMI0106_EUR_0327f  (Euryale)
+#: 衛宮邸・1日目-06.ks:862
+msgctxt "page72.5"
+msgid "“Uht...! Did you hear that, other me!?"
+msgstr "“Ih...! Duydun mu, öteki ben!?"
+
+#. ses: EMI0106_EUR_03280  (Euryale)
+#: 衛宮邸・1日目-06.ks:864
+msgctxt "page72.6"
+msgid "This is supposed to be our sister, this useless behemoth!”"
+msgstr "Bir de güya bu bizim kardeşimiz olacak, şu işe yaramaz dev azmanı!”"
+
+#. ses: EMI0106_STH_03281  (Stheno)
+#: 衛宮邸・1日目-06.ks:868
+msgctxt "page72.7"
+msgid "“Yes, it is quite bothersome, to have such a brainless person as family.”"
+msgstr "“Evet, ailede böyle beyinsiz birinin olması gerçekten can sıkıcı.”"
+
+#. ses: EMI0106_STH_03282  (Stheno)
+#: 衛宮邸・1日目-06.ks:872
+msgctxt "page72.8"
+msgid "“Medusa, perhaps you're a dinosaur?"
+msgstr "“Medusa, yoksa sen dinozor musun?"
+
+#. ses: EMI0106_STH_03283  (Stheno)
+#: 衛宮邸・1日目-06.ks:874
+msgctxt "page72.9"
+msgid "I do wonder if your brain's as big as our hands.”"
+msgstr "Beynin bizim avucumuz kadar mı diye merak ediyorum.”"
+
+#. ses: EMI0106_RAD_03284  (Rider)
+#: 衛宮邸・1日目-06.ks:878
+msgctxt "page72.10"
+msgid "“...Ah, eh... Sisters?"
+msgstr "“...Ah, ee... Ablalarım?"
+
+#. ses: EMI0106_RAD_03285  (Rider)
+#: 衛宮邸・1日目-06.ks:880
+msgctxt "page72.11"
+msgid "Um, if it's about the dinner preparations, I am getting to it just now, but...”"
+msgstr "Şey, akşam yemeği hazırlığını soruyorsanız tam şimdi ona girişiyorum ama...”"
+
+#. ses: EMI0106_EUR_03286  (Euryale)
+#: 衛宮邸・1日目-06.ks:884
+msgctxt "page72.12"
+msgid "“Aah, really! I've had it now!"
+msgstr "“Aah, yeter artık! Canıma tak etti!"
+
+#. ses: EMI0106_EUR_03287  (Euryale)
+#: 衛宮邸・1日目-06.ks:886
+msgctxt "page72.13"
+msgid "I was asking if our attires were ready!”"
+msgstr "Kıyafetlerimiz hazır mı diye sordum!”"
+
+#. ses: EMI0106_RAD_03288  (Rider)
+#: 衛宮邸・1日目-06.ks:892
+msgctxt "page73.0"
+msgid "“Eh, ah... Yes, I'll, g-g-get them prepared!”"
+msgstr "“Ee, ah... Evet, h-h-hemen hazırlayacağım!”"
+
+#. ses: EMI0106_EUR_03289  (Euryale)
+#: 衛宮邸・1日目-06.ks:897
+msgctxt "page73.1"
+msgid "“You'll get them prepared? They aren't already?”"
+msgstr "“Hazırlayacak mısın? Daha hazır değiller mi yani?”"
+
+#. ses: EMI0106_STH_0328a  (Stheno)
+#: 衛宮邸・1日目-06.ks:902
+msgctxt "page73.2"
+msgid "“I'm sure she's planning on making us look bad with ill preparations for her own amusement.”"
+msgstr "“Eminim sırf eğlence olsun diye kötü bir hazırlıkla bizi rezil etmeyi planlıyor.”"
+
+#. ses: EMI0106_RAD_0328b  (Rider)
+#: 衛宮邸・1日目-06.ks:907
+msgctxt "page74.0"
+msgid "“No, that is not it!"
+msgstr "“Hayır, öyle değil!"
+
+#. ses: EMI0106_RAD_0328c  (Rider)
+#: 衛宮邸・1日目-06.ks:909
+msgctxt "page74.1"
+msgid "I, I...!”"
+msgstr "Ben, ben...!”"
+
+#. ses: EMI0106_EUR_0328d  (Euryale)
+#: 衛宮邸・1日目-06.ks:913
+msgctxt "page74.2"
+msgid "“Oh? [hffeelgood layer=0]This girl is looking rather defiant, don't you agree, other me? How clumsy and un-ladylike.”"
+msgstr "“Ya? [hffeelgood layer=0]Bu kız pek bir meydan okur gibi duruyor, sence de öyle değil mi, öteki ben? Ne sakar, hanımefendiliğe ne kadar aykırı.”"
+
+#. ses: EMI0106_STH_0328e  (Stheno)
+#: 衛宮邸・1日目-06.ks:916
+msgctxt "page74.3"
+msgid "“Indeed. It is a pity, but she will have to be punished, I suppose.”"
+msgstr "“Gerçekten de. Yazık ama cezalandırılması gerekecek galiba.”"
+
+#. ses: EMI0106_STH_0328f  (Stheno)
+#: 衛宮邸・1日目-06.ks:919
+msgctxt "page74.4"
+msgid "“It's all for the sake of our own beloved sister. It might appear that we are going a little too far, but we must steel our hearts and set her straight once again.”"
+msgstr "“Hepsi canımız kardeşimizin iyiliği için. Biraz ileri gidiyormuşuz gibi görünebilir ama kalbimizi taşa çevirip onu bir kez daha yola getirmeliyiz.”"
+
+#. ses: EMI0106_RAD_03290  (Rider)
+#: 衛宮邸・1日目-06.ks:922
+msgctxt "page74.5"
+msgid "“Ah, eh...!"
+msgstr "“Ah, ee...!"
+
+#. ses: EMI0106_RAD_03291  (Rider)
+#: 衛宮邸・1日目-06.ks:924
+msgctxt "page74.6"
+msgid "E-Eldest Sister, [hfwww layer=1]I am repenting, I am repenting...!”"
+msgstr "B-Büyük Abla, [hfwww layer=1]pişmanım, çok pişmanım...!”"
+
+#. ses: EMI0106_RAD_03292  (Rider)
+#: 衛宮邸・1日目-06.ks:928
+msgctxt "page75.0"
+msgid "“I will do my best tomorrow, so please forgive me todayyyy...!”"
+msgstr "“Yarın elimden geleni yapacağım, o yüzden bugünlüüük affedin beniiii...!”"
+
+#. ses: EMI0106_EUR_03293  (Euryale)
+#: 衛宮邸・1日目-06.ks:932
+msgctxt "page75.1"
+msgid "“...Hehe, that's right. You should know your place.”"
+msgstr "“...Hehe, aferin. Haddini bil.”"
+
+#. ses: EMI0106_EUR_03294  (Euryale)
+#: 衛宮邸・1日目-06.ks:937
+msgctxt "page76.0"
+msgid "“All right. We will soon be enjoying ourselves at the party, so we shall forgive you. Now, Medusa, our... dresses...”"
+msgstr "“Peki. Birazdan partide eğleneceğiz, o yüzden seni affedeceğiz. Şimdi, Medusa, elbiselerimizi...”"
+
+#. ses: EMI0106_RAD_03295  (Rider)
+#: 衛宮邸・1日目-06.ks:940
+msgctxt "page76.1"
+msgid "“Ah... W-What is it, Elder Sister?”"
+msgstr "“Ah... N-Ne oldu, Abla?”"
+
+#. ses: EMI0106_EUR_03296  (Euryale)
+#: 衛宮邸・1日目-06.ks:944
+msgctxt "page76.2"
+msgid "“What is this!?"
+msgstr "“Bu ne böyle!?"
+
+#. ses: EMI0106_EUR_03297  (Euryale)
+#: 衛宮邸・1日目-06.ks:946
+msgctxt "page76.3"
+msgid "I can't believe my eyes! It looks like there are three sets of dresses to me!”"
+msgstr "Gözlerime inanamıyorum! Bana sanki üç takım elbise var gibi geliyor!”"
+
+#. ses: EMI0106_RAD_03298  (Rider)
+#: 衛宮邸・1日目-06.ks:950
+msgctxt "page76.4"
+msgid "“Eh... ehehehe."
+msgstr "“Ee... ehehehe."
+
+#. ses: EMI0106_RAD_03299  (Rider)
+#: 衛宮邸・1日目-06.ks:952
+msgctxt "page76.5"
+msgid "I kept it a secret, but I got an invitation, too, you see...”"
+msgstr "Gizli tutmuştum ama bana da davetiye geldi de...”"
+
+#. ses: EMI0106_EUR_0329a  (Euryale)
+#: 衛宮邸・1日目-06.ks:957
+msgctxt "page76.6"
+msgid "“Impossible!!!"
+msgstr "“Olamaz!!!"
+
+#. ses: EMI0106_EUR_0329b  (Euryale)
+#: 衛宮邸・1日目-06.ks:959
+msgctxt "page76.7"
+msgid "[large]Hm[rf]ph, take this!”"
+msgstr "[large]Hı[rf]h, al bakalım!”"
+
+#. ses: EMI0106_RAD_0329c  (Rider)
+#: 衛宮邸・1日目-06.ks:966
+msgctxt "page77.0"
+msgid "“Hiiiiiiyaaaa!?”"
+msgstr "“Hiiiiiiyaaaa!?”"
+
+#. ses: EMI0106_RAD_0329d  (Rider)
+#: 衛宮邸・1日目-06.ks:971
+msgctxt "page77.1"
+msgid "“S-S-S-Sister! Why are you ripping the scale decorations off my new frilly dress?!”"
+msgstr "“A-A-A-Abla! Yeni fırfırlı elbisemin pul süslerini niye koparıyorsun?!”"
+
+#. ses: EMI0106_STH_0329e  (Stheno)
+#: 衛宮邸・1日目-06.ks:975
+msgctxt "page77.2"
+msgid "“Fufufu, merciless, I really am.”"
+msgstr "“Fufufu, ne acımasızım ama.”"
+
+#. ses: EMI0106_STH_0329f  (Stheno)
+#: 衛宮邸・1日目-06.ks:979
+msgctxt "page77.3"
+msgid "“What a pity. Now it looks like Medusa can't go to the party.”"
+msgstr "“Ne yazık. Görünüşe göre Medusa artık partiye gidemeyecek.”"
+
+#. ses: EMI0106_RAD_032a0  (Rider)
+#: 衛宮邸・1日目-06.ks:984
+msgctxt "page77.4"
+msgid "“Ah, ah, ah... H-How horrible...! Why would you do that, Elder Sister!?”"
+msgstr "“Ah, ah, ah... N-Ne korkunç...! Neden böyle bir şey yaptın, Abla!?”"
+
+#. ses: EMI0106_EUR_032a1  (Euryale)
+#: 衛宮邸・1日目-06.ks:988
+msgctxt "page77.5"
+msgid "“Hah, you can't go, not in a million years.”"
+msgstr "“Hah, gidemezsin, kırk yıl geçse gidemezsin.”"
+
+#. ses: EMI0106_EUR_032a2  (Euryale)
+#: 衛宮邸・1日目-06.ks:992
+msgctxt "page77.6"
+msgid "“Do you understand, Medusa? Someone of your standing should not even hope to attend a party.”"
+msgstr "“Anlıyor musun, Medusa? Senin konumundaki biri bir partiye katılmayı aklından bile geçirmemeli.”"
+
+#. ses: EMI0106_EUR_032a3  (Euryale)
+#: 衛宮邸・1日目-06.ks:995
+msgctxt "page77.7"
+msgid "“You shouldn't even think about it until you can manage to gather a whole club of adoring fanboys.”"
+msgstr "“Etrafına sana tapan koca bir hayran kulübü toplamayı başarana kadar bunu düşünmeye bile kalkma.”"
+
+#. ses: EMI0106_STH_032a4  (Stheno)
+#: 衛宮邸・1日目-06.ks:1000
+msgctxt "page77.8"
+msgid "“Oh my, that's a going a little too far, other me."
+msgstr "“Aman, bu biraz fazla oldu, öteki ben."
+
+#. ses: EMI0106_STH_032a5  (Stheno)
+#: 衛宮邸・1日目-06.ks:1002
+msgctxt "page77.9"
+msgid "If that were the case, then she'd never be able to debut in the social world.”"
+msgstr "Öyle olsa sosyeteye hiç adım atamaz.”"
+
+#. ses: EMI0106_RAD_032a6  (Rider)
+#: 衛宮邸・1日目-06.ks:1005
+msgctxt "page77.10"
+msgid "“...Eldest Sister, what are you...”"
+msgstr "“...Büyük Abla, sen ne...”"
+
+#. ses: EMI0106_EUR_032a7  (Euryale)
+#: 衛宮邸・1日目-06.ks:1010
+msgctxt "page77.11"
+msgid "“Did you not understand what Euryale said?"
+msgstr "“Euryale'nin ne dediğini anlamadın mı?"
+
+#. ses: EMI0106_EUR_032a8  (Euryale)
+#: 衛宮邸・1日目-06.ks:1012
+msgctxt "page77.12"
+msgid "There isn't a single blockhead that could possibly be attracted to a hulk like you!”"
+msgstr "Senin gibi bir azmana ilgi duyabilecek tek bir ahmak bile yoktur!”"
+
+#. ses: EMI0106_EUR_032a9  (Euryale)
+#: 衛宮邸・1日目-06.ks:1017
+msgctxt "page78.0"
+msgid "“Or rather, there is no way that we would permit it."
+msgstr "“Daha doğrusu, buna izin vermemizin imkanı yok."
+
+#. ses: EMI0106_EUR_032aa  (Euryale)
+#: 衛宮邸・1日目-06.ks:1019
+msgctxt "page78.1"
+msgid "There can't be many [hfchance layer=1]who could accompany your stature in the first place!”"
+msgstr "Zaten [hfchance layer=1]senin boyuna eşlik edebilecek pek kimse de yoktur!”"
+
+#. ses: EMI0106_STH_032ab  (Stheno)
+#: 衛宮邸・1日目-06.ks:1022
+msgctxt "page78.2"
+msgid "“Indeed. It's a shame, but males who will look good by your side are extremely few in number.”"
+msgstr "“Gerçekten. Yazık ama yanında güzel duracak erkeklerin sayısı yok denecek kadar az.”"
+
+#. ses: EMI0106_STH_032ac  (Stheno)
+#: 衛宮邸・1日目-06.ks:1026
+msgctxt "page78.3"
+msgid "“Even a kiss won't be romantic."
+msgstr "“Öpücük bile romantik olmaz."
+
+#. ses: EMI0106_STH_032ad  (Stheno)
+#: 衛宮邸・1日目-06.ks:1029
+msgctxt "page78.4"
+msgid "To make the male go on his tiptoes... It's nothing short of fatal!”"
+msgstr "Erkeği parmak uçlarında yükseltmek... Bu resmen ölümcül!”"
+
+#. ses: EMI0106_RAD_032ae  (Rider)
+#: 衛宮邸・1日目-06.ks:1032
+msgctxt "page78.5"
+msgid "“N-No way... I-It's not like I chose to be...”"
+msgstr "“O-Olamaz... B-Ben böyle olmayı kendim seçmedim ki...”"
+
+#. ses: EMI0106_RAD_032af  (Rider)
+#: 衛宮邸・1日目-06.ks:1036
+msgctxt "page78.6"
+msgid "“...Or, I don't even think... I'm that... tall...”"
+msgstr "“...Hem zaten... o kadar da... uzun olduğumu sanmıyorum...”"
+
+#. ses: EMI0106_EUR_032b0  (Euryale)
+#: 衛宮邸・1日目-06.ks:1040
+msgctxt "page78.7"
+msgid "“Ahahaha! You're still that big even after scrunching up! If that makes you angry, try to be more like us!”"
+msgstr "“Ahahaha! Büzülünce bile hala kocamansın! Bu seni kızdırıyorsa biraz bize benzemeye çalış!”"
+
+#. ses: EMI0106_EUR_032b1  (Euryale)
+#: 衛宮邸・1日目-06.ks:1043
+msgctxt "page78.8"
+msgid "“The two of us can be held lovably in others' arms, but the one who could lift you would be... Maybe Atlas and probably no one else.”"
+msgstr "“İkimizi kucağa alıp sevgiyle sarılabilirsin, ama seni kaldırabilecek biri... Belki Atlas, başka da kimse yoktur herhalde.”"
+
+#. ses: EMI0106_STH_032b2  (Stheno)
+#: 衛宮邸・1日目-06.ks:1046
+msgctxt "page78.9"
+msgid "“Yes, that is true, but he will surely hurt his back.”"
+msgstr "“Evet, orası doğru, ama onun da kesin beli tutulur.”"
+
+#. ses: EMI0106_EUR_032b3  (Euryale)
+#: 衛宮邸・1日目-06.ks:1049
+msgctxt "page78.10"
+msgid "“Do you understand? Slim and compact are in style now. [hfchance layer=0]Things a farm horse like you are not.”"
+msgstr "“Anlıyor musun? Artık moda ince ve minyon olmak. [hfchance layer=0]Senin gibi bir yük beygirinin olmadığı şeyler yani.”"
+
+#. ses: EMI0106_RAD_032b4  (Rider)
+#: 衛宮邸・1日目-06.ks:1053
+msgctxt "page78.11"
+msgid "“Ah, ugh... How cruel! You did not have to put it that way!”"
+msgstr "“Ah, ıhh... Ne acımasız! Böyle söylemek zorunda değildin!”"
+
+#. ses: EMI0106_EUR_032b5  (Euryale)
+#: 衛宮邸・1日目-06.ks:1057
+msgctxt "page78.12"
+msgid "“Hee hee, even your crying is no good!"
+msgstr "“Hi hi, ağlaman bile bir işe yaramıyor!"
+
+#. ses: EMI0106_EUR_032b6  (Euryale)
+#: 衛宮邸・1日目-06.ks:1059
+msgctxt "page78.13"
+msgid "Your tears would feel like a flood to your male partner, surely.”"
+msgstr "Gözyaşların erkeğine kesin sel gibi gelir.”"
+
+#. ses: EMI0106_STH_032b7  (Stheno)
+#: 衛宮邸・1日目-06.ks:1062
+msgctxt "page78.14"
+msgid "“Oh my, have some pity, other me."
+msgstr "“Aman, biraz acı ona, öteki ben."
+
+#. ses: EMI0106_STH_032b8  (Stheno)
+#: 衛宮邸・1日目-06.ks:1064
+msgctxt "page78.15"
+msgid "Did you know? Medusa sighs every time she looks in a mirror.”"
+msgstr "Biliyor muydun? Medusa her aynaya baktığında iç çeker.”"
+
+#. ses: EMI0106_STH_032b9  (Stheno)
+#: 衛宮邸・1日目-06.ks:1068
+msgctxt "page78.16"
+msgid "“This pathetic effort is just like her, don't you think?”"
+msgstr "“Bu acınası çaba tam ona göre, sence de öyle değil mi?”"
+
+#. ses: EMI0106_STH_05e95  (Stheno)
+#: 衛宮邸・1日目-06.ks:1072
+msgctxt "page79.0"
+msgid "“So, I was hoping to get a concave mirror from Lord Poseidon at the party tonight.”"
+msgstr "“O yüzden bu akşamki partide Lord Poseidon'dan içbükey bir ayna istemeyi umuyordum.”"
+
+#. ses: EMI0106_EUR_032bb  (Euryale)
+#: 衛宮邸・1日目-06.ks:1076
+msgctxt "page79.1"
+msgid "“Pff, so that she can look small and lovable?”"
+msgstr "“Pff, küçük ve sevimli görünsün diye mi?”"
+
+#. ses: EMI0106_EUR_032bc  (Euryale)
+#: 衛宮邸・1日目-06.ks:1080
+msgctxt "page80.0"
+msgid "“Ahahah, perfect! Let us ask Lord Poseidon for an extraordinarily huge mirror!”"
+msgstr "“Ahahah, harika! Lord Poseidon'dan olağanüstü büyük bir ayna isteyelim!”"
+
+#. ses: EMI0106_EUR_032bd  (Euryale)
+#: 衛宮邸・1日目-06.ks:1084
+msgctxt "page81.0"
+msgid "“Of course, we'll have our reply to him ready, should he ask.”"
+msgstr "“Tabii soracak olursa cevabımız da hazır olur.”"
+
+#. ses: EMI0106_EUR_032be  (Euryale)
+#: 衛宮邸・1日目-06.ks:1088
+msgctxt "page82.0"
+msgid "“\"It's rather embarrassing, but our little sister has a mental affliction that prevents her from looking at normal-sized mirrors,\" we'll say!”"
+msgstr "““Biraz utanç verici ama küçük kardeşimizin normal boy aynalara bakmasını engelleyen bir ruhsal rahatsızlığı var,” deriz!”"
+
+#. ses: EMI0106_STH_032bf  (Stheno)
+#: 衛宮邸・1日目-06.ks:1092
+msgctxt "page82.1"
+msgid "“Splendid."
+msgstr "“Muhteşem."
+
+#. ses: EMI0106_STH_032c0  (Stheno)
+#: 衛宮邸・1日目-06.ks:1094
+msgctxt "page82.2"
+msgid "Aah, really, we care too much for our little sister, don't you think so, Medusa?\""
+msgstr "Aah, gerçekten küçük kardeşimizin üstüne çok titriyoruz, sence de öyle değil mi, Medusa?\""
+
+#. ses: EMI0106_RAD_032c1  (Rider)
+#: 衛宮邸・1日目-06.ks:1098
+msgctxt "page82.3"
+msgid "“Uuuuuh, Sisters... WAAAAAAAAAH!!!”"
+msgstr "“Uuuuuh, Ablalarım... VAAAAAAAAAH!!!”"
+
+#: 衛宮邸・1日目-06.ks:1120
+msgctxt "page83.0"
+msgid "[line len=3]And so..."
+msgstr "[line len=3]Ve böylece..."
+
+#: 衛宮邸・1日目-06.ks:1121
+msgctxt "page83.1"
+msgid "Several minutes have passed since Rider closed her eyes."
+msgstr "Rider gözlerini kapatalı birkaç dakika oldu."
+
+#. ses: EMI0106_SHI_032c2  (Shirou)
+#: 衛宮邸・1日目-06.ks:1127
+msgctxt "page84.0"
+msgid "“...Uh, Rider?"
+msgstr "“...Şey, Rider?"
+
+#. ses: EMI0106_SHI_032c3  (Shirou)
+#: 衛宮邸・1日目-06.ks:1129
+msgctxt "page84.1"
+msgid "About the nightmare...”"
+msgstr "O kabus hakkında...”"
+
+#. ses: EMI0106_RAD_032c4  (Rider)
+#: 衛宮邸・1日目-06.ks:1132
+msgctxt "page84.2"
+msgid "“[line len=3]I have changed my mind. Let us leave old stories here for now."
+msgstr "“[line len=3]Fikrimi değiştirdim. Eski hikayeleri şimdilik burada bırakalım."
+
+#. ses: EMI0106_RAD_032c5  (Rider)
+#: 衛宮邸・1日目-06.ks:1134
+msgctxt "page84.3"
+msgid "Also, it will soon be time for the appointment.”"
+msgstr "Hem randevu vakti de yaklaştı.”"
+
+#: 衛宮邸・1日目-06.ks:1139
+msgctxt "page85.0"
+msgid "Rider gets up from her seat."
+msgstr "Rider yerinden kalkıyor."
+
+#: 衛宮邸・1日目-06.ks:1140
+msgctxt "page85.1"
+msgid "I regret asking... It really was an insensitive request."
+msgstr "Sorduğuma pişman oldum... Gerçekten düşüncesizce bir istekti."
+
+#. ses: EMI0106_RAD_032c6  (Rider)
+#: 衛宮邸・1日目-06.ks:1146
+msgctxt "page86.0"
+msgid "“Then, do excuse me."
+msgstr "“O halde, müsaadenizle."
+
+#. ses: EMI0106_RAD_032c7  (Rider)
+#: 衛宮邸・1日目-06.ks:1148
+msgctxt "page86.1"
+msgid "...And, to clarify a potential misunderstanding, the Kibisis-induced nightmare was not such a bad thing from my point of view."
+msgstr "...Ayrıca olası bir yanlış anlamayı da gidereyim: Kibisis'in yol açtığı kabus benim açımdan o kadar da kötü bir şey değildi."
+
+#. ses: EMI0106_RAD_032c8  (Rider)
+#: 衛宮邸・1日目-06.ks:1150
+msgctxt "page86.2"
+msgid "It was not excruciating pain that paralyzed me[line len=3]it was the joy of seeing the people I never thought I would meet again.”"
+msgstr "Beni felç eden dayanılmaz bir acı değildi[line len=3]bir daha asla göremeyeceğimi sandığım insanları görmenin sevinciydi.”"
+
+#. ses: EMI0106_SHI_032c9  (Shirou)
+#: 衛宮邸・1日目-06.ks:1154
+msgctxt "page87.0"
+msgid "“Huh...?”"
+msgstr "“Ha...?”"
+
+#. ses: EMI0106_RAD_032ca  (Rider)
+#: 衛宮邸・1日目-06.ks:1157
+msgctxt "page87.1"
+msgid "“It is not unlike the situation you are in."
+msgstr "“Sizin içinde bulunduğunuz duruma da benzemiyor değil."
+
+#. ses: EMI0106_RAD_032cb  (Rider)
+#: 衛宮邸・1日目-06.ks:1159
+msgctxt "page87.2"
+msgid "I was being whipped around by everyone, but those were still the best days of my life... It might, in fact, be the fear of reminiscing about those times that brings about my hatred of mirrors.”"
+msgstr "Herkes beni oradan oraya savuruyordu, ama yine de hayatımın en güzel günleriydi... Belki de aynalara olan nefretimin sebebi aslında o günleri yad etme korkusudur.”"
+
+#: 衛宮邸・1日目-06.ks:1164
+msgctxt "page88.0"
+msgid "She leaves with a kind smile."
+msgstr "Nazik bir gülümsemeyle gidiyor."
+
+#. ses: EMI0106_SHI_032cc  (Shirou)
+#: 衛宮邸・1日目-06.ks:1166
+msgctxt "page88.1"
+msgid "“......Hm.”"
+msgstr "“......Hmm.”"
+
+#: 衛宮邸・1日目-06.ks:1167
+msgctxt "page88.2"
+msgid "I can't help but feel happy seeing such a smiling face."
+msgstr "Öyle gülümseyen bir yüz görünce mutlu olmadan edemiyorum."
+
+#: 衛宮邸・1日目-06.ks:1168
+msgctxt "page88.3"
+msgid "Happy, but..."
+msgstr "Mutluyum ama..."
+
+#. ses: EMI0106_SHI_032cd  (Shirou)
+#: 衛宮邸・1日目-06.ks:1172
+msgctxt "page89.0"
+msgid "“I'm not really getting whipped around, Rider...”"
+msgstr "“Beni öyle oradan oraya savuran falan yok ki, Rider...”"
+
+#: 衛宮邸・1日目-06.ks:1174
+msgctxt "page89.1"
+msgid "...No, but..."
+msgstr "...Yok, ama..."
+
+#: 衛宮邸・1日目-06.ks:1175
+msgctxt "page89.2"
+msgid "What's with this surging feeling of companionship for Rider?"
+msgstr "Rider'a karşı içimde kabaran bu yoldaşlık hissi de neyin nesi?"
+

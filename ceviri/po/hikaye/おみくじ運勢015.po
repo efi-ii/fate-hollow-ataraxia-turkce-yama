@@ -1,0 +1,29 @@
+# Fate/hollow ataraxia - おみくじ運勢015.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha おみくじ運勢015.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: KUJI_15_RIN_0000  (Rin)
+#: おみくじ運勢015.ks:9
+msgctxt "page0.0"
+msgid "“It's...[wait canskip=0 time=400][shock vmax=30 time=400 count=4] It's okay![wait canskip=0 time=400]I have no basis for saying this, but everything will be okay![br]　Keep your chin up!”"
+msgstr "“Şey...[wait canskip=0 time=400][shock vmax=30 time=400 count=4] Sorun yok![wait canskip=0 time=400]Bunu söylemek için hiçbir dayanağım yok ama her şey yoluna girecek![br]　Başını dik tut!”"
+
+#. ses: KUJI_15_RIN_0010  (Rin)
+#: おみくじ運勢015.ks:14
+msgctxt "page1.0"
+msgid "“...Aah,[wait canskip=0 time=400] oh-no.[wait canskip=0 time=400] Sorry, it's probably no good.[br]　There was such a thick aura of misfortune emanating form you that I got dizzy. Aren't you off balance as well?”"
+msgstr "“...Aah,[wait canskip=0 time=400] eyvah.[wait canskip=0 time=400] Kusura bakma, muhtemelen olmayacak.[br]　Üstünden öyle koyu bir talihsizlik aurası yayılıyordu ki başım döndü. Senin de dengen bozulmadı mı?”"
+
+#. ses: KUJI_15_RIN_0020  (Rin)
+#: おみくじ運勢015.ks:21
+msgctxt "page2.0"
+msgid "“Why not try to knocking some sense back into you[line len=3][br]　with a swift punch?[wait canskip=0 time=400][move spread=1 mx=468 magnify=1 time=130 my=38 path=(480,23,255,1.106)(468,38,255,1) storage=120_寸劇歓声02 accel=0 textoff=0][wm canskip=0] Or not?[wait canskip=0 time=400][move spread=1 mx=468 magnify=1 time=130 my=38 path=(480,23,255,1.106)(468,38,255,1) storage=120_寸劇歓声02 accel=0 textoff=0][wm canskip=0][br]　Maybe a double punch?[wait canskip=0 time=400][move spread=1 mx=468 magnify=1 time=130 my=38 path=(480,23,255,1.106)(468,38,255,1) storage=120_寸劇歓声02 accel=0 textoff=0][wm canskip=0] A triple?”"
+msgstr "“Hızlı bir yumrukla[line len=3][br]　aklını başına getirmeyi denesek mi?[wait canskip=0 time=400][move spread=1 mx=468 magnify=1 time=130 my=38 path=(480,23,255,1.106)(468,38,255,1) storage=120_寸劇歓声02 accel=0 textoff=0][wm canskip=0] Olmaz mı?[wait canskip=0 time=400][move spread=1 mx=468 magnify=1 time=130 my=38 path=(480,23,255,1.106)(468,38,255,1) storage=120_寸劇歓声02 accel=0 textoff=0][wm canskip=0][br]　Belki çift yumruk?[wait canskip=0 time=400][move spread=1 mx=468 magnify=1 time=130 my=38 path=(480,23,255,1.106)(468,38,255,1) storage=120_寸劇歓声02 accel=0 textoff=0][wm canskip=0] Üçlü?”"
+

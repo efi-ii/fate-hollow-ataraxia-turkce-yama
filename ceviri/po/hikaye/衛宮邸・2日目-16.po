@@ -1,0 +1,930 @@
+# Fate/hollow ataraxia - 衛宮邸・2日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・2日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・2日目-16.ks:5
+msgctxt "page0.0"
+msgid "It's almost 3 o'clock, let's make some tea."
+msgstr "Saat neredeyse 3 olmuş, çay demleyelim."
+
+#: 衛宮邸・2日目-16.ks:6
+msgctxt "page0.1"
+msgid "For now, I'll make some for myself, then... I guess I'll invite Sakura and Saber or whoever's around."
+msgstr "Şimdilik kendime bir tane yapayım, sonra... Sakura'yı, Saber'ı ya da etrafta kim varsa onu davet ederim herhalde."
+
+#. ses: EMI0216_SHI_03616  (Shirou)
+#: 衛宮邸・2日目-16.ks:14
+msgctxt "page1.0"
+msgid "“Oh.”"
+msgstr "“Aa.”"
+
+#: 衛宮邸・2日目-16.ks:15
+msgctxt "page1.1"
+msgid "Great, someone's in the living room."
+msgstr "Harika, oturma odasında biri var."
+
+#: 衛宮邸・2日目-16.ks:16
+msgctxt "page1.2"
+msgid "There's no point in taking a break alone. Whoever that is, let's join them for a while."
+msgstr "Tek başına mola vermenin anlamı yok. Kimse o, bir süre ona eşlik edelim."
+
+#. ses: EMI0216_SHI_03617  (Shirou)
+#: 衛宮邸・2日目-16.ks:24
+msgctxt "page2.0"
+msgid "“Huh? Illya?”"
+msgstr "“Ha? Illya?”"
+
+#. ses: EMI0216_IRI_03618  (Illya)
+#: 衛宮邸・2日目-16.ks:27
+msgctxt "page2.1"
+msgid "“Good afternoon. Sorry for the sudden intrusion, Shirou.”"
+msgstr "“İyi günler. Böyle pat diye girdiğim için kusura bakma, Shirou.”"
+
+#. ses: EMI0216_SHI_03619  (Shirou)
+#: 衛宮邸・2日目-16.ks:29
+msgctxt "page2.2"
+msgid "“Make some noise when you come in, at least I could greet you... Well, whatever. Good timing, we'll have some together.”"
+msgstr "“İçeri girerken bir ses çıkar, en azından seni karşılayayım... Neyse, boş ver. Tam zamanında geldin, birlikte bir şeyler içeriz.”"
+
+#. ses: EMI0216_IRI_0361a  (Illya)
+#: 衛宮邸・2日目-16.ks:34
+msgctxt "page3.0"
+msgid "“Mm? Have what, Shirou?”"
+msgstr "“Hı? Ne içeceğiz, Shirou?”"
+
+#. ses: EMI0216_SHI_0361b  (Shirou)
+#: 衛宮邸・2日目-16.ks:36
+msgctxt "page3.1"
+msgid "“Oh, I was just about to make some tea. Sorry for not having a proper welcome.”"
+msgstr "“Ha, tam çay demleyecektim. Seni doğru düzgün karşılayamadım, kusura bakma.”"
+
+#: 衛宮邸・2日目-16.ks:37
+msgctxt "page3.2"
+msgid "What should I do... She doesn't care for bitter or spicy stuff, so black tea it is."
+msgstr "Ne yapsam... Acı ya da baharatlı şeyleri pek sevmez, o zaman siyah çay."
+
+#. ses: EMI0216_IRI_0361c  (Illya)
+#: 衛宮邸・2日目-16.ks:42
+msgctxt "page4.0"
+msgid "“It's okay, just sit down over here.”"
+msgstr "“Sorun değil, sen şuraya otur.”"
+
+#. ses: EMI0216_SHI_0361d  (Shirou)
+#: 衛宮邸・2日目-16.ks:46
+msgctxt "page4.1"
+msgid "For now, I just do as I'm told."
+msgstr "Şimdilik söyleneni yapıyorum."
+
+#. ses: EMI0216_IRI_0361e  (Illya)
+#: 衛宮邸・2日目-16.ks:51
+msgctxt "page5.0"
+msgid "“Really now. Shirou, as the head of the household, you ought to be calm and composed.”"
+msgstr "“Ay, cidden. Shirou, evin reisi olarak sakin ve vakur olman gerekir.”"
+
+#. ses: EMI0216_SHI_0361f  (Shirou)
+#: 衛宮邸・2日目-16.ks:53
+msgctxt "page5.1"
+msgid "“...Ugh. Well, that's...”"
+msgstr "“...Ah. Şey, o iş...”"
+
+#: 衛宮邸・2日目-16.ks:54
+msgctxt "page5.2"
+msgid "It's just my opinion, but I thought, as the head of the household, that not greeting a guest is rather impolite."
+msgstr "Bu sadece benim fikrim ama, evin reisi olarak bir misafiri karşılamamak bence epey kabalık."
+
+#: 衛宮邸・2日目-16.ks:55
+msgctxt "page5.3"
+msgid "Honestly, I don't think I can handle just sitting here all the time, looking proud and important."
+msgstr "Doğrusu, sürekli burada oturup gururlu, önemli bir adam gibi durmayı becerebileceğimi sanmıyorum."
+
+#. ses: EMI0216_IRI_03620  (Illya)
+#: 衛宮邸・2日目-16.ks:61
+msgctxt "page6.0"
+msgid "“Onii-chan. You said you were going to prepare some tea, right?”"
+msgstr "“Onii-chan. Çay hazırlayacağını söylemiştin, değil mi?”"
+
+#. ses: EMI0216_SHI_03621  (Shirou)
+#: 衛宮邸・2日目-16.ks:63
+msgctxt "page6.1"
+msgid "“Y-Yeah. Can't relax without tea. Ah, would you like some rice crackers or something?”"
+msgstr "“E-Evet. Çaysız insan rahatlayamaz. Ha, pirinç krakeri falan ister misin?”"
+
+#: 衛宮邸・2日目-16.ks:66
+msgctxt "page6.2"
+msgid "[line len=3]Wait a minute."
+msgstr "[line len=3]Bir dakika."
+
+#: 衛宮邸・2日目-16.ks:67
+msgctxt "page6.3"
+msgid "I've noticed something just now."
+msgstr "Az önce bir şey fark ettim."
+
+#: 衛宮邸・2日目-16.ks:82
+msgctxt "page7.0"
+msgid "There's someone in the kitchen."
+msgstr "Mutfakta biri var."
+
+#. ses: EMI0216_IRI_03622  (Illya)
+#: 衛宮邸・2日目-16.ks:90
+msgctxt "page8.0"
+msgid "“Tea it is[line len=3]Liz.”"
+msgstr "“Çay olsun o zaman[line len=3]Liz.”"
+
+#. ses: EMI0216_RIZ_03623  (Leysritt)
+#: 衛宮邸・2日目-16.ks:94
+msgctxt "page8.1"
+msgid "“Yes, Illya.”"
+msgstr "“Evet, Illya.”"
+
+#: 衛宮邸・2日目-16.ks:100
+msgctxt "page9.0"
+msgid "[large]Waaahhh![rf]"
+msgstr "[large]Vaaayyy![rf]"
+
+#: 衛宮邸・2日目-16.ks:102
+msgctxt "page9.1"
+msgid "I-It came out![shock vmax=30 time=400 count=-3] A ghost! I mean, Illya's housemaid! Why here!?"
+msgstr "O-Ortaya çıktı![shock vmax=30 time=400 count=-3] Hayalet! Yani, Illya'nın hizmetçisi! Ne işi var burada!?"
+
+#. ses: EMI0216_IRI_03624  (Illya)
+#: 衛宮邸・2日目-16.ks:109
+msgctxt "page10.0"
+msgid "“Darjeeling for Shirou and hot chocolate for me, okay?”"
+msgstr "“Shirou'ya Darjeeling, bana da sıcak çikolata, tamam mı?”"
+
+#. ses: EMI0216_RIZ_03625  (Leysritt)
+#: 衛宮邸・2日目-16.ks:112
+msgctxt "page10.1"
+msgid "“Mm, roger.”"
+msgstr "“Mm, anlaşıldı.”"
+
+#: 衛宮邸・2日目-16.ks:121
+msgctxt "page11.0"
+msgid "The white-clad maid disappears into the kitchen in an instant."
+msgstr "Beyazlar içindeki hizmetçi bir anda mutfakta gözden kayboluyor."
+
+#: 衛宮邸・2日目-16.ks:122
+msgctxt "page11.1"
+msgid "...I'm speechless."
+msgstr "...Nutkum tutuldu."
+
+#: 衛宮邸・2日目-16.ks:123
+msgctxt "page11.2"
+msgid "It's no wonder. [chgfg time=300 storage=イリヤ01a(中) textoff=0]Having a maid suddenly spring forth from the kitchen would surprise anyone."
+msgstr "Haksız da değilim. [chgfg time=300 storage=イリヤ01a(中) textoff=0]Mutfaktan aniden bir hizmetçinin fırlaması herkesi şaşırtır."
+
+#. ses: EMI0216_IRI_03626  (Illya)
+#: 衛宮邸・2日目-16.ks:128
+msgctxt "page12.0"
+msgid "“...Shirou, what are you so surprised about?”"
+msgstr "“...Shirou, neye bu kadar şaşırdın?”"
+
+#. ses: EMI0216_SHI_03627  (Shirou)
+#: 衛宮邸・2日目-16.ks:132
+msgctxt "page12.1"
+msgid "“T-T-That, of course! Why are your maids in my house!?”"
+msgstr "“O-O-Ona tabii ki! Hizmetçilerinin benim evimde ne işi var!?”"
+
+#. ses: EMI0216_IRI_03628  (Illya)
+#: 衛宮邸・2日目-16.ks:136
+msgctxt "page12.2"
+msgid "“Because, isn't it improper for a lady to go out without her attendants?”"
+msgstr "“Çünkü, bir hanımefendinin yanında refakatçileri olmadan dışarı çıkması yakışık almaz, değil mi?”"
+
+#: 衛宮邸・2日目-16.ks:138
+msgctxt "page12.3"
+msgid "Illya smiles radiantly."
+msgstr "Illya ışıl ışıl gülümsüyor."
+
+#: 衛宮邸・2日目-16.ks:139
+msgctxt "page12.4"
+msgid "...Not having them would be improper...? Just what century are we talking about?"
+msgstr "...Yanında olmamaları yakışık almaz mıymış...? Hangi yüzyıldan bahsediyoruz biz?"
+
+#. ses: EMI0216_SHI_03629  (Shirou)
+#: 衛宮邸・2日目-16.ks:143
+msgctxt "page13.0"
+msgid "“...Wait a second, didn't you say that you don't actually like having your maids along with you?”"
+msgstr "“...Bir saniye, hani hizmetçilerinin peşinde dolaşmasından aslında hoşlanmadığını söylememiş miydin?”"
+
+#. ses: EMI0216_IRI_0362a  (Illya)
+#: 衛宮邸・2日目-16.ks:146
+msgctxt "page13.1"
+msgid "“When I come just for fun, yes."
+msgstr "“Sırf eğlenmeye geldiğimde, evet."
+
+#. ses: EMI0216_IRI_0362b  (Illya)
+#: 衛宮邸・2日目-16.ks:149
+msgctxt "page13.2"
+msgid "But they're quite useful at times like these, don't you think?”"
+msgstr "Ama böyle zamanlarda bayağı işe yarıyorlar, sence de öyle değil mi?”"
+
+#. ses: EMI0216_SHI_0362c  (Shirou)
+#: 衛宮邸・2日目-16.ks:151
+msgctxt "page13.3"
+msgid "“Uh... [waitvoice time=1778][dash textoff=0 hidefg=0 mx=367 opacity=200 layer=base irot=-0.0 cx=400 imag=1 time=1200 cy=300 mag=1.4 my=-1 storage=i衛宮邸居間(fd) rot=-0.0 accel=-2][movefg textoff=0 opacity=255 time=1200 pos=l accel=-2 storage=イリヤ05a(中)] Well, but this...”"
+msgstr "“Şey... [waitvoice time=1778][dash textoff=0 hidefg=0 mx=367 opacity=200 layer=base irot=-0.0 cx=400 imag=1 time=1200 cy=300 mag=1.4 my=-1 storage=i衛宮邸居間(fd) rot=-0.0 accel=-2][movefg textoff=0 opacity=255 time=1200 pos=l accel=-2 storage=イリヤ05a(中)] Yani, ama bu...”"
+
+#: 衛宮邸・2日目-16.ks:156
+msgctxt "page14.0"
+msgid "Peeking inside the kitchen... They really are hustling around noisily, taking care of various chores."
+msgstr "Mutfağa göz atınca... Gerçekten de harıl harıl, gürültüyle koşturup türlü işlerle uğraşıyorlar."
+
+#: 衛宮邸・2日目-16.ks:159
+msgctxt "page14.1"
+msgid "The surrealism of the sight makes me slightly dizzy. The high-class dignified maid clothes from the castle are far too showy for this house. Heck, they look like the household masters themselves."
+msgstr "Manzaranın gerçeküstülüğü başımı hafif döndürüyor. Şatodan gelen o asil, gösterişli hizmetçi kıyafetleri bu ev için fazla şatafatlı. Hatta evin efendileri onlarmış gibi duruyorlar."
+
+#. ses: EMI0216_IRI_0362d  (Illya)
+#: 衛宮邸・2日目-16.ks:166
+msgctxt "page15.0"
+msgid "“What is it? Hmmmm, Shirou, could it be that...”"
+msgstr "“Ne oldu? Hımmmm, Shirou, yoksa...”"
+
+#. ses: EMI0216_IRI_0362f  (Illya)
+#: 衛宮邸・2日目-16.ks:173
+msgctxt "page15.1"
+msgid "“...The kitchen is your turf, so you don't like others intruding on it?”"
+msgstr "“...Mutfak senin krallığın, o yüzden başkalarının girmesinden hoşlanmıyor musun?”"
+
+#. ses: EMI0216_SHI_03630  (Shirou)
+#: 衛宮邸・2日目-16.ks:175
+msgctxt "page15.2"
+msgid "“Eh...?”"
+msgstr "“Ha...?”"
+
+#: 衛宮邸・2日目-16.ks:179
+msgctxt "page16.0"
+msgid "...Now that she mentions it, that's not it at all."
+msgstr "...Lafı açılınca fark ettim, mesele hiç de o değil."
+
+#: 衛宮邸・2日目-16.ks:180
+msgctxt "page16.1"
+msgid "With everyone's using the kitchen, there's no way I'd get possessive over it..."
+msgstr "Herkes mutfağı kullanırken, orayı sahiplenmem mümkün değil ki..."
+
+#. ses: EMI0216_IRI_03631  (Illya)
+#: 衛宮邸・2日目-16.ks:185
+msgctxt "page17.0"
+msgid "“Heheh. Sella and Liz are complete strangers to you, so they are liable to set off the intruder alert, aren't they?"
+msgstr "“Hihi. Sella ve Liz sana tamamen yabancı, o yüzden davetsiz misafir alarmını çalmaları normal, değil mi?"
+
+#. ses: EMI0216_IRI_03632  (Illya)
+#: 衛宮邸・2日目-16.ks:187
+msgctxt "page17.1"
+msgid "Sakura is part of the family, so you don't mind her.”"
+msgstr "Sakura aileden sayıldığı için ona aldırmıyorsun.”"
+
+#. ses: EMI0216_SHI_03633  (Shirou)
+#: 衛宮邸・2日目-16.ks:189
+msgctxt "page17.2"
+msgid "“...I see. Yeah, that might be it. Had it been you, I probably wouldn't mind either.”"
+msgstr "“...Anladım. Evet, sebep bu olabilir. Sen olsaydın muhtemelen ben de aldırmazdım.”"
+
+#: 衛宮邸・2日目-16.ks:191
+msgctxt "page17.3"
+msgid "Illya in the kitchen... Well, she may be a little short."
+msgstr "Illya mutfakta... Gerçi boyu biraz kısa kalabilir."
+
+#: 衛宮邸・2日目-16.ks:192
+msgctxt "page17.4"
+msgid "While I'm thinking, a white shadow materializes nearby."
+msgstr "Ben düşünürken, yakınımda beyaz bir gölge beliriyor."
+
+#. ses: EMI0216_SER_03634  (Sella)
+#: 衛宮邸・2日目-16.ks:198
+msgctxt "page18.0"
+msgid "“Milady, the tea is ready.”"
+msgstr "“Hanımefendi, çayınız hazır.”"
+
+#. ses: EMI0216_RIZ_03635  (Leysritt)
+#: 衛宮邸・2日目-16.ks:201
+msgctxt "page18.1"
+msgid "“Here, Illya.[waitvoice time=2008][chgfg time=300 storage=リズ01a(中) textoff=0] Be careful. Hot.”"
+msgstr "“Buyur, Illya.[waitvoice time=2008][chgfg time=300 storage=リズ01a(中) textoff=0] Dikkat et. Sıcak.”"
+
+#: 衛宮邸・2日目-16.ks:202
+msgctxt "page18.2"
+msgid "Liz, the maid that has difficulty with language, places the cup in front of Illya."
+msgstr "Konuşmakta zorlanan hizmetçi Liz, fincanı Illya'nın önüne bırakıyor."
+
+#: 衛宮邸・2日目-16.ks:203
+msgctxt "page18.3"
+msgid "But... when did our household get such high-class saucers?"
+msgstr "Ama... bizim eve ne zaman böyle lüks çay tabakları geldi?"
+
+#: 衛宮邸・2日目-16.ks:207
+msgctxt "page19.0"
+msgid "And now, to my side,"
+msgstr "Ve şimdi de yanımda,"
+
+#. ses: EMI0216_SER_03636  (Sella)
+#: 衛宮邸・2日目-16.ks:231
+msgctxt "page19.1"
+msgid "“...Emiya-sama.”"
+msgstr "“...Emiya-sama.”"
+
+#. ses: EMI0216_SHI_03637  (Shirou)
+#: 衛宮邸・2日目-16.ks:234
+msgctxt "page19.2"
+msgid "“Ah,[waitvoice time=1000][shock vmax=20 time=200 count=-2] right...”"
+msgstr "“Ah,[waitvoice time=1000][shock vmax=20 time=200 count=-2] tamam...”"
+
+#: 衛宮邸・2日目-16.ks:235
+msgctxt "page19.3"
+msgid "Sella, the one in charge of education, and by no exaggeration Einzbern Castle's greatest threat, is now attending to me."
+msgstr "Eğitimden sorumlu olan ve abartmıyorum, Einzbern Şatosu'nun en büyük tehdidi olan Sella, şimdi bana hizmet ediyor."
+
+#. ses: EMI0216_SER_03638  (Sella)
+#: 衛宮邸・2日目-16.ks:239
+msgctxt "page20.0"
+msgid "“Emiya-sama. As a sign of friendship with this household, this is the highest grade Autumnal Flush Darjeeling, received from the Thurbo plantation in fall of this year.”"
+msgstr "“Emiya-sama. Bu hane ile dostluğun bir nişanesi olarak, bu yıl sonbaharda Thurbo plantasyonundan temin edilen en üst kalite Autumnal Flush Darjeeling'dir.”"
+
+#. ses: EMI0216_SHI_03639  (Shirou)
+#: 衛宮邸・2日目-16.ks:241
+msgctxt "page20.1"
+msgid "“Autu... What?”"
+msgstr "“Autu... Ne?”"
+
+#: 衛宮邸・2日目-16.ks:243
+msgctxt "page20.2"
+msgid "Guh... I might hold my own when it comes to Japanese tea, but this black tea attack, striking my weakest spot, was totally out of the blue...!"
+msgstr "Ahh... Japon çayı konusunda kendimi savunabilirim belki, ama en zayıf noktama vuran bu siyah çay saldırısı hiç beklemediğim yerden geldi...!"
+
+#. ses: EMI0216_SER_0363a  (Sella)
+#: 衛宮邸・2日目-16.ks:249
+msgctxt "page21.0"
+msgid "“Properly speaking, it is a special tea reserved for no one other than the head of the household, or possibly, family relatives and long-time friends."
+msgstr "“Aslında bu, evin reisinden, belki akrabalardan ve eski dostlardan başka kimseye sunulmayan özel bir çaydır."
+
+#. ses: EMI0216_SER_0363b  (Sella)
+#: 衛宮邸・2日目-16.ks:256
+msgctxt "page21.1"
+msgid "Therefore, Emiya Shirou-sama.”"
+msgstr "Bu sebeple, Emiya Shirou-sama.”"
+
+#. ses: EMI0216_SHI_0363c  (Shirou)
+#: 衛宮邸・2日目-16.ks:260
+msgctxt "page21.2"
+msgid "“Wha,[waitvoice time=544][shock vmax=20 time=200 count=-2] what the heck? That's got to be one expensive tea.”"
+msgstr "“Ne,[waitvoice time=544][shock vmax=20 time=200 count=-2] ne oluyor? Bayağı pahalı bir çay olmalı bu.”"
+
+#. ses: EMI0216_SER_0363d  (Sella)
+#: 衛宮邸・2日目-16.ks:266
+msgctxt "page22.0"
+msgid "“How abject. The price is not an issue."
+msgstr "“Ne kadar acınası. Mesele fiyat değil."
+
+#. ses: EMI0216_SER_0363e  (Sella)
+#: 衛宮邸・2日目-16.ks:269
+msgctxt "page22.1"
+msgid "This does not need to be said, but being served this tea is a sign of Milady's goodwill."
+msgstr "Bunu söylemeye gerek bile yok, ama size bu çayın sunulması, Hanımefendimizin iyi niyetinin göstergesidir."
+
+#. ses: EMI0216_SER_0363f  (Sella)
+#: 衛宮邸・2日目-16.ks:272
+msgctxt "page22.2"
+msgid "Listen well, Emiya Shirou-sama."
+msgstr "İyi dinleyin, Emiya Shirou-sama."
+
+#. ses: EMI0216_SER_03640  (Sella)
+#: 衛宮邸・2日目-16.ks:274
+msgctxt "page22.3"
+msgid "In order for that trust to never be betrayed, it is her kindness that you will be tasting as you carefully drink it.”"
+msgstr "Bu güvene asla ihanet edilmemesi için, onu özenle yudumlarken tadacağınız şey onun nezaketidir.”"
+
+#. ses: EMI0216_SHI_03641  (Shirou)
+#: 衛宮邸・2日目-16.ks:277
+msgctxt "page22.4"
+msgid "Not given many options, am I?"
+msgstr "Pek de seçeneğim yok, ha?"
+
+#: 衛宮邸・2日目-16.ks:278
+msgctxt "page22.5"
+msgid "To be lectured before being given tea, who'd have thought."
+msgstr "Çay vermeden önce nutuk çekileceğini kim tahmin ederdi."
+
+#: 衛宮邸・2日目-16.ks:282
+msgctxt "page23.0"
+msgid "Illya is grinning broadly."
+msgstr "Illya sırıtıp duruyor."
+
+#: 衛宮邸・2日目-16.ks:283
+msgctxt "page23.1"
+msgid "Is it that much fun seeing me being lectured...? I guess it is."
+msgstr "Azar işitmemi izlemek o kadar mı eğlenceli...? Galiba öyle."
+
+#. ses: EMI0216_SHI_03642  (Shirou)
+#: 衛宮邸・2日目-16.ks:296
+msgctxt "page24.0"
+msgid "“Oh... Well, I humbly accept your kind offer.”"
+msgstr "“Ha... Şey, nazik ikramınızı saygıyla kabul ediyorum.”"
+
+#: 衛宮邸・2日目-16.ks:297
+msgctxt "page24.1"
+msgid "Despite drinking tea in my own home, I still feel guilty."
+msgstr "Kendi evimde çay içmeme rağmen hala suçluluk duyuyorum."
+
+#: 衛宮邸・2日目-16.ks:298
+msgctxt "page24.2"
+msgid "...Even I can tell that this is high-grade tea."
+msgstr "...Bunun kaliteli bir çay olduğunu ben bile anlayabiliyorum."
+
+#: 衛宮邸・2日目-16.ks:299
+msgctxt "page24.3"
+msgid "The aroma is very delicate, straight yet perfectly smooth, and sweet."
+msgstr "Kokusu çok ince; düz ama pürüzsüz ve tatlı."
+
+#. ses: EMI0216_IRI_03643  (Illya)
+#: 衛宮邸・2日目-16.ks:305
+msgctxt "page25.0"
+msgid "“[line len=3]Oh, and Shirou?"
+msgstr "“[line len=3]Ha, bu arada Shirou?"
+
+#. ses: EMI0216_IRI_03644  (Illya)
+#: 衛宮邸・2日目-16.ks:307
+msgctxt "page25.1"
+msgid "I did have them bring it today, but it's really no big deal. It's not like we keep this grade of leaf in special reserve.”"
+msgstr "Bugün getirttim ama aslında o kadar da büyütülecek bir şey değil. Bu kalitedeki yaprağı öyle özel olarak saklayacak halimiz yok.”"
+
+#. ses: EMI0216_SHI_03645  (Shirou)
+#: 衛宮邸・2日目-16.ks:309
+msgctxt "page25.2"
+msgid "“...That helps. And sorry for the low-grade stuff up to now.”"
+msgstr "“...İçimi rahatlattı. Şimdiye kadarki kalitesiz çaylar için de kusura bakma.”"
+
+#: 衛宮邸・2日目-16.ks:313
+msgctxt "page26.0"
+msgid "Having once proudly offered bargain-bin genmaicha to Illya, [chgfg time=300 storage=リズ01a(中) textoff=0]who is used to this kind of excellence, I am now quite embarrassed."
+msgstr "Bir zamanlar, böylesine kaliteli şeylere alışkın olan Illya'ya [chgfg time=300 storage=リズ01a(中) textoff=0]indirim reyonundan genmaichayı gururla ikram etmiştim; şimdi bayağı utanıyorum."
+
+#: 衛宮邸・2日目-16.ks:315
+msgctxt "page26.1"
+msgid "Moreover... [chgfg time=100 storage=リズ01b(中) textoff=0][chgfg time=300 storage=リズ01a(中) textoff=0][wait canskip=0 time=300]I just can't relax while I'm surrounded by Sella and Liz."
+msgstr "Üstelik... [chgfg time=100 storage=リズ01b(中) textoff=0][chgfg time=300 storage=リズ01a(中) textoff=0][wait canskip=0 time=300]Sella ve Liz etrafımdayken bir türlü rahatlayamıyorum."
+
+#. ses: EMI0216_IRI_03646  (Illya)
+#: 衛宮邸・2日目-16.ks:320
+msgctxt "page27.0"
+msgid "“Shirou? You want dessert as well, don't you?”"
+msgstr "“Shirou? Tatlı da istersin, değil mi?”"
+
+#. ses: EMI0216_SHI_03647  (Shirou)
+#: 衛宮邸・2日目-16.ks:322
+msgctxt "page27.1"
+msgid "“Uh... Y-Yeah... Don't tell me you've prepared that as well?”"
+msgstr "“Şey... E-Evet... Sakın onu da hazırladığını söyleme?”"
+
+#. ses: EMI0216_IRI_03648  (Illya)
+#: 衛宮邸・2日目-16.ks:325
+msgctxt "page27.2"
+msgid "“Yes, naturally. Sella, Liz.”"
+msgstr "“Evet, tabii ki. Sella, Liz.”"
+
+#: 衛宮邸・2日目-16.ks:343
+msgctxt "page28.0"
+msgid "The maids, standing by until now, resume their work."
+msgstr "O ana kadar beklemede duran hizmetçiler işlerine geri dönüyor."
+
+#: 衛宮邸・2日目-16.ks:344
+msgctxt "page28.1"
+msgid "As soon as the two of them disappear back into the kitchen, I unconsciously let out a sigh of relief."
+msgstr "İkisi mutfakta gözden kaybolur kaybolmaz, farkında olmadan derin bir oh çekiyorum."
+
+#. ses: EMI0216_IRI_03649  (Illya)
+#: 衛宮邸・2日目-16.ks:350
+msgctxt "page29.0"
+msgid "“Ahaha. Oh you, getting so nervous.”"
+msgstr "“Ahaha. Şuna bak, ne kadar da gerildin.”"
+
+#. ses: EMI0216_SHI_0364a  (Shirou)
+#: 衛宮邸・2日目-16.ks:352
+msgctxt "page29.1"
+msgid "“...Of course. First time I'm drinking tea while being attended by a maid and all... Ah.”"
+msgstr "“...Tabii gerilirim. İlk kez bir hizmetçinin başında beklediği bir sofrada çay içiyorum... Ah.”"
+
+#: 衛宮邸・2日目-16.ks:353
+msgctxt "page29.2"
+msgid "I kind of understand why Illya would want to go out alone now."
+msgstr "Illya'nın neden tek başına dışarı çıkmak istediğini artık biraz anlıyorum."
+
+#: 衛宮邸・2日目-16.ks:355
+msgctxt "page29.3"
+msgid "She is used to the ever-present maids by now, but from time to time, she still needs to have a taste of freedom without them around."
+msgstr "Sürekli yanında duran hizmetçilere alışmış artık, ama ara sıra onlar olmadan özgürlüğün tadını da çıkarması gerekiyor."
+
+#. ses: EMI0216_SHI_0364b  (Shirou)
+#: 衛宮邸・2日目-16.ks:359
+msgctxt "page30.0"
+msgid "“Huh... You must have it tough yourself.”"
+msgstr "“Vay be... Senin de işin zormuş.”"
+
+#. ses: EMI0216_IRI_0364c  (Illya)
+#: 衛宮邸・2日目-16.ks:362
+msgctxt "page30.1"
+msgid "“A little. Although Sella's nagging is not as bad as it used to be, I'm still busy learning all sorts of proper lady-like manners.”"
+msgstr "“Biraz. Sella'nın dırdırı eskisi kadar kötü değil ama, ben hala bir hanımefendiye yakışan türlü görgü kurallarını öğrenmekle meşgulüm.”"
+
+#. ses: EMI0216_SHI_0364d  (Shirou)
+#: 衛宮邸・2日目-16.ks:366
+msgctxt "page31.0"
+msgid "“...Sella is sure into it. She wants you to grow up as a fine lady, no doubt.”"
+msgstr "“...Sella bu işi bayağı ciddiye alıyor. Kesin senin seçkin bir hanımefendi olarak yetişmeni istiyor.”"
+
+#. ses: EMI0216_IRI_0364e  (Illya)
+#: 衛宮邸・2日目-16.ks:369
+msgctxt "page31.1"
+msgid "“[line len=6]I know."
+msgstr "“[line len=6]Biliyorum."
+
+#. ses: EMI0216_IRI_0364f  (Illya)
+#: 衛宮邸・2日目-16.ks:371
+msgctxt "page31.2"
+msgid "I've got to grow up properly to meet her expectations.”"
+msgstr "Onun beklentilerini karşılamak için doğru düzgün büyümem gerek.”"
+
+#. ses: EMI0216_RIZ_03650  (Leysritt)
+#: 衛宮邸・2日目-16.ks:380
+msgctxt "page32.0"
+msgid "“Illya, want more?”"
+msgstr "“Illya, daha ister misin?”"
+
+#. ses: EMI0216_IRI_03651  (Illya)
+#: 衛宮邸・2日目-16.ks:383
+msgctxt "page32.1"
+msgid "“No, this is fine. Liz, make sure Onii-chan gets a big one.”"
+msgstr "“Hayır, bu yeter. Liz, Onii-chan'a büyük bir dilim ver.”"
+
+#. ses: EMI0216_SER_03652  (Sella)
+#: 衛宮邸・2日目-16.ks:388
+msgctxt "page32.2"
+msgid "“Milady, those kinds of nicknames[line len=3][waitvoice time=3680][chgfg time=300 storage=セラ01a(中) textoff=0]No. Emiya Shirou-sama, here is a triple berry pie from La Fleur.”"
+msgstr "“Hanımefendi, bu tür takma adlar[line len=3][waitvoice time=3680][chgfg time=300 storage=セラ01a(中) textoff=0]Hayır. Emiya Shirou-sama, buyurun, La Fleur'den üç meyveli turta.”"
+
+#: 衛宮邸・2日目-16.ks:392
+msgctxt "page33.0"
+msgid "Ooh."
+msgstr "Ooo."
+
+#: 衛宮邸・2日目-16.ks:394
+msgctxt "page33.1"
+msgid "The pie, having appeared out of nowhere, is adorned with whipped cream and all sorts of berries."
+msgstr "Yoktan var olmuş gibi beliren turta, krem şanti ve türlü orman meyvesiyle süslenmiş."
+
+#: 衛宮邸・2日目-16.ks:396
+msgctxt "page33.2"
+msgid "This is what Tohsaka calls a [chgfg time=300 storage=リズ01a(中) textoff=0]\"very-very-berry\" one... Sure enough, there's plenty of red on it."
+msgstr "Tohsaka'nın [chgfg time=300 storage=リズ01a(中) textoff=0]“çok-çok meyveli” dediği şey bu... Hakikaten üstünde bol bol kırmızı var."
+
+#: 衛宮邸・2日目-16.ks:398
+msgctxt "page33.3"
+msgid "Illya wastes no time attacking it with her fork. I guess she doesn't mind the red part."
+msgstr "Illya hiç vakit kaybetmeden çatalıyla saldırıyor. Kırmızı kısmı umurunda değil galiba."
+
+#. ses: EMI0216_SER_03653  (Sella)
+#: 衛宮邸・2日目-16.ks:403
+msgctxt "page34.0"
+msgid "“Once again, this happens to be Milady's favorite."
+msgstr "“Tekrar belirteyim, bu Hanımefendimizin en sevdiğidir."
+
+#. ses: EMI0216_SER_03654  (Sella)
+#: 衛宮邸・2日目-16.ks:405
+msgctxt "page34.1"
+msgid "Please make sure not to leave any of it behind either, Emiya-sama.”"
+msgstr "Lütfen siz de tabağınızda hiçbir şey bırakmayın, Emiya-sama.”"
+
+#. ses: EMI0216_SHI_03655  (Shirou)
+#: 衛宮邸・2日目-16.ks:407
+msgctxt "page34.2"
+msgid "“Y-Yeah... So I've been wondering, Sella...”"
+msgstr "“E-Evet... Bir şeyi merak ediyordum, Sella...”"
+
+#. ses: EMI0216_SER_03656  (Sella)
+#: 衛宮邸・2日目-16.ks:410
+msgctxt "page34.3"
+msgid "“What would that be, Emiya Shirou-sama?”"
+msgstr "“Nedir efendim, Emiya Shirou-sama?”"
+
+#. ses: EMI0216_SHI_03657  (Shirou)
+#: 衛宮邸・2日目-16.ks:414
+msgctxt "page35.0"
+msgid "“Um, I mean... We're not at the castle, so shouldn't it be alright to take it easy here?"
+msgstr "“Şey, yani... Şatoda değiliz, burada biraz rahat takılsanız olmaz mı?"
+
+#. ses: EMI0216_SHI_03658  (Shirou)
+#: 衛宮邸・2日目-16.ks:416
+msgctxt "page35.1"
+msgid "You look all tense and stiff, always standing still off to the side, you know?”"
+msgstr "Gergin ve kaskatı duruyorsun, hep bir kenarda ayakta dikiliyorsun, farkında mısın?”"
+
+#. ses: EMI0216_RIZ_0365a  (Leysritt)
+#: 衛宮邸・2日目-16.ks:427
+msgctxt "page36.0"
+msgid "“Ah, it's true... Sella, cold?”"
+msgstr "“Ah, doğru... Sella, üşüyor?”"
+
+#. ses: EMI0216_SER_0365b  (Sella)
+#: 衛宮邸・2日目-16.ks:434
+msgctxt "page36.1"
+msgid "“Leysritt...!”"
+msgstr "“Leysritt...!”"
+
+#. ses: EMI0216_IRI_0365c  (Illya)
+#: 衛宮邸・2日目-16.ks:437
+msgctxt "page36.2"
+msgid "“Ahaha. Yeah, maybe you should go for onsen therapy.”"
+msgstr "“Ahaha. Evet, belki de onsen tedavisine gitmelisin.”"
+
+#. ses: EMI0216_SER_0365d  (Sella)
+#: 衛宮邸・2日目-16.ks:442
+msgctxt "page37.0"
+msgid "“Milady...[waitvoice time=1201][chgfg time=200 storage=イリヤ01a(中),セラ01a(中) textoff=0] I am grateful for your attention to my body, however, I am Milady's attendant. Please make sure you take good care of yourself, as well.”"
+msgstr "“Hanımefendi...[waitvoice time=1201][chgfg time=200 storage=イリヤ01a(中),セラ01a(中) textoff=0] Vücudumla ilgilenmenize minnettarım, ancak ben sizin refakatçinizim. Lütfen siz de kendinize iyi bakın.”"
+
+#: 衛宮邸・2日目-16.ks:443
+msgctxt "page37.1"
+msgid "Poking fun is not enough to perturb this mind of steel."
+msgstr "Sataşmak bile bu çelik iradeyi sarsmaya yetmiyor."
+
+#: 衛宮邸・2日目-16.ks:444
+msgctxt "page37.2"
+msgid "Truly, the perfect maid."
+msgstr "Gerçekten kusursuz bir hizmetçi."
+
+#. ses: EMI0216_SER_0365e  (Sella)
+#: 衛宮邸・2日目-16.ks:450
+msgctxt "page38.0"
+msgid "“...Ahem."
+msgstr "“...Öhöm."
+
+#. ses: EMI0216_SER_0365f  (Sella)
+#: 衛宮邸・2日目-16.ks:452
+msgctxt "page38.1"
+msgid "Emiya-sama, regarding your question. My shoulders are not particularly stiff, therefore, there is no need for this kind of concern.”"
+msgstr "Emiya-sama, sorunuza gelince. Omuzlarımda bir tutukluk yok, bu yüzden böyle bir endişeye gerek de yok.”"
+
+#. ses: EMI0216_SHI_03660  (Shirou)
+#: 衛宮邸・2日目-16.ks:455
+msgctxt "page38.2"
+msgid "“O-Okay... Alright then, I will gladly dig in.”"
+msgstr "“P-Peki... Madem öyle, afiyetle girişiyorum.”"
+
+#: 衛宮邸・2日目-16.ks:458
+msgctxt "page39.0"
+msgid "I stick my fork into the mountain of berries... but [chgfg time=100 storage=リズ01b(中) textoff=0]having these two [chgfg time=100 storage=リズ01a(中) textoff=0]stare at me from the side is kind of unnerving after all."
+msgstr "Çatalımı meyve dağına saplıyorum... ama [chgfg time=100 storage=リズ01b(中) textoff=0]şu ikisinin [chgfg time=100 storage=リズ01a(中) textoff=0]yandan bana dik dik bakması yine de insanı tedirgin ediyor."
+
+#: 衛宮邸・2日目-16.ks:459
+msgctxt "page39.1"
+msgid "Here goes another one..."
+msgstr "Buyur, bir tane daha..."
+
+#. ses: EMI0216_SHI_03661  (Shirou)
+#: 衛宮邸・2日目-16.ks:463
+msgctxt "page40.0"
+msgid "“Hey, aren't you guys going to eat too?”"
+msgstr "“Hey, siz yemeyecek misiniz?”"
+
+#. ses: EMI0216_SER_03662  (Sella)
+#: 衛宮邸・2日目-16.ks:466
+msgctxt "page40.1"
+msgid "“No, we are not. Servants are not meant to eat at the same table as their master.”"
+msgstr "“Hayır, yemeyeceğiz. Hizmetçilerin efendileriyle aynı sofraya oturması yakışmaz.”"
+
+#. ses: EMI0216_RIZ_03663  (Leysritt)
+#: 衛宮邸・2日目-16.ks:469
+msgctxt "page40.2"
+msgid "“[line len=3]Nein, danke.”"
+msgstr "“[line len=3]Nein, danke.”"
+
+#. ses: EMI0216_SHI_03664  (Shirou)
+#: 衛宮邸・2日目-16.ks:473
+msgctxt "page41.0"
+msgid "“I see...”"
+msgstr "“Anlıyorum...”"
+
+#: 衛宮邸・2日目-16.ks:475
+msgctxt "page41.1"
+msgid "Another failure."
+msgstr "Bir başarısızlık daha."
+
+#: 衛宮邸・2日目-16.ks:476
+msgctxt "page41.2"
+msgid "...Illya seems to be enjoying it though."
+msgstr "...Gerçi Illya bundan keyif alıyor gibi."
+
+#: 衛宮邸・2日目-16.ks:477
+msgctxt "page41.3"
+msgid "Watching me get embarrassed is quite entertaining, no doubt."
+msgstr "Utanıp sıkılmamı izlemek kesin çok eğlenceli."
+
+#. ses: EMI0216_IRI_03665  (Illya)
+#: 衛宮邸・2日目-16.ks:480
+msgctxt "page41.4"
+msgid "However, at this rate, my fork just isn't making progress..."
+msgstr "Ama bu gidişle çatalım bir türlü ilerlemiyor..."
+
+#. ses: EMI0216_IRI_03666  (Illya)
+#: 衛宮邸・2日目-16.ks:489
+msgctxt "page42.0"
+msgid "“Hm? Is something troubling you, Shirou?”"
+msgstr "“Hm? Bir derdin mi var, Shirou?”"
+
+#. ses: EMI0216_SHI_03667  (Shirou)
+#: 衛宮邸・2日目-16.ks:491
+msgctxt "page42.1"
+msgid "“...Well, yes. I feel as if I'm held captive in my own home.”"
+msgstr "“...Şey, evet. Kendi evimde esir tutuluyormuşum gibi hissediyorum.”"
+
+#. ses: EMI0216_IRI_03668  (Illya)
+#: 衛宮邸・2日目-16.ks:494
+msgctxt "page42.2"
+msgid "“What a waste of good tea and cake.[waitvoice time=4675][chgfg storage=イリヤ01c(中) time=400 textoff=0] Sella, Liz, step outside. I will call for you when needed.”"
+msgstr "“Güzelim çayla pasta heba oluyor.[waitvoice time=4675][chgfg storage=イリヤ01c(中) time=400 textoff=0] Sella, Liz, dışarı çıkın. Gerekince sizi çağırırım.”"
+
+#. ses: EMI0216_RIZ_03669  (Leysritt)
+#: 衛宮邸・2日目-16.ks:499
+msgctxt "page43.0"
+msgid "“Yes, Illya.”"
+msgstr "“Peki, Illya.”"
+
+#. ses: EMI0216_SER_0366a  (Sella)
+#: 衛宮邸・2日目-16.ks:504
+msgctxt "page43.1"
+msgid "“We shall await your orders, Milady.”"
+msgstr "“Emirlerinizi bekleyeceğiz, Hanımefendi.”"
+
+#: 衛宮邸・2日目-16.ks:523
+msgctxt "page44.0"
+msgid "The moment the white-clad maids were gone, the living room suddenly felt much larger."
+msgstr "Beyazlar içindeki hizmetçiler gider gitmez oturma odası birdenbire çok daha geniş geliyor."
+
+#: 衛宮邸・2日目-16.ks:525
+msgctxt "page44.1"
+msgid "I breathe a deep sigh of relief."
+msgstr "Derin bir oh çekiyorum."
+
+#. ses: EMI0216_IRI_0366b  (Illya)
+#: 衛宮邸・2日目-16.ks:532
+msgctxt "page45.0"
+msgid "“Hehe. I see, I shall use those two to tease you just for fun, Shirou."
+msgstr "“Hihi. Anladım, demek sırf eğlence olsun diye seni kızdırmak için o ikisini kullanacağım, Shirou."
+
+#. ses: EMI0216_IRI_0366c  (Illya)
+#: 衛宮邸・2日目-16.ks:534
+msgctxt "page45.1"
+msgid "Yep, I guess I should bring them with me sometime again～♪”"
+msgstr "Evet, sanırım onları bir ara yine yanımda getirmeliyim～♪”"
+
+#. ses: EMI0216_SHI_0366d  (Shirou)
+#: 衛宮邸・2日目-16.ks:536
+msgctxt "page45.2"
+msgid "“Give me a break... Even the evening meal will taste bland if they force it to be a formal dinner.”"
+msgstr "“Yapma ya... Akşam yemeğini bile resmi ziyafete çevirirlerse ağzımın tadı kaçar.”"
+
+#. ses: EMI0216_IRI_0366e  (Illya)
+#: 衛宮邸・2日目-16.ks:541
+msgctxt "page46.0"
+msgid "“Really...? Geez, I'm worried about your future then."
+msgstr "“Cidden mi...? Of, o zaman geleceğin için endişeleniyorum."
+
+#. ses: EMI0216_IRI_0366f  (Illya)
+#: 衛宮邸・2日目-16.ks:544
+msgctxt "page46.1"
+msgid "You won't be able to escort your significant other like that, Shirou.”"
+msgstr "Böyle giderse sevdiğin kıza eşlik edemezsin, Shirou.”"
+
+#. ses: EMI0216_SHI_03670  (Shirou)
+#: 衛宮邸・2日目-16.ks:546
+msgctxt "page46.2"
+msgid "“E-Escort...!? That much I can do..."
+msgstr "“E-Eşlik mi...!? O kadarını yapabilirim..."
+
+#. ses: EMI0216_SHI_03671  (Shirou)
+#: 衛宮邸・2日目-16.ks:548
+msgctxt "page46.3"
+msgid "I mean, [waitvoice time=939]look, [waitvoice time=1906]what I'm trying to say is that out-of-place luxuries like maids just don't belong here, [waitvoice time=7744][chgfg textoff=0 time=300 storage=イリヤ07a(中)]and if I need to escort someone, on a small scale, like a trip to the shopping district...”"
+msgstr "Yani, [waitvoice time=939]bak, [waitvoice time=1906]demek istediğim, hizmetçi gibi yerine uymayan lüksler burada sırıtıyor, [waitvoice time=7744][chgfg textoff=0 time=300 storage=イリヤ07a(中)]ve birine eşlik etmem gerekirse, küçük çapta, mesela çarşıya bir gezinti gibi...”"
+
+#. ses: EMI0216_IRI_03672  (Illya)
+#: 衛宮邸・2日目-16.ks:553
+msgctxt "page47.0"
+msgid "“I wonder?"
+msgstr "“Acaba?"
+
+#. ses: EMI0216_IRI_03673  (Illya)
+#: 衛宮邸・2日目-16.ks:556
+msgctxt "page47.1"
+msgid "This is only a prediction, but I assure you, Shirou, that you'll have an extraordinarily splendid, elegant date sometime in the future."
+msgstr "Bu sadece bir tahmin ama, seni temin ederim Shirou, gelecekte bir gün olağanüstü görkemli, zarif bir randevun olacak."
+
+#. ses: EMI0216_IRI_03674  (Illya)
+#: 衛宮邸・2日目-16.ks:558
+msgctxt "page47.2"
+msgid "No matter how opposed you may be, think of it as an absolutely unavoidable event.”"
+msgstr "Ne kadar karşı çıkarsan çık, bunu kesinlikle kaçınılmaz bir olay olarak düşün.”"
+
+#. ses: EMI0216_SHI_03675  (Shirou)
+#: 衛宮邸・2日目-16.ks:560
+msgctxt "page47.3"
+msgid "“Event... You mean... a luxurious date with a significant other...?”"
+msgstr "“Olay mı... Yani... sevdiğim biriyle lüks bir randevu mu...?”"
+
+#. ses: EMI0216_IRI_03676  (Illya)
+#: 衛宮邸・2日目-16.ks:565
+msgctxt "page48.0"
+msgid "“That's right. Do you find it hard to believe?”"
+msgstr "“Aynen öyle. İnanması zor mu geliyor?”"
+
+#: 衛宮邸・2日目-16.ks:566
+msgctxt "page48.1"
+msgid "Ah... Well, believing isn't the problem to begin with..."
+msgstr "Ah... Yani sorun zaten inanmakta değil ki..."
+
+#. ses: EMI0216_SHI_03677  (Shirou)
+#: 衛宮邸・2日目-16.ks:568
+msgctxt "page48.2"
+msgid "“...But even before that, what if I don't have a date to go out with...?”"
+msgstr "“...Ama ondan da önce, ya randevuya çıkacak bir sevgilim olmazsa...?”"
+
+#. ses: EMI0216_IRI_03678  (Illya)
+#: 衛宮邸・2日目-16.ks:573
+msgctxt "page49.0"
+msgid "“That's no problem."
+msgstr "“Hiç sorun değil."
+
+#. ses: EMI0216_IRI_03679  (Illya)
+#: 衛宮邸・2日目-16.ks:575
+msgctxt "page49.1"
+msgid "Even if you don't get one, I'll always be here."
+msgstr "Olmasa bile ben hep buradayım."
+
+#. ses: EMI0216_IRI_0367a  (Illya)
+#: 衛宮邸・2日目-16.ks:578
+msgctxt "page49.2"
+msgid "Waaait[line len=3][waitvoice time=2016]Your very first date just has to be with me.[waitvoice time=4323][chgfg textoff=0 time=300 storage=イリヤ03b(中)] I'll absolutely make sure you get a royal treatment, just you wait.”"
+msgstr "Dur bakalııım[line len=3][waitvoice time=2016]İlk randevun mutlaka benimle olmak zorunda.[waitvoice time=4323][chgfg textoff=0 time=300 storage=イリヤ03b(中)] Sana kesinlikle krallara layık muamele yaptıracağım, sen bekle.”"
+
+#. ses: EMI0216_SHI_0367b  (Shirou)
+#: 衛宮邸・2日目-16.ks:591
+msgctxt "page50.0"
+msgid "...Crap. [wait canskip=0 time=500]My brain just experienced a sudden meltdown."
+msgstr "...Eyvah. [wait canskip=0 time=500]Beynim bir anda eriyip gitti."
+
+#: 衛宮邸・2日目-16.ks:595
+msgctxt "page50.1"
+msgid "A first-rate smile so sweet, it overwhelms the berry pie in my mouth."
+msgstr "Ağzımdaki meyveli turtayı bile bastıracak kadar tatlı, birinci sınıf bir gülümseme."
+
+#. ses: EMI0216_SHI_0367c  (Shirou)
+#: 衛宮邸・2日目-16.ks:599
+msgctxt "page51.0"
+msgid "“Ah[line len=3]Uh, Illya.”"
+msgstr "“Ah[line len=3]Şey, Illya.”"
+
+#. ses: EMI0216_IRI_0367d  (Illya)
+#: 衛宮邸・2日目-16.ks:602
+msgctxt "page51.1"
+msgid "“Come on, how come your fork is sitting still, Onii-chan? And you've got jam all over your mouth, just like a younger brother with no manners."
+msgstr "“Hadi ama, çatalın neden öylece duruyor, Onii-chan? Üstelik ağzının her yeri reçel olmuş, tıpkı görgüsüz bir kardeş gibi."
+
+#. ses: EMI0216_IRI_0367e  (Illya)
+#: 衛宮邸・2日目-16.ks:604
+msgctxt "page51.2"
+msgid "...Hehe. Keep being sloppy, and I'll just eat it all myself.”"
+msgstr "...Hihi. Böyle dağınık durmaya devam edersen hepsini ben yerim.”"
+
+#. ses: EMI0216_SHI_0367f  (Shirou)
+#: 衛宮邸・2日目-16.ks:615
+msgctxt "page52.0"
+msgid "Mimicking an older sibling's voice, she keeps making fun of me."
+msgstr "Büyük bir abla sesini taklit ederek benimle dalga geçmeye devam ediyor."
+
+#: 衛宮邸・2日目-16.ks:616
+msgctxt "page52.1"
+msgid "I slowly chew on the pie, no longer noticing the taste."
+msgstr "Turtayı yavaş yavaş çiğniyorum; artık tadını bile almıyorum."
+
+#: 衛宮邸・2日目-16.ks:620
+msgctxt "page53.0"
+msgid "It's just as she says, even her thoughts are sweet..."
+msgstr "Tam dediği gibi, aklından geçenler bile tatlı..."
+
+#: 衛宮邸・2日目-16.ks:621
+msgctxt "page53.1"
+msgid "Both tension and embarrassment mix together, making my head spin."
+msgstr "Gerginlik ve utanç birbirine karışınca başım dönüyor."
+
+#: 衛宮邸・2日目-16.ks:622
+msgctxt "page53.2"
+msgid "Sella and Liz are just the beginning... Even Illya by herself, no, especially all by herself, this sugar-coated lady is sweeter than any cake out there."
+msgstr "Sella ve Liz sadece başlangıçmış... Illya tek başınayken bile, hayır, bilhassa tek başınayken, bu şekere bulanmış hanımefendi dünyadaki her pastadan daha tatlı."
+

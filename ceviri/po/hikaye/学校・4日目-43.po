@@ -1,0 +1,663 @@
+# Fate/hollow ataraxia - 学校・4日目-43.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・4日目-43.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: SCH0443_IRI_010ad  (Illya)
+#: 学校・4日目-43.ks:12
+msgctxt "page0.0"
+msgid "“Yoohoo! Fancy meeting you here, Shirou!"
+msgstr "“Yuhuu! Seni burada görmek ne hoş, Shirou!"
+
+#. ses: SCH0443_IRI_010ae  (Illya)
+#: 学校・4日目-43.ks:14
+msgctxt "page0.1"
+msgid "Is school over yeeeeet?”"
+msgstr "Okul bitti miiii?”"
+
+#: 学校・4日目-43.ks:16
+msgctxt "page0.2"
+msgid "Before I knew it, Illya had already gotten to the school gate and was waiting for me there."
+msgstr "Farkına bile varmadan Illya okul kapısına gelmiş, orada beni bekliyor."
+
+#: 学校・4日目-43.ks:17
+msgctxt "page0.3"
+msgid "I am slightly concerned as to why she was following me around, but it would be pretty thoughtless of me to pry when she's this happy."
+msgstr "Neden peşimde dolaştığı biraz içimi kurcalıyor ama bu kadar mutluyken burnumu sokmak pek düşüncesizce olur."
+
+#. ses: SCH0443_SHI_010af  (Shirou)
+#: 学校・4日目-43.ks:21
+msgctxt "page1.0"
+msgid "“Yeah. I was just wandering around looking for clues, but I thought I might as well stop here."
+msgstr "“Evet. Sadece ipucu arayarak dolaşıyordum, buraya da uğrayayım dedim."
+
+#. ses: SCH0443_SHI_010b0  (Shirou)
+#: 学校・4日目-43.ks:23
+msgctxt "page1.1"
+msgid "Are you coming back from a stroll?”"
+msgstr "Sen de gezintiden mi dönüyorsun?”"
+
+#. ses: SCH0443_IRI_010b1  (Illya)
+#: 学校・4日目-43.ks:29
+msgctxt "page2.0"
+msgid "“Yep. I came to take a look around, just for fun. Usually there's too much of a crowd, so I was aiming for a time when there's not many people."
+msgstr "“Aynen. Sırf eğlencesine bir göz atmaya geldim. Genelde çok kalabalık oluyor, o yüzden pek kimsenin olmadığı bir saat kolladım."
+
+#. ses: SCH0443_IRI_010b2  (Illya)
+#: 学校・4日目-43.ks:32
+msgctxt "page2.1"
+msgid "In the end[line len=3]well, I guess I wasn't too bored.”"
+msgstr "Sonuçta[line len=3]eh, sanırım pek sıkılmadım.”"
+
+#: 学校・4日目-43.ks:33
+msgctxt "page2.2"
+msgid "...I feel a bit guilty."
+msgstr "...Biraz suçlu hissediyorum."
+
+#: 学校・4日目-43.ks:34
+msgctxt "page2.3"
+msgid "It would have been better to show her something more interesting, like the gym or the music room, than to walk in circles through the hallways."
+msgstr "Koridorlarda dönüp durmaktansa ona spor salonu ya da müzik odası gibi daha ilginç bir şey göstermek daha iyi olurdu."
+
+#. ses: SCH0443_SHI_010b3  (Shirou)
+#: 学校・4日目-43.ks:38
+msgctxt "page3.0"
+msgid "“I'm ashamed to say that I couldn't do much for you.”"
+msgstr "“Senin için pek bir şey yapamadığımı itiraf etmekten utanıyorum.”"
+
+#. ses: SCH0443_IRI_010b4  (Illya)
+#: 学校・4日目-43.ks:41
+msgctxt "page3.1"
+msgid "“That's okay, isn't it? It's not like I was expecting something unforgettable from the start. It was just normal fun for me.”"
+msgstr "“Sorun değil, değil mi? Zaten baştan unutulmaz bir şey beklemiyordum. Benim için sıradan bir eğlenceydi.”"
+
+#. ses: SCH0443_SHI_010b5  (Shirou)
+#: 学校・4日目-43.ks:43
+msgctxt "page3.2"
+msgid "“Is that so? I... I guess I had fun too.”"
+msgstr "“Öyle mi? Ben... Sanırım ben de eğlendim.”"
+
+#: 学校・4日目-43.ks:44
+msgctxt "page3.3"
+msgid "Or wasn't bored, at the very least."
+msgstr "Ya da en azından sıkılmadım."
+
+#: 学校・4日目-43.ks:45
+msgctxt "page3.4"
+msgid "I was followed around all morning, and now in the afternoon as well it seems[line len=3]speaking of which, that reminds me..."
+msgstr "Sabah boyu peşimde dolaşıldı, şimdi öğleden sonra da öyle görünüyor[line len=3]bahsi açılmışken, aklıma geldi..."
+
+#. ses: SCH0443_SHI_010b6  (Shirou)
+#: 学校・4日目-43.ks:49
+msgctxt "page4.0"
+msgid "“Illya, did you actually sneak out today? Left the castle without letting anyone know, I mean.”"
+msgstr "“Illya, bugün gerçekten gizlice mi kaçtın? Yani kimseye haber vermeden şatodan çıktın mı?”"
+
+#. ses: SCH0443_IRI_010b7  (Illya)
+#: 学校・4日目-43.ks:52
+msgctxt "page4.1"
+msgid "“That's right. I wish they'd get used to it already, there's always such an uproar whenever I'm gone."
+msgstr "“Aynen öyle. Artık buna alışsalar keşke, ben ortalıkta olmayınca hep bir curcuna kopuyor."
+
+#. ses: SCH0443_IRI_010b8  (Illya)
+#: 学校・4日目-43.ks:55
+msgctxt "page4.2"
+msgid "I was preparing to do something to really surprise you, but it all went to waste because those two were there.”"
+msgstr "Seni gerçekten şaşırtacak bir şey hazırlıyordum ama o ikisi oradaydı diye hepsi boşa gitti.”"
+
+#. ses: SCH0443_SHI_010b9  (Shirou)
+#: 学校・4日目-43.ks:59
+msgctxt "page5.0"
+msgid "“Ah... That is, how should I put it...”"
+msgstr "“Ah... Yani, nasıl desem...”"
+
+#: 学校・4日目-43.ks:60
+msgctxt "page5.1"
+msgid "I guess I should thank them."
+msgstr "Sanırım onlara teşekkür etmeliyim."
+
+#: 学校・4日目-43.ks:61
+msgctxt "page5.2"
+msgid "The thought of Illya trying out some new trick at school is rather scary."
+msgstr "Illya'nın okulda yeni bir numara deneyeceği düşüncesi epey korkutucu."
+
+#. ses: SCH0443_SER_010ba  (Sella)
+#: 学校・4日目-43.ks:65
+msgctxt "page6.0"
+msgid "“Milady!”"
+msgstr "“Hanımefendi!”"
+
+#: 学校・4日目-43.ks:68
+msgctxt "page6.1"
+msgid "Speak of the devil... The maids are approaching from the courtyard, each running while holding the hem of her skirt. Immodest, yet somehow cute."
+msgstr "İti an çomağı hazırla... Hizmetçiler avludan yaklaşıyor, ikisi de eteklerinin ucunu tutarak koşuyor. Edepsizce ama nedense sevimli."
+
+#. ses: SCH0443_SER_010bb  (Sella)
+#: 学校・4日目-43.ks:81
+msgctxt "page7.0"
+msgid "“As I thought, you came here."
+msgstr "“Tahmin ettiğim gibi, buraya gelmişsiniz."
+
+#. ses: SCH0443_SER_010bc  (Sella)
+#: 学校・4日目-43.ks:83
+msgctxt "page7.1"
+msgid "...In the future, I would humbly request that you call to us if you desire to leave the castle.”"
+msgstr "...Bundan böyle şatodan ayrılmak isterseniz bizi çağırmanızı naçizane rica edeceğim.”"
+
+#. ses: SCH0443_IRI_010bd  (Illya)
+#: 学校・4日目-43.ks:87
+msgctxt "page7.2"
+msgid "“I told you, I won't do things I don't want to do. If I go out alone, I want to be alone. As a servant, you should consider at least that much.”"
+msgstr "“Söyledim ya, yapmak istemediğim şeyi yapmam. Tek başıma çıkıyorsam tek başıma olmak istiyorum demektir. Hizmetçi olarak en azından bu kadarını düşünmelisin.”"
+
+#. ses: SCH0443_SER_010be  (Sella)
+#: 学校・4日目-43.ks:93
+msgctxt "page8.0"
+msgid "“...I am well aware of it, but this much was the order of the head of the household."
+msgstr "“...Bunun gayet farkındayım ama bu kadarı ev reisinin emriydi."
+
+#. ses: SCH0443_SER_010bf  (Sella)
+#: 学校・4日目-43.ks:95
+msgctxt "page8.1"
+msgid "For as long as the most minuscule of dangers may befall Lady Illyasviel, I shall protect her to the utmost of my poor ability, my body shall become her shield[line len=3]”"
+msgstr "Leydi Illyasviel'in başına en ufak bir tehlike gelme ihtimali olduğu sürece, naçiz gücümün yettiğince onu koruyacağım, bedenim onun kalkanı olacak[line len=3]”"
+
+#. ses: SCH0443_IRI_010c0  (Illya)
+#: 学校・4日目-43.ks:98
+msgctxt "page8.2"
+msgid "“Ah geez, that's so annoying, I'm telling you."
+msgstr "“Ay, of ya, gerçekten sinir bozucu, diyorum sana."
+
+#. ses: SCH0443_IRI_010c1  (Illya)
+#: 学校・4日目-43.ks:100
+msgctxt "page8.3"
+msgid "You worry way too much, Sella."
+msgstr "Sen çok fazla endişeleniyorsun, Sella."
+
+#. ses: SCH0443_IRI_010c2  (Illya)
+#: 学校・4日目-43.ks:102
+msgctxt "page8.4"
+msgid "There's practically nothing even remotely dangerous left in this city and even then, I'll be able to handle it myself.”"
+msgstr "Bu şehirde uzaktan yakından tehlikeli pek bir şey kalmadı, kalsa bile kendim hallederim.”"
+
+#. ses: SCH0443_SER_010c3  (Sella)
+#: 学校・4日目-43.ks:108
+msgctxt "page9.0"
+msgid "“...It is exactly as you say, however... Danger has many faces, and not all of them may look frightening."
+msgstr "“...Aynen buyurduğunuz gibi, ancak... Tehlikenin birçok yüzü vardır ve hepsi korkutucu görünmeyebilir."
+
+#. ses: SCH0443_SER_010c4  (Sella)
+#: 学校・4日目-43.ks:110
+msgctxt "page9.1"
+msgid "For instance, a treacherous friend."
+msgstr "Mesela hain bir dost."
+
+#. ses: SCH0443_SER_010c5  (Sella)
+#: 学校・4日目-43.ks:112
+msgctxt "page9.2"
+msgid "A normally worthless existence that is waiting for just the right moment to rebel.”"
+msgstr "Normalde işe yaramaz olan ve isyan etmek için tam doğru anı bekleyen bir varlık.”"
+
+#: 学校・4日目-43.ks:115
+msgctxt "page9.3"
+msgid "Wait..."
+msgstr "Bir dakika..."
+
+#: 学校・4日目-43.ks:116
+msgctxt "page9.4"
+msgid "Why is the blue maid looking right at me?"
+msgstr "Mavi hizmetçi neden dosdoğru bana bakıyor?"
+
+#. ses: SCH0443_IRI_010c6  (Illya)
+#: 学校・4日目-43.ks:121
+msgctxt "page10.0"
+msgid "“...Mmh. There's some logic to what Sella's saying. I am well prepared against an outside attack, but I haven't thought about enemies coming from within."
+msgstr "“...Mmh. Sella'nın dediğinde bir mantık var. Dışarıdan gelecek bir saldırıya karşı hazırlıklıyım ama içeriden gelecek düşmanları düşünmemiştim."
+
+#. ses: SCH0443_IRI_010c7  (Illya)
+#: 学校・4日目-43.ks:124
+msgctxt "page10.1"
+msgid "But in that case, it might be even more fun.”"
+msgstr "Ama o durumda daha da eğlenceli olabilir.”"
+
+#: 学校・4日目-43.ks:126
+msgctxt "page10.2"
+msgid "Hold on."
+msgstr "Bir saniye."
+
+#: 学校・4日目-43.ks:127
+msgctxt "page10.3"
+msgid "I'm asking, why are you looking at me like that, young lady?"
+msgstr "Soruyorum, neden bana öyle bakıyorsunuz, küçük hanım?"
+
+#. ses: SCH0443_RIZ_010c8  (Leysritt)
+#: 学校・4日目-43.ks:133
+msgctxt "page11.0"
+msgid "“...Enemy? Shirou, enemy?”"
+msgstr "“...Düşman? Shirou, düşman?”"
+
+#. ses: SCH0443_SHI_010c9  (Shirou)
+#: 学校・4日目-43.ks:135
+msgctxt "page11.1"
+msgid "“Wrong. More like a sacrifice. I know I'll be the victim, no matter what happens.”"
+msgstr "“Yanlış. Daha çok kurbanlık koyun. Ne olursa olsun kurbanın ben olacağımı biliyorum.”"
+
+#. ses: SCH0443_SER_010ca  (Sella)
+#: 学校・4日目-43.ks:139
+msgctxt "page11.2"
+msgid "“Hmph, how shameless. How dare you say that after calling Milady to a place like this?"
+msgstr "“Hıh, ne utanmazlık. Hanımefendi'yi böyle bir yere çağırdıktan sonra bunu nasıl söyleyebiliyorsunuz?"
+
+#. ses: SCH0443_SER_010cb  (Sella)
+#: 学校・4日目-43.ks:142
+msgctxt "page11.3"
+msgid "Leysritt, Emiya-sama is not an enemy, but neither is he a friend. From now on, if he does something to make our lady sad, make sure to punish him mercilessly.”"
+msgstr "Leysritt, Emiya-sama düşman değil ama dost da değil. Bundan böyle Leydi'mizi üzecek bir şey yaparsa onu acımasızca cezalandırdığından emin ol.”"
+
+#: 学校・4日目-43.ks:150
+msgctxt "page12.0"
+msgid "...Ugh, the situation is going from bad to worse."
+msgstr "...Of, durum gittikçe kötüleşiyor."
+
+#: 学校・4日目-43.ks:151
+msgctxt "page12.1"
+msgid "From now on, if Illya ever cries, the Emiya residence can expect a visit from Liz the Hitman to follow right after."
+msgstr "Bundan sonra Illya bir kez bile ağlarsa Emiya evi ardından Tetikçi Liz'in ziyaretini bekleyebilir."
+
+#. ses: SCH0443_IRI_010cc  (Illya)
+#: 学校・4日目-43.ks:157
+msgctxt "page13.0"
+msgid "“It'll be okay, Liz actually has a lot more restraint than Sella. [waitvoice time=5400][wait canskip=0 time=400][chgfg textoff=0 time=200 storage=イリヤ11a(中)]Yeah, in your case, I'm sure she won't just go and split you in half.”"
+msgstr "“Merak etme, Liz aslında Sella'dan çok daha ölçülüdür. [waitvoice time=5400][wait canskip=0 time=400][chgfg textoff=0 time=200 storage=イリヤ11a(中)]Evet, senin durumunda, öylece gidip seni ikiye bölmeyeceğinden eminim.”"
+
+#: 学校・4日目-43.ks:158
+msgctxt "page13.1"
+msgid "\"You'll be captured and questioned first,\" follows her reassuring explanation."
+msgstr "“Önce yakalanıp sorgulanırsın,” diye geliyor iç rahatlatıcı açıklaması."
+
+#: 学校・4日目-43.ks:159
+msgctxt "page13.2"
+msgid "\"Good thing they'll still listen, isn't it? Now you have a chance to come up with a good excuse,\" is what she seems to mean by \"it'll be okay.\""
+msgstr "“Merak etme” derken sanırım şunu kastediyor: “Neyse ki yine de dinleyecekler, değil mi? Artık iyi bir bahane bulma şansın var.”"
+
+#. ses: SCH0443_SER_010cd  (Sella)
+#: 学校・4日目-43.ks:165
+msgctxt "page14.0"
+msgid "“...Milady. Your impression of myself as having less moderation than Leysritt is a misunderstanding. As one that has been placed in charge of your education, I could not possibly be inferior to Leysritt in the intelligence aspect.”"
+msgstr "“...Hanımefendi. Benim Leysritt'ten daha az ölçülü olduğum yolundaki intibanız bir yanlış anlama. Eğitiminizle görevlendirilmiş biri olarak zeka bakımından Leysritt'ten aşağı olmam mümkün değil.”"
+
+#. ses: SCH0443_RIZ_010ce  (Leysritt)
+#: 学校・4日目-43.ks:169
+msgctxt "page14.1"
+msgid "“Yeah. Sella is smarter.”"
+msgstr "“Evet. Sella daha akıllı.”"
+
+#. ses: SCH0443_IRI_010cf  (Illya)
+#: 学校・4日目-43.ks:175
+msgctxt "page15.0"
+msgid "“Look. Liz actually has a charming side to her. Besides, a lack of memory capacity isn't the same as a lack of intelligence. You'd do well to be a bit more amiable yourself, Sella.”"
+msgstr "“Bak. Liz'in aslında sevimli bir tarafı var. Hem bellek kapasitesinin azlığı zeka eksikliğiyle aynı şey değil. Sen de biraz daha sevimli olsan iyi edersin, Sella.”"
+
+#. ses: SCH0443_SER_010d0  (Sella)
+#: 学校・4日目-43.ks:179
+msgctxt "page15.1"
+msgid "“While I shall duly take note, we have no need for human qualities. They have no bearing on our ability to be Milady's guardians.”"
+msgstr "“Bunu gereğince not edeceğim, fakat insani niteliklere ihtiyacımız yok. Onların Hanımefendi'nin koruyucusu olma becerimizle bir ilgisi yok.”"
+
+#. ses: SCH0443_IRI_010d1  (Illya)
+#: 学校・4日目-43.ks:185
+msgctxt "page16.0"
+msgid "“Really. You are truly hardheaded."
+msgstr "“Cidden. Gerçekten dik kafalısın."
+
+#. ses: SCH0443_IRI_010d2  (Illya)
+#: 学校・4日目-43.ks:187
+msgctxt "page16.1"
+msgid "Well, it's fine. If you two have come to search for me, your job is already done. I will come back early tonight, so go on ahead of me.”"
+msgstr "Neyse, sorun değil. İkiniz beni aramaya geldiyseniz işiniz bitti bile. Bu akşam erken döneceğim, siz önden gidin.”"
+
+#. ses: SCH0443_SER_010d3  (Sella)
+#: 学校・4日目-43.ks:190
+msgctxt "page16.2"
+msgid "“Certainly. Then, do excuse us.”"
+msgstr "“Elbette. O halde müsaadenizle.”"
+
+#. ses: SCH0443_RIZ_010d4  (Leysritt)
+#: 学校・4日目-43.ks:194
+msgctxt "page16.3"
+msgid "Sella adheres to Illya's strict order."
+msgstr "Sella, Illya'nın kesin emrine uyuyor."
+
+#: 学校・4日目-43.ks:195
+msgctxt "page16.4"
+msgid "On the other hand, Liz looks rather lonely."
+msgstr "Öte yandan Liz epey mahzun görünüyor."
+
+#. ses: SCH0443_SHI_010d5  (Shirou)
+#: 学校・4日目-43.ks:199
+msgctxt "page17.0"
+msgid "“Wait. I'm just wondering, how do you two plan to get back to the castle?”"
+msgstr "“Durun. Sadece merak ettim, ikiniz şatoya nasıl dönmeyi düşünüyorsunuz?”"
+
+#. ses: SCH0443_SER_010d6  (Sella)
+#: 学校・4日目-43.ks:203
+msgctxt "page17.1"
+msgid "“There is a car waiting in the shopping district's parking lot. While it is meant primarily as Milady's transport to and from the castle, I am permitted to use it once in a while as well.”"
+msgstr "“Çarşının otoparkında bekleyen bir araba var. Asıl amacı Hanımefendi'yi şatoya götürüp getirmek olsa da ara sıra benim de kullanmama izin verilir.”"
+
+#. ses: SCH0443_SHI_010d7  (Shirou)
+#: 学校・4日目-43.ks:205
+msgctxt "page17.2"
+msgid "“\"Use\"... As in \"drive\"?”"
+msgstr "““Kullanmak” derken... “sürmek” mi?”"
+
+#. ses: SCH0443_SER_010d8  (Sella)
+#: 学校・4日目-43.ks:209
+msgctxt "page17.3"
+msgid "“Naturally. If you are still in doubt, would you like me to show you my driver's license?”"
+msgstr "“Tabii ki. Hala şüpheniz varsa ehliyetimi görmek ister misiniz?”"
+
+#. ses: SCH0443_SHI_010d9  (Shirou)
+#: 学校・4日目-43.ks:213
+msgctxt "page18.0"
+msgid "“Ah... I believe you, I'm just surprised. Yeah, considering how far the castle is, having a car makes total sense."
+msgstr "“Ah... İnanıyorum, sadece şaşırdım. Evet, şatonun ne kadar uzak olduğunu düşününce arabanız olması gayet mantıklı."
+
+#. ses: SCH0443_SHI_010da  (Shirou)
+#: 学校・4日目-43.ks:215
+msgctxt "page18.1"
+msgid "...Then, when Illya comes to my house...?”"
+msgstr "...O zaman, Illya bana geldiğinde...?”"
+
+#. ses: SCH0443_IRI_010db  (Illya)
+#: 学校・4日目-43.ks:218
+msgctxt "page18.2"
+msgid "“Oh, you didn't know? When I come by myself, I drive.”"
+msgstr "“Aa, bilmiyor muydun? Tek başıma geldiğimde arabayı ben sürerim.”"
+
+#. ses: SCH0443_SHI_010dc  (Shirou)
+#: 学校・4日目-43.ks:225
+msgctxt "page19.0"
+msgid "A s-shocking fact has been revealed just now...!"
+msgstr "Az önce ş-şok edici bir gerçek açığa çıktı...!"
+
+#: 学校・4日目-43.ks:226
+msgctxt "page19.1"
+msgid "The private forest land is one thing, but to think that there's actually a mysterious silver-haired girl roaring around on public roads..."
+msgstr "Özel orman arazisi neyse de, gizemli gümüş saçlı bir kızın gerçekten de umuma açık yollarda gürleyerek dolaştığını düşünmek..."
+
+#: 学校・4日目-43.ks:227
+msgctxt "page19.2"
+msgid "...We might be the only ones who don't know about it. That may well be a pretty famous ghost story among the Miyama town street racers."
+msgstr "...Bunu bilmeyen tek biz olabiliriz. Miyama kasabasının sokak yarışçıları arasında pekala ünlü bir hayalet hikayesi olabilir."
+
+#. ses: SCH0443_SHI_010dd  (Shirou)
+#: 学校・4日目-43.ks:231
+msgctxt "page20.0"
+msgid "“Then, what kind of car do you drive? A Bersercar?”"
+msgstr "“Peki, ne tür bir araba kullanıyorsun? Bersercar mı?”"
+
+#. ses: SCH0443_IRI_010de  (Illya)
+#: 学校・4日目-43.ks:235
+msgctxt "page20.1"
+msgid "“That's a supercar from another world."
+msgstr "“O başka dünyadan bir süper araba."
+
+#. ses: SCH0443_IRI_010df  (Illya)
+#: 学校・4日目-43.ks:238
+msgctxt "page20.2"
+msgid "...I mean, what was its name...? Whenever Sella hears the engine, she's so fascinated she keeps muttering things like \"Valkyrie Geschrei.\"”"
+msgstr "...Yani, adı neydi...? Sella motorunun sesini her duyduğunda öyle büyüleniyor ki “Valkyrie Geschrei” falan diye mırıldanıp duruyor.”"
+
+#. ses: SCH0443_SER_010e0  (Sella)
+#: 学校・4日目-43.ks:241
+msgctxt "page20.3"
+msgid "“Lady Illyasviel. That is a Mercedes-Benz 300SL Coupe. Ten years ago during the last Holy Grail War, that high-performance machine saw a lot of activity for the sake of the Einzberns.”"
+msgstr "“Leydi Illyasviel. O bir Mercedes-Benz 300SL Coupé. On yıl önce son Kutsal Kase Savaşı sırasında o yüksek performanslı makine Einzbern'ler uğruna epey iş gördü.”"
+
+#. ses: SCH0443_IRI_010e1  (Illya)
+#: 学校・4日目-43.ks:247
+msgctxt "page21.0"
+msgid "“Ah, right right, that's the one. It's just a machine that goes fast, but it has such a pretentious name, doesn't it? They say the top speed is something like 270 kph, but it's not like you can even go that fast on public roads in Japan."
+msgstr "“Ah, evet evet, o işte. Sadece hızlı giden bir makine ama ne iddialı bir adı var, değil mi? Azami hızı 270 km/s gibi bir şey diyorlar ama Japonya'da umuma açık yollarda o hıza zaten çıkamazsın ki."
+
+#. ses: SCH0443_IRI_010e2  (Illya)
+#: 学校・4日目-43.ks:250
+msgctxt "page21.1"
+msgid "It really is shocking. The craftsmen from that country must either love custom orders, have a special vision, or maybe they just hate the very phrase \"mass production.\"”"
+msgstr "Gerçekten şaşırtıcı. O ülkenin ustaları ya özel siparişe bayılıyor ya özel bir vizyonları var ya da “seri üretim” lafından bile nefret ediyorlar.”"
+
+#: 学校・4日目-43.ks:254
+msgctxt "page22.0"
+msgid "Ooh, Mr. Benz, is it?"
+msgstr "Ooo, Bay Benz, ha?"
+
+#: 学校・4日目-43.ks:255
+msgctxt "page22.1"
+msgid "I don't know if the 300SL is a famous car with a rich history, but I'm sure it comes with an eye-popping price tag."
+msgstr "300SL'in köklü geçmişi olan ünlü bir araba olup olmadığını bilmiyorum ama göz yuvalarından fırlatacak bir fiyat etiketi olduğuna eminim."
+
+#. ses: SCH0443_SHI_010e3  (Shirou)
+#: 学校・4日目-43.ks:259
+msgctxt "page23.0"
+msgid "“Hmm. Well, I guess we'll be parting ways at the bottom of the hill. Let's go back together until then.”"
+msgstr "“Hmm. Neyse, sanırım yokuşun dibinde ayrılacağız. O zamana kadar birlikte dönelim.”"
+
+#. ses: SCH0443_SER_010e4  (Sella)
+#: 学校・4日目-43.ks:264
+msgctxt "page23.1"
+msgid "“What nonsense are you saying? While I am still hesitant, Milady did say that she wishes to walk back with you alone, did she not? I do believe that is good fortune you may not see in a hundred years.”"
+msgstr "“Bu ne saçmalık? Hala tereddütlü olsam da Hanımefendi sizinle yalnız yürüyerek dönmek istediğini söylemedi mi? Bunun yüz yılda bir göremeyeceğiniz bir şans olduğunu düşünüyorum.”"
+
+#. ses: SCH0443_IRI_010e5  (Illya)
+#: 学校・4日目-43.ks:270
+msgctxt "page24.0"
+msgid "“That's right, Shirou. Today, I'm walking home from school with you, so they ought to go back first. If Sella and Liz are here, it's just no different than inside the castle.”"
+msgstr "“Aynen öyle, Shirou. Bugün okuldan eve seninle yürüyorum, o yüzden onlar önden dönmeli. Sella ile Liz burada olursa şatonun içinden hiçbir farkı kalmaz.”"
+
+#. ses: SCH0443_SHI_010e6  (Shirou)
+#: 学校・4日目-43.ks:272
+msgctxt "page24.1"
+msgid "“Come on, it's not the same as the castle. The two of us can walk home anytime, but having everyone together is quite rare.”"
+msgstr "“Yapma, şatodakiyle aynı değil. İkimiz her zaman birlikte yürüyebiliriz ama herkesin bir arada olması pek nadir.”"
+
+#. ses: SCH0443_SHI_010e7  (Shirou)
+#: 学校・4日目-43.ks:277
+msgctxt "page25.0"
+msgid "“Right? So let's go like this today."
+msgstr "“Değil mi? O yüzden bugün böyle gidelim."
+
+#. ses: SCH0443_SHI_010e8  (Shirou)
+#: 学校・4日目-43.ks:279
+msgctxt "page25.1"
+msgid "I hate having to walk up this long hill every morning to go to school, but it does come in handy on occasions like these.”"
+msgstr "Her sabah okula giderken bu uzun yokuşu çıkmaktan nefret ediyorum ama böyle durumlarda işe yarıyor.”"
+
+#. ses: SCH0443_IRI_010e9  (Illya)
+#: 学校・4日目-43.ks:283
+msgctxt "page25.2"
+msgid "“......*sigh* It can't be helped, can it? If Shirou wants to, then we shall all keep him company, just this once."
+msgstr "“......*ah* Yapacak bir şey yok, değil mi? Shirou istiyorsa, bu seferlik hepimiz ona eşlik ederiz."
+
+#. ses: SCH0443_IRI_010ea  (Illya)
+#: 学校・4日目-43.ks:286
+msgctxt "page25.3"
+msgid "Let's go Sella, Liz. As an exception, you are permitted to accompany us to the bottom of the hill.”"
+msgstr "Hadi Sella, Liz. İstisna olarak yokuşun dibine kadar bize eşlik etmenize izin var.”"
+
+#. ses: SCH0443_SER_010eb  (Sella)
+#: 学校・4日目-43.ks:292
+msgctxt "page26.0"
+msgid "“T-Thank you very much, Milady. I am very grateful for your consideration...!"
+msgstr "“Ç-Çok teşekkür ederim, Hanımefendi. Gösterdiğiniz incelik için çok minnettarım...!"
+
+#. ses: SCH0443_SER_010ec  (Sella)
+#: 学校・4日目-43.ks:295
+msgctxt "page26.1"
+msgid "And Emiya-sama, I trust you will not forget about your rudeness today.”"
+msgstr "Emiya-sama, bugünkü kabalığınızı da unutmayacağınıza güveniyorum.”"
+
+#. ses: SCH0443_RIZ_010ed  (Leysritt)
+#: 学校・4日目-43.ks:298
+msgctxt "page26.2"
+msgid "“I'm happy. Shirou, good person.”"
+msgstr "“Mutluyum. Shirou, iyi insan.”"
+
+#. ses: SCH0443_IRI_010ee  (Illya)
+#: 学校・4日目-43.ks:306
+msgctxt "page27.0"
+msgid "“You really are a dummy, Shirou. They're my servants, there's no need for you to worry about them.”"
+msgstr "“Cidden aptalsın, Shirou. Onlar benim hizmetçilerim, onlar için endişelenmene gerek yok.”"
+
+#: 学校・4日目-43.ks:310
+msgctxt "page27.1"
+msgid "Her harsh words and smiling face telling opposite stories, Illya heads towards the hill road."
+msgstr "Sert sözleri ile gülümseyen yüzü tam tersini anlatırken Illya yokuş yoluna doğru ilerliyor."
+
+#: 学校・4日目-43.ks:311
+msgctxt "page27.2"
+msgid "The two maids look like they're attached to her back."
+msgstr "İki hizmetçi sırtına yapışmış gibi görünüyor."
+
+#: 学校・4日目-43.ks:312
+msgctxt "page27.3"
+msgid "This is an unusual development, but I guess it's nice once in a while[line len=3]"
+msgstr "Alışılmadık bir gelişme ama sanırım ara sıra böyle olması güzel[line len=3]"
+
+#. ses: SCH0443_SHI_010ef  (Shirou)
+#: 学校・4日目-43.ks:321
+msgctxt "page28.0"
+msgid "“By the way. Why were you following me around?”"
+msgstr "“Bu arada. Neden peşimde dolaşıyordunuz?”"
+
+#. ses: SCH0443_SER_010f0  (Sella)
+#: 学校・4日目-43.ks:325
+msgctxt "page28.1"
+msgid "“We thought we would find out the reason behind Milady's coming to this school. Learning what catches her interest could become very useful information in the future.”"
+msgstr "“Hanımefendi'nin bu okula gelme sebebini öğreniriz diye düşündük. Neyin ilgisini çektiğini bilmek ileride çok faydalı bir bilgi olabilir.”"
+
+#. ses: SCH0443_SHI_010f1  (Shirou)
+#: 学校・4日目-43.ks:329
+msgctxt "page29.0"
+msgid "“Hmm[line len=3]Then, what does that have to do with me?”"
+msgstr "“Hmm[line len=3]Peki bunun benimle ne ilgisi var?”"
+
+#. ses: SCH0443_SER_010f2  (Sella)
+#: 学校・4日目-43.ks:332
+msgctxt "page29.1"
+msgid "“Do you not remember anything? Your part in this, as one of the main causes, is quite obvious. If we found out more about your school life, it would help find a method to persuade Milady further.”"
+msgstr "“Hiçbir şey hatırlamıyor musunuz? Başlıca sebeplerden biri olarak bu işteki payınız gayet açık. Okul hayatınız hakkında daha fazla şey öğrenirsek Hanımefendi'yi ikna edecek bir yöntem bulmamıza yardımcı olur.”"
+
+#. ses: SCH0443_SHI_010f3  (Shirou)
+#: 学校・4日目-43.ks:336
+msgctxt "page30.0"
+msgid "“Hm. So basically, you were looking to find out my faults and sell them out to Illya?”"
+msgstr "“Hm. Yani kısacası kusurlarımı bulup Illya'ya yetiştirmeye mi çalışıyordunuz?”"
+
+#. ses: SCH0443_SER_010f4  (Sella)
+#: 学校・4日目-43.ks:339
+msgctxt "page30.1"
+msgid "“You are quick to understand. Unfortunately, we were unable to capture the kind of image we were hoping for.”"
+msgstr "“Çabuk kavrıyorsunuz. Ne yazık ki umduğumuz türden bir görüntü yakalayamadık.”"
+
+#: 学校・4日目-43.ks:340
+msgctxt "page30.2"
+msgid "Unbelievable."
+msgstr "İnanılmaz."
+
+#: 学校・4日目-43.ks:341
+msgctxt "page30.3"
+msgid "This person really sees me as an enemy."
+msgstr "Bu insan beni resmen düşman olarak görüyor."
+
+#. ses: SCH0443_IRI_010f5  (Illya)
+#: 学校・4日目-43.ks:347
+msgctxt "page31.0"
+msgid "“Hmm. Sella, what was Shirou like in the morning?”"
+msgstr "“Hmm. Sella, Shirou sabahleyin nasıldı?”"
+
+#. ses: SCH0443_SER_010f6  (Sella)
+#: 学校・4日目-43.ks:350
+msgctxt "page31.1"
+msgid "“It was quite disappointing. Emiya-sama's conduct was boring in the extreme.”"
+msgstr "“Epey hayal kırıklığı yarattı. Emiya-sama'nın tavırları son derece sıkıcıydı.”"
+
+#. ses: SCH0443_RIZ_010f7  (Leysritt)
+#: 学校・4日目-43.ks:354
+msgctxt "page31.2"
+msgid "“His lunch, a little shoddy.”"
+msgstr "“Onun öğle yemeği, biraz özensiz.”"
+
+#. ses: SCH0443_IRI_010f8  (Illya)
+#: 学校・4日目-43.ks:360
+msgctxt "page32.0"
+msgid "“Ah, you two ate his lunch!? The one I was aiming for myself!”"
+msgstr "“Ah, ikiniz onun öğle yemeğini mi yediniz!? Benim kendime göz diktiğim yemeği!”"
+
+#. ses: SCH0443_SER_010f9  (Sella)
+#: 学校・4日目-43.ks:364
+msgctxt "page32.1"
+msgid "“...! I beg your forgiveness, Milady, I obtruded improperly...! [waitvoice time=4700][wait canskip=0 time=400][chgfg textoff=0 time=300 storage=セラ01e(中)]But at that level of skill, given time to study, I shall be able to reproduce it...!”"
+msgstr "“...! Affınıza sığınırım, Hanımefendi, haddimi aştım...! [waitvoice time=4700][wait canskip=0 time=400][chgfg textoff=0 time=300 storage=セラ01e(中)]Fakat o beceri düzeyindeyse, inceleyecek zaman verilirse onu yeniden yapabilirim...!”"
+
+#. ses: SCH0443_RIZ_010fa  (Leysritt)
+#: 学校・4日目-43.ks:367
+msgctxt "page32.2"
+msgid "“Sella, no way. Can't ad-lib."
+msgstr "“Sella, imkanı yok. Doğaçlama yapamaz."
+
+#. ses: SCH0443_RIZ_010fb  (Leysritt)
+#: 学校・4日目-43.ks:369
+msgctxt "page32.3"
+msgid "Also, stealing food makes you fat. Fat Sella, can't stand.”"
+msgstr "Ayrıca yemek çalmak şişmanlatır. Şişman Sella, dayanılmaz.”"
+
+#. ses: SCH0443_SER_010fc  (Sella)
+#: 学校・4日目-43.ks:375
+msgctxt "page33.0"
+msgid "“L-[waitvoice time=700][shock vmax=10 time=300 count=-3]Leysritt...! [waitvoice time=2000][chgfg textoff=0 pos=l time=200 storage=セラ02e(中)]That was pure taste-testing, d-do you really think that I would do something so discourteous!!?”"
+msgstr "“L-[waitvoice time=700][shock vmax=10 time=300 count=-3]Leysritt...! [waitvoice time=2000][chgfg textoff=0 pos=l time=200 storage=セラ02e(中)]O tamamen tadım amaçlıydı, b-benim gerçekten öyle bir nezaketsizlik yapacağımı mı sanıyorsun!!?”"
+
+#. ses: SCH0443_RIZ_010fd  (Leysritt)
+#: 学校・4日目-43.ks:378
+msgctxt "page33.1"
+msgid "“Don't know. But midnight snacking, should stop.”"
+msgstr "“Bilmem. Ama gece atıştırması, bırakmalı.”"
+
+#. ses: SCH0443_SER_010ff  (Sella)
+#: 学校・4日目-43.ks:384
+msgctxt "page33.2"
+msgid "H-How do you know about that!?”"
+msgstr "Bunu nereden biliyorsun!?”"
+
+#: 学校・4日目-43.ks:393
+msgctxt "page34.0"
+msgid "With Liz and Sella's quarrel livening things up, Illya smiles as she walks down the hill road."
+msgstr "Liz ile Sella'nın atışması ortalığı şenlendirirken Illya yokuş yolundan inerken gülümsüyor."
+
+#: 学校・4日目-43.ks:394
+msgctxt "page34.1"
+msgid "I ended up being just an extra."
+msgstr "Ben sadece figüran olarak kaldım."
+
+#: 学校・4日目-43.ks:395
+msgctxt "page34.2"
+msgid "This may not be what Illya had in mind, but I think it worked out for the best."
+msgstr "Bu Illya'nın aklındaki şey olmayabilir ama bence en iyisi oldu."
+
+#: 学校・4日目-43.ks:397
+msgctxt "page34.3"
+msgid "There's a few minutes before we reach the intersection."
+msgstr "Kavşağa varmamıza birkaç dakika var."
+
+#: 学校・4日目-43.ks:398
+msgctxt "page34.4"
+msgid "The evening's tumult looks like it'll continue for a little while longer."
+msgstr "Akşamın hengamesi biraz daha sürecek gibi görünüyor."
+

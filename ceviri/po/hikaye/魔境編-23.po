@@ -1,0 +1,365 @@
+# Fate/hollow ataraxia - 魔境編-23.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編-23.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:16
+msgctxt "page0.q0"
+msgid "Sakura-chan has an older sister. What's her name?"
+msgstr "Sakura-chan'ın bir ablası var. Adı ne?"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:18
+msgctxt "page0.q1"
+msgid "Rider"
+msgstr "Rider"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:19
+msgctxt "page0.q2"
+msgid "Matou Shinko"
+msgstr "Matou Shinko"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:20
+msgctxt "page0.q3"
+msgid "Tohsaka Rin"
+msgstr "Tohsaka Rin"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:24
+msgctxt "page0.q4"
+msgid "What's the name of the department store in front of the station?"
+msgstr "İstasyonun önündeki alışveriş merkezinin adı ne?"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:26
+msgctxt "page0.q5"
+msgid "Rabbit"
+msgstr "Rabbit"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:27
+msgctxt "page0.q6"
+msgid "Verde"
+msgstr "Verde"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:28
+msgctxt "page0.q7"
+msgid "Copenhagen"
+msgstr "Copenhagen"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:32
+msgctxt "page0.q8"
+msgid "What's the one animal that Illya-chan doesn't like?"
+msgstr "Illya-chan'ın sevmediği tek hayvan hangisi?"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:34
+msgctxt "page0.q9"
+msgid "Tiger"
+msgstr "Kaplan"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:35
+msgctxt "page0.q10"
+msgid "Cat"
+msgstr "Kedi"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:36
+msgctxt "page0.q11"
+msgid "Fish"
+msgstr "Balık"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:40
+msgctxt "page0.q12"
+msgid "Who bought the clothes that Saber is wearing, originally?"
+msgstr "Saber'ın giydiği kıyafetleri aslında kim almıştı?"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:42
+msgctxt "page0.q13"
+msgid "Tohsaka Rin"
+msgstr "Tohsaka Rin"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:43
+msgctxt "page0.q14"
+msgid "Emiya Kiritsugu"
+msgstr "Emiya Kiritsugu"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:44
+msgctxt "page0.q15"
+msgid "Kotomine Kirei"
+msgstr "Kotomine Kirei"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:48
+msgctxt "page0.q16"
+msgid "How many scrolls are hanging at the back of the dojo in the Emiya residence?"
+msgstr "Emiya evindeki dojonun arka tarafında kaç parşömen asılı?"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:50
+msgctxt "page0.q17"
+msgid "Two"
+msgstr "İki"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:51
+msgctxt "page0.q18"
+msgid "One"
+msgstr "Bir"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:52
+msgctxt "page0.q19"
+msgid "None"
+msgstr "Hiç"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:56
+msgctxt "page0.q20"
+msgid "Pretty Witch Zelretch?"
+msgstr "Güzel Cadı Zelretch?"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:58
+msgctxt "page0.q21"
+msgid "Yes."
+msgstr "Evet."
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:59
+msgctxt "page0.q22"
+msgid "No."
+msgstr "Hayır."
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:63
+msgctxt "page0.q23"
+msgid "Kotomine taught Rin the basics of..."
+msgstr "Kotomine, Rin'e şunun temellerini öğretti..."
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:65
+msgctxt "page0.q24"
+msgid "...Jewel magic."
+msgstr "...Mücevher büyüsü."
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:66
+msgctxt "page0.q25"
+msgid "...Self-defense."
+msgstr "...Kendini savunma."
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:67
+msgctxt "page0.q26"
+msgid "...Chinese cuisine."
+msgstr "...Çin mutfağı."
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:71
+msgctxt "page0.q27"
+msgid "Which one of these would NOT be considered one of Saber-chan's strong points?"
+msgstr "Aşağıdakilerden hangisi Saber-chan'ın güçlü yanlarından biri sayılmaz?"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:73
+msgctxt "page0.q28"
+msgid "Ability to release magical energy"
+msgstr "Büyü enerjisi salma yeteneği"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:74
+msgctxt "page0.q29"
+msgid "Intuition"
+msgstr "Önsezi"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:75
+msgctxt "page0.q30"
+msgid "Eating and sleeping"
+msgstr "Yemek yemek ve uyumak"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:79
+msgctxt "page0.q31"
+msgid "What is Liz's proper name?"
+msgstr "Liz'in asıl adı ne?"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:81
+msgctxt "page0.q32"
+msgid "Lizeth"
+msgstr "Lizeth"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:82
+msgctxt "page0.q33"
+msgid "Leysritt"
+msgstr "Leysritt"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:83
+msgctxt "page0.q34"
+msgid "Elizabeth"
+msgstr "Elizabeth"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:87
+msgctxt "page0.q35"
+msgid "What's my grandpa's name? Do you know?"
+msgstr "Benim dedemin adı ne? Biliyor musun?"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:89
+msgctxt "page0.q36"
+msgid "Fujimura Renga"
+msgstr "Fujimura Renga"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:90
+msgctxt "page0.q37"
+msgid "Fujimura Raiga"
+msgstr "Fujimura Raiga"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:91
+msgctxt "page0.q38"
+msgid "Fujimura Manga"
+msgstr "Fujimura Manga"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:95
+msgctxt "page0.q39"
+msgid "Star of Creation that Splits Apart Heaven and Earth. What's it called!?"
+msgstr "Göğü ve Yeri Yaran Yaratılış Yıldızı. Adı ne!?"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:97
+msgctxt "page0.q40"
+msgid "Enuma Elish"
+msgstr "Enuma Elish"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:98
+msgctxt "page0.q41"
+msgid "Enuma Rinth"
+msgstr "Enuma Rinth"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:99
+msgctxt "page0.q42"
+msgid "Stra Trath"
+msgstr "Stra Trath"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:103
+msgctxt "page0.q43"
+msgid "You can catch a lot of this in Fuyuki's harbor."
+msgstr "Fuyuki limanında bundan bol bol tutabilirsin."
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:105
+msgctxt "page0.q44"
+msgid "Octopus"
+msgstr "Ahtapot"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:106
+msgctxt "page0.q45"
+msgid "Mackerel"
+msgstr "Uskumru"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:107
+msgctxt "page0.q46"
+msgid "Whale"
+msgstr "Balina"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:111
+msgctxt "page0.q47"
+msgid "Lancer-niisan was originally the Servant of..."
+msgstr "Lancer-niisan aslında kimin Hizmetkarıydı..."
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:113
+msgctxt "page0.q48"
+msgid "...Kotomine Kirei"
+msgstr "...Kotomine Kirei"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:114
+msgctxt "page0.q49"
+msgid "Bazett"
+msgstr "Bazett"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:115
+msgctxt "page0.q50"
+msgid "Emiya Kiritsugu"
+msgstr "Emiya Kiritsugu"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:119
+msgctxt "page0.q51"
+msgid "Caster-neesan has elf ears."
+msgstr "Caster-neesan'ın elf kulakları var."
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:121
+msgctxt "page0.q52"
+msgid "That's right."
+msgstr "Aynen öyle."
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:122
+msgctxt "page0.q53"
+msgid "That's right. But you gotta install a special patch."
+msgstr "Aynen öyle. Ama özel bir yama kurman gerek."
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:123
+msgctxt "page0.q54"
+msgid "Why doesn't anyone notice, I wonder..."
+msgstr "Neden kimse fark etmiyor acaba..."
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:127
+msgctxt "page0.q55"
+msgid "What kind of cooking is Shirou really good at?"
+msgstr "Shirou hangi mutfakta gerçekten iyidir?"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:129
+msgctxt "page0.q56"
+msgid "Japanese"
+msgstr "Japon"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:130
+msgctxt "page0.q57"
+msgid "Western"
+msgstr "Batı"
+
+#. bilgi yarismasi
+#: 魔境編-23.ks:131
+msgctxt "page0.q58"
+msgid "Chinese"
+msgstr "Çin"
+

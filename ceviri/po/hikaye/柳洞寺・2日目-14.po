@@ -1,0 +1,435 @@
+# Fate/hollow ataraxia - 柳洞寺・2日目-14.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 柳洞寺・2日目-14.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 柳洞寺・2日目-14.ks:5
+msgctxt "page0.0"
+msgid "I make my way along the forest path to the hill behind the temple."
+msgstr "Orman patikasından tapınağın arkasındaki tepeye doğru yürüyorum."
+
+#: 柳洞寺・2日目-14.ks:6
+msgctxt "page0.1"
+msgid "Today is another nice day. Once I pass through this curtain of trees, a view of the fresh blue sky and the mountains should be waiting for me."
+msgstr "Bugün de güzel bir gün. Şu ağaç perdesinin arasından geçtiğimde beni taze mavi gökyüzü ile dağların manzarası bekliyor olmalı."
+
+#: 柳洞寺・2日目-14.ks:18
+msgctxt "page1.0"
+msgid "My field of vision expands."
+msgstr "Görüş alanım genişliyor."
+
+#: 柳洞寺・2日目-14.ks:19
+msgctxt "page1.1"
+msgid "The spectacle that greets my eyes is that of a pile of corpses."
+msgstr "Gözlerimi karşılayan manzara, üst üste yığılmış cesetler."
+
+#: 柳洞寺・2日目-14.ks:20
+msgctxt "page1.2"
+msgid "But the one facing off against that abstract scenery isn't me."
+msgstr "Ama o soyut manzarayla karşı karşıya duran ben değilim."
+
+#: 柳洞寺・2日目-14.ks:22
+msgctxt "page1.3"
+msgid "It's the man with the same origin as \"me\", reciting an unpleasant sutra."
+msgstr "“Ben”le aynı kökenden gelen adam, nahoş bir sutra okuyor."
+
+#: 柳洞寺・2日目-14.ks:38
+msgctxt "page2.0"
+msgid "White sunlight burns my eyes."
+msgstr "Beyaz güneş ışığı gözlerimi yakıyor."
+
+#: 柳洞寺・2日目-14.ks:39
+msgctxt "page2.1"
+msgid "There are still traces of summer left here at the Ryuudou Temple."
+msgstr "Burada, Ryuudou Tapınağı'nda hala yazın izleri var."
+
+#. ses: RUY0214_SHI_011a5  (Shirou)
+#: 柳洞寺・2日目-14.ks:41
+msgctxt "page2.2"
+msgid "“Augh, too bright[line len=3]”"
+msgstr "“Of, çok parla[line len=3]”"
+
+#: 柳洞寺・2日目-14.ks:42
+msgctxt "page2.3"
+msgid "Looks like the strong sunlight has blinded me for a second."
+msgstr "Görünüşe göre güçlü güneş ışığı bir an gözlerimi kör etti."
+
+#: 柳洞寺・2日目-14.ks:43
+msgctxt "page2.4"
+msgid "As if all the colors had been inverted, the scenery appeared black for just an instant."
+msgstr "Sanki bütün renkler tersine dönmüş gibi, manzara bir anlığına siyah göründü."
+
+#: 柳洞寺・2日目-14.ks:48
+msgctxt "page3.0"
+msgid "Though I'm sure he's been aware of my presence for quite a while, he doesn't spare so much as a glance in my direction."
+msgstr "Varlığımı epeydir fark ettiğine eminim ama benden yana tek bir bakış bile atmıyor."
+
+#: 柳洞寺・2日目-14.ks:49
+msgctxt "page3.1"
+msgid "Everything else I just saw was a hallucination caused by vertigo, but he sure wasn't."
+msgstr "Az önce gördüğüm diğer her şey baş dönmesinin yol açtığı bir halüsinasyondu, ama o kesinlikle değildi."
+
+#. ses: RUY0214_ARC_011a6  (Archer)
+#: 柳洞寺・2日目-14.ks:56
+msgctxt "page4.0"
+msgid "We wait in silence."
+msgstr "Sessizce bekliyoruz."
+
+#: 柳洞寺・2日目-14.ks:57
+msgctxt "page4.1"
+msgid "What we saw, or thought we saw, was the same."
+msgstr "Gördüğümüz, ya da gördüğümüzü sandığımız şey aynıydı."
+
+#: 柳洞寺・2日目-14.ks:58
+msgctxt "page4.2"
+msgid "The first to break the silence would prove his own impurity."
+msgstr "Sessizliği ilk bozan, kendi murdarlığını kanıtlamış olacak."
+
+#: 柳洞寺・2日目-14.ks:59
+msgctxt "page4.3"
+msgid "The tension is exacerbated by the sound of insects."
+msgstr "Böceklerin sesi gerginliği iyice artırıyor."
+
+#. ses: RUY0214_ARC_011a7  (Archer)
+#: 柳洞寺・2日目-14.ks:64
+msgctxt "page5.0"
+msgid "I look closely at that familiar back."
+msgstr "O tanıdık sırta dikkatle bakıyorum."
+
+#: 柳洞寺・2日目-14.ks:65
+msgctxt "page5.1"
+msgid "Now that I think about it, why isn't he wearing his red mantle?"
+msgstr "Şimdi düşününce, neden kırmızı pelerinini giymiyor?"
+
+#: 柳洞寺・2日目-14.ks:66
+msgctxt "page5.2"
+msgid "I can understand that it would be too hot to wear it in the summer, but it's already fall. No, more importantly, he isn't the type of guy that would remove his armaments like that because of the weather."
+msgstr "Yazın giymek için fazla sıcak olmasını anlayabilirim ama artık sonbahar. Hayır, daha önemlisi, o hava yüzünden teçhizatını öyle çıkaracak cinsten bir herif değil."
+
+#: 柳洞寺・2日目-14.ks:74
+msgctxt "page6.0"
+msgid "But still, the sun's getting in the way."
+msgstr "Ama yine de güneş araya giriyor."
+
+#: 柳洞寺・2日目-14.ks:76
+msgctxt "page6.1"
+msgid "This is a favorite spot of mine, but having this many nuisances here is enough to make me want to pick a fight."
+msgstr "Burası en sevdiğim yerlerden biri ama burada bu kadar baş belası olunca insanın kavga çıkarası geliyor."
+
+#. ses: RUY0214_SHI_011a8  (Shirou)
+#: 柳洞寺・2日目-14.ks:82
+msgctxt "page7.0"
+msgid "“[line len=3]Hey."
+msgstr "“[line len=3]Hey."
+
+#. ses: RUY0214_SHI_011a9  (Shirou)
+#: 柳洞寺・2日目-14.ks:84
+msgctxt "page7.1"
+msgid "You wouldn't have happened to have been somewhere high up wearing that outfit, would you?”"
+msgstr "Üstünde o kıyafetle yüksek bir yerlerde bulunmuş olmayasın sakın?”"
+
+#: 柳洞寺・2日目-14.ks:85
+msgctxt "page7.2"
+msgid "The forehead that the arrow had pierced recalls the pain that it will eventually feel."
+msgstr "Okun delip geçtiği alın, sonunda duyacağı acıyı hatırlıyor."
+
+#. ses: RUY0214_ARC_011aa  (Archer)
+#: 柳洞寺・2日目-14.ks:89
+msgctxt "page7.3"
+msgid "“And what if I have? I don't believe I happened to have seen you within my range.”"
+msgstr "“Bulunduysam ne olmuş? Menzilimin içinde seni gördüğümü sanmıyorum.”"
+
+#. ses: RUY0214_SHI_011ab  (Shirou)
+#: 柳洞寺・2日目-14.ks:93
+msgctxt "page8.0"
+msgid "“I thought so. I haven't seen you at night either. I just felt you were there.”"
+msgstr "“Ben de öyle düşünmüştüm. Seni geceleri de görmedim. Sadece orada olduğunu hissettim.”"
+
+#: 柳洞寺・2日目-14.ks:96
+msgctxt "page8.1"
+msgid "At any rate, I have to cause everything that could possibly happen to occur."
+msgstr "Her halükarda olabilecek her şeyin gerçekleşmesini sağlamam gerekiyor."
+
+#: 柳洞寺・2日目-14.ks:97
+msgctxt "page8.2"
+msgid "Kill or be killed."
+msgstr "Ya öldür ya öl."
+
+#: 柳洞寺・2日目-14.ks:98
+msgctxt "page8.3"
+msgid "Once I cause both to happen, I only have to choose the outcome that's more convenient."
+msgstr "İkisini de gerçekleştirdikten sonra geriye yalnızca daha elverişli sonucu seçmek kalıyor."
+
+#. ses: RUY0214_ARC_011ac  (Archer)
+#: 柳洞寺・2日目-14.ks:104
+msgctxt "page9.0"
+msgid "“...My turn to ask questions. Are you patrolling Fuyuki with Saber during the night again?”"
+msgstr "“...Sıra bende, ben soru soracağım. Geceleri yine Saber'la Fuyuki'de devriye mi geziyorsun?”"
+
+#. ses: RUY0214_SHI_011ad  (Shirou)
+#: 柳洞寺・2日目-14.ks:106
+msgctxt "page9.1"
+msgid "“I am. I haven't been to Shinto though, for some reason.”"
+msgstr "“Evet. Ama nedense Shinto'ya gitmedim.”"
+
+#: 柳洞寺・2日目-14.ks:107
+msgctxt "page9.2"
+msgid "Or, more precisely, I haven't been able to go."
+msgstr "Daha doğrusu, gidemedim."
+
+#. ses: RUY0214_ARC_011ae  (Archer)
+#: 柳洞寺・2日目-14.ks:113
+msgctxt "page10.0"
+msgid "“I wouldn't recommend you do. Stay away from Shinto after dark. If you try to cross the bridge from Miyama, you'll be needlessly attacked.”"
+msgstr "“Gitmeni tavsiye etmem. Hava karardıktan sonra Shinto'dan uzak dur. Miyama'dan köprüyü geçmeye kalkarsan boş yere saldırıya uğrarsın.”"
+
+#. ses: RUY0214_SHI_011af  (Shirou)
+#: 柳洞寺・2日目-14.ks:115
+msgctxt "page10.1"
+msgid "“Huh? What, don't tell me you're the troll guarding the bridge.”"
+msgstr "“Ha? Ne, köprüyü bekleyen trol sensin deme bana.”"
+
+#. ses: RUY0214_ARC_011b0  (Archer)
+#: 柳洞寺・2日目-14.ks:118
+msgctxt "page10.2"
+msgid "“The Shinto area is my shooting range."
+msgstr "“Shinto bölgesi benim atış menzilim."
+
+#. ses: RUY0214_ARC_011b1  (Archer)
+#: 柳洞寺・2日目-14.ks:120
+msgctxt "page10.3"
+msgid "Those who enter will receive warning shots.”"
+msgstr "Girenler uyarı atışı alır.”"
+
+#: 柳洞寺・2日目-14.ks:124
+msgctxt "page11.0"
+msgid "From what he's saying, he's driven back the other Servants already."
+msgstr "Söylediğine bakılırsa diğer Hizmetkarları çoktan geri püskürtmüş."
+
+#: 柳洞寺・2日目-14.ks:125
+msgctxt "page11.1"
+msgid "Because of that, Lancer, Rider, and Caster can't come near Shinto at night."
+msgstr "Bu yüzden Lancer, Rider ve Caster geceleri Shinto'ya yaklaşamıyor."
+
+#: 柳洞寺・2日目-14.ks:126
+msgctxt "page11.2"
+msgid "Lancer's place of residence should be the church, but maybe he camps out in the mountains."
+msgstr "Lancer'ın ikametgahı kilise olmalı ama belki de dağlarda kamp kuruyordur."
+
+#: 柳洞寺・2日目-14.ks:128
+msgctxt "page11.3"
+msgid "Well, leaving that aside."
+msgstr "Neyse, o bir yana."
+
+#. ses: RUY0214_SHI_011b2  (Shirou)
+#: 柳洞寺・2日目-14.ks:132
+msgctxt "page12.0"
+msgid "“...Oh ho. And that includes me?”"
+msgstr "“...Vay canına. Buna ben de dahil miyim?”"
+
+#. ses: RUY0214_ARC_011b3  (Archer)
+#: 柳洞寺・2日目-14.ks:135
+msgctxt "page12.1"
+msgid "“You're an exception. I will shoot you between the eyes without any warning.”"
+msgstr "“Sen bir istisnasın. Seni hiçbir uyarı yapmadan iki kaşının ortasından vururum.”"
+
+#: 柳洞寺・2日目-14.ks:137
+msgctxt "page12.2"
+msgid "He's not lying."
+msgstr "Yalan söylemiyor."
+
+#: 柳洞寺・2日目-14.ks:138
+msgctxt "page12.3"
+msgid "The bowman's intent to kill me is real."
+msgstr "Okçunun beni öldürme niyeti gerçek."
+
+#. ses: RUY0214_SHI_011b4  (Shirou)
+#: 柳洞寺・2日目-14.ks:142
+msgctxt "page13.0"
+msgid "“I can't believe you're still out to kill me. With Tohsaka gone, now's your chance, is that it?”"
+msgstr "“Hala beni öldürmek peşinde olduğuna inanamıyorum. Tohsaka gittiğine göre şimdi fırsatın, öyle mi?”"
+
+#. ses: RUY0214_ARC_011b5  (Archer)
+#: 柳洞寺・2日目-14.ks:145
+msgctxt "page13.1"
+msgid "“Obviously. With Rin involved, it would get complicated. My Master dislikes battles that don't produce results. On the other hand, she is quite the warmonger.”"
+msgstr "“Tabii ki. İşin içine Rin girerse her şey karışır. Efendim sonuç vermeyen çatışmalardan hoşlanmaz. Öte yandan kendisi tam bir savaş çığırtkanıdır.”"
+
+#: 柳洞寺・2日目-14.ks:149
+msgctxt "page14.0"
+msgid "I'll agree with that."
+msgstr "Buna katılırım."
+
+#: 柳洞寺・2日目-14.ks:150
+msgctxt "page14.1"
+msgid "As much as she likes competition, Tohsaka isn't the type that goes looking for a fight. But if one starts, she's the kind that would get involved, and as long as she's in it, she'll aim to come out on top."
+msgstr "Rekabeti ne kadar severse sevsin Tohsaka kavga arayan biri değil. Ama kavga başlarsa içine karışacak cinsten, bir kez karıştı mı da hep üstün gelmeyi hedefler."
+
+#. ses: RUY0214_SHI_011b6  (Shirou)
+#: 柳洞寺・2日目-14.ks:154
+msgctxt "page15.0"
+msgid "“Yeah, if Tohsaka were around, she wouldn't let you do as you please."
+msgstr "“Evet, Tohsaka burada olsaydı canının istediği gibi davranmana izin vermezdi."
+
+#. ses: RUY0214_SHI_011b7  (Shirou)
+#: 柳洞寺・2日目-14.ks:156
+msgctxt "page15.1"
+msgid "Even if the Holy Grail War were to resume, she'd wait and observe the situation until someone else began a battle."
+msgstr "Kutsal Kase Savaşı yeniden başlasa bile, başka biri çatışmayı başlatana kadar bekleyip durumu gözlerdi."
+
+#. ses: RUY0214_SHI_011b8  (Shirou)
+#: 柳洞寺・2日目-14.ks:158
+msgctxt "page15.2"
+msgid "...Which reminds me, I haven't asked you yet."
+msgstr "...Bu bana hatırlattı, henüz sana sormadım."
+
+#. ses: RUY0214_SHI_011b9  (Shirou)
+#: 柳洞寺・2日目-14.ks:160
+msgctxt "page15.3"
+msgid "Archer, what do you think about what's going on?”"
+msgstr "Archer, olup bitenler hakkında ne düşünüyorsun?”"
+
+#. ses: RUY0214_ARC_011ba  (Archer)
+#: 柳洞寺・2日目-14.ks:168
+msgctxt "page16.0"
+msgid "“I don't intend to fight as a Servant."
+msgstr "“Hizmetkar olarak savaşmaya niyetim yok."
+
+#. ses: RUY0214_ARC_011bb  (Archer)
+#: 柳洞寺・2日目-14.ks:170
+msgctxt "page16.1"
+msgid "However, as I have been entrusted with watching over things in Rin's absence, I cannot ignore it.”"
+msgstr "Ancak Rin'in yokluğunda ortalığı gözlemek bana emanet edildiğinden bunu görmezden gelemem.”"
+
+#. ses: RUY0214_SHI_011bc  (Shirou)
+#: 柳洞寺・2日目-14.ks:174
+msgctxt "page17.0"
+msgid "“...Well, well. A little more aggressive than the other Servants, huh? Anyway, you want to get to the bottom of this just like me.”"
+msgstr "“...Vay vay. Diğer Hizmetkarlardan biraz daha saldırgansın, ha? Neyse, sen de benim gibi işin aslını öğrenmek istiyorsun.”"
+
+#. ses: RUY0214_ARC_011bd  (Archer)
+#: 柳洞寺・2日目-14.ks:177
+msgctxt "page17.1"
+msgid "“Not willingly. That's why I'm not wearing my mantle. This kind of thing isn't my fight.”"
+msgstr "“İsteyerek değil. Pelerinimi o yüzden giymiyorum. Bu tür bir şey benim kavgam değil.”"
+
+#: 柳洞寺・2日目-14.ks:179
+msgctxt "page17.2"
+msgid "Aha. So that's why I found him here without it."
+msgstr "Hah. Demek o yüzden onu burada pelerinsiz buldum."
+
+#: 柳洞寺・2日目-14.ks:180
+msgctxt "page17.3"
+msgid "Archer hasn't gotten serious yet. He's just fulfilling the minimum requirements as the watchdog left behind while Tohsaka's gone."
+msgstr "Archer henüz ciddiye almaya başlamadı. Tohsaka yokken geride bırakılan bekçi köpeği olarak yalnızca asgari şartları yerine getiriyor."
+
+#. ses: RUY0214_SHI_011be  (Shirou)
+#: 柳洞寺・2日目-14.ks:184
+msgctxt "page18.0"
+msgid "“So can I interpret that to mean you won't take part in the restarted Holy Grail War? You're just playing the part of the superhero defending the peace of Shinto, right?”"
+msgstr "“O halde bunu yeniden başlayan Kutsal Kase Savaşı'na katılmayacağın şeklinde yorumlayabilir miyim? Sadece Shinto'nun huzurunu koruyan süper kahraman rolünü oynuyorsun, değil mi?”"
+
+#. ses: RUY0214_ARC_011bf  (Archer)
+#: 柳洞寺・2日目-14.ks:189
+msgctxt "page18.1"
+msgid "“Yeah. You, on the other hand, are an exception to that."
+msgstr "“Evet. Sen ise bunun istisnasısın."
+
+#. ses: RUY0214_ARC_011c0  (Archer)
+#: 柳洞寺・2日目-14.ks:191
+msgctxt "page18.2"
+msgid "[line len=4]There's no need to wait until dark. If you want, how about we just kill each other right here?”"
+msgstr "[line len=4]Karanlığı beklemeye gerek yok. İstersen hemen burada birbirimizi öldürelim mi?”"
+
+#: 柳洞寺・2日目-14.ks:195
+msgctxt "page19.0"
+msgid "Archer responds to my murderous urge."
+msgstr "Archer benim öldürme dürtüme karşılık veriyor."
+
+#: 柳洞寺・2日目-14.ks:196
+msgctxt "page19.1"
+msgid "My mouth twists eagerly into a grin, and..."
+msgstr "Ağzım hevesle bir sırıtışa kıvrılıyor, ve..."
+
+#. ses: RUY0214_SHI_011c1  (Shirou)
+#: 柳洞寺・2日目-14.ks:199
+msgctxt "page19.2"
+msgid "“[line len=3]You've gotta be kidding. Like hell am I fighting here."
+msgstr "“[line len=3]Şaka yapıyor olmalısın. Burada dövüşecek halim yok."
+
+#. ses: RUY0214_SHI_011c2  (Shirou)
+#: 柳洞寺・2日目-14.ks:201
+msgctxt "page19.3"
+msgid "And don't forget, if this is an extension of the Holy Grail War, the fighting's gotta be done at night.”"
+msgstr "Hem unutma, bu Kutsal Kase Savaşı'nın devamıysa dövüş gece yapılmalı.”"
+
+#: 柳洞寺・2日目-14.ks:204
+msgctxt "page19.4"
+msgid "I smoothly evade his urge to kill me."
+msgstr "Beni öldürme dürtüsünden ustaca sıyrılıyorum."
+
+#. ses: RUY0214_SHI_011c3  (Shirou)
+#: 柳洞寺・2日目-14.ks:208
+msgctxt "page20.0"
+msgid "“Let's wrap up our conversation here."
+msgstr "“Sohbetimizi burada bitirelim."
+
+#. ses: RUY0214_SHI_011c4  (Shirou)
+#: 柳洞寺・2日目-14.ks:210
+msgctxt "page20.1"
+msgid "See ya around, Archer.”"
+msgstr "Görüşürüz, Archer.”"
+
+#: 柳洞寺・2日目-14.ks:215
+msgctxt "page20.2"
+msgid "I begin to head back down the mountain."
+msgstr "Dağdan aşağı inmeye koyuluyorum."
+
+#. ses: RUY0214_ARC_011c5  (Archer)
+#: 柳洞寺・2日目-14.ks:218
+msgctxt "page20.3"
+msgid "“[line len=3]Fine. I will get serious where it concerns you."
+msgstr "“[line len=3]Peki. Konu sen olunca ciddiye alacağım."
+
+#. ses: RUY0214_ARC_011c6  (Archer)
+#: 柳洞寺・2日目-14.ks:220
+msgctxt "page20.4"
+msgid "As a reenactment of the unfulfilled Holy Grail War, I will kill [font italic=1]the two of you[rf] with everything I have.”"
+msgstr "Tamamlanmamış Kutsal Kase Savaşı'nın bir yeniden canlandırması olarak [font italic=1]ikinizi de[rf] var gücümle öldüreceğim.”"
+
+#: 柳洞寺・2日目-14.ks:224
+msgctxt "page21.0"
+msgid "Provocation and readiness are in his voice."
+msgstr "Sesinde kışkırtma ve hazırlık var."
+
+#: 柳洞寺・2日目-14.ks:225
+msgctxt "page21.1"
+msgid "The bowman has proclaimed that he would fight not just me alone, but Saber and her Master."
+msgstr "Okçu yalnız benimle değil, Saber ve onun Efendisiyle de dövüşeceğini ilan etti."
+
+#: 柳洞寺・2日目-14.ks:228
+msgctxt "page21.2"
+msgid "[line len=3]If that's the way you want to play it, great. Let's meet again once I'm ready."
+msgstr "[line len=3]Oyunu böyle oynamak istiyorsan, harika. Hazır olduğumda yine buluşalım."
+
+#: 柳洞寺・2日目-14.ks:230
+msgctxt "page21.3"
+msgid "A noble determination wipes away my coarse lust for blood."
+msgstr "Asil bir kararlılık, içimdeki kaba kan arzusunu silip götürüyor."
+
+#: 柳洞寺・2日目-14.ks:231
+msgctxt "page21.4"
+msgid "This is our license to kill each other."
+msgstr "Bu, birbirimizi öldürme ruhsatımız."
+
+#: 柳洞寺・2日目-14.ks:232
+msgctxt "page21.5"
+msgid "An invisible letter of challenge has definitely been passed between the two of us."
+msgstr "İkimizin arasında görünmez bir meydan okuma mektubu kesinlikle el değiştirdi."
+

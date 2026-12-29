@@ -1,0 +1,460 @@
+# Fate/hollow ataraxia - 衛宮邸・3日目-06.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・3日目-06.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・3日目-06.ks:5
+msgctxt "page0.0"
+msgid "With a paperback book in one hand, I head towards Rider's room."
+msgstr "Elimde bir cep kitabıyla Rider'ın odasına doğru gidiyorum."
+
+#: 衛宮邸・3日目-06.ks:6
+msgctxt "page0.1"
+msgid "I've finished reading the one she lent me, so I came to return it and borrow another."
+msgstr "Bana ödünç verdiği kitabı bitirdim, onu geri vermeye ve bir tane daha almaya geldim."
+
+#. ses: EMI0306_SHI_03813  (Shirou)
+#: 衛宮邸・3日目-06.ks:10
+msgctxt "page0.2"
+msgid "“Rider, I'm coming in...”"
+msgstr "“Rider, giriyorum...”"
+
+#. ses: EMI0306_SHI_03814  (Shirou)
+#: 衛宮邸・3日目-06.ks:21
+msgctxt "page1.0"
+msgid "Just what is this?"
+msgstr "Bu da ne böyle?"
+
+#: 衛宮邸・3日目-06.ks:22
+msgctxt "page1.1"
+msgid "Tohsaka is studying Rider's hair from extremely close up,"
+msgstr "Tohsaka, Rider'ın saçını burnunun dibinden inceliyor,"
+
+#: 衛宮邸・3日目-06.ks:23
+msgctxt "page1.2"
+msgid "while Rider stands by looking slightly bewildered."
+msgstr "Rider ise hafif şaşkın bir ifadeyle öylece duruyor."
+
+#: 衛宮邸・3日目-06.ks:24
+msgctxt "page1.3"
+msgid "Why is such a secret flower garden-esque atmosphere filling this room?"
+msgstr "Neden bu odayı böyle gizli bir çiçek bahçesini andıran bir hava doldurmuş?"
+
+#. ses: EMI0306_RIN_03815  (Rin)
+#: 衛宮邸・3日目-06.ks:35
+msgctxt "page2.0"
+msgid "“Ah, Emiya-kun. What's up? Why are you just standing there stupefied with the door open?”"
+msgstr "“Ah, Emiya-kun. Ne oldu? Niye kapı açık, ağzın açık dikiliyorsun orada?”"
+
+#. ses: EMI0306_SHI_03816  (Shirou)
+#: 衛宮邸・3日目-06.ks:37
+msgctxt "page2.1"
+msgid "“...I just came to return this book, but...................................................... what are you two doing?”"
+msgstr "“...Sadece kitabı geri vermeye geldim ama...................................................... siz ikiniz ne yapıyorsunuz?”"
+
+#: 衛宮邸・3日目-06.ks:38
+msgctxt "page2.2"
+msgid "Emotions still being processed, my voice comes out like a robot's."
+msgstr "Duygularım hala işlenmekte olduğundan sesim robot gibi çıkıyor."
+
+#. ses: EMI0306_RIN_03817  (Rin)
+#: 衛宮邸・3日目-06.ks:44
+msgctxt "page3.0"
+msgid "“Isn't it obvious? See, Rider's hair is so beautiful, I just gave in.”"
+msgstr "“Belli değil mi? Bak, Rider'ın saçı öyle güzel ki dayanamadım işte.”"
+
+#. ses: EMI0306_SHI_03818  (Shirou)
+#: 衛宮邸・3日目-06.ks:47
+msgctxt "page3.1"
+msgid "Gave in... to what, exactly? Just what are they really up to here?"
+msgstr "Dayanamadın... tam olarak neye? Bunlar burada ne haltlar karıştırıyor?"
+
+#. ses: EMI0306_RAD_03819  (Rider)
+#: 衛宮邸・3日目-06.ks:53
+msgctxt "page4.0"
+msgid "“Shirou, you have come to return the book, correct?"
+msgstr "“Shirou, kitabı geri vermeye geldiniz, değil mi?"
+
+#. ses: EMI0306_RAD_0381a  (Rider)
+#: 衛宮邸・3日目-06.ks:55
+msgctxt "page4.1"
+msgid "Please set it down over there. [waitvoice time=2782][chgfg time=300 storage=凛私服05b(中) textoff=0]I will put it away later.”"
+msgstr "Lütfen oraya bırakın. [waitvoice time=2782][chgfg time=300 storage=凛私服05b(中) textoff=0]Sonra kaldırırım.”"
+
+#. ses: EMI0306_SHI_0381b  (Shirou)
+#: 衛宮邸・3日目-06.ks:57
+msgctxt "page4.2"
+msgid "“O-Okay... So, Rider. Did Tohsaka find your weakness or something?”"
+msgstr "“P-Peki... Ee Rider. Tohsaka zayıf noktanı falan mı buldu?”"
+
+#: 衛宮邸・3日目-06.ks:59
+msgctxt "page4.3"
+msgid "I'm not entirely sure if there's a barely perceptible mistake in the delicate scene painted before me, or whether it is simply intended to play on the viewer's nerves..."
+msgstr "Önümde resmedilen bu hassas tabloda zar zor seçilen bir yanlışlık mı var, yoksa seyredenin sinirleriyle oynamak için mi yapılmış, tam emin değilim..."
+
+#: 衛宮邸・3日目-06.ks:60
+msgctxt "page4.4"
+msgid "Now that I look at her more closely, however, it seems Rider's not enjoying it that much either."
+msgstr "Ama şimdi daha dikkatli bakınca, Rider'ın da bundan pek hoşlanmadığı anlaşılıyor."
+
+#. ses: EMI0306_RAD_0381c  (Rider)
+#: 衛宮邸・3日目-06.ks:76
+msgctxt "page5.0"
+msgid "“I do not believe there is anything to become so alarmed about."
+msgstr "“Bu kadar telaşlanacak bir şey olduğunu sanmıyorum."
+
+#. ses: EMI0306_RAD_0381d  (Rider)
+#: 衛宮邸・3日目-06.ks:78
+msgctxt "page5.1"
+msgid "Rin said that she desired a closer look at my hair, and when she offered to comb it for me, I simply accepted.”"
+msgstr "Rin saçıma yakından bakmak istediğini söyledi, taramayı da teklif edince kabul ettim, o kadar.”"
+
+#. ses: EMI0306_SHI_0381e  (Shirou)
+#: 衛宮邸・3日目-06.ks:80
+msgctxt "page5.2"
+msgid "“O-Oh, I see. Lucky yo-... No, wait, come to think of it, it's pretty rare to see you let someone else touch your hair, Rider."
+msgstr "“H-Ha, anladım. Ne şansl-... Yok, dur, düşününce, saçına başkasının dokunmasına izin vermen epey nadir bir şey, Rider."
+
+#. ses: EMI0306_SHI_0381f  (Shirou)
+#: 衛宮邸・3日目-06.ks:82
+msgctxt "page5.3"
+msgid "And what about you, Tohsaka? What is it about Rider's hair that interests you so much?”"
+msgstr "Peki sen, Tohsaka? Rider'ın saçında seni bu kadar ilgilendiren ne?”"
+
+#: 衛宮邸・3日目-06.ks:85
+msgctxt "page6.0"
+msgid "It could be related to magic."
+msgstr "Büyüyle ilgili olabilir."
+
+#: 衛宮邸・3日目-06.ks:86
+msgctxt "page6.1"
+msgid "It's said that women have strong magical power residing in their hair, so this could be related to some kind of new magic she picked up while in London."
+msgstr "Kadınların saçlarında güçlü bir büyü gücü barındığı söylenir, yani Londra'dayken öğrendiği yeni bir büyüyle ilgili olabilir."
+
+#. ses: EMI0306_RIN_03820  (Rin)
+#: 衛宮邸・3日目-06.ks:92
+msgctxt "page7.0"
+msgid "“Well... Just look at it.”"
+msgstr "“Şey... Baksana bir.”"
+
+#: 衛宮邸・3日目-06.ks:93
+msgctxt "page7.1"
+msgid "As she speaks, Tohsaka gathers one section of Rider's hair in her hands, and then another."
+msgstr "Konuşurken Tohsaka, Rider'ın saçından bir tutam alıyor, sonra bir tutam daha."
+
+#: 衛宮邸・3日目-06.ks:94
+msgctxt "page7.2"
+msgid "Her eyes as she stares at it are full of serious concentration."
+msgstr "Ona bakan gözleri ciddi bir konsantrasyonla dolu."
+
+#: 衛宮邸・3日目-06.ks:95
+msgctxt "page7.3"
+msgid "...All joking aside, right now she's the same Tohsaka Rin that appears when there's a precious gem around to be studied[line len=3]"
+msgstr "...Şaka bir yana, şu an incelenecek kıymetli bir mücevher olduğunda ortaya çıkan Tohsaka Rin'le aynı kişi[line len=3]"
+
+#. ses: EMI0306_RIN_03821  (Rin)
+#: 衛宮邸・3日目-06.ks:101
+msgctxt "page8.0"
+msgid "“Why... doesn't she have a single split end?”"
+msgstr "“Niye... tek bir kırık ucu bile yok?”"
+
+#. ses: EMI0306_SHI_03822  (Shirou)
+#: 衛宮邸・3日目-06.ks:105
+msgctxt "page8.1"
+msgid "Seriously, what are these two doing?"
+msgstr "Cidden, bu ikisi ne yapıyor?"
+
+#. ses: EMI0306_SHI_03823  (Shirou)
+#: 衛宮邸・3日目-06.ks:109
+msgctxt "page9.0"
+msgid "“[line len=3]I can't believe this. Have you got that much time on your hands, Tohsaka?”"
+msgstr "“[line len=3]İnanamıyorum. Bu kadar boş vaktin mi var, Tohsaka?”"
+
+#. ses: EMI0306_RIN_03824  (Rin)
+#: 衛宮邸・3日目-06.ks:113
+msgctxt "page9.1"
+msgid "“B-But just look at it! Even though Rider's hair is this long, how can it look so nice from dawn to dusk, all day long? As a woman, it would be a lot more strange for me to ignore this.”"
+msgstr "“A-Ama baksana! Rider'ın saçı bu kadar uzunken sabahtan akşama, bütün gün nasıl böyle güzel durabilir? Bir kadın olarak bunu görmezden gelsem asıl o tuhaf olurdu.”"
+
+#. ses: EMI0306_RAD_03825  (Rider)
+#: 衛宮邸・3日目-06.ks:116
+msgctxt "page9.2"
+msgid "“I sometimes hear the same thing at the beauty salon. They appear to have difficulty accepting the fact that hair this long could exist without split ends."
+msgstr "“Kuaförde de ara sıra aynı şeyi duyarım. Bu uzunlukta saçın kırık uç olmadan var olabileceğini kabullenmekte zorlanıyorlar gibi görünüyor."
+
+#. ses: EMI0306_RAD_03826  (Rider)
+#: 衛宮邸・3日目-06.ks:118
+msgctxt "page9.3"
+msgid "Hair certainly seems to be a subject of unending interest to women.”"
+msgstr "Saç, kadınlar için bitmek bilmez bir ilgi konusu olmalı.”"
+
+#: 衛宮邸・3日目-06.ks:122
+msgctxt "page10.0"
+msgid "A tranquil smile surfaces over Rider's calm face."
+msgstr "Rider'ın sakin yüzünde huzurlu bir gülümseme beliriyor."
+
+#: 衛宮邸・3日目-06.ks:123
+msgctxt "page10.1"
+msgid "Split ends, huh...? It's not something I've experienced myself, but they seem to be a serious issue as far as girls are concerned."
+msgstr "Kırık uç, ha...? Kendim yaşamadığım bir şey ama kızlar açısından ciddi bir mesele gibi."
+
+#: 衛宮邸・3日目-06.ks:124
+msgctxt "page10.2"
+msgid "They do say that damaged hair will result in split ends, and girls with long hair must worry about this a lot."
+msgstr "Yıpranmış saçta kırık uç olurmuş derler, uzun saçlı kızlar da bunu çok dert ediyor olmalı."
+
+#. ses: EMI0306_RAD_03827  (Rider)
+#: 衛宮邸・3日目-06.ks:130
+msgctxt "page11.0"
+msgid "“[line len=3]Shall I check your hair for split ends next, Rin?”"
+msgstr "“[line len=3]Sırada senin saçındaki kırık uçları kontrol edeyim mi, Rin?”"
+
+#. ses: EMI0306_RIN_03828  (Rin)
+#: 衛宮邸・3日目-06.ks:134
+msgctxt "page11.1"
+msgid "“Eh? A-Ah, no, there's no need for that!”"
+msgstr "“Ha? Y-Yo, gerek yok!”"
+
+#: 衛宮邸・3日目-06.ks:135
+msgctxt "page11.2"
+msgid "Tohsaka visibly falters at Rider's proposal."
+msgstr "Tohsaka, Rider'ın teklifi karşısında gözle görülür şekilde bocalıyor."
+
+#. ses: EMI0306_RAD_03829  (Rider)
+#: 衛宮邸・3日目-06.ks:141
+msgctxt "page12.0"
+msgid "“You put a great deal of effort into caring for your hair, correct? Its appearance is so smooth and silky that even I am envious.”"
+msgstr "“Saçının bakımına epey emek veriyorsun, değil mi? O kadar pürüzsüz ve ipeksi görünüyor ki ben bile imreniyorum.”"
+
+#. ses: EMI0306_RIN_0382a  (Rin)
+#: 衛宮邸・3日目-06.ks:145
+msgctxt "page12.1"
+msgid "“Eh... T-That just makes me feel shy...”"
+msgstr "“Ay... B-Böyle deyince utandım...”"
+
+#: 衛宮邸・3日目-06.ks:160
+msgctxt "page13.0"
+msgid "Rider catches the ends of Tohsaka's hair between her fingers."
+msgstr "Rider, Tohsaka'nın saç uçlarını parmaklarının arasına alıyor."
+
+#: 衛宮邸・3日目-06.ks:163
+msgctxt "page13.1"
+msgid "...The secret-flower-garden-o-meter just went off the scale."
+msgstr "...Gizli-çiçek-bahçesi-ölçer ibreyi patlattı."
+
+#: 衛宮邸・3日目-06.ks:164
+msgctxt "page13.2"
+msgid "I wouldn't be so foolish as to say so out loud, but this kind of situation could really lead one to imagine certain things."
+msgstr "Bunu yüksek sesle söyleyecek kadar aptal değilim ama böyle bir durum insanı cidden bazı şeyler hayal etmeye itebilir."
+
+#. ses: EMI0306_RIN_0382b  (Rin)
+#: 衛宮邸・3日目-06.ks:173
+msgctxt "page14.0"
+msgid "“Oh my. Take a look at this, Rider. It seems we have an unwanted admirer staring at us.”"
+msgstr "“Aman. Şuna bak, Rider. Galiba bizi seyreden istenmeyen bir hayranımız var.”"
+
+#. ses: EMI0306_SHI_0382c  (Shirou)
+#: 衛宮邸・3日目-06.ks:175
+msgctxt "page14.1"
+msgid "“Eh?”"
+msgstr "“Ha?”"
+
+#: 衛宮邸・3日目-06.ks:176
+msgctxt "page14.2"
+msgid "Whoops, almost let myself get caught there."
+msgstr "Hop, az kalsın orada yakalanıyordum."
+
+#: 衛宮邸・3日目-06.ks:177
+msgctxt "page14.3"
+msgid "Trembling, I tear my gaze away and look off somewhere else as I distance myself from them."
+msgstr "Titreye titreye bakışlarımı koparıp başka yere çeviriyor, bir yandan da onlardan uzaklaşıyorum."
+
+#. ses: EMI0306_RAD_0382d  (Rider)
+#: 衛宮邸・3日目-06.ks:184
+msgctxt "page15.0"
+msgid "“......Shirou seems not to have any split ends either.”"
+msgstr "“......Shirou'nun da hiç kırık ucu yok gibi görünüyor.”"
+
+#. ses: EMI0306_SHI_0382e  (Shirou)
+#: 衛宮邸・3日目-06.ks:186
+msgctxt "page15.1"
+msgid "“Eh? Ahh, I probably do, I just never bothered to look.”"
+msgstr "“Ha? Aa, herhalde vardır, sadece hiç bakmaya zahmet etmedim.”"
+
+#. ses: EMI0306_RAD_0382f  (Rider)
+#: 衛宮邸・3日目-06.ks:189
+msgctxt "page15.2"
+msgid "“What a shame. If only your hair were a little longer, it would have been your turn next.”"
+msgstr "“Ne yazık. Saçınız biraz daha uzun olsaydı sıra size gelecekti.”"
+
+#: 衛宮邸・3日目-06.ks:190
+msgctxt "page15.3"
+msgid "Rider's tranquil smile has been replaced by a smug grin."
+msgstr "Rider'ın huzurlu gülümsemesinin yerini kendini beğenmiş bir sırıtış almış."
+
+#: 衛宮邸・3日目-06.ks:191
+msgctxt "page15.4"
+msgid "...I know I'm a little late in realizing this, but these ladies are the same two who are neck and neck in the house for the title of \"most ill-tempered.\""
+msgstr "...Bunu biraz geç fark ettiğimi biliyorum ama bu hanımlar, evdeki “en huysuz” unvanı için başa baş yarışan ta kendileri."
+
+#. ses: EMI0306_SHI_03830  (Shirou)
+#: 衛宮邸・3日目-06.ks:195
+msgctxt "page16.0"
+msgid "“Let's change the subject. Actually, the same subject is fine, as long as we talk about someone else.”"
+msgstr "“Konuyu değiştirelim. Aslında aynı konu da olur, yeter ki başkasından konuşalım.”"
+
+#: 衛宮邸・3日目-06.ks:196
+msgctxt "page16.1"
+msgid "I enter a defensive stance."
+msgstr "Savunma pozisyonuna geçiyorum."
+
+#: 衛宮邸・3日目-06.ks:197
+msgctxt "page16.2"
+msgid "The way this conversation is going, I'll end up as a toy for the two of them before long."
+msgstr "Sohbet böyle giderse çok geçmeden ikisinin oyuncağı olacağım."
+
+#. ses: EMI0306_RAD_03831  (Rider)
+#: 衛宮邸・3日目-06.ks:202
+msgctxt "page17.0"
+msgid "“Someone else, you say...... Ah, that reminds me."
+msgstr "“Başkası mı diyorsunuz...... Ah, hatırladım."
+
+#. ses: EMI0306_RAD_03832  (Rider)
+#: 衛宮邸・3日目-06.ks:204
+msgctxt "page17.1"
+msgid "There is another man in the area who I've wondered about before.”"
+msgstr "Bu civarda daha önce merak ettiğim bir erkek daha var.”"
+
+#. ses: EMI0306_RIN_03833  (Rin)
+#: 衛宮邸・3日目-06.ks:208
+msgctxt "page17.2"
+msgid "“Who? I don't know of any guys around here with long hair.”"
+msgstr "“Kim? Buralarda saçı uzun bir herif tanımıyorum.”"
+
+#. ses: EMI0306_RAD_03834  (Rider)
+#: 衛宮邸・3日目-06.ks:219
+msgctxt "page18.0"
+msgid "“I am speaking of Assassin, Sasaki Kojirou.”"
+msgstr "“Assassin'den, Sasaki Kojirou'dan söz ediyorum.”"
+
+#. ses: EMI0306_SHI_03835  (Shirou)
+#: 衛宮邸・3日目-06.ks:228
+msgctxt "page18.1"
+msgid "“Ah.”"
+msgstr "“Ah.”"
+
+#: 衛宮邸・3日目-06.ks:229
+msgctxt "page18.2"
+msgid "Right, now that she mentions it... even as a guy, I can't help but notice how nice his long hair looks."
+msgstr "Doğru, o söyleyince... erkek olarak bile o uzun saçının ne kadar güzel göründüğünü fark etmemek mümkün değil."
+
+#. ses: EMI0306_RIN_03836  (Rin)
+#: 衛宮邸・3日目-06.ks:237
+msgctxt "page19.0"
+msgid "“Hold on. That guy's such a slacker, it wouldn't surprise me if he really spends all day just taking care of his hair.”"
+msgstr "“Dur bir. O herif öyle tembel ki bütün gününü cidden saçıyla uğraşarak geçiriyor olsa şaşırmam.”"
+
+#. ses: EMI0306_RAD_03837  (Rider)
+#: 衛宮邸・3日目-06.ks:241
+msgctxt "page19.1"
+msgid "“However, Rin."
+msgstr "“Ancak, Rin."
+
+#. ses: EMI0306_RAD_03838  (Rider)
+#: 衛宮邸・3日目-06.ks:243
+msgctxt "page19.2"
+msgid "As he is also a Servant, it is probable that his hair is also free of split ends.”"
+msgstr "O da bir Hizmetkar olduğu için büyük ihtimalle onun saçında da kırık uç yoktur.”"
+
+#. ses: EMI0306_RIN_03839  (Rin)
+#: 衛宮邸・3日目-06.ks:249
+msgctxt "page20.0"
+msgid "“Kuh... How humiliating... [waitvoice time=3367][chgfg storage=凛私服09a(中) time=300 textoff=0]I don't want to ask him about it and hear, \"So it's the split ends that trouble you, is it? Hahaha, yes, indeed. A woman concerned with her physical appearance is a blossom in the full flower of maidenhood. As long as you remain a maiden, strive to become more beautiful,\" [waitvoice time=17160]or something like that. I'd probably wind up sick in bed from the shock.”"
+msgstr "“Kuh... Ne küçük düşürücü... [waitvoice time=3367][chgfg storage=凛私服09a(中) time=300 textoff=0]Ona bunu sorup şunu duymak istemiyorum: “Demek kırık uçlar canını sıkıyor, öyle mi? Hahaha, evet, gerçekten. Dış görünüşüne özen gösteren bir kadın, genç kızlığın tam açmış çiçeğidir. Genç kız olduğun sürece daha da güzelleşmeye çalış,” [waitvoice time=17160]falan gibi. Şoktan yataklara düşerim herhalde.”"
+
+#. ses: EMI0306_RAD_0383a  (Rider)
+#: 衛宮邸・3日目-06.ks:255
+msgctxt "page21.0"
+msgid "“That does sound like something he would say, being as concerned with aesthetics as he is.”"
+msgstr "“Estetikle bu kadar ilgilendiğine göre gerçekten onun söyleyeceği türden bir şey.”"
+
+#. ses: EMI0306_SHI_0383b  (Shirou)
+#: 衛宮邸・3日目-06.ks:258
+msgctxt "page21.1"
+msgid "No, \"would\" is the wrong word here. Her example is so fitting that I'm sure she's already had those very words said to her."
+msgstr "Hayır, “söyleyeceği” yanlış kelime. Örneği o kadar cuk oturuyor ki eminim o sözleri ona bizzat söylemişlerdir."
+
+#: 衛宮邸・3日目-06.ks:264
+msgctxt "page22.0"
+msgid "...But, it really is hard to resist the temptation to ask."
+msgstr "...Ama sorma dürtüsüne karşı koymak cidden zor."
+
+#: 衛宮邸・3日目-06.ks:265
+msgctxt "page22.1"
+msgid "And not just about the split ends. That warrior's haori he's always wearing must also require quite a bit of looking after[line len=3]"
+msgstr "Sadece kırık uçları da değil. Üstünden hiç çıkarmadığı o savaşçı haorisi de epey bakım istiyor olmalı[line len=3]"
+
+#: 衛宮邸・3日目-06.ks:273
+msgctxt "page23.0"
+msgid "[line len=3]Then again, maybe not."
+msgstr "[line len=3]Yine de, belki de sormamalı."
+
+#: 衛宮邸・3日目-06.ks:274
+msgctxt "page23.1"
+msgid "No doubt that would end in me getting slashed in half."
+msgstr "Hiç şüphesiz sonu ikiye biçilmemle biter."
+
+#. ses: EMI0306_RIN_0383c  (Rin)
+#: 衛宮邸・3日目-06.ks:281
+msgctxt "page24.0"
+msgid "“Let's just stop thinking about guys and their split ends. It's far too mentally taxing.”"
+msgstr "“Erkekleri ve kırık uçlarını düşünmeyi bırakalım artık. Zihnimi fazla yoruyor.”"
+
+#. ses: EMI0306_RAD_0383d  (Rider)
+#: 衛宮邸・3日目-06.ks:285
+msgctxt "page24.1"
+msgid "“You and Sakura both have quite a difficult time with your hair, do you not?”"
+msgstr "“Sen de Sakura da saçlarınızla epey uğraşıyorsunuz, değil mi?”"
+
+#. ses: EMI0306_RIN_0383e  (Rin)
+#: 衛宮邸・3日目-06.ks:291
+msgctxt "page25.0"
+msgid "“Eh, I'm doing well enough myself, so please help Sakura out, Rider."
+msgstr "“Ya, ben kendi başıma gayet iyi idare ediyorum, lütfen Sakura'ya yardım et, Rider."
+
+#. ses: EMI0306_RIN_0383f  (Rin)
+#: 衛宮邸・3日目-06.ks:294
+msgctxt "page25.1"
+msgid "That girl has the potential to really shine with a bit more polish.”"
+msgstr "O kızda biraz daha cilayla cidden parlayacak potansiyel var.”"
+
+#. ses: EMI0306_SHI_03840  (Shirou)
+#: 衛宮邸・3日目-06.ks:299
+msgctxt "page25.2"
+msgid "I can't tell if this is consideration for her younger sister or a rival's encouragement."
+msgstr "Bunun kardeşi için duyulan bir ilgi mi, rakibini gaza getirme mi olduğunu anlayamıyorum."
+
+#. ses: EMI0306_RAD_03841  (Rider)
+#: 衛宮邸・3日目-06.ks:305
+msgctxt "page26.0"
+msgid "“Yes. I shall help her so that in the future, she may test her mettle against Rin with her chest held high.”"
+msgstr "“Peki. İleride göğsünü gere gere Rin'le boy ölçüşebilsin diye ona yardım edeceğim.”"
+
+#. ses: EMI0306_RIN_03842  (Rin)
+#: 衛宮邸・3日目-06.ks:309
+msgctxt "page26.1"
+msgid "“Although as far as chests are concerned, I'm the one in need of a push-up... [waitvoice time=3222][chgfg storage=凛私服06a(中) pos=lc time=300 textoff=0][shock vmax=30 time=300 count=-3]Hey! You'd better not be laughing over there!”"
+msgstr "“Gerçi göğüs söz konusuysa takviyeye ihtiyacı olan benim... [waitvoice time=3222][chgfg storage=凛私服06a(中) pos=lc time=300 textoff=0][shock vmax=30 time=300 count=-3]Hey! Orada gülme sakın!”"
+
+#. ses: EMI0306_SHI_03843  (Shirou)
+#: 衛宮邸・3日目-06.ks:311
+msgctxt "page26.2"
+msgid "“I-I'm not!”"
+msgstr "“G-Gülmüyorum!”"
+

@@ -1,0 +1,196 @@
+# Fate/hollow ataraxia - 花札-normalメイド6.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normalメイド6.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HMAID6_SER_0788  (Sella)
+#: 花札-normalメイド6.ks:9
+msgctxt "page0.0"
+msgid "「...According to the invitation, this should be the place, but... Don't tell me this is...」"
+msgstr "「...Davetiyeye göre burası olmalı ama... Yoksa burası...」"
+
+#. ses: HMAID6_DIR_0774  (Illya (Dojo))
+#: 花札-normalメイド6.ks:13
+msgctxt "page0.1"
+msgid "「He, he, he! You two maids did well to come here! I see that the power of Jubstacheit's seal can be used to tremendous effect!」"
+msgstr "「He, he, he! Siz iki hizmetçi buraya gelmekle iyi ettiniz! Görüyorum ki Jubstacheit'ın mührünün gücü muazzam bir etki yaratmak için kullanılabiliyor!」"
+
+#. ses: HMAID6_DTG_0798  (Taiga (Dojo))
+#: 花札-normalメイド6.ks:17
+msgctxt "page0.2"
+msgid "「Ah, ha, ha! I don't really know what's going on, but I'm going to try laughing in a self-important manner, too, ha, ha, ha!」"
+msgstr "「Ah, ha, ha! Ne olup bittiğini pek bilmiyorum ama ben de kendimi beğenmiş bir edayla gülmeyi deneyeceğim, ha, ha, ha!」"
+
+#. ses: HMAID6_SER_0789  (Sella)
+#: 花札-normalメイド6.ks:22
+msgctxt "page0.3"
+msgid "「Ah, you are...!?[br]"
+msgstr "「Ah, siz...!?[br]"
+
+#: 花札-normalメイド6.ks:23
+msgctxt "page0.4"
+msgid "Milady Illyasviel... Indeed, it is you, but something about you seems to be different...?」"
+msgstr "Leydi Illyasviel... Gerçekten de sizsiniz ama sizde bir farklılık var gibi...?」"
+
+#. ses: HMAID6_RIZ_0785  (Leysritt)
+#: 花札-normalメイド6.ks:26
+msgctxt "page0.5"
+msgid "「??? This is hard, harder than finding mistakes."
+msgstr "「??? Bu zor, farkları bulmaktan da zor."
+
+#. ses: HMAID6_RIZ_0786  (Leysritt)
+#: 花札-normalメイド6.ks:28
+msgctxt "page0.6"
+msgid "That Illya, looks just like Illya.」"
+msgstr "O Illya, tıpkı Illya'ya benziyor.」"
+
+#. ses: HMAID6_DTG_0799  (Taiga (Dojo))
+#: 花札-normalメイド6.ks:32
+msgctxt "page0.7"
+msgid "「She's Buruma. A fundamentally different existence from Illya.」"
+msgstr "「O Buruma. Illya'dan temelden farklı bir varlık.」"
+
+#. ses: HMAID6_DIR_0775  (Illya (Dojo))
+#: 花札-normalメイド6.ks:37
+msgctxt "page0.8"
+msgid "「Hey, be quiet for a moment, Taiga!」"
+msgstr "「Hey, bir dakika sus, Taiga!」"
+
+#. ses: HMAID6_DIR_0776  (Illya (Dojo))
+#: 花札-normalメイド6.ks:40
+msgctxt "page0.9"
+msgid "「As I was saying, you two did well to come here."
+msgstr "「Dediğim gibi, ikiniz de buraya gelmekle iyi ettiniz."
+
+#. ses: HMAID6_DIR_0777  (Illya (Dojo))
+#: 花札-normalメイド6.ks:42
+msgctxt "page0.10"
+msgid "I trust you were pleased when you received my invitation?」"
+msgstr "Davetiyemi alınca memnun olmuşsunuzdur, değil mi?」"
+
+#. ses: HMAID6_SER_0791  (Sella)
+#: 花札-normalメイド6.ks:45
+msgctxt "page0.11"
+msgid "「Wha... [hfwaitvoice canskip=1][wait canskip=0 time=400][hfsay storage=HMAID6_SER_0792 splitpart=2]Which means the one who summoned us here was you? What scheme is this?!"
+msgstr "「N... [hfwaitvoice canskip=1][wait canskip=0 time=400][hfsay storage=HMAID6_SER_0792 splitpart=2]Yani bizi buraya çağıran siz misiniz? Bu nasıl bir dolap?!"
+
+#. ses: HMAID6_SER_0793  (Sella)
+#: 花札-normalメイド6.ks:47
+msgctxt "page0.12"
+msgid "And in that case, was the hot spring all lies!?」"
+msgstr "Öyleyse kaplıca tamamen yalan mıydı!?」"
+
+#. ses: HMAID6_DIR_0778  (Illya (Dojo))
+#: 花札-normalメイド6.ks:50
+msgctxt "page0.13"
+msgid "「What scheme? What could be wrong with calling for my servants? After all, once I'm at the hot spring, I'll need more that just one to wait on me.」"
+msgstr "「Ne dolabı? Hizmetçilerimi çağırmamda ne var? Ne de olsa kaplıcaya gidince bana hizmet etmesi için birden fazlasına ihtiyacım olacak.」"
+
+#. ses: HMAID6_DTG_0800  (Taiga (Dojo))
+#: 花札-normalメイド6.ks:54
+msgctxt "page0.14"
+msgid "「Oh?"
+msgstr "「Oh?"
+
+#. ses: HMAID6_DTG_0801  (Taiga (Dojo))
+#: 花札-normalメイド6.ks:56
+msgctxt "page0.15"
+msgid "Who's this one that was going to wait on you?」"
+msgstr "Sana hizmet edecek olan o bir kişi kimmiş bakalım?」"
+
+#. ses: HMAID6_DIR_0779  (Illya (Dojo))
+#: 花札-normalメイド6.ks:60
+msgctxt "page0.16"
+msgid "「Look at her. Doesn't she just scream \"unreliable\"?"
+msgstr "「Şuna bak. “Güvenilmez” diye bas bas bağırmıyor mu?"
+
+#. ses: HMAID6_DIR_0780  (Illya (Dojo))
+#: 花札-normalメイド6.ks:62
+msgctxt "page0.17"
+msgid "Zella. Lib. Be good and come along now. The hot spring hotel part is real, I promise.」"
+msgstr "Zella. Lib. Uslu olup şimdi gelin. Kaplıca oteli kısmı gerçek, söz veriyorum.」"
+
+#. ses: HMAID6_DTG_0802  (Taiga (Dojo))
+#: 花札-normalメイド6.ks:66
+msgctxt "page0.18"
+msgid "「But the reservation is only for two! Kukuku, meaning that you'll have to fight and survive if you want to get in...!」"
+msgstr "「Ama rezervasyon yalnızca iki kişilik! Kukuku, yani içeri girmek istiyorsanız dövüşüp hayatta kalmanız gerekecek...!」"
+
+#. ses: HMAID6_DIR_0781  (Illya (Dojo))
+#: 花札-normalメイド6.ks:70
+msgctxt "page0.19"
+msgid "「W-What is this!? What are you saying, Taiga? And after I explicitly told you to make the reservation for four!」"
+msgstr "「N-Ne bu!? Ne diyorsun, Taiga? Üstelik sana rezervasyonu dört kişilik yap diye açıkça söylemiştim!」"
+
+#. ses: HMAID6_DTG_0803  (Taiga (Dojo))
+#: 花札-normalメイド6.ks:74
+msgctxt "page0.20"
+msgid "「Well, about that.」"
+msgstr "「Ha, o mesele.」"
+
+#. ses: HMAID6_DTG_0804  (Taiga (Dojo))
+#: 花札-normalメイド6.ks:78
+msgctxt "page1.0"
+msgid "「I thought, \"Oh, Illya-chan, what a mistake, making the reservation for four people when you really meant two! Oh, you scoundrel ☆,\" and did the smart thing and changed it to two, you see.」"
+msgstr "「“Ah, Illya-chan, ne büyük hata, iki kişi demek isterken dört kişilik rezervasyon yaptırmış! Seni yaramaz ☆,” diye düşündüm ve akıllıca davranıp ikiye indirdim, yani.」"
+
+#. ses: HMAID6_DIR_0782  (Illya (Dojo))
+#: 花札-normalメイド6.ks:82
+msgctxt "page1.1"
+msgid "「Please die...!"
+msgstr "「Geber lütfen...!"
+
+#. ses: HMAID6_DIR_0783  (Illya (Dojo))
+#: 花札-normalメイド6.ks:84
+msgctxt "page1.2"
+msgid "Die and be reborn as someone with a little common sense next time...!」"
+msgstr "Geber de bir dahaki sefere biraz sağduyusu olan biri olarak yeniden doğ...!」"
+
+#. ses: HMAID6_SER_0794  (Sella)
+#: 花札-normalメイド6.ks:89
+msgctxt "page1.3"
+msgid "「......A-Anyway."
+msgstr "「......N-Neyse."
+
+#. ses: HMAID6_SER_0795  (Sella)
+#: 花札-normalメイド6.ks:91
+msgctxt "page1.4"
+msgid "In order to continue to the hot spring, it seems we have no choice but to defeat you.」"
+msgstr "Kaplıcaya devam edebilmek için sizi yenmekten başka çaremiz yok gibi görünüyor.」"
+
+#. ses: HMAID6_DIR_0784  (Illya (Dojo))
+#: 花札-normalメイド6.ks:95
+msgctxt "page1.5"
+msgid "「Sella, you would raise a hand against your mistress!?」"
+msgstr "「Sella, hanımına el mi kaldıracaksın!?」"
+
+#. ses: HMAID6_SER_0796  (Sella)
+#: 花札-normalメイド6.ks:100
+msgctxt "page1.6"
+msgid "「[line len=3]Though I am not quite sure just what is going on here, it seems that you are not our Lady Illyasviel.」"
+msgstr "「[line len=3]Burada tam olarak ne olup bittiğinden pek emin değilim ama anlaşılan siz bizim Leydi Illyasviel değilsiniz.」"
+
+#. ses: HMAID6_SER_0797  (Sella)
+#: 花札-normalメイド6.ks:104
+msgctxt "page2.0"
+msgid "「Moreover, even ignoring the \"Lib\" part, I find \"Zella\" difficult to overlook.」"
+msgstr "「Üstelik “Lib” kısmını görmezden gelsek bile, “Zella”yı hoş görmek zor.」"
+
+#. ses: HMAID6_RIZ_0787  (Leysritt)
+#: 花札-normalメイド6.ks:108
+msgctxt "page2.1"
+msgid "「This Illya, I like her, too. But for hot spring, time to punish her. A little.」"
+msgstr "「Bu Illya'yı da seviyorum. Ama kaplıca için onu cezalandırma vakti. Birazcık.」"
+
+#. ses: HMAID6_DTG_0805  (Taiga (Dojo))
+#: 花札-normalメイド6.ks:112
+msgctxt "page2.2"
+msgid "「Good, good. I'd expect no less from a model maid! Now, does the good always trump the evil, I wonder!?」"
+msgstr "「Güzel, güzel. Örnek bir hizmetçiden aşağısını beklemezdim! Şimdi, acaba iyilik hep kötülüğü alt eder mi!?」"
+

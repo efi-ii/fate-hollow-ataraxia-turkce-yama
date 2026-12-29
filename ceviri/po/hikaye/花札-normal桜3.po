@@ -1,0 +1,113 @@
+# Fate/hollow ataraxia - 花札-normal桜3.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal桜3.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HSAK3_SHI_0953  (Shirou)
+#: 花札-normal桜3.ks:10
+msgctxt "page0.0"
+msgid "「Sakura[line len=2]You brought Rider in that outfit...」"
+msgstr "「Sakura[line len=2]Rider'ı da o kılıkla getirmişsin...」"
+
+#. ses: HSAK3_SAK_0974  (Sakura)
+#: 花札-normal桜3.ks:13
+msgctxt "page0.1"
+msgid "「And you, Senpai, coming here together with Saber-san...」"
+msgstr "「Sen de Senpai, buraya Saber-san'la birlikte gelmişsin...」"
+
+#. ses: HSAK3_RAD_0969  (Rider)
+#: 花札-normal桜3.ks:16
+msgctxt "page0.2"
+msgid "「I see, so we do understand each other, do we not?」"
+msgstr "「Anlıyorum, demek birbirimizi anlıyoruz, değil mi?」"
+
+#. ses: HSAK3_SAV_0983  (Saber)
+#: 花札-normal桜3.ks:19
+msgctxt "page0.3"
+msgid "「It does seem so. This time, it is not a battle to the death."
+msgstr "「Öyle görünüyor. Bu sefer ölümüne bir savaş değil."
+
+#. ses: HSAK3_SAV_0984  (Saber)
+#: 花札-normal桜3.ks:21
+msgctxt "page0.4"
+msgid "We may determine victory and defeat without holding back against one another.」"
+msgstr "Birbirimize karşı hiç geri durmadan galibiyeti ve mağlubiyeti belirleyebiliriz.」"
+
+#. ses: HSAK3_SHI_0954  (Shirou)
+#: 花札-normal桜3.ks:25
+msgctxt "page0.5"
+msgid "「[line len=2]But, Sakura... Is there no other way?」"
+msgstr "「[line len=2]Ama Sakura... Başka bir yol yok mu?」"
+
+#. ses: HSAK3_SAK_0975  (Sakura)
+#: 花札-normal桜3.ks:28
+msgctxt "page0.6"
+msgid "「N-No, if I have to compete against Senpai[line len=2]」"
+msgstr "「H-Hayır, Senpai'yle yarışmak zorunda kalırsam[line len=2]」"
+
+#. ses: HSAK3_RAD_0970  (Rider)
+#: 花札-normal桜3.ks:31
+msgctxt "page0.7"
+msgid "「Sakura. Surely you are not considering just letting them through?」"
+msgstr "「Sakura. Onları öylece geçirmeyi düşünmüyorsun herhalde?」"
+
+#. ses: HSAK3_SAK_0976  (Sakura)
+#: 花札-normal桜3.ks:34
+msgctxt "page0.8"
+msgid "「But... fighting against Senpai[line len=2]」"
+msgstr "「Ama... Senpai'yle dövüşmek[line len=2]」"
+
+#. ses: HSAK3_RAD_0971  (Rider)
+#: 花札-normal桜3.ks:37
+msgctxt "page0.9"
+msgid "「Sakura. Whatever your decision, I will abide by it. However, I would like you to listen to what I have to say first.」"
+msgstr "「Sakura. Kararın ne olursa olsun ona uyacağım. Ancak önce söyleyeceklerimi dinlemeni isterim.」"
+
+#. ses: HSAK3_SAK_0978  (Sakura)
+#: 花札-normal桜3.ks:40
+msgctxt "page0.10"
+msgid "「O-[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HSAK3_SAK_0979 splitpart=2]Okay. What is it, Rider?」"
+msgstr "「T-[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HSAK3_SAK_0979 splitpart=2]Tamam. Ne oldu, Rider?」"
+
+#. ses: HSAK3_RAD_0972  (Rider)
+#: 花札-normal桜3.ks:43
+msgctxt "page0.11"
+msgid "「Let us say we do let them through here. Then that would mean Shirou and Saber would go to the hot spring together, correct?」"
+msgstr "「Diyelim ki onları buradan geçirdik. O zaman Shirou'yla Saber birlikte kaplıcaya gidecek demektir, değil mi?」"
+
+#. ses: HSAK3_RAD_0973  (Rider)
+#: 花札-normal桜3.ks:49
+msgctxt "page0.12"
+msgid "「In Saber's case, she would defeat most enemies, and Shirou would probably thank her, correct? With the two of them alone in the hot spring... Do you understand what I am saying?」"
+msgstr "「Saber söz konusu olunca, çoğu düşmanı yener ve Shirou da herhalde ona teşekkür eder, değil mi? İkisi kaplıcada baş başa... Ne demek istediğimi anlıyor musun?」"
+
+#. ses: HSAK3_SAK_0981  (Sakura)
+#: 花札-normal桜3.ks:54
+msgctxt "page0.13"
+msgid "「We will win, Rider!」[rf]"
+msgstr "「Kazanacağız, Rider!」[rf]"
+
+#. ses: HSAK3_SAV_0985  (Saber)
+#: 花札-normal桜3.ks:57
+msgctxt "page0.14"
+msgid "「Shirou, it seems Sakura has suddenly found some great motivation.」"
+msgstr "「Shirou, görünen o ki Sakura birden büyük bir motivasyon buldu.」"
+
+#. ses: HSAK3_SHI_0956  (Shirou)
+#: 花札-normal桜3.ks:61
+msgctxt "page0.15"
+msgid "「S-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HSAK3_SHI_0957 splitpart=2]Sakura!? No way, it's not like I wanted to fight you[line len=2]」"
+msgstr "「S-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HSAK3_SHI_0957 splitpart=2]Sakura!? Olamaz, seninle dövüşmek istediğim falan yok[line len=2]」"
+
+#. ses: HSAK3_SAK_0982  (Sakura)
+#: 花札-normal桜3.ks:64
+msgctxt "page0.16"
+msgid "「Fufu, do excuse me, Senpai. But if you are going to blame something, blame the fact that you became Saber's Master.」"
+msgstr "「Fufu, kusura bakma, Senpai. Ama birini suçlayacaksan, Saber'ın Efendisi oluşunu suçla.」"
+

@@ -1,0 +1,2720 @@
+# Fate/hollow ataraxia - 街・特別編-08.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街・特別編-08.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街・特別編-08.ks:4
+msgctxt "page0.0"
+msgid "That's right, I made a promise with Saber. Today's a day off, I couldn't ask for better timing."
+msgstr "Doğru ya, Saber'a bir söz vermiştim. Bugün tatil, daha iyi bir zamanlama isteyemezdim."
+
+#. ses: CTYEH08_SHI_01ebc  (Shirou)
+#: 街・特別編-08.ks:6
+msgctxt "page0.1"
+msgid "“Saber's shoes... Good, they're here.”"
+msgstr "“Saber'ın ayakkabıları... Güzel, buradalar.”"
+
+#: 街・特別編-08.ks:7
+msgctxt "page0.2"
+msgid "I'll strike while the iron is hot. First off, I have to contact Fuji-nee at school, then..."
+msgstr "Demiri tavında döveceğim. Önce okuldaki Fuji-nee'yle iletişime geçmem lazım, sonra..."
+
+#: 街・特別編-08.ks:15
+msgctxt "page1.0"
+msgid "The two of us will leave this house behind for a while."
+msgstr "İkimiz bir süreliğine bu evi geride bırakacağız."
+
+#: 街・特別編-08.ks:16
+msgctxt "page1.1"
+msgid "Surprisingly, the plans were made quite smoothly."
+msgstr "Şaşırtıcı biçimde planlar gayet pürüzsüzce yapıldı."
+
+#: 街・特別編-08.ks:17
+msgctxt "page1.2"
+msgid "All it took was a phone call to the school archery club, and when I broached the subject of a school tour with Fuji-nee..."
+msgstr "Okulun okçuluk kulübüne bir telefon açmak yetti; Fuji-nee'ye okul turu konusunu açtığımda da..."
+
+#. ses: CTYEH08_TIG_01ebd  (Taiga)
+#: 街・特別編-08.ks:20
+msgctxt "page1.3"
+msgid "“[font italic=1]Oh, you're coming today? Go ahead, I already asked the vice principal for you. Oh, and bring me lunch, okay?[rf]”"
+msgstr "“[font italic=1]Aa, bugün mü geliyorsun? Gel, ben müdür yardımcısından senin için izin istedim bile. Ha, bana da öğle yemeği getir, tamam mı?[rf]”"
+
+#: 街・特別編-08.ks:22
+msgctxt "page1.4"
+msgid "And with that, I easily got an okay from her."
+msgstr "Böylece ondan kolayca onay aldım."
+
+#: 街・特別編-08.ks:29
+msgctxt "page2.0"
+msgid "I spent an hour making lunch, but that only took until about 10 am."
+msgstr "Bir saatimi öğle yemeği hazırlamaya harcadım ama o da ancak saat 10'a kadar sürdü."
+
+#: 街・特別編-08.ks:30
+msgctxt "page2.1"
+msgid "It was just something that suddenly came to mind, and a tour would have been just as fine in the afternoon, but..."
+msgstr "Aslında aklıma birden gelen bir şeydi, tur öğleden sonra da pekala olurdu ama..."
+
+#. ses: CTYEH08_SAV_01ebe  (Saber)
+#: 街・特別編-08.ks:39
+msgctxt "page3.0"
+msgid "“No, if we are going to go, let us go now!"
+msgstr "“Hayır, gideceksek şimdi gidelim!"
+
+#. ses: CTYEH08_SAV_01ebf  (Saber)
+#: 街・特別編-08.ks:42
+msgctxt "page3.1"
+msgid "Do not worry about my plans. [waitvoice time=1452][shock vmax=20 time=300 count=-3][chgfg textoff=0 time=300 storage=セイバー私服10a(中)]Not at all!”"
+msgstr "Benim planlarımı dert etme. [waitvoice time=1452][shock vmax=20 time=300 count=-3][chgfg textoff=0 time=300 storage=セイバー私服10a(中)]Hiç de bile!”"
+
+#: 街・特別編-08.ks:47
+msgctxt "page3.2"
+msgid "Saber pressured me into it with unusual enthusiasm."
+msgstr "Saber alışılmadık bir hevesle beni sıkıştırdı."
+
+#. ses: CTYEH08_SHI_01ec0  (Shirou)
+#: 街・特別編-08.ks:51
+msgctxt "page4.0"
+msgid "“But... isn't this a little sudden, Saber?”"
+msgstr "“Ama... bu biraz ani olmadı mı, Saber?”"
+
+#. ses: CTYEH08_SAV_01ec1  (Saber)
+#: 街・特別編-08.ks:54
+msgctxt "page4.1"
+msgid "“[line len=3]Hm? What of it, Shirou?”"
+msgstr "“[line len=3]Hm? Ne olmuş, Shirou?”"
+
+#. ses: CTYEH08_SHI_01ec2  (Shirou)
+#: 街・特別編-08.ks:56
+msgctxt "page4.2"
+msgid "“Well, I'm saying there's no need to rush. A tour of the school will only take half a day, so we could have spent a little more time getting ready...”"
+msgstr "“Yani, acele etmeye gerek yok diyorum. Okul turu sadece yarım gün sürer, hazırlanmak için biraz daha zaman ayırabilirdik...”"
+
+#. ses: CTYEH08_SAV_01ec3  (Saber)
+#: 街・特別編-08.ks:59
+msgctxt "page4.3"
+msgid "“No. This is sufficient."
+msgstr "“Hayır. Bu yeterli."
+
+#. ses: CTYEH08_SAV_01ec4  (Saber)
+#: 街・特別編-08.ks:61
+msgctxt "page4.4"
+msgid "Shirou, are you not usually more light-hearted when heading to school? So please go in the spirit of attending school normally, without taking the time to brace yourself.”"
+msgstr "Shirou, okula giderken genelde daha gamsız olmaz mısın? O yüzden lütfen kendini hazırlamaya vakit ayırmadan, normal okula gidiyormuş gibi git.”"
+
+#. ses: CTYEH08_SHI_01ec5  (Shirou)
+#: 街・特別編-08.ks:65
+msgctxt "page5.0"
+msgid "“Attending normally, huh...? Got it. We'll try that.”"
+msgstr "“Normal gitmek, ha...? Anladım. Öyle deneyelim.”"
+
+#. ses: CTYEH08_SAV_01ec6  (Saber)
+#: 街・特別編-08.ks:68
+msgctxt "page5.1"
+msgid "“Yes. Now, let us make haste, Shirou. If we do not hurry, that thing you call \"lunch break\" will start without us.”"
+msgstr "“Evet. Şimdi acele edelim, Shirou. Elimizi çabuk tutmazsak o “öğle arası” dediğin şey bizsiz başlayacak.”"
+
+#: 街・特別編-08.ks:70
+msgctxt "page5.2"
+msgid "Saber urges me hurriedly."
+msgstr "Saber beni telaşla sıkıştırıyor."
+
+#: 街・特別編-08.ks:71
+msgctxt "page5.3"
+msgid "...Hmm... Just what about this does Saber enjoy so much?"
+msgstr "...Hmm... Saber bunun nesinden bu kadar keyif alıyor ki?"
+
+#: 街・特別編-08.ks:78
+msgctxt "page6.0"
+msgid "We take the usual path up the hill."
+msgstr "Her zamanki yoldan yokuşu tırmanıyoruz."
+
+#: 街・特別編-08.ks:79
+msgctxt "page6.1"
+msgid "I steal a glance at Saber, and..."
+msgstr "Saber'a kaçamak bir bakış atıyorum ve..."
+
+#: 街・特別編-08.ks:81
+msgctxt "page6.2"
+msgid "...she's making a face I can't quite read."
+msgstr "...pek okuyamadığım bir yüz ifadesi takınıyor."
+
+#: 街・特別編-08.ks:88
+msgctxt "page7.0"
+msgid "I try a few different things, but in the end we arrive at the school gate before I'm able to gauge Saber's intentions."
+msgstr "Birkaç farklı şey deniyorum ama sonunda Saber'ın niyetini kestiremeden okul kapısına varıyoruz."
+
+#. ses: CTYEH08_SHI_01ec7  (Shirou)
+#: 街・特別編-08.ks:90
+msgctxt "page7.1"
+msgid "“Huh...?”"
+msgstr "“Ha...?”"
+
+#: 街・特別編-08.ks:91
+msgctxt "page7.2"
+msgid "It might just be my imagination, but the school actually seems livelier than usual."
+msgstr "Belki bana öyle geliyor ama okul sahiden her zamankinden daha hareketli görünüyor."
+
+#. ses: CTYEH08_SAV_01ec8  (Saber)
+#: 街・特別編-08.ks:99
+msgctxt "page8.0"
+msgid "“Shirou, I thought today was supposed to be a holiday...”"
+msgstr "“Shirou, bugün tatil olduğunu sanıyordum...”"
+
+#. ses: CTYEH08_SHI_01ec9  (Shirou)
+#: 街・特別編-08.ks:101
+msgctxt "page8.1"
+msgid "“Yeah... That's weird. Even though club activities are still going, it shouldn't be this busy[line len=3]Ah."
+msgstr "“Evet... Garip. Kulüp faaliyetleri sürse de bu kadar kalabalık olmamalı[line len=3]Ah."
+
+#. ses: CTYEH08_SHI_01eca  (Shirou)
+#: 街・特別編-08.ks:103
+msgctxt "page8.2"
+msgid "I see, [waitvoice time=1243][shock vmax=10 time=400 count=-3]the cultural festival!”"
+msgstr "Anladım, [waitvoice time=1243][shock vmax=10 time=400 count=-3]kültür festivali!”"
+
+#: 街・特別編-08.ks:104
+msgctxt "page8.3"
+msgid "Right, the cultural festival is coming up soon."
+msgstr "Doğru, kültür festivali yaklaşıyor."
+
+#: 街・特別編-08.ks:105
+msgctxt "page8.4"
+msgid "If there are any classes doing major events, it wouldn't be strange at all to see a lot of people here."
+msgstr "Büyük etkinlikler yapan sınıflar varsa burada bir sürü insan görmek hiç de tuhaf olmaz."
+
+#. ses: CTYEH08_SAV_01ecb  (Saber)
+#: 街・特別編-08.ks:111
+msgctxt "page9.0"
+msgid "“Cultural festival...? Is that some kind of fair held on school grounds?”"
+msgstr "“Kültür festivali...? Okul bahçesinde düzenlenen bir tür panayır mı?”"
+
+#. ses: CTYEH08_SHI_01ecc  (Shirou)
+#: 街・特別編-08.ks:113
+msgctxt "page9.1"
+msgid "“Yep. Once a year, we have a festival run exclusively by students. It looks like some of them are here making preparations."
+msgstr "“Evet. Yılda bir kez tamamen öğrencilerin yürüttüğü bir festival yaparız. Görünüşe göre bazıları hazırlık yapmaya gelmiş."
+
+#. ses: CTYEH08_SHI_01ecd  (Shirou)
+#: 街・特別編-08.ks:115
+msgctxt "page9.2"
+msgid "But there's no need to worry about them. It's still only about thirty people.”"
+msgstr "Ama onlar için endişelenmene gerek yok. Daha topu topu otuz kişi kadar.”"
+
+#. ses: CTYEH08_SAV_01ece  (Saber)
+#: 街・特別編-08.ks:119
+msgctxt "page9.3"
+msgid "Saber falls silent."
+msgstr "Saber sessizleşiyor."
+
+#: 街・特別編-08.ks:120
+msgctxt "page9.4"
+msgid "Until now she'd had such a bold attitude, but that composure is suddenly gone."
+msgstr "Şimdiye kadar gayet cesur bir tavrı vardı ama o soğukkanlılık birden uçup gitti."
+
+#. ses: CTYEH08_SHI_01ecf  (Shirou)
+#: 街・特別編-08.ks:124
+msgctxt "page10.0"
+msgid "“? Did you want to see the school without anyone here?”"
+msgstr "“? Okulu içinde kimse yokken mi görmek istiyordun?”"
+
+#. ses: CTYEH08_SAV_01ed0  (Saber)
+#: 街・特別編-08.ks:126
+msgctxt "page10.1"
+msgid "“No, that is not it... It is just that if other students are here, I am sure it will be trouble for you, Shirou."
+msgstr "“Hayır, mesele o değil... Sadece başka öğrenciler de buradaysa bunun sana sıkıntı çıkaracağından eminim, Shirou."
+
+#. ses: CTYEH08_SAV_01ed1  (Saber)
+#: 街・特別編-08.ks:129
+msgctxt "page10.2"
+msgid "...That is, if I had known it would be like this, I would have borrowed a school uniform from Rin.”"
+msgstr "...Yani, böyle olacağını bilseydim Rin'den okul forması ödünç alırdım.”"
+
+#. ses: CTYEH08_SHI_01ed2  (Shirou)
+#: 街・特別編-08.ks:135
+msgctxt "page10.3"
+msgid "“[line len=3]Wait, what?”"
+msgstr "“[line len=3]Dur, ne?”"
+
+#: 街・特別編-08.ks:140
+msgctxt "page11.0"
+msgid "The prospect shocks me beyond words."
+msgstr "Bu ihtimal beni kelimelerin yetmeyeceği kadar sarsıyor."
+
+#: 街・特別編-08.ks:141
+msgctxt "page11.1"
+msgid "Saber would wear... a Homurahara uniform?"
+msgstr "Saber... Homurahara forması mı giyecek?"
+
+#: 街・特別編-08.ks:153
+msgctxt "page11.2"
+msgid "W-What is this unprecedented image in my head?"
+msgstr "K-Kafamda beliren bu eşi görülmemiş görüntü de ne?"
+
+#: 街・特別編-08.ks:154
+msgctxt "page11.3"
+msgid "Tohsaka's uniform would probably be too big on Saber, no, above that, would it look good on her? No, no, I mean, in other words, we'd be like classmates, and..."
+msgstr "Tohsaka'nın forması muhtemelen Saber'a büyük gelir; yok, ondan önce, ona yakışır mı? Yo, yo, yani başka deyişle sınıf arkadaşı gibi olurduk ve..."
+
+#. ses: CTYEH08_SHI_01ed3  (Shirou)
+#: 街・特別編-08.ks:165
+msgctxt "page11.4"
+msgid "“[shock vmax=10 time=300 count=-3]Let's go home, Saber. Right away. It's okay, even if Tohsaka's is out there's always Sakura's.”"
+msgstr "“[shock vmax=10 time=300 count=-3]Eve dönelim, Saber. Hemen. Sorun değil, Tohsaka'nınki olmasa bile her zaman Sakura'nınki var.”"
+
+#. ses: CTYEH08_SAV_01ed4  (Saber)
+#: 街・特別編-08.ks:170
+msgctxt "page12.0"
+msgid "“But if you think about it, I would still be treated as a visitor."
+msgstr "“Ama düşününce, bana yine de ziyaretçi muamelesi yapılacak."
+
+#. ses: CTYEH08_SAV_01ed5  (Saber)
+#: 街・特別編-08.ks:172
+msgctxt "page12.1"
+msgid "If I wore a Homurahara uniform, would not that be complicated to explain?”"
+msgstr "Homurahara forması giyersem bunu açıklamak karışık olmaz mı?”"
+
+#. ses: CTYEH08_SHI_01ed6  (Shirou)
+#: 街・特別編-08.ks:174
+msgctxt "page12.2"
+msgid "“Uh.”"
+msgstr "“Ah.”"
+
+#: 街・特別編-08.ks:176
+msgctxt "page12.3"
+msgid "She sees through it in only three seconds."
+msgstr "Sadece üç saniyede işin aslını görüyor."
+
+#: 街・特別編-08.ks:177
+msgctxt "page12.4"
+msgid "With the same calm she displays in battle, Saber arrives at the logical conclusion."
+msgstr "Savaşta sergilediği aynı soğukkanlılıkla Saber mantıklı sonuca varıyor."
+
+#. ses: CTYEH08_SAV_01ed7  (Saber)
+#: 街・特別編-08.ks:188
+msgctxt "page13.0"
+msgid "“My apologies, Shirou."
+msgstr "“Özür dilerim, Shirou."
+
+#. ses: CTYEH08_SAV_01ed8  (Saber)
+#: 街・特別編-08.ks:190
+msgctxt "page13.1"
+msgid "Despite asking you to proceed as you normally would, I am fussing over needless things myself."
+msgstr "Senden her zamanki gibi davranmanı istediğim halde ben kendim gereksiz şeylerle telaşlanıyorum."
+
+#. ses: CTYEH08_SAV_01ed9  (Saber)
+#: 街・特別編-08.ks:198
+msgctxt "page13.2"
+msgid "Shirou, is something the matter? You look terribly depressed.”"
+msgstr "Shirou, bir şey mi oldu? Korkunç derecede morali bozuk görünüyorsun.”"
+
+#. ses: CTYEH08_SHI_01eda  (Shirou)
+#: 街・特別編-08.ks:200
+msgctxt "page13.3"
+msgid "“...No, it's nothing."
+msgstr "“...Yok, bir şey değil."
+
+#. ses: CTYEH08_SHI_01edb  (Shirou)
+#: 街・特別編-08.ks:203
+msgctxt "page13.4"
+msgid "You're right, Saber. Like you said, your regular clothes are nothing to fuss about, so let's go inside.”"
+msgstr "Haklısın, Saber. Dediğin gibi, sivil kıyafetin büyütülecek bir şey değil, hadi içeri girelim.”"
+
+#: 街・特別編-08.ks:207
+msgctxt "page14.0"
+msgid "My delusion ends."
+msgstr "Hayalim sona eriyor."
+
+#: 街・特別編-08.ks:208
+msgctxt "page14.1"
+msgid "Dropping my shoulders with a great sigh, I turn towards the school building."
+msgstr "Derin bir iç çekişle omuzlarımı düşürüp okul binasına yöneliyorum."
+
+#: 街・特別編-08.ks:210
+msgctxt "page14.2"
+msgid "After seeing me enter, Saber passes through the gate naturally."
+msgstr "Benim girdiğimi görünce Saber de doğal bir tavırla kapıdan geçiyor."
+
+#: 街・特別編-08.ks:217
+msgctxt "page15.0"
+msgid "For now, let's head to the archery club."
+msgstr "Şimdilik okçuluk kulübüne gidelim."
+
+#: 街・特別編-08.ks:218
+msgctxt "page15.1"
+msgid "I'm prepared for the attention that Saber will receive, but I'd like to enjoy the day until lunch is... over..."
+msgstr "Saber'ın çekeceği ilgiye hazırlıklıyım ama günün tadını en azından öğle yemeği... bitene kadar..."
+
+#. ses: CTYEH08_OTB_01edc  (OTB)
+#: 街・特別編-08.ks:224
+msgctxt "page15.2"
+msgid "“HOOOO-LYYYYY SHIT!!! Emiya, our Emiya from 3-C just brought a blonde foreigner to school!!!?”"
+msgstr "“YOK ARTIIIIIIK!!! Emiya, bizim 3-C'deki Emiya, okula sarışın bir yabancı kız getirmiş!!!?”"
+
+#: 街・特別編-08.ks:231
+msgctxt "page16.0"
+msgid "Just as my plan goes into effect... back to the drawing board."
+msgstr "Planım tam devreye girerken... her şey baştan."
+
+#: 街・特別編-08.ks:232
+msgctxt "page16.1"
+msgid "Of all people, that human soapbox Gotou just had to be stretching with the track and field club...!"
+msgstr "Onca insan arasından o canlı megafon Gotou'nun atletizm kulübüyle ısınıyor olması mı gerekiyordu...!"
+
+#. ses: CTYEH08_ATB_01edd  (ATB)
+#: 街・特別編-08.ks:244
+msgctxt "page17.0"
+msgid "“““SAY WHAAAAAAAAAATT!!??”””[rf]"
+msgstr "“““NE DEDİİİİİİİİİİİİİN!!??”””[rf]"
+
+#: 街・特別編-08.ks:245
+msgctxt "page17.1"
+msgid "A sudden cry rises from the entire boys' track club."
+msgstr "Erkek atletizm kulübünün tamamından ani bir nara yükseliyor."
+
+#: 街・特別編-08.ks:246
+msgctxt "page17.2"
+msgid "I guess Saber's radiance is visible even from far away."
+msgstr "Sanırım Saber'ın ışıltısı uzaktan bile görülebiliyor."
+
+#: 街・特別編-08.ks:247
+msgctxt "page17.3"
+msgid "A horde of male athletes, always hungry for cute girls, races over in a stampede and forms a circle around us to ogle Saber."
+msgstr "Her daim güzel kıza aç bir erkek atlet sürüsü izdiham halinde koşup gelerek Saber'ı süzmek için etrafımızda çember oluşturuyor."
+
+#: 街・特別編-08.ks:249
+msgctxt "page17.4"
+msgid "A pain in the ass now obstructs our path to the archery dojo."
+msgstr "Bir baş belası artık okçuluk salonuna giden yolumuzu kapatıyor."
+
+#. ses: CTYEH08_ATH_01ede  (ATH)
+#: 街・特別編-08.ks:255
+msgctxt "page18.0"
+msgid "“What a babe! Is she a model? Here for a photo shoot? Or maybe my waifu that I've never been told about!?”"
+msgstr "“Ne fıstık ama! Manken mi? Fotoğraf çekimi için mi gelmiş? Yoksa bana hiç söylenmemiş waifu'm mu!?”"
+
+#. ses: CTYEH08_ATH_01edf  (ATH)
+#: 街・特別編-08.ks:258
+msgctxt "page18.1"
+msgid "“Hell naw! Maybe she's here for us. Maybe she wants to join the track club. It's okay even if you're not a student!”"
+msgstr "“Yok artık! Belki bizim için gelmiştir. Belki atletizm kulübüne katılmak istiyordur. Öğrenci olmasan da sorun değil!”"
+
+#. ses: CTYEH08_ATH_01ee0  (ATH)
+#: 街・特別編-08.ks:261
+msgctxt "page18.2"
+msgid "“Hmmm, I'd be fine with you even if you weren't a girl!”"
+msgstr "“Hmmm, kız olmasan da bana uyardı!”"
+
+#. ses: CTYEH08_ATH_01ee1  (ATH)
+#: 街・特別編-08.ks:264
+msgctxt "page18.3"
+msgid "“A transfer student... wouldn't make sense, not now. Look, I bet she's some school official. You know, our English teacher sucks anyway. Maybe she's here as an English teaching assistant?”"
+msgstr "“Nakil öğrenci... mantıklı değil, bu zamanda olmaz. Bak, bahse girerim okul görevlisi falandır. Bizim İngilizce hocası zaten berbat. Belki İngilizce asistanı olarak gelmiştir?”"
+
+#. ses: CTYEH08_ATH_01ee2  (ATH)
+#: 街・特別編-08.ks:267
+msgctxt "page18.4"
+msgid "“A little girl teacher...!? Ohhhh, gimme a hug!”"
+msgstr "“Küçük bir kız öğretmen mi...!? Ohhhh, sarıl bana!”"
+
+#. ses: CTYEH08_ATH_01ee3  (ATH)
+#: 街・特別編-08.ks:270
+msgctxt "page18.5"
+msgid "“Gah, don't even joke about that! D'you want me to repeat another year!?”"
+msgstr "“Ghh, bunun şakasını bile yapma! Bir yıl daha sınıfta kalmamı mı istiyorsun!?”"
+
+#. ses: CTYEH08_SAV_01ee4  (Saber)
+#: 街・特別編-08.ks:283
+msgctxt "page19.0"
+msgid "Howling, slavering beasts."
+msgstr "Uluyan, ağzının suyu akan yaratıklar."
+
+#: 街・特別編-08.ks:284
+msgctxt "page19.1"
+msgid "Gutless ones, though."
+msgstr "Ama ödlek yaratıklar."
+
+#: 街・特別編-08.ks:285
+msgctxt "page19.2"
+msgid "Keeping twenty meters out, they've only surrounded and observed Saber from a distance so far."
+msgstr "Yirmi metre uzakta durup şimdilik Saber'ı yalnızca uzaktan sarıp izliyorlar."
+
+#. ses: CTYEH08_SAV_01ee5  (Saber)
+#: 街・特別編-08.ks:295
+msgctxt "page20.0"
+msgid "“Shirou[line len=3]Is that the cultural festival?”"
+msgstr "“Shirou[line len=3]Kültür festivali bu mu?”"
+
+#. ses: CTYEH08_SHI_01ee6  (Shirou)
+#: 街・特別編-08.ks:297
+msgctxt "page20.1"
+msgid "“No. It's just an obstacle.”"
+msgstr "“Hayır. Sadece bir engel.”"
+
+#: 街・特別編-08.ks:298
+msgctxt "page20.2"
+msgid "Though you definitely shouldn't look down on them like animals."
+msgstr "Gerçi onlara kesinlikle hayvan gibi tepeden bakmamalı."
+
+#: 街・特別編-08.ks:299
+msgctxt "page20.3"
+msgid "They might appear to be a troublesome pack, but there's a very good reason they've become that way."
+msgstr "Başa bela bir sürü gibi görünebilirler ama bu hale gelmelerinin çok sağlam bir sebebi var."
+
+#: 街・特別編-08.ks:301
+msgctxt "page20.4"
+msgid "That's because[line len=3]"
+msgstr "Çünkü[line len=3]"
+
+#. ses: CTYEH08_MAK_01ee7  (Makidera)
+#: 街・特別編-08.ks:311
+msgctxt "page21.0"
+msgid "“Huh? No way! Heyyyy, Yukicchi, Mekane!"
+msgstr "“Ha? Yok artık! Heyyyy, Yukicchi, Mekane!"
+
+#. ses: CTYEH08_MAK_01ee8  (Makidera)
+#: 街・特別編-08.ks:313
+msgctxt "page21.1"
+msgid "Look over there, it's Saber-san, it's Saber-san![waitvoice time=3071][chgfg textoff=0 time=300 storage=蒔寺制服02c(遠)] Whew, she's gorgeous as always, damn it!”"
+msgstr "Şuraya bakın, Saber-san bu, Saber-san![waitvoice time=3071][chgfg textoff=0 time=300 storage=蒔寺制服02c(遠)] Vay be, her zamanki gibi muhteşem, kahretsin!”"
+
+#: 街・特別編-08.ks:318
+msgctxt "page21.2"
+msgid "With a \"Yahoo!\", the rampaging train kicks the circle of boys aside and charges in."
+msgstr "Kaçak tren bir “Yaşasın!” nidasıyla erkek çemberini tekmeleyip kenara atıyor ve içeri dalıyor."
+
+#: 街・特別編-08.ks:319
+msgctxt "page21.3"
+msgid "...Like I was saying, that's because,"
+msgstr "...Dediğim gibi, sebebi şu:"
+
+#: 街・特別編-08.ks:320
+msgctxt "page21.4"
+msgid "there sure is a lack of cute girls in the track and field club...!"
+msgstr "Atletizm kulübünde gerçekten de güzel kız kıtlığı çekiliyor...!"
+
+#. ses: CTYEH08_MAK_01ee9  (Makidera)
+#: 街・特別編-08.ks:335
+msgctxt "page22.0"
+msgid "“Yo! You've got a lot of free time as usual, Emiya!"
+msgstr "“Selam! Her zamanki gibi boş vaktin bol bakıyorum, Emiya!"
+
+#. ses: CTYEH08_MAK_01eea  (Makidera)
+#: 街・特別編-08.ks:338
+msgctxt "page22.1"
+msgid "So, watcha doing today? Here to show off that beauty to the morons here?”"
+msgstr "Eee, bugün ne yapıyorsun? Buradaki salaklara o güzelliği hava atmaya mı geldin?”"
+
+#: 街・特別編-08.ks:340
+msgctxt "page22.2"
+msgid "Makidera Kaede."
+msgstr "Makidera Kaede."
+
+#: 街・特別編-08.ks:341
+msgctxt "page22.3"
+msgid "The archetypal girls track and field club member is energetic as always."
+msgstr "Atletizm kulübünün bu tipik kızı her zamanki gibi enerji dolu."
+
+#. ses: CTYEH08_YUK_01eeb  (Yukika)
+#: 街・特別編-08.ks:354
+msgctxt "page23.0"
+msgid "“Ah, it really is Saber-san and Emiya-kun."
+msgstr "“Aa, gerçekten Saber-san ve Emiya-kun'muş."
+
+#. ses: CTYEH08_YUK_01eec  (Yukika)
+#: 街・特別編-08.ks:356
+msgctxt "page23.1"
+msgid "Hello, it's been a while. Good morning to you too, Emiya-kun.”"
+msgstr "Merhaba, uzun zaman oldu. Sana da günaydın, Emiya-kun.”"
+
+#: 街・特別編-08.ks:357
+msgctxt "page23.2"
+msgid "And this young lady is Saegusa Yukika."
+msgstr "Bu küçük hanım da Saegusa Yukika."
+
+#: 街・特別編-08.ks:358
+msgctxt "page23.3"
+msgid "As far as track and field club members go, she's an exceptional representative."
+msgstr "Atletizm kulübü üyeleri arasında örnek bir temsilcidir."
+
+#. ses: CTYEH08_SHI_01eed  (Shirou)
+#: 街・特別編-08.ks:362
+msgctxt "page24.0"
+msgid "“[shock vmax=10 time=400 count=-3]Yo, morning.”"
+msgstr "“[shock vmax=10 time=400 count=-3]Selam, günaydın.”"
+
+#. ses: CTYEH08_SAV_01eee  (Saber)
+#: 街・特別編-08.ks:365
+msgctxt "page24.1"
+msgid "“Good morning, Yukika. You remembered me.”"
+msgstr "“Günaydın, Yukika. Beni hatırlıyorsun.”"
+
+#. ses: CTYEH08_YUK_01eef  (Yukika)
+#: 街・特別編-08.ks:368
+msgctxt "page24.2"
+msgid "“Yes. I'm happy that wasn't the only time we met.”"
+msgstr "“Evet. Tek karşılaşmamız o olmadığı için mutluyum.”"
+
+#: 街・特別編-08.ks:373
+msgctxt "page25.0"
+msgid "The frantic atmosphere quickly calms down."
+msgstr "O çılgın hava bir anda yatışıyor."
+
+#: 街・特別編-08.ks:374
+msgctxt "page25.1"
+msgid "And that's how our grand morning went."
+msgstr "İşte muhteşem sabahımız böyle geçti."
+
+#. ses: CTYEH08_MAK_01ef0  (Makidera)
+#: 街・特別編-08.ks:387
+msgctxt "page26.0"
+msgid "“Gimme some love, here! What's up with you, giving Yukika all the attention but ignoring me!?”"
+msgstr "“Bana da biraz ilgi gösterin be! Nedir bu halin, Yukika'ya ilgi yağdırıp beni görmezden geliyorsun!?”"
+
+#. ses: CTYEH08_SAV_01ef1  (Saber)
+#: 街・特別編-08.ks:390
+msgctxt "page26.1"
+msgid "“It has been a long time, Kaede. Since you are in uniform, your club activities must be over. It is a shame I did not get to see your superb running.”"
+msgstr "“Uzun zaman oldu, Kaede. Üzerinde forman olduğuna göre kulüp çalışman bitmiş olmalı. O muhteşem koşunu göremediğime üzüldüm.”"
+
+#. ses: CTYEH08_MAK_01ef2  (Makidera)
+#: 街・特別編-08.ks:395
+msgctxt "page27.0"
+msgid "“Eh... [waitvoice time=266][chgfg textoff=0 time=300 storage=蒔寺制服01f頬(中)]Yeah, um, thanks.”"
+msgstr "“Eh... [waitvoice time=266][chgfg textoff=0 time=300 storage=蒔寺制服01f頬(中)]Şey, ıı, sağ ol.”"
+
+#: 街・特別編-08.ks:396
+msgctxt "page27.1"
+msgid "The moment Saber speaks to her, Makidera stops and suddenly becomes acutely aware of her surroundings."
+msgstr "Saber onunla konuştuğu an Makidera donup kalıyor ve birden çevresinin fazlasıyla farkına varıyor."
+
+#: 街・特別編-08.ks:397
+msgctxt "page27.2"
+msgid "I'm not sure what it means."
+msgstr "Bunun ne anlama geldiğinden emin değilim."
+
+#. ses: CTYEH08_MAK_01ef3  (Makidera)
+#: 街・特別編-08.ks:403
+msgctxt "page28.0"
+msgid "“Uh, hey Emiya, got a minute?”"
+msgstr "“Iı, hey Emiya, bir dakikan var mı?”"
+
+#. ses: CTYEH08_SHI_01ef4  (Shirou)
+#: 街・特別編-08.ks:406
+msgctxt "page28.1"
+msgid "“What now? We're in a hurry, so make it quick.”"
+msgstr "“Yine ne var? Acelemiz var, çabuk ol.”"
+
+#. ses: CTYEH08_MAK_01ef5  (Makidera)
+#: 街・特別編-08.ks:410
+msgctxt "page28.2"
+msgid "“...Um, Saber-san is a foreigner, right? Neither of her parents are Japanese, right?”"
+msgstr "“...Şey, Saber-san yabancı, değil mi? Annesi de babası da Japon değil, di mi?”"
+
+#. ses: CTYEH08_SHI_01ef6  (Shirou)
+#: 街・特別編-08.ks:412
+msgctxt "page28.3"
+msgid "“Hah?”"
+msgstr "“Ha?”"
+
+#: 街・特別編-08.ks:413
+msgctxt "page28.4"
+msgid "Raised eyebrows."
+msgstr "Kaşlarım kalkıyor."
+
+#: 街・特別編-08.ks:414
+msgctxt "page28.5"
+msgid "What is this girl saying all of a sudden?"
+msgstr "Bu kız durup dururken ne diyor?"
+
+#. ses: CTYEH08_SHI_01ef7  (Shirou)
+#: 街・特別編-08.ks:418
+msgctxt "page29.0"
+msgid "“It's what it looks like. Saber's pure English.”"
+msgstr "“Göründüğü gibi işte. Saber safkan İngiliz.”"
+
+#: 街・特別編-08.ks:419
+msgctxt "page29.1"
+msgid "Ah... Well, I don't actually know if she's pure-blooded or anything like that. Matters of race aside, Saber's got some other unbelievable issues."
+msgstr "Ah... Aslında safkan falan mı, onu gerçekten bilmiyorum. Irk meselesi bir yana, Saber'ın başka inanılmaz durumları var."
+
+#. ses: CTYEH08_MAK_01ef8  (Makidera)
+#: 街・特別編-08.ks:422
+msgctxt "page29.2"
+msgid "“Argh, I knew it!"
+msgstr "“Off, biliyordum!"
+
+#. ses: CTYEH08_MAK_01ef9  (Makidera)
+#: 街・特別編-08.ks:425
+msgctxt "page29.3"
+msgid "W-W-W-What'll I, what should I do, Emiya!? [waitvoice time=3334][chgfg textoff=0 time=200 storage=蒔寺制服01g(近)]I can't speak any foreign languages!”"
+msgstr "N-N-N-Ne yapacağım, ne yapmalıyım, Emiya!? [waitvoice time=3334][chgfg textoff=0 time=200 storage=蒔寺制服01g(近)]Ben hiç yabancı dil bilmiyorum ki!”"
+
+#. ses: CTYEH08_SHI_01efa  (Shirou)
+#: 街・特別編-08.ks:432
+msgctxt "page30.0"
+msgid "She clings to me in tears."
+msgstr "Gözü yaşlı bana yapışıyor."
+
+#: 街・特別編-08.ks:433
+msgctxt "page30.1"
+msgid "How should I put this, Makidera[line len=3]"
+msgstr "Nasıl desem, Makidera[line len=3]"
+
+#. ses: CTYEH08_YUK_01efb  (Yukika)
+#: 街・特別編-08.ks:436
+msgctxt "page30.2"
+msgid "“M-Maki-chan, Saber-san has always spoken Japanese. She just said, \"it has been a long time.\"”"
+msgstr "“M-Maki-chan, Saber-san en başından beri Japonca konuşuyor. Az önce de sadece “uzun zaman oldu” dedi.”"
+
+#. ses: CTYEH08_MAK_01efc  (Makidera)
+#: 街・特別編-08.ks:445
+msgctxt "page31.0"
+msgid "“W-What!? You mean Saber-san didn't say, [font color=0x9E0326]\"Bring me the most beautiful girl in your school, muahaha, so it's you, Kaede Makidera, time to die\"[rf]!?”"
+msgstr "“N-Ne!? Yani Saber-san [font color=0x9E0326]“Okulunuzun en güzel kızını bana getirin, muahaha, demek sensin, Makidera Kaede, ölme vaktin geldi”[rf] demedi mi!?”"
+
+#. ses: CTYEH08_HIM_01efd  (Himuro)
+#: 街・特別編-08.ks:459
+msgctxt "page31.1"
+msgid "“...In a sense, if that were to be true, life would be so much easier.”"
+msgstr "“...Bir bakıma, keşke doğru olsaydı; hayat çok daha kolay olurdu.”"
+
+#. ses: CTYEH08_SHI_01efe  (Shirou)
+#: 街・特別編-08.ks:473
+msgctxt "page32.0"
+msgid "“Oh, Himuro, good timing. I'll leave them to you.”"
+msgstr "“Ooo, Himuro, tam zamanında. Onları sana bırakıyorum.”"
+
+#. ses: CTYEH08_HIM_01eff  (Himuro)
+#: 街・特別編-08.ks:478
+msgctxt "page32.1"
+msgid "“I got it. Sorry, Emiya."
+msgstr "“Anlaşıldı. Kusura bakma, Emiya."
+
+#. ses: CTYEH08_HIM_01f00  (Himuro)
+#: 街・特別編-08.ks:480
+msgctxt "page32.2"
+msgid "...These little animals are just having their territorial instincts flare up because they see someone unfamiliar on campus. They're harmless, so please ignore them.”"
+msgstr "...Bu küçük hayvanlar kampüste tanımadıkları birini görünce bölge içgüdüleri kabarıyor, o kadar. Zararsızdırlar, lütfen aldırma.”"
+
+#. ses: CTYEH08_MAK_01f01  (Makidera)
+#: 街・特別編-08.ks:485
+msgctxt "page32.3"
+msgid "“HAY! Who you callin' a monkey!? ...[waitvoice time=2483][chgfg time=200 storage=蒔寺制服01g(中)]Wait, you mean Yukicchi, right!?”"
+msgstr "“HEY! Sen kime maymun diyorsun!? ...[waitvoice time=2483][chgfg time=200 storage=蒔寺制服01g(中)]Dur, Yukicchi'yi diyorsun, di mi!?”"
+
+#. ses: CTYEH08_YUK_01f02  (Yukika)
+#: 街・特別編-08.ks:498
+msgctxt "page33.0"
+msgid "“By the way, what are the two of you doing here today?”"
+msgstr "“Bu arada, bugün ikiniz burada ne yapıyorsunuz?”"
+
+#. ses: CTYEH08_SHI_01f03  (Shirou)
+#: 街・特別編-08.ks:500
+msgctxt "page33.1"
+msgid "“Ah, well...”"
+msgstr "“Ah, şey...”"
+
+#: 街・特別編-08.ks:501
+msgctxt "page33.2"
+msgid "Impressive."
+msgstr "Etkileyici."
+
+#: 街・特別編-08.ks:502
+msgctxt "page33.3"
+msgid "She easily cuts straight to the heart of the matter."
+msgstr "Hiç zorlanmadan doğrudan meselenin özüne giriyor."
+
+#. ses: CTYEH08_SAV_01f04  (Saber)
+#: 街・特別編-08.ks:508
+msgctxt "page34.0"
+msgid "“I came for a tour of the school. Shirou agreed to show me around.”"
+msgstr "“Okulu gezmeye geldim. Shirou bana etrafı göstermeyi kabul etti.”"
+
+#. ses: CTYEH08_MAK_01f05  (Makidera)
+#: 街・特別編-08.ks:511
+msgctxt "page34.1"
+msgid "“?? Who's \"Shirou\"? ...[waitvoice time=2047][chgfg time=200 storage=蒔寺制服01g(中)]Wait, you mean Yukicchi, right!?”"
+msgstr "“?? “Shirou” da kim? ...[waitvoice time=2047][chgfg time=200 storage=蒔寺制服01g(中)]Dur, Yukicchi'yi diyorsun, di mi!?”"
+
+#. ses: CTYEH08_YUK_01f06  (Yukika)
+#: 街・特別編-08.ks:517
+msgctxt "page35.0"
+msgid "“Wow! Then, Saber-san, could you be planning to transfer here?”"
+msgstr "“Vay! O zaman Saber-san, yoksa buraya nakil olmayı mı düşünüyorsun?”"
+
+#: 街・特別編-08.ks:530
+msgctxt "page35.1"
+msgid "...She really is impressive."
+msgstr "...Gerçekten etkileyici biri."
+
+#: 街・特別編-08.ks:531
+msgctxt "page35.2"
+msgid "There isn't a hint of spite in Saegusa's voice. She is obviously thoroughly used to Makidera's performances already."
+msgstr "Saegusa'nın sesinde en ufak bir kötü niyet yok. Belli ki Makidera'nın numaralarına çoktan iyice alışmış."
+
+#. ses: CTYEH08_MAK_01f07  (Makidera)
+#: 街・特別編-08.ks:541
+msgctxt "page36.0"
+msgid "“NO. WAY."
+msgstr "“O. LA. MAZ."
+
+#. ses: CTYEH08_MAK_01f08  (Makidera)
+#: 街・特別編-08.ks:543
+msgctxt "page36.1"
+msgid "C'mon, say something! I'm lonely! I'm fine with being called a monkey, just look at me!”"
+msgstr "Hadi ama, bir şey söyleyin! Yalnız kaldım! Maymun denmesine razıyım, yeter ki bana bakın!”"
+
+#. ses: CTYEH08_YUK_01f09  (Yukika)
+#: 街・特別編-08.ks:547
+msgctxt "page36.2"
+msgid "“Ah. Maki-chan, Emiya-kun's first name is Shirou-kun. You're in a different class so you probably didn't know.”"
+msgstr "“Ah. Maki-chan, Emiya-kun'un adı Shirou-kun. Sen farklı sınıftasın, herhalde bilmiyordun.”"
+
+#. ses: CTYEH08_MAK_01f0a  (Makidera)
+#: 街・特別編-08.ks:550
+msgctxt "page36.3"
+msgid "“*sniff*... You're so nice, Yukicchi..."
+msgstr "“*burnunu çeker*... Ne kadar iyisin, Yukicchi..."
+
+#. ses: CTYEH08_MAK_01f0b  (Makidera)
+#: 街・特別編-08.ks:553
+msgctxt "page36.4"
+msgid "But no thanks, there's no way I'd remember Emiya's name!”"
+msgstr "Ama kalsın, Emiya'nın adını hatırlamam mümkün değil!”"
+
+#. ses: CTYEH08_HIM_01f0c  (Himuro)
+#: 街・特別編-08.ks:567
+msgctxt "page37.0"
+msgid "“...Sorry again. Makidera is just the kind of coward who can't help but act like a jerk.”"
+msgstr "“...Tekrar kusura bakma. Makidera, öküzlük etmeden duramayan bir korkaktır işte.”"
+
+#. ses: CTYEH08_MAK_01f0d  (Makidera)
+#: 街・特別編-08.ks:571
+msgctxt "page37.1"
+msgid "“What'd you say!? Whose side are you on, [waitvoice time=2804][shock vmax=15 time=300 count=-3]Kane!?”"
+msgstr "“Ne dedin sen!? Sen kimden yanasın, [waitvoice time=2804][shock vmax=15 time=300 count=-3]Kane!?”"
+
+#. ses: CTYEH08_HIM_01f0e  (Himuro)
+#: 街・特別編-08.ks:575
+msgctxt "page37.2"
+msgid "“The side that likes peace and quiet."
+msgstr "“Huzur ve sessizliği sevenlerden."
+
+#. ses: CTYEH08_HIM_01f0f  (Himuro)
+#: 街・特別編-08.ks:578
+msgctxt "page37.3"
+msgid "Now, Saber-san, is it true you have come to tour the school because you are transferring here?”"
+msgstr "Peki Saber-san, buraya nakil olacağın için okulu gezmeye geldiğin doğru mu?”"
+
+#. ses: CTYEH08_SAV_01f10  (Saber)
+#: 街・特別編-08.ks:584
+msgctxt "page38.0"
+msgid "“No, that is not the case."
+msgstr "“Hayır, öyle bir durum yok."
+
+#. ses: CTYEH08_SAV_01f11  (Saber)
+#: 街・特別編-08.ks:586
+msgctxt "page38.1"
+msgid "I just wanted to see what the school looked like.”"
+msgstr "Yalnızca okulun nasıl bir yer olduğunu görmek istedim.”"
+
+#. ses: CTYEH08_SHI_01f12  (Shirou)
+#: 街・特別編-08.ks:588
+msgctxt "page38.2"
+msgid "“T-That's right. Fuji-nee... Fujimura-sensei said that cultural exchange is important.”"
+msgstr "“A-Aynen. Fuji-nee... Fujimura-sensei kültür alışverişinin önemli olduğunu söyledi.”"
+
+#. ses: CTYEH08_HIM_01f13  (Himuro)
+#: 街・特別編-08.ks:592
+msgctxt "page38.3"
+msgid "“Ms. Fujimura...? I see, indeed, she is the one teaching English. It wouldn't be unusual for her to arrive at that conclusion.”"
+msgstr "“Fujimura Hoca mı...? Anlıyorum, sahiden de İngilizce dersine o giriyor. Böyle bir sonuca varması şaşırtıcı olmaz.”"
+
+#. ses: CTYEH08_MAK_01f14  (Makidera)
+#: 街・特別編-08.ks:598
+msgctxt "page39.0"
+msgid "“? So what are you trying to say, Kane?”"
+msgstr "“? Eee, ne demeye çalışıyorsun, Kane?”"
+
+#. ses: CTYEH08_HIM_01f15  (Himuro)
+#: 街・特別編-08.ks:602
+msgctxt "page39.1"
+msgid "“To put it simply, I'm talking about cultural exchange."
+msgstr "“Basitçe söylemek gerekirse, kültür alışverişinden bahsediyorum."
+
+#. ses: CTYEH08_HIM_01f16  (Himuro)
+#: 街・特別編-08.ks:604
+msgctxt "page39.2"
+msgid "She likely wished for Saber to observe a lifestyle that isn't normally visible, and likely to be very different from her own[line len=2]”"
+msgstr "Muhtemelen Saber'ın normalde göremeyeceği, kendisininkinden çok farklı olsa gereken bir yaşam tarzını gözlemlemesini istemiştir[line len=2]”"
+
+#. ses: CTYEH08_MAK_01f17  (Makidera)
+#: 街・特別編-08.ks:608
+msgctxt "page39.3"
+msgid "“Hmmhmm.”"
+msgstr "“Hmmhmm.”"
+
+#. ses: CTYEH08_HIM_01f18  (Himuro)
+#: 街・特別編-08.ks:620
+msgctxt "page40.0"
+msgid "“And I'm not talking about anyone in particular, but perhaps she hoped that interacting with a person from abroad could help build confidence when dealing with foreign languages in general.”"
+msgstr "“Belirli bir kimseyi kastetmiyorum ama belki de yurt dışından biriyle kaynaşmanın, genel olarak yabancı dil karşısında özgüven kazanmaya yardımcı olacağını ummuştur.”"
+
+#. ses: CTYEH08_MAK_01f19  (Makidera)
+#: 街・特別編-08.ks:626
+msgctxt "page40.1"
+msgid "“Hmm, not bad, Fujimura-sensei."
+msgstr "“Hmm, fena değilmiş Fujimura-sensei."
+
+#. ses: CTYEH08_MAK_01f1a  (Makidera)
+#: 街・特別編-08.ks:629
+msgctxt "page40.2"
+msgid "I just thought she was a cool, if violent, hooligan!”"
+msgstr "Ben de onu sadece havalı, ama zorba bir kabadayı sanıyordum!”"
+
+#: 街・特別編-08.ks:631
+msgctxt "page40.3"
+msgid "...It takes one to know one, Makidera..."
+msgstr "...Kişi kendinden bilir işi, Makidera..."
+
+#. ses: CTYEH08_SAV_01f1b  (Saber)
+#: 街・特別編-08.ks:637
+msgctxt "page41.0"
+msgid "“I see. Taiga even thought that far ahead, as an educator.”"
+msgstr "“Anlıyorum. Demek Taiga bir eğitimci olarak o kadar ileriyi düşünmüş.”"
+
+#. ses: CTYEH08_SHI_01f1c  (Shirou)
+#: 街・特別編-08.ks:639
+msgctxt "page41.1"
+msgid "“......Well, she is a schoolteacher, after all.”"
+msgstr "“......Eh, ne de olsa öğretmen.”"
+
+#: 街・特別編-08.ks:640
+msgctxt "page41.2"
+msgid "So she's carefree concerning most things in life, but wise when it comes down to the things that matter?"
+msgstr "Yani hayattaki çoğu konuda kaygısız ama iş önemli meselelere gelince bilge mi oluyor?"
+
+#: 街・特別編-08.ks:642
+msgctxt "page41.3"
+msgid "Well, our field trip did get approved quickly, with Fuji-nee having taken care of it well in advance."
+msgstr "Gerçi Fuji-nee her şeyi çok önceden halletmiş olduğu için okul gezimiz çabucak onaylandı."
+
+#. ses: CTYEH08_HIM_01f1d  (Himuro)
+#: 街・特別編-08.ks:649
+msgctxt "page42.0"
+msgid "“By the way, Emiya. What's in that bag?”"
+msgstr "“Bu arada, Emiya. O çantada ne var?”"
+
+#. ses: CTYEH08_SHI_01f1e  (Shirou)
+#: 街・特別編-08.ks:651
+msgctxt "page42.1"
+msgid "“This is the lunch I promised Fujimura-sensei. For starters, we're going to deliver it to the archery range.”"
+msgstr "“Fujimura-sensei'ye söz verdiğim öğle yemeği. Önce bunu okçuluk salonuna götüreceğiz.”"
+
+#. ses: CTYEH08_HIM_01f1f  (Himuro)
+#: 街・特別編-08.ks:655
+msgctxt "page42.2"
+msgid "“Then you had better hurry... We'll drive off the crowd of boys gathering over there.”"
+msgstr "“O halde acele etseniz iyi olur... Şurada toplanan erkek kalabalığını biz dağıtırız.”"
+
+#. ses: CTYEH08_MAK_01f20  (Makidera)
+#: 街・特別編-08.ks:659
+msgctxt "page42.3"
+msgid "“Yeah. They're just skipping practice and chit-chatting. [waitvoice time=4409][chgfg textoff=0 time=300 storage=蒔寺制服03b(中)]That's why they'll never make it past qualifying.”"
+msgstr "“Aynen. Antrenmanı kaytarıp laklak ediyorlar. [waitvoice time=4409][chgfg textoff=0 time=300 storage=蒔寺制服03b(中)]Bu yüzden elemeleri asla geçemeyecekler.”"
+
+#. ses: CTYEH08_YUK_01f21  (Yukika)
+#: 街・特別編-08.ks:673
+msgctxt "page43.0"
+msgid "“Then, excuse us. Saber-san, please enjoy the rest of your day.”"
+msgstr "“Biz müsaadenizi isteyelim. Saber-san, lütfen günün geri kalanının tadını çıkar.”"
+
+#. ses: CTYEH08_SAV_01f22  (Saber)
+#: 街・特別編-08.ks:677
+msgctxt "page43.1"
+msgid "“I will, Yukika. Do not go through too much trouble on my behalf.”"
+msgstr "“Çıkaracağım, Yukika. Benim yüzümden fazla zahmete girme.”"
+
+#: 街・特別編-08.ks:684
+msgctxt "page43.2"
+msgid "With a quick bow, Yukika hurries to help the two... No, rather, to stop Makidera from further abusing the boys track team."
+msgstr "Yukika hızlıca eğilip selam verdikten sonra o ikisine yardıma... hayır, daha doğrusu Makidera'nın erkek atletizm takımına daha fazla eziyet etmesini engellemeye koşuyor."
+
+#: 街・特別編-08.ks:685
+msgctxt "page43.3"
+msgid "The three of them balance each other out unbelievably well."
+msgstr "Üçü birbirini inanılmaz derecede iyi dengeliyor."
+
+#. ses: CTYEH08_SHI_01f23  (Shirou)
+#: 街・特別編-08.ks:691
+msgctxt "page44.0"
+msgid "“Well, let's go deliver the lunch.”"
+msgstr "“Haydi, yemeği teslim edelim.”"
+
+#. ses: CTYEH08_SAV_01f24  (Saber)
+#: 街・特別編-08.ks:696
+msgctxt "page44.1"
+msgid "“Yes. Let us head to the archery range first, Shirou.”"
+msgstr "“Evet. Önce okçuluk salonuna gidelim, Shirou.”"
+
+#: 街・特別編-08.ks:704
+msgctxt "page45.0"
+msgid "The dojo is quiet. I wonder if club activities are only scheduled in the afternoon today?"
+msgstr "Dojo sessiz. Acaba bugün kulüp çalışması yalnızca öğleden sonra mı?"
+
+#: 街・特別編-08.ks:709
+msgctxt "page45.1"
+msgid "In the heart of the still-empty dojo, a tiger that just lay sprawled on the floor springs up to her feet."
+msgstr "Hala bomboş olan dojonun ortasında, yere serilmiş yatan bir kaplan ayağa fırlıyor."
+
+#. ses: CTYEH08_TIG_01f25  (Taiga)
+#: 街・特別編-08.ks:730
+msgctxt "page46.0"
+msgid "“Shirou, you're laaate. I got so tired of waiting I thought I was going to turn into a rug.”"
+msgstr "“Shirou, geeeç kaldın. Beklemekten öyle bıktım ki halıya dönüşeceğim sandım.”"
+
+#: 街・特別編-08.ks:731
+msgctxt "page46.1"
+msgid "...You already have."
+msgstr "...Çoktan dönüşmüştün."
+
+#: 街・特別編-08.ks:732
+msgctxt "page46.2"
+msgid "Just now, you most definitely have, Fuji-nee."
+msgstr "Az önce kesinlikle dönüşmüştün, Fuji-nee."
+
+#. ses: CTYEH08_SHI_01f26  (Shirou)
+#: 街・特別編-08.ks:736
+msgctxt "page47.0"
+msgid "“Sorry for the wait. But you're the one who ordered this much food. You would've had to wait one or two hours anyway.”"
+msgstr "“Beklettiğim için kusura bakma. Ama bu kadar çok yemek ısmarlayan sensin. Zaten bir iki saat beklemek zorundaydın.”"
+
+#: 街・特別編-08.ks:739
+msgctxt "page47.1"
+msgid "I put, or rather, pile up the lunchboxes I've been carrying onto the ground."
+msgstr "Taşıdığım yemek kutularını yere koyuyorum, daha doğrusu yığıyorum."
+
+#: 街・特別編-08.ks:741
+msgctxt "page47.2"
+msgid "There's enough food for about six people."
+msgstr "Aşağı yukarı altı kişilik yemek var."
+
+#. ses: CTYEH08_TIG_01f27  (Taiga)
+#: 街・特別編-08.ks:747
+msgctxt "page48.0"
+msgid "“Excellent, excellent. Fine work, Shirou."
+msgstr "“Harika, harika. Aferin, Shirou."
+
+#. ses: CTYEH08_TIG_01f28  (Taiga)
+#: 街・特別編-08.ks:749
+msgctxt "page48.1"
+msgid "Hmm, this much should be enough. There's lunch for me, Sakura-chan, Shirou and Saber-chan, and Mitsuzuri-san.”"
+msgstr "Hmm, bu kadarı yeter. Bana, Sakura-chan'a, Shirou'ya, Saber-chan'a ve Mitsuzuri-san'a öğle yemeği var.”"
+
+#. ses: CTYEH08_SAV_01f29  (Saber)
+#: 街・特別編-08.ks:756
+msgctxt "page48.2"
+msgid "“Taiga, may I take lunch here?”"
+msgstr "“Taiga, burada öğle yemeği yiyebilir miyim?”"
+
+#. ses: CTYEH08_TIG_01f2a  (Taiga)
+#: 街・特別編-08.ks:760
+msgctxt "page48.3"
+msgid "“Of course! You've come all this way to see the school, so it would be a waste if we didn't do something special.”"
+msgstr "“Tabii ki! Okulu görmek için onca yol gelmişsin, özel bir şeyler yapmazsak yazık olur.”"
+
+#. ses: CTYEH08_SAV_01f2b  (Saber)
+#: 街・特別編-08.ks:766
+msgctxt "page49.0"
+msgid "“But I am not in the club[line len=2]”"
+msgstr "“Ama ben kulübe üye değilim[line len=2]”"
+
+#. ses: CTYEH08_TIG_01f2c  (Taiga)
+#: 街・特別編-08.ks:769
+msgctxt "page49.1"
+msgid "“Don't sweat the small stuff."
+msgstr "“Ufak tefek şeylere takılma."
+
+#. ses: CTYEH08_TIG_01f2d  (Taiga)
+#: 街・特別編-08.ks:771
+msgctxt "page49.2"
+msgid "You're a visiting guest at this school, it doesn't matter if you're a club member or not. And besides, Saber-chan, you're Shirou's guardian, no, you're part of the family. If we had a Parents' Day here, I'd want you to come for sure.”"
+msgstr "Sen bu okulun misafirisin, kulüp üyesi olup olmaman önemli değil. Hem Saber-chan, sen Shirou'nun velisisin, yok yok, ailenin bir parçasısın. Burada Veli Günü olsaydı mutlaka gelmeni isterdim.”"
+
+#. ses: CTYEH08_SAV_01f2e  (Saber)
+#: 街・特別編-08.ks:777
+msgctxt "page50.0"
+msgid "“I am Shirou's relative?"
+msgstr "“Ben Shirou'nun akrabası mıyım?"
+
+#. ses: CTYEH08_SAV_01f2f  (Saber)
+#: 街・特別編-08.ks:779
+msgctxt "page50.1"
+msgid "Well, that certainly seems to have become the case, but...”"
+msgstr "Gerçi durum gerçekten öyle bir hal almış gibi ama...”"
+
+#. ses: CTYEH08_TIG_01f30  (Taiga)
+#: 街・特別編-08.ks:782
+msgctxt "page50.2"
+msgid "“It's fine, it's fine. Rider-san's always here too, though I don't know where she wandered off to just now."
+msgstr "“Sorun değil, sorun değil. Rider-san da hep burada, gerçi az önce nereye kayboldu bilmiyorum."
+
+#. ses: CTYEH08_TIG_01f31  (Taiga)
+#: 街・特別編-08.ks:784
+msgctxt "page50.3"
+msgid "Meaning, Saber-chan, you're here all by yourself, right? Sooo, you ought to do this once in a while too.”"
+msgstr "Yani Saber-chan, sen burada tek başınasın, değil mi? O yüzden arada bir sen de böyle yapmalısın.”"
+
+#. ses: CTYEH08_SAV_01f32  (Saber)
+#: 街・特別編-08.ks:790
+msgctxt "page51.0"
+msgid "“[line len=3]Taiga."
+msgstr "“[line len=3]Taiga."
+
+#. ses: CTYEH08_SAV_01f33  (Saber)
+#: 街・特別編-08.ks:793
+msgctxt "page51.1"
+msgid "Thank you for your consideration."
+msgstr "Düşünceliliğin için teşekkür ederim."
+
+#. ses: CTYEH08_SAV_01f34  (Saber)
+#: 街・特別編-08.ks:795
+msgctxt "page51.2"
+msgid "Including that matter from earlier, today my respect for you has only grown. You truly are different when you're at school.”"
+msgstr "Az önceki mesele de dahil, bugün sana olan saygım daha da arttı. Okuldayken gerçekten bambaşka birisin.”"
+
+#. ses: CTYEH08_SHI_01f35  (Shirou)
+#: 街・特別編-08.ks:797
+msgctxt "page51.3"
+msgid "“Yeah!”"
+msgstr "“Evet!”"
+
+#: 街・特別編-08.ks:798
+msgctxt "page51.4"
+msgid "From behind Saber, someone wholeheartedly agrees."
+msgstr "Saber'ın arkasından biri bütün kalbiyle katılıyor."
+
+#. ses: CTYEH08_SAK_01f36  (Sakura)
+#: 街・特別編-08.ks:815
+msgctxt "page52.0"
+msgid "“Senpai, Saber-san, welcome.”"
+msgstr "“Senpai, Saber-san, hoş geldiniz.”"
+
+#. ses: CTYEH08_MIT_01f37  (Ayako)
+#: 街・特別編-08.ks:822
+msgctxt "page52.1"
+msgid "“Hey, good work. Sorry, but I heard you were treating us today?”"
+msgstr "“Hey, kolay gelsin. Kusura bakmayın ama duyduğuma göre bugün bize yemek ısmarlıyormuşsunuz?”"
+
+#. ses: CTYEH08_SAV_01f38  (Saber)
+#: 街・特別編-08.ks:825
+msgctxt "page52.2"
+msgid "“Excuse us. The two of you must have club activities today.”"
+msgstr "“Rahatsız ettiysek affedersiniz. Bugün ikinizin de kulüp çalışması olmalı.”"
+
+#. ses: CTYEH08_SAK_01f39  (Sakura)
+#: 街・特別編-08.ks:832
+msgctxt "page53.0"
+msgid "“Yes, today we start in the afternoon. Mitsuzuri-senpai and I were in a meeting for the cultural festival this morning.”"
+msgstr "“Evet, bugün öğleden sonra başlıyoruz. Mitsuzuri-senpai ile sabah kültür festivali toplantısındaydık.”"
+
+#. ses: CTYEH08_MIT_01f3a  (Ayako)
+#: 街・特別編-08.ks:835
+msgctxt "page53.1"
+msgid "“Honestly, I can't believe we got so little done."
+msgstr "“Cidden, bu kadar az iş bitirebildiğimize inanamıyorum."
+
+#. ses: CTYEH08_MIT_01f3b  (Ayako)
+#: 街・特別編-08.ks:838
+msgctxt "page53.2"
+msgid "I'm ready to give up. They've received way too many applications for food events, and our club's members are strangely incompetent.”"
+msgstr "Pes etmek üzereyim. Yiyecek standı için aşırı fazla başvuru gelmiş, bizim kulübün üyeleri de tuhaf bir şekilde beceriksiz.”"
+
+#. ses: CTYEH08_SAK_01f3c  (Sakura)
+#: 街・特別編-08.ks:841
+msgctxt "page53.3"
+msgid "“I'm sorry... I know the most useless one is me...”"
+msgstr "“Özür dilerim... En beceriksizinin ben olduğumu biliyorum...”"
+
+#. ses: CTYEH08_MIT_01f3d  (Ayako)
+#: 街・特別編-08.ks:847
+msgctxt "page54.0"
+msgid "“Ah, well, we'll manage. If it comes down to it, we can always make Minori dance... [waitvoice time=5132][chgfg time=200 storage=美綴02d(中)]Wait, no. If we're going to put on a dance show, then don't we have a master right here?"
+msgstr "“Ah, neyse, bir şekilde hallederiz. İş oraya varırsa her zaman Minori'yi dans ettirebiliriz... [waitvoice time=5132][chgfg time=200 storage=美綴02d(中)]Dur, hayır. Madem dans gösterisi yapacağız, tam burada bir ustamız yok mu zaten?"
+
+#. ses: CTYEH08_MIT_01f3e  (Ayako)
+#: 街・特別編-08.ks:850
+msgctxt "page54.1"
+msgid "Hey Saber-san, are you free on the day of the festival? If you don't have anything else planned, we could use your help.”"
+msgstr "Hey Saber-san, festival günü boş musun? Başka bir planın yoksa yardımına ihtiyacımız olabilir.”"
+
+#. ses: CTYEH08_SAV_01f3f  (Saber)
+#: 街・特別編-08.ks:853
+msgctxt "page54.2"
+msgid "“Huh? [waitvoice time=761]M-My help?”"
+msgstr "“Ha? [waitvoice time=761]Y-Yardımım mı?”"
+
+#. ses: CTYEH08_MIT_01f40  (Ayako)
+#: 街・特別編-08.ks:860
+msgctxt "page55.0"
+msgid "“Yep. As long as you're fine with it, would you mind lending a hand to our performance?"
+msgstr "“Aynen. Senin için sakıncası yoksa gösterimize bir el atar mısın?"
+
+#. ses: CTYEH08_MIT_01f41  (Ayako)
+#: 街・特別編-08.ks:862
+msgctxt "page55.1"
+msgid "Saber-san, you're talented and you'll stand out on stage. Not to mention that you're overwhelmingly better than Fujimura-sensei with the sword. Actually, as far as I'm concerned, you're better than anyone else.”"
+msgstr "Saber-san, yeteneklisin ve sahnede göz alırsın. Kılıçta Fujimura-sensei'den ezici derecede iyi olduğunu söylememe bile gerek yok. Açıkçası bence herkesten iyisin.”"
+
+#: 街・特別編-08.ks:869
+msgctxt "page56.0"
+msgid "At a loss for words, Saber remains silent."
+msgstr "Saber söyleyecek söz bulamayıp sessiz kalıyor."
+
+#. ses: CTYEH08_SHI_01f43  (Shirou)
+#: 街・特別編-08.ks:871
+msgctxt "page56.1"
+msgid "“Hold on, Mitsuzuri. You're just going to embarrass Saber by being so sudden."
+msgstr "“Dur bir, Mitsuzuri. Böyle pat diye söyleyince Saber'ı zor durumda bırakacaksın."
+
+#. ses: CTYEH08_SHI_01f44  (Shirou)
+#: 街・特別編-08.ks:874
+msgctxt "page56.2"
+msgid "She isn't even in the archery club to begin with.”"
+msgstr "Zaten okçuluk kulübünde bile değil.”"
+
+#. ses: CTYEH08_MIT_01f45  (Ayako)
+#: 街・特別編-08.ks:878
+msgctxt "page56.3"
+msgid "“But she isn't unrelated either, right? Isn't that what Fujimura-sensei said earlier, that Saber-san's part of the Emiya family?"
+msgstr "“Ama büsbütün alakasız da değil, değil mi? Az önce Fujimura-sensei Saber-san'ın Emiya ailesinden olduğunu söylemedi mi?"
+
+#. ses: CTYEH08_MIT_01f46  (Ayako)
+#: 街・特別編-08.ks:881
+msgctxt "page56.4"
+msgid "I don't see anything wrong with her participating in the cultural festival.”"
+msgstr "Onun kültür festivaline katılmasında bir sakınca göremiyorum.”"
+
+#: 街・特別編-08.ks:885
+msgctxt "page57.0"
+msgid "\"How about THAT,\" her face retorts with brimming confidence."
+msgstr "“Buna NE dersin bakalım?” diye yüzü özgüvenle parlayarak karşılık veriyor."
+
+#. ses: CTYEH08_SHI_01f47  (Shirou)
+#: 街・特別編-08.ks:887
+msgctxt "page57.1"
+msgid "“Mmph... Well, yeah.”"
+msgstr "“Ihh... Şey, evet.”"
+
+#. ses: CTYEH08_MIT_01f48  (Ayako)
+#: 街・特別編-08.ks:891
+msgctxt "page57.2"
+msgid "“What now? Or are you against Saber-san coming to our cultural festival, Emiya?”"
+msgstr "“Yine ne var? Yoksa Saber-san'ın kültür festivalimize gelmesine karşı mısın, Emiya?”"
+
+#. ses: CTYEH08_SHI_01f49  (Shirou)
+#: 街・特別編-08.ks:893
+msgctxt "page57.3"
+msgid "“Gah, like hell [shock vmax=20 time=300 count=-3]I would be!"
+msgstr "“Yok artık, ne diye [shock vmax=20 time=300 count=-3]karşı olayım!?"
+
+#. ses: CTYEH08_SHI_01f4a  (Shirou)
+#: 街・特別編-08.ks:895
+msgctxt "page57.4"
+msgid "I-If Saber comes wearing a Homurahara uniform, I'll have no regrets of these past three years!”"
+msgstr "S-Saber Homurahara üniformasıyla gelirse şu geçen üç yıldan hiçbir pişmanlığım kalmaz!”"
+
+#. ses: CTYEH08_MIT_01f4b  (Ayako)
+#: 街・特別編-08.ks:898
+msgctxt "page57.5"
+msgid "“See, it's settled then."
+msgstr "“Gördün mü, o zaman karar verildi."
+
+#. ses: CTYEH08_MIT_01f4c  (Ayako)
+#: 街・特別編-08.ks:900
+msgctxt "page57.6"
+msgid "Hey, Saber-san, just think about it a little. Fujimura-sensei and Emiya have already said this much.”"
+msgstr "Hey, Saber-san, biraz bir düşün. Fujimura-sensei de Emiya da bu kadarını söylediler.”"
+
+#. ses: CTYEH08_SAV_01f4d  (Saber)
+#: 街・特別編-08.ks:906
+msgctxt "page58.0"
+msgid "“Yes, I will treasure the opportunity."
+msgstr "“Evet, bu fırsatın kıymetini bileceğim."
+
+#. ses: CTYEH08_SAV_01f4e  (Saber)
+#: 街・特別編-08.ks:908
+msgctxt "page58.1"
+msgid "If you will have me, it would be my pleasure.”"
+msgstr "Beni kabul ederseniz seve seve katılırım.”"
+
+#. ses: CTYEH08_SHI_01f4f  (Shirou)
+#: 街・特別編-08.ks:914
+msgctxt "page58.2"
+msgid "Saber's voice is gentle."
+msgstr "Saber'ın sesi yumuşacık."
+
+#: 街・特別編-08.ks:916
+msgctxt "page58.3"
+msgid "...What's with me? For just a moment, even though I'm not upset or anything, my chest grew tight."
+msgstr "...Bana ne oluyor? Sadece bir anlığına, üzgün falan olmadığım halde göğsüm sıkıştı."
+
+#. ses: CTYEH08_TIG_01f50  (Taiga)
+#: 街・特別編-08.ks:925
+msgctxt "page59.0"
+msgid "“All right! Now that it's decided, let's have lunch!"
+msgstr "“Pekala! Madem karar verildi, öğle yemeği yiyelim!"
+
+#. ses: CTYEH08_TIG_01f51  (Taiga)
+#: 街・特別編-08.ks:928
+msgctxt "page59.1"
+msgid "C'mon Shirou, open up those lunchboxes! My stomach is growling, so hurry, hurry!”"
+msgstr "Hadi Shirou, aç şu yemek kutularını! Karnım gurulduyor, çabuk, çabuk!”"
+
+#. ses: CTYEH08_SHI_01f52  (Shirou)
+#: 街・特別編-08.ks:930
+msgctxt "page59.2"
+msgid "“Ugh, way to ruin a tender moment."
+msgstr "“Ya, duygusal anı mahvetmekte üstüne yok."
+
+#. ses: CTYEH08_SHI_01f53  (Shirou)
+#: 街・特別編-08.ks:932
+msgctxt "page59.3"
+msgid "All right, I got it. Sakura, help me out with the tea.”"
+msgstr "Tamam, anladım. Sakura, çaya yardım et.”"
+
+#. ses: CTYEH08_SAK_01f54  (Sakura)
+#: 街・特別編-08.ks:937
+msgctxt "page59.4"
+msgid "“Okay.”"
+msgstr "“Peki.”"
+
+#. ses: CTYEH08_MIT_01f55  (Ayako)
+#: 街・特別編-08.ks:941
+msgctxt "page59.5"
+msgid "“It's fine, Emiya. I'll handle it."
+msgstr "“Gerek yok, Emiya. Ben hallederim."
+
+#. ses: CTYEH08_MIT_01f56  (Ayako)
+#: 街・特別編-08.ks:943
+msgctxt "page59.6"
+msgid "I'm the one being treated, so let me do this much, at least.”"
+msgstr "Ne de olsa ısmarlanan benim, bari bu kadarını yapayım.”"
+
+#. ses: CTYEH08_SHI_01f57  (Shirou)
+#: 街・特別編-08.ks:947
+msgctxt "page60.0"
+msgid "“I see. In that case... Sakura, I'll leave the lunchboxes and Fuji-nee's guard duty to you... Don't look away even for a second.”"
+msgstr "“Anlıyorum. O zaman... Sakura, yemek kutularını ve Fuji-nee'nin nöbetini sana bırakıyorum... Bir saniye bile gözünü ayırma.”"
+
+#. ses: CTYEH08_TIG_01f58  (Taiga)
+#: 街・特別編-08.ks:960
+msgctxt "page60.1"
+msgid "“Hey, Shirou, what's that supposed to mean?”"
+msgstr "“Hey, Shirou, o ne demek oluyor?”"
+
+#. ses: CTYEH08_SAK_01f59  (Sakura)
+#: 街・特別編-08.ks:964
+msgctxt "page60.2"
+msgid "“Yes, no early starts for you. Not even one piece!"
+msgstr "“Evet, erkenden başlamak yok. Tek bir lokma bile!"
+
+#. ses: CTYEH08_SAK_01f5a  (Sakura)
+#: 街・特別編-08.ks:966
+msgctxt "page60.3"
+msgid "Now then, Sensei, shall we unpack the lunches?”"
+msgstr "Hadi Sensei, yemek kutularını açalım mı?”"
+
+#. ses: CTYEH08_TIG_01f5b  (Taiga)
+#: 街・特別編-08.ks:970
+msgctxt "page60.4"
+msgid "“Sure! I wonder what's for today...”"
+msgstr "“Tabii! Bugün ne var acaba...”"
+
+#: 街・特別編-08.ks:981
+msgctxt "page61.0"
+msgid "After finishing lunch, we leave the archery range."
+msgstr "Öğle yemeğini bitirdikten sonra okçuluk salonundan ayrılıyoruz."
+
+#: 街・特別編-08.ks:982
+msgctxt "page61.1"
+msgid "The stacks of lunchboxes were weighing down our tour earlier, so they stay behind."
+msgstr "Üst üste dizili yemek kutuları az önce turumuzu ağırlaştırdığı için burada kalıyorlar."
+
+#: 街・特別編-08.ks:983
+msgctxt "page61.2"
+msgid "I'll let Fuji-nee take them home, while we continue touring the school."
+msgstr "Biz okulu gezmeye devam ederken onları Fuji-nee eve götürsün."
+
+#. ses: CTYEH08_SAV_01f5c  (Saber)
+#: 街・特別編-08.ks:989
+msgctxt "page62.0"
+msgid "“Thank you for the meal."
+msgstr "“Yemek için teşekkür ederim."
+
+#. ses: CTYEH08_SAV_01f5d  (Saber)
+#: 街・特別編-08.ks:991
+msgctxt "page62.1"
+msgid "That lunch was very good as always, Shirou.”"
+msgstr "Öğle yemeği her zamanki gibi çok güzeldi, Shirou.”"
+
+#. ses: CTYEH08_SHI_01f5e  (Shirou)
+#: 街・特別編-08.ks:993
+msgctxt "page62.2"
+msgid "“I'm glad you enjoyed it."
+msgstr "“Beğendiğine sevindim."
+
+#. ses: CTYEH08_SHI_01f5f  (Shirou)
+#: 街・特別編-08.ks:995
+msgctxt "page62.3"
+msgid "...Though to tell the truth, I wanted to eat on the roof. Well, how about the next time we get a chance?”"
+msgstr "...Gerçi doğrusu çatıda yemek isterdim. Neyse, bir dahaki fırsatta ne dersin?”"
+
+#. ses: CTYEH08_SAV_01f60  (Saber)
+#: 街・特別編-08.ks:998
+msgctxt "page62.4"
+msgid "“Yes, by all means."
+msgstr "“Evet, elbette."
+
+#. ses: CTYEH08_SAV_01f61  (Saber)
+#: 街・特別編-08.ks:1000
+msgctxt "page62.5"
+msgid "According to Rin, you often take your meals on the rooftop or in the student council room.”"
+msgstr "Rin'in dediğine göre yemeklerini sık sık çatıda ya da öğrenci konseyi odasında yiyormuşsun.”"
+
+#: 街・特別編-08.ks:1004
+msgctxt "page63.0"
+msgid "We put the archery range behind us."
+msgstr "Okçuluk salonunu arkamızda bırakıyoruz."
+
+#: 街・特別編-08.ks:1005
+msgctxt "page63.1"
+msgid "Next is... Yeah, since she mentioned it, we might as well visit the student council room."
+msgstr "Sırada... Evet, madem lafını açtı, öğrenci konseyi odasına da uğrayalım."
+
+#: 街・特別編-08.ks:1006
+msgctxt "page63.2"
+msgid "I see students scattered throughout the school building, so Issei might be there too."
+msgstr "Okul binasında oraya buraya dağılmış öğrenciler görüyorum, Issei de orada olabilir."
+
+#: 街・特別編-08.ks:1015
+msgctxt "page64.0"
+msgid "We head towards the student council room."
+msgstr "Öğrenci konseyi odasına doğru gidiyoruz."
+
+#: 街・特別編-08.ks:1016
+msgctxt "page64.1"
+msgid "By now I've gotten used to the high-pitched squeals whenever we pass students or classrooms in the hallways."
+msgstr "Koridorlarda öğrencilerin ya da sınıfların yanından geçerken yükselen tiz çığlıklara artık alıştım."
+
+#: 街・特別編-08.ks:1018
+msgctxt "page64.2"
+msgid "Have I just learned to tune it out, or am I not even noticing them?"
+msgstr "Yalnızca duymazdan gelmeyi mi öğrendim, yoksa onları fark etmiyorum bile mi?"
+
+#: 街・特別編-08.ks:1019
+msgctxt "page64.3"
+msgid "Saber walks through the somewhat, considering it's a holiday, crowded halls with composure."
+msgstr "Tatil günü olduğu düşünülürse epey kalabalık sayılan koridorlarda Saber sükunetle yürüyor."
+
+#. ses: CTYEH08_KUZ_01f62  (Kuzuki)
+#: 街・特別編-08.ks:1032
+msgctxt "page65.0"
+msgid "“...Huh?”"
+msgstr "“...Ha?”"
+
+#. ses: CTYEH08_SHI_01f63  (Shirou)
+#: 街・特別編-08.ks:1034
+msgctxt "page65.1"
+msgid "“Ah.”"
+msgstr "“Ah.”"
+
+#: 街・特別編-08.ks:1035
+msgctxt "page65.2"
+msgid "Oh."
+msgstr "Ya."
+
+#: 街・特別編-08.ks:1036
+msgctxt "page65.3"
+msgid "Unexpectedly, we come across Mr. Kuzuki."
+msgstr "Beklenmedik bir şekilde Kuzuki Hoca'yla karşılaşıyoruz."
+
+#: 街・特別編-08.ks:1037
+msgctxt "page65.4"
+msgid "Of course, we're at school so it's natural he would be here."
+msgstr "Tabii, okuldayız, burada olması doğal."
+
+#. ses: CTYEH08_SHI_01f64  (Shirou)
+#: 街・特別編-08.ks:1041
+msgctxt "page66.0"
+msgid "“Good morning.”"
+msgstr "“Günaydın.”"
+
+#. ses: CTYEH08_KUZ_01f65  (Kuzuki)
+#: 街・特別編-08.ks:1043
+msgctxt "page66.1"
+msgid "“Good morning... [waitvoice time=971][chgfg time=300 storage=葛木02a眼鏡(中)]Although it seems to have passed already. Are you in good health, Emiya?”"
+msgstr "“Günaydın... [waitvoice time=971][chgfg time=300 storage=葛木02a眼鏡(中)]Gerçi sabah çoktan geçmiş gibi. Sağlığın yerinde mi, Emiya?”"
+
+#: 街・特別編-08.ks:1044
+msgctxt "page66.2"
+msgid "A strange tension fills the air."
+msgstr "Tuhaf bir gerginlik havayı dolduruyor."
+
+#: 街・特別編-08.ks:1046
+msgctxt "page66.3"
+msgid "Saber's expression is somewhat tense, as well."
+msgstr "Saber'ın yüz ifadesi de bir hayli gergin."
+
+#. ses: CTYEH08_SAV_01f66  (Saber)
+#: 街・特別編-08.ks:1051
+msgctxt "page67.0"
+msgid "Kuzuki fixes Saber with a hard gaze."
+msgstr "Kuzuki sert bakışlarını Saber'a dikiyor."
+
+#: 街・特別編-08.ks:1052
+msgctxt "page67.1"
+msgid "He's no magus, but he is still Caster's Master."
+msgstr "Büyücü değil ama yine de Caster'ın Efendisi."
+
+#: 街・特別編-08.ks:1053
+msgctxt "page67.2"
+msgid "He might take Saber's presence in the school as a sign of an upcoming battle."
+msgstr "Saber'ın okulda bulunmasını yaklaşan bir savaşın işareti sayabilir."
+
+#. ses: CTYEH08_SHI_01f67  (Shirou)
+#: 街・特別編-08.ks:1057
+msgctxt "page68.0"
+msgid "“Kuzuki-sensei, Saber is...”"
+msgstr "“Kuzuki-sensei, Saber...”"
+
+#. ses: CTYEH08_KUZ_01f68  (Kuzuki)
+#: 街・特別編-08.ks:1060
+msgctxt "page68.1"
+msgid "“I heard from Fujimura-sensei. Take your time showing her around until the school closes.”"
+msgstr "“Fujimura-sensei'den duydum. Okul kapanana kadar ona etrafı rahat rahat gezdir.”"
+
+#. ses: CTYEH08_SHI_01f69  (Shirou)
+#: 街・特別編-08.ks:1062
+msgctxt "page68.2"
+msgid "“Ah, yes. Thank you.”"
+msgstr "“Ah, peki. Teşekkür ederim.”"
+
+#: 街・特別編-08.ks:1063
+msgctxt "page68.3"
+msgid "...I was the one who misunderstood."
+msgstr "...Yanlış anlayan benmişim."
+
+#: 街・特別編-08.ks:1064
+msgctxt "page68.4"
+msgid "This person isn't one to fight without reason."
+msgstr "Bu adam sebepsiz yere dövüşecek biri değil."
+
+#. ses: CTYEH08_KUZ_01f6a  (Kuzuki)
+#: 街・特別編-08.ks:1070
+msgctxt "page69.0"
+msgid "“I should be the one thanking you. Please feel free to come by later.”"
+msgstr "“Teşekkür etmesi gereken benim. Lütfen daha sonra da uğramaktan çekinmeyin.”"
+
+#. ses: CTYEH08_SAV_01f6b  (Saber)
+#: 街・特別編-08.ks:1073
+msgctxt "page69.1"
+msgid "“I will, if there is time.”"
+msgstr "“Vakit olursa uğrarım.”"
+
+#: 街・特別編-08.ks:1078
+msgctxt "page69.2"
+msgid "With a, \"Good day,\" Kuzuki goes on his way."
+msgstr "“İyi günler” diyerek Kuzuki yoluna devam ediyor."
+
+#: 街・特別編-08.ks:1079
+msgctxt "page69.3"
+msgid "He walks away silently, as always. What superbly balanced, flawless footwork..."
+msgstr "Her zamanki gibi sessizce uzaklaşıyor. Ne muhteşem bir denge, ne kusursuz ayak hareketleri..."
+
+#. ses: CTYEH08_SHI_01f6c  (Shirou)
+#: 街・特別編-08.ks:1083
+msgctxt "page70.0"
+msgid "“Hold on. Saber, what just happened?”"
+msgstr "“Dur bir. Saber, az önce ne oldu öyle?”"
+
+#: 街・特別編-08.ks:1084
+msgctxt "page70.1"
+msgid "Why would Kuzuki be grateful to Saber!?"
+msgstr "Kuzuki neden Saber'a minnettar olsun ki!?"
+
+#. ses: CTYEH08_SAV_01f6d  (Saber)
+#: 街・特別編-08.ks:1087
+msgctxt "page70.2"
+msgid "“...It is nothing important."
+msgstr "“...Önemli bir şey değil."
+
+#. ses: CTYEH08_SAV_01f6e  (Saber)
+#: 街・特別編-08.ks:1089
+msgctxt "page70.3"
+msgid "Occasionally, Caster asks me to help her with her side business.”"
+msgstr "Caster ara sıra yan işinde ona yardım etmemi istiyor.”"
+
+#. ses: CTYEH08_SHI_01f6f  (Shirou)
+#: 街・特別編-08.ks:1093
+msgctxt "page71.0"
+msgid "“B-Business...!? [waitvoice time=1808][shock vmax=20 time=400 count=-3]Caster has a job!?"
+msgstr "“İ-İş mi...!? [waitvoice time=1808][shock vmax=20 time=400 count=-3]Caster'ın işi mi var!?"
+
+#. ses: CTYEH08_SHI_01f70  (Shirou)
+#: 街・特別編-08.ks:1095
+msgctxt "page71.1"
+msgid "W-W-What's up with that incredibly shady explanation!? T-There's no way someone like her could possibly be hurting for money, right!?”"
+msgstr "N-N-Nedir bu aşırı şüpheli açıklama!? Ö-Öyle birinin parasız kalması mümkün değil, değil mi!?”"
+
+#: 街・特別編-08.ks:1097
+msgctxt "page71.2"
+msgid "After all, she's a one-of-a-kind magus."
+msgstr "Ne de olsa eşi benzeri olmayan bir büyücü."
+
+#: 街・特別編-08.ks:1098
+msgctxt "page71.3"
+msgid "Feats like turning lead into gold would be child's play for her."
+msgstr "Kurşunu altına çevirmek gibi marifetler onun için çocuk oyuncağıdır."
+
+#. ses: CTYEH08_SAV_01f71  (Saber)
+#: 街・特別編-08.ks:1104
+msgctxt "page72.0"
+msgid "“That is what I initially thought as well, but she said something about the type of labor that enriches the spirit as being a different endeavor from that of acquiring material wealth."
+msgstr "“Başta ben de öyle düşünmüştüm, ama ruhu zenginleştiren emeğin, maddi servet edinmekten farklı bir uğraş olduğuna dair bir şeyler söyledi."
+
+#. ses: CTYEH08_SAV_01f72  (Saber)
+#: 街・特別編-08.ks:1107
+msgctxt "page72.1"
+msgid "...Though honestly, where does she receive those orders from? There weren't any dresses of that sort even in my time.”"
+msgstr "...Gerçi açıkçası bu siparişleri nereden alıyor? Benim zamanımda bile o tür elbiseler yoktu.”"
+
+#: 街・特別編-08.ks:1111
+msgctxt "page73.0"
+msgid "Saber grumbles about something."
+msgstr "Saber bir şeylerden homurdanıyor."
+
+#: 街・特別編-08.ks:1112
+msgctxt "page73.1"
+msgid "...Anyway."
+msgstr "...Her neyse."
+
+#. ses: CTYEH08_SAV_01f73  (Saber)
+#: 街・特別編-08.ks:1118
+msgctxt "page73.2"
+msgid "“...Well, that's another matter. But as long as she thinks it's worth doing...”"
+msgstr "“...Eh, o ayrı bir mesele. Ama yapmaya değer buluyorsa...”"
+
+#: 街・特別編-08.ks:1119
+msgctxt "page73.3"
+msgid "And it appears Saber did not mind it, either."
+msgstr "Görünüşe göre Saber'ın da pek itirazı yoktu."
+
+#. ses: CTYEH08_SHI_01f74  (Shirou)
+#: 街・特別編-08.ks:1128
+msgctxt "page74.0"
+msgid "“Excuse us... As I thought, no one but Issei here.”"
+msgstr "“Rahatsız ediyoruz... Tahmin ettiğim gibi, Issei'den başka kimse yok.”"
+
+#. ses: CTYEH08_ISE_01f75  (Issei)
+#: 街・特別編-08.ks:1132
+msgctxt "page74.1"
+msgid "“Hello there, Emiya. I was wondering who it was.”"
+msgstr "“Merhaba Emiya. Kim geldi diye merak ediyordum.”"
+
+#: 街・特別編-08.ks:1135
+msgctxt "page74.2"
+msgid "He looks up at me from some documents and a calculator."
+msgstr "Elindeki belgelerden ve hesap makinesinden başını kaldırıp bana bakıyor."
+
+#. ses: CTYEH08_ISE_01f76  (Issei)
+#: 街・特別編-08.ks:1139
+msgctxt "page75.0"
+msgid "“I see you've brought Saber-san as well."
+msgstr "“Bakıyorum Saber-san'ı da getirmişsin."
+
+#. ses: CTYEH08_ISE_01f77  (Issei)
+#: 街・特別編-08.ks:1142
+msgctxt "page75.1"
+msgid "I see, you must be the school visitor I'd been told about.”"
+msgstr "Anlıyorum, bana haber verilen okul ziyaretçisi siz olmalısınız.”"
+
+#: 街・特別編-08.ks:1144
+msgctxt "page75.2"
+msgid "\"Hm,\" Issei nods."
+msgstr "Issei “Hmm” diye başını sallıyor."
+
+#: 街・特別編-08.ks:1145
+msgctxt "page75.3"
+msgid "Though he universally regards the female population with scorn, Issei seems to have taken an unusual liking to Saber."
+msgstr "Issei kadın milletine topyekun küçümseyerek baksa da Saber'a alışılmadık bir şekilde ısınmış gibi."
+
+#: 街・特別編-08.ks:1146
+msgctxt "page75.4"
+msgid "According to him, he felt her divine presence, or something."
+msgstr "Kendi deyişiyle, onda ilahi bir varlık hissetmiş falan."
+
+#. ses: CTYEH08_ISE_01f78  (Issei)
+#: 街・特別編-08.ks:1154
+msgctxt "page76.0"
+msgid "“I shall make some tea. Please feel free to help yourself, Saber-san.”"
+msgstr "“Çay demleyeyim. Buyurun, rahatınıza bakın, Saber-san.”"
+
+#. ses: CTYEH08_SAV_01f79  (Saber)
+#: 街・特別編-08.ks:1157
+msgctxt "page76.1"
+msgid "“Thank you. It is good to see you again, Issei.”"
+msgstr "“Teşekkür ederim. Seni tekrar görmek güzel, Issei.”"
+
+#. ses: CTYEH08_SHI_01f7a  (Shirou)
+#: 街・特別編-08.ks:1159
+msgctxt "page76.2"
+msgid "“Are we keeping you? If you're busy, we can come back.”"
+msgstr "“Seni alıkoyuyor muyuz? Meşgulsen sonra gelebiliriz.”"
+
+#. ses: CTYEH08_ISE_01f7b  (Issei)
+#: 街・特別編-08.ks:1162
+msgctxt "page76.3"
+msgid "“I don't mind, these are all routine tasks. Nothing requiring urgent attention.”"
+msgstr "“Sorun değil, hepsi rutin işler. Acil ilgi gerektiren bir şey yok.”"
+
+#: 街・特別編-08.ks:1169
+msgctxt "page77.0"
+msgid "Leaving Issei to serve the tea, I take a seat alongside Saber."
+msgstr "Çay servisini Issei'ye bırakıp Saber'ın yanında oturuyorum."
+
+#: 街・特別編-08.ks:1170
+msgctxt "page77.1"
+msgid "We can hear the clamor of club activities coming through the window."
+msgstr "Pencereden kulüp çalışmalarının gürültüsü geliyor."
+
+#. ses: CTYEH08_ISE_01f7c  (Issei)
+#: 街・特別編-08.ks:1177
+msgctxt "page78.0"
+msgid "“By the way, Emiya. Why did you decide to bring Saber-san here, of all the places you could be touring? I do not think there's anything special to see here.”"
+msgstr "“Bu arada, Emiya. Gezilebilecek onca yer varken neden Saber-san'ı buraya getirmeye karar verdin? Burada görülecek özel bir şey olduğunu sanmıyorum.”"
+
+#. ses: CTYEH08_SAV_01f7d  (Saber)
+#: 街・特別編-08.ks:1180
+msgctxt "page78.1"
+msgid "“That is not true."
+msgstr "“Hiç de öyle değil."
+
+#. ses: CTYEH08_SAV_01f7e  (Saber)
+#: 街・特別編-08.ks:1182
+msgctxt "page78.2"
+msgid "I have heard all about you and the student council from Shirou, so I have been wondering what kind of place this was.”"
+msgstr "Shirou'dan senin ve öğrenci konseyinin hakkında çok şey duydum, bu yüzden nasıl bir yer olduğunu merak ediyordum.”"
+
+#. ses: CTYEH08_ISE_01f7f  (Issei)
+#: 街・特別編-08.ks:1186
+msgctxt "page78.3"
+msgid "“I see... Sorry, but if I had known the two of you were coming, I would have bought some fine tea cakes...”"
+msgstr "“Anlıyorum... Kusura bakmayın ama ikinizin geleceğini bilseydim güzel bir çay tatlısı alırdım...”"
+
+#. ses: CTYEH08_SHI_01f80  (Shirou)
+#: 街・特別編-08.ks:1190
+msgctxt "page79.0"
+msgid "“It's fine! Don't worry about it."
+msgstr "“Sorun değil! Hiç dert etme."
+
+#. ses: CTYEH08_SHI_01f81  (Shirou)
+#: 街・特別編-08.ks:1192
+msgctxt "page79.1"
+msgid "In fact, we just ate. I can't think of anything better to soothe our throats than some hot tea.”"
+msgstr "Hatta az önce yemek yedik. Boğazımızı rahatlatacak sıcak bir çaydan iyisini düşünemiyorum.”"
+
+#. ses: CTYEH08_ISE_01f82  (Issei)
+#: 街・特別編-08.ks:1195
+msgctxt "page79.2"
+msgid "“I see. That's good."
+msgstr "“Anlıyorum. Bu iyi."
+
+#. ses: CTYEH08_ISE_01f83  (Issei)
+#: 街・特別編-08.ks:1198
+msgctxt "page79.3"
+msgid "But where did you have lunch? Isn't the cafeteria closed?”"
+msgstr "Peki öğle yemeğini nerede yediniz? Kantin kapalı değil mi?”"
+
+#. ses: CTYEH08_SAV_01f84  (Saber)
+#: 街・特別編-08.ks:1204
+msgctxt "page80.0"
+msgid "“The archery range. Shirou packed lunches for us.”"
+msgstr "“Okçuluk salonunda. Shirou bize yemek kutusu hazırlamıştı.”"
+
+#. ses: CTYEH08_ISE_01f85  (Issei)
+#: 街・特別編-08.ks:1208
+msgctxt "page80.1"
+msgid "“What... Hm, I must have just missed you."
+msgstr "“Ne... Hmm, demek sizi az farkla kaçırmışım."
+
+#. ses: CTYEH08_ISE_01f86  (Issei)
+#: 街・特別編-08.ks:1210
+msgctxt "page80.2"
+msgid "I visited the range during first period.”"
+msgstr "Birinci ders saatinde salona uğramıştım.”"
+
+#. ses: CTYEH08_SAV_01f87  (Saber)
+#: 街・特別編-08.ks:1213
+msgctxt "page80.3"
+msgid "“You missed out on Shirou's fine cooking, then.”"
+msgstr "“O halde Shirou'nun güzel yemeklerini kaçırmışsın.”"
+
+#. ses: CTYEH08_ISE_01f88  (Issei)
+#: 街・特別編-08.ks:1217
+msgctxt "page80.4"
+msgid "“Unfortunately. Albeit unavoidable, it is still a shame.”"
+msgstr "“Maalesef. Kaçınılmaz olsa da yine de yazık.”"
+
+#. ses: CTYEH08_SHI_01f89  (Shirou)
+#: 街・特別編-08.ks:1224
+msgctxt "page81.0"
+msgid "Saber and Issei complement each other frightfully well."
+msgstr "Saber ile Issei birbirlerini ürkütücü derecede iyi tamamlıyor."
+
+#: 街・特別編-08.ks:1225
+msgctxt "page81.1"
+msgid "I only just realized this, but they might have really similar personalities."
+msgstr "Bunu yeni fark ettim ama belki de gerçekten çok benzer kişiliklere sahipler."
+
+#. ses: CTYEH08_ISE_01f8a  (Issei)
+#: 街・特別編-08.ks:1233
+msgctxt "page82.0"
+msgid "“Well then. Today the school is fairly crowded because many students are here preparing for the cultural festival, but I'm sure they will welcome you quite warmly, Saber-san."
+msgstr "“Pekala. Kültür festivali hazırlığı yapan çok öğrenci olduğu için bugün okul epey kalabalık, ama eminim seni gayet sıcak karşılayacaklardır, Saber-san."
+
+#. ses: CTYEH08_ISE_01f8b  (Issei)
+#: 街・特別編-08.ks:1235
+msgctxt "page82.1"
+msgid "It's a rare opportunity, so please take your time exploring the school. [waitvoice time=3232][chgfg textoff=0 time=300 storage=一成02b(中)]Or rather, I think you'd like to go somewhere a little more interesting than the student council room.”"
+msgstr "Bu nadir bir fırsat, o yüzden lütfen okulu acele etmeden keşfet. [waitvoice time=3232][chgfg textoff=0 time=300 storage=一成02b(中)]Daha doğrusu, sanırım öğrenci konseyi odasından biraz daha ilginç bir yere gitmek istersin.”"
+
+#. ses: CTYEH08_SAV_01f8c  (Saber)
+#: 街・特別編-08.ks:1239
+msgctxt "page82.2"
+msgid "“Not at all."
+msgstr "“Hiç de değil."
+
+#. ses: CTYEH08_SAV_01f8d  (Saber)
+#: 街・特別編-08.ks:1241
+msgctxt "page82.3"
+msgid "If possible, I would like to rest here a bit longer.”"
+msgstr "Mümkünse burada biraz daha dinlenmek isterim.”"
+
+#: 街・特別編-08.ks:1245
+msgctxt "page83.0"
+msgid "I nod in agreement."
+msgstr "Katıldığımı göstermek için başımı sallıyorum."
+
+#: 街・特別編-08.ks:1246
+msgctxt "page83.1"
+msgid "There's still time, so I'd like to take it easy for a bit longer."
+msgstr "Daha vakit var, o yüzden biraz daha keyfimize bakmak isterim."
+
+#. ses: CTYEH08_ISE_01f8e  (Issei)
+#: 街・特別編-08.ks:1252
+msgctxt "page84.0"
+msgid "“I see. Then shall we chat a little more?"
+msgstr "“Anlıyorum. O halde biraz daha sohbet edelim mi?"
+
+#. ses: CTYEH08_ISE_01f8f  (Issei)
+#: 街・特別編-08.ks:1254
+msgctxt "page84.1"
+msgid "I think that rather than a discussion about the campus, wouldn't you be more interested in hearing what Emiya is like at school?”"
+msgstr "Sanırım kampüsü konuşmaktansa Emiya'nın okulda nasıl biri olduğunu duymak daha çok ilgini çeker, değil mi?”"
+
+#: 街・特別編-08.ks:1256
+msgctxt "page84.2"
+msgid "Saber lets out a curious gasp."
+msgstr "Saber merakla soluğunu tutuyor."
+
+#: 街・特別編-08.ks:1257
+msgctxt "page84.3"
+msgid "But personally, I can't stand being talked about like I'm some tasty morsel to be enjoyed over tea."
+msgstr "Ama şahsen çay eşliğinde tadı çıkarılacak leziz bir lokma gibi hakkımda konuşulmasına katlanamam."
+
+#. ses: CTYEH08_SHI_01f90  (Shirou)
+#: 街・特別編-08.ks:1262
+msgctxt "page85.0"
+msgid "“H-[waitvoice time=589][se storage=se308.wav][shock vmax=20 time=400 count=-3]Hold on, Issei. What are you planning to tell her!?”"
+msgstr "“D-[waitvoice time=589][se storage=se308.wav][shock vmax=20 time=400 count=-3]Dur bir, Issei. Ona ne anlatmayı düşünüyorsun!?”"
+
+#. ses: CTYEH08_ISE_01f91  (Issei)
+#: 街・特別編-08.ks:1265
+msgctxt "page85.1"
+msgid "“Nothing to be flustered over. That was my intention from the beginning. First of all, it's not like you've done anything to be ashamed of... Have you, Emiya?”"
+msgstr "“Telaşlanacak bir şey yok. Baştan beri niyetim buydu. Her şeyden önce, utanacağın bir şey yapmış değilsin ya... Yaptın mı yoksa, Emiya?”"
+
+#. ses: CTYEH08_SHI_01f92  (Shirou)
+#: 街・特別編-08.ks:1267
+msgctxt "page85.2"
+msgid "“W-Well, no...”"
+msgstr "“Ş-Şey, hayır...”"
+
+#. ses: CTYEH08_SAV_01f93  (Saber)
+#: 街・特別編-08.ks:1272
+msgctxt "page86.0"
+msgid "“Oh my, Shirou. Are you hiding something from me?”"
+msgstr "“Aman, Shirou. Benden bir şey mi saklıyorsun?”"
+
+#. ses: CTYEH08_SHI_01f94  (Shirou)
+#: 街・特別編-08.ks:1274
+msgctxt "page86.1"
+msgid "“I-I'm not. I've got nothing to keep secret from you.”"
+msgstr "“H-Hayır. Senden gizleyecek hiçbir şeyim yok.”"
+
+#. ses: CTYEH08_SAV_01f95  (Saber)
+#: 街・特別編-08.ks:1277
+msgctxt "page86.2"
+msgid "“Then it is decided."
+msgstr "“O halde karar verildi."
+
+#. ses: CTYEH08_SAV_01f96  (Saber)
+#: 街・特別編-08.ks:1279
+msgctxt "page86.3"
+msgid "Issei, please indulge me.”"
+msgstr "Issei, lütfen beni kırma.”"
+
+#. ses: CTYEH08_SHI_01f97  (Shirou)
+#: 街・特別編-08.ks:1283
+msgctxt "page87.0"
+msgid "“Uh...”"
+msgstr "“Iı...”"
+
+#: 街・特別編-08.ks:1284
+msgctxt "page87.1"
+msgid "Ugh, they just went ahead and ignored me... These two get along way too well."
+msgstr "Uf, beni hiçe sayıp devam ettiler... Bu ikisi gereğinden iyi anlaşıyor."
+
+#. ses: CTYEH08_ISE_01f98  (Issei)
+#: 街・特別編-08.ks:1291
+msgctxt "page88.0"
+msgid "“All right. Even so, what should I talk about? There is so much to tell about him, that it's hard to decide.”"
+msgstr "“Pekala. Yine de neden bahsetsem? Hakkında anlatacak o kadar çok şey var ki karar vermek zor.”"
+
+#. ses: CTYEH08_SAV_01f99  (Saber)
+#: 街・特別編-08.ks:1294
+msgctxt "page88.1"
+msgid "“What about the times Shirou has assisted you here, as I have heard?”"
+msgstr "“Duyduğum kadarıyla Shirou'nun burada sana yardım ettiği zamanlar nasıl olur?”"
+
+#. ses: CTYEH08_ISE_01f9a  (Issei)
+#: 街・特別編-08.ks:1300
+msgctxt "page89.0"
+msgid "“That's right. To put it simply, he would help repair school equipment and so forth."
+msgstr "“Doğru. Kısacası okul demirbaşlarını falan onarmama yardım ederdi."
+
+#. ses: CTYEH08_ISE_01f9b  (Issei)
+#: 街・特別編-08.ks:1302
+msgctxt "page89.1"
+msgid "We don't have the luxury of buying replacements for everything that breaks, so he has been a great help in that regard.”"
+msgstr "Bozulan her şeyin yenisini alma lüksümüz yok, bu konuda çok büyük yardımı dokundu.”"
+
+#. ses: CTYEH08_SAV_01f9c  (Saber)
+#: 街・特別編-08.ks:1306
+msgctxt "page89.2"
+msgid "Oh man, this is embarrassing... It's like a parent-teacher conference..."
+msgstr "Ay, ne utanç verici... Veli toplantısı gibi..."
+
+#: 街・特別編-08.ks:1307
+msgctxt "page89.3"
+msgid "I wouldn't mind it so much if it were Kiritsugu or Fuji-nee, but for some reason, it's especially embarrassing to have Saber hear about me."
+msgstr "Kiritsugu ya da Fuji-nee olsa bu kadar dert etmezdim ama nedense Saber'ın hakkımda bir şeyler duyması özellikle utandırıcı."
+
+#. ses: CTYEH08_SAV_01f9d  (Saber)
+#: 街・特別編-08.ks:1313
+msgctxt "page90.0"
+msgid "“I see. That certainly does seem to be Shirou's field of expertise.”"
+msgstr "“Anlıyorum. Bu gerçekten de Shirou'nun uzmanlık alanı gibi görünüyor.”"
+
+#. ses: CTYEH08_ISE_01f9e  (Issei)
+#: 街・特別編-08.ks:1317
+msgctxt "page90.1"
+msgid "“That's not all, but we end up relying on him for every event, as well."
+msgstr "“Hepsi bu da değil; her etkinlikte sonunda yine ona güveniyoruz."
+
+#. ses: CTYEH08_ISE_01f9f  (Issei)
+#: 街・特別編-08.ks:1319
+msgctxt "page90.2"
+msgid "Or rather, now that I think of it, you could say that he's always helping somebody out.”"
+msgstr "Daha doğrusu, şimdi düşününce, sürekli birilerine yardım ettiğini söyleyebilirsin.”"
+
+#. ses: CTYEH08_SAV_01fa0  (Saber)
+#: 街・特別編-08.ks:1322
+msgctxt "page90.3"
+msgid "“Ah, I see. That does sound quite like Shirou.”"
+msgstr "“Ah, anlıyorum. Bu tam da Shirou'luk.”"
+
+#. ses: CTYEH08_ISE_01fa1  (Issei)
+#: 街・特別編-08.ks:1328
+msgctxt "page91.0"
+msgid "“Haahaaha. Yes, I was thinking the same thing. That's just how Emiya is.”"
+msgstr "“Haahaaha. Evet, ben de aynını düşünüyordum. Emiya işte böyle biri.”"
+
+#. ses: CTYEH08_SAV_01fa2  (Saber)
+#: 街・特別編-08.ks:1331
+msgctxt "page91.1"
+msgid "“It really is quite troublesome."
+msgstr "“Gerçekten de epey başa bela bir huy."
+
+#. ses: CTYEH08_SAV_01fa3  (Saber)
+#: 街・特別編-08.ks:1334
+msgctxt "page91.2"
+msgid "[line len=3]About that, Issei. Could you describe in detail what he does?”"
+msgstr "[line len=3]Bu arada, Issei. Ne yaptığını ayrıntılarıyla anlatır mısın?”"
+
+#. ses: CTYEH08_ISE_01fa4  (Issei)
+#: 街・特別編-08.ks:1337
+msgctxt "page91.3"
+msgid "“All kinds of matters. It would take me all day to list them, so I'll talk about the interesting ones.”"
+msgstr "“Her türden iş. Hepsini saymak bütün günümü alır, o yüzden ilginç olanlardan bahsedeyim.”"
+
+#: 街・特別編-08.ks:1339
+msgctxt "page91.4"
+msgid "A couple of giddy honor students, these two."
+msgstr "Coşup taşmış iki inek öğrenci bunlar."
+
+#: 街・特別編-08.ks:1340
+msgctxt "page91.5"
+msgid "...Whatever, just do as you please..."
+msgstr "...Neyse, ne halleri varsa görsünler..."
+
+#: 街・特別編-08.ks:1348
+msgctxt "page92.0"
+msgid "...It dragged on for a long, tortuous hour."
+msgstr "...Uzun, işkence gibi bir saat sürdü."
+
+#: 街・特別編-08.ks:1349
+msgctxt "page92.1"
+msgid "The two of them were talking really excitedly, but at this rate daylight will be gone. We still haven't seen a lot of the school, so I suggest we take a break for today."
+msgstr "İkisi de büyük bir heyecanla konuşuyordu ama bu gidişle gün ışığı tükenecek. Okulun daha büyük kısmını görmedik, o yüzden bugünlük ara vermeyi öneriyorum."
+
+#. ses: CTYEH08_ISE_01fa5  (Issei)
+#: 街・特別編-08.ks:1356
+msgctxt "page93.0"
+msgid "“Sorry for keeping you."
+msgstr "“Sizi alıkoyduğum için kusura bakmayın."
+
+#. ses: CTYEH08_ISE_01fa6  (Issei)
+#: 街・特別編-08.ks:1358
+msgctxt "page93.1"
+msgid "Please, enjoy the rest of your sightseeing.”"
+msgstr "Lütfen gezinizin geri kalanının tadını çıkarın.”"
+
+#. ses: CTYEH08_SAV_01fa7  (Saber)
+#: 街・特別編-08.ks:1361
+msgctxt "page93.2"
+msgid "“No apology needed. It was a very valuable talk. Now I know about another side of Shirou, in addition to the one that Taiga described.”"
+msgstr "“Özre gerek yok. Çok değerli bir sohbetti. Artık Shirou'nun, Taiga'nın anlattığına ek olarak bir yüzünü daha biliyorum.”"
+
+#. ses: CTYEH08_ISE_01fa8  (Issei)
+#: 街・特別編-08.ks:1364
+msgctxt "page93.3"
+msgid "“Ha, ha, ha. Well, I shall be happy to entertain you again anytime you like."
+msgstr "“Ha, ha, ha. Eh, ne zaman istersen seni yeniden ağırlamaktan mutluluk duyarım."
+
+#. ses: CTYEH08_ISE_01fa9  (Issei)
+#: 街・特別編-08.ks:1366
+msgctxt "page93.4"
+msgid "If you wouldn't mind coming over to the temple next time, I'd be glad to have you. That way, I can offer you some proper hospitality.”"
+msgstr "Bir dahaki sefere tapınağa gelmekten çekinmezsen seni ağırlamaktan memnun olurum. Böylece sana layıkıyla misafirperverlik gösterebilirim.”"
+
+#. ses: CTYEH08_SAV_01faa  (Saber)
+#: 街・特別編-08.ks:1369
+msgctxt "page93.5"
+msgid "“By all means, if I get a chance.”"
+msgstr "“Fırsat bulursam mutlaka.”"
+
+#. ses: CTYEH08_SHI_01fab  (Shirou)
+#: 街・特別編-08.ks:1373
+msgctxt "page94.0"
+msgid "“...Issei. You still haven't told her enough?”"
+msgstr "“...Issei. Hala yeterince anlatmadın mı?”"
+
+#. ses: CTYEH08_ISE_01fac  (Issei)
+#: 街・特別編-08.ks:1376
+msgctxt "page94.1"
+msgid "“Of course not. Out of the album of memories I've made over these three years, today was only a page of it. Next time, I'll tell her about your second year...”"
+msgstr "“Tabii ki hayır. Bu üç yılda biriktirdiğim anılar albümünden bugünkü yalnızca tek bir sayfaydı. Bir dahaki sefere ona ikinci sınıftaki halini anlatacağım...”"
+
+#. ses: CTYEH08_SHI_01fad  (Shirou)
+#: 街・特別編-08.ks:1378
+msgctxt "page94.2"
+msgid "“[line len=3]Let's go, Saber."
+msgstr "“[line len=3]Gidelim, Saber."
+
+#. ses: CTYEH08_SHI_01fae  (Shirou)
+#: 街・特別編-08.ks:1380
+msgctxt "page94.3"
+msgid "I had no idea Issei could be this talkative. If we stay, he'll keep us here all night.”"
+msgstr "Issei'nin bu kadar geveze olabildiğini hiç bilmiyordum. Kalırsak bizi bütün gece burada tutar.”"
+
+#. ses: CTYEH08_SAV_01faf  (Saber)
+#: 街・特別編-08.ks:1387
+msgctxt "page95.0"
+msgid "“I-I suppose so."
+msgstr "“S-Sanırım öyle."
+
+#. ses: CTYEH08_SAV_01fb0  (Saber)
+#: 街・特別編-08.ks:1390
+msgctxt "page95.1"
+msgid "Then, until next time, Issei.”"
+msgstr "O halde bir dahaki sefere dek, Issei.”"
+
+#. ses: CTYEH08_ISE_01fb1  (Issei)
+#: 街・特別編-08.ks:1395
+msgctxt "page95.2"
+msgid "“Yes, our second year... We were getting ready for the main event, our summer training camp, and... [waitvoice time=6570][se storage=se308.wav][shock vmax=20 time=500 count=-4][chgfg textoff=0 time=300 storage=一成04a(中)]Huh, they're gone!?"
+msgstr "“Evet, ikinci sınıfımız... Asıl büyük etkinlik olan yaz antrenman kampımıza hazırlanıyorduk ve... [waitvoice time=6570][se storage=se308.wav][shock vmax=20 time=500 count=-4][chgfg textoff=0 time=300 storage=一成04a(中)]Ha, gitmişler!?"
+
+#. ses: CTYEH08_ISE_01fb2  (Issei)
+#: 街・特別編-08.ks:1398
+msgctxt "page95.3"
+msgid "...Or, rather... Did I get carried away and make a shameful display of myself...!?”"
+msgstr "...Yoksa... Kendimi kaptırıp utanç verici bir gösteri mi sergiledim...!?”"
+
+#: 街・特別編-08.ks:1409
+msgctxt "page96.0"
+msgid "We spent the afternoon leisurely."
+msgstr "Öğleden sonrayı telaşsızca geçirdik."
+
+#: 街・特別編-08.ks:1410
+msgctxt "page96.1"
+msgid "We visited all the special classrooms like the music and A/V rooms, then the gym and library, and then the student cafeteria."
+msgstr "Müzik ve görsel-işitsel odaları gibi bütün özel derslikleri, ardından spor salonunu ve kütüphaneyi, sonra da öğrenci yemekhanesini gezdik."
+
+#: 街・特別編-08.ks:1411
+msgctxt "page96.2"
+msgid "Showing Saber around, who had never seen a school before, turned out to be more fun than I expected. I think it was well worth it."
+msgstr "Daha önce hiç okul görmemiş olan Saber'a etrafı göstermek beklediğimden eğlenceli çıktı. Bence fazlasıyla değdi."
+
+#: 街・特別編-08.ks:1418
+msgctxt "page97.0"
+msgid "We continued into the evening."
+msgstr "Akşama kadar devam ettik."
+
+#: 街・特別編-08.ks:1419
+msgctxt "page97.1"
+msgid "The students had begun heading home, and we started thinking of doing the same."
+msgstr "Öğrenciler eve dönmeye başlamıştı, biz de dönmeyi düşünmeye başladık."
+
+#. ses: CTYEH08_SAV_01fb3  (Saber)
+#: 街・特別編-08.ks:1422
+msgctxt "page97.2"
+msgid "“Last of all, I want to see your classroom, Shirou.”"
+msgstr "“Son olarak, senin sınıfını görmek istiyorum, Shirou.”"
+
+#: 街・特別編-08.ks:1424
+msgctxt "page97.3"
+msgid "For the first time today, Saber asks to go somewhere on her own."
+msgstr "Saber bugün ilk kez kendiliğinden bir yere gitmek istiyor."
+
+#. ses: CTYEH08_SAV_01fb4  (Saber)
+#: 街・特別編-08.ks:1436
+msgctxt "page98.0"
+msgid "“So this is your classroom?"
+msgstr "“Demek sınıfın burası?"
+
+#. ses: CTYEH08_SAV_01fb5  (Saber)
+#: 街・特別編-08.ks:1441
+msgctxt "page98.1"
+msgid "......It really does not look much different than any of the other rooms.”"
+msgstr "......Diğer odalardan pek bir farkı yok gerçekten.”"
+
+#. ses: CTYEH08_SHI_01fb6  (Shirou)
+#: 街・特別編-08.ks:1443
+msgctxt "page98.2"
+msgid "“Well, of course. I told you all the classrooms look the same. The only differences between the classes would be what's on their bulletin boards, and stuff like marks on the desks.”"
+msgstr "“E, tabii. Bütün sınıfların aynı göründüğünü söylemiştim. Sınıflar arasındaki tek fark panolarına asılanlar ve sıralardaki izler falan olur.”"
+
+#. ses: CTYEH08_SAV_01fb7  (Saber)
+#: 街・特別編-08.ks:1447
+msgctxt "page98.3"
+msgid "“Ah, hm, I see."
+msgstr "“Ah, hmm, anlıyorum."
+
+#. ses: CTYEH08_SAV_01fb8  (Saber)
+#: 街・特別編-08.ks:1449
+msgctxt "page98.4"
+msgid "Then, Shirou's desk would be...[waitvoice time=2847][chgfg textoff=0 time=300 storage=セイバー私服13b(中)] this one, am I right?”"
+msgstr "O halde Shirou'nun sırası...[waitvoice time=2847][chgfg textoff=0 time=300 storage=セイバー私服13b(中)] bu olmalı, haksız mıyım?”"
+
+#: 街・特別編-08.ks:1453
+msgctxt "page99.0"
+msgid "Using some kind of intuition, Saber points out my exact seat."
+msgstr "Bir çeşit sezgiyle Saber tam benim oturduğum yeri gösteriyor."
+
+#. ses: CTYEH08_SAV_01fb9  (Saber)
+#: 街・特別編-08.ks:1456
+msgctxt "page99.1"
+msgid "“Hrm! In the middle of this well-kept desk, I spy a grievous scar... It is as if it was dealt a horrific blow by an iron hammer."
+msgstr "“Hrm! Bu bakımlı sıranın ortasında ağır bir yara izi görüyorum... Sanki demir bir çekiçle korkunç bir darbe almış gibi."
+
+#. ses: CTYEH08_SAV_01fba  (Saber)
+#: 街・特別編-08.ks:1458
+msgctxt "page99.2"
+msgid "Shirou, what in the world could have...”"
+msgstr "Shirou, dünyada ne olmuş olabilir ki...”"
+
+#. ses: CTYEH08_SHI_01fbb  (Shirou)
+#: 街・特別編-08.ks:1460
+msgctxt "page99.3"
+msgid "“That was the time Fuji-nee faceplanted on my desk and left a crater with her head. She kept teaching the class while blood gushed out all over the place.”"
+msgstr "“O, Fuji-nee'nin yüzüstü sıramın üstüne kapaklanıp kafasıyla krater açtığı zaman oldu. Her yandan kan fışkırırken ders anlatmaya devam etti.”"
+
+#: 街・特別編-08.ks:1462
+msgctxt "page99.4"
+msgid "In my three years here, that was the first Legend of Fujimura."
+msgstr "Burada geçirdiğim üç yılda ilk Fujimura Efsanesi oydu."
+
+#. ses: CTYEH08_SAV_01fbc  (Saber)
+#: 街・特別編-08.ks:1468
+msgctxt "page100.0"
+msgid "“I... see."
+msgstr "“Anlı...yorum."
+
+#. ses: CTYEH08_SAV_01fbd  (Saber)
+#: 街・特別編-08.ks:1470
+msgctxt "page100.1"
+msgid "It is a mark quite unlike yourself, and I thought it unseemly..."
+msgstr "Sana hiç benzemeyen bir iz ve yakışıksız bulmuştum..."
+
+#. ses: CTYEH08_SAV_01fbe  (Saber)
+#: 街・特別編-08.ks:1473
+msgctxt "page100.2"
+msgid "...But if Taiga was responsible for it, then I should say it fits you well, Shirou.”"
+msgstr "...Ama sorumlusu Taiga ise sana pek yakıştığını söylemem gerek, Shirou.”"
+
+#: 街・特別編-08.ks:1477
+msgctxt "page101.0"
+msgid "With that oddly cheerful comment, Saber walks around the classroom."
+msgstr "Bu tuhaf derecede neşeli yorumla birlikte Saber sınıfta dolaşıyor."
+
+#: 街・特別編-08.ks:1478
+msgctxt "page101.1"
+msgid "Even though there shouldn't have been anything worth seeing here, she seems to be happier here than she's been all day."
+msgstr "Burada görülmeye değer bir şey olmaması gerekirken, bütün gün boyunca olduğundan daha mutlu görünüyor."
+
+#: 街・特別編-08.ks:1479
+msgctxt "page101.2"
+msgid "Well, since we've come all this way,"
+msgstr "Eh, madem bu kadar yol geldik,"
+
+#. ses: CTYEH08_SHI_01fbf  (Shirou)
+#: 街・特別編-08.ks:1486
+msgctxt "page102.0"
+msgid "“Hey, Saber?"
+msgstr "“Hey, Saber?"
+
+#. ses: CTYEH08_SHI_01fc0  (Shirou)
+#: 街・特別編-08.ks:1488
+msgctxt "page102.1"
+msgid "Sorry to ask this all of a sudden, but why are you so interested in my school?”"
+msgstr "Pat diye sorduğum için kusura bakma ama okulumla neden bu kadar ilgileniyorsun?”"
+
+#: 街・特別編-08.ks:1490
+msgctxt "page102.2"
+msgid "That question had been nagging at me since morning."
+msgstr "Bu soru sabahtan beri aklımı kurcalıyordu."
+
+#. ses: CTYEH08_SAV_01fc1  (Saber)
+#: 街・特別編-08.ks:1497
+msgctxt "page103.0"
+msgid "“For no particular reason."
+msgstr "“Özel bir sebebi yok."
+
+#. ses: CTYEH08_SAV_01fc2  (Saber)
+#: 街・特別編-08.ks:1499
+msgctxt "page103.1"
+msgid "I was merely interested in the life you lead at school, Shirou."
+msgstr "Sadece okulda nasıl bir hayat sürdüğünü merak ediyordum, Shirou."
+
+#. ses: CTYEH08_SAV_01fc3  (Saber)
+#: 街・特別編-08.ks:1501
+msgctxt "page103.2"
+msgid "It is thanks to you and Taiga that I was able to experience it firsthand.”"
+msgstr "Bunu bizzat yaşayabildiysem senin ve Taiga'nın sayesindedir.”"
+
+#. ses: CTYEH08_SHI_01fc4  (Shirou)
+#: 街・特別編-08.ks:1506
+msgctxt "page104.0"
+msgid "I get it. But still, I haven't fulfilled even half of that wish."
+msgstr "Anlıyorum. Ama yine de o dileğin yarısını bile yerine getiremedim."
+
+#: 街・特別編-08.ks:1507
+msgctxt "page104.1"
+msgid "It's the school life that Saber said she was interested in."
+msgstr "Saber'ın ilgilendiğini söylediği şey okul hayatı."
+
+#: 街・特別編-08.ks:1508
+msgctxt "page104.2"
+msgid "Not the buildings, but the everyday life that people spend in it."
+msgstr "Binalar değil, insanların orada geçirdiği günlük yaşam."
+
+#. ses: CTYEH08_SHI_01fc5  (Shirou)
+#: 街・特別編-08.ks:1512
+msgctxt "page105.0"
+msgid "“I guess we should've come during a weekday. You wanted to see the classes, right?”"
+msgstr "“Sanırım hafta içi gelmeliydik. Dersleri görmek istiyordun, değil mi?”"
+
+#. ses: CTYEH08_SAV_01fc6  (Saber)
+#: 街・特別編-08.ks:1515
+msgctxt "page105.1"
+msgid "“I suppose so. I would have liked to watch at my own leisure."
+msgstr "“Sanırım öyle. Rahat rahat izlemek isterdim."
+
+#. ses: CTYEH08_SAV_01fc7  (Saber)
+#: 街・特別編-08.ks:1518
+msgctxt "page105.2"
+msgid "Unfortunately, I cannot assume a spirit form.”"
+msgstr "Maalesef ruh formuna bürünemiyorum.”"
+
+#. ses: CTYEH08_SHI_01fc8  (Shirou)
+#: 街・特別編-08.ks:1520
+msgctxt "page105.3"
+msgid "“What's wrong with that?"
+msgstr "“Bunda ne var ki?"
+
+#. ses: CTYEH08_SHI_01fc9  (Shirou)
+#: 街・特別編-08.ks:1522
+msgctxt "page105.4"
+msgid "Why don't you just transfer in? I'm sure Tohsaka can take care of the paperwork.”"
+msgstr "Neden doğrudan nakil olmuyorsun? Tohsaka'nın evrak işlerini halledeceğinden eminim.”"
+
+#: 街・特別編-08.ks:1527
+msgctxt "page106.0"
+msgid "\"I see,\" nods Saber."
+msgstr "“Anlıyorum” diye başını sallıyor Saber."
+
+#. ses: CTYEH08_SAV_01fca  (Saber)
+#: 街・特別編-08.ks:1530
+msgctxt "page106.1"
+msgid "“That would be splendid. I had not thought of that.”"
+msgstr "“Bu muhteşem olurdu. Bunu hiç düşünmemiştim.”"
+
+#. ses: CTYEH08_SHI_01fcb  (Shirou)
+#: 街・特別編-08.ks:1532
+msgctxt "page106.2"
+msgid "“Right? Okay, let's check with Tohsaka after we get home."
+msgstr "“Değil mi? Tamam, eve varınca Tohsaka'ya soralım."
+
+#. ses: CTYEH08_SHI_01fcc  (Shirou)
+#: 街・特別編-08.ks:1534
+msgctxt "page106.3"
+msgid "Knowing her, she'll probably scramble to have it all set up before we know it. Fuji-nee will surely help out with that too.”"
+msgstr "Onu tanırım, biz daha farkına varmadan her şeyi ayarlamaya koşturur. Fuji-nee de mutlaka yardım eder.”"
+
+#: 街・特別編-08.ks:1538
+msgctxt "page107.0"
+msgid "I babble on like an idiot, as if in a fever dream."
+msgstr "Sanki ateşli bir rüyadaymışım gibi aptal aptal konuşup duruyorum."
+
+#. ses: CTYEH08_SAV_01fcd  (Saber)
+#: 街・特別編-08.ks:1541
+msgctxt "page107.1"
+msgid "“Yes. I very much look forward to it, Shirou.”"
+msgstr "“Evet. Dört gözle bekliyorum, Shirou.”"
+
+#: 街・特別編-08.ks:1543
+msgctxt "page107.2"
+msgid "Saber answers with a lovely smile."
+msgstr "Saber tatlı bir gülümsemeyle karşılık veriyor."
+
+#: 街・特別編-08.ks:1544
+msgctxt "page107.3"
+msgid "...Though I'm wondering just what she's thinking behind that smile."
+msgstr "...Gerçi o gülümsemenin ardında ne düşündüğünü merak ediyorum."
+
+#: 街・特別編-08.ks:1545
+msgctxt "page107.4"
+msgid "I still don't know the difference between a promise and a wish."
+msgstr "Bir sözle bir dilek arasındaki farkı hala bilmiyorum."
+
+#: 街・特別編-08.ks:1556
+msgctxt "page108.0"
+msgid "And like that, our brief respite came to an end."
+msgstr "Ve böylece kısa soluklanmamız sona erdi."
+
+#: 街・特別編-08.ks:1557
+msgctxt "page108.1"
+msgid "Just as it was this morning, our walk home is calm and leisurely."
+msgstr "Tıpkı sabahki gibi, eve dönüş yolumuz sakin ve telaşsız."
+
+#: 街・特別編-08.ks:1563
+msgctxt "page109.0"
+msgid "The view overlooking the town from the hill road is different than usual."
+msgstr "Yokuş yolundan kasabaya bakan manzara her zamankinden farklı."
+
+#: 街・特別編-08.ks:1564
+msgctxt "page109.1"
+msgid "No, I should say that the view is always different."
+msgstr "Hayır, manzaranın her zaman farklı olduğunu söylemeliyim."
+
+#: 街・特別編-08.ks:1565
+msgctxt "page109.2"
+msgid "I normally just don't take the time to pay attention to it."
+msgstr "Yalnızca normalde durup dikkat etmeye vakit ayırmıyorum."
+
+#: 街・特別編-08.ks:1569
+msgctxt "page110.0"
+msgid "Stopping for a moment, Saber turns her soft gaze towards the town."
+msgstr "Saber bir an durup yumuşak bakışlarını kasabaya çeviriyor."
+
+#. ses: CTYEH08_SHI_01fce  (Shirou)
+#: 街・特別編-08.ks:1572
+msgctxt "page110.1"
+msgid "“Do you see something, Saber?”"
+msgstr "“Bir şey mi gördün, Saber?”"
+
+#: 街・特別編-08.ks:1574
+msgctxt "page110.2"
+msgid "I ask as casually as I can."
+msgstr "Elimden geldiğince rahat bir sesle soruyorum."
+
+#: 街・特別編-08.ks:1575
+msgctxt "page110.3"
+msgid "I call out to her in my usual voice, so as not to spoil the fun we had today."
+msgstr "Bugün yaşadığımız keyfi bozmamak için ona her zamanki sesimle sesleniyorum."
+
+#. ses: CTYEH08_SAV_01fcf  (Saber)
+#: 街・特別編-08.ks:1588
+msgctxt "page111.0"
+msgid "“No, nothing in particular."
+msgstr "“Hayır, özel bir şey yok."
+
+#. ses: CTYEH08_SAV_01fd0  (Saber)
+#: 街・特別編-08.ks:1590
+msgctxt "page111.1"
+msgid "This is the town of Fuyuki, as we have always known it.”"
+msgstr "Her zaman bildiğimiz haliyle Fuyuki kasabası bu.”"
+
+#: 街・特別編-08.ks:1592
+msgctxt "page111.2"
+msgid "A gentle breeze wafts through the air."
+msgstr "Hafif bir esinti havada süzülüyor."
+
+#: 街・特別編-08.ks:1593
+msgctxt "page111.3"
+msgid "Her golden hair sways in the wind."
+msgstr "Altın saçları rüzgarda dalgalanıyor."
+
+#: 街・特別編-08.ks:1594
+msgctxt "page111.4"
+msgid "Our pleasant day is about to end."
+msgstr "Güzel günümüz sona ermek üzere."
+
+#. ses: CTYEH08_SHI_01fd1  (Shirou)
+#: 街・特別編-08.ks:1603
+msgctxt "page112.0"
+msgid "“Then let's go home. You said there wasn't anything particularly special, right?”"
+msgstr "“O halde eve gidelim. Özel bir şey olmadığını söylemiştin, değil mi?”"
+
+#. ses: CTYEH08_SAV_01fd2  (Saber)
+#: 街・特別編-08.ks:1605
+msgctxt "page112.1"
+msgid "“Yes. Still, I would like to stay here and look a bit longer."
+msgstr "“Evet. Yine de burada biraz daha kalıp bakmak istiyorum."
+
+#. ses: CTYEH08_SAV_01fd3  (Saber)
+#: 街・特別編-08.ks:1607
+msgctxt "page112.2"
+msgid "So that I will remember this view, as long as I live.”"
+msgstr "Yaşadığım sürece bu manzarayı hatırlayabileyim diye.”"
+
+#. ses: CTYEH08_SHI_01fd4  (Shirou)
+#: 街・特別編-08.ks:1609
+msgctxt "page112.3"
+msgid "“Oh, you're exaggerating. It's no big deal, you know? You can come out here and look again tomorrow.”"
+msgstr "“Yapma, abartıyorsun. Büyütülecek bir şey değil ki. Yarın yine gelip bakabilirsin.”"
+
+#: 街・特別編-08.ks:1614
+msgctxt "page113.0"
+msgid "Not just tomorrow, but until eternity."
+msgstr "Sadece yarın değil, sonsuza dek."
+
+#: 街・特別編-08.ks:1615
+msgctxt "page113.1"
+msgid "The Holy Grail War will never end."
+msgstr "Kutsal Kase Savaşı asla bitmeyecek."
+
+#: 街・特別編-08.ks:1616
+msgctxt "page113.2"
+msgid "Even if I were to die and she were to disappear..."
+msgstr "Ben ölsem de, o yok olsa da..."
+
+#: 街・特別編-08.ks:1617
+msgctxt "page113.3"
+msgid "This peaceful life would go on forever."
+msgstr "Bu huzurlu hayat sonsuza kadar sürecek."
+
+#: 街・特別編-08.ks:1618
+msgctxt "page113.4"
+msgid "As long as the fighting never ends, and as long as no one wishes for an end to it..."
+msgstr "Dövüş hiç bitmediği sürece, kimse bitmesini dilemediği sürece..."
+
+#: 街・特別編-08.ks:1620
+msgctxt "page113.5"
+msgid "That promise will never be reduced to a simple wish."
+msgstr "O söz asla sıradan bir dileğe indirgenmeyecek."
+
+#. ses: CTYEH08_SAV_01fd5  (Saber)
+#: 街・特別編-08.ks:1629
+msgctxt "page114.0"
+msgid "“[line len=3]But, you could never allow that. You do not have the patience for it, after all.”"
+msgstr "“[line len=3]Ama sen buna asla izin veremezsin. Ne de olsa buna katlanacak sabrın yok.”"
+
+#: 街・特別編-08.ks:1631
+msgctxt "page114.1"
+msgid "The sunset is beautiful."
+msgstr "Gün batımı çok güzel."
+
+#: 街・特別編-08.ks:1632
+msgctxt "page114.2"
+msgid "...No, that's not it."
+msgstr "...Hayır, öyle değil."
+
+#: 街・特別編-08.ks:1633
+msgctxt "page114.3"
+msgid "What's beautiful is that she..."
+msgstr "Güzel olan, onun..."
+
+#. ses: CTYEH08_SAV_01fd6  (Saber)
+#: 街・特別編-08.ks:1640
+msgctxt "page115.0"
+msgid "“Is that not right?"
+msgstr "“Öyle değil mi?"
+
+#. ses: CTYEH08_SAV_01fd7  (Saber)
+#: 街・特別編-08.ks:1642
+msgctxt "page115.1"
+msgid "In this Utopia where nobody has been lost,"
+msgstr "Kimsenin yitirilmediği bu Ütopya'da,"
+
+#. ses: CTYEH08_SAV_01fd8  (Saber)
+#: 街・特別編-08.ks:1644
+msgctxt "page115.2"
+msgid "you alone see the value in lost things.”"
+msgstr "yitirilen şeylerin değerini yalnız sen görüyorsun.”"
+
+#: 街・特別編-08.ks:1646
+msgctxt "page115.3"
+msgid "[line len=3]Above all, that she feels the beauty of this sunset."
+msgstr "[line len=3]En önemlisi de, onun bu gün batımının güzelliğini hissediyor olması."
+
+#. ses: CTYEH08_SHI_01fd9  (Shirou)
+#: 街・特別編-08.ks:1651
+msgctxt "page116.0"
+msgid "I finally understand."
+msgstr "Sonunda anlıyorum."
+
+#: 街・特別編-08.ks:1652
+msgctxt "page116.1"
+msgid "This whole day, she didn't hide her face even once."
+msgstr "Bütün bu gün boyunca yüzünü bir kez olsun saklamadı."
+
+#: 街・特別編-08.ks:1653
+msgctxt "page116.2"
+msgid "She saw that promise off with a smile. The promise that she could fulfill, if she only wished for it."
+msgstr "O sözü gülümseyerek uğurladı. Yalnızca dilese yerine getirebileceği o sözü."
+
+#. ses: CTYEH08_SHI_01fda  (Shirou)
+#: 街・特別編-08.ks:1659
+msgctxt "page117.0"
+msgid "“[line len=3]That's right. I'm going to settle the Holy Grail War once and for all.”"
+msgstr "“[line len=3]Aynen öyle. Kutsal Kase Savaşı'nı kesin olarak sona erdireceğim.”"
+
+#: 街・特別編-08.ks:1662
+msgctxt "page117.1"
+msgid "Such self-righteousness."
+msgstr "Ne büyük bir kendini beğenmişlik."
+
+#: 街・特別編-08.ks:1663
+msgctxt "page117.2"
+msgid "There's really no need to end the war."
+msgstr "Aslında savaşı bitirmeye hiç gerek yok."
+
+#: 街・特別編-08.ks:1664
+msgctxt "page117.3"
+msgid "I could just sleep until the fourth day."
+msgstr "Dördüncü güne kadar uyuyabilirim."
+
+#: 街・特別編-08.ks:1665
+msgctxt "page117.4"
+msgid "I could just close my eyes and let the four days pass me by."
+msgstr "Gözlerimi kapatıp dört günün geçip gitmesine izin verebilirim."
+
+#: 街・特別編-08.ks:1667
+msgctxt "page117.5"
+msgid "With that alone, this strangeness would end."
+msgstr "Yalnızca bununla bile bu tuhaflık sona ererdi."
+
+#: 街・特別編-08.ks:1672
+msgctxt "page118.0"
+msgid "But, that's not possible for Emiya Shirou."
+msgstr "Ama Emiya Shirou için bu mümkün değil."
+
+#: 街・特別編-08.ks:1673
+msgctxt "page118.1"
+msgid "That would be to disregard that which was lost."
+msgstr "Bu, yitirileni hiçe saymak olurdu."
+
+#: 街・特別編-08.ks:1674
+msgctxt "page118.2"
+msgid "To surrender to ignorant bliss, a life without progress."
+msgstr "Cehaletin mutluluğuna, ilerlemesiz bir hayata teslim olmak demekti."
+
+#: 街・特別編-08.ks:1676
+msgctxt "page118.3"
+msgid "He won't accept the most convenient happiness."
+msgstr "En zahmetsiz mutluluğu kabul etmeyecek."
+
+#: 街・特別編-08.ks:1677
+msgctxt "page118.4"
+msgid "He's not one to take whatever is thrown at him, this self-declared hero that's twisted to the bone."
+msgstr "Önüne atılan her şeyi alacak biri değil o; iliklerine kadar çarpık, kendi kendini kahraman ilan etmiş biri."
+
+#. ses: CTYEH08_SAV_01fdb  (Saber)
+#: 街・特別編-08.ks:1681
+msgctxt "page119.0"
+msgid "“Yes. You, and many others, may find that reprehensible."
+msgstr "“Evet. Sen ve daha birçokları bunu kınanacak bir şey sayabilirsiniz."
+
+#. ses: CTYEH08_SAV_01fdc  (Saber)
+#: 街・特別編-08.ks:1684
+msgctxt "page119.1"
+msgid "But I find it noble instead."
+msgstr "Ama ben tam tersine soylu buluyorum."
+
+#. ses: CTYEH08_SAV_01fdd  (Saber)
+#: 街・特別編-08.ks:1686
+msgctxt "page119.2"
+msgid "You will end the Holy Grail War. Whether I try to stop you or help you, I am sure the end result will not change.”"
+msgstr "Kutsal Kase Savaşı'nı sona erdireceksin. İster seni durdurmaya çalışayım ister sana yardım edeyim, sonucun değişmeyeceğinden eminim.”"
+
+#: 街・特別編-08.ks:1691
+msgctxt "page120.0"
+msgid "...That's why she didn't make any promises she couldn't keep."
+msgstr "...Tutamayacağı sözler vermemesinin sebebi buydu."
+
+#: 街・特別編-08.ks:1692
+msgctxt "page120.1"
+msgid "Like watching a well-made tale unfold, she simply smiled and closed her eyes to tomorrow."
+msgstr "İyi kurgulanmış bir masalın açılışını izler gibi yalnızca gülümsedi ve yarına gözlerini kapadı."
+
+#. ses: CTYEH08_SHI_01fde  (Shirou)
+#: 街・特別編-08.ks:1696
+msgctxt "page121.0"
+msgid "“...Is that really alright? My thoughts are a lot closer to being stubborn and fanatical.”"
+msgstr "“...Sahiden sorun değil mi? Düşüncelerim inatçılığa ve fanatizme çok daha yakın.”"
+
+#. ses: CTYEH08_SAV_01fdf  (Saber)
+#: 街・特別編-08.ks:1698
+msgctxt "page121.1"
+msgid "“Yes, I shall continue to protect that pride."
+msgstr "“Evet, o gururu korumaya devam edeceğim."
+
+#. ses: CTYEH08_SAV_01fe0  (Saber)
+#: 街・特別編-08.ks:1700
+msgctxt "page121.2"
+msgid "Until the very end, I offer my life as your sword.”"
+msgstr "Sonuna kadar hayatımı kılıcın olarak sunuyorum.”"
+
+#: 街・特別編-08.ks:1702
+msgctxt "page121.3"
+msgid "Now, this one was a promise."
+msgstr "İşte bu gerçekten bir sözdü."
+
+#: 街・特別編-08.ks:1703
+msgctxt "page121.4"
+msgid "She swore an oath to fight alongside me."
+msgstr "Yanımda savaşacağına yemin etti."
+
+#: 街・特別編-08.ks:1704
+msgctxt "page121.5"
+msgid "Without a ounce of regret, she will continue cutting the dream spectacularly into ribbons."
+msgstr "Zerre pişmanlık duymadan rüyayı görkemli bir şekilde lime lime doğramaya devam edecek."
+
+#. ses: CTYEH08_SAV_01fe1  (Saber)
+#: 街・特別編-08.ks:1714
+msgctxt "page122.0"
+msgid "“Please do not make such a sad face."
+msgstr "“Lütfen öyle üzgün bir yüz yapma."
+
+#. ses: CTYEH08_SAV_01fe2  (Saber)
+#: 街・特別編-08.ks:1716
+msgctxt "page122.1"
+msgid "It will be all right. Even if the end comes, it will not be farewell.”"
+msgstr "Her şey yoluna girecek. Son gelse bile bu bir veda olmayacak.”"
+
+#. ses: CTYEH08_SHI_01fe3  (Shirou)
+#: 街・特別編-08.ks:1718
+msgctxt "page122.2"
+msgid "“It won't?”"
+msgstr "“Olmayacak mı?”"
+
+#. ses: CTYEH08_SAV_01fe4  (Saber)
+#: 街・特別編-08.ks:1729
+msgctxt "page122.3"
+msgid "“No[line len=3]We shall each return to the future we desire.”"
+msgstr "“Hayır[line len=3]Her birimiz arzuladığımız geleceğe döneceğiz.”"
+
+#: 街・特別編-08.ks:1738
+msgctxt "page123.0"
+msgid "Well, of course."
+msgstr "Eh, tabii ya."
+
+#: 街・特別編-08.ks:1739
+msgctxt "page123.1"
+msgid "Whatever that desired future is, we'll know when the dark night ends."
+msgstr "O arzulanan gelecek neyse, karanlık gece sona erdiğinde öğreneceğiz."
+
+#: 街・特別編-08.ks:1741
+msgctxt "page123.2"
+msgid "[line len=3]There's nothing to be afraid of."
+msgstr "[line len=3]Korkacak hiçbir şey yok."
+
+#: 街・特別編-08.ks:1742
+msgctxt "page123.3"
+msgid "The light of the brightest star of them all is guiding me forward."
+msgstr "Bütün yıldızların en parlağının ışığı bana yol gösteriyor."
+
+#. ses: CTYEH08_SHI_01fe5  (Shirou)
+#: 街・特別編-08.ks:1746
+msgctxt "page124.0"
+msgid "“Let's go home, Saber."
+msgstr "“Hadi eve gidelim, Saber."
+
+#. ses: CTYEH08_SHI_01fe6  (Shirou)
+#: 街・特別編-08.ks:1748
+msgctxt "page124.1"
+msgid "Thanks for today.”"
+msgstr "Bugün için teşekkürler.”"
+
+#. ses: CTYEH08_SAV_01fe7  (Saber)
+#: 街・特別編-08.ks:1750
+msgctxt "page124.2"
+msgid "“Not at all. I should be the one thanking you, Shirou.”"
+msgstr "“Rica ederim. Teşekkür etmesi gereken benim, Shirou.”"
+
+#: 街・特別編-08.ks:1759
+msgctxt "page125.0"
+msgid "We resume walking."
+msgstr "Yürümeye devam ediyoruz."
+
+#: 街・特別編-08.ks:1760
+msgctxt "page125.1"
+msgid "The curtain falls on another day."
+msgstr "Bir günün daha perdesi iniyor."
+
+#: 街・特別編-08.ks:1763
+msgctxt "page125.2"
+msgid "Now[line len=3]When I wake up, I will have to keep living a life worthy of this sword myself[line len=3]"
+msgstr "Şimdi[line len=3]Uyandığımda, bu kılıca layık bir hayat yaşamayı kendim sürdürmek zorunda kalacağım[line len=3]"
+

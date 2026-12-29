@@ -1,0 +1,200 @@
+# Fate/hollow ataraxia - 夜編1-21.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編1-21.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編1-21.ks:9
+msgctxt "page0.0"
+msgid "Climbing up a long hill road, I finally arrive at the church."
+msgstr "Uzun bir yokuşu tırmandıktan sonra nihayet kiliseye varıyorum."
+
+#: 夜編1-21.ks:11
+msgctxt "page0.1"
+msgid "It's a dark night."
+msgstr "Karanlık bir gece."
+
+#: 夜編1-21.ks:12
+msgctxt "page0.2"
+msgid "Even though there isn't a single cloud, the moon is dark."
+msgstr "Tek bir bulut bile olmadığı halde ay sönük."
+
+#: 夜編1-21.ks:13
+msgctxt "page0.3"
+msgid "The only light seems to be coming from the church[line len=3]"
+msgstr "Tek ışık kiliseden geliyor gibi[line len=3]"
+
+#: 夜編1-21.ks:26
+msgctxt "page1.0"
+msgid "There is the ghost of a woman standing in the square."
+msgstr "Meydanda bir kadın hayaleti dikiliyor."
+
+#: 夜編1-21.ks:27
+msgctxt "page1.1"
+msgid "I'm reminded of a supernatural willow."
+msgstr "Aklıma doğaüstü bir söğüt geliyor."
+
+#. ses: NGH0121_SHI_00788  (Shirou)
+#: 夜編1-21.ks:31
+msgctxt "page2.0"
+msgid "“Yo...u[line len=3]”"
+msgstr "“Se...n[line len=3]”"
+
+#: 夜編1-21.ks:33
+msgctxt "page2.1"
+msgid "...I'm dreaming."
+msgstr "...Rüya görüyorum."
+
+#: 夜編1-21.ks:34
+msgctxt "page2.2"
+msgid "...Since when was I in a dream?"
+msgstr "...Ne zamandan beri rüyadaydım?"
+
+#: 夜編1-21.ks:35
+msgctxt "page2.3"
+msgid "...This is the first time I have seen her, I have never met her before, yet, I feel I know this woman very well."
+msgstr "...Onu ilk kez görüyorum, daha önce hiç karşılaşmadım, ama bu kadını çok iyi tanıyormuşum gibi hissediyorum."
+
+#. ses: NGH0121_SHI_00789  (Shirou)
+#: 夜編1-21.ks:44
+msgctxt "page3.0"
+msgid "“...Huh?”"
+msgstr "“...Ha?”"
+
+#: 夜編1-21.ks:46
+msgctxt "page3.1"
+msgid "...The woman passes beside me as if nothing happened."
+msgstr "...Kadın hiçbir şey olmamış gibi yanımdan geçip gidiyor."
+
+#. ses: NGH0121_SHI_0078a  (Shirou)
+#: 夜編1-21.ks:56
+msgctxt "page4.0"
+msgid "...I watch the ghost absentmindedly."
+msgstr "...Hayaleti dalgın dalgın izliyorum."
+
+#: 夜編1-21.ks:57
+msgctxt "page4.1"
+msgid "...There is no need to rush after it."
+msgstr "...Arkasından koşmaya gerek yok."
+
+#: 夜編1-21.ks:58
+msgctxt "page4.2"
+msgid "...After all, this is a dream."
+msgstr "...Sonuçta bu bir rüya."
+
+#: 夜編1-21.ks:59
+msgctxt "page4.3"
+msgid "...Even if I try, it will probably just vanish like a phantom when I catch up."
+msgstr "...Denesem bile yetiştiğimde muhtemelen bir hayalet gibi kaybolup gidecek."
+
+#: 夜編1-21.ks:63
+msgctxt "page4.4"
+msgid "Plus these things are in the way."
+msgstr "Hem bu şeyler de yolumu kesiyor."
+
+#: 夜編1-21.ks:82
+msgctxt "page6.0"
+msgid "I hear the chorus that I am so used to."
+msgstr "O çok alışık olduğum koroyu duyuyorum."
+
+#: 夜編1-21.ks:85
+msgctxt "page6.1"
+msgid "Even though someone told me not to come here alone, I seem to have forgotten that warning."
+msgstr "Biri bana buraya tek başıma gelmememi söylemiş olsa da o uyarıyı unutmuş gibiyim."
+
+#: 夜編1-21.ks:88
+msgctxt "page6.2"
+msgid "...However, I am lucky this time."
+msgstr "...Ama bu sefer şanslıyım."
+
+#: 夜編1-21.ks:91
+msgctxt "page6.3"
+msgid "Lucky that this is just a dream, and soon I will awake to my usual ceiling."
+msgstr "Bunun sadece bir rüya olmasından ve birazdan her zamanki tavanıma uyanacak olmamdan yana şanslıyım."
+
+#. ses: NGH0121_SHI_0078b  (Shirou)
+#: 夜編1-21.ks:99
+msgctxt "page7.0"
+msgid "“Guh[line len=3]gah.”"
+msgstr "“Guh[line len=3]gah.”"
+
+#: 夜編1-21.ks:101
+msgctxt "page7.1"
+msgid "Brutal claws run through my liver. [font color=0xEF0326]　　　　　　　　　　　　　　　(Stomach)[rf]"
+msgstr "Vahşi pençeler karaciğerimi delip geçiyor. [font color=0xEF0326]　　　　　　　　　　　　　　　(Karın)[rf]"
+
+#: 夜編1-21.ks:103
+msgctxt "page7.2"
+msgid "Like a strawberry stuck with a fork. [font color=0xEF0326]　　　　　　　　　　　　　　　(Legs)[rf]"
+msgstr "Çatal saplanmış bir çilek gibi. [font color=0xEF0326]　　　　　　　　　　　　　　　(Bacaklar)[rf]"
+
+#: 夜編1-21.ks:107
+msgctxt "page7.3"
+msgid "They pass through my joints, arriving at the face and neck. [font color=0xEF0326]　　　　　　　　　　　　(Neck)[rf]"
+msgstr "Eklemlerimden geçip yüzüme ve boynuma ulaşıyorlar. [font color=0xEF0326]　　　　　　　　　　　　(Boyun)[rf]"
+
+#: 夜編1-21.ks:112
+msgctxt "page7.4"
+msgid "I no longer have a throat and cannot manage a scream, only the sound of air escaping... [font color=0xEF0326]　　　　　　　　　　　　　　　(Help...)[rf]"
+msgstr "Artık boğazım yok, çığlık atamıyorum, yalnızca kaçan havanın sesi... [font color=0xEF0326]　　　　　　　　　　　　　　　(İmdat...)[rf]"
+
+#: 夜編1-21.ks:126
+msgctxt "page8.0"
+msgid "AAaAAh."
+msgstr "AAaAAh."
+
+#: 夜編1-21.ks:127
+msgctxt "page8.1"
+msgid "Brain, slashed, out."
+msgstr "Beyin, doğrandı, dışarı."
+
+#: 夜編1-21.ks:128
+msgctxt "page8.2"
+msgid "Because I'm in so much pain, because this situation is so vexing, I want to take my frustration out on some stuffed animal."
+msgstr "O kadar çok canım yandığı için, bu durum o kadar sinir bozucu olduğu için, hıncımı bir pelüş oyuncaktan çıkarmak istiyorum."
+
+#: 夜編1-21.ks:129
+msgctxt "page8.3"
+msgid "Stabbing the silly non-resistant toy with a kitchen knife. A slaughtering act that anyone can do, simple and tasteless."
+msgstr "Karşı koyamayan aptal oyuncağı mutfak bıçağıyla delik deşik etmek. Herkesin yapabileceği, basit ve zevksiz bir katliam."
+
+#: 夜編1-21.ks:130
+msgctxt "page8.4"
+msgid "I feel sick with it, nauseous, now that I am playing the part of the stuffed animal."
+msgstr "Şimdi pelüş oyuncak rolünü ben oynayınca midem bulanıyor, öğüresim geliyor."
+
+#: 夜編1-21.ks:136
+msgctxt "page9.0"
+msgid "[line len=3]Oh, I'm alright."
+msgstr "[line len=3]Ha, ben iyiyim."
+
+#: 夜編1-21.ks:138
+msgctxt "page9.1"
+msgid "This is a dream."
+msgstr "Bu bir rüya."
+
+#: 夜編1-21.ks:139
+msgctxt "page9.2"
+msgid "Now, as soon as this crunching incident ends,"
+msgstr "Şimdi, bu çatır çutur olayı biter bitmez,"
+
+#: 夜編1-21.ks:140
+msgctxt "page9.3"
+msgid "it will be as if it never happened,"
+msgstr "hiç yaşanmamış gibi olacak,"
+
+#: 夜編1-21.ks:141
+msgctxt "page9.4"
+msgid "because it will have never happened,"
+msgstr "çünkü hiç yaşanmamış olacak,"
+
+#: 夜編1-21.ks:142
+msgctxt "page9.5"
+msgid "because I will wake up in my next form[line len=3]"
+msgstr "çünkü bir sonraki halimde uyanacağım[line len=3]"
+

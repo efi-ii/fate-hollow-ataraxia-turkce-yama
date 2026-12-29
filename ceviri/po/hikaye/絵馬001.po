@@ -1,0 +1,41 @@
+# Fate/hollow ataraxia - 絵馬001.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬001.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__01_RIN_0000  (Rin)
+#: 絵馬001.ks:5
+msgctxt "page0.0"
+msgid "“Archer's new sprite and an additional variant.”"
+msgstr "“Archer'ın yeni görseli ve bir de ek çeşitlemesi.”"
+
+#. ses: EMA__01_RIN_0010  (Rin)
+#: 絵馬001.ks:10
+msgctxt "page1.0"
+msgid "“The plain clothes (Right) design was introduced right near the end of production, actually...”"
+msgstr "“Sivil kıyafet (Sağ) tasarımı aslında yapımın tam sonuna doğru eklendi...”"
+
+#. ses: EMA__01_ARC_0000  (Archer)
+#: 絵馬001.ks:15
+msgctxt "page2.0"
+msgid "“But I also like the sleeveless (Center) one.”"
+msgstr "“Ama ben kolsuz olanı (Orta) da seviyorum.”"
+
+#. ses: EMA__01_RIN_0020  (Rin)
+#: 絵馬001.ks:20
+msgctxt "page3.0"
+msgid "“Oh, is that so?[br]　The concept artist said, \"I was worried he would look way out of place just walking around town like that, so I hurriedly drew up another design.\"”"
+msgstr "“Ya, öyle mi?[br]　Konsept çizeri, “Bu haliyle şehirde dolaşsa fena halde sırıtır diye endişelendim, o yüzden alelacele bir tasarım daha çizdim,” demişti.”"
+
+#. ses: EMA__01_ARC_0010  (Archer)
+#: 絵馬001.ks:28
+msgctxt "page4.0"
+msgid "“But I...! [wait canskip=0 time=400]Like it!”"
+msgstr "“Ama ben...! [wait canskip=0 time=400]Onu seviyorum!”"
+

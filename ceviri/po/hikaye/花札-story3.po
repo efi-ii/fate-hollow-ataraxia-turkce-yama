@@ -1,0 +1,413 @@
+# Fate/hollow ataraxia - 花札-story3.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story3.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST3_DIR_1669  (Illya (Dojo))
+#: 花札-story3.ks:10
+msgctxt "page0.0"
+msgid "「Matou...!」"
+msgstr "「Matou...!」"
+
+#. ses: HST3_SAD_1684  (SAD)
+#: 花札-story3.ks:14
+msgctxt "page0.1"
+msgid "「[line len=3]It was a wonderful fight."
+msgstr "「[line len=3]Harika bir dövüştü."
+
+#. ses: HST3_SAD_1685  (SAD)
+#: 花札-story3.ks:16
+msgctxt "page0.2"
+msgid "Splendid job, Fujimura-sensei, Illya-chan.」"
+msgstr "Müthiş iş çıkardınız Fujimura-sensei, Illya-chan.」"
+
+#. ses: HST3_DTG_1718  (Taiga (Dojo))
+#: 花札-story3.ks:21
+msgctxt "page0.3"
+msgid "「Sakura...!」[rf]"
+msgstr "「Sakura...!」[rf]"
+
+#. ses: HST3_SAD_1686  (SAD)
+#: 花札-story3.ks:28
+msgctxt "page0.4"
+msgid "「To think that you would end up defeating Saber... You are certainly not ones to be taken lightly.」"
+msgstr "「Sonunda Saber'ı yeneceğiniz kimin aklına gelirdi... Sizi kesinlikle hafife almamak lazım.」"
+
+#. ses: HST3_SAD_1687  (SAD)
+#: 花札-story3.ks:32
+msgctxt "page0.5"
+msgid "「[line len=3]Finding a way to pull that nuisance away from Senpai used to be my biggest problem. Fufu, thanks to you two, I ended up winning in the end, too.」"
+msgstr "「[line len=3]O baş belasını Senpai'den koparmanın bir yolunu bulmak eskiden en büyük derdimdi. Fufu, siz ikiniz sayesinde sonunda ben de kazanmış oldum.」"
+
+#. ses: HST3_DTG_1720  (Taiga (Dojo))
+#: 花札-story3.ks:36
+msgctxt "page0.6"
+msgid "「Eeeeek! Sakura-chan's black! [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST3_DTG_1721 splitpart=2]Totally black!」"
+msgstr "「İiiik! Sakura-chan kara! [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST3_DTG_1721 splitpart=2]Kapkara!」"
+
+#. ses: HST3_DTG_1722  (Taiga (Dojo))
+#: 花札-story3.ks:40
+msgctxt "page1.0"
+msgid "「Hold on, I didn't ask for a last boss on the second round!」"
+msgstr "「Durun bir dakika, ikinci rauntta son boss istemedim ben!」"
+
+#. ses: HST3_DIR_1670  (Illya (Dojo))
+#: 花札-story3.ks:43
+msgctxt "page1.1"
+msgid "「Tch...!"
+msgstr "「Cık...!"
+
+#. ses: HST3_DIR_1671  (Illya (Dojo))
+#: 花札-story3.ks:45
+msgctxt "page1.2"
+msgid "We've been had! The Emiya residence is also Sakura's field, isn't it...!?」"
+msgstr "Tuzağa düştük! Emiya konağı da Sakura'nın sahası, değil mi...!?」"
+
+#. ses: HST3_DIR_1672  (Illya (Dojo))
+#: 花札-story3.ks:49
+msgctxt "page2.0"
+msgid "「Geez, this is why you can't just trust Kotomine!」"
+msgstr "「Of ya, Kotomine'ye güvenilmemesinin sebebi işte bu!」"
+
+#. ses: HST3_DTG_1723  (Taiga (Dojo))
+#: 花札-story3.ks:53
+msgctxt "page2.1"
+msgid "「W-W-What should we do, Illya-chan...!?"
+msgstr "「N-N-Ne yapacağız Illya-chan...!?"
+
+#. ses: HST3_DTG_1724  (Taiga (Dojo))
+#: 花札-story3.ks:55
+msgctxt "page2.2"
+msgid "Sakura-chan is on to us like a Predator...!」"
+msgstr "Sakura-chan bir Predator gibi peşimizde...!」"
+
+#. ses: HST3_DTG_1725  (Taiga (Dojo))
+#: 花札-story3.ks:58
+msgctxt "page2.3"
+msgid "「Uu, so the rumors of the depression piling up and exploding once a year, turning her into a monster, they were all true...」"
+msgstr "「Uu, demek o söylentiler doğruymuş; biriken bunalım yılda bir patlayıp onu canavara çeviriyormuş...」"
+
+#. ses: HST3_DTG_1726  (Taiga (Dojo))
+#: 花札-story3.ks:61
+msgctxt "page2.4"
+msgid "「Poor Shirou, black-bellied junior with an empty-belly foreigner, then a malicious idol with a wicked loli...」"
+msgstr "「Zavallı Shirou; içi kara bir kouhai ile karnı aç bir yabancı, sonra da kötü niyetli bir idol ile hain bir loli...」"
+
+#. ses: HST3_DTG_1727  (Taiga (Dojo))
+#: 花札-story3.ks:65
+msgctxt "page3.0"
+msgid "「Ah, is the older, but beautiful teacher the only decent heroine...」"
+msgstr "「Ah, yaşı büyük ama güzel öğretmen tek düzgün kadın kahraman mı yani...」"
+
+#. ses: HST3_SAD_1688  (SAD)
+#: 花札-story3.ks:68
+msgctxt "page3.1"
+msgid "「Oh my. You sure have the nerve to talk, Fujimura-sensei.」"
+msgstr "「Aman aman. Bu lafları edecek yüreği nereden buluyorsunuz, Fujimura-sensei.」"
+
+#. ses: HST3_SAD_1689  (SAD)
+#: 花札-story3.ks:71
+msgctxt "page3.2"
+msgid "「Knowing how much you're scared of ghosts, I thought you'd give up soon enough like this.」"
+msgstr "「Hayaletlerden ne kadar korktuğunuzu bildiğimden, bu halimle hemen pes edersiniz sanmıştım.」"
+
+#. ses: HST3_SAD_1690  (SAD)
+#: 花札-story3.ks:75
+msgctxt "page4.0"
+msgid "「Could it be that you still want to fight?」"
+msgstr "「Yoksa hala dövüşmek mi istiyorsunuz?」"
+
+#. ses: HST3_DTG_1728  (Taiga (Dojo))
+#: 花札-story3.ks:78
+msgctxt "page4.1"
+msgid "「Nope. Ghosts are terrible."
+msgstr "「Hayır. Hayaletler korkunçtur."
+
+#. ses: HST3_DTG_1729  (Taiga (Dojo))
+#: 花札-story3.ks:80
+msgctxt "page4.2"
+msgid "Or rather, the ones without consciousness are.」"
+msgstr "Daha doğrusu bilinci olmayanlar korkunç.」"
+
+#. ses: HST3_DTG_1731  (Taiga (Dojo))
+#: 花札-story3.ks:83
+msgctxt "page4.3"
+msgid "「Stuff like zombies and whatnot isn't that scary, [hfwaitvoice canskip=1][hfwww layer=1][hfsay storage=HST3_DTG_1732 splitpart=2]but you're using that strange black stuff, Sakura-chan.」"
+msgstr "「Zombi falan o kadar da korkunç değil, [hfwaitvoice canskip=1][hfwww layer=1][hfsay storage=HST3_DTG_1732 splitpart=2]ama sen o tuhaf kara şeyi kullanıyorsun, Sakura-chan.」"
+
+#. ses: HST3_DTG_1733  (Taiga (Dojo))
+#: 花札-story3.ks:87
+msgctxt "page5.0"
+msgid "「That's just disgusting, so it's no good.」"
+msgstr "「O düpedüz iğrenç, o yüzden olmaz.」"
+
+#. ses: HST3_SAD_1691  (SAD)
+#: 花札-story3.ks:91
+msgctxt "page5.1"
+msgid "「I see, disgusting, am I?"
+msgstr "「Demek öyle, iğrencim ha?"
+
+#. ses: HST3_SAD_1692  (SAD)
+#: 花札-story3.ks:93
+msgctxt "page5.2"
+msgid "[line len=3]Fujimura-sensei. The mouth is the source of all disasters, do you happen to know the saying?」"
+msgstr "[line len=3]Fujimura-sensei. “İnsanın başına ne gelirse dilinden gelir” sözünü bilir misiniz acaba?」"
+
+#. ses: HST3_DTG_1734  (Taiga (Dojo))
+#: 花札-story3.ks:97
+msgctxt "page5.3"
+msgid "「Eek, h-help me, Illya-chan!」"
+msgstr "「İik, y-yardım et Illya-chan!」"
+
+#. ses: HST3_DIR_1673  (Illya (Dojo))
+#: 花札-story3.ks:100
+msgctxt "page5.4"
+msgid "「Tch... Sorry, Taiga, I can't protect you. I'm not very good at dealing with Sakura either.」"
+msgstr "「Cık... Üzgünüm Taiga, seni koruyamam. Ben de Sakura'yla pek baş edemiyorum.」"
+
+#. ses: HST3_DIR_1674  (Illya (Dojo))
+#: 花札-story3.ks:103
+msgctxt "page5.5"
+msgid "「...No, a natural enemy, even.」"
+msgstr "「...Hayır, hatta doğal düşmanım.」"
+
+#. ses: HST3_DIR_1675  (Illya (Dojo))
+#: 花札-story3.ks:107
+msgctxt "page6.0"
+msgid "「She won't receive any damage from it, but I'll get dirtied just by being touched by her.」"
+msgstr "「O benden hiç hasar almaz ama bana dokunması bile beni kirletir.」"
+
+#. ses: HST3_DTG_1735  (Taiga (Dojo))
+#: 花札-story3.ks:110
+msgctxt "page6.1"
+msgid "「Mmh.」"
+msgstr "「Hımm.」"
+
+#. ses: HST3_SAD_1693  (SAD)
+#: 花札-story3.ks:113
+msgctxt "page6.2"
+msgid "「Fufu, so that's how it is.」"
+msgstr "「Fufu, demek durum bu.」"
+
+#. ses: HST3_SAD_1694  (SAD)
+#: 花札-story3.ks:117
+msgctxt "page7.0"
+msgid "「You displayed such excellent skill at dealing with Saber-san, but you can't just keep on using that technique, can you?」"
+msgstr "「Saber-san'ın hakkından gelmekte harika bir ustalık gösterdiniz ama o tekniği sürekli kullanamazsınız, değil mi?」"
+
+#. ses: HST3_SAD_1696  (SAD)
+#: 花札-story3.ks:120
+msgctxt "page7.1"
+msgid "「Illya-chan won't win against me, and even if she tries, the outcome is obvious.[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST3_SAD_1697 splitpart=2] Yes, in but one gulp, beaten to a pulp.」"
+msgstr "「Illya-chan beni yenemez, denese bile sonuç belli.[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST3_SAD_1697 splitpart=2] Evet, tek lokmada yutar, posasını çıkarırım.」"
+
+#. ses: HST3_DTG_1736  (Taiga (Dojo))
+#: 花札-story3.ks:124
+msgctxt "page7.2"
+msgid "「Uu, how evil."
+msgstr "「Uu, ne kötü kalpli."
+
+#. ses: HST3_DTG_1737  (Taiga (Dojo))
+#: 花札-story3.ks:126
+msgctxt "page7.3"
+msgid "She kind of looks possessed by something really bad.」"
+msgstr "Sanki çok fena bir şey içine girmiş gibi.」"
+
+#. ses: HST3_DTG_1738  (Taiga (Dojo))
+#: 花札-story3.ks:130
+msgctxt "page8.0"
+msgid "「What do you think, Rider-san?」"
+msgstr "「Sen ne dersin, Rider-san?」"
+
+#. ses: HST3_RAD_1709  (Rider)
+#: 花札-story3.ks:133
+msgctxt "page8.1"
+msgid "「[line len=3]Definitely possessed.」"
+msgstr "「[line len=3]Kesinlikle içine bir şey girmiş.」"
+
+#. ses: HST3_RAD_1710  (Rider)
+#: 花札-story3.ks:137
+msgctxt "page9.0"
+msgid "「Since it doesn't suit her, I urged her to stop. Yet she gleefully declared this to be \"the last chance\".」"
+msgstr "「Ona yakışmadığı için vazgeçmesini söyledim. Ama o neşeyle bunun “son şans” olduğunu ilan etti.」"
+
+#. ses: HST3_SAD_1698  (SAD)
+#: 花札-story3.ks:141
+msgctxt "page9.1"
+msgid "「S-Shhhh...!"
+msgstr "「Ş-Şşşş...!"
+
+#. ses: HST3_SAD_1699  (SAD)
+#: 花札-story3.ks:143
+msgctxt "page9.2"
+msgid "Rider, that's supposed to be a secret...!」"
+msgstr "Rider, bu sır olacaktı...!」"
+
+#. ses: HST3_SAD_1700  (SAD)
+#: 花札-story3.ks:147
+msgctxt "page9.3"
+msgid "「I-I'm taking part in the Holy Grail War of my own will! No matter who the opponent Master is, I will not hold back!」"
+msgstr "「K-Kutsal Kase Savaşı'na kendi isteğimle katılıyorum! Karşımdaki Efendi kim olursa olsun acımayacağım!」"
+
+#. ses: HST3_DTG_1739  (Taiga (Dojo))
+#: 花札-story3.ks:151
+msgctxt "page9.4"
+msgid "「Oho, so she is possessed, after all.」"
+msgstr "「Oho, demek gerçekten içine bir şey girmiş.」"
+
+#. ses: HST3_DTG_1740  (Taiga (Dojo))
+#: 花札-story3.ks:154
+msgctxt "page9.5"
+msgid "「You're after our star, right?"
+msgstr "「Yıldızımızın peşindesin, değil mi?"
+
+#. ses: HST3_DTG_1741  (Taiga (Dojo))
+#: 花札-story3.ks:156
+msgctxt "page9.6"
+msgid "Won't you tell us what your wish is before killing us, at least?」"
+msgstr "Bizi öldürmeden önce hiç değilse dileğini söylemez misin?」"
+
+#. ses: HST3_SAD_1701  (SAD)
+#: 花札-story3.ks:159
+msgctxt "page9.7"
+msgid "「My wish is clear. To destroy the image created by the original story!」"
+msgstr "「Dileğim açık. Orijinal hikayenin yarattığı imajı yok etmek!」"
+
+#. ses: HST3_SAD_1702  (SAD)
+#: 花札-story3.ks:163
+msgctxt "page9.8"
+msgid "「Using the power of the Holy Grail, remake the Sakura: Violent Moe, Pure Love scenario, this time for sure!」"
+msgstr "「Kutsal Kasenin gücünü kullanıp “Sakura: Moe Fırtınası, Saf Aşk” senaryosunu yeniden yapacağım, bu sefer kesin!」"
+
+#. ses: HST3_DIR_1676  (Illya (Dojo))
+#: 花札-story3.ks:176
+msgctxt "page9.9"
+msgid "「Kyaaaa...!?」"
+msgstr "「Kyaaaa...!?」"
+
+#. ses: HST3_DTG_1742  (Taiga (Dojo))
+#: 花札-story3.ks:186
+msgctxt "page9.10"
+msgid "「Ouchh... Her strikes are sure effective for being just a shadow.」"
+msgstr "「Ayy... Sadece bir gölge olmasına rağmen darbeleri epey etkili.」"
+
+#. ses: HST3_DIR_1677  (Illya (Dojo))
+#: 花札-story3.ks:189
+msgctxt "page9.11"
+msgid "「Taiga, why...?"
+msgstr "「Taiga, neden...?"
+
+#. ses: HST3_DIR_1678  (Illya (Dojo))
+#: 花札-story3.ks:191
+msgctxt "page9.12"
+msgid "You aren't good at dealing with Dark Sakura either, are you...?」"
+msgstr "Sen de Kara Sakura'yla pek baş edemiyorsun, değil mi...?」"
+
+#. ses: HST3_DTG_1744  (Taiga (Dojo))
+#: 花札-story3.ks:194
+msgctxt "page9.13"
+msgid "「Mm, that's true, but it's not a matter of life or death, either. We're still friends until we get our hands on the Holy Grail,[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST3_DTG_1745 splitpart=2] aren't we?」"
+msgstr "「Mm, doğru, ama ölüm kalım meselesi de değil. Kutsal Kaseyi ele geçirene kadar hala arkadaşız,[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST3_DTG_1745 splitpart=2] öyle değil mi?」"
+
+#. ses: HST3_DIR_1679  (Illya (Dojo))
+#: 花札-story3.ks:197
+msgctxt "page9.14"
+msgid "「Taiga[line len=3]」"
+msgstr "「Taiga[line len=3]」"
+
+#. ses: HST3_RAD_1711  (Rider)
+#: 花札-story3.ks:200
+msgctxt "page9.15"
+msgid "「Sakura, your plan has backfired. It is a sure way to solidify the villain's image.」"
+msgstr "「Sakura, planın geri tepti. Kötü karakter imajını pekiştirmenin en kesin yolu bu.」"
+
+#. ses: HST3_SAD_1704  (SAD)
+#: 花札-story3.ks:203
+msgctxt "page9.16"
+msgid "「I-[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST3_SAD_1705 splitpart=2]I know that...!"
+msgstr "「B-[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST3_SAD_1705 splitpart=2]Biliyorum...!"
+
+#. ses: HST3_SAD_1707  (SAD)
+#: 花札-story3.ks:206
+msgctxt "page9.17"
+msgid "I shall not let my stock drop any further. I could just swallow the whole mansion, [hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=桜 face=哀 layer=0 left=7 top=27 time=200][hfsay storage=HST3_SAD_1708 splitpart=2]Ri...?」"
+msgstr "İtibarımın daha fazla düşmesine izin vermeyeceğim. Bütün konağı yutabilirdim ki, [hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=桜 face=哀 layer=0 left=7 top=27 time=200][hfsay storage=HST3_SAD_1708 splitpart=2]Ri...?」"
+
+#. ses: HST3_SAK_1714  (Sakura)
+#: 花札-story3.ks:222
+msgctxt "page9.18"
+msgid "「No way, the Cursed Boundary Layer has been dissolved...!?」"
+msgstr "「Olamaz, Lanetli Sınır Katmanı çözüldü mü...!?」"
+
+#. ses: HST3_DIR_1680  (Illya (Dojo))
+#: 花札-story3.ks:225
+msgctxt "page9.19"
+msgid "「Another Reality Marble[line len=3]"
+msgstr "「Bir Gerçeklik Küresi daha[line len=3]"
+
+#. ses: HST3_DIR_1682  (Illya (Dojo))
+#: 花札-story3.ks:227
+msgctxt "page9.20"
+msgid "Don't do it, Taiga! If you keep this up, your body won't take it...!」"
+msgstr "Yapma Taiga! Böyle devam edersen bedenin dayanamaz...!」"
+
+#. ses: HST3_DTG_1746  (Taiga (Dojo))
+#: 花札-story3.ks:230
+msgctxt "page9.21"
+msgid "「Why?"
+msgstr "「Neden ki?"
+
+#. ses: HST3_DTG_1747  (Taiga (Dojo))
+#: 花札-story3.ks:232
+msgctxt "page9.22"
+msgid "Sakura-chan said the same thing, but it's not really that big of a deal, you know?」"
+msgstr "Sakura-chan de aynı şeyi söyledi ama o kadar büyütülecek bir şey değil, biliyor musun?」"
+
+#. ses: HST3_DTG_1748  (Taiga (Dojo))
+#: 花札-story3.ks:236
+msgctxt "page10.0"
+msgid "「If anything, it's matching everyone's acting style that's the biggest pain.」"
+msgstr "「Asıl zor olan, herkesin oyunculuk tarzına ayak uydurmak.」"
+
+#. ses: HST3_RAD_1712  (Rider)
+#: 花札-story3.ks:245
+msgctxt "page10.1"
+msgid "「...[hfsweat layer=0]What a load of crock."
+msgstr "「...[hfsweat layer=0]Ne saçmalık ama."
+
+#. ses: HST3_RAD_1713  (Rider)
+#: 花札-story3.ks:247
+msgctxt "page10.2"
+msgid "Sakura, we have to prepare for battle. It appears there is no choice but to face them head-on.」"
+msgstr "Sakura, savaşa hazırlanmalıyız. Onlarla doğrudan yüzleşmekten başka çare yok gibi görünüyor.」"
+
+#. ses: HST3_SAK_1716  (Sakura)
+#: 花札-story3.ks:250
+msgctxt "page10.3"
+msgid "「Ah[line len=3]Y-Yes!"
+msgstr "「Ah[line len=3]E-Evet!"
+
+#. ses: HST3_SAK_1717  (Sakura)
+#: 花札-story3.ks:252
+msgctxt "page10.4"
+msgid "Here we go, Rider...!」"
+msgstr "Başlıyoruz, Rider...!」"
+
+#. ses: HST3_DTG_1749  (Taiga (Dojo))
+#: 花札-story3.ks:256
+msgctxt "page10.5"
+msgid "「That's the spirit!"
+msgstr "「İşte bu ruh!"
+
+#. ses: HST3_DTG_1750  (Taiga (Dojo))
+#: 花札-story3.ks:258
+msgctxt "page10.6"
+msgid "Okay, Illya-chan, let's show them what we're made of!」"
+msgstr "Tamam Illya-chan, onlara neyden yapıldığımızı gösterelim!」"
+

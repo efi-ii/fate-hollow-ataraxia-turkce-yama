@@ -1,0 +1,1086 @@
+# Fate/hollow ataraxia - 衛宮邸・4日目-41.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・4日目-41.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・4日目-41.ks:5
+msgctxt "page0.0"
+msgid "...It's almost time."
+msgstr "...Neredeyse vakit geldi."
+
+#: 衛宮邸・4日目-41.ks:6
+msgctxt "page0.1"
+msgid "We have quite an unusual guest coming to visit today."
+msgstr "Bugün epey sıra dışı bir misafirimiz gelecek."
+
+#: 衛宮邸・4日目-41.ks:8
+msgctxt "page0.2"
+msgid "Actually, it looks like they're already here."
+msgstr "Aslında çoktan gelmiş gibi."
+
+#: 衛宮邸・4日目-41.ks:9
+msgctxt "page0.3"
+msgid "Standing up, I make my way to the entrance."
+msgstr "Ayağa kalkıp kapıya yöneliyorum."
+
+#. ses: EMI0441_SHI_03cb1  (Shirou)
+#: 衛宮邸・4日目-41.ks:21
+msgctxt "page1.0"
+msgid "“Welco...”"
+msgstr "“Hoş gel...”"
+
+#: 衛宮邸・4日目-41.ks:22
+msgctxt "page1.1"
+msgid "...What? No one's there?"
+msgstr "...Ne? Kimse yok mu?"
+
+#: 衛宮邸・4日目-41.ks:27
+msgctxt "page1.2"
+msgid "...Yep, no one's there. Was it a prank, after all?"
+msgstr "...Evet, kimse yok. Demek şakaymış."
+
+#. ses: EMI0441_SHI_03cb2  (Shirou)
+#: 衛宮邸・4日目-41.ks:40
+msgctxt "page2.0"
+msgid "“Sheesh, ding-dong dash? Who DOES that these days? Even kindergartners and Fuji-nee are too mature for... [waitvoice time=7084]What the, [waitvoice time=7199][playstop time=200 nowait=1][movefg textoff=0 opacity=255 left=53 top=10 time=200 accel=2 storage=キャスター私服01e(近)][shock vmax=40 time=400 count=4][wm canskip=0][movefg textoff=0 opacity=255 left=250 top=10 time=5000 accel=0 storage=キャスター私服01e(近)]whoooaaahhhh!”"
+msgstr "“Hadi ama, zile basıp kaçma mı? Bu devirde bunu kim YAPAR? Anaokulu çocukları ve Fuji-nee bile bunun için fazla olgun... [waitvoice time=7084]Ne oluyo, [waitvoice time=7199][playstop time=200 nowait=1][movefg textoff=0 opacity=255 left=53 top=10 time=200 accel=2 storage=キャスター私服01e(近)][shock vmax=40 time=400 count=4][wm canskip=0][movefg textoff=0 opacity=255 left=250 top=10 time=5000 accel=0 storage=キャスター私服01e(近)]vaaaaaahhhh!”"
+
+#: 衛宮邸・4日目-41.ks:41
+msgctxt "page2.1"
+msgid "I couldn't tell when or how Caster got in, but there she is, in our entryway, counting the shoes."
+msgstr "Caster'ın ne zaman ve nasıl içeri girdiğini anlayamadım ama işte orada, girişimizde durmuş ayakkabıları sayıyor."
+
+#. ses: EMI0441_SHI_03cb3  (Shirou)
+#: 衛宮邸・4日目-41.ks:50
+msgctxt "page3.0"
+msgid "“Hey...”"
+msgstr "“Hey...”"
+
+#. ses: EMI0441_CAS_03cb4  (Caster)
+#: 衛宮邸・4日目-41.ks:53
+msgctxt "page3.1"
+msgid "“Oh, there you are, boy. If it's why the intruder-alert barrier didn't react that you're wondering about, I simply asked it to ignore me.”"
+msgstr "“A, buradasın demek, çocuk. İzinsiz giriş bariyerinin neden tepki vermediğini merak ediyorsan, ondan beni görmezden gelmesini rica ettim, o kadar.”"
+
+#: 衛宮邸・4日目-41.ks:60
+msgctxt "page4.0"
+msgid "She doesn't spare so much as a glance my way, but keeps glaring at the shoes with a pensive look on her face."
+msgstr "Bana bir kez bile bakmadan, yüzünde dalgın bir ifadeyle ayakkabılara dik dik bakmaya devam ediyor."
+
+#: 衛宮邸・4日目-41.ks:61
+msgctxt "page4.1"
+msgid "Does it bother her if the heels aren't all lined up neatly?"
+msgstr "Topukların hepsi düzgünce hizalanmamış diye mi rahatsız oluyor?"
+
+#. ses: EMI0441_CAS_03cb6  (Caster)
+#: 衛宮邸・4日目-41.ks:67
+msgctxt "page5.0"
+msgid "“By the way, does Sakura-san happen to be here?”"
+msgstr "“Bu arada, Sakura-san burada mı acaba?”"
+
+#. ses: EMI0441_SHI_03cb7  (Shirou)
+#: 衛宮邸・4日目-41.ks:69
+msgctxt "page5.1"
+msgid "“What, is that it?”"
+msgstr "“Ne, hepsi bu mu?”"
+
+#: 衛宮邸・4日目-41.ks:70
+msgctxt "page5.2"
+msgid "To Caster, this is the home base of a former enemy. Things between her, Tohsaka, and Saber are precarious even now."
+msgstr "Caster için burası eski bir düşmanın üssü. Onunla Tohsaka ve Saber arasındaki durum hala pamuk ipliğine bağlı."
+
+#: 衛宮邸・4日目-41.ks:71
+msgctxt "page5.3"
+msgid "So she's asking if Sakura, who might be on her side, is in."
+msgstr "O yüzden kendi tarafında olabilecek Sakura'nın içeride olup olmadığını soruyor."
+
+#. ses: EMI0441_SHI_03cb8  (Shirou)
+#: 衛宮邸・4日目-41.ks:75
+msgctxt "page6.0"
+msgid "“No, she's out shopping in Shinto today. She said she won't be back before nightfall.”"
+msgstr "“Hayır, bugün Shinto'ya alışverişe gitti. Akşam olmadan dönmeyeceğini söyledi.”"
+
+#. ses: EMI0441_CAS_03cb9  (Caster)
+#: 衛宮邸・4日目-41.ks:78
+msgctxt "page6.1"
+msgid "“Well, that is a relief.”"
+msgstr "“Eh, bu içimi rahatlattı.”"
+
+#. ses: EMI0441_SHI_03cba  (Shirou)
+#: 衛宮邸・4日目-41.ks:80
+msgctxt "page6.2"
+msgid "“Yeah, if you asked me ahead of time, I'd have tried to hold... [waitvoice time=3555][wait canskip=0 time=400]Wait, what?”"
+msgstr "“Evet, bana önceden sorsaydın tutmaya çalışır... [waitvoice time=3555][wait canskip=0 time=400]Bir dakika, ne?”"
+
+#. ses: EMI0441_CAS_03cbb  (Caster)
+#: 衛宮邸・4日目-41.ks:83
+msgctxt "page6.3"
+msgid "“I'd much rather not be seen here by that girl.”"
+msgstr "“Burada o kız tarafından görülmemeyi çok daha fazla tercih ederim.”"
+
+#. ses: EMI0441_CAS_03cbc  (Caster)
+#: 衛宮邸・4日目-41.ks:89
+msgctxt "page7.0"
+msgid "“You see, she believes that I'm a model wife, doesn't she? If she knew that the model wife had come here to ask a boy for a favor like this...”"
+msgstr "“Anlıyorsun ya, o benim örnek bir eş olduğuma inanıyor, değil mi? Örnek eşin bir çocuktan böyle bir ricada bulunmak için buraya geldiğini öğrenirse...”"
+
+#. ses: EMI0441_SHI_03cbd  (Shirou)
+#: 衛宮邸・4日目-41.ks:91
+msgctxt "page7.1"
+msgid "“Oh, I see. You don't want to destroy the beautiful image she has of you.”"
+msgstr "“Ha, anladım. Kafasındaki o güzel imajını yıkmak istemiyorsun.”"
+
+#: 衛宮邸・4日目-41.ks:92
+msgctxt "page7.2"
+msgid "I recall a certain incident that went down in the shopping district. If Sakura were to find out, she'd be disappointed, to say the least."
+msgstr "Çarşıda yaşanan bir olayı hatırlıyorum. Sakura öğrenecek olsa, en hafif tabirle hayal kırıklığına uğrardı."
+
+#. ses: EMI0441_CAS_03cbe  (Caster)
+#: 衛宮邸・4日目-41.ks:97
+msgctxt "page8.0"
+msgid "“Hardly. I simply wish to avoid the embarrassment that would result.”"
+msgstr "“Hiç de değil. Sadece doğacak utançtan kaçınmak istiyorum.”"
+
+#. ses: EMI0441_SHI_03cbf  (Shirou)
+#: 衛宮邸・4日目-41.ks:99
+msgctxt "page8.1"
+msgid "“...I think I get the idea."
+msgstr "“...Sanırım anladım."
+
+#. ses: EMI0441_SHI_03cc0  (Shirou)
+#: 衛宮邸・4日目-41.ks:101
+msgctxt "page8.2"
+msgid "I won't let on to Sakura that you were here, and all the others are out right now, so come on in.”"
+msgstr "Sakura'ya burada olduğunu çaktırmayacağım, diğerleri de şu an dışarıda, gir içeri.”"
+
+#. ses: EMI0441_CAS_03cc1  (Caster)
+#: 衛宮邸・4日目-41.ks:106
+msgctxt "page9.0"
+msgid "“Good to hear. Then let me say it properly: good afternoon, boy."
+msgstr "“Bunu duyduğuma sevindim. O halde düzgünce söyleyeyim: İyi günler, çocuk."
+
+#. ses: EMI0441_CAS_03cc2  (Caster)
+#: 衛宮邸・4日目-41.ks:108
+msgctxt "page9.1"
+msgid "No, wait, today \"Sensei\" might be more appropriate.”"
+msgstr "Yok, dur, bugün “Sensei” demem daha uygun olabilir.”"
+
+#. ses: EMI0441_SHI_03cc3  (Shirou)
+#: 衛宮邸・4日目-41.ks:118
+msgctxt "page10.0"
+msgid "“No. This[line len=3]Umm, lots of these have \"hollow hearts\" inside, so you shouldn't be so quick to just choose the biggest ones.”"
+msgstr "“Hayır. Bunun[line len=3]Şey, bunların çoğunun içi “kof” oluyor, o yüzden hemen en büyüklerini seçmeye kalkmamalısın.”"
+
+#: 衛宮邸・4日目-41.ks:119
+msgctxt "page10.1"
+msgid "I'm instructing a veritable authority in magic on how to select the best potato."
+msgstr "Büyü konusunda gerçek bir otoriteye en iyi patatesin nasıl seçileceğini öğretiyorum."
+
+#: 衛宮邸・4日目-41.ks:120
+msgctxt "page10.2"
+msgid "Honestly, how did my life end up like this?"
+msgstr "Cidden, hayatım nasıl bu hale geldi?"
+
+#. ses: EMI0441_CAS_03cc4  (Caster)
+#: 衛宮邸・4日目-41.ks:127
+msgctxt "page11.0"
+msgid "“W-Why, I[line len=3]Yes, I already knew that, of course. This rule is the very embodiment of basic, after all.”"
+msgstr "“N-Neden, ben[line len=3]Evet, bunu zaten biliyordum tabii. Sonuçta bu kural temelin ta kendisi.”"
+
+#: 衛宮邸・4日目-41.ks:128
+msgctxt "page11.1"
+msgid "\"Hohoho,\" laughs Caster, flashing me her standard bewitching smile."
+msgstr "Caster “Hohoho” diye gülerek bana o alışıldık büyüleyici gülümsemesini atıyor."
+
+#: 衛宮邸・4日目-41.ks:129
+msgctxt "page11.2"
+msgid "But there's barely a shred of her usual bravado in that laughter today."
+msgstr "Ama bugün o kahkahada her zamanki kabadayılığından eser yok."
+
+#. ses: EMI0441_SHI_03cc5  (Shirou)
+#: 衛宮邸・4日目-41.ks:137
+msgctxt "page12.0"
+msgid "“Then let's go with meat and potato stew. That more or less falls under the heading of Japanese food.”"
+msgstr "“O zaman etli patates yahnisi yapalım. Aşağı yukarı Japon yemeği sayılır.”"
+
+#: 衛宮邸・4日目-41.ks:138
+msgctxt "page12.1"
+msgid "And..."
+msgstr "Ve..."
+
+#: 衛宮邸・4日目-41.ks:140
+msgctxt "page12.2"
+msgid "I'm going to help out Caster in her pursuit of cooking skills, just like I promised her before, but[line len=3]"
+msgstr "Caster'a daha önce söz verdiğim gibi yemek yapma becerisi kazanmasında yardım edeceğim ama[line len=3]"
+
+#. ses: EMI0441_CAS_03cc6  (Caster)
+#: 衛宮邸・4日目-41.ks:148
+msgctxt "page13.0"
+msgid "Smack in the middle of this ordinary Japanese kitchen, clad in a fantastic outfit of multilayered cloth, stands an unbelievably gorgeous woman... The discordant contrast is making me severely uncomfortable."
+msgstr "Bu sıradan Japon mutfağının tam ortasında, kat kat kumaştan oluşan fantastik bir kıyafet içinde inanılmaz derecede güzel bir kadın duruyor... Bu uyumsuz tezat beni fena halde rahatsız ediyor."
+
+#. ses: EMI0441_CAS_03cc7  (Caster)
+#: 衛宮邸・4日目-41.ks:154
+msgctxt "page14.0"
+msgid "“I wonder if Souichirou-sama likes meat and potato stew...”"
+msgstr "“Souichirou-sama etli patates yahnisi sever mi acaba...”"
+
+#. ses: EMI0441_SHI_03cc8  (Shirou)
+#: 衛宮邸・4日目-41.ks:156
+msgctxt "page14.1"
+msgid "“You're asking me?”"
+msgstr "“Bana mı soruyorsun?”"
+
+#. ses: EMI0441_CAS_03cc9  (Caster)
+#: 衛宮邸・4日目-41.ks:159
+msgctxt "page14.2"
+msgid "“Didn't you say that single males love a good homemade meat and potato stew, boy?”"
+msgstr "“Bekar erkeklerin güzel bir ev yapımı etli patates yahnisine bayıldığını söyleyen sen değil miydin, çocuk?”"
+
+#. ses: EMI0441_SHI_03cca  (Shirou)
+#: 衛宮邸・4日目-41.ks:163
+msgctxt "page15.0"
+msgid "“I said that it was the kind of dish that most would probably like. Call it a widespread delusion, or the self-centered dream of all men, or something like that."
+msgstr "“Çoğu insanın büyük ihtimalle seveceği türden bir yemek dedim. Buna yaygın bir yanılsama de, ya da her erkeğin bencil hayali de, öyle bir şey."
+
+#. ses: EMI0441_SHI_03ccb  (Shirou)
+#: 衛宮邸・4日目-41.ks:165
+msgctxt "page15.1"
+msgid "Actually, quit worrying about that and roll up your sleeves so we can get started.”"
+msgstr "Hatta onu dert etmeyi bırak da kollarını sıva, başlayalım.”"
+
+#. ses: EMI0441_CAS_03ccc  (Caster)
+#: 衛宮邸・4日目-41.ks:174
+msgctxt "page16.0"
+msgid "“Eh? Ah, oh my, me with my head in the clouds. [waitvoice time=3022][wait canskip=0 time=200][chgfg time=400 storage=キャスターローブ無し01c(中) textoff=0]I heard you, really. I really did."
+msgstr "“Ha? Ah, vay, aklım nerede benim. [waitvoice time=3022][wait canskip=0 time=200][chgfg time=400 storage=キャスターローブ無し01c(中) textoff=0]Seni duydum, cidden. Gerçekten duydum."
+
+#. ses: EMI0441_CAS_03ccd  (Caster)
+#: 衛宮邸・4日目-41.ks:176
+msgctxt "page16.1"
+msgid "Fear not. All I need to do is use a little water/stain/grease-repelling magic and we'll have nothing to worry about. And my antibacterial protective shield is of course flawless.”"
+msgstr "Korkma. Biraz su/leke/yağ itici büyü kullanmam yeter, endişelenecek bir şey kalmaz. Antibakteriyel koruyucu kalkanım da elbette kusursuz.”"
+
+#. ses: EMI0441_SHI_03cce  (Shirou)
+#: 衛宮邸・4日目-41.ks:180
+msgctxt "page17.0"
+msgid "“...Well, I guess that couldn't hurt.”"
+msgstr "“...Eh, onun zararı olmaz sanırım.”"
+
+#: 衛宮邸・4日目-41.ks:181
+msgctxt "page17.1"
+msgid "Everything should be fine at this rate... Should be."
+msgstr "Bu gidişle her şey yolunda olacak... Olmalı."
+
+#: 衛宮邸・4日目-41.ks:184
+msgctxt "page17.2"
+msgid "Pulling myself together, I start by instructing Caster how to dig the eyes out of the potatoes, and find myself impressed by the skill with which she handles a kitchen knife."
+msgstr "Kendimi toparlayıp Caster'a patateslerin gözlerini nasıl oyacağını öğretmeye başlıyorum ve mutfak bıçağını kullanmaktaki becerisi karşısında etkileniyorum."
+
+#. ses: EMI0441_SHI_03ccf  (Shirou)
+#: 衛宮邸・4日目-41.ks:190
+msgctxt "page18.0"
+msgid "“Hmm, looks like you're used to dealing with cutlery.”"
+msgstr "“Hımm, kesici aletlerle haşır neşir olmaya alışıksın galiba.”"
+
+#. ses: EMI0441_CAS_03cd0  (Caster)
+#: 衛宮邸・4日目-41.ks:192
+msgctxt "page18.1"
+msgid "“Whatever could you mean?”"
+msgstr "“Ne demek istiyorsun?”"
+
+#. ses: EMI0441_SHI_03cd1  (Shirou)
+#: 衛宮邸・4日目-41.ks:194
+msgctxt "page18.2"
+msgid "“I'm talking your control with the knife. From the way you handle it, I'd never have thought that you weren't good at cooking.”"
+msgstr "“Bıçağa hakimiyetinden bahsediyorum. Onu tutuşuna bakınca yemek yapmayı beceremediğin hiç aklıma gelmezdi.”"
+
+#: 衛宮邸・4日目-41.ks:195
+msgctxt "page18.3"
+msgid "When I first started teaching Sakura, a knife in her hands was so dangerous that I couldn't take my eyes off her for even a second, but you're so deft I don't see any reason for concern."
+msgstr "Sakura'ya ilk öğretmeye başladığımda elindeki bıçak o kadar tehlikeliydi ki gözümü bir saniye bile ayıramazdım; ama sen o kadar maharetlisin ki endişelenecek bir şey göremiyorum."
+
+#. ses: EMI0441_CAS_03cd2  (Caster)
+#: 衛宮邸・4日目-41.ks:201
+msgctxt "page19.0"
+msgid "“There are all sorts of blades used in magic, so isn't it perfectly natural that I'm accustomed to it?”"
+msgstr "“Büyüde her türden kesici kullanılır, buna alışık olmam gayet doğal değil mi?”"
+
+#. ses: EMI0441_SHI_03cd3  (Shirou)
+#: 衛宮邸・4日目-41.ks:203
+msgctxt "page19.1"
+msgid "“Now that you mention it, you took up making ships in bottles, didn't you? That requires a steady hand too.”"
+msgstr "“Şimdi sen söyleyince, şişe içinde gemi yapmaya başlamıştın, değil mi? O da sabit el gerektiriyor.”"
+
+#: 衛宮邸・4日目-41.ks:205
+msgctxt "page19.2"
+msgid "So, her fingers are skilled enough[line len=3]but how should we apply that to cooking?"
+msgstr "Demek parmakları yeterince becerikli[line len=3]ama bunu yemeğe nasıl uygulamalı?"
+
+#. ses: EMI0441_SHI_03cd4  (Shirou)
+#: 衛宮邸・4日目-41.ks:211
+msgctxt "page20.0"
+msgid "“You should relax more. Think of it the same as making a magical potion.”"
+msgstr "“Daha rahat olmalısın. Bunu büyülü bir iksir yapmakla aynı şey gibi düşün.”"
+
+#. ses: EMI0441_CAS_03cd5  (Caster)
+#: 衛宮邸・4日目-41.ks:214
+msgctxt "page20.1"
+msgid "“Cooking and mixing medicinal compounds aren't even on the same level of comparison."
+msgstr "“Yemek pişirmekle ilaç karışımı hazırlamak kıyaslanacak seviyede bile değil."
+
+#. ses: EMI0441_CAS_03cd6  (Caster)
+#: 衛宮邸・4日目-41.ks:216
+msgctxt "page20.2"
+msgid "Pharmacology, where effectiveness is of the utmost importance, and cooking, where flavor and nutritional value must be in harmony in one dish, are two different things entirely. Like a five-dimensional sense of intuition.”"
+msgstr "Etkinliğin en önemli olduğu farmakoloji ile tat ve besin değerinin tek bir tabakta uyum içinde olması gereken yemek pişirme tamamen farklı iki şey. Beş boyutlu bir sezgi gibi.”"
+
+#. ses: EMI0441_SHI_03cd7  (Shirou)
+#: 衛宮邸・4日目-41.ks:220
+msgctxt "page21.0"
+msgid "“Really? But isn't the way you make them by following a recipe the same? I'd think it would be easy for you.”"
+msgstr "“Cidden mi? Ama ikisini de bir tarife uyarak yapmak aynı şey değil mi? Senin için kolay olur diye düşünürdüm.”"
+
+#. ses: EMI0441_CAS_03cd8  (Caster)
+#: 衛宮邸・4日目-41.ks:223
+msgctxt "page21.1"
+msgid "“If it were so simple, I wouldn't need to be taught like this, now would I!?"
+msgstr "“O kadar basit olsaydı bana böyle öğretilmesine gerek kalır mıydı!?"
+
+#. ses: EMI0441_CAS_03cd9  (Caster)
+#: 衛宮邸・4日目-41.ks:226
+msgctxt "page21.2"
+msgid "...Sakura-san said so too, that love is the most important spice in cooking."
+msgstr "...Sakura-san da söyledi, sevgi yemeğin en önemli baharatıdır."
+
+#. ses: EMI0441_CAS_03cda  (Caster)
+#: 衛宮邸・4日目-41.ks:228
+msgctxt "page21.3"
+msgid "It's not the cooking itself, but the emotion you put into it for the person who you want to make it for. That's half the battle. It is nothing like preparing medicine, where you concentrate all your thoughts on a complex formula that you develop as you mix ingredients together.”"
+msgstr "Mesele pişirme işinin kendisi değil, kimin için yapmak istiyorsan ona kattığın duygu. Savaşın yarısı bu. Malzemeleri karıştırırken geliştirdiğin karmaşık bir formüle bütün düşüncelerini yoğunlaştırdığın ilaç hazırlamaya hiç benzemiyor.”"
+
+#. ses: EMI0441_SHI_03cdb  (Shirou)
+#: 衛宮邸・4日目-41.ks:230
+msgctxt "page21.4"
+msgid "“Hm... Is that so?”"
+msgstr "“Hm... Öyle mi?”"
+
+#: 衛宮邸・4日目-41.ks:242
+msgctxt "page22.0"
+msgid "Cooking is part of my daily life, but I can't say I've ever thought about it that way."
+msgstr "Yemek pişirmek günlük hayatımın bir parçası ama bunu hiç böyle düşündüğümü söyleyemem."
+
+#: 衛宮邸・4日目-41.ks:243
+msgctxt "page22.1"
+msgid "The only emotions that went into my cooking were those of a village chief trying to keep a hungry tiger from descending on the people of the tribe."
+msgstr "Yemeklerime kattığım tek duygu, aç bir kaplanın kabile halkının üstüne çullanmasını engellemeye çalışan bir köy muhtarının duygularıydı."
+
+#: 衛宮邸・4日目-41.ks:245
+msgctxt "page22.2"
+msgid "...I wonder if I haven't wasted my life."
+msgstr "...Acaba hayatımı boşa mı harcadım."
+
+#. ses: EMI0441_CAS_03cdc  (Caster)
+#: 衛宮邸・4日目-41.ks:255
+msgctxt "page23.0"
+msgid "“It is. Were I to use the same method, seeking only results, and somehow made delicious food that way, even if it were enough to delight Souichirou-sama, I myself would not be satisfied.”"
+msgstr "“Öyle. Sadece sonuç peşinde koşup aynı yöntemi kullansam ve bir şekilde o yolla lezzetli yemek yapsam, Souichirou-sama'yı memnun etmeye yetse bile ben kendim tatmin olmazdım.”"
+
+#. ses: EMI0441_SHI_03cdd  (Shirou)
+#: 衛宮邸・4日目-41.ks:259
+msgctxt "page23.1"
+msgid "“...Huh.”"
+msgstr "“...Haa.”"
+
+#. ses: EMI0441_CAS_03cde  (Caster)
+#: 衛宮邸・4日目-41.ks:264
+msgctxt "page24.0"
+msgid "“And if the only one who gets any enjoyment out of my cooking is me as I make it, then there's no point at all."
+msgstr "“Üstelik yemeğimden keyif alan tek kişi yaparken ben oluyorsam hiçbir anlamı yok."
+
+#. ses: EMI0441_CAS_03cdf  (Caster)
+#: 衛宮邸・4日目-41.ks:266
+msgctxt "page24.1"
+msgid "It's for both of us that I have to improve.”"
+msgstr "İkimiz için de gelişmem gerekiyor.”"
+
+#: 衛宮邸・4日目-41.ks:267
+msgctxt "page24.2"
+msgid "I can only nod in admiration."
+msgstr "Hayranlıkla başımı sallamaktan başka bir şey yapamıyorum."
+
+#: 衛宮邸・4日目-41.ks:268
+msgctxt "page24.3"
+msgid "There's nary a hint of the cruel and capricious witch of before in her as she stands cutting vegetables, her knife making a satisfying sound as it strikes the cutting board."
+msgstr "Sebzeleri doğrarken, bıçağı kesme tahtasına değdikçe hoş bir ses çıkararak duran bu kadında eski zalim ve kaprisli cadıdan eser yok."
+
+#. ses: EMI0441_SAV_03ce0  (Saber)
+#: 衛宮邸・4日目-41.ks:276
+msgctxt "page25.0"
+msgid "“Shirou, I am sorry for the trouble, but I wonder if I might request a small[waitvoice time=2963][playstop time=300 nowait=1][movefg textoff=0 opacity=255 time=400 pos=l accel=-2 storage=キャスターローブ無し01a(中)][sestop time=300 nowait=true][wm canskip=0][wait canskip=0 time=400][chgfg textoff=0 time=200 storage=セイバー私服01c(中),キャスターローブ無し02e(中)] snack[line len=3]”"
+msgstr "“Shirou, zahmet verdiğim için özür dilerim ama acaba küçük bir[waitvoice time=2963][playstop time=300 nowait=1][movefg textoff=0 opacity=255 time=400 pos=l accel=-2 storage=キャスターローブ無し01a(中)][sestop time=300 nowait=true][wm canskip=0][wait canskip=0 time=400][chgfg textoff=0 time=200 storage=セイバー私服01c(中),キャスターローブ無し02e(中)] atıştırmalık rica etsem[line len=3]”"
+
+#. ses: EMI0441_CAS_03ce1  (Caster)
+#: 衛宮邸・4日目-41.ks:282
+msgctxt "page25.1"
+msgid "Caster gulps."
+msgstr "Caster yutkunuyor."
+
+#: 衛宮邸・4日目-41.ks:283
+msgctxt "page25.2"
+msgid "Too late. Saber and Caster have already locked eyes."
+msgstr "Çok geç. Saber ile Caster çoktan göz göze geldi."
+
+#. ses: EMI0441_CAS_03ce2  (Caster)
+#: 衛宮邸・4日目-41.ks:290
+msgctxt "page26.0"
+msgid "“Oh, it's you.”"
+msgstr "“Ah, sen miydin.”"
+
+#. ses: EMI0441_SAV_03ce3  (Saber)
+#: 衛宮邸・4日目-41.ks:293
+msgctxt "page26.1"
+msgid "“Caster... What reason have you for coming here? [waitvoice time=3417][wait canskip=0 time=300][chgfg textoff=0 time=300 storage=セイバー私服13a(中)]Shirou!?”"
+msgstr "“Caster... Buraya gelmekteki maksadın nedir? [waitvoice time=3417][wait canskip=0 time=300][chgfg textoff=0 time=300 storage=セイバー私服13a(中)]Shirou!?”"
+
+#. ses: EMI0441_SHI_03ce4  (Shirou)
+#: 衛宮邸・4日目-41.ks:295
+msgctxt "page26.2"
+msgid "“Hold on, she's not an enemy, at least not today! She's here for cooking practice.”"
+msgstr "“Dur, o düşman değil, en azından bugün değil! Buraya yemek pratiği yapmaya geldi.”"
+
+#. ses: EMI0441_CAS_03ce5  (Caster)
+#: 衛宮邸・4日目-41.ks:298
+msgctxt "page26.3"
+msgid "“It's as he says. Thank you for having me, Saber.”"
+msgstr "“Dediği gibi. Beni ağırladığın için teşekkürler, Saber.”"
+
+#. ses: EMI0441_SAV_03ce6  (Saber)
+#: 衛宮邸・4日目-41.ks:304
+msgctxt "page27.0"
+msgid "“How can you be so carefree...? Were you really deceived by her, hiding her real intentions with such straightforwardness!?"
+msgstr "“Nasıl bu kadar kaygısız olabilirsin...? Gerçek niyetini böyle bir açıklıkla gizleyen bu kadına cidden mi kandın!?"
+
+#. ses: EMI0441_SAV_03ce7  (Saber)
+#: 衛宮邸・4日目-41.ks:306
+msgctxt "page27.1"
+msgid "It couldn't be... Shirou, does Caster have you under her power!?”"
+msgstr "Olamaz... Shirou, Caster seni hükmü altına mı aldı!?”"
+
+#. ses: EMI0441_SHI_03ce8  (Shirou)
+#: 衛宮邸・4日目-41.ks:308
+msgctxt "page27.2"
+msgid "“Of course not. Also, I'd really like you to keep the fact that she was here today a secret from Sakura and others.”"
+msgstr "“Tabii ki hayır. Ayrıca bugün burada olduğunu Sakura'dan ve diğerlerinden gizli tutmanı gerçekten rica ediyorum.”"
+
+#. ses: EMI0441_SAV_03ce9  (Saber)
+#: 衛宮邸・4日目-41.ks:311
+msgctxt "page27.3"
+msgid "“Hmph. The quickness with which you attempt to conceal the truth only reveals how deceitful you truly are, Caster!”"
+msgstr "“Hıh. Gerçeği gizlemeye kalkmaktaki bu aceleciliğin ne kadar hilekar olduğunu ancak daha da açığa vuruyor, Caster!”"
+
+#: 衛宮邸・4日目-41.ks:312
+msgctxt "page27.4"
+msgid "Whoa, at this rate I might not be able to talk her out of this!"
+msgstr "Vay, bu gidişle onu ikna edemeyebilirim!"
+
+#. ses: EMI0441_SAV_03cea  (Saber)
+#: 衛宮邸・4日目-41.ks:318
+msgctxt "page28.0"
+msgid "“Caster is not to be trusted."
+msgstr "“Caster'a güvenilmez."
+
+#. ses: EMI0441_SAV_03ceb  (Saber)
+#: 衛宮邸・4日目-41.ks:320
+msgctxt "page28.1"
+msgid "Have you forgotten already, Shirou, the terrible things that befell me while [waitvoice time=3077][chgfg time=300 storage=セイバー私服01c(中) textoff=0]this woman held me prisoner...?”"
+msgstr "Bu kadın beni esir tutarken başıma gelen o korkunç şeyleri [waitvoice time=3077][chgfg time=300 storage=セイバー私服01c(中) textoff=0]çoktan unuttun mu, Shirou...?”"
+
+#. ses: EMI0441_SHI_03cec  (Shirou)
+#: 衛宮邸・4日目-41.ks:323
+msgctxt "page28.2"
+msgid "“Well, I suppose some pretty unfortunate stuff did happen to you back then, but... what are you looking at?”"
+msgstr "“Eh, o zaman başına epey talihsiz şeyler geldiği doğru ama... neye bakıyorsun?”"
+
+#: 衛宮邸・4日目-41.ks:324
+msgctxt "page28.3"
+msgid "Saber has stopped talking all of a sudden and is now staring intently at something over my shoulder."
+msgstr "Saber birden konuşmayı kesti ve omzumun üstünden bir şeye dikkatle bakıyor."
+
+#: 衛宮邸・4日目-41.ks:327
+msgctxt "page28.4"
+msgid "I glance behind me to see Caster, fiddling with a 200 gram package of sliced beef."
+msgstr "Arkama bakınca Caster'ın 200 gramlık bir paket dilimlenmiş dana etiyle oynadığını görüyorum."
+
+#. ses: EMI0441_SAV_03ced  (Saber)
+#: 衛宮邸・4日目-41.ks:335
+msgctxt "page29.0"
+msgid "“Ahem... What is it... that you will be making?”"
+msgstr "“Öhöm... Yapacağınız şey... nedir?”"
+
+#. ses: EMI0441_SHI_03cee  (Shirou)
+#: 衛宮邸・4日目-41.ks:337
+msgctxt "page29.1"
+msgid "“Ah, I'm teaching her how to make meat and potato stew today.”"
+msgstr "“Ha, bugün ona etli patates yahnisi yapmayı öğretiyorum.”"
+
+#. ses: EMI0441_SAV_03cef  (Saber)
+#: 衛宮邸・4日目-41.ks:340
+msgctxt "page29.2"
+msgid "“Meat and potato stew, is it...?”"
+msgstr "“Etli patates yahnisi mi...?”"
+
+#: 衛宮邸・4日目-41.ks:341
+msgctxt "page29.3"
+msgid "\"Meat and potato stew, meat and potato stew,\" murmurs Saber, over and over again."
+msgstr "“Etli patates yahnisi, etli patates yahnisi,” diye Saber tekrar tekrar mırıldanıyor."
+
+#. ses: EMI0441_CAS_03cf0  (Caster)
+#: 衛宮邸・4日目-41.ks:347
+msgctxt "page30.0"
+msgid "“Thanks to this boy's skill, you've been allowed the luxury of becoming very particular about food, haven't you, Saber?"
+msgstr "“Bu çocuğun becerisi sayesinde yemek konusunda pek seçici olma lüksüne kavuştun, değil mi Saber?"
+
+#. ses: EMI0441_CAS_03cf1  (Caster)
+#: 衛宮邸・4日目-41.ks:349
+msgctxt "page30.1"
+msgid "If I can make a meat and potato stew that meets your standards, then Souichirou-sama is sure to be delighted by it too!”"
+msgstr "Senin standartlarını karşılayan bir etli patates yahnisi yapabilirsem, Souichirou-sama da ona kesinlikle bayılacaktır!”"
+
+#: 衛宮邸・4日目-41.ks:351
+msgctxt "page30.2"
+msgid "Saber's eyes immediately lit up at those words, just as though they were a magic spell."
+msgstr "Bu sözler sanki sihirli bir büyüymüş gibi Saber'ın gözleri anında parlıyor."
+
+#: 衛宮邸・4日目-41.ks:352
+msgctxt "page30.3"
+msgid "That's the artifice of a magus for you."
+msgstr "Büyücü kurnazlığı işte."
+
+#. ses: EMI0441_SAV_03cf2  (Saber)
+#: 衛宮邸・4日目-41.ks:358
+msgctxt "page31.0"
+msgid "“It would certainly seem that you are no enemy of mine today, Caster.”"
+msgstr "“Görünen o ki bugün bana düşman değilsin, Caster.”"
+
+#. ses: EMI0441_CAS_03cf3  (Caster)
+#: 衛宮邸・4日目-41.ks:361
+msgctxt "page31.1"
+msgid "“Yes, a simple stew would be a small price to pay to gain you as an ally, Saber.”"
+msgstr "“Evet, seni müttefik edinmek için basit bir yahni küçük bir bedel, Saber.”"
+
+#: 衛宮邸・4日目-41.ks:362
+msgctxt "page31.2"
+msgid "Hey, if you're gonna put it that way, isn't it way too cheap?"
+msgstr "Hey, böyle söylersen fazla ucuza gelmiyor mu?"
+
+#. ses: EMI0441_SAV_03cf4  (Saber)
+#: 衛宮邸・4日目-41.ks:368
+msgctxt "page32.0"
+msgid "“...I understand."
+msgstr "“...Anlaşıldı."
+
+#. ses: EMI0441_SAV_03cf5  (Saber)
+#: 衛宮邸・4日目-41.ks:370
+msgctxt "page32.1"
+msgid "Leave the vanguard to the swordsman, and in the rear, the magi can safely devote themselves to the art of cooking."
+msgstr "Öncü hattı kılıç ustasına bırakın, büyücüler de arkada güven içinde kendilerini yemek sanatına adayabilirler."
+
+#. ses: EMI0441_SAV_03cf6  (Saber)
+#: 衛宮邸・4日目-41.ks:373
+msgctxt "page32.2"
+msgid "I give you my oath to fight to the last against prying eyes that might discover the existence of this meat and potato stew.”"
+msgstr "Bu etli patates yahnisinin varlığını keşfedebilecek meraklı gözlere karşı sonuna kadar savaşacağıma yemin ederim.”"
+
+#: 衛宮邸・4日目-41.ks:375
+msgctxt "page32.3"
+msgid "Umm, Saber, what I'd like you to hide is the fact that Caster was here, not that we're making stew."
+msgstr "Şey, Saber, gizlemeni istediğim şey yahni yapmamız değil, Caster'ın burada olması."
+
+#. ses: EMI0441_SHI_03cf7  (Shirou)
+#: 衛宮邸・4日目-41.ks:379
+msgctxt "page33.0"
+msgid "“...Well, whatever. It's not like it makes much difference either way."
+msgstr "“...Neyse, boş ver. İkisi de pek bir şey değiştirmiyor zaten."
+
+#. ses: EMI0441_SHI_03cf8  (Shirou)
+#: 衛宮邸・4日目-41.ks:381
+msgctxt "page33.1"
+msgid "Then I'm counting on you, Saber. You can have this in the meantime.”"
+msgstr "O zaman sana güveniyorum, Saber. Bu arada bunu al.”"
+
+#: 衛宮邸・4日目-41.ks:383
+msgctxt "page33.2"
+msgid "Opening the cupboard, I take out some bean-studded mochi and hand it to Saber."
+msgstr "Dolabı açıp fasulyeli mochi çıkarıyor ve Saber'a uzatıyorum."
+
+#. ses: EMI0441_SHI_03cf9  (Shirou)
+#: 衛宮邸・4日目-41.ks:395
+msgctxt "page34.0"
+msgid "“Way to go, Caster. Saber gets really stubborn when it comes to things like this.”"
+msgstr "“Helal olsun, Caster. Bu tür konularda Saber çok inatçı olur.”"
+
+#. ses: EMI0441_CAS_03cfa  (Caster)
+#: 衛宮邸・4日目-41.ks:401
+msgctxt "page34.1"
+msgid "“There's nothing out of the ordinary about Saber. The only strange one here is you, boy."
+msgstr "“Saber'da olağandışı bir şey yok. Buradaki tek tuhaf sensin, çocuk."
+
+#. ses: EMI0441_CAS_03cfb  (Caster)
+#: 衛宮邸・4日目-41.ks:403
+msgctxt "page34.2"
+msgid "You're still willing to go along with my requests, even after everything I've put you through in the past?”"
+msgstr "Geçmişte başına getirdiğim onca şeyden sonra hala isteklerimi yerine getirmeye razı mısın?”"
+
+#. ses: EMI0441_SHI_03cfc  (Shirou)
+#: 衛宮邸・4日目-41.ks:407
+msgctxt "page35.0"
+msgid "“Mmph. Speaking of that, even Rider's now living with us.”"
+msgstr "“Mmf. Lafı açılmışken, Rider bile artık bizimle yaşıyor.”"
+
+#. ses: EMI0441_CAS_03cfd  (Caster)
+#: 衛宮邸・4日目-41.ks:410
+msgctxt "page35.1"
+msgid "“Heh, indeed. Just how many times has she tried to kill you, boy?”"
+msgstr "“Heh, gerçekten de. Seni kaç kere öldürmeye kalktı acaba, çocuk?”"
+
+#: 衛宮邸・4日目-41.ks:412
+msgctxt "page35.2"
+msgid "She snickers to herself."
+msgstr "Kendi kendine kıkırdıyor."
+
+#: 衛宮邸・4日目-41.ks:413
+msgctxt "page35.3"
+msgid "That laughter is so delicate in its nuance that I can't tell whether it's meant to be agreeable or mocking."
+msgstr "O gülüşün nüansı o kadar ince ki hoş mu niyetli, alaycı mı olduğunu anlayamıyorum."
+
+#. ses: EMI0441_SHI_03cfe  (Shirou)
+#: 衛宮邸・4日目-41.ks:417
+msgctxt "page36.0"
+msgid "“It's all fine. It's all in the past."
+msgstr "“Sorun yok. Hepsi geçmişte kaldı."
+
+#. ses: EMI0441_SHI_03cff  (Shirou)
+#: 衛宮邸・4日目-41.ks:419
+msgctxt "page36.1"
+msgid "Lancer said the same thing. There's no reason to hate someone just because you're enemies. By now, we're not even enemies, so there's no problem at all.”"
+msgstr "Lancer da aynısını söylemişti. Sırf düşmansınız diye birinden nefret etmenin sebebi yok. Artık düşman bile değiliz, yani hiçbir sorun yok.”"
+
+#. ses: EMI0441_CAS_03d00  (Caster)
+#: 衛宮邸・4日目-41.ks:424
+msgctxt "page37.0"
+msgid "“...I suppose there could be something to that."
+msgstr "“...Sanırım bunda bir doğruluk payı olabilir."
+
+#. ses: EMI0441_CAS_03d01  (Caster)
+#: 衛宮邸・4日目-41.ks:426
+msgctxt "page37.1"
+msgid "There are things I've done to you, boy, that I couldn't have Sakura finding out about, for example.”"
+msgstr "Mesela sana yaptığım ve Sakura'nın öğrenmesini istemeyeceğim şeyler var, çocuk.”"
+
+#. ses: EMI0441_SHI_03d02  (Shirou)
+#: 衛宮邸・4日目-41.ks:432
+msgctxt "page38.0"
+msgid "“That's okay. You've made your feelings clear too, Caster. That's why I have no problem teaching you to cook.”"
+msgstr "“Sorun değil. Sen de duygularını açıkça belli ettin, Caster. O yüzden sana yemek yapmayı öğretmekte hiçbir sakınca görmüyorum.”"
+
+#. ses: EMI0441_CAS_03d03  (Caster)
+#: 衛宮邸・4日目-41.ks:437
+msgctxt "page38.1"
+msgid "“...That's not it. I came here on Souichirou-sama's recommendation."
+msgstr "“...O değil. Buraya Souichirou-sama'nın tavsiyesiyle geldim."
+
+#. ses: EMI0441_CAS_03d04  (Caster)
+#: 衛宮邸・4日目-41.ks:439
+msgctxt "page38.2"
+msgid "I'd even go to Berserker for help if that's what Souichirou-sama asked me to do!”"
+msgstr "Souichirou-sama istese yardım için Berserker'a bile giderim!”"
+
+#: 衛宮邸・4日目-41.ks:441
+msgctxt "page38.3"
+msgid "...That she says that with such a straight face is making me, the listener, embarrassed in turn."
+msgstr "...Bunu bu kadar ciddi bir yüzle söylemesi, dinleyen beni bile utandırıyor."
+
+#. ses: EMI0441_SHI_03d05  (Shirou)
+#: 衛宮邸・4日目-41.ks:445
+msgctxt "page39.0"
+msgid "“You sure are earnest when it comes to Kuzuki-sensei...”"
+msgstr "“Kuzuki-sensei söz konusu olunca gerçekten çok ciddisin...”"
+
+#. ses: EMI0441_CAS_03d06  (Caster)
+#: 衛宮邸・4日目-41.ks:448
+msgctxt "page39.1"
+msgid "“Oh my, but isn't it the same with Sakura?”"
+msgstr "“Aman, Sakura da aynı değil mi?”"
+
+#. ses: EMI0441_SHI_03d07  (Shirou)
+#: 衛宮邸・4日目-41.ks:450
+msgctxt "page39.2"
+msgid "“Hey, what do you mean by that?”"
+msgstr "“Hey, ne demek istiyorsun?”"
+
+#. ses: EMI0441_CAS_03d08  (Caster)
+#: 衛宮邸・4日目-41.ks:454
+msgctxt "page40.0"
+msgid "“Sakura sure has a hard time too[line len=3]And just so you know, it's not that I hate to cook."
+msgstr "“Sakura'nın da işi zor doğrusu[line len=3]Bu arada bilesin, yemek yapmaktan nefret ettiğimden değil."
+
+#. ses: EMI0441_CAS_03d09  (Caster)
+#: 衛宮邸・4日目-41.ks:456
+msgctxt "page40.1"
+msgid "When you love someone, you'll do whatever it takes, even lie, to stay by their side. But food is something you want to make sincerely, and without falsehood, just for them.”"
+msgstr "Birini sevince onun yanında kalmak için her şeyi yaparsın, yalan bile söylersin. Ama yemek, sırf onun için, içtenlikle ve yalansız yapmak istediğin bir şeydir.”"
+
+#: 衛宮邸・4日目-41.ks:467
+msgctxt "page41.0"
+msgid "Caster gently seasons her dish, as though flavoring it with the contents of her heart."
+msgstr "Caster yemeğini sanki yüreğindekilerle tatlandırır gibi nazikçe baharatlıyor."
+
+#: 衛宮邸・4日目-41.ks:470
+msgctxt "page41.1"
+msgid "Standing close by and seeing that gentle expression softening her face warms my own heart too."
+msgstr "Yanı başında durup yüzünü yumuşatan o şefkatli ifadeyi görmek benim de içimi ısıtıyor."
+
+#. ses: EMI0441_SHI_03d0a  (Shirou)
+#: 衛宮邸・4日目-41.ks:505
+msgctxt "page42.0"
+msgid "“...I wish I could show it to Sakura as well.”"
+msgstr "“...Keşke bunu Sakura'ya da gösterebilsem.”"
+
+#. ses: EMI0441_CAS_03d0b  (Caster)
+#: 衛宮邸・4日目-41.ks:508
+msgctxt "page42.1"
+msgid "“What did you just say? Didn't you promise that this would be kept a secret from Sakura[waitvoice time=4444][playstop time=2000 nowait=1][se storage=se396.wav]............!?”"
+msgstr "“Az önce ne dedin? Bunun Sakura'dan gizli tutulacağına söz vermemiş miydin[waitvoice time=4444][playstop time=2000 nowait=1][se storage=se396.wav]............!?”"
+
+#. ses: EMI0441_SAV_03d0c  (Saber)
+#: 衛宮邸・4日目-41.ks:524
+msgctxt "page43.0"
+msgid "“Shirou!”"
+msgstr "“Shirou!”"
+
+#. ses: EMI0441_SHI_03d0d  (Shirou)
+#: 衛宮邸・4日目-41.ks:526
+msgctxt "page43.1"
+msgid "“Oh, it's only Saber.”"
+msgstr "“Ha, sadece Saber'mış.”"
+
+#. ses: EMI0441_CAS_03d0e  (Caster)
+#: 衛宮邸・4日目-41.ks:529
+msgctxt "page43.2"
+msgid "“Sheesh, don't startle me like that.”"
+msgstr "“Hadi ama, beni öyle korkutma.”"
+
+#. ses: EMI0441_SAV_03d0f  (Saber)
+#: 衛宮邸・4日目-41.ks:533
+msgctxt "page43.3"
+msgid "“Shirou, [waitvoice time=93][wait canskip=0 time=400][clfg][delay speed=160][dash textoff=0 page=back mx=-746 opacity=200 layer=base irot=-0.0 cx=759 imag=1.2 time=4000 cy=16 mag=1.2 my=0 storage=i衛宮邸台所(FD) rot=-0.0 accel=0][fg left=-158 index=2000 top=115 storage=セイバー私服08a(近)][fg left=360 index=1000 top=97 storage=キャスターローブ無し03b(中)][movefg textoff=0 page=back opacity=255 left=0 top=115 time=4000 accel=0 storage=セイバー私服08a(近)][movefg textoff=0 page=back opacity=255 left=400 top=97 time=4000 accel=0 storage=キャスターローブ無し03b(中)][fadein textoff=0 time=300 storage=i衛宮邸台所(FD) noclear=1]Rin has returned.”"
+msgstr "“Shirou, [waitvoice time=93][wait canskip=0 time=400][clfg][delay speed=160][dash textoff=0 page=back mx=-746 opacity=200 layer=base irot=-0.0 cx=759 imag=1.2 time=4000 cy=16 mag=1.2 my=0 storage=i衛宮邸台所(FD) rot=-0.0 accel=0][fg left=-158 index=2000 top=115 storage=セイバー私服08a(近)][fg left=360 index=1000 top=97 storage=キャスターローブ無し03b(中)][movefg textoff=0 page=back opacity=255 left=0 top=115 time=4000 accel=0 storage=セイバー私服08a(近)][movefg textoff=0 page=back opacity=255 left=400 top=97 time=4000 accel=0 storage=キャスターローブ無し03b(中)][fadein textoff=0 time=300 storage=i衛宮邸台所(FD) noclear=1]Rin döndü.”"
+
+#. ses: EMI0441_SHI_03d10  (Shirou)
+#: 衛宮邸・4日目-41.ks:542
+msgctxt "page44.0"
+msgid "“Tohsaka...!?”"
+msgstr "“Tohsaka mı...!?”"
+
+#. ses: EMI0441_CAS_03d11  (Caster)
+#: 衛宮邸・4日目-41.ks:546
+msgctxt "page44.1"
+msgid "“Oh, you must mean that uncivilized ape of a girl."
+msgstr "“Ha, şu medeniyetsiz maymun kızı kastediyorsun herhalde."
+
+#. ses: EMI0441_CAS_03d12  (Caster)
+#: 衛宮邸・4日目-41.ks:548
+msgctxt "page44.2"
+msgid "...What a nuisance. [waitvoice time=1215][chgfg time=400 storage=キャスターローブ無し01d(中) textoff=0]I really don't do well with these brawn-over-brain types like Berserker or that girl. Settling everything through reasonable conversation like I did with Saber will likely be impossible with her.”"
+msgstr "...Ne baş belası. [waitvoice time=1215][chgfg time=400 storage=キャスターローブ無し01d(中) textoff=0]Berserker ya da o kız gibi aklı değil kası kullanan tiplerle hiç anlaşamıyorum. Saber ile yaptığım gibi her şeyi makul bir sohbetle çözmek onunla büyük ihtimalle imkansız olacak.”"
+
+#. ses: EMI0441_SAV_03d13  (Saber)
+#: 衛宮邸・4日目-41.ks:551
+msgctxt "page44.3"
+msgid "“Yes, she is a formidable opponent indeed.”"
+msgstr "“Evet, gerçekten de çetin bir rakip.”"
+
+#: 衛宮邸・4日目-41.ks:555
+msgctxt "page45.0"
+msgid "...This is unexpected."
+msgstr "...Bunu beklemiyordum."
+
+#: 衛宮邸・4日目-41.ks:556
+msgctxt "page45.1"
+msgid "To Caster, Tohsaka is even more of a handful than Saber."
+msgstr "Caster için Tohsaka, Saber'dan bile daha baş edilmez biriymiş."
+
+#. ses: EMI0441_SHI_03d14  (Shirou)
+#: 衛宮邸・4日目-41.ks:560
+msgctxt "page46.0"
+msgid "“Well, I don't know. I admit Tohsaka is moody, but...”"
+msgstr "“Bilemiyorum. Tohsaka'nın huysuz olduğunu kabul ediyorum ama...”"
+
+#. ses: EMI0441_CAS_03d15  (Caster)
+#: 衛宮邸・4日目-41.ks:563
+msgctxt "page46.1"
+msgid "“\"Moody\" doesn't even begin to cover it."
+msgstr "““Huysuz” az bile kalır."
+
+#. ses: EMI0441_CAS_03d16  (Caster)
+#: 衛宮邸・4日目-41.ks:565
+msgctxt "page46.2"
+msgid "Do you truly understand? Never in a million years would I have believed there was a magus who would abandon the use of their craft in a fight and attack with their fists, but that's exactly what that girl did to me!”"
+msgstr "Sahiden anlıyor musun? Dövüşte sanatını bir kenara bırakıp yumruklarıyla saldıran bir büyücü olacağına bin yıl düşünsem inanmazdım ama o kız bana tam olarak bunu yaptı!”"
+
+#. ses: EMI0441_SAV_03d17  (Saber)
+#: 衛宮邸・4日目-41.ks:568
+msgctxt "page46.3"
+msgid "“Indeed, she is a magus of a new breed, the likes of which never existed in the olden days.”"
+msgstr "“Gerçekten de, eski zamanlarda eşi benzeri olmayan yeni nesil bir büyücü o.”"
+
+#. ses: EMI0441_SHI_03d18  (Shirou)
+#: 衛宮邸・4日目-41.ks:572
+msgctxt "page47.0"
+msgid "“Ha... haha.”"
+msgstr "“Ha... haha.”"
+
+#: 衛宮邸・4日目-41.ks:573
+msgctxt "page47.1"
+msgid "...I guess I can't really cover for her... I'd be lying if I said that her tendency to settle things with her fists hasn't caused a lot of headaches for me as well."
+msgstr "...Onu pek savunamayacağım galiba... Her şeyi yumrukla çözme eğiliminin benim de başımı çok ağrıttığını inkar etsem yalan olur."
+
+#: 衛宮邸・4日目-41.ks:577
+msgctxt "page47.2"
+msgid "Wait, this isn't the time for that."
+msgstr "Dur, bunun sırası değil."
+
+#: 衛宮邸・4日目-41.ks:578
+msgctxt "page47.3"
+msgid "I can hear Tohsaka's footsteps drawing closer by the second."
+msgstr "Tohsaka'nın ayak seslerinin her saniye yaklaştığını duyabiliyorum."
+
+#. ses: EMI0441_SHI_03d19  (Shirou)
+#: 衛宮邸・4日目-41.ks:585
+msgctxt "page48.0"
+msgid "“Caster, isn't there some handy spell you can use and, I don't know, hide yourself or teleport to another room or something?”"
+msgstr "“Caster, kullanabileceğin işe yarar bir büyü yok mu, ne bileyim, saklan ya da başka bir odaya ışınlan falan?”"
+
+#. ses: EMI0441_CAS_03d1a  (Caster)
+#: 衛宮邸・4日目-41.ks:588
+msgctxt "page48.1"
+msgid "“Too late. Using any magic in here now would be as good as setting off a signal flare. She'd know in a second.”"
+msgstr "“Artık çok geç. Şu an burada herhangi bir büyü kullanmak işaret fişeği atmakla aynı şey. Anında anlar.”"
+
+#: 衛宮邸・4日目-41.ks:589
+msgctxt "page48.2"
+msgid "Crap, she's almost here[line len=3]"
+msgstr "Kahretsin, neredeyse geldi[line len=3]"
+
+#. ses: EMI0441_SAV_03d1b  (Saber)
+#: 衛宮邸・4日目-41.ks:595
+msgctxt "page49.0"
+msgid "“She approaches!”"
+msgstr "“Yaklaşıyor!”"
+
+#. ses: EMI0441_CAS_03d1c  (Caster)
+#: 衛宮邸・4日目-41.ks:605
+msgctxt "page49.1"
+msgid "“...Hhh!”"
+msgstr "“...Hhh!”"
+
+#. ses: EMI0441_RIN_03d1d  (Rin)
+#: 衛宮邸・4日目-41.ks:616
+msgctxt "page50.0"
+msgid "“Hey, Emiya-kun... [waitvoice time=1186][wait canskip=0 time=400][chgfg time=300 storage=凛私服03d(中) textoff=0]Hmm?”"
+msgstr "“Hey, Emiya-kun... [waitvoice time=1186][wait canskip=0 time=400][chgfg time=300 storage=凛私服03d(中) textoff=0]Hmm?”"
+
+#. ses: EMI0441_SHI_03d1e  (Shirou)
+#: 衛宮邸・4日目-41.ks:618
+msgctxt "page50.1"
+msgid "“H-[waitvoice time=536][shock vmax=25 time=400 count=-3]Hey there, Tohsaka, welcome back.”"
+msgstr "“H-[waitvoice time=536][shock vmax=25 time=400 count=-3]Selam Tohsaka, hoş geldin.”"
+
+#. ses: EMI0441_RIN_03d1f  (Rin)
+#: 衛宮邸・4日目-41.ks:621
+msgctxt "page50.2"
+msgid "“What is SHE doing over there?”"
+msgstr "“O KADIN orada ne yapıyor?”"
+
+#: 衛宮邸・4日目-41.ks:622
+msgctxt "page50.3"
+msgid "The second she enters the living room, Tohsaka's brows knit[line len=3]"
+msgstr "Oturma odasına girdiği saniye Tohsaka'nın kaşları çatılıyor[line len=3]"
+
+#: 衛宮邸・4日目-41.ks:632
+msgctxt "page51.0"
+msgid "She must have noticed something was up right away thanks to the saucepan gripped in the hands of the nervously sweating Saber, which is clanking like an alarm bell as she trembles."
+msgstr "Gergince ter döken Saber'ın elinde sımsıkı tuttuğu tencerenin, o titredikçe alarm zili gibi tıngırdaması sayesinde bir şeylerin döndüğünü hemen anlamış olmalı."
+
+#. ses: EMI0441_RIN_03d20  (Rin)
+#: 衛宮邸・4日目-41.ks:645
+msgctxt "page52.0"
+msgid "“Now this is a curious turn of events, seeing Saber in the kitchen. Isn't it a little early to be starting dinner preparations?”"
+msgstr "“Saber'ı mutfakta görmek ne ilginç bir gelişme. Akşam yemeği hazırlığına başlamak için biraz erken değil mi?”"
+
+#. ses: EMI0441_SHI_03d21  (Shirou)
+#: 衛宮邸・4日目-41.ks:649
+msgctxt "page52.1"
+msgid "“Oh, we're holding a bit of a cooking class. There's all kinds of things you could use meat and potato stew for, y'know?”"
+msgstr "“Ha, küçük bir yemek kursu veriyoruz. Etli patates yahnisini her şeyde kullanabilirsin, biliyor musun?”"
+
+#. ses: EMI0441_RIN_03d22  (Rin)
+#: 衛宮邸・4日目-41.ks:661
+msgctxt "page53.0"
+msgid "“Hmmmm... [waitvoice time=1787][chgfg time=300 storage=凛私服06c(中) textoff=0][se storage=se683.wav][move textoff=0 time=120 path=(-22,72,255)(23,72,255)(-22,72,255)(26,72,255)(26,72,255)(26,72,255)(-25,72,255)(22,72,255)(-23,72,255)(-23,72,255)(27,72,255)(-22,72,255)(-22,72,255)(-22,72,255)(-16,110,255)(-8,72,255)(-5,108,255)(-1,72,255) storage=セイバー私服_鍋持ち開09a(中) accel=0]Hey, Saber, that's not a wok.”"
+msgstr "“Hımmmm... [waitvoice time=1787][chgfg time=300 storage=凛私服06c(中) textoff=0][se storage=se683.wav][move textoff=0 time=120 path=(-22,72,255)(23,72,255)(-22,72,255)(26,72,255)(26,72,255)(26,72,255)(-25,72,255)(22,72,255)(-23,72,255)(-23,72,255)(27,72,255)(-22,72,255)(-22,72,255)(-22,72,255)(-16,110,255)(-8,72,255)(-5,108,255)(-1,72,255) storage=セイバー私服_鍋持ち開09a(中) accel=0]Hey, Saber, o wok değil.”"
+
+#: 衛宮邸・4日目-41.ks:662
+msgctxt "page53.1"
+msgid "Saber, who's vigorously stirring the ingredients in the pot[line len=3]brings to mind her country's rough heritage."
+msgstr "Saber'ın tenceredeki malzemeleri hararetle karıştırması[line len=3]ülkesinin sert mirasını akla getiriyor."
+
+#. ses: EMI0441_SHI_03d23  (Shirou)
+#: 衛宮邸・4日目-41.ks:666
+msgctxt "page54.0"
+msgid "“Anyway, as you can see, I'm a little tied up with this at the moment. Come back a little later if you need me for something.”"
+msgstr "“Neyse, gördüğün gibi şu an bununla biraz meşgulüm. Bana bir şey için ihtiyacın varsa biraz sonra tekrar gel.”"
+
+#. ses: EMI0441_RIN_03d24  (Rin)
+#: 衛宮邸・4日目-41.ks:672
+msgctxt "page54.1"
+msgid "“I see... By the way, what's this cloth-wrapped purple thing down here getting underfoot? Garbage?”"
+msgstr "“Anlıyorum... Bu arada, ayak altında duran bu kumaşa sarılı mor şey ne? Çöp mü?”"
+
+#: 衛宮邸・4日目-41.ks:682
+msgctxt "page55.0"
+msgid "...I can't very well tell her that it's Caster, trying to hide by crouching down on the floor with her robe turned inside out."
+msgstr "...Ona, bunun cüppesini ters çevirip yere çömelerek saklanmaya çalışan Caster olduğunu pek söyleyemem."
+
+#: 衛宮邸・4日目-41.ks:686
+msgctxt "page55.1"
+msgid "Tohsaka has been been repeatedly poking the Caster-bundle with her foot."
+msgstr "Tohsaka ayağıyla Caster bohçasını dürtüp duruyor."
+
+#: 衛宮邸・4日目-41.ks:687
+msgctxt "page55.2"
+msgid "She hasn't so much as twitched the entire time. Caster has actually done a pretty remarkable job of disguising herself."
+msgstr "O bütün bu süre boyunca kılını bile kıpırdatmadı. Caster kendini gizlemekte gerçekten hayli etkileyici bir iş çıkarmış."
+
+#. ses: EMI0441_SHI_03d25  (Shirou)
+#: 衛宮邸・4日目-41.ks:691
+msgctxt "page56.0"
+msgid "“A-[waitvoice time=357][shock vmax=20 time=300 count=-3]Actually, go ahead and ask me now!"
+msgstr "“A-[waitvoice time=357][shock vmax=20 time=300 count=-3]Aslında hadi şimdi sor!"
+
+#. ses: EMI0441_SHI_03d26  (Shirou)
+#: 衛宮邸・4日目-41.ks:693
+msgctxt "page56.1"
+msgid "I'll submit utterly to any request, so please direct your scorn at me rather than the garbage!”"
+msgstr "Her isteğine tamamen boyun eğeceğim, o yüzden lütfen küçümsemeni çöpe değil bana yönelt!”"
+
+#. ses: EMI0441_RIN_03d27  (Rin)
+#: 衛宮邸・4日目-41.ks:700
+msgctxt "page56.2"
+msgid "“That's right. I didn't come all the way over here just to talk about garbage bags. I was hoping I could borrow Saber for a bit, but it looks like now's not a good time.”"
+msgstr "“Doğru. Ta buraya kadar sırf çöp torbalarından bahsetmek için gelmedim. Saber'ı bir süreliğine ödünç almayı umuyordum ama şu an pek uygun bir zaman değil gibi.”"
+
+#. ses: EMI0441_SAV_03d28  (Saber)
+#: 衛宮邸・4日目-41.ks:710
+msgctxt "page57.0"
+msgid "“Indeed, I cannot withdraw from the kitchen at this time. It is my sworn duty to protect this place.”"
+msgstr "“Gerçekten de, şu anda mutfaktan ayrılamam. Burayı korumak benim yeminli görevim.”"
+
+#. ses: EMI0441_RIN_03d29  (Rin)
+#: 衛宮邸・4日目-41.ks:717
+msgctxt "page57.1"
+msgid "“And I was going to let you sample the souvenirs I brought back, too...”"
+msgstr "“Üstelik getirdiğim hediyelik şeyleri de tattıracaktım...”"
+
+#. ses: EMI0441_SAV_03d2a  (Saber)
+#: 衛宮邸・4日目-41.ks:741
+msgctxt "page58.0"
+msgid "“Well then, Shirou, I leave the rest to you.”"
+msgstr "“O halde Shirou, gerisini sana bırakıyorum.”"
+
+#. ses: EMI0441_SHI_03d2b  (Shirou)
+#: 衛宮邸・4日目-41.ks:744
+msgctxt "page58.1"
+msgid "“Geez, it didn't take much to change your mind!”"
+msgstr "“Yuh, fikrini değiştirmen de ne kolay oldu!”"
+
+#: 衛宮邸・4日目-41.ks:748
+msgctxt "page59.0"
+msgid "Saber's eyes and mine silently meet."
+msgstr "Saber ile gözlerimiz sessizce buluşuyor."
+
+#: 衛宮邸・4日目-41.ks:752
+msgctxt "page59.1"
+msgid "[line len=3]I shall lure Rin away from here."
+msgstr "[line len=3]Rin'i buradan uzaklaştıracağım."
+
+#: 衛宮邸・4日目-41.ks:753
+msgctxt "page59.2"
+msgid "[line len=3]Ah, yeah, please do... Alright, leave the rest to me."
+msgstr "[line len=3]Ha, evet, lütfen... Pekala, gerisini bana bırak."
+
+#: 衛宮邸・4日目-41.ks:755
+msgctxt "page59.3"
+msgid "[line len=3]Understood. So please make plenty of stew."
+msgstr "[line len=3]Anlaşıldı. O halde lütfen bol bol yahni yap."
+
+#: 衛宮邸・4日目-41.ks:756
+msgctxt "page59.4"
+msgid "[line len=3]Roger. I'll take great pains to make at least 20% more than we'd planned to.[rf]"
+msgstr "[line len=3]Tamamdır. Planladığımızdan en az %20 fazla yapmak için elimden geleni yapacağım.[rf]"
+
+#: 衛宮邸・4日目-41.ks:758
+msgctxt "page59.5"
+msgid "Eye contact, completed. Transmission, over and out."
+msgstr "Göz teması tamam. İletim sona erdi."
+
+#. ses: EMI0441_RIN_03d2c  (Rin)
+#: 衛宮邸・4日目-41.ks:765
+msgctxt "page60.0"
+msgid "“I see. Then come to my room.”"
+msgstr "“Anlıyorum. O zaman odama gel.”"
+
+#: 衛宮邸・4日目-41.ks:768
+msgctxt "page60.1"
+msgid "The two of them exit the kitchen one after the other. Once I've seen them leave[line len=3]"
+msgstr "İkisi peş peşe mutfaktan çıkıyor. Gittiklerini görünce[line len=3]"
+
+#. ses: EMI0441_SHI_03d2d  (Shirou)
+#: 衛宮邸・4日目-41.ks:772
+msgctxt "page60.2"
+msgid "“...All clear, Caster.”"
+msgstr "“...Tehlike geçti, Caster.”"
+
+#. ses: EMI0441_CAS_03d2e  (Caster)
+#: 衛宮邸・4日目-41.ks:785
+msgctxt "page61.0"
+msgid "“A garbage bag... I have been called a witch before, and an enchantress, surely, but a garbage bag...”"
+msgstr "“Bir çöp torbası... Daha önce cadı da denildi, büyücü kadın da elbette, ama çöp torbası...”"
+
+#: 衛宮邸・4日目-41.ks:787
+msgctxt "page61.1"
+msgid "She trails off into sobs."
+msgstr "Sesi hıçkırıklara karışıyor."
+
+#: 衛宮邸・4日目-41.ks:788
+msgctxt "page61.2"
+msgid "...Hmhm."
+msgstr "...Hmhm."
+
+#: 衛宮邸・4日目-41.ks:789
+msgctxt "page61.3"
+msgid "I knew Caster has always viewed this house as an enemy fortress, but I didn't realize just how dangerous to her it really was."
+msgstr "Caster'ın bu evi oldum olası bir düşman kalesi gibi gördüğünü biliyordum ama onun için gerçekten ne kadar tehlikeli olduğunu fark etmemiştim."
+
+#: 衛宮邸・4日目-41.ks:790
+msgctxt "page61.4"
+msgid "It seems her road to mastery in the kitchen is filled with hardships yet to come..."
+msgstr "Görünüşe göre mutfakta ustalaşma yolunda önünde daha nice zorluk var..."
+

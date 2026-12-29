@@ -1,0 +1,221 @@
+# Fate/hollow ataraxia - 花札-story8.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story8.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST8_ZOK_2423  (Zouken)
+#: 花札-story8.ks:10
+msgctxt "page0.0"
+msgid "「Seven stars gathered at last."
+msgstr "「Sonunda yedi yıldız bir araya geldi."
+
+#. ses: HST8_ZOK_2424  (Zouken)
+#: 花札-story8.ks:12
+msgctxt "page0.1"
+msgid "When the seven stars of the North meet, an ancient evil deity sealed by the seven wise men will be revived[line len=3]」"
+msgstr "Kuzey'in yedi yıldızı buluştuğunda, yedi bilgenin mühürlediği kadim bir kötü tanrı dirilecek[line len=3]」"
+
+#. ses: HST8_ZOK_2425  (Zouken)
+#: 花札-story8.ks:17
+msgctxt "page1.0"
+msgid "「But be careful, my cute buruma. Your enemy is right by your side, Taiga must die, Taiga must die![nolr] The sparks of battle have not yet been extinguished...!」"
+msgstr "「Ama dikkatli ol, sevimli buruma'm. Düşmanın hemen yanı başında, Taiga ölmeli, Taiga ölmeli![nolr] Savaşın kıvılcımları henüz sönmedi...!」"
+
+#. ses: HST8_ZOK_2426  (Zouken)
+#: 花札-story8.ks:24
+msgctxt "page2.0"
+msgid "「Ah, why is it that people betray each other?"
+msgstr "「Ah, insanlar neden birbirine ihanet eder?"
+
+#. ses: HST8_ZOK_2427  (Zouken)
+#: 花札-story8.ks:26
+msgctxt "page2.1"
+msgid "Sad, it is. Live pure and with honesty, [se storage=se452.wav]why can't we?」"
+msgstr "Ne acı. Saf ve dürüst yaşamak, [se storage=se452.wav]neden yapamıyoruz?」"
+
+#. ses: HST8_DIR_2379  (Illya (Dojo))
+#: 花札-story8.ks:40
+msgctxt "page3.0"
+msgid "「The back hills are just ahead..."
+msgstr "「Arkadaki tepeler hemen ileride..."
+
+#. ses: HST8_DIR_2381  (Illya (Dojo))
+#: 花札-story8.ks:42
+msgctxt "page3.1"
+msgid "We're almost there, Taiga. With this, all our wishes[line len=3][hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=ブルマイリヤ face=うーん layer=1 time=200][hfsay storage=HST8_DIR_2382 splitpart=2]Taiga?」"
+msgstr "Neredeyse vardık, Taiga. Bununla bütün dileklerimiz[line len=3][hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg chara=ブルマイリヤ face=うーん layer=1 time=200][hfsay storage=HST8_DIR_2382 splitpart=2]Taiga?」"
+
+#. ses: HST8_DTG_2405  (Taiga (Dojo))
+#: 花札-story8.ks:48
+msgctxt "page4.0"
+msgid "「[line len=3][hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST8_DTG_2406 splitpart=2]Heh, it's been a farce this whole time.」"
+msgstr "「[line len=3][hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HST8_DTG_2406 splitpart=2]Heh, baştan beri bir komediydi bu.」"
+
+#. ses: HST8_DTG_2407  (Taiga (Dojo))
+#: 花札-story8.ks:52
+msgctxt "page5.0"
+msgid "「Illya-chan, this game of friendship is now over. If you don't want to die, hand over the stars now.」"
+msgstr "「Illya-chan, bu arkadaşlık oyunu artık bitti. Ölmek istemiyorsan yıldızları hemen ver.」"
+
+#. ses: HST8_DIR_2384  (Illya (Dojo))
+#: 花札-story8.ks:55
+msgctxt "page5.1"
+msgid "「Eh... [hfwaitvoice canskip=1][hffacechg chara=ブルマイリヤ face=哀2 layer=1 time=200][hfsay storage=HST8_DIR_2385 splitpart=2]W-What, is that a new acting technique?"
+msgstr "「Ee... [hfwaitvoice canskip=1][hffacechg chara=ブルマイリヤ face=哀2 layer=1 time=200][hfsay storage=HST8_DIR_2385 splitpart=2]N-Ne, yeni bir oyunculuk tekniği mi bu?"
+
+#. ses: HST8_DIR_2387  (Illya (Dojo))
+#: 花札-story8.ks:57
+msgctxt "page5.2"
+msgid "But that won't do, Taiga. That joke of yours was just not funny[line len=3]」"
+msgstr "Ama olmaz, Taiga. O şakan hiç komik değildi[line len=3]」"
+
+#. ses: HST8_DIR_2388  (Illya (Dojo))
+#: 花札-story8.ks:76
+msgctxt "page6.0"
+msgid "「Kyaaa...!?」"
+msgstr "「Kyaaa...!?」"
+
+#. ses: HST8_DTG_2408  (Taiga (Dojo))
+#: 花札-story8.ks:79
+msgctxt "page6.1"
+msgid "「You're the one that is joking, Illya-chan. Geez, how long are you going to pretend being a Master?」"
+msgstr "「Asıl sen şaka yapıyorsun, Illya-chan. Of ya, ne zamana kadar Efendi gibi davranacaksın?」"
+
+#. ses: HST8_DTG_2409  (Taiga (Dojo))
+#: 花札-story8.ks:82
+msgctxt "page6.2"
+msgid "「Now that all your Command Spells have been used up, especially.」"
+msgstr "「Hele bütün Komut Büyülerin tükenmişken.」"
+
+#. ses: HST8_DIR_2389  (Illya (Dojo))
+#: 花札-story8.ks:85
+msgctxt "page6.3"
+msgid "「Eh... No way."
+msgstr "「Ee... Olamaz."
+
+#. ses: HST8_DIR_2391  (Illya (Dojo))
+#: 花札-story8.ks:87
+msgctxt "page6.4"
+msgid "Y-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST8_DIR_2392 splitpart=2]You aren't serious, are you, Taiga...?」"
+msgstr "C-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST8_DIR_2392 splitpart=2]Ciddi değilsin, değil mi Taiga...?」"
+
+#. ses: HST8_DIR_2393  (Illya (Dojo))
+#: 花札-story8.ks:91
+msgctxt "page7.0"
+msgid "「We've fought together up until now, and we're now a teacher and apprentice, aren't we?」"
+msgstr "「Şimdiye kadar birlikte savaştık, artık hoca ile çırağız, öyle değil mi?」"
+
+#. ses: HST8_DTG_2410  (Taiga (Dojo))
+#: 花札-story8.ks:95
+msgctxt "page7.1"
+msgid "「Ku, ku, ku, ku."
+msgstr "「Ku, ku, ku, ku."
+
+#. ses: HST8_DTG_2412  (Taiga (Dojo))
+#: 花札-story8.ks:97
+msgctxt "page7.2"
+msgid "Naive. How naive of you, young lady. This is why you've been driven out of your own world.」"
+msgstr "Saflık. Ne kadar da safsın, küçük hanım. Kendi dünyandan bu yüzden kovuldun.」"
+
+#. ses: HST8_DTG_2413  (Taiga (Dojo))
+#: 花札-story8.ks:100
+msgctxt "page7.3"
+msgid "「I am the only who'll get her wish granted. This is the way it's been done since ancient times. Only one person can get the reward.」"
+msgstr "「Dileği gerçek olacak tek kişi benim. Kadim zamanlardan beri bu iş böyle yürür. Ödülü sadece bir kişi alabilir.」"
+
+#. ses: HST8_DIR_2395  (Illya (Dojo))
+#: 花札-story8.ks:103
+msgctxt "page7.4"
+msgid "「No way[line len=3]Taiga, to think that at the very last moment, [hfwaitvoice canskip=1][hffacechg chara=ブルマイリヤ face=哀 layer=1 time=200][hfsay storage=HST8_DIR_2396 splitpart=2]you'd betray me[line len=3]」"
+msgstr "「Olamaz[line len=3]Taiga, tam son anda, [hfwaitvoice canskip=1][hffacechg chara=ブルマイリヤ face=哀 layer=1 time=200][hfsay storage=HST8_DIR_2396 splitpart=2]bana ihanet edeceğin kimin aklına gelirdi[line len=3]」"
+
+#. ses: HST8_DTG_2414  (Taiga (Dojo))
+#: 花札-story8.ks:107
+msgctxt "page7.5"
+msgid "「Fu, fu, fu. The innocent despair is so sweet.」"
+msgstr "「Fu, fu, fu. Masum umutsuzluk ne tatlı.」"
+
+#. ses: HST8_DTG_2415  (Taiga (Dojo))
+#: 花札-story8.ks:111
+msgctxt "page8.0"
+msgid "「You don't even have the will to fight, so I'll just give you a good knock...」"
+msgstr "「Dövüşecek isteğin bile yok, o yüzden sana şöyle güzel bir tane geçireyim...」"
+
+#. ses: HST8_DIR_2397  (Illya (Dojo))
+#: 花札-story8.ks:117
+msgctxt "page8.1"
+msgid "「[line len=3]From the very beginning, I knew that you would do this.」"
+msgstr "「[line len=3]Bunu yapacağını ta en baştan biliyordum.」"
+
+#. ses: HST8_DTG_2416  (Taiga (Dojo))
+#: 花札-story8.ks:134
+msgctxt "page8.2"
+msgid "「Huh? Something's burning? Kinda like the final battle in the original Fate?」"
+msgstr "「Ha? Bir şey mi yanıyor? Orijinal Fate'teki son savaş gibi mi ne?」"
+
+#. ses: HST8_DIR_2398  (Illya (Dojo))
+#: 花札-story8.ks:138
+msgctxt "page8.3"
+msgid "「Heh. Thinking that this would happen, I set up a barrier upon entering the temple.」"
+msgstr "「Heh. Böyle olacağını düşünüp tapınağa girerken bir bariyer kurdum.」"
+
+#. ses: HST8_DIR_2399  (Illya (Dojo))
+#: 花札-story8.ks:141
+msgctxt "page8.4"
+msgid "「Under the assumption that, at the very last moment, some insolent fellow would come out and defy me...!」"
+msgstr "「Tam son anda küstahın teki ortaya çıkıp bana karşı gelir varsayımıyla...!」"
+
+#. ses: HST8_DTG_2417  (Taiga (Dojo))
+#: 花札-story8.ks:144
+msgctxt "page8.5"
+msgid "「...(Oh noes)..."
+msgstr "「...(Eyvah)..."
+
+#. ses: HST8_DTG_2419  (Taiga (Dojo))
+#: 花札-story8.ks:146
+msgctxt "page8.6"
+msgid "Umm, Illya-chan? How about we just treat those last few lines as a joke?」"
+msgstr "Şey, Illya-chan? Son birkaç repliği şaka saysak olmaz mı?」"
+
+#. ses: HST8_DIR_2400  (Illya (Dojo))
+#: 花札-story8.ks:151
+msgctxt "page8.7"
+msgid "「We won't! I'm an idiot for even thinking of changing the original plan!」"
+msgstr "「Saymayız! Asıl planı değiştirmeyi düşündüğüm için bile aptalmışım!」"
+
+#. ses: HST8_DIR_2402  (Illya (Dojo))
+#: 花札-story8.ks:155
+msgctxt "page9.0"
+msgid "「[hffacechg chara=ブルマイリヤ face=ふっ layer=1 time=200][hfwww layer=1][hfsay storage=HST8_DIR_2402 splitpart=1]I'll do what I was going to do from the start, beat you up till you're black and blue!」"
+msgstr "「[hffacechg chara=ブルマイリヤ face=ふっ layer=1 time=200][hfwww layer=1][hfsay storage=HST8_DIR_2402 splitpart=1]Başta yapacağımı yapıp seni morartana kadar döveceğim!」"
+
+#. ses: HST8_DTG_2420  (Taiga (Dojo))
+#: 花札-story8.ks:159
+msgctxt "page9.1"
+msgid "「[line len=3]Heh. Although they do say that Servants and Masters are similar to each other, I never thought it extended this far.」"
+msgstr "「[line len=3]Heh. Hizmetkarlarla Efendilerin birbirine benzediği söylenir ama bu kadar ileri gittiğini hiç düşünmemiştim.」"
+
+#. ses: HST8_DTG_2421  (Taiga (Dojo))
+#: 花札-story8.ks:163
+msgctxt "page9.2"
+msgid "「Interesting. Now let me correct your rotten character from the very roots!」"
+msgstr "「İlginç. Şimdi o çürük karakterini kökünden düzelteyim!」"
+
+#. ses: HST8_DIR_2403  (Illya (Dojo))
+#: 花札-story8.ks:168
+msgctxt "page9.3"
+msgid "「That's my line! Here I come, Taigaaaaaa!」"
+msgstr "「O benim repliğim! Geliyorum, Taigaaaaaa!」"
+
+#. ses: HST8_DTG_2422  (Taiga (Dojo))
+#: 花札-story8.ks:172
+msgctxt "page9.4"
+msgid "「Wahh! I know you're full of spirit, but don't you stretch out naaaaames!」"
+msgstr "「Vaaah! Canın ciğerin yerinde anladım ama isimleri uzatmaaaa!」"
+

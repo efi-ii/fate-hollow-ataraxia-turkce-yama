@@ -1,0 +1,644 @@
+# Fate/hollow ataraxia - 衛宮邸・3日目-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・3日目-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・3日目-15.ks:6
+msgctxt "page0.0"
+msgid "Nothing special is happening, I guess I'll just go back to my room."
+msgstr "Özel bir şey olduğu yok, odama döneyim bari."
+
+#: 衛宮邸・3日目-15.ks:7
+msgctxt "page0.1"
+msgid "It'd be nice to idle about in the living room and watch TV or something, but that wouldn't be nice to Saber and Rider."
+msgstr "Oturma odasında tembellik edip televizyon falan izlemek güzel olurdu ama Saber'la Rider'a ayıp olurdu."
+
+#: 衛宮邸・3日目-15.ks:8
+msgctxt "page0.2"
+msgid "Having no interest in either sports shows or travel programs, staying around would just be a burden on them."
+msgstr "Ne spor programlarıyla ne de gezi programlarıyla ilgilendiğim için ortalıkta durmak onlara yük olmaktan başka işe yaramazdı."
+
+#. ses: EMI0315_SHI_038c3  (Shirou)
+#: 衛宮邸・3日目-15.ks:16
+msgctxt "page1.0"
+msgid "“Huh...?”"
+msgstr "“Ha...?”"
+
+#: 衛宮邸・3日目-15.ks:17
+msgctxt "page1.1"
+msgid "The door is open."
+msgstr "Kapı açık."
+
+#: 衛宮邸・3日目-15.ks:18
+msgctxt "page1.2"
+msgid "Is someone taking care of the cleaning for me?"
+msgstr "Biri benim yerime temizlik mi yapıyor?"
+
+#: 衛宮邸・3日目-15.ks:19
+msgctxt "page1.3"
+msgid "It's not like being discovered would be an issue, but[line len=3]"
+msgstr "Yakalanmak sorun olacak diye değil ama[line len=3]"
+
+#. ses: EMI0315_SHI_038c4  (Shirou)
+#: 衛宮邸・3日目-15.ks:26
+msgctxt "page2.0"
+msgid "Silencing my footsteps, I approach the doorway."
+msgstr "Ayak seslerimi bastırarak kapıya yaklaşıyorum."
+
+#: 衛宮邸・3日目-15.ks:27
+msgctxt "page2.1"
+msgid "Since Saber and Rider are both in the living room, the one that remains[line len=3]"
+msgstr "Saber'la Rider oturma odasında olduğuna göre, geriye kalan[line len=3]"
+
+#. ses: EMI0315_SHI_038c5  (Shirou)
+#: 衛宮邸・3日目-15.ks:37
+msgctxt "page3.0"
+msgid "“...Ah, bingo.”"
+msgstr "“...Ah, tam isabet.”"
+
+#: 衛宮邸・3日目-15.ks:38
+msgctxt "page3.1"
+msgid "She's staring at my desk[line len=3]I wonder what she has been up to."
+msgstr "Masama dik dik bakıyor[line len=3]acaba ne yapıyordu."
+
+#: 衛宮邸・3日目-15.ks:43
+msgctxt "page4.0"
+msgid "Now would be a good time to return to the living room quietly, but I'm kind of bothered by the expression on her face."
+msgstr "Şimdi sessizce oturma odasına dönmenin tam zamanı olurdu ama yüzündeki ifade biraz içimi kurcalıyor."
+
+#. ses: EMI0315_SHI_038c6  (Shirou)
+#: 衛宮邸・3日目-15.ks:47
+msgctxt "page4.1"
+msgid "“...Sakura?”"
+msgstr "“...Sakura?”"
+
+#: 衛宮邸・3日目-15.ks:58
+msgctxt "page5.0"
+msgid "Showing no signs of surprise, she turns to glare at me."
+msgstr "Hiç şaşırmış gibi yapmadan dönüp bana ters ters bakıyor."
+
+#: 衛宮邸・3日目-15.ks:59
+msgctxt "page5.1"
+msgid "...As if it's her room that I've been peeking in, she looks obviously displeased."
+msgstr "...Sanki onun odasını gözetliyormuşum gibi, belli ki canı sıkkın."
+
+#. ses: EMI0315_SHI_038c7  (Shirou)
+#: 衛宮邸・3日目-15.ks:61
+msgctxt "page5.2"
+msgid "“Ah... Um, are you busy? I'll come back later then.”"
+msgstr "“Ah... Şey, meşgul müsün? Sonra gelirim o zaman.”"
+
+#: 衛宮邸・3日目-15.ks:63
+msgctxt "page5.3"
+msgid "\"Pardon me for intruding,\" I step back, despite the fact that the room in question is my own."
+msgstr "“Rahatsız ettiğim için kusura bakma,” diyerek geri çekiliyorum, söz konusu odanın benim odam olmasına rağmen."
+
+#: 衛宮邸・3日目-15.ks:64
+msgctxt "page5.4"
+msgid "Being pressured by Sakura in that state of mind though..."
+msgstr "Gerçi Sakura bu ruh halindeyken baskı yaparsa..."
+
+#. ses: EMI0315_SAK_038c8  (Sakura)
+#: 衛宮邸・3日目-15.ks:70
+msgctxt "page6.0"
+msgid "“Senpai[line len=3][wait canskip=false time=1000][clfg][dash textoff=0 page=back mx=-429 opacity=255 layer=base irot=-0.0 cx=641 imag=1.3 time=6200 cy=240 mag=1.3 my=0 storage=i士郎部屋 rot=-0.0 accel=0][fg left=592 index=4000 top=39 storage=桜私服08k(近)][fg left=-100 index=3000 top=-425 storage=シネスコw1000a][fg left=-100 index=2000 top=525 storage=シネスコw1000b][fg index=1000 top=131 laft=352 storage=桜私服08k(遠)][movefg textoff=0 page=back opacity=255 left=166 top=39 time=200 accel=2 storage=桜私服08k(近)][movefg textoff=0 page=back opacity=255 time=6200 pos=r accel=0 storage=桜私服08k(遠)][transex textoff=0 rule=走る感じ(右から) time=200][movefg textoff=0 opacity=255 left=13 top=39 time=6000 accel=0 storage=桜私服08k(近)]Are you being threatened by Nee-san!?”"
+msgstr "“Senpai[line len=3][wait canskip=false time=1000][clfg][dash textoff=0 page=back mx=-429 opacity=255 layer=base irot=-0.0 cx=641 imag=1.3 time=6200 cy=240 mag=1.3 my=0 storage=i士郎部屋 rot=-0.0 accel=0][fg left=592 index=4000 top=39 storage=桜私服08k(近)][fg left=-100 index=3000 top=-425 storage=シネスコw1000a][fg left=-100 index=2000 top=525 storage=シネスコw1000b][fg index=1000 top=131 laft=352 storage=桜私服08k(遠)][movefg textoff=0 page=back opacity=255 left=166 top=39 time=200 accel=2 storage=桜私服08k(近)][movefg textoff=0 page=back opacity=255 time=6200 pos=r accel=0 storage=桜私服08k(遠)][transex textoff=0 rule=走る感じ(右から) time=200][movefg textoff=0 opacity=255 left=13 top=39 time=6000 accel=0 storage=桜私服08k(近)]Nee-san seni tehdit mi ediyor!?”"
+
+#. ses: EMI0315_SHI_038c9  (Shirou)
+#: 衛宮邸・3日目-15.ks:73
+msgctxt "page6.1"
+msgid "Aren't you making too big of a deal out of it?"
+msgstr "Meseleyi fazla büyütmüyor musun?"
+
+#: 衛宮邸・3日目-15.ks:74
+msgctxt "page6.2"
+msgid "...Come on now, me being threatened by Tohsaka..."
+msgstr "...Hadi canım, Tohsaka'nın beni tehdit etmesi mi..."
+
+#. ses: EMI0315_SHI_038ca  (Shirou)
+#: 衛宮邸・3日目-15.ks:83
+msgctxt "page7.0"
+msgid "“Yep, definitely. I always am, actually.”"
+msgstr "“Evet, kesinlikle. Hatta hep ediyor.”"
+
+#. ses: EMI0315_SAK_038cb  (Sakura)
+#: 衛宮邸・3日目-15.ks:87
+msgctxt "page7.1"
+msgid "“Please don't lie to me! [wait canskip=false time=600][chgfg storage=桜私服08k(遠) time=300 textoff=0]I-I mean, she has actually sent you a threatening letter, didn't she!”"
+msgstr "“Lütfen bana yalan söyleme! [wait canskip=false time=600][chgfg storage=桜私服08k(遠) time=300 textoff=0]Y-Yani, sana bir tehdit mektubu gönderdi, değil mi!”"
+
+#. ses: EMI0315_SHI_038cc  (Shirou)
+#: 衛宮邸・3日目-15.ks:90
+msgctxt "page7.2"
+msgid "You aren't listening, are you, Sakura-san?"
+msgstr "Beni hiç dinlemiyorsun, değil mi Sakura Hanım?"
+
+#: 衛宮邸・3日目-15.ks:91
+msgctxt "page7.3"
+msgid "A threatening letter, though...? I do seem to remember the piece of paper she's holding..."
+msgstr "Tehdit mektubu derken...? Elinde tuttuğu kağıdı hatırlar gibiyim..."
+
+#. ses: EMI0315_SHI_038cd  (Shirou)
+#: 衛宮邸・3日目-15.ks:93
+msgctxt "page7.4"
+msgid "“Sakura, that's[line len=3]”"
+msgstr "“Sakura, o[line len=3]”"
+
+#. ses: EMI0315_SAK_038ce  (Sakura)
+#: 衛宮邸・3日目-15.ks:99
+msgctxt "page8.0"
+msgid "“I'm sorry, I was cleaning your room, and... [waitvoice time=4114][chgfg storage=桜私服08b(遠) time=300 textoff=0][say name=桜]I came across this, by chance. That's a letter from Nee-san, right?”"
+msgstr "“Özür dilerim, odanı temizliyordum da... [waitvoice time=4114][chgfg storage=桜私服08b(遠) time=300 textoff=0][say name=桜]tesadüfen buna rastladım. Bu Nee-san'dan bir mektup, değil mi?”"
+
+#: 衛宮邸・3日目-15.ks:115
+msgctxt "page9.0"
+msgid "...Hehehe. Re-reading it now, it does sound perfectly threatening."
+msgstr "...Hehehe. Şimdi tekrar okuyunca gerçekten de kusursuz bir tehdit gibi geliyor."
+
+#: 衛宮邸・3日目-15.ks:116
+msgctxt "page9.1"
+msgid "As you read it, you can't help but feel deathly omens starting to circle overhead."
+msgstr "Okurken başının üstünde ölüm alametlerinin dönmeye başladığını hissetmemek elde değil."
+
+#. ses: EMI0315_SHI_038cf  (Shirou)
+#: 衛宮邸・3日目-15.ks:120
+msgctxt "page10.0"
+msgid "“I see. It's no wonder that you'd misunderstand."
+msgstr "“Anladım. Yanlış anlamana şaşmamalı."
+
+#. ses: EMI0315_SHI_038d0  (Shirou)
+#: 衛宮邸・3日目-15.ks:122
+msgctxt "page10.1"
+msgid "...But you sure did well guessing that it was from Tohsaka.”"
+msgstr "...Ama Tohsaka'dan olduğunu tahmin etmen de helal olsun.”"
+
+#. ses: EMI0315_SAK_038d1  (Sakura)
+#: 衛宮邸・3日目-15.ks:128
+msgctxt "page11.0"
+msgid "“But this paper... No, there isn't anyone else in the whole town of Fuyuki that could write a letter like this!”"
+msgstr "“Ama bu kağıt... Hayır, bütün Fuyuki'de böyle bir mektup yazabilecek başka kimse yok!”"
+
+#: 衛宮邸・3日目-15.ks:130
+msgctxt "page11.1"
+msgid "...Sisterly love that knows no bounds, indeed."
+msgstr "...Gerçekten de sınır tanımayan bir kardeş sevgisi."
+
+#: 衛宮邸・3日目-15.ks:131
+msgctxt "page11.2"
+msgid "Player Matou Sakura, first yellow card."
+msgstr "Oyuncu Matou Sakura, birinci sarı kart."
+
+#. ses: EMI0315_SAK_038d2  (Sakura)
+#: 衛宮邸・3日目-15.ks:137
+msgctxt "page12.0"
+msgid "“She does say \"I'm not angry,\" but there is no way she would have written this if she wasn't!”"
+msgstr "““Kızgın değilim” diyor ama kızgın olmasaydı bunu asla yazmazdı!”"
+
+#. ses: EMI0315_SHI_038d3  (Shirou)
+#: 衛宮邸・3日目-15.ks:139
+msgctxt "page12.1"
+msgid "“I'm glad you noticed.”"
+msgstr "“Fark etmene sevindim.”"
+
+#. ses: EMI0315_SAK_038d4  (Sakura)
+#: 衛宮邸・3日目-15.ks:145
+msgctxt "page13.0"
+msgid "“And besides, w-what's with this \"kill\" business!?"
+msgstr "“Hem ayrıca, b-bu “öldürmek” işi de ne oluyor!?"
+
+#. ses: EMI0315_SAK_038d5  (Sakura)
+#: 衛宮邸・3日目-15.ks:147
+msgctxt "page13.1"
+msgid "This is more than just a plain threat, isn't it!?”"
+msgstr "Bu düpedüz bir tehditten de fazlası, değil mi!?”"
+
+#: 衛宮邸・3日目-15.ks:148
+msgctxt "page13.2"
+msgid "Well, it is crossed out though."
+msgstr "Gerçi üstü çizilmiş ama."
+
+#: 衛宮邸・3日目-15.ks:149
+msgctxt "page13.3"
+msgid "But it definitely would be bad if someone took it literally."
+msgstr "Yine de biri bunu ciddiye alsa kötü olurdu."
+
+#. ses: EMI0315_SAK_038d6  (Sakura)
+#: 衛宮邸・3日目-15.ks:155
+msgctxt "page14.0"
+msgid "“I can't let this pass, no matter if she's my older sister... [waitvoice time=2827][wait canskip=false time=300][chgfg time=300 storage=桜私服11b(中) textoff=0]I will protect you, Senpai...[waitvoice time=6749] That's right, if it's to legitimately defend yourself, it wouldn't be considered excessive force, would it...?”"
+msgstr "“Ablam olsa bile bunu görmezden gelemem... [waitvoice time=2827][wait canskip=false time=300][chgfg time=300 storage=桜私服11b(中) textoff=0]Seni koruyacağım, Senpai...[waitvoice time=6749] Evet, yasal olarak kendini savunmak için olursa aşırı güç kullanmak sayılmaz, değil mi...?”"
+
+#: 衛宮邸・3日目-15.ks:157
+msgctxt "page14.1"
+msgid "[line len=3]Sakura mutters, all riled up."
+msgstr "[line len=3]Sakura iyice köpürmüş halde mırıldanıyor."
+
+#: 衛宮邸・3日目-15.ks:158
+msgctxt "page14.2"
+msgid "If I don't clear up this misunderstanding, the consequences will be dire."
+msgstr "Bu yanlış anlamayı gidermezsem sonuçları korkunç olacak."
+
+#. ses: EMI0315_SHI_038d7  (Shirou)
+#: 衛宮邸・3日目-15.ks:166
+msgctxt "page15.0"
+msgid "“Oh no, it's okay, Sakura. I'm not really being threatened, and it's not like Tohsaka was being serious when writing this.”"
+msgstr "“Yok yok, sorun yok, Sakura. Gerçekten tehdit edilmiyorum, Tohsaka bunu yazarken ciddi değildi.”"
+
+#. ses: EMI0315_SAK_038d8  (Sakura)
+#: 衛宮邸・3日目-15.ks:170
+msgctxt "page15.1"
+msgid "“That's a lie. Please don't lie to me, Senpai.”"
+msgstr "“Yalan. Lütfen bana yalan söyleme, Senpai.”"
+
+#: 衛宮邸・3日目-15.ks:171
+msgctxt "page15.2"
+msgid "[line len=3]Instant reply."
+msgstr "[line len=3]Anında cevap."
+
+#: 衛宮邸・3日目-15.ks:172
+msgctxt "page15.3"
+msgid "That would be the second yellow card."
+msgstr "Bu da ikinci sarı kart oluyor."
+
+#: 衛宮邸・3日目-15.ks:173
+msgctxt "page15.4"
+msgid "In other words, pretty much a red card already."
+msgstr "Başka bir deyişle, neredeyse kırmızı kart."
+
+#. ses: EMI0315_SHI_038d9  (Shirou)
+#: 衛宮邸・3日目-15.ks:177
+msgctxt "page16.0"
+msgid "“No, I'm really not."
+msgstr "“Hayır, gerçekten söylemiyorum."
+
+#. ses: EMI0315_SHI_038da  (Shirou)
+#: 衛宮邸・3日目-15.ks:179
+msgctxt "page16.1"
+msgid "Calm down, Sakura. What Tohsaka says and what she actually does are entirely different things. And you know how she always goes overboard.”"
+msgstr "Sakin ol, Sakura. Tohsaka'nın söyledikleriyle gerçekte yaptıkları bambaşka şeyler. Bilirsin, hep abartır.”"
+
+#: 衛宮邸・3日目-15.ks:181
+msgctxt "page16.2"
+msgid "Ah. Looks like she remembered something. Her anger is subsiding."
+msgstr "Ah. Aklına bir şey gelmiş gibi. Öfkesi yatışıyor."
+
+#. ses: EMI0315_SAK_038db  (Sakura)
+#: 衛宮邸・3日目-15.ks:187
+msgctxt "page17.0"
+msgid "“You... You're right.”"
+msgstr "“Sen... Haklısın.”"
+
+#. ses: EMI0315_SHI_038dc  (Shirou)
+#: 衛宮邸・3日目-15.ks:189
+msgctxt "page17.1"
+msgid "“And besides, it's been quite a long time since I received that."
+msgstr "“Hem o mektubu alalı epey oldu."
+
+#. ses: EMI0315_SHI_038dd  (Shirou)
+#: 衛宮邸・3日目-15.ks:191
+msgctxt "page17.2"
+msgid "It doesn't matter anymore, and I've already thrown it into the junk pile.”"
+msgstr "Artık bir önemi yok, ben de onu çoktan hurda yığınına attım.”"
+
+#. ses: EMI0315_SAK_038de  (Sakura)
+#: 衛宮邸・3日目-15.ks:197
+msgctxt "page18.0"
+msgid "“Oh... But still, is it really alright?”"
+msgstr "“Ha... Ama yine de, gerçekten sorun yok mu?”"
+
+#. ses: EMI0315_SHI_038df  (Shirou)
+#: 衛宮邸・3日目-15.ks:199
+msgctxt "page18.1"
+msgid "“I did make sure to follow all the instructions... And so let's leave it at that. I don't want to receive another one of these.”"
+msgstr "“Talimatların hepsine uyduğumdan emin oldum... Neyse, burada bırakalım. Bunlardan bir tane daha almak istemiyorum.”"
+
+#: 衛宮邸・3日目-15.ks:200
+msgctxt "page18.2"
+msgid "A letter written with a ruler, made from newspaper scraps, or a printout that looks like it's been copied about twenty times. Don't want any of those."
+msgstr "Cetvelle yazılmış bir mektup, gazete kupürlerinden yapılmış bir şey, ya da yirmi kere fotokopisi çekilmiş gibi duran bir çıktı. Hiçbirini istemem."
+
+#. ses: EMI0315_SAK_038e0  (Sakura)
+#: 衛宮邸・3日目-15.ks:206
+msgctxt "page19.0"
+msgid "“...I'm sorry, Senpai. I just got a little upset.”"
+msgstr "“...Özür dilerim, Senpai. Biraz sinirlendim sadece.”"
+
+#. ses: EMI0315_SHI_038e1  (Shirou)
+#: 衛宮邸・3日目-15.ks:208
+msgctxt "page19.1"
+msgid "“I understand. Anyone would be surprised by that.”"
+msgstr "“Anlıyorum. Bunu gören herkes şaşırır.”"
+
+#. ses: EMI0315_SAK_038e2  (Sakura)
+#: 衛宮邸・3日目-15.ks:214
+msgctxt "page20.0"
+msgid "“But...[waitvoice time=2293] If[waitvoice time=3548] this isn't a threat,[waitvoice time=6421] then wouldn't it be,[waitvoice time=8432] um...[waitvoice time=9645][wait canskip=false time=200][fadebgm time=200 volume=0][chgfg storage=桜私服02g(中) time=300 textoff=0]a love letter from Nee-san!?”"
+msgstr "“Ama...[waitvoice time=2293] Eğer[waitvoice time=3548] bu bir tehdit değilse,[waitvoice time=6421] o zaman,[waitvoice time=8432] şey...[waitvoice time=9645][wait canskip=false time=200][fadebgm time=200 volume=0][chgfg storage=桜私服02g(中) time=300 textoff=0]Nee-san'dan bir aşk mektubu mu oluyor!?”"
+
+#: 衛宮邸・3日目-15.ks:224
+msgctxt "page21.0"
+msgid "[line len=3]I'm speechless."
+msgstr "[line len=3]Nutkum tutuldu."
+
+#: 衛宮邸・3日目-15.ks:230
+msgctxt "page21.1"
+msgid "Normally, love letters and threatening letters are 180, or rather 540-degree opposites of each other."
+msgstr "Normalde aşk mektubuyla tehdit mektubu birbirinin 180, hatta 540 derece zıddıdır."
+
+#: 衛宮邸・3日目-15.ks:231
+msgctxt "page21.2"
+msgid "Why would Sakura say that[line len=3]?"
+msgstr "Sakura niye böyle bir şey desin ki[line len=3]?"
+
+#. ses: EMI0315_SHI_038e3  (Shirou)
+#: 衛宮邸・3日目-15.ks:235
+msgctxt "page22.0"
+msgid "“Sakura. You lost me.”"
+msgstr "“Sakura. Seni takip edemiyorum.”"
+
+#. ses: EMI0315_SAK_038e4  (Sakura)
+#: 衛宮邸・3日目-15.ks:238
+msgctxt "page22.1"
+msgid "“B-But Senpai, Nee-san saying that she's not angry, but wants to meet with you one-on-one[line len=3][waitvoice time=6263][wait canskip=false time=200][chgfg storage=桜私服08k(中) time=300 textoff=0]Couldn't you say that it's a normal love letter with an invitation to a date!?”"
+msgstr "“A-Ama Senpai, Nee-san'ın kızgın olmadığını ama seninle baş başa buluşmak istediğini söylemesi[line len=3][waitvoice time=6263][wait canskip=false time=200][chgfg storage=桜私服08k(中) time=300 textoff=0]Buna randevuya davet eden gayet normal bir aşk mektubu diyemez misin!?”"
+
+#. ses: EMI0315_SHI_038e5  (Shirou)
+#: 衛宮邸・3日目-15.ks:240
+msgctxt "page22.2"
+msgid "“As if! What kind of a love letter would say \"I'll kill you if you don't come\"!?”"
+msgstr "“Daha neler! “Gelmezsen seni öldürürüm” diyen nasıl bir aşk mektubu olur!?”"
+
+#: 衛宮邸・3日目-15.ks:241
+msgctxt "page22.3"
+msgid "Rather, it shouldn't exist in the first place!"
+msgstr "Daha doğrusu, böyle bir şeyin var olmaması lazım!"
+
+#. ses: EMI0315_SAK_038e6  (Sakura)
+#: 衛宮邸・3日目-15.ks:247
+msgctxt "page23.0"
+msgid "“One written by Nee-san would!”"
+msgstr "“Nee-san'ın yazdığı olur!”"
+
+#: 衛宮邸・3日目-15.ks:248
+msgctxt "page23.1"
+msgid "A iron bond so strong it's terrifying!"
+msgstr "Dehşet verici kadar güçlü bir demir bağ!"
+
+#: 衛宮邸・3日目-15.ks:249
+msgctxt "page23.2"
+msgid "The sisters that truly understand each other...!"
+msgstr "Birbirini gerçekten anlayan kardeşler...!"
+
+#. ses: EMI0315_SAK_038e7  (Sakura)
+#: 衛宮邸・3日目-15.ks:255
+msgctxt "page24.0"
+msgid "“And you've even set it aside[line len=3]No matter how you look at it, it's got to be a love letter."
+msgstr "“Hem sen onu kenara bile koymuşsun[line len=3]Nereden bakarsan bak, bu bir aşk mektubu olmalı."
+
+#. ses: EMI0315_SAK_038e8  (Sakura)
+#: 衛宮邸・3日目-15.ks:257
+msgctxt "page24.1"
+msgid "...I'm envious. I knew I should have written you a love letter myself, Senpai.”"
+msgstr "...Kıskandım. Sana kendim bir aşk mektubu yazmalıydım, biliyordum, Senpai.”"
+
+#. ses: EMI0315_SHI_038e9  (Shirou)
+#: 衛宮邸・3日目-15.ks:261
+msgctxt "page24.2"
+msgid "“Eh?”"
+msgstr "“Ha?”"
+
+#: 衛宮邸・3日目-15.ks:264
+msgctxt "page25.0"
+msgid "That was a sudden turn from hyperexcited to warm and fuzzy just now."
+msgstr "Az önce aşırı heyecandan sıcacık, yumuşacık bir hale ani bir dönüş yaptı."
+
+#. ses: EMI0315_SHI_038ea  (Shirou)
+#: 衛宮邸・3日目-15.ks:267
+msgctxt "page25.1"
+msgid "“Ah... Um, err. If that's what you want, I can take as many as you like.”"
+msgstr "“Ah... Şey, ee. İstediğin buysa, istediğin kadar alırım.”"
+
+#: 衛宮邸・3日目-15.ks:273
+msgctxt "page25.2"
+msgid "...Maybe it's the atmosphere, but I've just said something way out of character."
+msgstr "...Belki ortamın havasındandır ama az önce karakterime hiç uymayan bir şey söyledim."
+
+#: 衛宮邸・3日目-15.ks:274
+msgctxt "page25.3"
+msgid "The conversation coming to an abrupt end, we stare at each other, blushing and embarrassed."
+msgstr "Konuşma birden kesiliyor; kızarmış, utanmış halde birbirimize bakakalıyoruz."
+
+#. ses: EMI0315_SAK_038eb  (Sakura)
+#: 衛宮邸・3日目-15.ks:278
+msgctxt "page26.0"
+msgid "“Do...[waitvoice time=1180][chgfg time=300 storage=桜私服10d頬(中) textoff=0] Do you really mean it?”"
+msgstr "“Gerçek...[waitvoice time=1180][chgfg time=300 storage=桜私服10d頬(中) textoff=0] Gerçekten mi?”"
+
+#. ses: EMI0315_SHI_038ec  (Shirou)
+#: 衛宮邸・3日目-15.ks:280
+msgctxt "page26.1"
+msgid "“Uh... Well, if you'd like to go somewhere or something, I wouldn't mind... I mean.”"
+msgstr "“Şey... Yani bir yere falan gitmek istersen itirazım olmaz... yani.”"
+
+#: 衛宮邸・3日目-15.ks:284
+msgctxt "page27.0"
+msgid "[line len=3]Words escape me."
+msgstr "[line len=3]Kelimeler kaçıp gidiyor."
+
+#: 衛宮邸・3日目-15.ks:285
+msgctxt "page27.1"
+msgid "Finding it hard to look at each other straight, we both become aware of the fact that we're alone in the room[line len=3]"
+msgstr "Birbirimizin yüzüne doğru dürüst bakamaz halde, ikimiz de odada baş başa olduğumuzun farkına varıyoruz[line len=3]"
+
+#: 衛宮邸・3日目-15.ks:286
+msgctxt "page27.2"
+msgid "The subject, I gotta change the subject!"
+msgstr "Konu, konuyu değiştirmem lazım!"
+
+#. ses: EMI0315_SHI_038ed  (Shirou)
+#: 衛宮邸・3日目-15.ks:290
+msgctxt "page28.0"
+msgid "“S-So you said you were cleaning up, Sakura?”"
+msgstr "“E-Eee, temizlik yapıyordun demiştin, Sakura?”"
+
+#. ses: EMI0315_SAK_038ee  (Sakura)
+#: 衛宮邸・3日目-15.ks:295
+msgctxt "page28.1"
+msgid "“T-That's right. Well then, back to it!”"
+msgstr "“E-Evet. O zaman işe devam!”"
+
+#. ses: EMI0315_SHI_038ef  (Shirou)
+#: 衛宮邸・3日目-15.ks:297
+msgctxt "page28.2"
+msgid "“Yeah, I'll help too.”"
+msgstr "“Evet, ben de yardım edeyim.”"
+
+#: 衛宮邸・3日目-15.ks:298
+msgctxt "page28.3"
+msgid "Amidst the confusion, the priorities got mixed up in my head. Well, whatever[line len=3]"
+msgstr "Şaşkınlık içinde kafamdaki öncelikler birbirine karıştı. Neyse, boş ver[line len=3]"
+
+#: 衛宮邸・3日目-15.ks:305
+msgctxt "page29.0"
+msgid "With this and that, the cleaning is about halfway done."
+msgstr "Öyle böyle derken temizliğin yarısı kadarı bitti."
+
+#. ses: EMI0315_SAK_038f0  (Sakura)
+#: 衛宮邸・3日目-15.ks:308
+msgctxt "page29.1"
+msgid "“Did you find something, Senpai?”"
+msgstr "“Bir şey mi buldun, Senpai?”"
+
+#. ses: EMI0315_SHI_038f1  (Shirou)
+#: 衛宮邸・3日目-15.ks:310
+msgctxt "page29.2"
+msgid "“Ah... Nah, just some tickets. Movie, perhaps?”"
+msgstr "“Ah... Yok, sadece biletler. Sinema olabilir mi?”"
+
+#: 衛宮邸・3日目-15.ks:311
+msgctxt "page29.3"
+msgid "The fact that they're here means that the screening is long since over, probably."
+msgstr "Burada olmalarına bakılırsa gösterim çoktan geçmiştir herhalde."
+
+#: 衛宮邸・3日目-15.ks:312
+msgctxt "page29.4"
+msgid "But wait, these are actually admission tickets."
+msgstr "Ama dur bir dakika, bunlar aslında giriş bileti."
+
+#. ses: EMI0315_SAK_038f2  (Sakura)
+#: 衛宮邸・3日目-15.ks:318
+msgctxt "page30.0"
+msgid "“...An invitation for free admission to Waku Waku Splash?”"
+msgstr "“...Waku Waku Splash'a ücretsiz giriş davetiyesi mi?”"
+
+#. ses: EMI0315_SHI_038f3  (Shirou)
+#: 衛宮邸・3日目-15.ks:320
+msgctxt "page30.1"
+msgid "“The pool in Shinto. It's probably Fuji-nee who got them.”"
+msgstr "“Shinto'daki havuz. Herhalde Fuji-nee bulmuştur.”"
+
+#: 衛宮邸・3日目-15.ks:321
+msgctxt "page30.2"
+msgid "It's nice of her to bring them, but leaving them in a place like this isn't."
+msgstr "Getirmesi güzel ama böyle bir yerde bırakması hiç hoş değil."
+
+#: 衛宮邸・3日目-15.ks:322
+msgctxt "page30.3"
+msgid "Had it still been summer, we could have actually used them. What a waste."
+msgstr "Hala yaz olsaydı gerçekten kullanabilirdik. Ne yazık."
+
+#. ses: EMI0315_SAK_038f4  (Sakura)
+#: 衛宮邸・3日目-15.ks:328
+msgctxt "page31.0"
+msgid "“But you know, that pool is actually a year-round all-weather water resort.”"
+msgstr "“Ama biliyor musun, o havuz aslında yıl boyu, her havada açık bir su parkı.”"
+
+#. ses: EMI0315_SHI_038f5  (Shirou)
+#: 衛宮邸・3日目-15.ks:330
+msgctxt "page31.1"
+msgid "“Ah, now that you mention it, I seem to remember...”"
+msgstr "“Ha, sen söyleyince hatırlar gibiyim...”"
+
+#: 衛宮邸・3日目-15.ks:331
+msgctxt "page31.2"
+msgid "\"An everlasting summer with neither autumn nor winter,\" that was their sales pitch, I think."
+msgstr "“Sonbaharı da kışı da olmayan sonsuz bir yaz”; reklam sloganı buydu galiba."
+
+#: 衛宮邸・3日目-15.ks:332
+msgctxt "page31.3"
+msgid "Which means... we could go there even now?"
+msgstr "Yani... şimdi bile gidebilir miyiz?"
+
+#. ses: EMI0315_SHI_038f6  (Shirou)
+#: 衛宮邸・3日目-15.ks:336
+msgctxt "page32.0"
+msgid "“...They're still valid, too. Now that I think about it, we couldn't even go to the sea this summer... Sakura, would you be able to take care of the swimsuits?”"
+msgstr "“...Üstelik hala geçerli. Düşününce, bu yaz denize bile gidemedik... Sakura, mayoları sen halledebilir misin?”"
+
+#. ses: EMI0315_SAK_038f7  (Sakura)
+#: 衛宮邸・3日目-15.ks:340
+msgctxt "page32.1"
+msgid "“Ah. Yes, we happen to have bought new ones just recently...”"
+msgstr "“Ah. Evet, tesadüfen yeni mayolar aldık sayılır...”"
+
+#: 衛宮邸・3日目-15.ks:341
+msgctxt "page32.2"
+msgid "Oh yeah, they did go shopping with Saber or something."
+msgstr "Ha evet, Saber'la falan alışverişe gitmişlerdi."
+
+#: 衛宮邸・3日目-15.ks:342
+msgctxt "page32.3"
+msgid "And I have yet to see Sakura in a swimsuit, so here's[line len=3]"
+msgstr "Sakura'yı henüz mayoyla görmedim, o yüzden[line len=3]"
+
+#. ses: EMI0315_SHI_038f8  (Shirou)
+#: 衛宮邸・3日目-15.ks:350
+msgctxt "page33.0"
+msgid "“Sakura, how about we go there sometime? Now that we have free tickets and everything.”"
+msgstr "“Sakura, bir ara oraya gidelim mi? Artık bedava biletlerimiz falan da var.”"
+
+#. ses: EMI0315_SAK_038f9  (Sakura)
+#: 衛宮邸・3日目-15.ks:354
+msgctxt "page33.1"
+msgid "“Eh?[waitvoice time=985] R-[waitvoice time=1269][chgfg storage=桜私服05f(中) time=300 textoff=0]Really!?”"
+msgstr "“Ha?[waitvoice time=985] G-[waitvoice time=1269][chgfg storage=桜私服05f(中) time=300 textoff=0]Cidden mi!?”"
+
+#. ses: EMI0315_SHI_038fa  (Shirou)
+#: 衛宮邸・3日目-15.ks:356
+msgctxt "page33.2"
+msgid "“Once you have time on a weekend, that is. Finding these here has to be the work of destiny.”"
+msgstr "“Hafta sonu vaktin olunca tabii. Bunları burada bulmamız kaderin işi olmalı.”"
+
+#. ses: EMI0315_SAK_038fb  (Sakura)
+#: 衛宮邸・3日目-15.ks:362
+msgctxt "page34.0"
+msgid "“Right. I will gladly accompany you!”"
+msgstr "“Evet. Sana memnuniyetle eşlik ederim!”"
+
+#. ses: EMI0315_SHI_038fc  (Shirou)
+#: 衛宮邸・3日目-15.ks:364
+msgctxt "page34.1"
+msgid "“Great. So it's settled."
+msgstr "“Harika. O zaman anlaştık."
+
+#. ses: EMI0315_SHI_038fd  (Shirou)
+#: 衛宮邸・3日目-15.ks:366
+msgctxt "page34.2"
+msgid "...Though maybe I should have made this offer into a love letter instead.”"
+msgstr "...Gerçi belki bu teklifi aşk mektubuna dönüştürmeliydim.”"
+
+#. ses: EMI0315_SAK_038fe  (Sakura)
+#: 衛宮邸・3日目-15.ks:372
+msgctxt "page35.0"
+msgid "“...[wait canskip=false time=300][chgfg time=300 storage=桜私服10d頬(中) textoff=0][say name=桜]But receiving an invitation in person is even better!”"
+msgstr "“...[wait canskip=false time=300][chgfg time=300 storage=桜私服10d頬(中) textoff=0][say name=桜]Ama daveti yüz yüze almak çok daha güzel!”"
+
+#. ses: EMI0315_SHI_038ff  (Shirou)
+#: 衛宮邸・3日目-15.ks:374
+msgctxt "page35.1"
+msgid "“Okay. I see.”"
+msgstr "“Peki. Anladım.”"
+
+#: 衛宮邸・3日目-15.ks:375
+msgctxt "page35.2"
+msgid "Alright then, now that the date is promised[line len=3]Sakura's swimsuit... I'm really looking forward to it."
+msgstr "Tamam o zaman, randevu sözü verildiğine göre[line len=3]Sakura'nın mayosu... Gerçekten sabırsızlanıyorum."
+
+#. ses: EMI0315_SAK_03900  (Sakura)
+#: 衛宮邸・3日目-15.ks:381
+msgctxt "page36.0"
+msgid "“Senpai... Shall we continue with the cleaning?”"
+msgstr "“Senpai... Temizliğe devam edelim mi?”"
+
+#. ses: EMI0315_SHI_03901  (Shirou)
+#: 衛宮邸・3日目-15.ks:385
+msgctxt "page36.1"
+msgid "“Y-Yeah, we should.”"
+msgstr "“E-Evet, edelim.”"
+

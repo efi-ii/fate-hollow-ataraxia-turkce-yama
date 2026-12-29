@@ -1,0 +1,317 @@
+# Fate/hollow ataraxia - 魔境編-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: MAKYO02_TIG_04bdf  (Taiga)
+#: 魔境編-02.ks:16
+msgctxt "page0.0"
+msgid "“Hello! Nice to meet you!”[wm canskip=0][rf]"
+msgstr "“Merhaba! Tanıştığıma memnun oldum!”[wm canskip=0][rf]"
+
+#. ses: MAKYO02_SHI_04be0  (Shirou)
+#: 魔境編-02.ks:22
+msgctxt "page1.0"
+msgid "“Buh...!?”"
+msgstr "“Bıh...!?”"
+
+#: 魔境編-02.ks:23
+msgctxt "page1.1"
+msgid "I fall over from the shock."
+msgstr "Şoktan yere kapaklanıyorum."
+
+#. ses: MAKYO02_SHI_04be1  (Shirou)
+#: 魔境編-02.ks:27
+msgctxt "page2.0"
+msgid "“Wh-Wh-Wh-Who are you, what are you...!?”"
+msgstr "“K-K-K-Kimsin sen, nesin sen...!?”"
+
+#. ses: MAKYO02_TIG_04be2  (Taiga)
+#: 魔境編-02.ks:35
+msgctxt "page3.0"
+msgid "“\"Who\"? Well, it's not like I have a name. I'd rather you didn't even ask me that question, actually."
+msgstr "““Kim” mi? Valla bir adım falan yok ki. Aslında bana o soruyu hiç sormasan daha iyi."
+
+#. ses: MAKYO02_TIG_04be3  (Taiga)
+#: 魔境編-02.ks:38
+msgctxt "page3.1"
+msgid "Right, I know that I am myself, yet I do not know who this \"myself\" might be. That's my dilemma."
+msgstr "Evet, ben olduğumu biliyorum, ama bu “ben”in kim olabileceğini bilmiyorum. İşte benim ikilemim bu."
+
+#. ses: MAKYO02_TIG_04be4  (Taiga)
+#: 魔境編-02.ks:41
+msgctxt "page3.2"
+msgid "Uh, an unidentified being, I guess?”"
+msgstr "Iıı, kimliği belirsiz bir varlık, galiba?”"
+
+#. ses: MAKYO02_SHI_04be5  (Shirou)
+#: 魔境編-02.ks:48
+msgctxt "page4.0"
+msgid "...Crap."
+msgstr "...Kahretsin."
+
+#: 魔境編-02.ks:49
+msgctxt "page4.1"
+msgid "A figure that warped out of some kind of messed up dimension."
+msgstr "Saçma sapan bir boyuttan eğilip bükülerek çıkmış bir figür."
+
+#. ses: MAKYO02_TIG_04be6  (Taiga)
+#: 魔境編-02.ks:57
+msgctxt "page5.0"
+msgid "“But enough of the troublesome talk!"
+msgstr "“Neyse, bu can sıkıcı muhabbeti bırakalım!"
+
+#. ses: MAKYO02_TIG_04be7  (Taiga)
+#: 魔境編-02.ks:59
+msgctxt "page5.1"
+msgid "I am the Sergeant, a mercenary that's been called forth to conquer the evil castle nestled deep within this forest, Illya's Castle!”"
+msgstr "Ben Çavuş'um, bu ormanın derinliklerine kurulmuş şeytani şatoyu, Illya'nın Şatosu'nu fethetmek için çağrılmış bir paralı asker!”"
+
+#. ses: MAKYO02_TIG_04be8  (Taiga)
+#: 魔境編-02.ks:64
+msgctxt "page6.0"
+msgid "“And you are, um... Let's see. Number 46, Emiya-kun of Fuyuki, ○○ prefecture, together with Number 99, Saber-san, coming all the way from Britannia!”"
+msgstr "“Ve sen de, ııı... Bakalım. 46 numara, ○○ ili Fuyuki'den Emiya-kun, yanında da ta Britanya'dan gelen 99 numara, Saber-san!”"
+
+#. ses: MAKYO02_SAV_04be9  (Saber)
+#: 魔境編-02.ks:73
+msgctxt "page6.1"
+msgid "“Right. Today is the day the devil's castle will see its fall.”"
+msgstr "“Evet. Bugün şeytanın şatosunun düşeceği gündür.”"
+
+#. ses: MAKYO02_SHI_04bea  (Shirou)
+#: 魔境編-02.ks:77
+msgctxt "page7.0"
+msgid "“S-[shock vmax=20 time=300 count=-3]Saber!? When did you get here!?”"
+msgstr "“S-[shock vmax=20 time=300 count=-3]Saber!? Sen ne zaman geldin!?”"
+
+#. ses: MAKYO02_SAV_04beb  (Saber)
+#: 魔境編-02.ks:82
+msgctxt "page8.0"
+msgid "“How rude of you, Shirou. From Illyasviel:”"
+msgstr "“Ne kadar kabasın, Shirou. Illyasviel'den:”"
+
+#. ses: MAKYO02_IRI_04bec  (Illya)
+#: 魔境編-02.ks:88
+msgctxt "page9.0"
+msgid "\"Good evening! [waitvoice time=1000][wait canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ11a(中)]How is everyone doing? [waitvoice time=2700][wait canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ02a(中)]Are you getting along with Shirou while I'm not around? [waitvoice time=6300][wait canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ05a(中)]Oh, you are? [waitvoice time=8300][wait canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ04a(中)]Okay, great. [waitvoice time=12500][wait canskip=0 time=500][clfg][fg index=1000 pos=c storage=イリヤ01a(近)][dash page=back textoff=0 mx=136 opacity=255 layer=all irot=-0.0 cx=120 imag=2 time=300 cy=488 mag=2 my=-1 rot=-0.0 accel=-2][fadein textoff=0 time=100 storage=black noclear=1][line len=3]I'll kill you."
+msgstr "\"İyi akşamlar! [waitvoice time=1000][wait canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ11a(中)]Herkes nasıl bakalım? [waitvoice time=2700][wait canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ02a(中)]Ben yokken Shirou'yla iyi geçiniyor musunuz? [waitvoice time=6300][wait canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ05a(中)]Ya, öyle mi? [waitvoice time=8300][wait canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ04a(中)]Peki, harika. [waitvoice time=12500][wait canskip=0 time=500][clfg][fg index=1000 pos=c storage=イリヤ01a(近)][dash page=back textoff=0 mx=136 opacity=255 layer=all irot=-0.0 cx=120 imag=2 time=300 cy=488 mag=2 my=-1 rot=-0.0 accel=-2][fadein textoff=0 time=100 storage=black noclear=1][line len=3]Seni öldüreceğim."
+
+#. ses: MAKYO02_IRI_04bed  (Illya)
+#: 魔境編-02.ks:91
+msgctxt "page9.1"
+msgid "Anyways, the new castle is now complete, make sure you come by for a visit.[waitvoice time=4800][wait canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ11c(中)] Hehehe, go ahead and break it. If you can.\""
+msgstr "Neyse, yeni şato tamamlandı, mutlaka bir ziyarete gelin.[waitvoice time=4800][wait canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ11c(中)] Hehehe, hadi yıkın bakalım. Yıkabilirseniz.\""
+
+#. ses: MAKYO02_SAV_04bee  (Saber)
+#: 魔境編-02.ks:96
+msgctxt "page10.0"
+msgid "“Thus came a polite letter of invitation, did it not?"
+msgstr "“Böylece nazik bir davet mektubu geldi, öyle değil mi?"
+
+#. ses: MAKYO02_SAV_04bef  (Saber)
+#: 魔境編-02.ks:99
+msgctxt "page10.1"
+msgid "Seeing you head out for the forest on the outskirts, I realized the time had come and hastened to join you.”"
+msgstr "Senin şehrin dışındaki ormana doğru yola çıktığını görünce vaktin geldiğini anladım ve sana katılmak için koştum.”"
+
+#. ses: MAKYO02_SHI_04bf0  (Shirou)
+#: 魔境編-02.ks:103
+msgctxt "page11.0"
+msgid "“I-Invitation? I don't know anything about that...!"
+msgstr "“D-Davet mi? Benim bundan hiç haberim yok ki...!"
+
+#. ses: MAKYO02_SHI_04bf1  (Shirou)
+#: 魔境編-02.ks:105
+msgctxt "page11.1"
+msgid "But anyway, don't you think this person here looks really strange,[waitvoice time=4000][shock vmax=10 time=400 count=-3] Saber!?”"
+msgstr "Neyse, sence de şuradaki kişi çok tuhaf görünmüyor mu,[waitvoice time=4000][shock vmax=10 time=400 count=-3] Saber!?”"
+
+#. ses: MAKYO02_SAV_04bf2  (Saber)
+#: 魔境編-02.ks:112
+msgctxt "page12.0"
+msgid "“......Now that you mention it...... The coloring seems a bit unfinished. But Shirou, I do not think it is right to judge people by their appearance.”"
+msgstr "“......Sen söyleyince...... Boyaması biraz yarım kalmış gibi. Ama Shirou, insanları görünüşlerine göre yargılamak bence doğru değil.”"
+
+#. ses: MAKYO02_SHI_04bf3  (Shirou)
+#: 魔境編-02.ks:114
+msgctxt "page12.1"
+msgid "“Uh, that's not it. Coloring aside, doesn't the whole style seem off?”"
+msgstr "“Yok, mesele o değil. Boyamayı geçtim, bütün tarzı bir garip değil mi?”"
+
+#. ses: MAKYO02_TIG_04bf4  (Taiga)
+#: 魔境編-02.ks:121
+msgctxt "page13.0"
+msgid "“Shaddup! Cut the chit-chat, recruits!"
+msgstr "“Kesin sesinizi! Laklağı bırakın, acemiler!"
+
+#. ses: MAKYO02_TIG_04bf5  (Taiga)
+#: 魔境編-02.ks:123
+msgctxt "page13.1"
+msgid "It's 100 years too early for you to comment on the Master Supporting Character, you miserable little pile of protagonist!”"
+msgstr "Usta Yardımcı Karakter hakkında yorum yapmak için daha 100 yıl erken, seni sefil baş karakter yığını!”"
+
+#. ses: MAKYO02_SAV_04bf6  (Saber)
+#: 魔境編-02.ks:128
+msgctxt "page14.0"
+msgid "“See, Shirou. Won't you get yelled at if you start talking idly during a mission?"
+msgstr "“Gördün mü, Shirou. Görev sırasında boş boş konuşursan azar işitirsin demedim mi?"
+
+#. ses: MAKYO02_SAV_04bf7  (Saber)
+#: 魔境編-02.ks:131
+msgctxt "page14.1"
+msgid "On the battlefield, a superior officer's command is absolute. God-like. The absolute truth. Keep the grumbling to yourself and be part of the armed force, that's the soldier's duty."
+msgstr "Savaş meydanında üstün emri mutlaktır. Tanrı gibi. Mutlak hakikat. Homurtunu kendine sakla ve ordunun bir parçası ol, askerin görevi budur."
+
+#. ses: MAKYO02_SAV_04bf8  (Saber)
+#: 魔境編-02.ks:133
+msgctxt "page14.2"
+msgid "It seems you do not understand that, Shirou.”"
+msgstr "Anlaşılan bunu kavrayamamışsın, Shirou.”"
+
+#. ses: MAKYO02_TIG_04bf9  (Taiga)
+#: 魔境編-02.ks:139
+msgctxt "page15.0"
+msgid "“Well said, Saber-san! Spot on! With the aid of Saber-san, the unstoppable war machine, it won't be long before Illya's Castle falls like the house of cards that it is!"
+msgstr "“Güzel dedin, Saber-san! Tam isabet! Durdurulamaz savaş makinesi Saber-san'ın yardımıyla Illya'nın Şatosu'nun iskambilden ev gibi yıkılması uzun sürmez!"
+
+#. ses: MAKYO02_TIG_04bfa  (Taiga)
+#: 魔境編-02.ks:142
+msgctxt "page15.1"
+msgid "Isn't that right, Saber-san!?”"
+msgstr "Öyle değil mi, Saber-san!?”"
+
+#. ses: MAKYO02_SAV_04bfb  (Saber)
+#: 魔境編-02.ks:148
+msgctxt "page16.0"
+msgid "“Fufufu. I hope to see blood tonight.”"
+msgstr "“Fufufu. Bu gece kan görmeyi umuyorum.”"
+
+#. ses: MAKYO02_TIG_04bfc  (Taiga)
+#: 魔境編-02.ks:155
+msgctxt "page17.0"
+msgid "“Excellent! This week will mark the victory of our troops!"
+msgstr "“Mükemmel! Bu hafta birliklerimizin zaferine sahne olacak!"
+
+#. ses: MAKYO02_TIG_04bfd  (Taiga)
+#: 魔境編-02.ks:159
+msgctxt "page17.1"
+msgid "Right, and with that, are we all prepared?"
+msgstr "Evet, öyleyse, hepimiz hazır mıyız?"
+
+#. ses: MAKYO02_TIG_04bfe  (Taiga)
+#: 魔境編-02.ks:161
+msgctxt "page17.2"
+msgid "Shirou-kun, Saber-san, are you ready to start pounding on your mouse?”"
+msgstr "Shirou-kun, Saber-san, farenize abanmaya hazır mısınız?”"
+
+#. ses: MAKYO02_SHI_04bff  (Shirou)
+#: 魔境編-02.ks:170
+msgctxt "page18.0"
+msgid "“...Not only am I not ready, I still have no clue what the objective is. Can we get an explanation?”"
+msgstr "“...Hazır olmak bir yana, amacın ne olduğunu hala bilmiyorum. Bir açıklama alabilir miyiz?”"
+
+#. ses: MAKYO02_TIG_04c00  (Taiga)
+#: 魔境編-02.ks:177
+msgctxt "page19.0"
+msgid "“Yes, welcome, our loyal elite!"
+msgstr "“Evet, hoş geldiniz, sadık seçkinlerimiz!"
+
+#. ses: MAKYO02_TIG_04c01  (Taiga)
+#: 魔境編-02.ks:179
+msgctxt "page19.1"
+msgid "What awaits you is a challenge of many a barrier, a long road that you must take to the evil magical Illya's Castle!"
+msgstr "Sizi bekleyen şey nice engelle dolu bir meydan okuma, büyülü şeytani Illya Şatosu'na uzanan upuzun bir yol!"
+
+#. ses: MAKYO02_TIG_04c02  (Taiga)
+#: 魔境編-02.ks:183
+msgctxt "page19.2"
+msgid "Defeat the Loli-Buruma lord, and make the castle ours! And that's when I might just become a princess and rule over this land!”"
+msgstr "Loli-Buruma lordunu yenin ve şatoyu bizim yapın! Belki o zaman prenses olup bu diyarı ben yönetirim!”"
+
+#: 魔境編-02.ks:187
+msgctxt "page20.0"
+msgid "The crack of thunder."
+msgstr "Gök gürlüyor."
+
+#: 魔境編-02.ks:188
+msgctxt "page20.1"
+msgid "...She's totally ignoring all I said, but at least I got an idea of what she wants me to do."
+msgstr "...Söylediklerimi tamamen duymazdan geliyor, ama en azından benden ne istediğini anladım."
+
+#. ses: MAKYO02_SHI_04c03  (Shirou)
+#: 魔境編-02.ks:192
+msgctxt "page21.0"
+msgid "“In other words, I can't reach the Einzbern Castle if I don't clear the minigame?”"
+msgstr "“Yani mini oyunu bitirmezsem Einzbern Şatosu'na ulaşamıyorum, öyle mi?”"
+
+#. ses: MAKYO02_TIG_04c04  (Taiga)
+#: 魔境編-02.ks:195
+msgctxt "page21.1"
+msgid "“That's right. Up ahead is an evil land governed by impossible rules. Gather your courage and fight to the bitter end☆”"
+msgstr "“Aynen öyle. İleride imkansız kuralların hüküm sürdüğü şeytani bir diyar var. Cesaretini topla ve sonuna kadar savaş☆”"
+
+#. ses: MAKYO02_SAV_04c05  (Saber)
+#: 魔境編-02.ks:201
+msgctxt "page22.0"
+msgid "“Yes, the way it should be! No mercy! I shall drive my holy sword into the backs of any rivals that dare advance ahead of me!"
+msgstr "“Evet, olması gereken de bu! Merhamet yok! Önüme geçmeye cüret eden her rakibin sırtına kutsal kılıcımı saplayacağım!"
+
+#. ses: MAKYO02_SAV_04c06  (Saber)
+#: 魔境編-02.ks:204
+msgctxt "page22.1"
+msgid "There is no objection, correct, Shirou?”"
+msgstr "Bir itirazın yok, değil mi Shirou?”"
+
+#: 魔境編-02.ks:207
+msgctxt "page23.0"
+msgid "Saber is brimming with blood-lust."
+msgstr "Saber kana susamışlıkla dolup taşıyor."
+
+#: 魔境編-02.ks:208
+msgctxt "page23.1"
+msgid "When it comes to competitions, anything but first place is absolutely unacceptable to her. That's her greatest weakness."
+msgstr "İş yarışmaya geldi mi birincilikten aşağısı onun için kesinlikle kabul edilemez. En büyük zaafı da bu."
+
+#. ses: MAKYO02_TIG_04c07  (Taiga)
+#: 魔境編-02.ks:214
+msgctxt "page24.0"
+msgid "“Yes, think of everyone except your own team to be your enemies."
+msgstr "“Evet, kendi takımınız dışındaki herkesi düşman bilin."
+
+#. ses: MAKYO02_TIG_04c08  (Taiga)
+#: 魔境編-02.ks:216
+msgctxt "page24.1"
+msgid "This time, the course will run up to stage 3."
+msgstr "Bu sefer parkur 3. aşamaya kadar devam edecek."
+
+#. ses: MAKYO02_TIG_04c09  (Taiga)
+#: 魔境編-02.ks:218
+msgctxt "page24.2"
+msgid "Shirou-kun, Saber-san, become a team and defeat the many obstacles that come your way!”"
+msgstr "Shirou-kun, Saber-san, takım olun ve karşınıza çıkan onca engeli aşın!”"
+
+#. ses: MAKYO02_TIG_04c0a  (Taiga)
+#: 魔境編-02.ks:223
+msgctxt "page25.0"
+msgid "“Alright, then let's gooo!"
+msgstr "“Pekala, o zaman gidiyooooruz!"
+
+#. ses: MAKYO02_TIG_04c0b  (Taiga)
+#: 魔境編-02.ks:225
+msgctxt "page25.1"
+msgid "A crusade to conquer the evil castle nested deep in the middle of the forest, a love-love game of you and me!"
+msgstr "Ormanın ta ortasına kurulmuş şeytani şatoyu fethetme seferi, senle benim aşk dolu oyunumuz!"
+
+#. ses: MAKYO02_TIG_04c0c  (Taiga)
+#: 魔境編-02.ks:227
+msgctxt "page25.2"
+msgid "We call it[line len=3]!”"
+msgstr "Adı da[line len=3]!”"
+

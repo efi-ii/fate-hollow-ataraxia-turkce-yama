@@ -1,0 +1,385 @@
+# Fate/hollow ataraxia - 学校・1日目-14.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・1日目-14.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・1日目-14.ks:10
+msgctxt "page0.0"
+msgid "The last homeroom has ended, and I'm about to hit the road."
+msgstr "Son sınıf saati de bitti, yola koyulmak üzereyim."
+
+#: 学校・1日目-14.ks:11
+msgctxt "page0.1"
+msgid "Students going home, students hurrying on their way to the club building, and students just standing around talking all fill the hallway with a ruckus second only to lunchtime in terms of noisiness."
+msgstr "Eve gidenler, kulüp binasına yetişmek için acele edenler ve öylece dikilip lafa dalanlar; koridoru, gürültüde ancak öğle arasının geçebileceği bir curcunaya boğuyorlar."
+
+#: 学校・1日目-14.ks:12
+msgctxt "page0.2"
+msgid "I don't have work today, and I haven't made any plans."
+msgstr "Bugün işim yok, bir plan da yapmadım."
+
+#: 学校・1日目-14.ks:13
+msgctxt "page0.3"
+msgid "I decide to go straight home, but[line len=3]"
+msgstr "Doğruca eve gitmeye karar veriyorum, ama[line len=3]"
+
+#. ses: SCH0114_TIG_00a1f  (Taiga)
+#: 学校・1日目-14.ks:19
+msgctxt "page1.0"
+msgid "“Wait, Emiya-kun. I'd like to have a word with you in the classroom.”"
+msgstr "“Bir dakika, Emiya-kun. Sınıfta seninle biraz konuşmak istiyorum.”"
+
+#. ses: SCH0114_SHI_00a20  (Shirou)
+#: 学校・1日目-14.ks:22
+msgctxt "page1.1"
+msgid "Fuji-nee stops me, a serious look on her face."
+msgstr "Fuji-nee yüzünde ciddi bir ifadeyle beni durduruyor."
+
+#: 学校・1日目-14.ks:23
+msgctxt "page1.2"
+msgid "At times like these, she's \"Fujimura-sensei.\" As one of her students, it would be wrong for me not to respond in the same manner."
+msgstr "Böyle zamanlarda o artık “Fujimura-sensei”dir. Öğrencilerinden biri olarak ona aynı şekilde karşılık vermemem yanlış olur."
+
+#. ses: SCH0114_SHI_00a21  (Shirou)
+#: 学校・1日目-14.ks:32
+msgctxt "page2.0"
+msgid "“What is it, Fujimura-sensei?”"
+msgstr "“Ne oldu, Fujimura-sensei?”"
+
+#. ses: SCH0114_TIG_00a22  (Taiga)
+#: 学校・1日目-14.ks:35
+msgctxt "page2.1"
+msgid "“Don't \"what\" me."
+msgstr "“Bana “ne oldu” deme."
+
+#. ses: SCH0114_TIG_00a23  (Taiga)
+#: 学校・1日目-14.ks:37
+msgctxt "page2.2"
+msgid "Emiya-kun, you still haven't decided what college you're going to attend, have you? Have you forgotten that I told you to submit that to me this week?”"
+msgstr "Emiya-kun, hangi üniversiteye gideceğine hala karar vermedin, değil mi? Bunu bana bu hafta teslim etmeni söylediğimi unuttun mu?”"
+
+#. ses: SCH0114_SHI_00a24  (Shirou)
+#: 学校・1日目-14.ks:41
+msgctxt "page3.0"
+msgid "“Ah.”"
+msgstr "“Ah.”"
+
+#: 学校・1日目-14.ks:42
+msgctxt "page3.1"
+msgid "I forgot."
+msgstr "Unutmuşum."
+
+#: 学校・1日目-14.ks:43
+msgctxt "page3.2"
+msgid "...Or rather, even though it's already October, I guess I still haven't been able to narrow down my choices."
+msgstr "...Daha doğrusu, ekim olmasına rağmen galiba hala seçeneklerimi daraltamadım."
+
+#: 学校・1日目-14.ks:44
+msgctxt "page3.3"
+msgid "That Fuji-nee would become Fujimura-sensei is only to be expected."
+msgstr "Fuji-nee'nin Fujimura-sensei olması gayet doğal."
+
+#. ses: SCH0114_SHI_00a25  (Shirou)
+#: 学校・1日目-14.ks:48
+msgctxt "page4.0"
+msgid "“I'm sorry. Um, I still need more time. Would that be okay?”"
+msgstr "“Özür dilerim. Şey, biraz daha zamana ihtiyacım var. Olur mu?”"
+
+#. ses: SCH0114_TIG_00a26  (Taiga)
+#: 学校・1日目-14.ks:51
+msgctxt "page4.1"
+msgid "“That's no good. I want it submitted by the end of the day. The only third-year students who haven't done it yet are you and Makidera-san. Get yours in before her."
+msgstr "“Olmaz. Gün bitmeden teslim etmeni istiyorum. Üçüncü sınıflardan henüz vermeyen bir tek sen ve Makidera-san kaldınız. Seninkini ondan önce ver."
+
+#. ses: SCH0114_TIG_00a27  (Taiga)
+#: 学校・1日目-14.ks:54
+msgctxt "page4.2"
+msgid "Well, even if it's kind of a makeshift one, I can overlook that.”"
+msgstr "Hem, biraz uyduruk bir şey olsa bile buna göz yumabilirim.”"
+
+#: 学校・1日目-14.ks:55
+msgctxt "page4.3"
+msgid "\"Here you go,\" she takes out the \"Higher Education Aspirations\" report form."
+msgstr "“Al bakalım,” diyerek “Yükseköğrenim Tercihleri” formunu çıkarıyor."
+
+#. ses: SCH0114_SHI_00a28  (Shirou)
+#: 学校・1日目-14.ks:59
+msgctxt "page5.0"
+msgid "“...By \"makeshift,\" you mean just fill in the blanks with something?”"
+msgstr "“...“Uyduruk” derken boşlukları bir şeylerle doldurmamı mı kastediyorsun?”"
+
+#. ses: SCH0114_TIG_00a29  (Taiga)
+#: 学校・1日目-14.ks:62
+msgctxt "page5.1"
+msgid "“That's right.[waitvoice time=1000][wait canskip=0 time=400][chgfg time=300 storage=藤10b(中)] Being your teacher and your guardian gives me a headache. But if you don't write that report, it'll be off to the principal's office with you.”"
+msgstr "“Aynen öyle.[waitvoice time=1000][wait canskip=0 time=400][chgfg time=300 storage=藤10b(中)] Hem öğretmenin hem vasin olmak başımı ağrıtıyor. Ama o formu doldurmazsan doğru müdür odasını boylarsın.”"
+
+#: 学校・1日目-14.ks:63
+msgctxt "page5.2"
+msgid "Fujimura-sensei, I mean, Fuji-nee, breathes a deep sigh of exasperation."
+msgstr "Fujimura-sensei, yani Fuji-nee, bezgin bir şekilde derin bir iç çekiyor."
+
+#. ses: SCH0114_SHI_00a2a  (Shirou)
+#: 学校・1日目-14.ks:67
+msgctxt "page6.0"
+msgid "“Got it. Alright, I'll think it over.”"
+msgstr "“Anlaşıldı. Tamam, düşüneceğim.”"
+
+#. ses: SCH0114_TIG_00a2b  (Taiga)
+#: 学校・1日目-14.ks:70
+msgctxt "page6.1"
+msgid "“Good. Since I have the time, I'm going to accompany you until sunset.”"
+msgstr "“Güzel. Vaktim olduğuna göre gün batana kadar sana eşlik edeceğim.”"
+
+#: 学校・1日目-14.ks:71
+msgctxt "page6.2"
+msgid "About that..."
+msgstr "O konuya gelince..."
+
+#: 学校・1日目-14.ks:72
+msgctxt "page6.3"
+msgid "Until last year, I thought I'd go to a local university, but a lot of things have happened since then."
+msgstr "Geçen yıla kadar yerel bir üniversiteye gideceğimi düşünüyordum ama o zamandan beri çok şey oldu."
+
+#: 学校・1日目-14.ks:73
+msgctxt "page6.4"
+msgid "She said it could just be a makeshift one, but isn't this supposed to be a pretty serious report...?"
+msgstr "Uyduruk olabilir dedi ama bunun epey ciddi bir form olması gerekmiyor muydu...?"
+
+#: 学校・1日目-14.ks:82
+msgctxt "page7.0"
+msgid "After getting lost a few times, I finally manage to fill out the whole \"Higher Education Aspirations\" form as sincerely as I can."
+msgstr "Birkaç kez kaybolduktan sonra nihayet “Yükseköğrenim Tercihleri” formunun tamamını elimden geldiğince içtenlikle doldurmayı başarıyorum."
+
+#. ses: SCH0114_SHI_00a2c  (Shirou)
+#: 学校・1日目-14.ks:86
+msgctxt "page8.0"
+msgid "“Sorry for the wait. Here, Fujimura-sensei.”"
+msgstr "“Beklettiğim için kusura bakmayın. Buyurun, Fujimura-sensei.”"
+
+#. ses: SCH0114_TIG_00a2d  (Taiga)
+#: 学校・1日目-14.ks:89
+msgctxt "page8.1"
+msgid "“Great, good work. Hmm, let's see..."
+msgstr "“Harika, eline sağlık. Hmm, bakalım..."
+
+#. ses: SCH0114_TIG_00a2e  (Taiga)
+#: 学校・1日目-14.ks:92
+msgctxt "page8.2"
+msgid "...Hey, Desire #1 is \"undecided.\""
+msgstr "...Hey, 1. Tercih “kararsız”."
+
+#. ses: SCH0114_TIG_00a2f  (Taiga)
+#: 学校・1日目-14.ks:94
+msgctxt "page8.3"
+msgid "Desire #2... \"study abroad\"?[br]　Desire #3, \"law,\" huh."
+msgstr "2. Tercih... “yurt dışında okumak” mı?[br]　3. Tercih, “hukuk”, ha."
+
+#. ses: SCH0114_TIG_00a30  (Taiga)
+#: 学校・1日目-14.ks:96
+msgctxt "page8.4"
+msgid "So the objective you had in mind up until last year has slipped all the way to the third place? Is there a reason?”"
+msgstr "Yani geçen yıla kadar aklında olan hedef ta üçüncü sıraya mı kaydı? Bir sebebi var mı?”"
+
+#. ses: SCH0114_SHI_00a31  (Shirou)
+#: 学校・1日目-14.ks:100
+msgctxt "page9.0"
+msgid "“It's not that I lost interest, it's just that other priorities have become more important."
+msgstr "“İlgimi kaybettiğimden değil, sadece başka öncelikler daha önemli hale geldi."
+
+#. ses: SCH0114_SHI_00a32  (Shirou)
+#: 学校・1日目-14.ks:102
+msgctxt "page9.1"
+msgid "Like, they're all about equal... I guess that's no good?”"
+msgstr "Yani hepsi aşağı yukarı eşit... Galiba bu olmaz, değil mi?”"
+
+#. ses: SCH0114_TIG_00a33  (Taiga)
+#: 学校・1日目-14.ks:105
+msgctxt "page9.2"
+msgid "“That's an unusually evasive answer coming from you. Is \"undecided\" equal too? Does that mean working after graduation?”"
+msgstr "“Senden beklenmeyecek kadar kaçamak bir cevap. “Kararsız” da mı eşit? Yani mezun olunca çalışacak mısın?”"
+
+#. ses: SCH0114_SHI_00a34  (Shirou)
+#: 学校・1日目-14.ks:107
+msgctxt "page9.3"
+msgid "“If I find a good place, I'd like to work. You know, someplace where I could be useful to everyone.”"
+msgstr "“İyi bir yer bulursam çalışmak isterim. Hani, herkese faydalı olabileceğim bir yer.”"
+
+#. ses: SCH0114_TIG_00a35  (Taiga)
+#: 学校・1日目-14.ks:113
+msgctxt "page10.0"
+msgid "“Hmph... Okay, so what's with number two, \"study abroad\"? Shirou, your English grades are nothing to write home about. Listening, you may get around with. But pronunciation will be a lot of work, right?"
+msgstr "“Hıh... Peki, iki numaradaki “yurt dışında okumak” ne iş? Shirou, İngilizce notların övünülecek gibi değil. Dinlediğini anlamayı belki idare edersin. Ama telaffuz çok uğraştırır, değil mi?"
+
+#. ses: SCH0114_TIG_00a36  (Taiga)
+#: 学校・1日目-14.ks:116
+msgctxt "page10.1"
+msgid "I don't get it. Why would you study abroad? Is it Tohsaka-san's influence?”"
+msgstr "Anlamıyorum. Neden yurt dışında okuyasın ki? Tohsaka-san'ın etkisi mi?”"
+
+#. ses: SCH0114_SHI_00a37  (Shirou)
+#: 学校・1日目-14.ks:120
+msgctxt "page11.0"
+msgid "“Uh, not so much \"influence\" as it is \"resolution.\" If I want to really get serious into studying, I won't be able to rely on Tohsaka forever. And so I thought I really should study the genuine stuff.”"
+msgstr "“Şey, “etki”den çok “kararlılık” diyelim. Kendimi gerçekten derslere vermek istiyorsam sonsuza dek Tohsaka'ya bel bağlayamam. Bu yüzden işin asıl aslını öğrenmem gerektiğini düşündüm.”"
+
+#. ses: SCH0114_TIG_00a38  (Taiga)
+#: 学校・1日目-14.ks:123
+msgctxt "page11.1"
+msgid "“I see. By \"get serious,\" you mean like Kiritsugu-san?”"
+msgstr "“Anlıyorum. “Kendini vermek” derken Kiritsugu-san gibi mi yani?”"
+
+#: 学校・1日目-14.ks:130
+msgctxt "page12.0"
+msgid "For a moment, I was speechless."
+msgstr "Bir an nutkum tutuluyor."
+
+#: 学校・1日目-14.ks:131
+msgctxt "page12.1"
+msgid "She's asking if I mean wandering from place to place somewhere abroad like my dad."
+msgstr "Babam gibi yurt dışında bir yerden bir yere mi savrulacağımı soruyor."
+
+#: 学校・1日目-14.ks:132
+msgctxt "page12.2"
+msgid "Fuji-nee knows how much I admired Kiritsugu. Better than anyone else, in fact. So when I say \"I'll go abroad\" without mentioning Tohsaka, she can guess what it means."
+msgstr "Fuji-nee, Kiritsugu'ya ne kadar hayran olduğumu biliyor. Aslında herkesten iyi biliyor. O yüzden Tohsaka'dan söz etmeden “yurt dışına gideceğim” dediğimde bunun ne anlama geldiğini tahmin edebiliyor."
+
+#. ses: SCH0114_SHI_00a3a  (Shirou)
+#: 学校・1日目-14.ks:136
+msgctxt "page13.0"
+msgid "“Who knows. I don't know what the future holds, but I do think mine will be a different path.”"
+msgstr "“Kim bilir. Gelecek ne getirir bilmiyorum ama benim yolumun farklı olacağını düşünüyorum.”"
+
+#. ses: SCH0114_TIG_00a3b  (Taiga)
+#: 学校・1日目-14.ks:139
+msgctxt "page13.1"
+msgid "“...Mmh. I see, so you've already decided.”"
+msgstr "“...Mmh. Anlıyorum, demek kararını çoktan vermişsin.”"
+
+#: 学校・1日目-14.ks:141
+msgctxt "page13.2"
+msgid "And so, with \"number two it is then.\""
+msgstr "Ve böylece “o halde iki numara” diyor."
+
+#: 学校・1日目-14.ks:142
+msgctxt "page13.3"
+msgid "She puts a red checkmark next to number two on the report form."
+msgstr "Formdaki iki numaranın yanına kırmızı bir tik atıyor."
+
+#. ses: SCH0114_TIG_00a3d  (Taiga)
+#: 学校・1日目-14.ks:152
+msgctxt "page14.0"
+msgid "The commotion of afterschool club activities in the schoolyard resounds throughout the school."
+msgstr "Okul bahçesindeki ders sonrası kulüp faaliyetlerinin gürültüsü tüm okulda yankılanıyor."
+
+#: 学校・1日目-14.ks:153
+msgctxt "page14.1"
+msgid "And yet the classroom remains lifelessly silent."
+msgstr "Oysa sınıf cansız bir sessizlik içinde."
+
+#: 学校・1日目-14.ks:154
+msgctxt "page14.2"
+msgid "Despite the fact there's me, sitting at the desk, and Fuji-nee, standing at her platform and looking over the higher education form, it's as silent as if the room was empty."
+msgstr "Sırada oturan ben ve kürsünün başında durup formu inceleyen Fuji-nee burada olmamıza rağmen, oda boşmuş gibi sessiz."
+
+#. ses: SCH0114_TIG_00a3e  (Taiga)
+#: 学校・1日目-14.ks:158
+msgctxt "page15.0"
+msgid "“Er, you know... As a teacher, I can't suppress the students' independence, but can I ask one thing?”"
+msgstr "“Şey, biliyorsun... Bir öğretmen olarak öğrencilerin bağımsızlığını bastıramam, ama bir şey sorabilir miyim?”"
+
+#. ses: SCH0114_SHI_00a3f  (Shirou)
+#: 学校・1日目-14.ks:162
+msgctxt "page15.1"
+msgid "“Sure.”"
+msgstr "“Tabii.”"
+
+#: 学校・1日目-14.ks:163
+msgctxt "page15.2"
+msgid "She says..."
+msgstr "Diyor ki..."
+
+#. ses: SCH0114_TIG_00a40  (Taiga)
+#: 学校・1日目-14.ks:167
+msgctxt "page15.3"
+msgid "“Shirou, are you coming back?”"
+msgstr "“Shirou, geri dönecek misin?”"
+
+#: 学校・1日目-14.ks:169
+msgctxt "page15.4"
+msgid "As if making plans for tomorrow, or maybe yesterday... gazing into the distance."
+msgstr "Sanki yarının, belki de dünün planını yapar gibi... uzaklara dalarak."
+
+#. ses: SCH0114_SHI_00a41  (Shirou)
+#: 学校・1日目-14.ks:173
+msgctxt "page16.0"
+msgid "“...I'll be back for sure. Several times a year, even. Can't let our house fall into disrepair, you know?”"
+msgstr "“...Kesinlikle döneceğim. Hatta yılda birkaç kez. Evimizin viraneye dönmesine göz yumamam, değil mi?”"
+
+#. ses: SCH0114_TIG_00a42  (Taiga)
+#: 学校・1日目-14.ks:176
+msgctxt "page16.1"
+msgid "“Oh! Then I'd better be waiting!"
+msgstr "“Ooo! O zaman ben de beklesem iyi olur!"
+
+#. ses: SCH0114_TIG_00a43  (Taiga)
+#: 学校・1日目-14.ks:179
+msgctxt "page16.2"
+msgid "I'll make sure to keep an eye on it while you're gone! So you're free to go wherever you like!”"
+msgstr "Sen yokken eve göz kulak olacağıma söz! Yani nereye istersen gitmekte serbestsin!”"
+
+#. ses: SCH0114_SHI_00a44  (Shirou)
+#: 学校・1日目-14.ks:186
+msgctxt "page17.0"
+msgid "Her sparkling smile."
+msgstr "Işıl ışıl gülümsemesi."
+
+#: 学校・1日目-14.ks:187
+msgctxt "page17.1"
+msgid "If I really do go to a far away land..."
+msgstr "Eğer gerçekten uzak diyarlara gidersem..."
+
+#: 学校・1日目-14.ks:188
+msgctxt "page17.2"
+msgid "No matter where in the world I go, there's nothing that could cheer me up more than that smile."
+msgstr "Dünyanın neresine gidersem gideyim, beni o gülümsemeden daha çok neşelendirecek hiçbir şey yok."
+
+#. ses: SCH0114_SHI_00a45  (Shirou)
+#: 学校・1日目-14.ks:192
+msgctxt "page18.0"
+msgid "“[line len=3]Thanks, Fuji-nee."
+msgstr "“[line len=3]Sağ ol, Fuji-nee."
+
+#. ses: SCH0114_SHI_00a46  (Shirou)
+#: 学校・1日目-14.ks:194
+msgctxt "page18.1"
+msgid "The chances aren't high, but if it comes to that, I'm leaving it in your care.”"
+msgstr "İhtimali yüksek değil ama iş oraya varırsa evi sana emanet ediyorum.”"
+
+#. ses: SCH0114_TIG_00a47  (Taiga)
+#: 学校・1日目-14.ks:197
+msgctxt "page18.2"
+msgid "“That goes for you too, Shirou. If you're going away, make sure you come back once you've grown up.”"
+msgstr "“Aynısı senin için de geçerli, Shirou. Eğer uzaklara gideceksen, büyüdüğünde mutlaka geri dön.”"
+
+#: 学校・1日目-14.ks:200
+msgctxt "page18.3"
+msgid "A reply with never-changing warmth."
+msgstr "Sıcaklığı hiç değişmeyen bir cevap."
+
+#: 学校・1日目-14.ks:201
+msgctxt "page18.4"
+msgid "In the final autumn before my path changes for good."
+msgstr "Yolum sonsuza dek değişmeden önceki son sonbaharda."
+
+#: 学校・1日目-14.ks:202
+msgctxt "page18.5"
+msgid "In an empty classroom, the two of us make yet another unbreakable promise."
+msgstr "Boş bir sınıfta, ikimiz bozulmayacak bir söz daha veriyoruz."
+

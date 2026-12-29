@@ -1,0 +1,641 @@
+# Fate/hollow ataraxia - 衛宮邸・4日目-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・4日目-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・4日目-15.ks:6
+msgctxt "page0.0"
+msgid "I come to, and realize that I've been spacing out in the storehouse for some time now."
+msgstr "Kendime geliyorum ve bir süredir depoda boş boş daldığımı fark ediyorum."
+
+#: 衛宮邸・4日目-15.ks:7
+msgctxt "page0.1"
+msgid "After lunch, I decided to drop by on a whim, where it looks like I dozed off."
+msgstr "Öğle yemeğinden sonra canım istedi de bir uğradım, anlaşılan orada uyuklamışım."
+
+#. ses: EMI0415_SHI_03c09  (Shirou)
+#: 衛宮邸・4日目-15.ks:9
+msgctxt "page0.2"
+msgid "“...*yaawn*... Well, I've got nothing to do here. Guess I'll go back.”"
+msgstr "“...*esneee*... Eh, burada yapacak bir şeyim yok. Döneyim bari.”"
+
+#: 衛宮邸・4日目-15.ks:20
+msgctxt "page1.0"
+msgid "...Huh? It seems like there's someone in my room."
+msgstr "...Ha? Odamda biri var gibi."
+
+#. ses: EMI0415_SHI_03c0a  (Shirou)
+#: 衛宮邸・4日目-15.ks:24
+msgctxt "page1.1"
+msgid "“...Who's there?”"
+msgstr "“...Kim var orada?”"
+
+#: 衛宮邸・4日目-15.ks:26
+msgctxt "page1.2"
+msgid "They're quietly rifling through my belongings."
+msgstr "Sessiz sessiz eşyalarımı karıştırıyorlar."
+
+#: 衛宮邸・4日目-15.ks:27
+msgctxt "page1.3"
+msgid "It might be Sakura, searching for clothes to put in the laundry[line len=3]No, that's not it."
+msgstr "Belki Sakura'dır, yıkanacak çamaşır arıyordur[line len=3]Yok, öyle değil."
+
+#. ses: EMI0415_SAV_03c0b  (Saber)
+#: 衛宮邸・4日目-15.ks:39
+msgctxt "page2.0"
+msgid "“...Rin, I believe you are aware of how improper it is to do this sort of thing.”"
+msgstr "“...Rin, bu tür bir şeyin ne kadar yakışıksız olduğunun farkında olduğunu düşünüyorum.”"
+
+#. ses: EMI0415_RIN_03c0c  (Rin)
+#: 衛宮邸・4日目-15.ks:54
+msgctxt "page2.1"
+msgid "“But aren't you even a little bit interested in it?”"
+msgstr "“Ama sen de birazcık olsun merak etmiyor musun?”"
+
+#: 衛宮邸・4日目-15.ks:57
+msgctxt "page3.0"
+msgid "...What are they doing?"
+msgstr "...Ne yapıyor bunlar?"
+
+#: 衛宮邸・4日目-15.ks:58
+msgctxt "page3.1"
+msgid "I want to know what they're up to, but if I go in right now, I know Tohsaka will end up smooth-talking her way out of it somehow."
+msgstr "Neyin peşinde olduklarını bilmek istiyorum ama şimdi içeri girersem Tohsaka'nın bir şekilde tatlı diliyle işin içinden sıyrılacağını biliyorum."
+
+#. ses: EMI0415_SHI_03c0d  (Shirou)
+#: 衛宮邸・4日目-15.ks:60
+msgctxt "page3.2"
+msgid "“...Let's wait and see.”"
+msgstr "“...Bekleyip görelim.”"
+
+#: 衛宮邸・4日目-15.ks:66
+msgctxt "page4.0"
+msgid "It's unusual for them to have not noticed my presence by now if I'm this close."
+msgstr "Bu kadar yakındayken hala varlığımı fark etmemiş olmaları alışılmadık bir şey."
+
+#: 衛宮邸・4日目-15.ks:67
+msgctxt "page4.1"
+msgid "Is even Saber that distracted?"
+msgstr "Saber bile mi bu kadar dalgın?"
+
+#. ses: EMI0415_SAV_03c0e  (Saber)
+#: 衛宮邸・4日目-15.ks:75
+msgctxt "page5.0"
+msgid "“Whether or not I am interested has nothing to do with it, Rin."
+msgstr "“Merak edip etmemem meseleyle alakalı değil, Rin."
+
+#. ses: EMI0415_SAV_03c0f  (Saber)
+#: 衛宮邸・4日目-15.ks:77
+msgctxt "page5.1"
+msgid "We should not do this. It is rude to Shirou.”"
+msgstr "Bunu yapmamalıyız. Shirou'ya karşı kabalık olur.”"
+
+#. ses: EMI0415_RIN_03c10  (Rin)
+#: 衛宮邸・4日目-15.ks:88
+msgctxt "page5.2"
+msgid "“But Emiya-kun probably sneaks into Saber's room like this all the time, you know?”"
+msgstr "“Ama Emiya-kun muhtemelen sürekli Saber'ın odasına böyle gizlice giriyordur, biliyor musun?”"
+
+#. ses: EMI0415_SHI_03c11  (Shirou)
+#: 衛宮邸・4日目-15.ks:96
+msgctxt "page6.0"
+msgid "......[font italic=1]I'm gonna kill her.[rf]"
+msgstr "......[font italic=1]Onu öldüreceğim.[rf]"
+
+#: 衛宮邸・4日目-15.ks:97
+msgctxt "page6.1"
+msgid "Well, I have gone into Tohsaka's room while she was away, but that was just to clean it."
+msgstr "Eh, Tohsaka yokken odasına girdiğim oldu ama o sadece temizlemek içindi."
+
+#. ses: EMI0415_SAV_03c12  (Saber)
+#: 衛宮邸・4日目-15.ks:104
+msgctxt "page7.0"
+msgid "“...Shirou would not do such a thing.”"
+msgstr "“...Shirou böyle bir şey yapmaz.”"
+
+#. ses: EMI0415_RIN_03c13  (Rin)
+#: 衛宮邸・4日目-15.ks:115
+msgctxt "page7.1"
+msgid "“Don't be so sure. Emiya-kun is a teenage boy after all. Ordinarily, if he's living together in the same house as a girl like Saber, he'd at least... You know...”"
+msgstr "“O kadar emin olma. Ne de olsa Emiya-kun ergen bir erkek. Normalde, Saber gibi bir kızla aynı evde yaşıyorsa en azından... Anlarsın ya...”"
+
+#: 衛宮邸・4日目-15.ks:116
+msgctxt "page7.2"
+msgid "[font italic=1]Seriously, I'm gonna kill her.[rf]"
+msgstr "[font italic=1]Cidden, onu öldüreceğim.[rf]"
+
+#: 衛宮邸・4日目-15.ks:117
+msgctxt "page7.3"
+msgid "Right now, before she can say another word, [font italic=1]I will straight-up kill[rf] [line len=3]"
+msgstr "Hemen şimdi, tek kelime daha edemeden [font italic=1]resmen öldüreceğim[rf] [line len=3]"
+
+#. ses: EMI0415_SAV_03c14  (Saber)
+#: 衛宮邸・4日目-15.ks:130
+msgctxt "page8.0"
+msgid "“...Be that as it may, I am without doubt that Shirou's room would not contain such a thing.”"
+msgstr "“...Öyle olsun. Yine de Shirou'nun odasında böyle bir şey bulunmayacağından hiç şüphem yok.”"
+
+#. ses: EMI0415_RIN_03c15  (Rin)
+#: 衛宮邸・4日目-15.ks:141
+msgctxt "page8.1"
+msgid "“I wonder. I'm willing to bet that it does though[line len=3]If I lose, I'll treat you to something nice.”"
+msgstr "“Bilemiyorum. Ben bulunduğuna bahse varım ama[line len=3]Kaybedersem sana güzel bir şey ısmarlarım.”"
+
+#. ses: EMI0415_SAV_03c16  (Saber)
+#: 衛宮邸・4日目-15.ks:152
+msgctxt "page8.2"
+msgid "“A dorayaki from Edomaeya would be perfect, if you do not mind.”"
+msgstr "“Sakıncası yoksa Edomaeya'dan bir dorayaki harika olur.”"
+
+#: 衛宮邸・4日目-15.ks:153
+msgctxt "page8.3"
+msgid "...I wonder what would happen if Saber loses?"
+msgstr "...Saber kaybederse ne olacak acaba?"
+
+#: 衛宮邸・4日目-15.ks:158
+msgctxt "page9.0"
+msgid "From what I see, it seems that Tohsaka has absolute confidence in this."
+msgstr "Gördüğüm kadarıyla Tohsaka bu işte kendinden kesinlikle emin."
+
+#: 衛宮邸・4日目-15.ks:160
+msgctxt "page9.1"
+msgid "[line len=3]In any case, just what is it they're looking for?"
+msgstr "[line len=3]Her neyse, tam olarak ne arıyorlar ki?"
+
+#. ses: EMI0415_RIN_03c17  (Rin)
+#: 衛宮邸・4日目-15.ks:166
+msgctxt "page10.0"
+msgid "“Allllrighty then, where shall we start our search?”"
+msgstr "“Pekaaala o zaman, aramaya nereden başlayalım?”"
+
+#. ses: EMI0415_SAV_03c18  (Saber)
+#: 衛宮邸・4日目-15.ks:168
+msgctxt "page10.1"
+msgid "“[movefg opacity=255 time=300 pos=r accel=-2 storage=凛私服08a(遠) textoff=0][movefg opacity=255 time=300 pos=c accel=-2 storage=セイバー私服07b(遠) textoff=0][movefg opacity=255 left=-481 top=0 time=400 accel=-2 layer=3 textoff=0][movefg opacity=255 left=494 top=0 time=400 accel=-2 layer=4 textoff=0]...There are not that many places where you could hide something in this room to begin with.”"
+msgstr "“[movefg opacity=255 time=300 pos=r accel=-2 storage=凛私服08a(遠) textoff=0][movefg opacity=255 time=300 pos=c accel=-2 storage=セイバー私服07b(遠) textoff=0][movefg opacity=255 left=-481 top=0 time=400 accel=-2 layer=3 textoff=0][movefg opacity=255 left=494 top=0 time=400 accel=-2 layer=4 textoff=0]...Zaten bu odada bir şey saklayabileceğin o kadar çok yer yok.”"
+
+#. ses: EMI0415_RIN_03c19  (Rin)
+#: 衛宮邸・4日目-15.ks:170
+msgctxt "page10.2"
+msgid "“[movefg opacity=255 time=300 pos=rc accel=-2 storage=凛私服08a(遠) textoff=0][movefg opacity=255 time=300 pos=l accel=-2 storage=セイバー私服07b(遠) textoff=0][movefg opacity=255 left=-390 top=0 time=400 accel=-2 layer=3 textoff=0][movefg opacity=255 left=580 top=0 time=400 accel=-2 layer=4 textoff=0]Under the desk... or at the back of a drawer are the first ones that come to mind.”"
+msgstr "“[movefg opacity=255 time=300 pos=rc accel=-2 storage=凛私服08a(遠) textoff=0][movefg opacity=255 time=300 pos=l accel=-2 storage=セイバー私服07b(遠) textoff=0][movefg opacity=255 left=-390 top=0 time=400 accel=-2 layer=3 textoff=0][movefg opacity=255 left=580 top=0 time=400 accel=-2 layer=4 textoff=0]Akla ilk gelenler masanın altı... ya da bir çekmecenin arkası.”"
+
+#: 衛宮邸・4日目-15.ks:171
+msgctxt "page10.3"
+msgid "It's almost as if she thinks she's on a treasure hunt."
+msgstr "Sanki kendini define avında sanıyor."
+
+#: 衛宮邸・4日目-15.ks:172
+msgctxt "page10.4"
+msgid "I don't own anything embarrassing enough that I'd need to hide it, though. I haven't got any money stashed away in there either."
+msgstr "Oysa saklamam gerekecek kadar utanç verici bir şeyim yok. Orada zulaladığım para da yok."
+
+#. ses: EMI0415_RIN_03c1a  (Rin)
+#: 衛宮邸・4日目-15.ks:176
+msgctxt "page11.0"
+msgid "“Nothing yet. So under the tatami then, or maybe in the closet?”"
+msgstr "“Şimdilik bir şey yok. O zaman tataminin altı ya da belki dolabın içi?”"
+
+#. ses: EMI0415_SAV_03c1b  (Saber)
+#: 衛宮邸・4日目-15.ks:178
+msgctxt "page11.1"
+msgid "“[movefg opacity=255 time=300 pos=lc accel=-2 storage=セイバー私服01a(遠) textoff=0][movefg opacity=255 left=-600 top=0 time=400 accel=-2 layer=3 textoff=0][movefg opacity=255 left=416 top=0 time=400 accel=-2 layer=4 textoff=0]I do not recall Shirou ever having turned over the tatami in this room, come to think of it.”"
+msgstr "“[movefg opacity=255 time=300 pos=lc accel=-2 storage=セイバー私服01a(遠) textoff=0][movefg opacity=255 left=-600 top=0 time=400 accel=-2 layer=3 textoff=0][movefg opacity=255 left=416 top=0 time=400 accel=-2 layer=4 textoff=0]Düşününce, Shirou'nun bu odadaki tatamiyi hiç ters çevirdiğini hatırlamıyorum.”"
+
+#. ses: EMI0415_RIN_03c1c  (Rin)
+#: 衛宮邸・4日目-15.ks:180
+msgctxt "page11.2"
+msgid "“[movefg opacity=255 time=300 pos=rc accel=-2 storage=凛私服06e(遠) textoff=0][movefg opacity=255 left=-377 top=0 time=400 accel=-2 layer=3 textoff=0][movefg opacity=255 left=617 top=0 time=400 accel=-2 layer=4 textoff=0]Most other people don't do that either. But this is Shirou we're dealing with. Knowing him, he'd have been extremely careful about it.”"
+msgstr "“[movefg opacity=255 time=300 pos=rc accel=-2 storage=凛私服06e(遠) textoff=0][movefg opacity=255 left=-377 top=0 time=400 accel=-2 layer=3 textoff=0][movefg opacity=255 left=617 top=0 time=400 accel=-2 layer=4 textoff=0]Çoğu insan da öyle bir şey yapmaz zaten. Ama karşımızdaki Shirou. Onu tanıyorsam son derece dikkatli davranmıştır.”"
+
+#: 衛宮邸・4日目-15.ks:181
+msgctxt "page11.3"
+msgid "...Does she think I'm a ninja or a Sengoku warlord or something?"
+msgstr "...Beni ninja ya da Sengoku savaş ağası falan mı sanıyor?"
+
+#: 衛宮邸・4日目-15.ks:182
+msgctxt "page11.4"
+msgid "Besides, you couldn't really hide anything under the tatami in the first place."
+msgstr "Hem zaten tataminin altına doğru dürüst bir şey saklanamaz."
+
+#: 衛宮邸・4日目-15.ks:183
+msgctxt "page11.5"
+msgid "Under the floorboards would be a different story, though."
+msgstr "Döşeme tahtalarının altı ise başka hikaye."
+
+#. ses: EMI0415_SAV_03c1d  (Saber)
+#: 衛宮邸・4日目-15.ks:187
+msgctxt "page12.0"
+msgid "“[movefg opacity=255 left=-565 top=0 time=400 accel=-2 layer=3 textoff=0][movefg opacity=255 left=410 top=0 time=400 accel=-2 layer=4 textoff=0]What about the storehouse?”"
+msgstr "“[movefg opacity=255 left=-565 top=0 time=400 accel=-2 layer=3 textoff=0][movefg opacity=255 left=410 top=0 time=400 accel=-2 layer=4 textoff=0]Peki ya depo?”"
+
+#. ses: EMI0415_RIN_03c1e  (Rin)
+#: 衛宮邸・4日目-15.ks:189
+msgctxt "page12.1"
+msgid "“[movefg opacity=255 left=-377 top=0 time=400 accel=-2 layer=3 textoff=0][movefg opacity=255 left=617 top=0 time=400 accel=-2 layer=4 textoff=0]Ah, that's true[line len=3]You could hide an elephant under all the junk in there, and he does seem to be out there every night. However, it's the duty of a magus to eliminate from their atelier anything that could distract them.”"
+msgstr "“[movefg opacity=255 left=-377 top=0 time=400 accel=-2 layer=3 textoff=0][movefg opacity=255 left=617 top=0 time=400 accel=-2 layer=4 textoff=0]Ah, doğru[line len=3]Oradaki ıvır zıvırın altına bir fil saklayabilirsin, üstelik her gece oraya gidiyor gibi. Ama bir büyücünün görevi, atölyesinden dikkatini dağıtabilecek her şeyi uzak tutmaktır.”"
+
+#. ses: EMI0415_SAV_03c1f  (Saber)
+#: 衛宮邸・4日目-15.ks:191
+msgctxt "page12.2"
+msgid "“[movefg opacity=255 left=-610 top=0 time=400 accel=-2 layer=3 textoff=0][movefg opacity=255 left=370 top=0 time=400 accel=-2 layer=4 textoff=0]I see. So a distraction by such mundane thoughts could be fatal, could it?”"
+msgstr "“[movefg opacity=255 left=-610 top=0 time=400 accel=-2 layer=3 textoff=0][movefg opacity=255 left=370 top=0 time=400 accel=-2 layer=4 textoff=0]Anlıyorum. Demek böyle dünyevi düşüncelerle dikkatin dağılması ölümcül olabilir, öyle mi?”"
+
+#: 衛宮邸・4日目-15.ks:192
+msgctxt "page12.3"
+msgid "She's right about all the junk I have in there though, which I suppose is quite a distraction."
+msgstr "Oradaki ıvır zıvır konusunda haklı ama, sanırım epey dikkat dağıtıcı."
+
+#: 衛宮邸・4日目-15.ks:193
+msgctxt "page12.4"
+msgid "But after having seen all that fitness gear stowed away in her basement, I don't think Tohsaka's in any position to say that."
+msgstr "Ama bodrumunda istiflenmiş onca spor aletini gördükten sonra Tohsaka'nın bunu söyleyecek durumda olduğunu sanmıyorum."
+
+#: 衛宮邸・4日目-15.ks:197
+msgctxt "page13.0"
+msgid "...The biggest distraction I have right now is wondering why she's so sure that I've got something hidden in here!"
+msgstr "...Şu an en çok dikkatimi dağıtan şey, burada bir şey sakladığımdan neden bu kadar emin olduğu!"
+
+#. ses: EMI0415_RIN_03c20  (Rin)
+#: 衛宮邸・4日目-15.ks:199
+msgctxt "page13.1"
+msgid "“[movefg opacity=255 left=-320 top=0 time=100 accel=0 layer=3 textoff=0][movefg opacity=255 left=324 top=0 time=100 accel=0 layer=4 textoff=0][movefg opacity=255 time=100 pos=l accel=0 storage=セイバー私服01a(遠) textoff=0]...[wm canskip=0][wm canskip=0][wm canskip=0][movefg opacity=255 left=-390 top=0 time=600 accel=-2 layer=3 textoff=0][movefg opacity=255 left=600 top=0 time=700 accel=-2 layer=4 textoff=0]Here, this is it. Here's what I was looking for.”"
+msgstr "“[movefg opacity=255 left=-320 top=0 time=100 accel=0 layer=3 textoff=0][movefg opacity=255 left=324 top=0 time=100 accel=0 layer=4 textoff=0][movefg opacity=255 time=100 pos=l accel=0 storage=セイバー私服01a(遠) textoff=0]...[wm canskip=0][wm canskip=0][wm canskip=0][movefg opacity=255 left=-390 top=0 time=600 accel=-2 layer=3 textoff=0][movefg opacity=255 left=600 top=0 time=700 accel=-2 layer=4 textoff=0]İşte, bu. Aradığım şey buydu.”"
+
+#. ses: EMI0415_SAV_03c21  (Saber)
+#: 衛宮邸・4日目-15.ks:201
+msgctxt "page13.2"
+msgid "“[movefg opacity=255 time=300 pos=r accel=-2 storage=凛私服01d(遠) textoff=0][movefg opacity=255 time=500 pos=lc accel=-2 storage=セイバー私服01c(遠) textoff=0][movefg opacity=255 left=-600 top=0 time=600 accel=-2 layer=3 textoff=0][movefg opacity=255 left=400 top=0 time=600 accel=-2 layer=4 textoff=0]It could not be... Rin, have you truly found it?”"
+msgstr "“[movefg opacity=255 time=300 pos=r accel=-2 storage=凛私服01d(遠) textoff=0][movefg opacity=255 time=500 pos=lc accel=-2 storage=セイバー私服01c(遠) textoff=0][movefg opacity=255 left=-600 top=0 time=600 accel=-2 layer=3 textoff=0][movefg opacity=255 left=400 top=0 time=600 accel=-2 layer=4 textoff=0]Olamaz... Rin, gerçekten buldun mu?”"
+
+#. ses: EMI0415_RIN_03c22  (Rin)
+#: 衛宮邸・4日目-15.ks:203
+msgctxt "page13.3"
+msgid "“[movefg opacity=255 time=500 pos=rc accel=-2 storage=凛私服05c(遠) textoff=0][movefg opacity=255 time=300 pos=l accel=-2 storage=セイバー私服01c(遠) textoff=0][movefg opacity=255 left=-410 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=570 top=0 time=500 accel=-2 layer=4 textoff=0]There's no way Emiya-kun would actually be hiding snacks in this kind of place. I'm sure this is it. It's bingo for sure.”"
+msgstr "“[movefg opacity=255 time=500 pos=rc accel=-2 storage=凛私服05c(遠) textoff=0][movefg opacity=255 time=300 pos=l accel=-2 storage=セイバー私服01c(遠) textoff=0][movefg opacity=255 left=-410 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=570 top=0 time=500 accel=-2 layer=4 textoff=0]Emiya-kun'un böyle bir yere gerçekten atıştırmalık saklamasına imkan yok. Eminim bu. Kesin tutturduk.”"
+
+#: 衛宮邸・4日目-15.ks:207
+msgctxt "page14.0"
+msgid "A candy box?"
+msgstr "Bir şeker kutusu mu?"
+
+#: 衛宮邸・4日目-15.ks:208
+msgctxt "page14.1"
+msgid "When did I ever hide that?"
+msgstr "Onu ne zaman sakladım ki?"
+
+#: 衛宮邸・4日目-15.ks:209
+msgctxt "page14.2"
+msgid "...No, wait, let me think... Now I remember, that's..."
+msgstr "...Yok, dur, bir düşüneyim... Şimdi hatırladım, o..."
+
+#. ses: EMI0415_SAV_03c23  (Saber)
+#: 衛宮邸・4日目-15.ks:214
+msgctxt "page15.0"
+msgid "“[movefg opacity=255 time=400 pos=lc accel=-2 storage=セイバー私服10a(遠) textoff=0][movefg opacity=255 left=-542 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=420 top=0 time=500 accel=-2 layer=4 textoff=0]Wait. Unless we were to look inside, there is no way of knowing if that is true.”"
+msgstr "“[movefg opacity=255 time=400 pos=lc accel=-2 storage=セイバー私服10a(遠) textoff=0][movefg opacity=255 left=-542 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=420 top=0 time=500 accel=-2 layer=4 textoff=0]Bekle. İçine bakmadıkça bunun doğru olup olmadığını bilemeyiz.”"
+
+#. ses: EMI0415_RIN_03c24  (Rin)
+#: 衛宮邸・4日目-15.ks:216
+msgctxt "page15.1"
+msgid "“[movefg opacity=255 time=400 pos=rc accel=-2 storage=凛私服03b(遠) textoff=0][movefg opacity=255 time=400 pos=l accel=-2 storage=セイバー私服10a(遠) textoff=0][movefg opacity=255 left=-410 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=580 top=0 time=500 accel=-2 layer=4 textoff=0]You really don't know when to give up, do you, Saber? Then let's proceed with the grand unveiling...![waitvoice time=6597][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wait canskip=false time=300][chgfg time=200 storage=凛私服09e(遠) textoff=0] Wow...”"
+msgstr "“[movefg opacity=255 time=400 pos=rc accel=-2 storage=凛私服03b(遠) textoff=0][movefg opacity=255 time=400 pos=l accel=-2 storage=セイバー私服10a(遠) textoff=0][movefg opacity=255 left=-410 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=580 top=0 time=500 accel=-2 layer=4 textoff=0]Pes etmeyi hiç bilmiyorsun, değil mi Saber? O halde büyük açılışa geçiyoruz...![waitvoice time=6597][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wait canskip=false time=300][chgfg time=200 storage=凛私服09e(遠) textoff=0] Vaay...”"
+
+#. ses: EMI0415_SAV_03c25  (Saber)
+#: 衛宮邸・4日目-15.ks:218
+msgctxt "page15.2"
+msgid "“[movefg opacity=255 time=400 pos=lc accel=-2 storage=セイバー私服06b腕b(遠) textoff=0][movefg opacity=255 time=400 pos=r accel=-2 storage=凛私服09e(遠) textoff=0][movefg opacity=255 left=-590 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=390 top=0 time=500 accel=-2 layer=4 textoff=0]...Shirou... Something like this...”"
+msgstr "“[movefg opacity=255 time=400 pos=lc accel=-2 storage=セイバー私服06b腕b(遠) textoff=0][movefg opacity=255 time=400 pos=r accel=-2 storage=凛私服09e(遠) textoff=0][movefg opacity=255 left=-590 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=390 top=0 time=500 accel=-2 layer=4 textoff=0]...Shirou... Böyle bir şey...”"
+
+#: 衛宮邸・4日目-15.ks:220
+msgctxt "page15.3"
+msgid "[line len=3]I know what that is now."
+msgstr "[line len=3]Onun ne olduğunu şimdi biliyorum."
+
+#: 衛宮邸・4日目-15.ks:225
+msgctxt "page16.0"
+msgid "Right, since you can't simply throw THAT away, I ended up storing it in some random box."
+msgstr "Evet, ONU öyle çöpe atıveremeyeceğim için rastgele bir kutuya koymuştum."
+
+#: 衛宮邸・4日目-15.ks:226
+msgctxt "page16.1"
+msgid "And since I didn't want Saber and the others to open it by mistake, I hid it in there..."
+msgstr "Saber ve diğerleri yanlışlıkla açmasın diye de oraya sakladım..."
+
+#: 衛宮邸・4日目-15.ks:227
+msgctxt "page16.2"
+msgid "So, inside that box is... [shock vmax=10 time=1200 count=10]a photo book from the \"Adult Only\" section of the bookstooooore..."
+msgstr "Yani o kutunun içindeki şey... [shock vmax=10 time=1200 count=10]kitapçının “Yetişkinlere Özel” reyonundan bir fotoğraf albümüüüüü..."
+
+#. ses: EMI0415_RIN_03c26  (Rin)
+#: 衛宮邸・4日目-15.ks:233
+msgctxt "page17.0"
+msgid "“[chgfg time=200 storage=凛私服09a(遠) textoff=0][movefg opacity=255 time=400 pos=rc accel=-2 storage=凛私服09a(遠) textoff=0][movefg opacity=255 left=-400 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=577 top=0 time=500 accel=-2 layer=4 textoff=0]Whoa, this is some amazing stuff..."
+msgstr "“[chgfg time=200 storage=凛私服09a(遠) textoff=0][movefg opacity=255 time=400 pos=rc accel=-2 storage=凛私服09a(遠) textoff=0][movefg opacity=255 left=-400 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=577 top=0 time=500 accel=-2 layer=4 textoff=0]Oha, bu inanılmaz bir şey..."
+
+#. ses: EMI0415_RIN_03c27  (Rin)
+#: 衛宮邸・4日目-15.ks:235
+msgctxt "page17.1"
+msgid "I always had my suspicions that Emiya-kun's tastes ran to the, err, exotic, but this proves it[line len=3]”"
+msgstr "Emiya-kun'un zevklerinin, şey, egzotik tarafa kaydığından hep şüphelenmiştim ama bu kanıtlıyor[line len=3]”"
+
+#. ses: EMI0415_SAV_03c28  (Saber)
+#: 衛宮邸・4日目-15.ks:237
+msgctxt "page17.2"
+msgid "“[movefg opacity=255 time=400 pos=r accel=-2 storage=凛私服09a(遠) textoff=0][movefg opacity=255 time=400 pos=lc accel=0 storage=セイバー私服10c頬(遠) textoff=0][movefg opacity=255 left=-587 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=431 top=0 time=500 accel=-2 layer=4 textoff=0]I cannot believe this. Shirou cannot possibly harbor the kind of carnal desires that such cheap and vulgar material would inflame!”"
+msgstr "“[movefg opacity=255 time=400 pos=r accel=-2 storage=凛私服09a(遠) textoff=0][movefg opacity=255 time=400 pos=lc accel=0 storage=セイバー私服10c頬(遠) textoff=0][movefg opacity=255 left=-587 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=431 top=0 time=500 accel=-2 layer=4 textoff=0]Buna inanamıyorum. Shirou'nun böyle ucuz ve bayağı bir malzemenin körükleyeceği türden şehvet arzuları beslemesi mümkün değil!”"
+
+#: 衛宮邸・4日目-15.ks:238
+msgctxt "page17.3"
+msgid "...Thanks for believing in me, Saber."
+msgstr "...Bana inandığın için sağ ol, Saber."
+
+#: 衛宮邸・4日目-15.ks:239
+msgctxt "page17.4"
+msgid "...I have a feeling that showing too much loyalty will work against me here though. Besides, that book actually came from... ahh, now I remember!"
+msgstr "...Ama burada bu kadar sadakat göstermen aleyhime işleyecek gibi hissediyorum. Hem o kitap aslında... haa, şimdi hatırladım!"
+
+#. ses: EMI0415_RIN_03c29  (Rin)
+#: 衛宮邸・4日目-15.ks:243
+msgctxt "page18.0"
+msgid "“[movefg opacity=255 time=400 pos=l accel=-2 storage=セイバー私服10c頬(遠) textoff=0][movefg opacity=255 time=400 pos=rc accel=-2 storage=凛私服08c(遠) textoff=0][movefg opacity=255 left=-391 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=611 top=0 time=500 accel=-2 layer=4 textoff=0]Hmm, hmm... So this is what he's into."
+msgstr "“[movefg opacity=255 time=400 pos=l accel=-2 storage=セイバー私服10c頬(遠) textoff=0][movefg opacity=255 time=400 pos=rc accel=-2 storage=凛私服08c(遠) textoff=0][movefg opacity=255 left=-391 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=611 top=0 time=500 accel=-2 layer=4 textoff=0]Hmm, hmm... Demek bunlardan hoşlanıyor."
+
+#. ses: EMI0415_RIN_03c2a  (Rin)
+#: 衛宮邸・4日目-15.ks:245
+msgctxt "page18.1"
+msgid "You prefer the older sister type, eh, Shirou? Oho, wait, there are some little sister-type ones too."
+msgstr "Abla tipini tercih ediyorsun, ha Shirou? Oho, dur, küçük kardeş tipleri de varmış."
+
+#. ses: EMI0415_RIN_03c2b  (Rin)
+#: 衛宮邸・4日目-15.ks:247
+msgctxt "page18.2"
+msgid "I don't see any blondes in here though.”"
+msgstr "Ama içinde sarışın göremiyorum.”"
+
+#. ses: EMI0415_SAV_03c2c  (Saber)
+#: 衛宮邸・4日目-15.ks:249
+msgctxt "page18.3"
+msgid "“[chgfg time=200 storage=セイバー私服07b(遠) textoff=0][movefg opacity=255 left=-558 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 time=500 pos=lc accel=-2 storage=セイバー私服07b(遠) textoff=0][movefg opacity=255 left=583 top=0 time=500 accel=-2 layer=4 textoff=0]..................[say name=セイバー]Is that true?”"
+msgstr "“[chgfg time=200 storage=セイバー私服07b(遠) textoff=0][movefg opacity=255 left=-558 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 time=500 pos=lc accel=-2 storage=セイバー私服07b(遠) textoff=0][movefg opacity=255 left=583 top=0 time=500 accel=-2 layer=4 textoff=0]..................[say name=セイバー]Bu doğru mu?”"
+
+#. ses: EMI0415_RIN_03c2d  (Rin)
+#: 衛宮邸・4日目-15.ks:251
+msgctxt "page18.4"
+msgid "“[chgfg time=300 storage=凛私服06e(遠) textoff=0]Now you're interested, aren't you, Saber?”"
+msgstr "“[chgfg time=300 storage=凛私服06e(遠) textoff=0]Şimdi ilgini çekti, değil mi Saber?”"
+
+#: 衛宮邸・4日目-15.ks:252
+msgctxt "page18.5"
+msgid "I'd better put an end to this soon, or else who knows what they'll say to me afterwards?"
+msgstr "Buna hemen bir son vermeliyim, yoksa sonradan bana neler diyeceklerini kim bilir?"
+
+#: 衛宮邸・4日目-15.ks:253
+msgctxt "page18.6"
+msgid "It would be safest to clear up a misunderstanding like this as early as possible."
+msgstr "Böyle bir yanlış anlaşılmayı olabildiğince erken gidermek en güvenlisi."
+
+#. ses: EMI0415_SHI_03c2e  (Shirou)
+#: 衛宮邸・4日目-15.ks:257
+msgctxt "page19.0"
+msgid "“[chgfg time=200 storage=凛私服08a(遠),セイバー私服20d(遠) textoff=0][se storage=se188.wav][movefg opacity=255 left=-800 top=0 time=800 accel=2 layer=3 textoff=0][movefg opacity=255 left=800 top=0 time=800 accel=2 layer=4 textoff=0]That's Shinji's.”"
+msgstr "“[chgfg time=200 storage=凛私服08a(遠),セイバー私服20d(遠) textoff=0][se storage=se188.wav][movefg opacity=255 left=-800 top=0 time=800 accel=2 layer=3 textoff=0][movefg opacity=255 left=800 top=0 time=800 accel=2 layer=4 textoff=0]O Shinji'nin.”"
+
+#. ses: EMI0415_SAV_03c30  (Saber)
+#: 衛宮邸・4日目-15.ks:293
+msgctxt "page20.0"
+msgid "“[move time=300 path=(144,132,255)(154,136,255)(125,135,255)(132,136,255) storage=セイバー私服10c(遠) accel=-1 textoff=0]Shirou!?”"
+msgstr "“[move time=300 path=(144,132,255)(154,136,255)(125,135,255)(132,136,255) storage=セイバー私服10c(遠) accel=-1 textoff=0]Shirou!?”"
+
+#. ses: EMI0415_SHI_03c31  (Shirou)
+#: 衛宮邸・4日目-15.ks:295
+msgctxt "page20.1"
+msgid "“That bastard brought it over, saying, \"C'mon, Emiya, I know you must love this stuff!\" and practically forced it on me. It seemed wrong to let anyone else find out, so I just hid it instead.”"
+msgstr "“O pislik getirdi, “Hadi Emiya, bu tür şeylere bayıldığını biliyorum!” diye diye resmen elime tutuşturdu. Başkası görse olmaz diye de sadece sakladım.”"
+
+#. ses: EMI0415_RIN_03c32  (Rin)
+#: 衛宮邸・4日目-15.ks:299
+msgctxt "page20.2"
+msgid "“Wha...............”"
+msgstr "“Ne...............”"
+
+#: 衛宮邸・4日目-15.ks:303
+msgctxt "page21.0"
+msgid "That's right, [chgfg time=300 storage=セイバー私服01c(遠) textoff=0]Shinji is the kind of guy who does actually come in with well-meaning, but totally unneeded advice sometimes."
+msgstr "Aynen öyle, [chgfg time=300 storage=セイバー私服01c(遠) textoff=0]Shinji gerçekten de iyi niyetli ama hiç gerek olmayan öğütlerle çıkagelen türden biri."
+
+#: 衛宮邸・4日目-15.ks:304
+msgctxt "page21.1"
+msgid "I have my issues with how he tries to push his personal interests on other people, but... he really does have a thing for the older sister type, doesn't he? Makes a lot of sense, now that I think about it."
+msgstr "Kişisel zevklerini başkalarına dayatmaya çalışmasıyla sorunum var ama... adamın abla tipine cidden bir düşkünlüğü var, değil mi? Düşününce çok mantıklı."
+
+#. ses: EMI0415_SHI_03c33  (Shirou)
+#: 衛宮邸・4日目-15.ks:308
+msgctxt "page22.0"
+msgid "“It's been in there so long that I completely forgot about it[line len=3]Seriously, thanks for finding it, Tohsaka.”"
+msgstr "“Orada o kadar uzun süredir duruyor ki tamamen unutmuşum[line len=3]Cidden, bulduğun için sağ ol, Tohsaka.”"
+
+#: 衛宮邸・4日目-15.ks:309
+msgctxt "page22.1"
+msgid "I thank her with a smile of perfect benevolence on my face. Unsurprisingly, I can already see a vein in her forehead beginning to throb in rage."
+msgstr "Yüzümde kusursuz bir iyilikseverlik gülümsemesiyle ona teşekkür ediyorum. Beklendiği gibi alnındaki damarın öfkeyle zonklamaya başladığını görebiliyorum."
+
+#: 衛宮邸・4日目-15.ks:310
+msgctxt "page22.2"
+msgid "Heh, heh, heh. It's all right to counterattack like this every once in a while."
+msgstr "Heh, heh, heh. Arada bir böyle karşı saldırıya geçmek fena değil."
+
+#. ses: EMI0415_RIN_03c34  (Rin)
+#: 衛宮邸・4日目-15.ks:316
+msgctxt "page23.0"
+msgid "“Ah...”"
+msgstr "“Ah...”"
+
+#. ses: EMI0415_SHI_03c35  (Shirou)
+#: 衛宮邸・4日目-15.ks:318
+msgctxt "page23.1"
+msgid "“Sorry for getting your hopes up."
+msgstr "“Seni heveslendirdiğim için kusura bakma."
+
+#. ses: EMI0415_SHI_03c36  (Shirou)
+#: 衛宮邸・4日目-15.ks:320
+msgctxt "page23.2"
+msgid "But I've never bought any of this stuff myself.”"
+msgstr "Ama bu tür şeylerden hiç kendim satın almadım.”"
+
+#: 衛宮邸・4日目-15.ks:321
+msgctxt "page23.3"
+msgid "It's a waste of money. And besides, I could get it from work for free if I really wanted any."
+msgstr "Para israfı. Hem zaten isteseydim işten bedavaya alabilirdim."
+
+#: 衛宮邸・4日目-15.ks:323
+msgctxt "page23.4"
+msgid "...However, that last part is top secret, so I'd better leave it at that."
+msgstr "...Ama o son kısım çok gizli, o yüzden orada bırakayım."
+
+#: 衛宮邸・4日目-15.ks:324
+msgctxt "page23.5"
+msgid "Whether it's because Tohsaka's embarrassed at leaping to the wrong conclusion or something else, the hand holding Shinji's prized book begins quivering[line len=3]"
+msgstr "Tohsaka'nın yanlış sonuca balıklama atladığı için utanmasından mı yoksa başka bir şeyden mi bilmiyorum, Shinji'nin kıymetli kitabını tutan eli titremeye başlıyor[line len=3]"
+
+#. ses: EMI0415_RIN_03c37  (Rin)
+#: 衛宮邸・4日目-15.ks:347
+msgctxt "page24.0"
+msgid "“Y-You! How could you make me look at something from Shinji's dirty collection!?”"
+msgstr "“S-Sen! Nasıl olur da bana Shinji'nin pis koleksiyonundan bir şeye baktırırsın!?”"
+
+#: 衛宮邸・4日目-15.ks:348
+msgctxt "page24.1"
+msgid "She flies into an extremely self-righteous rage."
+msgstr "Son derece kendini haklı gören bir öfkeye kapılıyor."
+
+#. ses: EMI0415_SHI_03c38  (Shirou)
+#: 衛宮邸・4日目-15.ks:352
+msgctxt "page25.0"
+msgid "“H-Hey, wait just a minute! You're the one who snuck in here looking for it, so how is this my fault!?”"
+msgstr "“H-Hey, dur bir dakika! Onu aramak için buraya gizlice giren sensin, bu nasıl benim suçum!?”"
+
+#. ses: EMI0415_RIN_03c39  (Rin)
+#: 衛宮邸・4日目-15.ks:357
+msgctxt "page25.1"
+msgid "“Shut up! A magus is a seeker of truth that is concealed within this world[line len=3]!”"
+msgstr "“Kes sesini! Bir büyücü, bu dünyanın içinde gizli gerçeğin arayıcısıdır[line len=3]!”"
+
+#: 衛宮邸・4日目-15.ks:358
+msgctxt "page25.2"
+msgid "That's so unreasonable I don't even know where to begin."
+msgstr "O kadar mantıksız ki nereden başlayacağımı bile bilmiyorum."
+
+#: 衛宮邸・4日目-15.ks:359
+msgctxt "page25.3"
+msgid "And even if it were true, a \"seeker of truth\" like Tohsaka should be prepared to deal with the occasional friendly fire like this."
+msgstr "Doğru olsa bile Tohsaka gibi bir “gerçek arayıcısı” ara sıra böyle dost ateşine hazırlıklı olmalı."
+
+#. ses: EMI0415_SAV_03c3a  (Saber)
+#: 衛宮邸・4日目-15.ks:365
+msgctxt "page26.0"
+msgid "“Rin[line len=3]Can we not consider this to be my victory?”"
+msgstr "“Rin[line len=3]Bunu benim zaferim sayamaz mıyız?”"
+
+#. ses: EMI0415_RIN_03c3b  (Rin)
+#: 衛宮邸・4日目-15.ks:369
+msgctxt "page26.1"
+msgid "“But Shirou did actually have it, didn't he!?”"
+msgstr "“Ama Shirou'da gerçekten vardı, değil mi!?”"
+
+#. ses: EMI0415_SAV_03c3c  (Saber)
+#: 衛宮邸・4日目-15.ks:373
+msgctxt "page26.2"
+msgid "“Yes, however, the object itself being Matou Shinji's property, it cannot be said to be Shirou's. [waitvoice time=6755][chgfg time=300 storage=セイバー私服01a(遠) textoff=0][line len=3]Therefore, I shall graciously accept the Edomaeya dorayaki as described in our wager.”"
+msgstr "“Evet, ancak nesnenin kendisi Matou Shinji'nin malı olduğundan Shirou'ya ait sayılamaz. [waitvoice time=6755][chgfg time=300 storage=セイバー私服01a(遠) textoff=0][line len=3]Bu yüzden iddiamızda belirtilen Edomaeya dorayakisini seve seve kabul edeceğim.”"
+
+#: 衛宮邸・4日目-15.ks:377
+msgctxt "page27.0"
+msgid "No longer leaving room for a negative answer, Saber presses on."
+msgstr "Olumsuz cevaba yer bırakmadan Saber üsteliyor."
+
+#: 衛宮邸・4日目-15.ks:378
+msgctxt "page27.1"
+msgid "And not simply because food is involved, it appears."
+msgstr "Üstelik görünüşe göre sırf işin içinde yemek olduğu için de değil."
+
+#. ses: EMI0415_RIN_03c3d  (Rin)
+#: 衛宮邸・4日目-15.ks:384
+msgctxt "page28.0"
+msgid "“Hmph[line len=3]Fine, I'll go buy some right away."
+msgstr "“Hıh[line len=3]Peki, hemen gidip alırım."
+
+#. ses: EMI0415_RIN_03c3e  (Rin)
+#: 衛宮邸・4日目-15.ks:386
+msgctxt "page28.1"
+msgid "I could use a walk outside to get rid of the aftertaste! Honestly...”"
+msgstr "Zaten ağzımdaki o tadı gidermek için dışarıda bir yürüyüş iyi gelir! Gerçekten...”"
+
+#: 衛宮邸・4日目-15.ks:390
+msgctxt "page29.0"
+msgid "Tohsaka takes her leave, grumbling under her breath all the way out the door."
+msgstr "Tohsaka, kapıdan çıkana kadar içinden homurdanarak ayrılıyor."
+
+#: 衛宮邸・4日目-15.ks:391
+msgctxt "page29.1"
+msgid "The heavy atmosphere of the room lightens like the calm after a typhoon."
+msgstr "Odanın ağır havası, tayfun sonrası sükunet gibi hafifliyor."
+
+#: 衛宮邸・4日目-15.ks:392
+msgctxt "page29.2"
+msgid "If, hypothetically, and I want to stress that this is ONLY hypothetically, that had really been a pick of my own, then I'd have already met with a fate worse than death by now."
+msgstr "Diyelim ki, ve bunun SADECE bir varsayım olduğunun altını çiziyorum, o gerçekten benim seçtiğim bir şey olsaydı, şimdiye kadar ölümden beter bir kaderle karşılaşmış olurdum."
+
+#: 衛宮邸・4日目-15.ks:394
+msgctxt "page29.3"
+msgid "Had it been my REAL secret treasure, hidden even deeper, that had been discovered, I could only hope to get off as lightly as I did this time."
+msgstr "Daha da derinde sakladığım GERÇEK gizli hazinem bulunmuş olsaydı, ancak bu seferki kadar ucuz kurtulmayı umabilirdim."
+
+#. ses: EMI0415_SHI_03c3f  (Shirou)
+#: 衛宮邸・4日目-15.ks:398
+msgctxt "page30.0"
+msgid "“...A paper-thin narrow miss... Thanks, Shinji.”"
+msgstr "“...Kıl payı kurtuluş... Sağ ol, Shinji.”"
+
+#. ses: EMI0415_SAV_03c40  (Saber)
+#: 衛宮邸・4日目-15.ks:401
+msgctxt "page30.1"
+msgid "“[line len=3]I am greatly relieved. Shirou, you are just as pure and noble a Master as I have always believed you to be.”"
+msgstr "“[line len=3]İçim çok rahatladı. Shirou, sen her zaman inandığım gibi saf ve asil bir Efendisin.”"
+
+#. ses: EMI0415_SHI_03c41  (Shirou)
+#: 衛宮邸・4日目-15.ks:403
+msgctxt "page30.2"
+msgid "“[shock vmax=20 time=300 count=-3]Eh...!? Ah... No no, from now on I need to make sure I don't do anything that could lead to a misunderstanding like this.”"
+msgstr "“[shock vmax=20 time=300 count=-3]E...!? Ah... Yok yok, bundan sonra böyle bir yanlış anlaşılmaya yol açacak hiçbir şey yapmamaya dikkat etmeliyim.”"
+
+#. ses: EMI0415_SAV_03c42  (Saber)
+#: 衛宮邸・4日目-15.ks:407
+msgctxt "page30.3"
+msgid "“However, does blonde hair... [waitvoice time=2878][wait canskip=false time=300][chgfg time=300 storage=セイバー私服04c(遠) textoff=0]Ah, never mind. Do excuse me.”"
+msgstr "“Ancak sarı saç... [waitvoice time=2878][wait canskip=false time=300][chgfg time=300 storage=セイバー私服04c(遠) textoff=0]Ah, boş ver. Kusura bakma.”"
+
+#: 衛宮邸・4日目-15.ks:411
+msgctxt "page31.0"
+msgid "...I get the feeling that I'd better not ask."
+msgstr "...Sormamam daha iyi olacak gibi bir his var içimde."
+
+#: 衛宮邸・4日目-15.ks:412
+msgctxt "page31.1"
+msgid "Letting this conversation continue could well lead to the discovery of the second Pandora's Box below."
+msgstr "Bu konuşmayı sürdürmek aşağıdaki ikinci Pandora Kutusu'nun keşfiyle sonuçlanabilir."
+
+#. ses: EMI0415_SHI_03c43  (Shirou)
+#: 衛宮邸・4日目-15.ks:416
+msgctxt "page32.0"
+msgid "“I-It's almost three o'clock."
+msgstr "“N-Neredeyse saat üç oldu."
+
+#. ses: EMI0415_SHI_03c44  (Shirou)
+#: 衛宮邸・4日目-15.ks:418
+msgctxt "page32.1"
+msgid "Come on, Saber, let's go to the living room and wait for Tohsaka to come back. We should have tea ready to enjoy with the spoils of your victory.”"
+msgstr "Hadi Saber, oturma odasına gidip Tohsaka'nın dönmesini bekleyelim. Zaferinin ganimetlerinin tadını çıkarmak için çayı hazır etmeliyiz.”"
+
+#. ses: EMI0415_SAV_03c45  (Saber)
+#: 衛宮邸・4日目-15.ks:421
+msgctxt "page32.2"
+msgid "“Indeed, this was an uncontested victory for us.”"
+msgstr "“Gerçekten de bu bizim için tartışmasız bir zaferdi.”"
+
+#: 衛宮邸・4日目-15.ks:422
+msgctxt "page32.3"
+msgid "A blissful smile lights up Saber's face."
+msgstr "Mutlu bir gülümseme Saber'ın yüzünü aydınlatıyor."
+
+#: 衛宮邸・4日目-15.ks:423
+msgctxt "page32.4"
+msgid "...Guh. Sorry, Saber. It's not a victory for \"us\" so much as it is for \"me\"..."
+msgstr "...Of. Kusura bakma Saber. Bu “bizim” zaferimizden çok “benim” zaferim..."
+

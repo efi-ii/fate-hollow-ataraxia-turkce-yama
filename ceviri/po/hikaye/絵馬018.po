@@ -1,0 +1,59 @@
+# Fate/hollow ataraxia - 絵馬018.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬018.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__18_ARC_0000  (Archer)
+#: 絵馬018.ks:5
+msgctxt "page0.0"
+msgid "“\"Mitsuzuri Ayako\" casual clothes (Left)[br]　archery club uniform (Middle)[br]　and \"Ryuudou Issei\" casual clothes (Right)”"
+msgstr "““Mitsuzuri Ayako” günlük kıyafet (Sol)[br]　okçuluk kulübü üniforması (Orta)[br]　ve “Ryuudou Issei” günlük kıyafet (Sağ)”"
+
+#. ses: EMA__18_RIN_0000  (Rin)
+#: 絵馬018.ks:10
+msgctxt "page1.0"
+msgid "“It wouldn't look all that out of place if they exchanged clothes.”"
+msgstr "“Kıyafetlerini değiş tokuş etseler pek de yersiz durmazdı.”"
+
+#. ses: EMA__18_ARC_0010  (Archer)
+#: 絵馬018.ks:15
+msgctxt "page2.0"
+msgid "“I guess that could be taken as a compliment.”"
+msgstr "“Sanırım bu iltifat sayılabilir.”"
+
+#. ses: EMA__18_RIN_0010  (Rin)
+#: 絵馬018.ks:21
+msgctxt "page3.0"
+msgid "“Then I take that back!"
+msgstr "“O zaman geri alıyorum!"
+
+#. ses: EMA__18_RIN_0011  (Rin)
+#: 絵馬018.ks:23
+msgctxt "page3.1"
+msgid "Ryuudou-kun doesn't look good in slimming clothes at all, skin isn't clear enough...[chgfg time=300 storage=凛巫女服01i(中)] Stupid peach smooth perfect skin, grrr.”"
+msgstr "Ryuudou-kun'a ince gösteren kıyafetler hiç yakışmıyor, teni yeterince pürüzsüz değil...[chgfg time=300 storage=凛巫女服01i(中)] Aptal, şeftali gibi pürüzsüz kusursuz cilt, grrr.”"
+
+#. ses: EMA__18_ARC_0020  (Archer)
+#: 絵馬018.ks:28
+msgctxt "page4.0"
+msgid "“Whenever I look at it, I'm amazed by how great Miss Mitsuzuri looks in her archery uniform...”"
+msgstr "“Ne zaman baksam Bayan Mitsuzuri'nin okçuluk üniforması içinde ne kadar harika göründüğüne hayran kalıyorum...”"
+
+#. ses: EMA__18_ARC_0030  (Archer)
+#: 絵馬018.ks:34
+msgctxt "page5.0"
+msgid "“Yeah,[wait canskip=0 time=400] great.[wait canskip=0 time=400] Indeed.[br][wait canskip=0 time=400] There is about one more archery-related Servant that doesn't fit so well. Or maybe not. Ah whatever, just leave me alone.”"
+msgstr "“Evet,[wait canskip=0 time=400] harika.[wait canskip=0 time=400] Gerçekten.[br][wait canskip=0 time=400] Okçulukla ilgili, üniformanın pek yakışmadığı bir Hizmetkar daha var. Ya da belki yoktur. Ay neyse, beni rahat bırak.”"
+
+#. ses: EMA__18_RIN_0020  (Rin)
+#: 絵馬018.ks:40
+msgctxt "page6.0"
+msgid "“So you were worried about that.”"
+msgstr "“Demek onu dert ediyordun.”"
+

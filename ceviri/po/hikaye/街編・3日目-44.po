@@ -1,0 +1,711 @@
+# Fate/hollow ataraxia - 街編・3日目-44.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・3日目-44.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: CTY0344_YUK_02c65  (Yukika)
+#: 街編・3日目-44.ks:9
+msgctxt "page0.0"
+msgid "“Ah, it's Emiya-kun!”"
+msgstr "“Aa, Emiya-kun!”"
+
+#. ses: CTY0344_HIM_02c66  (Himuro)
+#: 街編・3日目-44.ks:12
+msgctxt "page0.1"
+msgid "“Oh? If it isn't Emiya.”"
+msgstr "“Oo? Bu Emiya değil mi?”"
+
+#. ses: CTY0344_MAK_02c67  (Makidera)
+#: 街編・3日目-44.ks:15
+msgctxt "page0.2"
+msgid "“Geh, Emiya[line len=3]”"
+msgstr "“Iyy, Emiya[line len=3]”"
+
+#: 街編・3日目-44.ks:16
+msgctxt "page0.3"
+msgid "What a wide variety of greetings."
+msgstr "Ne kadar da çeşitli bir karşılama."
+
+#: 街編・3日目-44.ks:17
+msgctxt "page0.4"
+msgid "...And progressively less enthusiasm with each one."
+msgstr "...Üstelik her seferinde heves biraz daha azalıyor."
+
+#. ses: CTY0344_SHI_02c68  (Shirou)
+#: 街編・3日目-44.ks:21
+msgctxt "page1.0"
+msgid "“Oh, hey, Saegusa-san, Himuro-san, and Makidera.”"
+msgstr "“Ha, selam, Saegusa-san, Himuro-san ve Makidera.”"
+
+#. ses: CTY0344_MAK_02c69  (Makidera)
+#: 街編・3日目-44.ks:24
+msgctxt "page1.1"
+msgid "“Eh? Why don't I get a suffix!?”"
+msgstr "“He? Niye bana ek takılmıyor!?”"
+
+#: 街編・3日目-44.ks:25
+msgctxt "page1.2"
+msgid "Well, it wasn't intentional..."
+msgstr "Valla, bilerek yapmadım..."
+
+#: 街編・3日目-44.ks:26
+msgctxt "page1.3"
+msgid "It's just that \"Makidera-san\" somehow sounds wrong."
+msgstr "Sadece “Makidera-san” nedense kulağa yanlış geliyor."
+
+#. ses: CTY0344_SHI_02c6a  (Shirou)
+#: 街編・3日目-44.ks:30
+msgctxt "page2.0"
+msgid "“Mmm, then how about I call you Maki-chan?”"
+msgstr "“Mmm, o zaman sana Maki-chan desem?”"
+
+#. ses: CTY0344_MAK_02c6b  (Makidera)
+#: 街編・3日目-44.ks:33
+msgctxt "page2.1"
+msgid "“Gah, that's just c-[waitvoice time=940][chgfg time=300 storage=蒔寺私服04b(中) textoff=0]creepy! Only Yukicchi is allowed to call me by that name!”"
+msgstr "“Iyk, bu resmen i-[waitvoice time=940][chgfg time=300 storage=蒔寺私服04b(中) textoff=0]iğrenç! O isimle bana sadece Yukicchi seslenebilir!”"
+
+#. ses: CTY0344_YUK_02c6c  (Yukika)
+#: 街編・3日目-44.ks:36
+msgctxt "page2.2"
+msgid "“Really? I think it's cute.”"
+msgstr "“Sahi mi? Bence çok tatlı.”"
+
+#. ses: CTY0344_HIM_02c6d  (Himuro)
+#: 街編・3日目-44.ks:39
+msgctxt "page2.3"
+msgid "“Unfortunately, it does not suit you to call her that. Please endure your lack of a honorific, Makidera.”"
+msgstr "“Ne yazık ki ona o isimle seslenmek sana yakışmıyor. Lütfen eksiz kalmaya katlan, Makidera.”"
+
+#: 街編・3日目-44.ks:43
+msgctxt "page3.0"
+msgid "Thus, Judge Himuro states her final verdict."
+msgstr "Böylece Hakim Himuro nihai kararını açıklıyor."
+
+#. ses: CTY0344_MAK_02c6e  (Makidera)
+#: 街編・3日目-44.ks:49
+msgctxt "page4.0"
+msgid "“Dammit, why do I have just enemies around me... Guess it's the fate of an able girl."
+msgstr "“Kahretsin, niye etrafım hep düşmanla dolu... Herhalde becerikli kızın kaderi bu."
+
+#. ses: CTY0344_MAK_02c6f  (Makidera)
+#: 街編・3日目-44.ks:51
+msgctxt "page4.1"
+msgid "Anyway, Emiya, what are you doing here?”"
+msgstr "Neyse, Emiya, sen burada ne arıyorsun?”"
+
+#: 街編・3日目-44.ks:52
+msgctxt "page4.2"
+msgid "What does she mean \"what\" am I do[line len=3]"
+msgstr "“Ne” arıyorum derken ne demek ist[line len=3]"
+
+#. ses: CTY0344_SHI_02c70  (Shirou)
+#: 街編・3日目-44.ks:58
+msgctxt "page4.3"
+msgid "“W-[waitvoice time=858][shock vmax=20 time=400 count=-4]Why am I here!?”"
+msgstr "“B-[waitvoice time=858][shock vmax=20 time=400 count=-4]Ben neden buradayım!?”"
+
+#. ses: CTY0344_HIM_02c71  (Himuro)
+#: 街編・3日目-44.ks:63
+msgctxt "page5.0"
+msgid "“That would be our line.”"
+msgstr "“O soruyu bizim sormamız lazım.”"
+
+#. ses: CTY0344_YUK_02c72  (Yukika)
+#: 街編・3日目-44.ks:66
+msgctxt "page5.1"
+msgid "“Could it be that you enjoy these too, Emiya-kun?”"
+msgstr "“Yoksa bunlardan sen de mi hoşlanıyorsun, Emiya-kun?”"
+
+#: 街編・3日目-44.ks:67
+msgctxt "page5.2"
+msgid "Saegusa points to a particularly fluffy stuffed toy."
+msgstr "Saegusa özellikle pofuduk bir peluş oyuncağı gösteriyor."
+
+#: 街編・3日目-44.ks:68
+msgctxt "page5.3"
+msgid "I never wondered about it myself, actually."
+msgstr "Aslında bunu kendime hiç sormamıştım."
+
+#: 街編・3日目-44.ks:69
+msgctxt "page5.4"
+msgid "As I look around, Makidera talks as if she holds my very existence in contempt."
+msgstr "Ben etrafa bakınırken Makidera, varlığımın kendisini küçümser gibi konuşuyor."
+
+#. ses: CTY0344_MAK_02c73  (Makidera)
+#: 街編・3日目-44.ks:74
+msgctxt "page6.0"
+msgid "“Is he perhaps... selecting a secret present for Tohsaka!?”"
+msgstr "“Yoksa bu herif... Tohsaka'ya gizli bir hediye mi seçiyor!?”"
+
+#. ses: CTY0344_YUK_02c74  (Yukika)
+#: 街編・3日目-44.ks:77
+msgctxt "page6.1"
+msgid "“Ah, so Tohsaka-san likes these sorts of things?[waitvoice time=4222][chgfg time=300 storage=由紀香私服01f(中) textoff=0] *sigh*...”"
+msgstr "“Aa, demek Tohsaka-san böyle şeylerden hoşlanıyor?[waitvoice time=4222][chgfg time=300 storage=由紀香私服01f(中) textoff=0] *iç çeker*...”"
+
+#. ses: CTY0344_HIM_02c75  (Himuro)
+#: 街編・3日目-44.ks:82
+msgctxt "page7.0"
+msgid "“No, Emiya's face seems to say otherwise.”"
+msgstr "“Hayır, Emiya'nın yüzü öyle demiyor gibi.”"
+
+#: 街編・3日目-44.ks:83
+msgctxt "page7.1"
+msgid "Yeah. I'm sure Tohsaka would prefer jewelry instead. Her needs and hobbies are directly related."
+msgstr "Evet. Eminim Tohsaka mücevheri tercih ederdi. Onda ihtiyaçla hobi doğrudan bağlantılı."
+
+#. ses: CTY0344_SHI_02c76  (Shirou)
+#: 街編・3日目-44.ks:87
+msgctxt "page8.0"
+msgid "“No, it's not Tohsaka, but there is someone I know who likes these things.”"
+msgstr "“Yok, Tohsaka için değil, ama bunları seven bir tanıdığım var.”"
+
+#. ses: CTY0344_YUK_02c77  (Yukika)
+#: 街編・3日目-44.ks:91
+msgctxt "page8.1"
+msgid "“Oh, I see. And so you come here together just for fun?”"
+msgstr "“Ha, anladım. Yani buraya sırf eğlenmek için birlikte mi geliyorsunuz?”"
+
+#: 街編・3日目-44.ks:92
+msgctxt "page8.2"
+msgid "I nod, thinking back to the one time I did in the past."
+msgstr "Geçmişte bir kere geldiğimiz zamanı hatırlayarak başımı sallıyorum."
+
+#: 街編・3日目-44.ks:93
+msgctxt "page8.3"
+msgid "\"Soooo theeeeen,\" goes Makidera in an overly exaggerated tone."
+msgstr "Makidera abartılı bir tonla “Demeeeek öyle,” diyor."
+
+#. ses: CTY0344_MAK_02c78  (Makidera)
+#: 街編・3日目-44.ks:99
+msgctxt "page9.0"
+msgid "“You sure are a lot more childish than you look.”"
+msgstr "“Göründüğünden çok daha çocukmuşsun sen.”"
+
+#. ses: CTY0344_HIM_02c79  (Himuro)
+#: 街編・3日目-44.ks:102
+msgctxt "page9.1"
+msgid "“How naive of you, Makinoji. That right there is his hidden charm, what makes him attractive. The thing that appeals to the potential mother-in-law.”"
+msgstr "“Ne kadar da safsın, Makinoji. İşte onun gizli cazibesi bu, onu çekici yapan şey. Müstakbel kayınvalideyi tavlayan cinsten.”"
+
+#. ses: CTY0344_YUK_02c7a  (Yukika)
+#: 街編・3日目-44.ks:105
+msgctxt "page9.2"
+msgid "“Yeah, Emiya-kun is a nice person.”"
+msgstr "“Evet, Emiya-kun çok iyi biri.”"
+
+#: 街編・3日目-44.ks:106
+msgctxt "page9.3"
+msgid "...How did we get here, again?"
+msgstr "...Konu buraya nasıl geldi yine?"
+
+#: 街編・3日目-44.ks:107
+msgctxt "page9.4"
+msgid "And so, the fact that I'm in a stuffed toy shop dawns upon me once more."
+msgstr "Ve böylece bir peluş dükkanında olduğum gerçeği bir kez daha kafama dank ediyor."
+
+#. ses: CTY0344_MAK_02c7b  (Makidera)
+#: 街編・3日目-44.ks:113
+msgctxt "page10.0"
+msgid "“Yukicchi, find anything good today?”"
+msgstr "“Yukicchi, bugün güzel bir şey buldun mu?”"
+
+#. ses: CTY0344_YUK_02c7c  (Yukika)
+#: 街編・3日目-44.ks:116
+msgctxt "page10.1"
+msgid "“Yep, there were a few cute ones, but I guess I'll pass...”"
+msgstr "“Evet, birkaç tatlı şey vardı ama sanırım almayacağım...”"
+
+#. ses: CTY0344_HIM_02c7d  (Himuro)
+#: 街編・3日目-44.ks:119
+msgctxt "page10.2"
+msgid "“I see. On to the next one then[line len=3]?”"
+msgstr "“Anlıyorum. O halde sıradakine geçelim mi[line len=3]?”"
+
+#: 街編・3日目-44.ks:120
+msgctxt "page10.3"
+msgid "And the three ladies start walking."
+msgstr "Ve üç hanım yürümeye başlıyor."
+
+#: 街編・3日目-44.ks:122
+msgctxt "page10.4"
+msgid "Great, now I can escape[line len=3]With that, I flee from the store."
+msgstr "Harika, artık kaçabilirim[line len=3]Bunu düşünür düşünmez dükkandan tüyüyorum."
+
+#: 街編・3日目-44.ks:127
+msgctxt "page11.0"
+msgid "From now on, let's try not to wander around like that."
+msgstr "Bundan sonra öyle ortalıkta dolanmamaya çalışalım."
+
+#. ses: CTY0344_MAK_02c7e  (Makidera)
+#: 街編・3日目-44.ks:140
+msgctxt "page12.0"
+msgid "“Oh, it's this month's track and field magazine...[waitvoice time=4370][chgfg storage=蒔寺私服01f(近) time=300 textoff=0] Aah, international track and balance ball training?”"
+msgstr "“Aa, bu ayın atletizm dergisi...[waitvoice time=4370][chgfg storage=蒔寺私服01f(近) time=300 textoff=0] Vaay, uluslararası atletizm ve pilates topu antrenmanı mı?”"
+
+#. ses: CTY0344_SHI_02c7f  (Shirou)
+#: 街編・3日目-44.ks:142
+msgctxt "page12.1"
+msgid "“You've been keeping up, Makidera.”"
+msgstr "“Takipte kalıyorsun bakıyorum, Makidera.”"
+
+#. ses: CTY0344_MAK_02c80  (Makidera)
+#: 街編・3日目-44.ks:145
+msgctxt "page12.2"
+msgid "“Well obviously, as an athlete I...[waitvoice time=4319][wait canskip=false time=200][chgfg time=300 storage=蒔寺私服01g(近) textoff=0] What the, Emiya...?”"
+msgstr "“Herhalde yani, bir atlet olarak ben...[waitvoice time=4319][wait canskip=false time=200][chgfg time=300 storage=蒔寺私服01g(近) textoff=0] Ne, Emiya...?”"
+
+#: 街編・3日目-44.ks:148
+msgctxt "page13.0"
+msgid "I meet Makidera once again inside the bookstore."
+msgstr "Kitapçının içinde Makidera'yla bir kez daha karşılaşıyorum."
+
+#: 街編・3日目-44.ks:149
+msgctxt "page13.1"
+msgid "...I wonder if were just taking the same path, or if we just decided to stop by the same place in the Verde."
+msgstr "...Acaba aynı yoldan mı gidiyoruz, yoksa ikimiz de Verde'de aynı yere mi uğramaya karar verdik?"
+
+#: 街編・3日目-44.ks:150
+msgctxt "page13.2"
+msgid "Oddly enough, the two of us are now standing side-by-side in the same magazine section."
+msgstr "Tuhaf bir şekilde, şimdi aynı dergi reyonunda yan yana duruyoruz."
+
+#. ses: CTY0344_SHI_02c81  (Shirou)
+#: 街編・3日目-44.ks:154
+msgctxt "page14.0"
+msgid "“Are Himuro and Saegusa still with you?”"
+msgstr "“Himuro'yla Saegusa hala yanında mı?”"
+
+#. ses: CTY0344_MAK_02c82  (Makidera)
+#: 街編・3日目-44.ks:157
+msgctxt "page14.1"
+msgid "“Yukicchi is over there[line len=3]”"
+msgstr "“Yukicchi şurada[line len=3]”"
+
+#: 街編・3日目-44.ks:161
+msgctxt "page15.0"
+msgid "Yep, there's Saegusa, standing over there reading some hefty manga volume."
+msgstr "Evet, Saegusa orada, kalın bir manga cildi okuyor."
+
+#: 街編・3日目-44.ks:162
+msgctxt "page15.1"
+msgid "It looks like she's only skimming through it though."
+msgstr "Gerçi sadece sayfaları karıştırıyor gibi."
+
+#. ses: CTY0344_MAK_02c83  (Makidera)
+#: 街編・3日目-44.ks:173
+msgctxt "page16.0"
+msgid "“And Himuro's right there.[waitvoice time=1698][chgfg time=300 storage=蒔寺私服01c(近) textoff=0] Well, who knows what she's reading."
+msgstr "“Himuro da şurada işte.[waitvoice time=1698][chgfg time=300 storage=蒔寺私服01c(近) textoff=0] Ne okuduğunu Allah bilir."
+
+#. ses: CTY0344_MAK_02c84  (Makidera)
+#: 街編・3日目-44.ks:175
+msgctxt "page16.1"
+msgid "Some psychology book or somethin'.”"
+msgstr "Psikoloji kitabı falan herhalde.”"
+
+#: 街編・3日目-44.ks:176
+msgctxt "page16.2"
+msgid "Himuro is rummaging through the new releases section."
+msgstr "Himuro yeni çıkanlar reyonunu kurcalıyor."
+
+#. ses: CTY0344_MAK_02c85  (Makidera)
+#: 街編・3日目-44.ks:185
+msgctxt "page17.0"
+msgid "“And what're you here for?"
+msgstr "“Sen ne arıyorsun burada?"
+
+#. ses: CTY0344_MAK_02c86  (Makidera)
+#: 街編・3日目-44.ks:187
+msgctxt "page17.1"
+msgid "Ah, maybe archery books?”"
+msgstr "Ha, okçuluk kitabı mı yoksa?”"
+
+#. ses: CTY0344_SHI_02c87  (Shirou)
+#: 街編・3日目-44.ks:189
+msgctxt "page17.2"
+msgid "“...No, a DIY or a cooking magazine or something.”"
+msgstr "“...Hayır, kendin yap ya da yemek dergisi falan.”"
+
+#. ses: CTY0344_MAK_02c88  (Makidera)
+#: 街編・3日目-44.ks:192
+msgctxt "page17.3"
+msgid "“You sure smell like the practical type.”"
+msgstr "“Buram buram pratik adam kokuyorsun.”"
+
+#: 街編・3日目-44.ks:193
+msgctxt "page17.4"
+msgid "Oh, give me a break."
+msgstr "Of, rahat bırak beni."
+
+#: 街編・3日目-44.ks:194
+msgctxt "page17.5"
+msgid "...I used to read some specialized magazines in the past, just like she's doing now, but ended up never subscribing to any of them."
+msgstr "...Eskiden, tıpkı onun şimdi yaptığı gibi bazı uzmanlık dergilerini okurdum ama sonunda hiçbirine abone olmadım."
+
+#. ses: CTY0344_MAK_02c89  (Makidera)
+#: 街編・3日目-44.ks:200
+msgctxt "page18.0"
+msgid "“Uh, Emiya, don't come close. I'm getting distracted.”"
+msgstr "“Şey, Emiya, fazla yaklaşma. Dikkatim dağılıyor.”"
+
+#. ses: CTY0344_SHI_02c8a  (Shirou)
+#: 街編・3日目-44.ks:202
+msgctxt "page18.1"
+msgid "“Now that's just mean. It's not like I'm trying to keep you away from your books, either.”"
+msgstr "“Bu çok ayıp ama. Seni kitaplarından uzak tutmaya çalışmıyorum ki.”"
+
+#. ses: CTY0344_HIM_02c8b  (Himuro)
+#: 街編・3日目-44.ks:205
+msgctxt "page18.2"
+msgid "“[line len=3]Yet another chance meeting, and Emiya meets Makidera once again.”"
+msgstr "“[line len=3]Bir tesadüf daha; Emiya, Makidera'yla yine karşılaşıyor.”"
+
+#: 街編・3日目-44.ks:208
+msgctxt "page19.0"
+msgid "Himuro notices me right as I'm about to leave. And now that it would look odd if I just ran out, I wait for Saegusa to come over too."
+msgstr "Tam çıkacakken Himuro beni fark ediyor. Artık öylece kaçıp gitmek garip kaçacağı için Saegusa'nın da gelmesini bekliyorum."
+
+#. ses: CTY0344_YUK_02c8c  (Yukika)
+#: 街編・3日目-44.ks:215
+msgctxt "page20.0"
+msgid "“Oh, it's Emiya-kun again.”"
+msgstr "“Aa, yine Emiya-kun.”"
+
+#. ses: CTY0344_MAK_02c8d  (Makidera)
+#: 街編・3日目-44.ks:218
+msgctxt "page20.1"
+msgid "“Hmmm... It looks like there's someone among the three of us he's interested in.”"
+msgstr "“Hmmm... Görünüşe göre üçümüzden biriyle ilgileniyor.”"
+
+#. ses: CTY0344_HIM_02c8e  (Himuro)
+#: 街編・3日目-44.ks:221
+msgctxt "page20.2"
+msgid "“Makinoji, following that logic, you're the foremost candidate.”"
+msgstr "“Makinoji, o mantıkla gidersek baş aday sensin.”"
+
+#: 街編・3日目-44.ks:223
+msgctxt "page20.3"
+msgid "Himuro quips pointedly."
+msgstr "Himuro iğneleyici bir şekilde laf sokuyor."
+
+#: 街編・3日目-44.ks:224
+msgctxt "page20.4"
+msgid "Hehehe, a joke of the colossal kind."
+msgstr "Hehehe, devasa boyutlarda bir şaka."
+
+#. ses: CTY0344_YUK_02c8f  (Yukika)
+#: 街編・3日目-44.ks:233
+msgctxt "page21.0"
+msgid "“Eeeeh!? Maki-chan likes Emiya-kun!?”"
+msgstr "“Neeee!? Maki-chan, Emiya-kun'dan mı hoşlanıyor!?”"
+
+#. ses: CTY0344_MAK_02c90  (Makidera)
+#: 街編・3日目-44.ks:236
+msgctxt "page21.1"
+msgid "“The other way around![waitvoice time=813][chgfg time=300 storage=蒔寺私服03b(中) textoff=0] Not that anything of this hilarious sort could happen!”"
+msgstr "“Tam tersi![waitvoice time=813][chgfg time=300 storage=蒔寺私服03b(中) textoff=0] Gerçi böyle komik bir şeyin olması da mümkün değil ya!”"
+
+#. ses: CTY0344_HIM_02c91  (Himuro)
+#: 街編・3日目-44.ks:239
+msgctxt "page21.2"
+msgid "“In that case, it would mean that Emiya has lost to Makidera's charm.”"
+msgstr "“O halde Emiya, Makidera'nın cazibesine yenik düşmüş demektir.”"
+
+#: 街編・3日目-44.ks:241
+msgctxt "page21.3"
+msgid "This is fun..."
+msgstr "Bu eğlenceli..."
+
+#: 街編・3日目-44.ks:242
+msgctxt "page21.4"
+msgid "However, Saegusa's cheeks are already burning red. Her naive nature must have not caught onto the joke yet."
+msgstr "Ama Saegusa'nın yanakları şimdiden alev alev. Saf yapısı yüzünden şakayı hala anlayamamış olmalı."
+
+#. ses: CTY0344_MAK_02c92  (Makidera)
+#: 街編・3日目-44.ks:247
+msgctxt "page22.0"
+msgid "“No way! Balderdash! Look, see? Even Emiya's eyes are saying that! Watch out for the Emiya-beam!"
+msgstr "“Yok artık! Saçmalık! Bak, gördün mü? Emiya'nın gözleri bile öyle diyor! Emiya ışınına dikkat!"
+
+#. ses: CTY0344_MAK_02c93  (Makidera)
+#: 街編・3日目-44.ks:249
+msgctxt "page22.1"
+msgid "...And besides, isn't Kane more like his type?”"
+msgstr "...Hem zaten Kane onun tipine daha uygun değil mi?”"
+
+#. ses: CTY0344_HIM_02c94  (Himuro)
+#: 街編・3日目-44.ks:252
+msgctxt "page22.2"
+msgid "“...That may be..."
+msgstr "“...Olabilir..."
+
+#. ses: CTY0344_HIM_02c95  (Himuro)
+#: 街編・3日目-44.ks:254
+msgctxt "page22.3"
+msgid "If that's the case, Emiya, then you have quite a refined taste in women.”"
+msgstr "Eğer öyleyse Emiya, kadın konusunda hayli ince bir zevkin varmış.”"
+
+#. ses: CTY0344_YUK_02c96  (Yukika)
+#: 街編・3日目-44.ks:259
+msgctxt "page23.0"
+msgid "“Eh, so t-that's how it is!?"
+msgstr "“E-e, yani d-durum bu mu!?"
+
+#. ses: CTY0344_YUK_02c97  (Yukika)
+#: 街編・3日目-44.ks:261
+msgctxt "page23.1"
+msgid "I-It's not me, is it...!?”"
+msgstr "B-ben değilim, değil mi...!?”"
+
+#: 街編・3日目-44.ks:262
+msgctxt "page23.2"
+msgid "I can't tell whether she's relieved or disturbed."
+msgstr "Rahatladı mı yoksa tedirgin mi oldu, anlayamıyorum."
+
+#. ses: CTY0344_HIM_02c98  (Himuro)
+#: 街編・3日目-44.ks:268
+msgctxt "page24.0"
+msgid "“They say that to bring down the general, shoot his horse first. Emiya's real target is not yet known to us, and it might even be you, Saegusa.”"
+msgstr "“Derler ki, komutanı devirmek istiyorsan önce atını vur. Emiya'nın asıl hedefini henüz bilmiyoruz; hatta sen bile olabilirsin, Saegusa.”"
+
+#. ses: CTY0344_MAK_02c9a  (Makidera)
+#: 街編・3日目-44.ks:276
+msgctxt "page24.1"
+msgid "“I'm the horse!?[waitvoice time=2140][chgfg storage=蒔寺私服04e(中) time=300 textoff=0] Emiya! If you make Yukika cry, I'll make sure you wish you were never born!”"
+msgstr "“At ben miyim yani!?[waitvoice time=2140][chgfg storage=蒔寺私服04e(中) time=300 textoff=0] Emiya! Yukika'yı ağlatırsan, doğduğuna doğacağına pişman ederim seni!”"
+
+#: 街編・3日目-44.ks:277
+msgctxt "page24.2"
+msgid "As I remain silent, the three of them get more and more excited."
+msgstr "Ben sustukça üçü de giderek daha çok coşuyor."
+
+#: 街編・3日目-44.ks:278
+msgctxt "page24.3"
+msgid "...I see. These three make for one well-balanced party."
+msgstr "...Anladım. Bu üçü gayet dengeli bir ekip oluyor."
+
+#. ses: CTY0344_HIM_02c9b  (Himuro)
+#: 街編・3日目-44.ks:284
+msgctxt "page25.0"
+msgid "“However, this may also be just a simple coincidence.[waitvoice time=2903][chgfg time=300 storage=氷室私服01a(中) textoff=0] See, Emiya looks like he's about to cry.”"
+msgstr "“Ancak bu basit bir tesadüf de olabilir.[waitvoice time=2903][chgfg time=300 storage=氷室私服01a(中) textoff=0] Baksana, Emiya ağlayacak gibi duruyor.”"
+
+#. ses: CTY0344_YUK_02c9c  (Yukika)
+#: 街編・3日目-44.ks:287
+msgctxt "page25.1"
+msgid "“Y-You're right...[waitvoice time=1682][chgfg storage=由紀香私服01h(中) time=300 textoff=0] Ahaha...”"
+msgstr "“H-haklısın...[waitvoice time=1682][chgfg storage=由紀香私服01h(中) time=300 textoff=0] Ahaha...”"
+
+#. ses: CTY0344_MAK_02c9d  (Makidera)
+#: 街編・3日目-44.ks:290
+msgctxt "page25.2"
+msgid "“Hmph... Sure had some scary thoughts going for a moment there.”"
+msgstr "“Hıh... Bir an aklıma baya korkunç şeyler gelmişti.”"
+
+#: 街編・3日目-44.ks:291
+msgctxt "page25.3"
+msgid "You took the words right out of my mouth."
+msgstr "Ağzımdan lafı aldın."
+
+#. ses: CTY0344_MAK_02c9e  (Makidera)
+#: 街編・3日目-44.ks:297
+msgctxt "page26.0"
+msgid "“...Ooooh, these frames are really popular for mid-distance track. Laser-red lenses, I guess?”"
+msgstr "“...Ooo, bu çerçeveler orta mesafe koşucuları arasında çok tutuluyor. Lazer kırmızısı camlar herhalde?”"
+
+#. ses: CTY0344_YUK_02c9f  (Yukika)
+#: 街編・3日目-44.ks:300
+msgctxt "page26.1"
+msgid "“Ah, the sunglasses?”"
+msgstr "“Aa, güneş gözlüğü mü?”"
+
+#. ses: CTY0344_HIM_02ca0  (Himuro)
+#: 街編・3日目-44.ks:303
+msgctxt "page26.2"
+msgid "“Huh, there are quite a few athletes in this class. Not so good for me.”"
+msgstr "“Hmm, bu sınıfta epey atlet var. Benim için pek iyi değil.”"
+
+#: 街編・3日目-44.ks:306
+msgctxt "page27.0"
+msgid "The three have gathered around the magazine Makidera is holding, each one of them having something to say."
+msgstr "Üçü Makidera'nın elindeki derginin başına toplanmış, her birinin söyleyecek bir şeyi var."
+
+#: 街編・3日目-44.ks:307
+msgctxt "page27.1"
+msgid "I glance over and see a wide variety of runner's eyewear."
+msgstr "Ben de göz atıyorum ve çeşit çeşit koşucu gözlüğü görüyorum."
+
+#. ses: CTY0344_YUK_02ca1  (Yukika)
+#: 街編・3日目-44.ks:313
+msgctxt "page28.0"
+msgid "“That's right, Kane-chan wears glasses.”"
+msgstr "“Doğru ya, Kane-chan gözlük takıyor.”"
+
+#. ses: CTY0344_MAK_02ca2  (Makidera)
+#: 街編・3日目-44.ks:316
+msgctxt "page28.1"
+msgid "“Then they should be prescription[line len=3][waitvoice time=2573][wait canskip=false time=300][chgfg time=300 storage=蒔寺私服01e(中) textoff=0]Damn, that's expensive.”"
+msgstr "“O zaman numaralı olması lazım[line len=3][waitvoice time=2573][wait canskip=false time=300][chgfg time=300 storage=蒔寺私服01e(中) textoff=0]Yuh, amma pahalıymış.”"
+
+#: 街編・3日目-44.ks:317
+msgctxt "page28.2"
+msgid "Prescription sunglasses, and sports ones at that... Must be even more expensive."
+msgstr "Numaralı güneş gözlüğü, üstelik spor model... Daha da pahalıdır kesin."
+
+#: 街編・3日目-44.ks:321
+msgctxt "page29.0"
+msgid "I would like to say that track and field has seen new technology come in, whereas archery has remained basically the same since the olden times... but then, even bows have improved with the usage of carbon fibers."
+msgstr "Atletizme yeni teknolojilerin girdiğini, okçuluğun ise eski zamanlardan beri neredeyse aynı kaldığını söylemek isterdim... ama yaylar bile karbon fiber kullanımıyla gelişti."
+
+#: 街編・3日目-44.ks:322
+msgctxt "page29.1"
+msgid "As I'm lost in thoughts like these, Saegusa happily..."
+msgstr "Ben böyle düşüncelere dalmışken Saegusa neşeyle..."
+
+#. ses: CTY0344_YUK_02ca3  (Yukika)
+#: 街編・3日目-44.ks:327
+msgctxt "page30.0"
+msgid "“This would so suit you, Maki-chan.”"
+msgstr "“Bu sana çok yakışır, Maki-chan.”"
+
+#. ses: CTY0344_MAK_02ca4  (Makidera)
+#: 街編・3日目-44.ks:330
+msgctxt "page30.1"
+msgid "“R-Really?[waitvoice time=2731][chgfg time=300 storage=蒔寺私服03c(中) textoff=0] What do you think, Himuro?”"
+msgstr "“S-sahi mi?[waitvoice time=2731][chgfg time=300 storage=蒔寺私服03c(中) textoff=0] Sen ne diyorsun, Himuro?”"
+
+#. ses: CTY0344_HIM_02ca5  (Himuro)
+#: 街編・3日目-44.ks:333
+msgctxt "page30.2"
+msgid "“Hmmm... It's a tough call.[waitvoice time=3218][chgfg time=300 storage=氷室私服02a(中) textoff=0] What do you think, Emiya?”"
+msgstr "“Hmmm... Zor bir karar.[waitvoice time=3218][chgfg time=300 storage=氷室私服02a(中) textoff=0] Sen ne düşünüyorsun, Emiya?”"
+
+#. ses: CTY0344_SHI_02ca6  (Shirou)
+#: 街編・3日目-44.ks:335
+msgctxt "page30.3"
+msgid "“Eh? Me?”"
+msgstr "“He? Ben mi?”"
+
+#: 街編・3日目-44.ks:336
+msgctxt "page30.4"
+msgid "Makidera with sunglasses? I let my imagination run wild for a moment..."
+msgstr "Güneş gözlüklü Makidera mı? Bir an hayal gücümü serbest bırakıyorum..."
+
+#. ses: CTY0344_SHI_02ca7  (Shirou)
+#: 街編・3日目-44.ks:340
+msgctxt "page31.0"
+msgid "“...It'd definitely look like an evil villain straight out of an American comic.”"
+msgstr "“...Kesinlikle Amerikan çizgi romanından fırlamış bir kötü adama benzer.”"
+
+#. ses: CTY0344_YUK_02ca8  (Yukika)
+#: 街編・3日目-44.ks:346
+msgctxt "page31.1"
+msgid "Either way, perhaps it was a little too accurate."
+msgstr "Her halükarda, belki de fazla isabetli olmuştu."
+
+#. ses: CTY0344_YUK_02ca9  (Yukika)
+#: 街編・3日目-44.ks:352
+msgctxt "page32.0"
+msgid "“R-Really? That means it's cool... Right?”"
+msgstr "“S-sahi mi? Yani havalı demek... Değil mi?”"
+
+#. ses: CTY0344_HIM_02caa  (Himuro)
+#: 街編・3日目-44.ks:355
+msgctxt "page32.1"
+msgid "“...I can see what you're trying to say. Yes, a person does look naturally evil with their eyes covered[line len=3]”"
+msgstr "“...Ne demek istediğini anlıyorum. Evet, insan gözleri kapanınca doğal olarak kötü görünür[line len=3]”"
+
+#. ses: CTY0344_MAK_02cab  (Makidera)
+#: 街編・3日目-44.ks:358
+msgctxt "page32.2"
+msgid "“Keh! Why can't you just simply say that I'd look cool and elegant like a black panther!?”"
+msgstr "“Keh! Niye dümdüz ‘kara panter gibi havalı ve zarif görünürsün’ demiyorsunuz ki!?”"
+
+#: 街編・3日目-44.ks:361
+msgctxt "page33.0"
+msgid "So she just wanted a compliment."
+msgstr "Demek sadece iltifat istiyormuş."
+
+#: 街編・3日目-44.ks:362
+msgctxt "page33.1"
+msgid "What's this? I thought she was only violent, but she has a cute side too[line len=3]Or does she?"
+msgstr "Bu ne şimdi? Onu sırf saldırgan sanırdım ama tatlı bir yanı da varmış[line len=3]Yoksa yok mu?"
+
+#. ses: CTY0344_SHI_02cac  (Shirou)
+#: 街編・3日目-44.ks:366
+msgctxt "page34.0"
+msgid "“...At any rate, it'd fit Makidera better than me.”"
+msgstr "“...Her neyse, Makidera'ya benden daha çok yakışır.”"
+
+#. ses: CTY0344_MAK_02cad  (Makidera)
+#: 街編・3日目-44.ks:369
+msgctxt "page34.1"
+msgid "“That goes without saying. If I'm the villain, then Emiya would be like a mid-boss.”"
+msgstr "“Orası tartışılmaz. Ben kötü adamsam, Emiya da ara patron olur.”"
+
+#. ses: CTY0344_YUK_02cae  (Yukika)
+#: 街編・3日目-44.ks:372
+msgctxt "page34.2"
+msgid "“What if the two of you have a matching pair?”"
+msgstr "“Ya ikinizde de aynısından olsa?”"
+
+#. ses: CTY0344_HIM_02caf  (Himuro)
+#: 街編・3日目-44.ks:375
+msgctxt "page34.3"
+msgid "“...Then it'd be like a mafia boss with her henchman.”"
+msgstr "“...O zaman mafya patroniçesiyle yardakçısı gibi olursunuz.”"
+
+#: 街編・3日目-44.ks:376
+msgctxt "page34.4"
+msgid "...Henchman?"
+msgstr "...Yardakçı mı?"
+
+#: 街編・3日目-44.ks:377
+msgctxt "page34.5"
+msgid "And... SHE is my boss......?"
+msgstr "Ve... patronum da O mu......?"
+
+#. ses: CTY0344_SRM_02cb0  (SRM)
+#: 街編・3日目-44.ks:385
+msgctxt "page35.0"
+msgid "““Uuuu, UUUUAAAaaaah!!!””[rf]"
+msgstr "““Uuuu, UUUUAAAaaaah!!!””[rf]"
+
+#. ses: CTY0344_YUK_02cb1  (Yukika)
+#: 街編・3日目-44.ks:388
+msgctxt "page35.1"
+msgid "“Ah... They're both crying...”"
+msgstr "“Aa... İkisi de ağlıyor...”"
+
+#. ses: CTY0344_SHI_02cb2  (Shirou)
+#: 街編・3日目-44.ks:391
+msgctxt "page35.2"
+msgid "“I don't want a boss like her!”"
+msgstr "“Ben böyle patron istemiyorum!”"
+
+#. ses: CTY0344_MAK_02cb3  (Makidera)
+#: 街編・3日目-44.ks:394
+msgctxt "page35.3"
+msgid "“I don't want an underling like him!”"
+msgstr "“Ben de böyle adam istemiyorum!”"
+
+#. ses: CTY0344_HIM_02cb4  (Himuro)
+#: 街編・3日目-44.ks:397
+msgctxt "page35.4"
+msgid "“[line len=3]Maybe just companions would be better...”"
+msgstr "“[line len=3]Belki sadece yoldaş olsanız daha iyi olur...”"
+
+#. ses: CTY0344_MAK_02cb5  (Makidera)
+#: 街編・3日目-44.ks:402
+msgctxt "page35.5"
+msgid "“That sucks, tooooo!”[rf]"
+msgstr "“O da berbaaaat!”[rf]"
+

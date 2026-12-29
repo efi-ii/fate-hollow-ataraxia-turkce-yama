@@ -1,0 +1,143 @@
+# Fate/hollow ataraxia - 花札-normal言峰3.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal言峰3.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HKOT3_CAS_0534  (Caster)
+#: 花札-normal言峰3.ks:10
+msgctxt "page0.0"
+msgid "「Souichirou-sama[line len=2]」"
+msgstr "「Souichirou-sama[line len=2]」"
+
+#. ses: HKOT3_KUZ_0552  (Kuzuki)
+#: 花札-normal言峰3.ks:13
+msgctxt "page0.1"
+msgid "「Mm.」"
+msgstr "「Hm.」"
+
+#. ses: HKOT3_CAS_0535  (Caster)
+#: 花札-normal言峰3.ks:17
+msgctxt "page0.2"
+msgid "「Finally we're here, where nobody can come between us...」"
+msgstr "「Nihayet, kimsenin aramıza giremeyeceği yerdeyiz...」"
+
+#. ses: HKOT3_RAN_0553  (Lancer)
+#: 花札-normal言峰3.ks:21
+msgctxt "page0.3"
+msgid "「Hey Kotomine, ya sure this is the right place?」"
+msgstr "「Hey Kotomine, doğru yer olduğundan emin misin?」"
+
+#. ses: HKOT3_KOT_0546  (Kotomine)
+#: 花札-normal言峰3.ks:24
+msgctxt "page0.4"
+msgid "「Hahahahaha. Terribly sorry, I seem to be mistaken."
+msgstr "「Hahahahaha. Çok özür dilerim, yanılmışım anlaşılan."
+
+#. ses: HKOT3_KOT_0547  (Kotomine)
+#: 花札-normal言峰3.ks:26
+msgctxt "page0.5"
+msgid "I thought I sensed a sickening aura of happiness from this place.」"
+msgstr "Buradan mide bulandırıcı bir mutluluk havası sezdim sandım.」"
+
+#. ses: HKOT3_CAS_0536  (Caster)
+#: 花札-normal言峰3.ks:30
+msgctxt "page0.6"
+msgid "「[line len=2]Ah...」"
+msgstr "「[line len=2]Ah...」"
+
+#. ses: HKOT3_GIL_0542  (Gilgamesh)
+#: 花札-normal言峰3.ks:33
+msgctxt "page0.7"
+msgid "「Hmph, if that's so, then let's hurry on ahead. I see no reason to waste any further time here.」"
+msgstr "「Hıh, madem öyle, o halde acele edip devam edelim. Burada daha fazla vakit kaybetmek için bir sebep görmüyorum.」"
+
+#. ses: HKOT3_CAS_0537  (Caster)
+#: 花札-normal言峰3.ks:37
+msgctxt "page0.8"
+msgid "「[line len=2]Assassin! Get over here immediately! Actually, why haven't you cut them down already!?」"
+msgstr "「[line len=2]Assassin! Derhal buraya gel! Daha doğrusu, neden onları hala biçmedin!?」"
+
+#. ses: HKOT3_RAN_0555  (Lancer)
+#: 花札-normal言峰3.ks:40
+msgctxt "page0.9"
+msgid "「Huh... Wait[line len=2][hfwaitvoice canskip=1][hffacechg chara=ランサー face=驚 time=200][hfangry layer=0][hfsay storage=HKOT3_RAN_0556 splitpart=2]LOOK OUUTTTTTT!」"
+msgstr "「Ha... Dur[line len=2][hfwaitvoice canskip=1][hffacechg chara=ランサー face=驚 time=200][hfangry layer=0][hfsay storage=HKOT3_RAN_0556 splitpart=2]DİKKAAAAAAAT!」"
+
+#. ses: HKOT3_KOJ_0532  (Assassin (Kojirou))
+#: 花札-normal言峰3.ks:44
+msgctxt "page0.10"
+msgid "「Ho, so a single stroke of my blade wasn't enough to bring you down.」"
+msgstr "「Ho, demek kılıcımın tek bir darbesi seni devirmeye yetmedi.」"
+
+#. ses: HKOT3_KOT_0548  (Kotomine)
+#: 花札-normal言峰3.ks:47
+msgctxt "page0.11"
+msgid "「That's quite a violent way to say \"hello.\"」"
+msgstr "「“Merhaba” demenin epey şiddetli bir yolu bu.」"
+
+#. ses: HKOT3_CAS_0539  (Caster)
+#: 花札-normal言峰3.ks:50
+msgctxt "page0.12"
+msgid "「W-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HKOT3_CAS_0540 splitpart=2]What the hell do you expect after you come barging in here and then act like nothing's happened?」"
+msgstr "「N-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HKOT3_CAS_0540 splitpart=2]Buraya dalıp sonra hiçbir şey olmamış gibi davrandıktan sonra ne bekliyordun ki?」"
+
+#. ses: HKOT3_KOT_0549  (Kotomine)
+#: 花札-normal言峰3.ks:53
+msgctxt "page0.13"
+msgid "「Why, nothing at all. This is merely a series of coincidences.」"
+msgstr "「Niye, hiçbir şey. Bu yalnızca bir tesadüfler zinciri.」"
+
+#. ses: HKOT3_RAN_0557  (Lancer)
+#: 花札-normal言峰3.ks:56
+msgctxt "page0.14"
+msgid "「So what are ya grinning like that for, then?」"
+msgstr "「O zaman niye öyle sırıtıyorsun?」"
+
+#. ses: HKOT3_KOT_0550  (Kotomine)
+#: 花札-normal言峰3.ks:59
+msgctxt "page0.15"
+msgid "「Hahahahahaha."
+msgstr "「Hahahahahaha."
+
+#. ses: HKOT3_KOT_0551  (Kotomine)
+#: 花札-normal言峰3.ks:61
+msgctxt "page0.16"
+msgid "You misunderstand, Lancer-kun.」"
+msgstr "Yanlış anlıyorsun, Lancer-kun.」"
+
+#. ses: HKOT3_CAS_0541  (Caster)
+#: 花札-normal言峰3.ks:66
+msgctxt "page0.17"
+msgid "「[line len=2]Surely you didn't think I would let any of you leave with your lives?」"
+msgstr "「[line len=2]Herhalde herhangi birinizin canlı gitmesine izin vereceğimi sanmadınız?」"
+
+#. ses: HKOT3_GIL_0543  (Gilgamesh)
+#: 花札-normal言峰3.ks:69
+msgctxt "page0.18"
+msgid "「Oh, so you mean to oppose me, do you, you clown?」"
+msgstr "「Oh, demek bana karşı çıkmaya niyetlisin, ha, seni soytarı?」"
+
+#. ses: HKOT3_RAN_0558  (Lancer)
+#: 花札-normal言峰3.ks:73
+msgctxt "page0.19"
+msgid "「That oughta be enough to make anyone angry, man.」"
+msgstr "「Bu herkesi kızdırmaya yeter, adamım.」"
+
+#. ses: HKOT3_GIL_0544  (Gilgamesh)
+#: 花札-normal言峰3.ks:77
+msgctxt "page0.20"
+msgid "「Hah! All those who would stand in our way bear the weight of their own foolishness. Remove yourself from the path of the king and grovel before me.」"
+msgstr "「Hah! Yolumuza çıkan herkes kendi ahmaklığının yükünü taşır. Kralın yolundan çekil ve önümde yerlerde sürün.」"
+
+#. ses: HKOT3_KOJ_0533  (Assassin (Kojirou))
+#: 花札-normal言峰3.ks:80
+msgctxt "page0.21"
+msgid "「My oh my. Those could quite definitely be classified as fighting words.」"
+msgstr "「Vay vay. Bunlar kesinlikle meydan okuma sözü sayılabilir.」"
+

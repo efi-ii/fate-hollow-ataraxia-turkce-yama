@@ -1,0 +1,185 @@
+# Fate/hollow ataraxia - 花札チュートリアル(後).ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札チュートリアル(後).ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HTUTE_SER_2925  (Sella)
+#: 花札チュートリアル(後).ks:10
+msgctxt "page0.0"
+msgid "「...I trust this has allowed you to get a feel for the game?」"
+msgstr "「...Sanırım bu sayede oyunu az çok kavramışsınızdır?」"
+
+#. ses: HTUTE_SER_2926  (Sella)
+#: 花札チュートリアル(後).ks:13
+msgctxt "page0.1"
+msgid "「So, before we depart, allow me to advise you on some basic strategies[line len=3]」"
+msgstr "「Öyleyse ayrılmadan önce size bazı temel stratejiler öğütlememe izin verin[line len=3]」"
+
+#. ses: HTUTE_RIZ_2910  (Leysritt)
+#: 花札チュートリアル(後).ks:17
+msgctxt "page0.2"
+msgid "「Tell me.」"
+msgstr "「Anlat.」"
+
+#. ses: HTUTE_SER_2927  (Sella)
+#: 花札チュートリアル(後).ks:20
+msgctxt "page0.3"
+msgid "「First of all: though it may seem obvious, remembering the [hfkw]yaku[hfekw] and the cards that make them up is the surest path to victory. Without this knowledge, you will find advancement quite impossible.」"
+msgstr "「Öncelikle: Apaçık görünse de [hfkw]yaku[hfekw]ları ve onları oluşturan kartları aklınızda tutmak zafere giden en emin yoldur. Bu bilgi olmadan ilerlemeniz pek mümkün olmayacaktır.」"
+
+#. ses: HTUTE_RIZ_2911  (Leysritt)
+#: 花札チュートリアル(後).ks:24
+msgctxt "page0.4"
+msgid "「\"Remember the [hfkw]yaku[hfekw] and [hfkw]cards[hfekw].\"」"
+msgstr "「“[hfkw]Yaku[hfekw]ları ve [hfkw]kartları[hfekw] ezberle.”」"
+
+#. ses: HTUTE_SER_2928  (Sella)
+#: 花札チュートリアル(後).ks:27
+msgctxt "page0.5"
+msgid "「Second: in play, your first priority should be to obtain the cards that can form strong [hfkw]yaku[hfekw].」"
+msgstr "「İkincisi: Oyun sırasında ilk önceliğiniz güçlü [hfkw]yaku[hfekw]lar oluşturabilecek kartları ele geçirmek olmalıdır.」"
+
+#. ses: HTUTE_RIZ_2912  (Leysritt)
+#: 花札チュートリアル(後).ks:31
+msgctxt "page0.6"
+msgid "「\"Get cards for good [hfkw]yaku[hfekw] first.\"」"
+msgstr "「“Önce iyi [hfkw]yaku[hfekw] için kart al.”」"
+
+#. ses: HTUTE_SER_2929  (Sella)
+#: 花札チュートリアル(後).ks:34
+msgctxt "page0.7"
+msgid "「As you grow accustomed to the game, looking at your opponent's cards while in play will provide you with a hint as to which [hfkw]yaku[hfekw] they are likely to complete.」"
+msgstr "「Oyuna alıştıkça, rakibinizin kartlarına bakmak hangi [hfkw]yaku[hfekw]yu tamamlamaya yakın olduğuna dair size bir ipucu verecektir.」"
+
+#. ses: HTUTE_SER_2930  (Sella)
+#: 花札チュートリアル(後).ks:37
+msgctxt "page0.8"
+msgid "「Preventing your opponent from obtaining the cards for their [hfkw]yaku[hfekw] when you can is also incredibly effective.」"
+msgstr "「Fırsat buldukça rakibinizin [hfkw]yaku[hfekw]su için gereken kartları almasını engellemek de son derece etkilidir.」"
+
+#. ses: HTUTE_RIZ_2913  (Leysritt)
+#: 花札チュートリアル(後).ks:41
+msgctxt "page0.9"
+msgid "「Ooohh.」"
+msgstr "「Vaaay.」"
+
+#. ses: HTUTE_SER_2931  (Sella)
+#: 花札チュートリアル(後).ks:45
+msgctxt "page0.10"
+msgid "「In short, if your opponent is one card away from forming a [hfkw]yaku[hfekw], it would behoove you to seize that card from the table before they have the chance.」"
+msgstr "「Kısacası, rakibiniz bir [hfkw]yaku[hfekw] oluşturmaya tek kart uzaktaysa, fırsat bulamadan o kartı masadan kapmanız yerinde olur.」"
+
+#. ses: HTUTE_RIZ_2915  (Leysritt)
+#: 花札チュートリアル(後).ks:48
+msgctxt "page0.11"
+msgid "「\"Take away the cards your opponent needs for [hfkw]yaku[hfekw].\"[hfwaitvoice canskip=1][wait time=600 canskip=true][br][hffacechg2 chara=リズ face=怒 layer=1 time=200]　...[hfsweat layer=1][hfsay storage=HTUTE_RIZ_2916 splitpart=2]That's cheap...」"
+msgstr "「“Rakibinin [hfkw]yaku[hfekw] için ihtiyaç duyduğu kartları al.”[hfwaitvoice canskip=1][wait time=600 canskip=true][br][hffacechg2 chara=リズ face=怒 layer=1 time=200]　...[hfsweat layer=1][hfsay storage=HTUTE_RIZ_2916 splitpart=2]Kalleşlik bu...」"
+
+#. ses: HTUTE_SER_2932  (Sella)
+#: 花札チュートリアル(後).ks:53
+msgctxt "page0.12"
+msgid "「It is strategic!"
+msgstr "「Stratejidir!"
+
+#. ses: HTUTE_SER_2933  (Sella)
+#: 花札チュートリアル(後).ks:56
+msgctxt "page0.13"
+msgid "Yes, Hanafuda is a game of strategy[line len=3]」"
+msgstr "Evet, Hanafuda bir strateji oyunudur[line len=3]」"
+
+#. ses: HTUTE_SER_2934  (Sella)
+#: 花札チュートリアル(後).ks:60
+msgctxt "page0.14"
+msgid "「Rather than leaving the outcome to pure chance, taking stock of the cards in your hand and on the table beforehand to see which [hfkw]yaku[hfekw] you can easily achieve at the start of the match is a highly recommended habit.」"
+msgstr "「Sonucu salt şansa bırakmaktansa, maçın başında hangi [hfkw]yaku[hfekw]yu kolayca yapabileceğinizi görmek için elinizdeki ve masadaki kartları önceden gözden geçirmeniz şiddetle tavsiye edilen bir alışkanlıktır.」"
+
+#. ses: HTUTE_SER_2935  (Sella)
+#: 花札チュートリアル(後).ks:64
+msgctxt "page0.15"
+msgid "「The satisfaction you'll feel at a successful [hfkw]yaku[hfekw] is truly incomparable.」"
+msgstr "「Başarıyla tamamlanan bir [hfkw]yaku[hfekw]nun vereceği tatmin gerçekten eşsizdir.」"
+
+#. ses: HTUTE_RIZ_2918  (Leysritt)
+#: 花札チュートリアル(後).ks:67
+msgctxt "page0.16"
+msgid "「U～mmm, [hfwaitvoice canskip=1][wait time=600 canskip=true][hffacechg chara=リズ face=喜 layer=1 time=200][hfsigh layer=1][hfsay storage=HTUTE_RIZ_2919 splitpart=2]\"Make strategies for building [hfkw]yaku[hfekw].\"」"
+msgstr "「U～mmm, [hfwaitvoice canskip=1][wait time=600 canskip=true][hffacechg chara=リズ face=喜 layer=1 time=200][hfsigh layer=1][hfsay storage=HTUTE_RIZ_2919 splitpart=2]“[hfkw]Yaku[hfekw] yapmak için strateji kur.”」"
+
+#. ses: HTUTE_SER_2936  (Sella)
+#: 花札チュートリアル(後).ks:70
+msgctxt "page0.17"
+msgid "「A still greater range of possible strategies, beyond simply forming [hfkw]yaku[hfekw], exists as well. You can choose to whittle your opponent's score down bit by bit through declaring Game at every opportunity, or hold out and wait for a big score that will sink them utterly.」"
+msgstr "「Yalnızca [hfkw]yaku[hfekw] oluşturmanın ötesinde daha da geniş bir strateji yelpazesi mevcuttur. Her fırsatta maç ilan ederek rakibinizin puanını azar azar eritmeyi tercih edebilir ya da bekleyip onu tümüyle batıracak büyük bir puanı kollayabilirsiniz.」"
+
+#. ses: HTUTE_SER_2937  (Sella)
+#: 花札チュートリアル(後).ks:73
+msgctxt "page0.18"
+msgid "「Though please remember that your opponent is free to use their [hfkw]Noble Phantasms[hfekw] just as you are, and aiming for a specific [hfkw]yaku[hfekw] may prove to be futile.」"
+msgstr "「Yine de unutmayın ki rakibiniz de [hfkw]Asil İmgelerini[hfekw] tıpkı sizin gibi kullanmakta serbesttir ve belirli bir [hfkw]yaku[hfekw] hedeflemek boşa çıkabilir.」"
+
+#. ses: HTUTE_SER_2938  (Sella)
+#: 花札チュートリアル(後).ks:77
+msgctxt "page0.19"
+msgid "「If you should find yourself in this situation, aim well at your opponent's weak points and strike at them however the situation allows.」"
+msgstr "「Kendinizi böyle bir durumda bulursanız, rakibinizin zayıf noktalarını iyi nişan alın ve durum elverdiğince oralara saldırın.」"
+
+#. ses: HTUTE_RIZ_2920  (Leysritt)
+#: 花札チュートリアル(後).ks:81
+msgctxt "page0.20"
+msgid "「...\"Resistance against Illya is futile, so if you meet her, just give up.\"」"
+msgstr "「...“Illya'ya direnmek nafiledir, onunla karşılaşırsan vazgeç.”」"
+
+#. ses: HTUTE_SER_2940  (Sella)
+#: 花札チュートリアル(後).ks:85
+msgctxt "page0.21"
+msgid "「Leysritt...!? [hfwaitvoice canskip=1][wait time=600 canskip=true][br][hfstamp pos=lower][hfsay storage=HTUTE_SER_2941 splitpart=2]Please show a bit more discretion! And moreover, Milady is not an opponent who shall be so easily defeated in battle!」"
+msgstr "「Leysritt...!? [hfwaitvoice canskip=1][wait time=600 canskip=true][br][hfstamp pos=lower][hfsay storage=HTUTE_SER_2941 splitpart=2]Lütfen biraz daha ölçülü olun! Üstelik Hanımefendi savaşta öyle kolayca yenilecek bir rakip değildir!」"
+
+#. ses: HTUTE_RIZ_2921  (Leysritt)
+#: 花札チュートリアル(後).ks:89
+msgctxt "page0.22"
+msgid "「Ah, gotcha.」"
+msgstr "「Ha, anladım.」"
+
+#. ses: HTUTE_SER_2943  (Sella)
+#: 花札チュートリアル(後).ks:93
+msgctxt "page0.23"
+msgid "「Let me see... [wait time=600]My best advice to you would be simply this: \"Develop a consistent strategy for battle and forge ahead!\"」"
+msgstr "「Bakalım... [wait time=600]Size en iyi öğüdüm yalnızca şu olur: “Tutarlı bir savaş stratejisi geliştirin ve ileri atılın!”」"
+
+#. ses: HTUTE_RIZ_2922  (Leysritt)
+#: 花札チュートリアル(後).ks:97
+msgctxt "page0.24"
+msgid "「I see.」"
+msgstr "「Anlıyorum.」"
+
+#. ses: HTUTE_SER_2944  (Sella)
+#: 花札チュートリアル(後).ks:100
+msgctxt "page0.25"
+msgid "「Indeed. With that, allow me to offer my appreciation for viewing this tutorial to the end.」"
+msgstr "「Gerçekten de. Böylelikle, bu eğitimi sonuna kadar izlediğiniz için teşekkürlerimi sunmama izin verin.」"
+
+#. ses: HTUTE_RIZ_2923  (Leysritt)
+#: 花札チュートリアル(後).ks:104
+msgctxt "page0.26"
+msgid "「Yeah, thanks.」"
+msgstr "「Hı hı, sağ ol.」"
+
+#. ses: HTUTE_SER_2946  (Sella)
+#: 花札チュートリアル(後).ks:107
+msgctxt "page0.27"
+msgid "「This brings us to the end of the tutorial. [hfwaitvoice canskip=1][wait time=600 canskip=true][hffacechg chara=セラ face=喜 layer=1 time=200][hfsigh pos=lower][hfsay storage=HTUTE_SER_2947 splitpart=2]Good luck, and may the goddess of victory smile upon you.」"
+msgstr "「Böylece eğitimin sonuna geldik. [hfwaitvoice canskip=1][wait time=600 canskip=true][hffacechg chara=セラ face=喜 layer=1 time=200][hfsigh pos=lower][hfsay storage=HTUTE_SER_2947 splitpart=2]Bol şans, zafer tanrıçası size gülümsesin.」"
+
+#. ses: HTUTE_RIZ_2924  (Leysritt)
+#: 花札チュートリアル(後).ks:111
+msgctxt "page0.28"
+msgid "「Do your best, alright?」"
+msgstr "「Elinden geleni yap, tamam mı?」"
+

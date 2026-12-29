@@ -1,0 +1,737 @@
+# Fate/hollow ataraxia - 街編・3日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・3日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・3日目-16.ks:5
+msgctxt "page0.0"
+msgid "Looks like I'll have to bear an extra load of tissue and toilet paper."
+msgstr "Görünüşe göre ekstra kağıt mendil ve tuvalet kağıdı yükünü de sırtlanmam gerekecek."
+
+#: 街編・3日目-16.ks:6
+msgctxt "page0.1"
+msgid "While not that heavy, it still means only one free hand."
+msgstr "O kadar ağır olmasa da yine de tek elim boş kalıyor demek."
+
+#: 街編・3日目-16.ks:7
+msgctxt "page0.2"
+msgid "And I have the spoils of war from the last grocery and meat store raids on top of that, too."
+msgstr "Üstüne bir de son bakkal ve kasap baskınlarından kalan savaş ganimetleri var."
+
+#. ses: CTY0316_SHI_02b8d  (Shirou)
+#: 街編・3日目-16.ks:11
+msgctxt "page1.0"
+msgid "“...I sure wish somebody would have come along to help carry all this.”"
+msgstr "“...Keşke biri gelip bunları taşımaya yardım etseydi.”"
+
+#: 街編・3日目-16.ks:13
+msgctxt "page1.1"
+msgid "For large-scale shopping, Rider is the best bet."
+msgstr "Büyük alışverişler için en iyi tercih Rider."
+
+#: 街編・3日目-16.ks:14
+msgctxt "page1.2"
+msgid "...The problem is all the glances she gets while carrying a mountain-load of goods sometimes."
+msgstr "...Sorun, kimi zaman dağ gibi mal taşırken üstüne yağan bakışlar."
+
+#. ses: CTY0316_SHI_02b8e  (Shirou)
+#: 街編・3日目-16.ks:18
+msgctxt "page2.0"
+msgid "“Well, guess I only have the tofu and rice shops left.”"
+msgstr "“Eh, geriye bir tofu dükkanı bir de pirinççi kaldı galiba.”"
+
+#: 街編・3日目-16.ks:19
+msgctxt "page2.1"
+msgid "Those will be pretty heavy, and I wouldn't mind having a backpack."
+msgstr "Onlar epey ağır olacak; bir sırt çantam olsa hiç fena olmazdı."
+
+#: 街編・3日目-16.ks:20
+msgctxt "page2.2"
+msgid "As I contemplate about the touch of the post-war reconstruction period in this process[line len=3]"
+msgstr "Bu işte savaş sonrası yeniden imar döneminin havasını düşünürken[line len=3]"
+
+#. ses: CTY0316_SHI_02b8f  (Shirou)
+#: 街編・3日目-16.ks:26
+msgctxt "page3.0"
+msgid "Oh? An odd person in an odd place."
+msgstr "A? Tuhaf bir yerde tuhaf biri."
+
+#: 街編・3日目-16.ks:27
+msgctxt "page3.1"
+msgid "Himuro Kane, third-year, class A. Madame Himuro, as they call her."
+msgstr "Himuro Kane, üçüncü sınıf, A şubesi. Madam Himuro, öyle diyorlar."
+
+#: 街編・3日目-16.ks:28
+msgctxt "page3.2"
+msgid "Running high jump ace of the track and field club, and one heck of a eccentric student."
+msgstr "Atletizm takımının yüksek atlama ası ve başlı başına acayip bir öğrenci."
+
+#: 街編・3日目-16.ks:29
+msgctxt "page3.3"
+msgid "That's the girl that has her eyes fixed on me right now."
+msgstr "Şu an gözlerini bana dikmiş kız bu."
+
+#. ses: CTY0316_SHI_02b90  (Shirou)
+#: 街編・3日目-16.ks:33
+msgctxt "page4.0"
+msgid "“Yo. Fancy meeting you here, Himuro.”"
+msgstr "“Selam. Seni burada görmek ne hoş Himuro.”"
+
+#. ses: CTY0316_HIM_02b91  (Himuro)
+#: 街編・3日目-16.ks:36
+msgctxt "page4.1"
+msgid "“How do you do, Emiya? This is your sphere of activity, isn't it?”"
+msgstr "“Nasılsın Emiya? Burası senin faaliyet alanın, değil mi?”"
+
+#: 街編・3日目-16.ks:37
+msgctxt "page4.2"
+msgid "She nods to herself."
+msgstr "Kendi kendine başını sallıyor."
+
+#: 街編・3日目-16.ks:38
+msgctxt "page4.3"
+msgid "\"Himuro-san... Not a single ordinary thing about her, yet still somehow normal,\" is the odd description I got from Tohsaka."
+msgstr "“Himuro-san... Üzerinde tek bir sıradan yan yok ama yine de her nasılsa normal,” — Tohsaka'dan aldığım tuhaf tarif buydu."
+
+#. ses: CTY0316_HIM_02b92  (Himuro)
+#: 街編・3日目-16.ks:44
+msgctxt "page5.0"
+msgid "“I see, looks like the rumors were true.”"
+msgstr "“Anlaşıldı, söylentiler doğruymuş demek.”"
+
+#. ses: CTY0316_SHI_02b93  (Shirou)
+#: 街編・3日目-16.ks:46
+msgctxt "page5.1"
+msgid "“Hm? Rumors?”"
+msgstr "“Hm? Söylentiler?”"
+
+#. ses: CTY0316_HIM_02b94  (Himuro)
+#: 街編・3日目-16.ks:49
+msgctxt "page5.2"
+msgid "“It is widely believed that you are the househusband of the Emiya household. Don't worry, it started all the way back in second year.”"
+msgstr "“Senin Emiya hanesinin ev erkeği olduğuna yaygın olarak inanılıyor. Merak etme, bu ta ikinci sınıfta başladı.”"
+
+#: 街編・3日目-16.ks:50
+msgctxt "page5.3"
+msgid "Himuro's revelation does come a little too late."
+msgstr "Himuro'nun bu ifşası biraz geç kalmış."
+
+#: 街編・3日目-16.ks:51
+msgctxt "page5.4"
+msgid "...Not that it's incorrect, but I have a feeling that a rumor like this has more than a little effect on a guy's reputation."
+msgstr "...Yanlış sayılmaz ama böyle bir söylentinin bir erkeğin itibarını az çok etkilediği hissine kapılıyorum."
+
+#. ses: CTY0316_SHI_02b95  (Shirou)
+#: 街編・3日目-16.ks:55
+msgctxt "page6.0"
+msgid "“It's not exactly false... At this rate, I may end up raising children, too.”"
+msgstr "“Pek de yalan sayılmaz... Bu gidişle sonunda çocuk da büyütürüm belki.”"
+
+#. ses: CTY0316_HIM_02b96  (Himuro)
+#: 街編・3日目-16.ks:58
+msgctxt "page6.1"
+msgid "“[line len=3]I do think it suits you well.”"
+msgstr "“[line len=3]Bence sana yakışır doğrusu.”"
+
+#. ses: CTY0316_HIM_02b97  (Himuro)
+#: 街編・3日目-16.ks:64
+msgctxt "page7.0"
+msgid "“For example, Yukika is kind enough to look after her younger brother."
+msgstr "“Mesela Yukika erkek kardeşine bakacak kadar iyi kalpli."
+
+#. ses: CTY0316_HIM_02b98  (Himuro)
+#: 街編・3日目-16.ks:66
+msgctxt "page7.1"
+msgid "And I'm sure that you, Emiya, are kind enough to handle child care.”"
+msgstr "Sen de Emiya, eminim çocuk bakımının üstesinden gelecek kadar iyi kalplisindir.”"
+
+#. ses: CTY0316_SHI_02b99  (Shirou)
+#: 街編・3日目-16.ks:68
+msgctxt "page7.2"
+msgid "“...Saegusa, huh...?”"
+msgstr "“...Saegusa ha...?”"
+
+#: 街編・3日目-16.ks:69
+msgctxt "page7.3"
+msgid "Himuro, Saegusa, and Makidera together make up the track and field gang."
+msgstr "Himuro, Saegusa ve Makidera birlikte atletizm çetesini oluşturuyor."
+
+#: 街編・3日目-16.ks:70
+msgctxt "page7.4"
+msgid "The ringleader I may have a problem with, but her friend Saegusa is a genuinely good girl."
+msgstr "Elebaşıyla bir sorunum olabilir ama arkadaşı Saegusa sahiden iyi bir kız."
+
+#. ses: CTY0316_HIM_02b9a  (Himuro)
+#: 街編・3日目-16.ks:76
+msgctxt "page8.0"
+msgid "“So, are you out shopping? You sure have a lot of energy.”"
+msgstr "“Peki, alışverişte misin? Epey enerjin varmış.”"
+
+#. ses: CTY0316_SHI_02b9b  (Shirou)
+#: 街編・3日目-16.ks:78
+msgctxt "page8.1"
+msgid "“Food costs a lot, no matter how you look at it. Buying in bulk is the only way to make ends meet.”"
+msgstr "“Nereden bakarsan bak yemek pahalı. Ayın sonunu getirmenin tek yolu toptan almak.”"
+
+#: 街編・3日目-16.ks:79
+msgctxt "page8.2"
+msgid "The three of us are always there, increasing to as many as six at times."
+msgstr "Üçümüz hep oradayız, kimi zaman altı kişiye kadar çıkıyoruz."
+
+#: 街編・3日目-16.ks:80
+msgctxt "page8.3"
+msgid "Unlike the good old days, a systematic approach to shopping is now necessary."
+msgstr "Eski güzel günlerden farklı olarak, artık sistemli bir alışveriş şart."
+
+#. ses: CTY0316_HIM_02b9c  (Himuro)
+#: 街編・3日目-16.ks:86
+msgctxt "page9.0"
+msgid "“Are there really that many mouths to feed at your household, Emiya?”"
+msgstr "“Evinde beslenecek gerçekten o kadar çok ağız mı var Emiya?”"
+
+#. ses: CTY0316_SHI_02b9d  (Shirou)
+#: 街編・3日目-16.ks:88
+msgctxt "page9.1"
+msgid "“There sure are. And besides, three of them really like to eat.”"
+msgstr "“Var tabii. Üstelik üçü yemeye bayılır.”"
+
+#: 街編・3日目-16.ks:89
+msgctxt "page9.2"
+msgid "To protect their honor, the culprits' names shall not be revealed."
+msgstr "Onurlarını korumak adına suçluların adları açıklanmayacaktır."
+
+#. ses: CTY0316_HIM_02b9e  (Himuro)
+#: 街編・3日目-16.ks:96
+msgctxt "page10.0"
+msgid "I'll ask just in case. How many cups of rice do you cook each time?”"
+msgstr "“Yine de soracağım. Her seferinde kaç bardak pirinç pişiriyorsun?”"
+
+#. ses: CTY0316_SHI_02b9f  (Shirou)
+#: 街編・3日目-16.ks:98
+msgctxt "page10.1"
+msgid "“Let's see... Seven cups.”"
+msgstr "“Bakayım... Yedi bardak.”"
+
+#: 街編・3日目-16.ks:100
+msgctxt "page10.2"
+msgid "We also need some for the lunchboxes, so seven is about right."
+msgstr "Öğle yemeği kutuları için de lazım, o yüzden yedi tam kıvamında."
+
+#: 街編・3日目-16.ks:101
+msgctxt "page10.3"
+msgid "You know, with six people you'll need at least that much[line len=3]Wait, what's with the pitiful look?"
+msgstr "Altı kişiyle en az bu kadarı gerekir[line len=3]Dur, o acıyan bakış da ne?"
+
+#. ses: CTY0316_HIM_02ba0  (Himuro)
+#: 街編・3日目-16.ks:105
+msgctxt "page11.0"
+msgid "“Is the Emiya residence a boarding house now?”"
+msgstr "“Emiya konağı artık bir pansiyon mu?”"
+
+#. ses: CTY0316_SHI_02ba1  (Shirou)
+#: 街編・3日目-16.ks:107
+msgctxt "page11.1"
+msgid "“Something like that. Before I knew it, a lot of people settled down with us.”"
+msgstr "“Öyle bir şey. Farkına bile varmadan bir sürü insan yanımıza yerleşti.”"
+
+#. ses: CTY0316_HIM_02ba2  (Himuro)
+#: 街編・3日目-16.ks:110
+msgctxt "page11.2"
+msgid "“And yet you are feeding all of them. It must be tough.”"
+msgstr "“Yine de hepsini doyuruyorsun. Zor olmalı.”"
+
+#. ses: CTY0316_SHI_02ba3  (Shirou)
+#: 街編・3日目-16.ks:112
+msgctxt "page11.3"
+msgid "“It definitely beats cooking just for myself though.”"
+msgstr "“Yalnız kendime pişirmekten kesinlikle iyi ama.”"
+
+#: 街編・3日目-16.ks:115
+msgctxt "page12.0"
+msgid "In the past, without Fuji-nee or Kiritsugu around, I used to eat and cook all alone."
+msgstr "Eskiden, Fuji-nee ile Kiritsugu yokken yapayalnız yer, yapayalnız pişirirdim."
+
+#: 街編・3日目-16.ks:116
+msgctxt "page12.1"
+msgid "I'll take the hustle and bustle over those plain, weary times any day."
+msgstr "O tatsız, bezgin zamanlar yerine curcunayı her gün tercih ederim."
+
+#. ses: CTY0316_SHI_02ba4  (Shirou)
+#: 街編・3日目-16.ks:120
+msgctxt "page13.0"
+msgid "“So, are you also out shopping, Himuro? Do you cook?”"
+msgstr "“Peki sen de mi alışverişe çıktın Himuro? Yemek yapar mısın?”"
+
+#. ses: CTY0316_HIM_02ba5  (Himuro)
+#: 街編・3日目-16.ks:123
+msgctxt "page13.1"
+msgid "“...Hm. Which one should I reply to first?”"
+msgstr "“...Hm. Hangisine önce cevap vereyim?”"
+
+#. ses: CTY0316_SHI_02ba6  (Shirou)
+#: 街編・3日目-16.ks:125
+msgctxt "page13.2"
+msgid "“Well, how about the cooking part?”"
+msgstr "“Şey, yemek kısmına ne dersin?”"
+
+#. ses: CTY0316_HIM_02ba7  (Himuro)
+#: 街編・3日目-16.ks:130
+msgctxt "page14.0"
+msgid "“...I would not say that I cannot, but I'm not exactly good at it, either. As sad as it is, I'm afraid I would lose even to Makidera.”"
+msgstr "“...Yapamam diyemem ama pek de iyi sayılmam. Üzücü ama korkarım Makidera'ya bile yenilirim.”"
+
+#. ses: CTY0316_SHI_02ba8  (Shirou)
+#: 街編・3日目-16.ks:132
+msgctxt "page14.1"
+msgid "“Huh, I'm surprised... Or rather, I'm even more surprised that Makidera would actually cook.”"
+msgstr "“Ha, şaşırdım... Daha doğrusu Makidera'nın gerçekten yemek yapmasına daha da şaşırdım.”"
+
+#. ses: CTY0316_HIM_02ba9  (Himuro)
+#: 街編・3日目-16.ks:135
+msgctxt "page14.2"
+msgid "“Kaede is a very delicate girl in that regard. She is the kind that would do almost anything for the rare person that manages to befriend her.”"
+msgstr "“Kaede bu konuda çok nazik bir kızdır. Nadiren kendisiyle dost olmayı başarabilen biri için neredeyse her şeyi yapacak türdendir.”"
+
+#: 街編・3日目-16.ks:138
+msgctxt "page15.0"
+msgid "What's this?"
+msgstr "Bu da neyin nesi?"
+
+#: 街編・3日目-16.ks:139
+msgctxt "page15.1"
+msgid "Turns out that Homurahara's wild beast, well on her way to becoming Fuji-nee Number Two, has been hiding that side of her all along."
+msgstr "Meğer Fuji-nee İki Numara olma yolunda emin adımlarla ilerleyen Homurahara'nın vahşi canavarı, o yanını bunca zamandır saklamış."
+
+#: 街編・3日目-16.ks:140
+msgctxt "page15.2"
+msgid "Well, it's not like it affects me in any way."
+msgstr "Eh, beni hiçbir şekilde etkilediği yok."
+
+#. ses: CTY0316_HIM_02baa  (Himuro)
+#: 街編・3日目-16.ks:146
+msgctxt "page16.0"
+msgid "“And then the second part. The question about whether I'm shopping or not... is a miss. Seeing how nice the weather is, I am simply out for a stroll.”"
+msgstr "“Bir de ikinci kısım. Alışverişte olup olmadığım sorusu... ıska. Hava o kadar güzel ki sadece dolaşmaya çıktım.”"
+
+#. ses: CTY0316_SHI_02bab  (Shirou)
+#: 街編・3日目-16.ks:148
+msgctxt "page16.1"
+msgid "“I see. That's pretty unusual.”"
+msgstr "“Anladım. Bu epey alışılmadık.”"
+
+#. ses: CTY0316_HIM_02bac  (Himuro)
+#: 街編・3日目-16.ks:151
+msgctxt "page16.2"
+msgid "“The fact that I am talking a walk? Or the fact that you encountered me here?”"
+msgstr "“Yürüyüş yapmam mı? Yoksa beni burada karşında bulman mı?”"
+
+#: 街編・3日目-16.ks:152
+msgctxt "page16.3"
+msgid "She retorts, not missing a beat."
+msgstr "Hiç vakit kaybetmeden karşılık veriyor."
+
+#: 街編・3日目-16.ks:153
+msgctxt "page16.4"
+msgid "Having a zero seek time to her thoughts is very much Himuro-like."
+msgstr "Düşüncelerinde sıfır arama süresi olması tam Himuro'luk."
+
+#. ses: CTY0316_SHI_02bad  (Shirou)
+#: 街編・3日目-16.ks:157
+msgctxt "page17.0"
+msgid "“Both of those. Coming across you here and seeing you out because the weather is nice, neither of those fits the image I had.”"
+msgstr "“İkisi de. Sana burada rastlamam da hava güzel diye dışarıda olman da kafamdaki imajla uyuşmuyor.”"
+
+#. ses: CTY0316_HIM_02bae  (Himuro)
+#: 街編・3日目-16.ks:160
+msgctxt "page17.1"
+msgid "“Indeed. I find it odd to be outside of my apartment without a specific objective in mind myself. I suppose I get in the mood for having \"no objective\" as my goal every once in a while.”"
+msgstr "“Gerçekten. Belirli bir amacım olmadan dairemden dışarı çıkmak bana da tuhaf geliyor. Arada bir “amaçsızlık”ı amaç edinme havasına giriyorum galiba.”"
+
+#: 街編・3日目-16.ks:164
+msgctxt "page18.0"
+msgid "She starts walking nonchalantly."
+msgstr "Umursamaz bir tavırla yürümeye başlıyor."
+
+#: 街編・3日目-16.ks:165
+msgctxt "page18.1"
+msgid "I'm still not done with my shopping, but I end up following her anyway."
+msgstr "Alışverişim daha bitmedi ama yine de peşinden gidiveriyorum."
+
+#. ses: CTY0316_HIM_02baf  (Himuro)
+#: 街編・3日目-16.ks:175
+msgctxt "page19.0"
+msgid "“...Is that alright, Emiya?”"
+msgstr "“...Sorun olmaz mı Emiya?”"
+
+#. ses: CTY0316_SHI_02bb0  (Shirou)
+#: 街編・3日目-16.ks:177
+msgctxt "page19.1"
+msgid "“What is?”"
+msgstr "“Ne olmaz mı?”"
+
+#. ses: CTY0316_HIM_02bb1  (Himuro)
+#: 街編・3日目-16.ks:180
+msgctxt "page19.2"
+msgid "“\"What\" you ask? You must still be in the midst of shopping. Carrying all these heavy bags, is it alright for you to be following me, who is just aimlessly wandering around?”"
+msgstr "““Ne” mi diye soruyorsun? Hala alışverişin ortasında olmalısın. Bunca ağır torbayı taşırken amaçsız dolaşan benim peşimden gelmen sorun olmaz mı?”"
+
+#: 街編・3日目-16.ks:181
+msgctxt "page19.3"
+msgid "Is she really concerned, or is it just her way of coldly telling me off?"
+msgstr "Sahiden endişeleniyor mu, yoksa beni soğukça tersleme biçimi mi bu?"
+
+#: 街編・3日目-16.ks:182
+msgctxt "page19.4"
+msgid "The same kind of coldness, verging on hypocritical courtesy that Tohsaka used to have. Or not? Himuro's curt mannerism may well be her natural personality."
+msgstr "Tohsaka'nın eskiden takındığı, ikiyüzlü nezakete varan türden bir soğukluk. Ya da değil mi? Himuro'nun bu kestirme tavrı doğal kişiliği de olabilir."
+
+#. ses: CTY0316_SHI_02bb2  (Shirou)
+#: 街編・3日目-16.ks:186
+msgctxt "page20.0"
+msgid "“I'm almost done, actually. This is a part of road I take on the way back.”"
+msgstr "“Aslında neredeyse bitirdim. Burası dönüş yolumun bir parçası.”"
+
+#. ses: CTY0316_HIM_02bb3  (Himuro)
+#: 街編・3日目-16.ks:189
+msgctxt "page20.1"
+msgid "“Then that is fine. But unfortunately, this is where we must part.”"
+msgstr "“O halde sorun yok. Ama ne yazık ki yollarımız burada ayrılıyor.”"
+
+#: 街編・3日目-16.ks:190
+msgctxt "page20.2"
+msgid "She glances at a swing just ahead of us."
+msgstr "Hemen ileride duran bir salıncağa bir bakış atıyor."
+
+#: 街編・3日目-16.ks:191
+msgctxt "page20.3"
+msgid "No one's using it, just an empty seat swaying in the wind."
+msgstr "Kimse kullanmıyor; rüzgarda boş bir oturak sallanıyor."
+
+#. ses: CTY0316_HIM_02bb4  (Himuro)
+#: 街編・3日目-16.ks:197
+msgctxt "page21.0"
+msgid "“Perhaps we should go over there, sit down, and have a sweet little chat.”"
+msgstr "“Belki şuraya gidip oturur, tatlı tatlı biraz sohbet ederiz.”"
+
+#. ses: CTY0316_SHI_02bb5  (Shirou)
+#: 街編・3日目-16.ks:199
+msgctxt "page21.1"
+msgid "“[shock vmax=10 time=400 count=-3]Wha...t...!?”"
+msgstr "“[shock vmax=10 time=400 count=-3]Ne...e...!?”"
+
+#. ses: CTY0316_HIM_02bb6  (Himuro)
+#: 街編・3日目-16.ks:204
+msgctxt "page21.2"
+msgid "Stop that. I haven't said anything to justify such an exaggerated reaction, have I?”"
+msgstr "Kes şunu. Böyle abartılı bir tepkiyi haklı çıkaracak bir şey söylemedim, değil mi?”"
+
+#: 街編・3日目-16.ks:205
+msgctxt "page21.3"
+msgid "She says to me in a displeased tone, lowering her voice."
+msgstr "Sesini alçaltıp hoşnutsuz bir tonla böyle diyor."
+
+#: 街編・3日目-16.ks:206
+msgctxt "page21.4"
+msgid "Could that have been a Himuro-style joke just now...?"
+msgstr "Az önceki Himuro usulü bir şaka olabilir mi...?"
+
+#. ses: CTY0316_SHI_02bb7  (Shirou)
+#: 街編・3日目-16.ks:210
+msgctxt "page22.0"
+msgid "“Sorry. That didn't come out right."
+msgstr "“Kusura bakma. Öyle demek istemedim."
+
+#. ses: CTY0316_SHI_02bb8  (Shirou)
+#: 街編・3日目-16.ks:212
+msgctxt "page22.1"
+msgid "Yeah, sweet talk aside, we could at least sit down on a bench.”"
+msgstr "Evet, tatlı sohbet bir yana, en azından bir banka oturabiliriz.”"
+
+#. ses: CTY0316_HIM_02bb9  (Himuro)
+#: 街編・3日目-16.ks:215
+msgctxt "page22.2"
+msgid "“Hm... I guess a swing is too romantic, indeed."
+msgstr "“Hm... Salıncak fazla romantik olurdu doğrusu."
+
+#. ses: CTY0316_HIM_02bba  (Himuro)
+#: 街編・3日目-16.ks:217
+msgctxt "page22.3"
+msgid "My apologies, I'll take note.”"
+msgstr "Özür dilerim, aklımda tutacağım.”"
+
+#: 街編・3日目-16.ks:220
+msgctxt "page22.4"
+msgid "She promptly walks away from the swing."
+msgstr "Hemen salıncaktan uzaklaşıyor."
+
+#: 街編・3日目-16.ks:221
+msgctxt "page22.5"
+msgid "...Wait a moment."
+msgstr "...Dur bir saniye."
+
+#: 街編・3日目-16.ks:222
+msgctxt "page22.6"
+msgid "Could it be that what she said just now wasn't actually a joke...?"
+msgstr "Yoksa az önce söylediği sahiden şaka değil miydi...?"
+
+#. ses: CTY0316_HIM_02bbb  (Himuro)
+#: 街編・3日目-16.ks:227
+msgctxt "page23.0"
+msgid "“Let's change the subject."
+msgstr "“Konuyu değiştirelim."
+
+#. ses: CTY0316_HIM_02bbc  (Himuro)
+#: 街編・3日目-16.ks:229
+msgctxt "page23.1"
+msgid "...It is a rather boring topic, and I feel bad for asking, but would you mind hearing me out?”"
+msgstr "...Hayli sıkıcı bir konu, sormaya da utanıyorum ama beni dinler misin?”"
+
+#. ses: CTY0316_SHI_02bbd  (Shirou)
+#: 街編・3日目-16.ks:231
+msgctxt "page23.2"
+msgid "“Eh... Sure, if I can be of any help.”"
+msgstr "“Eh... Tabii, bir faydam dokunacaksa.”"
+
+#: 街編・3日目-16.ks:233
+msgctxt "page23.3"
+msgid "I straighten up my back."
+msgstr "Sırtımı dikleştiriyorum."
+
+#: 街編・3日目-16.ks:234
+msgctxt "page23.4"
+msgid "Having unknowingly made fun of her once already, it's the least I can do."
+msgstr "Farkında olmadan onunla bir kez alay ettiğime göre en azından bunu yapmalıyım."
+
+#. ses: CTY0316_HIM_02bbe  (Himuro)
+#: 街編・3日目-16.ks:240
+msgctxt "page24.0"
+msgid "“My deepest gratitude for your attention."
+msgstr "“İlgin için en derin minnettarlığımı sunarım."
+
+#. ses: CTY0316_HIM_02bbf  (Himuro)
+#: 街編・3日目-16.ks:242
+msgctxt "page24.1"
+msgid "That said, it's not that big of a deal. The issue is but a whim I got for no particular reason."
+msgstr "Gerçi pek de büyük bir mesele değil. Konu, özel bir sebebi olmadan içime düşen bir heves sadece."
+
+#. ses: CTY0316_HIM_02bc0  (Himuro)
+#: 街編・3日目-16.ks:253
+msgctxt "page24.2"
+msgid "How shall I put it...[waitvoice time=1795][wait canskip=0 time=500] I wonder if I really was myself until yesterday, [waitvoice time=6622][wait canskip=0 time=300]like that.”"
+msgstr "Nasıl desem...[waitvoice time=1795][wait canskip=0 time=500] Dün gerçekten ben miydim acaba, [waitvoice time=6622][wait canskip=0 time=300]diye bir şey.”"
+
+#. ses: CTY0316_SHI_02bc1  (Shirou)
+#: 街編・3日目-16.ks:259
+msgctxt "page25.0"
+msgid "...She says something very interesting."
+msgstr "...Çok ilginç bir şey söylüyor."
+
+#: 街編・3日目-16.ks:260
+msgctxt "page25.1"
+msgid "There were people who doubted this situation, but feeling uncertain about their yesterday's self is something new."
+msgstr "Bu durumdan şüphe duyanlar oldu ama insanın dünkü kendisinden emin olamaması yeni bir şey."
+
+#. ses: CTY0316_SHI_02bc2  (Shirou)
+#: 街編・3日目-16.ks:267
+msgctxt "page25.2"
+msgid "“...Oh? A strange feeling that just can't be seen or put in words, right?”"
+msgstr "“...Ya? Görülmeyen, kelimeye dökülemeyen tuhaf bir his, değil mi?”"
+
+#. ses: CTY0316_HIM_02bc3  (Himuro)
+#: 街編・3日目-16.ks:272
+msgctxt "page26.0"
+msgid "“A feeling of discomfort... [waitvoice time=1960][chgfg textoff=0 time=300 storage=氷室私服01a(中)]Yes, that's what it is."
+msgstr "“Bir rahatsızlık hissi... [waitvoice time=1960][chgfg textoff=0 time=300 storage=氷室私服01a(中)]Evet, tam da o."
+
+#. ses: CTY0316_HIM_02bc4  (Himuro)
+#: 街編・3日目-16.ks:274
+msgctxt "page26.1"
+msgid "I do have all my memories until yesterday, but there are subtle differences. However, the foundation being the same, I do not expect it to be a problem."
+msgstr "Dün olan her şeyi hatırlıyorum ama ince farklar var. Yine de temel aynı olduğuna göre sorun olacağını sanmıyorum."
+
+#. ses: CTY0316_HIM_02bc5  (Himuro)
+#: 街編・3日目-16.ks:276
+msgctxt "page26.2"
+msgid "Therefore, it may well be that the one who changed is myself. That's what I thought when I woke up this morning.”"
+msgstr "Dolayısıyla değişen pekala kendim olabilirim. Bu sabah uyandığımda böyle düşündüm.”"
+
+#. ses: CTY0316_SHI_02bc6  (Shirou)
+#: 街編・3日目-16.ks:278
+msgctxt "page26.3"
+msgid "“.....................Wake up to find yourself turning into a bug, is it?”"
+msgstr "“.....................Uyanıp kendini bir böceğe dönüşürken bulmak gibi mi?”"
+
+#. ses: CTY0316_HIM_02bc7  (Himuro)
+#: 街編・3日目-16.ks:283
+msgctxt "page27.0"
+msgid "“Nothing as sensitive as that."
+msgstr "“Öyle hassas bir şey değil."
+
+#. ses: CTY0316_HIM_02bc8  (Himuro)
+#: 街編・3日目-16.ks:286
+msgctxt "page27.1"
+msgid "...Besides, while it's not something that can be seen, it can still be put into words. I am well aware of the specific cause of this discomfort.”"
+msgstr "...Hem gözle görülebilecek bir şey olmasa da yine de kelimeye dökülebilir. Bu rahatsızlığın somut sebebinin gayet farkındayım.”"
+
+#. ses: CTY0316_SHI_02bc9  (Shirou)
+#: 街編・3日目-16.ks:292
+msgctxt "page28.0"
+msgid "Now that's a surprise."
+msgstr "İşte bu sürpriz."
+
+#: 街編・3日目-16.ks:293
+msgctxt "page28.1"
+msgid "An \"uneasy feeling\" tends to be uneasy exactly because it is unknown."
+msgstr "“Huzursuz bir his” tam da bilinmediği için huzursuz olur."
+
+#: 街編・3日目-16.ks:294
+msgctxt "page28.2"
+msgid "Yet, according to her, she can actually tell exactly what is wrong."
+msgstr "Oysa dediğine göre aslında neyin yanlış olduğunu tam olarak söyleyebiliyor."
+
+#. ses: CTY0316_SHI_02bca  (Shirou)
+#: 街編・3日目-16.ks:298
+msgctxt "page29.0"
+msgid "“So, what is it?”"
+msgstr "“Peki neymiş?”"
+
+#. ses: CTY0316_HIM_02bcb  (Himuro)
+#: 街編・3日目-16.ks:301
+msgctxt "page29.1"
+msgid "“It's...[waitvoice time=1419][wait canskip=0 time=400] Well, [waitvoice time=3407]it's rather difficult to talk about it."
+msgstr "“Şey...[waitvoice time=1419][wait canskip=0 time=400] Yani, [waitvoice time=3407]bunu konuşmak hayli zor."
+
+#. ses: CTY0316_HIM_02bcc  (Himuro)
+#: 街編・3日目-16.ks:303
+msgctxt "page29.2"
+msgid "Say, Emiya. Have we ever had a friendly chat like this before? [waitvoice time=7262]T-That's, [waitvoice time=8826][wait canskip=0 time=300]because we're, [waitvoice time=10324][wait canskip=0 time=500]how to put this...”"
+msgstr "Söylesene, Emiya. Daha önce hiç böyle dostça sohbet ettik mi? [waitvoice time=7262]Ç-Çünkü, [waitvoice time=8826][wait canskip=0 time=300]biz, [waitvoice time=10324][wait canskip=0 time=500]nasıl desem...”"
+
+#: 街編・3日目-16.ks:305
+msgctxt "page29.3"
+msgid "\"Rather like a pair of lovers.\""
+msgstr "“Sanki iki sevgili gibiyiz.”"
+
+#: 街編・3日目-16.ks:306
+msgctxt "page29.4"
+msgid "Madame Himuro murmurs quietly."
+msgstr "Madam Himuro usulca mırıldanıyor."
+
+#. ses: CTY0316_SHI_02bcd  (Shirou)
+#: 街編・3日目-16.ks:312
+msgctxt "page30.0"
+msgid "“[line len=6], huh?”"
+msgstr "“[line len=6], ha?”"
+
+#: 街編・3日目-16.ks:315
+msgctxt "page30.1"
+msgid "In the blink of an eye, all my mental tension collapsed."
+msgstr "Göz açıp kapayıncaya kadar bütün zihinsel gerginliğim çöküverdi."
+
+#: 街編・3日目-16.ks:316
+msgctxt "page30.2"
+msgid "It's a bit impolite to the girl in front of me, but her girl-like strength is beyond just surprising, it's downright admirable."
+msgstr "Karşımdaki kıza biraz ayıp ama kızsı gücü sadece şaşırtıcı olmanın ötesinde, düpedüz takdire şayan."
+
+#. ses: CTY0316_HIM_02bce  (Himuro)
+#: 街編・3日目-16.ks:321
+msgctxt "page31.0"
+msgid "“W-What, why are you suddenly covering your mouth like that?"
+msgstr "“N-Ne oluyor, neden birden ağzını öyle kapatıyorsun?"
+
+#. ses: CTY0316_HIM_02bcf  (Himuro)
+#: 街編・3日目-16.ks:323
+msgctxt "page31.1"
+msgid "I was dead serious, I'm not trying to joke around.”"
+msgstr "Gayet ciddiydim, şaka yapmaya çalışmıyorum.”"
+
+#. ses: CTY0316_SHI_02bd0  (Shirou)
+#: 街編・3日目-16.ks:325
+msgctxt "page31.2"
+msgid "“[shock vmax=20 time=300 count=-2]Ha, uh, haha. Um, it's just funny, [shock vmax=20 time=500 count=-3]I mean.”"
+msgstr "“[shock vmax=20 time=300 count=-2]Ha, eh, haha. Şey, sadece komik, [shock vmax=20 time=500 count=-3]yani.”"
+
+#: 街編・3日目-16.ks:326
+msgctxt "page31.3"
+msgid "Himuro, you are awesome, I'd like you to have a round of applause."
+msgstr "Himuro, sen harikasın, seni alkışlayasım var."
+
+#. ses: CTY0316_HIM_02bd1  (Himuro)
+#: 街編・3日目-16.ks:333
+msgctxt "page32.0"
+msgid "“...Whatever, it was foolish of me to speak with you."
+msgstr "“...Neyse, seninle konuşmam aptallıktı."
+
+#. ses: CTY0316_HIM_02bd2  (Himuro)
+#: 街編・3日目-16.ks:335
+msgctxt "page32.1"
+msgid "Emiya, forget what I said. You should get going with your shopping, you have many mouths to feed at home."
+msgstr "Emiya, söylediklerimi unut. Alışverişine devam et, evde doyurman gereken çok ağız var."
+
+#. ses: CTY0316_HIM_02bd3  (Himuro)
+#: 街編・3日目-16.ks:337
+msgctxt "page32.2"
+msgid "I shall stop with this out-of-character business and go back to Semina.”"
+msgstr "Ben bu bana hiç uymayan işi bırakıp Semina'ya döneyim.”"
+
+#. ses: CTY0316_SHI_02bd4  (Shirou)
+#: 街編・3日目-16.ks:342
+msgctxt "page33.0"
+msgid "“Ah.”"
+msgstr "“A.”"
+
+#: 街編・3日目-16.ks:343
+msgctxt "page33.1"
+msgid "I've no intention of stopping her."
+msgstr "Onu durdurmaya niyetim yok."
+
+#: 街編・3日目-16.ks:344
+msgctxt "page33.2"
+msgid "Her vigor rivaling Makidera's, she runs towards the park entrance. I mean, walks."
+msgstr "Makidera'ya taş çıkartan bir enerjiyle park girişine doğru koşuyor. Yani, yürüyor."
+
+#. ses: CTY0316_HIM_02bd5  (Himuro)
+#: 街編・3日目-16.ks:349
+msgctxt "page34.0"
+msgid "“Then, fare thee well."
+msgstr "“O halde hoşça kal."
+
+#. ses: CTY0316_HIM_02bd6  (Himuro)
+#: 街編・3日目-16.ks:351
+msgctxt "page34.1"
+msgid "I can appreciate how Kaede feels this time. From now on, you should consider your enemies to have increased by two.”"
+msgstr "Kaede'nin ne hissettiğini bu sefer anlayabiliyorum. Bundan sonra düşmanların iki kişi arttı say.”"
+
+#. ses: CTY0316_SHI_02bd7  (Shirou)
+#: 街編・3日目-16.ks:353
+msgctxt "page34.2"
+msgid "“[shock vmax=20 time=400 count=-3]Geh. Sorry, I'm sorry, I'm telling you! Hey, wait up, Himuro!”"
+msgstr "“[shock vmax=20 time=400 count=-3]Geh. Özür dilerim, özür dilerim diyorum! Hey, bekle Himuro!”"
+
+#. ses: CTY0316_HIM_02bd8  (Himuro)
+#: 街編・3日目-16.ks:356
+msgctxt "page34.3"
+msgid "“What's done is done. Farewell, Emiya.”"
+msgstr "“Olan oldu. Elveda, Emiya.”"
+
+#: 街編・3日目-16.ks:360
+msgctxt "page35.0"
+msgid "Whoosh, there she goes, Himuro Kane, power-walking away faster than a wheeled vehicle."
+msgstr "Vın diye işte gidiyor; Himuro Kane, tekerlekli bir araçtan daha hızlı tempolu yürüyüşle uzaklaşıyor."
+
+#: 街編・3日目-16.ks:361
+msgctxt "page35.1"
+msgid "...That was my bad."
+msgstr "...Kabahat bende."
+
+#: 街編・3日目-16.ks:362
+msgctxt "page35.2"
+msgid "That's unfortunate. It sounded quite intriguing, I wouldn't mind hearing the rest."
+msgstr "Yazık oldu. Epey merak uyandırıcıydı, devamını dinlemeye hayır demezdim."
+

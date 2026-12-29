@@ -1,0 +1,137 @@
+# Fate/hollow ataraxia - 花札-normalメイド1.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normalメイド1.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HMAID1_SER_0728  (Sella)
+#: 花札-normalメイド1.ks:9
+msgctxt "page0.0"
+msgid "「Now then. The dinner preparations have been made, the castle has been thoroughly cleaned, and Milady is in her room doing homework.」"
+msgstr "「Pekala. Akşam yemeği hazırlıkları yapıldı, şato baştan aşağı temizlendi, Küçük Hanım da odasında ödevini yapıyor.」"
+
+#. ses: HMAID1_SER_0729  (Sella)
+#: 花札-normalメイド1.ks:12
+msgctxt "page0.1"
+msgid "「Hoho, perfect."
+msgstr "「Hoho, mükemmel."
+
+#. ses: HMAID1_SER_0730  (Sella)
+#: 花札-normalメイド1.ks:15
+msgctxt "page0.2"
+msgid "It appears I can relax for the rest of the day. Let me see, shall I go enjoy myself by tending to the garden?」"
+msgstr "Anlaşılan günün geri kalanında dinlenebilirim. Bakalım, gidip bahçeyle ilgilenerek keyif mi yapsam?」"
+
+#. ses: HMAID1_RIZ_0722  (Leysritt)
+#: 花札-normalメイド1.ks:22
+msgctxt "page1.0"
+msgid "「Sella, Sella, big news.」"
+msgstr "「Sella, Sella, büyük haber.」"
+
+#. ses: HMAID1_SER_0732  (Sella)
+#: 花札-normalメイド1.ks:32
+msgctxt "page1.1"
+msgid "「, [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HMAID1_SER_0733 splitpart=2]ahem."
+msgstr "「, [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HMAID1_SER_0733 splitpart=2]öhöm."
+
+#. ses: HMAID1_SER_0734  (Sella)
+#: 花札-normalメイド1.ks:34
+msgctxt "page1.2"
+msgid "What is it, Leysritt? I believe I have told you repeatedly not to run in the castle.」"
+msgstr "Ne var, Leysritt? Şatoda koşmamanı defalarca söylediğimi sanıyorum.」"
+
+#. ses: HMAID1_RIZ_0723  (Leysritt)
+#: 花札-normalメイド1.ks:41
+msgctxt "page2.0"
+msgid "「But, have to hurry."
+msgstr "「Ama acele etmek lazım."
+
+#. ses: HMAID1_RIZ_0724  (Leysritt)
+#: 花札-normalメイド1.ks:43
+msgctxt "page2.1"
+msgid "Look, Sella. Castle gate, someone knocked.」"
+msgstr "Bak, Sella. Şato kapısını, biri çaldı.」"
+
+#. ses: HMAID1_SER_0735  (Sella)
+#: 花札-normalメイド1.ks:46
+msgctxt "page2.2"
+msgid "「The castle gate, you say...?"
+msgstr "「Şato kapısını mı...?"
+
+#. ses: HMAID1_SER_0736  (Sella)
+#: 花札-normalメイド1.ks:48
+msgctxt "page2.3"
+msgid "Let me have a look.」"
+msgstr "Bir bakayım.」"
+
+#. ses: HMAID1_SER_0737  (Sella)
+#: 花札-normalメイド1.ks:51
+msgctxt "page2.4"
+msgid "「\"Special invitation for the Einzbern family maids only: a two day, one night hot spring trip, free of charge. I know all your secrets. Valid today only[line len=3]\"」"
+msgstr "「“Yalnızca Einzbern ailesinin hizmetçilerine özel davet: iki gün bir gecelik, ücretsiz kaplıca gezisi. Bütün sırlarınızı biliyorum. Yalnızca bugün geçerlidir[line len=3]”」"
+
+#. ses: HMAID1_SER_0738  (Sella)
+#: 花札-normalメイド1.ks:54
+msgctxt "page2.5"
+msgid "「...A special invitation, is it?"
+msgstr "「...Özel davet, ha?"
+
+#. ses: HMAID1_SER_0739  (Sella)
+#: 花札-normalメイド1.ks:56
+msgctxt "page2.6"
+msgid "Quite suspicious indeed... However, I see it bears the Einzbern family crest.」"
+msgstr "Gerçekten de hayli şüpheli... Ancak üzerinde Einzbern ailesinin armasını görüyorum.」"
+
+#. ses: HMAID1_RIZ_0725  (Leysritt)
+#: 花札-normalメイド1.ks:60
+msgctxt "page2.7"
+msgid "「Right. Must be a special day off old man Nahat arranged for us."
+msgstr "「Aynen. İhtiyar Nahat'ın bizim için ayarladığı özel bir tatil günü olmalı."
+
+#. ses: HMAID1_RIZ_0726  (Leysritt)
+#: 花札-normalメイド1.ks:62
+msgctxt "page2.8"
+msgid "Let's go, Sella. Hot spring, hot spring.」"
+msgstr "Gidelim, Sella. Kaplıca, kaplıca.」"
+
+#. ses: HMAID1_SER_0740  (Sella)
+#: 花札-normalメイド1.ks:66
+msgctxt "page2.9"
+msgid "「...Leysritt."
+msgstr "「...Leysritt."
+
+#. ses: HMAID1_SER_0741  (Sella)
+#: 花札-normalメイド1.ks:68
+msgctxt "page2.10"
+msgid "Allow me to confirm one thing. Is Milady still studying in her room?」"
+msgstr "Bir şeyi teyit etmeme izin ver. Küçük Hanım hala odasında ders mi çalışıyor?」"
+
+#. ses: HMAID1_RIZ_0727  (Leysritt)
+#: 花札-normalメイド1.ks:72
+msgctxt "page2.11"
+msgid "「Yep. When she's done, dinner, then bed.」"
+msgstr "「Evet. Bitirince yemek, sonra uyku.」"
+
+#. ses: HMAID1_SER_0742  (Sella)
+#: 花札-normalメイド1.ks:75
+msgctxt "page2.12"
+msgid "「...Excellent."
+msgstr "「...Harika."
+
+#. ses: HMAID1_SER_0743  (Sella)
+#: 花札-normalメイド1.ks:77
+msgctxt "page2.13"
+msgid "We shall leave the castle in Milady's care just for today.」"
+msgstr "Şatoyu yalnızca bugünlük Küçük Hanım'a emanet edeceğiz.」"
+
+#. ses: HMAID1_SER_0744  (Sella)
+#: 花札-normalメイド1.ks:80
+msgctxt "page2.14"
+msgid "「It simply would not do to let Master's kind gesture go to waste, after all.」"
+msgstr "「Ne de olsa Efendi hazretlerinin bu lütfunun boşa gitmesine göz yumamayız.」"
+

@@ -1,0 +1,495 @@
+# Fate/hollow ataraxia - 学校・1日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・1日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: SCH0102_ISE_00918  (Issei)
+#: 学校・1日目-02.ks:6
+msgctxt "page0.0"
+msgid "“Morning, Emiya.”"
+msgstr "“Günaydın, Emiya.”"
+
+#. ses: SCH0102_SHI_00919  (Shirou)
+#: 学校・1日目-02.ks:8
+msgctxt "page0.1"
+msgid "“Ah, morning, Issei.”"
+msgstr "“Ha, günaydın, Issei.”"
+
+#: 学校・1日目-02.ks:9
+msgctxt "page0.2"
+msgid "I greet Issei, who just came out of the student council room."
+msgstr "Öğrenci konseyi odasından yeni çıkan Issei'ye selam veriyorum."
+
+#: 学校・1日目-02.ks:10
+msgctxt "page0.3"
+msgid "As expected from the president of the student council, he's been enthusiastically fulfilling his duties since early morning."
+msgstr "Öğrenci konseyi başkanından beklendiği gibi, sabahın erken saatlerinden beri görevlerini şevkle yerine getiriyor."
+
+#. ses: SCH0102_SHI_0091a  (Shirou)
+#: 学校・1日目-02.ks:14
+msgctxt "page1.0"
+msgid "“Oh yeah, you're still the student council president, aren't you?”"
+msgstr "“Ha doğru, hala öğrenci konseyi başkanısın, değil mi?”"
+
+#. ses: SCH0102_ISE_0091b  (Issei)
+#: 学校・1日目-02.ks:18
+msgctxt "page1.1"
+msgid "“Stop saying strange things, Emiya.”"
+msgstr "“Tuhaf tuhaf konuşmayı bırak, Emiya.”"
+
+#: 学校・1日目-02.ks:19
+msgctxt "page1.2"
+msgid "Ryuudou Issei, the student council president, still solid as a rock."
+msgstr "Öğrenci konseyi başkanı Ryuudou Issei, hala kaya gibi sağlam."
+
+#: 学校・1日目-02.ks:20
+msgctxt "page1.3"
+msgid "Homurahara's overseer was this very Issei, the student council president."
+msgstr "Homurahara'nın gözetmeni, öğrenci konseyi başkanı olan bu Issei'ydi."
+
+#: 学校・1日目-02.ks:21
+msgctxt "page1.4"
+msgid "Anyway, since he was a first-year, he was earmarked as the next student council president. He more than lived up to expectations, performing admirably."
+msgstr "Zaten daha birinci sınıftayken bir sonraki öğrenci konseyi başkanı olarak işaretlenmişti. Beklentileri fazlasıyla karşıladı ve hayranlık uyandıracak şekilde görev yaptı."
+
+#: 学校・1日目-02.ks:22
+msgctxt "page1.5"
+msgid "Even if he stepped down, he'd still be called president Ryuudou. Even at future reunions, he would probably still be remembered as president Ryuudou."
+msgstr "Görevi bıraksa bile ona yine Başkan Ryuudou denirdi. İleride mezunlar buluşmalarında bile muhtemelen Başkan Ryuudou olarak hatırlanırdı."
+
+#: 学校・1日目-02.ks:23
+msgctxt "page1.6"
+msgid "But, on the other hand..."
+msgstr "Ama öte yandan..."
+
+#. ses: SCH0102_SHI_0091c  (Shirou)
+#: 学校・1日目-02.ks:27
+msgctxt "page2.0"
+msgid "“All the other club officers have already been succeeded by the next generation, though.”"
+msgstr "“Oysa diğer bütün kulüp yöneticilerinin yerini çoktan yeni nesil aldı.”"
+
+#. ses: SCH0102_ISE_0091d  (Issei)
+#: 学校・1日目-02.ks:31
+msgctxt "page2.1"
+msgid "“It can't be helped. I am prepared for it, but even if I want to give up my position, there is no one to take it.”"
+msgstr "“Elden bir şey gelmiyor. Buna hazırlıklıyım, ama makamımı bırakmak istesem de onu devralacak kimse yok.”"
+
+#: 学校・1日目-02.ks:35
+msgctxt "page3.0"
+msgid "So that was it."
+msgstr "Demek öyleymiş."
+
+#: 学校・1日目-02.ks:36
+msgctxt "page3.1"
+msgid "Issei's student council president aura was too great, and as there were no suitable candidates, Issei was reelected. It really was an unprecedented state of affairs."
+msgstr "Issei'nin öğrenci konseyi başkanı aurası fazla büyüktü; uygun aday çıkmadığı için Issei yeniden seçildi. Cidden görülmemiş bir durumdu."
+
+#. ses: SCH0102_SHI_0091e  (Shirou)
+#: 学校・1日目-02.ks:40
+msgctxt "page4.0"
+msgid "“Whoa, you bear a heavy burden.”"
+msgstr "“Vay, yükün ağırmış.”"
+
+#. ses: SCH0102_ISE_0091f  (Issei)
+#: 学校・1日目-02.ks:44
+msgctxt "page4.1"
+msgid "“Hm. If the selection committee could pick someone competent, I would already be the former president."
+msgstr "“Hm. Seçim kurulu yetkin birini bulabilseydi çoktan eski başkan olmuştum."
+
+#. ses: SCH0102_ISE_00920  (Issei)
+#: 学校・1日目-02.ks:46
+msgctxt "page4.2"
+msgid "However, the current second-years are lacking in determination and patience.”"
+msgstr "Ancak şimdiki ikinci sınıflar azim ve sabır bakımından eksik.”"
+
+#: 学校・1日目-02.ks:47
+msgctxt "page4.3"
+msgid "Issei mutters to himself."
+msgstr "Issei kendi kendine söyleniyor."
+
+#: 学校・1日目-02.ks:48
+msgctxt "page4.4"
+msgid "This was causing him quite a few headaches. Even in conversation he sounded lifeless."
+msgstr "Bu iş başını epey ağrıtıyordu. Konuşurken bile sesi cansız çıkıyordu."
+
+#. ses: SCH0102_SHI_00921  (Shirou)
+#: 学校・1日目-02.ks:52
+msgctxt "page5.0"
+msgid "“To be the student council president, is it that difficult?”"
+msgstr "“Öğrenci konseyi başkanı olmak o kadar zor mu?”"
+
+#. ses: SCH0102_ISE_00922  (Issei)
+#: 学校・1日目-02.ks:55
+msgctxt "page5.1"
+msgid "“No, that isn't really a problem."
+msgstr "“Hayır, asıl sorun o değil."
+
+#. ses: SCH0102_ISE_00923  (Issei)
+#: 学校・1日目-02.ks:58
+msgctxt "page5.2"
+msgid "Most of the executive tasks are done by the second-year secretary and so on. However, there will be another president selection round in three month's time.”"
+msgstr "Yürütme işlerinin çoğunu ikinci sınıftaki sekreter ve diğerleri yapıyor. Ancak üç ay sonra bir başkanlık seçimi daha yapılacak.”"
+
+#. ses: SCH0102_SHI_00924  (Shirou)
+#: 学校・1日目-02.ks:62
+msgctxt "page6.0"
+msgid "“Out of the second-years, no one catches your eye?"
+msgstr "“İkinci sınıflardan gözüne kimse çarpmıyor mu?"
+
+#. ses: SCH0102_SHI_00925  (Shirou)
+#: 学校・1日目-02.ks:64
+msgctxt "page6.1"
+msgid "Like the vice-president, she almost seemed to be your own student.”"
+msgstr "Mesela başkan yardımcısı, neredeyse senin öğrencin gibiydi.”"
+
+#: 学校・1日目-02.ks:65
+msgctxt "page6.2"
+msgid "If I don't do that, the possibility of another failure is high."
+msgstr "Bunu yapmazsam bir başarısızlık daha yaşama ihtimalim yüksek."
+
+#: 学校・1日目-02.ks:66
+msgctxt "page6.3"
+msgid "Still... With half a year remaining, don't tell me Issei intends to be held back a year in order to retain his student council president post."
+msgstr "Yine de... Yarım yıl kalmışken, sakın bana Issei'nin öğrenci konseyi başkanlığını elinde tutmak için sınıfta kalmaya niyetlendiğini söyleme."
+
+#. ses: SCH0102_ISE_00926  (Issei)
+#: 学校・1日目-02.ks:72
+msgctxt "page7.0"
+msgid "“But it won't work. Even if she becomes a candidate out of her own will, I cannot endorse her.”"
+msgstr "“Ama olmaz. Kendi isteğiyle aday olsa bile onu destekleyemem.”"
+
+#. ses: SCH0102_SHI_00927  (Shirou)
+#: 学校・1日目-02.ks:74
+msgctxt "page7.1"
+msgid "“? Why?”"
+msgstr "“? Neden?”"
+
+#. ses: SCH0102_ISE_00928  (Issei)
+#: 学校・1日目-02.ks:77
+msgctxt "page7.2"
+msgid "“It wouldn't benefit her, and if things were to go poorly it may end up splitting people into factions. It wouldn't go so far as to be a regime, but I'm certain that with my endorsement the sports club presidents would not be pleased.”"
+msgstr "“Ona bir faydası olmaz; işler kötü giderse insanları hiziplere bölmekle sonuçlanabilir. Bir rejim kuracak kadar ileri gitmez, ama benim desteğim olursa spor kulübü başkanlarının hoşnut kalmayacağından eminim.”"
+
+#. ses: SCH0102_ISE_00929  (Issei)
+#: 学校・1日目-02.ks:83
+msgctxt "page8.0"
+msgid "“To begin with, the student body should be directed based upon a legitimate and democratic election. The one who should decide upon my successor should be the student body, not myself.”"
+msgstr "“Her şeyden önce, öğrenci topluluğu meşru ve demokratik bir seçime dayanarak yönlendirilmeli. Halefime karar vermesi gereken ben değil, öğrencilerdir.”"
+
+#. ses: SCH0102_SHI_0092a  (Shirou)
+#: 学校・1日目-02.ks:85
+msgctxt "page8.1"
+msgid "“[line len=3]I see.”"
+msgstr "“[line len=3]Anlıyorum.”"
+
+#: 学校・1日目-02.ks:86
+msgctxt "page8.2"
+msgid "This president is worthy of admiration."
+msgstr "Bu başkan hayranlığı hak ediyor."
+
+#: 学校・1日目-02.ks:87
+msgctxt "page8.3"
+msgid "As long as this iron man is here, I'm sure the next election is going to be a rough one as well."
+msgstr "Bu demir adam burada olduğu sürece bir sonraki seçim de eminim çetin geçecek."
+
+#. ses: SCH0102_ISE_0092b  (Issei)
+#: 学校・1日目-02.ks:93
+msgctxt "page9.0"
+msgid "“However... it is true that aside from Kirishima-kun, there is no one competent enough to take my place."
+msgstr "“Bununla birlikte... Kirishima-kun dışında yerimi alacak kadar yetkin kimsenin olmadığı doğru."
+
+#. ses: SCH0102_ISE_0092c  (Issei)
+#: 学校・1日目-02.ks:95
+msgctxt "page9.1"
+msgid "She joked around, asking me if I'd stay back one more year, but if I were to do that it would be a step backwards."
+msgstr "Şaka yollu bir yıl daha kalıp kalmayacağımı sordu, ama bunu yaparsam geriye atılmış bir adım olur."
+
+#. ses: SCH0102_ISE_0092d  (Issei)
+#: 学校・1日目-02.ks:98
+msgctxt "page9.2"
+msgid "But even so, there are no other second-years to whom I can pass the art to.”"
+msgstr "Yine de sanatı aktarabileceğim başka bir ikinci sınıf yok.”"
+
+#. ses: SCH0102_SHI_0092e  (Shirou)
+#: 学校・1日目-02.ks:100
+msgctxt "page9.3"
+msgid "“You seem quite strict.”"
+msgstr "“Pek titizsin anlaşılan.”"
+
+#. ses: SCH0102_ISE_0092f  (Issei)
+#: 学校・1日目-02.ks:106
+msgctxt "page10.0"
+msgid "“Emiya, if you were one year below me, I may have abdicated so that you could take the position already.”"
+msgstr "“Emiya, benden bir sınıf aşağıda olsaydın, makamı devralman için çoktan tahttan feragat etmiş olabilirdim.”"
+
+#: 学校・1日目-02.ks:107
+msgctxt "page10.1"
+msgid "Abdicate? Is he saying he'd give up the position of student council president to me?"
+msgstr "Feragat mı? Öğrenci konseyi başkanlığını bana bırakacağını mı söylüyor?"
+
+#: 学校・1日目-02.ks:108
+msgctxt "page10.2"
+msgid "He says some scary things."
+msgstr "Korkunç şeyler söylüyor."
+
+#. ses: SCH0102_ISE_00930  (Issei)
+#: 学校・1日目-02.ks:114
+msgctxt "page11.0"
+msgid "“But we still have time."
+msgstr "“Ama hala vaktimiz var."
+
+#. ses: SCH0102_ISE_00931  (Issei)
+#: 学校・1日目-02.ks:116
+msgctxt "page11.1"
+msgid "It is not difficult for me to continue my duties until graduation. In fact, being bestowed the honor of doing so is a blessing to me.”"
+msgstr "Mezuniyete kadar görevlerimi sürdürmek benim için zor değil. Hatta bunu yapma şerefine nail olmak benim için bir lütuftur.”"
+
+#. ses: -  (Shirou)
+#: 学校・1日目-02.ks:120
+msgctxt "page12.0"
+msgid "When Issei had won the elections by an overwhelming majority in his second year, what he set out for was a road towards reformation."
+msgstr "Issei ikinci sınıfta seçimleri ezici bir çoğunlukla kazandığında koyulduğu yol, reforma giden bir yoldu."
+
+#: 学校・1日目-02.ks:121
+msgctxt "page12.1"
+msgid "But the reason he had won was not because of the need for reformation, but because he was the epitome of a student council president, and few students at the time were focused on reformation itself."
+msgstr "Ama kazanmasının sebebi reform ihtiyacı değil, öğrenci konseyi başkanının ta kendisi olmasıydı; o sırada reformun kendisine odaklanan pek az öğrenci vardı."
+
+#. ses: SCH0102_SHI_00932  (Shirou)
+#: 学校・1日目-02.ks:125
+msgctxt "page13.0"
+msgid "“So you still have unfinished business, I take it?”"
+msgstr "“Yani hala yarım kalmış bir işin var, öyle mi?”"
+
+#. ses: SCH0102_ISE_00933  (Issei)
+#: 学校・1日目-02.ks:128
+msgctxt "page13.1"
+msgid "“Yes. The main cause of hindrance to the reformation of Homurahara has not been removed yet.”"
+msgstr "“Evet. Homurahara'nın reformuna engel olan asıl etken henüz ortadan kaldırılmadı.”"
+
+#. ses: SCH0102_SHI_00934  (Shirou)
+#: 学校・1日目-02.ks:130
+msgctxt "page13.2"
+msgid "“I see... Well, it has been an implicit rule for the last ten years. It'd be hard to solve that in only one term.”"
+msgstr "“Anlıyorum... Eh, son on yıldır yazılı olmayan bir kuraldı. Bunu tek bir dönemde çözmek zor olur.”"
+
+#. ses: SCH0102_ISE_00935  (Issei)
+#: 学校・1日目-02.ks:136
+msgctxt "page14.0"
+msgid "“If I had at least one more year in office, I could settle the inequality in club fees, improve clubs and organizations, as well as make a movement to amend the school regulations[waitvoice time=12000][line len=3][chgfg time=300 storage=一成01c(中) textoff=0]It is unfortunate.”"
+msgstr "“En azından bir yıl daha görevde kalsaydım kulüp aidatlarındaki eşitsizliği giderebilir, kulüp ve kuruluşları iyileştirebilir, okul yönetmeliğinin değiştirilmesi için de bir hareket başlatabilirdim[waitvoice time=12000][line len=3][chgfg time=300 storage=一成01c(中) textoff=0]Ne yazık.”"
+
+#: 学校・1日目-02.ks:139
+msgctxt "page15.0"
+msgid "Issei's regret seeps through his speech."
+msgstr "Issei'nin pişmanlığı sözlerinden sızıyor."
+
+#: 学校・1日目-02.ks:140
+msgctxt "page15.1"
+msgid "Even though I was only watching from the sidelines, I thought Issei was doing a good job, but if I could say one thing about him[line len=3]he does have a weird way of showing passion for things."
+msgstr "Kenardan izlemekle yetinsem de Issei'nin iyi iş çıkardığını düşünüyordum, ama onun hakkında tek bir şey söyleyecek olsam[line len=3]bir şeylere tutkusunu göstermenin tuhaf bir yolu var."
+
+#: 学校・1日目-02.ks:141
+msgctxt "page15.2"
+msgid "But one reason for that, would be that Issei..."
+msgstr "Ama bunun bir sebebi de Issei'nin..."
+
+#. ses: SCH0102_ISE_00936  (Issei)
+#: 学校・1日目-02.ks:147
+msgctxt "page16.0"
+msgid "“And all of this is because of that Tohsaka.”"
+msgstr "“Ve bütün bunlar o Tohsaka yüzünden.”"
+
+#. ses: SCH0102_SHI_00937  (Shirou)
+#: 学校・1日目-02.ks:149
+msgctxt "page16.1"
+msgid "“...She's the reason?”"
+msgstr "“...Sebebi o mu?”"
+
+#. ses: SCH0102_ISE_00938  (Issei)
+#: 学校・1日目-02.ks:153
+msgctxt "page16.2"
+msgid "“Tohsaka has a hold on the sports clubs, she interferes with school trips, and on top of that she has some kind of force over the staff, threatening them and bending them to her will. The reason why the reformations have been delayed is because of her.”"
+msgstr "“Tohsaka spor kulüplerini avucunun içinde tutuyor, okul gezilerine burnunu sokuyor, üstüne üstlük personel üzerinde bir tür nüfuzu var; onları tehdit edip kendi iradesine boyun eğdiriyor. Reformların gecikmesinin sebebi o.”"
+
+#: 学校・1日目-02.ks:154
+msgctxt "page16.3"
+msgid "Raging all the way down to his core, it was the usual rant from Issei."
+msgstr "İliklerine kadar köpüren, Issei'nin her zamanki nutkuydu bu."
+
+#: 学校・1日目-02.ks:155
+msgctxt "page16.4"
+msgid "At this rate, the only outcome is that the person he's ranting about shows up and they get into a fight, or I listen to him until he finishes."
+msgstr "Bu gidişle tek sonuç, ya atıp tuttuğu kişinin çıkagelip kavgaya tutuşmaları ya da benim onu bitirene kadar dinlemem olacak."
+
+#. ses: SCH0102_ISE_00939  (Issei)
+#: 学校・1日目-02.ks:161
+msgctxt "page17.0"
+msgid "“That's right, if I hadn't had my efforts wasted by Tohsaka the Homurahara Witch, I could have peacefully retired by now!”"
+msgstr "“Aynen öyle, Homurahara Cadısı Tohsaka emeklerimi boşa çıkarmasaydı şimdiye huzur içinde emekli olabilirdim!”"
+
+#. ses: SCH0102_SHI_0093a  (Shirou)
+#: 学校・1日目-02.ks:163
+msgctxt "page17.1"
+msgid "“...Well, I think even if Tohsaka acts like that, she understands your objectives. She didn't react emotionally like the other officers, did she?”"
+msgstr "“...Bence Tohsaka öyle davransa da amaçlarını anlıyordur. Diğer yöneticiler gibi duygusal tepki vermedi, değil mi?”"
+
+#. ses: SCH0102_ISE_0093b  (Issei)
+#: 学校・1日目-02.ks:169
+msgctxt "page18.0"
+msgid "“...I know. That is why I can never afford to lose in a dispute against her..."
+msgstr "“...Biliyorum. İşte bu yüzden ona karşı bir tartışmayı kaybetmeyi asla göze alamam..."
+
+#. ses: SCH0102_ISE_0093c  (Issei)
+#: 学校・1日目-02.ks:172
+msgctxt "page18.1"
+msgid "Are you on her side, Emiya?”"
+msgstr "Sen onun tarafında mısın, Emiya?”"
+
+#. ses: SCH0102_SHI_0093d  (Shirou)
+#: 学校・1日目-02.ks:174
+msgctxt "page18.2"
+msgid "“W-Well, I wouldn't say I'm on her side, but...”"
+msgstr "“Ş-Şey, onun tarafındayım demezdim, ama...”"
+
+#: 学校・1日目-02.ks:175
+msgctxt "page18.3"
+msgid "I know quite well how scary she can be, so in a way I'm worried about Issei."
+msgstr "Ne kadar korkutucu olabildiğini gayet iyi bildiğimden bir bakıma Issei için endişeleniyorum."
+
+#: 学校・1日目-02.ks:176
+msgctxt "page18.4"
+msgid "All I can do is pray that they don't end up mutually destroying each other in a cross-counter fashion."
+msgstr "Yapabileceğim tek şey, sonunda karşı yumruklarla birbirlerini yok etmemeleri için dua etmek."
+
+#. ses: SCH0102_ISE_0093e  (Issei)
+#: 学校・1日目-02.ks:182
+msgctxt "page19.0"
+msgid "“Hmph, that Tohsaka... Even with me here, she uses her charm to seduce my allies...[waitvoice time=6200][chgfg storage=一成01b腕(中) time=400] She may be my enemy, but she really does know how to launch an effective attack, damn her.”"
+msgstr "“Hıh, o Tohsaka... Ben buradayken bile cazibesini kullanıp müttefiklerimi baştan çıkarıyor...[waitvoice time=6200][chgfg storage=一成01b腕(中) time=400] Düşmanım olabilir ama etkili bir saldırı düzenlemeyi gerçekten biliyor, kahrolası.”"
+
+#: 学校・1日目-02.ks:186
+msgctxt "page20.0"
+msgid "Issei nods his head."
+msgstr "Issei başını sallıyor."
+
+#: 学校・1日目-02.ks:187
+msgctxt "page20.1"
+msgid "It almost sounds as if he admires her."
+msgstr "Sanki ona hayranlık duyuyormuş gibi."
+
+#. ses: SCH0102_SHI_0093f  (Shirou)
+#: 学校・1日目-02.ks:189
+msgctxt "page20.2"
+msgid "“Ah... Issei, could it be that...”"
+msgstr "“Ah... Issei, yoksa...”"
+
+#. ses: SCH0102_ISE_00940  (Issei)
+#: 学校・1日目-02.ks:193
+msgctxt "page20.3"
+msgid "“Is something wrong, Emiya?”"
+msgstr "“Bir sorun mu var, Emiya?”"
+
+#. ses: SCH0102_SHI_00941  (Shirou)
+#: 学校・1日目-02.ks:195
+msgctxt "page20.4"
+msgid "“Are you lonely without Tohsaka around?”"
+msgstr "“Tohsaka ortalıkta olmayınca yalnız mı hissediyorsun?”"
+
+#: 学校・1日目-02.ks:207
+msgctxt "page20.5"
+msgid "Wow. Issei drew back with amazing speed."
+msgstr "Vay. Issei inanılmaz bir hızla geri çekildi."
+
+#. ses: SCH0102_ISE_00942  (Issei)
+#: 学校・1日目-02.ks:213
+msgctxt "page21.0"
+msgid "“W-Wha-!? What are you talking about, Emiya!?"
+msgstr "“N-Ne-!? Neden bahsediyorsun sen, Emiya!?"
+
+#. ses: SCH0102_ISE_00943  (Issei)
+#: 学校・1日目-02.ks:214
+msgctxt "page21.1"
+msgid "E-Explain yourself!”"
+msgstr "K-Kendini açıkla!”"
+
+#. ses: SCH0102_SHI_00944  (Shirou)
+#: 学校・1日目-02.ks:220
+msgctxt "page22.0"
+msgid "“I mean, whenever we get together you're always talking about her. I'm starting to think you'd have no reason to do your job if she wasn't there as your rival.”"
+msgstr "“Yani ne zaman bir araya gelsek hep ondan bahsediyorsun. Rakibin olarak o olmasa işini yapmak için bir sebebin kalmayacakmış gibi düşünmeye başladım.”"
+
+#. ses: SCH0102_ISE_00945  (Issei)
+#: 学校・1日目-02.ks:224
+msgctxt "page22.1"
+msgid "“How rude, I've never once thought of wanting a monster like her as a rival.”"
+msgstr "“Ne terbiyesizlik, onun gibi bir canavarı rakip olarak istemeyi bir kez bile aklımdan geçirmedim.”"
+
+#. ses: SCH0102_SHI_00946  (Shirou)
+#: 学校・1日目-02.ks:228
+msgctxt "page23.0"
+msgid "“I'm sure she feels the same way."
+msgstr "“Eminim o da aynı şeyi hissediyordur."
+
+#. ses: SCH0102_SHI_00947  (Shirou)
+#: 学校・1日目-02.ks:230
+msgctxt "page23.1"
+msgid "In a way, it's like you're destined to be rivals.”"
+msgstr "Bir bakıma rakip olmak kaderinizde var gibi.”"
+
+#: 学校・1日目-02.ks:231
+msgctxt "page23.2"
+msgid "I try smiling, feeling a little refreshed."
+msgstr "Biraz ferahlamış hissederek gülümsemeye çalışıyorum."
+
+#: 学校・1日目-02.ks:232
+msgctxt "page23.3"
+msgid "Homeroom is going to start soon."
+msgstr "Sınıf saati birazdan başlayacak."
+
+#. ses: SCH0102_ISE_00948  (Issei)
+#: 学校・1日目-02.ks:238
+msgctxt "page24.0"
+msgid "“Hmph, we're out of time. I'll talk to you regarding this matter later, Emiya.”"
+msgstr "“Hıh, vaktimiz doldu. Bu meseleyi seninle sonra konuşacağım, Emiya.”"
+
+#. ses: SCH0102_SHI_00949  (Shirou)
+#: 学校・1日目-02.ks:240
+msgctxt "page24.1"
+msgid "“Sure. If you want to complain about Tohsaka, I'll listen as much as you want.”"
+msgstr "“Olur. Tohsaka'dan şikayet etmek istersen istediğin kadar dinlerim.”"
+
+#. ses: SCH0102_ISE_0094a  (Issei)
+#: 学校・1日目-02.ks:246
+msgctxt "page25.0"
+msgid "“...I'm a bit puzzled by your comment. Why are you making such a lukewarm expression?”"
+msgstr "“...Yorumun kafamı biraz karıştırdı. Neden öyle ılık bir ifade takınıyorsun?”"
+
+#: 学校・1日目-02.ks:247
+msgctxt "page25.1"
+msgid "Well, really."
+msgstr "Eh, gerçekten."
+
+#: 学校・1日目-02.ks:248
+msgctxt "page25.2"
+msgid "The more we talk about it, the more likely it is that Issei will realize that even though he doesn't like Tohsaka, they are inseparable rivals."
+msgstr "Bunun hakkında ne kadar konuşursak, Issei'nin Tohsaka'dan hoşlanmasa da ayrılmaz rakipler olduklarını fark etme ihtimali o kadar artar."
+
+#. ses: SCH0102_SHI_0094b  (Shirou)
+#: 学校・1日目-02.ks:252
+msgctxt "page26.0"
+msgid "“Let's hurry to class. If we keep loitering around here, Fuji-nee will get there before us.”"
+msgstr "“Haydi sınıfa yetişelim. Burada oyalanmaya devam edersek Fuji-nee bizden önce varır.”"
+
+#. ses: SCH0102_ISE_0094c  (Issei)
+#: 学校・1日目-02.ks:256
+msgctxt "page26.1"
+msgid "“Fujimura-sensei? She is rather unforgiving of infractions of school regulations[line len=3]Let's hurry, Emiya.”"
+msgstr "“Fujimura-sensei mi? Okul kurallarının ihlaline karşı pek acımasızdır[line len=3]Acele edelim, Emiya.”"
+

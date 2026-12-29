@@ -1,0 +1,47 @@
+# Fate/hollow ataraxia - 夜編1-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編1-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編1-03.ks:5
+msgctxt "page0.0"
+msgid "There doesn't seem to be anything wrong here."
+msgstr "Burada ters giden bir şey yok gibi."
+
+#: 夜編1-03.ks:6
+msgctxt "page0.1"
+msgid "Even though there isn't a single person out on the streets, I can hear the sound of family conversations inside."
+msgstr "Sokakta tek bir insan bile olmadığı halde evlerin içinden aile sohbetlerinin sesini duyabiliyorum."
+
+#: 夜編1-03.ks:11
+msgctxt "page0.2"
+msgid "The streets are calm and quiet, perfect for a late-night stroll under the moonlight."
+msgstr "Sokaklar sakin ve sessiz, ay ışığında gece yarısı yürüyüşü için birebir."
+
+#. ses: NGH0103_SHI_0075e  (Shirou)
+#: 夜編1-03.ks:17
+msgctxt "page1.0"
+msgid "“Everything's fine here. On to the next one, I guess.”"
+msgstr "“Burada her şey yolunda. Sıradakine geçelim bakalım.”"
+
+#: 夜編1-03.ks:18
+msgctxt "page1.1"
+msgid "I leave the Japanese-style residential district."
+msgstr "Japon tarzı yerleşim bölgesinden çıkıyorum."
+
+#: 夜編1-03.ks:21
+msgctxt "page1.2"
+msgid "On the way back, I catch a person's silhouette out of the corner of my eye."
+msgstr "Dönüş yolunda gözümün ucuyla bir insan silueti yakalıyorum."
+
+#: 夜編1-03.ks:22
+msgctxt "page1.3"
+msgid "What leaves a bit of an impression on me is that it looks as thin as origami."
+msgstr "Bende biraz iz bırakan şey, origami kadar ince görünmesi."
+

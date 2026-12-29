@@ -1,0 +1,112 @@
+# Fate/hollow ataraxia - 学校・1日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・1日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: SCH0116_SHI_00a71  (Shirou)
+#: 学校・1日目-16.ks:8
+msgctxt "page0.0"
+msgid "“...Ah, I really am tired.”"
+msgstr "“...Ah, gerçekten yoruldum.”"
+
+#: 学校・1日目-16.ks:10
+msgctxt "page0.1"
+msgid "The lights are all on. I expect everyone should already be home at this hour."
+msgstr "Işıkların hepsi açık. Bu saatte herkes çoktan evdedir herhalde."
+
+#: 学校・1日目-16.ks:11
+msgctxt "page0.2"
+msgid "I decided to walk back home, but it got pretty chilly as the sun went down."
+msgstr "Eve yürüyerek dönmeye karar verdim ama güneş batınca hava epey serinledi."
+
+#: 学校・1日目-16.ks:12
+msgctxt "page0.3"
+msgid "For now I'll have dinner, take a bath, then decide what to do after a good rest[line len=3]"
+msgstr "Şimdilik akşam yemeği yiyip banyo yapayım, iyice dinlendikten sonra da ne yapacağıma karar veririm[line len=3]"
+
+#. ses: SCH0116_SAV_00a72  (Saber)
+#: 学校・1日目-16.ks:18
+msgctxt "page1.0"
+msgid "“Welcome back, Shirou.”"
+msgstr "“Hoş geldin, Shirou.”"
+
+#. ses: SCH0116_SHI_00a73  (Shirou)
+#: 学校・1日目-16.ks:20
+msgctxt "page1.1"
+msgid "“I'm home. Were you just leaving, Saber?”"
+msgstr "“Hoş bulduk. Sen de mi çıkıyordun, Saber?”"
+
+#. ses: SCH0116_SAV_00a74  (Saber)
+#: 学校・1日目-16.ks:23
+msgctxt "page1.2"
+msgid "“No, I was waiting for you.”"
+msgstr "“Hayır, seni bekliyordum.”"
+
+#. ses: SCH0116_SHI_00a75  (Shirou)
+#: 学校・1日目-16.ks:26
+msgctxt "page1.3"
+msgid "Ah, thus the \"welcome back,\" I guess."
+msgstr "Ha, “hoş geldin” bundanmış demek."
+
+#: 学校・1日目-16.ks:27
+msgctxt "page1.4"
+msgid "I was a little unprepared. Taken by surprise, I lost my train of thought."
+msgstr "Biraz hazırlıksız yakalandım. Şaşkınlıktan aklımdan geçenin ucunu kaçırdım."
+
+#. ses: SCH0116_SAV_00a76  (Saber)
+#: 学校・1日目-16.ks:33
+msgctxt "page2.0"
+msgid "“You are the head of this household, and you just came back from work."
+msgstr "“Bu evin reisi sensin ve işten yeni döndün."
+
+#. ses: SCH0116_SAV_00a77  (Saber)
+#: 学校・1日目-16.ks:35
+msgctxt "page2.1"
+msgid "Is it so peculiar for me to want to thank you?”"
+msgstr "Sana teşekkür etmek istemem o kadar tuhaf mı?”"
+
+#. ses: SCH0116_SHI_00a78  (Shirou)
+#: 学校・1日目-16.ks:37
+msgctxt "page2.2"
+msgid "“No, of course not."
+msgstr "“Yok, tabii ki değil."
+
+#. ses: SCH0116_SHI_00a79  (Shirou)
+#: 学校・1日目-16.ks:39
+msgctxt "page2.3"
+msgid "Thanks. I'm home, Saber.”"
+msgstr "Sağ ol. Ben geldim, Saber.”"
+
+#. ses: SCH0116_SAV_00a7a  (Saber)
+#: 学校・1日目-16.ks:45
+msgctxt "page3.0"
+msgid "“Yes, welcome home, Shirou."
+msgstr "“Evet, evine hoş geldin, Shirou."
+
+#. ses: SCH0116_SAV_00a7b  (Saber)
+#: 学校・1日目-16.ks:47
+msgctxt "page3.1"
+msgid "Dinner is ready. Please come in.”"
+msgstr "Akşam yemeği hazır. İçeri buyur.”"
+
+#: 学校・1日目-16.ks:50
+msgctxt "page3.2"
+msgid "I pass through the gate with Saber."
+msgstr "Saber'la birlikte kapıdan geçiyorum."
+
+#: 学校・1日目-16.ks:51
+msgctxt "page3.3"
+msgid "...When things like this happen so naturally, you always realize their importance after the fact."
+msgstr "...Böyle şeyler bu kadar doğal yaşanınca önemlerini hep sonradan anlıyorsun."
+
+#: 学校・1日目-16.ks:52
+msgctxt "page3.4"
+msgid "Maybe, someday, being greeted like this will be something I can look back on as a precious memory."
+msgstr "Belki bir gün böyle karşılanmak, değerli bir anı olarak dönüp bakacağım bir şey olur."
+

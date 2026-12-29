@@ -1,0 +1,980 @@
+# Fate/hollow ataraxia - 魔境編-20.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編-20.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 魔境編-20.ks:17
+msgctxt "page0.0"
+msgid "[line len=3]This will be the last piece upon the ground."
+msgstr "[line len=3]Bu, yerdeki son parça olacak."
+
+#: 魔境編-20.ks:24
+msgctxt "page1.0"
+msgid "Avenger said to \"go to the [font italic=1]Heaven's Cup[rf].\""
+msgstr "Avenger “[font italic=1]Heaven's Cup[rf]'a git” dedi."
+
+#: 魔境編-20.ks:25
+msgctxt "page1.1"
+msgid "Einzbern's secret artifact, the Third Sorcery, or Heaven's Feel."
+msgstr "Einzbern'in gizli eseri, Üçüncü Gerçek Büyü, yani Heaven's Feel."
+
+#: 魔境編-20.ks:26
+msgctxt "page1.2"
+msgid "The girl of winter, who bears their name, should have known all the tricks behind this from the start."
+msgstr "Onların adını taşıyan kış kızı, bunun arkasındaki tüm numaraları en baştan beri biliyor olmalıydı."
+
+#: 魔境編-20.ks:38
+msgctxt "page2.0"
+msgid "Passing through the long hallway, I exit into the courtyard."
+msgstr "Uzun koridoru geçip avluya çıkıyorum."
+
+#: 魔境編-20.ks:39
+msgctxt "page2.1"
+msgid "The sky above the castle is always cloudy."
+msgstr "Şatonun üstündeki gök hep bulutlu."
+
+#: 魔境編-20.ks:40
+msgctxt "page2.2"
+msgid "No matter what kind of grail it is, perhaps it simply couldn't invade this castle, owned by the true Holy Grail."
+msgstr "Nasıl bir kase olursa olsun, gerçek Kutsal Kasenin sahibi olduğu bu şatoyu belki de istila edememiştir."
+
+#. ses: MAKYO20_SHI_04eb0  (Shirou)
+#: 魔境編-20.ks:54
+msgctxt "page3.0"
+msgid "“Illyasviel.”"
+msgstr "“Illyasviel.”"
+
+#: 魔境編-20.ks:55
+msgctxt "page3.1"
+msgid "I call out to her."
+msgstr "Ona sesleniyorum."
+
+#: 魔境編-20.ks:56
+msgctxt "page3.2"
+msgid "Out of unease and resignation, I'm lacking emotion now."
+msgstr "Huzursuzluk ve teslimiyet yüzünden şu an duygularım körelmiş durumda."
+
+#. ses: MAKYO20_IRI_04eb1  (Illya)
+#: 魔境編-20.ks:60
+msgctxt "page3.3"
+msgid "There is no reply."
+msgstr "Cevap yok."
+
+#: 魔境編-20.ks:61
+msgctxt "page3.4"
+msgid "I lift up my foot to walk a little closer."
+msgstr "Biraz daha yaklaşmak için ayağımı kaldırıyorum."
+
+#. ses: MAKYO20_IRI_04eb2  (Illya)
+#: 魔境編-20.ks:67
+msgctxt "page4.0"
+msgid "“It's okay, I can hear you, so stay there."
+msgstr "“Gerek yok, seni duyabiliyorum, olduğun yerde kal."
+
+#. ses: MAKYO20_IRI_04eb3  (Illya)
+#: 魔境編-20.ks:69
+msgctxt "page4.1"
+msgid "Good day, Shirou. You came all the way out here to meet me?”"
+msgstr "İyi günler, Shirou. Beni karşılamak için buraya kadar mı geldin?”"
+
+#. ses: MAKYO20_SHI_04eb4  (Shirou)
+#: 魔境編-20.ks:72
+msgctxt "page4.2"
+msgid "My foot stops."
+msgstr "Ayağım duruyor."
+
+#: 魔境編-20.ks:73
+msgctxt "page4.3"
+msgid "Seems like this will end pretty quickly."
+msgstr "Bu iş epey çabuk bitecek gibi."
+
+#. ses: MAKYO20_SHI_04eb5  (Shirou)
+#: 魔境編-20.ks:77
+msgctxt "page5.0"
+msgid "“Yeah, I have some minor business to take care of. There's something I'd like to hear from you.”"
+msgstr "“Evet, halletmem gereken ufak bir işim var. Senden duymak istediğim bir şey var.”"
+
+#. ses: MAKYO20_IRI_04eb6  (Illya)
+#: 魔境編-20.ks:82
+msgctxt "page6.0"
+msgid "“How rare for you to call me out."
+msgstr "“Beni çağırman ne nadir bir şey."
+
+#. ses: MAKYO20_IRI_04eb7  (Illya)
+#: 魔境編-20.ks:84
+msgctxt "page6.1"
+msgid "Well then, what is it that you would like to talk about? If possible, I would prefer something light."
+msgstr "Peki, ne hakkında konuşmak istiyorsun? Mümkünse hafif bir şeyler olsun."
+
+#. ses: MAKYO20_IRI_04eb8  (Illya)
+#: 魔境編-20.ks:87
+msgctxt "page6.2"
+msgid "It's a party, after all. Wouldn't it be such a waste not to have fun?”"
+msgstr "Ne de olsa bu bir parti. Eğlenmemek yazık olmaz mı?”"
+
+#. ses: MAKYO20_SHI_04eb9  (Shirou)
+#: 魔境編-20.ks:89
+msgctxt "page6.3"
+msgid "“I can agree with that much."
+msgstr "“Buna katılabilirim."
+
+#. ses: MAKYO20_SHI_04eba  (Shirou)
+#: 魔境編-20.ks:91
+msgctxt "page6.4"
+msgid "So, like I thought, you did know everything, didn't you?”"
+msgstr "Demek düşündüğüm gibi, sen her şeyi biliyordun, değil mi?”"
+
+#. ses: MAKYO20_IRI_04ebb  (Illya)
+#: 魔境編-20.ks:96
+msgctxt "page7.0"
+msgid "“I had a feeling. But you'd probably stop it if you knew. That's why, as much as possible, I wanted to prevent you from coming here."
+msgstr "“İçimde bir his vardı. Ama bilseydin muhtemelen buna son verirdin. O yüzden buraya gelmeni elimden geldiğince engellemek istedim."
+
+#. ses: MAKYO20_IRI_04ebc  (Illya)
+#: 魔境編-20.ks:98
+msgctxt "page7.1"
+msgid "If things could continue the way they are, then I would never want them to end, either.”"
+msgstr "İşler böyle sürüp gidebilseydi ben de bitmesini hiç istemezdim.”"
+
+#: 魔境編-20.ks:103
+msgctxt "page8.0"
+msgid "...Ah."
+msgstr "...Ah."
+
+#: 魔境編-20.ks:104
+msgctxt "page8.1"
+msgid "So that's why she didn't want me to do anything in this castle."
+msgstr "Demek bu şatoda bir şey yapmamı o yüzden istemiyordu."
+
+#: 魔境編-20.ks:105
+msgctxt "page8.2"
+msgid "That interference was Illya's form of resistance."
+msgstr "O müdahaleler Illya'nın direnme biçimiydi."
+
+#. ses: MAKYO20_SHI_04ebd  (Shirou)
+#: 魔境編-20.ks:109
+msgctxt "page9.0"
+msgid "“...Well, all things considered, it kind of feels like you went too far with your hobbies.”"
+msgstr "“...Eh, her şeye bakınca hobilerinde biraz fazla ileri gitmişsin gibi geliyor.”"
+
+#. ses: MAKYO20_IRI_04ebe  (Illya)
+#: 魔境編-20.ks:112
+msgctxt "page9.1"
+msgid "“Heheh. That's 'cause you were going to show up in the end anyway. So I decided, in that case, we should put everything in order and have fun.”"
+msgstr "“Hehe. Sonunda nasılsa karşıma çıkacaktın da ondan. Ben de o halde her şeyi yoluna koyup eğlenelim dedim.”"
+
+#: 魔境編-20.ks:117
+msgctxt "page10.0"
+msgid "Everything's in order, huh?"
+msgstr "Her şey yolunda, ha?"
+
+#: 魔境編-20.ks:118
+msgctxt "page10.1"
+msgid "Even though she had known it all from the beginning, this girl still played along."
+msgstr "Baştan beri her şeyi bilmesine rağmen bu kız yine de oyuna ayak uydurdu."
+
+#: 魔境編-20.ks:119
+msgctxt "page10.2"
+msgid "She waited in this castle, without bringing down or blaming the real culprit."
+msgstr "Gerçek suçluyu ne alaşağı etti ne suçladı, bu şatoda bekledi."
+
+#. ses: MAKYO20_SHI_04ebf  (Shirou)
+#: 魔境編-20.ks:123
+msgctxt "page11.0"
+msgid "“Illya. What is the [font italic=1]Heaven's Cup?[rf] It's the Holy Grail that brought back the Holy Grail War, right?”"
+msgstr "“Illya. [font italic=1]Heaven's Cup[rf] ne? Kutsal Kase Savaşı'nı geri getiren Kutsal Kase o, değil mi?”"
+
+#. ses: MAKYO20_IRI_04ec0  (Illya)
+#: 魔境編-20.ks:126
+msgctxt "page11.1"
+msgid "“Well, aren't you impatient. You're asking the big question already?"
+msgstr "“Ne sabırsızsın. Büyük soruyu şimdiden mi soruyorsun?"
+
+#. ses: MAKYO20_IRI_04ec1  (Illya)
+#: 魔境編-20.ks:129
+msgctxt "page11.2"
+msgid "But I guess it's been bothering you for a while now. I'll overlook your bad manners.”"
+msgstr "Ama sanırım bir süredir kafanı kurcalıyor. Görgüsüzlüğünü görmezden geleceğim.”"
+
+#. ses: MAKYO20_IRI_04ec2  (Illya)
+#: 魔境編-20.ks:135
+msgctxt "page12.0"
+msgid "“You see, the Grail that was the prize in Fuyuki's Holy Grail War was nothing more than a swirl of magical energy taking the name \"Holy Grail.\""
+msgstr "“Bak, Fuyuki'deki Kutsal Kase Savaşı'nın ödülü olan Kase, “Kutsal Kase” adını alan bir büyü enerjisi girdabından ibaretti."
+
+#. ses: MAKYO20_IRI_04ec3  (Illya)
+#: 魔境編-20.ks:137
+msgctxt "page12.1"
+msgid "It just \"grants\" the owner's wishes in a broad sense with that excessive power.”"
+msgstr "O aşırı gücüyle sahibinin dileklerini sadece geniş anlamda “gerçekleştiriyor”.”"
+
+#. ses: MAKYO20_IRI_04ec4  (Illya)
+#: 魔境編-20.ks:141
+msgctxt "page13.0"
+msgid "“But, this grail is different."
+msgstr "“Ama bu kase farklı."
+
+#. ses: MAKYO20_IRI_04ec5  (Illya)
+#: 魔境編-20.ks:143
+msgctxt "page13.1"
+msgid "It's not particularly powerful, but it tries to grant its owner's wishes as much as possible within the scope of its ability. It's puny, but it's a real Holy Grail.”"
+msgstr "Pek güçlü değil ama sahibinin dileklerini kendi yeteneği dahilinde elinden geldiğince gerçekleştirmeye çalışıyor. Cılız ama gerçek bir Kutsal Kase.”"
+
+#. ses: MAKYO20_IRI_04ec6  (Illya)
+#: 魔境編-20.ks:148
+msgctxt "page14.0"
+msgid "“Needless to say, it is actually a Servant!"
+msgstr "“Söylemeye gerek yok, aslında o bir Hizmetkar!"
+
+#. ses: MAKYO20_IRI_04ec7  (Illya)
+#: 魔境編-20.ks:150
+msgctxt "page14.1"
+msgid "It's someone who was summoned in the third Holy Grail War, taken into the Grail, and grew into a \"demon that grants people's wishes\" through the power of the Grail!”"
+msgstr "Üçüncü Kutsal Kase Savaşı'nda çağrılıp Kasenin içine alınan ve Kasenin gücüyle “insanların dileklerini gerçekleştiren bir şeytana” dönüşen biri!”"
+
+#: 魔境編-20.ks:156
+msgctxt "page15.0"
+msgid "\"Demon that grants people's wishes\" is a misnomer."
+msgstr "“İnsanların dileklerini gerçekleştiren şeytan” yanlış bir adlandırma."
+
+#: 魔境編-20.ks:157
+msgctxt "page15.1"
+msgid "To be precise, he grew into a \"demon that people wished for.\""
+msgstr "Tam olarak söylemek gerekirse, “insanların dilediği bir şeytana” dönüştü."
+
+#. ses: MAKYO20_IRI_04ec8  (Illya)
+#: 魔境編-20.ks:162
+msgctxt "page16.0"
+msgid "“But I will not speak of the demon's name."
+msgstr "“Ama o şeytanın adını söylemeyeceğim."
+
+#. ses: MAKYO20_IRI_04ec9  (Illya)
+#: 魔境編-20.ks:164
+msgctxt "page16.1"
+msgid "The Heaven's Cup might be something along the lines of that demon's contract."
+msgstr "Heaven's Cup, o şeytanın sözleşmesi gibi bir şey olabilir."
+
+#. ses: MAKYO20_IRI_04eca  (Illya)
+#: 魔境編-20.ks:166
+msgctxt "page16.2"
+msgid "That's where it all began, perhaps where the demon's precious contract partner is.”"
+msgstr "Her şeyin başladığı yer, belki de şeytanın kıymetli sözleşme ortağının bulunduğu yer.”"
+
+#. ses: MAKYO20_SHI_04ecb  (Shirou)
+#: 魔境編-20.ks:170
+msgctxt "page17.0"
+msgid "“So that's where the grail is? Where is it?”"
+msgstr "“Demek kase orada? Nerede o?”"
+
+#. ses: MAKYO20_IRI_04ecc  (Illya)
+#: 魔境編-20.ks:173
+msgctxt "page17.1"
+msgid "“The highest point in this city. Someone who wasn't in the fifth Holy Grail War fell to earth from there."
+msgstr "“Bu şehrin en yüksek noktasında. Beşinci Kutsal Kase Savaşı'nda olmayan biri oradan yeryüzüne düştü."
+
+#. ses: MAKYO20_IRI_04ecd  (Illya)
+#: 魔境編-20.ks:175
+msgctxt "page17.2"
+msgid "Everything's upside down. It's not Heaven's Feel, but Heaven's Fall.”"
+msgstr "Her şey baş aşağı. Bu Heaven's Feel değil, Heaven's Fall.”"
+
+#: 魔境編-20.ks:181
+msgctxt "page18.0"
+msgid "The highest point in this city."
+msgstr "Bu şehrin en yüksek noktası."
+
+#: 魔境編-20.ks:183
+msgctxt "page18.1"
+msgid "That's not the central building, but rather..."
+msgstr "Orası merkezdeki bina değil, daha ziyade..."
+
+#. ses: MAKYO20_SHI_04ece  (Shirou)
+#: 魔境編-20.ks:189
+msgctxt "page19.0"
+msgid "“That's impossible. How am I supposed to get up there?”"
+msgstr "“Bu imkansız. Oraya nasıl çıkacağım?”"
+
+#. ses: MAKYO20_IRI_04ecf  (Illya)
+#: 魔境編-20.ks:192
+msgctxt "page19.1"
+msgid "“Eh? Ah, I see, normally you can't actually go there."
+msgstr "“Ha? Ah, anladım, normalde oraya gerçekten gidilemiyor."
+
+#. ses: MAKYO20_IRI_04ed0  (Illya)
+#: 魔境編-20.ks:197
+msgctxt "page19.2"
+msgid "[line len=3]I guess it can't be helped."
+msgstr "[line len=3]Galiba yapacak bir şey yok."
+
+#. ses: MAKYO20_IRI_04ed1  (Illya)
+#: 魔境編-20.ks:199
+msgctxt "page19.3"
+msgid "Say, what do you think of this Holy Grail War, Shirou?”"
+msgstr "Söylesene, bu Kutsal Kase Savaşı hakkında ne düşünüyorsun, Shirou?”"
+
+#. ses: MAKYO20_SHI_04ed2  (Shirou)
+#: 魔境編-20.ks:203
+msgctxt "page20.0"
+msgid "“Nothing."
+msgstr "“Hiçbir şey."
+
+#. ses: MAKYO20_SHI_04ed3  (Shirou)
+#: 魔境編-20.ks:205
+msgctxt "page20.1"
+msgid "This is all fake. The four days are just a lie.”"
+msgstr "Bunların hepsi sahte. Dört gün koca bir yalan.”"
+
+#. ses: MAKYO20_IRI_04ed4  (Illya)
+#: 魔境編-20.ks:208
+msgctxt "page20.2"
+msgid "“Then what happens after the fourth day? Does everyone disappear?”"
+msgstr "“Peki dördüncü günden sonra ne oluyor? Herkes yok mu oluyor?”"
+
+#. ses: MAKYO20_SHI_04ed5  (Shirou)
+#: 魔境編-20.ks:210
+msgctxt "page20.3"
+msgid "“Ah[line len=3]No, that's...”"
+msgstr "“Ah[line len=3]Hayır, o...”"
+
+#: 魔境編-20.ks:216
+msgctxt "page21.0"
+msgid "It's not that everyone disappears."
+msgstr "Herkes yok olmuyor."
+
+#: 魔境編-20.ks:217
+msgctxt "page21.1"
+msgid "Only the events of these four days disappear."
+msgstr "Sadece bu dört günün olayları yok oluyor."
+
+#: 魔境編-20.ks:218
+msgctxt "page21.2"
+msgid "They're just illusions that took place in a fake world."
+msgstr "Onlar sahte bir dünyada yaşanmış hayallerden ibaret."
+
+#: 魔境編-20.ks:219
+msgctxt "page21.3"
+msgid "No memory nor trace remains."
+msgstr "Ne bir anı ne de bir iz kalıyor."
+
+#. ses: MAKYO20_IRI_04ed6  (Illya)
+#: 魔境編-20.ks:225
+msgctxt "page22.0"
+msgid "“Yes, exactly."
+msgstr "“Evet, aynen."
+
+#. ses: MAKYO20_IRI_04ed7  (Illya)
+#: 魔境編-20.ks:227
+msgctxt "page22.1"
+msgid "You called it a fake world, but that's actually not true. Even if the setting is fake, the people are all real."
+msgstr "Sahte dünya dedin ama aslında öyle değil. Sahne sahte olsa da insanların hepsi gerçek."
+
+#. ses: MAKYO20_IRI_04ed8  (Illya)
+#: 魔境編-20.ks:229
+msgctxt "page22.2"
+msgid "Take Rin, for example. Even if her role has changed, Rin is Rin, no matter what.”"
+msgstr "Mesela Rin'i al. Rolü değişmiş olsa da Rin ne olursa olsun Rin'dir.”"
+
+#. ses: MAKYO20_IRI_04ed9  (Illya)
+#: 魔境編-20.ks:234
+msgctxt "page23.0"
+msgid "“Only one person in this world is a fake."
+msgstr "“Bu dünyada yalnız bir kişi sahte."
+
+#. ses: MAKYO20_IRI_04eda  (Illya)
+#: 魔境編-20.ks:236
+msgctxt "page23.1"
+msgid "That person disguised himself as someone in this town, and reproduced the Holy Grail War in this world."
+msgstr "O kişi bu kasabadan birinin kılığına girdi ve bu dünyada Kutsal Kase Savaşı'nı yeniden üretti."
+
+#. ses: MAKYO20_IRI_04edb  (Illya)
+#: 魔境編-20.ks:238
+msgctxt "page23.2"
+msgid "To continue the Holy Grail War in accordance with the wish of the one who contracted him, he is experiencing the fifth war that he was not a part of.”"
+msgstr "Onunla sözleşme yapan kişinin dileği uyarınca Kutsal Kase Savaşı'nı sürdürmek için, parçası olmadığı beşinci savaşı deneyimliyor.”"
+
+#: 魔境編-20.ks:243
+msgctxt "page24.0"
+msgid "...Come to think of it."
+msgstr "...Düşünüyorum da."
+
+#: 魔境編-20.ks:244
+msgctxt "page24.1"
+msgid "So that's why the earth and the Heaven's Cup don't overlap."
+msgstr "Demek yeryüzüyle Heaven's Cup bu yüzden örtüşmüyor."
+
+#: 魔境編-20.ks:245
+msgctxt "page24.2"
+msgid "Using the participants of the fifth war, she continues the fight using the script of the third."
+msgstr "Beşinci savaşın katılımcılarını kullanarak, üçüncünün senaryosuyla dövüşü sürdürüyor."
+
+#: 魔境編-20.ks:246
+msgctxt "page24.3"
+msgid "But sometimes the faker screws up, and the third and fifth become connected."
+msgstr "Ama bazen sahteci çuvallıyor ve üçüncüyle beşinci birbirine bağlanıyor."
+
+#: 魔境編-20.ks:247
+msgctxt "page24.4"
+msgid "The two wars aren't linked. Her war and ours were two different things from the beginning."
+msgstr "İki savaş bağlantılı değil. Onun savaşıyla bizimki en baştan beri iki ayrı şeydi."
+
+#. ses: MAKYO20_IRI_04edc  (Illya)
+#: 魔境編-20.ks:253
+msgctxt "page25.0"
+msgid "“After the fourth day everyone will return back to normal."
+msgstr "“Dördüncü günden sonra herkes eski haline dönecek."
+
+#. ses: MAKYO20_IRI_04edd  (Illya)
+#: 魔境編-20.ks:255
+msgctxt "page25.1"
+msgid "Everything goes back to how it should be."
+msgstr "Her şey olması gerektiği gibi olacak."
+
+#. ses: MAKYO20_IRI_04ede  (Illya)
+#: 魔境編-20.ks:257
+msgctxt "page25.2"
+msgid "It will be as if those four days never happened, I suppose.”"
+msgstr "Sanırım o dört gün hiç yaşanmamış gibi olacak.”"
+
+#. ses: MAKYO20_IRI_04edf  (Illya)
+#: 魔境編-20.ks:262
+msgctxt "page26.0"
+msgid "“But only that person disappears with the fourth day."
+msgstr "“Ama dördüncü günle birlikte yalnız o kişi yok olacak."
+
+#. ses: MAKYO20_IRI_04ee0  (Illya)
+#: 魔境編-20.ks:264
+msgctxt "page26.1"
+msgid "They can't go to the reality that awaits on the fifth day."
+msgstr "Beşinci günde bekleyen gerçekliğe geçemeyecek."
+
+#. ses: MAKYO20_IRI_04ee1  (Illya)
+#: 魔境編-20.ks:266
+msgctxt "page26.2"
+msgid "Just like their lost name, there is no memory of them in the world.”"
+msgstr "Tıpkı yitik adı gibi, dünyada ona dair hiçbir anı yok.”"
+
+#: 魔境編-20.ks:272
+msgctxt "page27.0"
+msgid "That's right."
+msgstr "Doğru."
+
+#: 魔境編-20.ks:273
+msgctxt "page27.1"
+msgid "After all, they were never in this town to begin with."
+msgstr "Ne de olsa en baştan beri bu kasabada hiç var olmadı."
+
+#. ses: MAKYO20_SHI_04ee2  (Shirou)
+#: 魔境編-20.ks:277
+msgctxt "page28.0"
+msgid "“[line len=3]But still..."
+msgstr "“[line len=3]Ama yine de..."
+
+#. ses: MAKYO20_SHI_04ee3  (Shirou)
+#: 魔境編-20.ks:279
+msgctxt "page28.1"
+msgid "If he's a fake, then he must be based on someone real."
+msgstr "O sahteyse gerçek birini temel alıyor olmalı."
+
+#. ses: MAKYO20_SHI_04ee4  (Shirou)
+#: 魔境編-20.ks:281
+msgctxt "page28.2"
+msgid "What happens to the real one?”"
+msgstr "Gerçeğine ne oluyor?”"
+
+#. ses: MAKYO20_IRI_04ee5  (Illya)
+#: 魔境編-20.ks:284
+msgctxt "page28.3"
+msgid "“He switches places with the fake. As though nothing had happened.”"
+msgstr "“Sahtesiyle yer değiştiriyor. Sanki hiçbir şey olmamış gibi.”"
+
+#: 魔境編-20.ks:289
+msgctxt "page29.0"
+msgid "Is that so?"
+msgstr "Öyle mi?"
+
+#: 魔境編-20.ks:290
+msgctxt "page29.1"
+msgid "So when the fake disappears and the impurity is removed, the real one remains."
+msgstr "Demek sahtesi yok olup katışıklık giderildiğinde geriye gerçeği kalıyor."
+
+#. ses: MAKYO20_SHI_04ee6  (Shirou)
+#: 魔境編-20.ks:296
+msgctxt "page30.0"
+msgid "“I see... But, hey."
+msgstr "“Anladım... Ama, baksana."
+
+#. ses: MAKYO20_SHI_04ee7  (Shirou)
+#: 魔境編-20.ks:298
+msgctxt "page30.1"
+msgid "This will sound sort of strange, but is the fake really a fake?"
+msgstr "Biraz tuhaf gelecek ama sahte olan gerçekten sahte mi?"
+
+#. ses: MAKYO20_SHI_04ee8  (Shirou)
+#: 魔境編-20.ks:300
+msgctxt "page30.2"
+msgid "No matter how similar he is to the real one, as long as he's not real, everything he does...”"
+msgstr "Gerçeğine ne kadar benzerse benzesin, gerçek olmadığı sürece yaptığı her şey...”"
+
+#. ses: MAKYO20_IRI_04ee9  (Illya)
+#: 魔境編-20.ks:305
+msgctxt "page31.0"
+msgid "“No. He's fake, but he's certainly real."
+msgstr "“Hayır. Sahte ama kesinlikle gerçek."
+
+#. ses: MAKYO20_IRI_04eea  (Illya)
+#: 魔境編-20.ks:307
+msgctxt "page31.1"
+msgid "He's not a duplicate or an identical copy."
+msgstr "Kopya ya da tıpatıp aynısı değil."
+
+#. ses: MAKYO20_IRI_04eeb  (Illya)
+#: 魔境編-20.ks:309
+msgctxt "page31.2"
+msgid "He just becomes the real thing only during these four days.”"
+msgstr "Sadece bu dört gün boyunca gerçeğin kendisi oluyor.”"
+
+#: 魔境編-20.ks:315
+msgctxt "page32.0"
+msgid "...I don't really understand."
+msgstr "...Pek anlamıyorum."
+
+#: 魔境編-20.ks:316
+msgctxt "page32.1"
+msgid "It's not the theory I don't understand, but why this girl is smiling at me like this."
+msgstr "Anlamadığım teori değil, bu kızın neden bana böyle gülümsediği."
+
+#: 魔境編-20.ks:319
+msgctxt "page32.2"
+msgid "Just from that smile[line len=3]I,"
+msgstr "Sırf o gülümsemeden[line len=3]ben,"
+
+#. ses: MAKYO20_SHI_04eec  (Shirou)
+#: 魔境編-20.ks:323
+msgctxt "page33.0"
+msgid "“[line len=3]I see."
+msgstr "“[line len=3]Anlıyorum."
+
+#. ses: MAKYO20_SHI_04eed  (Shirou)
+#: 魔境編-20.ks:325
+msgctxt "page33.1"
+msgid "Then everything he did was natural.”"
+msgstr "O halde yaptığı her şey doğaldı.”"
+
+#: 魔境編-20.ks:327
+msgctxt "page33.2"
+msgid "Having resigned myself until now, I sigh with relief."
+msgstr "Şimdiye dek kendimi teslim etmişken, rahatlayıp iç çekiyorum."
+
+#. ses: MAKYO20_IRI_04eee  (Illya)
+#: 魔境編-20.ks:333
+msgctxt "page34.0"
+msgid "“Yes. I said he was disguised, but he was a formless nothing to begin with."
+msgstr "“Evet. Kılık değiştirdi dedim ama zaten en başta şekilsiz bir hiçti."
+
+#. ses: MAKYO20_IRI_04eef  (Illya)
+#: 魔境編-20.ks:335
+msgctxt "page34.1"
+msgid "Nothing can't turn into something, nor can it imitate anything."
+msgstr "Hiçlik bir şeye dönüşemez, hiçbir şeyi de taklit edemez."
+
+#. ses: MAKYO20_IRI_04ef0  (Illya)
+#: 魔境編-20.ks:337
+msgctxt "page34.2"
+msgid "So[line len=3]even if he takes shape using someone's body, he's still no more than nothing.”"
+msgstr "O yüzden[line len=3]birinin bedenini kullanıp şekil alsa bile hala hiçlikten fazlası değil.”"
+
+#. ses: MAKYO20_IRI_04ef1  (Illya)
+#: 魔境編-20.ks:342
+msgctxt "page35.0"
+msgid "“Even if he possesses... No, assimilates into someone, he has no influence over the host."
+msgstr "“Birini ele geçirse... Hayır, onunla kaynaşsa bile konağın üzerinde hiçbir etkisi olmaz."
+
+#. ses: MAKYO20_IRI_04ef2  (Illya)
+#: 魔境編-20.ks:344
+msgctxt "page35.1"
+msgid "So, even though he's a fake..."
+msgstr "Yani sahte olmasına rağmen..."
+
+#. ses: MAKYO20_IRI_04ef3  (Illya)
+#: 魔境編-20.ks:346
+msgctxt "page35.2"
+msgid "His actions are unmistakably those of the real thing.”"
+msgstr "Davranışları hiç şüphesiz gerçeğinkiler.”"
+
+#: 魔境編-20.ks:351
+msgctxt "page36.0"
+msgid "It all makes sense now."
+msgstr "Artık her şey yerli yerine oturuyor."
+
+#: 魔境編-20.ks:352
+msgctxt "page36.1"
+msgid "It may have been fake, but everything that happened there was real."
+msgstr "Sahte olabilir ama orada yaşanan her şey gerçekti."
+
+#: 魔境編-20.ks:353
+msgctxt "page36.2"
+msgid "But, how do I put this..."
+msgstr "Ama, nasıl desem..."
+
+#. ses: MAKYO20_SHI_04ef4  (Shirou)
+#: 魔境編-20.ks:357
+msgctxt "page37.0"
+msgid "“...It seems like he has his own will, though.”"
+msgstr "“...Yine de kendi iradesi var gibi görünüyor.”"
+
+#. ses: MAKYO20_IRI_04ef5  (Illya)
+#: 魔境編-20.ks:360
+msgctxt "page37.1"
+msgid "“...That's not the \"nothing's\" will."
+msgstr "“...O, “hiçliğin” iradesi değil."
+
+#. ses: MAKYO20_IRI_04ef6  (Illya)
+#: 魔境編-20.ks:362
+msgctxt "page37.2"
+msgid "After being assimilated into a body with a will, he's just deluded into thinking it's his own.”"
+msgstr "İradesi olan bir bedenle kaynaşınca, onu kendi iradesi sanma yanılgısına düşüyor, o kadar.”"
+
+#: 魔境編-20.ks:368
+msgctxt "page38.0"
+msgid "I understand now."
+msgstr "Şimdi anladım."
+
+#: 魔境編-20.ks:369
+msgctxt "page38.1"
+msgid "To put it figuratively, if he disguises himself as a kindhearted person, all he can do is think like one."
+msgstr "Mecazi söylemek gerekirse, iyi kalpli birinin kılığına girerse yapabildiği tek şey onun gibi düşünmek."
+
+#: 魔境編-20.ks:370
+msgctxt "page38.2"
+msgid "The Servant called Avenger isn't something split off from \"all the evil in the world.\""
+msgstr "Avenger denen Hizmetkar, “dünyadaki tüm kötülük”ten kopmuş bir parça değil."
+
+#: 魔境編-20.ks:371
+msgctxt "page38.3"
+msgid "That personality is nothing more than a fabrication, created using the \"person possessed by the nothing\" as a sample."
+msgstr "O kişilik, “hiçliğin ele geçirdiği insan” örnek alınarak yaratılmış bir uydurmadan ibaret."
+
+#. ses: MAKYO20_SHI_04ef7  (Shirou)
+#: 魔境編-20.ks:375
+msgctxt "page39.0"
+msgid "“Then he...”"
+msgstr "“O zaman o...”"
+
+#: 魔境編-20.ks:378
+msgctxt "page39.1"
+msgid "He wasn't even a fake in the first place."
+msgstr "Zaten en başta sahte bile değildi."
+
+#: 魔境編-20.ks:379
+msgctxt "page39.2"
+msgid "He simply didn't exist."
+msgstr "Düpedüz var olmuyordu."
+
+#. ses: MAKYO20_IRI_04ef8  (Illya)
+#: 魔境編-20.ks:385
+msgctxt "page40.0"
+msgid "“[line len=3]No. I'll acknowledge you."
+msgstr "“[line len=3]Hayır. Ben seni tanıyacağım."
+
+#. ses: MAKYO20_IRI_04ef9  (Illya)
+#: 魔境編-20.ks:387
+msgctxt "page40.1"
+msgid "You are you, Angra Mainyu. You may forget this right away, but I will remember it to the end."
+msgstr "Sen sensin, Angra Mainyu. Bunu hemen unutabilirsin ama ben sonuna kadar hatırlayacağım."
+
+#. ses: MAKYO20_IRI_04efa  (Illya)
+#: 魔境編-20.ks:389
+msgctxt "page40.2"
+msgid "I will remember that you tried to bring an end to this wish through your own will.”"
+msgstr "Bu dileğe kendi iradenle son vermeye çalıştığını hatırlayacağım.”"
+
+#: 魔境編-20.ks:398
+msgctxt "page41.0"
+msgid "Maybe this is karma."
+msgstr "Belki de bu karma."
+
+#: 魔境編-20.ks:399
+msgctxt "page41.1"
+msgid "A descendant of the ones who summoned me is releasing and helping me."
+msgstr "Beni çağıranların bir torunu beni salıveriyor ve bana yardım ediyor."
+
+#. ses: MAKYO20_IRI_04efb  (Illya)
+#: 魔境編-20.ks:405
+msgctxt "page42.0"
+msgid "“Everything in this world will eventually come to an end."
+msgstr "“Bu dünyadaki her şey eninde sonunda sona erer."
+
+#. ses: MAKYO20_IRI_04efc  (Illya)
+#: 魔境編-20.ks:407
+msgctxt "page42.1"
+msgid "No matter how finely made this miniature garden is, you cannot help but know everything in time.”"
+msgstr "Bu minyatür bahçe ne kadar incelikle yapılmış olursa olsun, zamanla her şeyi öğrenmekten kendini alamazsın.”"
+
+#. ses: MAKYO20_IRI_04efd  (Illya)
+#: 魔境編-20.ks:411
+msgctxt "page43.0"
+msgid "“The flaws are visible."
+msgstr "“Kusurlar görünüyor."
+
+#. ses: MAKYO20_IRI_04efe  (Illya)
+#: 魔境編-20.ks:413
+msgctxt "page43.1"
+msgid "If you want it to continue, then you must not act."
+msgstr "Devam etmesini istiyorsan harekete geçmemelisin."
+
+#. ses: MAKYO20_IRI_04eff  (Illya)
+#: 魔境編-20.ks:415
+msgctxt "page43.2"
+msgid "Unless you repeat only the minimum number of scenes and leave unknown events untouched, it will subside."
+msgstr "Sahnelerin yalnız en az sayıda olanını tekrarlayıp bilinmeyen olaylara dokunmazsan yatışır."
+
+#. ses: MAKYO20_IRI_04f00  (Illya)
+#: 魔境編-20.ks:417
+msgctxt "page43.3"
+msgid "The existence of an unknown future. That in itself was the power that made this world work."
+msgstr "Bilinmeyen bir geleceğin varlığı. Bu dünyayı işleten güç bizzat buydu."
+
+#. ses: MAKYO20_IRI_04f01  (Illya)
+#: 魔境編-20.ks:420
+msgctxt "page43.4"
+msgid "But[line len=3]you two couldn't do that.”"
+msgstr "Ama[line len=3]ikiniz bunu yapamadınız.”"
+
+#. ses: MAKYO20_SHI_04f02  (Shirou)
+#: 魔境編-20.ks:430
+msgctxt "page44.0"
+msgid "That's right."
+msgstr "Doğru."
+
+#: 魔境編-20.ks:431
+msgctxt "page44.1"
+msgid "The two of us couldn't do that."
+msgstr "İkimiz bunu yapamadık."
+
+#: 魔境編-20.ks:433
+msgctxt "page44.2"
+msgid "The real one, who sought a better outcome due to his natural warped personality."
+msgstr "Doğuştan çarpık kişiliği yüzünden daha iyi bir sonuç arayan gerçeği."
+
+#: 魔境編-20.ks:434
+msgctxt "page44.3"
+msgid "The fake one, who wanted to see new things just because he found it fun."
+msgstr "Sırf eğlenceli bulduğu için yeni şeyler görmek isteyen sahtesi."
+
+#: 魔境編-20.ks:436
+msgctxt "page44.4"
+msgid "That is the main character in this miniature garden."
+msgstr "Bu minyatür bahçenin baş karakteri budur."
+
+#. ses: MAKYO20_ANR_04f03  (Avenger)
+#: 魔境編-20.ks:443
+msgctxt "page45.0"
+msgid "“Yeah[line len=6]”[rf]"
+msgstr "“Evet[line len=6]”[rf]"
+
+#. ses: MAKYO20_IRI_04f04  (Illya)
+#: 魔境編-20.ks:447
+msgctxt "page45.1"
+msgid "“This is all I can do for you. You were nothing more than an observer until now, but now you've been recognized by a person."
+msgstr "“Senin için yapabileceğim tek şey bu. Şimdiye dek bir gözlemciden ibarettin ama artık bir insan tarafından tanındın."
+
+#. ses: MAKYO20_IRI_04f05  (Illya)
+#: 魔境編-20.ks:450
+msgctxt "page45.2"
+msgid "The rest is simple. After all, even if you forget, I will remember."
+msgstr "Gerisi kolay. Ne de olsa sen unutsan bile ben hatırlayacağım."
+
+#. ses: MAKYO20_IRI_04f06  (Illya)
+#: 魔境編-20.ks:452
+msgctxt "page45.3"
+msgid "You will reach that moon, as yourself.”"
+msgstr "O aya kendin olarak ulaşacaksın.”"
+
+#. ses: MAKYO20_ANR_04f07  (Avenger)
+#: 魔境編-20.ks:458
+msgctxt "page45.4"
+msgid "“[line len=6][font color=0x666666]I [font color=0x777777]have [font color=0x888888]fina[font color=0x999999]lly [font color=0xaaaaaa]arr[font color=0xbbbbbb]ived [font color=0xcccccc]here, [font color=0xdddddd]at [font color=0xeeeeee]long [font color=0xffffff]last.”[rf]"
+msgstr "“[line len=6][font color=0x666666]Sonun[font color=0x777777]da [font color=0x888888]bur[font color=0x999999]ay[font color=0xaaaaaa]a u[font color=0xbbbbbb]laşt[font color=0xcccccc]ım, [font color=0xdddddd]nih[font color=0xeeeeee]a[font color=0xffffff]yet.”[rf]"
+
+#: 魔境編-20.ks:463
+msgctxt "page46.0"
+msgid "It's as Illyasviel says."
+msgstr "Illyasviel'in dediği gibi."
+
+#: 魔境編-20.ks:464
+msgctxt "page46.1"
+msgid "I don't have any means by which to get to the moon."
+msgstr "Benim aya ulaşacak hiçbir yolum yok."
+
+#: 魔境編-20.ks:465
+msgctxt "page46.2"
+msgid "The only ones who can reach the Holy Grail are Avenger's real form, which was there from the beginning, and Bazett, who formed a contract with him."
+msgstr "Kutsal Kaseye ulaşabilecek yegane varlıklar, en baştan beri orada olan Avenger'ın gerçek hali ve onunla sözleşme yapan Bazett."
+
+#: 魔境編-20.ks:473
+msgctxt "page47.0"
+msgid "I've finished what had to be done."
+msgstr "Yapılması gerekeni bitirdim."
+
+#: 魔境編-20.ks:474
+msgctxt "page47.1"
+msgid "I'll have to part with Illya before my fever returns."
+msgstr "Ateşim geri gelmeden Illya'dan ayrılmam gerek."
+
+#. ses: MAKYO20_IRI_04f08  (Illya)
+#: 魔境編-20.ks:480
+msgctxt "page48.0"
+msgid "“Did you have fun?”"
+msgstr "“Eğlendin mi?”"
+
+#. ses: MAKYO20_SHI_04f09  (Shirou)
+#: 魔境編-20.ks:482
+msgctxt "page48.1"
+msgid "“Yeah. Thanks, Illya.”"
+msgstr "“Evet. Sağ ol, Illya.”"
+
+#: 魔境編-20.ks:483
+msgctxt "page48.2"
+msgid "Not for what she did now, but for enjoying herself for my sake, even as she knew everything."
+msgstr "Şimdi yaptığı şey için değil, her şeyi bildiği halde benim hatırıma eğlendiği için."
+
+#. ses: MAKYO20_IRI_04f0a  (Illya)
+#: 魔境編-20.ks:488
+msgctxt "page49.0"
+msgid "“You're welcome."
+msgstr "“Rica ederim."
+
+#. ses: MAKYO20_IRI_04f0b  (Illya)
+#: 魔境編-20.ks:490
+msgctxt "page49.1"
+msgid "It's a bargain sale of miracles, so I think it'd be a loss if I didn't do this much.”"
+msgstr "Mucizeler indirimde, bu kadarını yapmazsam zarar ederim gibi geldi.”"
+
+#: 魔境編-20.ks:493
+msgctxt "page49.2"
+msgid "There's no lie in her smiling face."
+msgstr "Gülümseyen yüzünde hiçbir yalan yok."
+
+#: 魔境編-20.ks:494
+msgctxt "page49.3"
+msgid "The joy in it is overshadowed by how dazzling it is."
+msgstr "Ondaki sevinç, o göz kamaştırıcılığın gölgesinde kalıyor."
+
+#. ses: MAKYO20_IRI_04f0c  (Illya)
+#: 魔境編-20.ks:498
+msgctxt "page50.0"
+msgid "“Hey. Is it almost over?”"
+msgstr "“Hey. Neredeyse bitti mi?”"
+
+#: 魔境編-20.ks:499
+msgctxt "page50.1"
+msgid "I avert my eyes from Illya."
+msgstr "Gözlerimi Illya'dan kaçırıyorum."
+
+#. ses: MAKYO20_SHI_04f0d  (Shirou)
+#: 魔境編-20.ks:501
+msgctxt "page50.2"
+msgid "“Yes. With this, I've lost one more radiant thing.”"
+msgstr "“Evet. Böylece bir parlak şeyi daha yitirdim.”"
+
+#: 魔境編-20.ks:503
+msgctxt "page50.3"
+msgid "Suddenly, I'm wrapped in something warm."
+msgstr "Birden sıcacık bir şey beni sarıyor."
+
+#: 魔境編-20.ks:504
+msgctxt "page50.4"
+msgid "And when I realize it's someone's body..."
+msgstr "Bunun birinin bedeni olduğunu fark ettiğimde..."
+
+#. ses: MAKYO20_IRI_04f0e  (Illya)
+#: 魔境編-20.ks:507
+msgctxt "page50.5"
+msgid "“You're so stubborn. You're allowed to cry at least once.”"
+msgstr "“Ne inatçısın. En azından bir kez ağlamana izin var.”"
+
+#: 魔境編-20.ks:509
+msgctxt "page50.6"
+msgid "The feelings I had frozen with so much effort are about to melt."
+msgstr "Onca çabayla dondurduğum duygular erimek üzere."
+
+#. ses: MAKYO20_SHI_04f0f  (Shirou)
+#: 魔境編-20.ks:513
+msgctxt "page51.0"
+msgid "“[line len=3]Why? There isn't anything worth crying over."
+msgstr "“[line len=3]Neden? Ağlamaya değecek bir şey yok ki."
+
+#. ses: MAKYO20_SHI_04f10  (Shirou)
+#: 魔境編-20.ks:515
+msgctxt "page51.1"
+msgid "Everyday life will continue. There's nothing lost.”"
+msgstr "Günlük hayat sürüp gidecek. Kaybedilen bir şey yok.”"
+
+#: 魔境編-20.ks:517
+msgctxt "page51.2"
+msgid "It's only a matter of something that didn't exist in the first place returning to its state of nonexistence."
+msgstr "Alt tarafı en baştan var olmayan bir şey yokluk haline geri dönüyor."
+
+#: 魔境編-20.ks:518
+msgctxt "page51.3"
+msgid "A return to the cosmic order."
+msgstr "Kozmik düzene dönüş."
+
+#: 魔境編-20.ks:523
+msgctxt "page52.0"
+msgid "I leave the courtyard."
+msgstr "Avludan çıkıyorum."
+
+#: 魔境編-20.ks:524
+msgctxt "page52.1"
+msgid "For a brief moment,"
+msgstr "Kısa bir an için,"
+
+#. ses: MAKYO20_SHI_04f11  (Shirou)
+#: 魔境編-20.ks:535
+msgctxt "page52.2"
+msgid "“Ah[line len=3], khh...”"
+msgstr "“Ah[line len=3], ıhh...”"
+
+#: 魔境編-20.ks:536
+msgctxt "page52.3"
+msgid "I get just a little dizzy, and my memory of the events just moments ago becomes fuzzy and disordered."
+msgstr "Hafifçe başım dönüyor ve az önce olanlara dair hafızam bulanıp karışıyor."
+
+#. ses: MAKYO20_IRI_04f12  (Illya)
+#: 魔境編-20.ks:544
+msgctxt "page53.0"
+msgid "“Thanks. Come visit again, Shirou.”"
+msgstr "“Teşekkürler. Yine gel, Shirou.”"
+
+#: 魔境編-20.ks:547
+msgctxt "page53.1"
+msgid "Rather than waving at me, Illya gives me a gentle farewell instead."
+msgstr "Illya bana el sallamak yerine nazikçe uğurluyor."
+
+#: 魔境編-20.ks:548
+msgctxt "page53.2"
+msgid "Still perplexed at my sudden memory loss, I wave to her and say goodbye."
+msgstr "Ani hafıza kaybıma hala şaşkın halde ona el sallayıp hoşça kal diyorum."
+
+#: 魔境編-20.ks:549
+msgctxt "page53.3"
+msgid "...I'm unclear as to what we talked about, but our farewell is vivid."
+msgstr "...Ne konuştuğumuz net değil ama vedamız capcanlı."
+
+#: 魔境編-20.ks:552
+msgctxt "page54.0"
+msgid "I mean, she has such a lovely smile on her face."
+msgstr "Yani yüzünde öyle güzel bir gülümseme var ki."
+
+#: 魔境編-20.ks:553
+msgctxt "page54.1"
+msgid "Whatever happened in this short time, I'm sure it must have been something that made Illya very happy[line len=3]"
+msgstr "Bu kısa sürede ne olduysa, eminim Illya'yı çok mutlu eden bir şey olmalı[line len=3]"
+

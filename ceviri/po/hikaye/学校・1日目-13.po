@@ -1,0 +1,765 @@
+# Fate/hollow ataraxia - 学校・1日目-13.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・1日目-13.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・1日目-13.ks:5
+msgctxt "page0.0"
+msgid "Classes are over, and it's about time to go home."
+msgstr "Dersler bitti, eve gitme vakti de geldi sayılır."
+
+#: 学校・1日目-13.ks:6
+msgctxt "page0.1"
+msgid "There's still some time before work. I'll go meet up with Issei and see if there's anything that needs to be done."
+msgstr "İşe kadar daha biraz zaman var. Gidip Issei'yi bulayım da yapılacak bir şey var mı bakayım."
+
+#: 学校・1日目-13.ks:7
+msgctxt "page0.2"
+msgid "Seems there's been a lot of work deferred, after all."
+msgstr "Ne de olsa epey iş birikmiş görünüyor."
+
+#. ses: SCH0113_IRI_009cf  (Illya)
+#: 学校・1日目-13.ks:29
+msgctxt "page1.0"
+msgid "“Ah, Shirou!”[rf]"
+msgstr "“Aa, Shirou!”[rf]"
+
+#: 学校・1日目-13.ks:35
+msgctxt "page1.1"
+msgid "...[wait canskip=0 time=800]What's this?"
+msgstr "...[wait canskip=0 time=800]Bu ne şimdi?"
+
+#: 学校・1日目-13.ks:36
+msgctxt "page1.2"
+msgid "I unconsciously rub my eyes. Did Illya come all the way here? Not the archery dojo?"
+msgstr "Elimde olmadan gözlerimi ovuşturuyorum. Illya ta buraya kadar mı geldi? Okçuluk salonuna değil de?"
+
+#. ses: SCH0113_SHI_009d0  (Shirou)
+#: 学校・1日目-13.ks:40
+msgctxt "page2.0"
+msgid "“I-Illya! Why are you here?”"
+msgstr "“I-Illya! Burada ne işin var?”"
+
+#. ses: SCH0113_IRI_009d1  (Illya)
+#: 学校・1日目-13.ks:43
+msgctxt "page2.1"
+msgid "“Just for fun, Onii-chan.”"
+msgstr "“Sırf eğlencesine, Onii-chan.”"
+
+#: 学校・1日目-13.ks:44
+msgctxt "page2.2"
+msgid "She clamps onto me with a sweet smile."
+msgstr "Tatlı bir gülümsemeyle üstüme yapışıyor."
+
+#: 学校・1日目-13.ks:45
+msgctxt "page2.3"
+msgid "Looking around in panic while a little girl with silver hair and crimson eyes clings onto me, I must look like a criminal to everyone here[line len=3]"
+msgstr "Gümüş saçlı, kızıl gözlü küçük bir kız bana sarılmışken panik içinde etrafa bakınıyorum; buradaki herkesin gözünde kesin suçlu gibi görünüyorum[line len=3]"
+
+#. ses: SCH0113_SHI_009d2  (Shirou)
+#: 学校・1日目-13.ks:51
+msgctxt "page3.0"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: 学校・1日目-13.ks:54
+msgctxt "page3.1"
+msgid "No one notices."
+msgstr "Kimse fark etmiyor."
+
+#: 学校・1日目-13.ks:55
+msgctxt "page3.2"
+msgid "The underclassman passing by only sees me panicking and doesn't even glance at Illya, who's attached to me from the chest down."
+msgstr "Yanımızdan geçen alt sınıftan öğrenci sadece paniklediğimi görüyor, göğsümden aşağısına yapışmış Illya'ya dönüp bakmıyor bile."
+
+#. ses: SCH0113_SHI_009d3  (Shirou)
+#: 学校・1日目-13.ks:59
+msgctxt "page4.0"
+msgid "“...What's going on?”"
+msgstr "“...Neler oluyor?”"
+
+#. ses: SCH0113_IRI_009d4  (Illya)
+#: 学校・1日目-13.ks:62
+msgctxt "page4.1"
+msgid "“Simple, I just divert their glances elsewhere. Were I to show them a completely different image, a contradiction would occur, so[line len=3]”"
+msgstr "“Basit, sadece bakışlarını başka yere kaydırıyorum. Onlara bambaşka bir görüntü gösterseydim bir çelişki doğardı, o yüzden[line len=3]”"
+
+#: 学校・1日目-13.ks:67
+msgctxt "page4.2"
+msgid "Illya nods towards the crowd."
+msgstr "Illya kalabalığı başıyla işaret ediyor."
+
+#. ses: SCH0113_IRI_009d5  (Illya)
+#: 学校・1日目-13.ks:73
+msgctxt "page5.0"
+msgid "“They just move their eyes away from me. This way I can easily deal even with a lot of people.”"
+msgstr "“Gözlerini benden kaçırıveriyorlar. Böylece bir sürü insanla bile kolayca baş edebiliyorum.”"
+
+#. ses: SCH0113_SHI_009d6  (Shirou)
+#: 学校・1日目-13.ks:77
+msgctxt "page5.1"
+msgid "“Everyone's unconsciously looking elsewhere, so that's why nobody notices...”"
+msgstr "“Herkes farkında olmadan başka yere bakıyor, o yüzden kimse fark etmiyor...”"
+
+#: 学校・1日目-13.ks:89
+msgctxt "page5.2"
+msgid "I see. This certainly is Illya-style magic."
+msgstr "Anladım. Bu gerçekten de tam Illya tarzı bir büyü."
+
+#: 学校・1日目-13.ks:90
+msgctxt "page5.3"
+msgid "Had she come to the archery dojo, there wouldn't be a problem, but in the school building you'd need a reason, permission from the teaching staff, and[line len=3]"
+msgstr "Okçuluk salonuna gelse sorun olmazdı ama okul binasında bir sebep, öğretmenlerden izin ve[line len=3] gerekir."
+
+#. ses: SCH0113_ISE_009d7  (Issei)
+#: 学校・1日目-13.ks:97
+msgctxt "page6.0"
+msgid "“What's happening, Emiya? There has been a commotion outside the door for some time[line len=3]”"
+msgstr "“Neler oluyor, Emiya? Bir süredir kapının önünde bir gürültü patırtı var[line len=3]”"
+
+#: 学校・1日目-13.ks:98
+msgctxt "page6.1"
+msgid "The chief of the student council room, Issei, suddenly appears."
+msgstr "Öğrenci konseyi odasının reisi Issei birden ortaya çıkıyor."
+
+#: 学校・1日目-13.ks:99
+msgctxt "page6.2"
+msgid "And it's not me he's looking at, but straight at Illya."
+msgstr "Üstelik bana değil, doğrudan Illya'ya bakıyor."
+
+#: 学校・1日目-13.ks:100
+msgctxt "page6.3"
+msgid "...Did the eye-averting spell not work?"
+msgstr "...Göz kaçırma büyüsü işe yaramadı mı?"
+
+#. ses: SCH0113_SHI_009d8  (Shirou)
+#: 学校・1日目-13.ks:104
+msgctxt "page7.0"
+msgid "“...Hey, Issei...”"
+msgstr "“...Hey, Issei...”"
+
+#. ses: SCH0113_ISE_009d9  (Issei)
+#: 学校・1日目-13.ks:108
+msgctxt "page7.1"
+msgid "The spell is still active, and Issei, for sure, should be tricked by the illusion. Or so you'd think[line len=3]"
+msgstr "Büyü hala etkin, Issei'nin de kesinlikle yanılsamaya kanması lazım. Ya da insan öyle sanır[line len=3]"
+
+#: 学校・1日目-13.ks:115
+msgctxt "page7.2"
+msgid "Illya bows elegantly."
+msgstr "Illya zarifçe reverans yapıyor."
+
+#. ses: SCH0113_IRI_009da  (Illya)
+#: 学校・1日目-13.ks:119
+msgctxt "page8.0"
+msgid "“I am sorry for the unsightly display you may have noticed."
+msgstr "“Görmüş olabileceğiniz yakışıksız manzara için özür dilerim."
+
+#. ses: SCH0113_IRI_009db  (Illya)
+#: 学校・1日目-13.ks:121
+msgctxt "page8.1"
+msgid "I am Illyasviel. For troubling you with my sudden visit, I humbly beg your pardon.”"
+msgstr "Ben Illyasviel. Ani ziyaretimle size zahmet verdiğim için affınıza sığınırım.”"
+
+#. ses: SCH0113_ISE_009dc  (Issei)
+#: 学校・1日目-13.ks:124
+msgctxt "page8.2"
+msgid "“...I am undeserving of such a polite greeting. I humbly serve as this school's student council president, Ryuudou Issei.”"
+msgstr "“...Böylesine nazik bir selamlamayı hak etmiyorum. Bu okulun öğrenci konseyi başkanı olarak naçizane hizmet veren Ryuudou Issei'yim.”"
+
+#. ses: SCH0113_IRI_009dd  (Illya)
+#: 学校・1日目-13.ks:129
+msgctxt "page9.0"
+msgid "“Yes, I have had the privilege of hearing about you from Shirou."
+msgstr "“Evet, Shirou'dan sizi duyma şerefine nail oldum."
+
+#. ses: SCH0113_IRI_009de  (Illya)
+#: 学校・1日目-13.ks:131
+msgctxt "page9.1"
+msgid "Right, Onii-chan?”"
+msgstr "Değil mi, Onii-chan?”"
+
+#: 学校・1日目-13.ks:132
+msgctxt "page9.2"
+msgid "Ignoring the polite exchange a moment ago, Illya turns back into her own self the instant she faces me."
+msgstr "Illya az önceki kibar konuşmayı hiçe sayıp bana döndüğü anda yine eski haline bürünüyor."
+
+#: 学校・1日目-13.ks:136
+msgctxt "page9.3"
+msgid "Worse, she just goes and hugs me around the waist!"
+msgstr "Daha kötüsü, gidip belime sarılıyor!"
+
+#: 学校・1日目-13.ks:141
+msgctxt "page10.0"
+msgid "His suspicions double instantly."
+msgstr "Issei'nin şüpheleri anında ikiye katlanıyor."
+
+#: 学校・1日目-13.ks:142
+msgctxt "page10.1"
+msgid "Cold sweat running down my back, I let her do as she wants."
+msgstr "Sırtımdan soğuk terler akarken onun dilediğini yapmasına izin veriyorum."
+
+#. ses: SCH0113_SHI_009e0  (Shirou)
+#: 学校・1日目-13.ks:147
+msgctxt "page10.2"
+msgid "“Uh, it's a long story, Issei, it's sort of... um...”"
+msgstr "“Şey, uzun hikaye Issei, şöyle ki... ımm...”"
+
+#. ses: SCH0113_IRI_009e1  (Illya)
+#: 学校・1日目-13.ks:150
+msgctxt "page10.3"
+msgid "“That's right, Issei. Shirou is my older brother, okay?”"
+msgstr "“Aynen öyle, Issei. Shirou benim ağabeyim, tamam mı?”"
+
+#: 学校・1日目-13.ks:154
+msgctxt "page11.0"
+msgid "Issei's cold gaze and the fluffy, soft Illya."
+msgstr "Bir yanda Issei'nin buz gibi bakışı, öte yanda yumuşacık, pamuk gibi Illya."
+
+#: 学校・1日目-13.ks:155
+msgctxt "page11.1"
+msgid "And between them is me, a metal barrier, in imminent danger of being destroyed by the extreme temperature change..."
+msgstr "Aralarında da ben varım; aşırı sıcaklık farkından her an çatlayıp parçalanabilecek metal bir bariyer..."
+
+#. ses: SCH0113_ISE_009e2  (Issei)
+#: 学校・1日目-13.ks:160
+msgctxt "page12.0"
+msgid "“\"Onii-chan,\" is it? Emiya.”"
+msgstr "““Onii-chan” öyle mi? Emiya.”"
+
+#. ses: SCH0113_SHI_009e3  (Shirou)
+#: 学校・1日目-13.ks:163
+msgctxt "page12.1"
+msgid "“...Yeah, so what?”"
+msgstr "“...Evet, ne olmuş?”"
+
+#. ses: SCH0113_ISE_009e4  (Issei)
+#: 学校・1日目-13.ks:166
+msgctxt "page12.2"
+msgid "“...Emiya, come here for a moment.”"
+msgstr "“...Emiya, bir saniye gel buraya.”"
+
+#: 学校・1日目-13.ks:169
+msgctxt "page12.3"
+msgid "This time, Illya is peeled off me and we go to a corner of student council room."
+msgstr "Bu sefer Illya üzerimden sökülüp alınıyor ve öğrenci konseyi odasının bir köşesine çekiliyoruz."
+
+#. ses: SCH0113_ISE_009e5  (Issei)
+#: 学校・1日目-13.ks:175
+msgctxt "page13.0"
+msgid "“Emiya, that Illyasviel, pretending to be your sister, looks quite foreign to me...”"
+msgstr "“Emiya, kardeşin rolü yapan şu Illyasviel bana epey yabancı görünüyor...”"
+
+#. ses: SCH0113_SHI_009e6  (Shirou)
+#: 学校・1日目-13.ks:177
+msgctxt "page13.1"
+msgid "“Uh, she really is Kiritsugu's daughter, I'm sure of it."
+msgstr "“Şey, gerçekten Kiritsugu'nun kızı, bundan eminim."
+
+#. ses: SCH0113_SHI_009e7  (Shirou)
+#: 学校・1日目-13.ks:179
+msgctxt "page13.2"
+msgid "You know that I was adopted, right, Issei?”"
+msgstr "Evlatlık olduğumu biliyorsun, değil mi Issei?”"
+
+#. ses: SCH0113_ISE_009e8  (Issei)
+#: 学校・1日目-13.ks:182
+msgctxt "page13.3"
+msgid "“Hm, so that's it. Sorry.”"
+msgstr "“Hmm, demek öyle. Kusuruma bakma.”"
+
+#: 学校・1日目-13.ks:183
+msgctxt "page13.4"
+msgid "Probably thinking that he inadvertently intruded into private matters, Issei apologies meekly. One thing's for sure, Emiya family relationships are certainly complex."
+msgstr "Herhalde farkında olmadan özel bir meseleye burnunu soktuğunu düşünen Issei mahcup bir şekilde özür diliyor. Kesin olan bir şey var: Emiya ailesinin ilişkileri gerçekten karmaşık."
+
+#. ses: SCH0113_ISE_009e9  (Issei)
+#: 学校・1日目-13.ks:189
+msgctxt "page14.0"
+msgid "“She looks aristocratic, yet she calls you \"Onii-chan.\"”"
+msgstr "“Soylu birine benziyor ama yine de sana “Onii-chan” diyor.”"
+
+#. ses: SCH0113_SHI_009ea  (Shirou)
+#: 学校・1日目-13.ks:191
+msgctxt "page14.1"
+msgid "“...That's just how it is. Sorry for the trouble.”"
+msgstr "“...Durum bu işte. Zahmet verdik, kusura bakma.”"
+
+#. ses: SCH0113_ISE_009eb  (Issei)
+#: 学校・1日目-13.ks:194
+msgctxt "page14.2"
+msgid "“Oh no, that's fine. It certainly is hard to imagine you escaping from a crime scene.[waitvoice time=6800][chgfg time=300 storage=一成02c(近) textoff=0] Well done.”"
+msgstr "“Yok canım, mesele değil. Senin bir suç mahallinden kaçtığını hayal etmek gerçekten zor.[waitvoice time=6800][chgfg time=300 storage=一成02c(近) textoff=0] Aferin.”"
+
+#: 学校・1日目-13.ks:195
+msgctxt "page14.3"
+msgid "Crime scene... Well, I have to admit, Illya calling me \"Onii-chan\" does raise some suspicions."
+msgstr "Suç mahalli... Doğrusu, Illya'nın bana “Onii-chan” demesi biraz şüphe uyandırıyor, kabul."
+
+#. ses: SCH0113_ISE_009ec  (Issei)
+#: 学校・1日目-13.ks:201
+msgctxt "page15.0"
+msgid "“But know this, Emiya. This is no good."
+msgstr "“Ama şunu bil, Emiya. Bu hiç hayra alamet değil."
+
+#. ses: SCH0113_ISE_009ed  (Issei)
+#: 学校・1日目-13.ks:204
+msgctxt "page15.1"
+msgid "That sister of yours, the aura she gives off is the same as Tohsaka's.”"
+msgstr "O kız kardeşinin yaydığı hava Tohsaka'nınkiyle aynı.”"
+
+#: 学校・1日目-13.ks:206
+msgctxt "page15.2"
+msgid "...He's surprisingly sharp."
+msgstr "...Şaşırtıcı derecede keskin."
+
+#: 学校・1日目-13.ks:207
+msgctxt "page15.3"
+msgid "That's no ESP, that's a well-trained eye that has observed many a female student over the years, probably."
+msgstr "Bu altıncı his falan değil; yıllarca bir sürü kız öğrenciyi gözlemlemiş, iyi eğitilmiş bir göz bu herhalde."
+
+#. ses: SCH0113_ISE_009ee  (Issei)
+#: 学校・1日目-13.ks:212
+msgctxt "page16.0"
+msgid "“Tohsaka may be the one causing headaches now, but I fear that sister will surely bewitch you one day."
+msgstr "“Şu an baş ağrıtan Tohsaka olabilir, ama korkarım o kız kardeşin bir gün seni mutlaka büyüleyecek."
+
+#. ses: SCH0113_ISE_009ef  (Issei)
+#: 学校・1日目-13.ks:214
+msgctxt "page16.1"
+msgid "No good, Emiya. Should you lose your way, as though walking through a dark, foggy night, your feet will easily fall into a treacherous hole...[waitvoice time=9700][chgfg time=300 storage=一成01b腕(近) textoff=0] Therefore, remember to purify the six roots of perception...”"
+msgstr "Olmaz, Emiya. Karanlık, sisli bir gecede yürür gibi yolunu şaşırırsan ayakların kolayca hain bir çukura düşer...[waitvoice time=9700][chgfg time=300 storage=一成01b腕(近) textoff=0] Bu yüzden altı duyu kökünü arındırmayı unutma...”"
+
+#. ses: SCH0113_IRI_009f0  (Illya)
+#: 学校・1日目-13.ks:219
+msgctxt "page16.2"
+msgid "“That's so mean, Shirou.”"
+msgstr "“Çok ayıp ediyorsun, Shirou.”"
+
+#: 学校・1日目-13.ks:220
+msgctxt "page16.3"
+msgid "When did she get here? And in a foul mood, too."
+msgstr "Ne zaman geldi bu? Üstelik de keyfi fena kaçık."
+
+#: 学校・1日目-13.ks:221
+msgctxt "page16.4"
+msgid "Getting compared to Tohsaka must have irritated her even more than being called an evil influence on me."
+msgstr "Tohsaka'ya benzetilmek, benim üzerimde kötü etkisi olduğunun söylenmesinden bile daha çok sinirine dokunmuş olmalı."
+
+#. ses: SCH0113_IRI_009f1  (Illya)
+#: 学校・1日目-13.ks:227
+msgctxt "page17.0"
+msgid "“However, Issei, you're wrong on one count."
+msgstr "“Ama Issei, bir konuda yanılıyorsun."
+
+#. ses: SCH0113_IRI_009f2  (Illya)
+#: 学校・1日目-13.ks:229
+msgctxt "page17.1"
+msgid "It's not just Rin. Aren't all girls evil beings, actually?”"
+msgstr "Mesele sadece Rin değil. Aslında bütün kızlar kötü yaratıklar değil mi?”"
+
+#. ses: SCH0113_ISE_009f3  (Issei)
+#: 学校・1日目-13.ks:232
+msgctxt "page17.2"
+msgid "“W-What would you be saying, that...”"
+msgstr "“N-Ne demeye çalışıyorsun sen, bu...”"
+
+#. ses: SCH0113_IRI_009f4  (Illya)
+#: 学校・1日目-13.ks:235
+msgctxt "page17.3"
+msgid "“Even Kuzuki, whom you respect so much, didn't an evil witch deceive him too?[waitvoice time=5800][wait canskip=0 time=300][chgfg time=300 storage=イリヤ02b(中) textoff=0] Ehehehe.”"
+msgstr "“O çok saygı duyduğun Kuzuki'yi bile kötü bir cadı kandırmadı mı?[waitvoice time=5800][wait canskip=0 time=300][chgfg time=300 storage=イリヤ02b(中) textoff=0] Ehehehe.”"
+
+#: 学校・1日目-13.ks:236
+msgctxt "page17.4"
+msgid "Says the devilish kid with but a hint of a smirk on her face."
+msgstr "Diyor şeytan velet, yüzünde belli belirsiz bir sırıtışla."
+
+#: 学校・1日目-13.ks:237
+msgctxt "page17.5"
+msgid "These charms are about to get worse this year[line len=3]"
+msgstr "Bu cazibe bu yıl daha da beter olacak[line len=3]"
+
+#. ses: SCH0113_ISE_009f5  (Issei)
+#: 学校・1日目-13.ks:243
+msgctxt "page18.0"
+msgid "“Come to think, I also object to the unjust slander towards Caster-san,[waitvoice time=6300][chgfg time=300 storage=一成02a(近) textoff=0] to say nothing of a man like Souichirou being bewitched.”"
+msgstr "“Aklıma gelmişken, Caster-san'a yönelik haksız iftiraya da itiraz ediyorum,[waitvoice time=6300][chgfg time=300 storage=一成02a(近) textoff=0] Souichirou gibi bir adamın büyülenmesinden söz etmeye bile gerek yok.”"
+
+#. ses: SCH0113_IRI_009f6  (Illya)
+#: 学校・1日目-13.ks:246
+msgctxt "page18.1"
+msgid "“Well, I don't care about Kuzuki the Tough,[waitvoice time=3800][chgfg time=300 storage=イリヤ11c(中) textoff=0] but Onii-chan's heart and body are already mine!”"
+msgstr "“Neyse, Çetin Ceviz Kuzuki umurumda değil,[waitvoice time=3800][chgfg time=300 storage=イリヤ11c(中) textoff=0] ama Onii-chan'ın kalbi de bedeni de artık benim!”"
+
+#: 学校・1日目-13.ks:250
+msgctxt "page18.2"
+msgid "And so Illya, not satisfied with having invited a great amount of misunderstanding, completely oblivious to Issei's disapproving eyes, clings right onto me[line len=3]!"
+msgstr "Ve böylece Illya, koca bir yanlış anlamaya davetiye çıkarmakla yetinmeyip Issei'nin hoşnutsuz bakışlarına hiç aldırmadan doğrudan bana yapışıyor[line len=3]!"
+
+#. ses: SCH0113_SHI_009f7  (Shirou)
+#: 学校・1日目-13.ks:254
+msgctxt "page19.0"
+msgid "“Whoa! I-Illya!”"
+msgstr "“Vay! I-Illya!”"
+
+#. ses: SCH0113_ISE_009f8  (Issei)
+#: 学校・1日目-13.ks:257
+msgctxt "page19.1"
+msgid "“Fie! So it is true, an evil girl has charmed Emiya[line len=3]!”"
+msgstr "“Tüh! Demek doğruymuş, kötü bir kız Emiya'yı büyülemiş[line len=3]!”"
+
+#. ses: SCH0113_IRI_009f9  (Illya)
+#: 学校・1日目-13.ks:260
+msgctxt "page19.2"
+msgid "“Hehehe,[waitvoice time=1900][chgfg time=300 pos=rc storage=イリヤ03b(近) textoff=0] Onii-chan is already mine and I won't give him up, not even to Rin, and not even to Saber!”"
+msgstr "“Hehehe,[waitvoice time=1900][chgfg time=300 pos=rc storage=イリヤ03b(近) textoff=0] Onii-chan artık benim, onu kimseye vermem, Rin'e bile, Saber'a bile!”"
+
+#. ses: SCH0113_SHI_009fa  (Shirou)
+#: 学校・1日目-13.ks:263
+msgctxt "page19.3"
+msgid "“Aaahhh, calm down!”"
+msgstr "“Aaahhh, sakin ol!”"
+
+#. ses: SCH0113_IRI_009fb  (Illya)
+#: 学校・1日目-13.ks:273
+msgctxt "page20.0"
+msgid "“...Ah, that was fun. Teasing that Issei guy was so worth it.[waitvoice time=4300][chgfg storage=イリヤ04b(中) time=400] I sort of understand how Caster and Rin feel now.”"
+msgstr "“...Ah, eğlenceliydi. Şu Issei denen herifle uğraşmaya fena halde değdi.[waitvoice time=4300][chgfg storage=イリヤ04b(中) time=400] Caster'la Rin'in ne hissettiğini şimdi biraz anlıyorum.”"
+
+#: 学校・1日目-13.ks:277
+msgctxt "page21.0"
+msgid "Illya nods with satisfaction."
+msgstr "Illya memnuniyetle başını sallıyor."
+
+#: 学校・1日目-13.ks:278
+msgctxt "page21.1"
+msgid "...Afterwards, having barely managed to contain Issei's panic, we ended up having a tea party with Illya."
+msgstr "...Sonrasında Issei'nin paniğini güç bela yatıştırıp Illya'yla birlikte bir çay partisi yapmak zorunda kaldık."
+
+#: 学校・1日目-13.ks:279
+msgctxt "page21.2"
+msgid "Illya, literally one explosive little girl, completely blew away Issei (the problem in question)."
+msgstr "Kelimenin tam anlamıyla patlayıcı bir küçük kız olan Illya, Issei'yi (asıl meseleyi) tamamen havaya uçurdu."
+
+#. ses: SCH0113_SHI_009fc  (Shirou)
+#: 学校・1日目-13.ks:283
+msgctxt "page22.0"
+msgid "“...Tohsaka alone is enough to give him a nervous breakdown, so don't bully him. His job is difficult enough as it is.”"
+msgstr "“...Tek başına Tohsaka bile ona sinir krizi geçirtmeye yeter, o yüzden ona zorbalık etme. İşi zaten yeterince zor.”"
+
+#: 学校・1日目-13.ks:284
+msgctxt "page22.1"
+msgid "Illya is roaming carefree around the school, yet no one sees her."
+msgstr "Illya okulda tasasızca geziniyor ama kimse onu görmüyor."
+
+#: 学校・1日目-13.ks:285
+msgctxt "page22.2"
+msgid "I wonder if it really is okay. It's still unnatural, after all."
+msgstr "Bu gerçekten sorun olmaz mı acaba? Sonuçta yine de doğal değil."
+
+#. ses: SCH0113_IRI_009fd  (Illya)
+#: 学校・1日目-13.ks:291
+msgctxt "page23.0"
+msgid "“Of course, I know."
+msgstr "“Tabii ki biliyorum."
+
+#. ses: SCH0113_IRI_009fe  (Illya)
+#: 学校・1日目-13.ks:293
+msgctxt "page23.1"
+msgid "Since you say so, I'll try not to get too carried away.”"
+msgstr "Madem öyle diyorsun, kendimi fazla kaptırmamaya çalışırım.”"
+
+#. ses: SCH0113_SHI_009ff  (Shirou)
+#: 学校・1日目-13.ks:295
+msgctxt "page23.2"
+msgid "“Ugh, I hope I didn't look as if I was enjoying it... No matter how you put it, there was a great misunderstanding. This will have to be rectified later.”"
+msgstr "“Ih, umarım keyif alıyormuş gibi görünmemişimdir... Nereden bakarsan bak, büyük bir yanlış anlama oldu. Bunu sonra düzeltmem gerekecek.”"
+
+#. ses: SCH0113_IRI_00a00  (Illya)
+#: 学校・1日目-13.ks:301
+msgctxt "page24.0"
+msgid "“There's no need."
+msgstr "“Gerek yok."
+
+#. ses: SCH0113_IRI_00a01  (Illya)
+#: 学校・1日目-13.ks:303
+msgctxt "page24.1"
+msgid "It's not like any part of what I said is a lie. What I told Issei was nothing but truth.”"
+msgstr "Söylediklerimin hiçbiri yalan değil ki. Issei'ye anlattıklarım baştan sona gerçekti.”"
+
+#. ses: SCH0113_SHI_00a02  (Shirou)
+#: 学校・1日目-13.ks:305
+msgctxt "page24.2"
+msgid "“\"Truth,\" you say? Well, Saber's and Rin's opinion aside, the part about me being completely yours...”"
+msgstr "““Gerçek” mi diyorsun? Saber'la Rin'in fikrini bir kenara bırakırsak, tamamen senin olduğum kısmı...”"
+
+#: 学校・1日目-13.ks:306
+msgctxt "page24.3"
+msgid "Even as an expression of sisterly affection, it went just a tad bit too far."
+msgstr "Kardeşçe bir sevgi ifadesi olarak bile birazcık fazla kaçtı."
+
+#. ses: SCH0113_IRI_00a03  (Illya)
+#: 学校・1日目-13.ks:312
+msgctxt "page25.0"
+msgid "“But you're still my only Onii-chan, right?"
+msgstr "“Ama sen yine de benim tek Onii-chan'ımsın, değil mi?"
+
+#. ses: SCH0113_IRI_00a04  (Illya)
+#: 学校・1日目-13.ks:314
+msgctxt "page25.1"
+msgid "So even from way back when I was born, you were mine."
+msgstr "Yani ta doğduğum günden beri benimdin."
+
+#. ses: SCH0113_IRI_00a05  (Illya)
+#: 学校・1日目-13.ks:317
+msgctxt "page25.2"
+msgid "Ah... But perhaps I'm the only one who thinks that way...?”"
+msgstr "Ah... Yoksa böyle düşünen sadece ben miyim...?”"
+
+#. ses: SCH0113_SHI_00a06  (Shirou)
+#: 学校・1日目-13.ks:321
+msgctxt "page26.0"
+msgid "“[line len=3]Uh, that's...”"
+msgstr "“[line len=3]Şey, bu...”"
+
+#: 学校・1日目-13.ks:322
+msgctxt "page26.1"
+msgid "...Actually, I've just realized how much of an idiot I am."
+msgstr "...Aslında ne kadar aptal olduğumu yeni fark ettim."
+
+#: 学校・1日目-13.ks:323
+msgctxt "page26.2"
+msgid "That's exactly what she meant when she claimed me as her own."
+msgstr "Beni kendine ait saydığında kastettiği tam da buydu."
+
+#: 学校・1日目-13.ks:324
+msgctxt "page26.3"
+msgid "Even without blood ties, she still entrusted me with the responsibility of being her big brother."
+msgstr "Aramızda kan bağı olmasa bile bana ağabeyi olma sorumluluğunu emanet etmişti."
+
+#. ses: SCH0113_SHI_00a07  (Shirou)
+#: 学校・1日目-13.ks:328
+msgctxt "page27.0"
+msgid "“...Sorry, Illya."
+msgstr "“...Özür dilerim, Illya."
+
+#. ses: SCH0113_SHI_00a08  (Shirou)
+#: 学校・1日目-13.ks:330
+msgctxt "page27.1"
+msgid "Yeah, I'm your brother[line len=3]”"
+msgstr "Evet, ben senin ağabeyinim[line len=3]”"
+
+#. ses: SCH0113_IRI_00a09  (Illya)
+#: 学校・1日目-13.ks:333
+msgctxt "page27.2"
+msgid "“Just kidding! Shirou, so na-i-ve!”"
+msgstr "“Şaka yaptım! Shirou, ne kadar da sa-fsın!”"
+
+#. ses: SCH0113_SHI_00a0a  (Shirou)
+#: 学校・1日目-13.ks:335
+msgctxt "page27.3"
+msgid "“[line len=3], guh...!”"
+msgstr "“[line len=3], ıgh...!”"
+
+#: 学校・1日目-13.ks:336
+msgctxt "page27.4"
+msgid "...Got me again."
+msgstr "...Yine yakaladı beni."
+
+#: 学校・1日目-13.ks:337
+msgctxt "page27.5"
+msgid "I start to wonder if I was born just to be teased by Illya..."
+msgstr "Sırf Illya'nın dalga geçmesi için mi doğdum diye düşünmeye başlıyorum..."
+
+#. ses: SCH0113_IRI_00a0b  (Illya)
+#: 学校・1日目-13.ks:342
+msgctxt "page28.0"
+msgid "“Hehe. The fact that I trust you is true though."
+msgstr "“Hehe. Gerçi sana güvendiğim doğru."
+
+#. ses: SCH0113_IRI_00a0c  (Illya)
+#: 学校・1日目-13.ks:345
+msgctxt "page28.1"
+msgid "But seeing Onii-chan's troubled face is just too funny."
+msgstr "Ama Onii-chan'ın sıkıntılı yüzünü görmek o kadar komik ki."
+
+#. ses: SCH0113_IRI_00a0d  (Illya)
+#: 学校・1日目-13.ks:347
+msgctxt "page28.2"
+msgid "If it looks like something's worrying you too much, I'll be sure to help. That much is natural.”"
+msgstr "Canını çok sıkan bir şey varsa mutlaka yardım ederim. Bu kadarı gayet doğal.”"
+
+#. ses: SCH0113_IRI_00a0e  (Illya)
+#: 学校・1日目-13.ks:352
+msgctxt "page29.0"
+msgid "“That's why, Shirou being Shirou, I can't just leave you[line len=3]That's what I meant by Onii-chan being mine.”"
+msgstr "“Bu yüzden, Shirou Shirou olduğuna göre, seni öylece bırakamam[line len=3]Onii-chan benim derken bunu kastediyordum.”"
+
+#. ses: SCH0113_SHI_00a0f  (Shirou)
+#: 学校・1日目-13.ks:354
+msgctxt "page29.1"
+msgid "“......*sigh*”"
+msgstr "“......*iç çekiş*”"
+
+#: 学校・1日目-13.ks:355
+msgctxt "page29.2"
+msgid "I give up."
+msgstr "Pes ediyorum."
+
+#: 学校・1日目-13.ks:356
+msgctxt "page29.3"
+msgid "...Well... If that's what she meant by \"he is mine,\" I should be kind of proud... I guess?"
+msgstr "...Neyse... “O benim” derken bunu kastettiyse biraz gurur duymam gerekir... galiba?"
+
+#. ses: SCH0113_IRI_00a10  (Illya)
+#: 学校・1日目-13.ks:364
+msgctxt "page30.0"
+msgid "“? Shirou, where are you going?”"
+msgstr "“? Shirou, nereye gidiyorsun?”"
+
+#. ses: SCH0113_SHI_00a11  (Shirou)
+#: 学校・1日目-13.ks:366
+msgctxt "page30.1"
+msgid "“Archery club. They'll probably bring out tea if you come along.”"
+msgstr "“Okçuluk kulübüne. Sen de gelirsen herhalde çay ikram ederler.”"
+
+#: 学校・1日目-13.ks:367
+msgctxt "page30.2"
+msgid "Fuji-nee introduced Illya to everyone in the club."
+msgstr "Fuji-nee, Illya'yı kulüpteki herkesle tanıştırmıştı."
+
+#: 学校・1日目-13.ks:368
+msgctxt "page30.3"
+msgid "Being a young foreign lady, there's no doubt she is kept well entertained even in the middle of a practice session."
+msgstr "Genç bir yabancı hanımefendi olduğundan, antrenmanın ortasında bile onunla iyi ilgilendiklerine şüphe yok."
+
+#. ses: SCH0113_IRI_00a12  (Illya)
+#: 学校・1日目-13.ks:374
+msgctxt "page31.0"
+msgid "“Ah, Sakura's place. She's the captain of the archery club, isn't she? I had a chat with her just earlier too."
+msgstr "“Ah, Sakura'nın mekanı. Okçuluk kulübünün kaptanı o, değil mi? Az önce onunla da biraz sohbet ettim."
+
+#. ses: SCH0113_IRI_00a13  (Illya)
+#: 学校・1日目-13.ks:377
+msgctxt "page31.1"
+msgid "Techniques to manage people, behaving like a leader and things like that.”"
+msgstr "İnsanları yönetme teknikleri, lider gibi davranmak falan.”"
+
+#: 学校・1日目-13.ks:381
+msgctxt "page32.0"
+msgid "She recalls the encounter."
+msgstr "Karşılaşmayı hatırlıyor."
+
+#: 学校・1日目-13.ks:382
+msgctxt "page32.1"
+msgid "...While I'm still seemingly blessed with a dignified Illya, I want to ask her about Sakura as well."
+msgstr "...Hala karşımda ağırbaşlı bir Illya varken ona Sakura'yı da sormak istiyorum."
+
+#. ses: SCH0113_SHI_00a14  (Shirou)
+#: 学校・1日目-13.ks:386
+msgctxt "page33.0"
+msgid "“I'll be grateful if you were to help Sakura out same as you would for me.”"
+msgstr "“Bana yardım ettiğin gibi Sakura'ya da yardım edersen minnettar olurum.”"
+
+#. ses: SCH0113_IRI_00a15  (Illya)
+#: 学校・1日目-13.ks:389
+msgctxt "page33.1"
+msgid "“But of course.[waitvoice time=1100][chgfg storage=イリヤ11c(中) time=400 textoff=0] As a big sister, I have to look out for your protégé and little sister."
+msgstr "“Elbette.[waitvoice time=1100][chgfg storage=イリヤ11c(中) time=400 textoff=0] Bir abla olarak senin gözde öğrencine ve küçük kız kardeşine göz kulak olmam gerek."
+
+#. ses: SCH0113_IRI_00a16  (Illya)
+#: 学校・1日目-13.ks:392
+msgctxt "page33.2"
+msgid "Good grief, it sure is tough to have a big kid like her that needs this much care.”"
+msgstr "Ah, bu kadar ilgi isteyen koca bir çocuk gibi biriyle uğraşmak gerçekten zor.”"
+
+#: 学校・1日目-13.ks:396
+msgctxt "page34.0"
+msgid "Big sister, huh...? I guess that's her way of saying that she acts beyond her age sometimes."
+msgstr "Abla, ha...? Sanırım bu, bazen yaşından büyük davrandığını söyleme şekli."
+
+#: 学校・1日目-13.ks:397
+msgctxt "page34.1"
+msgid "And the little sister that needs to be looked after... must be Fuji-nee?"
+msgstr "Göz kulak olunması gereken küçük kız kardeş de... Fuji-nee olsa gerek?"
+
+#. ses: SCH0113_SAK_00a17  (Sakura)
+#: 学校・1日目-13.ks:406
+msgctxt "page35.0"
+msgid "“Ah... Senpai,[waitvoice time=1300][chgfg storage=桜弓道着01b(中) pos=r time=400] and Illya-san, too.”"
+msgstr "“Ah... Senpai,[waitvoice time=1300][chgfg storage=桜弓道着01b(中) pos=r time=400] Illya-san da buradaymış.”"
+
+#. ses: SCH0113_IRI_00a18  (Illya)
+#: 学校・1日目-13.ks:409
+msgctxt "page35.1"
+msgid "“Good afternoon, Sakura."
+msgstr "“İyi günler, Sakura."
+
+#. ses: SCH0113_IRI_00a19  (Illya)
+#: 学校・1日目-13.ks:411
+msgctxt "page35.2"
+msgid "I came to watch for a bit. Is it alright if I come in?”"
+msgstr "Biraz izlemeye geldim. İçeri girebilir miyim?”"
+
+#. ses: SCH0113_SAK_00a1a  (Sakura)
+#: 学校・1日目-13.ks:414
+msgctxt "page35.3"
+msgid "“Yes, certainly! How about you, Senpai?”"
+msgstr "“Evet, tabii ki! Ya sen, Senpai?”"
+
+#: 学校・1日目-13.ks:418
+msgctxt "page36.0"
+msgid "...That's right."
+msgstr "...Doğru ya."
+
+#: 学校・1日目-13.ks:419
+msgctxt "page36.1"
+msgid "For now, mission accomplished. I don't have any more business to take care of at the dojo."
+msgstr "Şimdilik görev tamam. Dojoda halledecek başka bir işim yok."
+
+#. ses: SCH0113_SHI_00a1b  (Shirou)
+#: 学校・1日目-13.ks:423
+msgctxt "page37.0"
+msgid "“Ah... Thanks, please take care of Illya for me."
+msgstr "“Ah... Sağ ol, Illya sana emanet."
+
+#. ses: SCH0113_SHI_00a1c  (Shirou)
+#: 学校・1日目-13.ks:425
+msgctxt "page37.1"
+msgid "I still have lots to do, actually.”"
+msgstr "Aslında benim daha yapacak çok işim var.”"
+
+#. ses: SCH0113_SAK_00a1d  (Sakura)
+#: 学校・1日目-13.ks:428
+msgctxt "page37.2"
+msgid "“Ah, I see...[waitvoice time=2100][chgfg storage=桜弓道着03h(中) pos=r time=400] Well, see you, then.”"
+msgstr "“Ha, anlıyorum...[waitvoice time=2100][chgfg storage=桜弓道着03h(中) pos=r time=400] O zaman görüşürüz.”"
+
+#. ses: SCH0113_IRI_00a1e  (Illya)
+#: 学校・1日目-13.ks:431
+msgctxt "page37.3"
+msgid "“See you later, Onii-chan!”"
+msgstr "“Sonra görüşürüz, Onii-chan!”"
+
+#: 学校・1日目-13.ks:435
+msgctxt "page38.0"
+msgid "Illya sends me off with a smile."
+msgstr "Illya beni gülümseyerek uğurluyor."
+
+#: 学校・1日目-13.ks:436
+msgctxt "page38.1"
+msgid "...Alright then."
+msgstr "...Peki öyleyse."
+
+#: 学校・1日目-13.ks:437
+msgctxt "page38.2"
+msgid "I hate to leave, but it's time to go to work."
+msgstr "Ayrılmak istemiyorum ama işe gitme vakti."
+

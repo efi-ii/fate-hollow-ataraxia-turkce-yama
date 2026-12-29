@@ -1,0 +1,177 @@
+# Fate/hollow ataraxia - 魔境編-04.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編-04.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 魔境編-04.ks:4
+msgctxt "page0.0"
+msgid "Right, let's go to the forest ruins!"
+msgstr "Pekala, ormandaki harabelere gidelim!"
+
+#: 魔境編-04.ks:5
+msgctxt "page0.1"
+msgid "I have a horribly bad feeling about this, but I also feel that a wonderful encounter awaits me...!"
+msgstr "İçimde korkunç kötü bir his var, ama beni harika bir karşılaşmanın beklediğini de hissediyorum...!"
+
+#. ses: MAKYO04_TIG_04c0d  (Taiga)
+#: 魔境編-04.ks:16
+msgctxt "page1.0"
+msgid "“*cough* *cough*... W-who could have predicted that self-destruct... What a fearsome buruma, truly a man's man (woman)."
+msgstr "“*öhö* *öhö*... O kendini imhayı kim tahmin edebilirdi... Ne korkunç bir buruma, tam bir erkek adam (kadın)."
+
+#. ses: MAKYO04_TIG_04c0e  (Taiga)
+#: 魔境編-04.ks:18
+msgctxt "page1.1"
+msgid "[line len=3]Ah, the dream is destroyed, yet Taiga remains.”"
+msgstr "[line len=3]Ah, hayaller yıkıldı, geriye Taiga kaldı.”"
+
+#: 魔境編-04.ks:21
+msgctxt "page1.2"
+msgid "There she is."
+msgstr "İşte orada."
+
+#: 魔境編-04.ks:22
+msgctxt "page1.3"
+msgid "The destroyer of everything she touches has remained here, in this crosspoint between worlds."
+msgstr "Dokunduğu her şeyi mahveden kişi, dünyaların bu kesişme noktasında kalmış."
+
+#. ses: MAKYO04_TIG_04c0f  (Taiga)
+#: 魔境編-04.ks:32
+msgctxt "page2.0"
+msgid "“[line len=3]Well then."
+msgstr "“[line len=3]Peki öyleyse."
+
+#. ses: MAKYO04_TIG_04c10  (Taiga)
+#: 魔境編-04.ks:34
+msgctxt "page2.1"
+msgid "Anyway, to change the subject, I welcome you, young man."
+msgstr "Neyse, konuyu değiştirelim, hoş geldin, genç adam."
+
+#. ses: MAKYO04_TIG_04c11  (Taiga)
+#: 魔境編-04.ks:36
+msgctxt "page2.2"
+msgid "You too? Did you come to meet someone stronger than me?”"
+msgstr "Sen de mi? Sen de benden güçlü biriyle karşılaşmaya mı geldin?”"
+
+#. ses: MAKYO04_SHI_04c12  (Shirou)
+#: 魔境編-04.ks:40
+msgctxt "page3.0"
+msgid "“Sounds bloody. I think I'll pass."
+msgstr "“Kulağa kanlı geliyor. Ben almayayım."
+
+#. ses: MAKYO04_SHI_04c13  (Shirou)
+#: 魔境編-04.ks:42
+msgctxt "page3.1"
+msgid "...Are you that sergeant from before?”"
+msgstr "...Sen demin ki çavuş musun?”"
+
+#. ses: MAKYO04_TIG_04c14  (Taiga)
+#: 魔境編-04.ks:45
+msgctxt "page3.2"
+msgid "“No! Absolutely not!"
+msgstr "“Hayır! Kesinlikle hayır!"
+
+#. ses: MAKYO04_TIG_04c15  (Taiga)
+#: 魔境編-04.ks:47
+msgctxt "page3.3"
+msgid "My name is Quiz Ogre! The legendary Quiz Ogre of the Nine Way Pass!”"
+msgstr "Benim adım Yarışma Canavarı! Dokuz Yol Geçidi'nin efsanevi Yarışma Canavarı!”"
+
+#. ses: MAKYO04_SHI_04c16  (Shirou)
+#: 魔境編-04.ks:67
+msgctxt "page4.0"
+msgid "This is becoming troubling in more ways than one."
+msgstr "Bu iş birden fazla açıdan can sıkıcı bir hal alıyor."
+
+#: 魔境編-04.ks:68
+msgctxt "page4.1"
+msgid "Is this because of the Jewel Sword explosion that Tohsaka caused?"
+msgstr "Bu Tohsaka'nın yol açtığı Mücevher Kılıç patlaması yüzünden mi?"
+
+#: 魔境編-04.ks:69
+msgctxt "page4.2"
+msgid "Something worse than radioactivity has been leaking into the Einzbern Forest, it seems."
+msgstr "Anlaşılan Einzbern Ormanı'na radyoaktiviteden beter bir şey sızmış."
+
+#. ses: MAKYO04_TIG_04c17  (Taiga)
+#: 魔境編-04.ks:75
+msgctxt "page5.0"
+msgid "“You there, don't make such an obviously displeased face!"
+msgstr "“Hey sen, suratını böyle belli ede ede asma!"
+
+#. ses: MAKYO04_TIG_04c18  (Taiga)
+#: 魔境編-04.ks:78
+msgctxt "page5.1"
+msgid "When in Rome, do as the Romans do! I wouldn't like it if you came here and didn't play with me!"
+msgstr "Roma'daysan Romalılar gibi davran! Buraya kadar gelip benimle oynamazsan hiç hoşuma gitmez!"
+
+#. ses: MAKYO04_TIG_04c19  (Taiga)
+#: 魔境編-04.ks:81
+msgctxt "page5.2"
+msgid "Of course, I'm not suggesting you do this for free. Those who answer every question correctly will receive a wonderful prize to bring ease to their daily lives!"
+msgstr "Elbette bunu bedavaya yap demiyorum. Bütün soruları doğru cevaplayanlar, günlük hayatlarını kolaylaştıracak harika bir ödül alacak!"
+
+#. ses: MAKYO04_TIG_04c1a  (Taiga)
+#: 魔境編-04.ks:84
+msgctxt "page5.3"
+msgid "Like a washing machine that cooks delicious rice by just pouring it in, or a washing machine that makes your dishes sparkly clean if you just put them in, or a washing machine that can play the latest games, or something like that☆”"
+msgstr "İçine döküverince nefis pirinç pişiren bir çamaşır makinesi, koyuverince bulaşıklarını pırıl pırıl yapan bir çamaşır makinesi ya da en yeni oyunları oynatabilen bir çamaşır makinesi gibi bir şey☆”"
+
+#. ses: MAKYO04_SHI_04c1b  (Shirou)
+#: 魔境編-04.ks:88
+msgctxt "page6.0"
+msgid "“As if I'm gonna believe that.”"
+msgstr "“Sanki buna inanacağım.”"
+
+#: 魔境編-04.ks:89
+msgctxt "page6.1"
+msgid "As if I'd even want one."
+msgstr "Sanki öyle bir şey isterim."
+
+#. ses: MAKYO04_TIG_04c1c  (Taiga)
+#: 魔境編-04.ks:92
+msgctxt "page6.2"
+msgid "“Hoho, what wonderful spinal reflexes. It's really just as I had anticipated."
+msgstr "“Hoho, ne muhteşem omurilik refleksleri. Tam da tahmin ettiğim gibi."
+
+#. ses: MAKYO04_TIG_04c1d  (Taiga)
+#: 魔境編-04.ks:94
+msgctxt "page6.3"
+msgid "Ooookay! Since it's come to this, let our battle to the death begin!"
+msgstr "Peeekii! İş buraya geldiğine göre, ölümüne kavgamız başlasın!"
+
+#. ses: MAKYO04_TIG_04c1e  (Taiga)
+#: 魔境編-04.ks:96
+msgctxt "page6.4"
+msgid "Will you survive, or will I eat myself into bankruptcy? Let us get ready to decide our fortunes!”"
+msgstr "Sen hayatta kalacak mısın, yoksa ben yiye yiye iflas mı edeceğim? Kaderimizi belirlemeye hazırlanalım!”"
+
+#: 魔境編-04.ks:97
+msgctxt "page6.5"
+msgid "As if she's even listening."
+msgstr "Sanki beni dinliyor."
+
+#. ses: MAKYO04_TIG_04c1f  (Taiga)
+#: 魔境編-04.ks:103
+msgctxt "page7.0"
+msgid "“Right, then let us raise the curtain on the Quiz Dojo."
+msgstr "“Pekala, o zaman Quiz Dojo'sunun perdesini açalım."
+
+#. ses: MAKYO04_TIG_04c20  (Taiga)
+#: 魔境編-04.ks:105
+msgctxt "page7.1"
+msgid "There are two genres. Rest assured, you get the same prize no matter which you choose."
+msgstr "İki tür var. İçin rahat olsun, hangisini seçersen seç ödül aynı."
+
+#. ses: MAKYO04_TIG_04c21  (Taiga)
+#: 魔境編-04.ks:107
+msgctxt "page7.2"
+msgid "Go ahead, choose whichever you like!”"
+msgstr "Buyur, hangisini istersen onu seç!”"
+

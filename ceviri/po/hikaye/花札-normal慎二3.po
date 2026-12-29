@@ -1,0 +1,82 @@
+# Fate/hollow ataraxia - 花札-normal慎二3.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal慎二3.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HSIN3_SIN_1192  (Shinji)
+#: 花札-normal慎二3.ks:10
+msgctxt "page0.0"
+msgid "「What a pleasant surprise!"
+msgstr "「Ne hoş bir sürpriz!"
+
+#. ses: HSIN3_SIN_1193  (Shinji)
+#: 花札-normal慎二3.ks:12
+msgctxt "page0.1"
+msgid "Here's the next woman who'll become the spoils of my victory!」"
+msgstr "Zaferimin ganimeti olacak sıradaki kadın!」"
+
+#. ses: HSIN3_RIN_1186  (Rin)
+#: 花札-normal慎二3.ks:16
+msgctxt "page0.2"
+msgid "「S-[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HSIN3_RIN_1187 splitpart=2]Shinji?! W-What's up with you all of a sudden?"
+msgstr "「Ş-[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HSIN3_RIN_1187 splitpart=2]Shinji?! N-Ne oluyor sana birden?"
+
+#. ses: HSIN3_RIN_1188  (Rin)
+#: 花札-normal慎二3.ks:18
+msgctxt "page0.3"
+msgid "I'm busy patrolling the city right now. You can bore me with your pointless chatter later.」"
+msgstr "Şu an şehri kolaçan etmekle meşgulüm. Boş gevezeliğinle beni sonra sıkarsın.」"
+
+#. ses: HSIN3_SIN_1194  (Shinji)
+#: 花札-normal慎二3.ks:21
+msgctxt "page0.4"
+msgid "「Oho? Patrolling the city, you say? Hardly the sort of refined pastime suited to a young lady. What brings you out here, Tohsaka? Has something happened?」"
+msgstr "「Oho? Şehri kolaçan ediyorsun, ha? Genç bir hanıma yakışacak zarif bir uğraş sayılmaz. Seni buraya getiren ne, Tohsaka? Bir şey mi oldu?」"
+
+#. ses: HSIN3_RIN_1189  (Rin)
+#: 花札-normal慎二3.ks:25
+msgctxt "page0.5"
+msgid "「That's what I'd like to know."
+msgstr "「Ben de onu öğrenmek istiyorum."
+
+#. ses: HSIN3_RIN_1190  (Rin)
+#: 花札-normal慎二3.ks:27
+msgctxt "page0.6"
+msgid "...You wouldn't have happened to hear about someone randomly abducting girls around here, would you?」"
+msgstr "...Buralarda rastgele kız kaçıran birinden haberin olmamıştır herhalde, değil mi?」"
+
+#. ses: HSIN3_SIN_1196  (Shinji)
+#: 花札-normal慎二3.ks:30
+msgctxt "page0.7"
+msgid "「Hahaha, why, Tohsaka, that sounds like the work of[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HSIN3_SIN_1197 splitpart=2] some random pervert!」"
+msgstr "「Hahaha, aman Tohsaka, bu kulağa[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HSIN3_SIN_1197 splitpart=2] rastgele bir sapığın işi gibi geliyor!」"
+
+#. ses: HSIN3_SIN_1198  (Shinji)
+#: 花札-normal慎二3.ks:33
+msgctxt "page0.8"
+msgid "「But on that note, why don't you abandon that patrol of yours and accompany me to a love hotel? What do you say?」"
+msgstr "「Madem konusu açıldı, şu devriyeyi bırakıp benimle bir aşk oteline gelmeye ne dersin? Ne diyorsun?」"
+
+#. ses: HSIN3_SIN_1199  (Shinji)
+#: 花札-normal慎二3.ks:37
+msgctxt "page1.0"
+msgid "「I've been randomly asking girls around here that same question all day, but all my attempts have so far met with[br]"
+msgstr "「Bütün gün buralarda rastgele kızlara aynı soruyu sordum ama şimdiye kadarki bütün denemelerim[br]"
+
+#: 花札-normal慎二3.ks:38
+msgctxt "page1.1"
+msgid "failure.」"
+msgstr "hüsranla sonuçlandı.」"
+
+#. ses: HSIN3_RIN_1191  (Rin)
+#: 花札-normal慎二3.ks:43
+msgctxt "page1.2"
+msgid "「What? So YOU are the one behind this?!」"
+msgstr "「Ne? Demek bunun arkasındaki SENSİN?!」"
+

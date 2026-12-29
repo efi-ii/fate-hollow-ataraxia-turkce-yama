@@ -1,0 +1,172 @@
+# Fate/hollow ataraxia - 夜編2-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編2-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編2-02.ks:9
+msgctxt "page0.0"
+msgid "There are no signs of life at the temple gate."
+msgstr "Tapınak kapısında hiçbir yaşam belirtisi yok."
+
+#: 夜編2-02.ks:10
+msgctxt "page0.1"
+msgid "There aren't any noticeable changes here. This mountain is almost an hour away from town, and has always been wrapped in silence."
+msgstr "Burada gözle görülür bir değişiklik yok. Bu dağ kasabadan neredeyse bir saat uzakta ve her zaman sessizliğe bürünmüştür."
+
+#. ses: NGH0202_SHI_007fb  (Shirou)
+#: 夜編2-02.ks:21
+msgctxt "page1.0"
+msgid "I have been to Ryuudou Temple with Saber before, but this is the first time we're visiting at this hour since the last Holy Grail War."
+msgstr "Daha önce Saber ile Ryuudou Tapınağı'na gelmiştim ama son Kutsal Kase Savaşı'ndan beri bu saatte ilk kez geliyoruz."
+
+#: 夜編2-02.ks:22
+msgctxt "page1.1"
+msgid "I wonder. No way it would happen with just me alone, but with Saber around, I'm starting to zone out a little."
+msgstr "Acaba. Yalnız olsam mümkün olmazdı ama Saber yanımdayken biraz dalmaya başlıyorum."
+
+#: 夜編2-02.ks:23
+msgctxt "page1.2"
+msgid "This has to be the spot where..."
+msgstr "Şurası o yer olmalı..."
+
+#: 夜編2-02.ks:33
+msgctxt "page1.3"
+msgid "[line len=3]The end of something is sleeping."
+msgstr "[line len=3]Bir şeyin sonunun uyuduğu yer."
+
+#. ses: NGH0202_SAV_007fc  (Saber)
+#: 夜編2-02.ks:41
+msgctxt "page2.0"
+msgid "“Shirou?”"
+msgstr "“Shirou?”"
+
+#. ses: NGH0202_SHI_007fd  (Shirou)
+#: 夜編2-02.ks:43
+msgctxt "page2.1"
+msgid "“Sorry, I got lost in thought. Do you feel anything, Saber?”"
+msgstr "“Kusura bakma, düşüncelere dalmışım. Bir şey hissediyor musun, Saber?”"
+
+#. ses: NGH0202_SAV_007fe  (Saber)
+#: 夜編2-02.ks:46
+msgctxt "page2.2"
+msgid "“I do not feel anything disquieting. Even if there were new abnormalities to be found here, I find it hard to imagine Ryuudou Temple being assaulted.”"
+msgstr "“Huzursuz edici hiçbir şey hissetmiyorum. Burada yeni anormallikler bulunsa bile Ryuudou Tapınağı'na saldırılacağını hayal etmekte zorlanıyorum.”"
+
+#. ses: NGH0202_SAV_007ff  (Saber)
+#: 夜編2-02.ks:51
+msgctxt "page3.0"
+msgid "“This is Caster's territory, after all. The area's defenses against outside enemies are perfect."
+msgstr "“Ne de olsa burası Caster'ın bölgesi. Alanın dış düşmanlara karşı savunması kusursuz."
+
+#. ses: NGH0202_SAV_00800  (Saber)
+#: 夜編2-02.ks:53
+msgctxt "page3.1"
+msgid "Even after the end of the Holy Grail War, she still remains cautious of the other Servants.”"
+msgstr "Kutsal Kase Savaşı sona erdikten sonra bile diğer Hizmetkarlara karşı temkinli davranıyor.”"
+
+#. ses: NGH0202_SHI_00801  (Shirou)
+#: 夜編2-02.ks:57
+msgctxt "page4.0"
+msgid "“Yeah, sometimes I do talk with her at Ryuudou Temple, but it feels like she's keeping her distance. According to Kuzuki-sensei though, she just isn't used to dealing with the neighbors yet, so I should be[waitvoice time=13500][chgfg textoff=0 time=300 storage=セイバー鎧04e(中)] a little more forgiving.”"
+msgstr "“Evet, bazen Ryuudou Tapınağı'nda onunla konuşuyorum ama mesafeli duruyor gibi. Gerçi Kuzuki-sensei'ye göre sadece komşularla ilişki kurmaya henüz alışamamış, o yüzden ona[waitvoice time=13500][chgfg textoff=0 time=300 storage=セイバー鎧04e(中)] biraz daha anlayışlı olmalıymışım.”"
+
+#: 夜編2-02.ks:58
+msgctxt "page4.1"
+msgid "Well, when you think of her backstage plotting, it is a little hard to suddenly start being friendly with each other."
+msgstr "Eh, perde arkasındaki entrikalarını düşününce birdenbire canciğer olmaya başlamak biraz zor."
+
+#. ses: NGH0202_SHI_00802  (Shirou)
+#: 夜編2-02.ks:64
+msgctxt "page5.0"
+msgid "“So anyway. Saber, what do you think about Caster? Do you think she's involved this time?”"
+msgstr "“Neyse. Saber, sen Caster hakkında ne düşünüyorsun? Sence bu sefer işin içinde mi?”"
+
+#. ses: NGH0202_SAV_00803  (Saber)
+#: 夜編2-02.ks:67
+msgctxt "page5.1"
+msgid "“I do not intend to defend her, however, this probably is not her doing. For example, the continuation of the Holy Grail War would bring nothing to her, as she has no wish to be granted.”"
+msgstr "“Onu savunmak niyetinde değilim ama muhtemelen bu onun işi değil. Mesela Kutsal Kase Savaşı'nın devam etmesi ona hiçbir şey kazandırmazdı, çünkü gerçekleşmesini istediği bir dileği yok.”"
+
+#. ses: NGH0202_SHI_00804  (Shirou)
+#: 夜編2-02.ks:69
+msgctxt "page5.2"
+msgid "“...That's true. She probably wants things to go on the way they are more than any of us.[waitvoice time=8800][seloop volume=25 time=100 storage=se407.wav] This is the peace that she had never been able to get.”"
+msgstr "“...Doğru. Herhalde işlerin şimdiki gibi sürmesini hepimizden çok o istiyor.[waitvoice time=8800][seloop volume=25 time=100 storage=se407.wav] Bu, daha önce hiç elde edemediği huzur.”"
+
+#: 夜編2-02.ks:73
+msgctxt "page6.0"
+msgid "..................[sestop time=100 nowait=true]Well, putting that aside."
+msgstr "..................[sestop time=100 nowait=true]Neyse, onu bir kenara bırakalım."
+
+#. ses: NGH0202_SHI_00805  (Shirou)
+#: 夜編2-02.ks:76
+msgctxt "page6.1"
+msgid "“You were saying her defenses are perfect. Are there any tricks up her sleeve other than Assassin?”"
+msgstr "“Savunmasının kusursuz olduğunu söylüyordun. Assassin dışında elinde başka kozları var mı?”"
+
+#. ses: NGH0202_SAV_00806  (Saber)
+#: 夜編2-02.ks:79
+msgctxt "page6.2"
+msgid "“Yes, an almost neurotic defensive barrier. Aside from Assassin, who was summoned only for the purpose of guarding the gate, there has been an increase in the number of traps with each passing month even without a war."
+msgstr "“Evet, neredeyse takıntılı bir savunma bariyeri. Yalnızca kapıyı korumak için çağrılmış olan Assassin bir yana, savaş olmadığı halde tuzakların sayısı her geçen ay artıyor."
+
+#. ses: NGH0202_SAV_00807  (Saber)
+#: 夜編2-02.ks:82
+msgctxt "page6.3"
+msgid "It is enough to cause one to suspect that she was not doing it out of protection, but testing them out as a hobby.”"
+msgstr "İnsanda, bunu korunmak için değil, hobi olarak onları denemek için yaptığı şüphesi uyanıyor.”"
+
+#: 夜編2-02.ks:86
+msgctxt "page7.0"
+msgid "...Ahaha."
+msgstr "...Ahaha."
+
+#: 夜編2-02.ks:87
+msgctxt "page7.1"
+msgid "So that's what's making you distrust Caster."
+msgstr "Demek Caster'a güvenmemene sebep olan bu."
+
+#: 夜編2-02.ks:89
+msgctxt "page7.2"
+msgid "Supposing that, by some accident, Caster did become friends with Saber, they'd have the sort of relationship where they'd quarrel with each other outside of public view all the time."
+msgstr "Caster bir kaza sonucu Saber ile arkadaş olsaydı, herhalde gözlerden uzakta sürekli atıştıkları türden bir ilişkileri olurdu."
+
+#. ses: NGH0202_SHI_00808  (Shirou)
+#: 夜編2-02.ks:93
+msgctxt "page8.0"
+msgid "“I don't think we have to go all the way in, though. There's nothing unusual here, and I can't help but get the feeling that we'd be poking our heads into a beehive if we did.”"
+msgstr "“Gerçi sonuna kadar girmemiz gerektiğini sanmıyorum. Burada olağandışı bir şey yok, girersek arı kovanına çomak sokacakmışız gibi bir his de cabası.”"
+
+#: 夜編2-02.ks:95
+msgctxt "page8.1"
+msgid "I want to avoid being mistaken for attackers."
+msgstr "Saldırgan sanılmaktan kaçınmak istiyorum."
+
+#: 夜編2-02.ks:96
+msgctxt "page8.2"
+msgid "The other onlooking Servants aren't going to just stand around if a fight broke out over something as insignificant as this."
+msgstr "Böyle önemsiz bir şey yüzünden kavga çıkarsa, uzaktan izleyen diğer Hizmetkarlar öylece durmaz."
+
+#. ses: NGH0202_SAV_00809  (Saber)
+#: 夜編2-02.ks:102
+msgctxt "page9.0"
+msgid "“I agree. We had best leave Assassin to his duties and return to town. He is somewhat of a difficult person to deal with, but he is not one that would allow wrongs to go on out of mischief."
+msgstr "“Katılıyorum. Assassin'i görevine bırakıp kasabaya dönsek iyi olur. Başa çıkması biraz zor biri ama sırf muziplik olsun diye kötülüklerin sürmesine izin verecek biri de değil."
+
+#. ses: NGH0202_SAV_0080a  (Saber)
+#: 夜編2-02.ks:104
+msgctxt "page9.1"
+msgid "He does engage in life-or-death battles as though they were entertainment, but he enjoys this tranquility just as much.”"
+msgstr "Ölüm kalım savaşlarına sanki eğlenceymiş gibi girişiyor ama bu dinginliğin de en az o kadar tadını çıkarıyor.”"
+
+#: 夜編2-02.ks:108
+msgctxt "page10.0"
+msgid "Saber's right. As long as Assassin's protecting the temple gates, no suspicious characters will be entering."
+msgstr "Saber haklı. Assassin tapınak kapısını koruduğu sürece içeri şüpheli tipler giremez."
+

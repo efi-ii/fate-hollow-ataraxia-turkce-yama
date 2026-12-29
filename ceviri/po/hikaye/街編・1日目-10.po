@@ -1,0 +1,300 @@
+# Fate/hollow ataraxia - 街編・1日目-10.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・1日目-10.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・1日目-10.ks:10
+msgctxt "page0.0"
+msgid "There are no signs of human presence in the chapel."
+msgstr "Şapelde hiç insan izi yok."
+
+#: 街編・1日目-10.ks:11
+msgctxt "page0.1"
+msgid "The priest, Kotomine, is deceased... Well, officially, he has gone missing. A replacement had come, but he returned to his country some time ago. The church, as a result, was sealed off."
+msgstr "Rahip Kotomine ölü... Yani resmi olarak kayıp. Yerine biri gelmişti ama bir süre önce ülkesine döndü. Sonuç olarak kilise kapatıldı."
+
+#. ses: CTY0110_SHI_02320  (Shirou)
+#: 街編・1日目-10.ks:21
+msgctxt "page1.0"
+msgid "“...Oof.”"
+msgstr "“...Uf.”"
+
+#: 街編・1日目-10.ks:23
+msgctxt "page1.1"
+msgid "I rest myself on the bench."
+msgstr "Sıraya oturup dinleniyorum."
+
+#: 街編・1日目-10.ks:24
+msgctxt "page1.2"
+msgid "Left in solitude like this, many piled up questions begin to resurface in my mind."
+msgstr "Böyle yalnız kalınca biriken onca soru yeniden zihnime üşüşmeye başlıyor."
+
+#: 街編・1日目-10.ks:27
+msgctxt "page2.0"
+msgid "There are several things I ought to think about."
+msgstr "Düşünmem gereken birkaç şey var."
+
+#: 街編・1日目-10.ks:28
+msgctxt "page2.1"
+msgid "The first and foremost among them[line len=3]"
+msgstr "Bunların başında gelen ise[line len=3]"
+
+#. ses: CTY0110_GIL_02321  (Gilgamesh)
+#: 街編・1日目-10.ks:36
+msgctxt "page2.2"
+msgid "“What you're forgetting, right, Onii-san?”"
+msgstr "“Unuttuğun şey, değil mi Onii-san?”"
+
+#: 街編・1日目-10.ks:39
+msgctxt "page2.3"
+msgid "So says the blond boy standing by the altar."
+msgstr "Sunağın yanında duran sarışın çocuk böyle diyor."
+
+#. ses: CTY0110_SHI_02322  (Shirou)
+#: 街編・1日目-10.ks:45
+msgctxt "page3.0"
+msgid "“[line len=3]You.”"
+msgstr "“[line len=3]Sen.”"
+
+#. ses: CTY0110_GIL_02323  (Gilgamesh)
+#: 街編・1日目-10.ks:48
+msgctxt "page3.1"
+msgid "“Hello. You looked like you were having some trouble, so I came to give you a hand.”"
+msgstr "“Merhaba. Biraz zorlanıyor gibi göründün, o yüzden yardım eli uzatmaya geldim.”"
+
+#: 街編・1日目-10.ks:51
+msgctxt "page3.2"
+msgid "He walks towards me slowly."
+msgstr "Yavaşça bana doğru yürüyor."
+
+#: 街編・1日目-10.ks:52
+msgctxt "page3.3"
+msgid "It gives me flashbacks of the figure of the former priest who once existed in this chapel."
+msgstr "Bir zamanlar bu şapelde bulunan eski rahibin siluetini gözümün önüne getiriyor."
+
+#: 街編・1日目-10.ks:53
+msgctxt "page3.4"
+msgid "He would pinpoint my worries precisely and expose a truth I didn't want to know."
+msgstr "O da dertlerimi tam isabet bulur, bilmek istemediğim bir gerçeği ortaya sererdi."
+
+#. ses: CTY0110_SHI_02324  (Shirou)
+#: 街編・1日目-10.ks:57
+msgctxt "page4.0"
+msgid "“What I'm forgetting, huh. And you would happen to know?”"
+msgstr "“Unuttuğum şey, ha. Sen biliyor musun yani?”"
+
+#. ses: CTY0110_GIL_02325  (Gilgamesh)
+#: 街編・1日目-10.ks:60
+msgctxt "page4.1"
+msgid "“Yes, I do. I'm sure Saber-san and Sakura-san must be quite perplexed by now. About why you would be slacking off, that is.”"
+msgstr "“Evet, biliyorum. Eminim Saber-san ile Sakura-san şimdiye kadar epey şaşırmıştır. Yani neden kaytardığın konusunda.”"
+
+#: 街編・1日目-10.ks:61
+msgctxt "page4.2"
+msgid "Slacking off...?"
+msgstr "Kaytarmak mı...?"
+
+#: 街編・1日目-10.ks:62
+msgctxt "page4.3"
+msgid "Sure, I'm not aggressively trying to get to the bottom of the situation, but doesn't \"slacking off\" have more of a different nuance to it...?"
+msgstr "Tamam, olayın dibine inmek için pek uğraşmıyorum ama “kaytarmak” kelimesinin biraz farklı bir anlamı yok mu...?"
+
+#. ses: CTY0110_SHI_02326  (Shirou)
+#: 街編・1日目-10.ks:66
+msgctxt "page5.0"
+msgid "“Slacking off? So what have I been skipping out on?”"
+msgstr "“Kaytarmak mı? Neyi atlıyormuşum ben?”"
+
+#. ses: CTY0110_GIL_02327  (Gilgamesh)
+#: 街編・1日目-10.ks:69
+msgctxt "page5.1"
+msgid "“Your daily training. Onii-san, you haven't been using magic at all, have you? Did you go practice in the storehouse even once since the war restarted?”"
+msgstr "“Günlük antrenmanını. Onii-san, hiç büyü kullanmıyorsun, değil mi? Savaş yeniden başladığından beri bir kez bile depoda çalışmaya gittin mi?”"
+
+#. ses: CTY0110_SHI_02328  (Shirou)
+#: 街編・1日目-10.ks:73
+msgctxt "page6.0"
+msgid "“[line len=3]Ah, that's just because...”"
+msgstr "“[line len=3]Ah, o sadece şey yüzünden...”"
+
+#: 街編・1日目-10.ks:75
+msgctxt "page6.1"
+msgid "I didn't know how, no, I just didn't have the opportunity to practice."
+msgstr "Nasıl yapacağımı bilmiyordum; hayır, sadece çalışma fırsatım olmadı."
+
+#: 街編・1日目-10.ks:77
+msgctxt "page6.2"
+msgid "Now that someone has brought it up to me, it warrants only a, \"Oh, that's right.\""
+msgstr "Biri bana hatırlatınca, “Ha, doğru ya,” demekten başka bir şey gelmiyor insanın elinden."
+
+#. ses: CTY0110_GIL_02329  (Gilgamesh)
+#: 街編・1日目-10.ks:83
+msgctxt "page7.0"
+msgid "“That is significant. It's a little abnormal for a training maniac like you to not practice just because there's no good opportunity.”"
+msgstr "“Bu önemli. Senin gibi bir antrenman manyağının sırf fırsat bulamadı diye çalışmaması biraz anormal.”"
+
+#. ses: CTY0110_SHI_0232a  (Shirou)
+#: 街編・1日目-10.ks:85
+msgctxt "page7.1"
+msgid "“......Hrm. Yeah, that is true...”"
+msgstr "“......Hım. Evet, orası doğru...”"
+
+#: 街編・1日目-10.ks:89
+msgctxt "page8.0"
+msgid "Just as the boy says, the very idea of Emiya Shirou failing to train himself is abnormal."
+msgstr "Çocuğun dediği gibi, Emiya Shirou'nun kendini eğitmeyi ihmal etmesi fikri bile anormal."
+
+#: 街編・1日目-10.ks:90
+msgctxt "page8.1"
+msgid "So that was the real cause behind this uneasy feeling."
+msgstr "Demek bu huzursuzluk hissinin asıl sebebi buymuş."
+
+#: 街編・1日目-10.ks:91
+msgctxt "page8.2"
+msgid "The question is, why had I forgotten this fundamental habit?"
+msgstr "Asıl mesele, bu temel alışkanlığımı neden unuttuğum."
+
+#: 街編・1日目-10.ks:93
+msgctxt "page8.3"
+msgid "If there is an \"enemy,\" then was this feeling itself some kind of magic planted by the enemy?"
+msgstr "Ortada bir “düşman” varsa, bu hissin kendisi de düşmanın yerleştirdiği bir tür büyü mü?"
+
+#. ses: CTY0110_SHI_0232b  (Shirou)
+#: 街編・1日目-10.ks:97
+msgctxt "page9.0"
+msgid "“I was forgetting my magic training[line len=3]Wait, does this mean I can't use \"reinforcement\" anymore?”"
+msgstr "“Büyü antrenmanımı unutuyormuşum[line len=3]Dur, yoksa artık “güçlendirme” kullanamıyor muyum?”"
+
+#. ses: CTY0110_GIL_0232c  (Gilgamesh)
+#: 街編・1日目-10.ks:100
+msgctxt "page9.1"
+msgid "“That's not possible. Onii-san, you only forgot about your own powers and weren't using them."
+msgstr "“Öyle bir şey mümkün değil. Onii-san, sadece kendi güçlerini unutmuştun ve kullanmıyordun."
+
+#. ses: CTY0110_GIL_0232d  (Gilgamesh)
+#: 街編・1日目-10.ks:103
+msgctxt "page9.2"
+msgid "People can work with most of what they know of, but they can't venture into the unknown. They aren't aware of it, so they can't do it.”"
+msgstr "İnsanlar bildiklerinin çoğuyla bir şeyler yapabilir ama bilinmeyene adım atamaz. Farkında olmadıkları için yapamazlar.”"
+
+#. ses: CTY0110_SHI_0232e  (Shirou)
+#: 街編・1日目-10.ks:108
+msgctxt "page10.0"
+msgid "“[fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=2000 top=0 time=100 storage=i土蔵内(fd)-(深夜)][say storage=CTY0110_SHI_0232e]Ah[fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=3000 top=0 time=100 storage=08魔力回路c][line len=1][fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=4000 top=0 time=100 storage=b15][line len=1][fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=5000 top=0 time=100 storage=a05b(ぼやけ)][line len=1],[waitvoice time=2000][fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=6000 top=0 time=100 storage=19瞑想時の剣] [waitvoice time=2800]ah.”"
+msgstr "“[fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=2000 top=0 time=100 storage=i土蔵内(fd)-(深夜)][say storage=CTY0110_SHI_0232e]Ah[fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=3000 top=0 time=100 storage=08魔力回路c][line len=1][fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=4000 top=0 time=100 storage=b15][line len=1][fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=5000 top=0 time=100 storage=a05b(ぼやけ)][line len=1],[waitvoice time=2000][fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=6000 top=0 time=100 storage=19瞑想時の剣] [waitvoice time=2800]ah.”"
+
+#: 街編・1日目-10.ks:109
+msgctxt "page10.1"
+msgid "The gears start turning with a clang."
+msgstr "Çarklar bir şangırtıyla dönmeye başlıyor."
+
+#: 街編・1日目-10.ks:110
+msgctxt "page10.2"
+msgid "The functions that had simply existed but not been activated gradually begin to move."
+msgstr "Zaten var olup da etkinleşmemiş işlevler yavaş yavaş harekete geçiyor."
+
+#. ses: CTY0110_SHI_0232f  (Shirou)
+#: 街編・1日目-10.ks:114
+msgctxt "page11.0"
+msgid "“That's right. I haven't lost my circuits. I can fight back whenever I want to.”"
+msgstr "“Doğru ya. Devrelerimi kaybetmedim. İstediğim zaman karşılık verebilirim.”"
+
+#: 街編・1日目-10.ks:117
+msgctxt "page11.1"
+msgid "What I forgot was the way to fight."
+msgstr "Unuttuğum şey savaşmanın yoluydu."
+
+#: 街編・1日目-10.ks:118
+msgctxt "page11.2"
+msgid "This is the wrought iron that no one else could copy, that no one else knew, possessed only by the magic-user by the name of Emiya Shirou."
+msgstr "Bu, başka hiç kimsenin kopyalayamadığı, başka hiç kimsenin bilmediği, yalnızca Emiya Shirou adlı büyü kullanıcısının sahip olduğu dövme demirdi."
+
+#. ses: CTY0110_GIL_02330  (Gilgamesh)
+#: 街編・1日目-10.ks:124
+msgctxt "page12.0"
+msgid "“Yep, yep. But you should know that it's suicide to go into real combat without trying it at least once. Please don't forget about practicing in the usual place.”"
+msgstr "“Hah, aynen. Ama en az bir kez denemeden gerçek çatışmaya girmenin intihar olduğunu bilmelisin. Lütfen her zamanki yerde çalışmayı unutma.”"
+
+#: 街編・1日目-10.ks:127
+msgctxt "page12.1"
+msgid "I guess that's all he had to say."
+msgstr "Galiba söyleyecekleri bu kadardı."
+
+#: 街編・1日目-10.ks:128
+msgctxt "page12.2"
+msgid "The boy begins to leave the chapel the same way the former priest would."
+msgstr "Çocuk, eski rahibin yaptığı gibi şapelden çıkmaya koyuluyor."
+
+#. ses: CTY0110_SHI_02331  (Shirou)
+#: 街編・1日目-10.ks:132
+msgctxt "page13.0"
+msgid "“...Thanks for the advice."
+msgstr "“...Tavsiye için sağ ol."
+
+#. ses: CTY0110_SHI_02332  (Shirou)
+#: 街編・1日目-10.ks:134
+msgctxt "page13.1"
+msgid "But is it really okay? Didn't you say you were told not to get too involved?”"
+msgstr "Ama gerçekten sorun olmaz mı? Fazla karışmaman söylendiğini söylememiş miydin?”"
+
+#. ses: CTY0110_GIL_02333  (Gilgamesh)
+#: 街編・1日目-10.ks:140
+msgctxt "page14.0"
+msgid "“Mmm, it's not okay, really. I'll definitely get scolded. She's scary when she's mad."
+msgstr "“Hmm, aslında olur. Kesin azar işiteceğim. Kızınca korkunç oluyor."
+
+#. ses: CTY0110_GIL_02334  (Gilgamesh)
+#: 街編・1日目-10.ks:142
+msgctxt "page14.1"
+msgid "Before, she used to insult me with her sarcasm, but now she'd plain ignore me. It's pretty tough. Porca miseria.”"
+msgstr "Eskiden beni iğneli laflarla aşağılardı ama artık düpedüz yok sayıyor. Epey zor. Porca miseria.”"
+
+#. ses: CTY0110_SHI_02335  (Shirou)
+#: 街編・1日目-10.ks:146
+msgctxt "page15.0"
+msgid "“?? Pork what??”"
+msgstr "“?? Pork ne??”"
+
+#. ses: CTY0110_GIL_02336  (Gilgamesh)
+#: 街編・1日目-10.ks:148
+msgctxt "page15.1"
+msgid "“It's slang. She... wasn't brought up very well.”"
+msgstr "“Argo. O... pek iyi yetiştirilmemiş.”"
+
+#: 街編・1日目-10.ks:150
+msgctxt "page15.2"
+msgid "Say what?"
+msgstr "Ne dedi?"
+
+#: 街編・1日目-10.ks:151
+msgctxt "page15.3"
+msgid "Blondy goes up the stairs with a gloomy expression."
+msgstr "Sarışın, kasvetli bir ifadeyle merdivenlerden çıkıyor."
+
+#. ses: CTY0110_SHI_02337  (Shirou)
+#: 街編・1日目-10.ks:155
+msgctxt "page16.0"
+msgid "“[line len=3]Well, as long as I made some progress.”"
+msgstr "“[line len=3]Eh, biraz ilerleme kaydettiysem sorun yok.”"
+
+#: 街編・1日目-10.ks:156
+msgctxt "page16.1"
+msgid "That basic thing I forgot."
+msgstr "Unuttuğum o temel şey."
+
+#: 街編・1日目-10.ks:157
+msgctxt "page16.2"
+msgid "I remembered what the one weapon that Emiya Shirou... No, actually, I remembered the fact that he has a weapon."
+msgstr "Emiya Shirou'nun tek silahının ne olduğunu... Hayır, aslında bir silahı olduğu gerçeğini hatırladım."
+
+#: 街編・1日目-10.ks:158
+msgctxt "page16.3"
+msgid "As soon as I have a spare moment, I'll have to restart that training."
+msgstr "Boş vakit bulur bulmaz o antrenmana yeniden başlamam gerekecek."
+

@@ -1,0 +1,1214 @@
+# Fate/hollow ataraxia - 花札-story1.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story1.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST1_ZOK_1491  (Zouken)
+#: 花札-story1.ks:13
+msgctxt "page0.0"
+msgid "It happened a little over half a year ago."
+msgstr "Bu, yarım yıldan biraz fazla önce oldu."
+
+#. ses: HST1_ZOK_1492  (Zouken)
+#: 花札-story1.ks:15
+msgctxt "page0.1"
+msgid "This is the story of birth and friendship of a Servant-Master pair in a different world."
+msgstr "Bu, farklı bir dünyadaki bir Hizmetkar-Efendi ikilisinin doğuşunun ve dostluğunun hikayesi."
+
+#. ozel konumlu metin / gecmis ekrani metni
+#: 花札-story1.ks:22
+msgctxt "page0.m0"
+msgid "-----I announce."
+msgstr "-----Beyan ediyorum."
+
+#. ozel konumlu metin / gecmis ekrani metni
+#: 花札-story1.ks:28
+msgctxt "page0.m1"
+msgid "Thy body shall be under my command, my fate shall be determined by thy sword."
+msgstr "Bedenin emrim altında olacak, kaderim kılıcınla belirlenecek."
+
+#. ozel konumlu metin / gecmis ekrani metni
+#: 花札-story1.ks:29
+msgctxt "page0.m2"
+msgid "Follow the call of the Holy Grail. If thou wouldst obey this mind and this reason, then answer my call."
+msgstr "Kutsal Kasenin çağrısına kulak ver. Bu iradeye ve bu mantığa boyun eğeceksen, çağrıma karşılık ver."
+
+#. ozel konumlu metin / gecmis ekrani metni
+#: 花札-story1.ks:35
+msgctxt "page0.m3"
+msgid "Make an oath here."
+msgstr "Burada yemin et."
+
+#. ozel konumlu metin / gecmis ekrani metni
+#: 花札-story1.ks:41
+msgctxt "page0.m4"
+msgid "Thou art Seven Heavens clad in the Three Great Words,"
+msgstr "Sen ki Üç Büyük Söz'e bürünmüş Yedi Cennetsin,"
+
+#. ozel konumlu metin / gecmis ekrani metni
+#: 花札-story1.ks:42
+msgctxt "page0.m5"
+msgid "Emerge from the ring of control, guardian of balance---!"
+msgstr "Dizginleme çemberinden çık, ey dengenin muhafızı---!"
+
+#. ses: HST1_DIR_1267  (Illya (Dojo))
+#: 花札-story1.ks:67
+msgctxt "page0.2"
+msgid "「Kyaaah～～～, I'm falliiiiing～～～!?」"
+msgstr "「Kyaaah～～～, düşüyoruuuuum～～～!?」"
+
+#. ses: HST1_DTG_1391  (Taiga (Dojo))
+#: 花札-story1.ks:72
+msgctxt "page0.3"
+msgid "「zzz... *mumble* *mumble* ...starting today, I will practice a dual-wielding style, so I would like both the golden one and the silver one, *mumble*」"
+msgstr "「zzz... *mırıl* *mırıl* ...bugünden itibaren çift silah stilini uygulayacağım, o yüzden hem altın olanı hem gümüş olanı istiyorum, *mırıl*」"
+
+#. ses: HST1_DTG_1393  (Taiga (Dojo))
+#: 花札-story1.ks:77
+msgctxt "page0.4"
+msgid "「*mumble* *mumble*... No, I don't know anything about a tiger-pattern shinai... Just hurry up and hand them over, you loli goddess...[hfwaitvoice canskip=1][move textoff=0 opacity=255 cx=298 layer=2 py=116 px=488 affine=(489,149,1.848,1,255,298,77)(487,211,9.782,1,255,298,77)(496,447,19.537,1,255,298,77)(500,477,-21.161,1,255,298,77)(549,362,-79.992,1,255,298,77)(782,328,-115.201,1,255,298,77)(854,434,-206.866,1,255,298,77)(893,498,-270,1,255,298,77) time=1000 cy=78 mag=1 deg=+0.0 accel=3 spline=1][move opacity=255 textoff=0 base=hf_ブルマイリヤ-ガーン cx=97 layer=0 py=105 px=104 affine=(136,185,-120,1,255,88,88)(137,334,-360,1,255,88,88)(125,384,-500,1,255,88,88)(125,385,-700,1,255,88,88)(125,386,-900,1,255,88,88)(125,387,-1200,1,255,88,88)(108,333,0,1,255,88,88)(98,321,10,1,150,88,88)(90,331,30,1,255,88,88)(84,344,100,1,255,88,88)(82,362,160,1,255,88,88) time=800 cy=78 mag=1 deg=+0.0 accel=0 spline=1 both=1][sestop storage=se348.wav time=500 nowait=true][se storage=se086.wav][wait canskip=0 time=800][quake vmax=50 hmax=50 time=2000][se storage=se230.wav][se storage=se436.wav][se storage=se152.wav][se storage=se115.wav][fadein textoff=0 noclear=1 time=200 rule=円形(中から外へ) vague=200 storage=爆発a][hfsay storage=HST1_DTG_1394 splitpart=2][line len=3]uh, whaAAARGH!?」"
+msgstr "「*mırıl* *mırıl*... Hayır, kaplan desenli shinai falan bilmiyorum... Hadi ver artık şunları, seni loli tanrıça...[hfwaitvoice canskip=1][move textoff=0 opacity=255 cx=298 layer=2 py=116 px=488 affine=(489,149,1.848,1,255,298,77)(487,211,9.782,1,255,298,77)(496,447,19.537,1,255,298,77)(500,477,-21.161,1,255,298,77)(549,362,-79.992,1,255,298,77)(782,328,-115.201,1,255,298,77)(854,434,-206.866,1,255,298,77)(893,498,-270,1,255,298,77) time=1000 cy=78 mag=1 deg=+0.0 accel=3 spline=1][move opacity=255 textoff=0 base=hf_ブルマイリヤ-ガーン cx=97 layer=0 py=105 px=104 affine=(136,185,-120,1,255,88,88)(137,334,-360,1,255,88,88)(125,384,-500,1,255,88,88)(125,385,-700,1,255,88,88)(125,386,-900,1,255,88,88)(125,387,-1200,1,255,88,88)(108,333,0,1,255,88,88)(98,321,10,1,150,88,88)(90,331,30,1,255,88,88)(84,344,100,1,255,88,88)(82,362,160,1,255,88,88) time=800 cy=78 mag=1 deg=+0.0 accel=0 spline=1 both=1][sestop storage=se348.wav time=500 nowait=true][se storage=se086.wav][wait canskip=0 time=800][quake vmax=50 hmax=50 time=2000][se storage=se230.wav][se storage=se436.wav][se storage=se152.wav][se storage=se115.wav][fadein textoff=0 noclear=1 time=200 rule=円形(中から外へ) vague=200 storage=爆発a][hfsay storage=HST1_DTG_1394 splitpart=2][line len=3]ııh, nasıLYAAAAA!?」"
+
+#. ses: HST1_DTG_1395  (Taiga (Dojo))
+#: 花札-story1.ks:83
+msgctxt "page1.0"
+msgid "「A N-N-Newtype natural disaster!?」"
+msgstr "「Y-Y-Yeni Tip doğal afet!?」"
+
+#. ses: HST1_DTG_1396  (Taiga (Dojo))
+#: 花札-story1.ks:88
+msgctxt "page2.0"
+msgid "「Buruma has appeared out of nowhere, sniping my solar plexus from high in the sky at a sharp angle!?」"
+msgstr "「Buruma yoktan var olup gökyüzünün tepesinden keskin bir açıyla karın boşluğuma nişan aldı!?」"
+
+#. ses: HST1_DIR_1268  (Illya (Dojo))
+#: 花札-story1.ks:98
+msgctxt "page3.0"
+msgid "「Ah... Sorry sorry, a small mistake on my part."
+msgstr "「Ah... Kusura bakma, kusura bakma, benim tarafımdan küçük bir hata."
+
+#. ses: HST1_DIR_1270  (Illya (Dojo))
+#: 花札-story1.ks:100
+msgctxt "page3.1"
+msgid "I came flying here because I was summoned. I just happened to slip up on the landing.」"
+msgstr "Çağrıldığım için uçarak geldim. Sadece inişte ayağım kaydı.」"
+
+#. ses: HST1_DIR_1271  (Illya (Dojo))
+#: 花札-story1.ks:103
+msgctxt "page3.2"
+msgid "「Let me start by offering you my gratitude."
+msgstr "「Öncelikle sana minnettarlığımı sunayım."
+
+#. ses: HST1_DIR_1272  (Illya (Dojo))
+#: 花札-story1.ks:105
+msgctxt "page3.3"
+msgid "Thank you for breaking my fall, flesh futon-san.」"
+msgstr "Düşüşümü yumuşattığın için teşekkür ederim, etten futon-san.」"
+
+#. ses: HST1_DTG_1397  (Taiga (Dojo))
+#: 花札-story1.ks:109
+msgctxt "page3.4"
+msgid "「Mhm, I don't really know what's going on, but as long as you thank me, whatever.」"
+msgstr "「Hı hı, ne olup bittiğini pek bilmiyorum, ama teşekkür ettiğine göre neyse.」"
+
+#. ses: HST1_DTG_1398  (Taiga (Dojo))
+#: 花札-story1.ks:113
+msgctxt "page4.0"
+msgid "「How unexpected... The unidentified object that fell from the sky was a polite young lady in buruma.」"
+msgstr "「Ne beklenmedik... Gökten düşen kimliği belirsiz cisim, burumalı kibar bir küçük hanımmış.」"
+
+#. ses: HST1_DTG_1399  (Taiga (Dojo))
+#: 花札-story1.ks:117
+msgctxt "page4.1"
+msgid "「But don't call me a flesh futon."
+msgstr "「Ama bana etten futon deme."
+
+#. ses: HST1_DTG_1400  (Taiga (Dojo))
+#: 花札-story1.ks:119
+msgctxt "page4.2"
+msgid "Also, you're not what I would call polite, after all.」"
+msgstr "Hem sana kibar da denmez doğrusu.」"
+
+#. ses: HST1_DIR_1274  (Illya (Dojo))
+#: 花札-story1.ks:125
+msgctxt "page4.3"
+msgid "「Ouch! That hurts! [hfwaitvoice canskip=1][hfchance pos=upper][hfsay storage=HST1_DIR_1275 splitpart=2]Get off me, you brute! Aaack, my head's going to crack![hfwaitvoice canskip=1][hfchance pos=upper][hfsay storage=HST1_DIR_1276 splitpart=3] It's going to craaaaaackkkk!![hfstopquake layer=message0]」"
+msgstr "「Ay! Acıdı! [hfwaitvoice canskip=1][hfchance pos=upper][hfsay storage=HST1_DIR_1275 splitpart=2]Üstümden kalk, seni hayvan! Aaah, kafam yarılacak![hfwaitvoice canskip=1][hfchance pos=upper][hfsay storage=HST1_DIR_1276 splitpart=3] Yarılacaaaaaaakkk!![hfstopquake layer=message0]」"
+
+#. ses: HST1_DIR_1277  (Illya (Dojo))
+#: 花札-story1.ks:130
+msgctxt "page5.0"
+msgid "「Oh, I see now. You must be a gorilla!」"
+msgstr "「Ha, şimdi anladım. Sen bir goril olmalısın!」"
+
+#. ses: HST1_DIR_1278  (Illya (Dojo))
+#: 花札-story1.ks:133
+msgctxt "page5.1"
+msgid "「Having a horse or a dragon as your steed is so old-fashioned! I'll use you and assume the mantle of Cavalry Girl Goririder...!」"
+msgstr "「Binek olarak at ya da ejderha kullanmak çok demode! Seni kullanıp Süvari Kız Goririder unvanını alacağım...!」"
+
+#. ses: HST1_DIR_1279  (Illya (Dojo))
+#: 花札-story1.ks:137
+msgctxt "page5.2"
+msgid "「No way. Kill me first...!"
+msgstr "「Olmaz. Önce beni öldür...!"
+
+#. ses: HST1_DIR_1280  (Illya (Dojo))
+#: 花札-story1.ks:141
+msgctxt "page5.3"
+msgid "I don't want to pair up with such an embarrassing Servant!」"
+msgstr "Böyle utanç verici bir Hizmetkarla ortak olmak istemiyorum!」"
+
+#. ses: HST1_DTG_1401  (Taiga (Dojo))
+#: 花札-story1.ks:146
+msgctxt "page5.4"
+msgid "「Eeek! Well, I don't want to fight with something like that, either!"
+msgstr "「Iyyy! Eh, ben de öyle bir şeyle dövüşmek istemem zaten!"
+
+#. ses: HST1_DTG_1402  (Taiga (Dojo))
+#: 花札-story1.ks:149
+msgctxt "page5.5"
+msgid "...Hey, hang on a second.」"
+msgstr "...Hey, bir dakika.」"
+
+#. ses: HST1_DTG_1403  (Taiga (Dojo))
+#: 花札-story1.ks:152
+msgctxt "page5.6"
+msgid "「What do you mean, \"Servant\"?"
+msgstr "「“Hizmetkar” derken ne demek istiyorsun?"
+
+#. ses: HST1_DTG_1404  (Taiga (Dojo))
+#: 花札-story1.ks:154
+msgctxt "page5.7"
+msgid "You were the one called, so shouldn't you be the Servant?」"
+msgstr "Çağrılan sen olduğuna göre Hizmetkarın sen olman gerekmez mi?」"
+
+#. ses: HST1_DIR_1281  (Illya (Dojo))
+#: 花札-story1.ks:157
+msgctxt "page5.8"
+msgid "「What are you talking about? I was summoned as a Master. There was an opening for one more, so being a magus, I was asked to participate.」"
+msgstr "「Sen neden bahsediyorsun? Ben Efendi olarak çağrıldım. Bir kişilik daha yer vardı, büyücü olduğum için de katılmam istendi.」"
+
+#. ses: HST1_DIR_1282  (Illya (Dojo))
+#: 花札-story1.ks:160
+msgctxt "page5.9"
+msgid "「So on my way here, I summoned a Servant that would be to my liking...」"
+msgstr "「Ben de buraya gelirken kendi zevkime uygun bir Hizmetkar çağırdım...」"
+
+#. ses: HST1_DIR_1283  (Illya (Dojo))
+#: 花札-story1.ks:165
+msgctxt "page5.10"
+msgid "「Ummmm... (looking around)」"
+msgstr "「Iıııı... (etrafa bakınıyor)」"
+
+#. ses: HST1_DTG_1405  (Taiga (Dojo))
+#: 花札-story1.ks:170
+msgctxt "page5.11"
+msgid "「Errrr... (looking around as well)」"
+msgstr "「Eeee... (o da etrafa bakınıyor)」"
+
+#. ses: HST1_DIR_1284  (Illya (Dojo))
+#: 花札-story1.ks:174
+msgctxt "page5.12"
+msgid "「There's no one else around."
+msgstr "「Etrafta başka kimse yok."
+
+#. ses: HST1_DIR_1285  (Illya (Dojo))
+#: 花札-story1.ks:176
+msgctxt "page5.13"
+msgid "It is clear that you are my Servant.」"
+msgstr "Benim Hizmetkarımın sen olduğu açık.」"
+
+#. ses: HST1_DTG_1406  (Taiga (Dojo))
+#: 花札-story1.ks:181
+msgctxt "page5.14"
+msgid "「Nonsense!?"
+msgstr "「Saçmalık!?"
+
+#. ses: HST1_DTG_1407  (Taiga (Dojo))
+#: 花札-story1.ks:183
+msgctxt "page5.15"
+msgid "What an absurdity. Must I become a subordinate of this loli, oh God of Babylonia!?」"
+msgstr "Ne akıl almaz bir şey. Bu lolinin emrine mi girmek zorundayım, ey Babil Tanrısı!?」"
+
+#. ses: HST1_DTG_1408  (Taiga (Dojo))
+#: 花札-story1.ks:186
+msgctxt "page5.16"
+msgid "「...More importantly, wouldn't it make more sense visually if I'm the Master and the loli is the Servant?」"
+msgstr "「...Daha önemlisi, benim Efendi, lolinin de Hizmetkar olması görsel olarak daha mantıklı olmaz mı?」"
+
+#. ses: HST1_DIR_1286  (Illya (Dojo))
+#: 花札-story1.ks:189
+msgctxt "page5.17"
+msgid "「Yeah, if you go by the pre-first generation theory.」"
+msgstr "「Evet, birinci kuşak öncesi teoriye göre bakarsan.」"
+
+#. ses: HST1_DIR_1287  (Illya (Dojo))
+#: 花札-story1.ks:192
+msgctxt "page5.18"
+msgid "「However, the new generation is the era of archetype inversion."
+msgstr "「Ancak yeni kuşak, arketiplerin tersine dönme çağıdır."
+
+#. ses: HST1_DIR_1288  (Illya (Dojo))
+#: 花札-story1.ks:194
+msgctxt "page5.19"
+msgid "The small dominating the large is a top-class moe attribute. Get it?」"
+msgstr "Küçüğün büyüğe hükmetmesi birinci sınıf bir moe özelliğidir. Anladın mı?」"
+
+#. ses: HST1_DTG_1409  (Taiga (Dojo))
+#: 花札-story1.ks:197
+msgctxt "page5.20"
+msgid "「Hmmmm, the older generation cannot understand the values of the new.」"
+msgstr "「Hmmmm, eski kuşak yeninin değerlerini anlayamıyor.」"
+
+#: 花札-story1.ks:200
+msgctxt "page5.21"
+msgid "「...Onee-san doesn't really know, but do you mean to say we've returned to the time of Vicky the Viking?」"
+msgstr "「...Onee-san pek bilmiyor ama, Viking Vicky'nin zamanına döndük mü demek istiyorsun?」"
+
+#. ses: HST1_DTG_1410  (Taiga (Dojo))
+#: 花札-story1.ks:203
+msgctxt "page5.22"
+msgid "「You are the brat that keeps fooling adults."
+msgstr "「Sen yetişkinleri kandırıp duran o veletsin."
+
+#. ses: HST1_DTG_1411  (Taiga (Dojo))
+#: 花札-story1.ks:205
+msgctxt "page5.23"
+msgid "Like, [hffeelgood layer=1]a gluttonous demon loli viking.」"
+msgstr "Yani, [hffeelgood layer=1]obur, iblis bir loli viking.」"
+
+#. ses: HST1_DIR_1290  (Illya (Dojo))
+#: 花札-story1.ks:208
+msgctxt "page5.24"
+msgid "「...I feel like something completely unrelated has made its way in there.」"
+msgstr "「...Araya tamamen alakasız bir şey karışmış gibi hissediyorum.」"
+
+#. ses: HST1_DIR_1291  (Illya (Dojo))
+#: 花札-story1.ks:211
+msgctxt "page5.25"
+msgid "「Well, there is some truth to what you say."
+msgstr "「Eh, dediklerinde biraz doğruluk payı var."
+
+#. ses: HST1_DIR_1292  (Illya (Dojo))
+#: 花札-story1.ks:213
+msgctxt "page5.26"
+msgid "We aren't the type of characters supposed to fight head-on, so just follow along quietly, okay?」"
+msgstr "Biz cepheden dövüşmesi beklenen tipte karakterler değiliz, o yüzden sessizce peşimden gel, tamam mı?」"
+
+#. ses: HST1_DIR_1293  (Illya (Dojo))
+#: 花札-story1.ks:216
+msgctxt "page5.27"
+msgid "「Myself aside, you can't live on without attacking where you were driven back, can you?」"
+msgstr "「Beni bırak, sen geri püskürtüldüğün yere saldırmadan yaşayamazsın, değil mi?」"
+
+#. ses: HST1_DTG_1412  (Taiga (Dojo))
+#: 花札-story1.ks:220
+msgctxt "page5.28"
+msgid "「Urgh, it is just as you say."
+msgstr "「Iyh, aynen dediğin gibi."
+
+#. ses: HST1_DTG_1413  (Taiga (Dojo))
+#: 花札-story1.ks:222
+msgctxt "page5.29"
+msgid "...Such persuasive power with that loli face.」"
+msgstr "...O loli suratıyla ne ikna gücü ama.」"
+
+#. ses: HST1_DTG_1414  (Taiga (Dojo))
+#: 花札-story1.ks:226
+msgctxt "page6.0"
+msgid "「Somehow, I also feel that you are more like a Master.」"
+msgstr "「Nedense senin daha çok Efendiye benzediğini de hissediyorum.」"
+
+#. ses: HST1_DIR_1294  (Illya (Dojo))
+#: 花札-story1.ks:230
+msgctxt "page6.1"
+msgid "「If you understand, good."
+msgstr "「Anlıyorsan güzel."
+
+#. ses: HST1_DIR_1296  (Illya (Dojo))
+#: 花札-story1.ks:232
+msgctxt "page6.2"
+msgid "Then, time to introduce myself. I am Illyasviel. [hfwaitvoice canskip=1][hffacechg chara=ブルマイリヤ face=楽3 layer=0 time=200][hfsay storage=HST1_DIR_1297 splitpart=2]It's long, so just Illya is fine.」"
+msgstr "O halde kendimi tanıtma vakti. Ben Illyasviel. [hfwaitvoice canskip=1][hffacechg chara=ブルマイリヤ face=楽3 layer=0 time=200][hfsay storage=HST1_DIR_1297 splitpart=2]Uzun, o yüzden sadece Illya de yeter.」"
+
+#. ses: HST1_DIR_1298  (Illya (Dojo))
+#: 花札-story1.ks:235
+msgctxt "page6.3"
+msgid "「What about you? I know the class name, so that's done. Your true name?」"
+msgstr "「Ya sen? Sınıf adını biliyorum, o tamam. Gerçek İsmin?」"
+
+#. ses: HST1_DTG_1416  (Taiga (Dojo))
+#: 花札-story1.ks:238
+msgctxt "page6.4"
+msgid "「Er. Errr. [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=うーん layer=1 time=200][hfsweat layer=1][hfquake layer=message1 wait=0 hmax=5 vmax=5][hfsay storage=HST1_DTG_1417 splitpart=2]Errrrrrrrrrrr.」"
+msgstr "「Ee. Eee. [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=うーん layer=1 time=200][hfsweat layer=1][hfquake layer=message1 wait=0 hmax=5 vmax=5][hfsay storage=HST1_DTG_1417 splitpart=2]Eeeeeeeeeeee.」"
+
+#. ses: HST1_DIR_1299  (Illya (Dojo))
+#: 花札-story1.ks:242
+msgctxt "page6.5"
+msgid "「Hold on. Could it be that you...」"
+msgstr "「Dur bir dakika. Yoksa sen...」"
+
+#. ses: HST1_DTG_1418  (Taiga (Dojo))
+#: 花札-story1.ks:245
+msgctxt "page6.6"
+msgid "「Uh-huh. Don't remember a thing. Class must be Sa...ber...?"
+msgstr "「Hı hı. Hiçbir şey hatırlamıyorum. Sınıfım herhalde Sa...ber...?"
+
+#. ses: HST1_DTG_1419  (Taiga (Dojo))
+#: 花札-story1.ks:247
+msgctxt "page6.7"
+msgid "And my weapon is fem...inine... charm...?」"
+msgstr "Silahım da kadın...sı... cazibe...?」"
+
+#. ses: HST1_DIR_1300  (Illya (Dojo))
+#: 花札-story1.ks:250
+msgctxt "page6.8"
+msgid "「Nope. Neither Saber nor charm.」"
+msgstr "「Yok. Ne Saber ne cazibe.」"
+
+#. ses: HST1_DTG_1420  (Taiga (Dojo))
+#: 花札-story1.ks:254
+msgctxt "page6.9"
+msgid "「You're a cruel master, Illya-chan!"
+msgstr "「Ne zalim bir Efendisin, Illya-chan!"
+
+#. ses: HST1_DTG_1422  (Taiga (Dojo))
+#: 花札-story1.ks:256
+msgctxt "page6.10"
+msgid "Can't even trust your very own[nolr][br]"
+msgstr "Kendi öz[nolr][br]"
+
+#: 花札-story1.ks:257
+msgctxt "page6.11"
+msgid "Servant!?」"
+msgstr "Hizmetkarına bile güvenemiyor musun!?」"
+
+#. ses: HST1_DIR_1301  (Illya (Dojo))
+#: 花札-story1.ks:260
+msgctxt "page6.12"
+msgid "「I am 100% sure that you are a Servant.」"
+msgstr "「Bir Hizmetkar olduğundan yüzde yüz eminim.」"
+
+#. ses: HST1_DIR_1302  (Illya (Dojo))
+#: 花札-story1.ks:263
+msgctxt "page6.13"
+msgid "「However, as for your abilities, we will have to see."
+msgstr "「Ancak yeteneklerine gelince, göreceğiz."
+
+#. ses: HST1_DIR_1303  (Illya (Dojo))
+#: 花札-story1.ks:265
+msgctxt "page6.14"
+msgid "I'll give you my trust only after I learn about your abilities as a Heroic Spirit.」"
+msgstr "Sana ancak Kahraman Ruh olarak yeteneklerini öğrendikten sonra güvenirim.」"
+
+#. ses: HST1_DIR_1304  (Illya (Dojo))
+#: 花札-story1.ks:268
+msgctxt "page6.15"
+msgid "「So, do you really remember nothing? Not even your own name?」"
+msgstr "「Cidden hiçbir şey hatırlamıyor musun? Kendi adını bile mi?」"
+
+#. ses: HST1_DIR_1305  (Illya (Dojo))
+#: 花札-story1.ks:272
+msgctxt "page7.0"
+msgid "「...Unbelievable. Such a thing is usually some sort of a contrivance.」"
+msgstr "「...İnanılmaz. Böyle şeyler genelde bir tür numaradır.」"
+
+#. ses: HST1_DTG_1423  (Taiga (Dojo))
+#: 花札-story1.ks:275
+msgctxt "page7.1"
+msgid "「Uugh, an ice-sharp keen eye and outlook on life.」"
+msgstr "「Uuf, buz gibi keskin bir göz ve hayata bakış.」"
+
+#. ses: HST1_DTG_1425  (Taiga (Dojo))
+#: 花札-story1.ks:278
+msgctxt "page7.2"
+msgid "「B-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST1_DTG_1426 splitpart=2]But it's true, I can't remember at all! What class am I? I would like to know, too!」"
+msgstr "「A-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST1_DTG_1426 splitpart=2]Ama doğru, hiç hatırlayamıyorum! Hangi sınıfım ben? Ben de bilmek isterim!」"
+
+#. ses: HST1_DIR_1306  (Illya (Dojo))
+#: 花札-story1.ks:281
+msgctxt "page7.3"
+msgid "「Really, she doesn't even know what Servant she is... Fufufu, that's amusing. I am looking forward to when she realizes.」"
+msgstr "「Sahiden, hangi Hizmetkar olduğunu bile bilmiyor... Fufufu, ne eğlenceli. Fark edeceği anı dört gözle bekliyorum.」"
+
+#. ses: HST1_DTG_1427  (Taiga (Dojo))
+#: 花札-story1.ks:284
+msgctxt "page7.4"
+msgid "「Do you know? Then, tell me."
+msgstr "「Biliyor musun? O zaman söyle."
+
+#. ses: HST1_DTG_1429  (Taiga (Dojo))
+#: 花札-story1.ks:286
+msgctxt "page7.5"
+msgid "I don't care which one it is, but I'd sure feel better knowing it.」"
+msgstr "Hangisi olduğu umurumda değil ama bilsem kesin daha rahat ederim.」"
+
+#. ses: HST1_DIR_1307  (Illya (Dojo))
+#: 花札-story1.ks:289
+msgctxt "page7.6"
+msgid "「Nuh-uh, everything follows the law of equivalent exchange."
+msgstr "「Ih-ıh, her şey eşdeğer takas yasasına uyar."
+
+#. ses: HST1_DIR_1309  (Illya (Dojo))
+#: 花札-story1.ks:291
+msgctxt "page7.7"
+msgid "Tell me what you're hiding, I will let you know. Through that body, most definitely.」"
+msgstr "Sakladığını söyle, sana bildireyim. O beden aracılığıyla, hiç şüphesiz.」"
+
+#. ses: HST1_DTG_1430  (Taiga (Dojo))
+#: 花札-story1.ks:296
+msgctxt "page7.8"
+msgid "「Kuh, that hellish devil face...!」"
+msgstr "「Kuh, o cehennem zebanisi surat...!」"
+
+#. ses: HST1_DTG_1431  (Taiga (Dojo))
+#: 花札-story1.ks:300
+msgctxt "page7.9"
+msgid "「B-But it's not like I'm keeping secret anything in particular!"
+msgstr "「A-Ama özellikle sakladığım bir şey yok ki!"
+
+#. ses: HST1_DTG_1432  (Taiga (Dojo))
+#: 花札-story1.ks:302
+msgctxt "page7.10"
+msgid "I just remembered my true name, but because I fully intend to betray, I am keeping it a secret!」"
+msgstr "Gerçek İsmimi az önce hatırladım ama ihanet etmeye kesin niyetli olduğumdan sır olarak saklıyorum!」"
+
+#. ses: HST1_DTG_1434  (Taiga (Dojo))
+#: 花札-story1.ks:309
+msgctxt "page7.11"
+msgid "「D-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST1_DTG_1435 splitpart=2]Darn it, I carelessly let my true intentions slip...!」"
+msgstr "「T-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST1_DTG_1435 splitpart=2]Tüh ya, dalgınlıkla asıl niyetimi ağzımdan kaçırdım...!」"
+
+#. ses: HST1_DTG_1436  (Taiga (Dojo))
+#: 花札-story1.ks:313
+msgctxt "page7.12"
+msgid "「Well, I am a bit proud of my inability to keep secrets, so my Master can feel relieved hereafter[heart]」"
+msgstr "「Eh, sır tutamamakla biraz gurur duyarım, böylece Efendim bundan sonra rahat edebilir[heart]」"
+
+#. ses: HST1_DIR_1311  (Illya (Dojo))
+#: 花札-story1.ks:316
+msgctxt "page7.13"
+msgid "「......Certainly an honest Servant.」"
+msgstr "「......Kesinlikle dürüst bir Hizmetkar.」"
+
+#. ses: HST1_DIR_1312  (Illya (Dojo))
+#: 花札-story1.ks:319
+msgctxt "page7.14"
+msgid "「All right, I'll make sure to keep one command spell at all costs. The final order will be to run circles around a tree for your entire life♪」"
+msgstr "「Pekala, ne pahasına olursa olsun bir Komut Büyüsü saklayacağım. Son emrim ömür boyu bir ağacın etrafında koşman olacak♪」"
+
+#. ses: HST1_DTG_1437  (Taiga (Dojo))
+#: 花札-story1.ks:323
+msgctxt "page7.15"
+msgid "「Kyaa☆ Retorting a dark joke with dark humor, my master is so promising.」"
+msgstr "「Kyaa☆ Kara şakaya kara mizahla karşılık veriyor, Efendim çok gelecek vaat ediyor.」"
+
+#. ses: HST1_DTG_1438  (Taiga (Dojo))
+#: 花札-story1.ks:327
+msgctxt "page7.16"
+msgid "「[line len=3]Kikiki, I'll make you use all the command spells by any means.」"
+msgstr "「[line len=3]Kikiki, ne yapıp edip bütün Komut Büyülerini kullandıracağım sana.」"
+
+#. ses: HST1_DIR_1313  (Illya (Dojo))
+#: 花札-story1.ks:330
+msgctxt "page7.17"
+msgid "「...Well, whatever. A Servant and a Master can have that sort of a relationship, too.」"
+msgstr "「...Neyse. Bir Hizmetkarla Efendi arasında böyle bir ilişki de olabilir.」"
+
+#. ses: HST1_DIR_1314  (Illya (Dojo))
+#: 花札-story1.ks:333
+msgctxt "page7.18"
+msgid "「But, without knowing your true name, we can neither plan strategies nor decide on your title. Can you not think of any fighting style you are confident with?」"
+msgstr "「Ama Gerçek İsmini bilmeden ne strateji kurabiliriz ne de lakabına karar verebiliriz. Kendine güvendiğin bir dövüş tarzı da mı aklına gelmiyor?」"
+
+#. ses: HST1_DTG_1439  (Taiga (Dojo))
+#: 花札-story1.ks:336
+msgctxt "page7.19"
+msgid "「Mhm. In that case, perhaps I shall be known as Tora."
+msgstr "「Mhm. Madem öyle, belki de Tora diye anılayım."
+
+#. ses: HST1_DTG_1440  (Taiga (Dojo))
+#: 花札-story1.ks:339
+msgctxt "page7.20"
+msgid "Yes, Servant Tora!」"
+msgstr "Evet, Hizmetkar Tora!」"
+
+#. ses: HST1_DIR_1315  (Illya (Dojo))
+#: 花札-story1.ks:342
+msgctxt "page7.21"
+msgid "「\"Tora\"? Oh, a tiger, you mean. Very well, I shall call you Taiga.」"
+msgstr "「“Tora” mı? Ha, tiger yani. Peki, sana Taiga diyeceğim.」"
+
+#. ses: HST1_DTG_1441  (Taiga (Dojo))
+#: 花札-story1.ks:347
+msgctxt "page7.22"
+msgid "「Eh, how come only that word is in English!?"
+msgstr "「Ha, neden sadece o kelime İngilizce!?"
+
+#. ses: HST1_DTG_1442  (Taiga (Dojo))
+#: 花札-story1.ks:349
+msgctxt "page7.23"
+msgid "Since you are German, shouldn't you say Tee-ger!?」"
+msgstr "Sen Alman olduğuna göre Tee-ger demen gerekmez mi!?」"
+
+#. ses: HST1_DIR_1316  (Illya (Dojo))
+#: 花札-story1.ks:352
+msgctxt "page7.24"
+msgid "「\"Taiga\" is shorter. Didn't I say, the small dominates the large.」"
+msgstr "「“Taiga” daha kısa. Demedim mi, küçük olan büyüğe hükmeder.」"
+
+#. ses: HST1_DIR_1317  (Illya (Dojo))
+#: 花札-story1.ks:357
+msgctxt "page8.0"
+msgid "「Then, let's go, Taiga. First, as I had promised, we'll go report to the church.」"
+msgstr "「Hadi gidelim, Taiga. Önce söz verdiğim gibi kiliseye gidip bildireceğiz.」"
+
+#. ses: HST1_DTG_1443  (Taiga (Dojo))
+#: 花札-story1.ks:362
+msgctxt "page8.1"
+msgid "「Waaah!"
+msgstr "「Vaaay!"
+
+#. ses: HST1_DTG_1444  (Taiga (Dojo))
+#: 花札-story1.ks:364
+msgctxt "page8.2"
+msgid "Don't call me Taiga!」"
+msgstr "Bana Taiga deme!」"
+
+#. ses: HST1_DTG_1445  (Taiga (Dojo))
+#: 花札-story1.ks:374
+msgctxt "page8.3"
+msgid "「I see."
+msgstr "「Anlıyorum."
+
+#. ses: HST1_DTG_1446  (Taiga (Dojo))
+#: 花札-story1.ks:376
+msgctxt "page8.4"
+msgid "Basically, we must defeat the Masters of all the other 6 teams, right?」"
+msgstr "Yani temelde öteki 6 takımın Efendilerini yenmemiz gerekiyor, değil mi?」"
+
+#. ses: HST1_DIR_1318  (Illya (Dojo))
+#: 花札-story1.ks:379
+msgctxt "page8.5"
+msgid "「Yes. The Masters each have a star piece, so we defeat them one by one to take their stars.」"
+msgstr "「Evet. Efendilerin her birinde bir yıldız parçası var, onları tek tek yenip yıldızlarını alacağız.」"
+
+#. ses: HST1_DIR_1319  (Illya (Dojo))
+#: 花札-story1.ks:382
+msgctxt "page8.6"
+msgid "「The Holy Grail ultimately appears before the team that has collected all seven stars and grants our wish.」"
+msgstr "「Kutsal Kase sonunda yedi yıldızın hepsini toplayan takımın önünde belirir ve dileğimizi yerine getirir.」"
+
+#. ses: HST1_DTG_1448  (Taiga (Dojo))
+#: 花札-story1.ks:385
+msgctxt "page8.7"
+msgid "「W-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST1_DTG_1449 splitpart=2]Wonderful... That means if I manage to win the Grail, even impossible dreams, like getting my own individual scenario, would be within my grasp!?」"
+msgstr "「H-[hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST1_DTG_1449 splitpart=2]Harika... Yani Kaseyi kazanmayı başarırsam, kendime ait bir senaryo gibi imkansız hayaller bile elimin altında olacak, öyle mi!?」"
+
+#. ses: HST1_DIR_1320  (Illya (Dojo))
+#: 花札-story1.ks:389
+msgctxt "page8.8"
+msgid "「Of course! Heroine of school, heroine of locked-room murder mysteries, heroine of world conquest... You can get whatever you want!」"
+msgstr "「Elbette! Okulun kadın kahramanı, kilitli oda cinayetlerinin kadın kahramanı, dünya fethinin kadın kahramanı... Ne istersen alabilirsin!」"
+
+#. ses: HST1_DIR_1321  (Illya (Dojo))
+#: 花札-story1.ks:392
+msgctxt "page8.9"
+msgid "「...Fufu, it seems our wishes are alike, Taiga. We may be discontent with each other, but shouldn't we collaborate to achieve our goals?」"
+msgstr "「...Fufu, dileklerimiz benziyor gibi, Taiga. Birbirimizden memnun olmayabiliriz ama hedeflerimize ulaşmak için iş birliği yapmamalı mıyız?」"
+
+#. ses: HST1_DTG_1450  (Taiga (Dojo))
+#: 花札-story1.ks:395
+msgctxt "page8.10"
+msgid "「Okay, I like that, Illya-chan! Until we get the Holy Grail, we are one in body and soul. There will be no lies between us!」"
+msgstr "「Tamam, bunu sevdim, Illya-chan! Kutsal Kaseyi ele geçirene kadar etle tırnağız. Aramızda yalan olmayacak!」"
+
+#. ses: HST1_DTG_1451  (Taiga (Dojo))
+#: 花札-story1.ks:398
+msgctxt "page8.11"
+msgid "「Fufufu, but only until we get the Holy Grail!」"
+msgstr "「Fufufu, ama yalnız Kutsal Kaseyi ele geçirene kadar!」"
+
+#. ses: HST1_DIR_1322  (Illya (Dojo))
+#: 花札-story1.ks:401
+msgctxt "page8.12"
+msgid "「Of course, Taiga. There is but one Holy Grail in this world.」"
+msgstr "「Elbette, Taiga. Bu dünyada yalnız bir Kutsal Kase var.」"
+
+#. ses: HST1_DTG_1453  (Taiga (Dojo))
+#: 花札-story1.ks:405
+msgctxt "page8.13"
+msgid "「Awesome, let's go for it![hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST1_DTG_1454 splitpart=2] Goal Number 1: a paradise for me and me only!」"
+msgstr "「Süper, hadi bakalım![hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HST1_DTG_1454 splitpart=2] 1 numaralı hedef: yalnız ve yalnız bana ait bir cennet!」"
+
+#. ses: HST1_DIR_1323  (Illya (Dojo))
+#: 花札-story1.ks:409
+msgctxt "page8.14"
+msgid "「No objections!"
+msgstr "「İtirazım yok!"
+
+#. ses: HST1_DIR_1324  (Illya (Dojo))
+#: 花札-story1.ks:411
+msgctxt "page8.15"
+msgid "Any obstacles shall be obliterated!」"
+msgstr "Her engel yok edilecek!」"
+
+#. ses: HST1_DIR_1326  (Illya (Dojo))
+#: 花札-story1.ks:418
+msgctxt "page9.0"
+msgid "「Fufu.」"
+msgstr "「Fufu.」"
+
+#. ses: HST1_DTG_1455  (Taiga (Dojo))
+#: 花札-story1.ks:422
+msgctxt "page9.1"
+msgid "「Fufufu.」"
+msgstr "「Fufufu.」"
+
+#. ses: HST1_DIT_1488  (DIT)
+#: 花札-story1.ks:424
+msgctxt "page9.2"
+msgid "[hfu][cm]「[hfl]「[hfu]Fu[hfl]Fu[hfu]fu[hfl]fu[hfu]fu[hfl]fu[hfu]fu [hfl]fu[hfu]fu[hfl]fu[hfu]fu[hfl]fu[hfu]fu[hfl]fu[hfu]fu[hfl]fu[hfu]fu[hfl]fu[hfu]fu [hfl]fu[hfu]fu[hfl]fu[hfu]...[hfl]...[hfu]...[hfl]...[hfu]...[hfl]...[hfu]...[hfl]...[hfu]![hfl]![hfu]![hfl]![hfu]![hfl]![hfu]![hfl]![hfu]![hfl]![hfu]」[hfl]」"
+msgstr "[hfu][cm]「[hfl]「[hfu]Fu[hfl]Fu[hfu]fu[hfl]fu[hfu]fu[hfl]fu[hfu]fu [hfl]fu[hfu]fu[hfl]fu[hfu]fu[hfl]fu[hfu]fu[hfl]fu[hfu]fu[hfl]fu[hfu]fu[hfl]fu[hfu]fu [hfl]fu[hfu]fu[hfl]fu[hfu]...[hfl]...[hfu]...[hfl]...[hfu]...[hfl]...[hfu]...[hfl]...[hfu]![hfl]![hfu]![hfl]![hfu]![hfl]![hfu]![hfl]![hfu]![hfl]![hfu]」[hfl]」"
+
+#. ses: HST1_DIR_1327  (Illya (Dojo))
+#: 花札-story1.ks:439
+msgctxt "page9.3"
+msgid "「And thus, Taiga and I will participate in this war as a team.」"
+msgstr "「Böylece Taiga ile ben bu savaşa takım olarak katılacağız.」"
+
+#. ses: HST1_DIR_1328  (Illya (Dojo))
+#: 花札-story1.ks:443
+msgctxt "page10.0"
+msgid "「I have Command Spells and a Servant, so you should have no complaints there, right?」"
+msgstr "「Komut Büyülerim ve bir Hizmetkarım var, bu konuda bir şikayetin olmaz, değil mi?」"
+
+#. ses: HST1_KOT_1356  (Kotomine)
+#: 花札-story1.ks:447
+msgctxt "page10.1"
+msgid "「......Looks like there is nothing left for me to say."
+msgstr "「......Görünüşe göre söyleyecek bir şeyim kalmadı."
+
+#. ses: HST1_KOT_1357  (Kotomine)
+#: 花札-story1.ks:449
+msgctxt "page10.2"
+msgid "All the Servants have already gathered, but every rule has an exception.」"
+msgstr "Bütün Hizmetkarlar çoktan toplandı ama her kuralın bir istisnası vardır.」"
+
+#. ses: HST1_KOT_1358  (Kotomine)
+#: 花札-story1.ks:452
+msgctxt "page10.3"
+msgid "「Very well. If you truly seek the Holy Grail, then you shall take that wish and with it consume the wishes of the others.」"
+msgstr "「Pekala. Kutsal Kaseyi gerçekten arıyorsan o dileği alacak ve onunla ötekilerin dileklerini yutacaksın.」"
+
+#. ses: HST1_DTG_1456  (Taiga (Dojo))
+#: 花札-story1.ks:455
+msgctxt "page10.4"
+msgid "「? A wish eating other wishes?"
+msgstr "「? Bir dilek başka dilekleri mi yiyor?"
+
+#. ses: HST1_DTG_1457  (Taiga (Dojo))
+#: 花札-story1.ks:457
+msgctxt "page10.5"
+msgid "Ummmm, isn't this Holy Grail War thing just about beating everyone up? Whatchoo talkin' 'bout?」"
+msgstr "Eee, bu Kutsal Kase Savaşı dediğin herkesi pataklamaktan ibaret değil mi? Neyden bahsediyon sen?」"
+
+#. ses: HST1_KOT_1359  (Kotomine)
+#: 花札-story1.ks:460
+msgctxt "page10.6"
+msgid "「Is that new slang you made up yourself, young lady?"
+msgstr "「Bu kendi uydurduğun yeni bir argo mu, genç hanım?"
+
+#. ses: HST1_KOT_1360  (Kotomine)
+#: 花札-story1.ks:462
+msgctxt "page10.7"
+msgid "\"Whatchoo talkin' 'bout\"... It may not be my style, but it may be well suited to someone like you.」"
+msgstr "“Neyden bahsediyon”... Benim tarzım olmayabilir ama senin gibi birine pek yakışabilir.」"
+
+#. ses: HST1_DIR_1329  (Illya (Dojo))
+#: 花札-story1.ks:465
+msgctxt "page10.8"
+msgid "「That ain't no new slang, cracka!」"
+msgstr "「O yeni argo falan değil be, moruk!」"
+
+#. ses: HST1_DIR_1330  (Illya (Dojo))
+#: 花札-story1.ks:469
+msgctxt "page11.0"
+msgid "「Taiga, what Kotomine is saying is, \"Whatever, just get out there and do what you like with your opponents!\"」"
+msgstr "「Taiga, Kotomine'nin dediği şu: “Her neyse, çıkın gidin ve rakiplerinize canınız ne isterse yapın!”」"
+
+#. ses: HST1_DTG_1458  (Taiga (Dojo))
+#: 花札-story1.ks:472
+msgctxt "page11.1"
+msgid "「Really? Hmmm..."
+msgstr "「Sahi mi? Hmmm..."
+
+#. ses: HST1_DTG_1459  (Taiga (Dojo))
+#: 花札-story1.ks:474
+msgctxt "page11.2"
+msgid "But besides that, Illya-chan. Why's dat cracka makin' dat face?」"
+msgstr "Ama onu bırak da Illya-chan. O moruk niye öyle surat yapıyo?」"
+
+#. ses: HST1_DTG_1460  (Taiga (Dojo))
+#: 花札-story1.ks:477
+msgctxt "page11.3"
+msgid "「Did something bad happen to him?"
+msgstr "「Başına kötü bir şey mi geldi?"
+
+#. ses: HST1_DTG_1461  (Taiga (Dojo))
+#: 花札-story1.ks:479
+msgctxt "page11.4"
+msgid "Like, losing his wallet, or maybe not getting much screen time in the original story.」"
+msgstr "Cüzdanını kaybetmek gibi, ya da belki asıl hikayede pek ekran süresi alamamak gibi.」"
+
+#. ses: HST1_DIR_1331  (Illya (Dojo))
+#: 花札-story1.ks:486
+msgctxt "page11.5"
+msgid "「Shh...! Taiga, you don't talk about things like someone's face right in front of them.」"
+msgstr "「Şşt...! Taiga, birinin suratı gibi şeyleri tam yüzüne karşı konuşmazsın.」"
+
+#. ses: HST1_DIR_1332  (Illya (Dojo))
+#: 花札-story1.ks:489
+msgctxt "page11.6"
+msgid "「That is Kotomine's true nature. Always gloomy. A black curtain. And no matter how much he tries, he has that disheveled hair in the back.」"
+msgstr "「Kotomine'nin gerçek doğası bu. Hep kasvetli. Kara bir perde. Ne kadar uğraşırsa uğraşsın arkada o dağınık saçı da duruyor.」"
+
+#. ses: HST1_DIR_1333  (Illya (Dojo))
+#: 花札-story1.ks:492
+msgctxt "page11.7"
+msgid "「Well, he's that kind of character, so no one minds it...」"
+msgstr "「Eh, o öyle bir karakter, o yüzden kimse takmıyor...」"
+
+#. ses: HST1_DIR_1334  (Illya (Dojo))
+#: 花札-story1.ks:498
+msgctxt "page11.8"
+msgid "「Look, he seems to be offended. Let us end this topic here.」"
+msgstr "「Bak, gücenmiş gibi. Bu konuyu burada kapatalım.」"
+
+#. ses: HST1_DTG_1462  (Taiga (Dojo))
+#: 花札-story1.ks:501
+msgctxt "page11.9"
+msgid "「I see. I thought I'd make friends with a fellow overlooked character, guess I oughta give up.」"
+msgstr "「Anlıyorum. Göz ardı edilen bir karakter yoldaşımla arkadaş olayım demiştim, vazgeçsem iyi olacak galiba.」"
+
+#. ses: HST1_DTG_1463  (Taiga (Dojo))
+#: 花札-story1.ks:504
+msgctxt "page11.10"
+msgid "「Yeah, what if you catch the no-screentime bug from him?」"
+msgstr "「Evet, ya ondan ekran süresizlik mikrobu kaparsan?」"
+
+#. ses: HST1_KOT_1363  (Kotomine)
+#: 花札-story1.ks:507
+msgctxt "page11.11"
+msgid "「...Is that all?"
+msgstr "「...Hepsi bu mu?"
+
+#. ses: HST1_KOT_1364  (Kotomine)
+#: 花札-story1.ks:509
+msgctxt "page11.12"
+msgid "In that case, hurry up and leave. It appears the two of you need not be instructed about the rules.」"
+msgstr "Öyleyse acele edip gidin. Görünüşe göre ikinize kuralları öğretmeye gerek yok.」"
+
+#. ses: HST1_KOT_1365  (Kotomine)
+#: 花札-story1.ks:512
+msgctxt "page11.13"
+msgid "「Do as your instincts tell you. You shall wander about the town and pick fights with the other Masters the way you see fit.」"
+msgstr "「İçgüdüleriniz ne diyorsa onu yapın. Kasabada dolaşacak ve öteki Efendilere uygun gördüğünüz şekilde kavga çıkaracaksınız.」"
+
+#. ses: HST1_DTG_1464  (Taiga (Dojo))
+#: 花札-story1.ks:516
+msgctxt "page11.14"
+msgid "「Sir, yes sir!"
+msgstr "「Emredersiniz efendim!"
+
+#. ses: HST1_DTG_1465  (Taiga (Dojo))
+#: 花札-story1.ks:518
+msgctxt "page11.15"
+msgid "We like this plan!」"
+msgstr "Bu plan hoşumuza gitti!」"
+
+#. ses: HST1_DTG_1466  (Taiga (Dojo))
+#: 花札-story1.ks:522
+msgctxt "page12.0"
+msgid "「As expected of a priest!"
+msgstr "「Bir rahipten beklenen de bu!"
+
+#. ses: HST1_DTG_1467  (Taiga (Dojo))
+#: 花札-story1.ks:524
+msgctxt "page12.1"
+msgid "I barely said a word, yet you saw right down to my character!」"
+msgstr "Neredeyse tek kelime etmedim ama karakterimin ta içini gördün!」"
+
+#. ses: HST1_KOT_1366  (Kotomine)
+#: 花札-story1.ks:527
+msgctxt "page12.2"
+msgid "「Oh no, you are looking too much into it."
+msgstr "「Yo yo, fazla anlam yüklüyorsun."
+
+#. ses: HST1_KOT_1367  (Kotomine)
+#: 花札-story1.ks:529
+msgctxt "page12.3"
+msgid "A discerning eye may well be due to this work, yet I cannot appraise that which is zero to begin with.」"
+msgstr "Keskin bir göz bu işten ileri gelebilir ama en başta sıfır olan bir şeye değer biçemem.」"
+
+#. ses: HST1_KOT_1368  (Kotomine)
+#: 花札-story1.ks:532
+msgctxt "page12.4"
+msgid "「A zero multiplied by anything remains a zero."
+msgstr "「Sıfır neyle çarpılırsa çarpılsın sıfır kalır."
+
+#. ses: HST1_KOT_1369  (Kotomine)
+#: 花札-story1.ks:534
+msgctxt "page12.5"
+msgid "A man of my talent cannot give an estimate of your worth.」"
+msgstr "Benim yeteneğimde biri bile değerine dair bir tahmin veremez.」"
+
+#. ses: HST1_DTG_1468  (Taiga (Dojo))
+#: 花札-story1.ks:537
+msgctxt "page12.6"
+msgid "「Oh no, don't be so shy.」"
+msgstr "「Ay yok, bu kadar utanma.」"
+
+#. ses: HST1_DTG_1469  (Taiga (Dojo))
+#: 花札-story1.ks:541
+msgctxt "page12.7"
+msgid "「Hmm, now that I look, he's a pretty handsome priest, isn't he?[br]"
+msgstr "「Hmm, şimdi bakıyorum da bayağı yakışıklı bir rahipmiş, değil mi?[br]"
+
+#: 花札-story1.ks:542
+msgctxt "page12.8"
+msgid "May even make my heart flutter, just a bit.」"
+msgstr "Kalbimi azıcık pır pır ettirebilir bile.」"
+
+#. ses: HST1_DTG_1470  (Taiga (Dojo))
+#: 花札-story1.ks:546
+msgctxt "page13.0"
+msgid "「Us fellow minor characters sharing a drink or two, how about it?」"
+msgstr "「Biz yan karakter yoldaşları bir iki kadeh paylaşsak, ne dersin?」"
+
+#. ses: HST1_DTG_1471  (Taiga (Dojo))
+#: 花札-story1.ks:549
+msgctxt "page13.1"
+msgid "「Oh, and just chop that mop.」"
+msgstr "「Ha, bir de şu paçavra saçı kes.」"
+
+#. ses: HST1_KOT_1370  (Kotomine)
+#: 花札-story1.ks:554
+msgctxt "page13.2"
+msgid "「Hahaha. Hahahaha. Hahahahahahahahahaha!」"
+msgstr "「Hahaha. Hahahaha. Hahahahahahahahahaha!」"
+
+#. ses: HST1_KOT_1371  (Kotomine)
+#: 花札-story1.ks:559
+msgctxt "page14.0"
+msgid "「[line len=3]Young lady."
+msgstr "「[line len=3]Küçük hanım."
+
+#. ses: HST1_KOT_1372  (Kotomine)
+#: 花札-story1.ks:561
+msgctxt "page14.1"
+msgid "Joke or not, this is not something an unmarried woman is permitted to speak of.」"
+msgstr "Şaka da olsa, evlenmemiş bir kadının ağzına alabileceği bir şey değil bu.」"
+
+#. ses: HST1_DIR_1335  (Illya (Dojo))
+#: 花札-story1.ks:565
+msgctxt "page14.2"
+msgid "「...Wow... Kotomine, there's blood coming out of your fist...」"
+msgstr "「...Vay... Kotomine, yumruğundan kan geliyor...」"
+
+#. ses: HST1_DIR_1336  (Illya (Dojo))
+#: 花札-story1.ks:569
+msgctxt "page15.0"
+msgid "「I never imagined there could be a human being capable of upsetting this man.」"
+msgstr "「Bu adamı sinirlendirebilecek bir insanın var olabileceğini hiç hayal etmemiştim.」"
+
+#. ses: HST1_KOT_1373  (Kotomine)
+#: 花札-story1.ks:572
+msgctxt "page15.1"
+msgid "「Well then. Continuing this unhappy conversation any further is nothing but a waste of time.」"
+msgstr "「Peki. Bu tatsız sohbeti daha fazla sürdürmek vakit kaybından başka bir şey değil.」"
+
+#. ses: HST1_KOT_1374  (Kotomine)
+#: 花札-story1.ks:575
+msgctxt "page15.2"
+msgid "「The Master located at the Emiya residence is easy to defeat."
+msgstr "「Emiya konağında bulunan Efendi kolay yenilir."
+
+#. ses: HST1_KOT_1375  (Kotomine)
+#: 花札-story1.ks:577
+msgctxt "page15.3"
+msgid "How about heading there for a test of your abilities?」"
+msgstr "Yeteneklerinizi sınamak için oraya gitmeye ne dersiniz?」"
+
+#. ses: HST1_DTG_1472  (Taiga (Dojo))
+#: 花札-story1.ks:580
+msgctxt "page15.4"
+msgid "「Ah, thanks for the heads-up."
+msgstr "「Ah, haber verdiğin için sağ ol."
+
+#. ses: HST1_DTG_1473  (Taiga (Dojo))
+#: 花札-story1.ks:582
+msgctxt "page15.5"
+msgid "We're most grateful for this useful bit of information.」"
+msgstr "Bu faydalı bilgi için minnettarız.」"
+
+#. ses: HST1_DTG_1474  (Taiga (Dojo))
+#: 花札-story1.ks:586
+msgctxt "page16.0"
+msgid "「[line len=3]You ready, Illya-chan?」"
+msgstr "「[line len=3]Hazır mısın, Illya-chan?」"
+
+#. ses: HST1_DIR_1337  (Illya (Dojo))
+#: 花札-story1.ks:589
+msgctxt "page16.1"
+msgid "「Yes. I had already set it as our first target. There is no need for Kotomine to tell me that.」"
+msgstr "「Evet. Zaten ilk hedefimiz olarak belirlemiştim. Bunu Kotomine'nin söylemesine gerek yok.」"
+
+#. ses: HST1_DTG_1475  (Taiga (Dojo))
+#: 花札-story1.ks:592
+msgctxt "page16.2"
+msgid "「Great, then let's go!」"
+msgstr "「Harika, o zaman gidiyoruz!」"
+
+#. ses: HST1_DTG_1476  (Taiga (Dojo))
+#: 花札-story1.ks:596
+msgctxt "page17.0"
+msgid "「See ya, priest! We'll bring you a souvenir or something once we get the Grail!」"
+msgstr "「Görüşürüz rahip! Kaseyi alınca sana hediyelik falan getiririz!」"
+
+#. ses: HST1_DIR_1338  (Illya (Dojo))
+#: 花札-story1.ks:599
+msgctxt "page17.1"
+msgid "「See. I can't even tell if my Servant is actually greedy or not. That's how it is, so see you later, okay?」"
+msgstr "「Gördün mü. Hizmetkarım gerçekten açgözlü mü, onu bile anlayamıyorum. Durum bu, o yüzden sonra görüşürüz, tamam mı?」"
+
+#. ses: HST1_KOT_1376  (Kotomine)
+#: 花札-story1.ks:603
+msgctxt "page17.2"
+msgid "「Hm. I shall be waiting, with no expectations at all.」"
+msgstr "「Hım. Hiçbir beklentim olmadan bekliyor olacağım.」"
+
+#. ses: HST1_DIR_1339  (Illya (Dojo))
+#: 花札-story1.ks:610
+msgctxt "page17.3"
+msgid "「Alright, off to Shirou's place first.」"
+msgstr "「Pekala, önce Shirou'nun evine.」"
+
+#. ses: HST1_DIR_1340  (Illya (Dojo))
+#: 花札-story1.ks:614
+msgctxt "page18.0"
+msgid "「Our destination is clear. Shall we go raid it with the force of a rampaging dump truck now?」"
+msgstr "「Hedefimiz belli. Şimdi kudurmuş bir damperli kamyon gibi baskına gidelim mi?」"
+
+#. ses: HST1_DTG_1477  (Taiga (Dojo))
+#: 花札-story1.ks:617
+msgctxt "page18.1"
+msgid "「My thoughts exactly. I, Tora, have nothing like an older sister's role for anyone named Shirou, but I still think we ought to take care of him right from the start.」"
+msgstr "「Tam da aklımdan geçen. Ben, Tora, Shirou adındaki hiç kimseye ablalık falan yapmıyorum ama yine de en baştan icabına bakmamız gerektiğini düşünüyorum.」"
+
+#. ses: HST1_DTG_1478  (Taiga (Dojo))
+#: 花札-story1.ks:621
+msgctxt "page18.2"
+msgid "「Or, rather, I shall have him pay for making light of his big sister...!」"
+msgstr "「Daha doğrusu, ablasını hafife almanın bedelini ona ödeteceğim...!」"
+
+#. ses: HST1_DIR_1341  (Illya (Dojo))
+#: 花札-story1.ks:625
+msgctxt "page18.3"
+msgid "「You are quite right.」"
+msgstr "「Çok haklısın.」"
+
+#. ses: HST1_DIR_1343  (Illya (Dojo))
+#: 花札-story1.ks:629
+msgctxt "page19.0"
+msgid "「Yes, we'll make Shirou know his true place[line len=3][hfwaitvoice canskip=1][hffacechg chara=ブルマイリヤ face=ふっ2 layer=0 time=200][play storage=bgm12.ogg][hfsay storage=HST1_DIR_1344 splitpart=2]But before that, how about we have a friendly little warmup?」"
+msgstr "「Evet, Shirou'ya haddini bildireceğiz[line len=3][hfwaitvoice canskip=1][hffacechg chara=ブルマイリヤ face=ふっ2 layer=0 time=200][play storage=bgm12.ogg][hfsay storage=HST1_DIR_1344 splitpart=2]Ama ondan önce samimi, küçük bir ısınmaya ne dersin?」"
+
+#. ses: HST1_DTG_1479  (Taiga (Dojo))
+#: 花札-story1.ks:632
+msgctxt "page19.1"
+msgid "「Hm? What's with the scary face, Illya-chan?」"
+msgstr "「Hm? O korkunç surat da ne, Illya-chan?」"
+
+#. ses: HST1_DTG_1480  (Taiga (Dojo))
+#: 花札-story1.ks:636
+msgctxt "page20.0"
+msgid "「What, is it unrequited love? Or maybe just bloodthirst pouring out?」"
+msgstr "「Ne oldu, karşılıksız aşk mı? Yoksa içinden kana susamışlık mı taşıyor?」"
+
+#. ses: HST1_DIR_1345  (Illya (Dojo))
+#: 花札-story1.ks:639
+msgctxt "page20.1"
+msgid "「Yes. I'm the type that just enjoys her games.」"
+msgstr "「Evet. Ben oyunlarının tadını çıkarmayı seven tiplerdenim.」"
+
+#. ses: HST1_DIR_1346  (Illya (Dojo))
+#: 花札-story1.ks:643
+msgctxt "page21.0"
+msgid "「Hey, stop hiding and come out already, Wakame-san.」"
+msgstr "「Hey, saklanmayı bırak da çık artık, Wakame-san.」"
+
+#. ses: HST1_SIW_1377  (SIW)
+#: 花札-story1.ks:647
+msgctxt "page21.1"
+msgid "「Heh[line len=3]Not bad at all, young lady."
+msgstr "「Heh[line len=3]Hiç fena değil, küçük hanım."
+
+#. ses: HST1_SIW_1378  (SIW)
+#: 花札-story1.ks:649
+msgctxt "page21.2"
+msgid "As expected of a magus chosen to be a Master. Not much to look at, yet already an adult on the inside.」"
+msgstr "Efendi olmak için seçilmiş bir büyücüden bekleneceği gibi. Görünüşü pek bir şeye benzemiyor ama içi çoktan yetişkin.」"
+
+#. ses: HST1_SIW_1379  (SIW)
+#: 花札-story1.ks:652
+msgctxt "page21.3"
+msgid "「Too bad you came all the way to Japan only to have it all end here.」"
+msgstr "「Japonya'ya kadar gelip her şeyin burada bitmesi ne yazık.」"
+
+#. ses: HST1_SIW_1380  (SIW)
+#: 花札-story1.ks:655
+msgctxt "page21.4"
+msgid "「Why, you may ask? Because your Servant will soon become mine.」"
+msgstr "「Neden mi diyorsun? Çünkü Hizmetkarın yakında benim olacak.」"
+
+#. ses: HST1_SIW_1381  (SIW)
+#: 花札-story1.ks:658
+msgctxt "page21.5"
+msgid "「Come now, don't make it painful for yourself and just transfer the Master's role to me.」"
+msgstr "「Hadi, kendine eziyet etme de Efendilik rolünü bana devret.」"
+
+#. ses: HST1_DTG_1481  (Taiga (Dojo))
+#: 花札-story1.ks:662
+msgctxt "page21.6"
+msgid "「Hmm? Who's that? Someone you know, Illya-chan? He looks kind of pale, though.」"
+msgstr "「Hmm? Kim bu? Tanıdığın biri mi, Illya-chan? Biraz solgun görünüyor gerçi.」"
+
+#. ses: HST1_DIR_1347  (Illya (Dojo))
+#: 花札-story1.ks:665
+msgctxt "page21.7"
+msgid "「Don't know him. Must be the character that's supposed to get beaten up. Not even colored.」"
+msgstr "「Tanımıyorum. Dayak yemesi gereken karakter herhalde. Renklendirilmemiş bile.」"
+
+#. ses: HST1_DIR_1348  (Illya (Dojo))
+#: 花札-story1.ks:669
+msgctxt "page22.0"
+msgid "「Like a tutorial dummy."
+msgstr "「Eğitim mankeni gibi."
+
+#. ses: HST1_DIR_1349  (Illya (Dojo))
+#: 花札-story1.ks:671
+msgctxt "page22.1"
+msgid "Not a lot of lines, and probably safe to ignore altogether.」"
+msgstr "Pek repliği yok, muhtemelen tamamen görmezden gelsek de olur.」"
+
+#. ses: HST1_DTG_1482  (Taiga (Dojo))
+#: 花札-story1.ks:675
+msgctxt "page22.2"
+msgid "「Oh, I see, just a passerby! That means I can just beat him up!」"
+msgstr "「Ha, anladım, sadece yoldan geçen biri! Demek ki onu rahatça dövebilirim!」"
+
+#. ses: HST1_DTG_1483  (Taiga (Dojo))
+#: 花札-story1.ks:678
+msgctxt "page22.3"
+msgid "「What a relief! He was starting to look like one of my students, so I thought, \"What would I do if that's one of his relatives!?\"」"
+msgstr "「Ne rahatlama! Öğrencilerimden birine benzemeye başlamıştı da, “Ya bu onun bir akrabasıysa ne yaparım!?” diye düşünmüştüm.」"
+
+#. ses: HST1_SIW_1382  (SIW)
+#: 花札-story1.ks:681
+msgctxt "page22.4"
+msgid "「I'm 100% a student of yours,[hfchance layer=0] you useless teacher!"
+msgstr "「Ben yüzde yüz senin öğrencinim,[hfchance layer=0] seni işe yaramaz hoca!"
+
+#. ses: HST1_SIW_1383  (SIW)
+#: 花札-story1.ks:683
+msgctxt "page22.5"
+msgid "And what kind of a person goes around beating up passersby in the first place!?」"
+msgstr "Hem ne biçim insan ortalıkta yoldan geçenleri döver!?」"
+
+#. ses: HST1_SIW_1384  (SIW)
+#: 花札-story1.ks:686
+msgctxt "page22.6"
+msgid "「...Besides, why are you even here, Fujimura? A support character needs to act support character-like. Go back to the Fujimura residence, the one that doesn't even have a background made, eat an orange and go to bed.」"
+msgstr "「...Ayrıca sen niye buradasın, Fujimura? Yan karakter yan karakter gibi davranmalı. Arka planı bile çizilmemiş Fujimura konağına dön, bir portakal ye ve yat uyu.」"
+
+#. ses: HST1_SIW_1385  (SIW)
+#: 花札-story1.ks:689
+msgctxt "page22.7"
+msgid "「I have some business to settle with this young lady. No time to waste on middle-aged hags.」"
+msgstr "「Benim bu küçük hanımla halledeceğim bir işim var. Orta yaşlı cadılara harcayacak vaktim yok.」"
+
+#. ses: HST1_DTG_1484  (Taiga (Dojo))
+#: 花札-story1.ks:692
+msgctxt "page22.8"
+msgid "「Ahahahaha. Say, Illya-chan, mind if I teach him some manners?」"
+msgstr "「Ahahahaha. Illya-chan, buna biraz terbiye öğretmemin sakıncası var mı?」"
+
+#. ses: HST1_DIR_1350  (Illya (Dojo))
+#: 花札-story1.ks:695
+msgctxt "page22.9"
+msgid "「Sure, do as you please."
+msgstr "「Tabii, istediğin gibi yap."
+
+#. ses: HST1_DIR_1351  (Illya (Dojo))
+#: 花札-story1.ks:697
+msgctxt "page22.10"
+msgid "This will be a good warmup. Use him to show me your strength.」"
+msgstr "Güzel bir ısınma olur. Onu kullanarak bana gücünü göster.」"
+
+#. ses: HST1_DTG_1485  (Taiga (Dojo))
+#: 花札-story1.ks:701
+msgctxt "page22.11"
+msgid "「Roger. Heh, better watch out, baby. Watch me fighting for too long, and before you know it, you may just become my apprentice instead.」"
+msgstr "「Anlaşıldı. Heh, dikkat et bebeğim. Dövüşümü fazla uzun izlersen, bir de bakmışsın benim çırağım oluvermişsin.」"
+
+#. ses: HST1_SIW_1386  (SIW)
+#: 花札-story1.ks:704
+msgctxt "page22.12"
+msgid "「...? Huh, why are you coming at me? Ain't got nothing to do with you, Fujimura.」"
+msgstr "「...? Ha, niye üstüme geliyorsun? Bunun seninle hiç alakası yok, Fujimura.」"
+
+#. ses: HST1_SIW_1387  (SIW)
+#: 花札-story1.ks:708
+msgctxt "page23.0"
+msgid "「Hey, this is a Holy Grail War, you know? Not a scene for a violent school teacher to show up in, you know?」"
+msgstr "「Hey, burası Kutsal Kase Savaşı, biliyorsun değil mi? Zorba bir okul öğretmeninin ortaya çıkacağı sahne değil, biliyorsun değil mi?」"
+
+#. ses: HST1_DTG_1486  (Taiga (Dojo))
+#: 花札-story1.ks:712
+msgctxt "page23.1"
+msgid "「Fufufufu. A perfect teacher like Fujimura Taiga I am not!」"
+msgstr "「Fufufufu. Ben Fujimura Taiga gibi kusursuz bir öğretmen falan değilim!」"
+
+#. ses: HST1_DTG_1487  (Taiga (Dojo))
+#: 花札-story1.ks:716
+msgctxt "page24.0"
+msgid "「I am Tora! A Heroic Spirit of a tiger that brutalizes strangers for the sake of her wish!」"
+msgstr "「Ben Tora'yım! Dileği uğruna yabancıları hırpalayan bir kaplanın Kahraman Ruhu!」"
+
+#. ses: HST1_SIW_1388  (SIW)
+#: 花札-story1.ks:720
+msgctxt "page24.1"
+msgid "「Nonsense! Young lady, is this your Servant!? For real? No kidding?」"
+msgstr "「Saçmalık! Küçük hanım, bu mu senin Hizmetkarın!? Cidden mi? Şaka değil mi?」"
+
+#. ses: HST1_SIW_1389  (SIW)
+#: 花札-story1.ks:724
+msgctxt "page24.2"
+msgid "「Wahh, I don't want this! I don't even want to win!」"
+msgstr "「Vaaah, ben bunu istemiyorum! Kazanmak bile istemiyorum!」"
+
+#. ses: HST1_SIW_1390  (SIW)
+#: 花札-story1.ks:727
+msgctxt "page24.3"
+msgid "「Oh, I'll never make you get pre-release eroge for me again! [hfwww layer=0]Come back, Rider!!!」"
+msgstr "「Ah, bir daha sana çıkmadan eroge aldırmayacağım! [hfwww layer=0]Geri dön, Rider!!!」"
+

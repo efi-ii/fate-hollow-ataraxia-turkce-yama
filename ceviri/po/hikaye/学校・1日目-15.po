@@ -1,0 +1,417 @@
+# Fate/hollow ataraxia - 学校・1日目-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・1日目-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・1日目-15.ks:5
+msgctxt "page0.0"
+msgid "It's the afternoon break, which means time for lunch."
+msgstr "Öğle arası, yani yemek vakti."
+
+#: 学校・1日目-15.ks:6
+msgctxt "page0.1"
+msgid "Empty-handed as usual, I, who did not bring a lunchbox, am now faced with infinite possibilities..."
+msgstr "Her zamanki gibi eli boş, beslenme kutusu getirmemiş olan ben şimdi sonsuz olasılıklarla karşı karşıyayım..."
+
+#. ses: SCH0115_SHI_00a48  (Shirou)
+#: 学校・1日目-15.ks:9
+msgctxt "page0.2"
+msgid "“I could just go to the cafeteria like usual...”"
+msgstr "“Her zamanki gibi kantine gidebilirim...”"
+
+#: 学校・1日目-15.ks:13
+msgctxt "page1.0"
+msgid "Or I could get fancy, and rather than go to a convenience store, run to the Mount Miyama shopping district to buy something, go to Shinto to eat, and come back sometime before fifth period."
+msgstr "Ya da lükse kaçabilirim; market yerine Miyama Dağı çarşısına koşup bir şeyler alır, Shinto'ya gidip yer, beşinci ders başlamadan bir ara geri dönerim."
+
+#: 学校・1日目-15.ks:14
+msgctxt "page1.1"
+msgid "According to Gotou-kun, it's a rash choice that leaves you unsure as to whether you're going to eat lunch or go on a time trial."
+msgstr "Gotou-kun'a göre bu, öğle yemeği mi yiyeceğin yoksa zamana karşı yarışa mı gireceğin belli olmayan düşüncesizce bir tercih."
+
+#: 学校・1日目-15.ks:15
+msgctxt "page1.2"
+msgid "It is also said that there are those who completely forget about school and end up playing around Shinto."
+msgstr "Okulu tamamen unutup Shinto'da oyalanmaya dalanlar olduğu da söylenir."
+
+#. ses: SCH0115_SHI_00a49  (Shirou)
+#: 学校・1日目-15.ks:19
+msgctxt "page2.0"
+msgid "“...That's how it would be. Even if I just go to Shinto, and come back to school...”"
+msgstr "“...Aynen öyle olurdu. Sadece Shinto'ya gidip okula dönsem bile...”"
+
+#. ses: SCH0115_SAK_00a4a  (Sakura)
+#: 学校・1日目-15.ks:21
+msgctxt "page2.1"
+msgid "“? What would \"that\" be, Senpai?”"
+msgstr "“? “Öyle” olan ne, Senpai?”"
+
+#. ses: SCH0115_SHI_00a4b  (Shirou)
+#: 学校・1日目-15.ks:23
+msgctxt "page2.2"
+msgid "“Uh, going to Shinto for lunch and then coming back here.”"
+msgstr "“Şey, öğle yemeği için Shinto'ya gidip buraya geri dönmek.”"
+
+#. ses: SCH0115_SAK_00a4c  (Sakura)
+#: 学校・1日目-15.ks:26
+msgctxt "page2.3"
+msgid "“That's unreasonable! You can't! Don't do it, Senpai!"
+msgstr "“Bu mantıksız! Olmaz! Sakın yapma, Senpai!"
+
+#. ses: SCH0115_SAK_00a4d  (Sakura)
+#: 学校・1日目-15.ks:28
+msgctxt "page2.4"
+msgid "Besides, you don't need to go so far, since I made enough for you too, Senpai!”"
+msgstr "Hem o kadar uzağa gitmene gerek yok, senin için de yaptım, Senpai!”"
+
+#. ses: SCH0115_SHI_00a4e  (Shirou)
+#: 学校・1日目-15.ks:34
+msgctxt "page3.0"
+msgid "“Wha... Oh, it's you, Sakura."
+msgstr "“Ne... A, sen misin Sakura."
+
+#. ses: SCH0115_SHI_00a4f  (Shirou)
+#: 学校・1日目-15.ks:36
+msgctxt "page3.1"
+msgid "Well, I wasn't really considering it...”"
+msgstr "Yani, gerçekten düşünmüyordum...”"
+
+#: 学校・1日目-15.ks:37
+msgctxt "page3.2"
+msgid "Here she is. As I turn around, I see Sakura, holding a cloth-wrapped container in her hands."
+msgstr "İşte burada. Arkama döndüğümde elinde beze sarılı bir kutuyla Sakura'yı görüyorum."
+
+#: 学校・1日目-15.ks:38
+msgctxt "page3.3"
+msgid "...Sakura."
+msgstr "...Sakura."
+
+#: 学校・1日目-15.ks:39
+msgctxt "page3.4"
+msgid "Could it be that she's planning to go flower-viewing...? And skip school in the process."
+msgstr "Çiçek seyrine çıkmayı mı planlıyor acaba...? Bu arada da okulu asmayı."
+
+#. ses: SCH0115_SAK_00a50  (Sakura)
+#: 学校・1日目-15.ks:45
+msgctxt "page4.0"
+msgid "“Thank goodness, [waitvoice time=1700][chgfg storage=桜制服01c(中) time=300 textoff=0]I was worried you'd push yourself too much.”"
+msgstr "“Çok şükür, [waitvoice time=1700][chgfg storage=桜制服01c(中) time=300 textoff=0]kendini fazla zorlayacaksın diye endişelenmiştim.”"
+
+#. ses: SCH0115_SHI_00a51  (Shirou)
+#: 学校・1日目-15.ks:47
+msgctxt "page4.1"
+msgid "“If you're talking about me going too far, then I[line len=3]well, never mind."
+msgstr "“Fazla ileri gitmemden bahsediyorsan, ben[line len=3]neyse, boş ver."
+
+#. ses: SCH0115_SHI_00a52  (Shirou)
+#: 学校・1日目-15.ks:49
+msgctxt "page4.2"
+msgid "Sakura, is that a lunchbox?”"
+msgstr "Sakura, o beslenme kutusu mu?”"
+
+#: 学校・1日目-15.ks:50
+msgctxt "page4.3"
+msgid "As I point at it, [chgfg time=300 storage=桜制服09a(中) textoff=0]Sakura nods happily."
+msgstr "Parmağımla gösterince [chgfg time=300 storage=桜制服09a(中) textoff=0]Sakura neşeyle başını sallıyor."
+
+#: 学校・1日目-15.ks:51
+msgctxt "page4.4"
+msgid "Yeah, there is certainly more than enough in there... Is that what she was working so hard on this morning?"
+msgstr "Evet, içinde fazlasıyla yemek var kesin... Bu sabah o kadar uğraştığı şey bu muydu?"
+
+#. ses: SCH0115_SAK_00a53  (Sakura)
+#: 学校・1日目-15.ks:57
+msgctxt "page5.0"
+msgid "“Yes, I was thinking of having lunch together with you, Senpai.”"
+msgstr "“Evet, öğle yemeğini seninle birlikte yerim diye düşünmüştüm, Senpai.”"
+
+#. ses: SCH0115_SHI_00a54  (Shirou)
+#: 学校・1日目-15.ks:59
+msgctxt "page5.1"
+msgid "“Perfect timing. I didn't have anything for lunch either... Wait, three boxes just for the two of us?”"
+msgstr "“Tam zamanında. Benim de yiyecek bir şeyim yoktu... Bir dakika, sadece ikimiz için üç kutu mu?”"
+
+#. ses: SCH0115_SAK_00a55  (Sakura)
+#: 学校・1日目-15.ks:62
+msgctxt "page5.2"
+msgid "“As a matter of fact, I thought we could share some with Tohsaka-senpai too.”"
+msgstr "“Aslında Tohsaka-senpai ile de biraz paylaşırız diye düşünmüştüm.”"
+
+#: 学校・1日目-15.ks:63
+msgctxt "page5.3"
+msgid "I see, that's why there are three."
+msgstr "Anladım, üç tane olması bundanmış."
+
+#. ses: SCH0115_SHI_00a56  (Shirou)
+#: 学校・1日目-15.ks:67
+msgctxt "page6.0"
+msgid "“Gotcha. I'll go call Tohsaka.”"
+msgstr "“Tamam. Ben gidip Tohsaka'yı çağırayım.”"
+
+#. ses: SCH0115_SAK_00a57  (Sakura)
+#: 学校・1日目-15.ks:70
+msgctxt "page6.1"
+msgid "“No, that's all right, Senpai. Tohsaka-senpai should already be waiting for us on the roof.”"
+msgstr "“Yok, gerek yok, Senpai. Tohsaka-senpai bizi çatıda bekliyor olmalı.”"
+
+#. ses: SCH0115_SHI_00a58  (Shirou)
+#: 学校・1日目-15.ks:72
+msgctxt "page6.2"
+msgid "“Always one step ahead, I see. Ah, but are you okay as far as archery goes?”"
+msgstr "“Her zaman bir adım öndesin, anlaşıldı. Ha, peki okçuluk açısından sorun yok mu?”"
+
+#: 学校・1日目-15.ks:73
+msgctxt "page6.3"
+msgid "Since Sakura is the captain of the archery club now, it seems she usually has lunch at the range..."
+msgstr "Sakura artık okçuluk kulübünün kaptanı olduğuna göre genelde öğle yemeğini atış alanında yiyor gibi..."
+
+#. ses: SCH0115_SAK_00a59  (Sakura)
+#: 学校・1日目-15.ks:79
+msgctxt "page7.0"
+msgid "“I told everyone that I'd be going out for lunch today."
+msgstr "“Herkese bugün öğle yemeğine dışarı çıkacağımı söyledim."
+
+#. ses: SCH0115_SAK_00a5a  (Sakura)
+#: 学校・1日目-15.ks:82
+msgctxt "page7.1"
+msgid "So you don't need to worry about me. Let's go to the roof!”"
+msgstr "O yüzden beni merak etme. Hadi çatıya gidelim!”"
+
+#. ses: SCH0115_SAK_00a5b  (Sakura)
+#: 学校・1日目-15.ks:92
+msgctxt "page8.0"
+msgid "“Nee-san, have I kept you waiting?”"
+msgstr "“Nee-san, seni beklettim mi?”"
+
+#: 学校・1日目-15.ks:95
+msgctxt "page8.1"
+msgid "Away from the public eye, Sakura's way of addressing Tohsaka changes."
+msgstr "Meraklı gözlerden uzakta Sakura'nın Tohsaka'ya hitabı değişiyor."
+
+#: 学校・1日目-15.ks:96
+msgctxt "page8.2"
+msgid "Tohsaka is waiting for us on the rooftop with the usual expression on her face."
+msgstr "Tohsaka her zamanki yüz ifadesiyle çatıda bizi bekliyor."
+
+#: 学校・1日目-15.ks:97
+msgctxt "page8.3"
+msgid "The kind of face that would send her classmates running away in tears."
+msgstr "Sınıf arkadaşlarını ağlaya ağlaya kaçıracak türden bir ifade."
+
+#. ses: SCH0115_RIN_00a5c  (Rin)
+#: 学校・1日目-15.ks:102
+msgctxt "page9.0"
+msgid "“No, not at all."
+msgstr "“Hayır, hiç de değil."
+
+#. ses: SCH0115_RIN_00a5d  (Rin)
+#: 学校・1日目-15.ks:104
+msgctxt "page9.1"
+msgid "Moreover, I see you even managed to catch Emiya-kun.”"
+msgstr "Üstelik görüyorum ki Emiya-kun'u da yakalamayı başarmışsın.”"
+
+#. ses: SCH0115_SHI_00a5e  (Shirou)
+#: 学校・1日目-15.ks:106
+msgctxt "page9.2"
+msgid "“I could hardly turn down one of Sakura's homemade lunches."
+msgstr "“Sakura'nın ev yapımı yemeklerinden birini geri çeviremezdim."
+
+#. ses: SCH0115_SHI_00a5f  (Shirou)
+#: 学校・1日目-15.ks:108
+msgctxt "page9.3"
+msgid "And I didn't bring anything to eat today anyway.”"
+msgstr "Hem bugün yiyecek bir şey de getirmemiştim zaten.”"
+
+#. ses: SCH0115_RIN_00a60  (Rin)
+#: 学校・1日目-15.ks:111
+msgctxt "page9.4"
+msgid "“Same here. After Sakura went through the trouble of making it, it's only a matter of course that I partake.”"
+msgstr "“Ben de. Sakura zahmet edip yaptıktan sonra ortak olmam gayet doğal.”"
+
+#. ses: SCH0115_SAK_00a61  (Sakura)
+#: 学校・1日目-15.ks:116
+msgctxt "page10.0"
+msgid "“That's right, and so I did my best to prepare a little feast for Nee-san and Senpai!”"
+msgstr "“Evet, o yüzden Nee-san ile Senpai için küçük bir ziyafet hazırlamaya elimden geleni yaptım!”"
+
+#: 学校・1日目-15.ks:117
+msgctxt "page10.1"
+msgid "Sakura happily sets about opening the three stacked boxes and displaying the food inside."
+msgstr "Sakura neşeyle üst üste duran üç kutuyu açıp içindekileri sergilemeye koyuluyor."
+
+#: 学校・1日目-15.ks:121
+msgctxt "page11.0"
+msgid "[line len=3]Those boxes look like something you'd serve a New Year's feast in, but inside were an array of oni[ruby text=\"rice balls\"]giri, accompanied by a colorful assortment of sides. The festive red and white of the fish cakes is dazzling to the eyes."
+msgstr "[line len=3]Bu kutular yılbaşı ziyafeti sunulacak kutulara benziyor ama içlerinde renk renk garnitürlerle birlikte dizi dizi oni[ruby text=\"pirinç topu\"]giri var. Balık köftelerinin bayram havası veren kırmızı beyazı göz kamaştırıyor."
+
+#: 学校・1日目-15.ks:122
+msgctxt "page11.1"
+msgid "After taking up our chopsticks and saucers, we surround the lunchbox."
+msgstr "Yemek çubuklarımızı ve tabaklarımızı alıp kutunun etrafına toplanıyoruz."
+
+#. ses: SCH0115_RIN_00a62  (Rin)
+#: 学校・1日目-15.ks:128
+msgctxt "page12.0"
+msgid "“Ooh, not bad at all, Sakura. I can't believe you made all this in one morning.”"
+msgstr "“Ooo, hiç fena değil, Sakura. Bunların hepsini tek bir sabahta yaptığına inanamıyorum.”"
+
+#. ses: SCH0115_SAK_00a63  (Sakura)
+#: 学校・1日目-15.ks:131
+msgctxt "page12.1"
+msgid "“I did do some of the preparation yesterday. Once you make up your mind to cook for three, it's actually a lot more fun than cooking just for one, you know?”"
+msgstr "“Dün biraz ön hazırlık yaptım. Üç kişilik yemek yapmaya bir kere karar verince tek kişilik yapmaktan çok daha eğlenceli oluyor, biliyor musun?”"
+
+#: 学校・1日目-15.ks:135
+msgctxt "page13.0"
+msgid "Hands clasped in front of us, we bow in thanks for the meal."
+msgstr "Ellerimizi önümüzde birleştirip yemek için teşekkür ederek eğiliyoruz."
+
+#: 学校・1日目-15.ks:136
+msgctxt "page13.1"
+msgid "Being on the rooftop in fall with lunch spread out around us almost makes it look like we're on a picnic."
+msgstr "Sonbaharda çatıda, etrafımıza yayılmış yemekle neredeyse piknikteymişiz gibi görünüyoruz."
+
+#: 学校・1日目-15.ks:138
+msgctxt "page13.2"
+msgid "When I take a bite of the nori-wrapped onigiri, a lightly seasoned, savory taste spreads through my mouth. She used konbu... Yes, a refined choice indeed."
+msgstr "Nori sarılı onigiriden bir ısırık alınca ağzıma hafifçe tatlandırılmış, leziz bir tat yayılıyor. Konbu kullanmış... Evet, gerçekten ince bir seçim."
+
+#. ses: SCH0115_RIN_00a64  (Rin)
+#: 学校・1日目-15.ks:144
+msgctxt "page14.0"
+msgid "“This is really well done... I doubt I'd be able to match you on this.”"
+msgstr "“Bu cidden çok iyi olmuş... Bunda seninle boy ölçüşebileceğimi sanmıyorum.”"
+
+#. ses: SCH0115_SAK_00a65  (Sakura)
+#: 学校・1日目-15.ks:147
+msgctxt "page14.1"
+msgid "“Is that so? But I'm sure that you could make an amazing lunch too, Nee-san!”"
+msgstr "“Öyle mi? Ama eminim sen de harika bir yemek hazırlayabilirsin, Nee-san!”"
+
+#. ses: SCH0115_RIN_00a66  (Rin)
+#: 学校・1日目-15.ks:150
+msgctxt "page14.2"
+msgid "“...Well, it certainly would be a lunch that would amaze you, although probably not in the way you're thinking."
+msgstr "“...Eh, seni hayrete düşürecek bir yemek olacağı kesin ama muhtemelen düşündüğün anlamda değil."
+
+#. ses: SCH0115_RIN_00a67  (Rin)
+#: 学校・1日目-15.ks:152
+msgctxt "page14.3"
+msgid "I'm used to cooking for myself... which means I only do enough to meet the minimum requirements. Although that doesn't mean I'm opposed to luxury in my meals.”"
+msgstr "Kendime yemek yapmaya alışkınım... yani sadece asgari şartları karşılayacak kadarını yapıyorum. Gerçi bu, yemeklerde lükse karşı olduğum anlamına gelmiyor.”"
+
+#: 学校・1日目-15.ks:157
+msgctxt "page15.0"
+msgid "Sakura and I both nod in agreement at that."
+msgstr "Sakura ile ikimiz bunu başımızla onaylıyoruz."
+
+#: 学校・1日目-15.ks:158
+msgctxt "page15.1"
+msgid "...You could call it a masterful level of skill in saving money, or you could call it being sloppy only where yourself is concerned."
+msgstr "...Buna para biriktirmede ustalık da diyebilirsin, sadece kendin söz konusu olunca baştan savma davranmak da."
+
+#: 学校・1日目-15.ks:159
+msgctxt "page15.2"
+msgid "As fond as Tohsaka is of extravagance, she can't bring herself to spend money on it."
+msgstr "Tohsaka şatafata ne kadar düşkün olsa da buna para harcamaya bir türlü kıyamıyor."
+
+#. ses: SCH0115_RIN_00a68  (Rin)
+#: 学校・1日目-15.ks:165
+msgctxt "page16.0"
+msgid "“Well, it's not the kind of trait that can be changed anytime soon."
+msgstr "“Eh, öyle kısa sürede değişecek bir huy değil."
+
+#. ses: SCH0115_RIN_00a69  (Rin)
+#: 学校・1日目-15.ks:167
+msgctxt "page16.1"
+msgid "That's why I have to say, the way Sakura can be counted on to make enough for three people with such care and precision is really enviable.”"
+msgstr "O yüzden söylemem gerek, Sakura'nın üç kişilik yemeği bu kadar özenle ve titizlikle yapacağına güvenebilmek gerçekten imrenilecek bir şey.”"
+
+#. ses: SCH0115_SAK_00a6a  (Sakura)
+#: 学校・1日目-15.ks:170
+msgctxt "page16.2"
+msgid "“Oh no, not at all. I'm not sensitive to fine details the way Nee-san is, so this is the most I can do.”"
+msgstr "“Yok canım, hiç de değil. Nee-san gibi ince ayrıntılara duyarlı değilim, elimden ancak bu kadarı geliyor.”"
+
+#. ses: SCH0115_RIN_00a6b  (Rin)
+#: 学校・1日目-15.ks:175
+msgctxt "page17.0"
+msgid "“What are you talking about? It's delicious, and to top it off, the vegetable and persimmon tempura with stewed fish is so beautifully prepared.”"
+msgstr "“Ne diyorsun sen? Çok lezzetli, üstelik sebze ve hurma tempurasıyla yahni balık o kadar güzel hazırlanmış ki.”"
+
+#. ses: SCH0115_SAK_00a6c  (Sakura)
+#: 学校・1日目-15.ks:178
+msgctxt "page17.1"
+msgid "“If you cook fried foods this way, they'll keep for several days. I learned that from Senpai.”"
+msgstr "“Kızartmaları böyle yaparsan birkaç gün dayanır. Bunu Senpai'den öğrendim.”"
+
+#: 学校・1日目-15.ks:181
+msgctxt "page18.0"
+msgid "She even managed to keep the sides served in a broth from leaking and prevented the flavors from mixing."
+msgstr "Et suyunda sunulan garnitürlerin akmasını bile engellemiş, tatların birbirine karışmasının da önüne geçmiş."
+
+#: 学校・1日目-15.ks:182
+msgctxt "page18.1"
+msgid "She did an outstanding job on this. I nod to myself as I raise a slice of omelet to my mouth. The way she balanced the flavors of the soup stock and sugar is even better than when I make it."
+msgstr "Bu işi olağanüstü becermiş. Bir dilim omleti ağzıma götürürken kendi kendime başımı sallıyorum. Et suyu ile şekerin lezzetini dengeleme şekli, benim yaptığımdan bile daha iyi."
+
+#. ses: SCH0115_RIN_00a6d  (Rin)
+#: 学校・1日目-15.ks:188
+msgctxt "page19.0"
+msgid "“...Mmm, hmm. Okay then, since Sakura treated us to such a feast today, I suppose that means it's my turn next time...”"
+msgstr "“...Hmm, hmm. Peki, madem Sakura bugün bize böyle bir ziyafet çekti, sanırım gelecek sefer sıra bende...”"
+
+#. ses: SCH0115_SAK_00a6e  (Sakura)
+#: 学校・1日目-15.ks:191
+msgctxt "page19.1"
+msgid "“Ah, that's wonderful. I'm really looking forward to trying Nee-san's lunch!”"
+msgstr "“Ah, harika. Nee-san'ın yemeğini tatmak için gerçekten sabırsızlanıyorum!”"
+
+#. ses: SCH0115_RIN_00a6f  (Rin)
+#: 学校・1日目-15.ks:194
+msgctxt "page19.2"
+msgid "“Hmh... W-Well, don't get your hopes up too much."
+msgstr "“Hımf... Ş-Şey, fazla umutlanma."
+
+#. ses: SCH0115_RIN_00a70  (Rin)
+#: 学校・1日目-15.ks:197
+msgctxt "page19.3"
+msgid "It's been a long time since I've made a lunch for someone else... Well, if I think of this an expression of thanks to Sakura and Emiya-kun, I suppose I can put my all into it.”"
+msgstr "Başkasına beslenme kutusu yapmayalı çok oldu... Yani bunu Sakura ile Emiya-kun'a teşekkür olarak düşünürsem herhalde var gücümle yaparım.”"
+
+#: 学校・1日目-15.ks:202
+msgctxt "page20.0"
+msgid "The lighthearted conversation between the two sisters continues."
+msgstr "İki kız kardeşin neşeli sohbeti sürüyor."
+
+#: 学校・1日目-15.ks:203
+msgctxt "page20.1"
+msgid "This is what the atmosphere between the two of them should have been like since long ago."
+msgstr "Aralarındaki havanın aslında çoktan beri böyle olması gerekirdi."
+
+#: 学校・1日目-15.ks:204
+msgctxt "page20.2"
+msgid "Eating lunch together with Tohsaka, the older sister, and Sakura, the younger."
+msgstr "Abla Tohsaka ve küçük kardeş Sakura ile birlikte öğle yemeği yemek."
+
+#: 学校・1日目-15.ks:205
+msgctxt "page20.3"
+msgid "Talking about trivial everyday things."
+msgstr "Sıradan, gündelik şeylerden konuşmak."
+
+#: 学校・1日目-15.ks:206
+msgctxt "page20.4"
+msgid "The bond between the two of them, torn apart eleven years ago, will never return to how it once was."
+msgstr "On bir yıl önce kopup parçalanan aralarındaki bağ bir daha asla eskisi gibi olmayacak."
+
+#: 学校・1日目-15.ks:207
+msgctxt "page20.5"
+msgid "But even if this peace is only a temporary salve over the old wounds, and their bond frail and patchy, that doesn't change how wonderful this rare scene is[line len=3]"
+msgstr "Ama bu huzur eski yaraların üstüne sürülmüş geçici bir merhem de olsa, bağları cılız ve yamalı da olsa, bu nadir manzaranın ne kadar güzel olduğu gerçeği değişmiyor[line len=3]"
+

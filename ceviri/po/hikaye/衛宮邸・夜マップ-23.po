@@ -1,0 +1,545 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-23.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-23.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMIMP23_SHI_04415  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:5
+msgctxt "page0.0"
+msgid "“Do you need anything, Illya?”"
+msgstr "“Bir şeye ihtiyacın var mı, Illya?”"
+
+#. ses: EMIMP23_IRI_04416  (Illya)
+#: 衛宮邸・夜マップ-23.ks:8
+msgctxt "page0.1"
+msgid "“Mm... Since there's still tea, I'm good.”"
+msgstr "“Mm... Daha çay var, böyle iyi.”"
+
+#: 衛宮邸・夜マップ-23.ks:13
+msgctxt "page1.0"
+msgid "The two of us are watching TV."
+msgstr "İkimiz televizyon izliyoruz."
+
+#: 衛宮邸・夜マップ-23.ks:14
+msgctxt "page1.1"
+msgid "Everyone else took quick baths tonight and went off to their respective rooms."
+msgstr "Bu gece herkes hızlıca banyosunu yapıp kendi odasına çekildi."
+
+#: 衛宮邸・夜マップ-23.ks:15
+msgctxt "page1.2"
+msgid "As night fell, the only ones in the living room were myself and Illya, who's now watching a boring-looking news program."
+msgstr "Gece çökerken oturma odasında yalnızca ben ve sıkıcı görünen bir haber programını izleyen Illya kaldık."
+
+#. ses: EMIMP23_SHI_04417  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:19
+msgctxt "page2.0"
+msgid "“Illya, are you enjoying yourself?”"
+msgstr "“Illya, keyfin yerinde mi?”"
+
+#. ses: EMIMP23_IRI_04418  (Illya)
+#: 衛宮邸・夜マップ-23.ks:22
+msgctxt "page2.1"
+msgid "“Not really, but I should learn more about the state of society where I can.”"
+msgstr "“Pek sayılmaz ama fırsat buldukça toplumun hali hakkında daha çok şey öğrenmeliyim.”"
+
+#. ses: EMIMP23_SHI_04419  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:24
+msgctxt "page2.2"
+msgid "“Celebrity gossip now, huh...?[waitvoice time=3000][chgfg time=300 storage=イリヤ01a(中) textoff=0] Who really follows this stuff about the latest marriage and divorce and so on? It seems so pointless.”"
+msgstr "“Şimdi de magazin dedikodusu ha...?[waitvoice time=3000][chgfg time=300 storage=イリヤ01a(中) textoff=0] Kim evlendi, kim boşandı falan, bunları gerçekten kim takip ediyor? Bomboş geliyor.”"
+
+#. ses: EMIMP23_SAV_0441a  (Saber)
+#: 衛宮邸・夜マップ-23.ks:33
+msgctxt "page3.0"
+msgid "“Shirou? I am done with the bath now.”"
+msgstr "“Shirou? Banyom bitti.”"
+
+#: 衛宮邸・夜マップ-23.ks:34
+msgctxt "page3.1"
+msgid "Saber comes in, fresh from the bath."
+msgstr "Saber banyodan yeni çıkmış halde içeri giriyor."
+
+#: 衛宮邸・夜マップ-23.ks:35
+msgctxt "page3.2"
+msgid "Oh yeah, Saber went last before, so that means I'm last today?"
+msgstr "Ha evet, az önce en son Saber girdi, demek bugün en son benim?"
+
+#. ses: EMIMP23_SHI_0441b  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:39
+msgctxt "page4.0"
+msgid "“Did you have a nice bath, Saber?”"
+msgstr "“Güzel bir banyo yaptın mı, Saber?”"
+
+#. ses: EMIMP23_SAV_0441c  (Saber)
+#: 衛宮邸・夜マップ-23.ks:42
+msgctxt "page4.1"
+msgid "“Yes.”"
+msgstr "“Evet.”"
+
+#: 衛宮邸・夜マップ-23.ks:49
+msgctxt "page5.0"
+msgid "As we look on, Saber skillfully ties back her loose hair into her everyday hairstyle."
+msgstr "Biz bakarken Saber açık saçlarını ustalıkla her günkü saç modeline topluyor."
+
+#: 衛宮邸・夜マップ-23.ks:50
+msgctxt "page5.1"
+msgid "I was thinking that she looks almost childlike with her hair down, when..."
+msgstr "Saçı açıkken neredeyse çocuk gibi göründüğünü düşünüyordum ki..."
+
+#. ses: EMIMP23_IRI_0441d  (Illya)
+#: 衛宮邸・夜マップ-23.ks:55
+msgctxt "page6.0"
+msgid "“Hm. Then... How about getting in together, Shirou?”"
+msgstr "“Hm. O zaman... Birlikte girsek nasıl olur, Shirou?”"
+
+#. ses: EMIMP23_SHI_0441e  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:57
+msgctxt "page6.1"
+msgid "“Okay... eh?”"
+msgstr "“Peki... eh?”"
+
+#. ses: EMIMP23_SAV_0441f  (Saber)
+#: 衛宮邸・夜マップ-23.ks:60
+msgctxt "page6.2"
+msgid "“Pardon me?”"
+msgstr "“Efendim?”"
+
+#: 衛宮邸・夜マップ-23.ks:61
+msgctxt "page6.3"
+msgid "I was just about to stand up when she said that, but now I'm frozen in place."
+msgstr "O bunu söylediğinde tam ayağa kalkacaktım, şimdiyse olduğum yerde donup kaldım."
+
+#: 衛宮邸・夜マップ-23.ks:62
+msgctxt "page6.4"
+msgid "Did Illya... just say we should get in together?"
+msgstr "Illya... az önce birlikte girelim mi dedi?"
+
+#. ses: EMIMP23_SAV_04420  (Saber)
+#: 衛宮邸・夜マップ-23.ks:69
+msgctxt "page7.0"
+msgid "“...What is the meaning of this, Illyasviel?”"
+msgstr "“...Bu ne demek oluyor, Illyasviel?”"
+
+#. ses: EMIMP23_IRI_04421  (Illya)
+#: 衛宮邸・夜マップ-23.ks:72
+msgctxt "page7.1"
+msgid "“Like I said, together with Shirou in the bath."
+msgstr "“Dedim ya, Shirou ile birlikte banyoya."
+
+#. ses: EMIMP23_IRI_04422  (Illya)
+#: 衛宮邸・夜マップ-23.ks:74
+msgctxt "page7.2"
+msgid "Oh, I see. Because I spoke without using a direct object, maybe you heard me wrong?”"
+msgstr "Ha, anladım. Nesne kullanmadan konuştuğum için belki yanlış duydun?”"
+
+#. ses: EMIMP23_SHI_04423  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:76
+msgctxt "page7.3"
+msgid "“H-Hold on. What's all this about?”"
+msgstr "“D-Dur bir. Nedir bu şimdi?”"
+
+#: 衛宮邸・夜マップ-23.ks:80
+msgctxt "page8.0"
+msgid "What the hell kind of joke is this? Illya needs to explain herself."
+msgstr "Bu ne biçim bir şaka böyle? Illya'nın açıklama yapması lazım."
+
+#: 衛宮邸・夜マップ-23.ks:82
+msgctxt "page8.1"
+msgid "Because getting into the bath with her sounds like it would be incredibly dangerous..."
+msgstr "Çünkü onunla banyoya girmek inanılmaz derecede tehlikeli geliyor..."
+
+#. ses: EMIMP23_SHI_04424  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:86
+msgctxt "page9.0"
+msgid "“I[line len=4]”"
+msgstr "“Ben[line len=4]”"
+
+#. ses: EMIMP23_SAV_04425  (Saber)
+#: 衛宮邸・夜マップ-23.ks:92
+msgctxt "page9.1"
+msgid "“I OBJECT![rf]"
+msgstr "“İTİRAZ EDİYORUM![rf]"
+
+#. ses: EMIMP23_SAV_04426  (Saber)
+#: 衛宮邸・夜マップ-23.ks:94
+msgctxt "page9.2"
+msgid "What are you thinking, Illyasviel!?”"
+msgstr "Sen ne düşünüyorsun, Illyasviel!?”"
+
+#: 衛宮邸・夜マップ-23.ks:95
+msgctxt "page9.3"
+msgid "Saber flew into a rage even before me."
+msgstr "Saber benden bile önce küplere bindi."
+
+#. ses: EMIMP23_IRI_04427  (Illya)
+#: 衛宮邸・夜マップ-23.ks:100
+msgctxt "page10.0"
+msgid "“Ohohooh, Saber, why so anxious?”"
+msgstr "“Ohohooh, Saber, niye bu kadar telaşlandın?”"
+
+#. ses: EMIMP23_SAV_04428  (Saber)
+#: 衛宮邸・夜マップ-23.ks:103
+msgctxt "page10.1"
+msgid "“What do you mean by that?”"
+msgstr "“Bununla ne demek istiyorsun?”"
+
+#. ses: EMIMP23_IRI_04429  (Illya)
+#: 衛宮邸・夜マップ-23.ks:106
+msgctxt "page10.2"
+msgid "“Are you worried that Onii-chan might do something weird to me?[waitvoice time=5222][chgfg storage=イリヤ10a(中) pos=l time=300 textoff=0] I have complete faith in Onii-chan, so it'll be just fine, don't worry!”"
+msgstr "“Onii-chan'ın bana tuhaf bir şey yapacağından mı endişeleniyorsun?[waitvoice time=5222][chgfg storage=イリヤ10a(中) pos=l time=300 textoff=0] Onii-chan'a güvenim tam, o yüzden hiç sorun olmaz, merak etme!”"
+
+#: 衛宮邸・夜マップ-23.ks:111
+msgctxt "page11.0"
+msgid "Illya's smile looks completely devoid of malice."
+msgstr "Illya'nın gülümsemesinde en ufak bir kötü niyet görünmüyor."
+
+#: 衛宮邸・夜マップ-23.ks:112
+msgctxt "page11.1"
+msgid "...But she's probably mocking Saber."
+msgstr "...Ama herhalde Saber'la alay ediyor."
+
+#. ses: EMIMP23_SAV_0442a  (Saber)
+#: 衛宮邸・夜マップ-23.ks:117
+msgctxt "page12.0"
+msgid "“...No, Shirou is not that kind of person."
+msgstr "“...Hayır, Shirou öyle biri değil."
+
+#. ses: EMIMP23_SAV_0442b  (Saber)
+#: 衛宮邸・夜マップ-23.ks:119
+msgctxt "page12.1"
+msgid "He would never allow himself to be led astray by such illicit desires.”"
+msgstr "Böyle yakışıksız arzuların kendisini yoldan çıkarmasına asla izin vermez.”"
+
+#. ses: EMIMP23_IRI_0442c  (Illya)
+#: 衛宮邸・夜マップ-23.ks:122
+msgctxt "page12.2"
+msgid "“That's right. After all, nothing like that happened when Saber and Shirou bathed together.”"
+msgstr "“Aynen. Sonuçta Saber ile Shirou birlikte banyo yaptığında da öyle bir şey olmadı.”"
+
+#: 衛宮邸・夜マップ-23.ks:127
+msgctxt "page13.0"
+msgid "What?"
+msgstr "Ne?"
+
+#: 衛宮邸・夜マップ-23.ks:128
+msgctxt "page13.1"
+msgid "H-How does Illya know about something like that!?"
+msgstr "I-Illya böyle bir şeyi nereden biliyor!?"
+
+#. ses: EMIMP23_SAV_0442d  (Saber)
+#: 衛宮邸・夜マップ-23.ks:133
+msgctxt "page14.0"
+msgid "“T-That was just an accident! Wasn't it, Shirou!?”"
+msgstr "“O-O sadece bir kazaydı! Değil mi, Shirou!?”"
+
+#. ses: EMIMP23_SHI_0442e  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:135
+msgctxt "page14.1"
+msgid "“Yeah, an accident. An isolated incident like that should definitely be classified as an accident.”"
+msgstr "“Aynen, kazaydı. Böyle münferit bir olay kesinlikle kaza sayılmalı.”"
+
+#. ses: EMIMP23_IRI_0442f  (Illya)
+#: 衛宮邸・夜マップ-23.ks:140
+msgctxt "page15.0"
+msgid "“Oh my, so was it an accident when you got into the water together, too?[waitvoice time=5618] Saber is more adult than me and if nothing happened with her, then there should be no problem getting in with me, right,[waitvoice time=11437][chgfg time=300 storage=イリヤ01f(中) textoff=0] Onii-chan?”"
+msgstr "“Aman, suya birlikte girmeniz de mi kazaydı?[waitvoice time=5618] Saber benden daha yetişkin, onunla bir şey olmadıysa benimle girmekte de sorun olmamalı, değil mi,[waitvoice time=11437][chgfg time=300 storage=イリヤ01f(中) textoff=0] Onii-chan?”"
+
+#: 衛宮邸・夜マップ-23.ks:144
+msgctxt "page16.0"
+msgid "She then smiles at me, ignoring the embarrassed Saber."
+msgstr "Sonra utanan Saber'ı hiçe sayıp bana gülümsüyor."
+
+#: 衛宮邸・夜マップ-23.ks:146
+msgctxt "page16.1"
+msgid "There's no response I can give to that."
+msgstr "Buna verebileceğim hiçbir cevap yok."
+
+#. ses: EMIMP23_SAV_04430  (Saber)
+#: 衛宮邸・夜マップ-23.ks:152
+msgctxt "page17.0"
+msgid "“...Y-You just can't, Illyasviel!”"
+msgstr "“...O-Olmaz işte, Illyasviel!”"
+
+#. ses: EMIMP23_IRI_04431  (Illya)
+#: 衛宮邸・夜マップ-23.ks:155
+msgctxt "page17.1"
+msgid "“Why?[waitvoice time=1761] Just how badly does Saber want to be the only one who can bathe with Onii-chan?[waitvoice time=6803][chgfg storage=イリヤ11c(中) pos=l time=400 textoff=0] Aaw, Saber is being unfair!”"
+msgstr "“Niye?[waitvoice time=1761] Saber Onii-chan'la banyo yapabilen tek kişi olmayı ne kadar çok istiyor böyle?[waitvoice time=6803][chgfg storage=イリヤ11c(中) pos=l time=400 textoff=0] Yaa, Saber haksızlık yapıyor!”"
+
+#. ses: EMIMP23_SAV_04432  (Saber)
+#: 衛宮邸・夜マップ-23.ks:159
+msgctxt "page18.0"
+msgid "“That is not the case at all![waitvoice time=2278] T-Things like mixed bathing are an affront to public morals,[waitvoice time=6257][chgfg time=300 storage=セイバー私服06c腕a(中) textoff=0] it is no good!”"
+msgstr "“Hiç de öyle değil![waitvoice time=2278] K-Karma banyo gibi şeyler genel ahlaka aykırıdır,[waitvoice time=6257][chgfg time=300 storage=セイバー私服06c腕a(中) textoff=0] olmaz!”"
+
+#: 衛宮邸・夜マップ-23.ks:163
+msgctxt "page19.0"
+msgid "This situation would certainly become outrageous if mixed bathing were allowed. Even though the bathing order mayhem would be resolved, any form of sanity would soon go out the window."
+msgstr "Karma banyoya izin verilirse bu durum kesinlikle çığırından çıkar. Banyo sırası kargaşası çözülse bile aklıselimin her türü kısa sürede pencereden uçup gider."
+
+#. ses: EMIMP23_SAV_04433  (Saber)
+#: 衛宮邸・夜マップ-23.ks:169
+msgctxt "page20.0"
+msgid "“Myself and Illyasviel are one thing, but just what on Earth would happen with Rin and Sakura?”"
+msgstr "“Ben ve Illyasviel neyse de, Rin ve Sakura ile dünyada ne olurdu?”"
+
+#. ses: EMIMP23_IRI_04434  (Illya)
+#: 衛宮邸・夜マップ-23.ks:172
+msgctxt "page20.1"
+msgid "“What would happen? Shirou?”"
+msgstr "“Ne olurdu? Shirou?”"
+
+#. ses: EMIMP23_SHI_04435  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:176
+msgctxt "page21.0"
+msgid "“Uu......”"
+msgstr "“Uu......”"
+
+#: 衛宮邸・夜マップ-23.ks:177
+msgctxt "page21.1"
+msgid "No, even if she asks me that... In situations like this, a man should drink his tea in silence and not comment any further, although to be honest, what I'd really like to do is escape to my room and not deal with this mess."
+msgstr "Yo, bana sorsa bile... Böyle durumlarda bir erkek çayını sessizce içmeli ve daha fazla yorum yapmamalı; gerçi açıkçası asıl yapmak istediğim odama kaçıp bu karmaşayla uğraşmamak."
+
+#. ses: EMIMP23_SAV_04436  (Saber)
+#: 衛宮邸・夜マップ-23.ks:182
+msgctxt "page22.0"
+msgid "“Observe. Shirou himself has no desire to engage in mixed bathing.”"
+msgstr "“Dikkat et. Shirou'nun kendisinin karma banyo yapmaya hiç hevesi yok.”"
+
+#. ses: EMIMP23_IRI_04437  (Illya)
+#: 衛宮邸・夜マップ-23.ks:185
+msgctxt "page22.1"
+msgid "“Oh, really? Though he can't say that for sure until he's had a peep at the goods, can he?”"
+msgstr "“Öyle mi? Gerçi malı bir dikizlemeden bundan emin olamaz, değil mi?”"
+
+#: 衛宮邸・夜マップ-23.ks:189
+msgctxt "page23.0"
+msgid "Illya smiles as those terrifying words leave her mouth."
+msgstr "O dehşet verici sözler ağzından dökülürken Illya gülümsüyor."
+
+#: 衛宮邸・夜マップ-23.ks:190
+msgctxt "page23.1"
+msgid "Does she really mean \"peep\" like that...? Ah, of course she does. This might not be a big deal to Illya, but if it's even possible, I'd like her to stop soon."
+msgstr "“Dikizlemek” derken gerçekten öyle mi kastediyor...? Ah, tabii ki öyle kastediyor. Illya için bu büyük bir mesele olmayabilir ama mümkünse yakında bırakmasını isterim."
+
+#: 衛宮邸・夜マップ-23.ks:191
+msgctxt "page23.2"
+msgid "Illya fixed a dissatisfied glare on me as I shake my head."
+msgstr "Ben başımı iki yana sallarken Illya hoşnutsuz gözlerini bana dikiyor."
+
+#. ses: EMIMP23_IRI_04438  (Illya)
+#: 衛宮邸・夜マップ-23.ks:196
+msgctxt "page24.0"
+msgid "“[move time=120 path=(-50,26,255)(-50,3,255)(-50,29,255)(-50,5,255)(-50,32,255)(-50,0,255) storage=イリヤ03a(中) accel=0 textoff=0]Boooo! Boooo! It's not fair that only Saber gets to go in with Shirooou! I wanna go in together toooo!”"
+msgstr "“[move time=120 path=(-50,26,255)(-50,3,255)(-50,29,255)(-50,5,255)(-50,32,255)(-50,0,255) storage=イリヤ03a(中) accel=0 textoff=0]Yuuuh! Yuuuh! Sadece Saber'ın Shirooou ile girebilmesi haksızlık! Ben de birlikte girmek istiyoruuum!”"
+
+#. ses: EMIMP23_SAV_04439  (Saber)
+#: 衛宮邸・夜マップ-23.ks:199
+msgctxt "page24.1"
+msgid "“You may not! In any case, mixed bathing is prohibited.”"
+msgstr "“Giremezsin! Her halükarda karma banyo yasaktır.”"
+
+#. ses: EMIMP23_IRI_0443a  (Illya)
+#: 衛宮邸・夜マップ-23.ks:202
+msgctxt "page24.2"
+msgid "“Hmph, then would it be fine if I wear a swimsuit? Right?”"
+msgstr "“Hıh, o zaman mayo giyersem olur mu? Olur, değil mi?”"
+
+#: 衛宮邸・夜マップ-23.ks:206
+msgctxt "page25.0"
+msgid "...This is turning into one of those hot springs travel TV shows."
+msgstr "...Bu iş o televizyondaki kaplıca gezisi programlarından birine dönüyor."
+
+#: 衛宮邸・夜マップ-23.ks:207
+msgctxt "page25.1"
+msgid "Moreover, wearing a towel, let alone swimsuit, is generally not allowed in a hot spring."
+msgstr "Üstelik kaplıcada bırak mayoyu, havluyla girmeye bile genelde izin verilmez."
+
+#: 衛宮邸・夜マップ-23.ks:208
+msgctxt "page25.2"
+msgid "You're taught from an early age not to get into the bathtub with a towel on and[line len=3]Wait, Illya's swimsuit?"
+msgstr "Küçük yaştan küvete havluyla girilmeyeceği öğretilir ve[line len=3]Dur, Illya'nın mayosu mu?"
+
+#. ses: EMIMP23_IRI_0443b  (Illya)
+#: 衛宮邸・夜マップ-23.ks:214
+msgctxt "page26.0"
+msgid "“Even going to the pool is just like mixed bathing but with swimsuits on, right? So what's the problem, Saber?”"
+msgstr "“Havuza gitmek de mayolu karma banyo gibi bir şey, değil mi? Peki sorun ne, Saber?”"
+
+#. ses: EMIMP23_SAV_0443c  (Saber)
+#: 衛宮邸・夜マップ-23.ks:217
+msgctxt "page26.1"
+msgid "“Trying a new tactic...? Certainly, that is true... But still...”"
+msgstr "“Yeni bir taktik mi deniyorsun...? Elbette, orası doğru... Ama yine de...”"
+
+#. ses: EMIMP23_IRI_0443d  (Illya)
+#: 衛宮邸・夜マップ-23.ks:220
+msgctxt "page26.2"
+msgid "“You went to the pool with Shirou, didn't you, Saber? Didn't you? How come you always get to be the one who does that stuff?”"
+msgstr "“Shirou ile havuza gittin, değil mi, Saber? Gittin, di mi? Nasıl oluyor da böyle şeyleri hep sen yapıyorsun?”"
+
+#: 衛宮邸・夜マップ-23.ks:224
+msgctxt "page27.0"
+msgid "It seems that Illya is quite displeased by that."
+msgstr "Görünüşe göre Illya buna epey bozulmuş."
+
+#: 衛宮邸・夜マップ-23.ks:225
+msgctxt "page27.1"
+msgid "...I see, so Illya had a swimsuit of her own, huh?"
+msgstr "...Anlıyorum, demek Illya'nın kendi mayosu varmış, ha?"
+
+#. ses: EMIMP23_SHI_0443e  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:229
+msgctxt "page28.0"
+msgid "“In that case, Illya, why don't we just go to the pool instead?”"
+msgstr "“O halde Illya, niye onun yerine havuza gitmiyoruz?”"
+
+#. ses: EMIMP23_IRI_0443f  (Illya)
+#: 衛宮邸・夜マップ-23.ks:232
+msgctxt "page28.1"
+msgid "“Oh?”"
+msgstr "“Oh?”"
+
+#. ses: EMIMP23_SHI_04440  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:234
+msgctxt "page28.2"
+msgid "“Seeing your swimsuit for the first time in our bathroom would be such a shame... I want to see it by the pool, where it belongs.”"
+msgstr "“Mayonu ilk kez bizim banyoda görmek yazık olur... Onu ait olduğu yerde, havuzun kenarında görmek isterim.”"
+
+#: 衛宮邸・夜マップ-23.ks:239
+msgctxt "page29.0"
+msgid "Yeah, it'd be a waste for her to wear it in that cramped bathroom. It would much better to see it in the summery atmosphere of the pool."
+msgstr "Aynen, o daracık banyoda giymesi ziyan olur. Havuzun yazlık havasında görmek çok daha iyi."
+
+#: 衛宮邸・夜マップ-23.ks:240
+msgctxt "page29.1"
+msgid "Even if we were going into a bath together, I'd much rather it be in a natural hot spring like this kind of rocky open-air type bath..."
+msgstr "Birlikte banyoya girecek olsak bile, şöyle kayalıklı açık hava kaplıcası gibi doğal bir yerde olmasını çok daha fazla tercih ederim..."
+
+#: 衛宮邸・夜マップ-23.ks:245
+msgctxt "page29.2"
+msgid "Why is Fuji-nee there?"
+msgstr "Fuji-nee neden orada?"
+
+#. ses: EMIMP23_IRI_04441  (Illya)
+#: 衛宮邸・夜マップ-23.ks:253
+msgctxt "page30.0"
+msgid "“Then, can we really go to the pool together, Shirou?”"
+msgstr "“O zaman sahiden birlikte havuza gidebilir miyiz, Shirou?”"
+
+#. ses: EMIMP23_SAV_04442  (Saber)
+#: 衛宮邸・夜マップ-23.ks:256
+msgctxt "page30.1"
+msgid "“To Waku Waku Splash in Shinto, was it?”"
+msgstr "“Shinto'daki Waku Waku Splash'a, öyle miydi?”"
+
+#. ses: EMIMP23_IRI_04443  (Illya)
+#: 衛宮邸・夜マップ-23.ks:259
+msgctxt "page30.2"
+msgid "“[line len=3]I think it's called something like that... [waitvoice time=2191][chgfg storage=イリヤ06f(中) pos=l time=300 textoff=0]But that doesn't matter as long as I can go! Great idea, Shirou!”"
+msgstr "“[line len=3]Galiba öyle bir adı vardı... [waitvoice time=2191][chgfg storage=イリヤ06f(中) pos=l time=300 textoff=0]Ama gidebildiğim sürece fark etmez! Harika fikir, Shirou!”"
+
+#. ses: EMIMP23_SHI_04444  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:263
+msgctxt "page31.0"
+msgid "“...Yeah, for sure. But as long as we're going, why don't we invite the others along as well? The more the merrier.”"
+msgstr "“...Evet, kesinlikle. Ama madem gidiyoruz, niye ötekileri de çağırmıyoruz? Ne kadar kalabalık, o kadar iyi.”"
+
+#. ses: EMIMP23_IRI_04445  (Illya)
+#: 衛宮邸・夜マップ-23.ks:266
+msgctxt "page31.1"
+msgid "“Hmmmm... In that case, shall I have Liz and Sella come along as well?”"
+msgstr "“Hımmm... O halde Liz ile Sella'yı da getirteyim mi?”"
+
+#. ses: EMIMP23_SHI_04446  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:270
+msgctxt "page32.0"
+msgid "“Those maids? Whoa...”"
+msgstr "“O hizmetçiler mi? Vay...”"
+
+#: 衛宮邸・夜マップ-23.ks:273
+msgctxt "page32.1"
+msgid "Those two maids would be in swimsuits?"
+msgstr "O iki hizmetçi mayoyla mı olacak?"
+
+#: 衛宮邸・夜マップ-23.ks:274
+msgctxt "page32.2"
+msgid "I can't even imagine what that would be like... Actually, it's hard to picture them dressed as anything other than maids."
+msgstr "Nasıl olacağını hayal bile edemiyorum... Aslında onları hizmetçi kıyafetinden başka bir şeyle düşünmek zor."
+
+#. ses: EMIMP23_SAV_04447  (Saber)
+#: 衛宮邸・夜マップ-23.ks:281
+msgctxt "page33.0"
+msgid "“Ah, that sounds like a good idea."
+msgstr "“Ah, bu iyi bir fikre benziyor."
+
+#. ses: EMIMP23_SAV_04448  (Saber)
+#: 衛宮邸・夜マップ-23.ks:283
+msgctxt "page33.1"
+msgid "If that is the case, then I shall come along as well.”"
+msgstr "Durum böyleyse ben de geleceğim.”"
+
+#. ses: EMIMP23_IRI_04449  (Illya)
+#: 衛宮邸・夜マップ-23.ks:286
+msgctxt "page33.2"
+msgid "“Fufufuuu, you really do worry about Shirou a lot.”"
+msgstr "“Fufufuuu, Shirou için gerçekten çok endişeleniyorsun.”"
+
+#. ses: EMIMP23_SAV_0444a  (Saber)
+#: 衛宮邸・夜マップ-23.ks:289
+msgctxt "page33.3"
+msgid "“...Such is my duty.”"
+msgstr "“...Görevim bu.”"
+
+#. ses: EMIMP23_SHI_0444b  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:293
+msgctxt "page34.0"
+msgid "“Okay then, I'm taking a bath now...”"
+msgstr "“Pekala, ben artık banyoya giriyorum...”"
+
+#: 衛宮邸・夜マップ-23.ks:297
+msgctxt "page34.1"
+msgid "The topic of my bath sure turned into a big deal."
+msgstr "Banyom sahiden de büyük bir meseleye dönüştü."
+
+#: 衛宮邸・夜マップ-23.ks:298
+msgctxt "page34.2"
+msgid "...Although taking Illya to the pool sounds like it'll be fun..."
+msgstr "...Gerçi Illya'yı havuza götürmek eğlenceli olacak gibi..."
+
+#. ses: EMIMP23_IRI_0444c  (Illya)
+#: 衛宮邸・夜マップ-23.ks:306
+msgctxt "page35.0"
+msgid "“Okay. Then, let's go in together, Shirou?”"
+msgstr "“Tamam. O zaman birlikte girelim mi, Shirou?”"
+
+#. ses: EMIMP23_SAV_0444d  (Saber)
+#: 衛宮邸・夜マップ-23.ks:312
+msgctxt "page35.1"
+msgid "“Wha... Illyasviel! Do you mean to tell me you did not hear a word of what anyone has said?”"
+msgstr "“Ne... Illyasviel! Yani söylenenlerin tek kelimesini bile duymadığını mı söylüyorsun?”"
+
+#. ses: EMIMP23_IRI_0444e  (Illya)
+#: 衛宮邸・夜マップ-23.ks:315
+msgctxt "page35.2"
+msgid "“Fufuuu, just because we promised to go to the pool together doesn't mean I've given up on getting in the bath with Shirou, riiight?”"
+msgstr "“Fufuuu, birlikte havuza gideceğimize söz verdik diye Shirou ile banyoya girmekten vazgeçmiş değilim ya, di mi?”"
+
+#. ses: EMIMP23_SHI_0444f  (Shirou)
+#: 衛宮邸・夜マップ-23.ks:328
+msgctxt "page36.0"
+msgid "Illya getting in with me would be dangerous,[se storage=se268.wav] in more ways than one."
+msgstr "Illya'nın benimle girmesi[se storage=se268.wav] pek çok açıdan tehlikeli olur."
+
+#: 衛宮邸・夜マップ-23.ks:329
+msgctxt "page36.1"
+msgid "While Saber[se storage=se057.wav] is keeping her occupied,[se storage=se065.wav] I hurry up and get my bath[se storage=se044.wav] over with."
+msgstr "Saber[se storage=se057.wav] onu oyalarken[se storage=se065.wav] ben de acele edip banyomu[se storage=se044.wav] aradan çıkarıyorum."
+

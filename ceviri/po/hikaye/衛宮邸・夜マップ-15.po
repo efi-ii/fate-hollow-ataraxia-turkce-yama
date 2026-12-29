@@ -1,0 +1,1889 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜マップ-15.ks:4
+msgctxt "page0.0"
+msgid "Come to think of it, she's been all the way to England and back, so why not take the opportunity to ask her what it was like?"
+msgstr "Düşününce, ta İngiltere'ye gidip gelmiş; fırsat bu fırsat, nasıl olduğunu sorsam ya?"
+
+#: 衛宮邸・夜マップ-15.ks:5
+msgctxt "page0.1"
+msgid "Even if I'm not very good, I'm still a magic-user. I'm interested in what the headquarters of the Mage's Association, the \"Clock Tower\" in London, is like."
+msgstr "Pek iyi olmasam da ben de büyü kullanıcısıyım. Büyücüler Birliği'nin Londra'daki merkezi “Saat Kulesi” nasıl bir yer, merak ediyorum."
+
+#. ses: EMIMP15_RIN_03e6c  (Rin)
+#: 衛宮邸・夜マップ-15.ks:12
+msgctxt "page1.0"
+msgid "“What kind of place? It's just an ordinary museum, really."
+msgstr "“Nasıl bir yer mi? Sıradan bir müze işte."
+
+#. ses: EMIMP15_RIN_03e6d  (Rin)
+#: 衛宮邸・夜マップ-15.ks:15
+msgctxt "page1.1"
+msgid "Oh, you want your souvenir?”"
+msgstr "Ha, hediyeni mi istiyorsun?”"
+
+#: 衛宮邸・夜マップ-15.ks:18
+msgctxt "page1.2"
+msgid "With that, Tohsaka takes out a super thick book and offers it to me."
+msgstr "Bunu deyip Tohsaka acayip kalın bir kitap çıkarıp bana uzatıyor."
+
+#: 衛宮邸・夜マップ-15.ks:19
+msgctxt "page1.3"
+msgid "It's a fancy and unappealing art catalog, something that could be bought with a discount at the British Museum."
+msgstr "British Museum'dan indirimli alınabilecek cinsten, gösterişli ve hiç iç açmayan bir sanat kataloğu."
+
+#. ses: EMIMP15_SHI_03e6e  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:23
+msgctxt "page2.0"
+msgid "“...Well, I'll take it.”"
+msgstr "“...Peki, alayım.”"
+
+#: 衛宮邸・夜マップ-15.ks:24
+msgctxt "page2.1"
+msgid "I accept the present, giving her my thanks."
+msgstr "Teşekkür edip hediyeyi kabul ediyorum."
+
+#. ses: EMIMP15_RIN_03e6f  (Rin)
+#: 衛宮邸・夜マップ-15.ks:27
+msgctxt "page2.2"
+msgid "“You're welcome. After all, I'll expect you to work hard if I ever have money troubles. You should start learning how to project things other than weapons. Sculptures are too bulky, so aim for the paintings instead.”"
+msgstr "“Rica ederim. Ne de olsa para sıkıntısı çekersem çok çalışmanı bekleyeceğim. Silahtan başka şeyleri yansıtmayı öğrenmeye başlasan iyi olur. Heykeller fazla yer kaplıyor, o yüzden tabloları hedefle.”"
+
+#. ses: EMIMP15_SHI_03e70  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:30
+msgctxt "page2.3"
+msgid "That's Tohsaka for you. Even a souvenir is an investment for her."
+msgstr "İşte Tohsaka. Hediye bile onun için yatırım."
+
+#. ses: EMIMP15_SHI_03e71  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:34
+msgctxt "page3.0"
+msgid "“...I won't support criminal activities."
+msgstr "“...Suç faaliyetlerine destek olmam."
+
+#. ses: EMIMP15_SHI_03e72  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:36
+msgctxt "page3.1"
+msgid "First of all, there are certified appraisers there who deal in magic, aren't there? It wouldn't take them much more than a glance to see through my counterfeits.”"
+msgstr "Her şeyden önce orada büyüden anlayan yetkili eksperler var, değil mi? Sahtelerimi anlamaları için bir bakış yeter.”"
+
+#. ses: EMIMP15_RIN_03e73  (Rin)
+#: 衛宮邸・夜マップ-15.ks:41
+msgctxt "page4.0"
+msgid "“Ah, you don't seem to fully understand your unique skill yet. There's no one who can see through your projections at first glance."
+msgstr "“Ah, eşsiz yeteneğini hala tam kavrayamamışsın galiba. Yansıtmalarını ilk bakışta anlayabilecek kimse yok."
+
+#. ses: EMIMP15_RIN_03e74  (Rin)
+#: 衛宮邸・夜マップ-15.ks:43
+msgctxt "page4.1"
+msgid "Experts who check the composition would be the first to fail. Spiritual practitioners may sense something out of place with it, but only items with a shady history are sent to the Department of Spiritual Invocation. If you just sell the artwork and escape, you can make a fortune.”"
+msgstr "Bileşimi inceleyen uzmanlar ilk çuvallayanlar olur. Ruhani uygulayıcılar bir tuhaflık sezebilir ama Ruh Çağırma Bölümü'ne sadece karanlık geçmişi olan eserler gönderilir. Sanat eserini satıp kaçarsan servet yaparsın.”"
+
+#. ses: EMIMP15_SHI_03e75  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:47
+msgctxt "page5.0"
+msgid "“Eh, really...?”"
+msgstr "“Ha, cidden mi...?”"
+
+#. ses: EMIMP15_RIN_03e76  (Rin)
+#: 衛宮邸・夜マップ-15.ks:50
+msgctxt "page5.1"
+msgid "“Really, really. So much so to make me proud as your teacher as well.”"
+msgstr "“Cidden, cidden. Hocan olarak beni bile gururlandıracak kadar.”"
+
+#: 衛宮邸・夜マップ-15.ks:51
+msgctxt "page5.2"
+msgid "Ugh. It's a bit complicated, but I actually might be feeling pretty good about this."
+msgstr "Of. Biraz karışık ama sanırım bu hoşuma gitmeye başladı."
+
+#. ses: EMIMP15_RIN_03e77  (Rin)
+#: 衛宮邸・夜マップ-15.ks:57
+msgctxt "page6.0"
+msgid "“Well, if we did that it would come back to haunt us, though."
+msgstr "“Gerçi öyle yaparsak sonunda dönüp başımıza patlar."
+
+#. ses: EMIMP15_RIN_03e78  (Rin)
+#: 衛宮邸・夜マップ-15.ks:59
+msgctxt "page6.1"
+msgid "We're not Bonny and Clyde. I couldn't take being on the wanted list even in exchange for a huge fortune.”"
+msgstr "Bonnie ile Clyde değiliz ya. Koca bir servet karşılığında bile arananlar listesine girmeyi kaldıramam.”"
+
+#. ses: EMIMP15_SHI_03e79  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:61
+msgctxt "page6.2"
+msgid "“I couldn't bear that either. I treasure my life more than money.”"
+msgstr "“Ben de kaldıramam. Canım paradan kıymetli.”"
+
+#: 衛宮邸・夜マップ-15.ks:63
+msgctxt "page6.3"
+msgid "Plus, I couldn't bear being treated as an accomplice when I was only forced into it, either."
+msgstr "Üstelik zorla bulaştırıldığım bir işte suç ortağı muamelesi görmeyi de kaldıramam."
+
+#. ses: EMIMP15_RIN_03e7a  (Rin)
+#: 衛宮邸・夜マップ-15.ks:69
+msgctxt "page7.0"
+msgid "“That's right. It might be fun to earn money in a showy way like that, but it all means nothing if you're exposed instantly. It's a business that doesn't require any capital, so let's just crank them out without attracting attention instead.”"
+msgstr "“Aynen öyle. Böyle şatafatlı yoldan para kazanmak eğlenceli olabilir ama anında foyan ortaya çıkarsa hiçbir anlamı kalmaz. Sermaye istemeyen bir iş, o yüzden dikkat çekmeden seri üretime geçelim.”"
+
+#: 衛宮邸・夜マップ-15.ks:73
+msgctxt "page7.1"
+msgid "A joke. That was just a typical Tohsaka-style joke."
+msgstr "Şaka. Tipik Tohsaka usulü bir şakaydı."
+
+#: 衛宮邸・夜マップ-15.ks:74
+msgctxt "page7.2"
+msgid "I repeated that three times in my head, then decided to completely change the subject."
+msgstr "Bunu kafamda üç kere tekrarladım, sonra konuyu tamamen değiştirmeye karar verdim."
+
+#. ses: EMIMP15_SHI_03e7c  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:80
+msgctxt "page8.0"
+msgid "“Let's save the business talk for later."
+msgstr "“İş konuşmasını sonraya bırakalım."
+
+#. ses: EMIMP15_SHI_03e7d  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:82
+msgctxt "page8.1"
+msgid "Back to London, was there anything that left a strong impression on you?[waitvoice time=5300][chgfg textoff=0 time=300 storage=凛私服03g(中)] Something like the prices being cheap, the cooking being bad, or making a new friend there?”"
+msgstr "Londra'ya dönersek, seni çok etkileyen bir şey oldu mu?[waitvoice time=5300][chgfg textoff=0 time=300 storage=凛私服03g(中)] Fiyatların ucuz olması, yemeklerin berbat olması ya da yeni bir arkadaş edinmen gibi?”"
+
+#. ses: EMIMP15_RIN_03e7e  (Rin)
+#: 衛宮邸・夜マップ-15.ks:88
+msgctxt "page9.0"
+msgid "“So you want travel stories instead of souvenirs?"
+msgstr "“Demek hediye yerine gezi hikayesi istiyorsun?"
+
+#. ses: EMIMP15_RIN_03e7f  (Rin)
+#: 衛宮邸・夜マップ-15.ks:90
+msgctxt "page9.1"
+msgid "...Let's see, the Clock Tower was exactly as the name suggests, but most of the workshops there were underground."
+msgstr "...Bakalım, Saat Kulesi adı ne diyorsa tam oydu ama oradaki atölyelerin çoğu yerin altındaydı."
+
+#. ses: EMIMP15_RIN_03e80  (Rin)
+#: 衛宮邸・夜マップ-15.ks:92
+msgctxt "page9.2"
+msgid "It was exactly like a dungeon where the level of insanity goes up the deeper you descend."
+msgstr "Aşağı indikçe delilik seviyesinin yükseldiği bir zindanın tıpkısıydı."
+
+#. ses: EMIMP15_RIN_03e81  (Rin)
+#: 衛宮邸・夜マップ-15.ks:94
+msgctxt "page9.3"
+msgid "They label Egypt's Association as a hole in the ground, but those at the Clock Tower are pretty much moles themselves.”"
+msgstr "Mısır Birliği'ne yerdeki çukur diyorlar ama Saat Kulesi'ndekilerin kendileri de basbayağı köstebek.”"
+
+#. ses: EMIMP15_SHI_03e82  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:98
+msgctxt "page10.0"
+msgid "“..Hmm. So, anything else? Don't you have some [font italic=1]normal[rf] stories to share?”"
+msgstr "“..Hmm. Peki, başka? Anlatacak [font italic=1]normal[rf] hikayelerin yok mu?”"
+
+#. ses: EMIMP15_RIN_03e83  (Rin)
+#: 衛宮邸・夜マップ-15.ks:101
+msgctxt "page10.1"
+msgid "“Anything else... Well, I didn't really have the time to go sightseeing."
+msgstr "“Başka... Eh, gezip görmeye pek vaktim olmadı."
+
+#. ses: EMIMP15_RIN_03e84  (Rin)
+#: 衛宮邸・夜マップ-15.ks:103
+msgctxt "page10.2"
+msgid "I scraped together materials to make up for the Jewel Sword incident, [waitvoice time=3991]reserved laboratories, [waitvoice time=6495]spoke to the higher-ups in the Department of Mineralogy countless times, [waitvoice time=9851]narrowed down the nobles who seemed like they could become sponsors for me, [waitvoice time=14099]searched for an apartment to use next year, [waitvoice time=17701]and just in case, went to look at the student dormitories which are said to have cheap rent[line len=3]”"
+msgstr "Mücevher Kılıç olayını telafi etmek için malzeme topladım, [waitvoice time=3991]laboratuvar ayırttım, [waitvoice time=6495]Mineraloji Bölümü'ndeki üstlerle sayısız kez görüştüm, [waitvoice time=9851]bana sponsor olabilecek gibi görünen soyluları eledim, [waitvoice time=14099]seneye kalacağım bir daire aradım, [waitvoice time=17701]ve ne olur ne olmaz diye kirası ucuz denen öğrenci yurtlarına da bakmaya gittim[line len=3]”"
+
+#. ses: EMIMP15_SHI_03e85  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:107
+msgctxt "page11.0"
+msgid "“What's the matter? You look like you just bit into something sour.”"
+msgstr "“Ne oldu? Ekşi bir şey ısırmış gibi bir yüzün var.”"
+
+#. ses: EMIMP15_RIN_03e86  (Rin)
+#: 衛宮邸・夜マップ-15.ks:110
+msgctxt "page11.1"
+msgid "“[line len=3]Well... When I went to check out the student dormitories, I met this real bitch."
+msgstr "“[line len=3]Şey... Öğrenci yurtlarına bakmaya gittiğimde gerçek bir kaltakla karşılaştım."
+
+#. ses: EMIMP15_RIN_03e87  (Rin)
+#: 衛宮邸・夜マップ-15.ks:112
+msgctxt "page11.2"
+msgid "Thanks to her, I was expelled from the dorm and forced to look for a regular apartment.”"
+msgstr "Onun sayesinde yurttan atıldım ve normal bir daire aramak zorunda kaldım.”"
+
+#: 衛宮邸・夜マップ-15.ks:113
+msgctxt "page11.3"
+msgid "A vein is pulsing on her forehead."
+msgstr "Alnında bir damar atıyor."
+
+#: 衛宮邸・夜マップ-15.ks:114
+msgctxt "page11.4"
+msgid "Tohsaka can be harsh at times, but I think this is the first time I've ever heard her call someone a \"bitch.\""
+msgstr "Tohsaka bazen sert olabilir ama birine “kaltak” dediğini sanırım ilk kez duyuyorum."
+
+#. ses: EMIMP15_SHI_03e88  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:118
+msgctxt "page12.0"
+msgid "“Could it be that this \"bitch\" you're talking about is around the same age as us?”"
+msgstr "“Bahsettiğin bu “kaltak” bizim yaşlarımızda biri olabilir mi?”"
+
+#. ses: EMIMP15_RIN_03e89  (Rin)
+#: 衛宮邸・夜マップ-15.ks:121
+msgctxt "page12.1"
+msgid "“Huh[line len=3]W-Why do you say that?”"
+msgstr "“Ha[line len=3]N-Nereden çıkardın bunu?”"
+
+#. ses: EMIMP15_SHI_03e8a  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:123
+msgctxt "page12.2"
+msgid "“No, just a hunch. Just the way you were talking, you know...”"
+msgstr "“Yok, sadece bir his. Konuşma tarzından yani...”"
+
+#: 衛宮邸・夜マップ-15.ks:124
+msgctxt "page12.3"
+msgid "The way she spoke about her with such disdain sounds like the kind of thing you'd expect between equals or, to be frank, similar people."
+msgstr "Ondan böyle küçümseyerek bahsetmesi, denkler arasında ya da açıkçası birbirine benzeyen insanlar arasında beklenecek türden."
+
+#. ses: EMIMP15_RIN_03e8b  (Rin)
+#: 衛宮邸・夜マップ-15.ks:130
+msgctxt "page13.0"
+msgid "“...Well, it's as you said."
+msgstr "“...Eh, dediğin gibi."
+
+#. ses: EMIMP15_RIN_03e8c  (Rin)
+#: 衛宮邸・夜マップ-15.ks:133
+msgctxt "page13.1"
+msgid "I came across her at the reception desk. At first she spoke normally. She greeted me politely, and the conversation with her was quite agreeable."
+msgstr "Ona kayıt masasında rastladım. Başta normal konuştu. Beni kibarca selamladı, sohbeti de gayet hoştu."
+
+#. ses: EMIMP15_RIN_03e8d  (Rin)
+#: 衛宮邸・夜マップ-15.ks:136
+msgctxt "page13.2"
+msgid "Well, I did wonder a bit about the way she dressed, but you could tell at first glance she was rich and there was nothing [font italic=1]yet[rf] to make me realize she had such bad taste.”"
+msgstr "Gerçi giyinişini biraz yadırgadım ama ilk bakışta zengin olduğu belliydi ve ne kadar kötü bir zevki olduğunu fark ettirecek [font italic=1]henüz[rf] hiçbir şey yoktu.”"
+
+#: 衛宮邸・夜マップ-15.ks:149
+msgctxt "page14.0"
+msgid "I felt a tinge of hatred in the word \"yet.\""
+msgstr "“Henüz” kelimesinde bir tutam nefret sezdim."
+
+#: 衛宮邸・夜マップ-15.ks:150
+msgctxt "page14.1"
+msgid "The intensity of Tohsaka's irritation is steadily increasing, and now even her magical energy is pulsing along with the vein on her forehead. It seems like she's just venting."
+msgstr "Tohsaka'nın sinirinin şiddeti gittikçe artıyor, artık büyü enerjisi bile alnındaki damarla birlikte atıyor. Resmen içini boşaltıyor."
+
+#: 衛宮邸・夜マップ-15.ks:152
+msgctxt "page14.2"
+msgid "...Now then."
+msgstr "...Evet."
+
+#: 衛宮邸・夜マップ-15.ks:153
+msgctxt "page14.3"
+msgid "As Tohsaka's story becomes nothing but a continuous stream of dirty phrases beyond this point, let's go to a flashback instead."
+msgstr "Tohsaka'nın hikayesi bundan sonra kesintisiz bir küfür seline dönüştüğü için, bunun yerine geri dönüşe geçelim."
+
+#. ses: EMIMP15_LDY_03e8e  (LDY)
+#: 衛宮邸・夜マップ-15.ks:170
+msgctxt "page15.0"
+msgid "“...In the entirety of our student dormitory's history, that incident was by far the worst."
+msgstr "“...Öğrenci yurdumuzun tüm tarihi boyunca o olay açık ara en kötüsüydü."
+
+#. ses: EMIMP15_LDY_03e8f  (LDY)
+#: 衛宮邸・夜マップ-15.ks:173
+msgctxt "page15.1"
+msgid "Miss Tohsaka and Lady Luviagelita."
+msgstr "Bayan Tohsaka ve Leydi Luviagelita."
+
+#. ses: EMIMP15_LDY_03e90  (LDY)
+#: 衛宮邸・夜マップ-15.ks:176
+msgctxt "page15.2"
+msgid "There is no point in debating which one of them is the culprit."
+msgstr "Suçlunun hangisi olduğunu tartışmanın bir anlamı yok."
+
+#. ses: EMIMP15_LDY_03e91  (LDY)
+#: 衛宮邸・夜マップ-15.ks:179
+msgctxt "page15.3"
+msgid "The only thing we should leave for future generations is the fact that we should never allow those two ladies to be in each other's presence[line len=3]”"
+msgstr "Gelecek kuşaklara bırakmamız gereken tek şey, bu iki hanımefendinin asla aynı ortamda bulunmasına izin vermememiz gerektiği gerçeğidir[line len=3]”"
+
+#: 衛宮邸・夜マップ-15.ks:182
+msgctxt "page15.4"
+msgid "August 8th, 200X. Receptionist Octavia Leyland's testimony."
+msgstr "8 Ağustos 200X. Resepsiyonist Octavia Leyland'ın ifadesi."
+
+#. ses: EMIMP15_LDY_03e92  (LDY)
+#: 衛宮邸・夜マップ-15.ks:194
+msgctxt "page16.0"
+msgid "“Yes. That should be all."
+msgstr "“Evet. Hepsi bu olmalı."
+
+#: 衛宮邸・夜マップ-15.ks:195
+msgctxt "page16.1"
+msgid "I will inquire about rooms that fit your requirements, please wait a moment.”"
+msgstr "Şartlarınıza uyan odaları soracağım, lütfen bir dakika bekleyin.”"
+
+#. ses: EMIMP15_RIN_03e93  (Rin)
+#: 衛宮邸・夜マップ-15.ks:200
+msgctxt "page17.0"
+msgid "“Phew, I somehow managed to make it."
+msgstr "“Oh, bir şekilde yetişebildim."
+
+#: 衛宮邸・夜マップ-15.ks:201
+msgctxt "page17.1"
+msgid "Now just to wait for the outcome...[waitvoice time=6400][wait canskip=0 time=300][chgfg time=200 storage=凛私服06b(中)] Hm?”"
+msgstr "Artık sonucu beklemek kaldı...[waitvoice time=6400][wait canskip=0 time=300][chgfg time=200 storage=凛私服06b(中)] Hm?”"
+
+#. ses: EMIMP15_LVI_03e94  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:208
+msgctxt "page18.0"
+msgid "“Pardon me, may I?"
+msgstr "“Affedersiniz, bakar mısınız?"
+
+#: 衛宮邸・夜マップ-15.ks:209
+msgctxt "page18.1"
+msgid "This is the registration desk for next year's residents, correct?”"
+msgstr "Seneye kalacaklar için kayıt masası burası, değil mi?”"
+
+#. ses: EMIMP15_RIN_03e95  (Rin)
+#: 衛宮邸・夜マップ-15.ks:216
+msgctxt "page19.0"
+msgid "“Y-Yes, please go ahead. Sorry for the obstruction. If you're here to register, you should hurry[line len=3]”"
+msgstr "“E-Evet, buyurun. Yolunuzu kapattığım için kusura bakmayın. Kayıt için geldiyseniz acele edin[line len=3]”"
+
+#. ses: EMIMP15_LVI_03e96  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:221
+msgctxt "page20.0"
+msgid "“I am aware of that. There are seven minutes remaining, yes?"
+msgstr "“Farkındayım. Yedi dakika kaldı, değil mi?"
+
+#: 衛宮邸・夜マップ-15.ks:222
+msgctxt "page20.1"
+msgid "You and I, we are not quite used to this place's time, are we?”"
+msgstr "Siz de ben de buranın saatine pek alışamadık, öyle değil mi?”"
+
+#. ses: EMIMP15_LVI_03e97  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:227
+msgctxt "page21.0"
+msgid "“Pardon me. I have brought the necessary documents. Will that be all?”"
+msgstr "“Affedersiniz. Gerekli belgeleri getirdim. Hepsi bu kadar mı?”"
+
+#. ses: EMIMP15_LDY_03e98  (LDY)
+#: 衛宮邸・夜マップ-15.ks:231
+msgctxt "page22.0"
+msgid "“Ah, yes, this is sufficient, madam."
+msgstr "“Ah, evet, bunlar yeterli hanımefendi."
+
+#: 衛宮邸・夜マップ-15.ks:232
+msgctxt "page22.1"
+msgid "Then I will take these and register you. You should return home for today... Oh my, did our maximum capacity increase by one?”"
+msgstr "O halde bunları alıp kaydınızı yapıyorum. Bugünlük eve dönebilirsiniz... Aman Tanrım, azami kapasitemiz bir kişi mi artmış?”"
+
+#. ses: EMIMP15_LDY_03e99  (LDY)
+#: 衛宮邸・夜マップ-15.ks:236
+msgctxt "page23.0"
+msgid "“My apologies. Please wait a moment."
+msgstr "“Çok özür dilerim. Lütfen bir dakika bekleyin."
+
+#: 衛宮邸・夜マップ-15.ks:237
+msgctxt "page23.1"
+msgid "I shall confirm this right away.”"
+msgstr "Hemen teyit ediyorum.”"
+
+#. ses: EMIMP15_RIN_03e9e  (Rin)
+#: 衛宮邸・夜マップ-15.ks:277
+msgctxt "page28.0"
+msgid "Um,”"
+msgstr "Şey,”"
+
+#. ses: EMIMP15_LVI_03e9f  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:281
+msgctxt "page28.1"
+msgid "“..............................[waitvoice time=2602]Say,”"
+msgstr "“..............................[waitvoice time=2602]Baksanıza,”"
+
+#. ses: EMIMP15_RIN_03ea0  (Rin)
+#: 衛宮邸・夜マップ-15.ks:288
+msgctxt "page29.0"
+msgid "“Sorry, please go ahead."
+msgstr "“Pardon, buyurun."
+
+#: 衛宮邸・夜マップ-15.ks:289
+msgctxt "page29.1"
+msgid "Or would you prefer if I go first?”"
+msgstr "Yoksa önce ben mi söyleyeyim?”"
+
+#. ses: EMIMP15_LVI_03ea1  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:294
+msgctxt "page30.0"
+msgid "“No, since you went through the trouble to offer, I shall humbly accept your consideration."
+msgstr "“Hayır, madem teklif etme zahmetine girdiniz, nezaketinizi alçakgönüllülükle kabul edeceğim."
+
+#: 衛宮邸・夜マップ-15.ks:298
+msgctxt "page30.1"
+msgid "Would it be alright if I ask a question?”"
+msgstr "Bir soru sorabilir miyim?”"
+
+#. ses: EMIMP15_RIN_03ea2  (Rin)
+#: 衛宮邸・夜マップ-15.ks:303
+msgctxt "page31.0"
+msgid "“Of course."
+msgstr "“Elbette."
+
+#: 衛宮邸・夜マップ-15.ks:304
+msgctxt "page31.1"
+msgid "It seems we are both bored, and it feels like the work of some fate that we should meet like this.”"
+msgstr "Görünüşe göre ikimiz de sıkıldık; böyle karşılaşmamız da sanki kaderin bir cilvesi.”"
+
+#. ses: EMIMP15_LVI_03ea3  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:309
+msgctxt "page32.0"
+msgid "“I feel the same way... Fufu. It may have been simple intuition, but I had a feeling we would get along from the moment I first saw you.”"
+msgstr "“Ben de aynı şeyi hissediyorum... Fufu. Basit bir sezgi olabilir ama sizi gördüğüm ilk andan itibaren iyi anlaşacağımız hissine kapıldım.”"
+
+#. ses: EMIMP15_LVI_03ea4  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:314
+msgctxt "page33.0"
+msgid "“Although, for those who practice magic, relying on one's intuition based on a first impression is the same as making a premonition without any basis.”"
+msgstr "“Gerçi büyüyle uğraşanlar için ilk izlenime dayanan sezgiye güvenmek, hiçbir temeli olmadan kehanette bulunmaktan farksızdır.”"
+
+#. ses: EMIMP15_RIN_03ea5  (Rin)
+#: 衛宮邸・夜マップ-15.ks:319
+msgctxt "page34.0"
+msgid "“Not at all. If it is a premonition instead of a prediction, then it is an incredible feat to rely on your intuition alone.”"
+msgstr "“Hiç de değil. Tahmin değil de kehanetse, yalnızca sezgine güvenebilmek inanılmaz bir başarıdır.”"
+
+#. ses: EMIMP15_RIN_03ea6  (Rin)
+#: 衛宮邸・夜マップ-15.ks:324
+msgctxt "page35.0"
+msgid "“Besides[line len=3]I trust your intuition has never lead you astray before, correct?”"
+msgstr "“Hem[line len=3]eminim sezgileriniz sizi daha önce hiç yanıltmamıştır, doğru mu?”"
+
+#. ses: EMIMP15_LVI_03ea7  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:329
+msgctxt "page36.0"
+msgid "“Oh? Could that be your intuition?”"
+msgstr "“Ya? Yoksa bu sizin sezginiz mi?”"
+
+#. ses: EMIMP15_RIN_03ea8  (Rin)
+#: 衛宮邸・夜マップ-15.ks:334
+msgctxt "page37.0"
+msgid "“Yeah. If we feel so similar to one another that we've let our guard down, then that must be the case."
+msgstr "“Evet. Birbirimize gardımızı indirecek kadar benzediğimizi hissediyorsak, öyle olmalı."
+
+#: 衛宮邸・夜マップ-15.ks:335
+msgctxt "page37.1"
+msgid "After all...”"
+msgstr "Ne de olsa...”"
+
+#. ses: EMIMP15_LVI_03ea9  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:340
+msgctxt "page38.0"
+msgid "“You're saying your intuition is never off the mark, either?”"
+msgstr "“Sizin sezgileriniz de hiç şaşmaz, öyle mi diyorsunuz?”"
+
+#. ses: EMIMP15_LVI_03eaa  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:345
+msgctxt "page39.0"
+msgid "“...Fufu. Yes, there is no error in your intuition."
+msgstr "“...Fufu. Evet, sezginizde hata yok."
+
+#: 衛宮邸・夜マップ-15.ks:346
+msgctxt "page39.1"
+msgid "I have never misjudged another's personality, even on the first meeting.”"
+msgstr "İlk karşılaşmada bile bir insanın kişiliğini hiç yanlış tartmadım.”"
+
+#. ses: EMIMP15_RIN_03eab  (Rin)
+#: 衛宮邸・夜マップ-15.ks:351
+msgctxt "page40.0"
+msgid "“That's quite some self confidence."
+msgstr "“Kendinize epey güveniyorsunuz."
+
+#: 衛宮邸・夜マップ-15.ks:352
+msgctxt "page40.1"
+msgid "So, what's the impression you get from me?"
+msgstr "Peki, bende nasıl bir izlenim edindiniz?"
+
+#: 衛宮邸・夜マップ-15.ks:353
+msgctxt "page40.2"
+msgid "What sort of person do you see me as?”"
+msgstr "Sizce ben nasıl biriyim?”"
+
+#. ses: EMIMP15_LVI_03eac  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:358
+msgctxt "page41.0"
+msgid "“Stubborn, but a rival worthy of respect[line len=3]Someone like that, I suppose.”"
+msgstr "“İnatçı ama saygıya değer bir rakip[line len=3]Öyle biri, sanırım.”"
+
+#. ses: EMIMP15_LVI_03ead  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:363
+msgctxt "page42.0"
+msgid "“From your appearance, you seem to be a first-year as well, but this is the first time I have spoken with an oriental person."
+msgstr "“Görünüşünüze bakılırsa siz de birinci sınıfsınız ama ilk kez bir doğuluyla konuşuyorum."
+
+#: 衛宮邸・夜マップ-15.ks:364
+msgctxt "page42.1"
+msgid "I know this is impolite, but are you Chinese?”"
+msgstr "Kabalık olacak, farkındayım ama Çinli misiniz?”"
+
+#. ses: EMIMP15_RIN_03eae  (Rin)
+#: 衛宮邸・夜マップ-15.ks:369
+msgctxt "page43.0"
+msgid "“That's quite a baseless assumption. What makes you think that?”"
+msgstr "“Bayağı temelsiz bir varsayım. Nereden çıkardınız?”"
+
+#. ses: EMIMP15_LVI_03eaf  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:374
+msgctxt "page44.0"
+msgid "“The way you move your feet and shift your center of gravity, perhaps. In the past, I received lessons from someone who gave off that same kind of aura."
+msgstr "“Ayaklarınızı hareket ettirişiniz ve ağırlık merkezinizi kaydırışınız, belki de. Geçmişte aynı havayı veren birinden ders almıştım."
+
+#: 衛宮邸・夜マップ-15.ks:375
+msgctxt "page44.1"
+msgid "Although, that person was an expert of my homeland.”"
+msgstr "Gerçi o kişi benim memleketimden bir uzmandı.”"
+
+#. ses: EMIMP15_RIN_03eb0  (Rin)
+#: 衛宮邸・夜マップ-15.ks:380
+msgctxt "page45.0"
+msgid "“I see."
+msgstr "“Anlıyorum."
+
+#: 衛宮邸・夜マップ-15.ks:381
+msgctxt "page45.1"
+msgid "But your homeland... Oh, I beg your pardon, I haven't answered your question yet.”"
+msgstr "Ama memleketiniz... Ah, affedersiniz, henüz sorunuzu cevaplamadım.”"
+
+#. ses: EMIMP15_RIN_03eb1  (Rin)
+#: 衛宮邸・夜マップ-15.ks:385
+msgctxt "page46.0"
+msgid "“Unfortunately, I'm Japanese."
+msgstr "“Maalesef Japonum."
+
+#: 衛宮邸・夜マップ-15.ks:386
+msgctxt "page46.1"
+msgid "However, I'm not purely Japanese, as a quarter of my bloodline is foreign.”"
+msgstr "Ama saf Japon da sayılmam, kanımın dörtte biri yabancı.”"
+
+#. ses: EMIMP15_LVI_03eb2  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:391
+msgctxt "page47.0"
+msgid "“...So you were Japanese."
+msgstr "“...Demek Japonmuşsunuz."
+
+#: 衛宮邸・夜マップ-15.ks:394
+msgctxt "page47.1"
+msgid "Well, such mistakes can happen. Perhaps this is yet another sign for us to deepen this friendship during our time here.”"
+msgstr "Eh, böyle hatalar olabilir. Belki de bu, buradaki zamanımızda dostluğumuzu derinleştirmemiz için bir işaret daha.”"
+
+#. ses: EMIMP15_LVI_03eb3  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:399
+msgctxt "page48.0"
+msgid "“Greetings, freshman from the Orient."
+msgstr "“Selamlar, Doğu'dan gelen birinci sınıf öğrencisi."
+
+#: 衛宮邸・夜マップ-15.ks:400
+msgctxt "page48.1"
+msgid "My homeland is Finland.”"
+msgstr "Benim memleketim Finlandiya.”"
+
+#. ses: EMIMP15_LVI_03eb4  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:404
+msgctxt "page49.0"
+msgid "“Compared to yours, it is practically right next door."
+msgstr "“Sizinkine kıyasla neredeyse kapı komşusu sayılır."
+
+#: 衛宮邸・夜マップ-15.ks:405
+msgctxt "page49.1"
+msgid "Japan is on the other side of the earth, is it not?[waitvoice time=6600][chgfg time=300 storage=ルヴィア01f(中)] Surely, you did not come here all by yourself?”"
+msgstr "Japonya dünyanın öbür ucunda, değil mi?[waitvoice time=6600][chgfg time=300 storage=ルヴィア01f(中)] Herhalde ta buralara tek başınıza gelmediniz?”"
+
+#. ses: EMIMP15_RIN_03eb5  (Rin)
+#: 衛宮邸・夜マップ-15.ks:410
+msgctxt "page50.0"
+msgid "“My parents have already passed away. That's not the reason why, but I'll be coming by myself to enroll at the Clock Tower next year."
+msgstr "“Annemle babam vefat etti. Sebebi bu değil ama seneye Saat Kulesi'ne kaydolmaya tek başıma geleceğim."
+
+#: 衛宮邸・夜マップ-15.ks:411
+msgctxt "page50.1"
+msgid "Are Asians a rare sight in London?”"
+msgstr "Londra'da Asyalılar nadir mi görülür?”"
+
+#. ses: EMIMP15_LVI_03eb6  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:416
+msgctxt "page51.0"
+msgid "“I have heard there are not many. However, those that have left their names behind are all top of the line magi, apparently."
+msgstr "“Pek fazla olmadıklarını duydum. Ancak geride ad bırakanların hepsi birinci sınıf büyücülermiş."
+
+#: 衛宮邸・夜マップ-15.ks:419
+msgctxt "page51.1"
+msgid "You should see that there is no handicap based on race.”"
+msgstr "Irka dayalı bir dezavantaj olmadığını göreceksiniz.”"
+
+#. ses: EMIMP15_RIN_03eb7  (Rin)
+#: 衛宮邸・夜マップ-15.ks:424
+msgctxt "page52.0"
+msgid "“I see, that's good news."
+msgstr "“Anlıyorum, bu iyi haber."
+
+#: 衛宮邸・夜マップ-15.ks:425
+msgctxt "page52.1"
+msgid "Frankly speaking, I was a little disheartened until now.”"
+msgstr "Açıkçası, şimdiye kadar biraz moralim bozuktu.”"
+
+#. ses: EMIMP15_RIN_03eb8  (Rin)
+#: 衛宮邸・夜マップ-15.ks:429
+msgctxt "page53.0"
+msgid "“I'm only here for a month to get a feel for this place, yet everyone I meet here is a monster, you know?”"
+msgstr "“Buraya sadece havayı koklamak için bir aylığına geldim ama karşılaştığım herkes canavar gibi, biliyor musunuz?”"
+
+#. ses: EMIMP15_RIN_03eb9  (Rin)
+#: 衛宮邸・夜マップ-15.ks:434
+msgctxt "page54.0"
+msgid "“Well, even a Tengu's nose can break... Though I suppose you aren't familiar with that saying.”"
+msgstr "“Eh, Tengu'nun burnu bile kırılabilir derler... Gerçi bu deyişi bilmiyorsunuzdur.”"
+
+#. ses: EMIMP15_LVI_03eba  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:439
+msgctxt "page55.0"
+msgid "“Ah, I have heard of Tengu."
+msgstr "“Ah, Tengu'yu duymuştum."
+
+#: 衛宮邸・夜マップ-15.ks:442
+msgctxt "page55.1"
+msgid "The hermit of Japan, with the long nose, right?”"
+msgstr "Japonya'nın uzun burunlu münzevisi, değil mi?”"
+
+#. ses: EMIMP15_LVI_03ebb  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:446
+msgctxt "page56.0"
+msgid "“The proverb, \"A Tengu's nose can break,\" refers to a powerful and talented person bowing before an even greater power... Is that correct?”"
+msgstr "““Tengu'nun burnu kırılabilir” atasözü, güçlü ve yetenekli bir insanın daha büyük bir güç karşısında boyun eğmesini anlatır... Doğru mu?”"
+
+#. ses: EMIMP15_RIN_03ebc  (Rin)
+#: 衛宮邸・夜マップ-15.ks:451
+msgctxt "page57.0"
+msgid "“Yes, you got the nuance right."
+msgstr "“Evet, inceliği doğru yakaladınız."
+
+#: 衛宮邸・夜マップ-15.ks:454
+msgctxt "page57.1"
+msgid "I was brimming with confidence in my home town, but once I ventured outside, I had to reaffirm my resolve.”"
+msgstr "Memleketimde kendime güvenim tamdı ama dışarı adım atınca kararlılığımı yeniden pekiştirmem gerekti.”"
+
+#. ses: EMIMP15_LVI_03ebd  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:459
+msgctxt "page58.0"
+msgid "“You too?"
+msgstr "“Siz de mi?"
+
+#: 衛宮邸・夜マップ-15.ks:460
+msgctxt "page58.1"
+msgid "Actually, I had been thinking the very same thing myself."
+msgstr "Aslında ben de tam olarak aynı şeyi düşünüyordum."
+
+#: 衛宮邸・夜マップ-15.ks:461
+msgctxt "page58.2"
+msgid "...We really are going to get along well.”"
+msgstr "...Gerçekten iyi anlaşacağız.”"
+
+#. ses: EMIMP15_LVI_03ebe  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:466
+msgctxt "page59.0"
+msgid "“Say, we have both come to study abroad by ourselves, right?"
+msgstr "“Baksanıza, ikimiz de yurt dışına tek başımıza okumaya geldik, değil mi?"
+
+#: 衛宮邸・夜マップ-15.ks:467
+msgctxt "page59.1"
+msgid "In that case[line len=3]”"
+msgstr "O halde[line len=3]”"
+
+#. ses: EMIMP15_LDY_03ebf  (LDY)
+#: 衛宮邸・夜マップ-15.ks:476
+msgctxt "page60.0"
+msgid "“Excuse me."
+msgstr "“Affedersiniz."
+
+#: 衛宮邸・夜マップ-15.ks:477
+msgctxt "page60.1"
+msgid "Miss Luviagelita Edelfelt, could I have a moment of your time?”"
+msgstr "Bayan Luviagelita Edelfelt, bir dakikanızı alabilir miyim?”"
+
+#. ses: EMIMP15_LVI_03ec0  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:483
+msgctxt "page61.0"
+msgid "“...Of all the times to interrupt."
+msgstr "“...Bula bula bu anı mı buldunuz araya girmek için?"
+
+#: 衛宮邸・夜マップ-15.ks:484
+msgctxt "page61.1"
+msgid "What? Is there some problem with the documents?”"
+msgstr "Ne var? Belgelerde bir sorun mu var?”"
+
+#. ses: EMIMP15_LDY_03ec1  (LDY)
+#: 衛宮邸・夜マップ-15.ks:488
+msgctxt "page62.0"
+msgid "“No, there's nothing wrong with the documents, but... Um, the situation has changed from what it was a week ago.”"
+msgstr "“Hayır, belgelerde bir sorun yok ama... Şey, durum bir hafta öncesine göre değişti.”"
+
+#. ses: EMIMP15_LDY_03ec2  (LDY)
+#: 衛宮邸・夜マップ-15.ks:492
+msgctxt "page63.0"
+msgid "“To put it bluntly, we cannot comply with your request."
+msgstr "“Açıkça söylemek gerekirse, isteğinizi yerine getiremiyoruz."
+
+#: 衛宮邸・夜マップ-15.ks:493
+msgctxt "page63.1"
+msgid "Your request was for the entire top floor, but there is a new applicant wishing to move in...”"
+msgstr "İsteğiniz en üst katın tamamıydı ama yerleşmek isteyen yeni bir başvuran var...”"
+
+#. ses: EMIMP15_LVI_03ec3  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:498
+msgctxt "page64.0"
+msgid "“Wishing to move in...?"
+msgstr "“Yerleşmek isteyen...?"
+
+#: 衛宮邸・夜マップ-15.ks:499
+msgctxt "page64.1"
+msgid "Even though it's already widely known that an Edelfelt had chosen this dormitory?”"
+msgstr "Bir Edelfelt'in bu yurdu seçtiği herkesçe bilindiği halde mi?”"
+
+#. ses: EMIMP15_LVI_03ec4  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:504
+msgctxt "page65.0"
+msgid "“Just who exactly is the country bumpkin that would move in here for the sole purpose of ruining my mood?”"
+msgstr "“Sırf keyfimi kaçırmak için buraya yerleşecek o taşralı hödük de kimmiş bakalım?”"
+
+#. ses: EMIMP15_LDY_03ec5  (LDY)
+#: 衛宮邸・夜マップ-15.ks:512
+msgctxt "page66.0"
+msgid "“Um... That would be the young lady next to you."
+msgstr "“Şey... Yanınızdaki genç hanım."
+
+#: 衛宮邸・夜マップ-15.ks:513
+msgctxt "page66.1"
+msgid "We received a recommendation from a Lord in regard to her about half a year ago. The Edelfelts' authority may not be enough to override it.”"
+msgstr "Onunla ilgili yaklaşık yarım yıl önce bir Lord'dan tavsiye mektubu aldık. Edelfelt'lerin nüfuzu bunu geçersiz kılmaya yetmeyebilir.”"
+
+#. ses: EMIMP15_LVI_03ec6  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:519
+msgctxt "page67.0"
+msgid "“......[waitvoice time=970][wait canskip=0 time=800][chgfg time=300 storage=ルヴィア01e(中)]Very well."
+msgstr "“......[waitvoice time=970][wait canskip=0 time=800][chgfg time=300 storage=ルヴィア01e(中)]Pekala."
+
+#: 衛宮邸・夜マップ-15.ks:521
+msgctxt "page67.1"
+msgid "I cannot overlook your implication that my family's crest is inferior to another, but if she is just sharing a room with me, I may consider it.”"
+msgstr "Ailemin mührünün bir başkasınınkinden aşağı olduğu imasını görmezden gelemem ama o sadece benimle oda paylaşacaksa, düşünebilirim.”"
+
+#. ses: EMIMP15_LDY_03ec7  (LDY)
+#: 衛宮邸・夜マップ-15.ks:525
+msgctxt "page68.0"
+msgid "“Umm... She won't be sharing a room with you. She will be using only one of the 28 rooms you booked[line len=3]”"
+msgstr "“Ee... Sizinle oda paylaşmayacak. Ayırttığınız 28 odadan yalnızca birini kullanacak[line len=3]”"
+
+#. ses: EMIMP15_LVI_03ec8  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:530
+msgctxt "page69.0"
+msgid "“? Is not that what sharing a room is?”"
+msgstr "“? Oda paylaşmak dediğiniz bu değil mi?”"
+
+#. ses: EMIMP15_LVI_03ec9  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:535
+msgctxt "page70.0"
+msgid "“Two people living on the same floor, if that is not room-sharing, then what is?"
+msgstr "“İki kişinin aynı katta yaşaması oda paylaşmak değilse, nedir?"
+
+#: 衛宮邸・夜マップ-15.ks:536
+msgctxt "page70.1"
+msgid "She isn't my servant, is she?”"
+msgstr "Hizmetçim değil ya, değil mi?”"
+
+#. ses: EMIMP15_RIN_03eca  (Rin)
+#: 衛宮邸・夜マップ-15.ks:541
+msgctxt "page71.0"
+msgid "“Ah... haha, ha...”"
+msgstr "“Ah... haha, ha...”"
+
+#. ses: EMIMP15_LVI_03ecb  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:546
+msgctxt "page72.0"
+msgid "“...Well, that cannot be helped either."
+msgstr "“...Eh, buna da yapacak bir şey yok."
+
+#: 衛宮邸・夜マップ-15.ks:549
+msgctxt "page72.1"
+msgid "I normally would not allow for such a thing, but fortunately, this gives us the opportunity to deepen our friendship even further.”"
+msgstr "Normalde böyle bir şeye izin vermem ama neyse ki bu, dostluğumuzu daha da derinleştirme fırsatı veriyor.”"
+
+#. ses: EMIMP15_LVI_03ecc  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:554
+msgctxt "page73.0"
+msgid "“How does that sound? If it is with you, even sharing a room does not sound bad, wouldn't you agree?”"
+msgstr "“Ne dersiniz? Sizinle olacaksa, oda paylaşmak bile kulağa fena gelmiyor, sizce de öyle değil mi?”"
+
+#. ses: EMIMP15_RIN_03ecd  (Rin)
+#: 衛宮邸・夜マップ-15.ks:559
+msgctxt "page74.0"
+msgid "“No problem... I wouldn't say I have any complaints... But you sure are rich.”"
+msgstr "“Sorun değil... Şikayetim var diyemem... Ama cidden zenginmişsiniz.”"
+
+#. ses: EMIMP15_LVI_03ece  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:564
+msgctxt "page75.0"
+msgid "“Then it's decided."
+msgstr "“O halde anlaştık."
+
+#: 衛宮邸・夜マップ-15.ks:565
+msgctxt "page75.1"
+msgid "You there, she and I will be sharing a room...[waitvoice time=5800][chgfg time=300 storage=ルヴィア03b(中)] Ah, come to think of it, we still have not introduced ourselves.”"
+msgstr "Siz oradaki, o ve ben oda paylaşacağız...[waitvoice time=5800][chgfg time=300 storage=ルヴィア03b(中)] Ah, düşününce, hala tanışmadık.”"
+
+#. ses: EMIMP15_LVI_03ecf  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:570
+msgctxt "page76.0"
+msgid "“I am Luviagelita Edelfelt. And you are...?”"
+msgstr "“Ben Luviagelita Edelfelt. Ya siz...?”"
+
+#. ses: EMIMP15_RIN_03ed0  (Rin)
+#: 衛宮邸・夜マップ-15.ks:575
+msgctxt "page77.0"
+msgid "“Tohsaka Rin. A Japanese magus studying in the Department of Mineralogy.”"
+msgstr "“Tohsaka Rin. Mineraloji Bölümü'nde okuyan bir Japon büyücü.”"
+
+#. ses: EMIMP15_LVI_03ed1  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:581
+msgctxt "page78.0"
+msgid "“...Tohsaka...?"
+msgstr "“...Tohsaka mı...?"
+
+#: 衛宮邸・夜マップ-15.ks:582
+msgctxt "page78.1"
+msgid "Wait a moment, that name... I have certainly heard[line len=3]”"
+msgstr "Bir dakika, bu isim... Kesinlikle duymuştum[line len=3]”"
+
+#. ses: EMIMP15_LDY_03ed2  (LDY)
+#: 衛宮邸・夜マップ-15.ks:586
+msgctxt "page79.0"
+msgid "“Then, Miss Tohsaka, the documents to sign.”"
+msgstr "“O halde Bayan Tohsaka, imzalayacağınız belgeler.”"
+
+#. ses: EMIMP15_LVI_03ed3  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:591
+msgctxt "page80.0"
+msgid "“!? W-Wait a moment,[waitvoice time=1501][movefg textoff=0 opacity=0 left=594 top=45 time=300 accel=3 storage=ルヴィア01f(中)] that contract...!”"
+msgstr "“!? B-Bir dakika bekleyin,[waitvoice time=1501][movefg textoff=0 opacity=0 left=594 top=45 time=300 accel=3 storage=ルヴィア01f(中)] o sözleşme...!”"
+
+#. ses: EMIMP15_RIN_03ed4  (Rin)
+#: 衛宮邸・夜マップ-15.ks:599
+msgctxt "page81.0"
+msgid "“What the, hey, what are you doing, that's my...!”"
+msgstr "“Ne, hey, ne yapıyorsun, o benim...!”"
+
+#. ses: EMIMP15_LVI_03ed5  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:608
+msgctxt "page82.0"
+msgid "“Tohsaka... [waitvoice time=2288]Japan... [waitvoice time=4035]Fuyuki... [waitvoice time=6611]Tohsaka Rin...[waitvoice time=10211] Y-[waitvoice time=9291][wm canskip=0][wm canskip=0][stoplquake layer=all][se volume=80 storage=se160.wav][rep rule=走る感じ(下から) fliplr=0 tops=,0, storages=凛私服03f(中),11爆発,ルヴィア01h(近) time=200 flipud=0 opacities=,200, lefts=,0, poss=l,,rc bg=iイギリス女子寮 indexes=1000,2000,3000][quake vmax=30 hmax=10 time=1200]You're THAT Tohsaka[line len=3]!?”"
+msgstr "“Tohsaka... [waitvoice time=2288]Japonya... [waitvoice time=4035]Fuyuki... [waitvoice time=6611]Tohsaka Rin...[waitvoice time=10211] S-[waitvoice time=9291][wm canskip=0][wm canskip=0][stoplquake layer=all][se volume=80 storage=se160.wav][rep rule=走る感じ(下から) fliplr=0 tops=,0, storages=凛私服03f(中),11爆発,ルヴィア01h(近) time=200 flipud=0 opacities=,200, lefts=,0, poss=l,,rc bg=iイギリス女子寮 indexes=1000,2000,3000][quake vmax=30 hmax=10 time=1200]Sen O Tohsaka'sın[line len=3]!?”"
+
+#. ses: EMIMP15_RIN_03ed6  (Rin)
+#: 衛宮邸・夜マップ-15.ks:614
+msgctxt "page83.0"
+msgid "“Wha... What on Earth is wrong?"
+msgstr "“Ne... Ne oluyor Allah aşkına?"
+
+#: 衛宮邸・夜マップ-15.ks:615
+msgctxt "page83.1"
+msgid "Sure, you did strike me as kind of a space case, but there's no reason to[line len=3]”"
+msgstr "Tamam, biraz uçuk biri gibi gelmiştin ama bunu gerektirecek bir şey[line len=3]”"
+
+#. ses: EMIMP15_LVI_03ed7  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:622
+msgctxt "page84.0"
+msgid "“Silence!"
+msgstr "“Susun!"
+
+#: 衛宮邸・夜マップ-15.ks:623
+msgctxt "page84.1"
+msgid "How, H-H-H-H-How dare you trick me!”"
+msgstr "Nasıl, N-N-N-N-Nasıl beni kandırmaya cüret edersiniz!”"
+
+#. ses: EMIMP15_LVI_03ed8  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:628
+msgctxt "page85.0"
+msgid "“To think you were [font italic=1]that[rf] Tohsaka[line len=3]A daughter of the cowardly, sneaky, and petty Tohsaka family that calls forth magi with a fake rumor of some Holy Grail and then stabs them in the back!”"
+msgstr "“Meğer [font italic=1]o[rf] Tohsaka'ymışsınız[line len=3]Uydurma bir Kutsal Kase söylentisiyle büyücüleri çağırıp sonra sırtlarından bıçaklayan korkak, sinsi ve cimri Tohsaka ailesinin kızı!”"
+
+#. ses: EMIMP15_RIN_03ed9  (Rin)
+#: 衛宮邸・夜マップ-15.ks:633
+msgctxt "page86.0"
+msgid "“Wait, what did you say just now?"
+msgstr "“Dur, az önce ne dedin?"
+
+#: 衛宮邸・夜マップ-15.ks:634
+msgctxt "page86.1"
+msgid "Could it be that you know about the Holy Grail War in Fuyuki?”"
+msgstr "Yoksa Fuyuki'deki Kutsal Kase Savaşı'nı biliyor musun?”"
+
+#. ses: EMIMP15_LVI_03eda  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:639
+msgctxt "page87.0"
+msgid "“Yes, I know much about Fuyuki."
+msgstr "“Evet, Fuyuki hakkında çok şey biliyorum."
+
+#: 衛宮邸・夜マップ-15.ks:640
+msgctxt "page87.1"
+msgid "I thoroughly investigated your ancestry and the level of Japan's magi as well.”"
+msgstr "Soyunuzu da Japon büyücülerinin seviyesini de baştan sona araştırdım.”"
+
+#. ses: EMIMP15_LVI_03edb  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:645
+msgctxt "page88.0"
+msgid "“The results were terrible."
+msgstr "“Sonuçlar berbattı."
+
+#: 衛宮邸・夜マップ-15.ks:646
+msgctxt "page88.1"
+msgid "While it seems rare talent does appear once in a while, other than those exceptions they are an inferior race that are not worthy enough to study the mysteries.”"
+msgstr "Ara sıra nadir bir yetenek çıktığı oluyor gibi ama o istisnalar dışında gizemleri incelemeye layık olmayan aşağı bir ırk.”"
+
+#. ses: EMIMP15_RIN_03edc  (Rin)
+#: 衛宮邸・夜マップ-15.ks:651
+msgctxt "page89.0"
+msgid "“[line len=3]What did you just say?"
+msgstr "“[line len=3]Az önce ne dedin sen?"
+
+#: 衛宮邸・夜マップ-15.ks:652
+msgctxt "page89.1"
+msgid "I don't know who you think you are, Little Miss Aristocrat, but I can't forgive what you just said.”"
+msgstr "Kendini kim sanıyorsun bilmiyorum Aristokrat Küçük Hanım, ama az önce söylediğini affedemem.”"
+
+#. ses: EMIMP15_LVI_03edd  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:657
+msgctxt "page90.0"
+msgid "“I have no intention of seeking your forgiveness."
+msgstr "“Affınızı dilemeye hiç niyetim yok."
+
+#: 衛宮邸・夜マップ-15.ks:658
+msgctxt "page90.1"
+msgid "Understand? You lot haven't a single drop of noble blood in you.”"
+msgstr "Anladınız mı? Sizin takımda bir damla bile soylu kan yok.”"
+
+#. ses: EMIMP15_LVI_03ede  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:663
+msgctxt "page91.0"
+msgid "“I do not know what sort of mishap led you to begin studying magic, but know your place!”"
+msgstr "“Nasıl bir talihsizlik sizi büyü öğrenmeye yöneltti bilmiyorum ama haddinizi bilin!”"
+
+#. ses: EMIMP15_LVI_03edf  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:668
+msgctxt "page92.0"
+msgid "“You there. What we agreed upon just now is null and void."
+msgstr "“Siz oradaki. Az önce anlaştığımız şey iptal, yok hükmünde."
+
+#: 衛宮邸・夜マップ-15.ks:669
+msgctxt "page92.1"
+msgid "This girl's room is not on my top floor.”"
+msgstr "Bu kızın odası benim üst katımda olmayacak.”"
+
+#. ses: EMIMP15_LVI_03ee0  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:674
+msgctxt "page93.0"
+msgid "“Understand?"
+msgstr "“Anladınız mı?"
+
+#: 衛宮邸・夜マップ-15.ks:675
+msgctxt "page93.1"
+msgid "These documents, by my Edelfelt name I declare these shall[line len=3]”"
+msgstr "Edelfelt adım adına ilan ediyorum ki bu belgeler[line len=3]”"
+
+#. ses: EMIMP15_RIN_03ee1  (Rin)
+#: 衛宮邸・夜マップ-15.ks:680
+msgctxt "page94.0"
+msgid "“Ah. Eh. Huh?”"
+msgstr "“Ah. Ee. Ha?”"
+
+#. ses: EMIMP15_LVI_03ee2  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:687
+msgctxt "page95.0"
+msgid "“Be turned into [font italic=1]garbage[rf][se storage=se672.wav] like so!”"
+msgstr "“İşte böyle [font italic=1]çöpe[rf][se storage=se672.wav] dönüşecek!”"
+
+#. ses: EMIMP15_LDY_03ee3  (LDY)
+#: 衛宮邸・夜マップ-15.ks:693
+msgctxt "page96.0"
+msgid "“Eek! Edelfelt-sama, what are you doing!?"
+msgstr "“Aman! Edelfelt-sama, ne yapıyorsunuz!?"
+
+#: 衛宮邸・夜マップ-15.ks:694
+msgctxt "page96.1"
+msgid "Tearing up a recommendation letter from a Lord... Never has such a thing happened since the founding of this dorm!”"
+msgstr "Bir Lord'un tavsiye mektubunu yırtmak... Bu yurt kurulduğundan beri böyle bir şey hiç yaşanmadı!”"
+
+#. ses: EMIMP15_RIN_03ee4  (Rin)
+#: 衛宮邸・夜マップ-15.ks:698
+msgctxt "page97.0"
+msgid "“[line len=6]( ﾟдﾟ)”"
+msgstr "“[line len=6]( ﾟдﾟ)”"
+
+#. ses: EMIMP15_LVI_03ee5  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:704
+msgctxt "page98.0"
+msgid "“Hohohohoho!"
+msgstr "“Ohohohohoho!"
+
+#: 衛宮邸・夜マップ-15.ks:705
+msgctxt "page98.1"
+msgid "Cat got your tongue, Miss Self-Proclaimed Magus from the Sticks!?”"
+msgstr "Dilinizi mi yuttunuz, Taşranın Kendinden Menkul Büyücüsü Hanım!?”"
+
+#. ses: EMIMP15_LVI_03ee6  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:711
+msgctxt "page99.0"
+msgid "“This place doesn't suit you at all.[waitvoice time=2255][wait canskip=0 time=300][chgfg time=300 storage=ルヴィア01i(中)] How about kindly returning to that dirty and cramped island nation from whence you came?”"
+msgstr "“Burası size hiç yakışmıyor.[waitvoice time=2255][wait canskip=0 time=300][chgfg time=300 storage=ルヴィア01i(中)] Lütfedip geldiğiniz o pis ve daracık ada ülkesine dönseniz nasıl olur?”"
+
+#. ses: EMIMP15_RIN_03ee7  (Rin)
+#: 衛宮邸・夜マップ-15.ks:716
+msgctxt "page100.0"
+msgid "“Y-You anachronistic tube curl girl...!"
+msgstr "“S-Seni çağ dışı matkap bukleli kız...!"
+
+#: 衛宮邸・夜マップ-15.ks:717
+msgctxt "page100.1"
+msgid "What is this, were my ears malfunctioning when I heard you say you don't discriminate a moment ago...!?”"
+msgstr "Bu ne şimdi, az önce ayrımcılık yapmadığını söylerken kulaklarım mı bozuktu...!?”"
+
+#. ses: EMIMP15_LVI_03ee8  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:722
+msgctxt "page101.0"
+msgid "“Hmph, the Japanese alone are another matter from other Orientals.”"
+msgstr "“Hıh, Japonlar diğer Doğululardan ayrı bir mesele.”"
+
+#. ses: EMIMP15_LVI_03ee9  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:727
+msgctxt "page102.0"
+msgid "“Only because you looked [font italic=1]extremely lonely like an abandoned rat[rf] did I offer you any pity before.”"
+msgstr "“Size daha önce acıdıysam, yalnızca [font italic=1]terk edilmiş bir fare gibi son derece yalnız[rf] görünüyordunuz diyedir.”"
+
+#. ses: EMIMP15_LVI_03eea  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:732
+msgctxt "page103.0"
+msgid "“But that also ends here."
+msgstr "“Ama o da burada bitiyor."
+
+#: 衛宮邸・夜マップ-15.ks:733
+msgctxt "page103.1"
+msgid "Now that I know you are the special Tohsaka breed of non-human, the only things I have to offer are a blast of boiling water and Gandr.”"
+msgstr "Tohsaka denen o özel insanlık dışı türden olduğunuzu artık bildiğime göre, size sunabileceğim tek şey bir kaynar su püskürtmesi ve Gandr.”"
+
+#. ses: EMIMP15_RIN_03eeb  (Rin)
+#: 衛宮邸・夜マップ-15.ks:738
+msgctxt "page104.0"
+msgid "“...You really went and said it. Thanks to that, I remember now.”"
+msgstr "“...Sonunda söyledin işte. Sayende şimdi hatırladım.”"
+
+#. ses: EMIMP15_RIN_03eec  (Rin)
+#: 衛宮邸・夜マップ-15.ks:743
+msgctxt "page105.0"
+msgid "“Edelfelt."
+msgstr "“Edelfelt."
+
+#: 衛宮邸・夜マップ-15.ks:744
+msgctxt "page105.1"
+msgid "Yeah, I thought that name rang a bell. So it's that Edelfelt, huh?”"
+msgstr "Evet, o isim bir yerden tanıdık geliyordu. Demek şu Edelfelt, ha?”"
+
+#. ses: EMIMP15_RIN_03eed  (Rin)
+#: 衛宮邸・夜マップ-15.ks:749
+msgctxt "page106.0"
+msgid "“The Edelfelts who participated in the third war. The stupid aristocrats who split up early on due to internal conflicts within their ranks, right?”"
+msgstr "“Üçüncü savaşa katılan Edelfelt'ler. Kendi içlerindeki çatışma yüzünden erkenden bölünen aptal aristokratlar, değil mi?”"
+
+#. ses: EMIMP15_RIN_03eee  (Rin)
+#: 衛宮邸・夜マップ-15.ks:754
+msgctxt "page107.0"
+msgid "“Judging from that grudge of yours, I suppose after they ran away they told their children about how scary and detestable the Tohsaka are, is that right?”"
+msgstr "“O kinine bakılırsa, kaçtıktan sonra çocuklarına Tohsaka'ların ne kadar korkunç ve iğrenç olduğunu anlatmışlar, öyle mi?”"
+
+#. ses: EMIMP15_LVI_03eef  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:759
+msgctxt "page108.0"
+msgid "“Tch...!"
+msgstr "“Tch...!"
+
+#: 衛宮邸・夜マップ-15.ks:760
+msgctxt "page108.1"
+msgid "Looks like you are only good at cracking humorless jokes."
+msgstr "Görünüşe göre tek becerdiğiniz tatsız şakalar yapmak."
+
+#: 衛宮邸・夜マップ-15.ks:761
+msgctxt "page108.2"
+msgid "You do realize that these words cannot be unsaid?”"
+msgstr "Bu sözlerin geri alınamayacağının farkındasınızdır herhalde?”"
+
+#. ses: EMIMP15_RIN_03ef0  (Rin)
+#: 衛宮邸・夜マップ-15.ks:769
+msgctxt "page109.0"
+msgid "“That's my line."
+msgstr "“O benim repliğim."
+
+#: 衛宮邸・夜マップ-15.ks:773
+msgctxt "page109.1"
+msgid "You should know that I won't forgive you even if you kneel down before me, right, Miss Pure-Bred Rich Girl?”"
+msgstr "Önümde diz çöksen bile seni affetmeyeceğimi bilmelisin, Safkan Zengin Kız.”"
+
+#. ses: EMIMP15_LVI_03ef1  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:780
+msgctxt "page110.0"
+msgid "“[line len=3]I'm all fired up now."
+msgstr "“[line len=3]Artık iyice alevlendim."
+
+#: 衛宮邸・夜マップ-15.ks:781
+msgctxt "page110.1"
+msgid "My rage can no longer be extinguished."
+msgstr "Öfkem artık söndürülemez."
+
+#: 衛宮邸・夜マップ-15.ks:782
+msgctxt "page110.2"
+msgid "You! Do you have the courage to take up my glove!?”"
+msgstr "Siz! Eldivenimi yerden alacak cesaretiniz var mı!?”"
+
+#. ses: EMIMP15_RIN_03ef2  (Rin)
+#: 衛宮邸・夜マップ-15.ks:788
+msgctxt "page111.0"
+msgid "“Bring it on. I'll take that whole tasteless dress off your hands for you, if you want.”"
+msgstr "“Gel bakalım. İstersen o zevksiz elbisenin tamamını üstünden alıp seni yükten kurtarırım.”"
+
+#. ses: EMIMP15_LVI_03ef3  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:794
+msgctxt "page112.0"
+msgid "“[line len=3]That's the spirit."
+msgstr "“[line len=3]İşte ruh bu."
+
+#: 衛宮邸・夜マップ-15.ks:795
+msgctxt "page112.1"
+msgid "One room, two residents."
+msgstr "Bir oda, iki sakin."
+
+#: 衛宮邸・夜マップ-15.ks:796
+msgctxt "page112.2"
+msgid "There is only one way we could go about resolving this now, correct?”"
+msgstr "Bunu çözmenin artık tek bir yolu var, değil mi?”"
+
+#. ses: EMIMP15_RIN_03ef4  (Rin)
+#: 衛宮邸・夜マップ-15.ks:802
+msgctxt "page113.0"
+msgid "“Yes. The loser will give way to the winner."
+msgstr "“Evet. Kaybeden kazanana yol verir."
+
+#: 衛宮邸・夜マップ-15.ks:803
+msgctxt "page113.1"
+msgid "Obviously, it's the universal rule.”"
+msgstr "Belli ki bu evrensel kural.”"
+
+#. ses: EMIMP15_LDY_03ef5  (LDY)
+#: 衛宮邸・夜マップ-15.ks:809
+msgctxt "page114.0"
+msgid "“D-D-D-Don't get all fired up on your oooooown!"
+msgstr "“Ö-Ö-Ö-Öyle kendi kendinize gaza gelmeyiiiin!"
+
+#: 衛宮邸・夜マップ-15.ks:810
+msgctxt "page114.1"
+msgid "Personal rules are forbidden! Super forbidden!”"
+msgstr "Şahsi kurallar yasak! Süper yasak!”"
+
+#. ses: EMIMP15_LDY_03ef6  (LDY)
+#: 衛宮邸・夜マップ-15.ks:817
+msgctxt "page115.0"
+msgid "“What on Earth are you two thinking!? This is the Norwich Student Dormitory, where we prize politeness and reconciliation! Pointless personal conflicts aside, the use of magic is strictly prohibited within the dormitoryyyyy!”"
+msgstr "“Siz ikiniz ne düşünüyorsunuz Allah aşkına!? Burası nezakete ve uzlaşmaya değer verdiğimiz Norwich Öğrenci Yurdu! Anlamsız kişisel çatışmalar bir yana, yurtta büyü kullanmak kesinlikle yasaaaaaak!”"
+
+#. ses: EMIMP15_LVI_03ef7  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:822
+msgctxt "page116.0"
+msgid "“Calm down, I am the head of the proud Edelfelt family.”"
+msgstr "“Sakin olun, ben gururlu Edelfelt ailesinin reisiyim.”"
+
+#. ses: EMIMP15_LVI_03ef8  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:827
+msgctxt "page117.0"
+msgid "“Regardless of who my opponent is, if they do not use magecraft, then I will also respond solely with my body."
+msgstr "“Rakibim kim olursa olsun, o büyücülük kullanmazsa ben de yalnızca bedenimle karşılık veririm."
+
+#: 衛宮邸・夜マップ-15.ks:828
+msgctxt "page117.1"
+msgid "[line len=3]Is that fine by you as well, Miss Tohsaka?”"
+msgstr "[line len=3]Sizin için de uygun mu, Bayan Tohsaka?”"
+
+#. ses: EMIMP15_RIN_03ef9  (Rin)
+#: 衛宮邸・夜マップ-15.ks:833
+msgctxt "page118.0"
+msgid "“My pleasure."
+msgstr "“Memnuniyetle."
+
+#: 衛宮邸・夜マップ-15.ks:834
+msgctxt "page118.1"
+msgid "But you're saying you will actually fight hand to hand without magic, in that sort of dress?”"
+msgstr "Ama yani öyle bir elbiseyle, büyü olmadan göğüs göğüse dövüşeceğini mi söylüyorsun?”"
+
+#. ses: EMIMP15_RIN_03efa  (Rin)
+#: 衛宮邸・夜マップ-15.ks:838
+msgctxt "page119.0"
+msgid "“It's fine, you can rely on your forte, Gandr, if you like."
+msgstr "“Sorun değil, istersen güçlü olduğun şeye, Gandr'a güvenebilirsin."
+
+#: 衛宮邸・夜マップ-15.ks:839
+msgctxt "page119.1"
+msgid "I'll fight bare-handed, like a proper magus with decorum.”"
+msgstr "Ben edepli, düzgün bir büyücü gibi çıplak elle dövüşeceğim.”"
+
+#. ses: EMIMP15_LVI_03efb  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:844
+msgctxt "page120.0"
+msgid "“[line len=3]That advice shows a good mental attitude, for a Tohsaka."
+msgstr "“[line len=3]Bu tavsiye, bir Tohsaka için iyi bir ruh hali gösteriyor."
+
+#: 衛宮邸・夜マップ-15.ks:845
+msgctxt "page120.1"
+msgid "I have a slightly better opinion of you.”"
+msgstr "Hakkınızdaki fikrim az da olsa yükseldi.”"
+
+#. ses: EMIMP15_LVI_03efc  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:850
+msgctxt "page121.0"
+msgid "“But do not worry."
+msgstr "“Ama merak etmeyin."
+
+#: 衛宮邸・夜マップ-15.ks:851
+msgctxt "page121.1"
+msgid "In my hands, a dress like this[line len=3]”"
+msgstr "Benim elimde böyle bir elbise[line len=3]”"
+
+#. ses: EMIMP15_LVI_03efe  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:864
+msgctxt "page123.0"
+msgid "“Hup,[waitvoice time=55][fadein textoff=0 time=200 storage=white][clfg][se storage=se673.wav][fg index=1000 pos=c storage=iイギリス女子寮][fg index=2000 pos=rc storage=ルヴィア02a(近)][dash textoff=0 mx=-111 page=back opacity=255 layer=all irot=-0.0 cx=239 imag=2.4 time=300 cy=570 mag=1.4 my=-173 rot=-0.0 accel=3][shock vmax=20 time=800 count=-10][transex textoff=0 time=200][se storage=se673.wav] ho...!!!!”"
+msgstr "“Hup,[waitvoice time=55][fadein textoff=0 time=200 storage=white][clfg][se storage=se673.wav][fg index=1000 pos=c storage=iイギリス女子寮][fg index=2000 pos=rc storage=ルヴィア02a(近)][dash textoff=0 mx=-111 page=back opacity=255 layer=all irot=-0.0 cx=239 imag=2.4 time=300 cy=570 mag=1.4 my=-173 rot=-0.0 accel=3][shock vmax=20 time=800 count=-10][transex textoff=0 time=200][se storage=se673.wav] ho...!!!!”"
+
+#. ses: EMIMP15_LVI_03eff  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:872
+msgctxt "page124.0"
+msgid "“Well? As you can see it is a simple matter to modify it for use in combat!”"
+msgstr "“Nasıl? Gördüğünüz gibi, dövüşte kullanılacak hale getirmek basit iş!”"
+
+#. ses: EMIMP15_RIN_03f00  (Rin)
+#: 衛宮邸・夜マップ-15.ks:877
+msgctxt "page125.0"
+msgid "“S-Simple you say... Just what is that dress!?"
+msgstr "“B-Basit diyorsun... O nasıl bir elbise öyle!?"
+
+#: 衛宮邸・夜マップ-15.ks:878
+msgctxt "page125.1"
+msgid "S-So right from the start it was sleeveless with attachments!?”"
+msgstr "Y-Yani baştan beri kolsuzmuş da kolları takmaymış!?”"
+
+#. ses: EMIMP15_LVI_03f01  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:890
+msgctxt "page126.0"
+msgid "“Of course. This extent is well within the tastes of a lady.”"
+msgstr "“Elbette. Bu kadarı bir hanımefendinin zevkine gayet uygundur.”"
+
+#. ses: EMIMP15_RIN_03f02  (Rin)
+#: 衛宮邸・夜マップ-15.ks:904
+msgctxt "page127.0"
+msgid "“No. Not a single person in the entire world has that sort of taste.”"
+msgstr "“Hayır. Koca dünyada öyle bir zevke sahip tek bir insan bile yok.”"
+
+#. ses: EMIMP15_LVI_03f03  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:912
+msgctxt "page128.0"
+msgid "“Well I said I do, so there clearly are!"
+msgstr "“Ben öyleyim dediğime göre belli ki var!"
+
+#: 衛宮邸・夜マップ-15.ks:913
+msgctxt "page128.1"
+msgid "First of all, tearing up dresses every time I get into a quarrel would cost a fortune in tailoring fees!”"
+msgstr "Her şeyden önce, her kavgaya tutuştuğumda elbise yırtsam terzi masrafı servet tutar!”"
+
+#. ses: EMIMP15_RIN_03f04  (Rin)
+#: 衛宮邸・夜マップ-15.ks:918
+msgctxt "page129.0"
+msgid "“...Don't tell me... you used to tear up a dress whenever you got into a fight?”"
+msgstr "“...Sakın bana... kavga ettiğinde her seferinde bir elbise yırttığını söyleme?”"
+
+#. ses: EMIMP15_LVI_03f05  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:925
+msgctxt "page130.0"
+msgid "“Ah... No. Ahem."
+msgstr "“Ah... Hayır. Öhöm."
+
+#: 衛宮邸・夜マップ-15.ks:926
+msgctxt "page130.1"
+msgid "Listen, as the heads of our families, we cannot choose when or where we will be assailed by ruffians, can we?”"
+msgstr "Bakın, ailelerimizin reisleri olarak, ne zaman ve nerede haydutların saldırısına uğrayacağımızı biz seçemeyiz, değil mi?”"
+
+#. ses: EMIMP15_LVI_03f06  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:931
+msgctxt "page131.0"
+msgid "“It was made like this for exactly such times.”"
+msgstr "“Tam da böyle zamanlar için bu şekilde yapıldı.”"
+
+#. ses: EMIMP15_LVI_03f08  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:946
+msgctxt "page133.0"
+msgid "“W-What's with that face that screams \"yeah right\"...!?"
+msgstr "“O “hadi oradan” diye bağıran yüz ifadesi de ne öyle...!?"
+
+#: 衛宮邸・夜マップ-15.ks:947
+msgctxt "page133.1"
+msgid "Very well, if you won't believe me, then I will just have to beat the truth into your body directly...!”"
+msgstr "Pekala, bana inanmıyorsanız, o halde gerçeği doğrudan bedeninize döve döve öğretmem gerekecek...!”"
+
+#. ses: EMIMP15_RIN_03f09  (Rin)
+#: 衛宮邸・夜マップ-15.ks:952
+msgctxt "page134.0"
+msgid "“(She's getting ready...!"
+msgstr "“(Hazırlanıyor...!"
+
+#: 衛宮邸・夜マップ-15.ks:953
+msgctxt "page134.1"
+msgid "That forward leaning stance while keeping her stability... This girl's the real deal...!)”"
+msgstr "Dengesini koruyarak öne eğilen o duruş... Bu kız işin ehli...!)”"
+
+#. ses: EMIMP15_RIN_03f0a  (Rin)
+#: 衛宮邸・夜マップ-15.ks:958
+msgctxt "page135.0"
+msgid "“Hmm[line len=3]Looks like you actually have some skill, Luviagelita."
+msgstr "“Hmm[line len=3]Demek gerçekten becerin varmış, Luviagelita."
+
+#: 衛宮邸・夜マップ-15.ks:959
+msgctxt "page135.1"
+msgid "Ignoring your taste in dresses, if that's how it's going to be, then I'll knock you down without holding back..”"
+msgstr "Elbise zevkini bir yana bırakırsak, madem iş buraya varacak, o zaman hiç acımadan seni yere sereceğim..”"
+
+#. ses: EMIMP15_LVI_03f0b  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:963
+msgctxt "page136.0"
+msgid "“I feel the same way."
+msgstr "“Ben de aynı şeyi hissediyorum."
+
+#: 衛宮邸・夜マップ-15.ks:964
+msgctxt "page136.1"
+msgid "Make sure to say thank you to the hallway's wooden floor, Miss Tohsaka.”"
+msgstr "Koridorun ahşap zeminine teşekkür etmeyi unutmayın, Bayan Tohsaka.”"
+
+#. ses: EMIMP15_LDY_03f0c  (LDY)
+#: 衛宮邸・夜マップ-15.ks:972
+msgctxt "page137.0"
+msgid "“Eeeek! Hello, hello, Mister Anthony? Mayday, hazardous materials have appeared in the student dormitory! W-What little remains of my wages will be docked again!”"
+msgstr "“İiiik! Alo, alo, Bay Anthony? İmdat, öğrenci yurdunda tehlikeli maddeler ortaya çıktı! M-Maaşımdan arta kalan üç kuruş yine kesilecek!”"
+
+#. ses: EMIMP15_RIN_03f0d  (Rin)
+#: 衛宮邸・夜マップ-15.ks:986
+msgctxt "page138.0"
+msgid "“I'm very sorry about this, Ms. Octavia."
+msgstr "“Bunun için çok özür dilerim, Bayan Octavia."
+
+#: 衛宮邸・夜マップ-15.ks:987
+msgctxt "page138.1"
+msgid "But no need to worry,[waitvoice time=2825][se storage=se083.wav][movefg textoff=0 opacity=0 left=625 top=65 time=300 accel=3 storage=凛私服16b(近)][movefg textoff=0 opacity=0 left=-123 top=45 time=300 accel=0 storage=ルヴィア02g(中)] as I shall end the duel with this strike!”"
+msgstr "Ama endişelenmeyin,[waitvoice time=2825][se storage=se083.wav][movefg textoff=0 opacity=0 left=625 top=65 time=300 accel=3 storage=凛私服16b(近)][movefg textoff=0 opacity=0 left=-123 top=45 time=300 accel=0 storage=ルヴィア02g(中)] çünkü bu düelloyu bu darbeyle bitiriyorum!”"
+
+#. ses: EMIMP15_LDY_03f0e  (LDY)
+#: 衛宮邸・夜マップ-15.ks:993
+msgctxt "page139.0"
+msgid "“Kyaaaaaaaa!? Miss T-Tohsaka, you have such spectacular skill with Kung Fu at such a young age!?”"
+msgstr "“Kyaaaaaaaa!? B-Bayan Tohsaka, bu genç yaşta Kung Fu'da böyle göz kamaştırıcı bir beceriye mi sahipsiniz!?”"
+
+#. ses: EMIMP15_LDY_03f0f  (LDY)
+#: 衛宮邸・夜マップ-15.ks:997
+msgctxt "page140.0"
+msgid "“Marvelous! Much of your style's arrangement is clearly self-taught, but that's an impressive display of Beng Quan given your physique!”"
+msgstr "“Harika! Tarzınızın düzeninin çoğu belli ki kendi kendinize öğrenilmiş ama bedeninize göre etkileyici bir Beng Quan gösterisi!”"
+
+#. ses: EMIMP15_RIN_03f10  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1007
+msgctxt "page141.0"
+msgid "“(Got her...!"
+msgstr "“(Yakaladım onu...!"
+
+#: 衛宮邸・夜マップ-15.ks:1008
+msgctxt "page141.1"
+msgid "At this distance, it'll be a complete victory...!)”"
+msgstr "Bu mesafede tam bir zafer olacak...!)”"
+
+#. ses: EMIMP15_LVI_03f11  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:1030
+msgctxt "page142.0"
+msgid "“[line len=3]Fu. How naive, Miss Tohsaka!”"
+msgstr "“[line len=3]Fu. Ne kadar safsınız, Bayan Tohsaka!”"
+
+#. ses: EMIMP15_RIN_03f12  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1053
+msgctxt "page143.0"
+msgid "“!? No way, from behind[line len=3]!?”"
+msgstr "“!? Olamaz, arkadan mı[line len=3]!?”"
+
+#. ses: EMIMP15_LDY_03f13  (LDY)
+#: 衛宮邸・夜マップ-15.ks:1062
+msgctxt "page144.0"
+msgid "“Whaaaat's thiiiiiiis!?"
+msgstr "“Bu daaaaa neeee!?"
+
+#: 衛宮邸・夜マップ-15.ks:1063
+msgctxt "page144.1"
+msgid "A stance where you drop low enough to even crawl on the ground!"
+msgstr "Yerde sürünebilecek kadar alçaldığın bir duruş!"
+
+#: 衛宮邸・夜マップ-15.ks:1064
+msgctxt "page144.2"
+msgid "That's unmistakably Catch Wrestling!”"
+msgstr "Bu kesinlikle Catch güreşi!”"
+
+#. ses: EMIMP15_LDY_03f14  (LDY)
+#: 衛宮邸・夜マップ-15.ks:1069
+msgctxt "page145.0"
+msgid "“An ancient English capture technique, the Lancashire style!”"
+msgstr "“Kadim bir İngiliz tutuş tekniği, Lancashire tarzı!”"
+
+#. ses: EMIMP15_RIN_03f15  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1080
+msgctxt "page146.0"
+msgid "“[line len=3]Wha[line len=3]”"
+msgstr "“[line len=3]Ne[line len=3]”"
+
+#. ses: EMIMP15_LVI_03f16  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:1088
+msgctxt "page147.0"
+msgid "“I've got your back!”"
+msgstr "“Arkanı kolluyorum!”"
+
+#. ses: EMIMP15_RIN_03f17  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1101
+msgctxt "page148.0"
+msgid "“No way[line len=3]You're some kind of pro-wrestling maniaaaaac!?”"
+msgstr "“Olamaz[line len=3]Sen bir çeşit profesyonel güreş manyağı mısıııııın!?”"
+
+#. ses: EMIMP15_LDY_03f18  (LDY)
+#: 衛宮邸・夜マップ-15.ks:1113
+msgctxt "page149.0"
+msgid "“She's done it! Finland's star of hope, the hunting dog of the ring, the lady forklift, Luviagelita Edelfelt...!”"
+msgstr "“Başardı! Finlandiya'nın umut yıldızı, ringin av köpeği, hanımefendi forklift, Luviagelita Edelfelt...!”"
+
+#. ses: EMIMP15_LDY_03f19  (LDY)
+#: 衛宮邸・夜マップ-15.ks:1125
+msgctxt "page150.0"
+msgid "“What a victory! A KO in 1 round, 13 seconds!"
+msgstr "“Ne zafer ama! 1. rauntta, 13 saniyede nakavt!"
+
+#: 衛宮邸・夜マップ-15.ks:1126
+msgctxt "page150.1"
+msgid "S-Such an unbelievable fighter actually appeared!”"
+msgstr "B-Böyle inanılmaz bir dövüşçü gerçekten ortaya çıktı!”"
+
+#. ses: EMIMP15_LVI_03f1a  (Luvia)
+#: 衛宮邸・夜マップ-15.ks:1131
+msgctxt "page151.0"
+msgid "“[line len=3]That's three count."
+msgstr "“[line len=3]Üçe kadar sayıldı."
+
+#: 衛宮邸・夜マップ-15.ks:1132
+msgctxt "page151.1"
+msgid "Miss Tohsaka, the reason you lost was because you revealed your hand. The battle starts even before the bell rings, you know?”"
+msgstr "Bayan Tohsaka, kaybetmenizin sebebi elinizi açık etmenizdi. Dövüş, zil çalmadan önce başlar, biliyor musunuz?”"
+
+#. ses: EMIMP15_RIN_03f1b  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1136
+msgctxt "page152.0"
+msgid "“Kyuuu...... Stars... I see stars...”"
+msgstr "“Kyuuu...... Yıldızlar... Yıldız görüyorum...”"
+
+#. ses: EMIMP15_SHI_03f1c  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1152
+msgctxt "page153.0"
+msgid "“Uhh...[waitvoice time=600][wait canskip=0 time=500] That's, one hell of a story.”"
+msgstr "“Ee...[waitvoice time=600][wait canskip=0 time=500] Vay, ne hikayeymiş.”"
+
+#: 衛宮邸・夜マップ-15.ks:1153
+msgctxt "page153.1"
+msgid "Her opponent was impressive, but the same goes for Tohsaka who jumped into the fray without any hesitation."
+msgstr "Rakibi etkileyiciymiş ama hiç tereddüt etmeden kavgaya atlayan Tohsaka da öyle."
+
+#: 衛宮邸・夜マップ-15.ks:1154
+msgctxt "page153.2"
+msgid "As expected from a frequent offender."
+msgstr "Sabıkalıdan da bu beklenirdi."
+
+#: 衛宮邸・夜マップ-15.ks:1155
+msgctxt "page153.3"
+msgid "It may have been a student dormitory instead of a school building, but that wasn't the first time Tohsaka had rampaged on school grounds."
+msgstr "Okul binası yerine öğrenci yurdu olabilir ama Tohsaka'nın okul arazisinde ortalığı birbirine kattığı ilk sefer değildi."
+
+#. ses: EMIMP15_SHI_03f1d  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1159
+msgctxt "page154.0"
+msgid "“So then, you guys rushed into a second round of mudslinging?"
+msgstr "“Yani siz bir de ikinci raunt çamur atışmasına mı giriştiniz?"
+
+#. ses: EMIMP15_SHI_03f1e  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1161
+msgctxt "page154.1"
+msgid "By the time you realized it, the reception area had collapsed and you were both punished for fighting... Tohsaka, wasn't it your own fault that you ended up banned from the dorm?”"
+msgstr "Kendinize geldiğinizde resepsiyon alanı yerle bir olmuş, ikiniz de kavgadan ceza almışsınız... Tohsaka, yurttan men edilmen kendi suçun değil mi?”"
+
+#. ses: EMIMP15_RIN_03f1f  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1165
+msgctxt "page154.2"
+msgid "“It wasn't just my fault."
+msgstr "“Sadece benim suçum değildi."
+
+#. ses: EMIMP15_RIN_03f20  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1167
+msgctxt "page154.3"
+msgid "If Luvia hadn't charged at me like that, I wouldn't have gotten such a disgraceful nickname before school even started!”"
+msgstr "Luvia öyle üstüme atılmasaydı, okul daha başlamadan böyle rezil bir lakap almazdım!”"
+
+#: 衛宮邸・夜マップ-15.ks:1173
+msgctxt "page155.0"
+msgid "I am interested in that disgraceful nickname she mentioned, but... Oh well, it's probably something along the lines of \"monster\" or \"hurricane.\""
+msgstr "Bahsettiği o rezil lakabı merak ediyorum ama... Neyse, herhalde “canavar” ya da “kasırga” gibi bir şeydir."
+
+#. ses: EMIMP15_RIN_03f22  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1176
+msgctxt "page155.1"
+msgid "“...What are you grinning about? If you have something to say, just say it.”"
+msgstr "“...Ne sırıtıyorsun? Söyleyecek bir şeyin varsa söyle.”"
+
+#. ses: EMIMP15_SHI_03f23  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1180
+msgctxt "page156.0"
+msgid "“Alright, but don't get angry. This is just what I feel."
+msgstr "“Peki, ama kızma. Sadece hissettiğim şu."
+
+#. ses: EMIMP15_SHI_03f24  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1182
+msgctxt "page156.1"
+msgid "Umm, her name was Luvia right? Isn't that girl a lot like you, Tohsaka?"
+msgstr "Ee, adı Luvia'ydı, değil mi? O kız sana çok benzemiyor mu, Tohsaka?"
+
+#. ses: EMIMP15_SHI_03f25  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1184
+msgctxt "page156.2"
+msgid "I think you guys get along well,[waitvoice time=1600][se storage=se101.wav][chgfg textoff=0 pos=c time=200 storage=凛fd特殊04a(中) last=凛私服12b(中)] Oow!?”"
+msgstr "Bence iyi anlaşıyorsunuz,[waitvoice time=1600][se storage=se101.wav][chgfg textoff=0 pos=c time=200 storage=凛fd特殊04a(中) last=凛私服12b(中)] Ayy!?”"
+
+#: 衛宮邸・夜マップ-15.ks:1186
+msgctxt "page156.3"
+msgid "I saw them!"
+msgstr "Onları gördüm!"
+
+#: 衛宮邸・夜マップ-15.ks:1187
+msgctxt "page156.4"
+msgid "The stars I hadn't seen in a while!"
+msgstr "Uzun zamandır görmediğim yıldızları!"
+
+#. ses: EMIMP15_RIN_03f26  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1194
+msgctxt "page157.0"
+msgid "“...Kuh, that ended too quickly."
+msgstr "“...Kuh, çok çabuk bitti."
+
+#. ses: EMIMP15_RIN_03f27  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1196
+msgctxt "page157.1"
+msgid "If only I had lashed out like this back then, she wouldn't have pulled off that back-drop...!”"
+msgstr "O zaman da böyle saldırsaydım, o ters atışı yapamazdı...!”"
+
+#: 衛宮邸・夜マップ-15.ks:1198
+msgctxt "page157.2"
+msgid "Her fists shake with self-satisfaction."
+msgstr "Yumrukları kendinden memnuniyetle titriyor."
+
+#: 衛宮邸・夜マップ-15.ks:1199
+msgctxt "page157.3"
+msgid "I see, so Miss Luvia's deathblow was a suplex."
+msgstr "Anladım, demek Bayan Luvia'nın öldürücü vuruşu suplexmiş."
+
+#. ses: EMIMP15_SHI_03f28  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1205
+msgctxt "page158.0"
+msgid "“So, why did that blow pay me a visit?”"
+msgstr "“Peki, o darbe neden beni ziyaret etti?”"
+
+#. ses: EMIMP15_RIN_03f29  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1208
+msgctxt "page158.1"
+msgid "“Hehe. When I heard the words I didn't want to hear the most, my body just responded on its own.”"
+msgstr "“Hehe. En duymak istemediğim sözleri duyunca bedenim kendiliğinden tepki verdi.”"
+
+#: 衛宮邸・夜マップ-15.ks:1209
+msgctxt "page158.2"
+msgid "...Like they say, one rotten apple spoils the barrel."
+msgstr "...Ne derler, üzüm üzüme baka baka kararır."
+
+#: 衛宮邸・夜マップ-15.ks:1210
+msgctxt "page158.3"
+msgid "It seems that, due to meeting this Miss Luvia, Tohsaka's level of violence has risen considerably."
+msgstr "Görünüşe göre bu Bayan Luvia'yla tanışınca Tohsaka'nın şiddet seviyesi epey yükselmiş."
+
+#. ses: EMIMP15_RIN_03f2a  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1217
+msgctxt "page159.0"
+msgid "“...Hmph. I will say this before you make any weird misunderstandings. I will never ever get along with Luvia."
+msgstr "“...Hıh. Tuhaf yanlış anlamalara kapılmadan şunu söyleyeyim. Luvia'yla asla ama asla geçinemem."
+
+#. ses: EMIMP15_RIN_03f2b  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1219
+msgctxt "page159.1"
+msgid "That girl hates Japanese people and loves bullying them. She even threw a glove at me in the end.”"
+msgstr "O kız Japonlardan nefret ediyor ve onları ezmeye bayılıyor. Sonunda bana eldiven bile fırlattı.”"
+
+#. ses: EMIMP15_SHI_03f2c  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1221
+msgctxt "page159.2"
+msgid "“Wow, a glove? That's really old-fashioned.”"
+msgstr "“Vay, eldiven mi? Ne eski kafa.”"
+
+#: 衛宮邸・夜マップ-15.ks:1222
+msgctxt "page159.3"
+msgid "But then again, from what I've heard, she sounds like the type."
+msgstr "Ama duyduklarıma bakılırsa tam da öyle birine benziyor."
+
+#: 衛宮邸・夜マップ-15.ks:1223
+msgctxt "page159.4"
+msgid "If Tohsaka were to have grown up in England as well, I don't doubt that she would hurl one of those at me."
+msgstr "Tohsaka da İngiltere'de büyüseydi, bana bir tane fırlatacağından hiç şüphem yok."
+
+#. ses: EMIMP15_SHI_03f2d  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1227
+msgctxt "page160.0"
+msgid "“However, isn't that a little too extreme? Does that girl have a grudge or something against Japan?”"
+msgstr "“Yine de bu biraz fazla aşırı değil mi? O kızın Japonya'ya karşı bir kini falan mı var?”"
+
+#. ses: EMIMP15_RIN_03f2e  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1232
+msgctxt "page161.0"
+msgid "“Yes, that girl... Her name's Luviagelita Edelfelt, and it is said that the Edelfelts are a well-known and relatively prestigious noble house."
+msgstr "“Evet, o kız... Adı Luviagelita Edelfelt; Edelfelt'lerin tanınmış ve nispeten itibarlı bir soylu hanedan olduğu söylenir."
+
+#. ses: EMIMP15_RIN_03f2f  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1234
+msgctxt "page161.1"
+msgid "Although they are aristocrats, they hold mercenary-like precepts in their family. Whenever there's a conflict, they would happily show up and snatch the best parts away. They are said to be feared as \"the most elegant hyenas on Earth.\"”"
+msgstr "Aristokrat olmalarına rağmen ailelerinde paralı asker gibi düsturları var. Nerede bir çatışma varsa seve seve ortaya çıkıp en güzel parçaları kapıp giderlermiş. “Dünyanın en zarif sırtlanları” diye korkulurlarmış.”"
+
+#. ses: EMIMP15_SHI_03f30  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1241
+msgctxt "page162.0"
+msgid "Say, don't you think this sounds more and more like a certain someone, Tohsaka?”"
+msgstr "Baksana, bu sence de gittikçe belli birine benzemiyor mu, Tohsaka?”"
+
+#. ses: EMIMP15_RIN_03f31  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1251
+msgctxt "page162.1"
+msgid "“Be quiet and listen!"
+msgstr "“Sus da dinle!"
+
+#. ses: EMIMP15_RIN_03f32  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1254
+msgctxt "page162.2"
+msgid "And so, because they like fighting so much, they participated in a ritual in a far east island country out of idle curiosity."
+msgstr "İşte bu yüzden, dövüşmeyi o kadar sevdikleri için, sırf meraktan uzak doğudaki bir ada ülkesindeki bir ritüele katıldılar."
+
+#. ses: EMIMP15_RIN_03f33  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1256
+msgctxt "page162.3"
+msgid "It was over sixty years ago. A pair of twin sisters headed the Edelfelt family and although they were very famous magi, they were utterly defeated. The younger sister was killed in action, while the eldest somehow survived and returned back to her country.”"
+msgstr "Altmış yılı aşkın bir süre önceydi. Edelfelt ailesinin başında ikiz kız kardeşler vardı; çok ünlü büyücüler olmalarına rağmen fena halde yenildiler. Küçük kız kardeş çarpışmada öldü, büyüğü ise bir şekilde hayatta kalıp ülkesine döndü.”"
+
+#. ses: EMIMP15_SHI_03f34  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1264
+msgctxt "page163.0"
+msgid "This entertaining story suddenly took a stark turn."
+msgstr "Bu eğlenceli hikaye birden bambaşka bir yöne saptı."
+
+#: 衛宮邸・夜マップ-15.ks:1265
+msgctxt "page163.1"
+msgid "Edelfelt."
+msgstr "Edelfelt."
+
+#: 衛宮邸・夜マップ-15.ks:1266
+msgctxt "page163.2"
+msgid "The twin heads of the family."
+msgstr "Ailenin ikiz reisleri."
+
+#: 衛宮邸・夜マップ-15.ks:1267
+msgctxt "page163.3"
+msgid "And also, a ritual that was performed sixty years ago in a far east island country."
+msgstr "Bir de, altmış yıl önce uzak doğudaki bir ada ülkesinde yapılan bir ritüel."
+
+#. ses: EMIMP15_SHI_03f35  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1271
+msgctxt "page164.0"
+msgid "“Tohsaka, you mean...”"
+msgstr "“Tohsaka, yani...”"
+
+#. ses: EMIMP15_RIN_03f36  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1274
+msgctxt "page164.1"
+msgid "“I'm referring to the third Holy Grail War. As a result of that, Luvia hates Japanese people."
+msgstr "“Üçüncü Kutsal Kase Savaşı'ndan bahsediyorum. Onun sonucunda Luvia Japonlardan nefret ediyor."
+
+#. ses: EMIMP15_RIN_03f37  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1276
+msgctxt "page164.2"
+msgid "But then, we were also underestimated by them. It's said that the twin heads back then didn't get along with each other to an unusual degree. There's even a rumor that the younger sister died because she got into a fight with the elder sister.”"
+msgstr "Gerçi onlar da bizi küçümsemiş. O zamanki ikiz reislerin birbirleriyle olağanüstü derecede geçinemediği söylenir. Küçük kız kardeşin ablasıyla kavgaya tutuştuğu için öldüğüne dair bir söylenti bile var.”"
+
+#. ses: EMIMP15_RIN_03f38  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1281
+msgctxt "page165.0"
+msgid "“...Oh yeah. If I recall, there's a Western-style house somewhere around here they built to spite the Einzberns. Something like a hideout deep in the forest."
+msgstr "“...Ha, sahi. Yanlış hatırlamıyorsam, Einzbern'lere nispet olsun diye buralarda bir yere yaptırdıkları Batı tarzı bir ev var. Ormanın derinliklerinde sığınak gibi bir şey."
+
+#. ses: EMIMP15_RIN_03f39  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1283
+msgctxt "page165.1"
+msgid "Actually, the sisters had separate houses. Although siblings, it seems that they hated the idea of even breathing the same air.”"
+msgstr "Aslında kız kardeşlerin evleri ayrıymış. Kardeş olmalarına rağmen aynı havayı solumak fikrinden bile nefret ediyorlarmış.”"
+
+#: 衛宮邸・夜マップ-15.ks:1287
+msgctxt "page166.0"
+msgid "...A hideout in the forest...?"
+msgstr "...Ormanda bir sığınak mı...?"
+
+#: 衛宮邸・夜マップ-15.ks:1288
+msgctxt "page166.1"
+msgid "...Moreover, the sisters had separate houses...?"
+msgstr "...Üstelik kız kardeşlerin ayrı evleri mi vardı...?"
+
+#. ses: EMIMP15_SHI_03f3a  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1292
+msgctxt "page167.0"
+msgid "“A Western-style house built sixty years ago... So, that Luvia girl owns a villa over here?”"
+msgstr "“Altmış yıl önce yapılmış Batı tarzı bir ev... Yani o Luvia denen kızın burada bir villası mı var?”"
+
+#. ses: EMIMP15_RIN_03f3b  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1295
+msgctxt "page167.1"
+msgid "“Ah. I see, I guess she would inherit it."
+msgstr "“Ah. Anladım, sanırım ona miras kalırdı."
+
+#. ses: EMIMP15_RIN_03f3c  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1297
+msgctxt "page167.2"
+msgid "But wouldn't anything here have been abandoned ages ago? The Edelfelts apparently said they would never step foot onto Japanese soil again. So, I think they would have handed everything over to the Mage's Association.”"
+msgstr "Ama buradaki her şey çoktan terk edilmiş olmaz mı? Edelfelt'ler bir daha asla Japon topraklarına ayak basmayacaklarını söylemişler. O yüzden sanırım her şeyi Büyücüler Birliği'ne devretmişlerdir.”"
+
+#: 衛宮邸・夜マップ-15.ks:1302
+msgctxt "page168.0"
+msgid "It's all falling into place."
+msgstr "Her şey yerine oturuyor."
+
+#: 衛宮邸・夜マップ-15.ks:1303
+msgctxt "page168.1"
+msgid "I don't quite know what \"it\" is yet, but in any case, I've obtained another important piece of the puzzle."
+msgstr "“Şey”in ne olduğunu henüz tam bilmiyorum ama her halükarda bulmacanın önemli bir parçasını daha elde ettim."
+
+#. ses: EMIMP15_SHI_03f3e  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1309
+msgctxt "page169.0"
+msgid "“...I wonder if that was used as a magus' hideout?"
+msgstr "“...Orası bir büyücü sığınağı olarak kullanılmış olabilir mi?"
+
+#. ses: EMIMP15_SHI_03f3f  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1311
+msgctxt "page169.1"
+msgid "Could this be related to the Master that Kotomine ambushed in the Holy Grail War half a year ago?”"
+msgstr "Bunun yarım yıl önceki Kutsal Kase Savaşı'nda Kotomine'nin pusuya düşürdüğü Efendiyle bir ilgisi olabilir mi?”"
+
+#. ses: EMIMP15_RIN_03f40  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1316
+msgctxt "page170.0"
+msgid "“That's right. The magus who was dispatched by the association and had their command spells stolen by Kotomine."
+msgstr "“Doğru. Birlik tarafından gönderilip Komut Büyüleri Kotomine tarafından çalınan büyücü."
+
+#. ses: EMIMP15_RIN_03f41  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1318
+msgctxt "page170.1"
+msgid "I've told you about how I found that hideout while searching for Lancer's Master, right?”"
+msgstr "Lancer'ın Efendisini ararken o sığınağı nasıl bulduğumu sana anlatmıştım, değil mi?”"
+
+#. ses: EMIMP15_SHI_03f42  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1322
+msgctxt "page171.0"
+msgid "“Yeah. You said you found bloodstains and a hand from which the command spells were stolen... So, so if that hideout you found was the house that belonged to the Edelfelts, does that mean that there are [font italic=1]two of them[rf]?”"
+msgstr "“Evet. Kan lekeleri ve Komut Büyülerinin çalındığı bir el bulduğunu söylemiştin... Yani, yani bulduğun o sığınak Edelfelt'lerin eviyse, bu onlardan [font italic=1]iki tane[rf] olduğu anlamına mı geliyor?”"
+
+#. ses: EMIMP15_RIN_03f43  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1328
+msgctxt "page172.0"
+msgid "“That's right. Those sisters built those houses in the middle of a battlefield in a foreign land, so the so-called Twin Houses of Edelfelt are pretty famous."
+msgstr "“Aynen. O kız kardeşler evleri yabancı bir ülkede savaş alanının ortasına yaptırmış, o yüzden Edelfelt'in İkiz Konağı denen şey epey ünlüdür."
+
+#. ses: EMIMP15_RIN_03f44  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1330
+msgctxt "page172.1"
+msgid "Well, the one I discovered was near my house. I don't know where the other one is.”"
+msgstr "Gerçi benim keşfettiğim bizim eve yakındı. Öbürünün nerede olduğunu bilmiyorum.”"
+
+#. ses: EMIMP15_SHI_03f45  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1332
+msgctxt "page172.2"
+msgid "“Wait. When you say it's near your house, you mean it's in Miyama?”"
+msgstr "“Bir dakika. Evine yakın derken Miyama'da mı demek istiyorsun?”"
+
+#. ses: EMIMP15_RIN_03f46  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1338
+msgctxt "page173.0"
+msgid "“Correct. They hid it in plain sight.[waitvoice time=3298][chgfg textoff=0 time=300 storage=凛私服06g(中)] Building a house under the very nose of the Tohsaka family, the supervisors of this town, what nerve.”"
+msgstr "“Doğru. Göz önünde saklamışlar.[waitvoice time=3298][chgfg textoff=0 time=300 storage=凛私服06g(中)] Bu kasabanın gözetmenleri olan Tohsaka ailesinin burnunun dibine ev yaptırmak, ne cüret.”"
+
+#: 衛宮邸・夜マップ-15.ks:1340
+msgctxt "page173.1"
+msgid "[line len=3]That's exactly right."
+msgstr "[line len=3]Aynen öyle."
+
+#: 衛宮邸・夜マップ-15.ks:1341
+msgctxt "page173.2"
+msgid "Looking back on it, that mistake was also the single biggest mislead for a certain \"someone.\""
+msgstr "Geriye dönüp bakınca, o hata aynı zamanda belli bir “birisi” için en büyük yanıltıcı ipucu olmuştu."
+
+#. ses: EMIMP15_RIN_03f47  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1346
+msgctxt "page174.0"
+msgid "“What, are you interested, Emiya-kun?"
+msgstr "“Ne o, ilgileniyor musun Emiya-kun?"
+
+#. ses: EMIMP15_RIN_03f48  (Rin)
+#: 衛宮邸・夜マップ-15.ks:1348
+msgctxt "page174.1"
+msgid "If you like, shall we visit that place during the holiday next week?”"
+msgstr "İstersen haftaya tatilde oraya bir uğrayalım mı?”"
+
+#. ses: EMIMP15_SHI_03f49  (Shirou)
+#: 衛宮邸・夜マップ-15.ks:1351
+msgctxt "page174.2"
+msgid "“[line len=3]Yeah. Once this whole mess is cleared up, it might not be a bad idea to have a look together.”"
+msgstr "“[line len=3]Evet. Bu karmaşa bir çözülsün, birlikte bakmak fena fikir olmayabilir.”"
+
+#: 衛宮邸・夜マップ-15.ks:1356
+msgctxt "page175.0"
+msgid "I give her an absent-minded reply while holding back my dizziness."
+msgstr "Baş dönmemi bastırırken ona dalgın bir cevap veriyorum."
+
+#: 衛宮邸・夜マップ-15.ks:1357
+msgctxt "page175.1"
+msgid "Tohsaka's stories of her travels continue."
+msgstr "Tohsaka'nın gezi hikayeleri devam ediyor."
+
+#: 衛宮邸・夜マップ-15.ks:1358
+msgctxt "page175.2"
+msgid "The Edelfelts, though, did not come up again."
+msgstr "Yine de Edelfelt'lerin lafı bir daha açılmadı."
+

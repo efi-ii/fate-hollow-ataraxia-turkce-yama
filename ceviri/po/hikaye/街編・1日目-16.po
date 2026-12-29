@@ -1,0 +1,1356 @@
+# Fate/hollow ataraxia - 街編・1日目-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・1日目-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・1日目-16.ks:5
+msgctxt "page0.0"
+msgid "I walk along the street, pushing bike Number Two, a boring front basket-equipped mamachari, alongside me."
+msgstr "Sıkıcı, ön sepetli bir mamachari olan İki Numara'yı yanımda iterek cadde boyunca yürüyorum."
+
+#: 街編・1日目-16.ks:6
+msgctxt "page0.1"
+msgid "Rider made off with Number One, which incidentally, is not supposed to be used by anyone other than me, when I wasn't looking."
+msgstr "Benden başka kimsenin kullanmaması gereken Bir Numara'yı ise Rider, ben bakmazken alıp gitmiş."
+
+#. ses: CTY0116_SHI_02339  (Shirou)
+#: 街編・1日目-16.ks:10
+msgctxt "page1.0"
+msgid "“Now then, the shopping is about done... Ah, right.”"
+msgstr "“Pekala, alışveriş bitti sayılır... Ha, doğru.”"
+
+#: 街編・1日目-16.ks:11
+msgctxt "page1.1"
+msgid "We need to restock the teacakes, don't we?"
+msgstr "Çayın yanına yiyecek atıştırmalıkları yenilememiz gerek, değil mi?"
+
+#: 街編・1日目-16.ks:13
+msgctxt "page1.2"
+msgid "With Fuji-nee devouring our entire stockpile of sweets and Rider stealing my bike... Well, leaving that aside, even my body's feeling dull and heavy today. Bad news just keeps on coming."
+msgstr "Fuji-nee bütün tatlı stoğumuzu silip süpürmüş, Rider bisikletimi yürütmüş... Neyse, bunu bir kenara bırakırsak bugün vücudum bile ağır ve uyuşuk. Kötü haberler peş peşe geliyor."
+
+#. ses: CTY0116_SHI_0233a  (Shirou)
+#: 街編・1日目-16.ks:17
+msgctxt "page2.0"
+msgid "“Fuji-nee said she'd get more sweets, but I don't know when she plans to do that. Hmm... Alright.”"
+msgstr "“Fuji-nee tatlı alacağını söyledi ama ne zaman yapmayı planlıyor bilmiyorum. Hmm... Peki.”"
+
+#: 街編・1日目-16.ks:20
+msgctxt "page2.1"
+msgid "I double-check the contents of my wallet."
+msgstr "Cüzdanımın içini bir kez daha kontrol ediyorum."
+
+#: 街編・1日目-16.ks:21
+msgctxt "page2.2"
+msgid "Today, I was wise enough to shop during a timed sale, so there's still a bit of cash left. I guess I can head over to Edomaeya for this one."
+msgstr "Bugün akıllılık edip alışverişi süreli indirime denk getirdim, o yüzden hala biraz nakit kaldı. Bunun için Edomaeya'ya uğrayabilirim herhalde."
+
+#: 街編・1日目-16.ks:26
+msgctxt "page3.0"
+msgid "And, sure enough, Edomaeya is[line len=3]huh?"
+msgstr "Ve tabii ki Edomaeya[line len=3]ha?"
+
+#. ses: CTY0116_SAV_0233b  (Saber)
+#: 街編・1日目-16.ks:46
+msgctxt "page4.0"
+msgid "“Ha, ih it ihn't Hirou.”"
+msgstr "“Aa, bu Hirou deyil mi.”"
+
+#. ses: CTY0116_SHI_0233c  (Shirou)
+#: 街編・1日目-16.ks:51
+msgctxt "page4.1"
+msgid "“...Saber, [waitvoice time=1000]calm down and swallow what you're chewing first.”"
+msgstr "“...Saber, [waitvoice time=1000]sakin ol ve önce ağzındakini yut.”"
+
+#: 街編・1日目-16.ks:56
+msgctxt "page5.0"
+msgid "...Now this is rare."
+msgstr "...İşte bu nadir bir manzara."
+
+#: 街編・1日目-16.ks:57
+msgctxt "page5.1"
+msgid "Saber, who naturally attracts attention, seldom goes out to eat sweets."
+msgstr "Doğal olarak dikkat çeken Saber, tatlı yemeye pek dışarı çıkmaz."
+
+#. ses: CTY0116_SAV_0233d  (Saber)
+#: 街編・1日目-16.ks:63
+msgctxt "page6.0"
+msgid "“Munchmunch... [waitvoice time=1500]Mm. [waitvoice time=2700][chgfg textoff=0 time=300 storage=セイバー私服01b(中) last=セイバーfd特殊03_大判a(中)]Shirou, are you shopping for dinner?”"
+msgstr "“Ham ham... [waitvoice time=1500]Mm. [waitvoice time=2700][chgfg textoff=0 time=300 storage=セイバー私服01b(中) last=セイバーfd特殊03_大判a(中)]Shirou, akşam yemeği için alışveriş mi yapıyorsun?”"
+
+#. ses: CTY0116_SHI_0233e  (Shirou)
+#: 街編・1日目-16.ks:65
+msgctxt "page6.1"
+msgid "“Yep. Unusual seeing you here, all by yourself in the shopping district.”"
+msgstr "“Evet. Seni burada, çarşıda tek başına görmek alışılmadık.”"
+
+#: 街編・1日目-16.ks:69
+msgctxt "page7.0"
+msgid "When Saber goes shopping, I give her the wallet, but I'm pretty sure that was not the case today."
+msgstr "Saber alışverişe gittiğinde cüzdanı ona ben veririm ama bugün öyle olmadığından eminim."
+
+#: 街編・1日目-16.ks:70
+msgctxt "page7.1"
+msgid "Hmm, where did she get the cash...?"
+msgstr "Hmm, parayı nereden buldu acaba...?"
+
+#. ses: CTY0116_SAV_0233f  (Saber)
+#: 街編・1日目-16.ks:76
+msgctxt "page8.0"
+msgid "“Ah... About this...”"
+msgstr "“Ah... Bu konuda...”"
+
+#. ses: CTY0116_SHI_02340  (Shirou)
+#: 街編・1日目-16.ks:78
+msgctxt "page8.1"
+msgid "“For now, I have some shopping to do in Edomaeya. Finish eating that while it's still warm.”"
+msgstr "“Şimdilik Edomaeya'da biraz alışverişim var. Sen onu soğumadan bitir.”"
+
+#: 街編・1日目-16.ks:80
+msgctxt "page8.2"
+msgid "I get some obanyaki at the counter, one for everyone at the household."
+msgstr "Tezgahtan evdeki herkese birer tane olacak şekilde obanyaki alıyorum."
+
+#. ses: CTY0116_SAV_02341  (Saber)
+#: 街編・1日目-16.ks:86
+msgctxt "page9.0"
+msgid "“...Excuse me for eating it first, all by myself.”"
+msgstr "“...Tek başıma önceden yediğim için kusura bakma.”"
+
+#. ses: CTY0116_SHI_02342  (Shirou)
+#: 街編・1日目-16.ks:88
+msgctxt "page9.1"
+msgid "“Well, that one's yours, I guess... So, [waitvoice time=3900][chgfg textoff=0 time=300 storage=セイバー私服01a(中)]I haven't given you the wallet, how did you end up paying for it?”"
+msgstr "“Neyse, o seninki sayılır herhalde... Peki, [waitvoice time=3900][chgfg textoff=0 time=300 storage=セイバー私服01a(中)]ben sana cüzdanı vermedim, parasını nasıl ödedin?”"
+
+#. ses: CTY0116_SAV_02343  (Saber)
+#: 街編・1日目-16.ks:94
+msgctxt "page10.0"
+msgid "“Taiga gave me money.”"
+msgstr "“Taiga bana para verdi.”"
+
+#. ses: CTY0116_SHI_02344  (Shirou)
+#: 街編・1日目-16.ks:96
+msgctxt "page10.1"
+msgid "“Fuji-nee did? She sure must have a lot of spending money.”"
+msgstr "“Fuji-nee mi verdi? Harçlığı bol olmalı demek.”"
+
+#: 街編・1日目-16.ks:97
+msgctxt "page10.2"
+msgid "...Wasn't the last payday quite a long time ago?"
+msgstr "...Son maaş günü üzerinden bayağı zaman geçmemiş miydi?"
+
+#. ses: CTY0116_SAV_02345  (Saber)
+#: 街編・1日目-16.ks:100
+msgctxt "page10.3"
+msgid "“Yes. When I met Taiga at the house, she was in an unusually good mood."
+msgstr "“Evet. Taiga ile evde karşılaştığımda alışılmadık derecede keyifliydi."
+
+#. ses: CTY0116_SAV_02346  (Saber)
+#: 街編・1日目-16.ks:102
+msgctxt "page10.4"
+msgid "And so she said, \"Here, go and have an afternoon snack\"[line len=3]”"
+msgstr "Bana da “Al, git bir ikindi atıştırması yap” dedi[line len=3]”"
+
+#: 街編・1日目-16.ks:106
+msgctxt "page11.0"
+msgid "Ah, so that's... how it was?"
+msgstr "Ha, demek... öyle olmuş."
+
+#. ses: CTY0116_SAV_02347  (Saber)
+#: 街編・1日目-16.ks:109
+msgctxt "page11.1"
+msgid "“...Shirou, you are looking a bit pale. Is something wrong?”"
+msgstr "“...Shirou, rengin biraz soluk. Bir sorun mu var?”"
+
+#. ses: CTY0116_SHI_02348  (Shirou)
+#: 街編・1日目-16.ks:111
+msgctxt "page11.2"
+msgid "“No... Nevermind. Right, Fuji-nee...”"
+msgstr "“Yok... Boş ver. Doğru ya, Fuji-nee...”"
+
+#: 街編・1日目-16.ks:118
+msgctxt "page12.0"
+msgid "In other words, here's what probably transpired."
+msgstr "Başka bir deyişle, muhtemelen olan şu."
+
+#: 街編・1日目-16.ks:120
+msgctxt "page12.1"
+msgid "First, Fuji-nee discovered our secret rainy-day stash of snacks, descending upon it like a hungry wolf on a flock of sheep."
+msgstr "Önce Fuji-nee gizli kara gün atıştırmalık zulamızı keşfedip koyun sürüsüne dalan aç bir kurt gibi üstüne çullandı."
+
+#: 街編・1日目-16.ks:122
+msgctxt "page12.2"
+msgid "Then, her spirits improving significantly due to her full stomach, [rep textoff=0 fliplr=0 storages=藤06a(中),セイバー私服11a頬(近) time=300 flipud=0 poss=r,lc indexes=1000,2000]she decides to give Saber some spending cash to spread the love."
+msgstr "Sonra, dolu midesi sayesinde keyfi bayağı yerine gelince [rep textoff=0 fliplr=0 storages=藤06a(中),セイバー私服11a頬(近) time=300 flipud=0 poss=r,lc indexes=1000,2000]sevgiyi paylaşmak için Saber'a biraz harçlık vermeye karar verdi."
+
+#: 街編・1日目-16.ks:128
+msgctxt "page13.0"
+msgid "Finally, Saber would be completely baffled when me and Sakura try to wring it from Fuji-nee."
+msgstr "Son olarak da Sakura'yla ben parayı Fuji-nee'den koparmaya çalışırken Saber neye uğradığını şaşıracak."
+
+#: 街編・1日目-16.ks:130
+msgctxt "page13.1"
+msgid "Noticing the worried look I'm getting from my side, I wave my hand to dismiss her concerns."
+msgstr "Yanımdan gelen endişeli bakışı fark edince kaygısını dağıtmak için elimi sallıyorum."
+
+#. ses: CTY0116_SAV_02349  (Saber)
+#: 街編・1日目-16.ks:136
+msgctxt "page14.0"
+msgid "“What about Taiga?”"
+msgstr "“Taiga'yla ilgili ne var?”"
+
+#. ses: CTY0116_SHI_0234a  (Shirou)
+#: 街編・1日目-16.ks:138
+msgctxt "page14.1"
+msgid "“Oh, nothing, it's just Fuji-nee being her usual self."
+msgstr "“Yok bir şey, Fuji-nee yine bildiğimiz Fuji-nee işte."
+
+#. ses: CTY0116_SHI_0234b  (Shirou)
+#: 街編・1日目-16.ks:140
+msgctxt "page14.2"
+msgid "Still... Now that I think about it, she's never given ME any pocket money...”"
+msgstr "Gerçi... Şimdi düşününce, BANA hiç harçlık vermedi...”"
+
+#: 街編・1日目-16.ks:145
+msgctxt "page15.0"
+msgid "I think back to those times."
+msgstr "O günleri aklıma getiriyorum."
+
+#: 街編・1日目-16.ks:146
+msgctxt "page15.1"
+msgid "My old man was stubbornly attached to me as a kid, and Fuji-nee got attached to the two of us."
+msgstr "Babalık, çocukken bana inatla düşkündü, Fuji-nee de ikimize bağlandı."
+
+#: 街編・1日目-16.ks:147
+msgctxt "page15.2"
+msgid "We played together... Or rather, she played with me, the same way she would with a toy. But I never got any spending money out of it."
+msgstr "Birlikte oynardık... Daha doğrusu, benimle bir oyuncakla oynar gibi oynardı. Ama bundan bana hiç harçlık çıkmadı."
+
+#. ses: CTY0116_SAV_0234c  (Saber)
+#: 街編・1日目-16.ks:153
+msgctxt "page16.0"
+msgid "“...Is that so?”"
+msgstr "“...Öyle mi?”"
+
+#. ses: CTY0116_SHI_0234d  (Shirou)
+#: 街編・1日目-16.ks:157
+msgctxt "page16.1"
+msgid "“Fuji-nee's been perpetually broke since back in the day."
+msgstr "“Fuji-nee ta o günlerden beri hep meteliksizdir."
+
+#. ses: CTY0116_SHI_0234e  (Shirou)
+#: 街編・1日目-16.ks:159
+msgctxt "page16.2"
+msgid "That hasn't really changed even after she started work[waitvoice time=3000][chgfg textoff=0 time=300 storage=セイバー私服06b腕b(中)]...ing?”"
+msgstr "İşe başladıktan sonra bile pek değişme[waitvoice time=3000][chgfg textoff=0 time=300 storage=セイバー私服06b腕b(中)]...di?”"
+
+#: 街編・1日目-16.ks:163
+msgctxt "page17.0"
+msgid "Saber suddenly freezes."
+msgstr "Saber aniden donup kalıyor."
+
+#: 街編・1日目-16.ks:164
+msgctxt "page17.1"
+msgid "I turn to see what she's looking at[line len=3]"
+msgstr "Neye baktığını görmek için dönüyorum[line len=3]"
+
+#: 街編・1日目-16.ks:169
+msgctxt "page17.2"
+msgid "『Soon it'll be Chinese steamed bun season.』"
+msgstr "『Çin usulü buharda çörek mevsimi yakında.』"
+
+#: 街編・1日目-16.ks:171
+msgctxt "page17.3"
+msgid "The escaping steam and the aroma of the meat-filling buns make me think, \"Ah, it really is that time, isn't it?\""
+msgstr "Tüten buhar ve etli çöreklerin kokusu bana, “Ah, gerçekten o zaman gelmiş, ha?” dedirtiyor."
+
+#: 街編・1日目-16.ks:179
+msgctxt "page18.0"
+msgid "Saber reaches into her pocket."
+msgstr "Saber elini cebine sokuyor."
+
+#: 街編・1日目-16.ks:180
+msgctxt "page18.1"
+msgid "I can hear the coins clinking around."
+msgstr "Bozuk paraların şıngırtısını duyabiliyorum."
+
+#. ses: CTY0116_SAV_0234f  (Saber)
+#: 街編・1日目-16.ks:186
+msgctxt "page19.0"
+msgid "“...Muh, just a little short."
+msgstr "“...Mm, azıcık eksik."
+
+#. ses: CTY0116_SAV_02350  (Saber)
+#: 街編・1日目-16.ks:188
+msgctxt "page19.1"
+msgid "No, let us be satisfied with just obanyaki today."
+msgstr "Hayır, bugünlük obanyakiyle yetinelim."
+
+#. ses: CTY0116_SAV_02351  (Saber)
+#: 街編・1日目-16.ks:189
+msgctxt "page19.2"
+msgid "I shall look forward to the steamed buns another day... Instant impulse gratification weakens the body, hm.”"
+msgstr "Buharlı çörekleri başka bir güne saklayayım... Anlık dürtüleri tatmin etmek bedeni zayıflatır, hmm.”"
+
+#: 街編・1日目-16.ks:193
+msgctxt "page20.0"
+msgid "I can hear her muttering."
+msgstr "Kendi kendine mırıldandığını duyuyorum."
+
+#: 街編・1日目-16.ks:194
+msgctxt "page20.1"
+msgid "There's no need to get anxious about it. She could just ask me."
+msgstr "Bunu dert etmesine gerek yok. Benden isteyebilirdi."
+
+#. ses: CTY0116_SHI_02352  (Shirou)
+#: 街編・1日目-16.ks:198
+msgctxt "page21.0"
+msgid "“You've got steamed buns on your mind, Saber?”"
+msgstr "“Aklın buharlı çöreklerde mi kaldı, Saber?”"
+
+#. ses: CTY0116_SAV_02353  (Saber)
+#: 街編・1日目-16.ks:201
+msgctxt "page21.1"
+msgid "“...No, that, that is not it at all!"
+msgstr "“...Hayır, öyle, öyle bir şey hiç yok!"
+
+#. ses: CTY0116_SAV_02354  (Saber)
+#: 街編・1日目-16.ks:203
+msgctxt "page21.2"
+msgid "If I snack any more it will ruin my appetite at dinnertime.”"
+msgstr "Daha fazla atıştırırsam akşam yemeğinde iştahım kaçar.”"
+
+#. ses: CTY0116_SHI_02355  (Shirou)
+#: 街編・1日目-16.ks:205
+msgctxt "page21.3"
+msgid "“It's okay, if you can't eat any more I'll take half. I've got a bit of cash left over, so don't worry about it.”"
+msgstr "“Sorun değil, yiyemezsen yarısını ben alırım. Biraz nakit kaldı, o yüzden dert etme.”"
+
+#: 街編・1日目-16.ks:210
+msgctxt "page22.0"
+msgid "My wallet won't complain just because of one or two buns."
+msgstr "Bir iki çörekle cüzdanım şikayet edecek değil."
+
+#: 街編・1日目-16.ks:211
+msgctxt "page22.1"
+msgid "I have Saber hold the bike while I get in line[line len=3]"
+msgstr "Ben sıraya girerken bisikleti Saber'a tutturuyorum[line len=3]"
+
+#. ses: CTY0116_SAV_02356  (Saber)
+#: 街編・1日目-16.ks:219
+msgctxt "page23.0"
+msgid "“Ahh, so this is a meat-filled steamed bun, Shirou.”"
+msgstr "“Ahh, demek bu etli buharlı çörek, Shirou.”"
+
+#: 街編・1日目-16.ks:220
+msgctxt "page23.1"
+msgid "Saber's holding the bun, blowing off the steam."
+msgstr "Saber çöreği tutup buharını üflüyor."
+
+#. ses: CTY0116_SHI_02357  (Shirou)
+#: 街編・1日目-16.ks:223
+msgctxt "page23.2"
+msgid "“...I'll have to thank Fuji-nee...”"
+msgstr "“...Fuji-nee'ye teşekkür etmem gerekecek...”"
+
+#: 街編・1日目-16.ks:224
+msgctxt "page23.3"
+msgid "I wouldn't have gotten to see Saber like this if Fuji-nee wasn't so capricious."
+msgstr "Fuji-nee bu kadar havai olmasaydı Saber'ı böyle göremezdim."
+
+#. ses: CTY0116_SAV_02358  (Saber)
+#: 街編・1日目-16.ks:230
+msgctxt "page24.0"
+msgid "“The meat flavor locked into the steamed dough... mmm.”"
+msgstr "“Buharda pişmiş hamurun içine hapsolmuş et lezzeti... mmm.”"
+
+#: 街編・1日目-16.ks:231
+msgctxt "page24.1"
+msgid "Stuffing her cheeks with food, Saber nods with satisfaction."
+msgstr "Saber yanakları dolu dolu, memnuniyetle başını sallıyor."
+
+#: 街編・1日目-16.ks:232
+msgctxt "page24.2"
+msgid "I can't make this at home after all."
+msgstr "Ne de olsa bunu evde yapamam."
+
+#: 街編・1日目-16.ks:234
+msgctxt "page24.3"
+msgid "You need some kind of steamer for that, and a knack for kneading that kind of dough."
+msgstr "Bir çeşit buharlı tencere lazım, o hamuru yoğurmanın da bir püf noktası var."
+
+#. ses: CTY0116_SHI_02359  (Shirou)
+#: 街編・1日目-16.ks:238
+msgctxt "page25.0"
+msgid "“Well, let's head back, Saber.”"
+msgstr "“Haydi, dönelim Saber.”"
+
+#. ses: CTY0116_SAV_0235a  (Saber)
+#: 街編・1日目-16.ks:241
+msgctxt "page25.1"
+msgid "“......Um, how shall I put this...”"
+msgstr "“......Şey, bunu nasıl söylesem...”"
+
+#: 街編・1日目-16.ks:242
+msgctxt "page25.2"
+msgid "Saber fidgets while standing there."
+msgstr "Saber olduğu yerde kıpır kıpır duruyor."
+
+#: 街編・1日目-16.ks:243
+msgctxt "page25.3"
+msgid "She's still looking at the steamer."
+msgstr "Hala buharlı tencereye bakıyor."
+
+#. ses: CTY0116_SAV_0235b  (Saber)
+#: 街編・1日目-16.ks:249
+msgctxt "page26.0"
+msgid "“I noticed that bean-filled steamed bun over there, I wonder how does it taste?”"
+msgstr "“Şuradaki fasulye dolgulu buharlı çörek gözüme çarptı, tadı nasıldır acaba?”"
+
+#. ses: CTY0116_SHI_0235c  (Shirou)
+#: 街編・1日目-16.ks:251
+msgctxt "page26.1"
+msgid "“......Okay, if you want to try it I'll go with you.”"
+msgstr "“......Peki, denemek istiyorsan sana eşlik ederim.”"
+
+#: 街編・1日目-16.ks:256
+msgctxt "page27.0"
+msgid "My wallet can still withstand two or three steamed buns."
+msgstr "Cüzdanım iki üç buharlı çöreğe daha dayanır."
+
+#: 街編・1日目-16.ks:257
+msgctxt "page27.1"
+msgid "...Is what I'd like to believe, but with all the original, pizza, curry, and special shark fin varieties, if Saber starts getting carried away, I'll have to reconsider."
+msgstr "...Ya da öyle inanmak istiyorum; ama sade, pizzalı, körili ve özel köpekbalığı yüzgeçli çeşitleri de hesaba katınca, Saber kendini kaptırmaya başlarsa tekrar düşünmem gerekecek."
+
+#. ses: CTY0116_RAD_0235d  (Rider)
+#: 街編・1日目-16.ks:268
+msgctxt "page28.0"
+msgid "“It is great that the two of you are here.”"
+msgstr "“İkinizin de burada olması harika.”"
+
+#. ses: CTY0116_SHI_0235e  (Shirou)
+#: 街編・1日目-16.ks:270
+msgctxt "page28.1"
+msgid "“Rider!?”"
+msgstr "“Rider!?”"
+
+#: 街編・1日目-16.ks:271
+msgctxt "page28.2"
+msgid "Rider suddenly appears, turning around on the Emiya residence's bike Number One."
+msgstr "Rider, Emiya konağının Bir Numara bisikletiyle ansızın belirip dönüyor."
+
+#: 街編・1日目-16.ks:272
+msgctxt "page28.3"
+msgid "She manages to drift, locking up the brakes."
+msgstr "Frenleri kilitleyip drift yapmayı başarıyor."
+
+#: 街編・1日目-16.ks:273
+msgctxt "page28.4"
+msgid "Mmph... She did hijack the bike, but seeing how much she's getting out of it... I might have lost the motivation to complain."
+msgstr "Imm... Bisikleti gasbetti ama ondan ne kadar çok yararlandığını görünce... şikayet etme hevesim kaçmış olabilir."
+
+#. ses: CTY0116_SAV_0235f  (Saber)
+#: 街編・1日目-16.ks:279
+msgctxt "page29.0"
+msgid "“Munch... [waitvoice time=1400][movefg textoff=0 opacity=255 left=552 top=57 time=300 accel=2 storage=セイバーfd特殊02_肉まんa頬汗(近)][wm canskip=0][chgfg textoff=0 opacity=0 time=100 storage=セイバー私服01a(中) last=セイバーfd特殊02_肉まんa頬汗(近)][movefg textoff=0 opacity=255 time=300 pos=r accel=-2 storage=セイバー私服01a(中)]Hm, what is it, Rider?”"
+msgstr "“Ham... [waitvoice time=1400][movefg textoff=0 opacity=255 left=552 top=57 time=300 accel=2 storage=セイバーfd特殊02_肉まんa頬汗(近)][wm canskip=0][chgfg textoff=0 opacity=0 time=100 storage=セイバー私服01a(中) last=セイバーfd特殊02_肉まんa頬汗(近)][movefg textoff=0 opacity=255 time=300 pos=r accel=-2 storage=セイバー私服01a(中)]Hmm, ne oldu Rider?”"
+
+#: 街編・1日目-16.ks:282
+msgctxt "page29.1"
+msgid "Ahh, Saber, near your mouth..."
+msgstr "Ahh, Saber, ağzının kenarında..."
+
+#: 街編・1日目-16.ks:283
+msgctxt "page29.2"
+msgid "Rider has to be staring at it, that's definitely not majestic."
+msgstr "Rider mutlaka oraya bakıyordur, bu hiç de heybetli bir görüntü değil."
+
+#. ses: CTY0116_RAD_02360  (Rider)
+#: 街編・1日目-16.ks:289
+msgctxt "page30.0"
+msgid "“...You ate some meat-filled steamed buns, right? There is still a bit on your face.”"
+msgstr "“...Etli buharlı çörek yedin, değil mi? Yüzünde hala biraz kalmış.”"
+
+#. ses: CTY0116_SAV_02361  (Saber)
+#: 街編・1日目-16.ks:292
+msgctxt "page30.1"
+msgid "“Kuh..."
+msgstr "“Kh..."
+
+#. ses: CTY0116_SAV_02362  (Saber)
+#: 街編・1日目-16.ks:295
+msgctxt "page30.2"
+msgid "No, leaving that aside, why did you suddenly stop us?”"
+msgstr "Hayır, onu bir yana bırak, bizi niye birden durdurdun?”"
+
+#: 街編・1日目-16.ks:300
+msgctxt "page31.0"
+msgid "Having been caught in an embarrassing situation, Saber's response is to pick a fight."
+msgstr "Utanç verici bir durumda yakalanan Saber'ın tepkisi kavga çıkarmak oluyor."
+
+#: 街編・1日目-16.ks:301
+msgctxt "page31.1"
+msgid "...This might be bad."
+msgstr "...Bu kötü olabilir."
+
+#: 街編・1日目-16.ks:302
+msgctxt "page31.2"
+msgid "Rider's coming over to respond to the challenge..."
+msgstr "Rider meydan okumaya karşılık vermek üzere yaklaşıyor..."
+
+#. ses: CTY0116_SAV_02363  (Saber)
+#: 街編・1日目-16.ks:308
+msgctxt "page32.0"
+msgid "“You disturb the shopping district's peace, recklessly riding around and doing as you please. I am shocked by your selfishness."
+msgstr "“Pervasızca oraya buraya sürüp canının istediğini yaparak çarşının huzurunu kaçırıyorsun. Bencilliğin karşısında dehşete düşüyorum."
+
+#. ses: CTY0116_SAV_02364  (Saber)
+#: 街編・1日目-16.ks:311
+msgctxt "page32.1"
+msgid "It appears the Rider class has degraded to the level of a noisy wild bronco.”"
+msgstr "Görünüşe göre Rider sınıfı gürültücü, yabani bir at seviyesine düşmüş.”"
+
+#. ses: CTY0116_RAD_02365  (Rider)
+#: 街編・1日目-16.ks:317
+msgctxt "page33.0"
+msgid "“Oh, hearing it from Saber herself upsets me greatly. But I do wonder if you will repeat it once you see this?”"
+msgstr "“Ah, bunu bizzat Saber'dan duymak beni fena üzdü. Ama şunu gördükten sonra aynı şeyi tekrarlayacak mısın acaba?”"
+
+#: 街編・1日目-16.ks:319
+msgctxt "page33.1"
+msgid "Saying that, Rider takes something out of her bag[line len=3]"
+msgstr "Bunu derken Rider çantasından bir şey çıkarıyor[line len=3]"
+
+#. ses: CTY0116_SAV_02366  (Saber)
+#: 街編・1日目-16.ks:325
+msgctxt "page34.0"
+msgid "“Wha[line len=6]”"
+msgstr "“Ne[line len=6]”"
+
+#. ses: CTY0116_RAD_02367  (Rider)
+#: 街編・1日目-16.ks:328
+msgctxt "page34.1"
+msgid "“..................Heh.”"
+msgstr "“..................Heh.”"
+
+#: 街編・1日目-16.ks:330
+msgctxt "page34.2"
+msgid "Obanyaki from Verde's underground food court."
+msgstr "Verde'nin bodrum katındaki yemek bölümünden obanyaki."
+
+#. ses: CTY0116_SAV_02368  (Saber)
+#: 街編・1日目-16.ks:336
+msgctxt "page35.0"
+msgid "“R-R-R-Rider, what is t-t-that...?”"
+msgstr "“R-R-R-Rider, o n-n-ne...?”"
+
+#. ses: CTY0116_RAD_02369  (Rider)
+#: 街編・1日目-16.ks:339
+msgctxt "page35.1"
+msgid "“Can you not tell just by looking?"
+msgstr "“Bakınca anlamıyor musun?"
+
+#. ses: CTY0116_RAD_0236a  (Rider)
+#: 街編・1日目-16.ks:341
+msgctxt "page35.2"
+msgid "Your favorite, obanyaki, and the ones with whole red bean filling at that. Not to mention the custard, cheese, and chocolate ones. None of which are included in Edomaeya's repertoire.”"
+msgstr "En sevdiğin şey, obanyaki; üstelik taneli kırmızı fasulye dolgulu olanlar. Muhallebili, peynirli, çikolatalı olanlar da cabası. Hiçbiri Edomaeya'nın çeşitleri arasında yok.”"
+
+#. ses: CTY0116_SAV_0236c  (Saber)
+#: 街編・1日目-16.ks:350
+msgctxt "page36.0"
+msgid "“...............Kuh.”"
+msgstr "“...............Kh.”"
+
+#: 街編・1日目-16.ks:351
+msgctxt "page36.1"
+msgid "Saber looks troubled."
+msgstr "Saber sıkıntılı görünüyor."
+
+#: 街編・1日目-16.ks:352
+msgctxt "page36.2"
+msgid "She has to choose between submitting to General Rider and receiving obanyaki, or sticking to her original decision and remaining content with just bean paste-filled buns."
+msgstr "Ya General Rider'a boyun eğip obanyaki alacak ya da ilk kararına sadık kalıp sadece fasulye ezmeli çöreklerle yetinecek."
+
+#. ses: CTY0116_SAV_0236d  (Saber)
+#: 街編・1日目-16.ks:358
+msgctxt "page37.0"
+msgid "“...If you would be so kind as to share some, I will gladly..."
+msgstr "“...Lütfedip biraz paylaşırsan seve seve..."
+
+#. ses: CTY0116_SAV_0236e  (Saber)
+#: 街編・1日目-16.ks:359
+msgctxt "page37.1"
+msgid "What are your conditions, Rider?”"
+msgstr "Şartların nedir, Rider?”"
+
+#: 街編・1日目-16.ks:361
+msgctxt "page37.2"
+msgid "Saber folds quickly."
+msgstr "Saber hemen pes ediyor."
+
+#: 街編・1日目-16.ks:362
+msgctxt "page37.3"
+msgid "...Feeling no shame as the King of Knights, her decision is swift."
+msgstr "...Şövalyeler Kralı olarak hiç utanmıyor, karar vermesi çok hızlı."
+
+#: 街編・1日目-16.ks:368
+msgctxt "page38.0"
+msgid "The obanyaki is handed over."
+msgstr "Obanyaki teslim ediliyor."
+
+#: 街編・1日目-16.ks:369
+msgctxt "page38.1"
+msgid "So, what is Rider going to make Saber do as payment?"
+msgstr "Peki, Rider karşılığında Saber'a ne yaptıracak?"
+
+#. ses: CTY0116_RAD_0236f  (Rider)
+#: 街編・1日目-16.ks:378
+msgctxt "page39.0"
+msgid "“No conditions.”"
+msgstr "“Şart yok.”"
+
+#. ses: CTY0116_SAV_02370  (Saber)
+#: 街編・1日目-16.ks:384
+msgctxt "page39.1"
+msgid "“Hwha!?”"
+msgstr "“Neh!?”"
+
+#. ses: CTY0116_SAV_02371  (Saber)
+#: 街編・1日目-16.ks:391
+msgctxt "page40.0"
+msgid "“Huh, hwha ih he heahinh oh his!?”"
+msgstr "“Buh, buh ne heme'h oluyoh!?”"
+
+#. ses: CTY0116_RAD_02372  (Rider)
+#: 街編・1日目-16.ks:395
+msgctxt "page40.1"
+msgid "“...Saber? You do not need to stuff them in your mouth like that, they will not run away.”"
+msgstr "“...Saber? Onları ağzına öyle tıkıştırmana gerek yok, kaçmıyorlar.”"
+
+#: 街編・1日目-16.ks:399
+msgctxt "page41.0"
+msgid "...She starts eating them immediately."
+msgstr "...Hemen yemeye başlıyor."
+
+#: 街編・1日目-16.ks:400
+msgctxt "page41.1"
+msgid "Maybe she really wanted to try the chocolate and custard flavors[line len=3]?"
+msgstr "Belki de çikolatalı ve muhallebili çeşitleri gerçekten denemek istiyordu[line len=3]?"
+
+#. ses: CTY0116_RAD_02373  (Rider)
+#: 街編・1日目-16.ks:406
+msgctxt "page42.0"
+msgid "“Saber, even though we live under the same roof, we constantly pick fights the moment we see each other. I do not think that is a good thing."
+msgstr "“Saber, aynı çatı altında yaşadığımız halde birbirimizi görür görmez sürekli kavgaya tutuşuyoruz. Bunun iyi bir şey olduğunu sanmıyorum."
+
+#. ses: CTY0116_RAD_02374  (Rider)
+#: 街編・1日目-16.ks:409
+msgctxt "page42.1"
+msgid "Thus, I thought I would make this peace offering, instead of a simple greeting.”"
+msgstr "Bu yüzden basit bir selam yerine bu barış hediyesini sunayım dedim.”"
+
+#. ses: CTY0116_SAV_02375  (Saber)
+#: 街編・1日目-16.ks:416
+msgctxt "page43.0"
+msgid "\"Agreed,\" Saber tells Rider with her nod."
+msgstr "Saber başını sallayarak Rider'a “Katılıyorum,” diyor."
+
+#: 街編・1日目-16.ks:417
+msgctxt "page43.1"
+msgid "How do I put it...? It's the kind of thing you'd expect from a mature older sister."
+msgstr "Nasıl desem...? Olgun bir ablanın yapacağı türden bir şey."
+
+#. ses: CTY0116_SAV_02376  (Saber)
+#: 街編・1日目-16.ks:423
+msgctxt "page44.0"
+msgid "“..................Kuh.”"
+msgstr "“..................Kh.”"
+
+#: 街編・1日目-16.ks:424
+msgctxt "page44.1"
+msgid "On the other hand, Saber seems ashamed of herself."
+msgstr "Saber ise kendinden utanmış görünüyor."
+
+#: 街編・1日目-16.ks:426
+msgctxt "page44.2"
+msgid "She has already surrendered to the obanyaki's flavor[line len=3]I mean, having been shown the true meaning of \"tolerance,\" she is reflecting on her actions."
+msgstr "Obanyakinin lezzetine teslim oldu bile[line len=3]yani “hoşgörü”nün gerçek anlamını gösterdiler, o da davranışlarını tartıyor."
+
+#. ses: CTY0116_SAV_02377  (Saber)
+#: 街編・1日目-16.ks:432
+msgctxt "page45.0"
+msgid "“[line len=3]Shirou, are you laughing at me?”"
+msgstr "“[line len=3]Shirou, bana mı gülüyorsun?”"
+
+#. ses: CTY0116_SHI_02378  (Shirou)
+#: 街編・1日目-16.ks:435
+msgctxt "page45.1"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#. ses: CTY0116_SAV_02379  (Saber)
+#: 街編・1日目-16.ks:438
+msgctxt "page45.2"
+msgid "“I have been lacking in prudence."
+msgstr "“İhtiyatsız davrandım."
+
+#. ses: CTY0116_SAV_0237a  (Saber)
+#: 街編・1日目-16.ks:440
+msgctxt "page45.3"
+msgid "Rider has only wished for a peaceful everyday life, but up to now I have... I have been so foolish for so long...”"
+msgstr "Rider yalnızca huzurlu bir günlük hayat diledi, ama ben şimdiye kadar... Bunca zaman ne kadar ahmaklık etmişim...”"
+
+#. ses: CTY0116_RAD_0237b  (Rider)
+#: 街編・1日目-16.ks:446
+msgctxt "page46.0"
+msgid "“If you do not eat quickly, they will get cold, Saber.”"
+msgstr "“Çabuk yemezsen soğuyacak, Saber.”"
+
+#. ses: CTY0116_SAV_0237c  (Saber)
+#: 街編・1日目-16.ks:449
+msgctxt "page46.1"
+msgid "“Ah, right, [waitvoice time=1900][chgfg textoff=0 time=300 storage=セイバーfd特殊02_大判a頬(中) last=セイバー私服05d(中)]munchmunch...”"
+msgstr "“Ah, doğru, [waitvoice time=1900][chgfg textoff=0 time=300 storage=セイバーfd特殊02_大判a頬(中) last=セイバー私服05d(中)]ham ham...”"
+
+#: 街編・1日目-16.ks:451
+msgctxt "page46.2"
+msgid "[line len=3]Rider is completely filling Saber up."
+msgstr "[line len=3]Rider, Saber'ı resmen tıka basa doyuruyor."
+
+#: 街編・1日目-16.ks:452
+msgctxt "page46.3"
+msgid "Mmm... Today is a very unusual day."
+msgstr "Mmm... Bugün çok alışılmadık bir gün."
+
+#: 街編・1日目-16.ks:456
+msgctxt "page46.4"
+msgid "And now, Rider turns to face me with a smile."
+msgstr "Ve şimdi Rider gülümseyerek bana dönüyor."
+
+#. ses: CTY0116_RAD_0237d  (Rider)
+#: 街編・1日目-16.ks:460
+msgctxt "page47.0"
+msgid "“Ah, yes, there is something I would like you to have, Shirou.”"
+msgstr "“Ha, evet, size vermek istediğim bir şey var, Shirou.”"
+
+#. ses: CTY0116_SHI_0237e  (Shirou)
+#: 街編・1日目-16.ks:465
+msgctxt "page47.1"
+msgid "“...I'm not particularly hungry or anything.”"
+msgstr "“...Pek aç falan değilim.”"
+
+#: 街編・1日目-16.ks:466
+msgctxt "page47.2"
+msgid "Rider is randomly sensitive and lavish today."
+msgstr "Rider bugün durup dururken pek ince düşünceli ve eli açık."
+
+#: 街編・1日目-16.ks:467
+msgctxt "page47.3"
+msgid "Maybe[line len=3]"
+msgstr "Yoksa[line len=3]"
+
+#. ses: CTY0116_SHI_0237f  (Shirou)
+#: 街編・1日目-16.ks:471
+msgctxt "page48.0"
+msgid "“Did you get spending money from Fuji-nee too?”"
+msgstr "“Sen de mi Fuji-nee'den harçlık aldın?”"
+
+#. ses: CTY0116_RAD_02380  (Rider)
+#: 街編・1日目-16.ks:474
+msgctxt "page48.1"
+msgid "“No, I paid for this myself."
+msgstr "“Hayır, parasını kendim ödedim."
+
+#. ses: CTY0116_RAD_02381  (Rider)
+#: 街編・1日目-16.ks:475
+msgctxt "page48.2"
+msgid "I want to express my gratitude for all you have done, and the trouble you go through for our sakes. So, by all means...”"
+msgstr "Yaptığınız her şey ve bizim için çektiğiniz zahmet için minnettarlığımı göstermek istiyorum. O yüzden lütfen...”"
+
+#. ses: CTY0116_RAD_02382  (Rider)
+#: 街編・1日目-16.ks:481
+msgctxt "page49.0"
+msgid "“[line len=3]Here, Shirou.”"
+msgstr "“[line len=3]Buyurun, Shirou.”"
+
+#. ses: CTY0116_SHI_02383  (Shirou)
+#: 街編・1日目-16.ks:483
+msgctxt "page49.1"
+msgid "“Ah... Thank you... uh?”"
+msgstr "“Ah... Teşekkür ederim... ha?”"
+
+#. ses: CTY0116_RAD_02384  (Rider)
+#: 街編・1日目-16.ks:486
+msgctxt "page49.2"
+msgid "“I thought you could use this today.”"
+msgstr "“Bugün buna ihtiyacınız olabilir diye düşündüm.”"
+
+#: 街編・1日目-16.ks:490
+msgctxt "page50.0"
+msgid "Turning over the label on the small bottle that she gave me[line len=3]"
+msgstr "Verdiği küçük şişenin etiketini çevirip bakıyorum[line len=3]"
+
+#: 街編・1日目-16.ks:492
+msgctxt "page50.1"
+msgid "『Reinforced Garlic/Yohimbine/Maka DX』"
+msgstr "『Güçlendirilmiş Sarımsak/Yohimbin/Maka DX』"
+
+#: 街編・1日目-16.ks:494
+msgctxt "page50.2"
+msgid "...What kind of word association game is this?"
+msgstr "...Bu nasıl bir kelime çağrışım oyunu?"
+
+#. ses: CTY0116_RAD_02385  (Rider)
+#: 街編・1日目-16.ks:500
+msgctxt "page51.0"
+msgid "“You seem to be particularly tired today, so I would humbly ask that... [waitvoice time=5800][chgfg textoff=0 time=200 storage=ライダー私服02d(中)]No, I absolutely insist that you drink this.”"
+msgstr "“Bugün bilhassa yorgun görünüyorsunuz, o yüzden naçizane rica edeceğim... [waitvoice time=5800][chgfg textoff=0 time=200 storage=ライダー私服02d(中)]Hayır, bunu içmenizde kesinlikle ısrar ediyorum.”"
+
+#. ses: CTY0116_SHI_02386  (Shirou)
+#: 街編・1日目-16.ks:502
+msgctxt "page51.1"
+msgid "“...Ah, uh.”"
+msgstr "“...Ah, şey.”"
+
+#: 街編・1日目-16.ks:503
+msgctxt "page51.2"
+msgid "The poisonous-looking label makes my cheek twitch."
+msgstr "Zehirli görünen etiket yanağımı seğirtiyor."
+
+#: 街編・1日目-16.ks:504
+msgctxt "page51.3"
+msgid "More than an energy drink, this looks like a tonic... So, given that it's Rider we're talking about, can I hope it didn't come from anything like a mamushi or an erabu snake?"
+msgstr "Enerji içeceğinden çok bir kuvvet şurubuna benziyor... Peki, söz konusu kişi Rider olduğuna göre, mamushi ya da erabu yılanı gibi bir şeyden çıkmadığını umabilir miyim?"
+
+#. ses: CTY0116_RAD_02387  (Rider)
+#: 街編・1日目-16.ks:510
+msgctxt "page52.0"
+msgid "“I do realize it may smell rather unusual and be difficult to drink the first time[line len=3]”"
+msgstr "“Tuhaf bir kokusu olabileceğinin ve ilk seferinde içmesinin zor olacağının farkındayım[line len=3]”"
+
+#. ses: CTY0116_SHI_02388  (Shirou)
+#: 街編・1日目-16.ks:512
+msgctxt "page52.1"
+msgid "“Um, Rider?”"
+msgstr "“Şey, Rider?”"
+
+#. ses: CTY0116_RAD_02389  (Rider)
+#: 街編・1日目-16.ks:515
+msgctxt "page52.2"
+msgid "“Perhaps beer yeast would have been better, I suppose?”"
+msgstr "“Belki bira mayası daha iyi olurdu, ne dersiniz?”"
+
+#. ses: CTY0116_SHI_0238a  (Shirou)
+#: 街編・1日目-16.ks:517
+msgctxt "page52.3"
+msgid "“I'm not talking about that...”"
+msgstr "“Ondan bahsetmiyorum...”"
+
+#: 街編・1日目-16.ks:518
+msgctxt "page52.4"
+msgid "I beckon Rider to come over."
+msgstr "Rider'a gelmesi için işaret ediyorum."
+
+#. ses: CTY0116_SHI_0238b  (Shirou)
+#: 街編・1日目-16.ks:524
+msgctxt "page53.0"
+msgid "“...Hey. What's going on today?”"
+msgstr "“...Hey. Bugün neler oluyor?”"
+
+#. ses: CTY0116_RAD_0238c  (Rider)
+#: 街編・1日目-16.ks:527
+msgctxt "page53.1"
+msgid "“...Oh, nothing, I just gave some thought to various matters.”"
+msgstr "“...Ah, yok bir şey, sadece çeşitli meseleler üzerine biraz düşündüm.”"
+
+#. ses: CTY0116_SHI_0238d  (Shirou)
+#: 街編・1日目-16.ks:529
+msgctxt "page53.2"
+msgid "“...I see... I kind of thought either Fuji-nee or Sakura might have told you to go and make friends with Saber.”"
+msgstr "“...Anladım... Fuji-nee ya da Sakura sana gidip Saber'la arkadaş ol demiş olabilir diye düşünmüştüm.”"
+
+#. ses: CTY0116_RAD_0238e  (Rider)
+#: 街編・1日目-16.ks:532
+msgctxt "page53.3"
+msgid "“...Well, not really?”"
+msgstr "“...Şey, pek öyle değil.”"
+
+#. ses: CTY0116_SHI_0238f  (Shirou)
+#: 街編・1日目-16.ks:536
+msgctxt "page54.0"
+msgid "“...I'm understanding less and less."
+msgstr "“...Gittikçe daha az anlıyorum."
+
+#. ses: CTY0116_SHI_02390  (Shirou)
+#: 街編・1日目-16.ks:538
+msgctxt "page54.1"
+msgid "First Saber, then me... Ah, so did you buy something for Sakura too?”"
+msgstr "Önce Saber, sonra ben... Ha, peki Sakura için de bir şey aldın mı?”"
+
+#. ses: CTY0116_RAD_02391  (Rider)
+#: 街編・1日目-16.ks:541
+msgctxt "page54.2"
+msgid "“Yes, Sakura is the most essential one, after all...”"
+msgstr "“Evet, ne de olsa Sakura en elzem kişi...”"
+
+#. ses: CTY0116_SHI_02392  (Shirou)
+#: 街編・1日目-16.ks:543
+msgctxt "page54.3"
+msgid "“Essential? Not just important or valuable?"
+msgstr "“Elzem mi? Sadece önemli ya da değerli değil de?"
+
+#. ses: CTY0116_SHI_02393  (Shirou)
+#: 街編・1日目-16.ks:545
+msgctxt "page54.4"
+msgid "*sigh*... Are you hiding something from Sakura?”"
+msgstr "*iç çekiş*... Sakura'dan bir şey mi saklıyorsun?”"
+
+#. ses: CTY0116_RAD_02394  (Rider)
+#: 街編・1日目-16.ks:551
+msgctxt "page55.0"
+msgid "“...............[line len=6]What could I possibly be hiding?”"
+msgstr "“...............[line len=6]Ne saklıyor olabilirim ki?”"
+
+#: 街編・1日目-16.ks:552
+msgctxt "page55.1"
+msgid "This is highly suspicious. Something is clearly going on here."
+msgstr "Bu fena halde şüpheli. Ortada belli ki bir şeyler dönüyor."
+
+#. ses: CTY0116_RAD_02395  (Rider)
+#: 街編・1日目-16.ks:558
+msgctxt "page56.0"
+msgid "“That is, Shirou, I[line len=3]”"
+msgstr "“Yani, Shirou, ben[line len=3]”"
+
+#. ses: CTY0116_SAK_02397  (Sakura)
+#: 街編・1日目-16.ks:580
+msgctxt "page58.0"
+msgid "“Stealing food!? Senpai!”"
+msgstr "“Yiyecek mi aşırmış!? Senpai!”"
+
+#. ses: CTY0116_TIG_0239a  (Taiga)
+#: 街編・1日目-16.ks:599
+msgctxt "page60.0"
+msgid "“Y-You two don't need to get so angry about it!”"
+msgstr "“B-Bu kadar kızmanıza gerek yok ki siz ikiniz!”"
+
+#. ses: CTY0116_SHI_0239b  (Shirou)
+#: 街編・1日目-16.ks:605
+msgctxt "page60.1"
+msgid "“Fuji-nee, is that what you say after you wolfed down everything?"
+msgstr "“Fuji-nee, her şeyi silip süpürdükten sonra söylediğin şey bu mu?"
+
+#. ses: CTY0116_SHI_0239c  (Shirou)
+#: 街編・1日目-16.ks:607
+msgctxt "page60.2"
+msgid "Reflect on what you did, now!”"
+msgstr "Ne yaptığını bir düşün bakalım!”"
+
+#. ses: CTY0116_SAK_0239d  (Sakura)
+#: 街編・1日目-16.ks:615
+msgctxt "page60.3"
+msgid "“That's right. If you wanted a snack, you could have just asked."
+msgstr "“Aynen öyle. Canın atıştırmalık istediyse sorman yeterdi."
+
+#. ses: CTY0116_SAK_0239e  (Sakura)
+#: 街編・1日目-16.ks:617
+msgctxt "page60.4"
+msgid "Please reflect on what you did!”"
+msgstr "Lütfen ne yaptığını bir düşün!”"
+
+#. ses: CTY0116_TIG_0239f  (Taiga)
+#: 街編・1日目-16.ks:629
+msgctxt "page61.0"
+msgid "“Aww, but having to worry about manners in Shirou's house sucks, [waitvoice time=6100][move textoff=0 time=120 path=(-30,6,187)(-30,24,187)(-30,9,187)(-30,30,187)(-30,20,187) storage=藤02g腕a(近) accel=0]I wanted to eat by myself, and Shirou's things are my things, grumble-grumble.”"
+msgstr "“Aaay, ama Shirou'nun evinde görgü kurallarını dert etmek çok sıkıcı, [waitvoice time=6100][move textoff=0 time=120 path=(-30,6,187)(-30,24,187)(-30,9,187)(-30,30,187)(-30,20,187) storage=藤02g腕a(近) accel=0]ben tek başıma yemek istedim, Shirou'nun malı benim malım, homur homur.”"
+
+#. ses: CTY0116_SAK_023a1  (Sakura)
+#: 街編・1日目-16.ks:646
+msgctxt "page63.0"
+msgid "“That's why I've been saying that you mustn't steal! [waitvoice time=3300][shock vmax=20 time=300 count=-4]How many times do I need to say it before you understand!?”"
+msgstr "“İşte bu yüzden hırsızlık yapmaman gerektiğini söyleyip duruyorum! [waitvoice time=3300][shock vmax=20 time=300 count=-4]Anlaman için daha kaç kere söylemem gerekiyor!?”"
+
+#. ses: CTY0116_TIG_023a3  (Taiga)
+#: 街編・1日目-16.ks:667
+msgctxt "page65.0"
+msgid "“Eek! Sakura-chan is scary!”"
+msgstr "“İiik! Sakura-chan çok korkunç!”"
+
+#. ses: CTY0116_SHI_023a4  (Shirou)
+#: 街編・1日目-16.ks:670
+msgctxt "page65.1"
+msgid "“...Ah, there was that limited cake special at La Fleur that Sakura had been looking forward to a whole month... If you'd just kept your hands off that I'd have...”"
+msgstr "“...Ah, La Fleur'de Sakura'nın koca bir ay boyunca beklediği sınırlı sayıda özel pasta vardı... Bari ondan elini çekseydin ben...”"
+
+#. ses: CTY0116_SAK_023a5  (Sakura)
+#: 街編・1日目-16.ks:674
+msgctxt "page65.2"
+msgid "“Sen[shock vmax=30 time=300 count=-4]pai! You are too easy on her! As a caretaker of the house, please keep your personal feelings separate from your duties!”"
+msgstr "“Sen[shock vmax=30 time=300 count=-4]pai! Ona karşı çok yumuşaksın! Evin sorumlusu olarak lütfen kişisel duygularını görevlerinden ayrı tut!”"
+
+#. ses: CTY0116_SHI_023a6  (Shirou)
+#: 街編・1日目-16.ks:677
+msgctxt "page65.3"
+msgid "“That's right, I'll be serious, Fuji-nee."
+msgstr "“Doğru, ciddi olacağım, Fuji-nee."
+
+#. ses: CTY0116_SHI_023a7  (Shirou)
+#: 街編・1日目-16.ks:679
+msgctxt "page65.4"
+msgid "Reflect on what you did. Sakura is really scary.”"
+msgstr "Ne yaptığını bir düşün. Sakura gerçekten korkunç.”"
+
+#. ses: CTY0116_SAK_023a9  (Sakura)
+#: 街編・1日目-16.ks:718
+msgctxt "page67.0"
+msgid "“How many times do I need to tell you not to steal food before you understand!?”[wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][rf]"
+msgstr "“Yiyecek aşırmaman gerektiğini anlaman için daha kaç kere söylemem gerekiyor!?”[wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][rf]"
+
+#. ses: CTY0116_SAK_023ab  (Sakura)
+#: 街編・1日目-16.ks:757
+msgctxt "page69.0"
+msgid "“Fufufufu...... Rider?"
+msgstr "“Fufufufu...... Rider?"
+
+#. ses: CTY0116_SAK_023ac  (Sakura)
+#: 街編・1日目-16.ks:759
+msgctxt "page69.1"
+msgid "You were stealing Senpai's blood, weren't you?”"
+msgstr "Senpai'nin kanını aşırıyordun, değil mi?”"
+
+#. ses: CTY0116_SAK_023ae  (Sakura)
+#: 街編・1日目-16.ks:770
+msgctxt "page70.0"
+msgid "“Oh, you think I won't know if you stay silent?"
+msgstr "“Ya, susarsan anlamayacağımı mı sanıyorsun?"
+
+#. ses: CTY0116_SAK_023af  (Sakura)
+#: 街編・1日目-16.ks:772
+msgctxt "page70.1"
+msgid "I might even overlook Fujimura-sensei stealing snacks, but you stealing drinks of Senpai's blood...... [waitvoice time=9000][chgfg textoff=0 time=200 storage=黒衣桜05b(遠)]fufufu.”"
+msgstr "Fujimura-sensei'nin atıştırmalık aşırmasına göz bile yumabilirim, ama senin Senpai'nin kanından yudum yudum aşırman...... [waitvoice time=9000][chgfg textoff=0 time=200 storage=黒衣桜05b(遠)]fufufu.”"
+
+#. ses: CTY0116_SAK_023b1  (Sakura)
+#: 街編・1日目-16.ks:781
+msgctxt "page71.0"
+msgid "“I'll have to punish you... Won't I, Rider?”"
+msgstr "“Seni cezalandırmam gerekecek... Değil mi, Rider?”"
+
+#. ses: CTY0116_TIG_023b4  (Taiga)
+#: 街編・1日目-16.ks:819
+msgctxt "page73.0"
+msgid "“I told you two, I'm reflecting on it, Sakura-chan, Shirou～”"
+msgstr "“Size söyledim, pişmanım, Sakura-chan, Shirou～”"
+
+#. ses: CTY0116_SHI_023b5  (Shirou)
+#: 街編・1日目-16.ks:822
+msgctxt "page73.1"
+msgid "“See, she says she regrets it, Sakura.”"
+msgstr "“Bak, pişman olduğunu söylüyor, Sakura.”"
+
+#. ses: CTY0116_TIG_023b6  (Taiga)
+#: 街編・1日目-16.ks:825
+msgctxt "page73.2"
+msgid "“Hm. I did not mean to eat it all, but something just came over me, and now I regret it.”"
+msgstr "“Hmm. Hepsini yemek niyetinde değildim, ama bir an kendimi kaybettim ve şimdi pişmanım.”"
+
+#. ses: CTY0116_SAK_023b7  (Sakura)
+#: 街編・1日目-16.ks:828
+msgctxt "page73.3"
+msgid "“That sounds like the insincere apology of a juvenile offender, but it also sounds like Fujimura-sensei... um?”"
+msgstr "“Bu, ıslahevlik bir çocuğun samimiyetsiz özrü gibi geliyor, ama Fujimura-sensei'ye de benziyor... şey?”"
+
+#. ses: CTY0116_TIG_023b8  (Taiga)
+#: 街編・1日目-16.ks:834
+msgctxt "page74.0"
+msgid "“Understood! [wm canskip=0]I, the woman known as Fujimura, beg everyone's pardon for causing trouble, and humbly request that I be given an opportunity to provide a proper apology!"
+msgstr "“Anlaşıldı! [wm canskip=0]Fujimura denen bu kadın, sebep olduğum rahatsızlık için herkesten af diliyor ve usulünce özür dileme fırsatı verilmesini naçizane rica ediyorum!"
+
+#. ses: CTY0116_TIG_023b9  (Taiga)
+#: 街編・1日目-16.ks:836
+msgctxt "page74.1"
+msgid "A lowlife that knows no gratitude for lodging and meals she's been provided, I cannot face grandfather like this.”"
+msgstr "Kendisine sağlanan barınak ve yemeklerin kıymetini bilmeyen bir alçak olarak dedemin yüzüne böyle bakamam.”"
+
+#. ses: CTY0116_SHI_023bb  (Shirou)
+#: 街編・1日目-16.ks:851
+msgctxt "page76.0"
+msgid "“Apology, huh...? Just stop bringing persimmons already, we're rapidly running out of room to store them.”"
+msgstr "“Özür, ha...? Artık Trabzon hurması getirmeyi bırak yeter, koyacak yerimiz hızla tükeniyor.”"
+
+#. ses: CTY0116_SAK_023bc  (Sakura)
+#: 街編・1日目-16.ks:855
+msgctxt "page76.1"
+msgid "“But we must still accept Fujimura-sensei's apology, right, Senpai?”"
+msgstr "“Ama yine de Fujimura-sensei'nin özrünü kabul etmeliyiz, değil mi, Senpai?”"
+
+#. ses: CTY0116_SHI_023bd  (Shirou)
+#: 街編・1日目-16.ks:857
+msgctxt "page76.2"
+msgid "“...Well, yeah.”"
+msgstr "“...Yani, evet.”"
+
+#. ses: CTY0116_SAK_023be  (Sakura)
+#: 街編・1日目-16.ks:863
+msgctxt "page77.0"
+msgid "“Since we are all generous people here, we will forgive you if you give a heartfelt apology.”"
+msgstr "“Buradaki herkes eli açık insanlar olduğuna göre, içten bir özür dilerseniz sizi affederiz.”"
+
+#. ses: CTY0116_TIG_023bf  (Taiga)
+#: 街編・1日目-16.ks:866
+msgctxt "page77.1"
+msgid "“Ahh, Sakura-chan is such a good girl～, can we switch her with that hateful loli～?”"
+msgstr "“Ahh, Sakura-chan ne kadar iyi bir kız～, onu o sevimsiz loliyle değiştiremez miyiz～?”"
+
+#. ses: CTY0116_SHI_023c0  (Shirou)
+#: 街編・1日目-16.ks:869
+msgctxt "page77.2"
+msgid "“N-o-w-a-y!”"
+msgstr "“A-s-l-a!”"
+
+#. ses: CTY0116_RAD_023c1  (Rider)
+#: 街編・1日目-16.ks:875
+msgctxt "page78.0"
+msgid "“.....................[say storage=CTY0116_RAD_023c1]I see."
+msgstr "“.....................[say storage=CTY0116_RAD_023c1]Anlıyorum."
+
+#. ses: CTY0116_RAD_023c2  (Rider)
+#: 街編・1日目-16.ks:878
+msgctxt "page78.1"
+msgid "Apology... is it?"
+msgstr "Özür... öyle mi?"
+
+#. ses: CTY0116_RAD_023c3  (Rider)
+#: 街編・1日目-16.ks:881
+msgctxt "page78.2"
+msgid "Everyone will forgive you if you just apologize, right[line len=3]?”"
+msgstr "Sadece özür dilerseniz herkes sizi affedecek, değil mi[line len=3]?”"
+
+#. ses: CTY0116_RAD_023c4  (Rider)
+#: 街編・1日目-16.ks:891
+msgctxt "page79.0"
+msgid "“[line len=6]Who knows?"
+msgstr "“[line len=6]Kim bilir?"
+
+#. ses: CTY0116_RAD_023c5  (Rider)
+#: 街編・1日目-16.ks:894
+msgctxt "page79.1"
+msgid "I am not hiding anything.”"
+msgstr "Hiçbir şey saklamıyorum.”"
+
+#. ses: CTY0116_SHI_023c6  (Shirou)
+#: 街編・1日目-16.ks:896
+msgctxt "page79.2"
+msgid "“...Well, if you say so.”"
+msgstr "“...Peki, sen öyle diyorsan.”"
+
+#: 街編・1日目-16.ks:897
+msgctxt "page79.3"
+msgid "Rider looks to be lost deep in thought... Just what happened, exactly?"
+msgstr "Rider derin düşüncelere dalmış görünüyor... Acaba tam olarak ne oldu?"
+
+#. ses: CTY0116_SHI_023c7  (Shirou)
+#: 街編・1日目-16.ks:901
+msgctxt "page80.0"
+msgid "“In any case, I'll take your offer and drink this.”"
+msgstr "“Her neyse, teklifini kabul edip bunu içeceğim.”"
+
+#. ses: CTY0116_RAD_023c8  (Rider)
+#: 街編・1日目-16.ks:907
+msgctxt "page80.1"
+msgid "“Yes, please take it for when you are feeling anemic or just low on energy."
+msgstr "“Evet, kansızlık hissettiğinizde ya da sadece enerjiniz düşük olduğunda lütfen için."
+
+#. ses: CTY0116_RAD_023c9  (Rider)
+#: 街編・1日目-16.ks:910
+msgctxt "page80.2"
+msgid "Since I still have to give Sakura what I bought for her, I will be heading home first. Do excuse me.”"
+msgstr "Sakura için aldığım şeyi de ona vermem gerektiğinden önce eve gideceğim. Müsaadenizle.”"
+
+#: 街編・1日目-16.ks:911
+msgctxt "page80.3"
+msgid "Nimbly jumping on Number One, Rider[line len=3]"
+msgstr "Rider çevik bir hareketle Bir Numara'ya atlayıp[line len=3]"
+
+#. ses: CTY0116_SAV_023ca  (Saber)
+#: 街編・1日目-16.ks:924
+msgctxt "page81.0"
+msgid "“...Hee you ah hohe.”"
+msgstr "“...Ah, işde gene.”"
+
+#. ses: CTY0116_SHI_023cb  (Shirou)
+#: 街編・1日目-16.ks:926
+msgctxt "page81.1"
+msgid "“Swallow before you speak... Ah, there she goes with Number One again.”"
+msgstr "“Konuşmadan önce yut... Ah, yine Bir Numara'yla gidiyor.”"
+
+#. ses: CTY0116_SAV_023cc  (Saber)
+#: 街編・1日目-16.ks:934
+msgctxt "page82.0"
+msgid "“Mm... *gulp* [waitvoice time=2400][chgfg textoff=0 time=200 storage=セイバーfd特殊03_大判b(近)]Is something the matter?"
+msgstr "“Mm... *gulp* [waitvoice time=2400][chgfg textoff=0 time=200 storage=セイバーfd特殊03_大判b(近)]Bir sorun mu var?"
+
+#. ses: CTY0116_SAV_023cd  (Saber)
+#: 街編・1日目-16.ks:937
+msgctxt "page82.1"
+msgid "Just what is she... [waitvoice time=2500][chgfg textoff=0 time=300 storage=セイバー私服13b(近)]Ah, it is amazing how the light taste of this custard obanyaki just fills your mouth with sweetness...”"
+msgstr "O tam olarak ne... [waitvoice time=2500][chgfg textoff=0 time=300 storage=セイバー私服13b(近)]Ah, bu muhallebili obanyakinin hafif tadının ağzı tatlılıkla doldurması hayret verici...”"
+
+#: 街編・1日目-16.ks:942
+msgctxt "page83.0"
+msgid "Saber is still caught up in the aftertaste of her obanyaki."
+msgstr "Saber hala obanyakisinin ağzında bıraktığı tada kapılmış."
+
+#: 街編・1日目-16.ks:943
+msgctxt "page83.1"
+msgid "...Oh well."
+msgstr "...Neyse."
+
+#: 街編・1日目-16.ks:944
+msgctxt "page83.2"
+msgid "I doubt anything good will come out of my clumsy attempts to uncover the truth."
+msgstr "Gerçeği ortaya çıkarmak için yapacağım beceriksiz girişimlerden hayır geleceğini sanmıyorum."
+
+#. ses: CTY0116_SHI_023ce  (Shirou)
+#: 街編・1日目-16.ks:950
+msgctxt "page84.0"
+msgid "“Well then, I'm done with shopping, so shall we go home?”"
+msgstr "“Pekala, benim alışverişim bitti, eve dönelim mi?”"
+
+#. ses: CTY0116_SAV_023cf  (Saber)
+#: 街編・1日目-16.ks:952
+msgctxt "page84.1"
+msgid "“[line len=3]Please wait, Shirou.”"
+msgstr "“[line len=3]Lütfen bekle, Shirou.”"
+
+#: 街編・1日目-16.ks:953
+msgctxt "page84.2"
+msgid "No sooner than I raise my heel, she stops me."
+msgstr "Daha topuğumu kaldırır kaldırmaz beni durduruyor."
+
+#. ses: CTY0116_SHI_023d0  (Shirou)
+#: 街編・1日目-16.ks:959
+msgctxt "page85.0"
+msgid "“...What's up, Saber?”"
+msgstr "“...Ne oldu, Saber?”"
+
+#. ses: CTY0116_SAV_023d1  (Saber)
+#: 街編・1日目-16.ks:962
+msgctxt "page85.1"
+msgid "“I still have not had the bean-filled bu[line len=6][waitvoice time=3000][chgfg textoff=0 time=300 storage=セイバー私服06b腕b(中)]ah!?!”"
+msgstr "“Daha fasulyeli çör[line len=6][waitvoice time=3000][chgfg textoff=0 time=300 storage=セイバー私服06b腕b(中)]ah!?!”"
+
+#: 街編・1日目-16.ks:971
+msgctxt "page85.2"
+msgid "Rider!? Didn't she leave?"
+msgstr "Rider!? Gitmemiş miydi?"
+
+#. ses: CTY0116_RAD_023d2  (Rider)
+#: 街編・1日目-16.ks:975
+msgctxt "page86.0"
+msgid "“How callous, Saber. [waitvoice time=3300][chgfg textoff=0 time=300 storage=ライダー私服01c(中)]If you wanted bean-filled buns, you should have just asked me...”"
+msgstr "“Ne kadar vicdansızca, Saber. [waitvoice time=3300][chgfg textoff=0 time=300 storage=ライダー私服01c(中)]Fasulyeli çörek istiyorsan bana sorman yeterdi...”"
+
+#: 街編・1日目-16.ks:979
+msgctxt "page86.1"
+msgid "Rider speaks with a big smile on her face."
+msgstr "Rider yüzünde kocaman bir gülümsemeyle konuşuyor."
+
+#: 街編・1日目-16.ks:980
+msgctxt "page86.2"
+msgid "She caught Saber totally off-guard this time."
+msgstr "Bu sefer Saber'ı tamamen gafil avladı."
+
+#: 街編・1日目-16.ks:981
+msgctxt "page86.3"
+msgid "If Saber had a tail, she'd be wagging it vigorously about now."
+msgstr "Saber'ın kuyruğu olsaydı şu an hızla sallıyor olurdu."
+
+#. ses: CTY0116_SAV_023d3  (Saber)
+#: 街編・1日目-16.ks:987
+msgctxt "page87.0"
+msgid "“R-Really?”"
+msgstr "“S-Sahi mi?”"
+
+#. ses: CTY0116_RAD_023d4  (Rider)
+#: 街編・1日目-16.ks:990
+msgctxt "page87.1"
+msgid "“Yes, we are good friends, are we not, Saber?”"
+msgstr "“Evet, biz iyi arkadaşız, değil mi Saber?”"
+
+#. ses: CTY0116_SAV_023d5  (Saber)
+#: 街編・1日目-16.ks:993
+msgctxt "page87.2"
+msgid "“Ah... Up to now, I thought of you as of someone with complete lack of consideration for others. I am ashamed of myself... I gladly accept your offer.”"
+msgstr "“Ah... Şimdiye kadar seni başkalarını hiç düşünmeyen biri sanıyordum. Kendimden utanıyorum... Teklifini memnuniyetle kabul ediyorum.”"
+
+#: 街編・1日目-16.ks:994
+msgctxt "page87.3"
+msgid "...She's totally feeding her, isn't she?"
+msgstr "...Onu resmen besliyor, değil mi?"
+
+#. ses: CTY0116_RAD_023d6  (Rider)
+#: 街編・1日目-16.ks:1000
+msgctxt "page88.0"
+msgid "“Then, while it is still warm, I shall join in...”"
+msgstr "“O halde, daha sıcakken ben de katılayım...”"
+
+#. ses: CTY0116_SAV_023d7  (Saber)
+#: 街編・1日目-16.ks:1003
+msgctxt "page88.1"
+msgid "“Of course, of course... [waitvoice time=2000][chgfg textoff=0 time=300 storage=セイバーfd特殊03_肉まんa頬(中)]munchmunchmunch.”"
+msgstr "“Tabii, tabii... [waitvoice time=2000][chgfg textoff=0 time=300 storage=セイバーfd特殊03_肉まんa頬(中)]ham ham ham.”"
+
+#: 街編・1日目-16.ks:1008
+msgctxt "page89.0"
+msgid "They really look like close sisters now."
+msgstr "Artık gerçekten samimi kız kardeşler gibi görünüyorlar."
+
+#: 街編・1日目-16.ks:1009
+msgctxt "page89.1"
+msgid "They've stopped quarreling, if only for today."
+msgstr "Bugünlük de olsa didişmeyi bıraktılar."
+
+#: 街編・1日目-16.ks:1010
+msgctxt "page89.2"
+msgid "...It'd make my life a whole lot easier if they were to just stay like this."
+msgstr "...Hep böyle kalsalar hayatım çok daha kolay olurdu."
+
+#. ses: CTY0116_RAD_023d8  (Rider)
+#: 街編・1日目-16.ks:1018
+msgctxt "page90.0"
+msgid "“Would you like some as well, Shirou?”"
+msgstr "“Siz de biraz ister misiniz, Shirou?”"
+
+#. ses: CTY0116_SHI_023d9  (Shirou)
+#: 街編・1日目-16.ks:1020
+msgctxt "page90.1"
+msgid "“...I'd rather make sure Saber's satisfied. Oh, it needs not be said, but you can't leave any leftovers come dinnertime.”"
+msgstr "“...Saber'ın doyduğundan emin olmayı tercih ederim. Ha, söylemeye gerek yok ama akşam yemeğinde tabağında artık bırakamazsın.”"
+
+#. ses: CTY0116_SAV_023da  (Saber)
+#: 街編・1日目-16.ks:1026
+msgctxt "page91.0"
+msgid "“Of course, Shirou. Everyone has a separate stomach for the main meal.”"
+msgstr "“Elbette, Shirou. Herkesin asıl yemek için ayrı bir midesi vardır.”"
+
+#. ses: CTY0116_SHI_023dc  (Shirou)
+#: 街編・1日目-16.ks:1034
+msgctxt "page91.1"
+msgid "Our eyes meet unintentionally."
+msgstr "Gözlerimiz istemeden buluşuyor."
+
+#: 街編・1日目-16.ks:1035
+msgctxt "page91.2"
+msgid "Um, I'm pretty sure that's not how that saying goes, right...?"
+msgstr "Şey, o deyişin öyle olmadığından gayet eminim...?"
+

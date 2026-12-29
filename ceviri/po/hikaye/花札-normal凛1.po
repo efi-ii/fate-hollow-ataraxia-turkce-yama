@@ -1,0 +1,95 @@
+# Fate/hollow ataraxia - 花札-normal凛1.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal凛1.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HRIN1_RIN_0845  (Rin)
+#: 花札-normal凛1.ks:10
+msgctxt "page0.0"
+msgid "「Got a minute, Archer?"
+msgstr "「Bir dakikan var mı, Archer?"
+
+#. ses: HRIN1_RIN_0846  (Rin)
+#: 花札-normal凛1.ks:12
+msgctxt "page0.1"
+msgid "We're going out.」"
+msgstr "Çıkıyoruz.」"
+
+#. ses: HRIN1_ARC_0838  (Archer)
+#: 花札-normal凛1.ks:15
+msgctxt "page0.2"
+msgid "「I don't mind... But what's with that letter?」"
+msgstr "「Benim için sorun yok... Ama o mektup ne öyle?」"
+
+#. ses: HRIN1_RIN_0848  (Rin)
+#: 花札-normal凛1.ks:18
+msgctxt "page0.3"
+msgid "「Hehehe, that's why we're going. [hfwaitvoice canskip=1][hffacechg chara=凛 face=喜 layer=0 time=200][hfpop layer=0][hfsay storage=HRIN1_RIN_0849 splitpart=2]My efforts have finally paid off.」"
+msgstr "「Hehehe, gitme sebebimiz bu. [hfwaitvoice canskip=1][hffacechg chara=凛 face=喜 layer=0 time=200][hfpop layer=0][hfsay storage=HRIN1_RIN_0849 splitpart=2]Çabalarım sonunda meyvesini verdi.」"
+
+#. ses: HRIN1_ARC_0839  (Archer)
+#: 花札-normal凛1.ks:21
+msgctxt "page0.4"
+msgid "「...A hot spring that raises your LCK stat?"
+msgstr "「...LCK değerini artıran bir kaplıca mı?"
+
+#. ses: HRIN1_ARC_0840  (Archer)
+#: 花札-normal凛1.ks:23
+msgctxt "page0.5"
+msgid "However, putting the question of whether it exists aside, does it really work?」"
+msgstr "Yine de, var olup olmadığı sorusunu bir kenara bırakırsak, gerçekten işe yarıyor mu?」"
+
+#. ses: HRIN1_RIN_0850  (Rin)
+#: 花札-normal凛1.ks:27
+msgctxt "page0.6"
+msgid "「Like a charm. It even has a Certificate of Efficacy from the Mage's Association.」"
+msgstr "「Tıkır tıkır. Büyücüler Birliği'nden Etkinlik Sertifikası bile var.」"
+
+#. ses: HRIN1_ARC_0841  (Archer)
+#: 花札-normal凛1.ks:30
+msgctxt "page0.7"
+msgid "「Indeed, that is an Association document[line len=3]Still, there's no need to go rushing off to it right now.」"
+msgstr "「Gerçekten de, bu bir Birlik belgesi[line len=3]Yine de hemen koşup gitmeye gerek yok.」"
+
+#. ses: HRIN1_RIN_0851  (Rin)
+#: 花札-normal凛1.ks:33
+msgctxt "page0.8"
+msgid "「Well, I need a vacation! I'll increase my LCK by a few points, and then relax there until I'm back in top form.」"
+msgstr "「Eh, tatile ihtiyacım var! LCK'mi birkaç puan artırıp sonra orada formuma dönene kadar dinleneceğim.」"
+
+#. ses: HRIN1_ARC_0842  (Archer)
+#: 花札-normal凛1.ks:36
+msgctxt "page0.9"
+msgid "「[line len=2]Hm. Well, if that's what you want, I see no reason to stop you.」"
+msgstr "「[line len=2]Hm. Eh, istediğin buysa seni durdurmak için bir sebep görmüyorum.」"
+
+#. ses: HRIN1_RIN_0852  (Rin)
+#: 花札-normal凛1.ks:40
+msgctxt "page0.10"
+msgid "「I don't quite like the way you said that...」"
+msgstr "「Bunu söyleyiş tarzın pek hoşuma gitmedi...」"
+
+#. ses: HRIN1_ARC_0843  (Archer)
+#: 花札-normal凛1.ks:43
+msgctxt "page0.11"
+msgid "「Pay it no mind. In that case, shouldn't we be on our way? If we don't hurry, someone else might beat us there.」"
+msgstr "「Takma kafana. O halde yola koyulmamız gerekmez mi? Acele etmezsek başkası bizden önce varabilir.」"
+
+#. ses: HRIN1_ARC_0844  (Archer)
+#: 花札-normal凛1.ks:46
+msgctxt "page0.12"
+msgid "「You know how quickly word gets around in this town.」"
+msgstr "「Bu şehirde havadisler nasıl çabuk yayılır bilirsin.」"
+
+#. ses: HRIN1_RIN_0854  (Rin)
+#: 花札-normal凛1.ks:49
+msgctxt "page0.13"
+msgid "「You're right about that[line len=3][hfwaitvoice canskip=1][hffacechg chara=凛 face=喜 layer=0 time=200][hfchance layer=0][hfsay storage=HRIN1_RIN_0855 splitpart=2]Then let's get going! Archer, I'm leaving the defense to you!」"
+msgstr "「Bunda haklısın[line len=3][hfwaitvoice canskip=1][hffacechg chara=凛 face=喜 layer=0 time=200][hfchance layer=0][hfsay storage=HRIN1_RIN_0855 splitpart=2]O zaman gidelim! Archer, savunmayı sana bırakıyorum!」"
+

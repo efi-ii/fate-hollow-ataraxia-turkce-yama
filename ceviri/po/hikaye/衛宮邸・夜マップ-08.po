@@ -1,0 +1,345 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-08.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-08.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMIMP08_SHI_03d32  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:7
+msgctxt "page0.0"
+msgid "I really don't feel like it, but it's something I have to ask about at least once."
+msgstr "Hiç içimden gelmiyor ama en az bir kez sormam gereken bir şey."
+
+#: 衛宮邸・夜マップ-08.ks:8
+msgctxt "page0.1"
+msgid "What does Saber think about the restarted Holy Grail War?"
+msgstr "Saber yeniden başlayan Kutsal Kase Savaşı hakkında ne düşünüyor?"
+
+#: 衛宮邸・夜マップ-08.ks:9
+msgctxt "page0.2"
+msgid "Reminding myself to not get sentimental, to the best of my ability, I call out to the other side of the sliding door."
+msgstr "Duygusallaşmamayı elimden geldiğince kendime hatırlatarak sürgülü kapının öbür tarafına sesleniyorum."
+
+#. ses: EMIMP08_SAV_03d33  (Saber)
+#: 衛宮邸・夜マップ-08.ks:19
+msgctxt "page1.0"
+msgid "“My thoughts regarding the situation?”"
+msgstr "“Durumla ilgili düşüncelerim mi?”"
+
+#. ses: EMIMP08_SHI_03d34  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:21
+msgctxt "page1.1"
+msgid "“Yeah. It's been a while since the last time we talked one-on-one like this. I thought I'd ask about it.”"
+msgstr "“Evet. En son böyle baş başa konuşalı epey oldu. Sorayım dedim.”"
+
+#. ses: EMIMP08_SAV_03d35  (Saber)
+#: 衛宮邸・夜マップ-08.ks:26
+msgctxt "page2.0"
+msgid "“I would not mind, however..."
+msgstr "“Sakıncası yok, ancak..."
+
+#. ses: EMIMP08_SAV_03d36  (Saber)
+#: 衛宮邸・夜マップ-08.ks:28
+msgctxt "page2.1"
+msgid "...Will anything I say really help you find more clues? While I would be happy to be of any help to you, Shirou...”"
+msgstr "...Söyleyeceklerim gerçekten daha fazla ipucu bulmana yardımcı olur mu? Sana herhangi bir yardımım dokunursa mutlu olurum ama, Shirou...”"
+
+#. ses: EMIMP08_SHI_03d37  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:32
+msgctxt "page3.0"
+msgid "“It's alright, even if you can't. I just came to have a chat."
+msgstr "“Yardımın dokunmasa da sorun değil. Sadece sohbet etmeye geldim."
+
+#. ses: EMIMP08_SHI_03d38  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:34
+msgctxt "page3.1"
+msgid "I don't need an authoritative opinion, I'd just like to hear what you have to say.”"
+msgstr "Yetkili bir görüşe ihtiyacım yok, sadece söyleyeceklerini duymak istiyorum.”"
+
+#. ses: EMIMP08_SAV_03d39  (Saber)
+#: 衛宮邸・夜マップ-08.ks:39
+msgctxt "page4.0"
+msgid "“Oh. My thoughts, [waitvoice time=2374][wait canskip=0 time=400]is it?”"
+msgstr "“Ya. Düşüncelerim, [waitvoice time=2374][wait canskip=0 time=400]öyle mi?”"
+
+#. ses: EMIMP08_SHI_03d3a  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:41
+msgctxt "page4.1"
+msgid "“Yes. I wouldn't mind hearing things like what the plan might be from now on, who looks suspicious, and so on."
+msgstr "“Evet. Bundan sonraki plan ne olabilir, kim şüpheli görünüyor, bu tür şeyleri duymak isterim."
+
+#. ses: EMIMP08_SHI_03d3b  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:43
+msgctxt "page4.2"
+msgid "Tell me what you think about all this, what's unusual about it, and what you'd like to do from now on.”"
+msgstr "Bütün bunlar hakkında ne düşündüğünü, neyin tuhaf olduğunu ve bundan sonra ne yapmak istediğini anlat bana.”"
+
+#: 衛宮邸・夜マップ-08.ks:50
+msgctxt "page5.0"
+msgid "A brief pause."
+msgstr "Kısa bir sessizlik."
+
+#: 衛宮邸・夜マップ-08.ks:51
+msgctxt "page5.1"
+msgid "It doesn't look like she's thinking about it too deeply, just gathering her thoughts."
+msgstr "Çok derin düşünüyor gibi görünmüyor, sadece düşüncelerini toparlıyor."
+
+#. ses: EMIMP08_SAV_03d3c  (Saber)
+#: 衛宮邸・夜マップ-08.ks:54
+msgctxt "page5.2"
+msgid "The silence makes me a little anxious and hopeful."
+msgstr "Sessizlik beni biraz kaygılandırıyor, bir yandan da umutlandırıyor."
+
+#: 衛宮邸・夜マップ-08.ks:55
+msgctxt "page5.3"
+msgid "Maybe Saber can point out something I haven't noticed?"
+msgstr "Belki Saber fark etmediğim bir şeyi gösterir?"
+
+#. ses: EMIMP08_SAV_03d3d  (Saber)
+#: 衛宮邸・夜マップ-08.ks:61
+msgctxt "page6.0"
+msgid "“...Right. I do not understand why the Holy Grail War was restarted."
+msgstr "“...Doğru. Kutsal Kase Savaşının neden yeniden başladığını anlamıyorum."
+
+#. ses: EMIMP08_SAV_03d3e  (Saber)
+#: 衛宮邸・夜マップ-08.ks:63
+msgctxt "page6.1"
+msgid "However, since the battle has begun once again, victory must be ensured. I will not allow my Master to be defeated.”"
+msgstr "Ancak savaş bir kez daha başladığına göre zafer güvenceye alınmalı. Efendimin yenilmesine izin vermeyeceğim.”"
+
+#. ses: EMIMP08_SHI_03d3f  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:65
+msgctxt "page6.2"
+msgid "“Guh. That sure brings back memories.”"
+msgstr "“Of. Bu cidden eski günleri hatırlattı.”"
+
+#. ses: EMIMP08_SAV_03d40  (Saber)
+#: 衛宮邸・夜マップ-08.ks:71
+msgctxt "page7.0"
+msgid "“Yes, I gave it a try on purpose. It is a sort of prayer for your certain victory, Shirou.”"
+msgstr "“Evet, bilerek denedim. Bu, kesin zaferin için bir tür dua, Shirou.”"
+
+#: 衛宮邸・夜マップ-08.ks:73
+msgctxt "page7.1"
+msgid "No, that's less like a prayer and more like lighting a fire under me. To a casual observer, that would look no less than a threat."
+msgstr "Yok, bu duadan çok altıma ateş yakmaya benziyor. Dışarıdan bakan biri için tehditten aşağı kalmaz."
+
+#. ses: EMIMP08_SAV_03d41  (Saber)
+#: 衛宮邸・夜マップ-08.ks:79
+msgctxt "page8.0"
+msgid "“That is all I have to say. As long as there is no disturbance I will remain as I am now, but should someone bare their fangs, I shall strike them down."
+msgstr "“Söyleyeceklerim bu kadar. Bir karışıklık olmadığı sürece şu anki gibi kalacağım ama biri dişlerini gösterirse onu yere sereceğim."
+
+#. ses: EMIMP08_SAV_03d42  (Saber)
+#: 衛宮邸・夜マップ-08.ks:82
+msgctxt "page8.1"
+msgid "If we Servants are the cause of this misfortune, then we shall bring that misfortune down upon the enemy."
+msgstr "Bu felaketin sebebi biz Hizmetkarlarsak, o felaketi düşmanın başına indireceğiz."
+
+#. ses: EMIMP08_SAV_03d43  (Saber)
+#: 衛宮邸・夜マップ-08.ks:84
+msgctxt "page8.2"
+msgid "Just like you said, Shirou. To be a force that easily protects others.”"
+msgstr "Tıpkı dediğin gibi, Shirou. Başkalarını kolayca koruyan bir güç olmak için.”"
+
+#: 衛宮邸・夜マップ-08.ks:88
+msgctxt "page9.0"
+msgid "Those were Saber's thoughts."
+msgstr "Saber'ın düşünceleri bunlardı."
+
+#: 衛宮邸・夜マップ-08.ks:90
+msgctxt "page9.1"
+msgid "Just like me, her position is to defend the peace."
+msgstr "Tıpkı benim gibi onun duruşu da barışı savunmak."
+
+#: 衛宮邸・夜マップ-08.ks:91
+msgctxt "page9.2"
+msgid "I'm glad to hear that, no question about it, but there's still a fundamental problem we're overlooking."
+msgstr "Bunu duyduğuma sevindim, buna şüphe yok, ama gözden kaçırdığımız temel bir sorun hala var."
+
+#. ses: EMIMP08_SHI_03d44  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:95
+msgctxt "page10.0"
+msgid "“Yep, I think I'm fine with the strategy."
+msgstr "“Evet, stratejide sorun yok bence."
+
+#. ses: EMIMP08_SHI_03d45  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:97
+msgctxt "page10.1"
+msgid "But Saber... Do you think this state of affairs is right?”"
+msgstr "Ama Saber... Sence bu gidişat doğru mu?”"
+
+#. ses: EMIMP08_SAV_03d46  (Saber)
+#: 衛宮邸・夜マップ-08.ks:100
+msgctxt "page10.2"
+msgid "“Huh...? Surely it goes without saying."
+msgstr "“Ha...? Bunu söylemeye bile gerek yok herhalde."
+
+#. ses: EMIMP08_SAV_03d47  (Saber)
+#: 衛宮邸・夜マップ-08.ks:102
+msgctxt "page10.3"
+msgid "Seeing as the Holy Grail War has been restarted, we cannot jump to any conclusions.”"
+msgstr "Kutsal Kase Savaşı yeniden başladığına göre aceleyle hiçbir sonuca varamayız.”"
+
+#. ses: EMIMP08_SHI_03d48  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:106
+msgctxt "page11.0"
+msgid "“That's right. If everyone gets riled up like they did half a year ago, there will be trouble. Well, there's no Holy Grail though, so there should be no reason for anyone to get competitive...”"
+msgstr "“Doğru. Yarım yıl önceki gibi herkes galeyana gelirse sorun çıkar. Gerçi Kutsal Kase yok, o yüzden kimsenin hırslanması için bir sebep olmamalı...”"
+
+#: 衛宮邸・夜マップ-08.ks:109
+msgctxt "page11.1"
+msgid "Either way."
+msgstr "Her halükarda."
+
+#: 衛宮邸・夜マップ-08.ks:110
+msgctxt "page11.2"
+msgid "I just wanted to hear what's right or wrong from Saber herself."
+msgstr "Neyin doğru neyin yanlış olduğunu bizzat Saber'dan duymak istedim sadece."
+
+#. ses: EMIMP08_SAV_03d49  (Saber)
+#: 衛宮邸・夜マップ-08.ks:116
+msgctxt "page12.0"
+msgid "“Indeed, there is not. We destroyed the Holy Grail, I can say that much is certain."
+msgstr "“Gerçekten de yok. Kutsal Kaseyi yok ettik, bu kadarını kesin olarak söyleyebilirim."
+
+#. ses: EMIMP08_SAV_03d4a  (Saber)
+#: 衛宮邸・夜マップ-08.ks:118
+msgctxt "page12.1"
+msgid "...I cannot forget how we climbed up that long flight of stone steps together on the final night.”"
+msgstr "...Son gece o uzun taş merdivenleri birlikte tırmanışımızı unutamıyorum.”"
+
+#. ses: EMIMP08_SHI_03d4b  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:122
+msgctxt "page13.0"
+msgid "“Yeah. We got separated right after, but were able to meet up again in the end, isn't that how it went?"
+msgstr "“Evet. Hemen ardından ayrıldık ama sonunda yeniden buluşabildik, öyle olmuştu, değil mi?"
+
+#. ses: EMIMP08_SHI_03d4c  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:124
+msgctxt "page13.1"
+msgid "Though we both had trouble with our respective opponents.”"
+msgstr "Gerçi ikimiz de kendi rakibimizle epey uğraştık.”"
+
+#. ses: EMIMP08_SAV_03d4d  (Saber)
+#: 衛宮邸・夜マップ-08.ks:129
+msgctxt "page14.0"
+msgid "“Yes. Me, with the King of Heroes, and you, Shirou, with the priest. And after that, I..."
+msgstr "“Evet. Ben Kahramanlar Kralı'yla, sen de, Shirou, rahiple. Ve ondan sonra ben..."
+
+#. ses: EMIMP08_SAV_03d4e  (Saber)
+#: 衛宮邸・夜マップ-08.ks:135
+msgctxt "page14.1"
+msgid "...destroyed the Holy Grail with Rin's Command Spell.”"
+msgstr "...Rin'in Komut Büyüsüyle Kutsal Kaseyi yok ettim.”"
+
+#: 衛宮邸・夜マップ-08.ks:143
+msgctxt "page15.0"
+msgid "That was the conclusion of the events of over half a year ago."
+msgstr "Yarım yılı aşkın süre önceki olayların sonu buydu."
+
+#: 衛宮邸・夜マップ-08.ks:144
+msgctxt "page15.1"
+msgid "I guess that's the only way Saber could have fought alongside me and still stayed in Fuyuki."
+msgstr "Sanırım Saber'ın benim yanımda savaşıp yine de Fuyuki'de kalabilmesinin tek yolu buydu."
+
+#. ses: EMIMP08_SAV_03d4f  (Saber)
+#: 衛宮邸・夜マップ-08.ks:151
+msgctxt "page16.0"
+msgid "“Shirou? What is wrong? You have a strange expression on your face."
+msgstr "“Shirou? Ne oldu? Yüzünde tuhaf bir ifade var."
+
+#. ses: EMIMP08_SAV_03d50  (Saber)
+#: 衛宮邸・夜マップ-08.ks:153
+msgctxt "page16.1"
+msgid "Is it odd to think that Servants would not fight with each other without the Holy Grail present?”"
+msgstr "Kutsal Kase ortada olmadan Hizmetkarların birbiriyle dövüşmeyeceğini düşünmek garip mi?”"
+
+#. ses: EMIMP08_SHI_03d51  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:157
+msgctxt "page17.0"
+msgid "“Eh? Oh no, I think that's about right."
+msgstr "“E? Yo hayır, bence aşağı yukarı doğru."
+
+#. ses: EMIMP08_SHI_03d52  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:159
+msgctxt "page17.1"
+msgid "Well, I should investigate the matter with the others as well, to judge if there's any danger.”"
+msgstr "Neyse, bir tehlike olup olmadığına karar vermek için meseleyi diğerleriyle de araştırmalıyım.”"
+
+#: 衛宮邸・夜マップ-08.ks:163
+msgctxt "page18.0"
+msgid "I've confirmed Saber's opinion."
+msgstr "Saber'ın görüşünü teyit ettim."
+
+#: 衛宮邸・夜マップ-08.ks:164
+msgctxt "page18.1"
+msgid "Next, I should talk to the other Servants as soon as possible."
+msgstr "Sırada, bir an önce diğer Hizmetkarlarla konuşmak var."
+
+#. ses: EMIMP08_SAV_03d53  (Saber)
+#: 衛宮邸・夜マップ-08.ks:171
+msgctxt "page19.0"
+msgid "“Shirou? What is it, are you going to the washroom?”"
+msgstr "“Shirou? Ne oldu, tuvalete mi gidiyorsun?”"
+
+#. ses: EMIMP08_SHI_03d54  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:173
+msgctxt "page19.1"
+msgid "“No, now that I've heard everything, I'm calling it a day for tonight."
+msgstr "“Yok, her şeyi dinlediğime göre bu gecelik paydos ediyorum."
+
+#. ses: EMIMP08_SHI_03d55  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:175
+msgctxt "page19.2"
+msgid "Sorry for keeping you busy.”"
+msgstr "Seni meşgul ettiğim için kusura bakma.”"
+
+#. ses: EMIMP08_SAV_03d56  (Saber)
+#: 衛宮邸・夜マップ-08.ks:180
+msgctxt "page20.0"
+msgid "“Ah[line len=3]Yes, good night, Shirou...[waitvoice time=4513][wait canskip=0 time=300][chgfg textoff=0 time=300 storage=セイバー私服07a(中)] It is not late yet, but you do seem to be tired.”"
+msgstr "“Ah[line len=3]Evet, iyi geceler, Shirou...[waitvoice time=4513][wait canskip=0 time=300][chgfg textoff=0 time=300 storage=セイバー私服07a(中)] Henüz geç değil ama yorgun görünüyorsun.”"
+
+#. ses: EMIMP08_SHI_03d57  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:182
+msgctxt "page20.1"
+msgid "“Yeah. Good night to you too, Saber.”"
+msgstr "“Evet. Sana da iyi geceler, Saber.”"
+
+#: 衛宮邸・夜マップ-08.ks:191
+msgctxt "page21.0"
+msgid "After the short exchange, I close the sliding door."
+msgstr "Kısa konuşmanın ardından sürgülü kapıyı kapatıyorum."
+
+#: 衛宮邸・夜マップ-08.ks:192
+msgctxt "page21.1"
+msgid "It is completely dark outside."
+msgstr "Dışarısı zifiri karanlık."
+
+#: 衛宮邸・夜マップ-08.ks:193
+msgctxt "page21.2"
+msgid "Peering through the window, I look up at the deformed moon."
+msgstr "Pencereden dışarı bakıp biçimi bozulmuş aya gözlerimi kaldırıyorum."
+
+#. ses: EMIMP08_SHI_03d58  (Shirou)
+#: 衛宮邸・夜マップ-08.ks:201
+msgctxt "page21.3"
+msgid "“[line len=3]Yeah, thanks for that awfully convenient story.”"
+msgstr "“[line len=3]Evet, o son derece işine gelen hikaye için sağ ol.”"
+
+#: 衛宮邸・夜マップ-08.ks:205
+msgctxt "page22.0"
+msgid "My voice slips out absent-mindedly, as if lured by the moon. It was still a fulfilling time, even if I didn't learn anything new."
+msgstr "Sesim, sanki aya kapılmış gibi dalgınca ağzımdan dökülüyor. Yeni bir şey öğrenmesem de yine de dolu dolu bir zamandı."
+
+#: 衛宮邸・夜マップ-08.ks:207
+msgctxt "page22.1"
+msgid "Well then, time to go back and get some sleep."
+msgstr "Eh, dönüp biraz uyuma vakti."
+

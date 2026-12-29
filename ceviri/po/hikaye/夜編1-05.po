@@ -1,0 +1,52 @@
+# Fate/hollow ataraxia - 夜編1-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編1-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編1-05.ks:5
+msgctxt "page0.0"
+msgid "There doesn't seem to be anything wrong here."
+msgstr "Burada ters giden bir şey yok gibi."
+
+#: 夜編1-05.ks:6
+msgctxt "page0.1"
+msgid "It's dimmer than Shinto in the distance, but if you listen carefully, you can hear sounds of activity."
+msgstr "Uzaktaki Shinto'ya göre daha loş ama dikkatle dinlersen hareketliliğin sesleri duyulabiliyor."
+
+#: 夜編1-05.ks:11
+msgctxt "page1.0"
+msgid "The sound of a passing car's engine."
+msgstr "Geçen bir arabanın motor sesi."
+
+#: 夜編1-05.ks:13
+msgctxt "page1.1"
+msgid "[font color=0xEF0326]The ragged breath of a running silhouette.[rf]"
+msgstr "[font color=0xEF0326]Koşan bir siluetin hırıltılı nefesi.[rf]"
+
+#: 夜編1-05.ks:16
+msgctxt "page1.2"
+msgid "The light from a house with laughter spilling out."
+msgstr "İçinden kahkahalar taşan bir evin ışığı."
+
+#: 夜編1-05.ks:18
+msgctxt "page1.3"
+msgid "[font color=0xEF0326]The heavy breathing of the running silhouette with its tongue hanging out.[rf]"
+msgstr "[font color=0xEF0326]Dili dışarı sarkmış koşan siluetin ağır solukları.[rf]"
+
+#. ses: NGH0105_SHI_00760  (Shirou)
+#: 夜編1-05.ks:23
+msgctxt "page2.0"
+msgid "Well then."
+msgstr "Pekala."
+
+#: 夜編1-05.ks:24
+msgctxt "page2.1"
+msgid "I guess it's about time to go back and catch some sleep."
+msgstr "Sanırım artık dönüp biraz uyuma vakti."
+

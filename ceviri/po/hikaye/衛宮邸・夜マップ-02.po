@@ -1,0 +1,134 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜マップ-02.ks:12
+msgctxt "page0.0"
+msgid "...My heart is beating fast."
+msgstr "...Kalbim hızla atıyor."
+
+#: 衛宮邸・夜マップ-02.ks:13
+msgctxt "page0.1"
+msgid "A clear sense of purpose is thickening the blood throughout my body."
+msgstr "Berrak bir amaç duygusu bütün bedenimdeki kanı koyulaştırıyor."
+
+#. ses: EMIMP02_SHI_03d2f  (Shirou)
+#: 衛宮邸・夜マップ-02.ks:16
+msgctxt "page0.2"
+msgid "“...Now I see. This is why I've been coming to the storehouse for no reason at all.”"
+msgstr "“...Şimdi anlıyorum. Sebepsiz yere depoya gelip durmamın nedeni buymuş.”"
+
+#: 衛宮邸・夜マップ-02.ks:21
+msgctxt "page1.0"
+msgid "My body continued to plead even as my mind was unaware."
+msgstr "Zihnim farkında değilken bile bedenim yalvarmaya devam etti."
+
+#: 衛宮邸・夜マップ-02.ks:22
+msgctxt "page1.1"
+msgid "Go there."
+msgstr "Oraya git."
+
+#: 衛宮邸・夜マップ-02.ks:23
+msgctxt "page1.2"
+msgid "Take back your former self."
+msgstr "Eski benliğini geri al."
+
+#: 衛宮邸・夜マップ-02.ks:24
+msgctxt "page1.3"
+msgid "Know your weapon."
+msgstr "Silahını tanı."
+
+#: 衛宮邸・夜マップ-02.ks:25
+msgctxt "page1.4"
+msgid "Without it, I can't fight alongside Saber. My body remembered that truth."
+msgstr "O olmadan Saber'ın yanında savaşamam. Bu gerçeği bedenim hatırlıyordu."
+
+#: 衛宮邸・夜マップ-02.ks:32
+msgctxt "page2.0"
+msgid "Sitting in a full lotus position, I focus my nerves."
+msgstr "Tam lotus pozisyonunda oturup sinirlerimi odaklıyorum."
+
+#. ses: EMIMP02_SHI_03d30  (Shirou)
+#: 衛宮邸・夜マップ-02.ks:35
+msgctxt "page2.1"
+msgid "“...Now, let's see how well I can still use it.”"
+msgstr "“...Pekala, bakalım onu hala ne kadar iyi kullanabiliyorum.”"
+
+#: 衛宮邸・夜マップ-02.ks:37
+msgctxt "page2.2"
+msgid "How long have I not done this?"
+msgstr "Bunu yapmayalı ne kadar oldu?"
+
+#: 衛宮邸・夜マップ-02.ks:38
+msgctxt "page2.3"
+msgid "Seeing as I can't recall even that, I might have problems just activating the circuits."
+msgstr "Onu bile hatırlayamadığıma göre devreleri çalıştırmakta bile sorun yaşayabilirim."
+
+#: 衛宮邸・夜マップ-02.ks:39
+msgctxt "page2.4"
+msgid "...I have no confidence in myself."
+msgstr "...Kendime güvenim yok."
+
+#: 衛宮邸・夜マップ-02.ks:40
+msgctxt "page2.5"
+msgid "With the intention of going all the way back to the basics, I'm buried deep in myself."
+msgstr "En baştan, temellere dönme niyetiyle kendi içimin derinliklerine gömülüyorum."
+
+#: 衛宮邸・夜マップ-02.ks:50
+msgctxt "page3.0"
+msgid "But it seems that all my worries were pointless."
+msgstr "Ama görünüşe göre bütün endişelerim boşunaymış."
+
+#: 衛宮邸・夜マップ-02.ks:52
+msgctxt "page3.1"
+msgid "Activating my circuits and attempting reinforcement magic succeeded without a hitch."
+msgstr "Devrelerimi çalıştırıp güçlendirme büyüsünü denemem pürüzsüz bir şekilde başarılı oldu."
+
+#. ses: EMIMP02_SHI_03d31  (Shirou)
+#: 衛宮邸・夜マップ-02.ks:56
+msgctxt "page4.0"
+msgid "“...Huh. It isn't that big of deal when I know what I'm doing.”"
+msgstr "“...Ha. Ne yaptığımı bilince o kadar da büyük bir olay değilmiş.”"
+
+#: 衛宮邸・夜マップ-02.ks:57
+msgctxt "page4.1"
+msgid "Anticlimactic, but I suppose this is what it usually feels like to get out of a slump."
+msgstr "Sönük bir son oldu ama sanırım bir tıkanıklıktan çıkmak genelde böyle hissettiriyor."
+
+#: 衛宮邸・夜マップ-02.ks:58
+msgctxt "page4.2"
+msgid "Also, surprisingly, this was interesting in itself."
+msgstr "Üstelik şaşırtıcı bir şekilde bu kendi başına ilginçti."
+
+#: 衛宮邸・夜マップ-02.ks:59
+msgctxt "page4.3"
+msgid "This was the first time that it felt \"fun\" to train and use magic."
+msgstr "Antrenman yapıp büyü kullanmak ilk kez “eğlenceli” geldi."
+
+#: 衛宮邸・夜マップ-02.ks:67
+msgctxt "page5.0"
+msgid "...I can finally go further."
+msgstr "...Sonunda daha ileri gidebilirim."
+
+#: 衛宮邸・夜マップ-02.ks:68
+msgctxt "page5.1"
+msgid "I think of the \"sniper\" that I shouldn't have seen yet."
+msgstr "Henüz görmemiş olmam gereken o “keskin nişancı”yı düşünüyorum."
+
+#: 衛宮邸・夜マップ-02.ks:69
+msgctxt "page5.2"
+msgid "I have finally remembered what my own weapon is."
+msgstr "Sonunda kendi silahımın ne olduğunu hatırladım."
+
+#: 衛宮邸・夜マップ-02.ks:70
+msgctxt "page5.3"
+msgid "Now, I'll polish this power for as long as time permits[line len=3]"
+msgstr "Şimdi zaman elverdiğince bu gücü parlatacağım[line len=3]"
+

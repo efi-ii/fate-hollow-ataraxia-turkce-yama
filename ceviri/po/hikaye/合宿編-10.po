@@ -1,0 +1,1275 @@
+# Fate/hollow ataraxia - 合宿編-10.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 合宿編-10.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 合宿編-10.ks:4
+msgctxt "page0.0"
+msgid "I pursue that figure."
+msgstr "O silueti kovalıyorum."
+
+#: 合宿編-10.ks:5
+msgctxt "page0.1"
+msgid "I pursue it, because this time I must meet it."
+msgstr "Kovalıyorum, çünkü bu sefer onunla yüzleşmem gerek."
+
+#: 合宿編-10.ks:10
+msgctxt "page0.2"
+msgid "[line len=3]That's right."
+msgstr "[line len=3]Doğru."
+
+#: 合宿編-10.ks:11
+msgctxt "page0.3"
+msgid "Lest that night, yet unknown to me, happen once again."
+msgstr "Benim henüz bilmediğim o gece bir kez daha yaşanmasın diye."
+
+#: 合宿編-10.ks:19
+msgctxt "page1.0"
+msgid "I enter the temple grounds."
+msgstr "Tapınağın avlusuna giriyorum."
+
+#: 合宿編-10.ks:20
+msgctxt "page1.1"
+msgid "The figure is moving to the rear woods, as if to escape from me, or maybe to lure me."
+msgstr "Siluet, benden kaçmak istercesine, belki de beni kendine çekmek istercesine arkadaki ormana doğru ilerliyor."
+
+#: 合宿編-10.ks:21
+msgctxt "page1.2"
+msgid "...It's alright, I can catch it."
+msgstr "...Sorun yok, yakalayabilirim."
+
+#: 合宿編-10.ks:22
+msgctxt "page1.3"
+msgid "There's less than an hour to go until the date changes."
+msgstr "Tarihin değişmesine bir saatten az kaldı."
+
+#: 合宿編-10.ks:23
+msgctxt "page1.4"
+msgid "If I can catch it before then, the abnormality behind these four days will finally be made clear[line len=3]!"
+msgstr "O zamana kadar onu yakalayabilirsem, bu dört günün ardındaki anormallik nihayet açığa çıkacak[line len=3]!"
+
+#: 合宿編-10.ks:42
+msgctxt "page2.0"
+msgid "My field of vision expands."
+msgstr "Görüş alanım genişliyor."
+
+#: 合宿編-10.ks:43
+msgctxt "page2.1"
+msgid "Past the tunnel of trees looms a familiar hilltop."
+msgstr "Ağaçlardan oluşan tünelin ötesinde tanıdık bir tepe beliriyor."
+
+#: 合宿編-10.ks:44
+msgctxt "page2.2"
+msgid "The moon tonight is annoyingly beautiful."
+msgstr "Bu gece ay sinir bozucu derecede güzel."
+
+#: 合宿編-10.ks:45
+msgctxt "page2.3"
+msgid "As if frozen by its shine, the silver-haired girl is waiting for me to arrive."
+msgstr "Onun ışığında donakalmış gibi, gümüş saçlı kız gelmemi bekliyor."
+
+#. ses: CAMPH10_SHI_006f4  (Shirou)
+#: 合宿編-10.ks:59
+msgctxt "page3.0"
+msgid "“You, are...”"
+msgstr "“Sen...”"
+
+#: 合宿編-10.ks:60
+msgctxt "page3.1"
+msgid "Lightning runs through my brain."
+msgstr "Beynimde şimşekler çakıyor."
+
+#: 合宿編-10.ks:61
+msgctxt "page3.2"
+msgid "My synapses are running wild with deja vu."
+msgstr "Sinapslarım dejavuyla çılgına dönüyor."
+
+#: 合宿編-10.ks:62
+msgctxt "page3.3"
+msgid "I know her."
+msgstr "Onu tanıyorum."
+
+#: 合宿編-10.ks:64
+msgctxt "page3.4"
+msgid "Was it once, or was it many times?"
+msgstr "Bir kez miydi, yoksa defalarca mı?"
+
+#: 合宿編-10.ks:65
+msgctxt "page3.5"
+msgid "On an incalculable number of nights, Emiya Shirou has died in front of this girl."
+msgstr "Sayılamayacak kadar çok gecede Emiya Shirou bu kızın önünde ölmüştür."
+
+#: 合宿編-10.ks:73
+msgctxt "page4.0"
+msgid "...I take a step forward."
+msgstr "...Bir adım ileri atıyorum."
+
+#: 合宿編-10.ks:74
+msgctxt "page4.1"
+msgid "Despite all I've been through until now, I feel no hostility or wariness towards her."
+msgstr "Şimdiye kadar yaşadığım her şeye rağmen ona karşı ne bir düşmanlık ne de bir tedirginlik hissediyorum."
+
+#: 合宿編-10.ks:79
+msgctxt "page5.0"
+msgid "Completely unarmed, I slowly shorten the distance between us,"
+msgstr "Tamamen silahsız, aramızdaki mesafeyi yavaşça kapatıyorum,"
+
+#. ses: CAMPH10_KAR_006f5  (Caren)
+#: 合宿編-10.ks:83
+msgctxt "page5.1"
+msgid "\"[line len=6]Caren.\""
+msgstr "“[line len=6]Caren.”"
+
+#: 合宿編-10.ks:85
+msgctxt "page5.2"
+msgid "One final step away, I hear a voice."
+msgstr "Son bir adım kala bir ses duyuyorum."
+
+#. ses: CAMPH10_SHI_006f6  (Shirou)
+#: 合宿編-10.ks:91
+msgctxt "page6.0"
+msgid "“[line len=3]What?”"
+msgstr "“[line len=3]Ne?”"
+
+#. ses: CAMPH10_KAR_006f7  (Caren)
+#: 合宿編-10.ks:94
+msgctxt "page6.1"
+msgid "“Caren Ortensia. That is my name.”"
+msgstr "“Caren Ortensia. Benim adım bu.”"
+
+#: 合宿編-10.ks:95
+msgctxt "page6.2"
+msgid "A cool indifference, like that of a machine."
+msgstr "Bir makineninki gibi serin bir kayıtsızlık."
+
+#: 合宿編-10.ks:96
+msgctxt "page6.3"
+msgid "As if just doing her job. Businesslike and curt."
+msgstr "Sanki sadece işini yapıyor. Resmi ve kısa."
+
+#: 合宿編-10.ks:97
+msgctxt "page6.4"
+msgid "And yet, this girl's voice,"
+msgstr "Ama yine de bu kızın sesi,"
+
+#. ses: CAMPH10_SHI_006f8  (Shirou)
+#: 合宿編-10.ks:100
+msgctxt "page6.5"
+msgid "“Caren[line len=3]Ortensia.”"
+msgstr "“Caren[line len=3]Ortensia.”"
+
+#: 合宿編-10.ks:102
+msgctxt "page6.6"
+msgid "rings through my chest like fine music, caring and sympathetic."
+msgstr "göğsümde güzel bir müzik gibi, şefkatli ve anlayışlı çınlıyor."
+
+#. ses: CAMPH10_SHI_006f9  (Shirou)
+#: 合宿編-10.ks:106
+msgctxt "page7.0"
+msgid "“Ah... Um, my name is...”"
+msgstr "“Ah... Şey, benim adım...”"
+
+#. ses: CAMPH10_KAR_006fa  (Caren)
+#: 合宿編-10.ks:109
+msgctxt "page7.1"
+msgid "“I already know it. Emiya Shirou. As Saber's Master, you were the winner of the Holy Grail War."
+msgstr "“Biliyorum zaten. Emiya Shirou. Saber'ın Efendisi olarak Kutsal Kase Savaşı'nın galibiydin."
+
+#. ses: CAMPH10_KAR_006fb  (Caren)
+#: 合宿編-10.ks:111
+msgctxt "page7.2"
+msgid "I performed an investigation on you before I came here.”"
+msgstr "Buraya gelmeden önce hakkında bir araştırma yaptım.”"
+
+#. ses: CAMPH10_SHI_006fc  (Shirou)
+#: 合宿編-10.ks:115
+msgctxt "page8.0"
+msgid "“[line len=4]You... investigated me...?”"
+msgstr "“[line len=4]Beni... araştırdın mı...?”"
+
+#: 合宿編-10.ks:119
+msgctxt "page8.1"
+msgid "My mind fires up once again."
+msgstr "Zihnim bir kez daha alev alıyor."
+
+#: 合宿編-10.ks:120
+msgctxt "page8.2"
+msgid "My sense of vigilance that had gone dull instantly forces me to keep my distance from the girl."
+msgstr "Körelen tetikte olma duygum beni anında kızdan uzak durmaya zorluyor."
+
+#. ses: CAMPH10_SHI_006fd  (Shirou)
+#: 合宿編-10.ks:124
+msgctxt "page9.0"
+msgid "“What's going on? This is my first time meeting you, so why have you been investigating me?”"
+msgstr "“Neler oluyor? Seninle ilk kez karşılaşıyorum, beni neden araştırıyordun?”"
+
+#. ses: CAMPH10_KAR_006fe  (Caren)
+#: 合宿編-10.ks:127
+msgctxt "page9.1"
+msgid "“...It is precisely because this is our first meeting that I investigated you in advance."
+msgstr "“...Tam da ilk karşılaşmamız olduğu için seni önceden araştırdım."
+
+#. ses: CAMPH10_KAR_006ff  (Caren)
+#: 合宿編-10.ks:129
+msgctxt "page9.2"
+msgid "Emiya Shirou. You do not truly understand your own nature. From your tone, it sounds as though you claim to be a harmless human.”"
+msgstr "Emiya Shirou. Kendi tabiatını gerçekten kavramıyorsun. Ses tonuna bakılırsa zararsız bir insan olduğunu iddia ediyor gibisin.”"
+
+#: 合宿編-10.ks:133
+msgctxt "page10.0"
+msgid "She keeps a casual watch over me."
+msgstr "Üstümde öylesine bir gözetim tutuyor."
+
+#: 合宿編-10.ks:134
+msgctxt "page10.1"
+msgid "...Somehow, I feel intimidated."
+msgstr "...Bir şekilde eziliyorum."
+
+#: 合宿編-10.ks:135
+msgctxt "page10.2"
+msgid "She's nonchalantly rude to me, yet I still feel like agreeing and apologizing to her."
+msgstr "Bana hiç çekinmeden kabalık ediyor, ama ben yine de ona katılıp özür dilemek istiyorum."
+
+#. ses: CAMPH10_SHI_00700  (Shirou)
+#: 合宿編-10.ks:139
+msgctxt "page11.0"
+msgid "“Ugh[line len=3]No, I'm not... harmless, but I don't really think I'm harmful either.”"
+msgstr "“Ugh[line len=3]Hayır, ben... zararsız değilim, ama zararlı olduğumu da pek sanmıyorum.”"
+
+#. ses: CAMPH10_KAR_00701  (Caren)
+#: 合宿編-10.ks:144
+msgctxt "page11.1"
+msgid "“You are conscious of yourself. That is good."
+msgstr "“Kendinin farkındasın. Bu iyi."
+
+#. ses: CAMPH10_KAR_00702  (Caren)
+#: 合宿編-10.ks:146
+msgctxt "page11.2"
+msgid "Had you insisted you were harmless, I would have had to sentence you to hard labor... My impression of you has slightly improved, Emiya Shirou.”"
+msgstr "Zararsız olduğunda ısrar etseydin seni ağır işe mahkum etmek zorunda kalırdım... Hakkındaki izlenimim biraz düzeldi, Emiya Shirou.”"
+
+#. ses: CAMPH10_SHI_00703  (Shirou)
+#: 合宿編-10.ks:150
+msgctxt "page12.0"
+msgid "“Ah... Thanks, I guess.”"
+msgstr "“Ah... Sağ ol, herhalde.”"
+
+#: 合宿編-10.ks:152
+msgctxt "page12.1"
+msgid "Completely indifferent all the way through, the girl only states the truth."
+msgstr "Baştan sona tamamen kayıtsız kalan kız yalnızca gerçeği söylüyor."
+
+#: 合宿編-10.ks:153
+msgctxt "page12.2"
+msgid "...What a strange power. Somehow, she makes me feel like I'm being scolded."
+msgstr "...Ne tuhaf bir güç. Bir şekilde azarlanıyormuşum gibi hissettiriyor."
+
+#. ses: CAMPH10_SHI_00704  (Shirou)
+#: 合宿編-10.ks:159
+msgctxt "page13.0"
+msgid "“...Wait. You're throwing everything out of whack. Harmless or harmful, let's leave that for later."
+msgstr "“...Dur. Her şeyi altüst ediyorsun. Zararsız mı zararlı mı, onu sonraya bırakalım."
+
+#. ses: CAMPH10_SHI_00705  (Shirou)
+#: 合宿編-10.ks:161
+msgctxt "page13.1"
+msgid "There's something more important right now[line len=3]”"
+msgstr "Şu an daha önemli bir şey var[line len=3]”"
+
+#: 合宿編-10.ks:163
+msgctxt "page13.2"
+msgid "There's something I have to ask."
+msgstr "Sormam gereken bir şey var."
+
+#: 合宿編-10.ks:164
+msgctxt "page13.3"
+msgid "Caren's identity."
+msgstr "Caren'in kimliği."
+
+#: 合宿編-10.ks:165
+msgctxt "page13.4"
+msgid "The various oddities hidden in the city."
+msgstr "Şehirde saklı türlü gariplikler."
+
+#: 合宿編-10.ks:166
+msgctxt "page13.5"
+msgid "The truth behind this reproduced Holy Grail War of only four days."
+msgstr "Yalnızca dört günlük bu yeniden üretilmiş Kutsal Kase Savaşı'nın ardındaki gerçek."
+
+#. ses: CAMPH10_SHI_00706  (Shirou)
+#: 合宿編-10.ks:170
+msgctxt "page14.0"
+msgid "“Exactly who are you? Why are you investigating me?"
+msgstr "“Sen tam olarak kimsin? Beni neden araştırıyorsun?"
+
+#. ses: CAMPH10_SHI_00707  (Shirou)
+#: 合宿編-10.ks:172
+msgctxt "page14.1"
+msgid "...No, forget about me, what about the city? Why on Earth would you lead that pack of monsters here?”"
+msgstr "...Hayır, boş ver beni, ya şehir? Hangi akla hizmet o canavar sürüsünü buraya getirdin?”"
+
+#. ses: CAMPH10_KAR_00708  (Caren)
+#: 合宿編-10.ks:175
+msgctxt "page14.2"
+msgid "“Are you saying that I brought the monsters with me...?”"
+msgstr "“Canavarları yanımda getirdiğimi mi söylüyorsun...?”"
+
+#. ses: CAMPH10_SHI_00709  (Shirou)
+#: 合宿編-10.ks:179
+msgctxt "page15.0"
+msgid "“W-What? I won't fall for it even if you try to trick me."
+msgstr "“N-Ne? Beni kandırmaya çalışsan da yutmam."
+
+#. ses: CAMPH10_SHI_0070a  (Shirou)
+#: 合宿編-10.ks:181
+msgctxt "page15.1"
+msgid "I definitely saw[line len=3]No, it wasn't really me, but I saw you cover the whole town with those monsters many times."
+msgstr "Kesinlikle gördüm[line len=3]Hayır, aslında gören ben değildim, ama seni defalarca bütün şehri o canavarlarla kaplarken gördüm."
+
+#. ses: CAMPH10_SHI_0070b  (Shirou)
+#: 合宿編-10.ks:184
+msgctxt "page15.2"
+msgid "Stop playing dumb. It may fool others, but it won't fool me.”"
+msgstr "Aptala yatmayı bırak. Başkalarını kandırabilir ama beni kandıramaz.”"
+
+#. ses: CAMPH10_KAR_0070c  (Caren)
+#: 合宿編-10.ks:192
+msgctxt "page16.0"
+msgid "“......pazienza......”"
+msgstr "“......pazienza......”"
+
+#: 合宿編-10.ks:193
+msgctxt "page16.1"
+msgid "A quiet sound."
+msgstr "Sessiz bir ses."
+
+#. ses: CAMPH10_KAR_0070d  (Caren)
+#: 合宿編-10.ks:198
+msgctxt "page16.2"
+msgid "“Lord. Forgive this person's thoughtlessness and rash remarks."
+msgstr "“Rabbim. Bu kişinin düşüncesizliğini ve pervasız sözlerini bağışla."
+
+#. ses: CAMPH10_KAR_0070e  (Caren)
+#: 合宿編-10.ks:200
+msgctxt "page16.3"
+msgid "...While You are at it, quiet this anger of mine that is hard to extinguish.”"
+msgstr "...Hazır başlamışken, benim şu zor sönen öfkemi de yatıştır.”"
+
+#. ses: CAMPH10_SHI_0070f  (Shirou)
+#: 合宿編-10.ks:202
+msgctxt "page16.4"
+msgid "“Hah?”"
+msgstr "“Hah?”"
+
+#. ses: CAMPH10_KAR_00710  (Caren)
+#: 合宿編-10.ks:208
+msgctxt "page17.0"
+msgid "“...Pardon me. I took up more of your time than needed."
+msgstr "“...Bağışla. Vaktini gereğinden fazla aldım."
+
+#. ses: CAMPH10_KAR_00711  (Caren)
+#: 合宿編-10.ks:210
+msgctxt "page17.1"
+msgid "I had not anticipated that the winner of the Holy Grail War would be such an unperceptive human, so I could not help myself.”"
+msgstr "Kutsal Kase Savaşı'nın galibinin bu kadar kavrayışsız bir insan olacağını tahmin etmemiştim, o yüzden kendimi tutamadım.”"
+
+#. ses: CAMPH10_KAR_00712  (Caren)
+#: 合宿編-10.ks:214
+msgctxt "page18.0"
+msgid "“...I will answer your question. I am the person sent in order to investigate and to supervise you all."
+msgstr "“...Sorunu cevaplayacağım. Ben hepinizi soruşturmak ve denetlemek üzere gönderilen kişiyim."
+
+#. ses: CAMPH10_KAR_00713  (Caren)
+#: 合宿編-10.ks:216
+msgctxt "page18.1"
+msgid "That is, you, the magi that participated in the Holy Grail War."
+msgstr "Yani sizleri, Kutsal Kase Savaşı'na katılan büyücüleri."
+
+#. ses: CAMPH10_KAR_00714  (Caren)
+#: 合宿編-10.ks:218
+msgctxt "page18.2"
+msgid "My main purpose is to study the surge of activity exhibited by the Holy Grail that once again appeared in this town.”"
+msgstr "Asıl amacım, bu şehirde yeniden beliren Kutsal Kasenin gösterdiği faaliyet artışını incelemek.”"
+
+#: 合宿編-10.ks:222
+msgctxt "page19.0"
+msgid "...Investigate, supervise...?"
+msgstr "...Soruşturmak, denetlemek...?"
+
+#: 合宿編-10.ks:223
+msgctxt "page19.1"
+msgid "Come to think of it, wasn't there someone else who kept saying the same thing?"
+msgstr "Düşünüyorum da, aynı şeyi söyleyip duran biri daha yok muydu?"
+
+#: 合宿編-10.ks:224
+msgctxt "page19.2"
+msgid "No, no, more importantly, if she's here to \"study the surge of activity\"..."
+msgstr "Hayır, hayır, daha önemlisi, “faaliyet artışını incelemek” için buradaysa..."
+
+#. ses: CAMPH10_SHI_00715  (Shirou)
+#: 合宿編-10.ks:228
+msgctxt "page20.0"
+msgid "“[line len=3]So you are... not an enemy...?”"
+msgstr "“[line len=3]Yani sen... düşman değil misin...?”"
+
+#. ses: CAMPH10_KAR_00716  (Caren)
+#: 合宿編-10.ks:231
+msgctxt "page20.1"
+msgid "“If you do not think so, there is no need to treat me as an enemy... While I do pose harm, I am harmless to those who do not perceive me as harmful.”"
+msgstr "“Öyle düşünmüyorsan bana düşman muamelesi yapman gerekmez... Zarar veriyor olsam da beni zararlı olarak algılamayanlara zararsızım.”"
+
+#: 合宿編-10.ks:235
+msgctxt "page21.0"
+msgid "The girl is not lying."
+msgstr "Kız yalan söylemiyor."
+
+#: 合宿編-10.ks:236
+msgctxt "page21.1"
+msgid "No, this, in a sense, courteous girl may mislead, but would not speak an outright lie."
+msgstr "Hayır, bir bakıma nazik olan bu kız yanıltabilir, ama düpedüz bir yalan söylemez."
+
+#: 合宿編-10.ks:237
+msgctxt "page21.2"
+msgid "I have no proof, but I can guarantee that much."
+msgstr "Kanıtım yok, ama bu kadarını garanti edebilirim."
+
+#. ses: CAMPH10_SHI_00717  (Shirou)
+#: 合宿編-10.ks:241
+msgctxt "page22.0"
+msgid "“[line len=3]No, but...”"
+msgstr "“[line len=3]Hayır, ama...”"
+
+#: 合宿編-10.ks:243
+msgctxt "page22.1"
+msgid "The girl definitely brought those monsters along with her."
+msgstr "Kız o canavarları kesinlikle yanında getirmişti."
+
+#: 合宿編-10.ks:245
+msgctxt "page22.2"
+msgid "The fourth night."
+msgstr "Dördüncü gece."
+
+#: 合宿編-10.ks:246
+msgctxt "page22.3"
+msgid "The moment the moon approached the summit, just like it is now[line len=3]"
+msgstr "Ay tam şimdiki gibi doruğa yaklaştığı an[line len=3]"
+
+#. ses: CAMPH10_SHI_00718  (Shirou)
+#: 合宿編-10.ks:258
+msgctxt "page23.0"
+msgid "The air changes."
+msgstr "Hava değişiyor."
+
+#: 合宿編-10.ks:259
+msgctxt "page23.1"
+msgid "The tremors are reshaping the world."
+msgstr "Sarsıntılar dünyayı yeniden biçimlendiriyor."
+
+#: 合宿編-10.ks:269
+msgctxt "page24.0"
+msgid "The sky is black."
+msgstr "Gökyüzü kapkara."
+
+#: 合宿編-10.ks:274
+msgctxt "page24.1"
+msgid "In an instant, that familiar hill..."
+msgstr "Bir anda o tanıdık tepe..."
+
+#: 合宿編-10.ks:277
+msgctxt "page24.2"
+msgid "Becomes a piled-up mountain of corpses, a hell on Earth."
+msgstr "Üst üste yığılmış cesetlerden bir dağa, yeryüzündeki bir cehenneme dönüşüyor."
+
+#. ses: CAMPH10_SHI_00719  (Shirou)
+#: 合宿編-10.ks:282
+msgctxt "page25.0"
+msgid "My eyes are fixed on Caren."
+msgstr "Gözlerim Caren'e kilitlenmiş."
+
+#: 合宿編-10.ks:286
+msgctxt "page25.1"
+msgid "Just like back then, the girl is shedding blood and suffering."
+msgstr "Tıpkı o zamanki gibi, kız kan döküyor ve acı çekiyor."
+
+#. ses: CAMPH10_SHI_0071a  (Shirou)
+#: 合宿編-10.ks:290
+msgctxt "page26.0"
+msgid "“Tch...!”"
+msgstr "“Cık...!”"
+
+#: 合宿編-10.ks:297
+msgctxt "page26.1"
+msgid "...There's a horde of them."
+msgstr "...Sürüyle geliyorlar."
+
+#: 合宿編-10.ks:298
+msgctxt "page26.2"
+msgid "Those eerie monsters were being born here."
+msgstr "O tekinsiz canavarlar burada doğuyordu."
+
+#: 合宿編-10.ks:299
+msgctxt "page26.3"
+msgid "The piled-up corpses are, one by one, awakening and surrounding us."
+msgstr "Yığılmış cesetler birer birer uyanıp etrafımızı sarıyor."
+
+#: 合宿編-10.ks:312
+msgctxt "page27.0"
+msgid "Howling becomes a chorus."
+msgstr "Ulumalar bir koroya dönüşüyor."
+
+#: 合宿編-10.ks:313
+msgctxt "page27.1"
+msgid "The almost inaudible low sounds are destroying my sanity."
+msgstr "Neredeyse duyulmayan pes sesler aklımı yok ediyor."
+
+#: 合宿編-10.ks:314
+msgctxt "page27.2"
+msgid "It's an awful sensation, like a centipede entering through my ear and rummaging around inside, tearing off my nerves."
+msgstr "Kulağımdan giren bir kırkayağın içeride eşelenip sinirlerimi koparması gibi korkunç bir his."
+
+#. ses: CAMPH10_SHI_0071b  (Shirou)
+#: 合宿編-10.ks:318
+msgctxt "page28.0"
+msgid "“......kh."
+msgstr "“......kh."
+
+#. ses: CAMPH10_SHI_0071c  (Shirou)
+#: 合宿編-10.ks:320
+msgctxt "page28.1"
+msgid "...Caren, right? What are these guys? You are their owner, aren't you? Can't you tell them to stay away...?”"
+msgstr "...Caren'di, değil mi? Bunlar da ne? Sahipleri sensin, değil mi? Onlara uzak durmalarını söyleyemez misin...?”"
+
+#. ses: CAMPH10_KAR_0071d  (Caren)
+#: 合宿編-10.ks:322
+msgctxt "page28.2"
+msgid "“...You are wrong, Emiya Shirou. I have nothing to do with them.”"
+msgstr "“...Yanılıyorsun, Emiya Shirou. Onlarla hiçbir ilgim yok.”"
+
+#. ses: CAMPH10_SHI_0071e  (Shirou)
+#: 合宿編-10.ks:329
+msgctxt "page29.0"
+msgid "“Mmph... Nothing to do with them? Really?”"
+msgstr "“Mmf... Hiçbir ilgin yok mu? Sahiden mi?”"
+
+#. ses: CAMPH10_KAR_0071f  (Caren)
+#: 合宿編-10.ks:331
+msgctxt "page29.1"
+msgid "“It's true. I can swear to the Lord, if you like.”"
+msgstr "“Doğru. İstersen Rabbe yemin edebilirim.”"
+
+#: 合宿編-10.ks:333
+msgctxt "page29.2"
+msgid "Having seeingly recovered from the mysterious bleeding, she catches her breath and stands back-to-back with me."
+msgstr "Gizemli kanamadan toparlanmış gibi görünen kız soluklanıp benimle sırt sırta duruyor."
+
+#. ses: CAMPH10_SHI_00720  (Shirou)
+#: 合宿編-10.ks:335
+msgctxt "page29.3"
+msgid "“Wai... W-What the heck, if you're injured, just take it easy, I'm telling you.”"
+msgstr "“Bek... B-Ne halt ediyorsun, yaralıysan kendini yorma diyorum sana.”"
+
+#. ses: CAMPH10_KAR_00721  (Caren)
+#: 合宿編-10.ks:340
+msgctxt "page30.0"
+msgid "“...Right now, I shall prioritize your safety over my wounds."
+msgstr "“...Şu anda yaralarımdan önce senin güvenliğini düşüneceğim."
+
+#. ses: CAMPH10_KAR_00722  (Caren)
+#: 合宿編-10.ks:342
+msgctxt "page30.1"
+msgid "I am unrelated to them. No, they don't have any interest in me. The only one their eyes see, no, the only person they will voluntarily harm, is you.”"
+msgstr "Benim onlarla ilgim yok. Hayır, onların bana hiç ilgisi yok. Gözlerinin gördüğü tek kişi, hayır, kendi istekleriyle zarar verecekleri tek kişi sensin.”"
+
+#: 合宿編-10.ks:354
+msgctxt "page31.0"
+msgid "The monsters close in."
+msgstr "Canavarlar yaklaşıyor."
+
+#: 合宿編-10.ks:355
+msgctxt "page31.1"
+msgid "The immense hatred is directed at no one but me."
+msgstr "O muazzam nefret benden başka kimseye yönelmiyor."
+
+#. ses: CAMPH10_SHI_00723  (Shirou)
+#: 合宿編-10.ks:357
+msgctxt "page31.2"
+msgid "“[line len=3]Only, me?”"
+msgstr "“[line len=3]Sadece bana mı?”"
+
+#: 合宿編-10.ks:362
+msgctxt "page31.3"
+msgid "The claws covered in entrails are clearly stating their desire to tear me up."
+msgstr "Bağırsaklarla kaplı pençeler beni parçalama arzusunu açıkça haykırıyor."
+
+#: 合宿編-10.ks:363
+msgctxt "page31.4"
+msgid "I know."
+msgstr "Biliyorum."
+
+#: 合宿編-10.ks:364
+msgctxt "page31.5"
+msgid "If I'm torn to pieces by those, this time, once again, I will[line len=3]"
+msgstr "Onlar tarafından parça parça edilirsem, bu sefer de yine[line len=3]"
+
+#. ses: CAMPH10_SHI_00724  (Shirou)
+#: 合宿編-10.ks:379
+msgctxt "page32.0"
+msgid "“...That's right, you too...”"
+msgstr "“...Doğru ya, sen de...”"
+
+#: 合宿編-10.ks:380
+msgctxt "page32.1"
+msgid "The same as those monsters, no, those monsters were born from her body."
+msgstr "O canavarlarla aynı; hayır, o canavarlar onun bedeninden doğmuştu."
+
+#. ses: CAMPH10_KAR_00725  (Caren)
+#: 合宿編-10.ks:383
+msgctxt "page32.2"
+msgid "“...You already saw it, didn't you?"
+msgstr "“...Zaten gördün, değil mi?"
+
+#. ses: CAMPH10_KAR_00726  (Caren)
+#: 合宿編-10.ks:386
+msgctxt "page32.3"
+msgid "However, you can be at ease. I shall not be affected while staying here."
+msgstr "Ama için rahat olabilir. Burada kalırken etkilenmeyeceğim."
+
+#. ses: CAMPH10_KAR_00727  (Caren)
+#: 合宿編-10.ks:388
+msgctxt "page32.4"
+msgid "No, these children will not make me change. The only ones that can alter me are the phenomena known as demons.”"
+msgstr "Hayır, bu çocuklar beni değiştiremez. Beni değiştirebilecek tek şey iblis denen olgulardır.”"
+
+#: 合宿編-10.ks:393
+msgctxt "page33.0"
+msgid "She says indifferently."
+msgstr "Kayıtsızca söylüyor."
+
+#: 合宿編-10.ks:395
+msgctxt "page33.1"
+msgid "I hear the sound of rustling clothes."
+msgstr "Kumaş hışırtısı duyuyorum."
+
+#: 合宿編-10.ks:396
+msgctxt "page33.2"
+msgid "Behind me, Caren's red Holy Cloth of Magdala whirls in the air."
+msgstr "Arkamda Caren'in kızıl Magdala Kutsal Örtüsü havada dönüyor."
+
+#: 合宿編-10.ks:400
+msgctxt "page33.3"
+msgid "\"[line len=3]SurRoUnd surRoUnd surRoUnd surRoUnd[line len=3]!\"[rf]"
+msgstr "“[line len=3]ÇevReLe çevReLe çevReLe çevReLe[line len=3]!”[rf]"
+
+#: 合宿編-10.ks:406
+msgctxt "page33.4"
+msgid "Shut up already. Those grudges that you can't get out of your stupid heads are drowning out the beautiful rustling."
+msgstr "Kesin artık sesinizi. O aptal kafalarınızdan atamadığınız kinler o güzelim hışırtıyı bastırıyor."
+
+#: 合宿編-10.ks:412
+msgctxt "page34.0"
+msgid "[line len=3]Obstacles everywhere.[br]"
+msgstr "[line len=3]Her yer engel dolu.[br]"
+
+#: 合宿編-10.ks:416
+msgctxt "page34.1"
+msgid "I want to stay calm.[br]"
+msgstr "Sakin kalmak istiyorum.[br]"
+
+#: 合宿編-10.ks:420
+msgctxt "page34.2"
+msgid "I want to talk to this girl.[br]"
+msgstr "Bu kızla konuşmak istiyorum.[br]"
+
+#: 合宿編-10.ks:424
+msgctxt "page34.3"
+msgid "No, what's even more important right now[line len=3][wait canskip=0 time=1500][rep fliplr=0 tops=0 storages=@voice_04(object) time=100 flipud=0 lefts=0 bg=black indexes=1000][wait canskip=0 time=2000][br][cm]"
+msgstr "Hayır, şu an daha da önemli olan şey[line len=3][wait canskip=0 time=1500][rep fliplr=0 tops=0 storages=@voice_04(object) time=100 flipud=0 lefts=0 bg=black indexes=1000][wait canskip=0 time=2000][br][cm]"
+
+#. ses: CAMPH10_SHI_00728  (Shirou)
+#: 合宿編-10.ks:427
+msgctxt "page34.4"
+msgid "“Huh?[line len=3]...They won't... affect you...?”"
+msgstr "“Ha?[line len=3]...Seni... etkilemeyecekler mi...?”"
+
+#. ses: CAMPH10_KAR_00729  (Caren)
+#: 合宿編-10.ks:429
+msgctxt "page34.5"
+msgid "“Correct. All the monsters here are dead. You and I can speak normally.”"
+msgstr "“Doğru. Buradaki canavarların hepsi ölü. Sen ve ben normal konuşabiliriz.”"
+
+#. ses: CAMPH10_SHI_0072a  (Shirou)
+#: 合宿編-10.ks:432
+msgctxt "page34.6"
+msgid "“All the monsters are dead...? But these guys are still moving.”"
+msgstr "“Canavarların hepsi mi ölü...? Ama bunlar hala kımıldıyor.”"
+
+#. ses: CAMPH10_KAR_0072b  (Caren)
+#: 合宿編-10.ks:434
+msgctxt "page34.7"
+msgid "“They are different. They weren't alive to begin with."
+msgstr "“Onlar farklı. Zaten baştan canlı değillerdi."
+
+#. ses: CAMPH10_KAR_0072c  (Caren)
+#: 合宿編-10.ks:436
+msgctxt "page34.8"
+msgid "...Look closely, and you will see. These are nothing but forgotten remains. The power they possess as individuals is insignificant.”"
+msgstr "...Dikkatli bak, göreceksin. Bunlar unutulmuş kalıntılardan başka bir şey değil. Tek tek sahip oldukları güç önemsiz.”"
+
+#: 合宿編-10.ks:446
+msgctxt "page35.0"
+msgid "Remains."
+msgstr "Kalıntılar."
+
+#: 合宿編-10.ks:447
+msgctxt "page35.1"
+msgid "They certainly do look like a scrap pile of abandoned machinery."
+msgstr "Gerçekten de terk edilmiş makinelerden oluşan bir hurda yığınına benziyorlar."
+
+#: 合宿編-10.ks:448
+msgctxt "page35.2"
+msgid "I wonder if someone threw them away here."
+msgstr "Acaba biri onları buraya mı atmış?"
+
+#: 合宿編-10.ks:449
+msgctxt "page35.3"
+msgid "I won't go so far as to say it's infinite, but this pile is enormously tall. There are probably over a hundred million corpses, a chain of death that you'd give up counting the links on."
+msgstr "Sonsuz diyecek kadar ileri gitmeyeceğim, ama bu yığın muazzam yükseklikte. Muhtemelen yüz milyondan fazla ceset var; halkalarını saymaktan vazgeçeceğin bir ölüm zinciri."
+
+#: 合宿編-10.ks:455
+msgctxt "page35.4"
+msgid "[line len=3]But I don't care."
+msgstr "[line len=3]Ama umurumda değil."
+
+#: 合宿編-10.ks:456
+msgctxt "page35.5"
+msgid "These bastards have been invading my eardrums as they please for a while now."
+msgstr "Bu piçler epeydir kulak zarlarımı keyiflerince istila ediyor."
+
+#. ses: CAMPH10_KAR_0072d  (Caren)
+#: 合宿編-10.ks:463
+msgctxt "page36.0"
+msgid "“[line len=3]Here they come... I shall protect your back."
+msgstr "“[line len=3]Geliyorlar... Sırtını ben koruyacağım."
+
+#. ses: CAMPH10_KAR_0072e  (Caren)
+#: 合宿編-10.ks:465
+msgctxt "page36.1"
+msgid "Just survive somehow until the date changes.”"
+msgstr "Tarih değişene kadar bir şekilde hayatta kal, yeter.”"
+
+#. ses: CAMPH10_SHI_0072f  (Shirou)
+#: 合宿編-10.ks:472
+msgctxt "page36.2"
+msgid "There is an avalanche."
+msgstr "Bir çığ kopuyor."
+
+#: 合宿編-10.ks:475
+msgctxt "page36.3"
+msgid "The mountain of corpses is crumbling."
+msgstr "Ceset dağı çöküyor."
+
+#: 合宿編-10.ks:478
+msgctxt "page36.4"
+msgid "A swarm of monsters, countless as the stars, coming to kill me and only me."
+msgstr "Yıldızlar kadar sayısız bir canavar sürüsü beni, yalnızca beni öldürmeye geliyor."
+
+#. ses: CAMPH10_SHI_00730  (Shirou)
+#: 合宿編-10.ks:485
+msgctxt "page37.0"
+msgid "“Ha[line len=3]Somehow, huh? Sure is easy to say that.”"
+msgstr "“Ha[line len=3]Bir şekilde, ha? Söylemesi ne kolay.”"
+
+#: 合宿編-10.ks:487
+msgctxt "page37.1"
+msgid "There's no time to hesitate."
+msgstr "Tereddüt edecek vakit yok."
+
+#: 合宿編-10.ks:489
+msgctxt "page37.2"
+msgid "A switch clicks in my brain."
+msgstr "Beynimde bir şalter atıyor."
+
+#: 合宿編-10.ks:490
+msgctxt "page37.3"
+msgid "My peaceful self withdraws, and is replaced with one that knows of nothing but defeating the enemy."
+msgstr "Huzurlu benliğim geri çekiliyor, yerine düşmanı yenmekten başka hiçbir şey bilmeyen biri geçiyor."
+
+#: 合宿編-10.ks:494
+msgctxt "page37.4"
+msgid "The change in my thought process went astonishingly smooth."
+msgstr "Düşünce biçimimdeki değişim şaşırtıcı derecede pürüzsüz oldu."
+
+#: 合宿編-10.ks:495
+msgctxt "page37.5"
+msgid "It was so simple. A manifestation of pure sadism kicks my solid reasoning to the curb."
+msgstr "O kadar basitti ki. Saf sadizmin bir tezahürü, sağlam muhakememi tekmeleyip kenara atıyor."
+
+#. ses: CAMPH10_SHI_00731  (Shirou)
+#: 合宿編-10.ks:502
+msgctxt "page38.0"
+msgid "“Trace[line len=3]”"
+msgstr "“İz[line len=3]”"
+
+#: 合宿編-10.ks:506
+msgctxt "page38.1"
+msgid "I don't hesitate."
+msgstr "Tereddüt etmiyorum."
+
+#: 合宿編-10.ks:507
+msgctxt "page38.2"
+msgid "Frankly, faced with this sea of garbage, I have already lost my sanity, and..."
+msgstr "Açıkçası bu çöp deryasıyla karşı karşıya kalınca aklımı çoktan yitirdim ve..."
+
+#. ses: CAMPH10_SHI_00732  (Shirou)
+#: 合宿編-10.ks:512
+msgctxt "page38.3"
+msgid "“On[line len=3]”"
+msgstr "“Sür[line len=3]”"
+
+#: 合宿編-10.ks:514
+msgctxt "page38.4"
+msgid "There are models for the weapon I will project scattered among the trash before me[line len=3]!"
+msgstr "Yansıtacağım silahın örnekleri önümdeki çöplerin arasına saçılmış[line len=3]!"
+
+#: 合宿編-10.ks:545
+msgctxt "page39.0"
+msgid "A cloud of dust rises up."
+msgstr "Bir toz bulutu yükseliyor."
+
+#: 合宿編-10.ks:546
+msgctxt "page39.1"
+msgid "The swarm of claws is rushing towards us."
+msgstr "Pençe sürüsü üzerimize hücum ediyor."
+
+#: 合宿編-10.ks:547
+msgctxt "page39.2"
+msgid "Beastly daggers crawling out of every crack, in every direction."
+msgstr "Her yarıktan, her yönden sürünerek çıkan vahşi hançerler."
+
+#: 合宿編-10.ks:566
+msgctxt "page40.0"
+msgid "Sparks dance in the muddy moonlight."
+msgstr "Bulanık ay ışığında kıvılcımlar dans ediyor."
+
+#: 合宿編-10.ks:584
+msgctxt "page40.1"
+msgid "Narrowly avoiding the claws coming to gouge both of my eyes out, I end up nearly kissing one corpse in the face as I dispatch him with a dagger."
+msgstr "İki gözümü birden oymaya gelen pençelerden kıl payı kaçarken, bir cesedi hançerle indirirken neredeyse yüzünden öpecek oluyorum."
+
+#: 合宿編-10.ks:585
+msgctxt "page40.2"
+msgid "Debris from the crumbling wreckage looms over me."
+msgstr "Ufalanan enkazın döküntüleri tepemde asılı."
+
+#: 合宿編-10.ks:586
+msgctxt "page40.3"
+msgid "For each one of their brethren that goes down, there's another swarm coming to skewer me."
+msgstr "Yoldaşlarından her biri devrildikçe beni şişlemeye bir sürü daha geliyor."
+
+#. ses: CAMPH10_SHI_00733  (Shirou)
+#: 合宿編-10.ks:607
+msgctxt "page41.0"
+msgid "“[line len=6]Ha...!”"
+msgstr "“[line len=6]Ha...!”"
+
+#: 合宿編-10.ks:610
+msgctxt "page41.1"
+msgid "I retaliate ferociously."
+msgstr "Vahşice karşılık veriyorum."
+
+#: 合宿編-10.ks:611
+msgctxt "page41.2"
+msgid "Three strikes in one second. Projecting twelve of the weapons at once, I shoot them all off towards the monsters."
+msgstr "Bir saniyede üç darbe. Silahların on ikisini birden yansıtıp hepsini canavarlara fırlatıyorum."
+
+#. ses: CAMPH10_SHI_00734  (Shirou)
+#: 合宿編-10.ks:640
+msgctxt "page42.0"
+msgid "“[line len=3], [line len=3], hah, ah[line len=3]!”"
+msgstr "“[line len=3], [line len=3], hah, ah[line len=3]!”"
+
+#: 合宿編-10.ks:642
+msgctxt "page42.1"
+msgid "My breathing speeds up."
+msgstr "Nefesim hızlanıyor."
+
+#: 合宿編-10.ks:643
+msgctxt "page42.2"
+msgid "It's a limitless barrage of madness, an endless stream of lethal weapons."
+msgstr "Sınırsız bir delilik yaylım ateşi, sonu gelmeyen bir ölümcül silah seli bu."
+
+#: 合宿編-10.ks:644
+msgctxt "page42.3"
+msgid "The back hills are being carpet-bombed with malice."
+msgstr "Arkadaki tepeler kötücüllükle halı bombardımanına tutuluyor."
+
+#: 合宿編-10.ks:645
+msgctxt "page42.4"
+msgid "With the enemies rushing at me, both my mind and body are reaching their limit."
+msgstr "Düşmanlar üzerime atılırken hem zihnim hem bedenim sınırına dayanıyor."
+
+#. ses: CAMPH10_SHI_00735  (Shirou)
+#: 合宿編-10.ks:664
+msgctxt "page43.0"
+msgid "“[line len=3]Ah, [line len=3]haa, [line len=3]ha......!!!!”"
+msgstr "“[line len=3]Ah, [line len=3]haa, [line len=3]ha......!!!!”"
+
+#: 合宿編-10.ks:666
+msgctxt "page43.1"
+msgid "But this limit is endless."
+msgstr "Ama bu sınırın sonu yok."
+
+#: 合宿編-10.ks:672
+msgctxt "page43.2"
+msgid "For this night only, the limits of ability and the limits of physical strength are no longer connected."
+msgstr "Yalnızca bu geceliğine, yetenek sınırlarıyla bedensel güç sınırları artık birbirine bağlı değil."
+
+#: 合宿編-10.ks:673
+msgctxt "page43.3"
+msgid "My strength is left behind, and my ability shoots up with no end in sight."
+msgstr "Gücüm geride kalıyor, yeteneğimse ucu bucağı görünmeden fırlıyor."
+
+#: 合宿編-10.ks:678
+msgctxt "page44.0"
+msgid "The muscles needed to wield a dagger are long since overstretched and destroyed."
+msgstr "Hançer kullanmak için gereken kaslar çoktan aşırı gerilip harap oldu."
+
+#: 合宿編-10.ks:679
+msgctxt "page44.1"
+msgid "Yet my head is crystal clear."
+msgstr "Ama kafam billur gibi."
+
+#: 合宿編-10.ks:680
+msgctxt "page44.2"
+msgid "The weapons I am projecting must be highly compatible with my own self, for not only am I not running out of magical energy, the speed at which they appear is not going down, either."
+msgstr "Yansıttığım silahlar kendi benliğimle son derece uyumlu olmalı; çünkü hem Büyü Enerjim tükenmiyor hem de ortaya çıkma hızları düşmüyor."
+
+#: 合宿編-10.ks:682
+msgctxt "page44.3"
+msgid "If this keeps up..."
+msgstr "Böyle devam ederse..."
+
+#: 合宿編-10.ks:683
+msgctxt "page44.4"
+msgid "Thirty minutes is nothing. I can fight to the death."
+msgstr "Otuz dakika hiçbir şey. Ölümüne savaşabilirim."
+
+#: 合宿編-10.ks:705
+msgctxt "page45.0"
+msgid "The girl behind me is warding off the beasts just as well."
+msgstr "Arkamdaki kız da canavarları aynı ustalıkla savuşturuyor."
+
+#: 合宿編-10.ks:708
+msgctxt "page45.1"
+msgid "Like a snake moving of its own volition, the red cloth warns, rebukes, and forces the monsters to retreat."
+msgstr "Kendi iradesiyle hareket eden bir yılan gibi kızıl kumaş canavarları uyarıyor, azarlıyor ve geri çekilmeye zorluyor."
+
+#. ses: CAMPH10_SHI_00736  (Shirou)
+#: 合宿編-10.ks:711
+msgctxt "page45.2"
+msgid "“Huu, haah, ha[line len=3], you...!”"
+msgstr "“Huu, haah, ha[line len=3], sen...!”"
+
+#: 合宿編-10.ks:728
+msgctxt "page46.0"
+msgid "It's gentle to the point of making me envious."
+msgstr "İnsanı imrendirecek kadar nazik."
+
+#: 合宿編-10.ks:729
+msgctxt "page46.1"
+msgid "A defense that accepts the beasts while it rejects them. Sadism and masochism. Affirmation and denial. That girl is making something incompatible become compatible. Ha. I'll pass, thanks. If I ever got wrapped up in that, I'd just melt from all that warmth."
+msgstr "Canavarları reddederken onları kabul eden bir savunma. Sadizm ve mazoşizm. Onaylama ve inkar. O kız bağdaşmaz bir şeyi bağdaşır kılıyor. Ha. Ben almayayım, sağ ol. Bir gün o işe bulaşırsam bütün o sıcaklıktan eriyip giderim."
+
+#: 合宿編-10.ks:735
+msgctxt "page47.0"
+msgid "A woman defending my back with all her might."
+msgstr "Sırtımı bütün gücüyle savunan bir kadın."
+
+#: 合宿編-10.ks:737
+msgctxt "page47.1"
+msgid "Thanks to her, I am still alive."
+msgstr "Onun sayesinde hala hayattayım."
+
+#: 合宿編-10.ks:740
+msgctxt "page47.2"
+msgid "Thanks to her, the swarm of corpses around me is getting ever so smaller."
+msgstr "Onun sayesinde etrafımdaki ceset sürüsü gitgide küçülüyor."
+
+#: 合宿編-10.ks:744
+msgctxt "page47.3"
+msgid "[line len=3]You're in the way."
+msgstr "[line len=3]Ayak altında duruyorsun."
+
+#: 合宿編-10.ks:748
+msgctxt "page47.4"
+msgid "There's no real reason for it."
+msgstr "Bunun gerçek bir sebebi yok."
+
+#: 合宿編-10.ks:759
+msgctxt "page47.5"
+msgid "This woman has become irresistibly 　　　to \"me\"."
+msgstr "Bu kadın “bana” karşı konulmaz derecede 　　　 hale geldi."
+
+#: 合宿編-10.ks:789
+msgctxt "page48.0"
+msgid "A grand chorus repeats again and again."
+msgstr "Görkemli bir koro tekrar tekrar yineleniyor."
+
+#: 合宿編-10.ks:790
+msgctxt "page48.1"
+msgid "A grand prayer cuts down again and again."
+msgstr "Görkemli bir dua tekrar tekrar biçip geçiyor."
+
+#. ses: CAMPH10_SHI_00737  (Shirou)
+#: 合宿編-10.ks:793
+msgctxt "page48.2"
+msgid "“, ha[line len=3]!”"
+msgstr "“, ha[line len=3]!”"
+
+#: 合宿編-10.ks:798
+msgctxt "page48.3"
+msgid "Everything's perfect. Even faced with over a hundred million alone, I will not lose...!"
+msgstr "Her şey kusursuz. Yüz milyondan fazlasının karşısında tek başıma bile olsam kaybetmeyeceğim...!"
+
+#. ses: CAMPH10_SHI_00738  (Shirou)
+#: 合宿編-10.ks:811
+msgctxt "page49.0"
+msgid "“Ha[line len=3]Ah, hah, ha[line len=3]!”"
+msgstr "“Ha[line len=3]Ah, hah, ha[line len=3]!”"
+
+#: 合宿編-10.ks:819
+msgctxt "page49.1"
+msgid "Shut up."
+msgstr "Kes sesini."
+
+#: 合宿編-10.ks:821
+msgctxt "page49.2"
+msgid "Shut up."
+msgstr "Kes sesini."
+
+#: 合宿編-10.ks:824
+msgctxt "page49.3"
+msgid "SHUTUPSHUTUPSHUTUP!"
+msgstr "KESSESİNİKESSESİNİKESSESİNİ!"
+
+#: 合宿編-10.ks:828
+msgctxt "page49.4"
+msgid "Shut up you bastards, it's the first time I've felt this good,[delay speed=30] my head feels like it's roasting in a fire,[delay speed=20][se storage=se625.wav] there's no end to the expansion of this tiny consciousness,[delay speed=10] more, make more, make endlessly more, make infinitely more,[se storage=se627.wav] aaaaah, I'm so, so, so[line len=3][wait canskip=0 time=200][br]"
+msgstr "Kesin sesinizi piçler, ilk kez bu kadar iyi hissediyorum,[delay speed=30] kafam ateşte kavruluyor gibi,[delay speed=20][se storage=se625.wav] bu küçücük bilincin genişlemesinin sonu yok,[delay speed=10] daha, daha yap, sonsuzca daha yap, sınırsızca daha yap,[se storage=se627.wav] aaaaah, o kadar, o kadar, o kadar[line len=3][wait canskip=0 time=200][br]"
+
+#. ses: CAMPH10_SHI_00739  (Shirou)
+#: 合宿編-10.ks:854
+msgctxt "page49.5"
+msgid "“Ha[line len=3]Haha, haha, hahaha, ah[line len=3]!”[br]"
+msgstr "“Ha[line len=3]Haha, haha, hahaha, ah[line len=3]!”[br]"
+
+#: 合宿編-10.ks:856
+msgctxt "page49.6"
+msgid "I'm so close to the climax, so don't you dare stop me now...!"
+msgstr "Doruğa o kadar yakınım ki, sakın şimdi beni durdurmaya kalkma...!"
+
+#. ses: CAMPH10_SHI_0073a  (Shirou)
+#: 合宿編-10.ks:876
+msgctxt "page50.0"
+msgid "“Ha, haa, haa, h[line len=3]...ah, huh...?”"
+msgstr "“Ha, haa, haa, h[line len=3]...ah, ha...?”"
+
+#: 合宿編-10.ks:878
+msgctxt "page50.1"
+msgid "The mountain of corpses is fading."
+msgstr "Ceset dağı soluyor."
+
+#: 合宿編-10.ks:879
+msgctxt "page50.2"
+msgid "The impure air is clearing, and the muddy moon is regaining its innocence."
+msgstr "Kirli hava dağılıyor, bulanık ay da masumiyetine yeniden kavuşuyor."
+
+#: 合宿編-10.ks:886
+msgctxt "page51.0"
+msgid "The dagger in my hand vanishes, unable to contain magical energy any longer."
+msgstr "Elimdeki hançer artık Büyü Enerjisini tutamayarak yok oluyor."
+
+#. ses: CAMPH10_SHI_0073b  (Shirou)
+#: 合宿編-10.ks:889
+msgctxt "page51.1"
+msgid "“...They're... gone...?”"
+msgstr "“...Gittiler... mi...?”"
+
+#: 合宿編-10.ks:891
+msgctxt "page51.2"
+msgid "The date had changed without me noticing."
+msgstr "Ben farkına varmadan tarih değişmiş."
+
+#: 合宿編-10.ks:892
+msgctxt "page51.3"
+msgid "The scorching excitement that was burning down my sense of reason only moments ago is already cooling off."
+msgstr "Daha az önce muhakeme duygumu yakıp yıkan kavurucu coşku şimdiden soğuyor."
+
+#: 合宿編-10.ks:898
+msgctxt "page52.0"
+msgid "I fall to the ground on my knees."
+msgstr "Dizlerimin üstüne yere çöküyorum."
+
+#: 合宿編-10.ks:899
+msgctxt "page52.1"
+msgid "I'm exhausted, and can't move a single step."
+msgstr "Bitkinim, tek bir adım bile atamıyorum."
+
+#: 合宿編-10.ks:900
+msgctxt "page52.2"
+msgid "Reason, magic, strength. Having abused all three, the outcome is hardly surprising."
+msgstr "Muhakeme, büyü, güç. Üçünü de hor kullandıktan sonra sonuç pek şaşırtıcı değil."
+
+#. ses: CAMPH10_KAR_0073c  (Caren)
+#: 合宿編-10.ks:904
+msgctxt "page52.3"
+msgid "“[line len=6]Disgusting.”"
+msgstr "“[line len=6]İğrenç.”"
+
+#: 合宿編-10.ks:906
+msgctxt "page52.4"
+msgid "Standing in front of me, Caren has not changed one bit."
+msgstr "Önümde duran Caren zerre değişmemiş."
+
+#: 合宿編-10.ks:907
+msgctxt "page52.5"
+msgid "What is she looking down on me for? I'm too tired to work it out."
+msgstr "Bana niye tepeden bakıyor? Çözemeyecek kadar yorgunum."
+
+#. ses: CAMPH10_KAR_0073d  (Caren)
+#: 合宿編-10.ks:913
+msgctxt "page53.0"
+msgid "“But you have passed. At long last, the two of us were able to meet.”"
+msgstr "“Ama geçtin. Nihayet ikimiz karşılaşabildik.”"
+
+#: 合宿編-10.ks:914
+msgctxt "page53.1"
+msgid "...I hear a voice from afar."
+msgstr "...Uzaktan bir ses duyuyorum."
+
+#: 合宿編-10.ks:915
+msgctxt "page53.2"
+msgid "Is it Tohsaka?"
+msgstr "Tohsaka mı?"
+
+#: 合宿編-10.ks:916
+msgctxt "page53.3"
+msgid "I guess she must have felt the disturbance and came running from the temple."
+msgstr "Galiba kargaşayı hissedip tapınaktan koşa koşa gelmiş."
+
+#: 合宿編-10.ks:920
+msgctxt "page54.0"
+msgid "Not interested in meeting Tohsaka apparently, Caren is about to disappear into the forest."
+msgstr "Caren, Tohsaka ile karşılaşmaya pek hevesli değil anlaşılan; ormanda gözden kaybolmak üzere."
+
+#. ses: CAMPH10_SHI_0073e  (Shirou)
+#: 合宿編-10.ks:922
+msgctxt "page54.1"
+msgid "“Wait. You haven't told...”"
+msgstr "“Dur. Bana daha anlatmadın...”"
+
+#. ses: CAMPH10_KAR_0073f  (Caren)
+#: 合宿編-10.ks:925
+msgctxt "page54.2"
+msgid "“No, this is it for our meeting. The present you can go no further than this."
+msgstr "“Hayır, görüşmemiz bu kadar. Şimdiki sen bundan öteye gidemez."
+
+#. ses: CAMPH10_KAR_00740  (Caren)
+#: 合宿編-10.ks:927
+msgctxt "page54.3"
+msgid "...However, yet another [font italic=1]gap is now filled[rf]. We can meet at any time now, if you so desire.”"
+msgstr "...Yine de bir [font italic=1]boşluk daha dolduruldu[rf]. Artık dilersen her an görüşebiliriz.”"
+
+#: 合宿編-10.ks:931
+msgctxt "page55.0"
+msgid "The sound of footsteps is getting closer."
+msgstr "Ayak sesleri yaklaşıyor."
+
+#: 合宿編-10.ks:932
+msgctxt "page55.1"
+msgid "Tohsaka is running along the forest road."
+msgstr "Tohsaka orman yolunda koşuyor."
+
+#. ses: CAMPH10_KAR_00741  (Caren)
+#: 合宿編-10.ks:938
+msgctxt "page56.0"
+msgid "“Sweet dreams. Once you wake up, please come to my house alone.”"
+msgstr "“Tatlı rüyalar. Uyandığında lütfen evime yalnız gel.”"
+
+#: 合宿編-10.ks:942
+msgctxt "page57.0"
+msgid "Her silver hair is slipping away into the darkness of the trees."
+msgstr "Gümüş saçları ağaçların karanlığına karışıp gidiyor."
+
+#: 合宿編-10.ks:943
+msgctxt "page57.1"
+msgid "The girl that introduced herself as \"Caren\" will never appear before me again."
+msgstr "Kendini “Caren” diye tanıtan kız bir daha asla karşıma çıkmayacak."
+
+#: 合宿編-10.ks:944
+msgctxt "page57.2"
+msgid "If I am to meet her again, it will only be once this incident is resolved."
+msgstr "Onunla yeniden karşılaşacaksam, bu ancak bu olay çözüldüğünde olacak."
+
+#: 合宿編-10.ks:945
+msgctxt "page57.3"
+msgid "It will be our first meeting, and the first exchange of names."
+msgstr "Bu ilk karşılaşmamız ve isimlerimizi ilk kez söyleyişimiz olacak."
+
+#. ses: CAMPH10_SHI_00742  (Shirou)
+#: 合宿編-10.ks:953
+msgctxt "page58.0"
+msgid "“[line len=3], ha[line len=3]”"
+msgstr "“[line len=3], ha[line len=3]”"
+
+#: 合宿編-10.ks:955
+msgctxt "page58.1"
+msgid "Tohsaka's coming, so it's alright if I just fall asleep like this, isn't it?"
+msgstr "Tohsaka geliyor, yani böyle uyuyakalsam sorun olmaz, değil mi?"
+
+#: 合宿編-10.ks:956
+msgctxt "page58.2"
+msgid "...I'm so tired. I just want to sleep."
+msgstr "...O kadar yorgunum ki. Sadece uyumak istiyorum."
+
+#: 合宿編-10.ks:957
+msgctxt "page58.3"
+msgid "Out of all the many others running alongside me..."
+msgstr "Yanımda koşan onca kişi arasından..."
+
+#: 合宿編-10.ks:958
+msgctxt "page58.4"
+msgid "Looking back, if Emiya Shirou has done anything of significance at all, it would be on this night."
+msgstr "Geriye dönüp bakınca, Emiya Shirou kayda değer bir şey yaptıysa o da bu gecedir."
+
+#: 合宿編-10.ks:966
+msgctxt "page59.0"
+msgid "I close my eyes to fall asleep."
+msgstr "Uyumak için gözlerimi kapatıyorum."
+
+#: 合宿編-10.ks:967
+msgctxt "page59.1"
+msgid "I got past the night of the fourth day. When I wake up, everything should be back to normal."
+msgstr "Dördüncü günün gecesini atlattım. Uyandığımda her şey normale dönmüş olmalı."
+
+#: 合宿編-10.ks:971
+msgctxt "page59.2"
+msgid "\"OnLY yoU weRe saVeD agAIn.\"[rf]"
+msgstr "“YiNe yaLnıZ sEn KuRtuLduN.”[rf]"
+
+#: 合宿編-10.ks:974
+msgctxt "page59.3"
+msgid "...A faint imprint of the cursed voices remains on my eardrums."
+msgstr "...Lanetli seslerin silik bir izi kulak zarlarımda kalıyor."
+
+#: 合宿編-10.ks:975
+msgctxt "page59.4"
+msgid "But even that will be forgotten by the time I wake up[line len=3]"
+msgstr "Ama uyandığımda o bile unutulmuş olacak[line len=3]"
+

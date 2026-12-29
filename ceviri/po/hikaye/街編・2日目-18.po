@@ -1,0 +1,227 @@
+# Fate/hollow ataraxia - 街編・2日目-18.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・2日目-18.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・2日目-18.ks:5
+msgctxt "page0.0"
+msgid "Dropping by the Matou residence for a visit on a whim, I find Sakura peering around outside in front of the entrance."
+msgstr "Aklıma esip Matou konağına uğrayınca Sakura'yı kapının önünde dışarıyı kolaçan ederken buluyorum."
+
+#. ses: CTY0218_SAK_028ef  (Sakura)
+#: 街編・2日目-18.ks:8
+msgctxt "page0.1"
+msgid "“Oh, Senpai. Do you need something inside?”"
+msgstr "“A, Senpai. İçeriden bir şey mi lazımdı?”"
+
+#. ses: CTY0218_SHI_028f0  (Shirou)
+#: 街編・2日目-18.ks:10
+msgctxt "page0.2"
+msgid "“No, I just happened to be passing by. What about you, Sakura? Did you lose your key?”"
+msgstr "“Yok, öylesine geçiyordum. Sen ne yapıyorsun Sakura? Anahtarını mı kaybettin?”"
+
+#. ses: CTY0218_SAK_028f1  (Sakura)
+#: 街編・2日目-18.ks:15
+msgctxt "page1.0"
+msgid "“I-I'm fine! I might be clumsy, but I don't lose things that often."
+msgstr "“B-Ben gayet iyiyim! Sakar olabilirim ama öyle sık sık bir şey kaybetmem."
+
+#. ses: CTY0218_SAK_028f2  (Sakura)
+#: 街編・2日目-18.ks:18
+msgctxt "page1.1"
+msgid "And even if I do, I can open it by myself, so it doesn't bother me.”"
+msgstr "Kaybetsem bile kapıyı kendim açabiliyorum, o yüzden sorun değil.”"
+
+#: 街編・2日目-18.ks:22
+msgctxt "page2.0"
+msgid "Hmm? So the Matou residence has an autolock system now?"
+msgstr "Hım? Demek Matou konağında artık otomatik kilit sistemi var?"
+
+#: 街編・2日目-18.ks:23
+msgctxt "page2.1"
+msgid "I bet it's the same locking magic as the one at Tohsaka's place."
+msgstr "Bahse girerim Tohsaka'nın evindekiyle aynı kilit büyüsüdür."
+
+#: 街編・2日目-18.ks:24
+msgctxt "page2.2"
+msgid "Things have been getting dangerous again, so that's a great idea, except..."
+msgstr "Ortalık yine tehlikeli olmaya başladı, o yüzden harika fikir ama..."
+
+#. ses: CTY0218_SHI_028f3  (Shirou)
+#: 街編・2日目-18.ks:28
+msgctxt "page3.0"
+msgid "“Say. How's Shinji supposed to get in?”"
+msgstr "“Peki Shinji içeri nasıl giriyor?”"
+
+#. ses: CTY0218_SAK_028f4  (Sakura)
+#: 街編・2日目-18.ks:31
+msgctxt "page3.1"
+msgid "“How? Well, he has keys. To the front door, living room, bathroom, and his own room.”"
+msgstr "“Nasıl mı? Anahtarları var. Ön kapının, oturma odasının, banyonun ve kendi odasının.”"
+
+#. ses: CTY0218_SHI_028f5  (Shirou)
+#: 街編・2日目-18.ks:34
+msgctxt "page3.2"
+msgid "So basically, if Shinji loses them, he's out in the cold."
+msgstr "Yani Shinji onları kaybederse kapıda kalıyor."
+
+#: 街編・2日目-18.ks:38
+msgctxt "page4.0"
+msgid "In fact, it seems that all the doors inside have locks. That's a pretty strict education policy."
+msgstr "Hatta görünüşe göre içerideki bütün kapılarda kilit var. Epey sıkı bir eğitim politikası."
+
+#: 街編・2日目-18.ks:39
+msgctxt "page4.1"
+msgid "Plus, I don't think I could get in."
+msgstr "Üstelik ben de içeri giremem herhalde."
+
+#: 街編・2日目-18.ks:40
+msgctxt "page4.2"
+msgid "Next time I come here, I'll make sure not to stray away from Sakura."
+msgstr "Bir dahaki gelişimde Sakura'nın yanından ayrılmamaya dikkat edeceğim."
+
+#. ses: CTY0218_SHI_028f6  (Shirou)
+#: 街編・2日目-18.ks:44
+msgctxt "page5.0"
+msgid "“...Yeah, that would explain why Shinji's keychain became a lot like a jailkeeper's lately. So, what are you doing in front of the door if you haven't lost your key and don't need one?”"
+msgstr "“...Evet, Shinji'nin anahtarlığının son zamanlarda neden gardiyan anahtarlığına döndüğü anlaşıldı. Peki anahtarını kaybetmediysen, ihtiyacın da yoksa kapının önünde ne yapıyorsun?”"
+
+#. ses: CTY0218_SAK_028f7  (Sakura)
+#: 街編・2日目-18.ks:49
+msgctxt "page6.0"
+msgid "“Ummm... Grandfather himself told to me to wait by the door, since a guest will be coming."
+msgstr "“Şey... Bir misafir geleceği için kapıda beklememi bizzat dedem söyledi."
+
+#. ses: CTY0218_SAK_028f8  (Sakura)
+#: 街編・2日目-18.ks:52
+msgctxt "page6.1"
+msgid "He mentioned that the guest's supposed to have come from some distant land. He really would like to turn them away, but has no choice but offer some hospitality, something like that.”"
+msgstr "Misafirin uzak bir diyardan geldiğini söyledi. Geri çevirmeyi çok istermiş ama biraz ağırlamaktan başka çaresi yokmuş, öyle bir şeyler.”"
+
+#. ses: CTY0218_SHI_028f9  (Shirou)
+#: 街編・2日目-18.ks:56
+msgctxt "page7.0"
+msgid "“...Sounds complicated. A guest of Zouken?”"
+msgstr "“...Karışık bir işe benziyor. Zouken'in misafiri ha?”"
+
+#. ses: CTY0218_SAK_028fa  (Sakura)
+#: 街編・2日目-18.ks:60
+msgctxt "page7.1"
+msgid "“Well, it seems that, normally, they would go visit Nee-san instead. But since she's away, it's grandfather's duty as a representative to greet them.”"
+msgstr "“Aslında normalde Nee-san'ı ziyaret ederlermiş galiba. Ama o burada olmadığı için temsilci sıfatıyla karşılamak dedeme düşüyor.”"
+
+#: 街編・2日目-18.ks:63
+msgctxt "page8.0"
+msgid "I see. So someone either from the Association or the Church is making the typical round of courtesy visits."
+msgstr "Anladım. Yani Birlik'ten ya da Kilise'den biri alışılmış nezaket ziyaretlerini yapıyor."
+
+#. ses: CTY0218_SHI_028fb  (Shirou)
+#: 街編・2日目-18.ks:67
+msgctxt "page9.0"
+msgid "“Then I won't linger around. I'll take off before I get myself in a mess.”"
+msgstr "“O zaman ortalıkta dolanmayayım. Başıma iş açmadan kaçayım.”"
+
+#. ses: CTY0218_SAK_028fc  (Sakura)
+#: 街編・2日目-18.ks:70
+msgctxt "page9.1"
+msgid "“Thank you. Nee-san keeps saying that we can't let you be seen by anyone from either the Association or the Church. That you are like an endangered animal species, or something like that.”"
+msgstr "“Teşekkür ederim. Nee-san, Birlik'ten ya da Kilise'den kimsenin seni görmesine izin veremeyiz deyip duruyor. Nesli tükenmekte olan bir hayvan gibiymişsin, öyle bir şeyler.”"
+
+#: 街編・2日目-18.ks:73
+msgctxt "page9.2"
+msgid "And who might be the one abusing that endangered animal? Next time I see her, I'd like to point that out."
+msgstr "O nesli tükenen hayvana eziyet eden kimmiş acaba? Onu bir daha gördüğümde bunu söylemek isterim."
+
+#. ses: CTY0218_SHI_028fd  (Shirou)
+#: 街編・2日目-18.ks:80
+msgctxt "page10.0"
+msgid "“Right, I'll be proactive and go back home. If it looks like you're going to be late, call me. I'll come pick you up.”"
+msgstr "“Tamam, tedbiri elden bırakmayıp eve dönüyorum. Geç kalacağa benzersen ara. Gelip seni alırım.”"
+
+#. ses: CTY0218_SAK_028fe  (Sakura)
+#: 街編・2日目-18.ks:83
+msgctxt "page10.1"
+msgid "“Okay, I'll be sure to call.”"
+msgstr "“Peki, mutlaka ararım.”"
+
+#: 街編・2日目-18.ks:86
+msgctxt "page10.2"
+msgid "A quick wave and I'm about to leave."
+msgstr "Şöyle bir el sallayıp ayrılmak üzereyim."
+
+#: 街編・2日目-18.ks:87
+msgctxt "page10.3"
+msgid "...But my curiosity got the better of me. I think I'm going to want to hear just a little more detail."
+msgstr "...Ama merakım ağır bastı. Galiba biraz daha ayrıntı duymak isteyeceğim."
+
+#. ses: CTY0218_SHI_028ff  (Shirou)
+#: 街編・2日目-18.ks:91
+msgctxt "page11.0"
+msgid "“Say, Sakura. What kind of person is your guest?”"
+msgstr "“Sakura, misafiriniz nasıl biri?”"
+
+#. ses: CTY0218_SAK_02900  (Sakura)
+#: 街編・2日目-18.ks:94
+msgctxt "page11.1"
+msgid "“Um, let's see... I heard it's the newly dispatched overseer."
+msgstr "“Şey, bakayım... Yeni gönderilen gözetmen olduğunu duydum."
+
+#. ses: CTY0218_SAK_02901  (Sakura)
+#: 街編・2日目-18.ks:97
+msgctxt "page11.2"
+msgid "Grandfather said that they might move in as the acting priest of the Church once an official order is received.”"
+msgstr "Dedem, resmi emir gelince Kilise'ye vekil rahip olarak yerleşebileceğini söyledi.”"
+
+#: 街編・2日目-18.ks:98
+msgctxt "page11.3"
+msgid "Which means that old man Dilo will be returning to his country."
+msgstr "Yani ihtiyar Dilo ülkesine dönecek."
+
+#: 街編・2日目-18.ks:99
+msgctxt "page11.4"
+msgid "Well, yeah, it was strange that a bishop would be assigned to one church in a small town. Makes more sense to have a priest taking over."
+msgstr "Eh, küçük bir kasabadaki tek bir kiliseye piskopos atanması zaten tuhaftı. Rahibin devralması daha mantıklı."
+
+#. ses: CTY0218_SHI_02902  (Shirou)
+#: 街編・2日目-18.ks:103
+msgctxt "page12.0"
+msgid "“Are you feeling down about the old man going away? He was really fond of you.”"
+msgstr "“İhtiyarın gidecek olmasına üzülüyor musun? Sana çok düşkündü.”"
+
+#. ses: CTY0218_SAK_02903  (Sakura)
+#: 街編・2日目-18.ks:107
+msgctxt "page12.1"
+msgid "“Yes, I am. But I did know that he'd only stay until a successor was appointed.”"
+msgstr "“Evet, üzülüyorum. Ama yerine biri atanana kadar kalacağını biliyordum.”"
+
+#: 街編・2日目-18.ks:108
+msgctxt "page12.2"
+msgid "Ah, right. After all, old Dilo did originally come just for the Holy Grail War postmortem. There must be no more reason to prolong his stay."
+msgstr "Ha, doğru. Ne de olsa ihtiyar Dilo aslen sadece Kutsal Kase Savaşı'nın sonrasını incelemeye gelmişti. Artık kalışını uzatmasına gerek kalmamış olmalı."
+
+#: 街編・2日目-18.ks:113
+msgctxt "page13.0"
+msgid "My curiosity is now satisfied."
+msgstr "Merakım da giderildi."
+
+#: 街編・2日目-18.ks:114
+msgctxt "page13.1"
+msgid "And so, this time I do leave the Matou residence behind."
+msgstr "Böylece bu sefer gerçekten Matou konağını arkamda bırakıyorum."
+
+#: 街編・2日目-18.ks:121
+msgctxt "page13.2"
+msgid "[line len=3]Epilogue:"
+msgstr "[line len=3]Sonsöz:"
+
+#: 街編・2日目-18.ks:122
+msgctxt "page13.3"
+msgid "In the end, Sakura spent half the day waiting for someone that never showed up."
+msgstr "Sonuçta Sakura, hiç gelmeyen birini beklerken yarım gün harcadı."
+

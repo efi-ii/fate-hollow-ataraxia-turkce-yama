@@ -1,0 +1,1036 @@
+# Fate/hollow ataraxia - 学校・3日目-26.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・3日目-26.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・3日目-26.ks:4
+msgctxt "page0.0"
+msgid "Today's club activities: track and field?"
+msgstr "Bugünün kulüp faaliyeti: atletizm mi?"
+
+#: 学校・3日目-26.ks:5
+msgctxt "page0.1"
+msgid "I didn't use the grounds when I was in the archery club, so the rotation schedule has never been clear to me[line len=3]"
+msgstr "Okçuluk kulübündeyken sahayı kullanmazdım, o yüzden dönüşümlü çalışma programını hiç çözemedim[line len=3]"
+
+#. ses: SCH0326_SHI_00e55  (Shirou)
+#: 学校・3日目-26.ks:11
+msgctxt "page1.0"
+msgid "“Was track and field training supposed to be that intense...?”"
+msgstr "“Atletizm antrenmanının bu kadar yoğun olması mı gerekiyordu...?”"
+
+#: 学校・3日目-26.ks:12
+msgctxt "page1.1"
+msgid "\"Hyaaa!\" scream the freshmen while running around like lemmings."
+msgstr "Birinci sınıflar lemming gibi koşuştururken “Hyaaa!” diye bağırıyor."
+
+#: 学校・3日目-26.ks:13
+msgctxt "page1.2"
+msgid "And from the predator driving them from behind..."
+msgstr "Onları arkadan güden yırtıcıya gelince..."
+
+#. ses: SCH0326_MAK_00e56  (Makidera)
+#: 学校・3日目-26.ks:18
+msgctxt "page2.0"
+msgid "“Hey, the next 400 in six! Run run run diiie!"
+msgstr "“Hey, sıradaki 400, altı dakika sonra! Koş koş koş, ölüüün!"
+
+#. ses: SCH0326_MAK_00e57  (Makidera)
+#: 学校・3日目-26.ks:20
+msgctxt "page2.1"
+msgid "You there, if you're falling behind, knock down the guy in front of you! You should know that for a sprinter, defeat is death!”"
+msgstr "Sen orada, geride kalıyorsan önündekini deviriver! Kısa mesafeci için yenilginin ölüm demek olduğunu bilmelisin!”"
+
+#: 学校・3日目-26.ks:32
+msgctxt "page2.2"
+msgid "Makidera Kaede, the self-styled \"Homurahara's Black Panther,\" a girl born to run."
+msgstr "Makidera Kaede, kendine “Homurahara'nın Kara Panteri” diyen, koşmak için doğmuş bir kız."
+
+#. ses: SCH0326_SHI_00e58  (Shirou)
+#: 学校・3日目-26.ks:38
+msgctxt "page3.0"
+msgid "“...Wow. Makidera's really zealous about these club activities.”"
+msgstr "“...Vay. Makidera bu kulüp işine sahiden tutkuyla bağlı.”"
+
+#: 学校・3日目-26.ks:39
+msgctxt "page3.1"
+msgid "And anyway, wouldn't it be death as a sprinter to hit the runner in front of you?"
+msgstr "Hem zaten önündeki koşucuya vurmak kısa mesafeci olarak ölüm demek olmaz mı?"
+
+#. ses: SCH0326_HIM_00e59  (Himuro)
+#: 学校・3日目-26.ks:43
+msgctxt "page4.0"
+msgid "“Oh, if it isn't Mr. Emiya himself."
+msgstr "“A, bakın Emiya Bey'in ta kendisi."
+
+#. ses: SCH0326_HIM_00e5a  (Himuro)
+#: 学校・3日目-26.ks:45
+msgctxt "page4.1"
+msgid "Observing?”"
+msgstr "Seyre mi geldin?”"
+
+#. ses: SCH0326_SHI_00e5b  (Shirou)
+#: 学校・3日目-26.ks:50
+msgctxt "page4.2"
+msgid "I turn around to see Himuro standing there."
+msgstr "Dönünce Himuro'yu orada dikilirken görüyorum."
+
+#: 学校・3日目-26.ks:51
+msgctxt "page4.3"
+msgid "Himuro is a a member of the high-jumper team, so she's probably not with the sprinters."
+msgstr "Himuro yüksek atlama takımında, o yüzden herhalde kısa mesafecilerle birlikte değildir."
+
+#. ses: SCH0326_SHI_00e5c  (Shirou)
+#: 学校・3日目-26.ks:55
+msgctxt "page5.0"
+msgid "“Yo, pardon the intrusion."
+msgstr "“Selam, davetsiz misafirlik için kusura bakma."
+
+#. ses: SCH0326_SHI_00e5d  (Shirou)
+#: 学校・3日目-26.ks:57
+msgctxt "page5.1"
+msgid "I was just passing by, but ended up spectating before I knew it.”"
+msgstr "Sadece geçiyordum ama farkına varmadan seyre daldım.”"
+
+#. ses: SCH0326_HIM_00e5e  (Himuro)
+#: 学校・3日目-26.ks:60
+msgctxt "page5.2"
+msgid "“I'm glad to have spectators, but it's not that interesting to watch...[waitvoice time=4800][wait canskip=0 time=300][movefg textoff=0 opacity=0 time=1500 pos=l accel=0 storage=氷室ジャージ01b(中)][move textoff=0 time=600 path=(660,120,255)(640,120,255)(620,120,255)(600,120,255)(580,120,255)(560,120,255)(540,120,255)(520,120,255) storage=蒔寺ジャージ01e(遠) accel=0][move textoff=0 time=800 path=(-20,54,187)(0,54,187)(20,54,187)(40,54,187)(60,54,187)(80,54,187) storage=氷室ジャージ01a(近) accel=0] Well, maybe it is. When you look at her from a distance, she seems like a pleasant girl.”"
+msgstr "“Seyircim olmasına sevinirim ama izlenecek pek ilginç bir şey değil...[waitvoice time=4800][wait canskip=0 time=300][movefg textoff=0 opacity=0 time=1500 pos=l accel=0 storage=氷室ジャージ01b(中)][move textoff=0 time=600 path=(660,120,255)(640,120,255)(620,120,255)(600,120,255)(580,120,255)(560,120,255)(540,120,255)(520,120,255) storage=蒔寺ジャージ01e(遠) accel=0][move textoff=0 time=800 path=(-20,54,187)(0,54,187)(20,54,187)(40,54,187)(60,54,187)(80,54,187) storage=氷室ジャージ01a(近) accel=0] Eh, belki de öyledir. Ona uzaktan bakınca hoş bir kıza benziyor.”"
+
+#: 学校・3日目-26.ks:61
+msgctxt "page5.3"
+msgid "That's an understatement."
+msgstr "Bu, az bile söylemek olur."
+
+#: 学校・3日目-26.ks:62
+msgctxt "page5.4"
+msgid "Our hearts are one under the Black Panther."
+msgstr "Kalplerimiz Kara Panter'in altında bir."
+
+#. ses: SCH0326_SHI_00e5f  (Shirou)
+#: 学校・3日目-26.ks:69
+msgctxt "page6.0"
+msgid "“...Anyways, putting Makidera aside."
+msgstr "“...Neyse, Makidera'yı bir kenara bırakalım."
+
+#. ses: SCH0326_SHI_00e60  (Shirou)
+#: 学校・3日目-26.ks:71
+msgctxt "page6.1"
+msgid "Himuro, aren't you going to run? Even high jumping requires some sprinting practice, doesn't it?”"
+msgstr "Himuro, sen koşmayacak mısın? Yüksek atlama bile biraz sprint çalışması gerektirmez mi?”"
+
+#. ses: SCH0326_HIM_00e61  (Himuro)
+#: 学校・3日目-26.ks:74
+msgctxt "page6.2"
+msgid "“I got off easy. This is an adjustment period for me, so I'm not going to be running that much.”"
+msgstr "“Ben ucuz kurtuldum. Bu benim için bir uyum dönemi, o yüzden pek koşmayacağım.”"
+
+#. ses: SCH0326_SHI_00e62  (Shirou)
+#: 学校・3日目-26.ks:76
+msgctxt "page6.3"
+msgid "“I see. Those guys over there really have it tough though. The freshmen look like they're going to die... Is she Spartan or something?”"
+msgstr "“Anladım. Ama oradakilerin işi sahiden zor. Birinci sınıflar ölecek gibi görünüyor... Spartalı falan mı bu?”"
+
+#: 学校・3日目-26.ks:80
+msgctxt "page7.0"
+msgid "After running the track, the freshmen look as if they're about to collapse. Right now they're jogging, but their gait is wavering and unsteady."
+msgstr "Pisti koştuktan sonra birinci sınıflar yığılacak gibi. Şu an tırıs gidiyorlar ama yürüyüşleri yalpalıyor, sendeliyor."
+
+#: 学校・3日目-26.ks:81
+msgctxt "page7.1"
+msgid "...But even now, Makidera is menacing the freshmen from behind with threats of more practice."
+msgstr "...Ama Makidera hala arkadan daha fazla antrenman tehdidiyle birinci sınıfların tepesinde."
+
+#. ses: SCH0326_HIM_00e63  (Himuro)
+#: 学校・3日目-26.ks:87
+msgctxt "page8.0"
+msgid "“That's what interval training is about. There's no point unless you can get under 60 seconds."
+msgstr "“Aralıklı antrenman böyle olur. 60 saniyenin altına inemezsen anlamı yok."
+
+#. ses: SCH0326_HIM_00e64  (Himuro)
+#: 学校・3日目-26.ks:90
+msgctxt "page8.1"
+msgid "Kaede is an advocate of hard work to begin with. She's doing this to drive the freshmen to their very limits. Take them to the edge and drive them to despair, that's her principle in leading them.”"
+msgstr "Kaede en baştan sıkı çalışma savunucusu. Bunu birinci sınıfları sınırlarına kadar zorlamak için yapıyor. Onları uca götür, umutsuzluğa sürükle; onlara önderlik etme ilkesi bu.”"
+
+#. ses: SCH0326_SHI_00e65  (Shirou)
+#: 学校・3日目-26.ks:94
+msgctxt "page9.0"
+msgid "“Ugh... So I guess she's not Spartan, just sadistic.”"
+msgstr "“Ööf... Demek Spartalı değil, sadece sadist.”"
+
+#: 学校・3日目-26.ks:96
+msgctxt "page9.1"
+msgid "That must be why her hands move before her mouth."
+msgstr "Ağzından önce eli oynuyor olmasının sebebi bu olmalı."
+
+#: 学校・3日目-26.ks:97
+msgctxt "page9.2"
+msgid "That beast just thrives on violence...!"
+msgstr "O canavar şiddetle besleniyor...!"
+
+#. ses: SCH0326_SHI_00e66  (Shirou)
+#: 学校・3日目-26.ks:101
+msgctxt "page10.0"
+msgid "“I feel sorry for this year's freshmen."
+msgstr "“Bu yılki birinci sınıflara acıyorum."
+
+#. ses: SCH0326_SHI_00e67  (Shirou)
+#: 学校・3日目-26.ks:103
+msgctxt "page10.1"
+msgid "Even I'd give up after that.”"
+msgstr "Ben bile bundan sonra pes ederdim.”"
+
+#. ses: SCH0326_HIM_00e68  (Himuro)
+#: 学校・3日目-26.ks:106
+msgctxt "page10.2"
+msgid "“I don't think so."
+msgstr "“Sanmıyorum."
+
+#. ses: SCH0326_HIM_00e69  (Himuro)
+#: 学校・3日目-26.ks:108
+msgctxt "page10.3"
+msgid "I can't guarantee you'll be able to maintain the speed, but you wouldn't be beaten by that load, Emiya.”"
+msgstr "Hızını koruyabileceğine garanti veremem ama bu yük seni yıkmazdı, Emiya.”"
+
+#: 学校・3日目-26.ks:112
+msgctxt "page11.0"
+msgid "I don't know what she's basing that on, but Himuro was quick to give an opinion on my endurance."
+msgstr "Neye dayanarak söylediğini bilmiyorum ama Himuro dayanıklılığım hakkında hemen fikir yürüttü."
+
+#: 学校・3日目-26.ks:113
+msgctxt "page11.1"
+msgid "...Himuro Kane seems like a normal girl, but some would say otherwise. As usual with her profound personality, she suddenly says,"
+msgstr "...Himuro Kane normal bir kıza benziyor ama kimileri aksini söylerdi. Derin kişiliğinde her zamanki gibi birden şöyle diyor:"
+
+#. ses: SCH0326_HIM_00e6a  (Himuro)
+#: 学校・3日目-26.ks:119
+msgctxt "page12.0"
+msgid "“So, about what you said earlier."
+msgstr "“Bu arada, demin söylediğine gelince."
+
+#. ses: SCH0326_HIM_00e6b  (Himuro)
+#: 学校・3日目-26.ks:121
+msgctxt "page12.1"
+msgid "Personally, I think she's more of a masochist than a sadist.”"
+msgstr "Bence o sadist olmaktan çok mazoşist.”"
+
+#. ses: SCH0326_SHI_00e6c  (Shirou)
+#: 学校・3日目-26.ks:124
+msgctxt "page12.2"
+msgid "“Hu...!?”"
+msgstr "“Ha...!?”"
+
+#: 学校・3日目-26.ks:125
+msgctxt "page12.3"
+msgid "I-I guess I'm the one who slipped up while talking, but seriously, what is she saying all of a sudden...!?"
+msgstr "G-Galiba ağzımdan laf kaçıran ben oldum ama cidden, birdenbire ne diyor bu...!?"
+
+#. ses: SCH0326_YUK_00e6d  (Yukika)
+#: 学校・3日目-26.ks:134
+msgctxt "page13.0"
+msgid "“Huh? Maki-chan is a pervert?”"
+msgstr "“Ha? Maki-chan sapık mı?”"
+
+#: 学校・3日目-26.ks:135
+msgctxt "page13.1"
+msgid "To our misfortune, it was the team manager, Saegusa Yukika, passing by and unable to conceal her surprise upon learning her friend's secret."
+msgstr "Talihsizliğimize bakın ki yoldan geçen takım menajeri Saegusa Yukika, arkadaşının sırrını öğrenince şaşkınlığını gizleyemiyor."
+
+#. ses: SCH0326_HIM_00e6e  (Himuro)
+#: 学校・3日目-26.ks:138
+msgctxt "page13.2"
+msgid "“Oh, quite a[line len=3][waitvoice time=1700][wait canskip=0 time=400][chgfg time=300 storage=氷室ジャージ01d(近) textoff=0]Thank you for helping out, Yukika!”"
+msgstr "“Ah, epey bir[line len=3][waitvoice time=1700][wait canskip=0 time=400][chgfg time=300 storage=氷室ジャージ01d(近) textoff=0]Yardım ettiğin için teşekkürler Yukika!”"
+
+#. ses: SCH0326_ATS_00e6f  (ATS)
+#: 学校・3日目-26.ks:144
+msgctxt "page14.0"
+msgid "“Saegusa-senpai! Can you help over here?”"
+msgstr "“Saegusa-senpai! Buraya bir el atar mısın?”"
+
+#. ses: SCH0326_YUK_00e70  (Yukika)
+#: 学校・3日目-26.ks:147
+msgctxt "page14.1"
+msgid "“Ah, sure! Sorry, I'll be right there!”"
+msgstr "“Ah, tabii! Pardon, hemen geliyorum!”"
+
+#: 学校・3日目-26.ks:149
+msgctxt "page14.2"
+msgid "Picking up a basket filled with bottles, she crosses across the grounds."
+msgstr "Şişelerle dolu bir sepet alıp sahanın karşısına geçiyor."
+
+#. ses: SCH0326_HIM_00e71  (Himuro)
+#: 学校・3日目-26.ks:155
+msgctxt "page15.0"
+msgid "“Wait, I'll help, too.”"
+msgstr "“Bekle, ben de yardım edeyim.”"
+
+#. ses: SCH0326_SHI_00e72  (Shirou)
+#: 学校・3日目-26.ks:158
+msgctxt "page15.1"
+msgid "“Me too[line len=3]”"
+msgstr "“Ben de[line len=3]”"
+
+#. ses: SCH0326_YUK_00e73  (Yukika)
+#: 学校・3日目-26.ks:161
+msgctxt "page15.2"
+msgid "“Ah, it's fine, Emiya-kun.[waitvoice time=2300][chgfg storage=由紀香ジャージ01a(遠) time=300 textoff=0] It's not that much.”"
+msgstr "“Ah, gerek yok Emiya-kun.[waitvoice time=2300][chgfg storage=由紀香ジャージ01a(遠) time=300 textoff=0] O kadar da fazla değil.”"
+
+#: 学校・3日目-26.ks:165
+msgctxt "page16.0"
+msgid "...Ugh. Well, I guess she'll be okay since Himuro's with her."
+msgstr "...Ööf. Eh, yanında Himuro olduğuna göre bir şey olmaz herhalde."
+
+#: 学校・3日目-26.ks:166
+msgctxt "page16.1"
+msgid "And the other members of the team would probably be surprised if an outsider was carrying the bottles over."
+msgstr "Takımın öteki üyeleri de şişeleri bir yabancının taşımasına şaşırırdı herhalde."
+
+#. ses: SCH0326_MAK_00e74  (Makidera)
+#: 学校・3日目-26.ks:172
+msgctxt "page17.0"
+msgid "“Alright, everybody, get some water! This season people tend to not get enough, so be careful, newbies!"
+msgstr "“Tamam millet, su için! Bu mevsimde insanlar yeterince su içmiyor, dikkat edin acemiler!"
+
+#. ses: SCH0326_MAK_00e75  (Makidera)
+#: 学校・3日目-26.ks:174
+msgctxt "page17.1"
+msgid "We have a meeting after lunch, everyone gather at 1A! If you're late, we're adding the seconds you're tardy to your sprint total! GOT IT!?”"
+msgstr "Öğle yemeğinden sonra toplantımız var, herkes 1A'da toplansın! Geç kalırsanız geciktiğiniz saniyeleri sprint toplamınıza ekliyoruz! ANLADINIZ MI!?”"
+
+#. ses: SCH0326_ATS_00e76  (ATS)
+#: 学校・3日目-26.ks:176
+msgctxt "page17.2"
+msgid "“S-Sir...! Yes sir...!”"
+msgstr "“E-Emredersiniz...! Evet efendim...!”"
+
+#: 学校・3日目-26.ks:180
+msgctxt "page18.0"
+msgid "The group of weeping freshmen, forced into a neverending cycle of jumps and dashes, finally starts to disperse."
+msgstr "Bitmek bilmeyen sıçrama ve koşu döngüsüne mahkum edilmiş, ağlaşan birinci sınıflar grubu nihayet dağılmaya başlıyor."
+
+#: 学校・3日目-26.ks:181
+msgctxt "page18.1"
+msgid "...They're worn out. After that much work, surely no man could have any energy left, whether they like it or not."
+msgstr "...Bitmiş haldeler. Onca çalışmadan sonra, isteseler de istemeseler de kimsede tek bir enerji kırıntısı kalmamıştır."
+
+#. ses: SCH0326_YUK_00e77  (Yukika)
+#: 学校・3日目-26.ks:187
+msgctxt "page19.0"
+msgid "“Good work, Maki-chan. Here you go.”"
+msgstr "“İyi iş çıkardın, Maki-chan. Al bakalım.”"
+
+#. ses: SCH0326_MAK_00e78  (Makidera)
+#: 学校・3日目-26.ks:190
+msgctxt "page19.1"
+msgid "“Thanks! You're always full of energy, Yuki-cchi. How's your adjustment going, Himuro?”"
+msgstr "“Sağ ol! Sen hep enerji dolusun Yuki-cchi. Uyum dönemi nasıl gidiyor Himuro?”"
+
+#. ses: SCH0326_HIM_00e79  (Himuro)
+#: 学校・3日目-26.ks:193
+msgctxt "page19.2"
+msgid "“Not bad.”"
+msgstr "“Fena değil.”"
+
+#: 学校・3日目-26.ks:194
+msgctxt "page19.3"
+msgid "With her bottle in hand, she lightly jogs by me."
+msgstr "Elinde şişesiyle hafif bir koşuyla yanımdan geçiyor."
+
+#: 学校・3日目-26.ks:196
+msgctxt "page19.4"
+msgid "Her gaze crosses over me. I guess she noticed that there's a strange new visitor around?"
+msgstr "Bakışı üstümden geçiyor. Etrafta tuhaf yeni bir ziyaretçi olduğunu fark etti galiba?"
+
+#. ses: SCH0326_MAK_00e7a  (Makidera)
+#: 学校・3日目-26.ks:202
+msgctxt "page20.0"
+msgid "“Oh, it's you, Emiya. What are you up to?”"
+msgstr "“A, sen miydin Emiya. Ne işin var burada?”"
+
+#. ses: SCH0326_SHI_00e7b  (Shirou)
+#: 学校・3日目-26.ks:204
+msgctxt "page20.1"
+msgid "“What do you mean? As you can see, just spectating.”"
+msgstr "“Ne demek ne işim? Görüyorsun, sadece seyrediyorum.”"
+
+#. ses: SCH0326_MAK_00e7c  (Makidera)
+#: 学校・3日目-26.ks:209
+msgctxt "page20.2"
+msgid "“You sure have a lot of free time.”"
+msgstr "“Boş vaktin bol galiba.”"
+
+#: 学校・3日目-26.ks:210
+msgctxt "page20.3"
+msgid "That's exactly it."
+msgstr "Tam da öyle."
+
+#: 学校・3日目-26.ks:211
+msgctxt "page20.4"
+msgid "Before I knew it, patrolling to find something odd around town turned into a neighborhood stroll in search of something to entertain myself with."
+msgstr "Farkına bile varmadan kasabada tuhaf bir şey arama devriyesi, eğlenecek bir şey arayan mahalle gezintisine döndü."
+
+#: 学校・3日目-26.ks:212
+msgctxt "page20.5"
+msgid "...The reason being, there really isn't anything I can find that looks wrong."
+msgstr "...Sebebi şu ki, sahiden yanlış görünen hiçbir şey bulamıyorum."
+
+#. ses: SCH0326_MAK_00e7d  (Makidera)
+#: 学校・3日目-26.ks:218
+msgctxt "page21.0"
+msgid "“Hmph. Then you, idler! If you have nothing better to do, why not help our club?”"
+msgstr "“Hıh. O halde sen, aylak! Yapacak daha iyi bir işin yoksa kulübümüze yardım etsene!”"
+
+#. ses: SCH0326_SHI_00e7e  (Shirou)
+#: 学校・3日目-26.ks:220
+msgctxt "page21.1"
+msgid "“[line len=3]Hm. Did you break something again?”"
+msgstr "“[line len=3]Hm. Yine bir şey mi kırdın?”"
+
+#. ses: SCH0326_MAK_00e7f  (Makidera)
+#: 学校・3日目-26.ks:223
+msgctxt "page21.2"
+msgid "“I didn't break it. I just messed up my pole a little last week.”"
+msgstr "“Kırmadım. Geçen hafta sırığımı biraz yamulttum, o kadar.”"
+
+#: 学校・3日目-26.ks:224
+msgctxt "page21.3"
+msgid "...That's what you'd call breaking it, but whatever."
+msgstr "...Buna kırmak derler ama neyse."
+
+#. ses: SCH0326_SHI_00e80  (Shirou)
+#: 学校・3日目-26.ks:228
+msgctxt "page22.0"
+msgid "“Anything else?”"
+msgstr "“Başka bir şey var mı?”"
+
+#. ses: SCH0326_MAK_00e81  (Makidera)
+#: 学校・3日目-26.ks:231
+msgctxt "page22.1"
+msgid "“Yeah. Some hurdles are starting to get hard to adjust."
+msgstr "“Evet. Bazı engeller ayarlanması zorlaşmaya başladı."
+
+#. ses: SCH0326_MAK_00e82  (Makidera)
+#: 学校・3日目-26.ks:234
+msgctxt "page22.2"
+msgid "You can fix stuff just like that, right? We could discuss an appropriate reward, too, so think about it.”"
+msgstr "Böyle şeyleri şıp diye tamir edersin, değil mi? Uygun bir ödülü de konuşabiliriz, bir düşün.”"
+
+#. ses: SCH0326_SHI_00e83  (Shirou)
+#: 学校・3日目-26.ks:236
+msgctxt "page22.3"
+msgid "“Sure. Sounds like a simple job.”"
+msgstr "“Olur. Basit bir iş gibi.”"
+
+#. ses: SCH0326_MAK_00e84  (Makidera)
+#: 学校・3日目-26.ks:241
+msgctxt "page23.0"
+msgid "“That was quick! And cheap!"
+msgstr "“Ne çabuk! Ne ucuz!"
+
+#. ses: SCH0326_MAK_00e85  (Makidera)
+#: 学校・3日目-26.ks:244
+msgctxt "page23.1"
+msgid "Wow, you took that up awfully fast. I'm not sure whether to trust you or not.”"
+msgstr "Vay, pek hızlı kabul ettin. Sana güvensem mi güvenmesem mi bilemedim.”"
+
+#. ses: SCH0326_SHI_00e86  (Shirou)
+#: 学校・3日目-26.ks:246
+msgctxt "page23.2"
+msgid "“Hm? Then should I refuse?”"
+msgstr "“Hm? Öyleyse reddedeyim mi?”"
+
+#. ses: SCH0326_MAK_00e87  (Makidera)
+#: 学校・3日目-26.ks:249
+msgctxt "page23.3"
+msgid "“........................Maybe not. If you agree, then do it."
+msgstr "“........................Belki etme. Kabul ettiysen yap."
+
+#. ses: SCH0326_MAK_00e88  (Makidera)
+#: 学校・3日目-26.ks:251
+msgctxt "page23.4"
+msgid "Yeah, that'd be handy.”"
+msgstr "Evet, işimize yarar.”"
+
+#. ses: SCH0326_HIM_00e89  (Himuro)
+#: 学校・3日目-26.ks:257
+msgctxt "page24.0"
+msgid "“You're a great help, Emiya. Since Kaede won't say thanks, I'll say it for her.”"
+msgstr "“Büyük yardımın dokunuyor Emiya. Kaede teşekkür etmeyeceğine göre ben onun yerine ediyorum.”"
+
+#. ses: SCH0326_YUK_00e8a  (Yukika)
+#: 学校・3日目-26.ks:265
+msgctxt "page24.1"
+msgid "“Ah, since you're doing us a favor, um...[waitvoice time=5100][chgfg textoff=0 storage=由紀香ジャージ01a(中) time=300] Would you like to eat lunch together?”"
+msgstr "“Ah, madem bize bir iyilik yapıyorsun, şey...[waitvoice time=5100][chgfg textoff=0 storage=由紀香ジャージ01a(中) time=300] Öğle yemeğini birlikte yemek ister misin?”"
+
+#. ses: SCH0326_MAK_00e8b  (Makidera)
+#: 学校・3日目-26.ks:271
+msgctxt "page25.0"
+msgid "“What!? What are you inviting him for, Yuki-cchi!? Emiya already said he'll do it for free!"
+msgstr "“Ne!? Onu niye davet ediyorsun Yuki-cchi!? Emiya zaten bedavaya yapacağını söyledi!"
+
+#. ses: SCH0326_MAK_00e8c  (Makidera)
+#: 学校・3日目-26.ks:273
+msgctxt "page25.1"
+msgid "Listen, he comes from a family that loves to do people favors with no rewards, and if you're not careful and give him something, he'll dieeeeeeeeee!”"
+msgstr "Bak, o karşılıksız iyilik yapmaya bayılan bir aileden geliyor; dikkat etmez de ona bir şey verirsen ölüüüüür!”"
+
+#: 学校・3日目-26.ks:274
+msgctxt "page25.2"
+msgid "Am I a rabbit or something?"
+msgstr "Ben tavşan falan mıyım?"
+
+#. ses: SCH0326_YUK_00e8d  (Yukika)
+#: 学校・3日目-26.ks:279
+msgctxt "page26.0"
+msgid "“O-Oh... But, asking Emiya-kun to help with all this, I feel so... Well, maybe not too bad.”"
+msgstr "“A-Aa... Ama Emiya-kun'dan bunca şeyde yardım istemek, kendimi çok... Eh, belki o kadar da kötü değil.”"
+
+#. ses: SCH0326_HIM_00e8e  (Himuro)
+#: 学校・3日目-26.ks:282
+msgctxt "page26.1"
+msgid "“It's up to Emiya."
+msgstr "“Karar Emiya'nın."
+
+#. ses: SCH0326_HIM_00e8f  (Himuro)
+#: 学校・3日目-26.ks:285
+msgctxt "page26.2"
+msgid "Well, it doesn't look like he has any plans for lunch, but...”"
+msgstr "Eh, öğle yemeği için bir planı varmış gibi görünmüyor ama...”"
+
+#. ses: SCH0326_SHI_00e90  (Shirou)
+#: 学校・3日目-26.ks:287
+msgctxt "page26.3"
+msgid "“Yeah, I was just thinking about eating somewhere around here.”"
+msgstr "“Evet, ben de buralarda bir yerde yemeyi düşünüyordum.”"
+
+#: 学校・3日目-26.ks:289
+msgctxt "page26.4"
+msgid "Saegusa looks really happy."
+msgstr "Saegusa pek mutlu görünüyor."
+
+#: 学校・3日目-26.ks:290
+msgctxt "page26.5"
+msgid "Seeing a face like that, I just couldn't refuse."
+msgstr "Öyle bir yüzü görünce reddetmeye gönlüm el vermedi."
+
+#. ses: SCH0326_YUK_00e91  (Yukika)
+#: 学校・3日目-26.ks:296
+msgctxt "page27.0"
+msgid "“Um, we had lunch prepared for everyone in the club, but someone took the day off so we have a little extra, actually."
+msgstr "“Şey, kulüpteki herkese öğle yemeği hazırlatmıştık ama biri bugün izinli olunca aslında biraz fazla kaldı."
+
+#. ses: SCH0326_YUK_00e92  (Yukika)
+#: 学校・3日目-26.ks:299
+msgctxt "page27.1"
+msgid "Emiya-kun, could you eat it as a favor to us?”"
+msgstr "Emiya-kun, bize bir iyilik olsun diye yer misin?”"
+
+#. ses: SCH0326_SHI_00e93  (Shirou)
+#: 学校・3日目-26.ks:303
+msgctxt "page28.0"
+msgid "“...Okay. If that's the case, I'd be happy to.”"
+msgstr "“...Peki. Madem öyle, seve seve.”"
+
+#: 学校・3日目-26.ks:304
+msgctxt "page28.1"
+msgid "I can just think of it as a reward."
+msgstr "Bunu bir ödül diye düşünebilirim."
+
+#: 学校・3日目-26.ks:305
+msgctxt "page28.2"
+msgid "If I get treated to lunch, I'll be even more motivated to fix the hurdles."
+msgstr "Öğle yemeği ısmarlanırsa engelleri tamir etme hevesim daha da artar."
+
+#. ses: SCH0326_MAK_00e94  (Makidera)
+#: 学校・3日目-26.ks:311
+msgctxt "page29.0"
+msgid "“I've never had to feed anyone like Emiya before, boooo.”"
+msgstr "“Emiya gibisine daha önce hiç yemek yedirmek zorunda kalmamıştım, yuuu.”"
+
+#. ses: SCH0326_HIM_00e95  (Himuro)
+#: 学校・3日目-26.ks:314
+msgctxt "page29.1"
+msgid "“...A Double meal for lunch and triple meal for dinner is no problem for Makinoji.”"
+msgstr "“...Öğle yemeğinde iki porsiyon, akşam yemeğinde üç porsiyon Makinoji için sorun değil.”"
+
+#. ses: SCH0326_MAK_00e96  (Makidera)
+#: 学校・3日目-26.ks:317
+msgctxt "page29.2"
+msgid "“It is so! What kind of Japanese monster is that, anyway[waitvoice time=3600][chgfg time=200 storage=由紀香ジャージ01b(中) textoff=0]!”"
+msgstr "“Öyle tabii! O da ne biçim Japon canavarı zaten[waitvoice time=3600][chgfg time=200 storage=由紀香ジャージ01b(中) textoff=0]!”"
+
+#. ses: SCH0326_SHI_00e97  (Shirou)
+#: 学校・3日目-26.ks:320
+msgctxt "page29.3"
+msgid "She slowly understood that even if there was no Japanese demon like that, there may be one in the Western world."
+msgstr "Öyle bir Japon iblisi olmasa da Batı dünyasında bir tane bulunabileceğini yavaş yavaş kavradı."
+
+#. ses: SCH0326_MAK_00e98  (Makidera)
+#: 学校・3日目-26.ks:331
+msgctxt "page30.0"
+msgid "“Let's eat!”"
+msgstr "“Afiyet olsun!”"
+
+#: 学校・3日目-26.ks:333
+msgctxt "page30.1"
+msgid "Lunch begins."
+msgstr "Öğle yemeği başlıyor."
+
+#: 学校・3日目-26.ks:334
+msgctxt "page30.2"
+msgid "I guess there are no club activities after lunch, since all three changed clothes before eating."
+msgstr "Üçü de yemekten önce kıyafet değiştirdiğine göre öğleden sonra kulüp faaliyeti yok galiba."
+
+#: 学校・3日目-26.ks:339
+msgctxt "page31.0"
+msgid "Inside the foil wrap are sandwiches made of marinated salmon in thick French rolls."
+msgstr "Folyonun içinde kalın Fransız ekmeklerine sarılmış marine somonlu sandviçler var."
+
+#: 学校・3日目-26.ks:340
+msgctxt "page31.1"
+msgid "Since lunchboxes were mentioned, I was expecting rice and various side dishes, but it ended up being fairly light."
+msgstr "Yemek kutusundan bahsedildiği için pirinç ve türlü yan yemek bekliyordum ama sonunda hayli hafif bir şey çıktı."
+
+#: 学校・3日目-26.ks:341
+msgctxt "page31.2"
+msgid "Well, after working out that hard I don't think I could eat something fried. It was a good choice for the manager to pick."
+msgstr "Eh, o kadar sıkı antrenmandan sonra kızartma yiyebileceğimi sanmam. Menajerin seçimi yerinde olmuş."
+
+#. ses: SCH0326_YUK_00e99  (Yukika)
+#: 学校・3日目-26.ks:347
+msgctxt "page32.0"
+msgid "“Here, it's kind of crude, but...”"
+msgstr "“Al, biraz kaba oldu ama...”"
+
+#. ses: SCH0326_MAK_00e9a  (Makidera)
+#: 学校・3日目-26.ks:351
+msgctxt "page32.1"
+msgid "“Crude or not, it's all good stuff...[waitvoice time=4700][wm canskip=0][wm canskip=0][wait canskip=0 time=300][chgfg textoff=0 storage=蒔寺制服03a(近) pos=r time=300] But Emiya here, from what I hear, is a real gourmet.”"
+msgstr "“Kaba olsun olmasın, hepsi güzel şey...[waitvoice time=4700][wm canskip=0][wm canskip=0][wait canskip=0 time=300][chgfg textoff=0 storage=蒔寺制服03a(近) pos=r time=300] Ama duyduğuma göre buradaki Emiya tam bir gurmeymiş.”"
+
+#. ses: SCH0326_HIM_00e9b  (Himuro)
+#: 学校・3日目-26.ks:357
+msgctxt "page32.2"
+msgid "“Yes. They say that Miss Matou, a second-year, delivers stacked lunchboxes to him every other day.”"
+msgstr "“Evet. Söylendiğine göre ikinci sınıflardan Bayan Matou ona gün aşırı üst üste yemek kutuları getiriyormuş.”"
+
+#: 学校・3日目-26.ks:358
+msgctxt "page32.3"
+msgid "Since when have those rumors started?"
+msgstr "Bu söylentiler ne zaman çıktı?"
+
+#: 学校・3日目-26.ks:359
+msgctxt "page32.4"
+msgid "It's my own matters, but when they put it like that, it really does sound like I'm way too spoiled, lunch-wise."
+msgstr "Kendi meselem ama böyle anlatınca sahiden öğle yemeği bakımından aşırı şımartılmış gibi görünüyorum."
+
+#. ses: SCH0326_YUK_00e9c  (Yukika)
+#: 学校・3日目-26.ks:365
+msgctxt "page33.0"
+msgid "“Stacked? Matou-san's amazing. I couldn't make that much.”"
+msgstr "“Üst üste mi? Matou-san harikaymış. Ben o kadar yapamazdım.”"
+
+#. ses: SCH0326_MAK_00e9d  (Makidera)
+#: 学校・3日目-26.ks:371
+msgctxt "page33.1"
+msgid "“That's why he's got good taste. And if I recall correctly, he also cooks himself, don't you, Emiya?"
+msgstr "“Damak zevki bu yüzden iyi işte. Yanlış hatırlamıyorsam kendisi de yemek yapıyor, değil mi Emiya?"
+
+#. ses: SCH0326_MAK_00e9e  (Makidera)
+#: 学校・3日目-26.ks:373
+msgctxt "page33.2"
+msgid "Watch out, Yukika. Depending on the offering, he might go all, \"Get me the chef!\" on you!”"
+msgstr "Dikkat et Yukika. İkramına göre “Şefi çağırın bana!” diye tutturabilir!”"
+
+#. ses: SCH0326_HIM_00e9f  (Himuro)
+#: 学校・3日目-26.ks:379
+msgctxt "page33.3"
+msgid "“[line len=3]Where is that from, Makinoji?”"
+msgstr "“[line len=3]O nereden çıktı Makinoji?”"
+
+#. ses: SCH0326_SHI_00ea0  (Shirou)
+#: 学校・3日目-26.ks:385
+msgctxt "page34.0"
+msgid "...Wow. I may be spoiled, but so is the track team."
+msgstr "...Vay. Ben şımartılmış olabilirim ama atletizm takımı da öyle."
+
+#: 学校・3日目-26.ks:386
+msgctxt "page34.1"
+msgid "Who could complain about this lunch?"
+msgstr "Bu öğle yemeğine kim şikayet edebilir ki?"
+
+#: 学校・3日目-26.ks:387
+msgctxt "page34.2"
+msgid "Saegusa's lunchbox may be plain, but it was made with the person eating it in mind."
+msgstr "Saegusa'nın yemek kutusu sade olabilir ama yiyen kişi düşünülerek yapılmış."
+
+#: 学校・3日目-26.ks:388
+msgctxt "page34.3"
+msgid "Even Tohsaka, with her \"only the best\" policy, would have been touched by the thought Saegusa put into it."
+msgstr "“Yalnız en iyisi” ilkesine sahip Tohsaka bile Saegusa'nın bunun içine koyduğu inceliğe duygulanırdı."
+
+#. ses: SCH0326_MAK_00ea1  (Makidera)
+#: 学校・3日目-26.ks:394
+msgctxt "page35.0"
+msgid "“It's okay, Yuki-cchi. If that happens, I'll come cheer you on when you'll have the extreme menu showdown."
+msgstr "“Sorun değil Yuki-cchi. Öyle olursa, sen uç menü düellosuna çıktığında gelip seni tezahüratla desteklerim."
+
+#. ses: SCH0326_MAK_00ea2  (Makidera)
+#: 学校・3日目-26.ks:396
+msgctxt "page35.1"
+msgid "Come on, as long as you get that Kyogoku guy pinned down I'm sure you'll win!”"
+msgstr "Hadi ama, o Kyogoku herifini köşeye sıkıştırdın mı kazanırsın, eminim!”"
+
+#. ses: SCH0326_HIM_00ea3  (Himuro)
+#: 学校・3日目-26.ks:402
+msgctxt "page35.2"
+msgid "“I am... ashamed. I'm useless at cooking.”"
+msgstr "“Ben... utanıyorum. Yemek yapmada işe yaramazın tekiyim.”"
+
+#. ses: SCH0326_YUK_00ea4  (Yukika)
+#: 学校・3日目-26.ks:405
+msgctxt "page35.3"
+msgid "“...Ah, but Emiya-kun's eating it as if he likes it, so it's fine.”"
+msgstr "“...Ah, ama Emiya-kun sevmiş gibi yiyor, demek ki sorun yok.”"
+
+#. ses: SCH0326_SHI_00ea5  (Shirou)
+#: 学校・3日目-26.ks:409
+msgctxt "page36.0"
+msgid "“Hm?”"
+msgstr "“Hm?”"
+
+#: 学校・3日目-26.ks:411
+msgctxt "page36.1"
+msgid "Hearing my name I raise my head."
+msgstr "Adımın geçtiğini duyunca başımı kaldırıyorum."
+
+#. ses: SCH0326_SHI_00ea6  (Shirou)
+#: 学校・3日目-26.ks:413
+msgctxt "page36.2"
+msgid "“Um, were my manners bad?”"
+msgstr "“Şey, terbiyesizlik mi ettim?”"
+
+#. ses: SCH0326_HIM_00ea7  (Himuro)
+#: 学校・3日目-26.ks:415
+msgctxt "page36.3"
+msgid "“That's not it. You had a nice smile when you were eating, and so I'm happy, is what Yukika wants to say.”"
+msgstr "“Öyle değil. Yerken yüzünde güzel bir gülümseme vardı, ben de mutlu oldum demek istiyor Yukika.”"
+
+#. ses: SCH0326_SHI_00ea8  (Shirou)
+#: 学校・3日目-26.ks:417
+msgctxt "page36.4"
+msgid "“A nice smile...? Well yeah, if you eat something that tastes good, it just happens, doesn't it?”"
+msgstr "“Güzel bir gülümseme mi...? Eh, lezzetli bir şey yiyince insanın yüzüne kendiliğinden gelir, değil mi?”"
+
+#. ses: SCH0326_YUK_00ea9  (Yukika)
+#: 学校・3日目-26.ks:425
+msgctxt "page37.0"
+msgid "“I'm glad.[waitvoice time=1700][chgfg time=300 storage=由紀香制服01a(近) textoff=0] Ah, there's yogurt too, please have some.”"
+msgstr "“Sevindim.[waitvoice time=1700][chgfg time=300 storage=由紀香制服01a(近) textoff=0] Ha, yoğurt da var, buyur biraz.”"
+
+#. ses: SCH0326_HIM_00eaa  (Himuro)
+#: 学校・3日目-26.ks:428
+msgctxt "page37.1"
+msgid "“Good thing you measured up to Emiya's standards, huh?"
+msgstr "“İyi ki Emiya'nın ölçülerine uydun ha?"
+
+#. ses: SCH0326_HIM_00eab  (Himuro)
+#: 学校・3日目-26.ks:430
+msgctxt "page37.2"
+msgid "Hm. Now I'm more interested in how Emiya's lunch would taste instead of Miss Matou's.”"
+msgstr "Hm. Artık Bayan Matou'nunkinden çok Emiya'nın yemeğinin tadı merak uyandırıyor bende.”"
+
+#. ses: SCH0326_MAK_00eac  (Makidera)
+#: 学校・3日目-26.ks:435
+msgctxt "page38.0"
+msgid "“Emiya's lunch? I've never seen him eat from a lunchbox, though.”"
+msgstr "“Emiya'nın yemeği mi? Onu hiç yemek kutusundan yerken görmedim ki.”"
+
+#. ses: SCH0326_YUK_00ead  (Yukika)
+#: 学校・3日目-26.ks:438
+msgctxt "page38.1"
+msgid "“That's because he goes to the student council room with Issei-kun.”"
+msgstr "“Çünkü Issei-kun'la öğrenci konseyi odasına gidiyor.”"
+
+#. ses: SCH0326_HIM_00eae  (Himuro)
+#: 学校・3日目-26.ks:441
+msgctxt "page38.2"
+msgid "“Yes, the Son of the Temple does not get much meat in his diet. I suppose for the student council president, Emiya is like an angel of mercy.”"
+msgstr "“Evet, Tapınağın Oğlu beslenmesinde pek et görmez. Sanırım öğrenci konseyi başkanı için Emiya merhamet meleği gibidir.”"
+
+#. ses: SCH0326_MAK_00eaf  (Makidera)
+#: 学校・3日目-26.ks:450
+msgctxt "page39.0"
+msgid "“Uwah, what's with that? How can you say such an embarrassing line without even flinching? It's amazing!”"
+msgstr "“Uvah, o ne biçim laf? Hiç kılın kıpırdamadan böyle utanç verici bir cümleyi nasıl söylersin? Akıl almaz!”"
+
+#. ses: SCH0326_SHI_00eb0  (Shirou)
+#: 学校・3日目-26.ks:454
+msgctxt "page39.1"
+msgid "Being unable to say anything back is a little sad."
+msgstr "Buna karşılık bir şey diyememek biraz hazin."
+
+#: 学校・3日目-26.ks:455
+msgctxt "page39.2"
+msgid "But even Issei is still a growing young boy."
+msgstr "Ama Issei bile hala büyüme çağında genç bir çocuk."
+
+#: 学校・3日目-26.ks:456
+msgctxt "page39.3"
+msgid "With only vegetables for lunch, he may run out of energy and faint in his battle against his bitter enemy, Tohsaka."
+msgstr "Öğlen yalnız sebze yerse enerjisi tükenip can düşmanı Tohsaka'yla savaşında bayılabilir."
+
+#. ses: SCH0326_MAK_00eb1  (Makidera)
+#: 学校・3日目-26.ks:462
+msgctxt "page40.0"
+msgid "“Hmm. So is the food you're giving to Ryuudou any good? Is it special enough for the student council president to get hooked on? Is it ultimate enough to match up against our Yuki-cchi's...?”"
+msgstr "“Hmm. Peki Ryuudou'ya verdiğin yemek iyi mi bari? Öğrenci konseyi başkanının müptelası olacağı kadar özel mi? Bizim Yuki-cchi'nin yemeğiyle boy ölçüşecek kadar nihai mi...?”"
+
+#. ses: SCH0326_SHI_00eb2  (Shirou)
+#: 学校・3日目-26.ks:466
+msgctxt "page41.0"
+msgid "“Well, it's nothing to brag about. My lunch is basically just leftovers, so it's not that special."
+msgstr "“Eh, övünülecek bir şey değil. Öğle yemeğim temelde artanlardan ibaret, o yüzden pek özel değil."
+
+#. ses: SCH0326_SHI_00eb3  (Shirou)
+#: 学校・3日目-26.ks:469
+msgctxt "page41.1"
+msgid "And besides, there's no way a guy's lunchbox could win over a girl's.”"
+msgstr "Hem zaten bir erkeğin yemek kutusunun bir kızınkini yenmesine imkan yok.”"
+
+#: 学校・3日目-26.ks:470
+msgctxt "page41.2"
+msgid "And I mean not just the neat looks, but even the very value of their existence is vastly different."
+msgstr "Sadece düzgün görünüşü demiyorum; varoluş değerleri bile bambaşka."
+
+#. ses: SCH0326_YUK_00eb4  (Yukika)
+#: 学校・3日目-26.ks:475
+msgctxt "page42.0"
+msgid "“Really? Since guys don't usually make lunch, I think yours is pretty special.”"
+msgstr "“Sahi mi? Erkekler genelde öğle yemeği yapmadığına göre seninki bence epey özel.”"
+
+#. ses: SCH0326_MAK_00eb5  (Makidera)
+#: 学校・3日目-26.ks:478
+msgctxt "page42.1"
+msgid "“Hahaha. Now that you mention it, it really is a rarity."
+msgstr "“Hahaha. Söyleyince, sahiden nadir bir şeymiş."
+
+#. ses: SCH0326_MAK_00eb6  (Makidera)
+#: 学校・3日目-26.ks:480
+msgctxt "page42.2"
+msgid "But the only ones eating it are Emiya and Ryuudou. He's, like, no threat to our Yuki-cchi, the idol of the track team.”"
+msgstr "Ama onu yalnız Emiya ile Ryuudou yiyor. Atletizm takımının yıldızı Yuki-cchi'miz için tehdit falan sayılmaz.”"
+
+#. ses: SCH0326_HIM_00eb7  (Himuro)
+#: 学校・3日目-26.ks:491
+msgctxt "page43.0"
+msgid "“No, I believe Miss Tohsaka is eating Emiya's lunch, too."
+msgstr "“Hayır, sanırım Bayan Tohsaka da Emiya'nın yemeğini yiyor."
+
+#. ses: SCH0326_HIM_00eb8  (Himuro)
+#: 学校・3日目-26.ks:493
+msgctxt "page43.1"
+msgid "I saw one of his lunchboxes in her desk before.”"
+msgstr "Daha önce sırasında onun yemek kutularından birini gördüm.”"
+
+#: 学校・3日目-26.ks:497
+msgctxt "page43.2"
+msgid "Chunks of French bread[quake vmax=30 hmax=0 time=400] feel like they're going to get stuck in my throat."
+msgstr "Fransız ekmeği parçaları[quake vmax=30 hmax=0 time=400] boğazıma takılacak gibi oluyor."
+
+#: 学校・3日目-26.ks:498
+msgctxt "page43.3"
+msgid "H-Himuro Kane is as frightening as Tohsaka Rin is careless...!"
+msgstr "H-Himuro Kane, Tohsaka Rin'in dikkatsizliği kadar ürkütücü...!"
+
+#: 学校・3日目-26.ks:499
+msgctxt "page43.4"
+msgid "I don't mind making it for her, but I told her to hide it carefully!"
+msgstr "Ona yapmaktan şikayetim yok ama iyi saklamasını söylemiştim!"
+
+#. ses: SCH0326_MAK_00eb9  (Makidera)
+#: 学校・3日目-26.ks:514
+msgctxt "page44.0"
+msgid "“W-What did you just say!!!!?[rf]"
+msgstr "“N-Ne dedin sen az önce!!!!?[rf]"
+
+#. ses: SCH0326_MAK_00eba  (Makidera)
+#: 学校・3日目-26.ks:516
+msgctxt "page44.1"
+msgid "T-T-Tohsaka, she even lets Emiya do that!? I knew she liked taking the easy way out, but...!"
+msgstr "T-T-Tohsaka, Emiya'nın bunu yapmasına bile izin mi veriyor!? Kolaya kaçmayı sevdiğini biliyordum ama...!"
+
+#. ses: SCH0326_MAK_00ebb  (Makidera)
+#: 学校・3日目-26.ks:518
+msgctxt "page44.2"
+msgid "What is this!? That sounds almost like they are dating!”"
+msgstr "Bu da ne!? Sanki flört ediyorlarmış gibi!”"
+
+#. ses: SCH0326_HIM_00ebc  (Himuro)
+#: 学校・3日目-26.ks:527
+msgctxt "page45.0"
+msgid "“Makinoji. Not \"like,\" those two probably are going out, don't you think?”"
+msgstr "“Makinoji. “Gibi” değil, o ikisi büyük ihtimalle çıkıyor, sence de öyle değil mi?”"
+
+#. ses: SCH0326_YUK_00ebd  (Yukika)
+#: 学校・3日目-26.ks:530
+msgctxt "page45.1"
+msgid "“What...?[waitvoice time=1000][chgfg time=300 storage=由紀香制服01f(近) textoff=0] Wa, waah...”"
+msgstr "“Ne...?[waitvoice time=1000][chgfg time=300 storage=由紀香制服01f(近) textoff=0] Va, vaaa...”"
+
+#. ses: SCH0326_MAK_00ebe  (Makidera)
+#: 学校・3日目-26.ks:533
+msgctxt "page45.2"
+msgid "“I won't accept it! That arrogant, stubborn girl would never go out with some gallant helper type!"
+msgstr "“Kabul etmiyorum! O kibirli, inatçı kız asla yardımsever, centilmen bir tiple çıkmaz!"
+
+#. ses: SCH0326_MAK_00ebf  (Makidera)
+#: 学校・3日目-26.ks:536
+msgctxt "page45.3"
+msgid "A girl like Tohsaka can't have friends! Even if she had some, it would only be people like me who intend to use her!”"
+msgstr "Tohsaka gibi bir kızın arkadaşı olamaz! Olsa bile ancak onu kullanmak isteyen benim gibiler olur!”"
+
+#. ses: SCH0326_HIM_00ec0  (Himuro)
+#: 学校・3日目-26.ks:539
+msgctxt "page45.4"
+msgid "“...Yet, as a matter of fact, twice a week, Miss Tohsaka comes to school with an Emiya-marked lunchbox.”"
+msgstr "“...Oysa gerçek şu ki, Bayan Tohsaka haftada iki kez üstünde Emiya damgası olan bir yemek kutusuyla okula geliyor.”"
+
+#. ses: SCH0326_MAK_00ec1  (Makidera)
+#: 学校・3日目-26.ks:544
+msgctxt "page46.0"
+msgid "“Gwah! S-So she's trying to seduce Emiya with her charms! Um, that's um, um... Crap, what's the word for it again!?"
+msgstr "“Gvah! D-Demek cazibesiyle Emiya'yı baştan çıkarmaya çalışıyor! Şey, o şey, şey... Lanet olsun, neydi onun adı!?"
+
+#. ses: SCH0326_MAK_00ec2  (Makidera)
+#: 学校・3日目-26.ks:547
+msgctxt "page46.1"
+msgid "Come on, Yuki-cchi!”"
+msgstr "Hadi ama Yuki-cchi!”"
+
+#. ses: SCH0326_YUK_00ec3  (Yukika)
+#: 学校・3日目-26.ks:550
+msgctxt "page46.2"
+msgid "“Huh, me!?"
+msgstr "“Ha, ben mi!?"
+
+#. ses: SCH0326_YUK_00ec4  (Yukika)
+#: 学校・3日目-26.ks:553
+msgctxt "page46.3"
+msgid "...Um... Are you trying to say she lacks moral integrity...?”"
+msgstr "...Şey... Ahlaki bütünlükten yoksun demeye mi çalışıyorsun...?”"
+
+#. ses: SCH0326_MAK_00ec5  (Makidera)
+#: 学校・3日目-26.ks:558
+msgctxt "page47.0"
+msgid "“That's it! You are just [ruby text=\"You are already dead\"]one of the hundred!"
+msgstr "“Tamam işte! Sen sadece [ruby text=\"Sen çoktan öldün\"]yüzde birsin!"
+
+#. ses: SCH0326_MAK_00ec6  (Makidera)
+#: 学校・3日目-26.ks:561
+msgctxt "page47.1"
+msgid "O-Okay... Here, Emiya-kun...? I'd rather not do this, but here's my yogurt, okay?"
+msgstr "T-Tamam... Buyur Emiya-kun...? Pek istemiyorum ama al, benim yoğurdum, tamam mı?"
+
+#. ses: SCH0326_MAK_00ec7  (Makidera)
+#: 学校・3日目-26.ks:564
+msgctxt "page47.2"
+msgid "Eat it!”"
+msgstr "Ye şunu!”"
+
+#. ses: SCH0326_SHI_00ec8  (Shirou)
+#: 学校・3日目-26.ks:566
+msgctxt "page47.3"
+msgid "“No thanks. I already got some from Saegusa-san a minute ago.”"
+msgstr "“Yok, sağ ol. Az önce Saegusa-san'dan aldım zaten.”"
+
+#. ses: SCH0326_MAK_00ec9  (Makidera)
+#: 学校・3日目-26.ks:574
+msgctxt "page48.0"
+msgid "“G-Grrr![waitvoice time=2700][wm canskip=0][chgfg time=300 storage=蒔寺制服02b(近) textoff=0] S-So you're saying you won't be swayed by my charm!? Come on, it's prune flavor, not very yummy, but eat it already...!”"
+msgstr "“G-Grrr![waitvoice time=2700][wm canskip=0][chgfg time=300 storage=蒔寺制服02b(近) textoff=0] D-Demek cazibeme kapılmayacağını söylüyorsun ha!? Hadi ama, kuru erikli, pek lezzetli değil ama ye artık şunu...!”"
+
+#. ses: SCH0326_YUK_00eca  (Yukika)
+#: 学校・3日目-26.ks:577
+msgctxt "page48.1"
+msgid "“Stop pressuring him, Maki-chan.”"
+msgstr "“Üstüne gitme Maki-chan.”"
+
+#. ses: SCH0326_HIM_00ecb  (Himuro)
+#: 学校・3日目-26.ks:580
+msgctxt "page48.2"
+msgid "“...Yukika. Try to imagine how Makidera feels... How sad.”"
+msgstr "“...Yukika. Makidera'nın ne hissettiğini bir düşün... Ne hazin.”"
+
+#. ses: SCH0326_SHI_00ecc  (Shirou)
+#: 学校・3日目-26.ks:586
+msgctxt "page49.0"
+msgid "Looks like something snapped in Makidera's head."
+msgstr "Makidera'nın kafasında bir şeyler koptu galiba."
+
+#: 学校・3日目-26.ks:587
+msgctxt "page49.1"
+msgid "Well, it was probably Himuro who did it, but the fallout will come to me alone."
+msgstr "Eh, büyük ihtimalle koparan Himuro'ydu ama faturası yalnız bana kesilecek."
+
+#: 学校・3日目-26.ks:588
+msgctxt "page49.2"
+msgid "...It's time to retreat."
+msgstr "...Geri çekilme vakti."
+
+#: 学校・3日目-26.ks:589
+msgctxt "page49.3"
+msgid "I've eaten my lunch, so let's go return the favor."
+msgstr "Öğle yemeğimi yedim, o halde gidip iyiliğin karşılığını ödeyelim."
+
+#. ses: SCH0326_SHI_00ecd  (Shirou)
+#: 学校・3日目-26.ks:593
+msgctxt "page50.0"
+msgid "“Well, I should be going soon."
+msgstr "“Eh, ben artık gideyim."
+
+#. ses: SCH0326_SHI_00ece  (Shirou)
+#: 学校・3日目-26.ks:595
+msgctxt "page50.1"
+msgid "Saegusa, thanks for lunch. The salmon and bread were both delicious.”"
+msgstr "Saegusa, öğle yemeği için teşekkürler. Somon da ekmek de çok lezzetliydi.”"
+
+#. ses: SCH0326_YUK_00ecf  (Yukika)
+#: 学校・3日目-26.ks:598
+msgctxt "page50.2"
+msgid "“Oh, it was nothing.”"
+msgstr "“Aa, lafı olmaz.”"
+
+#. ses: SCH0326_HIM_00ed0  (Himuro)
+#: 学校・3日目-26.ks:601
+msgctxt "page50.3"
+msgid "“...Don't worry about Makinoji and Tohsaka, Emiya.”"
+msgstr "“...Makinoji ile Tohsaka'yı dert etme Emiya.”"
+
+#. ses: SCH0326_MAK_00ed1  (Makidera)
+#: 学校・3日目-26.ks:604
+msgctxt "page50.4"
+msgid "“G-Grrr! You're an eyesore, just as I thought, Emiya!”"
+msgstr "“G-Grrr! Düşündüğüm gibi, gözüme diken gibi batıyorsun Emiya!”"
+
+#: 学校・3日目-26.ks:612
+msgctxt "page51.0"
+msgid "...Alright then, let's do our best and get to work."
+msgstr "...Peki o zaman, elimizden geleni yapıp işe koyulalım."
+
+#: 学校・3日目-26.ks:613
+msgctxt "page51.1"
+msgid "For the hurdles, I'll need to grab the grease and oil spray from the tool shed[line len=3]"
+msgstr "Engeller için alet kulübesinden gres ve sprey yağ almam gerekecek[line len=3]"
+

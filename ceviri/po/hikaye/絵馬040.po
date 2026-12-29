@@ -1,0 +1,113 @@
+# Fate/hollow ataraxia - 絵馬040.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬040.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMA__40_RIN_0000  (Rin)
+#: 絵馬040.ks:5
+msgctxt "page0.0"
+msgid "“Congratulations.[br]　You finished everything.”"
+msgstr "“Tebrikler.[br]　Her şeyi bitirdin.”"
+
+#. ses: EMA__40_RIN_0010  (Rin)
+#: 絵馬040.ks:10
+msgctxt "page1.0"
+msgid "“The hot afternoon of that summer, the chilled rain of evening, the asphalt of twilight wrapped in silence.[br] All of it became part your distant memories.”"
+msgstr "“O yazın sıcak öğleden sonrası, akşamın serin yağmuru, sessizliğe bürünmüş alacakaranlık asfaltı.[br] Hepsi uzak anılarının bir parçası oldu.”"
+
+#. ses: EMA__40_SAV_0000  (Saber)
+#: 絵馬040.ks:15
+msgctxt "page2.0"
+msgid "“That is the beautiful treasure called memory.[br]　You persevered well.”"
+msgstr "“Anı denen güzel hazine işte budur.[br]　İyi sebat ettin.”"
+
+#. ses: EMA__40_ARC_0000  (Archer)
+#: 絵馬040.ks:20
+msgctxt "page3.0"
+msgid "“...Well, if we look at it objectively, you were just silently operating a mouse to complete these ema.”"
+msgstr "“...Eh, tarafsız bakarsak, bu emaları tamamlamak için sessizce fare kullanıp durdun sadece.”"
+
+#. ses: EMA__40_RIN_0020  (Rin)
+#: 絵馬040.ks:34
+msgctxt "page4.0"
+msgid "“Although we've said it a lot, congratulations![br][wait canskip=0 time=400]　Well, don't worry about the omikuji though.”"
+msgstr "“Çok kez söyledik ama, tebrikler![br][wait canskip=0 time=400]　Neyse, omikujiyi de dert etme.”"
+
+#. ses: EMA__40_RIN_0030  (Rin)
+#: 絵馬040.ks:38
+msgctxt "page5.0"
+msgid "“Even by yourself,[move textoff=0 time=120 path=(517,64,255)(517,44,255)(517,57,255)(517,44,255) storage=凛巫女服01b(中) accel=0] you'll manage, won't you?[br][wm canskip=0] You won't line up your gathered ema by your bedside,[move textoff=0 time=120 path=(517,64,255)(517,44,255)(517,57,255)(517,44,255) storage=凛巫女服01b(中) accel=0] and get uneasy...[br]　if you don't count them every single day... right?”"
+msgstr "“Tek başına da[move textoff=0 time=120 path=(517,64,255)(517,44,255)(517,57,255)(517,44,255) storage=凛巫女服01b(中) accel=0] idare edersin, değil mi?[br][wm canskip=0] Topladığın emaları yatağının başucuna dizip,[move textoff=0 time=120 path=(517,64,255)(517,44,255)(517,57,255)(517,44,255) storage=凛巫女服01b(中) accel=0] her gün saymazsan...[br]　huzursuz olmazsın... değil mi?”"
+
+#. ses: EMA__40_SAV_0010  (Saber)
+#: 絵馬040.ks:43
+msgctxt "page6.0"
+msgid "“You ought to have realized that there are ways of life other than omikuji and ema.”"
+msgstr "“Omikuji ve emadan başka yaşam biçimleri de olduğunu fark etmiş olman gerek.”"
+
+#. ses: EMA__40_ARC_0010  (Archer)
+#: 絵馬040.ks:48
+msgctxt "page7.0"
+msgid "“Yes, really now. I pray that is the case from the bottom of my heart.”"
+msgstr "“Evet, gerçekten. Bunun böyle olmasını yürekten diliyorum.”"
+
+#. ses: EMA__40_RIN_0040  (Rin)
+#: 絵馬040.ks:62
+msgctxt "page8.0"
+msgid "“Though this unrefined outsider is being annoying...[br][wait canskip=0 time=600][chgfg time=300 storage=凛巫女服01g2(中)]　Well then, it's already time for us to go.”"
+msgstr "“Şu görgüsüz yabancı can sıkıyor ama...[br][wait canskip=0 time=600][chgfg time=300 storage=凛巫女服01g2(中)]　Eh, gitme vaktimiz geldi bile.”"
+
+#. ses: EMA__40_RIN_0050  (Rin)
+#: 絵馬040.ks:67
+msgctxt "page9.0"
+msgid "“The next time you visit these grounds, the cherry blossoms will be fluttering.”"
+msgstr "“Bu topraklara bir dahaki gelişinde kiraz çiçekleri uçuşuyor olacak.”"
+
+#. ses: EMA__40_SAV_0020  (Saber)
+#: 絵馬040.ks:72
+msgctxt "page10.0"
+msgid "“However, you should be able to find them.[br][wait canskip=0 time=400][chgfg time=300 storage=セイバー巫女服01a(中)]　The dear scenes that you have watched in the past. In your heart, right next to the memories of us[line len=3]”"
+msgstr "“Yine de onları bulabilmelisin.[br][wait canskip=0 time=400][chgfg time=300 storage=セイバー巫女服01a(中)]　Geçmişte izlediğin o sevgili sahneleri. Kalbinde, bizimle olan anıların hemen yanında[line len=3]”"
+
+#. ses: EMA__40_ARC_0020  (Archer)
+#: 絵馬040.ks:77
+msgctxt "page11.0"
+msgid "“...Wait, wait, wait, really!?”"
+msgstr "“...Dur, dur, dur, sahiden mi!?”"
+
+#. ses: EMA__40_RIN_0060  (Rin)
+#: 絵馬040.ks:101
+msgctxt "page12.0"
+msgid "“Well,[wait canskip=0 time=800] it's already time to say goodbye.”"
+msgstr "“Eh,[wait canskip=0 time=800] veda vakti geldi bile.”"
+
+#. ses: EMA__40_SAV_0030  (Saber)
+#: 絵馬040.ks:106
+msgctxt "page13.0"
+msgid "“Then, take care. Let us meet again.”"
+msgstr "“O halde kendine iyi bak. Yine görüşelim.”"
+
+#. ses: EMA__40_RIN_0070  (Rin)
+#: 絵馬040.ks:111
+msgctxt "page14.0"
+msgid "“Bye-bye.”"
+msgstr "“Bay bay.”"
+
+#. ses: EMA__40_ARC_0030  (Archer)
+#: 絵馬040.ks:122
+msgctxt "page15.0"
+msgid "“I don't really get it, but... that's what they say!"
+msgstr "“Pek anlamıyorum ama... onlar böyle diyor!"
+
+#. ses: EMA__40_ARC_0031  (Archer)
+#: 絵馬040.ks:125
+msgctxt "page15.1"
+msgid "Farewell[line len=3]!”"
+msgstr "Elveda[line len=3]!”"
+

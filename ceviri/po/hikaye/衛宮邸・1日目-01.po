@@ -1,0 +1,499 @@
+# Fate/hollow ataraxia - 衛宮邸・1日目-01.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・1日目-01.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・1日目-01.ks:5
+msgctxt "page0.0"
+msgid "Well then."
+msgstr "Pekala."
+
+#: 衛宮邸・1日目-01.ks:6
+msgctxt "page0.1"
+msgid "I have some spare time, so let's clean up the room."
+msgstr "Biraz boş vaktim var, hadi odayı toplayalım."
+
+#: 衛宮邸・1日目-01.ks:7
+msgctxt "page0.2"
+msgid "I don't have a lot of stuff, so it shouldn't take too long."
+msgstr "Pek fazla eşyam yok, o yüzden uzun sürmez."
+
+#. ses: EMI0101_SHI_0317c  (Shirou)
+#: 衛宮邸・1日目-01.ks:9
+msgctxt "page0.3"
+msgid "“Or so I think...”"
+msgstr "“Ya da öyle sanıyorum...”"
+
+#: 衛宮邸・1日目-01.ks:10
+msgctxt "page0.4"
+msgid "Day by day, the amount of stuff is mysteriously increasing."
+msgstr "Eşya miktarı günden güne esrarengiz biçimde artıyor."
+
+#: 衛宮邸・1日目-01.ks:11
+msgctxt "page0.5"
+msgid "As if rabbits start breeding junk in here whenever I look away."
+msgstr "Sanki gözümü ne zaman ayırsam tavşanlar burada ıvır zıvır doğuruyor."
+
+#. ses: EMI0101_SHI_0317d  (Shirou)
+#: 衛宮邸・1日目-01.ks:15
+msgctxt "page1.0"
+msgid "“...Rabbits, mice, whatever.”"
+msgstr "“...Tavşan, fare, her neyse.”"
+
+#: 衛宮邸・1日目-01.ks:16
+msgctxt "page1.1"
+msgid "I know the source of this influx."
+msgstr "Bu akının kaynağını biliyorum."
+
+#: 衛宮邸・1日目-01.ks:17
+msgctxt "page1.2"
+msgid "I know, but I can't do anything about it."
+msgstr "Biliyorum ama elimden bir şey gelmiyor."
+
+#. ses: EMI0101_SHI_0317e  (Shirou)
+#: 衛宮邸・1日目-01.ks:21
+msgctxt "page2.0"
+msgid "“Well, let's start with some vacuuming.”"
+msgstr "“Peki, biraz süpürmeyle başlayalım.”"
+
+#: 衛宮邸・1日目-01.ks:22
+msgctxt "page2.1"
+msgid "However, once I get the vacuum cleaner out, I spontaneously get the urge to clean the neighboring rooms, then other rooms, and so on. In the end, I'll only be satisfied after cleaning the entire main wing."
+msgstr "Ne var ki elektrik süpürgesini çıkarır çıkarmaz içimden yan odaları, sonra öteki odaları, derken her yeri temizlemek geliyor. Sonunda bütün ana kanadı temizlemeden tatmin olmuyorum."
+
+#: 衛宮邸・1日目-01.ks:23
+msgctxt "page2.2"
+msgid "...Cleaning is really relaxing. Gotta be careful and stop at the right time."
+msgstr "...Temizlik gerçekten rahatlatıcı. Dikkatli olup doğru zamanda bırakmak lazım."
+
+#: 衛宮邸・1日目-01.ks:31
+msgctxt "page3.0"
+msgid "As I'm advancing forward with the roar of the vacuum cleaner..."
+msgstr "Süpürgenin gürültüsüyle ilerlerken..."
+
+#: 衛宮邸・1日目-01.ks:36
+msgctxt "page3.1"
+msgid "Ahh, stuff is piling up, wait... The culprit is discovered!"
+msgstr "Aah, eşya yığılıyor, dur... Suçlu ortaya çıktı!"
+
+#: 衛宮邸・1日目-01.ks:37
+msgctxt "page3.2"
+msgid "As I was wondering what kind of junk she'd bring today[line len=3]"
+msgstr "Bugün ne tür bir ıvır zıvır getirecek diye merak ederken[line len=3]"
+
+#. ses: EMI0101_TIG_0317f  (Taiga)
+#: 衛宮邸・1日目-01.ks:44
+msgctxt "page4.0"
+msgid "“Oh? Whatcha doing, Shirou?”"
+msgstr "“Oh? Ne yapıyorsun, Shirou?”"
+
+#. ses: EMI0101_SHI_03180  (Shirou)
+#: 衛宮邸・1日目-01.ks:46
+msgctxt "page4.1"
+msgid "“I thought I'd clean up a bit.”"
+msgstr "“Biraz ortalığı toplayayım dedim.”"
+
+#. ses: EMI0101_TIG_03181  (Taiga)
+#: 衛宮邸・1日目-01.ks:49
+msgctxt "page4.2"
+msgid "“Ah, okay. Then I'll leave it to you[line len=3]”"
+msgstr "“Ah, tamam. O zaman sana bırakıyorum[line len=3]”"
+
+#. ses: EMI0101_SHI_03182  (Shirou)
+#: 衛宮邸・1日目-01.ks:54
+msgctxt "page4.3"
+msgid "“Now just wait a moment.”"
+msgstr "“Bir dakika bakalım.”"
+
+#. ses: -  (Shirou)
+#: 衛宮邸・1日目-01.ks:56
+msgctxt "page4.4"
+msgid "Don't just drop off boxes of junk in my room and escape."
+msgstr "Odama koliler dolusu ıvır zıvır bırakıp kaçmak yok."
+
+#. ses: EMI0101_SHI_03183  (Shirou)
+#: 衛宮邸・1日目-01.ks:60
+msgctxt "page5.0"
+msgid "“What is that, Fuji-nee?”"
+msgstr "“O ne, Fuji-nee?”"
+
+#. ses: EMI0101_TIG_03184  (Taiga)
+#: 衛宮邸・1日目-01.ks:64
+msgctxt "page5.1"
+msgid "“Huh? Oh, you know, Shirou, I just thought you might need it for winter hibernation.”"
+msgstr "“Ha? Hani, Shirou, kış uykusunda lazım olur diye düşündüm.”"
+
+#. ses: EMI0101_SHI_03185  (Shirou)
+#: 衛宮邸・1日目-01.ks:69
+msgctxt "page6.0"
+msgid "Heheh, I'm not the kind of creature that can do a handy thing like that."
+msgstr "Hehe, ben öyle kullanışlı bir şeyi yapabilen türden bir yaratık değilim."
+
+#: 衛宮邸・1日目-01.ks:70
+msgctxt "page6.1"
+msgid "Besides, random junk isn't very useful when preparing for hibernation."
+msgstr "Hem rastgele ıvır zıvır kış uykusuna hazırlanırken pek işe yaramaz."
+
+#. ses: EMI0101_SHI_03186  (Shirou)
+#: 衛宮邸・1日目-01.ks:74
+msgctxt "page7.0"
+msgid "“...Fuji-nee. My room happens to be neither a nest nor some kind of beaver's dam... Or should I say a crow's nest.”"
+msgstr "“...Fuji-nee. Odam ne bir yuva ne de bir tür kunduz barajı... Ya da karga yuvası mı demeliyim.”"
+
+#. ses: EMI0101_TIG_03187  (Taiga)
+#: 衛宮邸・1日目-01.ks:79
+msgctxt "page8.0"
+msgid "“Mmm... Now that you mention it, that does seem to be so."
+msgstr "“Mmm... Sen söyleyince öyle gibi gerçekten."
+
+#. ses: EMI0101_TIG_03188  (Taiga)
+#: 衛宮邸・1日目-01.ks:81
+msgctxt "page8.1"
+msgid "But you shouldn't underestimate the crows nowadays, you know? They're wild animals with an insurmountable will to live, they even make nests on laundry hangers.”"
+msgstr "Ama bugünlerde kargaları hafife almamalısın, biliyor musun? Alt edilemez bir yaşama azmi olan yabani hayvanlar onlar, çamaşır askılarına bile yuva yapıyorlar.”"
+
+#: 衛宮邸・1日目-01.ks:84
+msgctxt "page9.0"
+msgid "Really? Even on laundry hangers... Sounds like quite a feat."
+msgstr "Gerçekten mi? Çamaşır askılarına bile ha... Epey marifet."
+
+#: 衛宮邸・1日目-01.ks:85
+msgctxt "page9.1"
+msgid "I guess crows are quite clever, or, rather, their ability to adapt is quite impressive."
+msgstr "Kargalar gerçekten zeki demek, daha doğrusu uyum yetenekleri epey etkileyici."
+
+#. ses: EMI0101_SHI_03189  (Shirou)
+#: 衛宮邸・1日目-01.ks:87
+msgctxt "page9.2"
+msgid "“Well, anyhow...”"
+msgstr "“Neyse, her halükarda...”"
+
+#: 衛宮邸・1日目-01.ks:90
+msgctxt "page10.0"
+msgid "My room isn't meant to be storage space."
+msgstr "Odam depo olsun diye yapılmadı."
+
+#: 衛宮邸・1日目-01.ks:91
+msgctxt "page10.1"
+msgid "Even the garden storehouse is being converted into a junkyard with Fuji-nee's involvement. No way I'm going to let her personal storage space expand this far. If you want to make a nest, do it at your own house, please..."
+msgstr "Fuji-nee'nin karışmasıyla bahçedeki depo bile hurdalığa dönüyor. Kişisel deposunu bu kadar genişletmesine izin verecek değilim. Yuva yapacaksan lütfen kendi evinde yap..."
+
+#. ses: EMI0101_SHI_0318a  (Shirou)
+#: 衛宮邸・1日目-01.ks:95
+msgctxt "page11.0"
+msgid "“...Mmph. Could it be that you're the one preparing to hibernate in my room, Fuji-nee?”"
+msgstr "“...Mmph. Yoksa odamda kış uykusuna hazırlanan sen misin, Fuji-nee?”"
+
+#. ses: EMI0101_TIG_0318b  (Taiga)
+#: 衛宮邸・1日目-01.ks:99
+msgctxt "page11.1"
+msgid "“Maybe? Do tigers hibernate too?”"
+msgstr "“Belki? Kaplanlar da kış uykusuna yatar mı?”"
+
+#. ses: EMI0101_SHI_0318c  (Shirou)
+#: 衛宮邸・1日目-01.ks:101
+msgctxt "page11.2"
+msgid "“That would be bears... I have a feeling that tigers don't.”"
+msgstr "“O ayılardır... Kaplanların yatmadığını sanıyorum.”"
+
+#. ses: -  (Shirou)
+#: 衛宮邸・1日目-01.ks:103
+msgctxt "page11.3"
+msgid "If they do, she'd probably be preparing to follow suit, wouldn't she?"
+msgstr "Yatsalar herhalde o da peşlerinden gitmeye hazırlanırdı, değil mi?"
+
+#: 衛宮邸・1日目-01.ks:104
+msgctxt "page11.4"
+msgid "...Well, knowing her, she'd at least fake it no problem."
+msgstr "...Eh, onu tanıdığım kadarıyla en azından numarasını sorunsuz yapar."
+
+#. ses: EMI0101_TIG_0318d  (Taiga)
+#: 衛宮邸・1日目-01.ks:109
+msgctxt "page12.0"
+msgid "“Ah, that sounds nice, hibernating animals. Nothing but sleep all winter long. I'm a little envious.”"
+msgstr "“Ah, ne güzel olurdu, kış uykusuna yatan hayvanlar. Bütün kış yalnızca uyku. Biraz kıskanıyorum.”"
+
+#. ses: EMI0101_SHI_0318e  (Shirou)
+#: 衛宮邸・1日目-01.ks:111
+msgctxt "page12.1"
+msgid "“Hibernation, you say... That's when they have to eat lots in autumn, then become all skin and bones by spring.”"
+msgstr "“Kış uykusu diyorsun... O zaman sonbaharda bol bol yiyip ilkbaharda bir deri bir kemik kalman gerekir.”"
+
+#. ses: EMI0101_TIG_0318f  (Taiga)
+#: 衛宮邸・1日目-01.ks:116
+msgctxt "page13.0"
+msgid "“Eat till you drop in the fall, when the skies are clear and horses grow stout, so to speak, then don't have to be on a diet in spring!?”"
+msgstr "“Yani gökyüzü berrak, atlar semirirken sonbaharda çatlayana kadar ye, sonra ilkbaharda rejim yapmana bile gerek kalmasın!?”"
+
+#: 衛宮邸・1日目-01.ks:118
+msgctxt "page13.1"
+msgid "Wow. This is what's called \"positive thinking.\""
+msgstr "Vay. “Olumlu düşünme” dedikleri bu işte."
+
+#. ses: EMI0101_TIG_03190  (Taiga)
+#: 衛宮邸・1日目-01.ks:123
+msgctxt "page14.0"
+msgid "“I'm starting to like the idea of hibernation even more.”"
+msgstr "“Kış uykusu fikri giderek daha çok hoşuma gidiyor.”"
+
+#. ses: EMI0101_SHI_03191  (Shirou)
+#: 衛宮邸・1日目-01.ks:125
+msgctxt "page14.1"
+msgid "“[line len=3]What about your job, eh?”"
+msgstr "“[line len=3]Peki ya işin, ha?”"
+
+#. ses: EMI0101_TIG_03192  (Taiga)
+#: 衛宮邸・1日目-01.ks:129
+msgctxt "page14.2"
+msgid "“A standard \"winter hibernation\" holiday[line len=3]Wait, there isn't one.”"
+msgstr "“Standart bir “kış uykusu” tatili[line len=3]Dur, öyle bir şey yok.”"
+
+#. ses: -  (Fujimura-sensei)
+#: 衛宮邸・1日目-01.ks:132
+msgctxt "page14.3"
+msgid "She could just use up the paid vacation time for the winter break."
+msgstr "Kış tatili için ücretli iznini kullanıverebilir."
+
+#: 衛宮邸・1日目-01.ks:133
+msgctxt "page14.4"
+msgid "Then get addicted to the joys of life under a kotatsu and become a social derelict."
+msgstr "Sonra kotatsu altında yaşamanın keyfine bağımlı olup toplumdan kopmuş bir serseriye döner."
+
+#. ses: EMI0101_SHI_03193  (Shirou)
+#: 衛宮邸・1日目-01.ks:137
+msgctxt "page15.0"
+msgid "“So, Fuji-nee... It looks like a cardboard persimmon box, but what kind of junk is inside?”"
+msgstr "“Ee, Fuji-nee... Karton bir Trabzon hurması kolisine benziyor ama içinde ne tür ıvır zıvır var?”"
+
+#. ses: EMI0101_TIG_03194  (Taiga)
+#: 衛宮邸・1日目-01.ks:140
+msgctxt "page15.1"
+msgid "“Eh? Persimmons, of course, what else?”"
+msgstr "“Eh? Trabzon hurması tabii, başka ne olacak?”"
+
+#. ses: -  (Fujimura-sensei)
+#: 衛宮邸・1日目-01.ks:142
+msgctxt "page15.2"
+msgid "Ah, well, okay[line len=3]or not."
+msgstr "Ah, peki, tamam[line len=3]ya da değil."
+
+#: 衛宮邸・1日目-01.ks:143
+msgctxt "page15.3"
+msgid "Really? Is it really persimmons?"
+msgstr "Gerçekten mi? Gerçekten hurma mı?"
+
+#. ses: EMI0101_TIG_03195  (Taiga)
+#: 衛宮邸・1日目-01.ks:148
+msgctxt "page16.0"
+msgid "“It was quite a chore carrying them all the way here～”"
+msgstr "“Onları buraya kadar taşımak epey zahmetliydi～”"
+
+#. ses: EMI0101_SHI_03196  (Shirou)
+#: 衛宮邸・1日目-01.ks:150
+msgctxt "page16.1"
+msgid "“Good work... Wait, why in my room?”"
+msgstr "“Eline sağlık... Dur, neden benim odama?”"
+
+#. ses: EMI0101_TIG_03197  (Taiga)
+#: 衛宮邸・1日目-01.ks:154
+msgctxt "page16.2"
+msgid "“The kitchen is cramped as it is, so I was looking for better storage. If I leave it in a place that no one sees though, they'll just spoil and go to waste, you know? So then I thought, hey, Shirou's room would be just perfect!”"
+msgstr "“Mutfak zaten tıkış tıkış, o yüzden daha iyi bir saklama yeri arıyordum. Ama kimsenin görmeyeceği bir yere bırakırsam bozulup heba olurlar, biliyorsun? Ben de dedim ki, hey, Shirou'nun odası tam biçilmiş kaftan!”"
+
+#. ses: EMI0101_SHI_03198  (Shirou)
+#: 衛宮邸・1日目-01.ks:158
+msgctxt "page17.0"
+msgid "“...Huh, I see."
+msgstr "“...Ya, anlıyorum."
+
+#. ses: EMI0101_SHI_03199  (Shirou)
+#: 衛宮邸・1日目-01.ks:160
+msgctxt "page17.1"
+msgid "But weren't you dropping mandarins and watermelons and whatnot all over the living room before?”"
+msgstr "Ama sen eskiden mandalina, karpuz falan ne varsa oturma odasının her yerine bırakmıyor muydun?”"
+
+#. ses: EMI0101_TIG_0319a  (Taiga)
+#: 衛宮邸・1日目-01.ks:164
+msgctxt "page17.2"
+msgid "“Well, yeah, but... now Saber-chan and Sakura-chan are also here, it'd be kind of bad to make a mess.”"
+msgstr "“Evet ama... artık Saber-chan ile Sakura-chan da burada, dağıtmak biraz ayıp olur.”"
+
+#. ses: EMI0101_SHI_0319b  (Shirou)
+#: 衛宮邸・1日目-01.ks:168
+msgctxt "page18.0"
+msgid "“...It's great that you're concerned about it, actually, but why doesn't your sympathy apply to me?"
+msgstr "“...Bunu dert etmen aslında harika ama bu anlayışın neden bana işlemiyor?"
+
+#. ses: EMI0101_SHI_0319c  (Shirou)
+#: 衛宮邸・1日目-01.ks:170
+msgctxt "page18.1"
+msgid "[line len=3]Why, you...”"
+msgstr "[line len=3]Seni var ya...”"
+
+#: 衛宮邸・1日目-01.ks:171
+msgctxt "page18.2"
+msgid "I drop the vacuum cleaner in a corner and open the box."
+msgstr "Süpürgeyi bir köşeye bırakıp koliyi açıyorum."
+
+#: 衛宮邸・1日目-01.ks:172
+msgctxt "page18.3"
+msgid "...Inside, there is a stack of shiny persimmons."
+msgstr "...İçinde parlak Trabzon hurmalarından bir yığın var."
+
+#. ses: EMI0101_TIG_0319d  (Taiga)
+#: 衛宮邸・1日目-01.ks:177
+msgctxt "page19.0"
+msgid "“\"If Shirou's going to hibernate, he'll definitely need food,\" I thought.”"
+msgstr "““Shirou kış uykusuna yatacaksa mutlaka yiyeceğe ihtiyacı olur,” diye düşündüm.”"
+
+#. ses: EMI0101_SHI_0319e  (Shirou)
+#: 衛宮邸・1日目-01.ks:179
+msgctxt "page19.1"
+msgid "“Well, no, I'm not... Is this another gift from the Fujimura Group?”"
+msgstr "“Yok, ben... Bu da mı Fujimura Grubu'ndan bir hediye?”"
+
+#. ses: EMI0101_TIG_0319f  (Taiga)
+#: 衛宮邸・1日目-01.ks:183
+msgctxt "page19.2"
+msgid "“Yep! And we still have a pile thiiis big!”"
+msgstr "“Evet! Hem de elimizde daha şuuu kadar bir yığın var!”"
+
+#: 衛宮邸・1日目-01.ks:186
+msgctxt "page20.0"
+msgid "Sounds like quite a big load must have come in."
+msgstr "Anlaşılan epey büyük bir sevkiyat gelmiş."
+
+#: 衛宮邸・1日目-01.ks:187
+msgctxt "page20.1"
+msgid "What's up with that? They're sending enough fruit for a seasonal marketplace, I think."
+msgstr "Nedir bu böyle? Sanırım mevsimlik bir pazara yetecek kadar meyve gönderiyorlar."
+
+#: 衛宮邸・1日目-01.ks:188
+msgctxt "page20.2"
+msgid "Looks like another item with a story behind it from old man Raiga."
+msgstr "İhtiyar Raiga'dan arkasında bir hikaye olan bir şey daha galiba."
+
+#. ses: EMI0101_TIG_031a0  (Taiga)
+#: 衛宮邸・1日目-01.ks:194
+msgctxt "page21.0"
+msgid "“With this much, we could even put some out to dry under the eaves outside.”"
+msgstr "“Bu kadar çok olunca bir kısmını dışarıda saçak altına asıp kurutabiliriz bile.”"
+
+#. ses: EMI0101_SHI_031a1  (Shirou)
+#: 衛宮邸・1日目-01.ks:196
+msgctxt "page21.1"
+msgid "“You only make dried persimmons out of astringent ones. And sending those raw, what kind of a dumb joke would that be...? *sigh*...”"
+msgstr "“Kuru hurma yalnızca buruk olanlardan yapılır. Onları da çiğ göndermek, ne biçim salak bir şaka olurdu o...? *of*...”"
+
+#: 衛宮邸・1日目-01.ks:199
+msgctxt "page22.0"
+msgid "Anyways, here we have two boxes of persimmons."
+msgstr "Neyse, elimizde iki koli Trabzon hurması var."
+
+#: 衛宮邸・1日目-01.ks:200
+msgctxt "page22.1"
+msgid "Picking one up, I notice it's ripe and quite soft."
+msgstr "Birini elime aldığımda olgun ve epey yumuşak olduğunu fark ediyorum."
+
+#. ses: EMI0101_SHI_031a2  (Shirou)
+#: 衛宮邸・1日目-01.ks:204
+msgctxt "page23.0"
+msgid "“It'll go to waste if we don't eat these quickly...”"
+msgstr "“Bunları çabuk yemezsek heba olacak...”"
+
+#. ses: EMI0101_TIG_031a3  (Taiga)
+#: 衛宮邸・1日目-01.ks:207
+msgctxt "page23.1"
+msgid "“Yeah, don't you think so?!"
+msgstr "“Evet, değil mi ama?!"
+
+#. ses: EMI0101_TIG_031a4  (Taiga)
+#: 衛宮邸・1日目-01.ks:209
+msgctxt "page23.2"
+msgid "Persimmons in the morning, persimmons for lunch, persimmons at night, it's a persimmon feast! So I thought I'd be a kind Onee-chan and share the fruits of fall with you, Shirou!”"
+msgstr "Sabah hurma, öğlen hurma, akşam hurma, hurma ziyafeti! Ben de iyi kalpli bir Onee-chan olup sonbaharın meyvelerini seninle paylaşayım dedim, Shirou!”"
+
+#: 衛宮邸・1日目-01.ks:212
+msgctxt "page24.0"
+msgid "Don't you mean \"dump the leftovers here\"?"
+msgstr "“Artanları buraya boşaltayım” demek istemiyor musun?"
+
+#: 衛宮邸・1日目-01.ks:213
+msgctxt "page24.1"
+msgid "But the persimmons themselves aren't bad, in fact, these are really pretty good[line len=3]"
+msgstr "Ama hurmaların kendisi fena değil, hatta bunlar gerçekten epey iyi[line len=3]"
+
+#. ses: EMI0101_SHI_031a5  (Shirou)
+#: 衛宮邸・1日目-01.ks:217
+msgctxt "page25.0"
+msgid "“Yeah, would be a real shame to just let them rot.”"
+msgstr "“Evet, çürümeye bırakmak gerçekten yazık olur.”"
+
+#. ses: EMI0101_TIG_031a6  (Taiga)
+#: 衛宮邸・1日目-01.ks:220
+msgctxt "page25.1"
+msgid "“But shouldn't it be alright? Just summon everybody for help, and it'll be gone in a second!”"
+msgstr "“Ama sorun olmaz ki? Herkesi yardıma çağır, göz açıp kapayıncaya kadar biter!”"
+
+#. ses: EMI0101_SHI_031a7  (Shirou)
+#: 衛宮邸・1日目-01.ks:222
+msgctxt "page25.2"
+msgid "“We had a quota for mandarins, but now it's persimmons... I suppose the peaches and pears were gone quickly.”"
+msgstr "“Mandalina için kotamız vardı, şimdi de hurma... Şeftalilerle armutlar çabuk bitmişti sanırım.”"
+
+#: 衛宮邸・1日目-01.ks:225
+msgctxt "page26.0"
+msgid "I recall all the fruit that our household has gone through."
+msgstr "Evimizden geçip giden bütün meyveleri hatırlıyorum."
+
+#: 衛宮邸・1日目-01.ks:226
+msgctxt "page26.1"
+msgid "We do have more consumers than we did six months ago, so I suppose it should be gone quickly."
+msgstr "Altı ay öncesine göre tüketicimiz daha fazla, o yüzden çabuk biter herhalde."
+
+#. ses: EMI0101_TIG_031a8  (Taiga)
+#: 衛宮邸・1日目-01.ks:231
+msgctxt "page27.0"
+msgid "“And I'm ready for mandarins and apples next... Sounds like Saber-chan would eat a lot, too.”"
+msgstr "“Ben de sırada mandalinayla elmaya hazırım... Saber-chan de epey yer gibi.”"
+
+#. ses: EMI0101_SHI_031a9  (Shirou)
+#: 衛宮邸・1日目-01.ks:234
+msgctxt "page27.1"
+msgid "“...Apples and persimmons can be used as ingredients, so we'll figure something out... Anyway, let's put this someplace else.”"
+msgstr "“...Elmayla hurma malzeme olarak da kullanılabilir, bir şeyler buluruz... Neyse, bunu başka yere koyalım.”"
+
+#: 衛宮邸・1日目-01.ks:237
+msgctxt "page28.0"
+msgid "It's difficult to clean up with these in the way."
+msgstr "Bunlar ortadayken temizlik yapmak zor."
+
+#: 衛宮邸・1日目-01.ks:238
+msgctxt "page28.1"
+msgid "There's an empty room in the north wing, I guess we can put them in the hallway around there."
+msgstr "Kuzey kanadında boş bir oda var, sanırım o civardaki koridora koyabiliriz."
+
+#. ses: EMI0101_TIG_031aa  (Taiga)
+#: 衛宮邸・1日目-01.ks:243
+msgctxt "page29.0"
+msgid "“One box for hiberna-...”"
+msgstr "“Bir koli kış uyku-...”"
+
+#. ses: EMI0101_SHI_031ab  (Shirou)
+#: 衛宮邸・1日目-01.ks:245
+msgctxt "page29.1"
+msgid "“I told you, I don't need that much. Here, you too.”"
+msgstr "“Söyledim ya, o kadarına ihtiyacım yok. Al, sen de tut.”"
+
+#. ses: EMI0101_TIG_031ac  (Taiga)
+#: 衛宮邸・1日目-01.ks:251
+msgctxt "page29.2"
+msgid "“Alright, alright,[waitvoice time=2918][shock vmax=20 time=800 count=3] huff!”"
+msgstr "“Tamam, tamam,[waitvoice time=2918][shock vmax=20 time=800 count=3] hop!”"
+

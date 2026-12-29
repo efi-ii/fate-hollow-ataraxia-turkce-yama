@@ -1,0 +1,296 @@
+# Fate/hollow ataraxia - 街編・2日目-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・2日目-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・2日目-05.ks:10
+msgctxt "page0.0"
+msgid "The residential district's topmost house, the Tohsaka mansion."
+msgstr "Yerleşim bölgesinin en tepesindeki ev, Tohsaka konağı."
+
+#: 街編・2日目-05.ks:11
+msgctxt "page0.1"
+msgid "With the master gone, it is now Fuyuki's haunted house in both name and reality[line len=3]"
+msgstr "Sahibi gidince artık hem adıyla hem gerçekten Fuyuki'nin perili konağı oldu[line len=3]"
+
+#. ses: CTY0205_SHI_025dc  (Shirou)
+#: 街編・2日目-05.ks:20
+msgctxt "page0.2"
+msgid "“...And to think that I'm the one who's going to be cleaning it.”"
+msgstr "“...Üstelik bunu temizleyecek olanın ben olduğumu düşünmek.”"
+
+#: 街編・2日目-05.ks:22
+msgctxt "page0.3"
+msgid "Standing in front of the gate, I look up and mutter."
+msgstr "Kapının önünde durup yukarı bakarak mırıldanıyorum."
+
+#: 街編・2日目-05.ks:23
+msgctxt "page0.4"
+msgid "Tohsaka's somewhere in Britain right now, and she asked me to come and clean the house from time to time, so I don't have much choice."
+msgstr "Tohsaka şu an Britanya'da bir yerlerde, ara sıra gelip evi temizlememi istedi, o yüzden pek bir seçeneğim yok."
+
+#: 街編・2日目-05.ks:28
+msgctxt "page1.0"
+msgid "...For that length of time I think it would be enough just to keep the doors and windows shut, but since she asked, I really should do a proper job."
+msgstr "...O kadar süre için bence kapıları ve pencereleri kapalı tutmak yeterdi, ama madem istedi, işi doğru düzgün yapmam gerek."
+
+#. ses: CTY0205_SHI_025dd  (Shirou)
+#: 街編・2日目-05.ks:32
+msgctxt "page2.0"
+msgid "“Can I finish this quickly...? Let's see...”"
+msgstr "“Bunu çabuk bitirebilir miyim...? Bakalım...”"
+
+#: 街編・2日目-05.ks:34
+msgctxt "page2.1"
+msgid "Taking out the keys, I recall the incantation to release the seal."
+msgstr "Anahtarları çıkarırken mührü kaldıran büyü sözlerini hatırlıyorum."
+
+#: 街編・2日目-05.ks:35
+msgctxt "page2.2"
+msgid "There are two layers of locks while she's absent, so anyone other than Tohsaka will find it rather difficult to enter."
+msgstr "O yokken iki katman kilit var, o yüzden Tohsaka'dan başkasının içeri girmesi epey zor."
+
+#. ses: CTY0205_SHI_025de  (Shirou)
+#: 街編・2日目-05.ks:41
+msgctxt "page3.0"
+msgid "“Abzug Bedienung Mittelstand[line len=3]”"
+msgstr "“Abzug Bedienung Mittelstand[line len=3]”"
+
+#: 街編・2日目-05.ks:42
+msgctxt "page3.1"
+msgid "...Did it deactivate?"
+msgstr "...Devre dışı kaldı mı?"
+
+#: 街編・2日目-05.ks:43
+msgctxt "page3.2"
+msgid "The key turns,[se storage=se511.wav] and I pull out a mountain of newspapers and letters that were blocking the mailbox."
+msgstr "Anahtar dönüyor,[se storage=se511.wav] ben de posta kutusunu tıkayan bir yığın gazete ve mektubu çekip çıkarıyorum."
+
+#. ses: CTY0205_SHI_025df  (Shirou)
+#: 街編・2日目-05.ks:47
+msgctxt "page3.3"
+msgid "“Wow, lots of courier and regular delivery notices[waitvoice time=2600][se storage=se521.wav][se storage=se359.wav] too... She really should have just forwarded it all to my house.”"
+msgstr "“Vay, bir sürü kurye ve normal teslimat bildirimi[waitvoice time=2600][se storage=se521.wav][se storage=se359.wav] de var... Hepsini benim evime yönlendirmeliydi aslında.”"
+
+#: 街編・2日目-05.ks:52
+msgctxt "page4.0"
+msgid "If I can't get in it'll be really funny[line len=3]not for me, though."
+msgstr "İçeri giremezsem bayağı komik olur[line len=3]gerçi benim için değil."
+
+#: 街編・2日目-05.ks:53
+msgctxt "page4.1"
+msgid "If I tell Tohsaka I wasn't able to do any cleaning because I couldn't get the key to work, who knows what kind of scolding I'd get."
+msgstr "Anahtarı işletemediğim için hiç temizlik yapamadığımı Tohsaka'ya söylersem, kim bilir ne azar yerim."
+
+#. ses: CTY0205_SHI_025e0  (Shirou)
+#: 街編・2日目-05.ks:61
+msgctxt "page5.0"
+msgid "“Ah[line len=3]it did open. Coming in...”"
+msgstr "“Ah[line len=3]açıldı işte. İçeri giriyorum...”"
+
+#: 街編・2日目-05.ks:72
+msgctxt "page6.0"
+msgid "...For a brief moment, I'm stunned."
+msgstr "...Kısa bir an nutkum tutuluyor."
+
+#: 街編・2日目-05.ks:73
+msgctxt "page6.1"
+msgid "The room, lined with a soft carpet floor, is full of expensive, antique-looking furniture."
+msgstr "Yumuşak halıyla döşeli oda, pahalı, antika görünümlü mobilyalarla dolu."
+
+#. ses: CTY0205_SHI_025e1  (Shirou)
+#: 街編・2日目-05.ks:77
+msgctxt "page7.0"
+msgid "“Wow... Where should I even start?”"
+msgstr "“Vay... Nereden başlasam ki?”"
+
+#: 街編・2日目-05.ks:79
+msgctxt "page7.1"
+msgid "Being used to a purely Japanese-style environment, I'm at wit's end."
+msgstr "Tamamen Japon tarzı bir ortama alışık olduğum için ne yapacağımı şaşırıyorum."
+
+#: 街編・2日目-05.ks:80
+msgctxt "page7.2"
+msgid "That really expensive-looking nouveau light stand over there, it looks fragile enough to break if you touch it wrong. There are tons more things like that everywhere."
+msgstr "Şuradaki fena halde pahalı görünen art nouveau lamba, yanlış dokunsan kırılacak kadar narin duruyor. Her yerde böyle bir sürü şey var."
+
+#: 街編・2日目-05.ks:81
+msgctxt "page7.3"
+msgid "Now, Sakura would be used to cleaning Western-style houses... I regret not bringing her along."
+msgstr "Sakura Batı tarzı evleri temizlemeye alışık olurdu... Onu yanımda getirmediğime pişmanım."
+
+#. ses: CTY0205_SHI_025e2  (Shirou)
+#: 街編・2日目-05.ks:85
+msgctxt "page8.0"
+msgid "“And with Rider, it'd be even more efficient... Clearly, I need help here.”"
+msgstr "“Rider'la olsa daha da verimli olurdu... Belli ki burada yardıma ihtiyacım var.”"
+
+#: 街編・2日目-05.ks:88
+msgctxt "page8.1"
+msgid "For now, let's just air it out and wipe off the dust."
+msgstr "Şimdilik havalandırıp tozunu alalım."
+
+#: 街編・2日目-05.ks:91
+msgctxt "page8.2"
+msgid "I give the room a once-over, open the shutters[se volume=30 storage=se263.wav] and open the windows."
+msgstr "Odaya bir göz gezdirip kepenkleri açıyor,[se volume=30 storage=se263.wav] pencereleri de açıyorum."
+
+#: 街編・2日目-05.ks:92
+msgctxt "page8.3"
+msgid "Hm, it really is kinda dusty[line len=3]"
+msgstr "Hmm, cidden biraz tozlu[line len=3]"
+
+#. ses: CTY0205_SHI_025e3  (Shirou)
+#: 街編・2日目-05.ks:103
+msgctxt "page9.0"
+msgid "“Now then... I guess the cleaning supplies are down below?”"
+msgstr "“Pekala... Temizlik malzemeleri aşağıda olmalı herhalde?”"
+
+#: 街編・2日目-05.ks:105
+msgctxt "page9.1"
+msgid "Probably in the storage room under the stairs."
+msgstr "Büyük ihtimalle merdiven altındaki depoda."
+
+#: 街編・2日目-05.ks:106
+msgctxt "page9.2"
+msgid "Which reminds me, Tohsaka did tell me something really mean... She said that if I become her live-in apprentice, I would have to sleep in that storage room. Am I a maid, or maybe some kind of boy wizard or something?"
+msgstr "Aklıma gelmişken, Tohsaka bana çok kötü bir şey söylemişti... Yatılı çırağı olursam o depoda uyumak zorunda kalacağımı. Ben hizmetçi miyim, yoksa bir tür büyücü oğlan falan mı?"
+
+#. ses: CTY0205_SHI_025e4  (Shirou)
+#: 街編・2日目-05.ks:113
+msgctxt "page10.0"
+msgid "“Alright, let's give it a try[line len=3]”"
+msgstr "“Pekala, bir deneyelim[line len=3]”"
+
+#: 街編・2日目-05.ks:117
+msgctxt "page10.1"
+msgid "Flapping the brush, I dust the room."
+msgstr "Fırçayı sallaya sallaya odanın tozunu alıyorum."
+
+#: 街編・2日目-05.ks:120
+msgctxt "page10.2"
+msgid "Rather than just cleaning,[se volume=50 storage=se312.wav][se volume=50 storage=se190.wav] this is more like going sightseeing in Tohsaka's house for the year-end cleaning ceremony."
+msgstr "Temizlikten çok,[se volume=50 storage=se312.wav][se volume=50 storage=se190.wav] yıl sonu temizliği törenine Tohsaka'nın evinde turistik gezi yapmaya benziyor bu."
+
+#. ses: CTY0205_SHI_025e5  (Shirou)
+#: 街編・2日目-05.ks:126
+msgctxt "page11.0"
+msgid "“Right, the basement[line len=3]”"
+msgstr "“Doğru ya, bodrum[line len=3]”"
+
+#: 街編・2日目-05.ks:129
+msgctxt "page11.1"
+msgid "I look through the bunch of keys for the one to the basement[line len=3]there it is."
+msgstr "Anahtar destesinde bodrumunkini arıyorum[line len=3]işte burada."
+
+#: 街編・2日目-05.ks:130
+msgctxt "page11.2"
+msgid "Western-style houses are also grand for having basements."
+msgstr "Batı tarzı evler bodrumları olduğu için de muhteşemdir."
+
+#: 街編・2日目-05.ks:131
+msgctxt "page11.3"
+msgid "Movies and novels tell me that a mansion's basement should have a wine cellar or stuff like that."
+msgstr "Filmlerden ve romanlardan öğrendiğime göre bir konağın bodrumunda şarap mahzeni falan olmalı."
+
+#: 街編・2日目-05.ks:135
+msgctxt "page11.4"
+msgid "...What should I do if it has a dungeon?"
+msgstr "...Zindan varsa ne yapacağım?"
+
+#. ses: CTY0205_SHI_025e6  (Shirou)
+#: 街編・2日目-05.ks:145
+msgctxt "page12.0"
+msgid "“......Here?”"
+msgstr "“......Burası mı?”"
+
+#: 街編・2日目-05.ks:147
+msgctxt "page12.1"
+msgid "Even if it's pretty much the same as the storehouse at our place, the tension of knowing that many rituals have been held here makes me hold my breath."
+msgstr "Bizim evdeki depodan pek farkı olmasa da, burada pek çok ritüel yapıldığını bilmenin gerginliği nefesimi tutmama sebep oluyor."
+
+#: 街編・2日目-05.ks:148
+msgctxt "page12.2"
+msgid "Thinking of what Tohsaka must have done here stirs deep emotions."
+msgstr "Tohsaka'nın burada yapmış olabileceklerini düşünmek derin duygular uyandırıyor."
+
+#: 街編・2日目-05.ks:152
+msgctxt "page13.0"
+msgid "However, that's not what caught my eye."
+msgstr "Ancak gözüme takılan bu değil."
+
+#. ses: CTY0205_SHI_025e7  (Shirou)
+#: 街編・2日目-05.ks:157
+msgctxt "page13.1"
+msgid "“Dumbbells? Here, of all places?”"
+msgstr "“Dambıl mı? Onca yer varken burada mı?”"
+
+#: 街編・2日目-05.ks:160
+msgctxt "page13.2"
+msgid "What's athletic equipment doing here, I wonder."
+msgstr "Spor aletinin burada ne işi var acaba."
+
+#: 街編・2日目-05.ks:161
+msgctxt "page13.3"
+msgid "I'm not sure how to comment on its presence."
+msgstr "Varlığı hakkında nasıl yorum yapacağımı bilemiyorum."
+
+#: 街編・2日目-05.ks:162
+msgctxt "page13.4"
+msgid "Actually, Tohsaka did say that she was doing pushups and situps before going to sleep. Sooner or later, she'll bring in all sorts of equipment, and it'll look just like a gym..."
+msgstr "Aslında Tohsaka yatmadan önce şınav ve mekik çektiğini söylemişti. Er ya da geç her türlü aleti getirecek ve burası tıpkı bir spor salonuna benzeyecek..."
+
+#. ses: CTY0205_SHI_025e8  (Shirou)
+#: 街編・2日目-05.ks:166
+msgctxt "page14.0"
+msgid "“...Okay, maybe she wouldn't go that far.”"
+msgstr "“...Tamam, belki o kadar ileri gitmez.”"
+
+#: 街編・2日目-05.ks:167
+msgctxt "page14.1"
+msgid "The dumbbells don't suit her room, so she probably decided to put them here."
+msgstr "Dambıllar odasına yakışmıyor, o yüzden muhtemelen buraya koymaya karar verdi."
+
+#: 街編・2日目-05.ks:168
+msgctxt "page14.2"
+msgid "However... I think I've seen something even more private than the contents of her dresser."
+msgstr "Ama yine de... Sanırım onun çekmecesinin içindekilerden bile daha mahrem bir şey gördüm."
+
+#. ses: CTY0205_SHI_025e9  (Shirou)
+#: 街編・2日目-05.ks:172
+msgctxt "page15.0"
+msgid "“...Well, for now I'll leave it as it is.”"
+msgstr "“...Neyse, şimdilik olduğu gibi bırakayım.”"
+
+#: 街編・2日目-05.ks:174
+msgctxt "page15.1"
+msgid "Let's just pretend I never saw any of this."
+msgstr "Bunları hiç görmemişim gibi davranalım."
+
+#: 街編・2日目-05.ks:175
+msgctxt "page15.2"
+msgid "The house should have gotten plenty of air by now, so I guess I'll leave early."
+msgstr "Ev artık bol bol hava almış olmalı, o yüzden erken çıkayım."
+
+#. ses: CTY0205_SHI_025ea  (Shirou)
+#: 街編・2日目-05.ks:185
+msgctxt "page16.0"
+msgid "“Anfang Mittelstand. [line len=3]Right.”"
+msgstr "“Anfang Mittelstand. [line len=3]Tamam.”"
+
+#: 街編・2日目-05.ks:187
+msgctxt "page16.1"
+msgid "...Did I lock it well? It's starting to bother me again."
+msgstr "...Güzelce kilitledim mi? Yine içimi kemirmeye başladı."
+
+#: 街編・2日目-05.ks:188
+msgctxt "page16.2"
+msgid "I can at least tell that if I don't improve my magic, things are going to be tough. In more ways than one."
+msgstr "Hiç değilse şunu anlayabiliyorum: büyümü geliştirmezsem işler zor olacak. Birden fazla bakımdan."
+

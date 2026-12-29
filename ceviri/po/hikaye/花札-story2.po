@@ -1,0 +1,437 @@
+# Fate/hollow ataraxia - 花札-story2.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-story2.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HST2_SHI_1576  (Shirou)
+#: 花札-story2.ks:11
+msgctxt "page0.0"
+msgid "「Saber, want seconds?"
+msgstr "「Saber, bir porsiyon daha ister misin?"
+
+#. ses: HST2_SHI_1577  (Shirou)
+#: 花札-story2.ks:13
+msgctxt "page0.1"
+msgid "We have half the rice left over, so I'm thinking we could fry it.」"
+msgstr "Pilavın yarısı arttı, kavurayım diyorum.」"
+
+#. ses: HST2_SAV_1535  (Saber)
+#: 花札-story2.ks:16
+msgctxt "page0.2"
+msgid "「Since it is left over, then I will indeed be taking some.」"
+msgstr "「Madem arttı, elbette biraz alacağım.」"
+
+#. ses: HST2_SAV_1536  (Saber)
+#: 花札-story2.ks:20
+msgctxt "page1.0"
+msgid "「However... Today's meal, the Salisbury steak, was particularly exquisite.」"
+msgstr "「Ancak... Bugünkü yemek, hamburg köftesi, bilhassa enfesti.」"
+
+#. ses: HST2_SAV_1537  (Saber)
+#: 花札-story2.ks:23
+msgctxt "page1.1"
+msgid "「Adding chahan to this menu may be crossing the line to gluttony, I fear, munch, munch.」"
+msgstr "「Bu menüye bir de chahan eklemek oburluk sınırını aşmak olur diye korkuyorum, ham, ham.」"
+
+#. ses: HST2_SHI_1578  (Shirou)
+#: 花札-story2.ks:27
+msgctxt "page1.2"
+msgid "「But your bowl's already empty, isn't it? I'll have some too, so it'll be gone in a flash.」"
+msgstr "「Ama kasen çoktan boşalmış, değil mi? Ben de biraz yerim, göz açıp kapayana kadar biter.」"
+
+#. ses: HST2_SHI_1579  (Shirou)
+#: 花札-story2.ks:30
+msgctxt "page1.3"
+msgid "「Look, just make a bit of space on the table. I'll make some fried rice with fresh lettuce.」"
+msgstr "「Bak, masada biraz yer aç sadece. Taze marullu kızarmış pilav yapacağım.」"
+
+#. ses: HST2_SAV_1538  (Saber)
+#: 花札-story2.ks:34
+msgctxt "page1.4"
+msgid "「Ah, this is[line len=3]How brilliant."
+msgstr "「Ah, bu[line len=3]Ne dahiyane."
+
+#. ses: HST2_SAV_1539  (Saber)
+#: 花札-story2.ks:36
+msgctxt "page1.5"
+msgid "The harmony of glistening white rice with juicy green vegetables...」"
+msgstr "Pırıl pırıl beyaz pirincin sulu yeşil sebzelerle uyumu...」"
+
+#. ses: HST2_SAV_1540  (Saber)
+#: 花札-story2.ks:40
+msgctxt "page1.6"
+msgid "「Indeed, munch, one more bowl is but a matter of course, and two is quite likely, munchmunch.」"
+msgstr "「Gerçekten de, ham, bir kase daha işin doğası gereği, iki kase de gayet muhtemel, hamham.」"
+
+#. ses: HST2_SHI_1580  (Shirou)
+#: 花札-story2.ks:43
+msgctxt "page1.7"
+msgid "「I see. Well then, feel free to dig right in. I'll start cleaning up, and let's go to the dojo when we're done.」"
+msgstr "「Anlıyorum. O halde buyur, rahat rahat ye. Ben ortalığı toplamaya başlayayım, bitince dojoya gideriz.」"
+
+#. ses: HST2_SHI_1581  (Shirou)
+#: 花札-story2.ks:46
+msgctxt "page1.8"
+msgid "「You see, the church gave us a call, saying that the Holy Grail War has started.」"
+msgstr "「Bak, kiliseden aradılar, Kutsal Kase Savaşı başlamış diyorlar.」"
+
+#. ses: HST2_SAV_1542  (Saber)
+#: 花札-story2.ks:49
+msgctxt "page1.9"
+msgid "「Holy Grail War...? Speaking of which, Shirou, there was this object [hfwaitvoice canskip=1][fg textoff=0 left=327 index=1000 top=227 time=400 storage=星a][hfsay storage=HST2_SAV_1543 splitpart=2]in the mail this morning.」"
+msgstr "「Kutsal Kase Savaşı mı...? Laf açılmışken Shirou, bu sabah postadan [hfwaitvoice canskip=1][fg textoff=0 left=327 index=1000 top=227 time=400 storage=星a][hfsay storage=HST2_SAV_1543 splitpart=2]şöyle bir nesne çıktı.」"
+
+#. ses: HST2_SHI_1582  (Shirou)
+#: 花札-story2.ks:52
+msgctxt "page1.10"
+msgid "「What the heck is that? A crystal ball with a patchy pattern...?」"
+msgstr "「Bu da ne böyle? Alacalı desenli bir kristal küre mi...?」"
+
+#. ses: HST2_SAV_1544  (Saber)
+#: 花札-story2.ks:55
+msgctxt "page1.11"
+msgid "「It seems to be a zebra pattern, and it ought to be some kind of sacred relic. To fight over possession of one is, most likely, the very objective of this war.」"
+msgstr "「Zebra desenine benziyor, bir tür kutsal emanet olmalı. Büyük ihtimalle bu savaşın asıl amacı, birini ele geçirmek için dövüşmek.」"
+
+#. ses: HST2_SHI_1583  (Shirou)
+#: 花札-story2.ks:60
+msgctxt "page1.12"
+msgid "「...Things are going to get troublesome again. Shall we go give it back to Kotomine? And tell him not to nominate people for random fights.」"
+msgstr "「...İşler yine sıkıntılı olacak. Gidip Kotomine'ye geri versek mi? Bir de insanları rastgele kavgalara aday göstermesin diyelim.」"
+
+#. ses: HST2_SAV_1545  (Saber)
+#: 花札-story2.ks:64
+msgctxt "page1.13"
+msgid "「Mogyu!? No, that's wrong, Shirou."
+msgstr "「Mogyu!? Hayır, bu yanlış, Shirou."
+
+#. ses: HST2_SAV_1547  (Saber)
+#: 花札-story2.ks:66
+msgctxt "page1.14"
+msgid "I suspected it for a while now, but you really have no selfish desires.」"
+msgstr "Bir süredir şüpheleniyordum ama senin gerçekten hiç bencil arzun yok.」"
+
+#. ses: HST2_SAV_1548  (Saber)
+#: 花札-story2.ks:69
+msgctxt "page1.15"
+msgid "「No, it is certainly one of your virtues. However, I believe there is no sin in spoiling yourself once in a while.」"
+msgstr "「Hayır, bu kesinlikle erdemlerinden biri. Ancak arada bir kendini şımartmanın günah olmadığına inanıyorum.」"
+
+#. ses: HST2_SHI_1584  (Shirou)
+#: 花札-story2.ks:72
+msgctxt "page1.16"
+msgid "「Eh[line len=3]W-What is it, Saber?"
+msgstr "「Ha[line len=3]N-Ne oluyor, Saber?"
+
+#. ses: HST2_SHI_1585  (Shirou)
+#: 花札-story2.ks:74
+msgctxt "page1.17"
+msgid "Stare at me as much as you like, but there's no seconds left.」"
+msgstr "Bana istediğin kadar bak, ikinci porsiyon kalmadı.」"
+
+#. ses: HST2_SAV_1549  (Saber)
+#: 花札-story2.ks:79
+msgctxt "page1.18"
+msgid "「That is not what I am talking about!」"
+msgstr "「Bahsettiğim şey o değil!」"
+
+#. ses: HST2_SAV_1550  (Saber)
+#: 花札-story2.ks:82
+msgctxt "page1.19"
+msgid "「Listen, Shirou. I am saying that you, as a wholesome human being, must have one practical, clearly defined objective!」"
+msgstr "「Dinle, Shirou. Senin, sağlıklı bir insan olarak, pratik ve net tanımlı tek bir hedefin olması gerektiğini söylüyorum!」"
+
+#. ses: HST2_SAV_1551  (Saber)
+#: 花札-story2.ks:86
+msgctxt "page1.20"
+msgid "「No, as my Master, having one is but a matter of course!」"
+msgstr "「Hayır, Efendim olarak böyle bir hedefin olması işin doğası gereği!」"
+
+#. ses: HST2_SHI_1586  (Shirou)
+#: 花札-story2.ks:89
+msgctxt "page1.21"
+msgid "「Uh. Grasping chopsticks for emphasis doesn't really make it any more convincing, but let's say that's true."
+msgstr "「Ee. Vurgulamak için yemek çubuklarını sımsıkı tutman sözünü pek inandırıcı kılmıyor ama öyle olsun."
+
+#. ses: HST2_SHI_1588  (Shirou)
+#: 花札-story2.ks:91
+msgctxt "page1.22"
+msgid "What kind of objective are we talking about, for example?」"
+msgstr "Mesela ne tür bir hedeften bahsediyoruz?」"
+
+#. ses: HST2_SAV_1552  (Saber)
+#: 花札-story2.ks:94
+msgctxt "page1.23"
+msgid "「That[line len=3]does not even need to be said."
+msgstr "「Onu[line len=3]söylemeye bile gerek yok."
+
+#. ses: HST2_SAV_1553  (Saber)
+#: 花札-story2.ks:96
+msgctxt "page1.24"
+msgid "Right this moment, are you not devoting your whole life to your one and only hobby, cooking?」"
+msgstr "Şu an bütün hayatını biricik hobine, yemek yapmaya adamıyor musun?」"
+
+#. ses: HST2_SHI_1589  (Shirou)
+#: 花札-story2.ks:100
+msgctxt "page1.25"
+msgid "「(...Ahh, so that's how Saber sees it...)」"
+msgstr "「(...Ahh, demek Saber olaya böyle bakıyor...)」"
+
+#. ses: HST2_SAV_1554  (Saber)
+#: 花札-story2.ks:104
+msgctxt "page1.26"
+msgid "「Then, there is but one thing to wish for!」"
+msgstr "「O halde dilenecek tek bir şey var!」"
+
+#. ses: HST2_SAV_1555  (Saber)
+#: 花札-story2.ks:109
+msgctxt "page1.27"
+msgid "「In order to polish your cooking skills to perfection, and to ensure a continuous supply of provisions, you need to find the ideal working space!」"
+msgstr "「Aşçılık becerilerini kusursuzluğa ulaştırmak ve erzakın kesintisiz akmasını sağlamak için ideal çalışma mekanını bulman gerek!」"
+
+#. ses: HST2_SAV_1556  (Saber)
+#: 花札-story2.ks:114
+msgctxt "page1.28"
+msgid "「In other words, the one thing you require, Shirou, is a specialty shop where you can cook whenever you please.」"
+msgstr "「Başka bir deyişle, ihtiyacın olan tek şey, canın istediğinde yemek yapabileceğin bir uzman dükkanı, Shirou.」"
+
+#. ses: HST2_SAV_1557  (Saber)
+#: 花札-story2.ks:117
+msgctxt "page1.29"
+msgid "「In order to make it happen, I will aid you to the utmost of my ability. And on the dawn of our victory, I shall gladly join your enterprise in the role of a quality control director!」"
+msgstr "「Bunu gerçekleştirmek için sana gücümün yettiği kadar yardım edeceğim. Zaferimizin şafağında da işletmene kalite kontrol müdürü olarak seve seve katılacağım!」"
+
+#. ses: HST2_SHI_1590  (Shirou)
+#: 花札-story2.ks:120
+msgctxt "page1.30"
+msgid "「...Um. Use the power of the Holy Grail to establish my own shop, is that what you're saying?」"
+msgstr "「...Ee. Kutsal Kasenin gücünü kendi dükkanımı açmak için kullanayım, bunu mu diyorsun?」"
+
+#. ses: HST2_SAV_1558  (Saber)
+#: 花札-story2.ks:124
+msgctxt "page1.31"
+msgid "「Yes. A meaningful wish that combines (my) hobby with practical benefit. (Clearly.)"
+msgstr "「Evet. (Benim) hobimi pratik faydayla birleştiren anlamlı bir dilek. (Apaçık.)"
+
+#. ses: HST2_SAV_1560  (Saber)
+#: 花札-story2.ks:126
+msgctxt "page1.32"
+msgid "Are you not happy, Shirou?」"
+msgstr "Mutlu olmadın mı, Shirou?」"
+
+#. ses: HST2_SHI_1591  (Shirou)
+#: 花札-story2.ks:129
+msgctxt "page1.33"
+msgid "「Hmm. Well, if I had a shop, it would certainly become a way of life and hobby.」"
+msgstr "「Hmm. Eh, bir dükkanım olsaydı kesinlikle bir yaşam biçimi ve hobi olurdu.」"
+
+#. ses: HST2_SHI_1592  (Shirou)
+#: 花札-story2.ks:133
+msgctxt "page2.0"
+msgid "「It's not that I dislike cooking, but it's not something I'd like to do around the clock, either.」"
+msgstr "「Yemek yapmayı sevmiyor değilim ama gece gündüz yapmak isteyeceğim bir şey de değil.」"
+
+#. ses: HST2_SHI_1593  (Shirou)
+#: 花札-story2.ks:136
+msgctxt "page2.1"
+msgid "「And besides, I wouldn't be able to cook for you when you want me to.」"
+msgstr "「Hem sen istediğinde sana yemek yapamaz olurdum.」"
+
+#. ses: HST2_SHI_1594  (Shirou)
+#: 花札-story2.ks:140
+msgctxt "page3.0"
+msgid "「It's not cooking itself that I like, it's seeing it make you happy, Saber.」"
+msgstr "「Sevdiğim şey yemek yapmanın kendisi değil, onun seni mutlu ettiğini görmek, Saber.」"
+
+#. ses: HST2_SAV_1562  (Saber)
+#: 花札-story2.ks:144
+msgctxt "page3.1"
+msgid "「Ack. I-It's the same for me, [hfwaitvoice canskip=1][hffacechg chara=セイバー face=哀2 layer=1 time=200][hfsay storage=HST2_SAV_1563 splitpart=2]but it seems I am the only one that benefits that way, while you are doing nothing but losing.」"
+msgstr "「Ih. B-Benim için de öyle, [hfwaitvoice canskip=1][hffacechg chara=セイバー face=哀2 layer=1 time=200][hfsay storage=HST2_SAV_1563 splitpart=2]ama öyle görünüyor ki bundan faydalanan yalnız benim, sen ise sadece kaybediyorsun.」"
+
+#. ses: HST2_SAV_1564  (Saber)
+#: 花札-story2.ks:147
+msgctxt "page3.2"
+msgid "「You ought to look back, too, Shirou. You have taken your skills this far. Have you not considered opening up your own studio at all?」"
+msgstr "「Sen de geriye bir bakmalısın, Shirou. Becerilerini buraya kadar taşıdın. Kendi atölyeni açmayı hiç düşünmedin mi?」"
+
+#. ses: HST2_SHI_1595  (Shirou)
+#: 花札-story2.ks:150
+msgctxt "page3.3"
+msgid "「I already have, a long time ago. There's just one customer, but that's plenty for me.」"
+msgstr "「Çoktan açtım, uzun zaman önce. Tek müşterim var ama bana fazlasıyla yeter.」"
+
+#. ses: HST2_SHI_1596  (Shirou)
+#: 花札-story2.ks:153
+msgctxt "page3.4"
+msgid "「And in any case, the one doing the sampling is none other than a king. As far as being entrusted with the kitchen, there is nothing more I could desire.」"
+msgstr "「Hem her halükarda tadımı yapan bir kraldan başkası değil. Mutfağın bana emanet edilmesi konusunda isteyebileceğim daha fazlası yok.」"
+
+#. ses: HST2_SAV_1565  (Saber)
+#: 花札-story2.ks:156
+msgctxt "page3.5"
+msgid "「Shirou[line len=3]」"
+msgstr "「Shirou[line len=3]」"
+
+#. ses: HST2_SAV_1566  (Saber)
+#: 花札-story2.ks:161
+msgctxt "page3.6"
+msgid "「[line len=3]Indeed, how foolish of me. There is no need to wish for a miracle.」"
+msgstr "「[line len=3]Gerçekten de, ne aptalmışım. Mucize dilemeye gerek yok.」"
+
+#. ses: HST2_SAV_1567  (Saber)
+#: 花札-story2.ks:165
+msgctxt "page4.0"
+msgid "「Being the only one to taste Shirou's cooking is a luxur[line len=3]」"
+msgstr "「Shirou'nun yemeğini tadan tek kişi olmak bir lük[line len=3]」"
+
+#. ses: HST2_DTG_1602  (Taiga (Dojo))
+#: 花札-story2.ks:173
+msgctxt "page4.1"
+msgid "「Kuwa---!"
+msgstr "「Kuwa---!"
+
+#. ses: HST2_DTG_1603  (Taiga (Dojo))
+#: 花札-story2.ks:175
+msgctxt "page4.2"
+msgid "That is, the king's restaurant!」"
+msgstr "Yani kralın lokantası!」"
+
+#. ses: HST2_DTG_1604  (Taiga (Dojo))
+#: 花札-story2.ks:182
+msgctxt "page5.0"
+msgid "「Sweet, way sweet, oh so sweet I'm gonna die----!"
+msgstr "「Tatlı, çok tatlı, ay o kadar tatlı ki öleceğim----!"
+
+#. ses: HST2_DTG_1605  (Taiga (Dojo))
+#: 花札-story2.ks:184
+msgctxt "page5.1"
+msgid "So embarrassing, your Nee-chan's can't stand it!」"
+msgstr "O kadar utanç verici ki Nee-chan'ın dayanamıyor!」"
+
+#. ses: HST2_DIR_1531  (Illya (Dojo))
+#: 花札-story2.ks:198
+msgctxt "page5.2"
+msgid "「Same here! What's with the \"don't have a wish\" crap! Shirou, you hack!」"
+msgstr "「Aynen! Bu “dileğim yok” zırvası da ne! Shirou, seni çakma!」"
+
+#. ses: HST2_DIR_1532  (Illya (Dojo))
+#: 花札-story2.ks:211
+msgctxt "page6.0"
+msgid "「What you are doing now, Shirou, is no more than just feeding a wild beast!」"
+msgstr "「Şu an yaptığın şey, Shirou, vahşi bir hayvanı beslemekten ibaret!」"
+
+#. ses: HST2_DIR_1533  (Illya (Dojo))
+#: 花札-story2.ks:216
+msgctxt "page7.0"
+msgid "「Wake up and realize this Servant's tricking you already!」"
+msgstr "「Uyan da bu Hizmetkarın seni çoktan kandırdığını anla!」"
+
+#. ses: HST2_SAV_1568  (Saber)
+#: 花札-story2.ks:225
+msgctxt "page8.0"
+msgid "「...? Taiga, Illyasviel, is something wrong? You have some odd clothes on, aren't you cold?」"
+msgstr "「...? Taiga, Illyasviel, bir sorun mu var? Üstünüzde tuhaf kıyafetler var, üşümüyor musunuz?」"
+
+#. ses: HST2_DTG_1606  (Taiga (Dojo))
+#: 花札-story2.ks:229
+msgctxt "page8.1"
+msgid "「NO! I am not Fuji-nee, the playful and yumyum-sexy teacher that you know!」"
+msgstr "「HAYIR! Ben tanıdığınız o oyunbaz, nam-nam-seksi öğretmen Fuji-nee değilim!」"
+
+#. ses: HST2_DTG_1607  (Taiga (Dojo))
+#: 花札-story2.ks:233
+msgctxt "page9.0"
+msgid "「YOU and ME are enemies in the Holy Grail War, unable to comprehend each other!」"
+msgstr "「SEN ve BEN Kutsal Kase Savaşı'nda birbirini anlayamayan düşmanlarız!」"
+
+#. ses: HST2_SAV_1570  (Saber)
+#: 花札-story2.ks:237
+msgctxt "page9.1"
+msgid "「\"Y-Yumyum\"? The sound of that somehow whets my appetite.[hfwaitvoice canskip=1][wait canskip=0 time=300][hffacechg chara=セイバー face=怒 layer=0 time=200][hfsay storage=HST2_SAV_1571 splitpart=2] Shirou, what is \"yumyum\"?!」"
+msgstr "「“N-Nam-nam” mı? Kulağa nedense iştahımı kabartıyor.[hfwaitvoice canskip=1][wait canskip=0 time=300][hffacechg chara=セイバー face=怒 layer=0 time=200][hfsay storage=HST2_SAV_1571 splitpart=2] Shirou, “nam-nam” nedir?!」"
+
+#. ses: HST2_SHI_1597  (Shirou)
+#: 花札-story2.ks:240
+msgctxt "page9.2"
+msgid "「Well, it's not something Fuji-nee lacks, I guess.」"
+msgstr "「Eh, Fuji-nee'de eksik olan bir şey değil herhalde.」"
+
+#. ses: HST2_DTG_1609  (Taiga (Dojo))
+#: 花札-story2.ks:244
+msgctxt "page9.3"
+msgid "「Absolutely NOT! No one like Fuji-nee exists! We are Tora and Buruma![hfwaitvoice canskip=1][wm][hfchance layer=1][hfsay storage=HST2_DTG_1610 splitpart=2] The hungry beasts that feast on the lovey-dovey couples of the world!」"
+msgstr "「Kesinlikle DEĞİL! Fuji-nee diye biri yok! Biz Kaplan ve Buruma'yız![hfwaitvoice canskip=1][wm][hfchance layer=1][hfsay storage=HST2_DTG_1610 splitpart=2] Dünyanın cıvık çiftlerinden beslenen aç canavarlar!」"
+
+#. ses: HST2_DTG_1611  (Taiga (Dojo))
+#: 花札-story2.ks:247
+msgctxt "page9.4"
+msgid "「Ah, and Saber-chan, \"yumyum\" is when you have white rice painted with all-purpose black seasoning, saying \"time for lunch!\"」"
+msgstr "「Ah, bir de Saber-chan, “nam-nam” dediğin, beyaz pirincin üstüne her derde deva kara sos sürüp “öğle yemeği vakti!” demek.」"
+
+#. ses: HST2_SHI_1598  (Shirou)
+#: 花札-story2.ks:250
+msgctxt "page9.5"
+msgid "「...No matter how you look at it, thats gotta to be Fuji-nee, with that openly suspicious style of speech she has.」"
+msgstr "「...Nereden bakarsan bak, o düpedüz şüpheli konuşma tarzıyla bu Fuji-nee'den başkası olamaz.」"
+
+#. ses: HST2_SAV_1572  (Saber)
+#: 花札-story2.ks:255
+msgctxt "page9.6"
+msgid "「Yes. These are Taiga and Illyasviel, dressed in strange clothing.」"
+msgstr "「Evet. Bunlar tuhaf kıyafetler giymiş Taiga ile Illyasviel.」"
+
+#. ses: HST2_SAV_1573  (Saber)
+#: 花札-story2.ks:259
+msgctxt "page10.0"
+msgid "「That said, they have not been around recently. Did you go on a trip?」"
+msgstr "「Yine de son zamanlarda ortalıkta yoktunuz. Seyahate mi çıktınız?」"
+
+#. ses: HST2_DTG_1612  (Taiga (Dojo))
+#: 花札-story2.ks:265
+msgctxt "page10.1"
+msgid "「Oh, for the love of... No! Geez, it's just the same as always up to here, time to freshen it up![seloop time=2000 storage=se347.wav] If it comes to this, I'll just destroy the whole Earth-----!」"
+msgstr "「Of ya... Hayır! Offf, buraya kadar her zamanki gibi, tazeleme vakti![seloop time=2000 storage=se347.wav] İş buraya varırsa bütün Dünya'yı yok ederim-----!」"
+
+#. ses: HST2_DIR_1534  (Illya (Dojo))
+#: 花札-story2.ks:269
+msgctxt "page10.2"
+msgid "「No way... This is not possible...!?」"
+msgstr "「Olamaz... Bu mümkün değil...!?」"
+
+#. ses: HST2_SAV_1574  (Saber)
+#: 花札-story2.ks:273
+msgctxt "page10.3"
+msgid "「!!!? Shirou, something is wrong!」"
+msgstr "「!!!? Shirou, bir terslik var!」"
+
+#. ses: HST2_SAV_1575  (Saber)
+#: 花札-story2.ks:277
+msgctxt "page11.0"
+msgid "「The fried rice, the beautiful lettuce fried rice that you made, is changing into a strange card...!」"
+msgstr "「Kızarmış pilav, yaptığın o güzelim marullu kızarmış pilav, tuhaf bir karta dönüşüyor...!」"
+
+#. ses: HST2_SHI_1599  (Shirou)
+#: 花札-story2.ks:280
+msgctxt "page11.1"
+msgid "「Geh... This is bad, Saber."
+msgstr "「Geh... Bu kötü, Saber."
+
+#. ses: HST2_SHI_1601  (Shirou)
+#: 花札-story2.ks:282
+msgctxt "page11.2"
+msgid "This Fuji-nee and Illya, could really be Fuji-nee and Illya...!」"
+msgstr "Bu Fuji-nee ile Illya, sahiden Fuji-nee ile Illya olabilir...!」"
+
+#. ses: HST2_DTG_1613  (Taiga (Dojo))
+#: 花札-story2.ks:286
+msgctxt "page11.3"
+msgid "「Why oh why are you so dense--?」"
+msgstr "「Neden ah neden bu kadar kalın kafalısın--?」"
+

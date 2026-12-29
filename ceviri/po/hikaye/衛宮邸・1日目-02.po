@@ -1,0 +1,915 @@
+# Fate/hollow ataraxia - 衛宮邸・1日目-02.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・1日目-02.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMI0102_SHI_031ad  (Shirou)
+#: 衛宮邸・1日目-02.ks:7
+msgctxt "page0.0"
+msgid "“[line len=3]What the?”"
+msgstr "“[line len=3]Bu ne böyle?”"
+
+#: 衛宮邸・1日目-02.ks:9
+msgctxt "page0.1"
+msgid "As I open the refrigerator to prepare something for lunch, I find it packed full of items I don't remember buying."
+msgstr "Öğle yemeği için bir şeyler hazırlamak üzere buzdolabını açtığımda, aldığımı hatırlamadığım şeylerle tıka basa dolu buluyorum."
+
+#: 衛宮邸・1日目-02.ks:10
+msgctxt "page0.2"
+msgid "No one went shopping today, so... I wonder who's responsible?"
+msgstr "Bugün kimse alışverişe çıkmadı, o halde... Acaba kimin marifeti?"
+
+#. ses: EMI0102_SAV_031ae  (Saber)
+#: 衛宮邸・1日目-02.ks:17
+msgctxt "page1.0"
+msgid "“Shirou, Taiga asked me to tell you."
+msgstr "“Shirou, Taiga sana iletmemi istedi."
+
+#. ses: EMI0102_SAV_031af  (Saber)
+#: 衛宮邸・1日目-02.ks:19
+msgctxt "page1.1"
+msgid "\"Here's some tasty-looking stuff, the rest is up to you,\" she said.”"
+msgstr "“İşte güzel görünen birkaç şey, gerisi sende,” dedi.”"
+
+#. ses: EMI0102_SHI_031b0  (Shirou)
+#: 衛宮邸・1日目-02.ks:21
+msgctxt "page1.2"
+msgid "“Hahaha. [line len=3]Well, that's what I thought.”"
+msgstr "“Hahaha. [line len=3]Eh, ben de öyle düşünmüştüm.”"
+
+#: 衛宮邸・1日目-02.ks:27
+msgctxt "page2.0"
+msgid "As expected, the perpetrator was Fuji-nee. That joke of a mystery had been solved in less than ten seconds."
+msgstr "Beklendiği gibi, fail Fuji-nee imiş. Bu gülünç muamma on saniyeden kısa sürede çözüldü."
+
+#: 衛宮邸・1日目-02.ks:29
+msgctxt "page2.1"
+msgid "...Well then. With this many ingredients, I could make a whole variety of stuff. What should I do...?"
+msgstr "...Pekala. Bu kadar malzemeyle türlü türlü şey yapabilirim. Ne yapsam acaba...?"
+
+#. ses: EMI0102_SHI_031b1  (Shirou)
+#: 衛宮邸・1日目-02.ks:37
+msgctxt "page3.0"
+msgid "“Hey, do you two have any requests for lunch?”"
+msgstr "“Hey, ikinizin öğle yemeği için bir isteği var mı?”"
+
+#. ses: EMI0102_SAV_031b2  (Saber)
+#: 衛宮邸・1日目-02.ks:45
+msgctxt "page3.1"
+msgid "“Nothing in particular. Whatever you make is fine, Shirou.”"
+msgstr "“Özel bir şey yok. Ne yaparsan yap, fark etmez, Shirou.”"
+
+#: 衛宮邸・1日目-02.ks:47
+msgctxt "page3.2"
+msgid "...Hmm, hmmm."
+msgstr "...Hmm, hmmm."
+
+#: 衛宮邸・1日目-02.ks:48
+msgctxt "page3.3"
+msgid "Saber is fine with anything. I make a mental note."
+msgstr "Saber için her şey olur. Bunu aklımın bir köşesine yazıyorum."
+
+#. ses: EMI0102_SHI_031b3  (Shirou)
+#: 衛宮邸・1日目-02.ks:52
+msgctxt "page4.0"
+msgid "“How about you, Rider?”"
+msgstr "“Peki ya sen, Rider?”"
+
+#: 衛宮邸・1日目-02.ks:53
+msgctxt "page4.1"
+msgid "Rider, who won this morning's channel battle, is watching the national news."
+msgstr "Bu sabahki kanal savaşını kazanan Rider, ulusal haberleri izliyor."
+
+#. ses: EMI0102_RAD_031b4  (Rider)
+#: 衛宮邸・1日目-02.ks:59
+msgctxt "page5.0"
+msgid "“I do not have any particular requests either.”"
+msgstr "“Benim de özel bir isteğim yok.”"
+
+#. ses: EMI0102_SHI_031b5  (Shirou)
+#: 衛宮邸・1日目-02.ks:61
+msgctxt "page5.1"
+msgid "“Mmph.”"
+msgstr "“Mmph.”"
+
+#: 衛宮邸・1日目-02.ks:62
+msgctxt "page5.2"
+msgid "That was only half expected of Rider. Same reply."
+msgstr "Rider'dan bunu yarı yarıya bekliyordum. Aynı cevap."
+
+#: 衛宮邸・1日目-02.ks:63
+msgctxt "page5.3"
+msgid "Well, I guess I have no choice but to decide myself..."
+msgstr "Eh, sanırım kendim karar vermekten başka çarem yok..."
+
+#. ses: EMI0102_SHI_031b6  (Shirou)
+#: 衛宮邸・1日目-02.ks:67
+msgctxt "page6.0"
+msgid "“Rider, I've been meaning to ask you... Do you have any food that you like?”"
+msgstr "“Rider, bir süredir soracaktım... Sevdiğin bir yemek var mı?”"
+
+#. ses: EMI0102_RAD_031b7  (Rider)
+#: 衛宮邸・1日目-02.ks:71
+msgctxt "page6.1"
+msgid "“What do you mean by that?”"
+msgstr "“Bununla ne demek istiyorsunuz?”"
+
+#. ses: EMI0102_SHI_031b8  (Shirou)
+#: 衛宮邸・1日目-02.ks:73
+msgctxt "page6.2"
+msgid "“Ah, it's just that you always eat without saying a word."
+msgstr "“Ah, hani her zaman tek kelime etmeden yiyorsun da."
+
+#. ses: EMI0102_SHI_031b9  (Shirou)
+#: 衛宮邸・1日目-02.ks:75
+msgctxt "page6.3"
+msgid "So I'm thinking maybe you arduously eat things that you don't even like from time to time.”"
+msgstr "Ben de belki arada sevmediğin şeyleri zorla yiyorsundur diye düşünüyorum.”"
+
+#: 衛宮邸・1日目-02.ks:80
+msgctxt "page7.0"
+msgid "Fuji-nee or Illya would say it outright if they didn't like a particular item. Moreover, they wouldn't even touch it."
+msgstr "Fuji-nee ya da Illya bir şeyi sevmeseler açık açık söylerdi. Üstelik ona el bile sürmezlerdi."
+
+#: 衛宮邸・1日目-02.ks:81
+msgctxt "page7.1"
+msgid "Sakura and Tohsaka would advise me as fellow chefs, and Saber... That goes without saying."
+msgstr "Sakura ile Tohsaka aşçı meslektaşları olarak bana akıl verirler, Saber ise... O söylemeye bile gerek yok."
+
+#: 衛宮邸・1日目-02.ks:82
+msgctxt "page7.2"
+msgid "But I have yet to hear a single thing regarding food from Rider."
+msgstr "Ama Rider'dan yemekle ilgili tek bir şey bile duymadım."
+
+#. ses: EMI0102_SAV_031ba  (Saber)
+#: 衛宮邸・1日目-02.ks:88
+msgctxt "page8.0"
+msgid "“Shirou, if you have something to say to me, please state it clearly.”"
+msgstr "“Shirou, bana söyleyeceğin bir şey varsa lütfen açıkça söyle.”"
+
+#. ses: EMI0102_SHI_031bb  (Shirou)
+#: 衛宮邸・1日目-02.ks:90
+msgctxt "page8.1"
+msgid "“It's... nothing like that."
+msgstr "“Yok... öyle bir şey değil."
+
+#. ses: EMI0102_SHI_031bc  (Shirou)
+#: 衛宮邸・1日目-02.ks:92
+msgctxt "page8.2"
+msgid "See, it's just that you so happily eat up the things you like right up, I have an easier time with the menu.”"
+msgstr "Yani, sevdiğin şeyleri öyle mutlu mutlu silip süpürüyorsun ki menüyü ayarlamak benim için daha kolay oluyor.”"
+
+#. ses: EMI0102_SAV_031bd  (Saber)
+#: 衛宮邸・1日目-02.ks:101
+msgctxt "page9.0"
+msgid "“W-What are you saying, Shirou?"
+msgstr "“S-Sen ne diyorsun, Shirou?"
+
+#. ses: EMI0102_SAV_031be  (Saber)
+#: 衛宮邸・1日目-02.ks:103
+msgctxt "page9.1"
+msgid "That almost makes it sound as if I lack composure during meals.”"
+msgstr "Böyle söyleyince sanki yemekte soğukkanlılığımı koruyamıyormuşum gibi oluyor.”"
+
+#. ses: EMI0102_RAD_031bf  (Rider)
+#: 衛宮邸・1日目-02.ks:107
+msgctxt "page9.2"
+msgid "“Do you really consider yourself calm when eating?”"
+msgstr "“Yemek yerken kendinizi gerçekten sakin mi sayıyorsunuz?”"
+
+#. ses: EMI0102_SAV_031c0  (Saber)
+#: 衛宮邸・1日目-02.ks:113
+msgctxt "page10.0"
+msgid "“O-Of course!"
+msgstr "“T-Tabii ki!"
+
+#. ses: EMI0102_SAV_031c1  (Saber)
+#: 衛宮邸・1日目-02.ks:115
+msgctxt "page10.1"
+msgid "...How rude. How do I appear to you then?”"
+msgstr "...Ne kabalık. Peki sana nasıl görünüyorum?”"
+
+#. ses: EMI0102_RAD_031c2  (Rider)
+#: 衛宮邸・1日目-02.ks:119
+msgctxt "page10.2"
+msgid "Rider exercises her right to keep silent."
+msgstr "Rider susma hakkını kullanıyor."
+
+#: 衛宮邸・1日目-02.ks:120
+msgctxt "page10.3"
+msgid "I am so glad."
+msgstr "Çok sevindim."
+
+#: 衛宮邸・1日目-02.ks:121
+msgctxt "page10.4"
+msgid "I am so glad that she's an adult."
+msgstr "Onun yetişkin biri olmasına çok sevindim."
+
+#. ses: EMI0102_SHI_031c3  (Shirou)
+#: 衛宮邸・1日目-02.ks:125
+msgctxt "page11.0"
+msgid "“Ah, so... Back to the matter of taste."
+msgstr "“Ah, neyse... Damak zevki meselesine dönelim."
+
+#. ses: EMI0102_SHI_031c4  (Shirou)
+#: 衛宮邸・1日目-02.ks:127
+msgctxt "page11.1"
+msgid "Have you ever eaten anything that you didn't particularly like, Rider?”"
+msgstr "Pek sevmediğin bir şey yediğin oldu mu hiç, Rider?”"
+
+#. ses: EMI0102_RAD_031c5  (Rider)
+#: 衛宮邸・1日目-02.ks:131
+msgctxt "page11.2"
+msgid "“No, not really."
+msgstr "“Hayır, pek olmadı."
+
+#. ses: EMI0102_RAD_031c6  (Rider)
+#: 衛宮邸・1日目-02.ks:133
+msgctxt "page11.3"
+msgid "Did I perhaps worry you all this time?”"
+msgstr "Yoksa bunca zamandır sizi endişelendirdim mi?”"
+
+#. ses: EMI0102_SHI_031c7  (Shirou)
+#: 衛宮邸・1日目-02.ks:135
+msgctxt "page11.4"
+msgid "“A little. Saber is very frank, so it makes it easier for me to know, but...”"
+msgstr "“Biraz. Saber çok açık sözlü, o yüzden anlamam kolay oluyor ama...”"
+
+#. ses: EMI0102_SAV_031c8  (Saber)
+#: 衛宮邸・1日目-02.ks:141
+msgctxt "page12.0"
+msgid "“Shirooou. Are you taking sides with Rider!?”"
+msgstr "“Shirooou. Rider'ın tarafını mı tutuyorsun!?”"
+
+#. ses: EMI0102_SHI_031c9  (Shirou)
+#: 衛宮邸・1日目-02.ks:143
+msgctxt "page12.1"
+msgid "“I'm happy when you tell me frankly. It really helps when I'm making something."
+msgstr "“Açık açık söylemene seviniyorum. Bir şey yaparken gerçekten yardımı oluyor."
+
+#. ses: EMI0102_SHI_031ca  (Shirou)
+#: 衛宮邸・1日目-02.ks:145
+msgctxt "page12.2"
+msgid "And on top of that, Saber is well-mannered when she eats.”"
+msgstr "Üstelik Saber yemek yerken görgülü de.”"
+
+#. ses: -  (Saber)
+#: 衛宮邸・1日目-02.ks:150
+msgctxt "page12.3"
+msgid "\"Hmm-hmm,\" Saber nods with satisfaction."
+msgstr "“Hı hı,” diye memnuniyetle başını sallıyor Saber."
+
+#: 衛宮邸・1日目-02.ks:151
+msgctxt "page12.4"
+msgid "Saber, no matter how much of a hurry she is in, will not rush her chopsticks."
+msgstr "Saber ne kadar acelesi olursa olsun yemek çubuklarını telaşa vermez."
+
+#. ses: EMI0102_RAD_031cb  (Rider)
+#: 衛宮邸・1日目-02.ks:157
+msgctxt "page13.0"
+msgid "“So you are saying that it is easier to make meals once you know my taste."
+msgstr "“Yani damak zevkimi bilince yemek yapmanın daha kolay olduğunu söylüyorsunuz."
+
+#. ses: EMI0102_RAD_031cc  (Rider)
+#: 衛宮邸・1日目-02.ks:159
+msgctxt "page13.1"
+msgid "...I can understand that, but I am, like Saber, satisfied with whatever Sakura or you make."
+msgstr "...Bunu anlayabiliyorum ama ben de Saber gibi, Sakura ya da siz ne yaparsanız onunla yetinirim."
+
+#. ses: EMI0102_RAD_031cd  (Rider)
+#: 衛宮邸・1日目-02.ks:161
+msgctxt "page13.2"
+msgid "So, you should not overly concern yourself about it.”"
+msgstr "O yüzden bunu fazla dert etmeyin.”"
+
+#: 衛宮邸・1日目-02.ks:163
+msgctxt "page13.3"
+msgid "Mmmh... I'm glad she feels that way, but we're not making any progress."
+msgstr "Mmmh... Böyle hissetmesine sevindim ama hiç ilerleyemiyoruz."
+
+#. ses: EMI0102_SHI_031ce  (Shirou)
+#: 衛宮邸・1日目-02.ks:167
+msgctxt "page14.0"
+msgid "“Alright, then let's change tactics."
+msgstr "“Pekala, o zaman taktik değiştirelim."
+
+#. ses: EMI0102_SHI_031cf  (Shirou)
+#: 衛宮邸・1日目-02.ks:169
+msgctxt "page14.1"
+msgid "Rider, do you have anything that you just won't eat?”"
+msgstr "Rider, asla yemeyeceğin bir şey var mı?”"
+
+#. ses: EMI0102_RAD_031d0  (Rider)
+#: 衛宮邸・1日目-02.ks:172
+msgctxt "page14.2"
+msgid "“[line len=3]If you put it that way...”"
+msgstr "“[line len=3]Öyle sorarsanız...”"
+
+#. ses: EMI0102_RAD_031d1  (Rider)
+#: 衛宮邸・1日目-02.ks:178
+msgctxt "page15.0"
+msgid "“Let me see...[waitvoice time=4000][chgfg time=300 storage=セイバー私服04e(中) textoff=0] Though I do not think the two of you would be cooking one in the first place...”"
+msgstr "“Bir bakayım...[waitvoice time=4000][chgfg time=300 storage=セイバー私服04e(中) textoff=0] Gerçi ikinizin en baştan böyle bir şey pişireceğini sanmıyorum...”"
+
+#. ses: EMI0102_SHI_031d2  (Shirou)
+#: 衛宮邸・1日目-02.ks:180
+msgctxt "page15.1"
+msgid "“Oh, so there is something?”"
+msgstr "“Oh, demek bir şey var?”"
+
+#. ses: EMI0102_RAD_031d3  (Rider)
+#: 衛宮邸・1日目-02.ks:184
+msgctxt "page15.2"
+msgid "“Yes. I do not believe it is particularly common in this country, but[line len=3]snakes...”"
+msgstr "“Evet. Bu ülkede pek yaygın olduğunu sanmıyorum ama[line len=3]yılan...”"
+
+#: 衛宮邸・1日目-02.ks:188
+msgctxt "page16.0"
+msgid "...I see. Considering Rider's identity, I doubt she'll want to eat snakes."
+msgstr "...Anlıyorum. Rider'ın kimliği düşünülürse yılan yemek isteyeceğini sanmam."
+
+#: 衛宮邸・1日目-02.ks:189
+msgctxt "page16.1"
+msgid "And considering her class and Noble Phantasm, I can guess another item she would not like to eat."
+msgstr "Sınıfını ve Asil İmgesini de düşününce, yemek istemeyeceği bir şey daha tahmin edebiliyorum."
+
+#. ses: EMI0102_SHI_031d4  (Shirou)
+#: 衛宮邸・1日目-02.ks:193
+msgctxt "page17.0"
+msgid "“Rider, horses also would be bad, right?”"
+msgstr "“Rider, at da olmaz, di mi?”"
+
+#. ses: EMI0102_RAD_031d5  (Rider)
+#: 衛宮邸・1日目-02.ks:197
+msgctxt "page17.1"
+msgid "“Yes. It is not that I dislike it, but...”"
+msgstr "“Evet. Sevmediğimden değil ama...”"
+
+#. ses: EMI0102_SHI_031d6  (Shirou)
+#: 衛宮邸・1日目-02.ks:199
+msgctxt "page17.2"
+msgid "“Alright. Snakes are rare, and I'll try to refrain from horses.”"
+msgstr "“Pekala. Yılan zaten nadir, attan da uzak durmaya çalışırım.”"
+
+#. ses: EMI0102_SAV_031d7  (Saber)
+#: 衛宮邸・1日目-02.ks:205
+msgctxt "page18.0"
+msgid "“Shirou, then would it not be prudent to send back the snake wine Taiga brought a few days ago?”"
+msgstr "“Shirou, o halde Taiga'nın birkaç gün önce getirdiği yılan şarabını geri göndermek akıllıca olmaz mı?”"
+
+#. ses: EMI0102_SHI_031d8  (Shirou)
+#: 衛宮邸・1日目-02.ks:207
+msgctxt "page18.1"
+msgid "“Snake wine... Wait, Fuji-nee, what the heck? She really brought that?”"
+msgstr "“Yılan şarabı... Dur, Fuji-nee, bu ne ya? Gerçekten onu mu getirdi?”"
+
+#: 衛宮邸・1日目-02.ks:214
+msgctxt "page19.0"
+msgid "Saber nods once, comes into the kitchen and opens the cabinet under the sink."
+msgstr "Saber bir kez başını sallıyor, mutfağa gelip lavabonun altındaki dolabı açıyor."
+
+#: 衛宮邸・1日目-02.ks:215
+msgctxt "page19.1"
+msgid "And in there, unknown to me, someone had left a bottle of wine with a whole snake inside."
+msgstr "Ve içeride, benden habersiz, birisi içinde koca bir yılan olan bir şişe şarap bırakmış."
+
+#. ses: EMI0102_SAV_031d9  (Saber)
+#: 衛宮邸・1日目-02.ks:221
+msgctxt "page20.0"
+msgid "“She happily showed it to Sakura and me."
+msgstr "“Onu Sakura ile bana neşeyle gösterdi."
+
+#. ses: EMI0102_SAV_031da  (Saber)
+#: 衛宮邸・1日目-02.ks:223
+msgctxt "page20.1"
+msgid "Neither of us got scared, so she lost interest and just stuck it in here, as far as I remember.”"
+msgstr "İkimiz de korkmayınca hevesi kaçtı ve hatırladığım kadarıyla oraya tıkıverdi.”"
+
+#. ses: EMI0102_SHI_031db  (Shirou)
+#: 衛宮邸・1日目-02.ks:225
+msgctxt "page20.2"
+msgid "“...Good that you remembered."
+msgstr "“...İyi ki hatırladın."
+
+#. ses: EMI0102_SHI_031dc  (Shirou)
+#: 衛宮邸・1日目-02.ks:227
+msgctxt "page20.3"
+msgid "Saber, you fine with both of those?”"
+msgstr "Saber, senin için ikisi de sorun değil mi?”"
+
+#: 衛宮邸・1日目-02.ks:229
+msgctxt "page20.4"
+msgid "I ask as I shove the bottle of wine with what looks to be a pit viper inside of it further back."
+msgstr "İçinde engerek gibi görünen bir şey olan şarap şişesini daha geriye iterken soruyorum."
+
+#. ses: EMI0102_SAV_031dd  (Saber)
+#: 衛宮邸・1日目-02.ks:235
+msgctxt "page21.0"
+msgid "“Yes, I am not opposed to eating either."
+msgstr "“Evet, ikisini de yemeye karşı değilim."
+
+#. ses: EMI0102_SAV_031de  (Saber)
+#: 衛宮邸・1日目-02.ks:237
+msgctxt "page21.1"
+msgid "...But I would not think of eating them in front of someone who is.”"
+msgstr "...Ama karşı olan birinin önünde onları yemeyi aklımdan bile geçirmem.”"
+
+#. ses: EMI0102_SHI_031df  (Shirou)
+#: 衛宮邸・1日目-02.ks:239
+msgctxt "page21.2"
+msgid "“I know. Henceforth, snakes and horses are banned in this house.”"
+msgstr "“Biliyorum. Bundan böyle bu evde yılan ve at yasaktır.”"
+
+#: 衛宮邸・1日目-02.ks:240
+msgctxt "page21.3"
+msgid "Saber and Rider simply don't fit each other by nature."
+msgstr "Saber ile Rider mizaç olarak hiç uyuşmuyor."
+
+#: 衛宮邸・1日目-02.ks:241
+msgctxt "page21.4"
+msgid "But they have a very caring mutual friendship."
+msgstr "Ama aralarında çok özenli bir karşılıklı dostluk var."
+
+#. ses: EMI0102_SHI_031e0  (Shirou)
+#: 衛宮邸・1日目-02.ks:249
+msgctxt "page22.0"
+msgid "“Alright. I think I got the idea."
+msgstr "“Pekala. Sanırım meseleyi kavradım."
+
+#. ses: EMI0102_SHI_031e1  (Shirou)
+#: 衛宮邸・1日目-02.ks:251
+msgctxt "page22.1"
+msgid "Rider, could you come here for a second?”"
+msgstr "Rider, bir saniye buraya gelir misin?”"
+
+#: 衛宮邸・1日目-02.ks:254
+msgctxt "page22.2"
+msgid "I motion toward Rider."
+msgstr "Rider'a el işareti yapıyorum."
+
+#: 衛宮邸・1日目-02.ks:255
+msgctxt "page22.3"
+msgid "Unsurprisingly, it's getting cramped with all three of us here, but Saber shows no intention of going back to the living room."
+msgstr "Şaşılacak şey değil, üçümüz birden burada olunca sıkışıyoruz ama Saber oturma odasına dönmeye hiç niyetli görünmüyor."
+
+#. ses: EMI0102_SHI_031e2  (Shirou)
+#: 衛宮邸・1日目-02.ks:261
+msgctxt "page23.0"
+msgid "“Please choose something you want to eat for lunch from here.”"
+msgstr "“Lütfen öğle yemeğinde yemek istediğin bir şeyi buradan seç.”"
+
+#: 衛宮邸・1日目-02.ks:262
+msgctxt "page23.1"
+msgid "I open the refrigerator."
+msgstr "Buzdolabını açıyorum."
+
+#. ses: EMI0102_RAD_031e3  (Rider)
+#: 衛宮邸・1日目-02.ks:265
+msgctxt "page23.2"
+msgid "“You are asking me to choose the ingredients for lunch?”"
+msgstr "“Öğle yemeğinin malzemelerini seçmemi mi istiyorsunuz?”"
+
+#. ses: EMI0102_SHI_031e4  (Shirou)
+#: 衛宮邸・1日目-02.ks:267
+msgctxt "page23.3"
+msgid "“Yeah, go ahead and pick what you like, it's all fine.”"
+msgstr "“Evet, hadi canın ne çekiyorsa seç, hepsi olur.”"
+
+#. ses: EMI0102_RAD_031e5  (Rider)
+#: 衛宮邸・1日目-02.ks:271
+msgctxt "page23.4"
+msgid "“Is that so?"
+msgstr "“Öyle mi?"
+
+#. ses: EMI0102_RAD_031e6  (Rider)
+#: 衛宮邸・1日目-02.ks:273
+msgctxt "page23.5"
+msgid "Then[line len=3]”"
+msgstr "O halde[line len=3]”"
+
+#: 衛宮邸・1日目-02.ks:279
+msgctxt "page24.0"
+msgid "She looks into the refrigerator intently. And Saber watches us from the back."
+msgstr "Buzdolabının içine dikkatle bakıyor. Saber de arkadan bizi izliyor."
+
+#. ses: EMI0102_SAV_031e7  (Saber)
+#: 衛宮邸・1日目-02.ks:286
+msgctxt "page25.0"
+msgid "“...Shirou, you are certainly very kind to Rider.”"
+msgstr "“...Shirou, Rider'a kesinlikle çok iyi davranıyorsun.”"
+
+#. ses: EMI0102_SHI_031e8  (Shirou)
+#: 衛宮邸・1日目-02.ks:288
+msgctxt "page25.1"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: 衛宮邸・1日目-02.ks:289
+msgctxt "page25.2"
+msgid "Perhaps she is irritated by the fact that I'm asking for Rider's opinion instead of hers?"
+msgstr "Belki onun fikrini değil de Rider'ınkini sormam canını sıkmıştır?"
+
+#. ses: EMI0102_SHI_031e9  (Shirou)
+#: 衛宮邸・1日目-02.ks:293
+msgctxt "page26.0"
+msgid "“What are you talking about, Saber? It's easier for me when I know what all of you like and dislike."
+msgstr "“Sen neden bahsediyorsun Saber? Hepinizin neyi sevip neyi sevmediğini bilince işim kolaylaşıyor."
+
+#. ses: EMI0102_SHI_031ea  (Shirou)
+#: 衛宮邸・1日目-02.ks:295
+msgctxt "page26.1"
+msgid "Besides, I've asked you many times before.”"
+msgstr "Hem sana daha önce defalarca sordum.”"
+
+#. ses: EMI0102_SAV_031eb  (Saber)
+#: 衛宮邸・1日目-02.ks:302
+msgctxt "page26.2"
+msgid "“That... is true.”"
+msgstr "“Bu... doğru.”"
+
+#. ses: EMI0102_RAD_031ec  (Rider)
+#: 衛宮邸・1日目-02.ks:308
+msgctxt "page27.0"
+msgid "“Shirou, what would this be?”"
+msgstr "“Shirou, bu nedir acaba?”"
+
+#: 衛宮邸・1日目-02.ks:310
+msgctxt "page27.1"
+msgid "Turning to check what she's asking about, I see Rider pointing to a styrofoam package in the corner of the fridge."
+msgstr "Ne sorduğuna bakmak için döndüğümde, Rider'ın buzdolabının köşesindeki strafor bir paketi gösterdiğini görüyorum."
+
+#: 衛宮邸・1日目-02.ks:312
+msgctxt "page27.2"
+msgid "The label on top says, \"Perishable. Store refrigerated.\" I'm guessing it's some sort of fish."
+msgstr "Üstündeki etikette “Çabuk bozulur. Buzdolabında saklayınız.” yazıyor. Sanırım bir tür balık."
+
+#. ses: EMI0102_SHI_031ed  (Shirou)
+#: 衛宮邸・1日目-02.ks:318
+msgctxt "page28.0"
+msgid "“What's inside... An octopus?”"
+msgstr "“İçinde ne var... Ahtapot mu?”"
+
+#. ses: EMI0102_RAD_031ee  (Rider)
+#: 衛宮邸・1日目-02.ks:322
+msgctxt "page28.1"
+msgid "“Looks like it.”"
+msgstr "“Öyle görünüyor.”"
+
+#. ses: EMI0102_SAV_031ef  (Saber)
+#: 衛宮邸・1日目-02.ks:328
+msgctxt "page28.2"
+msgid "I try to take it out,[wm canskip=0][movefg opacity=255 left=30 top=75 time=300 accel=-2 storage=セイバー私服06b腕b(中) textoff=0] but its suckers seem to have stuck to the lid inside, and won't come off easily."
+msgstr "Onu çıkarmaya çalışıyorum,[wm canskip=0][movefg opacity=255 left=30 top=75 time=300 accel=-2 storage=セイバー私服06b腕b(中) textoff=0] ama vantuzları içeride kapağa yapışmış galiba, kolay kolay çıkmıyor."
+
+#. ses: EMI0102_SHI_031f0  (Shirou)
+#: 衛宮邸・1日目-02.ks:332
+msgctxt "page29.0"
+msgid "“[movefg opacity=255 left=-30 top=75 time=400 accel=2 storage=セイバー私服06b腕b(中) textoff=0]Sure is a lively one.”"
+msgstr "“[movefg opacity=255 left=-30 top=75 time=400 accel=2 storage=セイバー私服06b腕b(中) textoff=0]Epey de canlıymış.”"
+
+#. ses: EMI0102_RAD_031f1  (Rider)
+#: 衛宮邸・1日目-02.ks:336
+msgctxt "page29.1"
+msgid "“[movefg opacity=255 left=-70 top=75 time=400 accel=2 storage=セイバー私服06b腕b(中) textoff=0]How about this for lunch?[wm canskip=0][movefg opacity=255 left=-50 top=75 time=300 accel=-2 storage=セイバー私服06b腕b(中) textoff=0] I would think it is best to eat it while still fresh[wm canskip=0].”"
+msgstr "“[movefg opacity=255 left=-70 top=75 time=400 accel=2 storage=セイバー私服06b腕b(中) textoff=0]Öğle yemeği için buna ne dersiniz?[wm canskip=0][movefg opacity=255 left=-50 top=75 time=300 accel=-2 storage=セイバー私服06b腕b(中) textoff=0] Tazeyken yemek en iyisi olur diye düşünüyorum[wm canskip=0].”"
+
+#: 衛宮邸・1日目-02.ks:338
+msgctxt "page29.2"
+msgid "No doubt, stuff like this[wm canskip=0][movefg opacity=255 left=-90 top=75 time=300 accel=-2 storage=セイバー私服06b腕b(中) textoff=0] is great when eaten the same day it is caught[wm canskip=0]."
+msgstr "Hiç şüphesiz, böyle şeyler[wm canskip=0][movefg opacity=255 left=-90 top=75 time=300 accel=-2 storage=セイバー私服06b腕b(中) textoff=0] yakalandığı gün yenince harika olur[wm canskip=0]."
+
+#. ses: EMI0102_SHI_031f2  (Shirou)
+#: 衛宮邸・1日目-02.ks:342
+msgctxt "page30.0"
+msgid "“You're right. Hm, what should I make[line len=3]huh? What are you doing that far away, Saber?”"
+msgstr "“Haklısın. Hm, ne yapsam[line len=3]ha? Saber, o kadar uzakta ne yapıyorsun?”"
+
+#: 衛宮邸・1日目-02.ks:344
+msgctxt "page30.1"
+msgid "For some reason, Saber was looking on from the corner of the kitchen."
+msgstr "Nedense Saber mutfağın köşesinden bakıyordu."
+
+#. ses: EMI0102_SAV_031f3  (Saber)
+#: 衛宮邸・1日目-02.ks:350
+msgctxt "page31.0"
+msgid "“Shirou, are we really eating that?”"
+msgstr "“Shirou, gerçekten onu mu yiyeceğiz?”"
+
+#. ses: EMI0102_SHI_031f4  (Shirou)
+#: 衛宮邸・1日目-02.ks:352
+msgctxt "page31.1"
+msgid "“Yeah, I was thinking about it, but... does it bother you?”"
+msgstr "“Evet, öyle düşünüyordum ama... canını mı sıkıyor?”"
+
+#. ses: EMI0102_SAV_031f5  (Saber)
+#: 衛宮邸・1日目-02.ks:356
+msgctxt "page31.2"
+msgid "“No, just[line len=3]”"
+msgstr "“Hayır, yalnızca[line len=3]”"
+
+#: 衛宮邸・1日目-02.ks:360
+msgctxt "page32.0"
+msgid "Saber is definitely acting strange."
+msgstr "Saber kesinlikle tuhaf davranıyor."
+
+#: 衛宮邸・1日目-02.ks:362
+msgctxt "page32.1"
+msgid "The longer I think what the possible reason could be, the stronger grows my conviction that the thing clinging to my hand is the cause."
+msgstr "Sebebin ne olabileceğini düşündükçe, elime yapışan şeyin sebep olduğuna dair inancım güçleniyor."
+
+#. ses: EMI0102_RAD_031f6  (Rider)
+#: 衛宮邸・1日目-02.ks:368
+msgctxt "page33.0"
+msgid "“[line len=3]Could it be... that octopuses scare you?”"
+msgstr "“[line len=3]Yoksa... ahtapotlardan korkuyor musunuz?”"
+
+#: 衛宮邸・1日目-02.ks:372
+msgctxt "page33.1"
+msgid "Right on the mark, it seems."
+msgstr "Anlaşılan tam on ikiden."
+
+#. ses: EMI0102_SHI_031f7  (Shirou)
+#: 衛宮邸・1日目-02.ks:376
+msgctxt "page34.0"
+msgid "“Eh, you've gotta be kidding me. You've been eating takoyaki without a problem.”"
+msgstr "“Eh, dalga geçiyor olmalısın. Takoyakiyi sorunsuz yiyordun.”"
+
+#: 衛宮邸・1日目-02.ks:382
+msgctxt "page35.0"
+msgid "She ate it all without a complaint when I brought them as thanks for watching over the house."
+msgstr "Evi beklediği için teşekkür olarak getirdiğimde hiç şikayet etmeden hepsini yemişti."
+
+#: 衛宮邸・1日目-02.ks:384
+msgctxt "page35.1"
+msgid "...Even Sakura's portion, despite the \"I want some too\" look from her."
+msgstr "...Hatta Sakura'nın “ben de isterim” bakışına rağmen onun payını bile."
+
+#. ses: EMI0102_SAV_031f8  (Saber)
+#: 衛宮邸・1日目-02.ks:395
+msgctxt "page36.0"
+msgid "“T-That cannot be... The things inside were... those sleek yet rough things were the netherworld's demon fish!?”"
+msgstr "“O-Olamaz... İçindeki şeyler... o kaygan ama pütürlü şeyler öteki dünyanın iblis balığı mıydı!?”"
+
+#. ses: EMI0102_SHI_031f9  (Shirou)
+#: 衛宮邸・1日目-02.ks:399
+msgctxt "page37.0"
+msgid "“Sleek yet rough...?”"
+msgstr "“Kaygan ama pütürlü mü...?”"
+
+#: 衛宮邸・1日目-02.ks:400
+msgctxt "page37.1"
+msgid "Well, I suppose you could say that... but no need to hate them so much..."
+msgstr "Eh, öyle de denebilir sanırım... ama onlardan bu kadar nefret etmeye gerek yok..."
+
+#. ses: EMI0102_SAV_031fa  (Saber)
+#: 衛宮邸・1日目-02.ks:407
+msgctxt "page38.0"
+msgid "“What is the meaning of this?[line len=3][waitvoice time=1444][chgfg time=200 storage=セイバー私服08a(中) textoff=0]Shirou, the one you speak of...”"
+msgstr "“Bu ne demek oluyor?[line len=3][waitvoice time=1444][chgfg time=200 storage=セイバー私服08a(中) textoff=0]Shirou, bahsettiğin şu şey...”"
+
+#: 衛宮邸・1日目-02.ks:410
+msgctxt "page38.1"
+msgid "Trembling all over, she glares at me with a dreadful stare. Is she really that mad?"
+msgstr "Tepeden tırnağa titreyerek bana korkunç bir bakış fırlatıyor. Gerçekten o kadar mı kızdı?"
+
+#. ses: EMI0102_SHI_031fb  (Shirou)
+#: 衛宮邸・1日目-02.ks:414
+msgctxt "page39.0"
+msgid "“Wait, Saber. Are octopuses really a no-go? You've been eating them without a problem until now.”"
+msgstr "“Bir dakika Saber. Ahtapot gerçekten mi olmaz? Şimdiye kadar sorunsuz yiyordun.”"
+
+#. ses: EMI0102_SAV_031fc  (Saber)
+#: 衛宮邸・1日目-02.ks:419
+msgctxt "page39.1"
+msgid "“D-Don't tell me... I never thought that this \"octopus\" you speak of is... the demonic fish itself!"
+msgstr "“S-Sakın bana... Bahsettiğin şu “ahtapot”un... iblis balığın ta kendisi olduğunu hiç düşünmemiştim!"
+
+#. ses: EMI0102_SAV_031fd  (Saber)
+#: 衛宮邸・1日目-02.ks:421
+msgctxt "page39.2"
+msgid "...What is this... The netherworld's evil god that wouldn't die no matter how much I cut it... was what I tasted back then...!?”"
+msgstr "...Bu nedir... Ne kadar kesersem keseyim ölmeyen öteki dünyanın kötü tanrısıymış meğer o zaman tattığım...!?”"
+
+#: 衛宮邸・1日目-02.ks:422
+msgctxt "page39.3"
+msgid "\"Netherworld's evil god\" is taking it a bit too far."
+msgstr "“Öteki dünyanın kötü tanrısı” demek biraz abartı oldu."
+
+#. ses: EMI0102_RAD_031fe  (Rider)
+#: 衛宮邸・1日目-02.ks:429
+msgctxt "page40.0"
+msgid "“What should we do, Shirou? Saber does not seem to like it.”"
+msgstr "“Ne yapalım Shirou? Saber bundan hoşlanmıyor gibi.”"
+
+#. ses: EMI0102_SHI_031ff  (Shirou)
+#: 衛宮邸・1日目-02.ks:434
+msgctxt "page40.1"
+msgid "“Yeah[chgfg time=300 storage=セイバー私服20a(中) textoff=0]...”"
+msgstr "“Evet[chgfg time=300 storage=セイバー私服20a(中) textoff=0]...”"
+
+#: 衛宮邸・1日目-02.ks:436
+msgctxt "page40.2"
+msgid "Maybe it[chgfg time=200 storage=セイバー私服01c(中) textoff=0] revived when we took it out of the refrigerator.[retainhaze][movefg textoff=0 both=1 opacity=155 left=-157 top=-100 time=600 accel=0 storage=049_黒炎][chgfg time=200 storage=セイバー私服08c(中) textoff=0] The now-live octopus starts wrapping itself around my hand."
+msgstr "Belki de[chgfg time=200 storage=セイバー私服01c(中) textoff=0] buzdolabından çıkarınca canlandı.[retainhaze][movefg textoff=0 both=1 opacity=155 left=-157 top=-100 time=600 accel=0 storage=049_黒炎][chgfg time=200 storage=セイバー私服08c(中) textoff=0] Artık capcanlı olan ahtapot elime dolanmaya başlıyor."
+
+#. ses: EMI0102_SAV_03200  (Saber)
+#: 衛宮邸・1日目-02.ks:445
+msgctxt "page41.0"
+msgid "“R-Rider, you too![waitvoice time=1938][wm canskip=0][stophaze][chgfg time=300 storage=ライダー私服01a(中) textoff=0] How could you eat such things!?”"
+msgstr "“R-Rider, sen de mi![waitvoice time=1938][wm canskip=0][stophaze][chgfg time=300 storage=ライダー私服01a(中) textoff=0] Böyle şeyleri nasıl yiyebilirsin!?”"
+
+#: 衛宮邸・1日目-02.ks:446
+msgctxt "page41.1"
+msgid "\"Are not we both from around the same lands,\" is what her eyes are saying."
+msgstr "“İkimiz de aşağı yukarı aynı diyarlardan değil miyiz,” diyor gözleri."
+
+#. ses: EMI0102_RAD_03201  (Rider)
+#: 衛宮邸・1日目-02.ks:452
+msgctxt "page42.0"
+msgid "“I can eat all seafood without reservation."
+msgstr "“Bütün deniz mahsullerini çekinmeden yiyebilirim."
+
+#. ses: EMI0102_RAD_03202  (Rider)
+#: 衛宮邸・1日目-02.ks:454
+msgctxt "page42.1"
+msgid "On my part, I just cannot believe you like natto or umeboshi.”"
+msgstr "Benim açımdan ise, sizin natto ya da umeboshi sevdiğinize inanamıyorum.”"
+
+#: 衛宮邸・1日目-02.ks:455
+msgctxt "page42.2"
+msgid "\"You've been born in almost the same lands, yet you sure can eat that stuff up,\" is what the hidden message is this time."
+msgstr "“Neredeyse aynı topraklarda doğdunuz ama o şeyleri pekala yiyebiliyorsunuz,” bu sefer de gizli mesaj bu."
+
+#: 衛宮邸・1日目-02.ks:459
+msgctxt "page43.0"
+msgid "...Wait a moment, there's something Rider does hate after all."
+msgstr "...Bir dakika, demek Rider'ın da nefret ettiği bir şey varmış."
+
+#: 衛宮邸・1日目-02.ks:460
+msgctxt "page43.1"
+msgid "I hear foreigners are notorious for being unable to ever get used to natto and umeboshi. Sounds like Rider is no exception."
+msgstr "Yabancıların natto ile umeboshiye bir türlü alışamamasıyla ünlü olduğunu duymuştum. Anlaşılan Rider da istisna değil."
+
+#. ses: EMI0102_SAV_03203  (Saber)
+#: 衛宮邸・1日目-02.ks:466
+msgctxt "page44.0"
+msgid "“[line len=3]Hmm. I was indeed surprised at first, but compared to the cheese or dried meat consumed during a march, they are nothing.”"
+msgstr "“[line len=3]Hmm. İlk başta gerçekten şaşırmıştım ama sefer sırasında tüketilen peynir ya da kurutulmuş etle kıyaslanınca hiçbir şey.”"
+
+#: 衛宮邸・1日目-02.ks:468
+msgctxt "page44.1"
+msgid "Ah, I suppose that's the reason why she can stand anything fermented."
+msgstr "Ah, mayalanmış her şeye dayanabilmesinin sebebi bu olmalı."
+
+#: 衛宮邸・1日目-02.ks:472
+msgctxt "page45.0"
+msgid "And as I'm admiring her resilience,[se storage=se420.wav][se storage=se419.wav][shock vmax=15 time=300 count=2] I peel the octopus off my hand and place it on the cutting board."
+msgstr "Ben onun dayanıklılığına hayran kalırken,[se storage=se420.wav][se storage=se419.wav][shock vmax=15 time=300 count=2] ahtapotu elimden söküp kesme tahtasının üstüne koyuyorum."
+
+#: 衛宮邸・1日目-02.ks:473
+msgctxt "page45.1"
+msgid "Rider and Saber are too busy arguing to notice what I'm doing."
+msgstr "Rider ile Saber tartışmakla o kadar meşgul ki ne yaptığımı fark etmiyorlar."
+
+#. ses: EMI0102_SAV_03204  (Saber)
+#: 衛宮邸・1日目-02.ks:479
+msgctxt "page46.0"
+msgid "“Now that you have brought it up, you put too much olive oil on things, do you not? It destroys the fragrant essence of food.”"
+msgstr "“Konu açılmışken, sen de her şeye fazla zeytinyağı koyuyorsun, öyle değil mi? Yemeğin o mis gibi özünü yok ediyor.”"
+
+#: 衛宮邸・1日目-02.ks:480
+msgctxt "page46.1"
+msgid "Ah... That's true, Rider sure uses olive oil a lot."
+msgstr "Ah... Doğru, Rider zeytinyağını gerçekten çok kullanıyor."
+
+#. ses: EMI0102_RAD_03205  (Rider)
+#: 衛宮邸・1日目-02.ks:486
+msgctxt "page47.0"
+msgid "“Eating is one's own free right."
+msgstr "“Yemek yemek herkesin kendi özgür hakkıdır."
+
+#. ses: EMI0102_RAD_03206  (Rider)
+#: 衛宮邸・1日目-02.ks:488
+msgctxt "page47.1"
+msgid "We are originally Servants.[waitvoice time=3020][chgfg time=300 storage=ライダー私服01d(中) textoff=0][movefg opacity=170 left=0 top=0 time=800 accel=0 storage=black textoff=0] It is not right to fuss over a meal that is unnecessary to begin with."
+msgstr "Aslen Hizmetkarız.[waitvoice time=3020][chgfg time=300 storage=ライダー私服01d(中) textoff=0][movefg opacity=170 left=0 top=0 time=800 accel=0 storage=black textoff=0] En baştan gereksiz olan bir öğün yüzünden yaygara koparmak doğru değil."
+
+#. ses: EMI0102_RAD_03207  (Rider)
+#: 衛宮邸・1日目-02.ks:490
+msgctxt "page47.2"
+msgid "Saber, your behavior is sometimes shameful in my eyes.”"
+msgstr "Saber, davranışınız gözüme bazen utanç verici görünüyor.”"
+
+#. ses: EMI0102_SAV_03208  (Saber)
+#: 衛宮邸・1日目-02.ks:499
+msgctxt "page47.3"
+msgid "“Oh? And dressing oneself as a store clerk out of the desire to own a bicycle or a motorbike is not shameful for a Servant, then?”"
+msgstr "“Oh? Peki bisiklet ya da motosiklet sahibi olma arzusuyla tezgahtar kılığına girmek bir Hizmetkar için utanç verici değil mi?”"
+
+#: 衛宮邸・1日目-02.ks:505
+msgctxt "page48.0"
+msgid "Ack! Somehow, a precarious situation has developed while I was focusing on food!"
+msgstr "Aah! Ben yemeğe odaklanmışken bir şekilde tehlikeli bir durum gelişmiş!"
+
+#: 衛宮邸・1日目-02.ks:506
+msgctxt "page48.1"
+msgid "Danger, Will Robinson! If I let this go on, the existence of our beloved house, if not the entire neighborhood, is in question...!"
+msgstr "Tehlike, Will Robinson! Buna göz yumarsam, bütün mahallenin olmasa bile sevgili evimizin varlığı tehlikeye girecek...!"
+
+#. ses: EMI0102_SAK_03209  (Sakura)
+#: 衛宮邸・1日目-02.ks:513
+msgctxt "page49.0"
+msgid "“Senpai, I'll help with the lunch preparations.”"
+msgstr "“Senpai, öğle yemeği hazırlıklarına yardım edeyim.”"
+
+#. ses: EMI0102_SHI_0320a  (Shirou)
+#: 衛宮邸・1日目-02.ks:516
+msgctxt "page49.1"
+msgid "“Sakura[line len=3]! Whew, great timing!"
+msgstr "“Sakura[line len=3]! Of, harika zamanlama!"
+
+#. ses: EMI0102_SHI_0320b  (Shirou)
+#: 衛宮邸・1日目-02.ks:518
+msgctxt "page49.2"
+msgid "I-I'm fine, but could you please go placate those two?”"
+msgstr "B-Ben iyiyim ama lütfen gidip şu ikisini yatıştırır mısın?”"
+
+#. ses: EMI0102_SAK_0320c  (Sakura)
+#: 衛宮邸・1日目-02.ks:522
+msgctxt "page49.3"
+msgid "“Huh... Right.[seloop storage=se373.wav][waitvoice time=1628][sestop time=3000 nowait=1][clfg time=300 rule=シャッター左から pos=all textoff=0] [line len=3]Really, Rider. What are you still arguing with Saber-san about?"
+msgstr "“Ha... Tamam.[seloop storage=se373.wav][waitvoice time=1628][sestop time=3000 nowait=1][clfg time=300 rule=シャッター左から pos=all textoff=0] [line len=3]Gerçekten, Rider. Saber-san ile hala neyi tartışıyorsunuz?"
+
+#. ses: EMI0102_SAK_0320d  (Sakura)
+#: 衛宮邸・1日目-02.ks:524
+msgctxt "page49.4"
+msgid "...You're not planning on breaking the table over some small quarrel again, are you...?”"
+msgstr "...Yine ufacık bir kavga yüzünden masayı kırmayı planlamıyorsun, değil mi...?”"
+
+#. ses: EMI0102_RAD_0320e  (Rider)
+#: 衛宮邸・1日目-02.ks:528
+msgctxt "page50.0"
+msgid "“S-Sakura...!?"
+msgstr "“S-Sakura...!?"
+
+#. ses: EMI0102_RAD_0320f  (Rider)
+#: 衛宮邸・1日目-02.ks:530
+msgctxt "page50.1"
+msgid "N-No... It is nothing serious."
+msgstr "H-Hayır... Ciddi bir şey değil."
+
+#. ses: EMI0102_RAD_03210  (Rider)
+#: 衛宮邸・1日目-02.ks:532
+msgctxt "page50.2"
+msgid "Right, Saber? We were just having a friendly discussion about our opinions on various food items[line len=3]”"
+msgstr "Değil mi Saber? Yalnızca çeşitli yiyecekler hakkındaki fikirlerimiz üzerine dostça bir sohbet ediyorduk[line len=3]”"
+
+#. ses: EMI0102_SAV_03211  (Saber)
+#: 衛宮邸・1日目-02.ks:534
+msgctxt "page50.3"
+msgid "“Y-Yes, it is just as Rider says!"
+msgstr "“E-Evet, tam Rider'ın dediği gibi!"
+
+#. ses: EMI0102_SAV_03212  (Saber)
+#: 衛宮邸・1日目-02.ks:536
+msgctxt "page50.4"
+msgid "We were just wondering if we should challenge our senses with some traditional Japanese dried seafood sometime.”"
+msgstr "Yalnızca bir ara geleneksel Japon kurutulmuş deniz ürünleriyle damağımızı sınasak mı diye merak ediyorduk.”"
+
+#: 衛宮邸・1日目-02.ks:539
+msgctxt "page51.0"
+msgid "I can hear the excuses."
+msgstr "Bahaneleri duyabiliyorum."
+
+#. ses: EMI0102_SHI_03213  (Shirou)
+#: 衛宮邸・1日目-02.ks:541
+msgctxt "page51.1"
+msgid "“...Well, this should teach them a lesson.”"
+msgstr "“...Eh, bu onlara ders olur.”"
+
+#: 衛宮邸・1日目-02.ks:543
+msgctxt "page51.2"
+msgid "I silently thank Sakura as she's scolding the two of them, and concentrate back on the ingredient lying on the cutting board."
+msgstr "İkisini azarlayan Sakura'ya sessizce teşekkür edip kesme tahtasında duran malzemeye yeniden odaklanıyorum."
+
+#: 衛宮邸・1日目-02.ks:544
+msgctxt "page51.3"
+msgid "Of course, this would be one-sided, so I better prepare some natto and umeboshi as well."
+msgstr "Tabii bu tek taraflı olur, o yüzden biraz natto ile umeboshi de hazırlasam iyi olur."
+
+#: 衛宮邸・1日目-02.ks:548
+msgctxt "page52.0"
+msgid "[line len=3]Well then."
+msgstr "[line len=3]Pekala."
+
+#: 衛宮邸・1日目-02.ks:549
+msgctxt "page52.1"
+msgid "As a symbol of our reconciliation, why don't we all try something to conquer our respective weaknesses[line len=3]?"
+msgstr "Barışmamızın simgesi olarak, hepimiz kendi zayıflıklarımızı yenmek için bir şeyler denesek ya[line len=3]?"
+

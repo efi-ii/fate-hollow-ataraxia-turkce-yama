@@ -1,0 +1,96 @@
+# Fate/hollow ataraxia - 衛宮邸・1日目.fcf
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・1日目.fcf\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. sahne adi
+msgctxt "0.baslik"
+msgid "Start of the first day"
+msgstr "Birinci günün başlangıcı"
+
+#. sahne adi
+msgctxt "1.baslik"
+msgid "Fuji-nee’s persimmon feast"
+msgstr "Fuji-nee’nin Trabzon hurması ziyafeti"
+
+#. sahne adi
+msgctxt "2.baslik"
+msgid "The battle of today’s menu"
+msgstr "Günün menüsü savaşı"
+
+#. sahne adi
+msgctxt "6.baslik"
+msgid "Mirror of Kibisis"
+msgstr "Kibisis’in aynası"
+
+#. sahne adi
+msgctxt "8.baslik"
+msgid "Sakura-san lately"
+msgstr "Son zamanlarda Sakura-san"
+
+#. sahne adi
+msgctxt "9.baslik"
+msgid "Saber lately"
+msgstr "Son zamanlarda Saber"
+
+#. sahne adi
+msgctxt "11.baslik"
+msgid "Reopening"
+msgstr "Yeniden açılış"
+
+#. sahne adi
+msgctxt "14.baslik"
+msgid "Start of Rin’s return"
+msgstr "Rin’in dönüşünün başlangıcı"
+
+#. sahne adi
+msgctxt "15.baslik"
+msgid "Persimmon cooking"
+msgstr "Trabzon hurması yemekleri"
+
+#. secim basligi
+msgctxt "16.baslik"
+msgid "The King’s clothes are a swimsuit (waterfront king: prologue)"
+msgstr "Kralın kıyafeti mayodur (sahil kralı: başlangıç)"
+
+#. secenek
+msgctxt "16.0"
+msgid "A little lie can save a life"
+msgstr "Küçük bir yalan bazen hayat kurtarır"
+
+#. secenek
+msgctxt "16.1"
+msgid "Hope for the best, plan for the worst"
+msgstr "İyisini um, kötüsüne hazırlan"
+
+#. sahne adi
+msgctxt "18.baslik"
+msgid "Afternoon light"
+msgstr "Öğleden sonra ışığı"
+
+#. sahne adi
+msgctxt "21.baslik"
+msgid "Invader"
+msgstr "İstilacı"
+
+#. sahne adi
+msgctxt "37.baslik"
+msgid "Rider, bicycle, and the jealous Sakura"
+msgstr "Rider, bisiklet ve kıskanç Sakura"
+
+#. sahne adi
+msgctxt "39.baslik"
+msgid "Iris’ storehouse"
+msgstr "Iris’in deposu"
+
+#. sahne adi
+msgctxt "40.baslik"
+msgid "Dialogue: Lost Loop II"
+msgstr "Diyalog: Kayıp Döngü II"
+

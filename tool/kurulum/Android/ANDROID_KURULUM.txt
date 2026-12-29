@@ -1,0 +1,55 @@
+﻿FATE/HOLLOW ATARAXIA — TÜRKÇE YAMA — ANDROID KURULUMU
+=====================================================
+Türkçe yama: efi    Discord: efi_ii
+
+GEREKENLER
+- Android 10 veya üstü telefon/tablet, yaklaşık 7 GB boş yer.
+- Bilgisayarınızda İngilizce yaması kurulu Fate/hollow ataraxia klasörü.
+- Bu klasördeki Kirikiroid2.apk (oyunu Android'de çalıştıran uygulama).
+
+ADIM ADIM
+1) UYGULAMAYI KURUN
+   Kirikiroid2.apk dosyasını telefona kopyalayıp açın. "Bilinmeyen kaynaklar" izni sorulursa verin.
+
+2) OYUN KLASÖRÜNÜ TELEFONA KOPYALAYIN
+   Oyun klasörünü (içinde data.xp3 olan klasör) telefonun dahili depolamasına kopyalayın.
+   Örnek: Dahili depolama/FHA
+   Kopyalamanız GEREKMEYENLER: patch_hd.xp3, .exe, .dll ve .tpm dosyaları, settings.tjs.
+
+3) OYUNUN KENDİ ANDROID DOSYALARINI KOYUN
+   Oyun klasöründeki "Android" klasörünün İÇİNDEKİ dosyaları (xp3filter.tjs ve config.ksc)
+   telefondaki oyun klasörünün içine, data.xp3'ün yanına kopyalayın. Sorarsa üzerine yazın.
+
+4) YAMAYI EKLEYİN
+   patch_lang_turkish.xp3 dosyasını telefondaki oyun klasörüne koyun ve adını
+         patch_lang_russian.xp3
+   olarak değiştirin. (Oyun, Android'de yalnızca belirli dil adlarını tanıyor. Menüde yine
+   "Türkçe" yazar; Rusça DEĞİLDİR, sadece dosya adıdır.)
+
+5) DOSYA İZNİNİ AÇIN
+   Telefon Ayarları → Uygulamalar → Kirikiroid2 → İzinler → Dosyalar
+   → "Tüm dosyaları yönetmeye izin ver".
+
+6) OYUNU AÇIN
+   Kirikiroid2'yi açın, sağdaki listeden oyun klasörüne girip data.xp3'e dokunun.
+
+7) DİLİ TÜRKÇE YAPIN (yalnızca ilk seferde)
+   Sağ alttaki ≡ düğmesi → soldaki menü simgesi → 言語(&Language) → &Türkçe.
+   Bu ayar kaydedilir.
+
+SORUN GİDERME
+- Klasörler boş görünüyor: 5. adımdaki izni açın.
+- Dil menüsünde Türkçe yok veya görseller Japonca: dosyanın adı tam olarak
+  patch_lang_russian.xp3 olmalı ve data.xp3'ün yanında durmalı.
+- Oyun açılmıyor: 3. adımdaki dosyaları koyduğunuzdan emin olun.
+- Oyun yavaş: Kirikiroid2 ayarlarında "Dec XP3" seçeneğini deneyin.
+
+Android 11 emülatöründe denendi: menüler, ayarlar, görseller ve hikaye metni Türkçe çalıştı.
+Discord durumu yalnızca Windows'ta gösterilir. Android'de oyun 4:3 ve standart çözünürlükte çalışır.
+
+UYGULAMA HAKKINDA
+Kirikiroid2.apk bizim yapımımız değildir; açık kaynaklı projeden değiştirilmeden alınmıştır:
+  Kirikiroid2-debloated (enaix) v1.1: https://github.com/enaix/Kirikiroid2-debloated
+  Temel aldığı projeler: zeas2/Kirikiroid2, YuriSizuku/Kirikiroid2Yuri, Kirikiri Z.
+  Lisans ve üçüncü taraf bildirimleri için yukarıdaki sayfaya bakın.
+  SHA-256: 3CD2192C55EDA6292D995C517E2A1E1630F0545D39C62AEEB6791BC23388A0EB

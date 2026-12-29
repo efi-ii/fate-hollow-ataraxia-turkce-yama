@@ -1,0 +1,2211 @@
+# Fate/hollow ataraxia - 街編・1日目-18.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・1日目-18.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・1日目-18.ks:20
+msgctxt "page0.0"
+msgid "[line len=3]Although it's an abrupt question..."
+msgstr "[line len=3]Biraz birdenbire bir soru olacak ama..."
+
+#: 街編・1日目-18.ks:22
+msgctxt "page0.1"
+msgid "With the excellent housekeeper known as Sakura being monopolized by the Emiya residence, just how is the Matou household holding up, I wonder?"
+msgstr "Sakura diye bilinen o muhteşem ev yöneticisi Emiya'ların evine kapatılmışken, Matou hanesi acaba nasıl ayakta duruyor?"
+
+#. ses: CTY0118_SHI_02415  (Shirou)
+#: 街編・1日目-18.ks:38
+msgctxt "page1.0"
+msgid "“In other words... What do you usually eat, Shinji?”"
+msgstr "“Yani demek istediğim... Sen genelde ne yiyorsun, Shinji?”"
+
+#. ses: CTY0118_SIN_02416  (Shinji)
+#: 街編・1日目-18.ks:45
+msgctxt "page1.1"
+msgid "“Ahahaha. This guest sure asks some surprising questions right after showing up without an appointment."
+msgstr "“Ahahaha. Bu misafir de randevusuz damlar damlamaz amma şaşırtıcı sorular soruyor."
+
+#. ses: CTY0118_SIN_02417  (Shinji)
+#: 街編・1日目-18.ks:47
+msgctxt "page1.2"
+msgid "If you weren't an old friend, I'd have you hanged for that.”"
+msgstr "Eski dostum olmasan seni bunun için astırırdım.”"
+
+#: 街編・1日目-18.ks:50
+msgctxt "page2.0"
+msgid "With a broad smile, Matou Shinji gives a gentlemanly response."
+msgstr "Matou Shinji kocaman bir gülümsemeyle centilmence karşılık veriyor."
+
+#: 街編・1日目-18.ks:51
+msgctxt "page2.1"
+msgid "As expected from a son of the bourgeois, he's been brought up well."
+msgstr "Bir burjuva oğlundan beklendiği gibi, iyi yetiştirilmiş."
+
+#. ses: CTY0118_SIN_02418  (Shinji)
+#: 街編・1日目-18.ks:61
+msgctxt "page3.0"
+msgid "“So. What do you really want, Emiya? You couldn't have come here to ask such a pointless question.”"
+msgstr "“Eee, asıl ne istiyorsun, Emiya? Buraya kadar böyle anlamsız bir soru sormaya gelmiş olamazsın.”"
+
+#. ses: CTY0118_SHI_02419  (Shirou)
+#: 街編・1日目-18.ks:63
+msgctxt "page3.1"
+msgid "“It's not pointless. After all, I have Sakura helping me with dinner. If the Matou family's meals are suffering because of that, I have no excuse.”"
+msgstr "“Anlamsız değil. Sonuçta Sakura akşam yemeğinde bana yardım ediyor. Bu yüzden Matou'ların yemekleri aksıyorsa benim hiçbir mazeretim olamaz.”"
+
+#. ses: CTY0118_SIN_0241a  (Shinji)
+#: 街編・1日目-18.ks:68
+msgctxt "page4.0"
+msgid "“Aah, that. Just like always, you only think about unnecessary things.”"
+msgstr "“Ha, o mu? Her zamanki gibi gereksiz şeyleri dert ediyorsun.”"
+
+#: 街編・1日目-18.ks:70
+msgctxt "page4.1"
+msgid "\"Ha,\" Shinji lets out a dry laugh."
+msgstr "“Ha,” diye kuru bir kahkaha atıyor Shinji."
+
+#: 街編・1日目-18.ks:71
+msgctxt "page4.2"
+msgid "His cynicism doesn't have its usual bite."
+msgstr "Alaycılığının her zamanki keskinliği yok."
+
+#. ses: CTY0118_SHI_0241b  (Shirou)
+#: 街編・1日目-18.ks:75
+msgctxt "page5.0"
+msgid "“...You seem down, Shinji. Are you really not eating enough when Sakura's not around?”"
+msgstr "“...Keyifsiz görünüyorsun, Shinji. Sakura yokken sahiden yeterince yemiyor musun?”"
+
+#. ses: CTY0118_SIN_0241c  (Shinji)
+#: 街編・1日目-18.ks:78
+msgctxt "page5.1"
+msgid "“Of course not. We employed a housekeeper to take care of meals.[waitvoice time=5500][chgfg textoff=0 time=200 storage=慎二制服01c(中)] Well, I usually ate out, so the housekeeper just took care of Grandfather.”"
+msgstr "“Yok canım. Yemekler için bir hizmetçi tuttuk.[waitvoice time=5500][chgfg textoff=0 time=200 storage=慎二制服01c(中)] Gerçi ben genelde dışarıda yerdim, hizmetçi sadece Dede'yle ilgileniyordu.”"
+
+#. ses: CTY0118_SHI_0241d  (Shirou)
+#: 街編・1日目-18.ks:82
+msgctxt "page6.0"
+msgid "“Ohh. You hired a housekeeper?”"
+msgstr "“Haa. Hizmetçi mi tuttunuz?”"
+
+#. ses: CTY0118_SIN_0241e  (Shinji)
+#: 街編・1日目-18.ks:85
+msgctxt "page6.1"
+msgid "“...Well yeah. Our place is bigger than Tohsaka's. It's hard to manage without one or two housekeepers."
+msgstr "“...Eh, evet. Bizim ev Tohsaka'nınkinden büyük. Bir iki hizmetçi olmadan idare etmek zor."
+
+#. ses: CTY0118_SIN_0241f  (Shinji)
+#: 街編・1日目-18.ks:88
+msgctxt "page6.2"
+msgid "Before Sakura started going to your place, she just left everything to the housekeeper too.”"
+msgstr "Sakura sizin eve gitmeye başlamadan önce o da her şeyi hizmetçiye bırakırdı.”"
+
+#: 街編・1日目-18.ks:92
+msgctxt "page7.0"
+msgid "Huh, that's unexpected... Or maybe not?"
+msgstr "Ya, bu beklenmedik... Yoksa değil mi?"
+
+#: 街編・1日目-18.ks:93
+msgctxt "page7.1"
+msgid "Sakura only took up cooking after she starting coming to my place."
+msgstr "Sakura yemek yapmaya ancak bizim eve gelmeye başladıktan sonra merak saldı."
+
+#: 街編・1日目-18.ks:94
+msgctxt "page7.2"
+msgid "In the beginning, she couldn't even make rice balls well. She was on the verge of tears."
+msgstr "Başlarda pirinç topunu bile doğru dürüst yapamazdı. Ağlayacak gibi olurdu."
+
+#. ses: CTY0118_SHI_02420  (Shirou)
+#: 街編・1日目-18.ks:98
+msgctxt "page8.0"
+msgid "“But that was only until recently, right? Sakura can do anything now. When it comes to cooking and cleaning she's at least as good as me."
+msgstr "“Ama bu yakın zamana kadardı, değil mi? Sakura artık her şeyi yapabiliyor. Yemek ve temizlik konusunda en az benim kadar iyi."
+
+#. ses: CTY0118_SHI_02421  (Shirou)
+#: 街編・1日目-18.ks:100
+msgctxt "page8.1"
+msgid "She comes here once in a while, so isn't she cooking and stuff?”"
+msgstr "Arada buraya geliyor, o zaman yemek falan yapmıyor mu?”"
+
+#: 街編・1日目-18.ks:107
+msgctxt "page9.0"
+msgid "The right to remain silent has been invoked."
+msgstr "Susma hakkı devreye giriyor."
+
+#: 街編・1日目-18.ks:108
+msgctxt "page9.1"
+msgid "Shinji stays quiet like a cornered criminal."
+msgstr "Shinji köşeye sıkışmış bir suçlu gibi sessiz duruyor."
+
+#: 街編・1日目-18.ks:109
+msgctxt "page9.2"
+msgid "As though he wants to get something off his chest, but is scared of what would happen later if he said it."
+msgstr "Sanki içindekini dökmek istiyor ama söylerse sonradan olacaklardan korkuyor."
+
+#. ses: CTY0118_SHI_02423  (Shirou)
+#: 街編・1日目-18.ks:113
+msgctxt "page10.0"
+msgid "“...Didn't mean to put you on the spot."
+msgstr "“...Seni zor duruma sokmak istemedim."
+
+#. ses: CTY0118_SHI_02424  (Shirou)
+#: 街編・1日目-18.ks:115
+msgctxt "page10.1"
+msgid "Well, it's fine as long as you're eating properly. Where's that housekeeper now?”"
+msgstr "Neyse, düzgün beslendiğin sürece sorun yok. Peki o hizmetçi şimdi nerede?”"
+
+#. ses: CTY0118_SIN_02425  (Shinji)
+#: 街編・1日目-18.ks:118
+msgctxt "page10.2"
+msgid "“Already gone. Sakura said something like, \"Nii-san, we're not children anymore so I don't think we need her,\" and had her resign.”"
+msgstr "“Gitti bile. Sakura, “Nii-san, artık çocuk değiliz, bence ona ihtiyacımız yok,” gibi bir şey deyip onu istifa ettirdi.”"
+
+#. ses: CTY0118_SHI_02426  (Shirou)
+#: 街編・1日目-18.ks:123
+msgctxt "page11.0"
+msgid "Sakura does have a point."
+msgstr "Sakura haksız sayılmaz."
+
+#: 街編・1日目-18.ks:124
+msgctxt "page11.1"
+msgid "She has a point, but the Sakura Shinji is telling me about is making me vaguely uneasy."
+msgstr "Haksız sayılmaz ama Shinji'nin anlattığı Sakura beni belli belirsiz huzursuz ediyor."
+
+#. ses: CTY0118_SHI_02427  (Shirou)
+#: 街編・1日目-18.ks:128
+msgctxt "page12.0"
+msgid "“...Hey, Shinji. Could it be that Sakura doesn't cook here?”"
+msgstr "“...Hey, Shinji. Yoksa Sakura burada yemek yapmıyor mu?”"
+
+#. ses: CTY0118_SIN_02428  (Shinji)
+#: 街編・1日目-18.ks:131
+msgctxt "page12.1"
+msgid "“...Heh. Aren't you inexperienced. That way of thinking is the naiveté of one who has yet to see hell. Did you know, they say that true fear comes from giving rather than taking away?”"
+msgstr "“...Heh. Ne kadar da tecrübesizsin. Bu düşünce tarzı, henüz cehennemi görmemiş birinin saflığı. Gerçek korkunun almaktan değil vermekten geldiğini söylerler, biliyor muydun?”"
+
+#. ses: CTY0118_SHI_02429  (Shirou)
+#: 街編・1日目-18.ks:133
+msgctxt "page12.2"
+msgid "“......Don't really get that, or rather I don't want to think too hard about it, but is it correct to say that Sakura does all the housework?”"
+msgstr "“......Pek anlamadım, daha doğrusu üstünde fazla düşünmek istemiyorum; ama ev işlerinin hepsini Sakura yapıyor demek doğru mu?”"
+
+#. ses: CTY0118_SIN_0242a  (Shinji)
+#: 街編・1日目-18.ks:139
+msgctxt "page13.0"
+msgid "“About every two days. When you're in charge of cooking, she comes to cook and clean and such. She's making dinner today too, so I'm waiting at home.”"
+msgstr "“Aşağı yukarı iki günde bir. Yemek sırası sende olunca o da gelip yemek, temizlik falan yapıyor. Bugün de akşam yemeğini o yapacak, o yüzden evde bekliyorum.”"
+
+#. ses: CTY0118_SHI_0242b  (Shirou)
+#: 街編・1日目-18.ks:141
+msgctxt "page13.1"
+msgid "“??? I don't get it even more. Isn't that a good thing? What's wrong, you've been shaking for a while now, Shinji.”"
+msgstr "“??? Daha da anlamadım. Bu iyi bir şey değil mi? Ne oldu, epeydir titriyorsun, Shinji.”"
+
+#. ses: CTY0118_SIN_0242c  (Shinji)
+#: 街編・1日目-18.ks:147
+msgctxt "page14.0"
+msgid "“What do you mean, \"what's wrong\"!?[waitvoice time=3800][shock vmax=10 time=400 count=-3][chgfg textoff=0 pos=c time=300 storage=慎二制服03a(中)] I'm shaking because I'm scared! This is horror, horror I tell you! Emiya, aren't you scared!? Of Sakura!? Of eating food made by Sakura!?”"
+msgstr "“Ne demek “ne oldu”!?[waitvoice time=3800][shock vmax=10 time=400 count=-3][chgfg textoff=0 pos=c time=300 storage=慎二制服03a(中)] Korktuğum için titriyorum! Bu dehşet, dehşet diyorum sana! Emiya, sen korkmuyor musun!? Sakura'dan!? Sakura'nın yaptığı yemeği yemekten!?”"
+
+#. ses: CTY0118_SHI_0242d  (Shirou)
+#: 街編・1日目-18.ks:150
+msgctxt "page14.1"
+msgid "Hmmm. Normally this is where I'd throw out something like, \"don't be so rude, you stupid brother!\", but Shinji's fear is 100% that of a victim."
+msgstr "Hmmm. Normalde burada “Bu kadar kaba olma, salak abi!” gibi bir laf yapıştırırdım ama Shinji'nin korkusu yüzde yüz bir mağdurun korkusu."
+
+#. ses: CTY0118_SHI_0242e  (Shirou)
+#: 街編・1日目-18.ks:154
+msgctxt "page15.0"
+msgid "“......What? Does Sakura's food taste bad or something?”"
+msgstr "“......Ne? Sakura'nın yemekleri kötü mü yoksa?”"
+
+#. ses: CTY0118_SIN_0242f  (Shinji)
+#: 街編・1日目-18.ks:157
+msgctxt "page15.1"
+msgid "“No, it's not bad. I wouldn't say it in front of her, but the taste is better than the family restaurants around here.”"
+msgstr "“Yoo, kötü değil. Yüzüne karşı söylemem ama tadı buralardaki aile restoranlarından daha iyi.”"
+
+#. ses: CTY0118_SIN_02430  (Shinji)
+#: 街編・1日目-18.ks:162
+msgctxt "page16.0"
+msgid "“Well, it's too common for my tastes. No matter how hard she works on her techniques, Sakura is still Sakura after all, hah.”"
+msgstr "“Eh, benim damak zevkime göre fazla sıradan. Tekniğini ne kadar geliştirmeye uğraşırsa uğraşsın, Sakura yine Sakura işte, hah.”"
+
+#: 街編・1日目-18.ks:164
+msgctxt "page16.1"
+msgid "...And no matter how scared he is, Shinji is still Shinji."
+msgstr "...Ne kadar korkarsa korksun, Shinji de yine Shinji işte."
+
+#: 街編・1日目-18.ks:165
+msgctxt "page16.2"
+msgid "I wonder if you could call this a kind of brotherly love?"
+msgstr "Acaba buna bir tür abi sevgisi denebilir mi?"
+
+#. ses: CTY0118_SHI_02431  (Shirou)
+#: 街編・1日目-18.ks:169
+msgctxt "page17.0"
+msgid "“Well, leaving that aside."
+msgstr "“Neyse, onu bir kenara bırakalım."
+
+#. ses: CTY0118_SHI_02432  (Shirou)
+#: 街編・1日目-18.ks:171
+msgctxt "page17.1"
+msgid "Then what are you dissatisfied with? All I'm hearing is you boasting about your sister.”"
+msgstr "Peki o zaman neden şikayetçisin? Senden duyduğum tek şey kız kardeşinle övünmen.”"
+
+#. ses: CTY0118_SIN_02433  (Shinji)
+#: 街編・1日目-18.ks:174
+msgctxt "page17.2"
+msgid "“No way."
+msgstr "“Yok artık."
+
+#. ses: CTY0118_SIN_02434  (Shinji)
+#: 街編・1日目-18.ks:177
+msgctxt "page17.3"
+msgid "Why would I ever boast about Sakura? I'm trying to say it's about her behavior, not how the food tastes!”"
+msgstr "Neden Sakura'yla övüneyim ki? Demeye çalıştığım, mesele yemeğin tadı değil, onun davranışları!”"
+
+#. ses: CTY0118_SIN_02435  (Shinji)
+#: 街編・1日目-18.ks:182
+msgctxt "page18.0"
+msgid "“......That's right, this is a good chance to ask."
+msgstr "“......Doğru ya, sormak için güzel fırsat."
+
+#. ses: CTY0118_SIN_02436  (Shinji)
+#: 街編・1日目-18.ks:184
+msgctxt "page18.1"
+msgid "Say, Emiya, when you eat her cooking, do you feel like you're being watched?”"
+msgstr "Söylesene Emiya, onun yemeğini yerken izlendiğini hissediyor musun?”"
+
+#. ses: CTY0118_SHI_02437  (Shirou)
+#: 街編・1日目-18.ks:188
+msgctxt "page19.0"
+msgid "“Watched...? No, I don't get that feeling. Do you?”"
+msgstr "“İzlendiğimi mi...? Hayır, öyle bir his olmuyor. Sende oluyor mu?”"
+
+#. ses: CTY0118_SIN_02438  (Shinji)
+#: 街編・1日目-18.ks:190
+msgctxt "page19.1"
+msgid "“I feel it, or more like, it feels like it's stabbing me. She's too sensitive about table manners."
+msgstr "“Oluyor, hatta beni şişliyormuş gibi. Sofra adabı konusunda fazla hassas."
+
+#. ses: CTY0118_SIN_02439  (Shinji)
+#: 街編・1日目-18.ks:192
+msgctxt "page19.2"
+msgid "If I leave some salad she looks away like she's unhappy,[waitvoice time=3800][chgfg textoff=0 time=300 storage=慎二制服01g(中)] if I eat fish with a spoon she looks depressed,[waitvoice time=6500][chgfg textoff=0 time=300 storage=慎二制服04a(中)] and if I don't help clean up afterwards she mumbles complaints."
+msgstr "Salatadan biraz bıraksam hoşnut değilmiş gibi başını çeviriyor,[waitvoice time=3800][chgfg textoff=0 time=300 storage=慎二制服01g(中)] balığı kaşıkla yesem morali bozuluyor,[waitvoice time=6500][chgfg textoff=0 time=300 storage=慎二制服04a(中)] sonrasında toplamaya yardım etmezsem de homur homur söyleniyor."
+
+#. ses: CTY0118_SIN_0243a  (Shinji)
+#: 街編・1日目-18.ks:195
+msgctxt "page19.3"
+msgid "Honestly, is she a child?”"
+msgstr "Cidden, çocuk mu bu?”"
+
+#. ses: CTY0118_SHI_0243b  (Shirou)
+#: 街編・1日目-18.ks:199
+msgctxt "page20.0"
+msgid "“You're the child, you moron. Anyone would be angry about that, not just Sakura. Even if you can't help but leave the things you don't like, you could at least help clean up. If you did that, not even Sakura would complain.”"
+msgstr "“Çocuk olan sensin, gerizekalı. Buna sadece Sakura değil, herkes kızar. Sevmediklerini bırakmadan edemiyorsan bile en azından toplamaya yardım et. Öyle yaparsan Sakura bile şikayet etmez.”"
+
+#. ses: CTY0118_SHI_0243d  (Shirou)
+#: 街編・1日目-18.ks:206
+msgctxt "page21.0"
+msgid "“You're completely at fault here. I won't stop taking Sakura's side in this.”"
+msgstr "“Burada tamamen sen haksızsın. Bu konuda Sakura'nın tarafını tutmaktan vazgeçmem.”"
+
+#. ses: CTY0118_SIN_0243e  (Shinji)
+#: 街編・1日目-18.ks:209
+msgctxt "page21.1"
+msgid "“......You can only say something like that because you don't know what it's like here, right?[waitvoice time=4400][wait canskip=0 time=300][chgfg textoff=0 time=300 storage=慎二制服01c(中)] Isn't that nice, sounds like everyone sits in a warm happy circle at the Emiya residence."
+msgstr "“......Bizim evin hali nasıl bilmediğin için böyle konuşabiliyorsun, değil mi?[waitvoice time=4400][wait canskip=0 time=300][chgfg textoff=0 time=300 storage=慎二制服01c(中)] Ne güzel, Emiya'ların evinde herkes sıcacık, mutlu bir halka kurup oturuyor anlaşılan."
+
+#. ses: CTY0118_SIN_0243f  (Shinji)
+#: 街編・1日目-18.ks:211
+msgctxt "page21.2"
+msgid "Over here, it's miserable thanks to Sakura. It couldn't get any lower, or should I say it's already at absolute zero?"
+msgstr "Bizim burada ise Sakura sayesinde her şey berbat. Daha aşağısı olamaz, hatta mutlak sıfıra çoktan indi mi demeliyim?"
+
+#. ses: CTY0118_SIN_02440  (Shinji)
+#: 街編・1日目-18.ks:214
+msgctxt "page21.3"
+msgid "It's so bad that Grandfather says, \"unheated frozen dinners would be better,\" and shuts himself up in his room.”"
+msgstr "O kadar kötü ki Dede “Isıtılmamış dondurulmuş yemek daha iyi olurdu,” deyip odasına kapanıyor.”"
+
+#. ses: CTY0118_SHI_02441  (Shirou)
+#: 街編・1日目-18.ks:218
+msgctxt "page22.0"
+msgid "“That's probably because Zouken wastes Sakura's cooking too. If you thanked her like you should, she wouldn't get mad.”"
+msgstr "“Herhalde Zouken de Sakura'nın yemeklerini ziyan ettiği içindir. Ona gerektiği gibi teşekkür etseydiniz kızmazdı.”"
+
+#. ses: CTY0118_SIN_02442  (Shinji)
+#: 街編・1日目-18.ks:221
+msgctxt "page22.1"
+msgid "“Ha, easy for you to...[waitvoice time=3000][chgfg textoff=0 time=300 storage=慎二制服01c(中)] Hmm, that's right. Emiya, if you're going to say that much, come see for yourself.”"
+msgstr "“Ha, senin için söylemesi kolay...[waitvoice time=3000][chgfg textoff=0 time=300 storage=慎二制服01c(中)] Hmm, doğru ya. Emiya, madem bu kadar konuşuyorsun, gel kendi gözlerinle gör.”"
+
+#. ses: CTY0118_SHI_02443  (Shirou)
+#: 街編・1日目-18.ks:223
+msgctxt "page22.2"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#. ses: CTY0118_SIN_02444  (Shinji)
+#: 街編・1日目-18.ks:228
+msgctxt "page23.0"
+msgid "“Don't \"huh\" me. I've been afraid to look on my own, but if you're with me, we can do it."
+msgstr "“Bana “ha” deme. Tek başıma bakmaya korkuyordum ama sen yanımda olursan yapabiliriz."
+
+#. ses: CTY0118_SIN_02445  (Shinji)
+#: 街編・1日目-18.ks:230
+msgctxt "page23.1"
+msgid "You're on Sakura's side, right? In that case, let's go check together, okay?”"
+msgstr "Sakura'nın tarafındasın, değil mi? O zaman gidip birlikte kontrol edelim, tamam mı?”"
+
+#: 街編・1日目-18.ks:234
+msgctxt "page24.0"
+msgid "Don't \"okay\" me."
+msgstr "Bana “tamam mı” deme."
+
+#: 街編・1日目-18.ks:235
+msgctxt "page24.1"
+msgid "Just what are we supposed to go and check?"
+msgstr "Neyi kontrol etmeye gideceğiz ki?"
+
+#. ses: CTY0118_SIN_02446  (Shinji)
+#: 街編・1日目-18.ks:241
+msgctxt "page25.0"
+msgid "“Sakura's room. It seems she's keeping a diary. If we read it, we can find out what she thinks about us, right?”"
+msgstr "“Sakura'nın odasını. Galiba günlük tutuyor. Onu okursak bizim hakkımızda ne düşündüğünü öğrenebiliriz, değil mi?”"
+
+#. ses: CTY0118_SHI_02447  (Shirou)
+#: 街編・1日目-18.ks:243
+msgctxt "page25.1"
+msgid "“Wha[line len=3]”"
+msgstr "“Ne[line len=3]”"
+
+#: 街編・1日目-18.ks:244
+msgctxt "page25.2"
+msgid "No, reading someone else's diary is bad regardless of the circumstances."
+msgstr "Hayır, başkasının günlüğünü okumak her koşulda kötüdür."
+
+#: 街編・1日目-18.ks:245
+msgctxt "page25.3"
+msgid "Plus, sneaking into Sakura's room isn't good (for our lives)."
+msgstr "Üstelik Sakura'nın odasına gizlice girmek (hayatımız açısından) pek iyi fikir değil."
+
+#. ses: CTY0118_SIN_02448  (Shinji)
+#: 街編・1日目-18.ks:251
+msgctxt "page26.0"
+msgid "“You're not going to refuse, are you, Emiya? This is all because you taught Sakura housework in the first place."
+msgstr "“Reddetmeyeceksin, değil mi Emiya? Bunların hepsi en başta Sakura'ya ev işi öğrettiğin için."
+
+#. ses: CTY0118_SIN_02449  (Shinji)
+#: 街編・1日目-18.ks:253
+msgctxt "page26.1"
+msgid "If she hadn't learned to cook, we'd have peace at our dining table. As the teacher, take some responsibility for your student.”"
+msgstr "Yemek yapmayı öğrenmeseydi sofrada huzurumuz olurdu. Hocası olarak öğrencinin sorumluluğunu al.”"
+
+#. ses: CTY0118_SHI_0244a  (Shirou)
+#: 街編・1日目-18.ks:255
+msgctxt "page26.2"
+msgid "“No, that's not my responsibility...”"
+msgstr "“Hayır, bu benim sorumluluğum değil...”"
+
+#. ses: CTY0118_SIN_0244b  (Shinji)
+#: 街編・1日目-18.ks:261
+msgctxt "page27.0"
+msgid "“No, it is your responsibility!"
+msgstr "“Hayır, senin sorumluluğun!"
+
+#. ses: CTY0118_SIN_0244c  (Shinji)
+#: 街編・1日目-18.ks:263
+msgctxt "page27.1"
+msgid "Sakura was bad at the essentials to begin with. To keep someone like that from doing anything is for the sake of the world!”"
+msgstr "Sakura en baştan temel şeylerde kötüydü. Öyle birinin hiçbir şey yapmasına izin vermemek dünyanın iyiliği içindir!”"
+
+#. ses: CTY0118_SIN_0244d  (Shinji)
+#: 街編・1日目-18.ks:268
+msgctxt "page28.0"
+msgid "“But, but because you went and tempted her, Grandfather and I have to tremble like chickens on a poultry farm...![waitvoice time=8800][wait canskip=0 time=300][se storage=se040.wav][shock vmax=30 time=500 count=-3][chgfg textoff=0 pos=c time=300 storage=慎二制服05b(近)] Aahh, I'm way past my limit! Come on, Emiya, if you saved Sakura then save us too!”"
+msgstr "“Ama, ama sen gidip onu baştan çıkardın diye Dede'yle ben tavuk çiftliğindeki piliçler gibi titremek zorundayız...![waitvoice time=8800][wait canskip=0 time=300][se storage=se040.wav][shock vmax=30 time=500 count=-3][chgfg textoff=0 pos=c time=300 storage=慎二制服05b(近)] Aahh, sınırımı çoktan aştım! Hadi Emiya, Sakura'yı kurtardıysan bizi de kurtar!”"
+
+#: 街編・1日目-18.ks:274
+msgctxt "page29.0"
+msgid "Shinji leans towards me like a zombie."
+msgstr "Shinji zombi gibi üstüme abanıyor."
+
+#: 街編・1日目-18.ks:277
+msgctxt "page29.1"
+msgid "In the dim Matou mansion, that performance isn't funny."
+msgstr "Loş Matou konağında bu performans hiç komik değil."
+
+#. ses: CTY0118_SHI_0244e  (Shirou)
+#: 街編・1日目-18.ks:281
+msgctxt "page30.0"
+msgid "“I,[waitvoice time=400][shock vmax=10 time=400 count=-3] I get it, I get it, so hands off!"
+msgstr "“An[waitvoice time=400][shock vmax=10 time=400 count=-3]ladım, anladım, o yüzden çek ellerini!"
+
+#. ses: CTY0118_SHI_0244f  (Shirou)
+#: 街編・1日目-18.ks:283
+msgctxt "page30.1"
+msgid "...Sheesh. You're overthinking this, Shinji. Fine, I'll keep you company."
+msgstr "...Of. Fazla kuruntu yapıyorsun, Shinji. Peki, sana eşlik edeceğim."
+
+#. ses: CTY0118_SHI_02450  (Shirou)
+#: 街編・1日目-18.ks:285
+msgctxt "page30.2"
+msgid "But on one condition. If we find Sakura's diary, and it says something like, \"if only Nii-san would help out,\" you'll reform your way of thinking. Do this, and we'll come to an agreement.”"
+msgstr "Ama bir şartla. Sakura'nın günlüğünü bulursak ve içinde “keşke Nii-san biraz yardım etse” gibi bir şey yazıyorsa, düşünce tarzını değiştireceksin. Bunu yaparsan anlaşırız.”"
+
+#. ses: CTY0118_SIN_02451  (Shinji)
+#: 街編・1日目-18.ks:291
+msgctxt "page31.0"
+msgid "“Ugh...[waitvoice time=900][chgfg textoff=0 time=300 storage=慎二制服01g(中)]... Fine. It's a bit irritating, but I can do that much.”"
+msgstr "“Ugh...[waitvoice time=900][chgfg textoff=0 time=300 storage=慎二制服01g(中)]... İyi be. Biraz sinir bozucu ama o kadarını yapabilirim.”"
+
+#. ses: CTY0118_SHI_02452  (Shirou)
+#: 街編・1日目-18.ks:293
+msgctxt "page31.1"
+msgid "“Good. It's a promise, Shinji.”"
+msgstr "“Güzel. Söz mü söz, Shinji.”"
+
+#: 街編・1日目-18.ks:294
+msgctxt "page31.2"
+msgid "Then this will be for Sakura's sake."
+msgstr "O zaman bu Sakura'nın iyiliği için olacak."
+
+#: 街編・1日目-18.ks:295
+msgctxt "page31.3"
+msgid "If this gets Shinji to help with the housework, it should be fine."
+msgstr "Bu sayede Shinji ev işlerine yardım ederse sorun yok demektir."
+
+#: 街編・1日目-18.ks:296
+msgctxt "page31.4"
+msgid "Sakura would forgive even something as terrible as sneaking into a girl's room without permission... Right?"
+msgstr "Sakura, bir kızın odasına izinsiz sızmak gibi berbat bir şeyi bile affeder... Değil mi?"
+
+#: 街編・1日目-18.ks:305
+msgctxt "page32.0"
+msgid "We ascend the stairs of the Matou mansion, dark even at noon."
+msgstr "Matou konağının öğlen vakti bile karanlık olan merdivenlerini çıkıyoruz."
+
+#: 街編・1日目-18.ks:306
+msgctxt "page32.1"
+msgid "Shinji's face doesn't look so good."
+msgstr "Shinji'nin suratı pek iyi görünmüyor."
+
+#: 街編・1日目-18.ks:307
+msgctxt "page32.2"
+msgid "He's the one who said \"let's go check,\" but it feels as though he'll run away at the first opportunity."
+msgstr "“Gidip bakalım” diyen oydu ama ilk fırsatta kaçacakmış gibi bir hali var."
+
+#. ses: CTY0118_SIN_02453  (Shinji)
+#: 街編・1日目-18.ks:311
+msgctxt "page33.0"
+msgid "“[line len=3]Emiya. There's one thing I forgot to mention.”"
+msgstr "“[line len=3]Emiya. Söylemeyi unuttuğum bir şey var.”"
+
+#: 街編・1日目-18.ks:312
+msgctxt "page33.1"
+msgid "In front of Sakura's room."
+msgstr "Sakura'nın odasının önünde."
+
+#: 街編・1日目-18.ks:313
+msgctxt "page33.2"
+msgid "In front of the firmly locked door, Shinji whispers to me."
+msgstr "Sıkı sıkıya kilitli kapının önünde Shinji bana fısıldıyor."
+
+#. ses: CTY0118_SIN_02454  (Shinji)
+#: 街編・1日目-18.ks:317
+msgctxt "page34.0"
+msgid "“For about half a year there's been a weird barrier around Sakura's room. Grandfather says it seems like magic she learned from Rider. \"Be careful if you want to come back alive,\" or something like that.”"
+msgstr "“Yarım yıldır Sakura'nın odasının etrafında tuhaf bir Sınır Alanı var. Dede'nin dediğine göre Rider'dan öğrendiği bir büyüye benziyormuş. “Sağ salim dönmek istiyorsan dikkatli ol” falan dedi.”"
+
+#. ses: CTY0118_SHI_02455  (Shirou)
+#: 街編・1日目-18.ks:320
+msgctxt "page34.1"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: 街編・1日目-18.ks:321
+msgctxt "page34.2"
+msgid "What's with this foreshadowing that feels like a Bad End flag?"
+msgstr "Bu Bad End bayrağı gibi kokan alametler de neyin nesi?"
+
+#. ses: CTY0118_SHI_02456  (Shirou)
+#: 街編・1日目-18.ks:336
+msgctxt "page35.0"
+msgid "“W-Wait a minute, you never said this before! All I said was that I'd look for Sakura's diary with you...!”"
+msgstr "“D-Dur bir dakika, bunu daha önce hiç söylemedin! Ben sadece seninle Sakura'nın günlüğünü arayacağımı söyledim...!”"
+
+#. ses: CTY0118_SIN_02457  (Shinji)
+#: 街編・1日目-18.ks:340
+msgctxt "page36.0"
+msgid "“Hahahahaha! You really are stupid, aren't you? Do you think I'd beg you in tears over something like that?! Sakura will know someone's intruding as soon as the door opens! But if you're my accomplice, maybe she won't go too hard on us!”"
+msgstr "“Hahahahaha! Sen gerçekten aptalsın, ha? Böyle bir şey için sana gözyaşlarıyla yalvaracağımı mı sandın?! Kapı açılır açılmaz Sakura birinin içeri girdiğini anlayacak! Ama sen suç ortağım olursan belki bize o kadar sert davranmaz!”"
+
+#: 街編・1日目-18.ks:341
+msgctxt "page36.1"
+msgid "The school's idol begins desperately laughing and dancing."
+msgstr "Okulun gözbebeği çaresizce gülüp dans etmeye başlıyor."
+
+#. ses: CTY0118_SHI_02458  (Shirou)
+#: 街編・1日目-18.ks:348
+msgctxt "page37.0"
+msgid "“Y-You tricked me, Shinjiii!”"
+msgstr "“B-Beni kandırdın, Shinjiii!”"
+
+#: 街編・1日目-18.ks:350
+msgctxt "page37.1"
+msgid "However, Shinji-kun does not understand in the slightest."
+msgstr "Gelgelelim Shinji-kun zerre kadar anlamıyor."
+
+#: 街編・1日目-18.ks:351
+msgctxt "page37.2"
+msgid "Sakura-san's anger does not change no matter who it is."
+msgstr "Sakura-san'ın öfkesi karşısındaki kim olursa olsun değişmez."
+
+#: 街編・1日目-18.ks:352
+msgctxt "page37.3"
+msgid "If I'm the accomplice in this situation, this may be the point of no return...!"
+msgstr "Bu durumda suç ortağı bensem, dönüşü olmayan noktada olabiliriz...!"
+
+#. ses: CTY0118_SIN_02459  (Shinji)
+#: 街編・1日目-18.ks:375
+msgctxt "page38.0"
+msgid "“[line len=4]Wait, huh? Somehow it hasn't changed at all?”"
+msgstr "“[line len=4]Dur, ha? Nedense hiç değişmemiş?”"
+
+#: 街編・1日目-18.ks:376
+msgctxt "page38.1"
+msgid "Shinji peers restlessly around the room."
+msgstr "Shinji huzursuzca odanın içine göz gezdiriyor."
+
+#: 街編・1日目-18.ks:377
+msgctxt "page38.2"
+msgid "Perhaps judging that there was nothing out of the ordinary after only ten seconds of investigation,"
+msgstr "Yalnızca on saniyelik bir incelemeden sonra sıra dışı bir şey olmadığına hükmetmiş olacak ki,"
+
+#. ses: CTY0118_SIN_0245a  (Shinji)
+#: 街編・1日目-18.ks:381
+msgctxt "page38.3"
+msgid "“Tsk, what an anticlimax. If this is it, I should have snuck in sooner.”"
+msgstr "“Tch, ne hayal kırıklığı. Hepsi bu kadarsa daha önce girseydim.”"
+
+#: 街編・1日目-18.ks:383
+msgctxt "page38.4"
+msgid "Shinji barges violently into the room."
+msgstr "Shinji hışımla odaya dalıyor."
+
+#. ses: CTY0118_SHI_0245b  (Shirou)
+#: 街編・1日目-18.ks:387
+msgctxt "page39.0"
+msgid "“...Shinji. The thing you lack most is caution.”"
+msgstr "“...Shinji. Sende en eksik olan şey temkin.”"
+
+#: 街編・1日目-18.ks:388
+msgctxt "page39.1"
+msgid "I have no choice but to carefully follow him."
+msgstr "Dikkatlice peşinden gitmekten başka çarem yok."
+
+#: 街編・1日目-18.ks:389
+msgctxt "page39.2"
+msgid "We have no time."
+msgstr "Vaktimiz yok."
+
+#: 街編・1日目-18.ks:390
+msgctxt "page39.3"
+msgid "If what Shinji says is true, Sakura will have noticed that there's someone intruding."
+msgstr "Shinji'nin söylediği doğruysa Sakura birinin içeri girdiğini fark etmiştir."
+
+#: 街編・1日目-18.ks:391
+msgctxt "page39.4"
+msgid "Assuming Sakura is at my place, it would take thirty minutes to run full speed to the Matou residence."
+msgstr "Sakura'nın bizim evde olduğunu varsayarsak, tüm hızıyla koşsa Matou konağına varması otuz dakika sürer."
+
+#: 街編・1日目-18.ks:392
+msgctxt "page39.5"
+msgid "I have to finish this operation, retreat as far as I can and come up with an alibi within those thirty minutes...!"
+msgstr "O otuz dakika içinde bu operasyonu bitirip olabildiğince uzağa çekilmem ve bir mazeret bulmam lazım...!"
+
+#. ses: CTY0118_SHI_0245c  (Shirou)
+#: 街編・1日目-18.ks:396
+msgctxt "page40.0"
+msgid "“Shinji, for the time being, let's search the desk.”"
+msgstr "“Shinji, şimdilik çalışma masasını arayalım.”"
+
+#: 街編・1日目-18.ks:397
+msgctxt "page40.1"
+msgid "If it's a diary, it's gotta be in the desk."
+msgstr "Günlükse kesin masadadır."
+
+#: 街編・1日目-18.ks:398
+msgctxt "page40.2"
+msgid "If it's not, then it's not a diary. A diary that's hidden where no one can find it is not a diary, but something much more frightening."
+msgstr "Değilse günlük değildir. Kimsenin bulamayacağı bir yere saklanan günlük, günlük değil, çok daha korkunç bir şeydir."
+
+#. ses: CTY0118_SIN_0245d  (Shinji)
+#: 街編・1日目-18.ks:404
+msgctxt "page41.0"
+msgid "“Ah, I'll leave the desk to you. I'll search this closet over here.”"
+msgstr "“Ha, masayı sana bırakıyorum. Ben de şu dolaba bakayım.”"
+
+#. ses: CTY0118_SHI_0245e  (Shirou)
+#: 街編・1日目-18.ks:408
+msgctxt "page41.1"
+msgid "There's a lot I'd like to say about that, but for the time being, if I find the diary it will all be over."
+msgstr "Buna söyleyecek çok şeyim var ama şimdilik günlüğü bulursam her şey bitmiş olacak."
+
+#: 街編・1日目-18.ks:413
+msgctxt "page42.0"
+msgid "......Fun Home Economics - Beginner's Course."
+msgstr "......Eğlenceli Ev Ekonomisi - Başlangıç Kursu."
+
+#: 街編・1日目-18.ks:414
+msgctxt "page42.1"
+msgid "Wrong."
+msgstr "Yanlış."
+
+#: 街編・1日目-18.ks:416
+msgctxt "page42.2"
+msgid "......Simple Three-Minute Poelling."
+msgstr "......Üç Dakikada Kolay Zehirleme."
+
+#: 街編・1日目-18.ks:417
+msgctxt "page42.3"
+msgid "Wrong."
+msgstr "Yanlış."
+
+#: 街編・1日目-18.ks:419
+msgctxt "page42.4"
+msgid "......I Can't Tell Anyone! How To Relieve Your Stress!"
+msgstr "......Kimseye Söyleyemiyorum! Stresinizi Atmanın Yolları!"
+
+#: 街編・1日目-18.ks:420
+msgctxt "page42.5"
+msgid "Wrong."
+msgstr "Yanlış."
+
+#: 街編・1日目-18.ks:422
+msgctxt "page42.6"
+msgid "......100 Chinese Cooking Traps! How To Defeat Chinese Chefs!"
+msgstr "......Çin Mutfağının 100 Tuzağı! Çinli Aşçılar Nasıl Yenilir!"
+
+#: 街編・1日目-18.ks:423
+msgctxt "page42.7"
+msgid "Wrong."
+msgstr "Yanlış."
+
+#: 街編・1日目-18.ks:425
+msgctxt "page42.8"
+msgid "......Caring For The Elderly At The End. Grip The Neck Tightly."
+msgstr "......Ömrünün Sonunda Yaşlı Bakımı. Boynu Sıkıca Kavrayın."
+
+#: 街編・1日目-18.ks:426
+msgctxt "page42.9"
+msgid "That's wrong as well."
+msgstr "Bu da yanlış."
+
+#. ses: CTY0118_SHI_0245f  (Shirou)
+#: 街編・1日目-18.ks:430
+msgctxt "page43.0"
+msgid "“...I can't find anything that looks like a diary... Shinji, how are you doing?”"
+msgstr "“...Günlüğe benzer bir şey bulamıyorum... Shinji, sende durum ne?”"
+
+#. ses: CTY0118_SIN_02460  (Shinji)
+#: 街編・1日目-18.ks:431
+msgctxt "page43.1"
+msgid "“..................[say storage=CTY0118_SIN_02460]What's with this size? That Sakura, is she still growing?”"
+msgstr "“..................[say storage=CTY0118_SIN_02460]Bu beden de ne? Şu Sakura hala büyüyor mu?”"
+
+#: 街編・1日目-18.ks:433
+msgctxt "page43.2"
+msgid "\"Outrageous,\" says the hopeless big brother as he checks the size of the underwear."
+msgstr "“Akıl alır gibi değil,” diyor umutsuz abi, iç çamaşırının bedenini kontrol ederken."
+
+#: 街編・1日目-18.ks:434
+msgctxt "page43.3"
+msgid "Hahaha. If someone were to take a picture of this scene, we would have to obey that person for the rest of our lives."
+msgstr "Hahaha. Biri bu sahnenin fotoğrafını çekseydi, ömrümüzün sonuna kadar o kişiye itaat etmek zorunda kalırdık."
+
+#. ses: CTY0118_SHI_02461  (Shirou)
+#: 街編・1日目-18.ks:441
+msgctxt "page44.0"
+msgid "“Quit fooling around! It's been ten minutes already, if we don't find it in another ten minutes we're getting out of here!”"
+msgstr "“Oyalanmayı bırak! On dakika oldu bile, bir on dakika daha bulamazsak buradan tüyüyoruz!”"
+
+#. ses: CTY0118_SIN_02462  (Shinji)
+#: 街編・1日目-18.ks:444
+msgctxt "page44.1"
+msgid "“Okay, I got it. If it's not in the desk or the closet, then next we'll look under the bed, or...”"
+msgstr "“Tamam, anladım. Masada da dolapta da yoksa sırada yatağın altı var, ya da...”"
+
+#: 街編・1日目-18.ks:445
+msgctxt "page44.2"
+msgid "Shinji removes the painting adorning the wall."
+msgstr "Shinji duvarı süsleyen tabloyu indiriyor."
+
+#. ses: CTY0118_SIN_02463  (Shinji)
+#: 街編・1日目-18.ks:451
+msgctxt "page45.0"
+msgid "“Oh?”"
+msgstr "“Oh?”"
+
+#. ses: CTY0118_SHI_02464  (Shirou)
+#: 街編・1日目-18.ks:453
+msgctxt "page45.1"
+msgid "“Hm?”"
+msgstr "“Hm?”"
+
+#: 街編・1日目-18.ks:454
+msgctxt "page45.2"
+msgid "There it is."
+msgstr "İşte orada."
+
+#: 街編・1日目-18.ks:455
+msgctxt "page45.3"
+msgid "The notebook that was hidden behind the painting falls at our feet."
+msgstr "Tablonun arkasına saklanan defter ayaklarımızın dibine düşüyor."
+
+#. ses: CTY0118_SIN_02465  (Shinji)
+#: 街編・1日目-18.ks:460
+msgctxt "page46.0"
+msgid "“Honestly, that idiot really doesn't think, does she!"
+msgstr "“Cidden, o salak hiç düşünmüyor, ha!"
+
+#. ses: CTY0118_SIN_02466  (Shinji)
+#: 街編・1日目-18.ks:462
+msgctxt "page46.1"
+msgid "Isn't hiding it there like saying \"please find it\"!?”"
+msgstr "Oraya saklamak “lütfen bunu bulun” demek gibi bir şey değil mi!?”"
+
+#. ses: CTY0118_SHI_02467  (Shirou)
+#: 街編・1日目-18.ks:464
+msgctxt "page46.2"
+msgid "“No, it's not like thieves can come into your house. I think she really did put some thought into it.”"
+msgstr "“Hayır, eve hırsız giremez ki. Bence bunu gerçekten düşünmüş.”"
+
+#: 街編・1日目-18.ks:469
+msgctxt "page47.0"
+msgid "Speaking our minds, we drop our gazes to the floor."
+msgstr "Aklımızdan geçeni söylerken bakışlarımızı yere indiriyoruz."
+
+#: 街編・1日目-18.ks:470
+msgctxt "page47.1"
+msgid "There[line len=3]"
+msgstr "Orada[line len=3]"
+
+#. ses: CTY0118_SSJ_02468  (SSJ)
+#: 街編・1日目-18.ks:477
+msgctxt "page47.2"
+msgid "““[line len=6]What?””"
+msgstr "““[line len=6]Ne?””"
+
+#: 街編・1日目-18.ks:481
+msgctxt "page47.3"
+msgid "[line len=3]lay an indescribably ominous item."
+msgstr "[line len=3]tarif edilemez derecede uğursuz bir nesne duruyor."
+
+#. ses: CTY0118_SIN_02469  (Shinji)
+#: 街編・1日目-18.ks:496
+msgctxt "page48.0"
+msgid "“*gasp*!!!? T-This notebook, it couldn't be that rumored notebook in which whoever's name the user writes meets with DEATH, NO[line len=4]!?”"
+msgstr "“*ık*!!!? B-Bu defter, yoksa şu dillere destan, içine kimin adını yazarsan o kişinin ÖLÜMLE karşılaştığı defter mi, HAYIR[line len=4]!?”"
+
+#: 街編・1日目-18.ks:497
+msgctxt "page48.1"
+msgid "Shinji cries out."
+msgstr "Shinji çığlık atıyor."
+
+#: 街編・1日目-18.ks:498
+msgctxt "page48.2"
+msgid "Due to shock, his tone raised to that of a young lady at the end there."
+msgstr "Yaşadığı şok yüzünden sesi sona doğru genç bir hanımınki kadar inceldi."
+
+#. ses: CTY0118_SHI_0246a  (Shirou)
+#: 街編・1日目-18.ks:507
+msgctxt "page49.0"
+msgid "“No, I don't think that's quite it... But I wonder. It's my first time seeing this, but I think I recognize this series.”"
+msgstr "“Hayır, pek o sayılmaz sanırım... Ama acaba. İlk kez görüyorum ama bu seriyi tanıyorum galiba.”"
+
+#: 街編・1日目-18.ks:511
+msgctxt "page49.1"
+msgid "...I pick up the notebook."
+msgstr "...Defteri yerden alıyorum."
+
+#: 街編・1日目-18.ks:512
+msgctxt "page49.2"
+msgid "Anyway, I should confirm whether or not this is what we're looking for."
+msgstr "Her neyse, aradığımız şeyin bu olup olmadığını kontrol etmeliyim."
+
+#. ses: CTY0118_SIN_0246b  (Shinji)
+#: 街編・1日目-18.ks:519
+msgctxt "page50.0"
+msgid "“......W-Wait, show it to me too. I don't want to look, but not looking is more scary.”"
+msgstr "“......D-Dur, bana da göster. Bakmak istemiyorum ama bakmamak daha korkunç.”"
+
+#. ses: CTY0118_SAK_0246c  (Sakura)
+#: 街編・1日目-18.ks:529
+msgctxt "page51.0"
+msgid "Month ○, Day ○　Clear skies ☆"
+msgstr "○ Ayı, ○ Günü　Hava açık ☆"
+
+#. ses: CTY0118_SAK_0246d  (Sakura)
+#: 街編・1日目-18.ks:531
+msgctxt "page51.1"
+msgid "Today's events."
+msgstr "Bugün olanlar."
+
+#. ses: CTY0118_SAK_0246e  (Sakura)
+#: 街編・1日目-18.ks:533
+msgctxt "page51.2"
+msgid "Nii-san has been coming home past midnight."
+msgstr "Nii-san eve gece yarısından sonra geliyor."
+
+#. ses: CTY0118_SAK_0246f  (Sakura)
+#: 街編・1日目-18.ks:536
+msgctxt "page51.3"
+msgid "From now on, I'll tell him in advance when I'm making dinner."
+msgstr "Bundan sonra akşam yemeği yapacağım günleri ona önceden söyleyeceğim."
+
+#. ses: CTY0118_SAK_02470  (Sakura)
+#: 街編・1日目-18.ks:545
+msgctxt "page52.0"
+msgid "Month ○, Day ○　Clear skies ☆"
+msgstr "○ Ayı, ○ Günü　Hava açık ☆"
+
+#. ses: CTY0118_SAK_02471  (Sakura)
+#: 街編・1日目-18.ks:547
+msgctxt "page52.1"
+msgid "Today's events."
+msgstr "Bugün olanlar."
+
+#. ses: CTY0118_SAK_02472  (Sakura)
+#: 街編・1日目-18.ks:550
+msgctxt "page52.2"
+msgid "Nii-san is leaving his unwashed clothes around."
+msgstr "Nii-san kirli çamaşırlarını ortalıkta bırakıyor."
+
+#. ses: CTY0118_SAK_02473  (Sakura)
+#: 街編・1日目-18.ks:553
+msgctxt "page52.3"
+msgid "From now on, I'll leave him a note on how to use the washing machine."
+msgstr "Bundan sonra ona çamaşır makinesinin nasıl kullanıldığını anlatan bir not bırakacağım."
+
+#. ses: CTY0118_SAK_02474  (Sakura)
+#: 街編・1日目-18.ks:562
+msgctxt "page53.0"
+msgid "Month ○, Day ○　Clear skies ☆"
+msgstr "○ Ayı, ○ Günü　Hava açık ☆"
+
+#. ses: CTY0118_SAK_02475  (Sakura)
+#: 街編・1日目-18.ks:564
+msgctxt "page53.1"
+msgid "Today's events."
+msgstr "Bugün olanlar."
+
+#. ses: CTY0118_SAK_02476  (Sakura)
+#: 街編・1日目-18.ks:567
+msgctxt "page53.2"
+msgid "Nii-san is spending a lot of money."
+msgstr "Nii-san çok para harcıyor."
+
+#. ses: CTY0118_SAK_02477  (Sakura)
+#: 街編・1日目-18.ks:570
+msgctxt "page53.3"
+msgid "From now on, I'll tell him precisely about the monthly spending limit."
+msgstr "Bundan sonra ona aylık harcama sınırını net bir şekilde söyleyeceğim."
+
+#: 街編・1日目-18.ks:577
+msgctxt "page54.0"
+msgid "The trifling memos in the notebook continue on."
+msgstr "Defterdeki ufak tefek notlar böyle sürüp gidiyor."
+
+#. ses: CTY0118_SHI_02478  (Shirou)
+#: 街編・1日目-18.ks:581
+msgctxt "page55.0"
+msgid "“Huh. It's a completely normal diary.”"
+msgstr "“Ha. Bildiğin normal bir günlük.”"
+
+#. ses: CTY0118_SIN_02479  (Shinji)
+#: 街編・1日目-18.ks:584
+msgctxt "page55.1"
+msgid "“Really?”"
+msgstr "“Cidden mi?”"
+
+#. ses: CTY0118_SHI_0247a  (Shirou)
+#: 街編・1日目-18.ks:586
+msgctxt "page55.2"
+msgid "“Really. This really is just like Sakura. She warned you like she said in this diary, right?”"
+msgstr "“Cidden. Bu tam da Sakura'lık. Bu günlükte yazdığı gibi seni uyarmıştı, değil mi?”"
+
+#. ses: CTY0118_SIN_0247b  (Shinji)
+#: 街編・1日目-18.ks:592
+msgctxt "page56.0"
+msgid "“Ahhh... Now that you mention it, I think she did scold me about a lot of things. Like, \"I'm making dinner today\" or, \"I'd like you to bring out your dirty clothes\" or, \"your allowance for this month is 20,000 yen.\""
+msgstr "“Ahhh... Lafı açılmışken, galiba bana bir sürü şey için söylenmişti. Mesela “Akşam yemeğini bugün ben yapıyorum” ya da “Kirli çamaşırlarını çıkarmanı istiyorum” ya da “Bu ayki harçlığın 20.000 yen.”"
+
+#. ses: CTY0118_SIN_0247c  (Shinji)
+#: 街編・1日目-18.ks:595
+msgctxt "page56.1"
+msgid "Hahaha, she was annoying so I forgot.”"
+msgstr "Hahaha, sinir bozucuydu, ben de unuttum.”"
+
+#. ses: CTY0118_SHI_0247d  (Shirou)
+#: 街編・1日目-18.ks:599
+msgctxt "page57.0"
+msgid "“Why you... Then of course Sakura was in a bad mood."
+msgstr "“Seni var ya... O halde Sakura'nın keyfinin kaçık olması gayet doğal."
+
+#. ses: CTY0118_SHI_0247e  (Shirou)
+#: 街編・1日目-18.ks:601
+msgctxt "page57.1"
+msgid "And even so, she admirably did all the chores herself. There's nothing to blame her for."
+msgstr "Buna rağmen bütün işleri takdire şayan bir şekilde tek başına yapmış. Onu suçlayacak hiçbir şey yok."
+
+#. ses: CTY0118_SHI_0247f  (Shirou)
+#: 街編・1日目-18.ks:603
+msgctxt "page57.2"
+msgid "You were so freaked out that I almost started believing you, but Sakura is the same as always. From now on, help her out around the house like you promised.”"
+msgstr "O kadar korkmuştun ki neredeyse sana inanacaktım ama Sakura her zamanki Sakura. Bundan sonra söz verdiğin gibi evde ona yardım et.”"
+
+#. ses: CTY0118_SIN_02480  (Shinji)
+#: 街編・1日目-18.ks:608
+msgctxt "page58.0"
+msgid "“...Hmph. It's a bother, but I did promise."
+msgstr "“...Hıh. Zahmetli iş ama söz verdim."
+
+#. ses: CTY0118_SIN_02481  (Shinji)
+#: 街編・1日目-18.ks:610
+msgctxt "page58.1"
+msgid "Fine, if you say it was all my imagination, I'll help at least.”"
+msgstr "İyi be, madem hepsi kuruntummuş diyorsun, en azından yardım ederim.”"
+
+#: 街編・1日目-18.ks:614
+msgctxt "page59.0"
+msgid "Shinji reluctantly accepts my conditions."
+msgstr "Shinji şartlarımı gönülsüzce kabul ediyor."
+
+#: 街編・1日目-18.ks:615
+msgctxt "page59.1"
+msgid "Sneaking into Sakura's room and reading her diary was reckless, but if this is the result... Wait, huh?"
+msgstr "Sakura'nın odasına gizlice girip günlüğünü okumak pervasızlıktı ama sonuç böyleyse... Dur, ha?"
+
+#. ses: CTY0118_SIN_02482  (Shinji)
+#: 街編・1日目-18.ks:621
+msgctxt "page60.0"
+msgid "“What's wrong, Emiya? You look like you just saw a ghost. Don't go trying to scare me, now.”"
+msgstr "“Ne oldu, Emiya? Hayalet görmüş gibisin. Beni korkutmaya çalışma şimdi.”"
+
+#. ses: CTY0118_SHI_02483  (Shirou)
+#: 街編・1日目-18.ks:625
+msgctxt "page60.1"
+msgid "I silently turn the page."
+msgstr "Sessizce sayfayı çeviriyorum."
+
+#: 街編・1日目-18.ks:626
+msgctxt "page60.2"
+msgid "It seems there was more written in the notebook."
+msgstr "Defterde daha fazlası yazılıymış."
+
+#. ses: CTY0118_SAK_02484  (Sakura)
+#: 街編・1日目-18.ks:635
+msgctxt "page61.0"
+msgid "Month ○, Day ○　Clear skies ☆"
+msgstr "○ Ayı, ○ Günü　Hava açık ☆"
+
+#. ses: CTY0118_SAK_02485  (Sakura)
+#: 街編・1日目-18.ks:637
+msgctxt "page61.1"
+msgid "Today's events."
+msgstr "Bugün olanlar."
+
+#. ses: CTY0118_SAK_02486  (Sakura)
+#: 街編・1日目-18.ks:639
+msgctxt "page61.2"
+msgid "Nii-san spilled soy sauce on my new clothes."
+msgstr "Nii-san yeni kıyafetlerime soya sosu döktü."
+
+#. ses: CTY0118_SAK_02487  (Sakura)
+#: 街編・1日目-18.ks:641
+msgctxt "page61.3"
+msgid "He laughed and apologized, saying, \"Sorry, that didn't go well.\""
+msgstr "Gülüp “Kusura bakma, bu pek iyi gitmedi,” diyerek özür diledi."
+
+#. ses: CTY0118_SAK_02488  (Sakura)
+#: 街編・1日目-18.ks:644
+msgctxt "page61.4"
+msgid "I'm glad he apologized, but what didn't go well?"
+msgstr "Özür dilemesine sevindim ama neyin iyi gitmediğini anlamadım."
+
+#. ses: CTY0118_SAK_02489  (Sakura)
+#: 街編・1日目-18.ks:652
+msgctxt "page62.0"
+msgid "Month ○, Day ○　Clear skies ☆"
+msgstr "○ Ayı, ○ Günü　Hava açık ☆"
+
+#. ses: CTY0118_SAK_0248a  (Sakura)
+#: 街編・1日目-18.ks:654
+msgctxt "page62.1"
+msgid "Today's events."
+msgstr "Bugün olanlar."
+
+#. ses: CTY0118_SAK_0248b  (Sakura)
+#: 街編・1日目-18.ks:657
+msgctxt "page62.2"
+msgid "Grandfather complained, \"Why does our Sakura have such a poor memory? In that case, I should have chosen the older sister.\""
+msgstr "Dede “Bizim Sakura'nın hafızası neden bu kadar zayıf? Böyle olacağını bilseydim ablasını seçerdim,” diye yakındı."
+
+#. ses: CTY0118_SAK_0248c  (Sakura)
+#: 街編・1日目-18.ks:660
+msgctxt "page62.3"
+msgid "...I think if I don't improve my skill at magic, it would be unfair to Grandfather."
+msgstr "...Büyüdeki becerimi geliştirmezsem Dede'ye haksızlık etmiş olurum galiba."
+
+#. ses: CTY0118_SAK_0248d  (Sakura)
+#: 街編・1日目-18.ks:668
+msgctxt "page63.0"
+msgid "Month ○, Day ○　Clear skies ☆☆"
+msgstr "○ Ayı, ○ Günü　Hava açık ☆☆"
+
+#. ses: CTY0118_SAK_0248e  (Sakura)
+#: 街編・1日目-18.ks:670
+msgctxt "page63.1"
+msgid "Today's events."
+msgstr "Bugün olanlar."
+
+#. ses: CTY0118_SAK_0248f  (Sakura)
+#: 街編・1日目-18.ks:673
+msgctxt "page63.2"
+msgid "Nii-san left his entire omelet rice uneaten."
+msgstr "Nii-san omletli pilavının tamamını yemeden bıraktı."
+
+#. ses: CTY0118_SAK_02490  (Sakura)
+#: 街編・1日目-18.ks:675
+msgctxt "page63.3"
+msgid "I don't really understand why. When I asked, he just repeated commoners, commoners, commoners."
+msgstr "Nedenini pek anlamıyorum. Sorunca sadece avam, avam, avam diye tekrarladı."
+
+#. ses: CTY0118_SAK_02491  (Sakura)
+#: 街編・1日目-18.ks:678
+msgctxt "page63.4"
+msgid "What should I do?"
+msgstr "Ne yapmalıyım?"
+
+#. ses: CTY0118_SAK_02492  (Sakura)
+#: 街編・1日目-18.ks:686
+msgctxt "page64.0"
+msgid "Month ○, Day ○　Clear skies ☆"
+msgstr "○ Ayı, ○ Günü　Hava açık ☆"
+
+#. ses: CTY0118_SAK_02493  (Sakura)
+#: 街編・1日目-18.ks:688
+msgctxt "page64.1"
+msgid "Today's events."
+msgstr "Bugün olanlar."
+
+#. ses: CTY0118_SAK_02494  (Sakura)
+#: 街編・1日目-18.ks:691
+msgctxt "page64.2"
+msgid "Grandfather was ringing the buzzer in the middle of the night."
+msgstr "Dede gecenin bir yarısı zile basıp duruyordu."
+
+#. ses: CTY0118_SAK_02495  (Sakura)
+#: 街編・1日目-18.ks:693
+msgctxt "page64.3"
+msgid "I thought he had to go to the toilet or something, but he was just hitting it half-asleep. Even so, when I came running, he kept repeating, \"The older sister would have been better.\""
+msgstr "Tuvalete falan gitmesi gerekiyor sandım ama yarı uykulu basıyormuş. Yine de koşup yanına gittiğimde “Ablası daha iyi olurdu,” deyip durdu."
+
+#. ses: CTY0118_SAK_02496  (Sakura)
+#: 街編・1日目-18.ks:696
+msgctxt "page64.4"
+msgid "What should I do?"
+msgstr "Ne yapmalıyım?"
+
+#. ses: CTY0118_SAK_02497  (Sakura)
+#: 街編・1日目-18.ks:704
+msgctxt "page65.0"
+msgid "Month ○, Day ○　Clear skies ☆☆"
+msgstr "○ Ayı, ○ Günü　Hava açık ☆☆"
+
+#. ses: CTY0118_SAK_02498  (Sakura)
+#: 街編・1日目-18.ks:706
+msgctxt "page65.1"
+msgid "Today's events."
+msgstr "Bugün olanlar."
+
+#. ses: CTY0118_SAK_02499  (Sakura)
+#: 街編・1日目-18.ks:709
+msgctxt "page65.2"
+msgid "Nii-san threw away all of the dinner I worked so hard on."
+msgstr "Nii-san onca emek verdiğim akşam yemeğinin hepsini çöpe attı."
+
+#. ses: CTY0118_SAK_0249a  (Sakura)
+#: 街編・1日目-18.ks:711
+msgctxt "page65.3"
+msgid "I don't really understand why. When I asked, he just repeated commoners, commoners, commoners."
+msgstr "Nedenini pek anlamıyorum. Sorunca sadece avam, avam, avam diye tekrarladı."
+
+#. ses: CTY0118_SAK_0249b  (Sakura)
+#: 街編・1日目-18.ks:714
+msgctxt "page65.4"
+msgid "Really, what should I do?"
+msgstr "Gerçekten ne yapmalıyım?"
+
+#. ses: CTY0118_SAK_0249c  (Sakura)
+#: 街編・1日目-18.ks:722
+msgctxt "page66.0"
+msgid "Month ○, Day ○　Clear skies ☆☆"
+msgstr "○ Ayı, ○ Günü　Hava açık ☆☆"
+
+#. ses: CTY0118_SAK_0249d  (Sakura)
+#: 街編・1日目-18.ks:724
+msgctxt "page66.1"
+msgid "Today's events."
+msgstr "Bugün olanlar."
+
+#. ses: CTY0118_SAK_0249e  (Sakura)
+#: 街編・1日目-18.ks:727
+msgctxt "page66.2"
+msgid "Nii-san put coffee gum in the stew pot."
+msgstr "Nii-san güveç tenceresine kahveli sakız attı."
+
+#. ses: CTY0118_SAK_0249f  (Sakura)
+#: 街編・1日目-18.ks:730
+msgctxt "page66.3"
+msgid "Up until now I've been trying to think of why, but maybe there was no reason."
+msgstr "Şimdiye kadar hep sebebini düşünmeye çalıştım ama belki de bir sebep yoktu."
+
+#. ses: CTY0118_SAK_024a0  (Sakura)
+#: 街編・1日目-18.ks:738
+msgctxt "page67.0"
+msgid "Month ○, Day ○　Clear skies ☆☆☆"
+msgstr "○ Ayı, ○ Günü　Hava açık ☆☆☆"
+
+#. ses: CTY0118_SAK_024a1  (Sakura)
+#: 街編・1日目-18.ks:740
+msgctxt "page67.1"
+msgid "Today's events."
+msgstr "Bugün olanlar."
+
+#. ses: CTY0118_SAK_024a2  (Sakura)
+#: 街編・1日目-18.ks:743
+msgctxt "page67.2"
+msgid "Nii-san ate all of our dinner without telling me."
+msgstr "Nii-san bana haber vermeden akşam yemeğimizin hepsini yedi."
+
+#. ses: CTY0118_SAK_024a3  (Sakura)
+#: 街編・1日目-18.ks:745
+msgctxt "page67.3"
+msgid "I was waiting for Nii-san to come, so I went without dinner."
+msgstr "Ben Nii-san'ın gelmesini bekliyordum, o yüzden yemeksiz kaldım."
+
+#. ses: CTY0118_SAK_024a4  (Sakura)
+#: 街編・1日目-18.ks:748
+msgctxt "page67.4"
+msgid "My stomach is growling."
+msgstr "Karnım gurulduyor."
+
+#. ses: CTY0118_SHI_024a6  (Shirou)
+#: 街編・1日目-18.ks:760
+msgctxt "page68.0"
+msgid "As though something is urging me, I turn the pages."
+msgstr "Sanki bir şey beni dürtüyormuş gibi sayfaları çeviriyorum."
+
+#: 街編・1日目-18.ks:761
+msgctxt "page68.1"
+msgid "This is dangerous."
+msgstr "Bu tehlikeli."
+
+#: 街編・1日目-18.ks:762
+msgctxt "page68.2"
+msgid "I must not read past this point."
+msgstr "Bu noktadan ötesini okumamalıyım."
+
+#: 街編・1日目-18.ks:763
+msgctxt "page68.3"
+msgid "Or rather, I have to leave this notebook and run away from the Matou mansion, but my hand won't stop turning the pages."
+msgstr "Daha doğrusu bu defteri bırakıp Matou konağından kaçmam lazım ama elim sayfaları çevirmekten vazgeçmiyor."
+
+#. ses: CTY0118_SAK_024a7  (Sakura)
+#: 街編・1日目-18.ks:772
+msgctxt "page69.0"
+msgid "Month ○, Day ○　Clear skies ☆☆☆☆"
+msgstr "○ Ayı, ○ Günü　Hava açık ☆☆☆☆"
+
+#. ses: CTY0118_SAK_024a8  (Sakura)
+#: 街編・1日目-18.ks:774
+msgctxt "page69.1"
+msgid "Nii-san has been coming home in time for dinner lately."
+msgstr "Nii-san son zamanlarda akşam yemeğine vaktinde eve geliyor."
+
+#. ses: CTY0118_SAK_024a9  (Sakura)
+#: 街編・1日目-18.ks:776
+msgctxt "page69.2"
+msgid "Very good."
+msgstr "Çok güzel."
+
+#. ses: CTY0118_SAK_024aa  (Sakura)
+#: 街編・1日目-18.ks:778
+msgctxt "page69.3"
+msgid "Today's events."
+msgstr "Bugün olanlar."
+
+#. ses: CTY0118_SAK_024ab  (Sakura)
+#: 街編・1日目-18.ks:780
+msgctxt "page69.4"
+msgid "He forgot to say thanks for the meal."
+msgstr "Yemek için teşekkür etmeyi unuttu."
+
+#. ses: CTY0118_SAK_024ac  (Sakura)
+#: 街編・1日目-18.ks:787
+msgctxt "page70.0"
+msgid "Month ○, Day ○　Clear skies ☆☆☆☆"
+msgstr "○ Ayı, ○ Günü　Hava açık ☆☆☆☆"
+
+#. ses: CTY0118_SAK_024ad  (Sakura)
+#: 街編・1日目-18.ks:789
+msgctxt "page70.1"
+msgid "Today's events."
+msgstr "Bugün olanlar."
+
+#. ses: CTY0118_SAK_024ae  (Sakura)
+#: 街編・1日目-18.ks:791
+msgctxt "page70.2"
+msgid "Grandfather hired a new housekeeper, then played mean pranks on her and made her cry."
+msgstr "Dede yeni bir hizmetçi tuttu, sonra ona kötü eşek şakaları yapıp ağlattı."
+
+#. ses: CTY0118_SAK_024af  (Sakura)
+#: 街編・1日目-18.ks:794
+msgctxt "page70.3"
+msgid "I think there is something wrong with the men of the Matou lineage. I think I'll change my way of thinking a little."
+msgstr "Bence Matou soyunun erkeklerinde bir bozukluk var. Galiba düşünce tarzımı biraz değiştireceğim."
+
+#. ses: CTY0118_SAK_024b0  (Sakura)
+#: 街編・1日目-18.ks:801
+msgctxt "page71.0"
+msgid "Month ○, Day ○　Clear skies ☆☆☆☆"
+msgstr "○ Ayı, ○ Günü　Hava açık ☆☆☆☆"
+
+#. ses: CTY0118_SAK_024b1  (Sakura)
+#: 街編・1日目-18.ks:803
+msgctxt "page71.1"
+msgid "Today's events."
+msgstr "Bugün olanlar."
+
+#. ses: CTY0118_SAK_024b2  (Sakura)
+#: 街編・1日目-18.ks:806
+msgctxt "page71.2"
+msgid "Nii-san left one piece of lettuce and one tomato uneaten."
+msgstr "Nii-san bir marul yaprağıyla bir domates bıraktı."
+
+#. ses: CTY0118_SAK_024b3  (Sakura)
+#: 街編・1日目-18.ks:813
+msgctxt "page72.0"
+msgid "Month ○, Day ○　CLEAR ☆☆☆☆☆"
+msgstr "○ Ayı, ○ Günü　AÇIK ☆☆☆☆☆"
+
+#. ses: CTY0118_SAK_024b4  (Sakura)
+#: 街編・1日目-18.ks:815
+msgctxt "page72.1"
+msgid "Today, my brother..."
+msgstr "Bugün abim..."
+
+#. ses: CTY0118_SAK_024b5  (Sakura)
+#: 街編・1日目-18.ks:818
+msgctxt "page72.2"
+msgid "He smacks his lips while he's eating. I don't like it."
+msgstr "Yemek yerken ağzını şapırdatıyor. Hoşuma gitmiyor."
+
+#. ses: CTY0118_SAK_024b6  (Sakura)
+#: 街編・1日目-18.ks:825
+msgctxt "page73.0"
+msgid "Month ○, Day ○　CLEAR ☆☆☆☆☆"
+msgstr "○ Ayı, ○ Günü　AÇIK ☆☆☆☆☆"
+
+#. ses: CTY0118_SAK_024b7  (Sakura)
+#: 街編・1日目-18.ks:827
+msgctxt "page73.1"
+msgid "Today, the old man..."
+msgstr "Bugün ihtiyar..."
+
+#. ses: CTY0118_SAK_024b8  (Sakura)
+#: 街編・1日目-18.ks:830
+msgctxt "page73.2"
+msgid "He eats udon in his sleep and spits it up. I want him to stop."
+msgstr "Uykusunda udon yiyip geri çıkarıyor. Bırakmasını istiyorum."
+
+#. ses: CTY0118_SAK_024b9  (Sakura)
+#: 街編・1日目-18.ks:837
+msgctxt "page74.0"
+msgid "Month ○, Day ○　CLEAR ☆☆☆☆☆"
+msgstr "○ Ayı, ○ Günü　AÇIK ☆☆☆☆☆"
+
+#. ses: CTY0118_SAK_024ba  (Sakura)
+#: 街編・1日目-18.ks:839
+msgctxt "page74.1"
+msgid "Today, my brother..."
+msgstr "Bugün abim..."
+
+#. ses: CTY0118_SAK_024bb  (Sakura)
+#: 街編・1日目-18.ks:842
+msgctxt "page74.2"
+msgid "He came home two minutes late. I don't think it will happen again."
+msgstr "Eve iki dakika geç geldi. Bir daha olacağını sanmıyorum."
+
+#. ses: CTY0118_SAK_024bc  (Sakura)
+#: 街編・1日目-18.ks:849
+msgctxt "page75.0"
+msgid "Month ○, Day ○　 CLEAR ☆☆☆☆☆☆☆"
+msgstr "○ Ayı, ○ Günü　 AÇIK ☆☆☆☆☆☆☆"
+
+#. ses: CTY0118_SAK_024bd  (Sakura)
+#: 街編・1日目-18.ks:851
+msgctxt "page75.1"
+msgid "Today, my brother..."
+msgstr "Bugün abim..."
+
+#. ses: CTY0118_SAK_024be  (Sakura)
+#: 街編・1日目-18.ks:854
+msgctxt "page75.2"
+msgid "He refused to clean the bath. Unforgivable."
+msgstr "Banyoyu temizlemeyi reddetti. Affedilemez."
+
+#. ses: CTY0118_SAK_024bf  (Sakura)
+#: 街編・1日目-18.ks:861
+msgctxt "page76.0"
+msgid "Month ○, Day ○　CLEAR ☆☆☆☆☆"
+msgstr "○ Ayı, ○ Günü　AÇIK ☆☆☆☆☆"
+
+#. ses: CTY0118_SAK_024c0  (Sakura)
+#: 街編・1日目-18.ks:863
+msgctxt "page76.1"
+msgid "Today, the old man..."
+msgstr "Bugün ihtiyar..."
+
+#. ses: CTY0118_SAK_024c1  (Sakura)
+#: 街編・1日目-18.ks:866
+msgctxt "page76.2"
+msgid "He left one grain of rice uneaten. Unforgivable."
+msgstr "Bir pirinç tanesini yemeden bıraktı. Affedilemez."
+
+#. ses: CTY0118_SAK_024c2  (Sakura)
+#: 街編・1日目-18.ks:874
+msgctxt "page77.0"
+msgid "Month ○, Day ○ CLEAR ☆☆☆☆☆☆☆☆☆"
+msgstr "○ Ayı, ○ Günü AÇIK ☆☆☆☆☆☆☆☆☆"
+
+#. ses: CTY0118_SAK_024c3  (Sakura)
+#: 街編・1日目-18.ks:876
+msgctxt "page77.1"
+msgid "Today, my brother..."
+msgstr "Bugün abim..."
+
+#. ses: CTY0118_SAK_024c4  (Sakura)
+#: 街編・1日目-18.ks:879
+msgctxt "page77.2"
+msgid "He threw away a magazine after he read it. Unforgivable."
+msgstr "Okuduktan sonra bir dergiyi attı. Affedilemez."
+
+#. ses: CTY0118_SAK_024c5  (Sakura)
+#: 街編・1日目-18.ks:884
+msgctxt "page77.3"
+msgid "Month ○, Day ○ CLEAR ☆☆☆☆☆☆☆☆☆"
+msgstr "○ Ayı, ○ Günü AÇIK ☆☆☆☆☆☆☆☆☆"
+
+#. ses: CTY0118_SAK_024c6  (Sakura)
+#: 街編・1日目-18.ks:886
+msgctxt "page77.4"
+msgid "Today, my brother..."
+msgstr "Bugün abim..."
+
+#. ses: CTY0118_SAK_024c7  (Sakura)
+#: 街編・1日目-18.ks:889
+msgctxt "page77.5"
+msgid "He ate my hamburger. Unforgivable."
+msgstr "Hamburgerimi yedi. Affedilemez."
+
+#. ses: CTY0118_SAK_024c8  (Sakura)
+#: 街編・1日目-18.ks:894
+msgctxt "page77.6"
+msgid "Month ○, Day ○ CLEAR ☆☆☆☆☆☆☆☆☆"
+msgstr "○ Ayı, ○ Günü AÇIK ☆☆☆☆☆☆☆☆☆"
+
+#. ses: CTY0118_SAK_024c9  (Sakura)
+#: 街編・1日目-18.ks:896
+msgctxt "page77.7"
+msgid "Today, my brother..."
+msgstr "Bugün abim..."
+
+#. ses: CTY0118_SAK_024ca  (Sakura)
+#: 街編・1日目-18.ks:899
+msgctxt "page77.8"
+msgid "He left his salad uneaten as usual. Unforgivable."
+msgstr "Her zamanki gibi salatasını bıraktı. Affedilemez."
+
+#. ses: CTY0118_SAK_024cb  (Sakura)
+#: 街編・1日目-18.ks:904
+msgctxt "page77.9"
+msgid "Month ○, Day ○ CLEAR ☆☆☆☆☆☆☆☆☆"
+msgstr "○ Ayı, ○ Günü AÇIK ☆☆☆☆☆☆☆☆☆"
+
+#. ses: CTY0118_SAK_024cc  (Sakura)
+#: 街編・1日目-18.ks:906
+msgctxt "page77.10"
+msgid "Today, my brother..."
+msgstr "Bugün abim..."
+
+#. ses: CTY0118_SAK_024cd  (Sakura)
+#: 街編・1日目-18.ks:909
+msgctxt "page77.11"
+msgid "He has bad posture during meals. Anyway, it's unforgivable."
+msgstr "Yemek yerken kötü oturuyor. Her halükarda affedilemez."
+
+#. ses: CTY0118_SAK_0400  (Sakura)
+#: 街編・1日目-18.ks:917
+msgctxt "page78.0"
+msgid "Today, my brother (unforgivable)"
+msgstr "Bugün abim (affedilemez)"
+
+#: 街編・1日目-18.ks:919
+msgctxt "page78.1"
+msgid "Today, my brother (unforgivable)"
+msgstr "Bugün abim (affedilemez)"
+
+#: 街編・1日目-18.ks:922
+msgctxt "page78.2"
+msgid "Today, my brother (unforgivable)"
+msgstr "Bugün abim (affedilemez)"
+
+#: 街編・1日目-18.ks:924
+msgctxt "page78.3"
+msgid "Today, my brother (unforgivable)"
+msgstr "Bugün abim (affedilemez)"
+
+#. ses: CTY0118_SHI_024cf  (Shirou)
+#: 街編・1日目-18.ks:946
+msgctxt "page78.4"
+msgid "“[line len=6]Shinji."
+msgstr "“[line len=6]Shinji."
+
+#. ses: CTY0118_SHI_024d0  (Shirou)
+#: 街編・1日目-18.ks:948
+msgctxt "page78.5"
+msgid "Although your behavior is the main cause of this...”"
+msgstr "Bunun asıl sebebi senin davranışların olsa da...”"
+
+#: 街編・1日目-18.ks:950
+msgctxt "page78.6"
+msgid "I close the notebook."
+msgstr "Defteri kapatıyorum."
+
+#: 街編・1日目-18.ks:951
+msgctxt "page78.7"
+msgid "I prepare for a full-power sprint [shock vmax=30 time=600 count=-1]and take a deep breath."
+msgstr "Tüm gücümle depar atmaya hazırlanıp [shock vmax=30 time=600 count=-1]derin bir nefes alıyorum."
+
+#. ses: CTY0118_SIN_024d1  (Shinji)
+#: 街編・1日目-18.ks:957
+msgctxt "page79.0"
+msgid "“W-What? If there's something you want to say, come out and say it.”"
+msgstr "“N-Ne? Söyleyecek bir şeyin varsa açık açık söyle.”"
+
+#. ses: CTY0118_SHI_024d2  (Shirou)
+#: 街編・1日目-18.ks:959
+msgctxt "page79.1"
+msgid "“[line len=3]You were right about Sakura being scary. There's nothing more I can do for you.”"
+msgstr "“[line len=3]Sakura'nın korkunç olduğu konusunda haklıymışsın. Senin için yapabileceğim başka bir şey yok.”"
+
+#. ses: CTY0118_SIN_024d3  (Shinji)
+#: 街編・1日目-18.ks:971
+msgctxt "page80.0"
+msgid "“Wha, that's dirty, Emiya...! You're in this with me now that you've come this far, so let's think of a way to calm Sakura down!”"
+msgstr "“Ne, bu alçaklık, Emiya...! Buraya kadar geldiğine göre bu işte benimlesin; Sakura'yı yatıştırmanın bir yolunu bulalım!”"
+
+#. ses: CTY0118_SHI_024d4  (Shirou)
+#: 街編・1日目-18.ks:974
+msgctxt "page80.1"
+msgid "“Sorry, I can't agree to do something impossible!"
+msgstr "“Kusura bakma, imkansız bir şey yapmayı kabul edemem!"
+
+#. ses: CTY0118_SHI_024d5  (Shirou)
+#: 街編・1日目-18.ks:976
+msgctxt "page80.2"
+msgid "Besides, I don't think an outsider should be butting in on the Matous' problems[waitvoice time=4000][se volume=50 storage=se120.wav][se storage=se306.wav][playstop time=2000 nowait=1][move textoff=0 time=130 path=(0,0,155)(0,0,55)(0,0,0)(0,0,200)(0,0,155)(0,0,55)(0,0,0) storage=black accel=0][line len=3]eh, huh?”"
+msgstr "Hem Matou'ların sorunlarına yabancının burnunu sokması bence doğru değil[waitvoice time=4000][se volume=50 storage=se120.wav][se storage=se306.wav][playstop time=2000 nowait=1][move textoff=0 time=130 path=(0,0,155)(0,0,55)(0,0,0)(0,0,200)(0,0,155)(0,0,55)(0,0,0) storage=black accel=0][line len=3]ha, ne?”"
+
+#: 街編・1日目-18.ks:992
+msgctxt "page80.3"
+msgid "Somehow, my arms and legs seem numb."
+msgstr "Nedense kollarım bacaklarım uyuşmuş gibi."
+
+#: 街編・1日目-18.ks:995
+msgctxt "page80.4"
+msgid "And my head is starting to ache...?"
+msgstr "Başım da ağrımaya mı başlıyor...?"
+
+#. ses: CTY0118_SHI_024d6  (Shirou)
+#: 街編・1日目-18.ks:1002
+msgctxt "page81.0"
+msgid "“...Ugh... What is this? It's like[line len=3]”"
+msgstr "“...Ugh... Bu da ne? Sanki[line len=3]”"
+
+#: 街編・1日目-18.ks:1003
+msgctxt "page81.1"
+msgid "I can't stand straight."
+msgstr "Dik duramıyorum."
+
+#. ses: CTY0118_SIN_024d7  (Shinji)
+#: 街編・1日目-18.ks:1011
+msgctxt "page81.2"
+msgid "“T-T-The barrier has been activated!?"
+msgstr "“S-S-Sınır Alanı etkinleşti!?"
+
+#. ses: CTY0118_SIN_024d8  (Shinji)
+#: 街編・1日目-18.ks:1013
+msgctxt "page81.3"
+msgid "I-I-I-I see, it was made to switch on when someone takes out the notebook and runs away...!”"
+msgstr "A-A-A-Anladım, biri defteri alıp kaçmaya kalkınca devreye girecek şekilde yapılmış...!”"
+
+#: 街編・1日目-18.ks:1022
+msgctxt "page82.0"
+msgid "So this weird feeling is because of the barrier?"
+msgstr "Demek bu tuhaf his Sınır Alanı yüzünden?"
+
+#: 街編・1日目-18.ks:1023
+msgctxt "page82.1"
+msgid "But the door isn't locked."
+msgstr "Ama kapı kilitli değil ki."
+
+#: 街編・1日目-18.ks:1024
+msgctxt "page82.2"
+msgid "If I can get out into the hallway before the barrier is completely activated...!"
+msgstr "Sınır Alanı tamamen etkinleşmeden koridora çıkabilirsem...!"
+
+#. ses: CTY0118_SHI_024d9  (Shirou)
+#: 街編・1日目-18.ks:1033
+msgctxt "page83.0"
+msgid "“...Huh...? Even if my limbs are numb... this is, kind of weird...”"
+msgstr "“...Ha...? Kollarım bacaklarım uyuşmuş olsa bile... bu, biraz tuhaf...”"
+
+#: 街編・1日目-18.ks:1034
+msgctxt "page83.1"
+msgid "I can't cover a distance of only two meters."
+msgstr "Sadece iki metrelik mesafeyi aşamıyorum."
+
+#: 街編・1日目-18.ks:1035
+msgctxt "page83.2"
+msgid "No, it feels more like the door is getting farther away."
+msgstr "Hayır, daha çok kapı uzaklaşıyormuş gibi geliyor."
+
+#. ses: CTY0118_SHI_024da  (Shirou)
+#: 街編・1日目-18.ks:1045
+msgctxt "page84.0"
+msgid "“...My head, hurts... There's no way this could, be a hangover[line len=3]?”"
+msgstr "“...Başım, ağrıyor... Bu, akşamdan kalmalık olamaz, değil mi[line len=3]?”"
+
+#: 街編・1日目-18.ks:1046
+msgctxt "page84.1"
+msgid "...That's right."
+msgstr "...Doğru ya."
+
+#: 街編・1日目-18.ks:1047
+msgctxt "page84.2"
+msgid "This dizziness is like severe drunkenness, or maybe like tripping[line len=3]Ahh, so that's why the door looks so big."
+msgstr "Bu baş dönmesi ağır bir sarhoşluk gibi, ya da belki kafayı bulmak gibi[line len=3]Ahh, demek kapı o yüzden bu kadar büyük görünüyor."
+
+#. ses: CTY0118_SIN_024db  (Shinji)
+#: 街編・1日目-18.ks:1054
+msgctxt "page85.0"
+msgid "“Ahahaaa. Isn't this fun, Emiya, we've been drugged, huh? Hallucinogenics? LSD? Disn*y? Woow, cooool, the room's getting biggeeeer?”"
+msgstr "“Ahahaaa. Ne eğlenceli, değil mi Emiya, ilaçlandık, ha? Halüsinojen mi? LSD mi? Disn*y mi? Vaaay, süpeeer, oda büyüyooor?”"
+
+#: 街編・1日目-18.ks:1057
+msgctxt "page86.0"
+msgid "Shinji is pleasantly drunk out of his mind."
+msgstr "Shinji keyifle kafayı bulmuş durumda."
+
+#: 街編・1日目-18.ks:1058
+msgctxt "page86.1"
+msgid "I seeeeee, so the door's not getting farther away, it's getting biggeeeer. No, wait. Maybe me and Shinji are getting smaaaaller. Ahh, then we just won't be able to reach the haaaallway."
+msgstr "Anladııııım, yani kapı uzaklaşmıyor, büyüyooor. Yok, dur. Belki ben ve Shinji küçülüyoruuuz. Ahh, o zaman koridoooora asla ulaşamayacağız."
+
+#: 街編・1日目-18.ks:1062
+msgctxt "page86.2"
+msgid "...Huh, what was that sound just now?"
+msgstr "...Ha, o az önceki ses de neydi?"
+
+#. ses: CTY0118_SHI_024dc  (Shirou)
+#: 街編・1日目-18.ks:1066
+msgctxt "page87.0"
+msgid "“Heeeey Shinjiiii. What do you think that shound was?”"
+msgstr "“Heeey Shinjiiii. Senshe o shesh neydi?”"
+
+#: 街編・1日目-18.ks:1069
+msgctxt "page87.1"
+msgid "Oh no, my speech is getting slurred."
+msgstr "Eyvah, dilim peltekleşiyor."
+
+#: 街編・1日目-18.ks:1070
+msgctxt "page87.2"
+msgid "It's an illusion. This is all an illusion, but I can't oppose the effect on my central nervous system."
+msgstr "Bu bir yanılsama. Hepsi yanılsama, ama merkezi sinir sistemim üzerindeki etkisine karşı koyamıyorum."
+
+#: 街編・1日目-18.ks:1071
+msgctxt "page87.3"
+msgid "This is unmistakably Rider's suggestion... There's a pattern of cursed eyes mixed in with the wallpaper, so I fell for the trap just by opening my eeeeyes."
+msgstr "Bu hiç şüphesiz Rider'ın telkini... Duvar kağıdına lanetli göz desenleri karışmış, o yüzden sırf gözlerimi açarak tuzağa düştüüüm."
+
+#. ses: CTY0118_SIN_024dd  (Shinji)
+#: 街編・1日目-18.ks:1077
+msgctxt "page88.0"
+msgid "“What do you mean \"what,\" you're such an idiot, Emiya. That was the sound of the front door, sooo, it's obviously the sound of Sakura coming hoooome.”"
+msgstr "“Ne demek “ne”, amma salaksın, Emiya. O ön kapının sesiydi, yaaani, apaçık Sakura'nın eve gelme seşi.”"
+
+#. ses: CTY0118_SHI_024de  (Shirou)
+#: 街編・1日目-18.ks:1079
+msgctxt "page88.1"
+msgid "“I seeeee. It's already been 30 minutes after aaaall.”"
+msgstr "“Anladııım. Ne de olsa 30 dakika olmuş biiile.”"
+
+#: 街編・1日目-18.ks:1083
+msgctxt "page89.0"
+msgid "\"Ahahahaha,\" we both laugh."
+msgstr "“Ahahahaha,” diye ikimiz de gülüyoruz."
+
+#: 街編・1日目-18.ks:1084
+msgctxt "page89.1"
+msgid "A merry pair of intruders, reeling with dizziness so strong they no longer cared what would happen."
+msgstr "Ne olacağını umursamayacak kadar başı dönen neşeli bir davetsiz misafir ikilisi."
+
+#: 街編・1日目-18.ks:1101
+msgctxt "page89.2"
+msgid "The footsteps going slowly up the stairs echo."
+msgstr "Merdivenleri yavaşça çıkan adım sesleri yankılanıyor."
+
+#. ses: CTY0118_SAK_024df  (Sakura)
+#: 街編・1日目-18.ks:1111
+msgctxt "page90.0"
+msgid "“Hu[line len=3]uhuhuhuhu. There sure are some troubled people out there, breaking into a girl's room without permission."
+msgstr "“Hu[line len=3]uhuhuhuhu. Cidden başı dertte insanlar varmış; bir kızın odasına izinsiz girmek."
+
+#. ses: CTY0118_SAK_024e0  (Sakura)
+#: 街編・1日目-18.ks:1113
+msgctxt "page90.1"
+msgid "How shameful, how unforgivable, even if we're siblings I don't think I could let it pass [heart]”"
+msgstr "Ne utanç verici, ne affedilmez; kardeş de olsak buna göz yumabileceğimi sanmıyorum [heart]”"
+
+#: 街編・1日目-18.ks:1118
+msgctxt "page91.0"
+msgid "Danger! Danger!"
+msgstr "Tehlike! Tehlike!"
+
+#: 街編・1日目-18.ks:1119
+msgctxt "page91.1"
+msgid "There's an aura of rage that can't be hidden even if mixed in with that unnatural monologue."
+msgstr "O doğal olmayan monoloğun içine karışsa bile gizlenemeyen bir öfke aurası var."
+
+#. ses: CTY0118_SHI_024e1  (Shirou)
+#: 街編・1日目-18.ks:1128
+msgctxt "page92.0"
+msgid "I've sobered up."
+msgstr "Ayıldım."
+
+#: 街編・1日目-18.ks:1129
+msgctxt "page92.1"
+msgid "My limbs are still numb, but I've come completely back to my senses."
+msgstr "Kollarım bacaklarım hala uyuşuk ama aklım tamamen başıma geldi."
+
+#. ses: CTY0118_SHI_024e2  (Shirou)
+#: 街編・1日目-18.ks:1135
+msgctxt "page93.0"
+msgid "“Shinji, we're getting out of here!”"
+msgstr "“Shinji, buradan tüyüyoruz!”"
+
+#: 街編・1日目-18.ks:1139
+msgctxt "page93.1"
+msgid "I grab Shinji's hand as he rolls around laughing and run for the door."
+msgstr "Gülerek yerlerde yuvarlanan Shinji'nin elinden tutup kapıya koşuyorum."
+
+#: 街編・1日目-18.ks:1142
+msgctxt "page93.2"
+msgid "My head, my head's going to breeeak, this drunkenness I've never felt before makes it feel like everything is flying around."
+msgstr "Başım, başım çatlayacaaak; hayatımda hiç hissetmediğim bu sarhoşluk her şey havada uçuşuyormuş gibi hissettiriyor."
+
+#: 街編・1日目-18.ks:1162
+msgctxt "page93.3"
+msgid "And so the death sentence gradually draws nearer."
+msgstr "Ve böylece ölüm fermanı yavaş yavaş yaklaşıyor."
+
+#. ses: CTY0118_SIN_024e3  (Shinji)
+#: 街編・1日目-18.ks:1169
+msgctxt "page94.0"
+msgid "“Gyahahahaha! It's like we're in a different world now, huh!? [waitvoice time=3700][rep textoff=0 avoid=1 fliplr=0 storages=慎二制服03b(中),慎二制服01d(中) time=300 opacities=150,150 flipud=0 poss=rc,lc indexes=1000,2000]By the way Emiya, when it comes to ketchup I'll only take Del Monde, y'know? [waitvoice time=9500]But Sakura goes and buys this co-op ketchup, [waitvoice time=13700][rep textoff=0 avoid=1 fliplr=0 storages=慎二制服02c(中),慎二制服05b(近) opacities=150,150 time=300 flipud=0 poss=lc,rc indexes=1000,2000]goddamn it, it's delicious, I've changed my mind about co-op ketchup! [waitvoice time=18400][rep textoff=0 avoid=1 fliplr=0 storages=慎二制服07a本無(遠),慎二制服01d(中) opacities=150,150 time=300 flipud=0 poss=rc,lc indexes=1000,2000]But I don't approve of it, 'cause I'm the prince of the stars! I'll never approve of the commoners' tastes!”"
+msgstr "“Gyahahahaha! Sanki artık başka bir dünyadayız, ha!? [waitvoice time=3700][rep textoff=0 avoid=1 fliplr=0 storages=慎二制服03b(中),慎二制服01d(中) time=300 opacities=150,150 flipud=0 poss=rc,lc indexes=1000,2000]Bu arada Emiya, ketçap dedin mi ben yalnız Del Monde alırım, biliyor musun? [waitvoice time=9500]Ama Sakura gidip şu kooperatif ketçabını alıyor, [waitvoice time=13700][rep textoff=0 avoid=1 fliplr=0 storages=慎二制服02c(中),慎二制服05b(近) opacities=150,150 time=300 flipud=0 poss=lc,rc indexes=1000,2000]kahretsin, çok lezzetli, kooperatif ketçabı hakkındaki fikrim değişti! [waitvoice time=18400][rep textoff=0 avoid=1 fliplr=0 storages=慎二制服07a本無(遠),慎二制服01d(中) opacities=150,150 time=300 flipud=0 poss=rc,lc indexes=1000,2000]Ama onaylamıyorum, çünkü ben yıldızların prensiyim! Avamın damak zevkini asla onaylamam!”"
+
+#: 街編・1日目-18.ks:1172
+msgctxt "page95.0"
+msgid "Shinji is pleasantly panicking."
+msgstr "Shinji keyifle panik geçiriyor."
+
+#: 街編・1日目-18.ks:1193
+msgctxt "page95.1"
+msgid "It's no use."
+msgstr "Nafile."
+
+#: 街編・1日目-18.ks:1194
+msgctxt "page95.2"
+msgid "There are lights flashing inside my head."
+msgstr "Kafamın içinde ışıklar çakıyor."
+
+#. ses: CTY0118_SHI_024e4  (Shirou)
+#: 街編・1日目-18.ks:1210
+msgctxt "page96.0"
+msgid "“[line len=3]Although it's an abrupt question..."
+msgstr "“[line len=3]Biraz birdenbire bir soru olacak ama..."
+
+#. ses: CTY0118_SHI_024e5  (Shirou)
+#: 街編・1日目-18.ks:1212
+msgctxt "page96.1"
+msgid "With the excellent housekeeper known as Sakura being monopolized by the Emiya residence, just how is the Matou household holding up, I wonder?”"
+msgstr "Sakura diye bilinen o muhteşem ev yöneticisi Emiya'ların evine kapatılmışken, Matou hanesi acaba nasıl ayakta duruyor?”"
+
+#: 街編・1日目-18.ks:1221
+msgctxt "page97.0"
+msgid "I wonder? I shouldn't have...!"
+msgstr "Acaba mı? Keşke hiç merak etmeseydim...!"
+
+#: 街編・1日目-18.ks:1222
+msgctxt "page97.1"
+msgid "Ahhh come on, why did I have to go and worry about that? I'm so stupid stupid stupid!"
+msgstr "Ahh, yapma be, ne diye gidip bunu dert ettim ki? Ne salağım, salağım, salağım!"
+
+#. ses: CTY0118_SAK_024e6  (Sakura)
+#: 街編・1日目-18.ks:1269
+msgctxt "page98.0"
+msgid "“Oh? I thought it was just Nii-san, but there's quite an unexpected person with him.”"
+msgstr "“Aa? Sadece Nii-san sanmıştım ama yanında hiç beklenmedik biri daha varmış.”"
+
+#: 街編・1日目-18.ks:1272
+msgctxt "page98.1"
+msgid "Sakura smiles sweetly."
+msgstr "Sakura tatlı tatlı gülümsüyor."
+
+#: 街編・1日目-18.ks:1273
+msgctxt "page98.2"
+msgid "The glint in her eye reminds me of Rider's Mystic Eyes. Even if it doesn't paralyze the senses, it certainly has the same impact."
+msgstr "Gözlerindeki parıltı Rider'ın Mistik Gözlerini hatırlatıyor. Duyuları felç etmese bile etkisi kesinlikle aynı."
+
+#. ses: CTY0118_SHI_024e7  (Shirou)
+#: 街編・1日目-18.ks:1277
+msgctxt "page99.0"
+msgid "“No, Sakura, I can explain this.”"
+msgstr "“Hayır, Sakura, açıklayabilirim.”"
+
+#. ses: CTY0118_SAK_024e8  (Sakura)
+#: 街編・1日目-18.ks:1279
+msgctxt "page99.1"
+msgid "“I'm surprised. To think that Senpai would join up with Nii-san to sneak into my room. Normally I'd be happy, but now I'm a little sad.”"
+msgstr "“Şaşırdım. Senpai'ın Nii-san'la birlik olup odama gizlice gireceği aklıma gelmezdi. Normalde sevinirdim ama şimdi biraz üzgünüm.”"
+
+#: 街編・1日目-18.ks:1280
+msgctxt "page99.2"
+msgid "She's not listening."
+msgstr "Beni dinlemiyor."
+
+#: 街編・1日目-18.ks:1288
+msgctxt "page99.3"
+msgid "Making the ground tremble with a thud, Sakura picks up the diary-like notebook."
+msgstr "Zemini güm diye titreten Sakura günlüğe benzeyen defteri yerden alıyor."
+
+#. ses: CTY0118_SAK_024e9  (Sakura)
+#: 街編・1日目-18.ks:1294
+msgctxt "page100.0"
+msgid "“Nii-san? I can tolerate everything else, but I told you only to stay out of my room, didn't I?”"
+msgstr "“Nii-san? Başka her şeye katlanabilirim ama sana yalnızca odama girmemeni söylemiştim, değil mi?”"
+
+#: 街編・1日目-18.ks:1295
+msgctxt "page100.1"
+msgid "She glares at him."
+msgstr "Ona dik dik bakıyor."
+
+#. ses: CTY0118_SIN_024ea  (Shinji)
+#: 街編・1日目-18.ks:1304
+msgctxt "page101.0"
+msgid "“Ah, er, I dunno, maybe Onii-chan didn't hear that...”"
+msgstr "“Ah, şey, bilmem ki, belki Onii-chan bunu duymadı...”"
+
+#: 街編・1日目-18.ks:1305
+msgctxt "page101.1"
+msgid "Maybe he sobered up. Shinji is shaking nervously."
+msgstr "Belki de ayıldı. Shinji gergin gergin titriyor."
+
+#. ses: CTY0118_SAK_024eb  (Sakura)
+#: 街編・1日目-18.ks:1313
+msgctxt "page102.0"
+msgid "“I told you. It's written clearly in this notebook."
+msgstr "“Söyledim. Bu defterde açık açık yazıyor."
+
+#. ses: CTY0118_SAK_024ec  (Sakura)
+#: 街編・1日目-18.ks:1315
+msgctxt "page102.1"
+msgid "Month ○, Day ○ Clear skies. ☆☆☆☆☆☆☆"
+msgstr "○ Ayı, ○ Günü Hava açık. ☆☆☆☆☆☆☆"
+
+#. ses: CTY0118_SAK_024ed  (Sakura)
+#: 街編・1日目-18.ks:1317
+msgctxt "page102.2"
+msgid "Today's events. I told Nii-san I didn't want him to go in my room, but he didn't take me seriously. I'll consider this an ultimatum."
+msgstr "Bugün olanlar. Nii-san'a odama girmesini istemediğimi söyledim ama beni ciddiye almadı. Bunu bir ültimatom sayacağım."
+
+#. ses: CTY0118_SAK_024ee  (Sakura)
+#: 街編・1日目-18.ks:1323
+msgctxt "page102.3"
+msgid "[line len=3]See? [waitvoice time=1100][rep textoff=0 fliplr=0 storages=黒衣桜03d(中) time=300 flipud=0 poss=c bg=o桜ホラー背景-(真紅) indexes=1000]I didn't remember wrong.”"
+msgstr "[line len=3]Gördün mü? [waitvoice time=1100][rep textoff=0 fliplr=0 storages=黒衣桜03d(中) time=300 flipud=0 poss=c bg=o桜ホラー背景-(真紅) indexes=1000]Yanlış hatırlamamışım.”"
+
+#: 街編・1日目-18.ks:1327
+msgctxt "page103.0"
+msgid "Sakura laughs happily."
+msgstr "Sakura mutlu mutlu gülüyor."
+
+#: 街編・1日目-18.ks:1328
+msgctxt "page103.1"
+msgid "Incidentally, I wonder what those ☆ marks in the diary stand for?"
+msgstr "Bu arada günlükteki o ☆ işaretleri ne anlama geliyor acaba?"
+
+#. ses: CTY0118_SIN_024ef  (Shinji)
+#: 街編・1日目-18.ks:1332
+msgctxt "page104.0"
+msgid "“Oh yeah, now I remember. I did remember that, hahaha."
+msgstr "“Ha evet, şimdi hatırladım. Onu hatırlamıştım, hahaha."
+
+#. ses: CTY0118_SIN_024f0  (Shinji)
+#: 街編・1日目-18.ks:1334
+msgctxt "page104.1"
+msgid "But it's awful, Sakura."
+msgstr "Ama çok fena, Sakura."
+
+#. ses: CTY0118_SIN_024f1  (Shinji)
+#: 街編・1日目-18.ks:1337
+msgctxt "page104.2"
+msgid "I told him to stop, but Emiya wouldn't listen and said he wanted to search your room!”"
+msgstr "Ona durmasını söyledim ama Emiya dinlemedi, odanı aramak istediğini söyledi!”"
+
+#. ses: CTY0118_SHI_024f2  (Shirou)
+#: 街編・1日目-18.ks:1340
+msgctxt "page104.3"
+msgid "“Pff...!”"
+msgstr "“Pff...!”"
+
+#: 街編・1日目-18.ks:1341
+msgctxt "page104.4"
+msgid "He's invoking the Emiya Shield at the last second, not bad...!"
+msgstr "Son anda Emiya Kalkanı'nı devreye sokuyor, fena değil...!"
+
+#. ses: CTY0118_SHI_024f3  (Shirou)
+#: 街編・1日目-18.ks:1347
+msgctxt "page105.0"
+msgid "“Nice backtracking as ever Shinji! You were the one who said you wanted to see Sakura's diary!”"
+msgstr "“Her zamanki gibi güzel çark ettin Shinji! Sakura'nın günlüğünü görmek istediğini söyleyen sendin!”"
+
+#. ses: CTY0118_SIN_024f4  (Shinji)
+#: 街編・1日目-18.ks:1349
+msgctxt "page105.1"
+msgid "“Me? Ha! Only the main character would do something so reckless! Isn't it a tradition for them to search the heroine's room while she's out and get Dead-Ended!?"
+msgstr "“Ben mi? Ha! Bu kadar pervasızca bir şeyi ancak ana karakter yapar! Kahraman kız evde yokken odasını arayıp Dead End yemek onların geleneği değil mi!?"
+
+#. ses: CTY0118_SIN_024f5  (Shinji)
+#: 街編・1日目-18.ks:1351
+msgctxt "page105.2"
+msgid "The only people who would do that are those with the protagonist's ability to not die even when he's killed, so there!”"
+msgstr "Bunu ancak öldürülse bile ölmeme yeteneğine sahip bir başrol yapar, al sana!”"
+
+#. ses: CTY0118_SHI_024f6  (Shirou)
+#: 街編・1日目-18.ks:1357
+msgctxt "page106.0"
+msgid "“Damn it, that statement was just overflowing with persuasive power! But you're just embarrassing yourself! Shinji, your end has already been determined, so face it on your own like a man! Don't drag your friend into this!”"
+msgstr "“Kahretsin, bu laf resmen ikna gücüyle taşıyor! Ama kendini rezil ediyorsun! Shinji, senin sonun çoktan belli oldu, erkek gibi tek başına yüzleş! Arkadaşını bu işe sürükleme!”"
+
+#. ses: CTY0118_SIN_024f7  (Shinji)
+#: 街編・1日目-18.ks:1359
+msgctxt "page106.1"
+msgid "“Booo! You're not my friend at all!"
+msgstr "“Yuuh! Sen benim arkadaşım falan değilsin!"
+
+#. ses: CTY0118_SIN_024f8  (Shinji)
+#: 街編・1日目-18.ks:1361
+msgctxt "page106.2"
+msgid "Die with me as a kindred spirit insteeead!”"
+msgstr "Onun yerine kader arkadaşım olarak benimle ööööl!”"
+
+#: 街編・1日目-18.ks:1366
+msgctxt "page107.0"
+msgid "Shinji is unbeatable when seized by panic."
+msgstr "Shinji paniğe kapıldı mı yenilmez oluyor."
+
+#: 街編・1日目-18.ks:1367
+msgctxt "page107.1"
+msgid "No matter how hard I try to shake him off, he won't let go of my arm."
+msgstr "Ne kadar silkelemeye çalışırsam çalışayım kolumu bırakmıyor."
+
+#: 街編・1日目-18.ks:1368
+msgctxt "page107.2"
+msgid "Wait, the shadow! Sakura's shadow is coming closeeer!"
+msgstr "Dur, gölge! Sakura'nın gölgesi yaklaşıyooor!"
+
+#. ses: CTY0118_SHI_024f9  (Shirou)
+#: 街編・1日目-18.ks:1372
+msgctxt "page108.0"
+msgid "“Kuh, I can't abandon someone who calls me a kindred spirit. I can't, but the one at fault is obvious here, give uuup!"
+msgstr "“Khh, bana kader arkadaşım diyen birini yarı yolda bırakamam. Bırakamam ama burada suçlunun kim olduğu apaçık, pes eeeet!"
+
+#. ses: CTY0118_SHI_024fa  (Shirou)
+#: 街編・1日目-18.ks:1374
+msgctxt "page108.1"
+msgid "My only crime was coming into Sakura's room. She'll tell me off for that later, so for now, pay for all your misdeeeds!”"
+msgstr "Benim tek suçum Sakura'nın odasına girmek. Onun için sonradan azarını işiteceğim, o yüzden şimdilik sen bütün günahlarının cezasını çeeek!”"
+
+#. ses: CTY0118_SIN_024fb  (Shinji)
+#: 街編・1日目-18.ks:1380
+msgctxt "page109.0"
+msgid "“Those weren't misdeeeds! I just have a lot of likes and dislikes, that's aaall! I mean, don't put cherry tomatoes in salad, that's just cutting corners!”"
+msgstr "“Onlar günah falan değiiil! Sadece bir sürü sevdiğim sevmediğim şey var, o kadaaar! Yani, salataya çeri domates koyma, düpedüz işten kaçmak bu!”"
+
+#: 街編・1日目-18.ks:1382
+msgctxt "page109.1"
+msgid "Shinji unconcernedly shows what a picky eater he is."
+msgstr "Shinji ne kadar yemek seçen biri olduğunu umursamazca gözler önüne seriyor."
+
+#: 街編・1日目-18.ks:1383
+msgctxt "page109.2"
+msgid "...Well, certainly half of his sins were something of that nature, but I doubt he can talk his way out of the other half."
+msgstr "...Eh, günahlarının yarısı gerçekten bu türden şeylerdi ama diğer yarısını lafla geçiştirebileceğini sanmıyorum."
+
+#. ses: CTY0118_SHI_024fc  (Shirou)
+#: 街編・1日目-18.ks:1387
+msgctxt "page110.0"
+msgid "“Give up, Shinji. Take this as a chance to be reborn.”"
+msgstr "“Teslim ol, Shinji. Bunu yeniden doğmak için bir fırsat bil.”"
+
+#. ses: CTY0118_SAK_024fd  (Sakura)
+#: 街編・1日目-18.ks:1390
+msgctxt "page110.1"
+msgid "“Yes, it's just as Senpai says. You'll have to make amends through the punishment written in this notebook.”"
+msgstr "“Evet, Senpai'ın dediği gibi. Bu defterde yazılı cezayla kendini affettirmen gerekecek.”"
+
+#: 街編・1日目-18.ks:1401
+msgctxt "page110.2"
+msgid "Sakura's shadow captures Shinji."
+msgstr "Sakura'nın gölgesi Shinji'yi yakalıyor."
+
+#. ses: CTY0118_SHI_0700  (Shirou)
+#: 街編・1日目-18.ks:1403
+msgctxt "page110.3"
+msgid "Goodbye, Shinji. Our short team-up was fun, huh?"
+msgstr "Hoşça kal, Shinji. Kısa ortaklığımız eğlenceliydi, ha?"
+
+#. ses: CTY0118_SIN_024ff  (Shinji)
+#: 街編・1日目-18.ks:1407
+msgctxt "page111.0"
+msgid "“Don't \"huh\" me, Emiya! Hi[small]iiii,[rf] Bad End 39!”"
+msgstr "“Bana “ha” deme, Emiya! Hi[small]iiii,[rf] Bad End 39!”"
+
+#. ses: CTY0118_SHI_02500  (Shirou)
+#: 街編・1日目-18.ks:1409
+msgctxt "page111.1"
+msgid "“Now now, there's no need to be so afraid. Relax, Shinji, even Sakura doesn't hate you. She just wants you to mend your ways. She won't go as far as to take your life.”"
+msgstr "“Dur dur, bu kadar korkmana gerek yok. Rahat ol Shinji, Sakura bile senden nefret etmiyor. Sadece huyunu düzeltmeni istiyor. Canını alacak kadar ileri gitmez.”"
+
+#. ses: CTY0118_SAK_02501  (Sakura)
+#: 街編・1日目-18.ks:1419
+msgctxt "page112.0"
+msgid "“Huhu. Huhuhu. Huhuhuhuhu.”"
+msgstr "“Huhu. Huhuhu. Huhuhuhuhu.”"
+
+#: 街編・1日目-18.ks:1421
+msgctxt "page112.1"
+msgid "...Oh?"
+msgstr "...Ha?"
+
+#: 街編・1日目-18.ks:1422
+msgctxt "page112.2"
+msgid "That's strange, you're not supposed to laugh there, are you, Sakura?"
+msgstr "Bu tuhaf, burada gülmemen gerekiyordu, değil mi Sakura?"
+
+#. ses: CTY0118_SAK_02502  (Sakura)
+#: 街編・1日目-18.ks:1428
+msgctxt "page113.0"
+msgid "“That's right, Senpai. I won't take your life, I just want you to mend your ways.[waitvoice time=8500][chgfg textoff=0 time=300 storage=黒衣桜02c(中)] Well then, please prepare yourself.”"
+msgstr "“Doğru, Senpai. Canını almayacağım, sadece huyunu düzeltmeni istiyorum.[waitvoice time=8500][chgfg textoff=0 time=300 storage=黒衣桜02c(中)] O halde lütfen kendini hazırla.”"
+
+#. ses: CTY0118_SHI_02503  (Shirou)
+#: 街編・1日目-18.ks:1430
+msgctxt "page113.1"
+msgid "“Huh? Am I missing something weird here, Sakura?"
+msgstr "“Ha? Ben tuhaf bir şey mi kaçırıyorum, Sakura?"
+
+#. ses: CTY0118_SHI_02504  (Shirou)
+#: 街編・1日目-18.ks:1432
+msgctxt "page113.2"
+msgid "Shinji's the one who should be preparing himself, I haven't done anything that bad...”"
+msgstr "Kendini hazırlaması gereken Shinji, ben o kadar kötü bir şey yapmadım ki...”"
+
+#. ses: CTY0118_SAK_02505  (Sakura)
+#: 街編・1日目-18.ks:1438
+msgctxt "page114.0"
+msgid "“You have. On close inspection, Senpai's lifestyle has maaaaaaany more problems than Nii-san's.”"
+msgstr "“Yaptın. Yakından bakınca Senpai'ın yaşam tarzında Nii-san'ınkinden çooooook daha fazla sorun var.”"
+
+#: 街編・1日目-18.ks:1439
+msgctxt "page114.1"
+msgid "And..."
+msgstr "Ve..."
+
+#: 街編・1日目-18.ks:1444
+msgctxt "page114.2"
+msgid "Sakura takes out a somehow familiar-looking item..."
+msgstr "Sakura nedense tanıdık gelen bir nesne çıkarıyor..."
+
+#. ses: CTY0118_SHI_02506  (Shirou)
+#: 街編・1日目-18.ks:1450
+msgctxt "page115.0"
+msgid "“Kyaaaaaaa!? It's the legendary book of DEATH, NO...!"
+msgstr "“Kyaaaaaaa!? O efsanevi ÖLÜM kitabı, HAYIR...!"
+
+#. ses: CTY0118_SHI_02507  (Shirou)
+#: 街編・1日目-18.ks:1452
+msgctxt "page115.1"
+msgid "T-T-T-There was another ooooone!?”"
+msgstr "B-B-B-Bir tane daha mııı varmış!?”"
+
+#. ses: CTY0118_SAK_02508  (Sakura)
+#: 街編・1日目-18.ks:1455
+msgctxt "page115.2"
+msgid "“Absolutely. And not just me, but Saber-san, Nee-san, and Illya-chan write in it too [heart]”"
+msgstr "“Kesinlikle. Üstelik ona sadece ben değil, Saber-san, Nee-san ve Illya-chan da yazıyor [heart]”"
+
+#: 街編・1日目-18.ks:1462
+msgctxt "page116.0"
+msgid "The shadow comes closer."
+msgstr "Gölge yaklaşıyor."
+
+#: 街編・1日目-18.ks:1466
+msgctxt "page116.1"
+msgid "My kindred spirit grabs my left leg firmly as I try to run away."
+msgstr "Kaçmaya çalışırken kader arkadaşım sol bacağıma sımsıkı yapışıyor."
+
+#. ses: CTY0118_SHI_02509  (Shirou)
+#: 街編・1日目-18.ks:1472
+msgctxt "page117.0"
+msgid "“Wait,[waitvoice time=900][shock vmax=10 time=300 count=-4] you're still alive, Shinji...!?”"
+msgstr "“Dur,[waitvoice time=900][shock vmax=10 time=300 count=-4] sen hala hayatta mısın, Shinji...!?”"
+
+#. ses: CTY0118_SIN_0250a  (Shinji)
+#: 街編・1日目-18.ks:1475
+msgctxt "page117.1"
+msgid "“Hu, huhu, huhuhu... Relax, Emiya, Sakura's not a monster. You're the one who said she wouldn't take our lives, right?”"
+msgstr "“Hu, huhu, huhuhu... Rahat ol, Emiya, Sakura canavar değil. Canımızı almayacağını söyleyen sendin, değil mi?”"
+
+#. ses: CTY0118_SHI_0250b  (Shirou)
+#: 街編・1日目-18.ks:1481
+msgctxt "page118.0"
+msgid "“She will! She most definitely will! You don't know what Sakura's like when she snaps! I got it, I'm to blame too,[waitvoice time=6100][shock vmax=20 hmax=20 time=2000 count=-12] I'm sorry so LET ME GO!”"
+msgstr "“Alacak! Kesinlikle alacak! Sakura tepesi atınca nasıl oluyor bilmiyorsun! Anladım, ben de suçluyum,[waitvoice time=6100][shock vmax=20 hmax=20 time=2000 count=-12] özür dilerim, o yüzden BIRAK BENİ!”"
+
+#. ses: CTY0118_SIN_0250c  (Shinji)
+#: 街編・1日目-18.ks:1484
+msgctxt "page118.1"
+msgid "“Too late. It's fine, it's fine, let's die together once in a while, Emiya. Ah. Come to think of it, dying in Sakura's room is kind of like fate for me, huh?”"
+msgstr "“Çok geç. Sorun yok, sorun yok, kırk yılda bir birlikte ölelim, Emiya. Ah. Düşününce, Sakura'nın odasında ölmek benim için kader gibi bir şey, ha?”"
+
+#: 街編・1日目-18.ks:1490
+msgctxt "page119.0"
+msgid "Please don't make me go through that fate with you."
+msgstr "Lütfen o kaderi seninle birlikte yaşatma bana."
+
+#: 街編・1日目-18.ks:1491
+msgctxt "page119.1"
+msgid "...Ah, my consciousness is slipping away."
+msgstr "...Ah, bilincim kayıp gidiyor."
+
+#: 街編・1日目-18.ks:1492
+msgctxt "page119.2"
+msgid "This sucks, to think there was one of those traditional absurd Dead Ends waiting for me..."
+msgstr "Berbat ya, o geleneksel saçma sapan Dead End'lerden biri de beni bekliyormuş meğer..."
+
+#. ses: CTY0118_SHI_0250d  (Shirou)
+#: 街編・1日目-18.ks:1505
+msgctxt "page120.0"
+msgid "“[line len=6], huh!?”"
+msgstr "“[line len=6], ha!?”"
+
+#: 街編・1日目-18.ks:1506
+msgctxt "page120.1"
+msgid "Suddenly, I wake up."
+msgstr "Birden uyanıyorum."
+
+#: 街編・1日目-18.ks:1507
+msgctxt "page120.2"
+msgid "When I rush to check the time, it's already past midnight."
+msgstr "Telaşla saate bakınca gece yarısını çoktan geçmiş."
+
+#. ses: CTY0118_SHI_0250e  (Shirou)
+#: 街編・1日目-18.ks:1511
+msgctxt "page121.0"
+msgid "“......Whoa, I'm really sweaty.........”"
+msgstr "“......Vay, ter içinde kalmışım.........”"
+
+#: 街編・1日目-18.ks:1512
+msgctxt "page121.1"
+msgid "My whole body is drenched in a cold sweat."
+msgstr "Bütün vücudum soğuk tere batmış."
+
+#: 街編・1日目-18.ks:1513
+msgctxt "page121.2"
+msgid "I must have had a terrible nightmare."
+msgstr "Korkunç bir kabus görmüş olmalıyım."
+
+#: 街編・1日目-18.ks:1514
+msgctxt "page121.3"
+msgid "I shake my aching head, trying to remember what the dream was about, but..."
+msgstr "Ağrıyan başımı sallayıp rüyanın neyle ilgili olduğunu hatırlamaya çalışıyorum ama..."
+
+#. ses: CTY0118_SHI_0250f  (Shirou)
+#: 街編・1日目-18.ks:1518
+msgctxt "page122.0"
+msgid "“...Let's not. It can't have been anything good.”"
+msgstr "“...Boş ver. Hayırlı bir şey olamaz.”"
+
+#: 街編・1日目-18.ks:1523
+msgctxt "page122.1"
+msgid "I collapse onto my futon with a thud."
+msgstr "Güm diye futonuma yığılıyorum."
+
+#: 街編・1日目-18.ks:1524
+msgctxt "page122.2"
+msgid "I have to be up early again tomorrow. I'll just forget about the nightmare and go back to... sleep...?"
+msgstr "Yarın yine erken kalkmam lazım. Kabusu unutup yeniden... uyu...?"
+
+#. ses: CTY0118_SAK_02510  (Sakura)
+#: 街編・1日目-18.ks:1553
+msgctxt "page122.3"
+msgid "“[line len=3]Hu. [waitvoice time=800]Huhuhu, [waitvoice time=2700]uhuhuhuhuhuhu[line len=3]”[wm canskip=0][rf]"
+msgstr "“[line len=3]Hu. [waitvoice time=800]Huhuhu, [waitvoice time=2700]uhuhuhuhuhuhu[line len=3]”[wm canskip=0][rf]"
+
+#. ses: CTY0118_SHI_02511  (Shirou)
+#: 街編・1日目-18.ks:1564
+msgctxt "page123.0"
+msgid "“Wha,[waitvoice time=1200][se storage=se216.wav][shock vmax=25 time=2000 count=30] kyaaaaaaaaaaaaaa!!!!?”"
+msgstr "“Ne,[waitvoice time=1200][se storage=se216.wav][shock vmax=25 time=2000 count=30] kyaaaaaaaaaaaaaa!!!!?”"
+
+#: 街編・1日目-18.ks:1565
+msgctxt "page123.1"
+msgid "It, [shock vmax=25 time=2000 count=30]it wasn't a dreeeeeeeeeam......!"
+msgstr "Rü, [shock vmax=25 time=2000 count=30]rüya deeeeeğilmiş......!"
+

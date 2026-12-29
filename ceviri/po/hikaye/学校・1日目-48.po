@@ -1,0 +1,304 @@
+# Fate/hollow ataraxia - 学校・1日目-48.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・1日目-48.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・1日目-48.ks:5
+msgctxt "page0.0"
+msgid "There's still a little time before class starts, so let's go see how the archery club is doing."
+msgstr "Dersin başlamasına daha biraz vakit var, gidip okçuluk kulübü ne halde bir bakayım."
+
+#: 学校・1日目-48.ks:6
+msgctxt "page0.1"
+msgid "Sakura, the new team captain, left the house first thing in the morning."
+msgstr "Yeni takım kaptanı Sakura sabahın köründe evden çıktı."
+
+#: 学校・1日目-48.ks:9
+msgctxt "page1.0"
+msgid "Sometimes she still makes me lunch, even though she has her own to deal with. Even with all that, she has no trouble handling club activities[line len=3]"
+msgstr "Kendi öğle yemeğiyle uğraşması gerektiği halde bazen hala bana da yemek hazırlıyor. Üstelik kulüp işlerinin altından da zorlanmadan kalkıyor[line len=3]"
+
+#: 学校・1日目-48.ks:10
+msgctxt "page1.1"
+msgid "The title of Miss Perfect is more appropriate for Sakura... or... it should be. But what's with this gloomy atmosphere?"
+msgstr "Bayan Kusursuz unvanı Sakura'ya daha çok yakışıyor... ya da... yakışmalı. Peki bu kasvetli hava da ne?"
+
+#: 学校・1日目-48.ks:17
+msgctxt "page2.0"
+msgid "Maybe practice is over, or maybe there just weren't that many members to begin with, but I can only spot Sakura and Mitsuzuri inside."
+msgstr "Belki antrenman bitmiştir, belki de zaten o kadar çok üye yoktur, ama içeride yalnızca Sakura'yla Mitsuzuri'yi görebiliyorum."
+
+#: 学校・1日目-48.ks:18
+msgctxt "page2.1"
+msgid "I bow at the entrance way, and just as I am about to enter... From where I am, looks like a pretty serious conversation. My chance to escape is starting to slip away."
+msgstr "Girişte selam verip tam içeri girecekken... Buradan bakınca epey ciddi bir konuşma gibi. Kaçma fırsatım elimden kayıp gitmeye başlıyor."
+
+#. ses: SCH0148_SAK_00b59  (Sakura)
+#: 学校・1日目-48.ks:25
+msgctxt "page3.0"
+msgid "“[line len=3]That's what I think, Senpai.”"
+msgstr "“[line len=3]Ben böyle düşünüyorum, Senpai.”"
+
+#. ses: SCH0148_MIT_00b5a  (Ayako)
+#: 学校・1日目-48.ks:29
+msgctxt "page3.1"
+msgid "“But that's your own problem. It may seem like I'm being cold, but it's not something that will go away by itself, you know?”"
+msgstr "“Ama bu senin kendi sorunun. Soğuk davranıyormuşum gibi görünebilir ama kendi kendine geçip gidecek bir şey değil, biliyor musun?”"
+
+#. ses: SCH0148_SAK_00b5b  (Sakura)
+#: 学校・1日目-48.ks:33
+msgctxt "page3.2"
+msgid "“...Yes, you're right.”"
+msgstr "“...Evet, haklısın.”"
+
+#: 学校・1日目-48.ks:37
+msgctxt "page4.0"
+msgid "Sakura's problem?"
+msgstr "Sakura'nın sorunu mu?"
+
+#: 学校・1日目-48.ks:38
+msgctxt "page4.1"
+msgid "Sounds quite complicated. Even I don't have the nerve to cut in here."
+msgstr "Kulağa epey karışık geliyor. Buraya dalacak yüreği ben bile gösteremem."
+
+#: 学校・1日目-48.ks:39
+msgctxt "page4.2"
+msgid "I quietly go outside so they wouldn't notice."
+msgstr "Fark etmesinler diye sessizce dışarı çıkıyorum."
+
+#. ses: SCH0148_MIT_00b5c  (Ayako)
+#: 学校・1日目-48.ks:48
+msgctxt "page5.0"
+msgid "“Emiya, you heard our conversation, didn't you?”"
+msgstr "“Emiya, konuşmamızı duydun, değil mi?”"
+
+#: 学校・1日目-48.ks:51
+msgctxt "page5.1"
+msgid "As I leave the dojo, I hear Mitsuzuri's voice from behind."
+msgstr "Dojodan çıkarken arkamdan Mitsuzuri'nin sesi geliyor."
+
+#. ses: SCH0148_SHI_00b5d  (Shirou)
+#: 学校・1日目-48.ks:55
+msgctxt "page6.0"
+msgid "“What, you realized I was there?”"
+msgstr "“Ne, orada olduğumu fark ettin mi?”"
+
+#. ses: SCH0148_MIT_00b5e  (Ayako)
+#: 学校・1日目-48.ks:59
+msgctxt "page6.1"
+msgid "“Yeah, although from where Matou was she probably couldn't see you.”"
+msgstr "“Evet, gerçi Matou'nun durduğu yerden seni muhtemelen göremezdi.”"
+
+#. ses: SCH0148_SHI_00b5f  (Shirou)
+#: 学校・1日目-48.ks:61
+msgctxt "page6.2"
+msgid "“I see. Keep up the good work.”"
+msgstr "“Anlıyorum. Kolay gelsin.”"
+
+#. ses: SCH0148_MIT_00b60  (Ayako)
+#: 学校・1日目-48.ks:65
+msgctxt "page6.3"
+msgid "“But it is a bit of a tricky situation.”"
+msgstr "“Yalnız durum biraz çetrefilli.”"
+
+#: 学校・1日目-48.ks:66
+msgctxt "page6.4"
+msgid "Saying that, Mitsuzuri folds her arms."
+msgstr "Bunu söylerken Mitsuzuri kollarını kavuşturuyor."
+
+#. ses: SCH0148_SHI_00b61  (Shirou)
+#: 学校・1日目-48.ks:70
+msgctxt "page7.0"
+msgid "“...Regarding Sakura?”"
+msgstr "“...Sakura'yla mı ilgili?”"
+
+#. ses: SCH0148_MIT_00b62  (Ayako)
+#: 学校・1日目-48.ks:74
+msgctxt "page7.1"
+msgid "“Huh? That's not it.[waitvoice time=1900][chgfg time=300 textoff=0 storage=美綴弓道着02c(中)] Weren't we talking about how to get a sense of oneness within the group?”"
+msgstr "“Ha? Öyle değil.[waitvoice time=1900][chgfg time=300 textoff=0 storage=美綴弓道着02c(中)] Grupta nasıl bir bütünlük hissi yaratılır, onu konuşmuyor muyduk?”"
+
+#: 学校・1日目-48.ks:75
+msgctxt "page7.2"
+msgid "Mitsuzuri said an unfamiliar word."
+msgstr "Mitsuzuri hiç alışık olmadığım bir kelime kullandı."
+
+#. ses: SCH0148_SHI_00b63  (Shirou)
+#: 学校・1日目-48.ks:79
+msgctxt "page8.0"
+msgid "“[line len=3]Oneness?”"
+msgstr "“[line len=3]Bütünlük mü?”"
+
+#. ses: SCH0148_MIT_00b64  (Ayako)
+#: 学校・1日目-48.ks:82
+msgctxt "page8.1"
+msgid "“Wow, your face says that's the first time you've heard that word."
+msgstr "“Vay, suratına bakılırsa bu kelimeyi ilk kez duyuyorsun."
+
+#. ses: SCH0148_MIT_00b65  (Ayako)
+#: 学校・1日目-48.ks:84
+msgctxt "page8.2"
+msgid "Just so you know, it's got nothing to do with \"onions.\"”"
+msgstr "Haberin olsun, “bütçe”yle bir alakası yok.”"
+
+#: 学校・1日目-48.ks:86
+msgctxt "page8.3"
+msgid "I can at least figure out that it's not food on my own."
+msgstr "Yiyecek olmadığını ben de anlayabiliyorum en azından."
+
+#. ses: SCH0148_MIT_00b66  (Ayako)
+#: 学校・1日目-48.ks:91
+msgctxt "page9.0"
+msgid "“Maybe I shouldn't be saying this, but..."
+msgstr "“Belki bunu söylememem lazım ama..."
+
+#. ses: SCH0148_MIT_00b67  (Ayako)
+#: 学校・1日目-48.ks:93
+msgctxt "page9.1"
+msgid "she's not the type to push people around her forward, right?"
+msgstr "o etrafındakileri ileri iten tiplerden değil, değil mi?"
+
+#. ses: SCH0148_MIT_00b68  (Ayako)
+#: 学校・1日目-48.ks:95
+msgctxt "page9.2"
+msgid "She always seems to draw back and respect everyone else's opinions.”"
+msgstr "Hep geri çekilip herkesin fikrine saygı gösteriyor gibi.”"
+
+#. ses: SCH0148_SHI_00b69  (Shirou)
+#: 学校・1日目-48.ks:99
+msgctxt "page10.0"
+msgid "“And that's bad?”"
+msgstr "“Bu kötü bir şey mi?”"
+
+#. ses: SCH0148_MIT_00b6a  (Ayako)
+#: 学校・1日目-48.ks:102
+msgctxt "page10.1"
+msgid "“No, not bad at all, but she doesn't want to stay like that herself.”"
+msgstr "“Yo, hiç kötü değil ama kendisi öyle kalmak istemiyor.”"
+
+#. ses: SCH0148_SHI_00b6b  (Shirou)
+#: 学校・1日目-48.ks:104
+msgctxt "page10.2"
+msgid "“Oh? Well, that means she's got her own will as a leader now. Isn't that a good thing?”"
+msgstr "“Ya? Eh, demek artık bir lider olarak kendi iradesi var. Bu iyi bir şey değil mi?”"
+
+#. ses: SCH0148_MIT_00b6c  (Ayako)
+#: 学校・1日目-48.ks:110
+msgctxt "page11.0"
+msgid "“In that respect, it's a relief for me too."
+msgstr "“O açıdan benim de içim rahat."
+
+#. ses: SCH0148_MIT_00b6d  (Ayako)
+#: 学校・1日目-48.ks:112
+msgctxt "page11.1"
+msgid "But if she wants to throw away that security and aim higher, it's her own matter to deal with.”"
+msgstr "Ama o güvenli hali bir kenara atıp daha yükseğe göz dikmek istiyorsa, bu kendi halletmesi gereken bir mesele.”"
+
+#. ses: SCH0148_SHI_00b6e  (Shirou)
+#: 学校・1日目-48.ks:114
+msgctxt "page11.2"
+msgid "“And that's where \"oneness\" comes in?”"
+msgstr "“Peki “bütünlük” işin neresine giriyor?”"
+
+#. ses: SCH0148_MIT_00b6f  (Ayako)
+#: 学校・1日目-48.ks:117
+msgctxt "page11.3"
+msgid "“Yep.”"
+msgstr "“Evet.”"
+
+#. ses: SCH0148_MIT_00b70  (Ayako)
+#: 学校・1日目-48.ks:122
+msgctxt "page12.0"
+msgid "“So[line len=3]For example, had Matou been a good-for-nothing like Makidera, everyone could have been like \"Let's all support the captain!\", but... lately, she's been so reliable there's been no opportunity for even that, see?”"
+msgstr "“Yani[line len=3]mesela Matou, Makidera gibi hayırsızın teki olsaydı herkes “Hadi kaptanımıza destek olalım!” diyebilirdi ama... son zamanlarda o kadar güvenilir ki buna bile fırsat çıkmıyor, anlıyor musun?”"
+
+#. ses: SCH0148_SHI_00b71  (Shirou)
+#: 学校・1日目-48.ks:126
+msgctxt "page13.0"
+msgid "“So you're worried that if she's too flawless, the club members will lose interest?”"
+msgstr "“Yani fazla kusursuz olursa kulüp üyeleri ilgisini kaybeder diye mi endişeleniyorsun?”"
+
+#: 学校・1日目-48.ks:127
+msgctxt "page13.1"
+msgid "She nods with a difficult expression."
+msgstr "Yüzünde düşünceli bir ifadeyle başını sallıyor."
+
+#. ses: SCH0148_MIT_00b72  (Ayako)
+#: 学校・1日目-48.ks:132
+msgctxt "page14.0"
+msgid "“So I was wondering if there wasn't some kind of shindig we could have that would bring the whole club together[line len=3]”"
+msgstr "“O yüzden bütün kulübü bir araya getirecek bir tür şamata yapamaz mıyız diye düşünüyordum[line len=3]”"
+
+#. ses: SCH0148_SHI_00b73  (Shirou)
+#: 学校・1日目-48.ks:134
+msgctxt "page14.1"
+msgid "“Shindig, huh...?”"
+msgstr "“Şamata, ha...?”"
+
+#: 学校・1日目-48.ks:135
+msgctxt "page14.2"
+msgid "The peculiar choice of wording does give me an idea of her mental state."
+msgstr "Bu tuhaf kelime seçimi, içinde bulunduğu ruh hali hakkında bir fikir veriyor."
+
+#: 学校・1日目-48.ks:136
+msgctxt "page14.3"
+msgid "...But what kind of club event (er, \"shindig\") would make the club feel a sense of oneness...?"
+msgstr "...Ama kulübe bütünlük hissi verecek kulüp etkinliği (ee, “şamata”) nasıl bir şey olur ki...?"
+
+#: 学校・1日目-48.ks:140
+msgctxt "page15.0"
+msgid "As we continue talking, we hear the first bell."
+msgstr "Biz konuşmaya devam ederken ilk zil çalıyor."
+
+#. ses: SCH0148_SHI_00b74  (Shirou)
+#: 学校・1日目-48.ks:144
+msgctxt "page16.0"
+msgid "“We have to get to class soon. You're still in your uniform, will you make it?”"
+msgstr "“Yakında derse girmemiz lazım. Sen hala formandasın, yetişebilecek misin?”"
+
+#. ses: SCH0148_MIT_00b75  (Ayako)
+#: 学校・1日目-48.ks:148
+msgctxt "page16.1"
+msgid "“Oh, I'm fine. I'm skipping first period.”"
+msgstr "“Ha, ben iyiyim. İlk dersi kırıyorum.”"
+
+#. ses: SCH0148_SHI_00b76  (Shirou)
+#: 学校・1日目-48.ks:150
+msgctxt "page16.2"
+msgid "“I see[line len=3]"
+msgstr "“Anlıyorum[line len=3]"
+
+#. ses: SCH0148_SHI_00b77  (Shirou)
+#: 学校・1日目-48.ks:152
+msgctxt "page16.3"
+msgid "Wait, that's not fine at all, run!”"
+msgstr "Dur, bu hiç iyi değil, koş!”"
+
+#. ses: SCH0148_MIT_00b78  (Ayako)
+#: 学校・1日目-48.ks:155
+msgctxt "page16.4"
+msgid "“Hahahaha!”"
+msgstr "“Hahahaha!”"
+
+#: 学校・1日目-48.ks:158
+msgctxt "page17.0"
+msgid "But even after she's retired from active duty, coming out here in the morning just to help with morning practice and talk with Sakura... Mitsuzuri sure looks out for everyone."
+msgstr "Ama aktif sporu bıraktıktan sonra bile sırf sabah antrenmanına yardım etmek ve Sakura'yla konuşmak için sabah sabah buraya gelmesi... Mitsuzuri gerçekten herkesi kolluyor."
+
+#. ses: SCH0148_SHI_00b79  (Shirou)
+#: 学校・1日目-48.ks:164
+msgctxt "page18.0"
+msgid "“...A sense of oneness, huh...?”"
+msgstr "“...Bütünlük hissi, ha...?”"
+
+#: 学校・1日目-48.ks:166
+msgctxt "page18.1"
+msgid "...Yeah, gotta tell her if I come up with any ideas."
+msgstr "...Evet, aklıma bir fikir gelirse ona söylemeliyim."
+

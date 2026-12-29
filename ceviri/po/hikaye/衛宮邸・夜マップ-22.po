@@ -1,0 +1,814 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-22.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-22.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMIMP22_IRI_043c5  (Illya)
+#: 衛宮邸・夜マップ-22.ks:43
+msgctxt "page0.0"
+msgid "“TADAAAAH!”"
+msgstr "“TA-DAAAA!”"
+
+#: 衛宮邸・夜マップ-22.ks:46
+msgctxt "page0.1"
+msgid "After we had all gathered in the living room, a high-spirited Illya is the last to appear."
+msgstr "Hepimiz oturma odasında toplandıktan sonra en son keyfi yerinde bir Illya beliriyor."
+
+#: 衛宮邸・夜マップ-22.ks:47
+msgctxt "page0.2"
+msgid "What could this be about? It looks like she's been taking a few pages out of Fuji-nee's book."
+msgstr "Bu neyin nesi ola? Fuji-nee'den birkaç sayfa kopya çekmiş gibi."
+
+#. ses: EMIMP22_SHI_043c6  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:51
+msgctxt "page1.0"
+msgid "“What is it, Illya?”"
+msgstr "“Ne oldu Illya?”"
+
+#. ses: EMIMP22_IRI_043c7  (Illya)
+#: 衛宮邸・夜マップ-22.ks:54
+msgctxt "page1.1"
+msgid "“Fufufu... Well, Shirou, since you let me eat dinner over here so often, today I've come to return the favor!”"
+msgstr "“Fufufu... Eh, Shirou, sık sık burada akşam yemeği yememe izin verdiğin için bugün iyiliğine karşılık vermeye geldim!”"
+
+#: 衛宮邸・夜マップ-22.ks:64
+msgctxt "page2.0"
+msgid "Saber, our main freeloader, averts her eyes as though suddenly uncomfortable."
+msgstr "Baş beleşçimiz Saber birden rahatsız olmuş gibi gözlerini kaçırıyor."
+
+#: 衛宮邸・夜マップ-22.ks:65
+msgctxt "page2.1"
+msgid "No, there's no problem, you know? If I concerned myself with who was hanging around here all the time, then I'd be the one feeling awkward."
+msgstr "Yok canım, sorun değil, değil mi? Burada kimlerin takıldığını sürekli dert etseydim asıl rahatsız olan ben olurdum."
+
+#. ses: EMIMP22_RIN_043c9  (Rin)
+#: 衛宮邸・夜マップ-22.ks:72
+msgctxt "page3.0"
+msgid "“Returning the favor... Illya, did you come to cook for us?”"
+msgstr "“İyiliğe karşılık... Illya, bize yemek yapmaya mı geldin?”"
+
+#. ses: EMIMP22_IRI_043ca  (Illya)
+#: 衛宮邸・夜マップ-22.ks:77
+msgctxt "page3.1"
+msgid "“I may not look it, but things like omelets are my specialty.”"
+msgstr "“Öyle görünmeyebilirim, ama omlet gibi şeyler benim uzmanlık alanım.”"
+
+#. ses: EMIMP22_SHI_043cb  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:79
+msgctxt "page3.2"
+msgid "“Aah, that's true. The bread you brought us was awfully crunchy though.”"
+msgstr "“Aa, doğru. Gerçi getirdiğin ekmek fena halde kıtırdı.”"
+
+#: 衛宮邸・夜マップ-22.ks:83
+msgctxt "page4.0"
+msgid "The last time I said that to her, she explained it away saying, \"That's just because I didn't understand how to use your toaster, Shirou!\""
+msgstr "Bunu ona geçen söylediğimde “Sırf tost makineni nasıl kullanacağımı anlamadığım için Shirou!” diye açıklamıştı."
+
+#: 衛宮邸・夜マップ-22.ks:84
+msgctxt "page4.1"
+msgid "But it's true that everything she's tried making over here so far has come out kind of crispy. Maybe she and our toaster just don't get along?"
+msgstr "Ama şimdiye kadar burada yapmaya çalıştığı her şeyin biraz gevrek çıktığı da doğru. Belki tost makinemizle yıldızları barışmıyordur?"
+
+#. ses: EMIMP22_SAV_043cc  (Saber)
+#: 衛宮邸・夜マップ-22.ks:89
+msgctxt "page5.0"
+msgid "“So what is it you've come to repay Shirou with?”"
+msgstr "“Peki Shirou'ya karşılık olarak ne getirdin?”"
+
+#. ses: EMIMP22_IRI_043cd  (Illya)
+#: 衛宮邸・夜マップ-22.ks:96
+msgctxt "page5.1"
+msgid "“Voila!”[rf]"
+msgstr "“Voila!”[rf]"
+
+#: 衛宮邸・夜マップ-22.ks:100
+msgctxt "page6.0"
+msgid "With a flourish, Illya brings out a cut-glass bottle."
+msgstr "Illya gösterişli bir hareketle kesme cam bir şişe çıkarıyor."
+
+#: 衛宮邸・夜マップ-22.ks:102
+msgctxt "page6.1"
+msgid "Whoa, just from looking at it I'd guess that it's pretty expensive. An aura of high quality surrounds it, like that of an XO or even a VSOP."
+msgstr "Vay, sırf bakınca bile epey pahalı olduğunu tahmin ediyorum. Etrafında XO, hatta VSOP gibi yüksek kalite havası var."
+
+#: 衛宮邸・夜マップ-22.ks:103
+msgctxt "page6.2"
+msgid "If I remember correctly, XO is... What again? A kind of Chinese seasoning?"
+msgstr "Yanlış hatırlamıyorsam XO... Neydi? Bir tür Çin baharatı mı?"
+
+#. ses: EMIMP22_SAV_043ce  (Saber)
+#: 衛宮邸・夜マップ-22.ks:108
+msgctxt "page7.0"
+msgid "“It... looks like alcohol to me.”"
+msgstr "“Bu... bana alkol gibi görünüyor.”"
+
+#. ses: EMIMP22_RIN_043cf  (Rin)
+#: 衛宮邸・夜マップ-22.ks:111
+msgctxt "page7.1"
+msgid "“Yeah, most likely whiskey or brandy... The color is kind of pale though.”"
+msgstr "“Evet, büyük ihtimalle viski ya da brendi... Gerçi rengi biraz açık.”"
+
+#. ses: EMIMP22_IRI_043d0  (Illya)
+#: 衛宮邸・夜マップ-22.ks:114
+msgctxt "page7.2"
+msgid "“This is from our special Einzbern-distilled deluxe spirits.”"
+msgstr "“Bu, bizim Einzbern damıtımı özel lüks içkimizden.”"
+
+#: 衛宮邸・夜マップ-22.ks:117
+msgctxt "page8.0"
+msgid "\"Spirits\" definitely means alcoholic."
+msgstr "“İçki” derken kesinlikle alkollü olanı kastediyor."
+
+#: 衛宮邸・夜マップ-22.ks:118
+msgctxt "page8.1"
+msgid "She looks coyly at me, as though waiting to hear my impression of her gift. The container it's in alone is so elegant-looking that I'd feel awkward just holding it."
+msgstr "Hediyesine dair izlenimimi duymayı bekler gibi bana cilveli cilveli bakıyor. Sırf kabı bile öyle zarif ki elimde tutmaktan çekinirim."
+
+#. ses: EMIMP22_RIN_043d1  (Rin)
+#: 衛宮邸・夜マップ-22.ks:123
+msgctxt "page9.0"
+msgid "“Special deluxe... So that means the Einzberns make it themselves?”"
+msgstr "“Özel lüks... Yani Einzbern'ler bunu kendileri mi yapıyor?”"
+
+#. ses: EMIMP22_IRI_043d2  (Illya)
+#: 衛宮邸・夜マップ-22.ks:126
+msgctxt "page9.1"
+msgid "“Hehee～, it's definitely not something that could be made at the Tohsaka residence."
+msgstr "“Hehe～, Tohsaka evinde yapılabilecek bir şey kesinlikle değil."
+
+#. ses: EMIMP22_IRI_043d3  (Illya)
+#: 衛宮邸・夜マップ-22.ks:128
+msgctxt "page9.2"
+msgid "I told you before, Shirou, that we have a distillery in the castle.”"
+msgstr "Sana daha önce söylemiştim Shirou, şatoda bir damıtımevimiz var diye.”"
+
+#: 衛宮邸・夜マップ-22.ks:132
+msgctxt "page10.0"
+msgid "I do remember hearing about that."
+msgstr "Bunu duyduğumu hatırlıyorum."
+
+#: 衛宮邸・夜マップ-22.ks:133
+msgctxt "page10.1"
+msgid "At the mention of the castle's distillery, Saber vigorously nods her head."
+msgstr "Şatonun damıtımevinin lafı geçince Saber hararetle başını sallıyor."
+
+#. ses: EMIMP22_SAV_043d4  (Saber)
+#: 衛宮邸・夜マップ-22.ks:138
+msgctxt "page11.0"
+msgid "“Indeed, it is true that any castle worth the name contains a distillery or brewery within its walls. My castle itself had one down in the cellar.[waitvoice time=8955][chgfg storage=セイバー私服07a(遠) time=300 textoff=0] Though it is true that it was no match for the wineries said to be kept by the Gauls.”"
+msgstr "“Gerçekten de adına layık her şatonun surları içinde bir damıtımevi ya da bira imalathanesi bulunur. Benim şatomun da mahzeninde bir tane vardı.[waitvoice time=8955][chgfg storage=セイバー私服07a(遠) time=300 textoff=0] Gerçi Galyalıların sahip olduğu söylenen şarap imalathaneleriyle boy ölçüşemezdi, o da doğru.”"
+
+#. ses: EMIMP22_RIN_043d5  (Rin)
+#: 衛宮邸・夜マップ-22.ks:141
+msgctxt "page11.1"
+msgid "“Oh...? so this is alcohol crafted at Castle Einzbern, huh?”"
+msgstr "“Ya...? Demek bu Einzbern Şatosu'nda üretilen içki, ha?”"
+
+#: 衛宮邸・夜マップ-22.ks:145
+msgctxt "page12.0"
+msgid "As I continue hesitating, Tohsaka takes the bottle in her own hands with nary a care and examines it."
+msgstr "Ben hala tereddüt ederken Tohsaka şişeyi hiç umursamadan eline alıp inceliyor."
+
+#: 衛宮邸・夜マップ-22.ks:146
+msgctxt "page12.1"
+msgid "The way she handles what looks like a priceless antique as though it were any ordinary object... Wow."
+msgstr "Paha biçilmez bir antika gibi duran şeyi sıradan bir eşyaymış gibi tutuşu... Vay canına."
+
+#. ses: EMIMP22_IRI_043d6  (Illya)
+#: 衛宮邸・夜マップ-22.ks:151
+msgctxt "page13.0"
+msgid "“That's right.[waitvoice time=3000] I originally meant it to be for Onii-chan, [waitvoice time=8286]but since I'm feeling generous today,[waitvoice time=10684][chgfg storage=イリヤ06c(中) time=300 textoff=0] I'll let you have some too, Rin.”"
+msgstr "“Aynen.[waitvoice time=3000] Aslında Onii-chan için getirmiştim, [waitvoice time=8286]ama bugün cömertliğim üstümde olduğu için,[waitvoice time=10684][chgfg storage=イリヤ06c(中) time=300 textoff=0] sana da biraz vereceğim Rin.”"
+
+#. ses: EMIMP22_SAV_043d7  (Saber)
+#: 衛宮邸・夜マップ-22.ks:154
+msgctxt "page13.1"
+msgid "“Might I be allowed to have a taste as well, Illyasviel?”"
+msgstr "“Benim de tatmama izin var mı Illyasviel?”"
+
+#: 衛宮邸・夜マップ-22.ks:158
+msgctxt "page14.0"
+msgid "Saber makes her request in a reserved tone."
+msgstr "Saber isteğini çekingen bir sesle dile getiriyor."
+
+#: 衛宮邸・夜マップ-22.ks:159
+msgctxt "page14.1"
+msgid "Even Saber, who would normally at least inquire as to the reason for such a display of charity from Illya, seems to be greatly interested."
+msgstr "Normalde Illya'nın böyle bir cömertlik göstermesinin en azından sebebini soracak Saber bile epey ilgili görünüyor."
+
+#: 衛宮邸・夜マップ-22.ks:160
+msgctxt "page14.2"
+msgid "...Perhaps she is intrigued by the prospect of tasting an unknown drink?"
+msgstr "...Belki bilinmedik bir içkiyi tatma ihtimali merakını uyandırmıştır?"
+
+#. ses: EMIMP22_RIN_043d8  (Rin)
+#: 衛宮邸・夜マップ-22.ks:165
+msgctxt "page15.0"
+msgid "“Something about this doesn't sit right with me, [waitvoice time=2522][wait canskip=false time=300][chgfg storage=凛私服05c(遠) time=300 textoff=0]but how about we graciously accept her offer, Shirou?”"
+msgstr "“Bunda içime sinmeyen bir şey var, [waitvoice time=2522][wait canskip=false time=300][chgfg storage=凛私服05c(遠) time=300 textoff=0]ama teklifini nezaketle kabul etsek nasıl olur Shirou?”"
+
+#. ses: EMIMP22_SHI_043d9  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:167
+msgctxt "page15.1"
+msgid "“I'll bring some glasses... Saber, will you be joining us?”"
+msgstr "“Ben bardak getireyim... Saber, sen de katılacak mısın?”"
+
+#. ses: EMIMP22_SAV_043da  (Saber)
+#: 衛宮邸・夜マップ-22.ks:170
+msgctxt "page15.2"
+msgid "“Yes, thank you.”"
+msgstr "“Evet, teşekkür ederim.”"
+
+#: 衛宮邸・夜マップ-22.ks:176
+msgctxt "page16.0"
+msgid "It's a shame that we don't have a set refined enough to complement that bottle."
+msgstr "Ne yazık ki o şişeye yakışacak kadar kibar bir takımımız yok."
+
+#. ses: EMIMP22_SHI_043db  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:183
+msgctxt "page17.0"
+msgid "“I didn't know what kind would be best, so I brought a bunch of different ones.”"
+msgstr "“Hangisi en uygun olur bilemediğimden bir sürü farklı bardak getirdim.”"
+
+#: 衛宮邸・夜マップ-22.ks:186
+msgctxt "page17.1"
+msgid "Tohsaka nods as I set the tray down on the table."
+msgstr "Tepsiyi masaya koyunca Tohsaka başını sallıyor."
+
+#: 衛宮邸・夜マップ-22.ks:187
+msgctxt "page17.2"
+msgid "Everyone's getting really fired up to drink this stuff, aren't they?"
+msgstr "Herkes bu şeyi içmeye fena halde gaza geliyor, değil mi?"
+
+#. ses: EMIMP22_RIN_043dc  (Rin)
+#: 衛宮邸・夜マップ-22.ks:192
+msgctxt "page18.0"
+msgid "“How thoughtful of you. I'll have it straight, then.”"
+msgstr "“Ne düşünceli davranmışsın. O zaman ben sek alayım.”"
+
+#. ses: EMIMP22_SAV_043dd  (Saber)
+#: 衛宮邸・夜マップ-22.ks:195
+msgctxt "page18.1"
+msgid "“Impressive, Rin. Illyasviel, what degree proof would this happen to be?”"
+msgstr "“Etkileyici, Rin. Illyasviel, bunun alkol derecesi kaç olabilir?”"
+
+#. ses: EMIMP22_IRI_043de  (Illya)
+#: 衛宮邸・夜マップ-22.ks:198
+msgctxt "page18.2"
+msgid "“Degrees? I do wonder... Hmmm, I'd just say it's pretty strong.”"
+msgstr "“Derece mi? Acaba... Hmmm, epey sert derim sadece.”"
+
+#: 衛宮邸・夜マップ-22.ks:202
+msgctxt "page19.0"
+msgid "As they discuss it, Tohsaka uncorks the bottle with a pop.[haze layer=all intime=800 waves=(3,0,5)] The moment she does, a strong alcohol smell fills the air[line len=2]"
+msgstr "Onlar bunu konuşurken Tohsaka şişenin mantarını pat diye açıyor.[haze layer=all intime=800 waves=(3,0,5)] Açar açmaz havayı keskin bir alkol kokusu dolduruyor[line len=2]"
+
+#. ses: EMIMP22_SHI_043df  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:206
+msgctxt "page20.0"
+msgid "“Uuh... Whoa, is this really okay?”"
+msgstr "“Uuh... Vay, bu gerçekten güvenli mi?”"
+
+#: 衛宮邸・夜マップ-22.ks:209
+msgctxt "page20.1"
+msgid "In only a few seconds, that sweet aroma has already blanketed the room, making me groan involuntarily."
+msgstr "Birkaç saniye içinde o tatlı koku odayı çoktan kaplıyor ve istemsizce inliyorum."
+
+#: 衛宮邸・夜マップ-22.ks:210
+msgctxt "page20.2"
+msgid "With a smell this strong, the contents must be pretty potent stuff. Bring a lighter close to the bottle, and it'll catch fire in an instant."
+msgstr "Bu kadar keskin kokuyorsa içindeki bayağı sert olmalı. Şişeye bir çakmak yaklaştırsan anında tutuşur."
+
+#. ses: EMIMP22_RIN_043e0  (Rin)
+#: 衛宮邸・夜マップ-22.ks:215
+msgctxt "page21.0"
+msgid "“Wow, this will sure have a kick to it.”"
+msgstr "“Vay, bu kesin adamı çarpar.”"
+
+#. ses: EMIMP22_SAV_043e1  (Saber)
+#: 衛宮邸・夜マップ-22.ks:218
+msgctxt "page21.1"
+msgid "“Oho... This is one strong drink, not unlike a medicinal tonic. Could I have it diluted a bit?”"
+msgstr "“Oho... Bu gerçekten sert bir içki, şifalı bir iksir gibi. Biraz sulandırılmış alabilir miyim?”"
+
+#. ses: EMIMP22_SHI_043e2  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:220
+msgctxt "page21.2"
+msgid "“Alright... Hmmn... Here we go!”"
+msgstr "“Tamam... Hmmn... Hadi bakalım!”"
+
+#. ses: EMIMP22_IRI_043e3  (Illya)
+#: 衛宮邸・夜マップ-22.ks:223
+msgctxt "page21.3"
+msgid "“Here you go, Onii-chan!”"
+msgstr "“Buyur Onii-chan!”"
+
+#: 衛宮邸・夜マップ-22.ks:228
+msgctxt "page22.0"
+msgid "I timidly accept the bottle she hands me, and pour it into the proffered glass of ice[se storage=se561.wav]."
+msgstr "Uzattığı şişeyi çekinerek alıyor ve uzatılan buzlu bardağa dolduruyorum[se storage=se561.wav]."
+
+#: 衛宮邸・夜マップ-22.ks:229
+msgctxt "page22.1"
+msgid "Maybe it's just my imagination, but this feels less like pouring a drink than it does mixing experimental chemicals into a beaker."
+msgstr "Belki hayal görüyorum, ama bu içki doldurmaktan çok bir beherde deneysel kimyasal karıştırmak gibi geliyor."
+
+#: 衛宮邸・夜マップ-22.ks:230
+msgctxt "page22.2"
+msgid "...Just pouring it in is enough to make me feel dizzy."
+msgstr "...Sırf doldururken bile başım dönüyor."
+
+#. ses: EMIMP22_RIN_043e4  (Rin)
+#: 衛宮邸・夜マップ-22.ks:236
+msgctxt "page23.0"
+msgid "“Eheheheh, Emiya-kun, are you getting drunk off just the smell?”"
+msgstr "“Ehehehe, Emiya-kun, kokusundan mı sarhoş oluyorsun?”"
+
+#. ses: EMIMP22_SAV_043e5  (Saber)
+#: 衛宮邸・夜マップ-22.ks:239
+msgctxt "page23.1"
+msgid "“I believe this may be a bit more than you are used to, Shirou. It is essential that you take care.”"
+msgstr "“Bence bu alıştığından biraz fazla olabilir Shirou. Dikkatli olman şart.”"
+
+#. ses: EMIMP22_IRI_043e6  (Illya)
+#: 衛宮邸・夜マップ-22.ks:242
+msgctxt "page23.2"
+msgid "“Straight on the rocks for Rin,[waitvoice time=2391][se storage=se560.wav][se storage=se560.wav] and a double with water for Saber,[waitvoice time=4589][chgfg time=300 storage=イリヤ04b(中) textoff=0][chgfg time=300 storage=イリヤ04b(中) textoff=0] heheheheeee.”"
+msgstr "“Rin için buzlu sek,[waitvoice time=2391][se storage=se560.wav][se storage=se560.wav] Saber için de sulu duble,[waitvoice time=4589][chgfg time=300 storage=イリヤ04b(中) textoff=0][chgfg time=300 storage=イリヤ04b(中) textoff=0] hehehehee.”"
+
+#: 衛宮邸・夜マップ-22.ks:246
+msgctxt "page24.0"
+msgid "I wonder why Illya looks so used to doing this as she stirs Saber's drink with a practiced hand before passing it to her. Still, it definitely looks like she's agitating the contents of a beaker in my eyes."
+msgstr "Illya, Saber'ın içkisini ustaca karıştırıp ona uzatırken bu işe neden bu kadar alışık göründüğünü merak ediyorum. Yine de benim gözümde kesinlikle bir beherin içindekini çalkalıyor gibi."
+
+#: 衛宮邸・夜マップ-22.ks:247
+msgctxt "page24.1"
+msgid "...I wonder if it's because of the smell, but I'm getting a bad feeling about this."
+msgstr "...Koku yüzünden mi bilmiyorum, ama içime kötü bir his doğuyor."
+
+#. ses: EMIMP22_IRI_043e7  (Illya)
+#: 衛宮邸・夜マップ-22.ks:252
+msgctxt "page25.0"
+msgid "“Would you like some, Shirou?”"
+msgstr "“Sen de ister misin Shirou?”"
+
+#. ses: EMIMP22_SHI_043e8  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:254
+msgctxt "page25.1"
+msgid "“I'm not such a strong drinker... But since you took the trouble to bring it for us, [waitvoice time=2330][chgfg time=300 storage=凛私服01e(中) textoff=0]I'll have just a sip.”"
+msgstr "“Pek dayanıklı bir içici sayılmam... Ama bize getirme zahmetine girdiğine göre, [waitvoice time=2330][chgfg time=300 storage=凛私服01e(中) textoff=0]bir yudumcuk alayım.”"
+
+#. ses: EMIMP22_IRI_043e9  (Illya)
+#: 衛宮邸・夜マップ-22.ks:257
+msgctxt "page25.2"
+msgid "“That's the spirit. Here you are, Onii-chan.”"
+msgstr "“İşte bu. Buyur Onii-chan.”"
+
+#: 衛宮邸・夜マップ-22.ks:262
+msgctxt "page26.0"
+msgid "I pour just a little bit into the glass she holds out."
+msgstr "Uzattığı bardağa azıcık dolduruyorum."
+
+#: 衛宮邸・夜マップ-22.ks:263
+msgctxt "page26.1"
+msgid "Illya is holding a glass of her own, but hers only has water in it. Well, letting children drink isn't something I can condone."
+msgstr "Illya da bir bardak tutuyor, ama onunkinde sadece su var. Eh, çocukların içki içmesine göz yumamam."
+
+#. ses: EMIMP22_IRI_043ea  (Illya)
+#: 衛宮邸・夜マップ-22.ks:270
+msgctxt "page27.0"
+msgid "“[movefg opacity=0 left=600 top=132 time=300 accel=2 storage=凛私服01e(中) textoff=0][movefg opacity=0 left=-54 top=141 time=300 accel=2 storage=セイバー私服06a腕b(中) textoff=0][movefg opacity=0 left=259 top=266 time=300 accel=2 storage=イリヤ01f(中) textoff=0]Well then,[wait canskip=false time=100][movefg opacity=255 left=-86 top=70 time=300 accel=2 storage=セイバー私服01b(近) textoff=0][movefg opacity=255 left=211 top=155 time=300 accel=2 storage=イリヤ11d(近) textoff=0][movefg opacity=255 left=197 top=23 time=300 accel=2 storage=凛私服05f(近) textoff=0] cheers!”[se storage=se562.wav][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][movefg opacity=255 left=219 top=38 time=500 accel=-2 storage=凛私服05f(近) textoff=0][movefg opacity=255 left=209 top=167 time=500 accel=-2 storage=イリヤ11d(近) textoff=0][movefg opacity=255 left=-106 top=79 time=500 accel=-2 storage=セイバー私服01b(近) textoff=0][wm canskip=0][wm canskip=0][wm canskip=0][rf]"
+msgstr "“[movefg opacity=0 left=600 top=132 time=300 accel=2 storage=凛私服01e(中) textoff=0][movefg opacity=0 left=-54 top=141 time=300 accel=2 storage=セイバー私服06a腕b(中) textoff=0][movefg opacity=0 left=259 top=266 time=300 accel=2 storage=イリヤ01f(中) textoff=0]O halde,[wait canskip=false time=100][movefg opacity=255 left=-86 top=70 time=300 accel=2 storage=セイバー私服01b(近) textoff=0][movefg opacity=255 left=211 top=155 time=300 accel=2 storage=イリヤ11d(近) textoff=0][movefg opacity=255 left=197 top=23 time=300 accel=2 storage=凛私服05f(近) textoff=0] şerefe!”[se storage=se562.wav][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][movefg opacity=255 left=219 top=38 time=500 accel=-2 storage=凛私服05f(近) textoff=0][movefg opacity=255 left=209 top=167 time=500 accel=-2 storage=イリヤ11d(近) textoff=0][movefg opacity=255 left=-106 top=79 time=500 accel=-2 storage=セイバー私服01b(近) textoff=0][wm canskip=0][wm canskip=0][wm canskip=0][rf]"
+
+#: 衛宮邸・夜マップ-22.ks:276
+msgctxt "page28.0"
+msgid "We clink our glasses together before lifting them to our mouths[line len=2]"
+msgstr "Bardaklarımızı tokuşturup ağzımıza götürüyoruz[line len=2]"
+
+#: 衛宮邸・夜マップ-22.ks:277
+msgctxt "page28.1"
+msgid "...I'm more than a little hesitant. I get a premonition of shock similar to when Fuji-nee tricked me into drinking vodka for the first time as a prank."
+msgstr "...Fazlasıyla tereddütlüyüm. Fuji-nee'nin muziplik olsun diye beni kandırıp ilk kez votka içirdiği zamankine benzer bir şok yaşayacağım içime doğuyor."
+
+#: 衛宮邸・夜マップ-22.ks:281
+msgctxt "page28.2"
+msgid "On the other hand, the drink is likely to evaporate if I just keep pondering about this."
+msgstr "Öte yandan bunu düşünüp durursam içki büyük ihtimalle buharlaşıp gidecek."
+
+#: 衛宮邸・夜マップ-22.ks:282
+msgctxt "page28.3"
+msgid "Alright! If Tohsaka and Saber can both manage it, then it should be no problem for[line len=2]"
+msgstr "Pekala! Tohsaka'yla Saber ikisi de becerebiliyorsa benim için de sorun olmaz[line len=2]"
+
+#. ses: EMIMP22_SHI_043eb  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:293
+msgctxt "page29.0"
+msgid "“Gweh! This is way too strong, Illya.”"
+msgstr "“Öğğ! Bu aşırı sert Illya.”"
+
+#: 衛宮邸・夜マップ-22.ks:302
+msgctxt "page29.1"
+msgid "Illya inclines her head a little as though to say, \"Is that so?\" But as for our two drinking companions..."
+msgstr "Illya “Öyle mi?” der gibi başını hafifçe yana eğiyor. Gelgelelim iki içki arkadaşımıza bakınca..."
+
+#. ses: EMIMP22_RIN_043ec  (Rin)
+#: 衛宮邸・夜マップ-22.ks:307
+msgctxt "page30.0"
+msgid "“Hmmmmm... The taste is unusual, but it's pretty good.”"
+msgstr "“Hmmmmm... Tadı alışılmadık, ama bayağı iyi.”"
+
+#. ses: EMIMP22_SAV_043ed  (Saber)
+#: 衛宮邸・夜マップ-22.ks:310
+msgctxt "page30.1"
+msgid "“Indeed. It is true that it is quite different from any spirits I have tasted... It must be due to some special technique used in its making.”"
+msgstr "“Gerçekten. Tattığım hiçbir içkiye pek benzemediği doğru... Yapımında kullanılan özel bir teknikten olmalı.”"
+
+#. ses: EMIMP22_RIN_043ee  (Rin)
+#: 衛宮邸・夜マップ-22.ks:313
+msgctxt "page30.2"
+msgid "“It makes me wonder what's in it.[waitvoice time=2289][wait canskip=false time=300][chgfg time=300 storage=凛私服08b(中) textoff=0] Hmmmmm...”"
+msgstr "“İçinde ne var merak ettiriyor.[waitvoice time=2289][wait canskip=false time=300][chgfg time=300 storage=凛私服08b(中) textoff=0] Hmmmmm...”"
+
+#: 衛宮邸・夜マップ-22.ks:317
+msgctxt "page31.0"
+msgid "The two of them are both playing wine critics while they drink."
+msgstr "İkisi de içerken şarap eleştirmeni kesiliyor."
+
+#: 衛宮邸・夜マップ-22.ks:318
+msgctxt "page31.1"
+msgid "Regular drinkers are really in a different class, I think, and I'm finding myself unable to match the pace of their refills."
+msgstr "Düzenli içenler gerçekten bambaşka bir ligde sanırım; kadeh tazeleme hızlarına yetişemiyorum."
+
+#: 衛宮邸・夜マップ-22.ks:323
+msgctxt "page32.0"
+msgid "Uweeeh, my tongue still stings."
+msgstr "Iyyy, dilim hala yanıyor."
+
+#: 衛宮邸・夜マップ-22.ks:324
+msgctxt "page32.1"
+msgid "I wonder if I could get away with taking some of the water on the table and using it to rinse out my..."
+msgstr "Masadaki sudan biraz alıp ağzımı çalkalasam yanıma kar kalır mı acaba..."
+
+#. ses: EMIMP22_RIN_043ef  (Rin)
+#: 衛宮邸・夜マップ-22.ks:330
+msgctxt "page32.2"
+msgid "“Unyaa?”"
+msgstr "“Unyaa?”"
+
+#: 衛宮邸・夜マップ-22.ks:343
+msgctxt "page33.0"
+msgid "A highly unusual utterance suddenly escapes either Saber's or Tohsaka's lips."
+msgstr "Ya Saber'ın ya da Tohsaka'nın dudaklarından aniden son derece alışılmadık bir ses kaçıyor."
+
+#: 衛宮邸・夜マップ-22.ks:344
+msgctxt "page33.1"
+msgid "As I look up, wondering what it was, [rep fliplr=0 storages=凛私服12b(中),セイバー私服01e(中),イリヤ07a(中) time=300 flipudr=0 poss=r,l,c bg=i衛宮邸居間(fd)-(夜) indexes=1000,2000,3000 textoff=0]I'm met with two pairs of eyes staring heatedly at me from across their empty glasses."
+msgstr "Neydi diye başımı kaldırınca [rep fliplr=0 storages=凛私服12b(中),セイバー私服01e(中),イリヤ07a(中) time=300 flipudr=0 poss=r,l,c bg=i衛宮邸居間(fd)-(夜) indexes=1000,2000,3000 textoff=0]boş bardaklarının ardından bana ateşli ateşli bakan iki çift gözle karşılaşıyorum."
+
+#. ses: EMIMP22_RIN_043f1  (Rin)
+#: 衛宮邸・夜マップ-22.ks:349
+msgctxt "page34.0"
+msgid "“Shiroooou...[waitvoice time=1308][wait canskip=false time=300][chgfg time=200 storage=凛私服12a頬(近) textoff=0] It's nyat good to let glassesh stay empty, you nyow?”"
+msgstr "“Shiroooou...[waitvoice time=1308][wait canskip=false time=300][chgfg time=200 storage=凛私服12a頬(近) textoff=0] Bardakların boş durması nyoş değil, biliyor musun nya?”"
+
+#. ses: EMIMP22_SAV_043f2  (Saber)
+#: 衛宮邸・夜マップ-22.ks:358
+msgctxt "page34.1"
+msgid "Whoa, is Tohsaka drunk?"
+msgstr "Vay, Tohsaka sarhoş mu?"
+
+#: 衛宮邸・夜マップ-22.ks:359
+msgctxt "page34.2"
+msgid "And on top of that, Saber's gone completely silent and her face is bright red."
+msgstr "Üstelik Saber tamamen sessizleşmiş ve yüzü kıpkırmızı."
+
+#: 衛宮邸・夜マップ-22.ks:360
+msgctxt "page34.3"
+msgid "Even I underestimated the true power of this alcohol."
+msgstr "Bu içkinin gerçek gücünü ben bile hafife almışım."
+
+#. ses: EMIMP22_IRI_043f3  (Illya)
+#: 衛宮邸・夜マップ-22.ks:373
+msgctxt "page35.0"
+msgid "“...Did you just say \"nyaa\"? Are you supposed to be a cat, Rin?”"
+msgstr "“...Az önce “nyaa” mı dedin? Sen kedi falan mısın Rin?”"
+
+#. ses: EMIMP22_RIN_043f4  (Rin)
+#: 衛宮邸・夜マップ-22.ks:376
+msgctxt "page35.1"
+msgid "“Nyaa?[waitvoice time=644][wait canskip=false time=400][chgfg time=300 storage=凛私服10e頬(近) textoff=0] Nyat the heck nya're you saying, Ilnyasviel? I nyadn't say nyanything like that, nyaa.”"
+msgstr "“Nyaa?[waitvoice time=644][wait canskip=false time=400][chgfg time=300 storage=凛私服10e頬(近) textoff=0] Nye saçmalıyorsun sen Ilnyasviel? Ben nyöyle bir şey demedim nyaa.”"
+
+#: 衛宮邸・夜マップ-22.ks:379
+msgctxt "page36.0"
+msgid "She said \"nyaa.\" She most definitely did say \"nyaa.\" Her \"a\"s are changing into \"nyaa\"s.[chgfg time=300 storage=イリヤ07b(近),凛私服12c(近) textoff=0] Besides, \"Ilnyasviel\" sounds pretty original, too."
+msgstr "“Nyaa” dedi. Kesinlikle “nyaa” dedi. “A”ları “nyaa”ya dönüşüyor.[chgfg time=300 storage=イリヤ07b(近),凛私服12c(近) textoff=0] Ayrıca “Ilnyasviel” de bayağı orijinal duruyor."
+
+#: 衛宮邸・夜マップ-22.ks:380
+msgctxt "page36.1"
+msgid "Though in contrast to my praise, Illya, whose hatred of cats is notorious, is looking at Tohsaka rather dubiously right now."
+msgstr "Gerçi benim övgümün aksine, kedi nefretiyle nam salmış Illya şu an Tohsaka'ya epey şüpheyle bakıyor."
+
+#. ses: EMIMP22_RIN_043f5  (Rin)
+#: 衛宮邸・夜マップ-22.ks:388
+msgctxt "page37.0"
+msgid "“Afuu, this is nyamazing! Feels really nyaice![chgfg time=300 storage=凛私服13b頬(近) textoff=0][waitvoice time=6565] But Shirou, you nyaren't drinking nyanithing nyow nyaa.”"
+msgstr "“Afuu, bu nyarika! Çok nyoş hissettiriyor![chgfg time=300 storage=凛私服13b頬(近) textoff=0][waitvoice time=6565] Ama Shirou, sen artık hiçbir nyey içmiyorsun nyaa.”"
+
+#: 衛宮邸・夜マップ-22.ks:391
+msgctxt "page38.0"
+msgid "This is weird. This Tohsaka before us is definitely getting weird."
+msgstr "Bu tuhaf. Karşımızdaki Tohsaka kesinlikle tuhaflaşıyor."
+
+#: 衛宮邸・夜マップ-22.ks:392
+msgctxt "page38.1"
+msgid "Could it be that she's trying her best to act sober, but the influence of the alcohol on her is like a strange filter on everything she says and her behavior now is the result?"
+msgstr "Yoksa ayık davranmak için elinden geleni yapıyor da alkolün etkisi söylediği her şeyin üstüne garip bir filtre gibi binip onu bu hale mi getiriyor?"
+
+#: 衛宮邸・夜マップ-22.ks:399
+msgctxt "page39.0"
+msgid "And then there's Saber, who hasn't said a thing throughout this whole conversation."
+msgstr "Bir de bütün bu konuşma boyunca tek kelime etmeyen Saber var."
+
+#. ses: EMIMP22_SHI_043f6  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:401
+msgctxt "page39.1"
+msgid "“[movefg opacity=255 left=-443 top=70 time=300 accel=2 storage=セイバー私服01e(近) textoff=0][movefg opacity=255 time=400 pos=c accel=-2 storage=イリヤ07b(近) textoff=0]Hey, Illya, is this stuff really safe to drink?”"
+msgstr "“[movefg opacity=255 left=-443 top=70 time=300 accel=2 storage=セイバー私服01e(近) textoff=0][movefg opacity=255 time=400 pos=c accel=-2 storage=イリヤ07b(近) textoff=0]Hey, Illya, bunu içmek gerçekten güvenli mi?”"
+
+#. ses: EMIMP22_IRI_043f7  (Illya)
+#: 衛宮邸・夜マップ-22.ks:404
+msgctxt "page39.2"
+msgid "“Eh? That's strange... Could it be...”"
+msgstr "“E? Tuhaf... Yoksa...”"
+
+#: 衛宮邸・夜マップ-22.ks:408
+msgctxt "page40.0"
+msgid "Looking perplexed, she removes the cork from the bottle and takes a sniff[line len=2]"
+msgstr "Şaşkın bir ifadeyle şişenin mantarını çıkarıp kokluyor[line len=2]"
+
+#. ses: EMIMP22_IRI_043f8  (Illya)
+#: 衛宮邸・夜マップ-22.ks:423
+msgctxt "page40.1"
+msgid "“Ah... ah, ahaa...”"
+msgstr "“Ah... ah, ahaa...”"
+
+#. ses: EMIMP22_SHI_043f9  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:425
+msgctxt "page40.2"
+msgid "“Hey, what's going on, Illya!?”"
+msgstr "“Hey, neler oluyor Illya!?”"
+
+#. ses: EMIMP22_IRI_043fa  (Illya)
+#: 衛宮邸・夜マップ-22.ks:428
+msgctxt "page40.3"
+msgid "“Shame on you, Liz! If you keep your experiments in bottles like these, even I'm going to get them mixed up!”"
+msgstr "“Ayıp sana Liz! Deneylerini böyle şişelerde saklarsan ben bile karıştırırım!”"
+
+#: 衛宮邸・夜マップ-22.ks:432
+msgctxt "page41.0"
+msgid "\"Teehee,\" Illya giggles as she lightly raps herself on the head."
+msgstr "“Hehe,” diye kıkırdayan Illya kendi başına hafifçe vuruyor."
+
+#: 衛宮邸・夜マップ-22.ks:433
+msgctxt "page41.1"
+msgid "So the target of any complaints should be the currently absent Liz, but..."
+msgstr "Yani şikayetlerin adresi şu an burada olmayan Liz olmalı, ama..."
+
+#. ses: EMIMP22_IRI_043fb  (Illya)
+#: 衛宮邸・夜マップ-22.ks:438
+msgctxt "page42.0"
+msgid "“It's true I sneaked it out of the castle behind Sella's back, but I never thought something like this would happen...”"
+msgstr "“Sella'dan gizli şatodan aşırdığım doğru, ama böyle bir şey olacağı hiç aklıma gelmedi...”"
+
+#. ses: EMIMP22_SHI_043fc  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:440
+msgctxt "page42.1"
+msgid "“...Did you just say \"experiments\"?”"
+msgstr "“...Az önce “deney” mi dedin?”"
+
+#. ses: EMIMP22_IRI_043fd  (Illya)
+#: 衛宮邸・夜マップ-22.ks:443
+msgctxt "page42.2"
+msgid "“Oh, they can cause some pretty strange side effects, but they're basically harmless. If that's what she drank, then no wonder Rin reacted that way.”"
+msgstr "“Ha, epey tuhaf yan etkilere yol açabilirler, ama temelde zararsızdır. İçtiği oysa Rin'in böyle tepki vermesine şaşmamalı.”"
+
+#. ses: EMIMP22_RIN_043fe  (Rin)
+#: 衛宮邸・夜マップ-22.ks:451
+msgctxt "page43.0"
+msgid "“Nya'tre nyou saying, Ilnyasviel?[waitvoice time=3439][chgfg time=300 storage=イリヤ07d(近) textoff=0] I nyemand you nyaxplain nyourself, nyaa.”"
+msgstr "“Nyen ne diyorsun Ilnyasviel?[waitvoice time=3439][chgfg time=300 storage=イリヤ07d(近) textoff=0] Nyazahat istiyorum senden nyaa.”"
+
+#: 衛宮邸・夜マップ-22.ks:452
+msgctxt "page43.1"
+msgid "...So this is the effect of that particular experiment, huh?"
+msgstr "...Demek o özel deneyin etkisi buymuş, ha?"
+
+#: 衛宮邸・夜マップ-22.ks:453
+msgctxt "page43.2"
+msgid "That's right, it could definitely be some drug that can alter people's senses and speech patterns, couldn't it?"
+msgstr "Doğru, insanın duyularını ve konuşma tarzını değiştirebilen bir ilaç pekala olabilir, değil mi?"
+
+#. ses: EMIMP22_IRI_043ff  (Illya)
+#: 衛宮邸・夜マップ-22.ks:458
+msgctxt "page44.0"
+msgid "“It's a kind of hallucinogen. It alters perception and makes the drinker more susceptible to altered states like drunkenness or hypnotism... Rin loves cats, so it makes sense that this part of her awakened.”"
+msgstr "“Bir tür halüsinojen. Algıyı değiştiriyor ve içeni sarhoşluk ya da hipnoz gibi değişmiş hallere daha yatkın yapıyor... Rin kedilere bayıldığı için o yanının uyanması mantıklı.”"
+
+#. ses: EMIMP22_RIN_04400  (Rin)
+#: 衛宮邸・夜マップ-22.ks:461
+msgctxt "page44.1"
+msgid "“Nyaa... [waitvoice time=781][wait canskip=false time=400][chgfg time=200 storage=凛私服13c(近) textoff=0]Nyat did you say just nyow?!”"
+msgstr "“Nyaa... [waitvoice time=781][wait canskip=false time=400][chgfg time=200 storage=凛私服13c(近) textoff=0]Nye dedin sen az önce?!”"
+
+#. ses: EMIMP22_IRI_04401  (Illya)
+#: 衛宮邸・夜マップ-22.ks:466
+msgctxt "page45.0"
+msgid "“I told you not to say \"nyaa,\" Rin! You know how much I hate that!”"
+msgstr "“Sana “nyaa” deme dedim Rin! Ondan ne kadar nefret ettiğimi biliyorsun!”"
+
+#: 衛宮邸・夜マップ-22.ks:468
+msgctxt "page45.1"
+msgid "Tohsaka drunkenly plasters herself all over a thoroughly disgusted Illya."
+msgstr "Sarhoş Tohsaka, iliklerine kadar tiksinen Illya'ya sülük gibi yapışıyor."
+
+#: 衛宮邸・夜マップ-22.ks:472
+msgctxt "page46.0"
+msgid "...Am I ever glad I followed my intuition and didn't have any. No doubt about it, [chgfg time=200 storage=凛私服10e頬(近) textoff=0]gulp down something as strong-smelling as that, and something's bound to react."
+msgstr "...İçgüdüme uyup hiç içmediğime ne kadar sevinsem az. Hiç kuşkusuz, [chgfg time=200 storage=凛私服10e頬(近) textoff=0]böyle keskin kokan bir şeyi fondiplersen mutlaka bir tepki verirsin."
+
+#: 衛宮邸・夜マップ-22.ks:474
+msgctxt "page46.1"
+msgid "Huh?"
+msgstr "Ha?"
+
+#. ses: EMIMP22_RIN_04402  (Rin)
+#: 衛宮邸・夜マップ-22.ks:479
+msgctxt "page47.0"
+msgid "“Nyafuuu... N-Nyeow that it's come to this, Ilnyasviel,[waitvoice time=4181][chgfg time=200 storage=イリヤ06d(近),凛私服01a(近) textoff=0][wait canskip=false time=600][chgfg time=200 storage=イリヤ08e(近),凛私服17a頬(近) textoff=0][shock vmax=20 time=1000 count=-12] nyou're gonnya get it nya nya nya nyaaa!”"
+msgstr "“Nyafuuu... M-Madem iş bu nyoktaya geldi Ilnyasviel,[waitvoice time=4181][chgfg time=200 storage=イリヤ06d(近),凛私服01a(近) textoff=0][wait canskip=false time=600][chgfg time=200 storage=イリヤ08e(近),凛私服17a頬(近) textoff=0][shock vmax=20 time=1000 count=-12] nyah sana nya nya nya nyaaa!”"
+
+#. ses: EMIMP22_IRI_04403  (Illya)
+#: 衛宮邸・夜マップ-22.ks:488
+msgctxt "page47.1"
+msgid "“[move time=100 path=(-187,220,255)(-118,192,255)(-55,177,255)(-1,196,255)(8,204,255)(174,158,255)(233,193,255)(248,213,255)(392,154,255)(426,192,255)(434,198,255)(563,156,255)(696,156,255)(804,173,255) storage=イリヤ08a(中) accel=0 spline=1 textoff=0]Eeek![waitvoice time=305][wait canskip=false time=600][move time=200 path=(-167,119,255)(89,57,255)(386,86,255)(408,98,255)(922,48,255) storage=凛私服08e頬(中) accel=0 spline=1 textoff=0] Save me, Shirou!”"
+msgstr "“[move time=100 path=(-187,220,255)(-118,192,255)(-55,177,255)(-1,196,255)(8,204,255)(174,158,255)(233,193,255)(248,213,255)(392,154,255)(426,192,255)(434,198,255)(563,156,255)(696,156,255)(804,173,255) storage=イリヤ08a(中) accel=0 spline=1 textoff=0]İyyy![waitvoice time=305][wait canskip=false time=600][move time=200 path=(-167,119,255)(89,57,255)(386,86,255)(408,98,255)(922,48,255) storage=凛私服08e頬(中) accel=0 spline=1 textoff=0] Kurtar beni Shirou!”"
+
+#. ses: EMIMP22_SHI_04404  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:492
+msgctxt "page48.0"
+msgid "“[move time=150 path=(629,156,255)(328,182,255)(-103,171,255)(-153,191,255)(-92,203,255)(-36,147,255)(31,210,255)(64,150,255)(102,206,255)(155,153,255)(177,180,255)(189,213,255)(185,322,0) storage=イリヤ08a(近) accel=-3 spline=1 textoff=0]...[wait canskip=false time=200]Did you not[move time=350 path=(145,96,255)(223,43,255)(162,34,255) storage=凛私服09d(近) accel=-2 spline=1 textoff=0] check the contents of the bottle first?”"
+msgstr "“[move time=150 path=(629,156,255)(328,182,255)(-103,171,255)(-153,191,255)(-92,203,255)(-36,147,255)(31,210,255)(64,150,255)(102,206,255)(155,153,255)(177,180,255)(189,213,255)(185,322,0) storage=イリヤ08a(近) accel=-3 spline=1 textoff=0]...[wait canskip=false time=200]Önce şişenin[move time=350 path=(145,96,255)(223,43,255)(162,34,255) storage=凛私服09d(近) accel=-2 spline=1 textoff=0] içindekini kontrol etmedin mi?”"
+
+#: 衛宮邸・夜マップ-22.ks:493
+msgctxt "page48.1"
+msgid "I try asking Illya as I push her behind my back for protection."
+msgstr "Illya'yı korumak için arkama iterken sormayı deniyorum."
+
+#: 衛宮邸・夜マップ-22.ks:494
+msgctxt "page48.2"
+msgid "The Tohsaka before me with her fangs bared, hissing... resembled nothing more than a cat defending its territory."
+msgstr "Karşımda dişlerini gösterip tıslayan Tohsaka... bölgesini savunan bir kediden farksızdı."
+
+#. ses: EMIMP22_IRI_04405  (Illya)
+#: 衛宮邸・夜マップ-22.ks:500
+msgctxt "page49.0"
+msgid "“I did check! Just to be sure, I gave some to Taiga before I brought it to you!”"
+msgstr "“Kontrol ettim! Emin olmak için size getirmeden önce Taiga'ya biraz verdim!”"
+
+#. ses: EMIMP22_SHI_04406  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:502
+msgctxt "page49.1"
+msgid "“Aah, so then she became a tiger.”"
+msgstr "“Aa, o da kaplan oldu yani.”"
+
+#. ses: EMIMP22_IRI_04407  (Illya)
+#: 衛宮邸・夜マップ-22.ks:505
+msgctxt "page49.2"
+msgid "“She didn't act any different than she usually does, so I thought it was safe.”"
+msgstr "“Her zamankinden farklı davranmadı, ben de güvenli sandım.”"
+
+#: 衛宮邸・夜マップ-22.ks:509
+msgctxt "page50.0"
+msgid "Well, even regular beer is enough to turn Fuji-nee into a tiger."
+msgstr "Eh, Fuji-nee'yi kaplana çevirmeye sıradan bira bile yeter."
+
+#: 衛宮邸・夜マップ-22.ks:510
+msgctxt "page50.1"
+msgid "It's about what you'd expect from her to not be affected by Illya's drug... Or for the effect to be no different from her usual behavior..."
+msgstr "Illya'nın ilacından etkilenmemesi... ya da etkinin her zamanki halinden farksız olması ondan beklenecek şey zaten..."
+
+#: 衛宮邸・夜マップ-22.ks:512
+msgctxt "page50.2"
+msgid "[line len=3]Hold on a second. Didn't Saber drink it too?"
+msgstr "[line len=3]Bir saniye. Saber da içmedi mi?"
+
+#. ses: EMIMP22_SHI_04408  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:521
+msgctxt "page51.0"
+msgid "“Saber... Are you all right?”"
+msgstr "“Saber... İyi misin?”"
+
+#. ses: EMIMP22_SAV_04409  (Saber)
+#: 衛宮邸・夜マップ-22.ks:525
+msgctxt "page51.1"
+msgid "Saber has kept her head down and not said a word this whole time."
+msgstr "Saber bunca zamandır başını eğmiş, tek kelime etmiyor."
+
+#: 衛宮邸・夜マップ-22.ks:526
+msgctxt "page51.2"
+msgid "I do hope she didn't have a bad reaction to it."
+msgstr "Umarım kötü bir tepki vermemiştir."
+
+#. ses: EMIMP22_SAV_0440a  (Saber)
+#: 衛宮邸・夜マップ-22.ks:533
+msgctxt "page52.0"
+msgid "“I... I'm okay, ga... gaoo......”"
+msgstr "“Ben... iyiyim, ga... gaoo......”"
+
+#. ses: EMIMP22_SHI_0440b  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:553
+msgctxt "page53.0"
+msgid "“BWAHAHAHAHAHAHAHA!”"
+msgstr "“BUHAHAHAHAHAHAHA!”"
+
+#. ses: EMIMP22_RIN_0440c  (Rin)
+#: 衛宮邸・夜マップ-22.ks:558
+msgctxt "page53.1"
+msgid "“NYAHAHAHAHAHAHAAAA!”"
+msgstr "“NYAHAHAHAHAHAHAAAA!”"
+
+#. ses: EMIMP22_IRI_0440d  (Illya)
+#: 衛宮邸・夜マップ-22.ks:560
+msgctxt "page53.2"
+msgid "“Pff,[waitvoice time=1224][shock vmax=10 time=400 count=-4] teehee, what the heck, Saber? You sound so funny!”"
+msgstr "“Pff,[waitvoice time=1224][shock vmax=10 time=400 count=-4] hihi, bu neydi Saber? Sesin çok komik!”"
+
+#. ses: EMIMP22_SAV_0440e  (Saber)
+#: 衛宮邸・夜マップ-22.ks:566
+msgctxt "page54.0"
+msgid "“Gaa, gaa,[waitvoice time=1245][wait canskip=false time=400][shock vmax=15 time=1000 count=12][chgfg time=300 storage=セイバー私服10d(中) pos=c textoff=0] GAOOOO!”"
+msgstr "“Gaa, gaa,[waitvoice time=1245][wait canskip=false time=400][shock vmax=15 time=1000 count=12][chgfg time=300 storage=セイバー私服10d(中) pos=c textoff=0] GAOOOO!”"
+
+#: 衛宮邸・夜マップ-22.ks:570
+msgctxt "page55.0"
+msgid "I see, I see, Saber would be a lion."
+msgstr "Anladım, anladım, Saber aslan oluyormuş."
+
+#: 衛宮邸・夜マップ-22.ks:571
+msgctxt "page55.1"
+msgid "I figured she might be a dog or something, but when you remember how much she likes that stuffed lion..."
+msgstr "Belki köpek falan olur diye düşünmüştüm, ama o peluş aslanı ne kadar sevdiğini hatırlayınca..."
+
+#. ses: EMIMP22_SAV_0440f  (Saber)
+#: 衛宮邸・夜マップ-22.ks:574
+msgctxt "page55.2"
+msgid "“Gabu, gabuu! Shirou, you drink some too, gao!”"
+msgstr "“Gabu, gabuu! Shirou, sen de iç, gao!”"
+
+#. ses: EMIMP22_RIN_04410  (Rin)
+#: 衛宮邸・夜マップ-22.ks:581
+msgctxt "page55.3"
+msgid "“Nyat's right, nyat's right! Just nyanjoying nyourself watching us and nyot being part of it is definitely nyot fair, nyaaa!”"
+msgstr "“Nyaynen öyle, nyaynen öyle! Bizi seyredip keyif çatman ama katılmaman hiç nyaadil değil, nyaaa!”"
+
+#. ses: EMIMP22_SHI_04411  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:583
+msgctxt "page55.4"
+msgid "“If that's so, then Illya should drink it first! I'm sure she'd turn into, um, a fox or something!”"
+msgstr "“Madem öyle, önce Illya içsin! Eminim şey, tilkiye falan dönüşür!”"
+
+#: 衛宮邸・夜マップ-22.ks:589
+msgctxt "page56.0"
+msgid "As the two beasts close in on me, I take aim at Illya."
+msgstr "İki canavar üstüme gelirken Illya'yı hedef gösteriyorum."
+
+#: 衛宮邸・夜マップ-22.ks:591
+msgctxt "page56.1"
+msgid "But the little white devil just sticks her tongue out and laughs."
+msgstr "Ama küçük beyaz şeytan dilini çıkarıp gülüyor sadece."
+
+#. ses: EMIMP22_IRI_04412  (Illya)
+#: 衛宮邸・夜マップ-22.ks:596
+msgctxt "page57.0"
+msgid "“No way! Don't you know that drinking and smoking are prohibited for minors, Onii-chan?”"
+msgstr "“Hayatta olmaz! Reşit olmayanlara içki ve sigaranın yasak olduğunu bilmiyor musun Onii-chan?”"
+
+#. ses: EMIMP22_SHI_04413  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:598
+msgctxt "page57.1"
+msgid "“Don't you play dumb! But more importantly, Tohsaka! Saber! Calm down! Even if I start going \"woof, woof,\" it wouldn't be that interesti[line len=3]"
+msgstr "“Aptala yatma! Ama daha önemlisi, Tohsaka! Saber! Sakin olun! Ben “hav, hav” demeye başlasam bile o kadar eğlencel[line len=3]"
+
+#. ses: EMIMP22_SHI_04414  (Shirou)
+#: 衛宮邸・夜マップ-22.ks:612
+msgctxt "page57.2"
+msgid "Uwaaaa[line len=6]!”[rf]"
+msgstr "Uwaaaa[line len=6]!”[rf]"
+

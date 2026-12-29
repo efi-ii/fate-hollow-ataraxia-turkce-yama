@@ -1,0 +1,251 @@
+# Fate/hollow ataraxia - 魔境編-22.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編-22.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:16
+msgctxt "page0.q0"
+msgid "How many Servants can be summoned during one Holy Grail War?"
+msgstr "Bir Kutsal Kase Savaşı'nda kaç Hizmetkar çağrılabilir?"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:18
+msgctxt "page0.q1"
+msgid "Seven"
+msgstr "Yedi"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:19
+msgctxt "page0.q2"
+msgid "Eight"
+msgstr "Sekiz"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:20
+msgctxt "page0.q3"
+msgid "No limit, as long as you have Command Spells"
+msgstr "Komut Büyülerin olduğu sürece sınır yok"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:24
+msgctxt "page0.q4"
+msgid "How many Noble Phantasms does Saber-chan have?"
+msgstr "Saber-chan'ın kaç Asil İmgesi var?"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:26
+msgctxt "page0.q5"
+msgid "One"
+msgstr "Bir"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:27
+msgctxt "page0.q6"
+msgid "Three"
+msgstr "Üç"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:28
+msgctxt "page0.q7"
+msgid "Five"
+msgstr "Beş"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:32
+msgctxt "page0.q8"
+msgid "What is the name of the city where these events take place?"
+msgstr "Bu olayların geçtiği şehrin adı ne?"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:34
+msgctxt "page0.q9"
+msgid "Hinata"
+msgstr "Hinata"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:35
+msgctxt "page0.q10"
+msgid "Natsumi"
+msgstr "Natsumi"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:36
+msgctxt "page0.q11"
+msgid "Fuyuki"
+msgstr "Fuyuki"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:40
+msgctxt "page0.q12"
+msgid "Lancer-niisan is a hero of which country?"
+msgstr "Lancer-niisan hangi ülkenin kahramanı?"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:42
+msgctxt "page0.q13"
+msgid "England"
+msgstr "İngiltere"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:43
+msgctxt "page0.q14"
+msgid "Ireland"
+msgstr "İrlanda"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:44
+msgctxt "page0.q15"
+msgid "Iceland"
+msgstr "İzlanda"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:48
+msgctxt "page0.q16"
+msgid "Gilgamesh is the king of...?"
+msgstr "Gilgamesh neyin kralıdır?"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:50
+msgctxt "page0.q17"
+msgid "Heroes"
+msgstr "Kahramanların"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:51
+msgctxt "page0.q18"
+msgid "Carelessness"
+msgstr "Dikkatsizliğin"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:53
+msgctxt "page0.q19"
+msgid "AUO"
+msgstr "AUO"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:57
+msgctxt "page0.q20"
+msgid "Where does Shirou work (part-time)?"
+msgstr "Shirou nerede (yarı zamanlı) çalışıyor?"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:59
+msgctxt "page0.q21"
+msgid "Koushuuensaikan Taizan"
+msgstr "Koushuuensaikan Taizan"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:60
+msgctxt "page0.q22"
+msgid "Liquor store Copenhagen"
+msgstr "Copenhagen içki dükkanı"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:61
+msgctxt "page0.q23"
+msgid "Miyama shopping district"
+msgstr "Miyama alışveriş caddesi"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:65
+msgctxt "page0.q24"
+msgid "What is the Tohsaka family motto?"
+msgstr "Tohsaka ailesinin düsturu nedir?"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:67
+msgctxt "page0.q25"
+msgid "Always clumsy."
+msgstr "Her daim sakar."
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:68
+msgctxt "page0.q26"
+msgid "Always elegant."
+msgstr "Her daim zarif."
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:69
+msgctxt "page0.q27"
+msgid "Always miniskirts."
+msgstr "Her daim mini etek."
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:73
+msgctxt "page0.q28"
+msgid "The charming female instructor, Fujimura Taiga. What does she teach?"
+msgstr "Alımlı kadın öğretmen Fujimura Taiga. Hangi dersi veriyor?"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:75
+msgctxt "page0.q29"
+msgid "Japanese"
+msgstr "Japonca"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:76
+msgctxt "page0.q30"
+msgid "English"
+msgstr "İngilizce"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:77
+msgctxt "page0.q31"
+msgid "Drama"
+msgstr "Drama"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:81
+msgctxt "page0.q32"
+msgid "The miraculous female instructor, Fujimura Taiga. What club does she oversee?"
+msgstr "Mucizevi kadın öğretmen Fujimura Taiga. Hangi kulübün başında?"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:83
+msgctxt "page0.q33"
+msgid "Kendo"
+msgstr "Kendo"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:84
+msgctxt "page0.q34"
+msgid "Archery"
+msgstr "Okçuluk"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:85
+msgctxt "page0.q35"
+msgid "Just Going Home club"
+msgstr "Eve Gitme kulübü"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:89
+msgctxt "page0.q36"
+msgid "Which of these things is not like the others?"
+msgstr "Aşağıdakilerden hangisi diğerlerinden farklı?"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:91
+msgctxt "page0.q37"
+msgid "Matou Sakura"
+msgstr "Matou Sakura"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:92
+msgctxt "page0.q38"
+msgid "Tohsaka Rin"
+msgstr "Tohsaka Rin"
+
+#. bilgi yarismasi
+#: 魔境編-22.ks:94
+msgctxt "page0.q39"
+msgid "Leysritt"
+msgstr "Leysritt"
+

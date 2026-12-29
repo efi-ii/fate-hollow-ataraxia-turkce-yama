@@ -1,0 +1,1284 @@
+# Fate/hollow ataraxia - 街編・2日目-14.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・2日目-14.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・2日目-14.ks:11
+msgctxt "page0.0"
+msgid "[line len=3]It's revenge."
+msgstr "[line len=3]Bu intikam."
+
+#: 街編・2日目-14.ks:12
+msgctxt "page0.1"
+msgid "The Tohsaka residence cleaning strategy that could never be fulfilled by just one person. Sweet revenge...!"
+msgstr "Tek bir kişinin asla gerçekleştiremeyeceği Tohsaka konağı temizlik stratejisi. Tatlı intikam...!"
+
+#. ses: CTY0214_SHI_02700  (Shirou)
+#: 街編・2日目-14.ks:22
+msgctxt "page1.0"
+msgid "“Right, [waitvoice time=1300][shock vmax=20 time=300 count=-3][wshock canskip=0]four people is perfect.”"
+msgstr "“Tamamdır, [waitvoice time=1300][shock vmax=20 time=300 count=-3][wshock canskip=0]dört kişi mükemmel.”"
+
+#. ses: CTY0214_RAD_02701  (Rider)
+#: 街編・2日目-14.ks:40
+msgctxt "page1.1"
+msgid "“Two warriors in the vanguard, two magi in the rear?”"
+msgstr "“Önde iki savaşçı, arkada iki büyücü mü?”"
+
+#. ses: CTY0214_SAK_02702  (Sakura)
+#: 街編・2日目-14.ks:42
+msgctxt "page1.2"
+msgid "“An attack formation... Maybe I should have become a cleric instead...”"
+msgstr "“Bir saldırı düzeni... Belki de onun yerine şifacı olmalıydım...”"
+
+#. ses: CTY0214_SAV_02703  (Saber)
+#: 街編・2日目-14.ks:49
+msgctxt "page2.0"
+msgid "“Do not worry. Rider and I will both be there."
+msgstr "“Endişelenme. Rider de ben de orada olacağız."
+
+#. ses: CTY0214_SAV_02704  (Saber)
+#: 街編・2日目-14.ks:51
+msgctxt "page2.1"
+msgid "We will not leave the two of you in danger.”"
+msgstr "İkinizi tehlikede bırakmayacağız.”"
+
+#: 街編・2日目-14.ks:56
+msgctxt "page3.0"
+msgid "This isn't just cleaning, we're discussing a pretty risky adventure here."
+msgstr "Bu sadece temizlik değil, burada bayağı riskli bir maceradan söz ediyoruz."
+
+#: 街編・2日目-14.ks:57
+msgctxt "page3.1"
+msgid "One could think we're talking about a haunted mansion infested with evil spirits."
+msgstr "İnsan kötü ruhlarla dolu perili bir konaktan bahsettiğimizi sanır."
+
+#. ses: CTY0214_SAV_02705  (Saber)
+#: 街編・2日目-14.ks:63
+msgctxt "page4.0"
+msgid "“However, this aura...[waitvoice time=1700][chgfg textoff=0 storage=セイバー私服13a(中) time=300] It brings out the memories of my warrior past and the mystery of ancient castles. I am tingling with excitement.”"
+msgstr "“Gerçi bu hava...[waitvoice time=1700][chgfg textoff=0 storage=セイバー私服13a(中) time=300] Savaşçı geçmişimin anılarını ve kadim kalelerin gizemini uyandırıyor. Heyecandan içim kıpır kıpır.”"
+
+#. ses: CTY0214_RAD_02706  (Rider)
+#: 街編・2日目-14.ks:66
+msgctxt "page4.1"
+msgid "“...Unusual as it is, I agree."
+msgstr "“...Alışılmadık olsa da katılıyorum."
+
+#. ses: CTY0214_RAD_02707  (Rider)
+#: 街編・2日目-14.ks:68
+msgctxt "page4.2"
+msgid "I, too, feel a longing not unlike that of an aged parental home from this house.”"
+msgstr "Ben de bu evden, yaşlı bir baba ocağına duyulan özlemden pek farklı olmayan bir şey hissediyorum.”"
+
+#. ses: CTY0214_SAK_02708  (Sakura)
+#: 街編・2日目-14.ks:71
+msgctxt "page4.3"
+msgid "“But monsters, in Tohsaka's house...?”"
+msgstr "“Ama Tohsaka'nın evinde canavar mı...?”"
+
+#. ses: CTY0214_SHI_02709  (Shirou)
+#: 街編・2日目-14.ks:73
+msgctxt "page4.4"
+msgid "“...Oh no, there's gotta be some, a certain one being the prime example.”"
+msgstr "“...Yok canım, mutlaka vardır; belli bir tanesi de en başta gelen örneği.”"
+
+#: 街編・2日目-14.ks:84
+msgctxt "page5.0"
+msgid "...It's starting to look more and more like a dungeon."
+msgstr "...Giderek daha çok zindana benzemeye başlıyor."
+
+#: 街編・2日目-14.ks:85
+msgctxt "page5.1"
+msgid "Ack, maybe we'll run into treasure guarded by some kind of demon, something like a dragon or a giant."
+msgstr "Eyvah, belki bir ejderha ya da dev gibi bir iblisin koruduğu bir hazineye bile rastlarız."
+
+#. ses: CTY0214_SAV_0270a  (Saber)
+#: 街編・2日目-14.ks:98
+msgctxt "page6.0"
+msgid "“...Now then, we should not dally any further here.”"
+msgstr "“...Pekala, burada daha fazla oyalanmayalım.”"
+
+#. ses: CTY0214_SAK_0270b  (Sakura)
+#: 街編・2日目-14.ks:101
+msgctxt "page6.1"
+msgid "“Ah, I have the key."
+msgstr "“Ah, anahtar bende."
+
+#. ses: CTY0214_SAK_0270c  (Sakura)
+#: 街編・2日目-14.ks:102
+msgctxt "page6.2"
+msgid "Ummmm, to unseal was...”"
+msgstr "Şeyyy, mührü açmak için...”"
+
+#. ses: CTY0214_RAD_0270d  (Rider)
+#: 街編・2日目-14.ks:108
+msgctxt "page7.0"
+msgid "“Sakura, calm down and do like I taught you. It should be no problem for you now.”"
+msgstr "“Sakura, sakin ol ve sana öğrettiğim gibi yap. Artık senin için sorun olmaz.”"
+
+#. ses: CTY0214_SAK_0270e  (Sakura)
+#: 街編・2日目-14.ks:111
+msgctxt "page7.1"
+msgid "“R-Right, it's all fine...!”"
+msgstr "“D-Doğru, her şey yolunda...!”"
+
+#. ses: CTY0214_SAV_0270f  (Saber)
+#: 街編・2日目-14.ks:126
+msgctxt "page8.0"
+msgid "“It is now open. Let us go, Shirou.”"
+msgstr "“Açıldı. Gidelim Shirou.”"
+
+#. ses: CTY0214_RAD_02710  (Rider)
+#: 街編・2日目-14.ks:139
+msgctxt "page9.0"
+msgid "“After you, Sakura.”"
+msgstr "“Sen buyur, Sakura.”"
+
+#: 街編・2日目-14.ks:140
+msgctxt "page9.1"
+msgid "Rider gently pushes on Sakura's shoulder."
+msgstr "Rider, Sakura'nın omzunu hafifçe itiyor."
+
+#. ses: CTY0214_SAK_02711  (Sakura)
+#: 街編・2日目-14.ks:143
+msgctxt "page9.2"
+msgid "“Right, um...[waitvoice time=3000][chgfg storage=桜私服08c(遠) pos=rc time=300 textoff=0] E-Excuse me for intruding.”"
+msgstr "“Peki, şey...[waitvoice time=3000][chgfg storage=桜私服08c(遠) pos=rc time=300 textoff=0] R-Rahatsız ettiğim için kusura bakmayın.”"
+
+#. ses: CTY0214_RAD_02712  (Rider)
+#: 街編・2日目-14.ks:149
+msgctxt "page10.0"
+msgid "“Should not you be saying, \"I am home\"?”"
+msgstr "““Ben geldim” demen gerekmiyor mu?”"
+
+#. ses: CTY0214_SAK_02713  (Sakura)
+#: 街編・2日目-14.ks:153
+msgctxt "page10.1"
+msgid "“I guess I can only say that at Senpai's house...”"
+msgstr "“Sanırım onu ancak Senpai'nin evinde söyleyebiliyorum...”"
+
+#. ses: CTY0214_RAD_02714  (Rider)
+#: 街編・2日目-14.ks:156
+msgctxt "page10.2"
+msgid "“[line len=3]I see. Then please excuse me as well."
+msgstr "“[line len=3]Anlıyorum. O halde ben de izninizi rica ederim."
+
+#. ses: CTY0214_RAD_02715  (Rider)
+#: 街編・2日目-14.ks:159
+msgctxt "page10.3"
+msgid "Rider, coming in last, is looking around the entranceway."
+msgstr "En son giren Rider, giriş holünde etrafı inceliyor."
+
+#. ses: CTY0214_SAK_02716  (Sakura)
+#: 街編・2日目-14.ks:166
+msgctxt "page11.0"
+msgid "“Huh...? Senpai, there are signs of repair still left on the door. And the tiles are kind of dirty also...?”"
+msgstr "“Ha...? Senpai, kapıda hala tamir izleri duruyor. Fayanslar da biraz kirli sanki...?”"
+
+#. ses: CTY0214_SHI_02717  (Shirou)
+#: 街編・2日目-14.ks:168
+msgctxt "page11.1"
+msgid "“Hm? Yeah, isn't it fine if it's been repaired?"
+msgstr "“Hmm? Evet, tamir edildiyse sorun yok, değil mi?"
+
+#. ses: CTY0214_SHI_02718  (Shirou)
+#: 街編・2日目-14.ks:170
+msgctxt "page11.2"
+msgid "We'll be cleaning the tiles in a moment, it's all good.”"
+msgstr "Fayansları birazdan temizleyeceğiz, mesele değil.”"
+
+#: 街編・2日目-14.ks:171
+msgctxt "page11.3"
+msgid "The entranceway tiles have speckles of milk all over them."
+msgstr "Giriş fayanslarının her yerinde süt benekleri var."
+
+#. ses: CTY0214_SAK_02719  (Sakura)
+#: 街編・2日目-14.ks:182
+msgctxt "page12.0"
+msgid "“Ah, I'll take care of the kitchen, then.”"
+msgstr "“Ah, o zaman mutfakla ben ilgilenirim.”"
+
+#. ses: CTY0214_RAD_0271a  (Rider)
+#: 街編・2日目-14.ks:196
+msgctxt "page13.0"
+msgid "“And we will do the heavy lifting.”"
+msgstr "“Ağır işleri de biz yapalım.”"
+
+#: 街編・2日目-14.ks:198
+msgctxt "page13.1"
+msgid "Rider takes out an apron."
+msgstr "Rider bir önlük çıkarıyor."
+
+#. ses: CTY0214_SHI_0271b  (Shirou)
+#: 街編・2日目-14.ks:200
+msgctxt "page13.2"
+msgid "“Please do. You'd better change as well, Saber. You'll be covered in dust soon.”"
+msgstr "“Lütfen yapın. Sen de üstünü değiştirsen iyi olur, Saber. Birazdan toz içinde kalacaksın.”"
+
+#. ses: CTY0214_SAV_0271c  (Saber)
+#: 街編・2日目-14.ks:203
+msgctxt "page13.3"
+msgid "“Yes. I shall be over there.”"
+msgstr "“Evet. Ben şurada olacağım.”"
+
+#: 街編・2日目-14.ks:211
+msgctxt "page14.0"
+msgid "...Alright then."
+msgstr "...Pekala öyleyse."
+
+#: 街編・2日目-14.ks:215
+msgctxt "page14.1"
+msgid "Cleaning a mansion as big as Tohsaka's is going to require an extra bit of effort from all four of us."
+msgstr "Tohsaka'nınki kadar büyük bir konağı temizlemek dördümüzün de biraz fazladan çaba harcamasını gerektirecek."
+
+#. ses: CTY0214_SAV_0271d  (Saber)
+#: 街編・2日目-14.ks:226
+msgctxt "page14.2"
+msgid "“[line len=3]Thank you for waiting."
+msgstr "“[line len=3]Beklettiğim için kusura bakmayın."
+
+#. ses: CTY0214_SAV_0271e  (Saber)
+#: 街編・2日目-14.ks:228
+msgctxt "page14.3"
+msgid "Where should we start?”"
+msgstr "Nereden başlayalım?”"
+
+#. ses: CTY0214_SHI_0271f  (Shirou)
+#: 街編・2日目-14.ks:232
+msgctxt "page15.0"
+msgid "“...Uh, the \"demonic castle adventure\" comedy is over already.”"
+msgstr "“...Şey, “iblis kalesi macerası” komedisi bitti artık.”"
+
+#. ses: CTY0214_RAD_02720  (Rider)
+#: 街編・2日目-14.ks:237
+msgctxt "page15.1"
+msgid "“Was there a custom of cleaning with your armor on in old Britain?”"
+msgstr "“Eski Britanya'da zırhla temizlik yapma adeti mi vardı?”"
+
+#. ses: CTY0214_SAV_02721  (Saber)
+#: 街編・2日目-14.ks:240
+msgctxt "page15.2"
+msgid "“No, this is my own precaution."
+msgstr "“Hayır, bu benim kendi tedbirim."
+
+#. ses: CTY0214_SAV_02722  (Saber)
+#: 街編・2日目-14.ks:242
+msgctxt "page15.3"
+msgid "This is a magus' workshop. You never know what kind of danger might be lurking around."
+msgstr "Burası bir büyücünün atölyesi. Ne tür bir tehlikenin pusuda beklediği hiç belli olmaz."
+
+#. ses: CTY0214_SAV_02723  (Saber)
+#: 街編・2日目-14.ks:247
+msgctxt "page15.4"
+msgid "I have already learned my lesson once at my former guardian's workshop.[waitvoice time=5800][chgfg time=300 storage=セイバー鎧15a(中)] Since then, the lesson remains deep in my mind.”"
+msgstr "Eski vasimin atölyesinde dersimi bir kez aldım.[waitvoice time=5800][chgfg time=300 storage=セイバー鎧15a(中)] O zamandan beri bu ders aklımdan hiç çıkmıyor.”"
+
+#: 街編・2日目-14.ks:251
+msgctxt "page16.0"
+msgid "To make even Saber wear full armor... Something unthinkable must have happened back then."
+msgstr "Saber'a bile tam zırh giydirdiğine göre... O zaman akıl almaz bir şey yaşanmış olmalı."
+
+#. ses: CTY0214_SAV_02724  (Saber)
+#: 街編・2日目-14.ks:254
+msgctxt "page16.1"
+msgid "“As well as never stealing food again."
+msgstr "“Bir daha asla yiyecek aşırmamak da o derslerden biri."
+
+#. ses: CTY0214_SAV_02725  (Saber)
+#: 街編・2日目-14.ks:256
+msgctxt "page16.2"
+msgid "The moment I ate it, it became torture. Not just water torture, more akin to syrup torture. I was already prepared to die.”"
+msgstr "Yediğim an işkenceye dönüştü. Sadece su işkencesi değil, daha çok şurup işkencesi gibiydi. Ölmeye çoktan hazırdım.”"
+
+#. ses: CTY0214_RAD_02726  (Rider)
+#: 街編・2日目-14.ks:259
+msgctxt "page16.3"
+msgid "“...That is called \"suffering the consequences.\"”"
+msgstr "“...Buna “ettiğini bulmak” denir.”"
+
+#. ses: CTY0214_RAD_02727  (Rider)
+#: 街編・2日目-14.ks:303
+msgctxt "page17.0"
+msgid "“......Shirou.”"
+msgstr "“......Shirou.”"
+
+#: 街編・2日目-14.ks:304
+msgctxt "page17.1"
+msgid "Rider beckons me over."
+msgstr "Rider beni yanına çağırıyor."
+
+#. ses: CTY0214_SHI_02728  (Shirou)
+#: 街編・2日目-14.ks:306
+msgctxt "page17.2"
+msgid "“What is it, Rider?”"
+msgstr "“Ne oldu, Rider?”"
+
+#. ses: CTY0214_RAD_02729  (Rider)
+#: 街編・2日目-14.ks:310
+msgctxt "page17.3"
+msgid "“If Saber wanders around the house like that, she may well end up breaking fixtures.”"
+msgstr "“Saber evde öyle dolaşırsa eşyaları kırıp dökebilir.”"
+
+#. ses: CTY0214_SHI_0272a  (Shirou)
+#: 街編・2日目-14.ks:312
+msgctxt "page17.4"
+msgid "“Yeah, I wonder if it wasn't the royal court magus that actually learned the lesson after letting her roam in the workshop.”"
+msgstr "“Evet, onu atölyede başıboş bıraktıktan sonra asıl dersi alan saray büyücüsü olmuş olmasın.”"
+
+#. ses: CTY0214_SHI_0272b  (Shirou)
+#: 街編・2日目-14.ks:316
+msgctxt "page18.0"
+msgid "“...Hey, Saber, hold on a moment.”"
+msgstr "“...Hey, Saber, bir dakika dur.”"
+
+#. ses: CTY0214_SAV_0272c  (Saber)
+#: 街編・2日目-14.ks:322
+msgctxt "page18.1"
+msgid "“What is it?”"
+msgstr "“Ne var?”"
+
+#. ses: CTY0214_SHI_0272d  (Shirou)
+#: 街編・2日目-14.ks:324
+msgctxt "page18.2"
+msgid "“Since we're dividing up the work, how about we leave the basement to you?"
+msgstr "“İşi bölüştüğümüze göre, bodrumu sana bıraksak nasıl olur?"
+
+#. ses: CTY0214_SHI_0272e  (Shirou)
+#: 街編・2日目-14.ks:326
+msgctxt "page18.3"
+msgid "Rider and I will clean one floor each.”"
+msgstr "Rider'la ben de birer kat temizleyelim.”"
+
+#. ses: CTY0214_SAV_0272f  (Saber)
+#: 街編・2日目-14.ks:329
+msgctxt "page18.4"
+msgid "“Understood. I will follow your plan.”"
+msgstr "“Anlaşıldı. Planına uyacağım.”"
+
+#: 街編・2日目-14.ks:337
+msgctxt "page19.0"
+msgid "...Great. If it's anything like a stone storeroom, there shouldn't be anything to break."
+msgstr "...Harika. Taş bir depo gibi bir yerse kırılacak bir şey olmamalı."
+
+#: 街編・2日目-14.ks:341
+msgctxt "page19.1"
+msgid "Rider and I secretly breathe a collective sign of relief."
+msgstr "Rider'la ben gizlice ortak bir oh çekiyoruz."
+
+#. ses: CTY0214_RAD_02730  (Rider)
+#: 街編・2日目-14.ks:352
+msgctxt "page20.0"
+msgid "“We should probably move this over here.”"
+msgstr "“Bunu sanırım şuraya almalıyız.”"
+
+#. ses: CTY0214_SHI_02731  (Shirou)
+#: 街編・2日目-14.ks:361
+msgctxt "page20.1"
+msgid "“All right, let's put it[line len=3]here.”"
+msgstr "“Tamam, onu[line len=3]buraya koyalım.”"
+
+#: 街編・2日目-14.ks:362
+msgctxt "page20.2"
+msgid "The three-person sofa is easily lifted off the ground like some kind of stage prop."
+msgstr "Üç kişilik koltuk, bir sahne dekoruymuş gibi kolayca yerden kalkıyor."
+
+#. ses: CTY0214_SHI_02732  (Shirou)
+#: 街編・2日目-14.ks:369
+msgctxt "page21.0"
+msgid "“You're a great help, Rider.”"
+msgstr "“Çok yardımcı oluyorsun, Rider.”"
+
+#. ses: CTY0214_RAD_02733  (Rider)
+#: 街編・2日目-14.ks:372
+msgctxt "page21.1"
+msgid "“...That is because I am the strongwoman.”"
+msgstr "“...Çünkü güçlü kadın benim.”"
+
+#. ses: CTY0214_SHI_02734  (Shirou)
+#: 街編・2日目-14.ks:374
+msgctxt "page21.2"
+msgid "“Yeah, we really appreciate it."
+msgstr "“Evet, gerçekten minnettarız."
+
+#. ses: CTY0214_SHI_02735  (Shirou)
+#: 街編・2日目-14.ks:376
+msgctxt "page21.3"
+msgid "Now then,[se storage=se676.wav] I guess I'll do the floor.”"
+msgstr "Pekala,[se storage=se676.wav] ben de yerleri yapayım.”"
+
+#. ses: CTY0214_RAD_02736  (Rider)
+#: 街編・2日目-14.ks:380
+msgctxt "page21.4"
+msgid "“Shall we wipe down the furnishings as well?”"
+msgstr "“Mobilyaları da silelim mi?”"
+
+#. ses: CTY0214_SHI_02737  (Shirou)
+#: 街編・2日目-14.ks:386
+msgctxt "page22.0"
+msgid "“...Probably not. They all look antique, let's ask Sakura to do that.”"
+msgstr "“...Herhalde gerek yok. Hepsi antika gibi, onu Sakura'dan isteyelim.”"
+
+#. ses: CTY0214_RAD_02738  (Rider)
+#: 街編・2日目-14.ks:390
+msgctxt "page22.1"
+msgid "“Understood...[waitvoice time=1500][se storage=se677.wav] Also, Shirou, what have you been sprinkling around since earlier?”"
+msgstr "“Anlaşıldı...[waitvoice time=1500][se storage=se677.wav] Ayrıca, Shirou, deminden beri etrafa ne serpiyorsunuz?”"
+
+#. ses: CTY0214_SHI_02739  (Shirou)
+#: 街編・2日目-14.ks:393
+msgctxt "page22.2"
+msgid "“Used tea leaves.”"
+msgstr "“Kullanılmış çay yaprağı.”"
+
+#. ses: CTY0214_RAD_0273a  (Rider)
+#: 街編・2日目-14.ks:396
+msgctxt "page22.3"
+msgid "“Tea leaves?”"
+msgstr "“Çay yaprağı mı?”"
+
+#. ses: CTY0214_SHI_0273b  (Shirou)
+#: 街編・2日目-14.ks:400
+msgctxt "page23.0"
+msgid "“Yeah, if you do that, the hairs[waitvoice time=3200][se storage=se677.wav] should come off the carpet easier.”"
+msgstr "“Evet, öyle yapınca tüyler[waitvoice time=3200][se storage=se677.wav] halıdan daha kolay çıkıyor.”"
+
+#. ses: CTY0214_RAD_0273c  (Rider)
+#: 街編・2日目-14.ks:403
+msgctxt "page23.1"
+msgid "“Um...”"
+msgstr "“Şey...”"
+
+#. ses: CTY0214_SHI_0273d  (Shirou)
+#: 街編・2日目-14.ks:408
+msgctxt "page23.2"
+msgid "“You sprinkle plenty of well-dried leaves around, then pick them all up with a vacuum cleaner."
+msgstr "“İyice kurutulmuş yaprakları bolca etrafa serpiyorsun, sonra hepsini elektrikli süpürgeyle topluyorsun."
+
+#. ses: CTY0214_SHI_0273e  (Shirou)
+#: 街編・2日目-14.ks:410
+msgctxt "page23.3"
+msgid "...Just like that... See? The hairs get picked up together with the tea leaves.”"
+msgstr "...Aynen böyle... Gördün mü? Tüyler çay yapraklarıyla birlikte toplanıyor.”"
+
+#. ses: CTY0214_RAD_0273f  (Rider)
+#: 街編・2日目-14.ks:416
+msgctxt "page23.4"
+msgid "“Tricks of the trade, I see.”"
+msgstr "“Mesleğin püf noktaları demek.”"
+
+#: 街編・2日目-14.ks:421
+msgctxt "page24.0"
+msgid "Just like that, the cleaning goes along, smooth and quiet."
+msgstr "Temizlik aynen böyle, pürüzsüz ve sessizce ilerliyor."
+
+#: 街編・2日目-14.ks:422
+msgctxt "page24.1"
+msgid "Kitchen matters should be safe in Sakura's hands."
+msgstr "Mutfak işleri Sakura'nın ellerinde güvende olmalı."
+
+#: 街編・2日目-14.ks:424
+msgctxt "page24.2"
+msgid "...And apart from that... Well, Saber went to the basement..."
+msgstr "...Bunun dışında da... Neyse, Saber bodruma indi..."
+
+#. ses: CTY0214_SAV_02740  (Saber)
+#: 街編・2日目-14.ks:438
+msgctxt "page25.0"
+msgid "“...This is..."
+msgstr "“...Burası..."
+
+#. ses: CTY0214_SAV_02741  (Saber)
+#: 街編・2日目-14.ks:455
+msgctxt "page25.1"
+msgid "...Hm, I did ask Rin about it once."
+msgstr "...Hmm, bir keresinde Rin'e sormuştum."
+
+#. ses: CTY0214_SAV_02742  (Saber)
+#: 街編・2日目-14.ks:457
+msgctxt "page25.2"
+msgid "Just prior to the Holy Grail War, she was going to summon me here[line len=3]”"
+msgstr "Kutsal Kase Savaşı'ndan hemen önce beni buraya çağıracaktı[line len=3]”"
+
+#. ses: CTY0214_SAV_02743  (Saber)
+#: 街編・2日目-14.ks:463
+msgctxt "page26.0"
+msgid "“But ended up summoning Archer instead."
+msgstr "“Ama onun yerine Archer'ı çağırdı."
+
+#. ses: CTY0214_SAV_02744  (Saber)
+#: 街編・2日目-14.ks:466
+msgctxt "page26.1"
+msgid "...What did she use as the catalyst, I wonder?”"
+msgstr "...Katalizör olarak ne kullandı acaba?”"
+
+#. ses: CTY0214_SAV_02746  (Saber)
+#: 街編・2日目-14.ks:492
+msgctxt "page28.0"
+msgid "“Dumbbell? Sandbag? Expander?"
+msgstr "“Dambıl mı? Kum torbası mı? Yaylı gergi mi?"
+
+#. ses: CTY0214_SAV_02747  (Saber)
+#: 街編・2日目-14.ks:500
+msgctxt "page28.1"
+msgid "........................[say storage=CTY0214_SAV_02747]Are these, [waitvoice time=1300]the catalysts?”"
+msgstr "........................[say storage=CTY0214_SAV_02747]Katalizörler [waitvoice time=1300]bunlar mı?”"
+
+#. ses: CTY0214_SAV_02748  (Saber)
+#: 街編・2日目-14.ks:506
+msgctxt "page29.0"
+msgid "“...Mmh. I wonder just what kind of servant did Rin intend to summon...?"
+msgstr "“...Mmh. Rin nasıl bir Hizmetkar çağırmayı amaçlıyordu acaba...?"
+
+#. ses: CTY0214_SAV_02749  (Saber)
+#: 街編・2日目-14.ks:509
+msgctxt "page29.1"
+msgid "An open family-size bag of protein in a place like this... And creatine? Amino acids...?"
+msgstr "Böyle bir yerde açık, aile boyu bir protein torbası... Kreatin de mi? Amino asitler mi...?"
+
+#. ses: CTY0214_SAV_0274a  (Saber)
+#: 街編・2日目-14.ks:512
+msgctxt "page29.2"
+msgid "So the swordsman that Rin had in mind[line len=3]”"
+msgstr "Demek Rin'in aklındaki kılıç ustası[line len=3]”"
+
+#. ses: CTY0214_SAV_0274c  (Saber)
+#: 街編・2日目-14.ks:545
+msgctxt "page31.0"
+msgid "“......Too bad, Rin."
+msgstr "“......Ne yazık, Rin."
+
+#. ses: CTY0214_SAV_0274d  (Saber)
+#: 街編・2日目-14.ks:547
+msgctxt "page31.1"
+msgid "Looks like the stars had other plans for the two of us."
+msgstr "Görünüşe göre yıldızların ikimiz için başka planları varmış."
+
+#. ses: CTY0214_SAV_0274e  (Saber)
+#: 街編・2日目-14.ks:550
+msgctxt "page31.2"
+msgid "But I can certainly see summoning a muscular Archer with these catalysts.”"
+msgstr "Ama bu katalizörlerle kaslı bir Archer'ın çağrılacağını pekala tahmin edebiliyorum.”"
+
+#. ses: CTY0214_SAV_0274f  (Saber)
+#: 街編・2日目-14.ks:556
+msgctxt "page32.0"
+msgid "“Perhaps... she thought that I liked to train a lot?"
+msgstr "“Yoksa... çok antrenman yapmayı sevdiğimi mi düşündü?"
+
+#. ses: CTY0214_SAV_02750  (Saber)
+#: 街編・2日目-14.ks:562
+msgctxt "page32.1"
+msgid "One worthy of being Saber should, daily, with a barbell...”"
+msgstr "Saber olmaya layık biri her gün halterle...”"
+
+#. ses: CTY0214_SAV_02752  (Saber)
+#: 街編・2日目-14.ks:597
+msgctxt "page34.0"
+msgid "“...............[say storage=CTY0214_SAV_02752]Whew."
+msgstr "“...............[say storage=CTY0214_SAV_02752]Vay canına."
+
+#. ses: CTY0214_SAV_02753  (Saber)
+#: 街編・2日目-14.ks:600
+msgctxt "page34.1"
+msgid "A sword isn't something you wave around with force."
+msgstr "Kılıç, kaba kuvvetle savrulacak bir şey değildir."
+
+#. ses: CTY0214_SAV_02754  (Saber)
+#: 街編・2日目-14.ks:602
+msgctxt "page34.2"
+msgid "A Noble Phantasm already has natural strength hidden inside, applying too much brute force will only hinder it.”"
+msgstr "Asil İmgenin içinde zaten doğal bir güç saklıdır, fazla kaba kuvvet uygulamak onu yalnızca engeller.”"
+
+#. ses: CTY0214_SAV_02755  (Saber)
+#: 街編・2日目-14.ks:609
+msgctxt "page35.0"
+msgid "“Indeed, but with this walking exercise......”"
+msgstr "“Gerçi bu yürüyüş egzersiziyle......”"
+
+#. ses: CTY0214_SAV_02756  (Saber)
+#: 街編・2日目-14.ks:637
+msgctxt "page36.0"
+msgid "“Hm, a stationary bike, a Bodyblade, even a balance ball..."
+msgstr "“Hmm, bir kondisyon bisikleti, bir Bodyblade, hatta bir denge topu..."
+
+#. ses: CTY0214_SAV_02757  (Saber)
+#: 街編・2日目-14.ks:640
+msgctxt "page36.1"
+msgid "Ooh, even a pull-up bar. Well, in that case, I definitely should also...”"
+msgstr "Vay, bir barfiks demiri bile. Eh, o halde ben de kesinlikle...”"
+
+#. ses: CTY0214_SHI_02758  (Shirou)
+#: 街編・2日目-14.ks:642
+msgctxt "page36.2"
+msgid "“Saber, what are you doing?”"
+msgstr "“Saber, ne yapıyorsun?”"
+
+#. ses: CTY0214_SHI_02759  (Shirou)
+#: 街編・2日目-14.ks:649
+msgctxt "page37.0"
+msgid "“Saber, what are you doing?”"
+msgstr "“Saber, ne yapıyorsun?”"
+
+#: 街編・2日目-14.ks:650
+msgctxt "page37.1"
+msgid "I call out to her distant self."
+msgstr "Uzaklara dalmış haline sesleniyorum."
+
+#: 街編・2日目-14.ks:655
+msgctxt "page37.2"
+msgid "...Well, it sure looks like I unintentionally caught her in the middle of having quite a bit of fun."
+msgstr "...Belli ki onu istemeden bayağı eğlendiği bir anın ortasında yakalamışım."
+
+#. ses: CTY0214_SAV_0275a  (Saber)
+#: 街編・2日目-14.ks:661
+msgctxt "page38.0"
+msgid "“[line len=6]Shirou, this is...”"
+msgstr "“[line len=6]Shirou, bu...”"
+
+#. ses: CTY0214_SAV_0275c  (Saber)
+#: 街編・2日目-14.ks:670
+msgctxt "page39.0"
+msgid "“These are the catalysts Rin left behind."
+msgstr "“Bunlar Rin'in geride bıraktığı katalizörler."
+
+#. ses: CTY0214_SAV_0275d  (Saber)
+#: 街編・2日目-14.ks:672
+msgctxt "page39.1"
+msgid "I was testing them all one by one, just in case they absorbed magical energy, transformed, and can now exert some evil influence."
+msgstr "Büyü Enerjisi emip dönüşmüş ve artık kötü bir etki yayıyor olabilirler diye hepsini tek tek deniyordum."
+
+#. ses: CTY0214_SAV_0275e  (Saber)
+#: 街編・2日目-14.ks:675
+msgctxt "page39.2"
+msgid "Things left in a magus' workshop could gain a will of their own through magical energy and then attack intruders, I have seen it happen[line len=3]”"
+msgstr "Bir büyücünün atölyesinde bırakılan şeyler Büyü Enerjisiyle kendi iradelerini kazanıp davetsiz misafirlere saldırabilir, bunun olduğunu gördüm[line len=3]”"
+
+#. ses: CTY0214_SHI_0275f  (Shirou)
+#: 街編・2日目-14.ks:678
+msgctxt "page39.3"
+msgid "I try to imagine being attacked by a pull-up bar."
+msgstr "Bir barfiks demirinin saldırısına uğradığımı hayal etmeye çalışıyorum."
+
+#: 街編・2日目-14.ks:679
+msgctxt "page39.4"
+msgid "...Definitely not something you'd get out of alive, that."
+msgstr "...Kesinlikle sağ çıkılacak bir şey değil bu."
+
+#. ses: CTY0214_SHI_02760  (Shirou)
+#: 街編・2日目-14.ks:683
+msgctxt "page40.0"
+msgid "“...Oh no, Saber, that's Tohsaka's training equipment. Not magical ingredients or catalysts or something.”"
+msgstr "“...Yok canım, Saber, onlar Tohsaka'nın antrenman aletleri. Büyü malzemesi ya da katalizör falan değil.”"
+
+#. ses: CTY0214_SAV_02761  (Saber)
+#: 街編・2日目-14.ks:686
+msgctxt "page40.1"
+msgid "“...Is that so?”"
+msgstr "“...Öyle mi?”"
+
+#. ses: CTY0214_SHI_02762  (Shirou)
+#: 街編・2日目-14.ks:690
+msgctxt "page41.0"
+msgid "“There's no need for large-scale rituals anymore, so she's probably just using the place as a storeroom. But she sure has all sorts of them.”"
+msgstr "“Artık büyük çaplı ritüellere gerek kalmadı, o yüzden burayı muhtemelen depo olarak kullanıyor. Ama her türlüsü de var doğrusu.”"
+
+#. ses: CTY0214_SAV_02763  (Saber)
+#: 街編・2日目-14.ks:692
+msgctxt "page41.1"
+msgid "“........................[say storage=CTY0214_SAV_02763]Oh.”"
+msgstr "“........................[say storage=CTY0214_SAV_02763]Ha.”"
+
+#. ses: CTY0214_SAV_02765  (Saber)
+#: 街編・2日目-14.ks:700
+msgctxt "page42.0"
+msgid "“In that case, I shall continue with the cleaning. Should I put these training implements back in their respective places?”"
+msgstr "“O halde temizliğe devam edeyim. Bu antrenman aletlerini yerlerine geri mi koyayım?”"
+
+#. ses: CTY0214_SHI_02766  (Shirou)
+#: 街編・2日目-14.ks:702
+msgctxt "page42.1"
+msgid "“Yeah. No need to go overboard in the basement, though."
+msgstr "“Evet. Gerçi bodrumda aşırıya kaçmaya gerek yok."
+
+#. ses: CTY0214_SHI_02767  (Shirou)
+#: 街編・2日目-14.ks:704
+msgctxt "page42.2"
+msgid "I'll leave the outside cleanup to you as well, but will you be needing some help?”"
+msgstr "Dışarıyı temizlemeyi de sana bırakacağım, ama yardıma ihtiyacın olacak mı?”"
+
+#. ses: CTY0214_SAV_02768  (Saber)
+#: 街編・2日目-14.ks:707
+msgctxt "page42.3"
+msgid "“No, I will be fine by myself."
+msgstr "“Hayır, tek başıma hallederim."
+
+#. ses: CTY0214_SAV_02769  (Saber)
+#: 街編・2日目-14.ks:709
+msgctxt "page42.4"
+msgid "Please take care of the rest of the house, Shirou.”"
+msgstr "Lütfen evin geri kalanıyla sen ilgilen, Shirou.”"
+
+#: 街編・2日目-14.ks:714
+msgctxt "page43.0"
+msgid "She bows, to which I reply with a nod."
+msgstr "Eğilerek selam veriyor, ben de başımı sallayarak karşılık veriyorum."
+
+#: 街編・2日目-14.ks:715
+msgctxt "page43.1"
+msgid "Alright, next up[line len=3]Tohsaka's room, I guess?"
+msgstr "Pekala, sırada[line len=3]Tohsaka'nın odası sanırım?"
+
+#. ses: CTY0214_SHI_0276a  (Shirou)
+#: 街編・2日目-14.ks:725
+msgctxt "page44.0"
+msgid "“...Sakura?”"
+msgstr "“...Sakura?”"
+
+#: 街編・2日目-14.ks:727
+msgctxt "page44.1"
+msgid "Sakura is reading something in Tohsaka's room."
+msgstr "Sakura, Tohsaka'nın odasında bir şeyler okuyor."
+
+#: 街編・2日目-14.ks:730
+msgctxt "page44.2"
+msgid "But as soon as she heard me coming, she hurriedly hides what she was reading."
+msgstr "Ama geldiğimi duyar duymaz okuduğu şeyi aceleyle saklıyor."
+
+#. ses: CTY0214_SHI_0276b  (Shirou)
+#: 街編・2日目-14.ks:734
+msgctxt "page45.0"
+msgid "“Sakura, what were you reading?”"
+msgstr "“Sakura, ne okuyordun?”"
+
+#. ses: CTY0214_SAK_0276c  (Sakura)
+#: 街編・2日目-14.ks:739
+msgctxt "page45.1"
+msgid "“I-It's not like I was looking for Nee-san's diary to read it, you know?"
+msgstr "“Ş-Şey, Nee-san'ın günlüğünü okumak için arıyor falan değildim, tamam mı?"
+
+#. ses: CTY0214_SAK_0276d  (Sakura)
+#: 街編・2日目-14.ks:742
+msgctxt "page45.2"
+msgid "A letter written in English fell out while I was straightening the sheets, and I just happened to look over it.”"
+msgstr "Çarşafları düzeltirken İngilizce yazılmış bir mektup düştü, ben de tesadüfen bir göz attım.”"
+
+#. ses: CTY0214_SHI_0276e  (Shirou)
+#: 街編・2日目-14.ks:744
+msgctxt "page45.3"
+msgid "“That's too bad. It was Tohsaka's fault for not keeping her correspondence safe. But a letter in English?”"
+msgstr "“Ne yapalım. Yazışmalarını güvende tutmaması Tohsaka'nın suçu. Ama İngilizce bir mektup ha?”"
+
+#. ses: CTY0214_SAK_0276f  (Sakura)
+#: 街編・2日目-14.ks:750
+msgctxt "page46.0"
+msgid "“Yes, this one here...”"
+msgstr "“Evet, işte bu...”"
+
+#: 街編・2日目-14.ks:751
+msgctxt "page46.1"
+msgid "The envelope that Sakura hands me has the airmail border on it."
+msgstr "Sakura'nın bana uzattığı zarfta uçak postası kenarlığı var."
+
+#. ses: CTY0214_SHI_02770  (Shirou)
+#: 街編・2日目-14.ks:755
+msgctxt "page47.0"
+msgid "“From overseas, huh? Who's it from?”"
+msgstr "“Yurt dışından ha? Kimden?”"
+
+#. ses: CTY0214_SAK_02771  (Sakura)
+#: 街編・2日目-14.ks:758
+msgctxt "page47.1"
+msgid "“From...... that...”"
+msgstr "“...... Şeyden...”"
+
+#. ses: CTY0214_SHI_02772  (Shirou)
+#: 街編・2日目-14.ks:760
+msgctxt "page47.2"
+msgid "“Ugh, that...”"
+msgstr "“Ih, şu...”"
+
+#: 街編・2日目-14.ks:761
+msgctxt "page47.3"
+msgid "...A letter from the Magic Association."
+msgstr "...Büyücüler Birliği'nden bir mektup."
+
+#: 街編・2日目-14.ks:762
+msgctxt "page47.4"
+msgid "Tohsaka is the magus overlooking this region, so it's not that odd for her to receive direct instructions, orders and other things of that nature."
+msgstr "Tohsaka bu bölgeyi gözeten büyücü, o yüzden doğrudan talimatlar, emirler ve bu tür şeyler alması pek de tuhaf değil."
+
+#. ses: CTY0214_SAK_02773  (Sakura)
+#: 街編・2日目-14.ks:768
+msgctxt "page48.0"
+msgid "“Nee-san has it tough, too."
+msgstr "“Nee-san'ın da işi zor."
+
+#. ses: CTY0214_SAK_02774  (Sakura)
+#: 街編・2日目-14.ks:770
+msgctxt "page48.1"
+msgid "Look, she's been dropping letters and documents all around.”"
+msgstr "Baksana, mektupları ve belgeleri her yere saçmış.”"
+
+#. ses: CTY0214_SHI_02775  (Shirou)
+#: 街編・2日目-14.ks:772
+msgctxt "page48.2"
+msgid "“...She'll end up losing something like that, eventually.”"
+msgstr "“...Er ya da geç öyle bir şeyi kaybedecek.”"
+
+#: 街編・2日目-14.ks:773
+msgctxt "page48.3"
+msgid "Envelopes with seals ripped wide open and other stationery are piling up."
+msgstr "Mühürleri alabildiğine yırtılmış zarflar ve başka kağıtlar yığılıp duruyor."
+
+#. ses: CTY0214_SHI_02776  (Shirou)
+#: 街編・2日目-14.ks:777
+msgctxt "page49.0"
+msgid "“Kiritsugu had never been approached by... Wait, he was independent, no surprise.”"
+msgstr "“Kiritsugu'ya hiç... Dur, o bağımsız çalışıyordu, şaşılacak bir şey değil.”"
+
+#. ses: CTY0214_SAK_02777  (Sakura)
+#: 街編・2日目-14.ks:780
+msgctxt "page49.1"
+msgid "“They never came to our house, either. Got to give it to Nee-san...”"
+msgstr "“Bizim eve de hiç gelmediler. Nee-san'ın hakkını vermek lazım...”"
+
+#: 街編・2日目-14.ks:785
+msgctxt "page50.0"
+msgid "Putting the letter back inside the envelope, Sakura slips it back into the sheets it came from."
+msgstr "Sakura mektubu zarfa geri koyup çıktığı çarşafların arasına sokuyor."
+
+#: 街編・2日目-14.ks:786
+msgctxt "page50.1"
+msgid "I know she's just being cautious, but wouldn't it be better to leave it on her desk?"
+msgstr "Sadece ihtiyatlı davrandığını biliyorum, ama masasının üstüne bıraksa daha iyi olmaz mıydı?"
+
+#. ses: CTY0214_SAK_02778  (Sakura)
+#: 街編・2日目-14.ks:792
+msgctxt "page51.0"
+msgid "“Ah, I've got to write her a letter, too...[waitvoice time=3700][chgfg textoff=0 storage=桜私服06a(中) time=300] I did promise after all.”"
+msgstr "“Ah, ona benim de mektup yazmam gerek...[waitvoice time=3700][chgfg textoff=0 storage=桜私服06a(中) time=300] Ne de olsa söz vermiştim.”"
+
+#. ses: CTY0214_SHI_02779  (Shirou)
+#: 街編・2日目-14.ks:794
+msgctxt "page51.1"
+msgid "“Like the current state of affairs and stuff?”"
+msgstr "“Güncel durum falan gibi mi?”"
+
+#. ses: CTY0214_SAK_0277a  (Sakura)
+#: 街編・2日目-14.ks:800
+msgctxt "page52.0"
+msgid "“Yes, she did say to let her know if something were to happen."
+msgstr "“Evet, bir şey olursa haber vermemi söylemişti."
+
+#. ses: CTY0214_SAK_0277b  (Sakura)
+#: 街編・2日目-14.ks:802
+msgctxt "page52.1"
+msgid "I'll write it myself. Is there something you want me to pass on to her?”"
+msgstr "Ben kendim yazarım. Ona iletmemi istediğin bir şey var mı?”"
+
+#. ses: CTY0214_SHI_0277c  (Shirou)
+#: 街編・2日目-14.ks:804
+msgctxt "page52.2"
+msgid "“Uh... Can't think of anything right away."
+msgstr "“Şey... Şu an aklıma bir şey gelmiyor."
+
+#. ses: CTY0214_SHI_0277d  (Shirou)
+#: 街編・2日目-14.ks:806
+msgctxt "page52.3"
+msgid "How about I give you my comments later?”"
+msgstr "Yorumlarımı sana sonra söylesem olur mu?”"
+
+#. ses: CTY0214_SAK_0277e  (Sakura)
+#: 街編・2日目-14.ks:811
+msgctxt "page53.0"
+msgid "“Sure."
+msgstr "“Tabii."
+
+#. ses: CTY0214_SAK_0277f  (Sakura)
+#: 街編・2日目-14.ks:813
+msgctxt "page53.1"
+msgid "I'll be writing it after dinner, once I think it over. You can come to my room around then.”"
+msgstr "Akşam yemeğinden sonra, biraz düşünüp yazacağım. O sıralarda odama gelebilirsin.”"
+
+#: 街編・2日目-14.ks:818
+msgctxt "page54.0"
+msgid "A promise to deliver a message to a distant foreign land, just like that."
+msgstr "Uzak bir yabancı diyara mesaj ulaştırma sözü, işte bu kadar kolayca."
+
+#: 街編・2日目-14.ks:819
+msgctxt "page54.1"
+msgid "Leaving Tohsaka's room to Sakura, I'm off to the neighboring guest room. As I'm turning towards the hallway,"
+msgstr "Tohsaka'nın odasını Sakura'ya bırakıp yandaki misafir odasına yöneliyorum. Koridora dönerken,"
+
+#. ses: CTY0214_SAK_02780  (Sakura)
+#: 街編・2日目-14.ks:827
+msgctxt "page54.2"
+msgid "I notice her looking around the room with a distant longing in her eyes."
+msgstr "odaya uzaklara dalmış bir özlemle bakındığını fark ediyorum."
+
+#. ses: CTY0214_SHI_02781  (Shirou)
+#: 街編・2日目-14.ks:835
+msgctxt "page55.0"
+msgid "“Sakura?”"
+msgstr "“Sakura?”"
+
+#. ses: CTY0214_SAK_02782  (Sakura)
+#: 街編・2日目-14.ks:837
+msgctxt "page55.1"
+msgid "“...Ah.[waitvoice time=400][chgfg textoff=0 time=300 storage=桜私服03d(中)] I-I'm sorry, Senpai. This room has a nostalgic atmosphere, and I got lost in thought for a bit.”"
+msgstr "“...Ah.[waitvoice time=400][chgfg textoff=0 time=300 storage=桜私服03d(中)] Ö-Özür dilerim, Senpai. Bu odanın nostaljik bir havası var, bir an düşüncelere dalmışım.”"
+
+#. ses: CTY0214_SHI_02783  (Shirou)
+#: 街編・2日目-14.ks:839
+msgctxt "page55.2"
+msgid "“...I see. Still remember the past?”"
+msgstr "“...Anlıyorum. Geçmişi hala hatırlıyor musun?”"
+
+#. ses: CTY0214_SAK_02784  (Sakura)
+#: 街編・2日目-14.ks:846
+msgctxt "page56.0"
+msgid "“Well, almost none of it."
+msgstr "“Neredeyse hiçbirini."
+
+#. ses: CTY0214_SAK_02785  (Sakura)
+#: 街編・2日目-14.ks:848
+msgctxt "page56.1"
+msgid "It seems like I had a room of my own, but it's gone now as well.”"
+msgstr "Galiba benim de kendime ait bir odam varmış, ama o da artık yok.”"
+
+#. ses: CTY0214_SHI_02786  (Shirou)
+#: 街編・2日目-14.ks:852
+msgctxt "page57.0"
+msgid "“...I see.”"
+msgstr "“...Anlıyorum.”"
+
+#. ses: CTY0214_SAK_02787  (Sakura)
+#: 街編・2日目-14.ks:855
+msgctxt "page57.1"
+msgid "“Oh, but[line len=3]”"
+msgstr "“Ah, ama[line len=3]”"
+
+#: 街編・2日目-14.ks:857
+msgctxt "page57.2"
+msgid "She picks up a picture frame from the table."
+msgstr "Masanın üstünden bir fotoğraf çerçevesi alıyor."
+
+#. ses: CTY0214_SAK_02788  (Sakura)
+#: 街編・2日目-14.ks:868
+msgctxt "page58.0"
+msgid "“I do remember the events around this time quite well, actually.”"
+msgstr "“Aslında o zamanlardaki olayları gayet iyi hatırlıyorum.”"
+
+#. ses: CTY0214_SHI_02789  (Shirou)
+#: 街編・2日目-14.ks:870
+msgctxt "page58.1"
+msgid "“Tohsaka gave you that ribbon, didn't she?”"
+msgstr "“O kurdeleyi sana Tohsaka vermişti, değil mi?”"
+
+#: 街編・2日目-14.ks:871
+msgctxt "page58.2"
+msgid "I heard that the ribbon Sakura wears in her hair was actually given to her by Tohsaka, a long time ago."
+msgstr "Sakura'nın saçına taktığı kurdeleyi aslında ona çok uzun zaman önce Tohsaka'nın verdiğini duymuştum."
+
+#. ses: CTY0214_SAK_0278a  (Sakura)
+#: 街編・2日目-14.ks:879
+msgctxt "page59.0"
+msgid "“It was Nee-san's favorite ribbon. She made it herself."
+msgstr "“Nee-san'ın en sevdiği kurdeleydi. Kendisi yapmıştı."
+
+#. ses: CTY0214_SAK_0278b  (Sakura)
+#: 街編・2日目-14.ks:881
+msgctxt "page59.1"
+msgid "Hair and hair ties are a female magus' final trump cards, so she made a special one.”"
+msgstr "Saç ve saç bağları, kadın bir büyücünün son kozlarıdır, o yüzden özel bir tane yapmış.”"
+
+#. ses: CTY0214_SHI_0278c  (Shirou)
+#: 街編・2日目-14.ks:883
+msgctxt "page59.2"
+msgid "“And then gave it to you when you were separated.”"
+msgstr "“Sonra ayrılırken de sana vermiş.”"
+
+#. ses: CTY0214_SAK_0278d  (Sakura)
+#: 街編・2日目-14.ks:886
+msgctxt "page59.3"
+msgid "“Yes, Nee-san tied it into my hair, too.”"
+msgstr "“Evet, saçıma da Nee-san bağlamıştı.”"
+
+#: 街編・2日目-14.ks:890
+msgctxt "page60.0"
+msgid "...I see."
+msgstr "...Anlıyorum."
+
+#: 街編・2日目-14.ks:891
+msgctxt "page60.1"
+msgid "So Tohsaka at least gave her sister, whom she could not meet again, a precious parting gift[line len=3]"
+msgstr "Demek Tohsaka, bir daha göremeyeceği kardeşine en azından kıymetli bir veda hediyesi vermiş[line len=3]"
+
+#. ses: CTY0214_SHI_0278e  (Shirou)
+#: 街編・2日目-14.ks:893
+msgctxt "page60.2"
+msgid "“...That Tohsaka, she's never this nice in daily life, and yet...”"
+msgstr "“...O Tohsaka var ya, günlük hayatta hiç bu kadar iyi biri değildir, ama yine de...”"
+
+#. ses: CTY0214_SAK_0278f  (Sakura)
+#: 街編・2日目-14.ks:898
+msgctxt "page61.0"
+msgid "“And then, she charged me a reasonable 3-carat emerald, at 3% annual rate, interest payable in installments as a bonus.”"
+msgstr "“Sonra da yıllık yüzde 3 faizle, makul bir 3 karatlık zümrüt borcu yazdı bana; faizi taksitle, bonus olarak.”"
+
+#. ses: CTY0214_SHI_02790  (Shirou)
+#: 街編・2日目-14.ks:900
+msgctxt "page61.1"
+msgid "“Really now, a loan shark at that age... Wait,[waitvoice time=5100][fadebgm time=200 volume=30][shock vmax=20 time=1200 count=20] whaaaat!!!?”"
+msgstr "“Cidden mi, daha o yaşta tefeci... Dur,[waitvoice time=5100][fadebgm time=200 volume=30][shock vmax=20 time=1200 count=20] neee!!!?”"
+
+#: 街編・2日目-14.ks:902
+msgctxt "page61.2"
+msgid "Tohsaka, you were a scrooge even at that age!?"
+msgstr "Tohsaka, sen o yaşta bile cimri miydin!?"
+
+#. ses: CTY0214_SAK_02791  (Sakura)
+#: 街編・2日目-14.ks:910
+msgctxt "page62.0"
+msgid "“So, I thought as a child."
+msgstr "“İşte, çocuk aklımla düşünmüştüm."
+
+#. ses: CTY0214_SAK_02792  (Sakura)
+#: 街編・2日目-14.ks:912
+msgctxt "page62.1"
+msgid "With an interest rate of 3%, compounded annually, wouldn't that make it a 4 or 5-carat emerald after 15 years? And when she says \"installments,\" does she mean 12 times a year, 24 times a year? What about early repayment? Can I substitute with a diamond[line len=3]?”"
+msgstr "Yıllık bileşik yüzde 3 faizle, 15 yıl sonra 4 ya da 5 karatlık bir zümrüt etmez mi? Bir de “taksit” derken yılda 12 kez mi, 24 kez mi demek istiyor? Erken ödeme ne olacak? Yerine elmas verebilir miyim[line len=3]?”"
+
+#. ses: CTY0214_SHI_02793  (Shirou)
+#: 街編・2日目-14.ks:916
+msgctxt "page63.0"
+msgid "“[shock vmax=20 time=400 count=-3]Hold on, how did this degrade to a discussion about loans!?”"
+msgstr "“[shock vmax=20 time=400 count=-3]Dur bir saniye, konu nasıl oldu da kredi muhabbetine döndü!?”"
+
+#. ses: CTY0214_SAK_02794  (Sakura)
+#: 街編・2日目-14.ks:921
+msgctxt "page64.0"
+msgid "“Ah, Nee-san was always like that, actually.”"
+msgstr "“Ah, Nee-san aslında hep böyleydi.”"
+
+#. ses: CTY0214_SHI_02795  (Shirou)
+#: 街編・2日目-14.ks:923
+msgctxt "page64.1"
+msgid "“...T-Tohsaka, you... How mean. Guess I've experienced but a tenth of her dreadful potential myself[line len=3]”"
+msgstr "“...T-Tohsaka, sen... Ne kadar acımasızsın. Demek o korkunç potansiyelinin ancak onda birini tatmışım[line len=3]”"
+
+#. ses: CTY0214_SAK_02796  (Sakura)
+#: 街編・2日目-14.ks:926
+msgctxt "page64.2"
+msgid "“Hehe. By the way, Senpai, that's not really it.”"
+msgstr "“Hihi. Bu arada Senpai, mesele tam olarak o değil.”"
+
+#: 街編・2日目-14.ks:927
+msgctxt "page64.3"
+msgid "Despite the harsh topic, Sakura's smile is as cheerful as ever."
+msgstr "Konu ağır olmasına rağmen Sakura'nın gülümsemesi her zamanki gibi neşeli."
+
+#. ses: CTY0214_SAK_02797  (Sakura)
+#: 街編・2日目-14.ks:935
+msgctxt "page65.0"
+msgid "“You see..."
+msgstr "“Bak şimdi..."
+
+#. ses: CTY0214_SAK_02798  (Sakura)
+#: 街編・2日目-14.ks:937
+msgctxt "page65.1"
+msgid "The more she cares about someone, the more she puts them in her debt.”"
+msgstr "Birini ne kadar çok önemserse, onu o kadar çok borçlandırır.”"
+
+#. ses: CTY0214_SHI_02799  (Shirou)
+#: 街編・2日目-14.ks:939
+msgctxt "page65.2"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#. ses: CTY0214_SAK_0279a  (Sakura)
+#: 街編・2日目-14.ks:946
+msgctxt "page66.0"
+msgid "“If she had just given this to me as a present, that would be the end of that, wouldn't it?"
+msgstr "“Bunu bana sadece hediye olarak verseydi, iş orada biterdi, değil mi?"
+
+#. ses: CTY0214_SAK_0279b  (Sakura)
+#: 街編・2日目-14.ks:947
+msgctxt "page66.1"
+msgid "Nee-san didn't want that."
+msgstr "Nee-san bunu istemedi."
+
+#. ses: CTY0214_SAK_0279c  (Sakura)
+#: 街編・2日目-14.ks:949
+msgctxt "page66.2"
+msgid "Since I was important to her, she gave me a large debt.”"
+msgstr "Onun için önemli olduğumdan bana büyük bir borç verdi.”"
+
+#. ses: CTY0214_SAK_0279d  (Sakura)
+#: 街編・2日目-14.ks:955
+msgctxt "page67.0"
+msgid "“That's what I was thinking when she told me with a deadly serious face, \"Make sure you pay it back no matter what, Sakura.\""
+msgstr "“Bana dünyanın en ciddi suratıyla, “Ne olursa olsun mutlaka geri öde, Sakura,” dediğinde ben de bunu düşünmüştüm."
+
+#. ses: CTY0214_SAK_0279e  (Sakura)
+#: 街編・2日目-14.ks:956
+msgctxt "page67.1"
+msgid "Ah, Nee-san will remember me forever, so she gave me a big loan that's too much for me to repay.”"
+msgstr "Ah, Nee-san beni sonsuza dek hatırlayacak diye; o yüzden ödeyemeyeceğim kadar büyük bir borç verdi bana.”"
+
+#. ses: CTY0214_SAK_0279f  (Sakura)
+#: 街編・2日目-14.ks:962
+msgctxt "page68.0"
+msgid "“So that's why she keeps putting you in her debt too, I think.”"
+msgstr "“Sana da sürekli borç yazmasının sebebi bu bence.”"
+
+#. ses: CTY0214_SHI_027a0  (Shirou)
+#: 街編・2日目-14.ks:964
+msgctxt "page68.1"
+msgid "“S-So that's how it was... And here I thought that it was just shameful of me, causing trouble for her and owing her all the time...”"
+msgstr "“D-Demek öyleymiş... Ben de ona sürekli zahmet verip borçlanmam utanç verici diye düşünüyordum...”"
+
+#. ses: CTY0214_SAK_027a1  (Sakura)
+#: 街編・2日目-14.ks:969
+msgctxt "page69.0"
+msgid "“Ah, but on the other hand, having her owe you is even more impressive, isn't it?"
+msgstr "“Ah, ama öte yandan, onu sana borçlu bırakmak daha da etkileyici, değil mi?"
+
+#. ses: CTY0214_SAK_027a2  (Sakura)
+#: 街編・2日目-14.ks:970
+msgctxt "page69.1"
+msgid "If you don't get her to sign something like an IOU, she won't fully honor it later.”"
+msgstr "Ona senet falan imzalatmazsan sonradan borcunu tam ödemez.”"
+
+#: 街編・2日目-14.ks:974
+msgctxt "page70.0"
+msgid "I have a feeling you'd need more like a notarized document or a court order... You're dealing with Tohsaka here."
+msgstr "Bence noter onaylı belge ya da mahkeme kararı gibi bir şey gerekir... Karşındaki Tohsaka sonuçta."
+
+#. ses: CTY0214_SAK_027a3  (Sakura)
+#: 街編・2日目-14.ks:980
+msgctxt "page71.0"
+msgid "“I've got to keep learning, and, just once, say[waitvoice time=4500][chgfg textoff=0 storage=桜私服08k(中) time=200] \"You owe me, Nee-san!\""
+msgstr "“Öğrenmeye devam etmeliyim, hem bir kerecik olsun[waitvoice time=4500][chgfg textoff=0 storage=桜私服08k(中) time=200] “Bana borçlusun, Nee-san!”"
+
+#. ses: CTY0214_SAK_027a4  (Sakura)
+#: 街編・2日目-14.ks:981
+msgctxt "page71.1"
+msgid "...or something like that.”"
+msgstr "...gibi bir şey diyebilmeliyim.”"
+
+#. ses: CTY0214_SHI_027a5  (Shirou)
+#: 街編・2日目-14.ks:983
+msgctxt "page71.2"
+msgid "“...Probably will at this rate. Keep this conversation a secret from Tohsaka, okay?”"
+msgstr "“...Bu gidişle diyeceksin galiba. Bu konuşma Tohsaka'dan sır kalsın, tamam mı?”"
+
+#. ses: CTY0214_SAK_027a6  (Sakura)
+#: 街編・2日目-14.ks:986
+msgctxt "page71.3"
+msgid "“Right, she'd definitely get mad if she knew.”"
+msgstr "“Doğru, öğrenirse kesin kızar.”"
+
+#: 街編・2日目-14.ks:993
+msgctxt "page72.0"
+msgid "We share a bit of a laugh."
+msgstr "Birlikte hafifçe gülüşüyoruz."
+
+#: 街編・2日目-14.ks:994
+msgctxt "page72.1"
+msgid "I have a feeling I've come to understand one of Tohsaka's more complex sides a bit more now."
+msgstr "Tohsaka'nın karmaşık yanlarından birini artık biraz daha iyi anladığımı hissediyorum."
+
+#: 街編・2日目-14.ks:995
+msgctxt "page72.2"
+msgid "[line len=3]So."
+msgstr "[line len=3]Eee."
+
+#. ses: CTY0214_RAD_027a7  (Rider)
+#: 街編・2日目-14.ks:1006
+msgctxt "page73.0"
+msgid "“Sakura, there's something I want to ask you[line len=3]”"
+msgstr "“Sakura, sana sormak istediğim bir şey var[line len=3]”"
+
+#. ses: CTY0214_SAK_027a8  (Sakura)
+#: 街編・2日目-14.ks:1009
+msgctxt "page73.1"
+msgid "“Ah...[waitvoice time=100][chgfg textoff=0 storage=桜私服08h(中) time=300] That's right, there's still cleaning to do!”"
+msgstr "“Ah...[waitvoice time=100][chgfg textoff=0 storage=桜私服08h(中) time=300] Doğru ya, daha temizlik var!”"
+
+#. ses: CTY0214_SHI_027a9  (Shirou)
+#: 街編・2日目-14.ks:1011
+msgctxt "page73.2"
+msgid "“Oh crap, at this rate, the sun will set before we're done...”"
+msgstr "“Eyvah, bu gidişle bitirmeden güneş batacak...”"
+
+#. ses: CTY0214_SAK_027aa  (Sakura)
+#: 街編・2日目-14.ks:1014
+msgctxt "page73.3"
+msgid "“Alright, let's make this extra efficient, Senpai!”"
+msgstr "“Hadi o zaman, bunu ekstra verimli yapalım, Senpai!”"
+
+#. ses: CTY0214_SAK_027ab  (Sakura)
+#: 街編・2日目-14.ks:1027
+msgctxt "page74.0"
+msgid "“[line len=3]Anfang Mittelstand.”"
+msgstr "“[line len=3]Anfang Mittelstand.”"
+
+#. ses: CTY0214_SAK_027ac  (Sakura)
+#: 街編・2日目-14.ks:1033
+msgctxt "page75.0"
+msgid "“......Did it work? Rider?”"
+msgstr "“......İşe yaradı mı? Rider?”"
+
+#. ses: CTY0214_RAD_027ad  (Rider)
+#: 街編・2日目-14.ks:1036
+msgctxt "page75.1"
+msgid "“Yes, well done.”"
+msgstr "“Evet, aferin.”"
+
+#: 街編・2日目-14.ks:1037
+msgctxt "page75.2"
+msgid "And thus the Tohsaka household cleaning comes to an end."
+msgstr "Tohsaka evinin temizliği de böylece sona eriyor."
+
+#. ses: CTY0214_SAK_027ae  (Sakura)
+#: 街編・2日目-14.ks:1046
+msgctxt "page76.0"
+msgid "“Good work, everyone!”"
+msgstr "“Elinize sağlık, herkes!”"
+
+#. ses: CTY0214_SHI_027af  (Shirou)
+#: 街編・2日目-14.ks:1048
+msgctxt "page76.1"
+msgid "“The three of you were a great help, I'm much obliged.”"
+msgstr "“Üçünüz de çok yardımcı oldunuz, minnettarım.”"
+
+#. ses: CTY0214_SAV_027b0  (Saber)
+#: 街編・2日目-14.ks:1051
+msgctxt "page76.2"
+msgid "“No, it is nothing. You too, Shirou, good work today.”"
+msgstr "“Hayır, lafı bile olmaz. Sen de Shirou, bugün elinden geleni yaptın.”"
+
+#. ses: CTY0214_RAD_027b1  (Rider)
+#: 街編・2日目-14.ks:1054
+msgctxt "page76.3"
+msgid "“Yes. After all, you ended up helping everyone anyway.”"
+msgstr "“Evet. Ne de olsa sonunda yine herkese yardım ettiniz.”"
+
+#: 街編・2日目-14.ks:1060
+msgctxt "page77.0"
+msgid "We leave the now empty Tohsaka residence behind us."
+msgstr "Artık boşalmış olan Tohsaka konağını arkamızda bırakıyoruz."
+
+#: 街編・2日目-14.ks:1061
+msgctxt "page77.1"
+msgid "Who knows when its master will return. But until then, keeping it sparkling clean is our job."
+msgstr "Sahibinin ne zaman döneceğini kim bilir. Ama o güne kadar evi pırıl pırıl tutmak bizim işimiz."
+

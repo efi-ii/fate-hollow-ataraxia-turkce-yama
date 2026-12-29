@@ -1,0 +1,301 @@
+# Fate/hollow ataraxia - ランサー港-10.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha ランサー港-10.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ランサー港-10.ks:5
+msgctxt "page0.0"
+msgid "The sky is clear."
+msgstr "Gökyüzü açık."
+
+#: ランサー港-10.ks:6
+msgctxt "page0.1"
+msgid "The autumn mood is covered up by the intense sunlight."
+msgstr "Sonbahar havasını keskin güneş ışığı örtüyor."
+
+#: ランサー港-10.ks:7
+msgctxt "page0.2"
+msgid "The soft ocean breeze gently caresses my face. Only the screeching of seagulls breaks the peaceful silence of the docks."
+msgstr "Yumuşak deniz meltemi yüzümü usulca okşuyor. Rıhtımın huzurlu sessizliğini yalnızca martıların çığlıkları bozuyor."
+
+#: ランサー港-10.ks:8
+msgctxt "page0.3"
+msgid "Without argument, this is a perfect location."
+msgstr "Tartışmasız, burası kusursuz bir yer."
+
+#: ランサー港-10.ks:9
+msgctxt "page0.4"
+msgid "...As if this harbor was a symbol of the peaceful city of Fuyuki. However..."
+msgstr "...Sanki bu liman huzurlu Fuyuki şehrinin sembolü gibi. Ancak..."
+
+#: ランサー港-10.ks:17
+msgctxt "page1.0"
+msgid "Right now, it is bustling like both New Year's and Lantern Festival put together...!"
+msgstr "Şu anda hem Yeni Yıl hem Fener Festivali bir aradaymış gibi kaynıyor...!"
+
+#. ses: LANCR10_SHI_004d3  (Shirou)
+#: ランサー港-10.ks:22
+msgctxt "page1.1"
+msgid "“...Wait, there's moooore!!?”"
+msgstr "“...Dur, dahası mı vaaaar!!?”"
+
+#: ランサー港-10.ks:24
+msgctxt "page1.2"
+msgid "Not to mention who... No, WHAT more."
+msgstr "Hem kim olduğunu... Hayır, dahası NE olduğunu saymıyorum bile."
+
+#: ランサー港-10.ks:25
+msgctxt "page1.3"
+msgid "This silhoutte waving his high-grade rod like a \"big catch\" banner is, without a trace of doubt...!"
+msgstr "Lüks oltasını “bol av” flaması gibi sallayan bu silüet, en ufak şüpheye yer bırakmadan...!"
+
+#. ses: LANCR10_OTK_004d4  (OTK)
+#: ランサー港-10.ks:29
+msgctxt "page2.0"
+msgid "“Whoa, amazing! Gil, that a fish!? That's a fish! Whoa, fishiiiiie! Gimme one!”"
+msgstr "“Vaay, süper! Gil, o balık mı!? O bir balık! Vay, balııııık! Bir tane de bana ver!”"
+
+#. ses: LANCR10_OTQ_004d5  (OTQ)
+#: ランサー港-10.ks:31
+msgctxt "page2.1"
+msgid "“Gil, Gil, rod #3 is shaking, can I pull it up?”"
+msgstr "“Gil, Gil, 3 numaralı olta sallanıyor, çekebilir miyim?”"
+
+#. ses: LANCR10_OTG_004d6  (OTG)
+#: ランサー港-10.ks:33
+msgctxt "page2.2"
+msgid "“Ah, the guy over there, his rod is so cheap. Gil's golden rods look so cool! Bit silly, maybe.”"
+msgstr "“Aa, şuradaki adamın oltası ne kadar ucuz. Gil'in altın oltaları çok havalı! Biraz da saçma galiba.”"
+
+#. ses: LANCR10_OTS_004d7  (OTS)
+#: ランサー港-10.ks:35
+msgctxt "page2.3"
+msgid "“Gil, where is this week's Ju■p manga?”"
+msgstr "“Gil, bu haftanın Ju■p mangası nerede?”"
+
+#. ses: LANCR10_OTL_004d8  (OTL)
+#: ランサー港-10.ks:37
+msgctxt "page2.4"
+msgid "“Amazing, you caught so many! Gil, can I throw that fish at that guy back there?”"
+msgstr "“Süper, ne çok yakalamışsın! Gil, şu balığı arkadaki herife atabilir miyim?”"
+
+#. ses: LANCR10_GIL_004d9  (Gilgamesh)
+#: ランサー港-10.ks:49
+msgctxt "page3.0"
+msgid "“Hahaha, be quiet, you mongrels. You're bothering the losers around you."
+msgstr "“Hahaha, susun bakalım melezler. Etraftaki ezikleri rahatsız ediyorsunuz."
+
+#. ses: LANCR10_GIL_004da  (Gilgamesh)
+#: ランサー港-10.ks:52
+msgctxt "page3.1"
+msgid "It's fine, Jirou,[waitvoice time=1649] not just one fish, you may take ten or twenty. [waitvoice time=6322]Mimi, there is nothing to be afraid of. I won't get angry, so go ahead and pull it. [waitvoice time=10827][chgfg textoff=0 time=300 storage=ギル私服b01b(遠)]Imahisa, I won't get upset from hearing the obvious.[waitvoice time=15091] But I like your taste, you may go and buy some popsicles with this. [waitvoice time=19642][chgfg textoff=0 time=300 storage=ギル私服b01a(遠)]Kanta, wait until I finish reading my Ju■p first. [waitvoice time=23002]Kouta, that is a mad dog, be careful when you hit him.”"
+msgstr "Sorun değil Jirou,[waitvoice time=1649] bir tane değil, on yirmi balık alabilirsin. [waitvoice time=6322]Mimi, korkacak bir şey yok. Kızmam, hadi çek. [waitvoice time=10827][chgfg textoff=0 time=300 storage=ギル私服b01b(遠)]Imahisa, bariz olanı duymaktan alınmam.[waitvoice time=15091] Ama zevkini beğendim, bununla gidip dondurma alabilirsin. [waitvoice time=19642][chgfg textoff=0 time=300 storage=ギル私服b01a(遠)]Kanta, önce Ju■p'umu bitirmemi bekle. [waitvoice time=23002]Kouta, o kuduz bir köpek, ona vururken dikkat et.”"
+
+#. ses: LANCR10_SHI_004db  (Shirou)
+#: ランサー港-10.ks:59
+msgctxt "page4.0"
+msgid "“...Who?”"
+msgstr "“...Kim?”"
+
+#: ランサー港-10.ks:60
+msgctxt "page4.1"
+msgid "Um..."
+msgstr "Şey..."
+
+#: ランサー港-10.ks:61
+msgctxt "page4.2"
+msgid "I guess... that's... the children's... hero?"
+msgstr "Galiba... bu... çocukların... kahramanı?"
+
+#. ses: LANCR10_GIL_004dc  (Gilgamesh)
+#: ランサー港-10.ks:67
+msgctxt "page5.0"
+msgid "“But what a letdown. I heard there was someone here who called himself the \"best\", and what do I see instead? Some guard dog and a faker. Nothing to compare to a king like myself!”"
+msgstr "“Ama ne hayal kırıklığı. Burada kendine “en iyi” diyen biri olduğunu duymuştum, oysa ne görüyorum? Bir bekçi köpeği ile bir taklitçi. Benim gibi bir kralla boy ölçüşecek bir şey yok!”"
+
+#. ses: LANCR10_GIL_0100  (Gilgamesh)
+#: ランサー港-10.ks:69
+msgctxt "page5.1"
+msgid "Ahaha, the hero laughs happily."
+msgstr "Ahaha, diye neşeyle gülüyor kahraman."
+
+#: ランサー港-10.ks:70
+msgctxt "page5.2"
+msgid "From time to time, the kids pull on his cheek or hair."
+msgstr "Arada bir çocuklar yanağını ya da saçını çekiştiriyor."
+
+#. ses: LANCR10_ARC_004dd  (Archer)
+#: ランサー港-10.ks:78
+msgctxt "page6.0"
+msgid "“Hmph. Relying on numbers to win like always? And then you go and shamelessly spend big bucks on the latest equipment."
+msgstr "“Hıh. Her zamanki gibi sayıya güvenerek mi kazanacaksın? Üstüne utanmadan en yeni ekipmana servet harcıyorsun."
+
+#. ses: LANCR10_ARC_004de  (Archer)
+#: ランサー港-10.ks:80
+msgctxt "page6.1"
+msgid "...What a disappointment. Relying on tools, how lousy of you, King of Heroes...!”"
+msgstr "...Ne hayal kırıklığı. Aletlere bel bağlamak, ne acınası, Kahramanlar Kralı...!”"
+
+#: ランサー港-10.ks:81
+msgctxt "page6.2"
+msgid "Surrounded by children, the red man defiantly pulls in another fish."
+msgstr "Çocukların arasında kalan kızıllı adam meydan okurcasına bir balık daha çekiyor."
+
+#: ランサー港-10.ks:82
+msgctxt "page6.3"
+msgid "Wait, [large]you're one to talk.[rf]"
+msgstr "Dur, [large]bunu söyleyen sen misin.[rf]"
+
+#. ses: LANCR10_GIL_004df  (Gilgamesh)
+#: ランサー港-10.ks:86
+msgctxt "page7.0"
+msgid "“Oh? But you're using a special-order Fu■ce Super Auto-motion reel yourself, are you not?"
+msgstr "“Öyle mi? Ama sen de özel sipariş bir Fu■ce Süper Oto-hareketli makara kullanmıyor musun?"
+
+#. ses: LANCR10_GIL_004e0  (Gilgamesh)
+#: ランサー港-10.ks:88
+msgctxt "page7.1"
+msgid "Interesting. But even though your reel is better, my rod is still the best of the best. Let us compete and see whose equipment is superior, you lowlife...!”"
+msgstr "İlginç. Ama senin makaran daha iyi olsa da benim oltam yine en iyisinin en iyisi. Yarışalım da kimin ekipmanı üstünmüş görelim, aşağılık herif...!”"
+
+#. ses: LANCR10_ARC_004e1  (Archer)
+#: ランサー港-10.ks:91
+msgctxt "page7.2"
+msgid "“T-That's the legendary Gamak■tsu Thunder 2006...!!!"
+msgstr "“B-Bu efsanevi Gamak■tsu Thunder 2006...!!!"
+
+#. ses: LANCR10_ARC_004e2  (Archer)
+#: ランサー港-10.ks:93
+msgctxt "page7.3"
+msgid "The rod whose production was canceled during test phase, how did a bastard like you...!?”"
+msgstr "Test aşamasında üretimi iptal edilen o olta, senin gibi bir pislik nasıl...!?”"
+
+#. ses: LANCR10_OTG_004e3  (OTG)
+#: ランサー港-10.ks:104
+msgctxt "page8.0"
+msgid "“Oh, that's my dad's. Gil said that if I can steal it, we'll play together.”"
+msgstr "“Aa, o benim babamın. Gil çalabilirsem birlikte oynarız dedi.”"
+
+#: ランサー港-10.ks:105
+msgctxt "page8.1"
+msgid "\"Yaaay,\" laugh the kids."
+msgstr "“Yaşasıııın,” diye gülüyor çocuklar."
+
+#. ses: LANCR10_RAN_004e4  (Lancer)
+#: ランサー港-10.ks:108
+msgctxt "page8.2"
+msgid "And then there's the blue guy who still hasn't said anything."
+msgstr "Bir de hala tek kelime etmemiş olan mavi adam var."
+
+#. ses: LANCR10_ARC_004e5  (Archer)
+#: ランサー港-10.ks:118
+msgctxt "page9.0"
+msgid "“Bastard...! I can't believe these innocent children are being used by you! And you call yourself a Heroic Spirit...!"
+msgstr "“Pislik...! Bu masum çocukların senin tarafından kullanıldığına inanamıyorum! Bir de kendine Kahraman Ruh diyorsun...!"
+
+#. ses: LANCR10_ARC_004e6  (Archer)
+#: ランサー港-10.ks:120
+msgctxt "page9.1"
+msgid "Fine, winner keeps the rod, how about it!?”"
+msgstr "Tamam, oltayı kazanan alır, ne dersin!?”"
+
+#. ses: LANCR10_GIL_004e7  (Gilgamesh)
+#: ランサー港-10.ks:122
+msgctxt "page9.2"
+msgid "“As you wish!"
+msgstr "“Nasıl istersen!"
+
+#. ses: LANCR10_GIL_004e8  (Gilgamesh)
+#: ランサー港-10.ks:124
+msgctxt "page9.3"
+msgid "Even though I don't want your bootlegged rod, I'll be keeping that reel if I win!”"
+msgstr "Korsan malı oltanı istemiyorum ama kazanırsam o makarayı alırım!”"
+
+#. ses: LANCR10_OTG_004e9  (OTG)
+#: ランサー港-10.ks:128
+msgctxt "page10.0"
+msgid "“Awesome! Gil vs. a pro fisher guy! You don't see this stuff every day! I'm going to call my dad over!”"
+msgstr "“Süper! Gil profesyonel balıkçıya karşı! Böyle şey her gün görülmez! Babamı çağıracağım!”"
+
+#. ses: LANCR10_OTL_004ea  (OTL)
+#: ランサー港-10.ks:130
+msgctxt "page10.1"
+msgid "“Don't lose, go get him! Good luck, red guy!”"
+msgstr "“Kaybetme, hakla onu! Bol şans, kızıllı adam!”"
+
+#. ses: LANCR10_OTK_004eb  (OTK)
+#: ランサー港-10.ks:132
+msgctxt "page10.2"
+msgid "“I'm telling you, no filefish or yellowtail, catch flatfish, flat-fish! But don't catch octopuses like the guy behind you!”"
+msgstr "“Söylüyorum bak, dikenli balık ya da sarıkuyruk değil, dil balığı tut, dil ba-lı-ğı! Ama arkandaki adam gibi ahtapot yakalama!”"
+
+#. ses: LANCR10_OTS_004ec  (OTS)
+#: ランサー港-10.ks:134
+msgctxt "page10.3"
+msgid "“Hey, hey Gil. That's great, but, hurry, read the Ju■p!”"
+msgstr "“Hey, hey Gil. Harika ama çabuk, Ju■p'u oku!”"
+
+#: ランサー港-10.ks:140
+msgctxt "page11.0"
+msgid "The harbor's tranquility is now nowhere to be found."
+msgstr "Limanın huzurundan artık eser yok."
+
+#: ランサー港-10.ks:141
+msgctxt "page11.1"
+msgid "The King of Heroes, popular beyond all expectations, and the red guy, also somehow liked by the kids."
+msgstr "Beklentilerin çok ötesinde popüler Kahramanlar Kralı ve nedense çocukların yine de sevdiği kızıllı adam."
+
+#: ランサー港-10.ks:142
+msgctxt "page11.2"
+msgid "And..."
+msgstr "Ve..."
+
+#. ses: LANCR10_OTQ_004ed  (OTQ)
+#: ランサー港-10.ks:148
+msgctxt "page12.0"
+msgid "“Onii-chan, are you catching any?”"
+msgstr "“Onii-chan, bir şey yakalayabiliyor musun?”"
+
+#. ses: LANCR10_RAN_004ee  (Lancer)
+#: ランサー港-10.ks:154
+msgctxt "page12.1"
+msgid "“......Please. Give me back my paradise.”"
+msgstr "“......Lütfen. Cennetimi bana geri verin.”"
+
+#: ランサー港-10.ks:155
+msgctxt "page12.2"
+msgid "...Lancer Nii-san, hanging his head like it's the end of the world."
+msgstr "...Lancer Nii-san, dünyanın sonu gelmiş gibi başını öne eğiyor."
+
+#. ses: LANCR10_SHI_004ef  (Shirou)
+#: ランサー港-10.ks:159
+msgctxt "page13.0"
+msgid "“...Let's go back. This is no longer a place for the ordinary folk...”"
+msgstr "“...Geri dönelim. Burası artık sıradan insanlara göre bir yer değil...”"
+
+#: ランサー港-10.ks:161
+msgctxt "page13.1"
+msgid "I leave the harbor behind."
+msgstr "Limanı ardımda bırakıyorum."
+
+#: ランサー港-10.ks:162
+msgctxt "page13.2"
+msgid "Looking up, the sky's brightness hurts my eyes a little."
+msgstr "Yukarı bakınca gökyüzünün parlaklığı gözlerimi biraz acıtıyor."
+
+#: ランサー港-10.ks:163
+msgctxt "page13.3"
+msgid "Alas..."
+msgstr "Heyhat..."
+
+#: ランサー港-10.ks:164
+msgctxt "page13.4"
+msgid "At least Lancer's lost paradise shall stay forever in my memories[line len=3]"
+msgstr "En azından Lancer'ın kayıp cenneti anılarımda sonsuza dek yaşayacak[line len=3]"
+

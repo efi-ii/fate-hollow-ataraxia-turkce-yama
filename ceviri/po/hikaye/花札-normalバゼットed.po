@@ -1,0 +1,221 @@
+# Fate/hollow ataraxia - 花札-normalバゼットed.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normalバゼットed.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 花札-normalバゼットed.ks:10
+msgctxt "page0.0"
+msgid "「Phew, we finally made it.」"
+msgstr "「Ohh, nihayet bitti.」"
+
+#: 花札-normalバゼットed.ks:13
+msgctxt "page1.0"
+msgid "「...[se storage=se551.wav]For now, that's the end of it."
+msgstr "「...[se storage=se551.wav]Şimdilik bu işin sonu."
+
+#: 花札-normalバゼットed.ks:14
+msgctxt "page1.1"
+msgid "Farewell, surrogate priest. Even after you have revealed your true colors to me, I will continue to respect your strength.」"
+msgstr "Elveda, vekil rahip. Gerçek yüzünü bana göstermiş olsan da gücüne saygı duymaya devam edeceğim.」"
+
+#: 花札-normalバゼットed.ks:17
+msgctxt "page2.0"
+msgid "「You'll laugh off and forgive a minor weakness like this, won't you?」"
+msgstr "「Böyle küçük bir zaafı gülüp geçer, affedersin, değil mi?」"
+
+#: 花札-normalバゼットed.ks:19
+msgctxt "page2.1"
+msgid "「Heey, are you done with the bath!?"
+msgstr "「Heey, banyon bitti mi!?"
+
+#: 花札-normalバゼットed.ks:20
+msgctxt "page2.2"
+msgid "If you're done praying, I'll be coming in now!」"
+msgstr "Duan bittiyse ben de geliyorum!」"
+
+#: 花札-normalバゼットed.ks:23
+msgctxt "page3.0"
+msgid "『Kii! Ukikii!』"
+msgstr "『Kii! Ukikii!』"
+
+#: 花札-normalバゼットed.ks:26
+msgctxt "page3.1"
+msgid "「Ukikii?」"
+msgstr "「Ukikii?」"
+
+#: 花札-normalバゼットed.ks:30
+msgctxt "page3.2"
+msgid "「Hey, now wait a moment!"
+msgstr "「Hey, bir dakika bekle!"
+
+#: 花札-normalバゼットed.ks:32
+msgctxt "page3.3"
+msgid "Who said you could...!」"
+msgstr "Sana kim dedi ki...!」"
+
+#: 花札-normalバゼットed.ks:35
+msgctxt "page3.4"
+msgid "「Can't hear ya!"
+msgstr "「Duyamıyorum!"
+
+#: 花札-normalバゼットed.ks:38
+msgctxt "page3.5"
+msgid "'Sides, this is a mixed bath! Where else is a guy supposed to go!?」"
+msgstr "Hem burası karma banyo! Bir erkek başka nereye gitsin ki!?」"
+
+#: 花札-normalバゼットed.ks:41
+msgctxt "page4.0"
+msgid "『Kii! Kiki, shashasha!』"
+msgstr "『Kii! Kiki, shashasha!』"
+
+#: 花札-normalバゼットed.ks:45
+msgctxt "page4.1"
+msgid "「Wait, Angra...!」"
+msgstr "「Dur, Angra...!」"
+
+#: 花札-normalバゼットed.ks:50
+msgctxt "page4.2"
+msgid "「T-T-Towel, towel...!」"
+msgstr "「H-H-Havlu, havlu...!」"
+
+#: 花札-normalバゼットed.ks:53
+msgctxt "page4.3"
+msgid "「Kekeke, too naive, and too late! Now I'm gonna push you down and... Wait, [hffacechg chara=アヴェンジャー face=呆 layer=1 time=200][hfangry layer=1][hfquake layer=message1 time=600 vmax=5 hmax=5 wait=0]whaat!?」"
+msgstr "「Kekeke, çok safsın ve artık çok geç! Şimdi seni yere devirip... Dur, [hffacechg chara=アヴェンジャー face=呆 layer=1 time=200][hfangry layer=1][hfquake layer=message1 time=600 vmax=5 hmax=5 wait=0]neeee!?」"
+
+#: 花札-normalバゼットed.ks:69
+msgctxt "page5.0"
+msgid "「T-The world's gone dark!?"
+msgstr "「D-Dünya karardı!?"
+
+#: 花札-normalバゼットed.ks:71
+msgctxt "page5.1"
+msgid "Could this be the promised time, already!?」"
+msgstr "Yoksa vaat edilen vakit çoktan geldi mi!?」"
+
+#: 花札-normalバゼットed.ks:75
+msgctxt "page5.2"
+msgid "「Kii. Kikiki, kii.」"
+msgstr "「Kii. Kikiki, kii.」"
+
+#: 花札-normalバゼットed.ks:76
+msgctxt "page5.3"
+msgid "(Translation: Are you quite safe, o beautiful young lady? Please do forgive the ill manners of my brethren.)"
+msgstr "(Çeviri: İyi misiniz, ey güzel genç hanım? Hemcinslerimin görgüsüzlüğünü lütfen bağışlayın.)"
+
+#: 花札-normalバゼットed.ks:83
+msgctxt "page6.0"
+msgid "「Ah, whew... Y-You came at the right time, but[line len=3][small]Is this a new type of predator?[rf]」"
+msgstr "「Ah, ohh... T-Tam zamanında geldiniz ama[line len=3][small]Bu yeni bir yırtıcı türü mü?[rf]」"
+
+#: 花札-normalバゼットed.ks:88
+msgctxt "page6.1"
+msgid "「Guh, how dare you...!"
+msgstr "「Guh, bu ne cüret...!"
+
+#: 花札-normalバゼットed.ks:90
+msgctxt "page6.2"
+msgid "Let go, you filthy monkeys!」"
+msgstr "Bırakın beni, sizi pis maymunlar!」"
+
+#: 花札-normalバゼットed.ks:94
+msgctxt "page6.3"
+msgid "「Kii, ukikii.」"
+msgstr "「Kii, ukikii.」"
+
+#: 花札-normalバゼットed.ks:95
+msgctxt "page6.4"
+msgid "(Translation: Dude, you're tiny. I'm disappointed.)"
+msgstr "(Çeviri: Dostum, küçücükmüşsün. Hayal kırıklığına uğradım.)"
+
+#: 花札-normalバゼットed.ks:98
+msgctxt "page6.5"
+msgid "「[line len=3]Oho.」"
+msgstr "「[line len=3]Oho.」"
+
+#: 花札-normalバゼットed.ks:108
+msgctxt "page7.0"
+msgid "「Hey, where are you looking, you dumb macaque!"
+msgstr "「Hey, nereye bakıyorsun sen, seni aptal makak!"
+
+#: 花札-normalバゼットed.ks:110
+msgctxt "page7.1"
+msgid "And besides, it's not ready for battle yet! I'm the type that gets huge later!」"
+msgstr "Hem daha savaşa hazır değil ki! Ben sonradan büyüyen tiplerdenim!」"
+
+#: 花札-normalバゼットed.ks:113
+msgctxt "page7.2"
+msgid "「Ki.」"
+msgstr "「Ki.」"
+
+#: 花札-normalバゼットed.ks:114
+msgctxt "page7.3"
+msgid "(Translation: Fufufu. That's what all guys with no self-confidence say.)"
+msgstr "(Çeviri: Fufufu. Kendine güveni olmayan bütün erkekler böyle der.)"
+
+#: 花札-normalバゼットed.ks:116
+msgctxt "page7.4"
+msgid "「.................... ...................... ...............[hffacechg chara=バゼット face=ニヤリ layer=1 time=200][se storage=se063.wav][hfsigh layer=1]I see.」"
+msgstr "「.................... ...................... ...............[hffacechg chara=バゼット face=ニヤリ layer=1 time=200][se storage=se063.wav][hfsigh layer=1]Anlıyorum.」"
+
+#: 花札-normalバゼットed.ks:118
+msgctxt "page7.5"
+msgid "「What's with that sympathetic response!?"
+msgstr "「O acıyan tepki de ne!?"
+
+#: 花札-normalバゼットed.ks:123
+msgctxt "page7.6"
+msgid "Geh, I've been soileeeedddd!! Soiled like never before!」"
+msgstr "Iyy, kirletildiiim!! Hiç olmadığım kadar kirletildim!」"
+
+#: 花札-normalバゼットed.ks:126
+msgctxt "page7.7"
+msgid "「Kii. Kikii」(Translation: Do not bother, mademoiselle. We will be removing this insolent dog shortly, so please take your time.)"
+msgstr "「Kii. Kikii」(Çeviri: Zahmet etmeyin, matmazel. Bu küstah köpeği birazdan buradan alacağız, lütfen rahatınıza bakın.)"
+
+#: 花札-normalバゼットed.ks:128
+msgctxt "page7.8"
+msgid "「O-Okay... Thanks.」"
+msgstr "「P-Peki... Teşekkürler.」"
+
+#: 花札-normalバゼットed.ks:133
+msgctxt "page7.9"
+msgid "「Wha, there's more of these guys...!?"
+msgstr "「N-Ne, bunlardan daha da mı var...!?"
+
+#: 花札-normalバゼットed.ks:134
+msgctxt "page7.10"
+msgid "Me!? [hfangry layer=1][se storage=se555.wav]Could it actually be me!?"
+msgstr "Ben mi!? [hfangry layer=1][se storage=se555.wav]Yoksa gerçekten ben miyim!?"
+
+#: 花札-normalバゼットed.ks:135
+msgctxt "page7.11"
+msgid "So you couldn't forgive me for stealing your thunder!?」"
+msgstr "Yani şovunuzu çaldığım için beni affedemediniz ha!?」"
+
+#: 花札-normalバゼットed.ks:137
+msgctxt "page7.12"
+msgid "「..................A-As expected of Angra."
+msgstr "「..................A-Angra'dan da bu beklenirdi."
+
+#: 花札-normalバゼットed.ks:141
+msgctxt "page7.13"
+msgid "To be attacked by the remains of your own kind, and as brutally as that[line len=3]Even this Servant of mine ought to be terrified.」"
+msgstr "Kendi türünün artıkları tarafından, hem de bu kadar vahşice saldırıya uğramak[line len=3]Benim Hizmetkarım bile dehşete kapılmalı.」"
+
+#: 花札-normalバゼットed.ks:145
+msgctxt "page8.0"
+msgid "「...And on that note."
+msgstr "「...Madem öyle."
+
+#: 花札-normalバゼットed.ks:146
+msgctxt "page8.1"
+msgid "I guess [hfsweat layer=1]I should help him out, shouldn't I...?」"
+msgstr "Galiba [hfsweat layer=1]ona yardım etmeliyim, değil mi...?」"
+

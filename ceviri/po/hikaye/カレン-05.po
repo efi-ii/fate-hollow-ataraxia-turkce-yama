@@ -1,0 +1,1210 @@
+# Fate/hollow ataraxia - カレン-05.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha カレン-05.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: カレン-05.ks:11
+msgctxt "page0.0"
+msgid "There's nothing to do at the church."
+msgstr "Kilisede yapacak bir şey yok."
+
+#: カレン-05.ks:12
+msgctxt "page0.1"
+msgid "Emiya Shirou should have no more [move textoff=0 time=300 path=(0,0,255)(0,0,0) storage=fd12 accel=0]unfinished business over there."
+msgstr "Emiya Shirou'nun orada [move textoff=0 time=300 path=(0,0,255)(0,0,0) storage=fd12 accel=0]yarım kalmış bir işi olmamalı."
+
+#. ses: KAREN05_SHI_001ad  (Shirou)
+#: カレン-05.ks:17
+msgctxt "page1.0"
+msgid "“...Well, at this point one or two more detours couldn't hurt.”"
+msgstr "“...Neyse, bu noktada bir iki yol daha sapmaktan zarar gelmez.”"
+
+#: カレン-05.ks:19
+msgctxt "page1.1"
+msgid "I'll just waste some time."
+msgstr "Biraz vakit öldüreyim."
+
+#: カレン-05.ks:20
+msgctxt "page1.2"
+msgid "Everything just piled on one after another so quickly, both my mind and body are fatigued."
+msgstr "Her şey birbiri ardına öyle hızlı üst üste bindi ki hem zihnim hem bedenim yorgun."
+
+#: カレン-05.ks:21
+msgctxt "page1.3"
+msgid "It might be a poor motive, but I'll have that woman impart me with some of her vitality again."
+msgstr "Kötü bir niyet olabilir ama o kadından canlılığının bir kısmını yine bana aktarmasını sağlayacağım."
+
+#. ses: KAREN05_KAR_001ae  (Caren)
+#: カレン-05.ks:41
+msgctxt "page2.0"
+msgid "“[line len=6]Eh?”"
+msgstr "“[line len=6]Ha?”"
+
+#: カレン-05.ks:42
+msgctxt "page2.1"
+msgid "The music abruptly stops."
+msgstr "Müzik birden kesiliyor."
+
+#: カレン-05.ks:43
+msgctxt "page2.2"
+msgid "Caren vacantly stares at me as if she had just seen a ghost."
+msgstr "Caren, hayalet görmüş gibi boş boş bana bakıyor."
+
+#. ses: KAREN05_SHI_001af  (Shirou)
+#: カレン-05.ks:47
+msgctxt "page3.0"
+msgid "“...Why're you stopping? You haven't stopped for anything even once until now.”"
+msgstr "“...Neden duruyorsun? Şimdiye kadar hiçbir şey için bir kez bile durmadın.”"
+
+#: カレン-05.ks:48
+msgctxt "page3.1"
+msgid "Returning her stare, I take my usual seat."
+msgstr "Bakışına karşılık verip her zamanki yerime oturuyorum."
+
+#: カレン-05.ks:49
+msgctxt "page3.2"
+msgid "Having come all this way, even this pew was comfortable."
+msgstr "Ta buraya kadar geldikten sonra bu sıra bile rahat geldi."
+
+#. ses: KAREN05_SHI_001b0  (Shirou)
+#: カレン-05.ks:53
+msgctxt "page4.0"
+msgid "“Heeey, whats wrong, why don't you keep going? Don't mind me and just play like you always do. I'll wait until the end.”"
+msgstr "“Heeey, ne oldu, niye devam etmiyorsun? Bana aldırma, her zaman çaldığın gibi çal. Sonuna kadar beklerim.”"
+
+#: カレン-05.ks:54
+msgctxt "page4.1"
+msgid "I throw out a few jeers."
+msgstr "Birkaç laf atıyorum."
+
+#. ses: KAREN05_KAR_001b1  (Caren)
+#: カレン-05.ks:61
+msgctxt "page5.0"
+msgid "“N-No."
+msgstr "“H-Hayır."
+
+#. ses: KAREN05_KAR_001b2  (Caren)
+#: カレン-05.ks:63
+msgctxt "page5.1"
+msgid "If you have something to discuss, I will attend to it now.”"
+msgstr "Konuşacağın bir şey varsa şimdi ilgilenirim.”"
+
+#: カレン-05.ks:65
+msgctxt "page5.2"
+msgid "...That's rare. You're telling me this antisocial woman actually had the capacity to be considerate this whole time?"
+msgstr "...Bu nadir bir şey. Yani bu asosyal kadının meğer baştan beri düşünceli davranabilme kapasitesi varmış, öyle mi?"
+
+#: カレン-05.ks:66
+msgctxt "page5.3"
+msgid "Though, I would have liked her to have shown it on the first or second visit."
+msgstr "Gerçi bunu birinci ya da ikinci ziyarette göstermesini isterdim."
+
+#: カレン-05.ks:67
+msgctxt "page5.4"
+msgid "Right now, having my needs attended to just bothers me."
+msgstr "Şu an ihtiyaçlarımla ilgilenilmesi sadece canımı sıkıyor."
+
+#: カレン-05.ks:68
+msgctxt "page5.5"
+msgid "Some day I'm going to teach her how to read the mood, if I ever get the opportunity."
+msgstr "Bir gün fırsat bulursam ona havayı okumayı öğreteceğim."
+
+#. ses: KAREN05_SHI_001b3  (Shirou)
+#: カレン-05.ks:72
+msgctxt "page6.0"
+msgid "“Nah, it's fine. I've been feeling tired so I want to get worked up. Just ignore me and do what you always do.”"
+msgstr "“Yok, sorun değil. Yorgun hissediyordum, o yüzden biraz kanım kaynasın istiyorum. Beni boş ver, her zaman yaptığını yap.”"
+
+#. ses: KAREN05_KAR_001b4  (Caren)
+#: カレン-05.ks:77
+msgctxt "page6.1"
+msgid "“......I will continue playing, but what do you mean by that?”"
+msgstr "“......Çalmaya devam ederim ama bununla ne demek istiyorsun?”"
+
+#: カレン-05.ks:78
+msgctxt "page6.2"
+msgid "Oops. It doesn't seem that she liked the expression, \"get worked up.\""
+msgstr "Eyvah. “Kanım kaynasın” ifadesi pek hoşuna gitmemiş gibi."
+
+#. ses: KAREN05_SHI_001b5  (Shirou)
+#: カレン-05.ks:82
+msgctxt "page7.0"
+msgid "“I'm saying that I get energized."
+msgstr "“Enerji dolduğumu söylüyorum."
+
+#. ses: KAREN05_SHI_001b6  (Shirou)
+#: カレン-05.ks:84
+msgctxt "page7.1"
+msgid "That organ playing of yours is great for recharging. Listening to it sends a shock through my brain.”"
+msgstr "Senin o org çalışın şarj olmak için birebir. Dinleyince beynime elektrik şoku gidiyor.”"
+
+#: カレン-05.ks:90
+msgctxt "page7.2"
+msgid "Unsatisfied, Caren turns back to the organ."
+msgstr "Tatmin olmayan Caren orga dönüyor."
+
+#: カレン-05.ks:91
+msgctxt "page7.3"
+msgid "Apparently, she can't understand how getting worked up and shocks are related."
+msgstr "Görünüşe göre kan kaynamasıyla şokun ne ilgisi olduğunu anlayamıyor."
+
+#: カレン-05.ks:97
+msgctxt "page8.0"
+msgid "In any case, the performance resumed."
+msgstr "Her halükarda performans yeniden başladı."
+
+#: カレン-05.ks:98
+msgctxt "page8.1"
+msgid "Life is breathed into the nonexistent organ once again."
+msgstr "Var olmayan orga bir kez daha hayat üfleniyor."
+
+#: カレン-05.ks:103
+msgctxt "page8.2"
+msgid "Her thin fingers, covered in wounds, touch the keyboard."
+msgstr "Yaralarla kaplı ince parmakları tuşlara dokunuyor."
+
+#: カレン-05.ks:105
+msgctxt "page8.3"
+msgid "For the fourth time, the grating melody reverberates in the chapel[line len=3]"
+msgstr "Dördüncü kez, tırmalayıcı ezgi şapelde yankılanıyor[line len=3]"
+
+#: カレン-05.ks:111
+msgctxt "page9.0"
+msgid "Surprisingly, it feels like it's different than before."
+msgstr "Şaşırtıcı ama öncekinden farklıymış gibi geliyor."
+
+#: カレン-05.ks:112
+msgctxt "page9.1"
+msgid "Perhaps because the performer's fingers were filled with passion?"
+msgstr "Belki de çalanın parmakları tutkuyla dolu olduğu için?"
+
+#: カレン-05.ks:113
+msgctxt "page9.2"
+msgid "The waves of sound that were only vaguely irritating before now clearly stimulate my nerves."
+msgstr "Önceden yalnızca belli belirsiz sinir bozan ses dalgaları artık sinirlerimi açıkça kışkırtıyor."
+
+#: カレン-05.ks:117
+msgctxt "page9.3"
+msgid "Just like that."
+msgstr "Aynen öyle."
+
+#: カレン-05.ks:118
+msgctxt "page9.4"
+msgid "I clearly feel my irritation turn to anger, and finally, the rationality I decorated myself with dissolves."
+msgstr "Sinirlenmemin öfkeye döndüğünü açıkça hissediyorum ve en sonunda, kendimi süslediğim mantık eriyip gidiyor."
+
+#: カレン-05.ks:131
+msgctxt "page10.0"
+msgid "\"[line len=3]Is there nothing you find beautiful?\""
+msgstr "“[line len=3]Güzel bulduğun hiçbir şey yok mu?”"
+
+#: カレン-05.ks:137
+msgctxt "page11.0"
+msgid "That woman said something like that."
+msgstr "O kadın buna benzer bir şey demişti."
+
+#: カレン-05.ks:138
+msgctxt "page11.1"
+msgid "My feelings like that had long since gone away."
+msgstr "Benim o tür duygularım çoktan yok olmuştu."
+
+#: カレン-05.ks:139
+msgctxt "page11.2"
+msgid "I feel at ease now."
+msgstr "Artık içim rahat."
+
+#: カレン-05.ks:140
+msgctxt "page11.3"
+msgid "All I need to do is see things for what they are."
+msgstr "Yapmam gereken tek şey şeyleri oldukları gibi görmek."
+
+#: カレン-05.ks:141
+msgctxt "page11.4"
+msgid "Having personal sentiments is a burden in many ways."
+msgstr "Kişisel duygular beslemek pek çok bakımdan yük."
+
+#: カレン-05.ks:142
+msgctxt "page11.5"
+msgid "...And yet, why?"
+msgstr "...Yine de neden?"
+
+#: カレン-05.ks:155
+msgctxt "page12.0"
+msgid "[line len=3]Stop screwing around."
+msgstr "[line len=3]Saçmalamayı kes."
+
+#. ses: KAREN05_SHI_001b7  (Shirou)
+#: カレン-05.ks:162
+msgctxt "page13.0"
+msgid "A glimpse of a strange landscape flashes before my eyes."
+msgstr "Gözlerimin önünden tuhaf bir manzaranın bir görüntüsü geçiyor."
+
+#: カレン-05.ks:163
+msgctxt "page13.1"
+msgid "I don't understand its significance."
+msgstr "Anlamını kavrayamıyorum."
+
+#: カレン-05.ks:164
+msgctxt "page13.2"
+msgid "Just a desolate wasteland. A summit far above the ground where the air is thin."
+msgstr "Sadece ıssız bir çorak arazi. Havanın seyreldiği, yerden çok yukarıda bir zirve."
+
+#: カレン-05.ks:165
+msgctxt "page13.3"
+msgid "But[line len=3]why do I recall that now?"
+msgstr "Ama[line len=3]bunu şimdi neden hatırlıyorum?"
+
+#: カレン-05.ks:169
+msgctxt "page14.0"
+msgid "An irrelevant thought that would not fade even if cast away."
+msgstr "Atsam bile silinmeyen alakasız bir düşünce."
+
+#: カレン-05.ks:170
+msgctxt "page14.1"
+msgid "It's not just the feeling of hatred that remains,"
+msgstr "Geriye yalnızca nefret duygusu kalmıyor,"
+
+#: カレン-05.ks:171
+msgctxt "page14.2"
+msgid "but this scenery that has burned into my eyes as well."
+msgstr "gözlerime kazınan bu manzara da kalıyor."
+
+#: カレン-05.ks:182
+msgctxt "page15.0"
+msgid "...Stop screwing around."
+msgstr "...Saçmalamayı kes."
+
+#: カレン-05.ks:183
+msgctxt "page15.1"
+msgid "Why am I remembering this kind of place?"
+msgstr "Neden böyle bir yeri hatırlıyorum?"
+
+#: カレン-05.ks:184
+msgctxt "page15.2"
+msgid "There shouldn't be anything."
+msgstr "Hiçbir şey olmamalı."
+
+#: カレン-05.ks:185
+msgctxt "page15.3"
+msgid "There shouldn't be anything there, nothing...!"
+msgstr "Orada hiçbir şey olmamalı, hiçbir şey...!"
+
+#: カレン-05.ks:191
+msgctxt "page16.0"
+msgid "I can't let my heart waver."
+msgstr "Kalbimin sarsılmasına izin veremem."
+
+#: カレン-05.ks:192
+msgctxt "page16.1"
+msgid "It's too late now, I can't allow myself to embrace something like sentimental thoughts."
+msgstr "Artık çok geç, duygusal düşünceler gibi bir şeyi bağrıma basmama izin veremem."
+
+#: カレン-05.ks:193
+msgctxt "page16.2"
+msgid "It's not like the past will change just because I remembered it."
+msgstr "Geçmiş, sırf onu hatırladım diye değişecek değil."
+
+#: カレン-05.ks:194
+msgctxt "page16.3"
+msgid "I mustn't turn it into something beautiful out of some mistaken sentiment, some mistaken fantasy."
+msgstr "Onu yanlış bir duyguyla, yanlış bir hayalle güzel bir şeye çevirmemeliyim."
+
+#: カレン-05.ks:195
+msgctxt "page16.4"
+msgid "I affirm things the way they are."
+msgstr "Şeyleri oldukları gibi kabul ediyorum."
+
+#: カレン-05.ks:196
+msgctxt "page16.5"
+msgid "I mustn't think that things which aren't mine belong to me, just because of nostalgia."
+msgstr "Sırf nostalji yüzünden bana ait olmayan şeylerin bana ait olduğunu düşünmemeliyim."
+
+#: カレン-05.ks:201
+msgctxt "page17.0"
+msgid "Your pride is in having nothing."
+msgstr "Gururun hiçbir şeye sahip olmamanda."
+
+#: カレン-05.ks:202
+msgctxt "page17.1"
+msgid "Your meaning is in being nothing."
+msgstr "Anlamın hiçbir şey olmamanda."
+
+#: カレン-05.ks:203
+msgctxt "page17.2"
+msgid "When you fabricate something that doesn't even exist, you become no different from a meaningless sacrifice."
+msgstr "Var bile olmayan bir şeyi uydurursan anlamsız bir kurbandan farkın kalmaz."
+
+#: カレン-05.ks:205
+msgctxt "page17.3"
+msgid "...Ah."
+msgstr "...Ah."
+
+#: カレン-05.ks:206
+msgctxt "page17.4"
+msgid "Even so, it's still true[line len=3]"
+msgstr "Yine de, hala doğru[line len=3]"
+
+#: カレン-05.ks:216
+msgctxt "page18.0"
+msgid "[line len=3]It's true that nothing existed here."
+msgstr "[line len=3]Burada hiçbir şeyin var olmadığı doğru."
+
+#: カレン-05.ks:217
+msgctxt "page18.1"
+msgid "But hadn't I wished for there to be meaning in that[line len=3]?"
+msgstr "Ama bunda bir anlam olmasını dilememiş miydim[line len=3]?"
+
+#: カレン-05.ks:228
+msgctxt "page19.0"
+msgid "Her performance is over before I knew it."
+msgstr "Performansı ben farkına varmadan bitiyor."
+
+#: カレン-05.ks:229
+msgctxt "page19.1"
+msgid "As far as my goal of regaining some vitality goes, I can't help but say it was a let-down."
+msgstr "Biraz canlılık kazanma amacım açısından, hayal kırıklığıydı demekten kendimi alamıyorum."
+
+#: カレン-05.ks:232
+msgctxt "page19.2"
+msgid "And then, I realize Caren is standing in front of me."
+msgstr "Sonra Caren'in önümde durduğunu fark ediyorum."
+
+#: カレン-05.ks:233
+msgctxt "page19.3"
+msgid "...Hmm. Now that I think about it, does she want something from me?"
+msgstr "...Hmm. Şimdi düşününce, benden bir şey mi istiyor?"
+
+#. ses: KAREN05_KAR_001b8  (Caren)
+#: カレン-05.ks:239
+msgctxt "page20.0"
+msgid "“I thought you would no longer be coming here.”"
+msgstr "“Artık buraya gelmeyeceğini düşünmüştüm.”"
+
+#. ses: KAREN05_SHI_001b9  (Shirou)
+#: カレン-05.ks:241
+msgctxt "page20.1"
+msgid "“Same. I wonder why? I must have not been thinking. Here I thought I'd be revitalized, but instead I've been drained.”"
+msgstr "“Ben de. Acaba neden? Kafam yerinde değildi herhalde. Canlanacağımı sanmıştım, onun yerine içim boşaldı.”"
+
+#. ses: KAREN05_KAR_001ba  (Caren)
+#: カレン-05.ks:246
+msgctxt "page21.0"
+msgid "“...You were the one who said to continue. Did you not like my playing?”"
+msgstr "“...Devam et diyen sendin. Çalışımı beğenmedin mi?”"
+
+#. ses: KAREN05_SHI_001bb  (Shirou)
+#: カレン-05.ks:250
+msgctxt "page22.0"
+msgid "“Hm? Well yeah, I got no problem with your technique."
+msgstr "“Hm? Yani, tekniğinle bir sorunum yok."
+
+#. ses: KAREN05_SHI_001bc  (Shirou)
+#: カレン-05.ks:252
+msgctxt "page22.1"
+msgid "I'm amazed you can last all the way through, all wrapped up in bandages like that. I'm impressed... Hey, wait... Could it be that you're actually really good at playing the organ?”"
+msgstr "Öyle sargılar içinde sonuna kadar dayanabilmen hayret verici. Etkilendim... Hey, dur... Yoksa org çalmakta gerçekten çok mu iyisin?”"
+
+#. ses: KAREN05_KAR_001bd  (Caren)
+#: カレン-05.ks:258
+msgctxt "page23.0"
+msgid "“I can boast that I am second to none. Refining my strong points is my hobby.”"
+msgstr "“Kimseden aşağı kalmadığımla övünebilirim. Güçlü yanlarımı geliştirmek benim hobim.”"
+
+#. ses: KAREN05_SHI_001be  (Shirou)
+#: カレン-05.ks:260
+msgctxt "page23.1"
+msgid "“You seem confident for once... I see, so you were good at it, huh?”"
+msgstr "“İlk kez kendine güveniyor gibisin... Anladım, demek bunda iyiydin, ha?”"
+
+#: カレン-05.ks:261
+msgctxt "page23.2"
+msgid "I've done something rude."
+msgstr "Kabalık etmişim."
+
+#: カレン-05.ks:262
+msgctxt "page23.3"
+msgid "What would she do if I said I'd been appreciating it with the same mindset as watching a school play?"
+msgstr "Onu okul müsameresi izler gibi bir kafayla dinlediğimi söylesem ne yapardı acaba?"
+
+#. ses: KAREN05_KAR_001bf  (Caren)
+#: カレン-05.ks:268
+msgctxt "page24.0"
+msgid "“I am glad you understand."
+msgstr "“Anlamana sevindim."
+
+#. ses: KAREN05_KAR_001c0  (Caren)
+#: カレン-05.ks:270
+msgctxt "page24.1"
+msgid "Incidentally, I would like to hear about which part of my performance you didn't like.”"
+msgstr "Bu arada, performansımın hangi kısmını beğenmediğini duymak isterim.”"
+
+#. ses: KAREN05_SHI_001c1  (Shirou)
+#: カレン-05.ks:274
+msgctxt "page25.0"
+msgid "“Well, the part where I get sleepy from listening to it."
+msgstr "“Şey, dinlerken uykumun geldiği kısım."
+
+#. ses: KAREN05_SHI_001c2  (Shirou)
+#: カレン-05.ks:276
+msgctxt "page25.1"
+msgid "I'm not saying to use electricity, but you should try to liven it up a little."
+msgstr "Elektronik çal demiyorum ama biraz canlandırmayı denemelisin."
+
+#. ses: KAREN05_SHI_001c3  (Shirou)
+#: カレン-05.ks:278
+msgctxt "page25.2"
+msgid "Also, that whole \"accepting of everything\" style is boring. I wanna hear you really rail against the establishment. Like, get so emotional you start kicking the keyboard.”"
+msgstr "Ayrıca o “her şeyi kabullenen” tarz sıkıcı. Düzene gerçekten veryansın ettiğini duymak istiyorum. Yani öyle coş ki klavyeyi tekmelemeye başla.”"
+
+#: カレン-05.ks:280
+msgctxt "page25.3"
+msgid "And it'd be perfect if you add some heavy distortion."
+msgstr "Üstüne ağır bir distorsiyon da eklersen mükemmel olur."
+
+#. ses: KAREN05_KAR_001c4  (Caren)
+#: カレン-05.ks:286
+msgctxt "page26.0"
+msgid "“...Isn't that a fault of the piece rather than myself?"
+msgstr "“...Bu benim değil, eserin kusuru olmuyor mu?"
+
+#. ses: KAREN05_KAR_001c5  (Caren)
+#: カレン-05.ks:289
+msgctxt "page26.1"
+msgid "Furthermore, perhaps the person listening has bad taste as well.”"
+msgstr "Kaldı ki belki dinleyenin de zevki kötüdür.”"
+
+#. ses: KAREN05_SHI_001c6  (Shirou)
+#: カレン-05.ks:291
+msgctxt "page26.2"
+msgid "“Geh. What, is this audience member being rude?”"
+msgstr "“Öf. Ne o, bu seyirci kaba mı davranıyor?”"
+
+#. ses: KAREN05_KAR_001c7  (Caren)
+#: カレン-05.ks:296
+msgctxt "page27.0"
+msgid "“To the point of being beyond words. There is nothing in my vocabulary to express it.”"
+msgstr "“Kelimelerin yetmeyeceği kadar. Dağarcığımda bunu ifade edecek hiçbir şey yok.”"
+
+#. ses: KAREN05_SHI_001c8  (Shirou)
+#: カレン-05.ks:300
+msgctxt "page28.0"
+msgid "“[line len=3]pfft.”"
+msgstr "“[line len=3]pff.”"
+
+#: カレン-05.ks:302
+msgctxt "page28.1"
+msgid "I turn away and try not to laugh."
+msgstr "Başımı çevirip gülmemeye çalışıyorum."
+
+#: カレン-05.ks:303
+msgctxt "page28.2"
+msgid "I thought this was a hard woman to understand, but I see, she reacts like this when you poke at something she's proud of."
+msgstr "Anlaşılması zor bir kadın sanıyordum ama bak, gurur duyduğu bir şeye dokununca böyle tepki veriyor."
+
+#. ses: KAREN05_KAR_001c9  (Caren)
+#: カレン-05.ks:309
+msgctxt "page29.0"
+msgid "“What?”"
+msgstr "“Ne var?”"
+
+#. ses: KAREN05_SHI_001ca  (Shirou)
+#: カレン-05.ks:311
+msgctxt "page29.1"
+msgid "“Nothing, just dealing with something that welled up a bit."
+msgstr "“Hiç, içimden hafifçe kabaran bir şeyle uğraşıyorum."
+
+#. ses: KAREN05_SHI_001cb  (Shirou)
+#: カレン-05.ks:313
+msgctxt "page29.2"
+msgid "You're kinda stubborn, aren't you? Your music teacher must have had a hard time training you.”"
+msgstr "Biraz inatçısın, değil mi? Müzik öğretmenin seni yetiştirirken epey zorlanmış olmalı.”"
+
+#. ses: KAREN05_KAR_001cc  (Caren)
+#: カレン-05.ks:318
+msgctxt "page30.0"
+msgid "“...Please, do not make assumptions about me by your standards."
+msgstr "“...Lütfen kendi ölçülerine göre hakkımda varsayımda bulunma."
+
+#. ses: KAREN05_KAR_001cd  (Caren)
+#: カレン-05.ks:320
+msgctxt "page30.1"
+msgid "Besides, I should have already related my personal history to you."
+msgstr "Hem, kişisel geçmişimi sana zaten anlatmış olmalıyım."
+
+#. ses: KAREN05_KAR_001ce  (Caren)
+#: カレン-05.ks:322
+msgctxt "page30.2"
+msgid "Because I have been isolated, wouldn't you think that I am self-taught?”"
+msgstr "Tecrit edildiğime göre kendi kendimi yetiştirdiğimi düşünmez miydin?”"
+
+#. ses: KAREN05_SHI_001cf  (Shirou)
+#: カレン-05.ks:326
+msgctxt "page31.0"
+msgid "“Hm? Surely you at least have a music teacher."
+msgstr "“Hm? En azından bir müzik öğretmenin olmuştur elbet."
+
+#. ses: KAREN05_SHI_001d0  (Shirou)
+#: カレン-05.ks:328
+msgctxt "page31.1"
+msgid "There are proper rules in your sound. Something like the will of the player that has been passed along through the hands of many people."
+msgstr "Sesinde düzgün kurallar var. Pek çok insanın elinden aktarılıp gelen icracı iradesi gibi bir şey."
+
+#. ses: KAREN05_SHI_001d1  (Shirou)
+#: カレン-05.ks:330
+msgctxt "page31.2"
+msgid "Your organ isn't something played for yourself, right?"
+msgstr "Senin orgun kendin için çaldığın bir şey değil, değil mi?"
+
+#. ses: KAREN05_SHI_001d2  (Shirou)
+#: カレン-05.ks:333
+msgctxt "page31.3"
+msgid "Your playing is woven for many people, a \"universal\" music.”"
+msgstr "Çalışın pek çok insan için dokunmuş, “evrensel” bir müzik.”"
+
+#: カレン-05.ks:338
+msgctxt "page32.0"
+msgid "Only technique can be refined through self-study."
+msgstr "Kendi kendine çalışmayla yalnızca teknik geliştirilebilir."
+
+#: カレン-05.ks:339
+msgctxt "page32.1"
+msgid "A genius can't construct a concept that transcends time."
+msgstr "Bir dahi, zamanı aşan bir kavramı kuramaz."
+
+#: カレン-05.ks:340
+msgctxt "page32.2"
+msgid "If those who shine through their talent are the flowers of the tree,"
+msgstr "Yeteneğiyle parlayanlar ağacın çiçekleriyse,"
+
+#: カレン-05.ks:341
+msgctxt "page32.3"
+msgid "then those who shine through their heritage become the trunk and nurture the tree."
+msgstr "mirasıyla parlayanlar gövde olur ve ağacı besler."
+
+#. ses: KAREN05_SHI_001d3  (Shirou)
+#: カレン-05.ks:345
+msgctxt "page33.0"
+msgid "“Well, leaving aside that sort of complicated talk, having someone teach you is the fastest way to improve. You'd probably prioritize practicality over appearances."
+msgstr "“Neyse, o karmaşık lafları bir yana, gelişmenin en hızlı yolu birinin sana öğretmesidir. Sen herhalde görünüşten çok işe yararlığa önem verirsin."
+
+#. ses: KAREN05_SHI_001d4  (Shirou)
+#: カレン-05.ks:348
+msgctxt "page33.1"
+msgid "That's what I meant by stubborn."
+msgstr "İnatçı derken bunu kastettim."
+
+#. ses: KAREN05_SHI_001d5  (Shirou)
+#: カレン-05.ks:350
+msgctxt "page33.2"
+msgid "I think you're the type that does her best for something she really likes, but...”"
+msgstr "Bence sen gerçekten sevdiğin bir şey için elinden geleni yapan tiplerdensin, ama...”"
+
+#. ses: KAREN05_KAR_001d6  (Caren)
+#: カレン-05.ks:355
+msgctxt "page34.0"
+msgid "“......I cannot agree with your conjecture."
+msgstr "“......Tahminine katılamam."
+
+#. ses: KAREN05_KAR_001d7  (Caren)
+#: カレン-05.ks:357
+msgctxt "page34.1"
+msgid "However, it is true that, as a special exception, I had a instructor and time set aside for me to learn music. Although I did run into a few problems along the way.”"
+msgstr "Yine de özel bir istisna olarak müzik öğrenmem için bana bir eğitmen ve zaman ayrıldığı doğru. Gerçi yol boyunca birkaç sorunla karşılaşmadım değil.”"
+
+#. ses: KAREN05_SHI_001d8  (Shirou)
+#: カレン-05.ks:361
+msgctxt "page35.0"
+msgid "“See. You don't get discouraged even when being scolded, as though you don't really take any damage. There's something in you that other people just can't change."
+msgstr "“Gördün mü. Azarlansan bile yılmıyorsun, sanki hiç hasar almıyormuşsun gibi. İçinde başkalarının değiştiremeyeceği bir şey var."
+
+#. ses: KAREN05_SHI_001d9  (Shirou)
+#: カレン-05.ks:363
+msgctxt "page35.1"
+msgid "Who's the one who said that she has no self again?"
+msgstr "Kendine ait bir benliği olmadığını kim söylemişti?"
+
+#. ses: KAREN05_SHI_001da  (Shirou)
+#: カレン-05.ks:365
+msgctxt "page35.2"
+msgid "Really, all you church folk are so thick-skinned.”"
+msgstr "Cidden, siz kilise takımı ne kadar da pişkinsiniz.”"
+
+#: カレン-05.ks:369
+msgctxt "page36.0"
+msgid "Wicked laughter."
+msgstr "Kötücül bir kahkaha."
+
+#: カレン-05.ks:370
+msgctxt "page36.1"
+msgid "...Huh? What's puttin' me in such a good mood?"
+msgstr "...Ha? Beni bu kadar keyiflendiren ne?"
+
+#: カレン-05.ks:371
+msgctxt "page36.2"
+msgid "I don't know if it's because of the entertainment or if it's because I'm feeling a bit careless, but I'm getting a bit high."
+msgstr "Eğlence yüzünden mi, biraz dikkatsizleştiğim için mi bilmiyorum ama havaya girmeye başladım."
+
+#. ses: KAREN05_KAR_001db  (Caren)
+#: カレン-05.ks:377
+msgctxt "page37.0"
+msgid "On the other hand, she became stiff and stood still."
+msgstr "Öte yandan o kaskatı kesilip öylece kaldı."
+
+#: カレン-05.ks:378
+msgctxt "page37.1"
+msgid "It seems that something had struck home for her too."
+msgstr "Görünüşe göre onda da bir şeye dokundum."
+
+#. ses: KAREN05_KAR_001dc  (Caren)
+#: カレン-05.ks:385
+msgctxt "page38.0"
+msgid "“...Um. Am I really that thick-skinned?”"
+msgstr "“...Şey. Gerçekten o kadar pişkin miyim?”"
+
+#. ses: KAREN05_SHI_001dd  (Shirou)
+#: カレン-05.ks:387
+msgctxt "page38.1"
+msgid "“Yeah. Enough to rival your predecessor.”"
+msgstr "“Evet. Selefinle yarışacak kadar.”"
+
+#. ses: KAREN05_KAR_001de  (Caren)
+#: カレン-05.ks:394
+msgctxt "page39.0"
+msgid "She looks a bit stiff as she searches for words."
+msgstr "Kelime ararken biraz gergin görünüyor."
+
+#: カレン-05.ks:395
+msgctxt "page39.1"
+msgid "I observe this rare moment of clumsiness."
+msgstr "Bu nadir sakarlık anını seyrediyorum."
+
+#: カレン-05.ks:402
+msgctxt "page39.2"
+msgid "Perhaps I'm in an uplifting mood because my senses have relaxed."
+msgstr "Duyularım gevşediği için belki de keyfim yerindedir."
+
+#: カレン-05.ks:405
+msgctxt "page39.3"
+msgid "The desires I've pretended to not see until now [wt canskip=0][fg nowait=1 textoff=0 left=0 index=2000 top=0 time=300 storage=オルガン04]begin to pulse in unison with my heartbeat."
+msgstr "Şimdiye kadar görmezden geldiğim arzular [wt canskip=0][fg nowait=1 textoff=0 left=0 index=2000 top=0 time=300 storage=オルガン04]kalp atışlarımla aynı ritimde zonklamaya başlıyor."
+
+#. ses: KAREN05_KAR_001df  (Caren)
+#: カレン-05.ks:416
+msgctxt "page40.0"
+msgid "“Ugh...!”"
+msgstr "“Ah...!”"
+
+#: カレン-05.ks:417
+msgctxt "page40.1"
+msgid "There is a subtle sound like the tearing of thin vinyl."
+msgstr "İnce bir naylonun yırtılmasına benzer hafif bir ses duyuluyor."
+
+#: カレン-05.ks:418
+msgctxt "page40.2"
+msgid "The scent of blood spills out from the bottom of her vestments."
+msgstr "Ayin giysisinin eteklerinden kan kokusu yayılıyor."
+
+#. ses: KAREN05_SHI_001e0  (Shirou)
+#: カレン-05.ks:424
+msgctxt "page41.0"
+msgid "“? What's wrong, your period?”"
+msgstr "“? Ne oldu, adet mi gördün?”"
+
+#. ses: KAREN05_KAR_001e1  (Caren)
+#: カレン-05.ks:428
+msgctxt "page41.1"
+msgid "“......It is only a wound opening up. I apologize, but, um...”"
+msgstr "“......Sadece bir yara açıldı. Özür dilerim ama, şey...”"
+
+#. ses: KAREN05_SHI_001e2  (Shirou)
+#: カレン-05.ks:432
+msgctxt "page42.0"
+msgid "“Yeah, I'll move back a row. Sorry, that was completely my fault.”"
+msgstr "“Tamam, bir sıra geriye geçeyim. Kusura bakma, tamamen benim hatam.”"
+
+#: カレン-05.ks:435
+msgctxt "page42.1"
+msgid "\"There we go\" I move to the seat behind me."
+msgstr "“Hop bakalım,” deyip arkamdaki sıraya geçiyorum."
+
+#: カレン-05.ks:436
+msgctxt "page42.2"
+msgid "Now that I'm a bit farther away, the scent of blood is fainter."
+msgstr "Biraz uzaklaşınca kan kokusu hafifliyor."
+
+#. ses: KAREN05_SHI_001e3  (Shirou)
+#: カレン-05.ks:440
+msgctxt "page43.0"
+msgid "“That must be tough on you. Still wandering the streets at night even with your wounds opening up."
+msgstr "“Senin için zor olmalı. Yaraların açılırken bile geceleri sokaklarda dolaşıyorsun."
+
+#. ses: KAREN05_SHI_001e4  (Shirou)
+#: カレン-05.ks:442
+msgctxt "page43.1"
+msgid "...Hm, that's right. I recall you dutifully come searching for me at night on the fourth day.”"
+msgstr "...Hm, doğru ya. Dördüncü günün gecesi beni görev bilip aramaya geldiğini hatırlıyorum.”"
+
+#. ses: KAREN05_KAR_001e5  (Caren)
+#: カレン-05.ks:447
+msgctxt "page44.0"
+msgid "“...That's right. Until the recreation of the Holy Grail War ends, every fourth night I must go out into the streets."
+msgstr "“...Doğru. Kutsal Kase Savaşı'nın yeniden canlandırılması bitene kadar her dördüncü gece sokaklara çıkmak zorundayım."
+
+#. ses: KAREN05_KAR_001e6  (Caren)
+#: カレン-05.ks:450
+msgctxt "page44.1"
+msgid "Of course, that is not the sole reason for my fatigue."
+msgstr "Elbette yorgunluğumun tek sebebi bu değil."
+
+#. ses: KAREN05_KAR_001e7  (Caren)
+#: カレン-05.ks:452
+msgctxt "page44.2"
+msgid "...Recently, I have started an imitation of a demon exorcism.”"
+msgstr "...Son zamanlarda bir tür iblis kovma taklidine başladım.”"
+
+#. ses: KAREN05_SHI_001e8  (Shirou)
+#: カレン-05.ks:455
+msgctxt "page44.3"
+msgid "“Ooh.”"
+msgstr "“Ooo.”"
+
+#: カレン-05.ks:460
+msgctxt "page45.0"
+msgid "I wasn't actually paying attention."
+msgstr "Aslında dikkatimi vermiyordum."
+
+#: カレン-05.ks:461
+msgctxt "page45.1"
+msgid "To be honest, just because the smell of the blood is fainter now doesn't mean that I'm completely in control."
+msgstr "Açıkçası, kan kokusunun hafiflemiş olması kendime tamamen hakim olduğum anlamına gelmiyor."
+
+#: カレン-05.ks:466
+msgctxt "page46.0"
+msgid "For instance, my eyes are fixated on the wounds hidden by those white bandages."
+msgstr "Örneğin, gözlerim o beyaz bandajların gizlediği yaralara kilitlenmiş durumda."
+
+#: カレン-05.ks:467
+msgctxt "page46.1"
+msgid "And by those slender arms and shoulders that seem as if they'd break just by being held down."
+msgstr "Ve bastırıp tutsan kırılacakmış gibi duran o ince kollara ve omuzlara."
+
+#: カレン-05.ks:468
+msgctxt "page46.2"
+msgid "Or even by her white belly, wet with blood, that surely is fresh and in season like those sweetfish skewers."
+msgstr "Hatta o tatlı su balığı şişleri gibi taptaze ve mevsiminde olduğu kesin, kanla ıslanmış beyaz karnına."
+
+#. ses: KAREN05_SHI_001e9  (Shirou)
+#: カレン-05.ks:472
+msgctxt "page47.0"
+msgid "“Uhhh. Is the exorcism going well?”"
+msgstr "“Şeyyy. İblis kovma iyi gidiyor mu?”"
+
+#. ses: KAREN05_KAR_001ea  (Caren)
+#: カレン-05.ks:478
+msgctxt "page48.0"
+msgid "“No, not in the least."
+msgstr "“Hayır, hiç de değil."
+
+#. ses: KAREN05_KAR_001eb  (Caren)
+#: カレン-05.ks:480
+msgctxt "page48.1"
+msgid "I have performed many exorcisms before now, but I have to say this kind of case is a first for me.”"
+msgstr "Bugüne kadar pek çok kez iblis kovdum ama bu tür bir vakayla ilk kez karşılaştığımı söylemeliyim.”"
+
+#. ses: KAREN05_SHI_001ec  (Shirou)
+#: カレン-05.ks:484
+msgctxt "page49.0"
+msgid "“Hmmm. So this one is a toughie.”"
+msgstr "“Hmmm. Demek bu seferki dişli.”"
+
+#: カレン-05.ks:486
+msgctxt "page49.1"
+msgid "Red blotches surface on her bandages."
+msgstr "Sargılarında kırmızı lekeler beliriyor."
+
+#: カレン-05.ks:487
+msgctxt "page49.2"
+msgid "Luscious. [wait canskip=0 time=400]Raw. [wait canskip=0 time=400]I'd thought that she was like a doll, but she was plenty fresh and rare."
+msgstr "Leziz. [wait canskip=0 time=400]Çiğ. [wait canskip=0 time=400]Onu bir oyuncak bebek gibi sanmıştım ama fazlasıyla taze ve az pişmiş çıktı."
+
+#. ses: KAREN05_KAR_001ed  (Caren)
+#: カレン-05.ks:494
+msgctxt "page50.0"
+msgid "“In terms of strength, it would be among the weak."
+msgstr "“Güç bakımından zayıflar arasında sayılır."
+
+#. ses: KAREN05_KAR_001ee  (Caren)
+#: カレン-05.ks:496
+msgctxt "page50.1"
+msgid "But there is one thing different about it, and that is throwing me off."
+msgstr "Ama farklı bir yanı var ve bu beni bocalatıyor."
+
+#. ses: KAREN05_KAR_001ef  (Caren)
+#: カレン-05.ks:498
+msgctxt "page50.2"
+msgid "...I mean, this demon is harsh with me.”"
+msgstr "...Yani bu iblis bana sert davranıyor.”"
+
+#. ses: KAREN05_SHI_001f0  (Shirou)
+#: カレン-05.ks:502
+msgctxt "page51.0"
+msgid "“What? Doesn't it go without saying that demons are harsh?”"
+msgstr "“Ne? İblislerin sert olduğunu söylemeye bile gerek yok mu?”"
+
+#. ses: KAREN05_KAR_001f1  (Caren)
+#: カレン-05.ks:507
+msgctxt "page52.0"
+msgid "“No. As a rule demons are gentle."
+msgstr "“Hayır. Kural olarak iblisler naziktir."
+
+#. ses: KAREN05_KAR_001f2  (Caren)
+#: カレン-05.ks:509
+msgctxt "page52.1"
+msgid "Regardless of the result, they are the imaginary element that understands one's pain and attempts to remove it. Depending on perspective, one can view them as allies to humans."
+msgstr "Sonuç ne olursa olsun, onlar kişinin acısını anlayıp onu gidermeye çalışan hayali unsurlardır. Bakış açısına göre insanların müttefiki sayılabilirler."
+
+#. ses: KAREN05_KAR_001f3  (Caren)
+#: カレン-05.ks:512
+msgctxt "page52.2"
+msgid "No matter what happens, they do not rebuke a human.”"
+msgstr "Ne olursa olsun bir insanı azarlamazlar.”"
+
+#. ses: KAREN05_SHI_001f4  (Shirou)
+#: カレン-05.ks:521
+msgctxt "page53.0"
+msgid "I feel like she's tempting me."
+msgstr "Beni baştan çıkarıyor gibi hissediyorum."
+
+#: カレン-05.ks:522
+msgctxt "page53.1"
+msgid "Her hands are folded in prayer. Fingers intertwined. [move textoff=0 time=250 path=(0,0,180)(0,0,0) storage=42死のイメージ accel=0]Her wounded body,"
+msgstr "Elleri dua eder gibi kenetlenmiş. Parmakları iç içe geçmiş. [move textoff=0 time=250 path=(0,0,180)(0,0,0) storage=42死のイメージ accel=0]Yaralı bedeni,"
+
+#: カレン-05.ks:523
+msgctxt "page53.2"
+msgid "reminds me of..."
+msgstr "bana şunu hatırlatıyor..."
+
+#: カレン-05.ks:524
+msgctxt "page53.3"
+msgid "And yet this is something dedicated to god, not intended to be offered to a demon."
+msgstr "Oysa bu, bir iblise sunulması amaçlanmamış, tanrıya adanmış bir şey."
+
+#: カレン-05.ks:525
+msgctxt "page53.4"
+msgid "Someone who does nothing but accept things as they are."
+msgstr "Her şeyi olduğu gibi kabullenmekten başka bir şey yapmayan biri."
+
+#: カレン-05.ks:526
+msgctxt "page53.5"
+msgid "A convenient sacrifice that accepts sin without reason."
+msgstr "Günahı sebepsizce kabul eden, kullanışlı bir kurban."
+
+#. ses: KAREN05_SHI_001f5  (Shirou)
+#: カレン-05.ks:556
+msgctxt "page54.0"
+msgid "“[line len=5], hah.”"
+msgstr "“[line len=5], hah.”"
+
+#: カレン-05.ks:558
+msgctxt "page54.1"
+msgid "This is bad. If I don't switch out of this mind..."
+msgstr "Bu kötü. Bu kafadan çıkamazsam..."
+
+#: カレン-05.ks:559
+msgctxt "page54.2"
+msgid "This impulse will end up breaking down my shell."
+msgstr "Bu dürtü sonunda kabuğumu parçalayacak."
+
+#. ses: KAREN05_KAR_001f6  (Caren)
+#: カレン-05.ks:567
+msgctxt "page55.0"
+msgid "“Is something wrong? You don't look well.”"
+msgstr "“Bir şey mi oldu? İyi görünmüyorsun.”"
+
+#. ses: KAREN05_SHI_001f7  (Shirou)
+#: カレン-05.ks:569
+msgctxt "page55.1"
+msgid "“I'm fine, just feeling a little anemic."
+msgstr "“İyiyim, sadece biraz kansızlık hissediyorum."
+
+#. ses: KAREN05_SHI_001f8  (Shirou)
+#: カレン-05.ks:571
+msgctxt "page55.2"
+msgid "Anyway, about what you were saying. You've never seen a case like this before. So in other words, it's interesting?”"
+msgstr "Neyse, dediğin konuya gelirsek. Daha önce böyle bir vaka görmedin. Yani başka deyişle ilginç mi?”"
+
+#. ses: KAREN05_KAR_001f9  (Caren)
+#: カレン-05.ks:577
+msgctxt "page56.0"
+msgid "“Not at all. The only thing unexpected is how irritating it is."
+msgstr "“Hiç de değil. Beklenmedik olan tek şey ne kadar sinir bozucu olduğu."
+
+#. ses: KAREN05_KAR_001fa  (Caren)
+#: カレン-05.ks:580
+msgctxt "page56.1"
+msgid "...Oh well. Honestly, perhaps I have had enough."
+msgstr "...Neyse. Dürüst olmak gerekirse belki artık yetti."
+
+#. ses: KAREN05_KAR_001fb  (Caren)
+#: カレン-05.ks:582
+msgctxt "page56.2"
+msgid "Even though I had intervened of my own accord, it doesn't seem like I can do much about it. I wonder if it would be fine to withdraw around here?”"
+msgstr "Kendi isteğimle müdahale etmiş olsam da pek bir şey yapabilecek gibi değilim. Buralarda geri çekilsem sorun olur mu acaba?”"
+
+#. ses: KAREN05_SHI_001fc  (Shirou)
+#: カレン-05.ks:584
+msgctxt "page56.3"
+msgid "“Whichever. Do what you want.”"
+msgstr "“Nasıl istersen. Canın ne istiyorsa onu yap.”"
+
+#. ses: KAREN05_SHI_001fe  (Shirou)
+#: カレン-05.ks:591
+msgctxt "page57.0"
+msgid "“What? It's not like I said you're fickle or irresponsible.”"
+msgstr "“Ne? Sana kaprisli ya da sorumsuz demedim ya.”"
+
+#. ses: KAREN05_KAR_001ff  (Caren)
+#: カレン-05.ks:594
+msgctxt "page57.1"
+msgid "“That is true, but..."
+msgstr "“O doğru, ama..."
+
+#. ses: KAREN05_KAR_00200  (Caren)
+#: カレン-05.ks:595
+msgctxt "page57.2"
+msgid "...[wait canskip=0 time=1000][say storage=KAREN05_KAR_00200]See, you're harsh.”"
+msgstr "...[wait canskip=0 time=1000][say storage=KAREN05_KAR_00200]Gördün mü, sertsin.”"
+
+#. ses: KAREN05_SHI_00201  (Shirou)
+#: カレン-05.ks:604
+msgctxt "page58.0"
+msgid "\"Harsh\" she says. This is the first time I've been told that."
+msgstr "“Sert” diyor. Bunu ilk kez duyuyorum."
+
+#: カレン-05.ks:605
+msgctxt "page58.1"
+msgid "I think I've been told before that I'm someone who is patient and someone who is impatient... But which one was called which...?"
+msgstr "Daha önce bana sabırlı olduğum da, sabırsız olduğum da söylendi galiba... Ama hangisine ne denmişti...?"
+
+#: カレン-05.ks:611
+msgctxt "page59.0"
+msgid "...I still can't switch."
+msgstr "...Hala kafamı değiştiremiyorum."
+
+#: カレン-05.ks:612
+msgctxt "page59.1"
+msgid "This one is a formidable opponent."
+msgstr "Bu seferki çetin bir rakip."
+
+#: カレン-05.ks:613
+msgctxt "page59.2"
+msgid "I wonder whether she can see me with those golden eyes."
+msgstr "O altın gözleriyle beni görebiliyor mu acaba?"
+
+#: カレン-05.ks:614
+msgctxt "page59.3"
+msgid "This isn't possible, to think that my cocoon is on the verge of collapse with just four encounters."
+msgstr "Bu mümkün değil; yalnızca dört karşılaşmayla kozamın çökmenin eşiğine geleceğini düşünmek."
+
+#. ses: KAREN05_KAR_00202  (Caren)
+#: カレン-05.ks:618
+msgctxt "page60.0"
+msgid "“By any chance, did you take that seriously?”"
+msgstr "“Yoksa bunu ciddiye mi aldın?”"
+
+#. ses: KAREN05_SHI_00203  (Shirou)
+#: カレン-05.ks:620
+msgctxt "page60.1"
+msgid "“Huh...?”"
+msgstr "“Ha...?”"
+
+#: カレン-05.ks:621
+msgctxt "page60.2"
+msgid "I look up at her."
+msgstr "Başımı kaldırıp ona bakıyorum."
+
+#. ses: KAREN05_KAR_00204  (Caren)
+#: カレン-05.ks:627
+msgctxt "page61.0"
+msgid "“...My apologies. I merely wanted to try teasing you a little."
+msgstr "“...Özür dilerim. Sadece seninle biraz dalga geçmeyi denemek istedim."
+
+#. ses: KAREN05_KAR_00205  (Caren)
+#: カレン-05.ks:630
+msgctxt "page61.1"
+msgid "Do not worry. I will not abandon you halfway through."
+msgstr "Merak etme. Seni yarı yolda bırakmayacağım."
+
+#. ses: KAREN05_KAR_00206  (Caren)
+#: カレン-05.ks:632
+msgctxt "page61.2"
+msgid "After all, to be your guide is the role I have assigned myself.”"
+msgstr "Ne de olsa rehberin olmak, kendime biçtiğim görev.”"
+
+#. ses: KAREN05_SHI_00207  (Shirou)
+#: カレン-05.ks:636
+msgctxt "page62.0"
+msgid "“...Yeah. Come to think of it, our relationship was originally just to exchange information. The first time was helpful, but it's been fairly useless since then so I forgot.”"
+msgstr "“...Evet. Düşününce, ilişkimiz aslında sadece bilgi alışverişi içindi. İlk seferi işe yaradı ama o zamandan beri pek faydasız olduğu için unutmuşum.”"
+
+#. ses: KAREN05_KAR_00208  (Caren)
+#: カレン-05.ks:641
+msgctxt "page63.0"
+msgid "“That is because you talk about unrelated matters. If only you would talk about something important, I could give you my counsel.”"
+msgstr "“Çünkü sen alakasız meselelerden bahsediyorsun. Keşke önemli bir şey konuşsan, sana akıl verebilirdim.”"
+
+#. ses: KAREN05_SHI_00209  (Shirou)
+#: カレン-05.ks:643
+msgctxt "page63.1"
+msgid "“Is that so."
+msgstr "“Öyle mi."
+
+#. ses: KAREN05_SHI_0020a  (Shirou)
+#: カレン-05.ks:645
+msgctxt "page63.2"
+msgid "But[line len=3]”"
+msgstr "Ama[line len=3]”"
+
+#: カレン-05.ks:648
+msgctxt "page64.0"
+msgid "There's nothing left I should ask about."
+msgstr "Sormam gereken hiçbir şey kalmadı."
+
+#: カレン-05.ks:649
+msgctxt "page64.1"
+msgid "The relationship between Emiya Shirou and Caren had already been settled by the third visit."
+msgstr "Emiya Shirou ile Caren arasındaki ilişki üçüncü ziyarette zaten çözülmüştü."
+
+#. ses: KAREN05_SHI_0020b  (Shirou)
+#: カレン-05.ks:653
+msgctxt "page65.0"
+msgid "“[line len=3]Sorry, but it's already just about over."
+msgstr "“[line len=3]Kusura bakma ama zaten neredeyse bitti."
+
+#. ses: KAREN05_SHI_0020c  (Shirou)
+#: カレン-05.ks:655
+msgctxt "page65.1"
+msgid "Getting back to what you said earlier, actually, by now it should be okay for you to withdraw."
+msgstr "Daha önce söylediğine dönersek, aslında artık geri çekilmen sorun olmaz."
+
+#. ses: KAREN05_SHI_0020d  (Shirou)
+#: カレン-05.ks:657
+msgctxt "page65.2"
+msgid "As for the exorcism... I guess, give up and look for your next catch.”"
+msgstr "İblis kovmaya gelince... Bence vazgeç, bir sonraki avını ara.”"
+
+#: カレン-05.ks:661
+msgctxt "page66.0"
+msgid "That's the end of it."
+msgstr "Bu işin sonu."
+
+#: カレン-05.ks:662
+msgctxt "page66.1"
+msgid "Soon, even this relation will come to an end."
+msgstr "Yakında bu ilişki bile sona erecek."
+
+#. ses: KAREN05_KAR_0020e  (Caren)
+#: カレン-05.ks:672
+msgctxt "page67.0"
+msgid "“I understand this is a foolish question. Nevertheless, are you fine with that?”"
+msgstr "“Bunun aptalca bir soru olduğunu biliyorum. Yine de, buna razı mısın?”"
+
+#. ses: KAREN05_SHI_0020f  (Shirou)
+#: カレン-05.ks:674
+msgctxt "page67.1"
+msgid "“Of course I am. That's why I've gone through all this.”"
+msgstr "“Elbette razıyım. Bunca şeyi o yüzden göze aldım.”"
+
+#. ses: KAREN05_KAR_00210  (Caren)
+#: カレン-05.ks:676
+msgctxt "page67.2"
+msgid "“Is that by your own will? For what purpose do you seek to resolve this wish?”"
+msgstr "“Bu kendi iraden mi? Bu dileği hangi amaçla çözüme kavuşturmak istiyorsun?”"
+
+#. ses: KAREN05_SHI_00211  (Shirou)
+#: カレン-05.ks:680
+msgctxt "page68.0"
+msgid "“Isn't it obvious? Because I'm Emiya Shirou. At least just this once, I want to try to help someone.”"
+msgstr "“Belli değil mi? Çünkü ben Emiya Shirou'yum. En azından bir kereliğine birine yardım etmeyi denemek istiyorum.”"
+
+#: カレン-05.ks:681
+msgctxt "page68.1"
+msgid "I have no doubts."
+msgstr "Hiç şüphem yok."
+
+#: カレン-05.ks:682
+msgctxt "page68.2"
+msgid "My answer from the second visit was what I truly, sincerely believe."
+msgstr "İkinci ziyaretteki cevabım, gerçekten ve içtenlikle inandığım şeydi."
+
+#: カレン-05.ks:686
+msgctxt "page69.0"
+msgid "I take my leave."
+msgstr "Ayrılıyorum."
+
+#: カレン-05.ks:687
+msgctxt "page69.1"
+msgid "I want to think that even being able to say those words just now made this time meaningful."
+msgstr "Az önce o sözleri söyleyebilmiş olmamın bile bu seferi anlamlı kıldığını düşünmek istiyorum."
+
+#. ses: KAREN05_KAR_00212  (Caren)
+#: カレン-05.ks:694
+msgctxt "page70.0"
+msgid "[line len=3]Wait."
+msgstr "[line len=3]Bekle."
+
+#: カレン-05.ks:696
+msgctxt "page70.1"
+msgid "I can't hang around any longer."
+msgstr "Daha fazla oyalanamam."
+
+#: カレン-05.ks:697
+msgctxt "page70.2"
+msgid "Without pause I head for the door."
+msgstr "Durmadan kapıya yöneliyorum."
+
+#. ses: KAREN05_KAR_00213  (Caren)
+#: カレン-05.ks:703
+msgctxt "page71.0"
+msgid "[line len=3]You are nothingness. As long as there is something unborn, something unknown, you can continue to exist."
+msgstr "[line len=3]Sen hiçliksin. Doğmamış bir şey, bilinmeyen bir şey olduğu sürece var olmaya devam edebilirsin."
+
+#: カレン-05.ks:705
+msgctxt "page71.1"
+msgid "There aren't many gaps left."
+msgstr "Pek fazla boşluk kalmadı."
+
+#: カレン-05.ks:706
+msgctxt "page71.2"
+msgid "Might as well fill them in quickly."
+msgstr "Bari çabucak doldurayım."
+
+#. ses: KAREN05_KAR_00214  (Caren)
+#: カレン-05.ks:713
+msgctxt "page72.0"
+msgid "[line len=3]But once everything has been born, you have nowhere to go. The closer these days come to ending, the more you lose your radiance."
+msgstr "[line len=3]Ama her şey doğduktan sonra gidecek yerin kalmaz. Bu günler sona yaklaştıkça parlaklığını daha da yitirirsin."
+
+#: カレン-05.ks:715
+msgctxt "page72.1"
+msgid "I'm not losing it. It's just that,"
+msgstr "Yitirmiyorum. Sadece,"
+
+#. ses: KAREN05_KAR_00215  (Caren)
+#: カレン-05.ks:718
+msgctxt "page72.2"
+msgid "[line len=3]You will lose interest in this world, and return to your original state of nothingness."
+msgstr "[line len=3]Bu dünyaya ilgini kaybedecek ve asıl hiçlik haline döneceksin."
+
+#: カレン-05.ks:723
+msgctxt "page72.3"
+msgid "I'll revert to my original, proper form, that's all."
+msgstr "Asıl, olması gereken halime döneceğim, hepsi bu."
+

@@ -1,0 +1,41 @@
+# Fate/hollow ataraxia - おみくじ運勢007.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha おみくじ運勢007.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: KUJI_07_SAV_0000  (Saber)
+#: おみくじ運勢007.ks:5
+msgctxt "page0.0"
+msgid "“R[wait canskip=0 time=400][line len=3]Run away![wait canskip=0 time=200][br]　It is said that a wise man keeps away from danger.”"
+msgstr "“K[wait canskip=0 time=400][line len=3]Kaç![wait canskip=0 time=200][br]　Akıllı insan tehlikeden uzak durur derler.”"
+
+#. ses: KUJI_07_SAV_0010  (Saber)
+#: おみくじ運勢007.ks:10
+msgctxt "page1.0"
+msgid "“If you embrace a lie, it will someday become the truth. Therefore, should you succeed in escaping, it will be as though there was no misfortune waiting for you at all.”"
+msgstr "“Bir yalana sarılırsan bir gün gerçek olur. Dolayısıyla kaçmayı başarırsan, sanki seni hiç bir talihsizlik beklemiyormuş gibi olur.”"
+
+#. ses: KUJI_07_SAV_0020  (Saber)
+#: おみくじ運勢007.ks:14
+msgctxt "page2.0"
+msgid "“The sight of you retreating without looking back is truly beautiful.”"
+msgstr "“Arkana bakmadan geri çekilişinin görüntüsü gerçekten güzel.”"
+
+#. ses: KUJI_07_RIN_0000  (Rin)
+#: おみくじ運勢007.ks:22
+msgctxt "page3.0"
+msgid "“...I understand what you really want is encouragement,[br]　but isn't this better than just standing still?”"
+msgstr "“...Asıl istediğin şeyin teşvik olduğunu anlıyorum,[br]　ama bu öylece durmaktan daha iyi değil mi?”"
+
+#. ses: KUJI_07_SAV_0030  (Saber)
+#: おみくじ運勢007.ks:28
+msgctxt "page4.0"
+msgid "“I-[wait canskip=0 time=600]Is that so?[wait canskip=0 time=400][br]　That is just what I would expect from you, Rin.”"
+msgstr "“Ö-[wait canskip=0 time=600]Öyle mi?[wait canskip=0 time=400][br]　Senden de bunu beklerdim, Rin.”"
+

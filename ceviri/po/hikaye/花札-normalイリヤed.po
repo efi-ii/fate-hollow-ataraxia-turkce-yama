@@ -1,0 +1,71 @@
+# Fate/hollow ataraxia - 花札-normalイリヤed.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normalイリヤed.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HIRIE_IRI_0486  (Illya)
+#: 花札-normalイリヤed.ks:9
+msgctxt "page0.0"
+msgid "「Ah, the hot spring was great[line len=2][hfwaitvoice canskip=1][hffacechg chara=イリヤ face=楽 layer=1 time=200][hfsay storage=HIRIE_IRI_0487 splitpart=2]What's wrong, Shirou? What's with the tired look?」"
+msgstr "「Ah, kaplıca harikaydı[line len=2][hfwaitvoice canskip=1][hffacechg chara=イリヤ face=楽 layer=1 time=200][hfsay storage=HIRIE_IRI_0487 splitpart=2]Neyin var Shirou? Neden öyle yorgun bakıyorsun?」"
+
+#. ses: HIRIE_SHI_0495  (Shirou)
+#: 花札-normalイリヤed.ks:12
+msgctxt "page0.1"
+msgid "「Now look here, anyone's going to get tired bathing together with Berserker[line len=2][hfwaitvoice canskip=1][hffacechg chara=士郎 face=バッテン layer=1 time=200][hfchance layer=1][hfsay storage=HIRIE_SHI_0496 splitpart=2]Oof!」"
+msgstr "「Bana bak, Berserker'la birlikte banyo yapınca herkes yorulur[line len=2][hfwaitvoice canskip=1][hffacechg chara=士郎 face=バッテン layer=1 time=200][hfchance layer=1][hfsay storage=HIRIE_SHI_0496 splitpart=2]Of!」"
+
+#. ses: HIRIE_IRI_0488  (Illya)
+#: 花札-normalイリヤed.ks:16
+msgctxt "page0.2"
+msgid "「Ahahahaha, I guess that means a pillow fight. Aaand another one!」"
+msgstr "「Ahahahaha, sanırım bu yastık savaşı demek. Biiir tane daha!」"
+
+#. ses: HIRIE_SHI_0497  (Shirou)
+#: 花札-normalイリヤed.ks:20
+msgctxt "page0.3"
+msgid "「Ugh, I bet it was Fuji-nee who taught you that! And after I told her not to throw them, too...」"
+msgstr "「Uf, bunu sana kesin Fuji-nee öğretmiştir! Hem de ona yastık atma demiştim...」"
+
+#. ses: HIRIE_IRI_0489  (Illya)
+#: 花札-normalイリヤed.ks:24
+msgctxt "page0.4"
+msgid "「Ahahaha, giving up already? Pathetic!」"
+msgstr "「Ahahaha, hemen pes mi ediyorsun? Zavallı!」"
+
+#. ses: HIRIE_SHI_0498  (Shirou)
+#: 花札-normalイリヤed.ks:28
+msgctxt "page0.5"
+msgid "「Hey now! Illya, you haven't gotten used to the yukata yet, if you jump around like that, it will...」"
+msgstr "「Hey! Illya, henüz yukataya alışmadın, öyle hoplayıp zıplarsan o şey...」"
+
+#. ses: HIRIE_SHI_0499  (Shirou)
+#: 花札-normalイリヤed.ks:36
+msgctxt "page0.6"
+msgid "「Guh, ack!」"
+msgstr "「Gıh, ak!」"
+
+#. ses: HIRIE_IRI_0491  (Illya)
+#: 花札-normalイリヤed.ks:39
+msgctxt "page0.7"
+msgid "「Hehehe. You have let your guard down, Shirou. [hfwaitvoice canskip=1][hffacechg chara=イリヤ face=喜 layer=1 time=200][hfwww layer=1][hfsay storage=HIRIE_IRI_0492 splitpart=2]Alright, do it, Berserker.」"
+msgstr "「Hehehe. Gardını indirdin, Shirou. [hfwaitvoice canskip=1][hffacechg chara=イリヤ face=喜 layer=1 time=200][hfwww layer=1][hfsay storage=HIRIE_IRI_0492 splitpart=2]Hadi bakalım, yap şunu, Berserker.」"
+
+#. ses: HIRIE_SHI_0501  (Shirou)
+#: 花札-normalイリヤed.ks:48
+msgctxt "page0.8"
+msgid "「Illya, wait! I'll di[hfwaitvoice canskip=1][hffacechg chara=士郎 face=バッテン layer=1 time=200][hfangry layer=1][hfsay storage=HIRIE_SHI_0502 splitpart=2][line len=2]」"
+msgstr "「Illya, dur! Ölürü[hfwaitvoice canskip=1][hffacechg chara=士郎 face=バッテン layer=1 time=200][hfangry layer=1][hfsay storage=HIRIE_SHI_0502 splitpart=2][line len=2]」"
+
+#. ses: HIRIE_IRI_0493  (Illya)
+#: 花札-normalイリヤed.ks:52
+msgctxt "page0.9"
+msgid "「Ahahahahahaha, isn't it fun, Shirou? ♪」"
+msgstr "「Ahahahahahaha, eğlenceli değil mi Shirou? ♪」"
+

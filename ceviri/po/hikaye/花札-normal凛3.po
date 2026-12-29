@@ -1,0 +1,143 @@
+# Fate/hollow ataraxia - 花札-normal凛3.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal凛3.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HRIN3_SHI_0876  (Shirou)
+#: 花札-normal凛3.ks:11
+msgctxt "page0.0"
+msgid "「T-Tohsaka!? What a surprise meeting you here!」"
+msgstr "「T-Tohsaka!? Seni burada görmek ne sürpriz!」"
+
+#. ses: HRIN3_RIN_0863  (Rin)
+#: 花札-normal凛3.ks:14
+msgctxt "page0.1"
+msgid "「Wow, no kidding[line len=2]By the way, Emiya-kun, what's that you're hiding behind your back there?」"
+msgstr "「Vay, cidden[line len=2]Bu arada Emiya-kun, arkanda sakladığın şey ne?」"
+
+#. ses: HRIN3_SHI_0878  (Shirou)
+#: 花札-normal凛3.ks:18
+msgctxt "page0.2"
+msgid "「What, me? I'm not hiding anything[line len=2][hfwaitvoice canskip=1][wait canskip=0 time=300][hffacechg chara=士郎 face=怒 layer=0 time=200][hfchance layer=0][hfsay storage=HRIN3_SHI_0879 splitpart=2]Gahh!」"
+msgstr "「Ne, ben mi? Hiçbir şey saklamıyorum[line len=2][hfwaitvoice canskip=1][wait canskip=0 time=300][hffacechg chara=士郎 face=怒 layer=0 time=200][hfchance layer=0][hfsay storage=HRIN3_SHI_0879 splitpart=2]Gaah!」"
+
+#. ses: HRIN3_ARC_0856  (Archer)
+#: 花札-normal凛3.ks:21
+msgctxt "page0.3"
+msgid "「Have a look at this, Rin. It's the same kind of letter that you got.」"
+msgstr "「Şuna bir bak, Rin. Sana gelenle aynı tür mektup.」"
+
+#. ses: HRIN3_SHI_0880  (Shirou)
+#: 花札-normal凛3.ks:24
+msgctxt "page0.4"
+msgid "「Archer! How long have you been back there... And without Saber noticing[line len=2]」"
+msgstr "「Archer! Ne zamandır arkamdasın... Üstelik Saber fark etmeden[line len=2]」"
+
+#. ses: HRIN3_SAV_0870  (Saber)
+#: 花札-normal凛3.ks:28
+msgctxt "page0.5"
+msgid "「*chomp* *chomp* *chomp*"
+msgstr "「*ham* *ham* *ham*"
+
+#. ses: HRIN3_SAV_0871  (Saber)
+#: 花札-normal凛3.ks:30
+msgctxt "page0.6"
+msgid "This food you call a doner kebab certainly is wonderful, Archer.」"
+msgstr "Şu döner kebap dediğiniz yiyecek gerçekten harika, Archer.」"
+
+#. ses: HRIN3_ARC_0857  (Archer)
+#: 花札-normal凛3.ks:33
+msgctxt "page0.7"
+msgid "「Works every time.」"
+msgstr "「Her seferinde işe yarar.」"
+
+#. ses: HRIN3_RIN_0864  (Rin)
+#: 花札-normal凛3.ks:36
+msgctxt "page0.8"
+msgid "「Is that so? Since Emiya-kun is my apprentice, he must have gotten a letter too, being under the Tohsaka pedigree now and all.」"
+msgstr "「Öyle mi? Emiya-kun benim çırağım olduğuna göre ona da mektup gelmiş olmalı, artık Tohsaka soy ağacına giriyor ne de olsa.」"
+
+#. ses: HRIN3_ARC_0858  (Archer)
+#: 花札-normal凛3.ks:39
+msgctxt "page0.9"
+msgid "「Somehow, I don't think that's the reason.」"
+msgstr "「Nedense sebebin bu olduğunu sanmıyorum.」"
+
+#. ses: HRIN3_RIN_0865  (Rin)
+#: 花札-normal凛3.ks:42
+msgctxt "page0.10"
+msgid "「Did you say something?」"
+msgstr "「Bir şey mi dedin?」"
+
+#. ses: HRIN3_ARC_0859  (Archer)
+#: 花札-normal凛3.ks:46
+msgctxt "page0.11"
+msgid "「Who, me? [line len=2]But we can't overlook your presence here.」"
+msgstr "「Kim, ben mi? [line len=2]Ama senin burada bulunmanı görmezden gelemeyiz.」"
+
+#. ses: HRIN3_SHI_0881  (Shirou)
+#: 花札-normal凛3.ks:49
+msgctxt "page0.12"
+msgid "「Well, if we're both heading for the same place, there's no need for us to fight over i[line len=2]」"
+msgstr "「Eh, ikimiz de aynı yere gidiyorsak bunun için kavga etmemize gerek yo[line len=2]」"
+
+#. ses: HRIN3_ARC_0860  (Archer)
+#: 花札-normal凛3.ks:53
+msgctxt "page0.13"
+msgid "「If that were true, then why would you hide the letter like that? You should already know this, but there's no way you'll be able to obtain happiness as long as you're that naive.」"
+msgstr "「Öyle olsaydı mektubu neden öyle saklayasın? Bunu bilmen gerekir ama bu kadar saf olduğun sürece mutluluğa ulaşman imkansız.」"
+
+#. ses: HRIN3_SHI_0882  (Shirou)
+#: 花札-normal凛3.ks:57
+msgctxt "page0.14"
+msgid "「[line len=2]It's not that! I just had a bad feeling about what might happen if Tohsaka found out about it.」"
+msgstr "「[line len=2]Öyle değil! Sadece Tohsaka öğrenirse olacaklara dair içime kötü bir his doğmuştu.」"
+
+#. ses: HRIN3_RIN_0866  (Rin)
+#: 花札-normal凛3.ks:61
+msgctxt "page0.15"
+msgid "「...Ohhhhh? What an interesting point you raise, Shirou.」"
+msgstr "「...Yaaa? Ne ilginç bir noktaya değindin, Shirou.」"
+
+#. ses: HRIN3_SHI_0883  (Shirou)
+#: 花札-normal凛3.ks:65
+msgctxt "page0.16"
+msgid "「Ah, no! That's not what I meant!」"
+msgstr "「Ah, hayır! Onu demek istemedim!」"
+
+#. ses: HRIN3_RIN_0868  (Rin)
+#: 花札-normal凛3.ks:68
+msgctxt "page0.17"
+msgid "「It's all right, no need for excuses. Although I somehow have the distinct impression that I'm the one who enabled you to come here... [hfwaitvoice canskip=1][hffacechg chara=凛 face=怒 time=200][hfstamp layer=0][hfsay storage=HRIN3_RIN_0869 splitpart=2]Time to let them have it, Archer!」"
+msgstr "「Sorun yok, bahaneye gerek yok. Gerçi buraya gelmene imkan tanıyanın ben olduğuma dair belirgin bir izlenim var içimde... [hfwaitvoice canskip=1][hffacechg chara=凛 face=怒 time=200][hfstamp layer=0][hfsay storage=HRIN3_RIN_0869 splitpart=2]Gösterme zamanı, Archer!」"
+
+#. ses: HRIN3_ARC_0861  (Archer)
+#: 花札-normal凛3.ks:71
+msgctxt "page0.18"
+msgid "「Acknowledged."
+msgstr "「Anlaşıldı."
+
+#. ses: HRIN3_ARC_0862  (Archer)
+#: 花札-normal凛3.ks:73
+msgctxt "page0.19"
+msgid "Quite a thrilling development, eh, Master?」"
+msgstr "Epey heyecanlı bir gelişme, ha, Efendim?」"
+
+#. ses: HRIN3_SHI_0885  (Shirou)
+#: 花札-normal凛3.ks:77
+msgctxt "page0.20"
+msgid "「Kuhh, nothing else to do but fight it out, huh? [line len=2][hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HRIN3_SHI_0886 splitpart=2]Saber!」"
+msgstr "「Kuhh, dövüşmekten başka çare yok demek? [line len=2][hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HRIN3_SHI_0886 splitpart=2]Saber!」"
+
+#. ses: HRIN3_SAV_0873  (Saber)
+#: 花札-normal凛3.ks:81
+msgctxt "page0.21"
+msgid "「*chomp* *chomp*, *gulp*[hfwaitvoice canskip=1][wait canskip=0 time=500][hffacechg chara=セイバー face=驚 layer=1 time=200][hfchance layer=1][hfsay storage=HRIN3_SAV_0874 splitpart=2] Right.[hfwaitvoice canskip=1][wait canskip=0 time=500][hffacechg chara=セイバー face=怒 layer=1 time=200][hfchance layer=1][hfsay storage=HRIN3_SAV_0875 splitpart=3] Whoever it may be, I will not go easy on those who stand in our way!」"
+msgstr "「*ham* *ham*, *gulk*[hfwaitvoice canskip=1][wait canskip=0 time=500][hffacechg chara=セイバー face=驚 layer=1 time=200][hfchance layer=1][hfsay storage=HRIN3_SAV_0874 splitpart=2] Peki.[hfwaitvoice canskip=1][wait canskip=0 time=500][hffacechg chara=セイバー face=怒 layer=1 time=200][hfchance layer=1][hfsay storage=HRIN3_SAV_0875 splitpart=3] Kim olursa olsun, yolumuza çıkanlara acımayacağım!」"
+

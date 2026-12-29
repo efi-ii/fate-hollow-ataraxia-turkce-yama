@@ -1,0 +1,632 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-11.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-11.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMIMP11_SHI_03daf  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:6
+msgctxt "page0.0"
+msgid "“...Well, it's not like there was anything we needed to talk about in a rush.”"
+msgstr "“...Eh, aceleyle konuşmamız gereken bir şey yoktu zaten.”"
+
+#: 衛宮邸・夜マップ-11.ks:7
+msgctxt "page0.1"
+msgid "We already finished preparing for tomorrow, so we can talk about it in the kitchen in the morning."
+msgstr "Yarının hazırlığını çoktan bitirdik, sabah mutfakta konuşuruz."
+
+#: 衛宮邸・夜マップ-11.ks:8
+msgctxt "page0.2"
+msgid "I get a towel and change of clothes ready and head to the bathroom."
+msgstr "Havlu ve temiz çamaşır hazırlayıp banyoya gidiyorum."
+
+#: 衛宮邸・夜マップ-11.ks:9
+msgctxt "page0.3"
+msgid "Before I go to bed, I'll wash away the day's sweat."
+msgstr "Yatmadan önce günün terini üzerimden atayım."
+
+#: 衛宮邸・夜マップ-11.ks:16
+msgctxt "page1.0"
+msgid "I poke my head into the living room, but nobody's there."
+msgstr "Oturma odasına kafamı uzatıyorum ama kimse yok."
+
+#: 衛宮邸・夜マップ-11.ks:17
+msgctxt "page1.1"
+msgid "The light's on, so I guess someone's still using it."
+msgstr "Işık açık, demek hala biri kullanıyor."
+
+#. ses: EMIMP11_SAK_03db0  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:24
+msgctxt "page2.0"
+msgid "“Ah, Senpai... Good evening.”"
+msgstr "“Ah, Senpai... İyi akşamlar.”"
+
+#: 衛宮邸・夜マップ-11.ks:25
+msgctxt "page2.1"
+msgid "I run into Sakura in the hallway."
+msgstr "Koridorda Sakura'yla karşılaşıyorum."
+
+#: 衛宮邸・夜マップ-11.ks:26
+msgctxt "page2.2"
+msgid "Exchanging greetings with someone I just saw a little while ago feels a bit weird."
+msgstr "Daha biraz önce gördüğün biriyle selamlaşmak tuhaf geliyor."
+
+#. ses: EMIMP11_SHI_03db1  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:30
+msgctxt "page3.0"
+msgid "“Evening. Oh, is there anyone in the bath right now?”"
+msgstr "“İyi akşamlar. Ha, şu an banyoda biri var mı?”"
+
+#. ses: EMIMP11_SAK_03db2  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:33
+msgctxt "page3.1"
+msgid "“No, I don't think so. [waitvoice time=3505][wait canskip=false time=300][chgfg storage=桜私服04a(中) time=300 textoff=0]Rider said there's a TV show she wants to watch at 10, and it seems like Saber-san is in her room.”"
+msgstr "“Hayır, sanmıyorum. [waitvoice time=3505][wait canskip=false time=300][chgfg storage=桜私服04a(中) time=300 textoff=0]Rider saat 10'da izlemek istediği bir televizyon programı olduğunu söyledi, Saber-san da odasında galiba.”"
+
+#: 衛宮邸・夜マップ-11.ks:36
+msgctxt "page4.0"
+msgid "The living room light was on for Rider, it seems. Saber's apparently in her room, so the bath's open..."
+msgstr "Demek oturma odasının ışığı Rider için açıkmış. Saber de odasındaymış, yani banyo boş..."
+
+#: 衛宮邸・夜マップ-11.ks:38
+msgctxt "page4.1"
+msgid "...No, wait. The fact that Sakura's here in the first place means..."
+msgstr "...Yo, dur. Sakura'nın burada olduğuna göre..."
+
+#. ses: EMIMP11_SHI_03db3  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:42
+msgctxt "page5.0"
+msgid "“Sakura, could it be that you were going to take a bath now?”"
+msgstr "“Sakura, yoksa şimdi banyoya sen mi girecektin?”"
+
+#. ses: EMIMP11_SAK_03db4  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:45
+msgctxt "page5.1"
+msgid "“Aha, have you figured it out?"
+msgstr "“Aha, anladın mı?"
+
+#. ses: EMIMP11_SAK_03db5  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:47
+msgctxt "page5.2"
+msgid "Umm, Rider tends to stay in there for a while, so I thought I'd take one earlier.”"
+msgstr "Iı, Rider içeride epey kalıyor, ben de önceden gireyim dedim.”"
+
+#. ses: EMIMP11_SHI_03db6  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:52
+msgctxt "page6.0"
+msgid "“I see... That's true, with that hair of hers it must take forever."
+msgstr "“Anlıyorum... Doğru, o saçlarla bitmek bilmiyordur."
+
+#. ses: EMIMP11_SHI_03db7  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:54
+msgctxt "page6.1"
+msgid "Got it. In that case, feel free.”"
+msgstr "Tamam. O halde buyur.”"
+
+#. ses: EMIMP11_SAK_03db8  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:57
+msgctxt "page6.2"
+msgid "“B-But since you asked, don't you want to take a bath now?”"
+msgstr "“A-Ama madem sordun, sen de şimdi girmek istemiyor musun?”"
+
+#. ses: EMIMP11_SHI_03db9  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:59
+msgctxt "page6.3"
+msgid "“I'm fine going in whenever. I can kill some time in the storehouse.”"
+msgstr "“Ne zaman girsem olur. Depoda biraz vakit öldürebilirim.”"
+
+#. ses: EMIMP11_SAK_03dba  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:67
+msgctxt "page7.0"
+msgid "“T-That won't do! I'll be fine, so you should go in first, Senpai! Please!”"
+msgstr "“O-Olmaz öyle! Ben idare ederim, o yüzden önce sen gir, Senpai! Lütfen!”"
+
+#. ses: EMIMP11_SHI_03dbb  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:69
+msgctxt "page7.1"
+msgid "“I said it's okay. You were here first, and this is first come, first serve.”"
+msgstr "“Sorun yok dedim. Önce sen geldin, ilk gelen ilk girer.”"
+
+#. ses: EMIMP11_SAK_03dbc  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:75
+msgctxt "page8.0"
+msgid "“No, it's all right, I don't have a problem with going later in the order for the bath!”"
+msgstr "“Hayır, sorun değil, banyo sırasında sonraya kalmak benim için dert değil!”"
+
+#. ses: EMIMP11_SHI_03dbd  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:77
+msgctxt "page8.1"
+msgid "“I don't have a problem with that either. Besides, what are you going to do if Rider goes in after me? You might not get in until after 11 pm, right?”"
+msgstr "“Benim için de dert değil. Hem benden sonra Rider girerse ne yapacaksın? Gece 11'den sonraya kalabilirsin, değil mi?”"
+
+#. ses: EMIMP11_SAK_03dbe  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:83
+msgctxt "page9.0"
+msgid "“I-If it's Rider then it'll be all right. If Saber goes, it'll be only a short wait, so it's okay, too!”"
+msgstr "“R-Rider'sa sorun olmaz. Saber-san giderse de kısa bir bekleme olur, o da sorun değil!”"
+
+#. ses: EMIMP11_SHI_03dbf  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:85
+msgctxt "page9.1"
+msgid "“Well, but[line len=3]”"
+msgstr "“Eh, ama[line len=3]”"
+
+#: 衛宮邸・夜マップ-11.ks:86
+msgctxt "page9.2"
+msgid "A strange situation where neither of us will yield on yielding."
+msgstr "İkimizin de yol vermekte geri adım atmadığı tuhaf bir durum."
+
+#. ses: EMIMP11_SAK_03dc0  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:92
+msgctxt "page10.0"
+msgid "“There's nothing strange about it."
+msgstr "“Tuhaf olan bir şey yok."
+
+#. ses: EMIMP11_SAK_03dc1  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:94
+msgctxt "page10.1"
+msgid "You are the landlord, Senpai. So please use the bathroom however you want!”"
+msgstr "Ev sahibi sensin, Senpai. O yüzden banyoyu dilediğin gibi kullan lütfen!”"
+
+#. ses: EMIMP11_SHI_03dc2  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:96
+msgctxt "page10.2"
+msgid "“If you say that, that makes you a guest. At least use the bathroom without reservation.”"
+msgstr "“Öyle dersen sen de misafir oluyorsun. Bari banyoyu çekinmeden kullan.”"
+
+#: 衛宮邸・夜マップ-11.ks:101
+msgctxt "page11.0"
+msgid "This battle has the both of us going at it like sumo wrestlers."
+msgstr "Bu savaşta ikimiz de sumo güreşçileri gibi yükleniyoruz."
+
+#. ses: EMIMP11_SHI_03dc3  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:105
+msgctxt "page11.1"
+msgid "“Sakura, wai...”"
+msgstr "“Sakura, du...”"
+
+#: 衛宮邸・夜マップ-11.ks:106
+msgctxt "page11.2"
+msgid "I'm being forcefully pushed towards the bathroom."
+msgstr "Zorla banyoya doğru itiliyorum."
+
+#: 衛宮邸・夜マップ-11.ks:107
+msgctxt "page11.3"
+msgid "Ooh, using force must mean Sakura's serious now."
+msgstr "Oo, güce başvurduğuna göre Sakura artık ciddi."
+
+#. ses: EMIMP11_SHI_03dc4  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:111
+msgctxt "page12.0"
+msgid "“Ack[line len=3]Alas, if we had a men's side and women's side to the bath, this kind of dispute wouldn't happen.”"
+msgstr "“Ay[line len=3]Ah, banyoda bir erkekler, bir kadınlar tarafı olsaydı böyle anlaşmazlıklar çıkmazdı.”"
+
+#: 衛宮邸・夜マップ-11.ks:112
+msgctxt "page12.1"
+msgid "A wish totally inappropriate for a private residence just left my lips."
+msgstr "Ağzımdan özel bir ev için hiç uygun olmayan bir dilek döküldü."
+
+#: 衛宮邸・夜マップ-11.ks:113
+msgctxt "page12.2"
+msgid "Sure, this house is needlessly spacious, but such a big expansion project is plain luxury."
+msgstr "Evet, bu ev gereksiz derecede geniş ama öyle büyük bir genişletme işi düpedüz lüks."
+
+#. ses: EMIMP11_SAK_03dc5  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:118
+msgctxt "page13.0"
+msgid "“Ah... T-That's true, it'd be great if we had a divided bathroom, but...”"
+msgstr "“Ah... D-Doğru, ayrı bölmeli bir banyomuz olsa harika olurdu ama...”"
+
+#. ses: EMIMP11_SHI_03dc6  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:120
+msgctxt "page13.1"
+msgid "“Over there could be the women's side, and the current bath would be the men's... Wait, if we do that the time it takes to clean the bath will double, and the women's side would be too narrow...”"
+msgstr "“Şurası kadınlar tarafı olabilir, şimdiki banyo da erkeklerin... Dur, öyle yaparsak banyoyu temizleme süresi ikiye katlanır, kadınlar tarafı da fazla dar kalır...”"
+
+#: 衛宮邸・夜マップ-11.ks:124
+msgctxt "page14.0"
+msgid "The only one who would benefit from the men's bathroom would be me, so this really is just something I need to tolerate."
+msgstr "Erkekler banyosundan yararlanacak tek kişi ben olacağıma göre bu sahiden katlanmam gereken bir şey."
+
+#: 衛宮邸・夜マップ-11.ks:125
+msgctxt "page14.1"
+msgid "More than that, I can't guarantee this wouldn't open up a whole new set of disputes over the bathing order."
+msgstr "Üstelik bunun banyo sırası hakkında yepyeni anlaşmazlıklara yol açmayacağını da garanti edemem."
+
+#. ses: EMIMP11_SHI_03dc7  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:129
+msgctxt "page15.0"
+msgid "“Ah, screw it, in that case[line len=3]”"
+msgstr "“Ah, boş ver, o halde[line len=3]”"
+
+#. ses: EMIMP11_SAK_03dc8  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:132
+msgctxt "page15.1"
+msgid "“Ah, um, Senpai!? What are you doing?”"
+msgstr "“Ah, ıı, Senpai!? Ne yapıyorsun?”"
+
+#: 衛宮邸・夜マップ-11.ks:134
+msgctxt "page15.2"
+msgid "I reverse the grip on Sakura's hand [clfg time=300 pos=all rule=シャッター左から textoff=0]and pull her with some force."
+msgstr "Sakura'nın elini ters taraftan kavrayıp [clfg time=300 pos=all rule=シャッター左から textoff=0]onu kuvvetle çekiyorum."
+
+#. ses: EMIMP11_SAK_03dc9  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:145
+msgctxt "page16.0"
+msgid "“S-Senpai, you wouldn't...”"
+msgstr "“S-Senpai, yoksa...”"
+
+#. ses: EMIMP11_SHI_03dca  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:147
+msgctxt "page16.1"
+msgid "“Sakura[line len=2]”"
+msgstr "“Sakura[line len=2]”"
+
+#. ses: EMIMP11_SAK_03dcb  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:153
+msgctxt "page16.2"
+msgid "“Y-[waitvoice time=1113][shock vmax=30 time=300 count=-3]You're coming in with me!?”"
+msgstr "“Y-[waitvoice time=1113][shock vmax=30 time=300 count=-3]Benimle birlikte mi giriyorsun!?”"
+
+#: 衛宮邸・夜マップ-11.ks:159
+msgctxt "page17.0"
+msgid "...W-What crazy thing is this girl saying with such a bright red face...!?"
+msgstr "...B-Bu kız kıpkırmızı bir suratla ne çılgınca şeyler söylüyor...!?"
+
+#. ses: EMIMP11_SAK_03dcc  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:165
+msgctxt "page18.0"
+msgid "“It might be a bit tight for the two of us in there, [waitvoice time=4790][chgfg time=300 storage=桜私服12a頬(中) textoff=0]but bathing with you, Senpai, is... [waitvoice time=8362][wait canskip=false time=400][chgfg time=200 storage=桜私服05f頬(中) textoff=0]Ah, shouldn't I put on a swimsuit!?”"
+msgstr "“İkimiz için içerisi biraz dar olabilir, [waitvoice time=4790][chgfg time=300 storage=桜私服12a頬(中) textoff=0]ama seninle banyo yapmak, Senpai, şey... [waitvoice time=8362][wait canskip=false time=400][chgfg time=200 storage=桜私服05f頬(中) textoff=0]Ah, mayo mu giysem!?”"
+
+#: 衛宮邸・夜マップ-11.ks:169
+msgctxt "page19.0"
+msgid "Ah, certainly, with a swimsuit on, it'd be less objectionable than bathing together nude, but still..."
+msgstr "Ah, elbette, mayoyla olursa birlikte çıplak yıkanmaktan daha az sakıncalı olur ama yine de..."
+
+#. ses: EMIMP11_SAK_03dcd  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:174
+msgctxt "page20.0"
+msgid "“But you are... [waitvoice time=1833][wait canskip=false time=400][chgfg time=300 storage=桜私服10d頬(中) textoff=0]ah, it'd be best if you wear a swimsuit too... [waitvoice time=5789][wait canskip=false time=200][chgfg time=300 storage=桜私服08k(中) textoff=0]Then if Rider or Saber-san see us, we can say we're practicing swimming, [waitvoice time=11864][shock vmax=10 time=300 count=-3]see!?”"
+msgstr "“Ama sen de... [waitvoice time=1833][wait canskip=false time=400][chgfg time=300 storage=桜私服10d頬(中) textoff=0]ah, sen de mayo giysen en iyisi... [waitvoice time=5789][wait canskip=false time=200][chgfg time=300 storage=桜私服08k(中) textoff=0]O zaman Rider ya da Saber-san bizi görürse yüzme çalışıyoruz deriz, [waitvoice time=11864][shock vmax=10 time=300 count=-3]olur mu!?”"
+
+#: 衛宮邸・夜マップ-11.ks:177
+msgctxt "page21.0"
+msgid "You want me to call that a nice idea?"
+msgstr "Buna parlak fikir dememi mi istiyorsun?"
+
+#: 衛宮邸・夜マップ-11.ks:179
+msgctxt "page21.1"
+msgid "Still, why practice swimming in a bathroom...? [chgfg time=300 storage=桜私服12d頬(中) textoff=0]Practicing on a tatami mat would probably be more helpful."
+msgstr "Hem neden banyoda yüzme çalışasın ki...? [chgfg time=300 storage=桜私服12d頬(中) textoff=0]Tatami üstünde çalışmak herhalde daha faydalı olur."
+
+#: 衛宮邸・夜マップ-11.ks:181
+msgctxt "page21.2"
+msgid "Although I'm sure it'd be entertaining to leave it to Sakura's imagination, [chgfg time=300 storage=桜私服02b頬(中) textoff=0]I'd better explain this right."
+msgstr "Gerçi Sakura'nın hayal gücüne bırakmak eğlenceli olurdu ama [chgfg time=300 storage=桜私服02b頬(中) textoff=0]bunu düzgünce açıklasam iyi olacak."
+
+#. ses: EMIMP11_SHI_03dce  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:185
+msgctxt "page22.0"
+msgid "“...Well, you've got it wrong."
+msgstr "“...Yanlış anladın."
+
+#. ses: EMIMP11_SHI_03dcf  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:187
+msgctxt "page22.1"
+msgid "We were in a give-and-take that was lasting forever there, so I was just going to get you in here and then get out.”"
+msgstr "Orada sonu gelmeyecek bir sen-ben çekişmesindeydik, ben de seni içeri sokup çıkacaktım.”"
+
+#. ses: EMIMP11_SAK_03dd0  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:190
+msgctxt "page22.2"
+msgid "“Eh? Is that right? But...”"
+msgstr "“Eh? Öyle mi? Ama...”"
+
+#. ses: EMIMP11_SHI_03dd1  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:192
+msgctxt "page22.3"
+msgid "“The way it was going, neither of us was going to get in."
+msgstr "“Bu gidişle ikimiz de giremeyecektik."
+
+#. ses: EMIMP11_SHI_03dd2  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:194
+msgctxt "page22.4"
+msgid "I turn down the heat last anyway, so you guys should just go first like usual.”"
+msgstr "Zaten ısıyı en son ben kapatıyorum, siz her zamanki gibi önden girin.”"
+
+#: 衛宮邸・夜マップ-11.ks:198
+msgctxt "page23.0"
+msgid "With that decided, I head out of the washroom."
+msgstr "Bu karara bağlandıktan sonra banyo girişinden çıkıyorum."
+
+#: 衛宮邸・夜マップ-11.ks:200
+msgctxt "page23.1"
+msgid "If I stay here we really might end up bathing together in swimsuits, so this is fine."
+msgstr "Burada kalırsam sahiden mayoyla birlikte banyo yapmakla bitebilir, o yüzden böylesi iyi."
+
+#. ses: EMIMP11_SAK_03dd3  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:208
+msgctxt "page24.0"
+msgid "“Um... Then do excuse me, I'll be borrowing the bathroom.”"
+msgstr "“Şey... O halde müsaadenle, banyoyu kullanıyorum.”"
+
+#. ses: EMIMP11_SHI_03dd4  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:210
+msgctxt "page24.1"
+msgid "“Yeah, have a good bath.”"
+msgstr "“Aynen, iyi banyolar.”"
+
+#: 衛宮邸・夜マップ-11.ks:226
+msgctxt "page25.0"
+msgid "And with that, I return to the living room."
+msgstr "Böylece oturma odasına dönüyorum."
+
+#: 衛宮邸・夜マップ-11.ks:227
+msgctxt "page25.1"
+msgid "After finishing the dishes, I take up a spot alongside Rider in front of the TV."
+msgstr "Bulaşıkları bitirdikten sonra televizyonun karşısında Rider'ın yanına ilişiyorum."
+
+#: 衛宮邸・夜マップ-11.ks:228
+msgctxt "page25.2"
+msgid "As it turns out, all she wanted to watch was the news."
+msgstr "Meğer izlemek istediği yalnızca haberlermiş."
+
+#. ses: EMIMP11_RAD_03dd5  (Rider)
+#: 衛宮邸・夜マップ-11.ks:233
+msgctxt "page26.0"
+msgid "“Is Sakura in the bath right now?”"
+msgstr "“Sakura şu an banyoda mı?”"
+
+#. ses: EMIMP11_SHI_03dd6  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:235
+msgctxt "page26.1"
+msgid "“Yeah, we had a bit of trouble with the bathing order.”"
+msgstr "“Evet, banyo sırası yüzünden biraz sıkıntı yaşadık.”"
+
+#. ses: EMIMP11_RAD_03dd7  (Rider)
+#: 衛宮邸・夜マップ-11.ks:239
+msgctxt "page26.2"
+msgid "“Each trying to let the other go first...? [waitvoice time=3363][chgfg textoff=0 time=300 storage=ライダー私服04a(中)]Hm. If Rin were here, she probably would have gone in first while you two were distracted.”"
+msgstr "“İkiniz de ötekine yol vermeye mi çalıştınız...? [waitvoice time=3363][chgfg textoff=0 time=300 storage=ライダー私服04a(中)]Hm. Rin burada olsaydı siz dalgınken muhtemelen önce o girerdi.”"
+
+#. ses: EMIMP11_SHI_03dd8  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:243
+msgctxt "page27.0"
+msgid "“You can say that again... Still, for all that trouble, it would have been better if you went in instead.”"
+msgstr "“Bunu bir daha söyle... Yine de onca zahmetten sonra onun yerine sen girseydin daha iyi olurdu.”"
+
+#. ses: EMIMP11_RAD_03dd9  (Rider)
+#: 衛宮邸・夜マップ-11.ks:246
+msgctxt "page27.1"
+msgid "“I do not mind going last. The last one has to turn down the gas, right?”"
+msgstr "“En sona kalmak benim için sorun değil. Son giren gazı kapatmak zorunda, değil mi?”"
+
+#: 衛宮邸・夜マップ-11.ks:249
+msgctxt "page28.0"
+msgid "So Rider's also the type to let others go first."
+msgstr "Demek Rider da başkalarına yol verenlerden."
+
+#: 衛宮邸・夜マップ-11.ks:250
+msgctxt "page28.1"
+msgid "Leaving aside the famous modest virtue, this Master and Servant pair really do resemble each other."
+msgstr "Meşhur alçakgönüllülük erdemi bir yana, bu Efendi ile Hizmetkar çifti sahiden birbirine benziyor."
+
+#. ses: EMIMP11_SAK_03dda  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:257
+msgctxt "page29.0"
+msgid "“Phew. Excuse me for going first. It was a good bath, Senpai.”"
+msgstr "“Of. İlk girdiğim için kusura bakmayın. Güzel bir banyoydu, Senpai.”"
+
+#. ses: EMIMP11_SHI_03ddb  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:259
+msgctxt "page29.1"
+msgid "“Ah, you're out. Thanks.”"
+msgstr "“Aa, çıkmışsın. Sağ ol.”"
+
+#: 衛宮邸・夜マップ-11.ks:261
+msgctxt "page29.2"
+msgid "Sakura comes into the living room, freshly bathed."
+msgstr "Banyodan yeni çıkmış Sakura oturma odasına geliyor."
+
+#. ses: EMIMP11_SHI_03ddc  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:265
+msgctxt "page29.3"
+msgid "...I wasn't prepared."
+msgstr "...Buna hazırlıklı değildim."
+
+#: 衛宮邸・夜マップ-11.ks:266
+msgctxt "page29.4"
+msgid "Fresh out of the bath, Sakura looks softer and has a faintly sweet aroma about her."
+msgstr "Banyodan yeni çıkmış Sakura daha yumuşak görünüyor ve etrafına hafif, tatlı bir koku yayıyor."
+
+#. ses: EMIMP11_SAK_03ddd  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:271
+msgctxt "page30.0"
+msgid "“I'm sorry, Senpai. I washed my hair so it took a lot of time. Knowing that you are both waiting, I should have hurried up a little...”"
+msgstr "“Özür dilerim, Senpai. Saçımı yıkadığım için çok vakit aldı. İkinizin de beklediğini bildiğime göre biraz acele etmeliydim...”"
+
+#. ses: EMIMP11_RAD_03dde  (Rider)
+#: 衛宮邸・夜マップ-11.ks:274
+msgctxt "page30.1"
+msgid "“No, it is best to take your time and relax while bathing."
+msgstr "“Hayır, banyoda acele etmeyip rahatlamak en iyisi."
+
+#. ses: EMIMP11_RAD_03ddf  (Rider)
+#: 衛宮邸・夜マップ-11.ks:276
+msgctxt "page30.2"
+msgid "Sakura, your hair is still... Shall we comb it?”"
+msgstr "Sakura, saçın hala... Tarayalım mı?”"
+
+#. ses: EMIMP11_SAK_03de0  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:282
+msgctxt "page31.0"
+msgid "“Ah... Yes, please. I'll brush yours later, too.”"
+msgstr "“Ah... Evet, lütfen. Sonra ben de seninkini fırçalarım.”"
+
+#: 衛宮邸・夜マップ-11.ks:287
+msgctxt "page32.0"
+msgid "I start to zone out as I'm watching the situation."
+msgstr "Manzarayı izlerken dalıp gidiyorum."
+
+#: 衛宮邸・夜マップ-11.ks:290
+msgctxt "page32.1"
+msgid "At times like these, they really do look like two close sisters."
+msgstr "Böyle anlarda sahiden birbirine çok yakın iki kız kardeş gibi görünüyorlar."
+
+#. ses: EMIMP11_SAK_03de1  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:296
+msgctxt "page33.0"
+msgid "“Senpai?”"
+msgstr "“Senpai?”"
+
+#. ses: EMIMP11_SHI_03de2  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:298
+msgctxt "page33.1"
+msgid "“Eh...? Bah, I spaced out... Sakura, you must be thirsty after the bath, want something to drink?”"
+msgstr "“Eh...? Ay, dalmışım... Sakura, banyodan sonra susamışsındır, bir şey içmek ister misin?”"
+
+#. ses: EMIMP11_SAK_03de3  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:303
+msgctxt "page34.0"
+msgid "“Ah, I think the caffeine in tea will keep me up, so... do we have any tomato juice?”"
+msgstr "“Ah, çaydaki kafein uykumu kaçırır gibi geliyor, o yüzden... domates suyumuz var mı?”"
+
+#. ses: EMIMP11_SHI_03de4  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:305
+msgctxt "page34.1"
+msgid "“Yeah, yeah, we do. We use it for cooking so there's a lot of stock. Gimme just a sec.”"
+msgstr "“Var, var. Yemeklerde kullandığımız için stok bol. Bir saniye.”"
+
+#: 衛宮邸・夜マップ-11.ks:309
+msgctxt "page35.0"
+msgid "I head to the kitchen."
+msgstr "Mutfağa gidiyorum."
+
+#: 衛宮邸・夜マップ-11.ks:310
+msgctxt "page35.1"
+msgid "If I don't drink something cold myself, I won't calm down."
+msgstr "Ben de soğuk bir şeyler içmezsem sakinleşemeyeceğim."
+
+#: 衛宮邸・夜マップ-11.ks:317
+msgctxt "page36.0"
+msgid "To calm my mind, I mince a couple of celery sticks [se storage=se244.wav]to have as a garnish with the juice."
+msgstr "Aklımı yatıştırmak için meyve suyunun yanına garnitür olsun diye birkaç kereviz sapını [se storage=se244.wav]doğruyorum."
+
+#: 衛宮邸・夜マップ-11.ks:321
+msgctxt "page37.0"
+msgid "...Sakura, freshly bathed, was a bit erotic, so I focus all my attention on the kitchen knife."
+msgstr "...Banyodan yeni çıkmış Sakura biraz erotikti, bu yüzden bütün dikkatimi mutfak bıçağına veriyorum."
+
+#: 衛宮邸・夜マップ-11.ks:322
+msgctxt "page37.1"
+msgid "I still haven't calmed down, so now some cucumber sticks."
+msgstr "Hala sakinleşemedim, o yüzden sırada salatalık çubukları."
+
+#: 衛宮邸・夜マップ-11.ks:323
+msgctxt "page37.2"
+msgid "........................Good grief."
+msgstr "........................Hay Allah."
+
+#: 衛宮邸・夜マップ-11.ks:324
+msgctxt "page37.3"
+msgid "Seeing the way things are headed, I'd better just take a quick bath and go straight to bed."
+msgstr "İşlerin gidişatına bakılırsa hızlıca bir banyo yapıp doğrudan yatsam iyi olacak."
+
+#. ses: EMIMP11_SHI_03de5  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:330
+msgctxt "page38.0"
+msgid "“Thanks for waiting. I cut up some stuff as garnish as well.”"
+msgstr "“Beklettim. Garnitür olsun diye bir şeyler de doğradım.”"
+
+#. ses: EMIMP11_SAK_03de6  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:333
+msgctxt "page38.1"
+msgid "“W-Why did you do that, Senpai!?”"
+msgstr "“N-Neden böyle bir şey yaptın, Senpai!?”"
+
+#. ses: EMIMP11_RAD_03de7  (Rider)
+#: 衛宮邸・夜マップ-11.ks:336
+msgctxt "page38.2"
+msgid "“Shirou... Is something wrong?”"
+msgstr "“Shirou... Bir sorun mu var?”"
+
+#. ses: EMIMP11_SHI_03de8  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:338
+msgctxt "page38.3"
+msgid "“Well, I thought just tomato juice wouldn't be enough, so...[waitvoice time=4400][shock vmax=15 time=1000 count=18] ah!!!?”"
+msgstr "“Eh, sadece domates suyu yetmez diye düşündüm de...[waitvoice time=4400][shock vmax=15 time=1000 count=18] aa!!!?”"
+
+#: 衛宮邸・夜マップ-11.ks:342
+msgctxt "page39.0"
+msgid "I finally notice the abnormality on the tray."
+msgstr "Tepsideki anormalliği nihayet fark ediyorum."
+
+#: 衛宮邸・夜マップ-11.ks:343
+msgctxt "page39.1"
+msgid "A mountain of greenery. With all the vegetable sticks, there are more bowls than glasses..."
+msgstr "Dağ gibi yeşillik. Onca sebze çubuğuyla birlikte bardaktan çok kase var..."
+
+#. ses: EMIMP11_SHI_03de9  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:345
+msgctxt "page39.2"
+msgid "“Crap, I cut too much...”"
+msgstr "“Kahretsin, fazla doğramışım...”"
+
+#. ses: EMIMP11_SAK_03dea  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:348
+msgctxt "page39.3"
+msgid "“I thought you were taking too long for just tomato juice... [waitvoice time=4995][chgfg storage=桜私服03e(中) time=300 textoff=0]D-Do you want to eat some, Rider?”"
+msgstr "“Sadece domates suyu için fazla uzun sürdü diyordum zaten... [waitvoice time=4995][chgfg storage=桜私服03e(中) time=300 textoff=0]Y-Yemek ister misin, Rider?”"
+
+#. ses: EMIMP11_RAD_03deb  (Rider)
+#: 衛宮邸・夜マップ-11.ks:351
+msgctxt "page39.4"
+msgid "“I'll have some, but... Shall I call Saber?"
+msgstr "“Biraz alırım ama... Saber'ı çağırayım mı?"
+
+#. ses: EMIMP11_RAD_03dec  (Rider)
+#: 衛宮邸・夜マップ-11.ks:353
+msgctxt "page39.5"
+msgid "With her around, just this much will be taken care of in no time.”"
+msgstr "O varken bu kadarı göz açıp kapayana dek halledilir.”"
+
+#. ses: EMIMP11_SAK_03ded  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:359
+msgctxt "page40.0"
+msgid "“It's all right, we can use the leftovers for breakfast."
+msgstr "“Sorun değil, artanları kahvaltıda kullanırız."
+
+#. ses: EMIMP11_SAK_03dee  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:362
+msgctxt "page40.1"
+msgid "Want some too, Senpai?”"
+msgstr "Sen de ister misin, Senpai?”"
+
+#. ses: EMIMP11_SHI_03def  (Shirou)
+#: 衛宮邸・夜マップ-11.ks:364
+msgctxt "page40.2"
+msgid "“...Oh, in a bit. Right now, I'm going to take a bath.”"
+msgstr "“...Ha, birazdan. Şimdi banyoya giriyorum.”"
+
+#. ses: EMIMP11_SAK_03df0  (Sakura)
+#: 衛宮邸・夜マップ-11.ks:367
+msgctxt "page40.3"
+msgid "“Okay, see you then, Senpai.”"
+msgstr "“Peki, sonra görüşürüz, Senpai.”"
+
+#: 衛宮邸・夜マップ-11.ks:371
+msgctxt "page41.0"
+msgid "What was that just now?"
+msgstr "Az önce o neydi öyle?"
+
+#: 衛宮邸・夜マップ-11.ks:372
+msgctxt "page41.1"
+msgid "First I need to bathe to calm down. After that, I'll have to take on that huge pile of veggies..."
+msgstr "Önce sakinleşmek için yıkanmam lazım. Ondan sonra o kocaman sebze yığınıyla boğuşmam gerekecek..."
+

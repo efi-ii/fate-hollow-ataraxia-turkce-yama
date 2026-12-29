@@ -1,0 +1,906 @@
+# Fate/hollow ataraxia - 街編・3日目-17.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・3日目-17.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・3日目-17.ks:5
+msgctxt "page0.0"
+msgid "I'm heading to Tohsaka's house."
+msgstr "Tohsaka'nın evine gidiyorum."
+
+#: 街編・3日目-17.ks:6
+msgctxt "page0.1"
+msgid "After coming back from abroad, she said, \"Come over to my house if you have some free time.\" It'd be a good idea to make an appearance."
+msgstr "Yurt dışından döndükten sonra “Boş vaktin olursa evime uğra,” demişti. Bir görünmek iyi olur."
+
+#: 街編・3日目-17.ks:11
+msgctxt "page1.0"
+msgid "So, I walk into her house and[line len=3]"
+msgstr "Böylece evine giriyorum ve[line len=3]"
+
+#. ses: CTY0317_SHI_02bd9  (Shirou)
+#: 街編・3日目-17.ks:15
+msgctxt "page1.1"
+msgid "“...What are you doing?”"
+msgstr "“...Ne yapıyorsun?”"
+
+#. ses: CTY0317_RIN_02bda  (Rin)
+#: 街編・3日目-17.ks:18
+msgctxt "page1.2"
+msgid "“Ah, Shirou... You can't tell by looking?”"
+msgstr "“Ah, Shirou... Bakınca anlamıyor musun?”"
+
+#: 街編・3日目-17.ks:21
+msgctxt "page2.0"
+msgid "...It kinda looks like she's cooking."
+msgstr "...Yemek yapıyormuş gibi görünüyor."
+
+#: 街編・3日目-17.ks:22
+msgctxt "page2.1"
+msgid "A very antique looking cauldron is on the desk."
+msgstr "Masanın üstünde çok antika görünümlü bir kazan var."
+
+#: 街編・3日目-17.ks:23
+msgctxt "page2.2"
+msgid "Though, because of the eerie form and how old it looks, it seems odd to use it for cooking."
+msgstr "Gerçi o ürkütücü biçimine ve ne kadar eski göründüğüne bakılırsa, yemek pişirmek için kullanılması tuhaf."
+
+#: 街編・3日目-17.ks:24
+msgctxt "page2.3"
+msgid "There's also a mountain of ingredients piled up."
+msgstr "Bir de dağ gibi malzeme yığılmış."
+
+#: 街編・3日目-17.ks:25
+msgctxt "page2.4"
+msgid "An unusual bunch of wild grasses, stuff you normally would never use."
+msgstr "Alışılmadık bir yabani ot yığını, normalde asla kullanılmayacak şeyler."
+
+#. ses: CTY0317_SHI_02bdb  (Shirou)
+#: 街編・3日目-17.ks:29
+msgctxt "page3.0"
+msgid "“...Tohsaka, you're... going to eat that?”"
+msgstr "“...Tohsaka, sen... bunu mu yiyeceksin?”"
+
+#. ses: CTY0317_RIN_02bdc  (Rin)
+#: 街編・3日目-17.ks:32
+msgctxt "page3.1"
+msgid "“What an odd thing to ask. These are all medicinal herbs.”"
+msgstr "“Ne tuhaf bir soru. Bunların hepsi şifalı ot.”"
+
+#: 街編・3日目-17.ks:36
+msgctxt "page4.0"
+msgid "...Medicinal herbs? Then, I guess they're edible?"
+msgstr "...Şifalı ot mu? O zaman yenebiliyor herhalde?"
+
+#: 街編・3日目-17.ks:37
+msgctxt "page4.1"
+msgid "Ah, they could be applied directly to a wound."
+msgstr "Ah, doğrudan yaraya da sürülebilirler."
+
+#: 街編・3日目-17.ks:38
+msgctxt "page4.2"
+msgid "I've been treated by one of her secret ointments before, but is this how she makes it?"
+msgstr "Daha önce onun gizli merhemlerinden biriyle tedavi olmuştum, ama böyle mi yapıyor?"
+
+#. ses: CTY0317_RIN_02bdd  (Rin)
+#: 街編・3日目-17.ks:44
+msgctxt "page5.0"
+msgid "“Ah... That's right, I never told you how to make this, did I?[waitvoice time=4644][chgfg time=300 storage=凛私服04a(中) textoff=0] I'm boiling this down to its essence.”"
+msgstr "“Ah... Doğru ya, bunun nasıl yapıldığını sana hiç anlatmamıştım, değil mi?[waitvoice time=4644][chgfg time=300 storage=凛私服04a(中) textoff=0] Kaynatıp özünü çıkarıyorum.”"
+
+#. ses: CTY0317_SHI_02bde  (Shirou)
+#: 街編・3日目-17.ks:46
+msgctxt "page5.1"
+msgid "“Hmm? Is it for something like a nutritional supplement or beauty cream?”"
+msgstr "“Hmm? Besin takviyesi ya da güzellik kremi gibi bir şey için mi?”"
+
+#. ses: CTY0317_RIN_02bdf  (Rin)
+#: 街編・3日目-17.ks:49
+msgctxt "page5.2"
+msgid "“If I could make those I might be able to start a side business. Actually, many in this trade are pharmacists as a cover occupation.”"
+msgstr "“Onları yapabilsem yan iş kurabilirdim. Aslında bu meslektekilerin çoğu paravan olarak eczacılık yapar.”"
+
+#: 街編・3日目-17.ks:50
+msgctxt "page5.3"
+msgid "Ooh."
+msgstr "Vay."
+
+#: 街編・3日目-17.ks:51
+msgctxt "page5.4"
+msgid "When it wasn't possible back in the old days to distinguish between a magus, doctor, or faith healer, did they all just operate under the same kind of drugstore label?"
+msgstr "Eski zamanlarda büyücüyü, doktoru ve üfürükçüyü birbirinden ayırmak mümkün değilken hepsi aynı tür aktar tabelası altında mı çalışıyordu?"
+
+#: 街編・3日目-17.ks:52
+msgctxt "page5.5"
+msgid "...Still, for Tohsaka to talk about a side business, she must be in quite a tight spot."
+msgstr "...Yine de Tohsaka yan işten bahsettiğine göre bayağı sıkışık durumda olmalı."
+
+#. ses: CTY0317_RIN_02be0  (Rin)
+#: 街編・3日目-17.ks:58
+msgctxt "page6.0"
+msgid "“Emiya-kun. What's with that smile?”"
+msgstr "“Emiya-kun. O sırıtış ne öyle?”"
+
+#. ses: CTY0317_SHI_02be1  (Shirou)
+#: 街編・3日目-17.ks:60
+msgctxt "page6.1"
+msgid "“It's nothing. So, what does this do?”"
+msgstr "“Bir şey yok. Eee, bu ne işe yarıyor?”"
+
+#. ses: CTY0317_RIN_02be2  (Rin)
+#: 街編・3日目-17.ks:63
+msgctxt "page6.2"
+msgid "“...It won't be something relevant to you, but I shall teach my unworthy pupil.”"
+msgstr "“...Seni ilgilendiren bir şey olmayacak, ama değersiz öğrencime öğreteyim bari.”"
+
+#: 街編・3日目-17.ks:64
+msgctxt "page6.3"
+msgid "With a nod, I listen to Tohsaka."
+msgstr "Başımı sallayıp Tohsaka'yı dinliyorum."
+
+#. ses: CTY0317_RIN_02be3  (Rin)
+#: 街編・3日目-17.ks:70
+msgctxt "page7.0"
+msgid "“It's medicine to suppress my Magic Crest.”"
+msgstr "“Büyü Mührümü bastırmak için ilaç bu.”"
+
+#. ses: CTY0317_SHI_02be4  (Shirou)
+#: 街編・3日目-17.ks:72
+msgctxt "page7.1"
+msgid "“...I see, that wouldn't be relevant to me.”"
+msgstr "“...Anladım, o beni ilgilendirmez.”"
+
+#: 街編・3日目-17.ks:74
+msgctxt "page7.2"
+msgid "Magic Crest."
+msgstr "Büyü Mührü."
+
+#: 街編・3日目-17.ks:75
+msgctxt "page7.3"
+msgid "I don't have one, but Tohsaka's is the type that's passed down from one generation to the next."
+msgstr "Bende yok, ama Tohsaka'nınki nesilden nesile aktarılan türden."
+
+#: 街編・3日目-17.ks:76
+msgctxt "page7.4"
+msgid "An immobilized mystery that contains the magus' achievements as well as their tenacity."
+msgstr "Büyücünün başarılarını da inadını da içinde barındıran, sabitlenmiş bir gizem."
+
+#: 街編・3日目-17.ks:77
+msgctxt "page7.5"
+msgid "That is the complex engraving placed onto her left arm."
+msgstr "Sol koluna kazınmış o karmaşık oyma işte bu."
+
+#. ses: CTY0317_RIN_02be5  (Rin)
+#: 街編・3日目-17.ks:83
+msgctxt "page8.0"
+msgid "“A Magic Crest becomes accustomed to its users as it matures, but in the end it's still in an unfamiliar body, right? As I thought, it's difficult to deal with unless I drink the medicine.”"
+msgstr "“Büyü Mührü olgunlaştıkça kullanıcısına alışır, ama sonuçta yine yabancı bir bedende, değil mi? Tahmin ettiğim gibi, ilacı içmeden onunla başa çıkmak zor.”"
+
+#. ses: CTY0317_SHI_02be6  (Shirou)
+#: 街編・3日目-17.ks:85
+msgctxt "page8.1"
+msgid "“Something like an immunosuppressant...?”"
+msgstr "“Bağışıklık baskılayıcı gibi bir şey mi...?”"
+
+#. ses: CTY0317_RIN_02be7  (Rin)
+#: 街編・3日目-17.ks:88
+msgctxt "page8.2"
+msgid "“It's not so bad when a family of magi have successfully managed their bloodline for 500 or 600 years,[waitvoice time=6557][chgfg storage=凛私服01e(中) time=300 textoff=0] but my Far East clan has the blood of outsiders and at best our lineage is just under 200 years, so it's no use relying on something like that.”"
+msgstr "“Bir büyücü ailesi soyunu 500-600 yıl boyunca başarıyla yönetmişse o kadar kötü olmaz,[waitvoice time=6557][chgfg storage=凛私服01e(中) time=300 textoff=0] ama benim Uzak Doğulu sülalemde dışarıdan gelenlerin kanı var ve soyumuz en fazla 200 yıllık, o yüzden öyle bir şeye bel bağlamanın anlamı yok.”"
+
+#: 街編・3日目-17.ks:97
+msgctxt "page9.0"
+msgid "[line len=3][font italic=1]At best[rf] 200 years."
+msgstr "[line len=3][font italic=1]En fazla[rf] 200 yıl."
+
+#: 街編・3日目-17.ks:99
+msgctxt "page9.1"
+msgid "Just thinking about it makes me dizzy."
+msgstr "Sadece düşünmek bile başımı döndürüyor."
+
+#: 街編・3日目-17.ks:100
+msgctxt "page9.2"
+msgid "The length of time from when I told Kiritsugu that I admired and wanted to be a magus until now seems like nothing more than a brief sigh in comparison."
+msgstr "Kiritsugu'ya hayran olduğumu ve büyücü olmak istediğimi söylediğimden bu yana geçen süre, bunun yanında kısacık bir iç çekiş gibi kalıyor."
+
+#. ses: CTY0317_SHI_02be8  (Shirou)
+#: 街編・3日目-17.ks:107
+msgctxt "page10.0"
+msgid "“Isn't just being able to use that thing proof that you're an excellent magus?”"
+msgstr "“O şeyi kullanabilmen bile mükemmel bir büyücü olduğunun kanıtı değil mi?”"
+
+#. ses: CTY0317_RIN_02be9  (Rin)
+#: 街編・3日目-17.ks:110
+msgctxt "page10.1"
+msgid "“...Maybe. Well then, Shirou, please take this.”"
+msgstr "“...Belki. Peki o zaman Shirou, lütfen al şunu.”"
+
+#: 街編・3日目-17.ks:113
+msgctxt "page10.2"
+msgid "Tohsaka forces an old book into my hands while laughing."
+msgstr "Tohsaka gülerek elime eski bir kitap tutuşturuyor."
+
+#: 街編・3日目-17.ks:114
+msgctxt "page10.3"
+msgid "It looks about as ancient as that pot..."
+msgstr "O kazan kadar antik görünüyor..."
+
+#: 街編・3日目-17.ks:115
+msgctxt "page10.4"
+msgid "[line len=3]Who's this? Tohsaka Toki...naga..."
+msgstr "[line len=3]Bu kim? Tohsaka Toki...naga..."
+
+#. ses: CTY0317_RIN_02bea  (Rin)
+#: 街編・3日目-17.ks:121
+msgctxt "page11.0"
+msgid "“That tag marks where the instructions are written, so I'll leave the rest to you.”"
+msgstr "“O etiket talimatların yazılı olduğu yeri gösteriyor, gerisini sana bırakıyorum.”"
+
+#. ses: CTY0317_SHI_02beb  (Shirou)
+#: 街編・3日目-17.ks:123
+msgctxt "page11.1"
+msgid "“Wait, Tohsaka. What is this?”"
+msgstr "“Dur Tohsaka. Bu ne böyle?”"
+
+#. ses: CTY0317_RIN_02bec  (Rin)
+#: 街編・3日目-17.ks:126
+msgctxt "page11.2"
+msgid "“Huh? It's my ancestral formula book. You're my pupil after all, so I'll let you see my house's greatest treasure...”"
+msgstr "“Ha? Atalarımın formül kitabı. Ne de olsa öğrencimsin, evimin en büyük hazinesini görmene izin vereceğim...”"
+
+#. ses: CTY0317_SHI_02bed  (Shirou)
+#: 街編・3日目-17.ks:128
+msgctxt "page11.3"
+msgid "“...Is it really alright for me to make this?”"
+msgstr "“...Bunu benim yapmamda gerçekten sakınca yok mu?”"
+
+#: 街編・3日目-17.ks:129
+msgctxt "page11.4"
+msgid "I ask Tohsaka, unable to conceal my anxiety."
+msgstr "Kaygımı gizleyemeden Tohsaka'ya soruyorum."
+
+#: 街編・3日目-17.ks:133
+msgctxt "page12.0"
+msgid "I mean, is this a good idea? It's like administering an amateur-made immunosuppressant to a heart transplant patient. There's a limit to how reckless you can be."
+msgstr "Yani, bu iyi bir fikir mi? Kalp nakli hastasına amatör işi bağışıklık baskılayıcı vermek gibi bir şey. Pervasızlığın da bir sınırı var."
+
+#: 街編・3日目-17.ks:134
+msgctxt "page12.1"
+msgid "Moreover, it's Tohsaka who will be taking it."
+msgstr "Üstelik bunu içecek olan Tohsaka."
+
+#. ses: CTY0317_RIN_02bee  (Rin)
+#: 街編・3日目-17.ks:140
+msgctxt "page13.0"
+msgid "“If you follow the instructions to the letter it'll be fine. After all, I was taught this with tears in my eyes while still an elementary school student.”"
+msgstr "“Talimatlara harfi harfine uyarsan sorun çıkmaz. Ne de olsa bunu bana daha ilkokuldayken gözyaşları içinde öğrettiler.”"
+
+#. ses: CTY0317_SHI_02bef  (Shirou)
+#: 街編・3日目-17.ks:142
+msgctxt "page13.1"
+msgid "“...So it'll be fine, you say?”"
+msgstr "“...Yani sorun çıkmaz diyorsun?”"
+
+#. ses: CTY0317_RIN_02bf0  (Rin)
+#: 街編・3日目-17.ks:145
+msgctxt "page13.2"
+msgid "“This is part of your training as well, Emiya-kun."
+msgstr "“Bu da eğitiminin bir parçası, Emiya-kun."
+
+#. ses: CTY0317_RIN_02bf1  (Rin)
+#: 街編・3日目-17.ks:148
+msgctxt "page13.3"
+msgid "Stop complaining and do it. I'll look at the results.”"
+msgstr "Mızmızlanmayı bırak da yap. Sonucuna bakarım.”"
+
+#. ses: CTY0317_SHI_02bf2  (Shirou)
+#: 街編・3日目-17.ks:152
+msgctxt "page14.0"
+msgid "“...Mmph.”"
+msgstr "“...Hımf.”"
+
+#: 街編・3日目-17.ks:153
+msgctxt "page14.1"
+msgid "It can't be helped if she puts it like that."
+msgstr "Böyle söyleyince yapacak bir şey yok."
+
+#: 街編・3日目-17.ks:154
+msgctxt "page14.2"
+msgid "She said she learned this while still in elementary school, I can't afford to lose now."
+msgstr "Bunu ilkokuldayken öğrendiğini söylüyor, şimdi geri kalamam."
+
+#. ses: CTY0317_SHI_02bf3  (Shirou)
+#: 街編・3日目-17.ks:160
+msgctxt "page15.0"
+msgid "“Fine, I'll give it a try... Whoa, this is handwritten. And in cursive...”"
+msgstr "“Peki, bir deneyeyim... Vay, bu el yazısı. Üstelik bitişik yazı...”"
+
+#: 街編・3日目-17.ks:161
+msgctxt "page15.1"
+msgid "I unintentionally groan just looking at the book which had yellowed with age."
+msgstr "Zamanla sararmış kitaba bakar bakmaz elimde olmadan inliyorum."
+
+#: 街編・3日目-17.ks:162
+msgctxt "page15.2"
+msgid "Was this ancestor of Tohsaka's from that kind of era? I guess this old style of writing can't be helped if her family used this like a research journal for generations."
+msgstr "Tohsaka'nın bu atası öyle bir çağdan mıydı? Ailesi bunu nesiller boyunca araştırma günlüğü gibi kullandıysa bu eski yazı tarzına yapacak bir şey yok herhalde."
+
+#. ses: CTY0317_RIN_02bf4  (Rin)
+#: 街編・3日目-17.ks:168
+msgctxt "page16.0"
+msgid "“Yeah, I need to recompile it at least once some time in my generation, since it's becoming a bit too unwieldy.”"
+msgstr "“Evet, kendi neslimde en az bir kere yeniden derlemem gerek, çünkü biraz fazla hantallaşmaya başladı.”"
+
+#. ses: CTY0317_SHI_02bf5  (Shirou)
+#: 街編・3日目-17.ks:170
+msgctxt "page16.1"
+msgid "“...That's for sure, is this even the right page, Tohsaka?”"
+msgstr "“...Öyle, hem burası doğru sayfa mı ki, Tohsaka?”"
+
+#: 街編・3日目-17.ks:172
+msgctxt "page16.2"
+msgid "I show her the page with the tag on it."
+msgstr "Ona etiketli sayfayı gösteriyorum."
+
+#: 街編・3日目-17.ks:173
+msgctxt "page16.3"
+msgid "What are we going to do if Tohsaka's famous carelessness struck again and this is completely the wrong page?"
+msgstr "Tohsaka'nın meşhur dikkatsizliği yine tutmuşsa ve burası tamamen yanlış sayfaysa ne yapacağız?"
+
+#: 街編・3日目-17.ks:177
+msgctxt "page16.4"
+msgid "Tohsaka hastily looks to where I'm pointing[line len=3]"
+msgstr "Tohsaka telaşla gösterdiğim yere bakıyor[line len=3]"
+
+#. ses: CTY0317_RIN_02bf6  (Rin)
+#: 街編・3日目-17.ks:185
+msgctxt "page17.0"
+msgid "“...Yeah, that's it."
+msgstr "“...Evet, bu."
+
+#. ses: CTY0317_RIN_02bf7  (Rin)
+#: 街編・3日目-17.ks:187
+msgctxt "page17.1"
+msgid "I didn't think I would've made another mistake.”"
+msgstr "Yine hata yapmış olacağımı sanmıyordum zaten.”"
+
+#. ses: CTY0317_SHI_02bf8  (Shirou)
+#: 街編・3日目-17.ks:189
+msgctxt "page17.2"
+msgid "“\"Another\"...?”"
+msgstr "““Yine” mi...?”"
+
+#: 街編・3日目-17.ks:191
+msgctxt "page17.3"
+msgid "I might face her wrath if I say more."
+msgstr "Daha fazlasını söylersem gazabına uğrayabilirim."
+
+#: 街編・3日目-17.ks:192
+msgctxt "page17.4"
+msgid "Alright! Before Tohsaka's good mood sours, let's get cooking... I mean, mixing."
+msgstr "Pekala! Tohsaka'nın keyfi kaçmadan pişirmeye... yani karıştırmaya başlayalım."
+
+#: 街編・3日目-17.ks:210
+msgctxt "page18.0"
+msgid "[line len=3]Is she really going to drink this?"
+msgstr "[line len=3]Gerçekten bunu içecek mi?"
+
+#: 街編・3日目-17.ks:212
+msgctxt "page18.1"
+msgid "I peer into the boiling witch's kettle before me."
+msgstr "Önümde fokurdayan cadı kazanına eğilip bakıyorum."
+
+#: 街編・3日目-17.ks:213
+msgctxt "page18.2"
+msgid "No, I can't even look. Just the smell is making my lunch come up."
+msgstr "Yok, bakamıyorum bile. Sırf kokusu öğle yemeğimi ağzıma getiriyor."
+
+#. ses: CTY0317_SHI_02bf9  (Shirou)
+#: 街編・3日目-17.ks:221
+msgctxt "page19.0"
+msgid "Cautiously, I stretch out one arm and stir with the wooden spoon."
+msgstr "Kolumu ihtiyatla uzatıp tahta kaşıkla karıştırıyorum."
+
+#: 街編・3日目-17.ks:222
+msgctxt "page19.1"
+msgid "I was wrong to think a normal pot would be better. Furthermore, boiling this in the kitchen would have been even worse."
+msgstr "Sıradan bir tencerenin daha iyi olacağını sanmakla yanılmışım. Üstelik bunu mutfakta kaynatmak daha da beter olurdu."
+
+#: 街編・3日目-17.ks:223
+msgctxt "page19.2"
+msgid "No way in hell would I want to cook with a pot or in a kitchen that had been used to make this stuff even once."
+msgstr "Bu şeyin bir kere olsun yapıldığı bir tencereyle ya da mutfakta yemek pişirmek hayatta istemem."
+
+#. ses: CTY0317_SHI_02bfa  (Shirou)
+#: 街編・3日目-17.ks:227
+msgctxt "page20.0"
+msgid "“Can you really drink something like this...?”"
+msgstr "“Böyle bir şey gerçekten içilir mi ki...?”"
+
+#: 街編・3日目-17.ks:228
+msgctxt "page20.1"
+msgid "I'd better sample it just to be safe."
+msgstr "Ne olur ne olmaz, bir tadayım."
+
+#: 街編・3日目-17.ks:229
+msgctxt "page20.2"
+msgid "Tohsaka is going to drink it after all."
+msgstr "Ne de olsa bunu Tohsaka içecek."
+
+#: 街編・3日目-17.ks:230
+msgctxt "page20.3"
+msgid "...It must be a dreadful task for the magus that has to take this."
+msgstr "...Bunu içmek zorunda kalan büyücü için korkunç bir görev olmalı."
+
+#. ses: CTY0317_SHI_02bfb  (Shirou)
+#: 街編・3日目-17.ks:234
+msgctxt "page21.0"
+msgid "“This reminds me of when Fuji-nee made me drink that awful vegetable juice. But, compared to this...”"
+msgstr "“Fuji-nee'nin bana o iğrenç sebze suyunu içirdiği zaman aklıma geldi. Ama bununla kıyaslayınca...”"
+
+#: 街編・3日目-17.ks:235
+msgctxt "page21.1"
+msgid "I gamble on fooling my senses by pinching my nose."
+msgstr "Burnumu tıkayarak duyularımı kandırabileceğime bahis oynuyorum."
+
+#: 街編・3日目-17.ks:238
+msgctxt "page21.2"
+msgid "Gathering my resolve, I have a taste."
+msgstr "Cesaretimi toplayıp bir yudum alıyorum."
+
+#: 街編・3日目-17.ks:240
+msgctxt "page21.3"
+msgid "See, compared to a full glass of vegetable juice or a large serving of Taizan's mapo tofu, this isn't so[line len=3]"
+msgstr "Bak, bir bardak dolusu sebze suyu ya da Taizan'ın mapo tofusundan koca bir porsiyonla kıyaslayınca bu o kadar da[line len=3]"
+
+#. ses: CTY0317_SHI_02bfc  (Shirou)
+#: 街編・3日目-17.ks:254
+msgctxt "page22.0"
+msgid "“FUGAOOOOOOOOO!”[rf]"
+msgstr "“FUGAOOOOOOOOO!”[rf]"
+
+#. ses: CTY0317_RIN_02bfd  (Rin)
+#: 街編・3日目-17.ks:266
+msgctxt "page22.1"
+msgid "“So noisy, what are you doing?”"
+msgstr "“Ne gürültü bu, ne yapıyorsun?”"
+
+#: 街編・3日目-17.ks:268
+msgctxt "page22.2"
+msgid "My tongue, or rather, my whole mouth has been polluted."
+msgstr "Dilim, daha doğrusu bütün ağzım kirlendi."
+
+#: 街編・3日目-17.ks:269
+msgctxt "page22.3"
+msgid "Is \"polluted\" an exaggeration? No. I can only think of this as an assault against my sense of taste. No, not only my senses, but against those of all mankind!"
+msgstr "“Kirlendi” abartı mı? Hayır. Bunu tat duyuma yapılmış bir saldırıdan başka bir şey olarak düşünemiyorum. Hayır, yalnız benim duyularıma değil, bütün insanlığınkine!"
+
+#. ses: CTY0317_SHI_02bfe  (Shirou)
+#: 街編・3日目-17.ks:276
+msgctxt "page23.0"
+msgid "“Gu,[waitvoice time=157][wait canskip=0 time=500] uaah,[waitvoice time=1370][wait canskip=0 time=300] dis[waitvoice time=1882][wait canskip=0 time=200]-dishgushting!”"
+msgstr "“Gu,[waitvoice time=157][wait canskip=0 time=500] uaah,[waitvoice time=1370][wait canskip=0 time=300] iğ[waitvoice time=1882][wait canskip=0 time=200]-iğwenç!”"
+
+#. ses: CTY0317_RIN_02bff  (Rin)
+#: 街編・3日目-17.ks:279
+msgctxt "page23.1"
+msgid "“Ah, that. It's guaranteed to be bad. After all, if medicine tasted good it probably wouldn't work."
+msgstr "“Ha, o mu. Tadının kötü olacağı garanti. Ne de olsa ilaç lezzetli olsaydı herhalde işe yaramazdı."
+
+#. ses: CTY0317_RIN_02c00  (Rin)
+#: 街編・3日目-17.ks:281
+msgctxt "page23.2"
+msgid "Don't you think sugar coated pills are heresy, Emiya-kun?”"
+msgstr "Sence de şeker kaplı haplar sapkınlık değil mi, Emiya-kun?”"
+
+#. ses: CTY0317_SHI_02c01  (Shirou)
+#: 街編・3日目-17.ks:283
+msgctxt "page23.3"
+msgid "“Being able to drink something tasty is justice! But Tohsaka, isn't that taste just harassment...!?”"
+msgstr "“Lezzetli bir şey içebilmek adalettir! Ama Tohsaka, bu tat düpedüz eziyet değil mi...!?”"
+
+#. ses: CTY0317_RIN_02c02  (Rin)
+#: 街編・3日目-17.ks:286
+msgctxt "page23.4"
+msgid "“Eh? That's odd, it can't be [font italic=1]that[rf] bad... Could you have made a mistake?”"
+msgstr "“Ha? Tuhaf, o [font italic=1]kadar[rf] da kötü olamaz... Yoksa bir hata mı yaptın?”"
+
+#: 街編・3日目-17.ks:287
+msgctxt "page23.5"
+msgid "Nonchalantly, Tohsaka looks at the toxic stew in the pot."
+msgstr "Tohsaka hiç umursamadan tenceredeki zehirli güvece bakıyor."
+
+#. ses: CTY0317_RIN_02c03  (Rin)
+#: 街編・3日目-17.ks:292
+msgctxt "page24.0"
+msgid "“Let's see... Yep, well done.”"
+msgstr "“Bakalım... Evet, eline sağlık.”"
+
+#. ses: CTY0317_SHI_02c04  (Shirou)
+#: 街編・3日目-17.ks:294
+msgctxt "page24.1"
+msgid "“...Well done, you say...? Hey. You're really going to drink that?”"
+msgstr "“...Eline sağlık mı...? Hey. Gerçekten bunu içecek misin?”"
+
+#: 街編・3日目-17.ks:295
+msgctxt "page24.2"
+msgid "My hope that she would deny that as a lie lasted only a mere moment."
+msgstr "Bunu yalan diye inkar edeceği umudum ancak bir an sürdü."
+
+#. ses: CTY0317_RIN_02c05  (Rin)
+#: 街編・3日目-17.ks:298
+msgctxt "page24.3"
+msgid "“Hm? Isn't that obvious? I'll gulp down a full glass."
+msgstr "“Hm? Belli değil mi? Koca bir bardağı lıkır lıkır içeceğim."
+
+#. ses: CTY0317_RIN_02c06  (Rin)
+#: 街編・3日目-17.ks:300
+msgctxt "page24.4"
+msgid "What's wrong? Geez, you're trembling so much, Emiya-kun. You look like a researcher who was attacked by an alien.”"
+msgstr "Ne var? Ya, ne kadar titriyorsun, Emiya-kun. Uzaylı saldırısına uğramış bir araştırmacıya benziyorsun.”"
+
+#. ses: CTY0317_SHI_02c07  (Shirou)
+#: 街編・3日目-17.ks:306
+msgctxt "page25.0"
+msgid "“gh[line len=3]”"
+msgstr "“gh[line len=3]”"
+
+#: 街編・3日目-17.ks:307
+msgctxt "page25.1"
+msgid "That's because I became the first pitiful victim. For someone who cooks, having a whole glass of that palate destroying liquid is the same as death."
+msgstr "Çünkü ilk zavallı kurban ben oldum. Yemek yapan biri için o damak katili sıvıdan bir bardak içmek ölümle eşdeğer."
+
+#: 街編・3日目-17.ks:308
+msgctxt "page25.2"
+msgid "Still... for a magus whose path is intertwined with death, having a glass or two of that unpalatable medicine might not be such a big deal."
+msgstr "Yine de... yolu ölümle iç içe geçmiş bir büyücü için o berbat ilaçtan bir iki bardak pek de büyütülecek şey olmayabilir."
+
+#: 街編・3日目-17.ks:309
+msgctxt "page25.3"
+msgid "...With that, I realized the difference in growth between Tohsaka and myself."
+msgstr "...Böylece Tohsaka'yla aramızdaki gelişim farkını anladım."
+
+#. ses: CTY0317_SHI_02c08  (Shirou)
+#: 街編・3日目-17.ks:313
+msgctxt "page26.0"
+msgid "“No... You're right. It was my mistake.”"
+msgstr "“Yok... Haklısın. Benim hatamdı.”"
+
+#: 街編・3日目-17.ks:314
+msgctxt "page26.1"
+msgid "As long as there is no risk of death or disability, I'll gladly drink even this for the sake of my magus training."
+msgstr "Ölüm ya da sakatlık riski olmadığı sürece, büyücülük eğitimim uğruna bunu bile seve seve içerim."
+
+#. ses: CTY0317_RIN_02c09  (Rin)
+#: 街編・3日目-17.ks:320
+msgctxt "page27.0"
+msgid "“Hm? Well, whatever. You're weird, Emiya-kun."
+msgstr "“Hm? Neyse. Tuhafsın, Emiya-kun."
+
+#. ses: CTY0317_RIN_02c0a  (Rin)
+#: 街編・3日目-17.ks:322
+msgctxt "page27.1"
+msgid "Now then, after that just simmer it over low heat...[waitvoice time=3491][chgfg time=300 storage=凛私服02a(中) textoff=0] Good, come with me for a bit.”"
+msgstr "Şimdi, bundan sonrası kısık ateşte ağır ağır kaynasın...[waitvoice time=3491][chgfg time=300 storage=凛私服02a(中) textoff=0] Güzel, biraz benimle gel.”"
+
+#. ses: CTY0317_SHI_02c0b  (Shirou)
+#: 街編・3日目-17.ks:324
+msgctxt "page27.2"
+msgid "“Hm, there's something else?”"
+msgstr "“Hm, başka bir şey mi var?”"
+
+#. ses: CTY0317_RIN_02c0c  (Rin)
+#: 街編・3日目-17.ks:329
+msgctxt "page28.0"
+msgid "“This still needs some time. I think I'll have you show me the progress you've made as a magus until then.”"
+msgstr "“Bunun daha zamana ihtiyacı var. O zamana kadar büyücü olarak ne kadar ilerlediğini gösterirsin diyorum.”"
+
+#: 街編・3日目-17.ks:330
+msgctxt "page28.1"
+msgid "Tohsaka is the teacher after all, so of course she's thinking about her student."
+msgstr "Ne de olsa öğretmen Tohsaka, tabii ki öğrencisini düşünüyor."
+
+#: 街編・3日目-17.ks:331
+msgctxt "page28.2"
+msgid "But, I only recently recalled my mag...ic... eh?"
+msgstr "Ama büy...ümü daha yeni hatırladım... ha?"
+
+#. ses: CTY0317_RIN_02c0d  (Rin)
+#: 街編・3日目-17.ks:337
+msgctxt "page29.0"
+msgid "“What's wrong? You look lost...[chgfg time=300 storage=凛私服06d(中) textoff=0] Don't tell me...”"
+msgstr "“Ne oldu? Şaşkın görünüyorsun...[chgfg time=300 storage=凛私服06d(中) textoff=0] Sakın...”"
+
+#: 街編・3日目-17.ks:339
+msgctxt "page29.1"
+msgid "Tohsaka looks at my face quizzically."
+msgstr "Tohsaka sorgulayan gözlerle yüzüme bakıyor."
+
+#: 街編・3日目-17.ks:340
+msgctxt "page29.2"
+msgid "I hurriedly hide the anxiety that washed over me."
+msgstr "İçimi kaplayan kaygıyı aceleyle gizliyorum."
+
+#. ses: CTY0317_RIN_02c0e  (Rin)
+#: 街編・3日目-17.ks:346
+msgctxt "page30.0"
+msgid "“Don't tell me, while I've been gone you've been slacking off and skipping practice[line len=3]?”"
+msgstr "“Sakın, ben yokken tembellik edip antrenmanı aksattım deme[line len=3]?”"
+
+#. ses: CTY0317_SHI_02c0f  (Shirou)
+#: 街編・3日目-17.ks:348
+msgctxt "page30.1"
+msgid "“No, nothing like that. I've been putting in effort my own way.”"
+msgstr "“Hayır, öyle bir şey yok. Kendi usulümce çaba gösteriyorum.”"
+
+#. ses: CTY0317_RIN_02c10  (Rin)
+#: 街編・3日目-17.ks:353
+msgctxt "page30.2"
+msgid "“Oh? Since you say so, why don't you show me?"
+msgstr "“Ya? Madem öyle diyorsun, göstersene."
+
+#. ses: CTY0317_RIN_02c11  (Rin)
+#: 街編・3日目-17.ks:355
+msgctxt "page30.3"
+msgid "Now, prepare yourself and head up to my room.”"
+msgstr "Hadi, kendini hazırla ve odama çık.”"
+
+#. ses: CTY0317_SHI_02c12  (Shirou)
+#: 街編・3日目-17.ks:359
+msgctxt "page31.0"
+msgid "“...Ugh...”"
+msgstr "“...Of...”"
+
+#: 街編・3日目-17.ks:360
+msgctxt "page31.1"
+msgid "It can't be helped if it's come to this... Time to get serious. There's no choice but to show her some improvement in my magic."
+msgstr "İş buraya geldiyse yapacak bir şey yok... Ciddileşme vakti. Büyücülüğümde biraz ilerleme göstermekten başka çarem yok."
+
+#: 街編・3日目-17.ks:369
+msgctxt "page32.0"
+msgid "The challenge is quite simple."
+msgstr "Sınav gayet basit."
+
+#: 街編・3日目-17.ks:370
+msgctxt "page32.1"
+msgid "I was handed a plastic knife used for opening letters and now I have to [font italic=1]reinforce[rf] it."
+msgstr "Elime mektup açmaya yarayan plastik bir bıçak tutuşturuldu ve şimdi onu [font italic=1]güçlendirmem[rf] gerekiyor."
+
+#: 街編・3日目-17.ks:371
+msgctxt "page32.2"
+msgid "Tohsaka's words were, \"Since it's the ideal teaching material for you.\""
+msgstr "Tohsaka'nın sözü şuydu: “Sana tam göre bir ders malzemesi.”"
+
+#: 街編・3日目-17.ks:376
+msgctxt "page33.0"
+msgid "I invoke reinforcement while Tohsaka looks on."
+msgstr "Tohsaka izlerken güçlendirmeyi başlatıyorum."
+
+#: 街編・3日目-17.ks:377
+msgctxt "page33.1"
+msgid "The same words as always, invoke the illusion, integrate[line len=3]"
+msgstr "Her zamanki sözler, hayali çağır, bütünleştir[line len=3]"
+
+#: 街編・3日目-17.ks:379
+msgctxt "page33.2"
+msgid "[line len=3]Trace, on."
+msgstr "[line len=3]İz sür."
+
+#: 街編・3日目-17.ks:386
+msgctxt "page34.0"
+msgid "A magic circuit is forced awake by the flowing magical energy."
+msgstr "Akan Büyü Enerjisi bir büyü devresini zorla uyandırıyor."
+
+#: 街編・3日目-17.ks:387
+msgctxt "page34.1"
+msgid "I study the structure and analyze the material of the plastic knife in my hand. Pushing magical energy through its form and existence, I reinforce it."
+msgstr "Elimdeki plastik bıçağın yapısını inceliyor, malzemesini çözümlüyorum. Biçimine ve varlığına Büyü Enerjisi aktarıp onu güçlendiriyorum."
+
+#: 街編・3日目-17.ks:388
+msgctxt "page34.2"
+msgid "A process I've repeated many, no... dozens, even hundreds of times."
+msgstr "Defalarca, hayır... onlarca, hatta yüzlerce kez tekrarladığım bir işlem."
+
+#: 街編・3日目-17.ks:389
+msgctxt "page34.3"
+msgid "I erase all idle thoughts."
+msgstr "Bütün boş düşünceleri siliyorum."
+
+#: 街編・3日目-17.ks:390
+msgctxt "page34.4"
+msgid "With a single purpose, I pour my w[ruby text=\"  blood\"]ill into the magic circuit."
+msgstr "Tek bir amaçla, i[ruby text=\"  kanımı\"]rademi büyü devresine akıtıyorum."
+
+#. ses: CTY0317_SHI_02c13  (Shirou)
+#: 街編・3日目-17.ks:399
+msgctxt "page35.0"
+msgid "“...I did it.”"
+msgstr "“...Başardım.”"
+
+#: 街編・3日目-17.ks:401
+msgctxt "page35.1"
+msgid "...Whew."
+msgstr "...Oh."
+
+#: 街編・3日目-17.ks:402
+msgctxt "page35.2"
+msgid "Having avoided embarrassment in front of Tohsaka, I wipe the sweat streaming down my forehead."
+msgstr "Tohsaka'nın karşısında rezil olmaktan kurtulup alnımdan süzülen teri siliyorum."
+
+#. ses: CTY0317_SHI_02c14  (Shirou)
+#: 街編・3日目-17.ks:406
+msgctxt "page36.0"
+msgid "“Hah[line len=3]”"
+msgstr "“Hah[line len=3]”"
+
+#: 街編・3日目-17.ks:407
+msgctxt "page36.1"
+msgid "I throw it at the dart board in the corner of the room."
+msgstr "Onu odanın köşesindeki dart tahtasına fırlatıyorum."
+
+#: 街編・3日目-17.ks:408
+msgctxt "page36.2"
+msgid "Even if it's thrown and flies like a real one, there's no way a plastic knife would stick."
+msgstr "Fırlatılsa ve gerçeği gibi uçsa bile plastik bir bıçağın saplanması imkansız."
+
+#: 街編・3日目-17.ks:410
+msgctxt "page36.3"
+msgid "But now, it's as hard as steel. So it should easily sink into[se storage=se341.wav] the[line len=3]"
+msgstr "Ama şimdi çelik kadar sert. O yüzden kolayca [se storage=se341.wav]saplanmalı[line len=3]"
+
+#. ses: CTY0317_SHI_02c15  (Shirou)
+#: 街編・3日目-17.ks:414
+msgctxt "page37.0"
+msgid "“Eh?”"
+msgstr "“Ha?”"
+
+#. ses: CTY0317_RIN_02c16  (Rin)
+#: 街編・3日目-17.ks:418
+msgctxt "page37.1"
+msgid "It looks like Tohsaka can't stand to watch anymore."
+msgstr "Tohsaka artık izlemeye dayanamıyor gibi görünüyor."
+
+#: 街編・3日目-17.ks:419
+msgctxt "page37.2"
+msgid "The knife bounced off the dart board and fell."
+msgstr "Bıçak dart tahtasından sekip düştü."
+
+#: 街編・3日目-17.ks:420
+msgctxt "page37.3"
+msgid "...No, that should have worked. Could the reinforcement have been too weak?"
+msgstr "...Hayır, işe yaraması gerekirdi. Güçlendirme çok mu zayıftı?"
+
+#: 街編・3日目-17.ks:421
+msgctxt "page37.4"
+msgid "Tohsaka picks up the knife, examines it, then puts it away."
+msgstr "Tohsaka bıçağı alıyor, inceliyor, sonra kaldırıp koyuyor."
+
+#. ses: CTY0317_RIN_02c17  (Rin)
+#: 街編・3日目-17.ks:429
+msgctxt "page38.0"
+msgid "“Aren't you worse than before, Emiya-kun?”"
+msgstr "“Eskisinden daha kötü değil misin, Emiya-kun?”"
+
+#. ses: CTY0317_SHI_02c18  (Shirou)
+#: 街編・3日目-17.ks:431
+msgctxt "page38.1"
+msgid "“Tohsaka, if I failed before I would have broken the knife. Compared to that, this is a great improvement...”"
+msgstr "“Tohsaka, eskiden başaramasaydım bıçağı kırardım. Ona kıyasla bu büyük bir ilerleme...”"
+
+#. ses: CTY0317_RIN_02c19  (Rin)
+#: 街編・3日目-17.ks:434
+msgctxt "page38.2"
+msgid "“I don't care about how you've improved at failing."
+msgstr "“Başarısızlıkta ne kadar ilerlediğin umurumda değil."
+
+#. ses: CTY0317_RIN_02c1a  (Rin)
+#: 街編・3日目-17.ks:436
+msgctxt "page38.3"
+msgid "But still, something's... off...”"
+msgstr "Ama yine de bir şeyler... ters...”"
+
+#: 街編・3日目-17.ks:437
+msgctxt "page38.4"
+msgid "She looks me over suspiciously from top to bottom."
+msgstr "Beni tepeden tırnağa şüpheyle süzüyor."
+
+#: 街編・3日目-17.ks:438
+msgctxt "page38.5"
+msgid "Maybe she noticed something? Though, all I got from her was a sigh."
+msgstr "Belki bir şey fark etti? Ama ondan aldığım tek şey bir iç çekiş oldu."
+
+#. ses: CTY0317_RIN_02c1b  (Rin)
+#: 街編・3日目-17.ks:445
+msgctxt "page39.0"
+msgid "“Fine, as I thought, you need a day or two of drilling to fix this.”"
+msgstr "“Peki, düşündüğüm gibi, bunu düzeltmek için bir iki gün sıkı talim lazım.”"
+
+#. ses: CTY0317_SHI_02c1c  (Shirou)
+#: 街編・3日目-17.ks:447
+msgctxt "page39.1"
+msgid "“I'm ashamed...”"
+msgstr "“Utanıyorum...”"
+
+#. ses: CTY0317_RIN_02c1d  (Rin)
+#: 街編・3日目-17.ks:450
+msgctxt "page39.2"
+msgid "“Please try to become a full-fledged magus that can stand with dignity and honor quickly.[waitvoice time=4952][chgfg storage=凛私服12a(中) time=300 textoff=0] Even in the future, you could shame not only yourself, but me as well.”"
+msgstr "“Lütfen bir an önce vakar ve onurla ayakta durabilecek, tam teşekküllü bir büyücü olmaya çalış.[waitvoice time=4952][chgfg storage=凛私服12a(中) time=300 textoff=0] İleride yalnız kendini değil, beni de utandırabilirsin.”"
+
+#: 街編・3日目-17.ks:454
+msgctxt "page40.0"
+msgid "A day of studying magic under Tohsaka, huh?"
+msgstr "Tohsaka'nın yanında koca bir gün büyücülük çalışmak, ha?"
+
+#: 街編・3日目-17.ks:455
+msgctxt "page40.1"
+msgid "My weekends are open, but for her to take the time to do this for me is something I really owe her for."
+msgstr "Hafta sonlarım boş, ama onun benim için bunu yapmaya vakit ayırması gerçekten borçlu kaldığım bir şey."
+
+#: 街編・3日目-17.ks:456
+msgctxt "page40.2"
+msgid "Feeling indebted, I bow my head to Tohsaka."
+msgstr "Minnet altında kalmış halde Tohsaka'nın önünde başımı eğiyorum."
+
+#. ses: CTY0317_RIN_02c1e  (Rin)
+#: 街編・3日目-17.ks:462
+msgctxt "page41.0"
+msgid "“Aah... *sigh*. Geez, where should we start? Ah, with that medicine you like so much...”"
+msgstr "“Aah... *of*. Ya, nereden başlasak? Ha, o çok sevdiğin ilaçtan...”"
+
+#. ses: CTY0317_SHI_02c1f  (Shirou)
+#: 街編・3日目-17.ks:464
+msgctxt "page41.1"
+msgid "“...Don't tell me there are even worse tasting concoctions than that?”"
+msgstr "“...Sakın ondan da beter tatta iksirler olduğunu söyleme?”"
+
+#. ses: CTY0317_RIN_02c20  (Rin)
+#: 街編・3日目-17.ks:467
+msgctxt "page41.2"
+msgid "“Oh? You can try them if you'd like, though I have a rather large collection.”"
+msgstr "“Ya? İstersen deneyebilirsin, gerçi epey geniş bir koleksiyonum var.”"
+
+#: 街編・3日目-17.ks:468
+msgctxt "page41.3"
+msgid "[line len=3]Please tell me that was a joke."
+msgstr "[line len=3]Lütfen şaka olduğunu söyle."
+
+#: 街編・3日目-17.ks:469
+msgctxt "page41.4"
+msgid "...Well, if this will speed up my progress, then the pain is a small price to pay."
+msgstr "...Neyse, ilerlememi hızlandıracaksa bu acı küçük bir bedel."
+
+#. ses: CTY0317_RIN_02c21  (Rin)
+#: 街編・3日目-17.ks:475
+msgctxt "page42.0"
+msgid "“...You're making that face again, Shirou.”"
+msgstr "“...Yine o suratı yapıyorsun, Shirou.”"
+
+#. ses: CTY0317_SHI_02c22  (Shirou)
+#: 街編・3日目-17.ks:477
+msgctxt "page42.1"
+msgid "“Okay. So, I should come back to your house?”"
+msgstr "“Peki. Yani evine tekrar mı geleyim?”"
+
+#. ses: CTY0317_RIN_02c23  (Rin)
+#: 街編・3日目-17.ks:480
+msgctxt "page42.2"
+msgid "“Yep. Prepare yourself for some strict training.”"
+msgstr "“Evet. Sıkı bir eğitime kendini hazırla.”"
+
+#: 街編・3日目-17.ks:482
+msgctxt "page42.3"
+msgid "Now then, it's a promise."
+msgstr "Eh, artık söz verildi."
+
+#: 街編・3日目-17.ks:483
+msgctxt "page42.4"
+msgid "Though, I can't say for sure whether this is good luck or bad."
+msgstr "Gerçi bunun iyi şans mı kötü şans mı olduğunu kesin söyleyemem."
+

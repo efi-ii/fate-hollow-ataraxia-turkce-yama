@@ -1,0 +1,595 @@
+# Fate/hollow ataraxia - 衛宮邸・1日目-15.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・1日目-15.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: EMI0115_SAK_03426  (Sakura)
+#: 衛宮邸・1日目-15.ks:7
+msgctxt "page0.0"
+msgid "“Senpai? Do you have a moment?”"
+msgstr "“Senpai? Bir dakikan var mı?”"
+
+#: 衛宮邸・1日目-15.ks:8
+msgctxt "page0.1"
+msgid "As I rest in my room, I hear Sakura's voice."
+msgstr "Odamda dinlenirken Sakura'nın sesini duyuyorum."
+
+#: 衛宮邸・1日目-15.ks:9
+msgctxt "page0.2"
+msgid "\"Sure,\"[movefg opacity=255 time=400 pos=r accel=0 storage=桜私服01a(中) textoff=0] I reply, and she comes in."
+msgstr "“Tabii,”[movefg opacity=255 time=400 pos=r accel=0 storage=桜私服01a(中) textoff=0] diye cevap veriyorum, o da içeri giriyor."
+
+#. ses: EMI0115_SHI_03427  (Shirou)
+#: 衛宮邸・1日目-15.ks:13
+msgctxt "page1.0"
+msgid "“Eh? Did I forget to bring out the laundry or something?”"
+msgstr "“Ha? Çamaşırı içeri almayı falan mı unuttum?”"
+
+#. ses: EMI0115_SAK_03428  (Sakura)
+#: 衛宮邸・1日目-15.ks:17
+msgctxt "page1.1"
+msgid "“No, that's not it...[waitvoice time=3075][chgfg storage=桜私服07c(中) time=300 textoff=0] Today's dinner... What should we do about it?”"
+msgstr "“Yok, o değil...[waitvoice time=3075][chgfg storage=桜私服07c(中) time=300 textoff=0] Bu akşamın yemeği... Ne yapalım?”"
+
+#. ses: EMI0115_SHI_03429  (Shirou)
+#: 衛宮邸・1日目-15.ks:19
+msgctxt "page1.2"
+msgid "“Huh? Ah, is it time already?”"
+msgstr "“Ha? Ah, vakit geldi mi bile?”"
+
+#: 衛宮邸・1日目-15.ks:25
+msgctxt "page2.0"
+msgid "I rise up."
+msgstr "Doğruluyorum."
+
+#: 衛宮邸・1日目-15.ks:27
+msgctxt "page2.1"
+msgid "Weekends mean that a lot more people are coming over for dinner, and we might not make it in time if we don't start soon."
+msgstr "Hafta sonu demek akşam yemeğine çok daha fazla kişinin gelmesi demek, hemen başlamazsak yetiştiremeyebiliriz."
+
+#. ses: EMI0115_SHI_0342a  (Shirou)
+#: 衛宮邸・1日目-15.ks:31
+msgctxt "page3.0"
+msgid "“It was your turn today, right, Sakura?”"
+msgstr "“Bugün sıra sendeydi, değil mi Sakura?”"
+
+#. ses: EMI0115_SAK_0342b  (Sakura)
+#: 衛宮邸・1日目-15.ks:35
+msgctxt "page3.1"
+msgid "“Yes. If you have anything particular in mind[line len=3][waitvoice time=2661][chgfg storage=桜私服10g(中) time=300 textoff=0]Ah, but I should listen to Saber-san and Fujimura-sensei's suggestions too.”"
+msgstr "“Evet. Aklında özel bir şey varsa[line len=3][waitvoice time=2661][chgfg storage=桜私服10g(中) time=300 textoff=0]Ah, ama Saber-san ile Fujimura-sensei'nin önerilerini de dinlemeliyim.”"
+
+#. ses: EMI0115_SHI_0342c  (Shirou)
+#: 衛宮邸・1日目-15.ks:37
+msgctxt "page3.2"
+msgid "“Alright, I'll help you out.”"
+msgstr "“Tamam, sana yardım edeyim.”"
+
+#: 衛宮邸・1日目-15.ks:39
+msgctxt "page3.3"
+msgid "My break has been interrupted anyway."
+msgstr "Nasılsa molam bölündü."
+
+#: 衛宮邸・1日目-15.ks:41
+msgctxt "page3.4"
+msgid "It would be more meaningful to help out Sakura now."
+msgstr "Şimdi Sakura'ya yardım etmek daha anlamlı olur."
+
+#. ses: EMI0115_SAK_0342d  (Sakura)
+#: 衛宮邸・1日目-15.ks:47
+msgctxt "page4.0"
+msgid "“But, you were resting, Senpai...”"
+msgstr "“Ama sen dinleniyordun, Senpai...”"
+
+#. ses: EMI0115_SHI_0342e  (Shirou)
+#: 衛宮邸・1日目-15.ks:49
+msgctxt "page4.1"
+msgid "“I've had my fill."
+msgstr "“Yeterince dinlendim."
+
+#. ses: EMI0115_SHI_0342f  (Shirou)
+#: 衛宮邸・1日目-15.ks:51
+msgctxt "page4.2"
+msgid "...Hmm, well, if you've become so skilled that you don't need my help, then there's probably nothing for me to do.”"
+msgstr "...Hmm, ama artık yardımıma ihtiyacın olmayacak kadar ustalaştıysan bana yapacak pek bir şey kalmamıştır herhalde.”"
+
+#. ses: EMI0115_SAK_03430  (Sakura)
+#: 衛宮邸・1日目-15.ks:57
+msgctxt "page5.0"
+msgid "“N-No, I haven't! I still haven't learned all the secrets of the art from you!”"
+msgstr "“H-Hayır, ustalaşmadım! Senden bu sanatın bütün sırlarını daha öğrenmedim!”"
+
+#. ses: EMI0115_SHI_03431  (Shirou)
+#: 衛宮邸・1日目-15.ks:59
+msgctxt "page5.1"
+msgid "“Yep, and that's good."
+msgstr "“Aynen, iyi de oluyor."
+
+#. ses: EMI0115_SHI_03432  (Shirou)
+#: 衛宮邸・1日目-15.ks:61
+msgctxt "page5.2"
+msgid "Okay, then let's get cooking.”"
+msgstr "Hadi o zaman, yemek yapalım.”"
+
+#. ses: EMI0115_SAK_03433  (Sakura)
+#: 衛宮邸・1日目-15.ks:64
+msgctxt "page5.3"
+msgid "“...Senpai... That smile is off-limits...”"
+msgstr "“...Senpai... O gülümseme yasak...”"
+
+#. ses: EMI0115_SHI_03434  (Shirou)
+#: 衛宮邸・1日目-15.ks:66
+msgctxt "page5.4"
+msgid "“Hm?”"
+msgstr "“Hım?”"
+
+#. ses: EMI0115_SAK_03435  (Sakura)
+#: 衛宮邸・1日目-15.ks:72
+msgctxt "page6.0"
+msgid "“I-It's nothing, okay![waitvoice time=3309][chgfg storage=桜私服09a(中) time=300 textoff=0] Then please help me, Senpai!”"
+msgstr "“Y-Yok bir şey, tamam mı![waitvoice time=3309][chgfg storage=桜私服09a(中) time=300 textoff=0] O halde lütfen bana yardım et, Senpai!”"
+
+#. ses: EMI0115_SAK_03436  (Sakura)
+#: 衛宮邸・1日目-15.ks:84
+msgctxt "page7.0"
+msgid "“Huh? This box is...”"
+msgstr "“Ha? Bu koli...”"
+
+#: 衛宮邸・1日目-15.ks:85
+msgctxt "page7.1"
+msgid "Sakura notices something and stops."
+msgstr "Sakura bir şey fark edip duruyor."
+
+#: 衛宮邸・1日目-15.ks:86
+msgctxt "page7.2"
+msgid "...Yeah, that's the box of fruit Fuji-nee brought over."
+msgstr "...Evet, Fuji-nee'nin getirdiği meyve kolisi bu."
+
+#. ses: EMI0115_SHI_03437  (Shirou)
+#: 衛宮邸・1日目-15.ks:90
+msgctxt "page8.0"
+msgid "“We have two boxes of persimmons, we've got to eat them all again...”"
+msgstr "“İki koli Trabzon hurmamız var, yine hepsini yemek zorunda kalacağız...”"
+
+#. ses: EMI0115_SAK_03438  (Sakura)
+#: 衛宮邸・1日目-15.ks:94
+msgctxt "page8.1"
+msgid "“Did Fujimura-sensei share some with us? How kind of her...[se storage=se503.wav][waitvoice time=4800][chgfg storage=桜私服08l(中) time=300 textoff=0] Woow.”"
+msgstr "“Fujimura-sensei bize de mi vermiş? Ne kadar düşünceli...[se storage=se503.wav][waitvoice time=4800][chgfg storage=桜私服08l(中) time=300 textoff=0] Vaay.”"
+
+#. ses: EMI0115_SAK_03439  (Sakura)
+#: 衛宮邸・1日目-15.ks:100
+msgctxt "page9.0"
+msgid "“There's so much... Is this all of it?”"
+msgstr "“Ne kadar çokmuş... Hepsi bu mu?”"
+
+#. ses: EMI0115_SHI_0343a  (Shirou)
+#: 衛宮邸・1日目-15.ks:102
+msgctxt "page9.1"
+msgid "“I think she has more over at her house.”"
+msgstr "“Sanırım evinde daha da var.”"
+
+#. ses: EMI0115_SAK_0343b  (Sakura)
+#: 衛宮邸・1日目-15.ks:108
+msgctxt "page10.0"
+msgid "“Apples would have been gone pretty quickly if we just made pies. But persimmons... What are we going to do with these?”"
+msgstr "“Elma olsaydı turta yapıp çabucak bitirirdik. Ama Trabzon hurması... Bunlarla ne yapacağız?”"
+
+#: 衛宮邸・1日目-15.ks:112
+msgctxt "page11.0"
+msgid "Hmm...[chgfg time=300 storage=桜私服08l(中) textoff=0]... It might just work."
+msgstr "Hmm...[chgfg time=300 storage=桜私服08l(中) textoff=0]... Aslında olabilir."
+
+#: 衛宮邸・1日目-15.ks:113
+msgctxt "page11.1"
+msgid "I start picking them out of the box. The size should be about right."
+msgstr "Koliden tek tek seçmeye başlıyorum. Boyutları uygun gibi."
+
+#. ses: EMI0115_SHI_0343c  (Shirou)
+#: 衛宮邸・1日目-15.ks:117
+msgctxt "page12.0"
+msgid "“Sakura, let's use these as ingredients for today's meal.”"
+msgstr "“Sakura, bugünkü yemekte bunları malzeme olarak kullanalım.”"
+
+#. ses: EMI0115_SAK_0343d  (Sakura)
+#: 衛宮邸・1日目-15.ks:121
+msgctxt "page12.1"
+msgid "“What do you mean[line len=3]these?[waitvoice time=1800][chgfg storage=桜私服14c(中) time=300 textoff=0] You mean the persimmons!?”"
+msgstr "“Ne demek[line len=3]bunları?[waitvoice time=1800][chgfg storage=桜私服14c(中) time=300 textoff=0] Trabzon hurmalarını mı diyorsun!?”"
+
+#. ses: EMI0115_SHI_0343e  (Shirou)
+#: 衛宮邸・1日目-15.ks:125
+msgctxt "page13.0"
+msgid "“Yeah. It's the second best thing to apples in cooking. [waitvoice time=4789]Should be able to make something like a salad.[waitvoice time=6695][chgfg time=300 storage=桜私服09b(中) textoff=0] So let's use these for today.”"
+msgstr "“Evet. Yemekte elmadan sonra en iyisi bu. [waitvoice time=4789]Salata gibi bir şey yapılabilir herhalde.[waitvoice time=6695][chgfg time=300 storage=桜私服09b(中) textoff=0] O yüzden bugün bunları kullanalım.”"
+
+#: 衛宮邸・1日目-15.ks:126
+msgctxt "page13.1"
+msgid "It'll certainly be a first. It's about time I start exploring the culinary frontiers though. The God of Cookery must have put these in our house to guide us."
+msgstr "Kesinlikle bir ilk olacak. Gerçi mutfakta yeni ufuklar keşfetmeye başlamamın zamanı gelmişti. Aşçılık Tanrısı bunları bize yol göstersin diye evimize göndermiş olmalı."
+
+#. ses: EMI0115_SAK_0343f  (Sakura)
+#: 衛宮邸・1日目-15.ks:131
+msgctxt "page14.0"
+msgid "“It does sound intriguing.”"
+msgstr "“Kulağa ilginç geliyor.”"
+
+#. ses: EMI0115_SHI_03440  (Shirou)
+#: 衛宮邸・1日目-15.ks:133
+msgctxt "page14.1"
+msgid "“Then let's count out a few[waitvoice time=3229][chgfg time=300 storage=桜私服07c(中) textoff=0][line len=3]First the firm ones, then the soft ones will be for dessert tonight.”"
+msgstr "“O zaman birkaç tane ayıralım[waitvoice time=3229][chgfg time=300 storage=桜私服07c(中) textoff=0][line len=3]Önce sert olanları, yumuşaklar bu akşamın tatlısı olur.”"
+
+#. ses: EMI0115_SAK_03441  (Sakura)
+#: 衛宮邸・1日目-15.ks:139
+msgctxt "page15.0"
+msgid "“Okay!”"
+msgstr "“Peki!”"
+
+#: 衛宮邸・1日目-15.ks:144
+msgctxt "page16.0"
+msgid "Sakura uses her skirt to carry the persimmons."
+msgstr "Sakura Trabzon hurmalarını eteğinin içinde taşıyor."
+
+#: 衛宮邸・1日目-15.ks:145
+msgctxt "page16.1"
+msgid "...How should I put this... It's a really feminine thing to do."
+msgstr "...Nasıl söylesem... Gerçekten çok kadınsı bir hareket."
+
+#: 衛宮邸・1日目-15.ks:146
+msgctxt "page16.2"
+msgid "I'm actually a little envious of the persimmons now lying on her skirt."
+msgstr "Şu an eteğinin üstünde yatan hurmaları biraz kıskanıyorum doğrusu."
+
+#. ses: EMI0115_SAK_03442  (Sakura)
+#: 衛宮邸・1日目-15.ks:156
+msgctxt "page17.0"
+msgid "“Senpai, what kind of menu were you thinking of?”"
+msgstr "“Senpai, nasıl bir menü düşünüyordun?”"
+
+#: 衛宮邸・1日目-15.ks:157
+msgctxt "page17.1"
+msgid "Sakura asks as she washes the rice."
+msgstr "Sakura pirinci yıkarken soruyor."
+
+#: 衛宮邸・1日目-15.ks:158
+msgctxt "page17.2"
+msgid "I did say I was going to use them, but I can only stare at them now piled on top of the cutting board."
+msgstr "Kullanacağım demesine dedim ama şimdi kesme tahtasının üstüne yığılmış hallerine bakakalmaktan başka bir şey yapamıyorum."
+
+#. ses: EMI0115_SHI_03443  (Shirou)
+#: 衛宮邸・1日目-15.ks:160
+msgctxt "page17.3"
+msgid "“...Now that I think about it, not that many dishes need persimmons.”"
+msgstr "“...Şimdi düşününce, Trabzon hurması isteyen pek fazla yemek yokmuş.”"
+
+#. ses: EMI0115_SAK_03444  (Sakura)
+#: 衛宮邸・1日目-15.ks:166
+msgctxt "page18.0"
+msgid "“Then shall we make some salad first? I think we have some daikon radishes.”"
+msgstr "“O halde önce salata yapalım mı? Sanırım biraz daikon turpu var.”"
+
+#. ses: EMI0115_SHI_03445  (Shirou)
+#: 衛宮邸・1日目-15.ks:168
+msgctxt "page18.1"
+msgid "“Daikon and persimmons... Sort of like raw fish with vegetables in vinegar... Although it's still only a side dish.”"
+msgstr "“Daikon ve hurma... Sirkeli sebzeli çiğ balık gibi bir şey... Gerçi hala yalnızca bir meze sayılır.”"
+
+#: 衛宮邸・1日目-15.ks:169
+msgctxt "page18.2"
+msgid "No matter how much I stare at them, no ideas come to mind."
+msgstr "Ne kadar bakarsam bakayım aklıma hiçbir fikir gelmiyor."
+
+#: 衛宮邸・1日目-15.ks:174
+msgctxt "page19.0"
+msgid "I finally give up and look inside the refrigerator for more ingredients."
+msgstr "Sonunda pes edip daha fazla malzeme için buzdolabına bakıyorum."
+
+#: 衛宮邸・1日目-15.ks:176
+msgctxt "page19.1"
+msgid "With a lot of ingredients, it's like solving a puzzle."
+msgstr "Bir sürü malzemeyle bulmaca çözmek gibi bir şey."
+
+#. ses: EMI0115_SHI_03446  (Shirou)
+#: 衛宮邸・1日目-15.ks:180
+msgctxt "page20.0"
+msgid "“This and this...[se storage=se250.wav] We could even use this.”"
+msgstr "“Şu ve şu...[se storage=se250.wav] Bunu bile kullanabiliriz.”"
+
+#. ses: EMI0115_SAK_03447  (Sakura)
+#: 衛宮邸・1日目-15.ks:184
+msgctxt "page20.1"
+msgid "“Bacon...?[waitvoice time=2000][chgfg storage=桜私服08g(中) time=300 textoff=0] Oh, tsutsu[ruby text=\"foil wrap\"]mi-yaki? Like asparagus or potato?”"
+msgstr "“Pastırma mı...?[waitvoice time=2000][chgfg storage=桜私服08g(中) time=300 textoff=0] Aa, tsutsu[ruby text=\"folyoda\"]mi-yaki mi? Kuşkonmazlı ya da patatesli gibi?”"
+
+#: 衛宮邸・1日目-15.ks:185
+msgctxt "page20.2"
+msgid "Got to give it to her, it's pretty accurate for just glancing over the ingredients. It looks like she hasn't noticed the dumpling wrap or cheese though."
+msgstr "Hakkını vermek lazım, malzemelere şöyle bir göz atmasına göre bayağı isabetli. Gerçi mantı hamuruyla peyniri fark etmemiş gibi."
+
+#. ses: EMI0115_SHI_03448  (Shirou)
+#: 衛宮邸・1日目-15.ks:191
+msgctxt "page21.0"
+msgid "“I'll be wrapping and frying them. I'm going to cut the persimmons with cheese and fry it all in gyoza wrap.”"
+msgstr "“Sarıp kızartacağım. Hurmaları peynirle birlikte doğrayıp hepsini gyoza yufkasına sarıp kızartacağım.”"
+
+#. ses: EMI0115_SAK_03449  (Sakura)
+#: 衛宮邸・1日目-15.ks:195
+msgctxt "page21.1"
+msgid "“Ah, then the only seasoning will be salt, right?”"
+msgstr "“Ah, o halde tek baharat tuz olacak, değil mi?”"
+
+#. ses: EMI0115_SHI_0344a  (Shirou)
+#: 衛宮邸・1日目-15.ks:197
+msgctxt "page21.2"
+msgid "“Right. Since both are[line len=3]somewhat sweet, adding stuff like soy sauce could easily spoil it.”"
+msgstr "“Aynen. İkisi de[line len=3]biraz tatlı olduğu için soya sosu gibi şeyler katarsan kolayca bozabilirsin.”"
+
+#: 衛宮邸・1日目-15.ks:198
+msgctxt "page21.3"
+msgid "Either way, it's still a pretty simple dish."
+msgstr "Her halükarda hala oldukça basit bir yemek."
+
+#: 衛宮邸・1日目-15.ks:199
+msgctxt "page21.4"
+msgid "We are yet to leave the side menu territory though."
+msgstr "Gerçi henüz meze diyarından çıkabilmiş değiliz."
+
+#. ses: EMI0115_SAK_0344b  (Sakura)
+#: 衛宮邸・1日目-15.ks:205
+msgctxt "page22.0"
+msgid "“That's awesome, Senpai. I wouldn't have thought of it myself."
+msgstr "“Müthiş, Senpai. Benim aklıma gelmezdi."
+
+#. ses: EMI0115_SAK_0344c  (Sakura)
+#: 衛宮邸・1日目-15.ks:207
+msgctxt "page22.1"
+msgid "Then tonight's menu will be...”"
+msgstr "O zaman bu akşamın menüsü...”"
+
+#. ses: EMI0115_SHI_0344d  (Shirou)
+#: 衛宮邸・1日目-15.ks:209
+msgctxt "page22.2"
+msgid "“Persimmon salad with dressing, persimmon fried dumplings, persimmon bacon wraps...”"
+msgstr "“Soslu Trabzon hurması salatası, hurmalı kızarmış mantı, pastırmaya sarılı hurma...”"
+
+#. ses: EMI0115_SAK_0344e  (Sakura)
+#: 衛宮邸・1日目-15.ks:215
+msgctxt "page23.0"
+msgid "“Right...”"
+msgstr "“Evet...”"
+
+#: 衛宮邸・1日目-15.ks:216
+msgctxt "page23.1"
+msgid "Sakura's reaction is only lukewarm."
+msgstr "Sakura'nın tepkisi pek de coşkulu değil."
+
+#: 衛宮邸・1日目-15.ks:217
+msgctxt "page23.2"
+msgid "I know what she wants to say, the dinner table would indeed look pretty desolate with just this much."
+msgstr "Ne demek istediğini biliyorum, bu kadarla sofra gerçekten de epey boş görünür."
+
+#. ses: EMI0115_SAK_0344f  (Sakura)
+#: 衛宮邸・1日目-15.ks:223
+msgctxt "page24.0"
+msgid "“We can't put persimmons in the miso soup...[waitvoice time=3800][chgfg storage=桜私服08h(中) time=300 textoff=0] Ah, how about mixing persimmon with rice for sushi rolls?”"
+msgstr "“Miso çorbasına hurma koyamayız ya...[waitvoice time=3800][chgfg storage=桜私服08h(中) time=300 textoff=0] Ah, suşi dürümü için pirince hurma katsak nasıl olur?”"
+
+#. ses: EMI0115_SHI_03450  (Shirou)
+#: 衛宮邸・1日目-15.ks:225
+msgctxt "page24.1"
+msgid "“That's good, but we still don't have a main dish."
+msgstr "“İyi fikir, ama hala ana yemeğimiz yok."
+
+#. ses: EMI0115_SHI_03451  (Shirou)
+#: 衛宮邸・1日目-15.ks:227
+msgctxt "page24.2"
+msgid "And so, Chef Matou...”"
+msgstr "Ve böylece, Aşçı Matou...”"
+
+#: 衛宮邸・1日目-15.ks:231
+msgctxt "page24.3"
+msgid "As I assume my didactic tone, Sakura straightens her back in attention."
+msgstr "Öğretici bir ses tonuna bürününce Sakura hazır ola geçer gibi sırtını dikleştiriyor."
+
+#. ses: EMI0115_SAK_03452  (Sakura)
+#: 衛宮邸・1日目-15.ks:241
+msgctxt "page25.0"
+msgid "“Yes, Chief Emiya!”"
+msgstr "“Buyurun, Şef Emiya!”"
+
+#. ses: EMI0115_SHI_03453  (Shirou)
+#: 衛宮邸・1日目-15.ks:243
+msgctxt "page25.1"
+msgid "“Good reaction, thank you."
+msgstr "“Güzel tepki, teşekkür ederim."
+
+#. ses: EMI0115_SHI_03454  (Shirou)
+#: 衛宮邸・1日目-15.ks:245
+msgctxt "page25.2"
+msgid "So, as I was saying, tonight being a Persimmon Special night, following with the concept...”"
+msgstr "Diyordum ki, bu gece Trabzon Hurması Özel gecesi olduğuna göre, konsepte uygun olarak...”"
+
+#. ses: EMI0115_SAK_03455  (Sakura)
+#: 衛宮邸・1日目-15.ks:253
+msgctxt "page25.3"
+msgid "“Yes, the concept!”"
+msgstr "“Evet, konsept!”"
+
+#: 衛宮邸・1日目-15.ks:254
+msgctxt "page25.4"
+msgid "Chef Matou's eyes are fixed on me, full of anticipation."
+msgstr "Aşçı Matou beklentiyle dolu gözlerini üstüme dikmiş."
+
+#. ses: EMI0115_SHI_03456  (Shirou)
+#: 衛宮邸・1日目-15.ks:258
+msgctxt "page26.0"
+msgid "“In other words. The highlight, the main dish of tonight... I would like to leave it up to you, Chef Matou.”"
+msgstr "“Yani demem o ki, bu gecenin yıldızı, ana yemeği... Onu sana bırakmak istiyorum, Aşçı Matou.”"
+
+#. ses: EMI0115_SAK_03457  (Sakura)
+#: 衛宮邸・1日目-15.ks:267
+msgctxt "page26.1"
+msgid "“Yes, you have said what I had in[line len=3]Wait, what!?”"
+msgstr "“Evet, tam da aklımdakini söyle[line len=3]Bir dakika, ne!?”"
+
+#: 衛宮邸・1日目-15.ks:268
+msgctxt "page26.2"
+msgid "Sakura is surprised at her recently-gotten big role."
+msgstr "Sakura bu yeni kazandığı büyük role şaşırıyor."
+
+#. ses: EMI0115_SAK_03458  (Sakura)
+#: 衛宮邸・1日目-15.ks:274
+msgctxt "page27.0"
+msgid "“T-That's...[waitvoice time=2392][chgfg storage=桜私服12a(中) time=200 textoff=0] Sorry, Senpai, I don't have any ideas...”"
+msgstr "“B-Bu...[waitvoice time=2392][chgfg storage=桜私服12a(中) time=200 textoff=0] Özür dilerim, Senpai, hiç fikrim yok...”"
+
+#. ses: EMI0115_SHI_03459  (Shirou)
+#: 衛宮邸・1日目-15.ks:276
+msgctxt "page27.1"
+msgid "“Oh no, there's still plenty of choices. [waitvoice time=2829]Okay, a hint.[waitvoice time=4228][chgfg storage=桜私服12b(中) time=200 textoff=0] Today will be the Pers[ruby text=kaki]immon Special night.”"
+msgstr "“Yok yahu, hala bir sürü seçenek var. [waitvoice time=2829]Peki, bir ipucu.[waitvoice time=4228][chgfg storage=桜私服12b(中) time=200 textoff=0] Bu gece Trabzon Hur[ruby text=kaki]ması Özel gecesi.”"
+
+#. ses: EMI0115_SAK_0345a  (Sakura)
+#: 衛宮邸・1日目-15.ks:280
+msgctxt "page27.2"
+msgid "“Um... [waitvoice time=2862]hmm...[waitvoice time=4033][resetwait][fg opacity=0 index=1000 time=200 pos=c storage=桜私服07c(中) textoff=0][wait mode=untill canskip=false time=500][chgfg time=200 storage=桜私服12d(中) textoff=0 last=桜私服12a(中)][wait canskip=false time=400] Ah,[waitvoice time=6258][movefg opacity=0 time=600 pos=r accel=2 storage=桜私服12d(中) textoff=0][wait canskip=false time=300][movefg opacity=255 time=400 pos=r accel=-2 storage=桜私服07c(中) textoff=0] could it be...?”"
+msgstr "“Şey... [waitvoice time=2862]hmm...[waitvoice time=4033][resetwait][fg opacity=0 index=1000 time=200 pos=c storage=桜私服07c(中) textoff=0][wait mode=untill canskip=false time=500][chgfg time=200 storage=桜私服12d(中) textoff=0 last=桜私服12a(中)][wait canskip=false time=400] Ah,[waitvoice time=6258][movefg opacity=0 time=600 pos=r accel=2 storage=桜私服12d(中) textoff=0][wait canskip=false time=300][movefg opacity=255 time=400 pos=r accel=-2 storage=桜私服07c(中) textoff=0] yoksa...?”"
+
+#: 衛宮邸・1日目-15.ks:285
+msgctxt "page28.0"
+msgid "Sounds like she picked up on it."
+msgstr "Anlamış gibi görünüyor."
+
+#: 衛宮邸・1日目-15.ks:286
+msgctxt "page28.1"
+msgid "Wasting no time, she gets out a package of seafood from the refrigerator. That's right, since it's the Pers[ruby text=kaki]immon Special night[line len=3]"
+msgstr "Hiç vakit kaybetmeden buzdolabından bir paket deniz ürünü çıkarıyor. Aynen öyle, madem bu gece Trabzon Hur[ruby text=kaki]ması Özel gecesi[line len=3]"
+
+#. ses: EMI0115_SAK_0345b  (Sakura)
+#: 衛宮邸・1日目-15.ks:292
+msgctxt "page29.0"
+msgid "“Oyst[ruby text=kaki]ers?”"
+msgstr "“İstir[ruby text=kaki]idye mi?”"
+
+#. ses: EMI0115_SHI_0345c  (Shirou)
+#: 衛宮邸・1日目-15.ks:294
+msgctxt "page29.1"
+msgid "“Right, persimmons and oysters... It's just a pun. They are both part of the flavor of autumn.”"
+msgstr "“Aynen, hurma ve istiridye... Sadece bir kelime oyunu. İkisi de sonbaharın lezzetlerinden.”"
+
+#. ses: EMI0115_SAK_0345d  (Sakura)
+#: 衛宮邸・1日目-15.ks:298
+msgctxt "page29.2"
+msgid "“I see, that's great, Senpai."
+msgstr "“Anlıyorum, harika, Senpai."
+
+#. ses: EMI0115_SAK_0345e  (Sakura)
+#: 衛宮邸・1日目-15.ks:300
+msgctxt "page29.3"
+msgid "I have to say it's a little corny... but that's what makes you my teacher!”"
+msgstr "Biraz bayat bir espri olduğunu söylemeliyim... ama seni benim hocam yapan da bu!”"
+
+#. ses: EMI0115_SHI_0345f  (Shirou)
+#: 衛宮邸・1日目-15.ks:302
+msgctxt "page29.4"
+msgid "“Uuuh...”"
+msgstr "“Uuuh...”"
+
+#: 衛宮邸・1日目-15.ks:303
+msgctxt "page29.5"
+msgid "That's a complicated way of speech my student has adopted."
+msgstr "Çırağım epey karmaşık bir konuşma tarzı benimsemiş."
+
+#. ses: EMI0115_SHI_03460  (Shirou)
+#: 衛宮邸・1日目-15.ks:307
+msgctxt "page30.0"
+msgid "“Anyway, back to the main topic."
+msgstr "“Neyse, asıl konuya dönelim."
+
+#. ses: EMI0115_SHI_03461  (Shirou)
+#: 衛宮邸・1日目-15.ks:309
+msgctxt "page30.1"
+msgid "These oysters in the fridge... Did you buy them, Sakura?”"
+msgstr "Buzdolabındaki şu istiridyeler... Sen mi aldın, Sakura?”"
+
+#. ses: EMI0115_SAK_03462  (Sakura)
+#: 衛宮邸・1日目-15.ks:313
+msgctxt "page30.2"
+msgid "“Yes. Although I prefer the live ones with the shell intact[line len=3]”"
+msgstr "“Evet. Gerçi kabuğu bozulmamış canlı olanları tercih ederim[line len=3]”"
+
+#. ses: EMI0115_SHI_03463  (Shirou)
+#: 衛宮邸・1日目-15.ks:315
+msgctxt "page30.3"
+msgid "“The ones you could eat fresh by just sprinkling lemon on...? Yeah, not the kind of luxury we can afford. So what will you do about these? Fry them?”"
+msgstr "“Üstüne limon sıkıp taze taze yenebilenler mi...? Evet, o bizim kaldırabileceğimiz bir lüks değil. Peki bunlarla ne yapacaksın? Kızartacak mısın?”"
+
+#. ses: EMI0115_SAK_03464  (Sakura)
+#: 衛宮邸・1日目-15.ks:319
+msgctxt "page30.4"
+msgid "“Ah, I was thinking about gratin myself. But fried sounds good, too.”"
+msgstr "“Ah, ben graten düşünüyordum. Ama kızartma da kulağa güzel geliyor.”"
+
+#: 衛宮邸・1日目-15.ks:323
+msgctxt "page31.0"
+msgid "Alright, we are all set with both concept and variety."
+msgstr "Pekala, konsept de çeşit de hazır."
+
+#: 衛宮邸・1日目-15.ks:324
+msgctxt "page31.1"
+msgid "With the dishes planned, there shouldn't be any complaints. Even Fuji-nee should be happy."
+msgstr "Yemekler planlandığına göre şikayet olmaz. Fuji-nee bile memnun kalmalı."
+
+#. ses: EMI0115_SHI_03465  (Shirou)
+#: 衛宮邸・1日目-15.ks:328
+msgctxt "page32.0"
+msgid "“Then let's divide this up. Salad and gratin will be yours, and all frying and baking will be mine.”"
+msgstr "“Hadi o zaman iş bölümü yapalım. Salata ve graten senin, bütün kızartma ve fırın işleri de benim.”"
+
+#. ses: EMI0115_SAK_03466  (Sakura)
+#: 衛宮邸・1日目-15.ks:332
+msgctxt "page32.1"
+msgid "“Wouldn't this be too much for you, Senpai?”"
+msgstr "“Bu sana fazla gelmez mi, Senpai?”"
+
+#. ses: EMI0115_SHI_03467  (Shirou)
+#: 衛宮邸・1日目-15.ks:334
+msgctxt "page32.2"
+msgid "“You'd be taking care of the white sauce, [waitvoice time=3523]and more would be too much for you.[waitvoice time=6000][chgfg time=300 storage=桜私服05d(中) textoff=0] Dishes requiring fire are best when done by one person.”"
+msgstr "“Beyaz sosla sen uğraşacaksın, [waitvoice time=3523]daha fazlası sana ağır gelir.[waitvoice time=6000][chgfg time=300 storage=桜私服05d(中) textoff=0] Ateş isteyen yemekleri tek kişinin yapması en iyisi.”"
+
+#: 衛宮邸・1日目-15.ks:338
+msgctxt "page33.0"
+msgid "We skillfully divide up the workload."
+msgstr "İş yükünü ustaca paylaşıyoruz."
+
+#: 衛宮邸・1日目-15.ks:339
+msgctxt "page33.1"
+msgid "Preparing food for this many people, we have to plan the oven schedule, and even with two cooks, it's quite a lot of work."
+msgstr "Bu kadar kişiye yemek hazırlarken fırın programını da planlamak gerekiyor; iki aşçıyla bile epey iş var."
+
+#. ses: EMI0115_SAK_03468  (Sakura)
+#: 衛宮邸・1日目-15.ks:345
+msgctxt "page34.0"
+msgid "“Let's get started, Senpai!”"
+msgstr "“Başlayalım, Senpai!”"
+
+#. ses: EMI0115_SHI_03469  (Shirou)
+#: 衛宮邸・1日目-15.ks:347
+msgctxt "page34.1"
+msgid "“Let's first skin the persimmons... ah, there are seeds, so you have to cut it the right way.”"
+msgstr "“Önce hurmaları soyalım... ah, çekirdekleri var, o yüzden doğru şekilde kesmen lazım.”"
+
+#. ses: EMI0115_SAK_0346a  (Sakura)
+#: 衛宮邸・1日目-15.ks:351
+msgctxt "page34.2"
+msgid "“Okay! I'll do my best!”"
+msgstr "“Tamam! Elimden geleni yapacağım!”"
+

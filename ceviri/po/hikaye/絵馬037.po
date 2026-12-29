@@ -1,0 +1,65 @@
+# Fate/hollow ataraxia - 絵馬037.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 絵馬037.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: -  (Rin)
+#: 絵馬037.ks:5
+msgctxt "page0.0"
+msgid "“\"Saber's Butt, Part One. This first appeared as a telephone card illustration, the next as clip art for bath towels.\"”"
+msgstr "““Saber'ın Poposu, Birinci Bölüm. İlki telefon kartı illüstrasyonu olarak, diğeri ise banyo havlusu baskısı olarak çıktı.””"
+
+#. ses: -  (Rin)
+#: 絵馬037.ks:10
+msgctxt "page1.0"
+msgid "“The underwear pose (Left) is from an in-store telephone card sold during the release of the original version of Fate. The pajama pose (Right) was sold at the Summer Comiket of 2004, on a life-sized bath towel.[wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01c(中)] My, that's a feast for the eyes.”"
+msgstr "“İç çamaşırlı poz (Sol), Fate'in orijinal sürümünün çıkışında mağazalarda satılan bir telefon kartından. Pijamalı poz (Sağ) ise 2004 Yaz Comiket'inde gerçek boyutlu bir banyo havlusu üzerinde satıldı.[wait canskip=0 time=400][chgfg time=300 storage=凛巫女服01c(中)] Vay canına, gözlerim bayram etti.”"
+
+#. ses: -  (Saber)
+#: 絵馬037.ks:15
+msgctxt "page2.0"
+msgid "“...This,[wait canskip=0 time=400] this is!”"
+msgstr "“...Bu,[wait canskip=0 time=400] bu!”"
+
+#. ses: -  (Rin)
+#: 絵馬037.ks:20
+msgctxt "page3.0"
+msgid "“Saber,[wait canskip=0 time=400] do you know what it is?”"
+msgstr "“Saber,[wait canskip=0 time=400] bunun ne olduğunu biliyor musun?”"
+
+#. ses: -  (Saber)
+#: 絵馬037.ks:24
+msgctxt "page4.0"
+msgid "“In the East, I heard there was a class that exerts power in proportion to how much they undressed.”"
+msgstr "“Doğuda, ne kadar soyunursa o oranda güç kullanan bir sınıf olduğunu duymuştum.”"
+
+#. ses: -  (Saber)
+#: 絵馬037.ks:28
+msgctxt "page5.0"
+msgid "“...Surely, that is what is called \"Ninja!\" Were I ever summoned in a class such as that, I would have to challenge others to fights in such a defenseless state... How unreliable...”"
+msgstr "“...Elbette, “Ninja” dedikleri şey bu! Böyle bir sınıfta çağrılsaydım, o kadar savunmasız bir halde başkalarına meydan okumak zorunda kalırdım... Ne güvenilmez...”"
+
+#. ses: -  (Rin)
+#: 絵馬037.ks:33
+msgctxt "page6.0"
+msgid "“That's not all there is.[shock vmax=20 time=300 count=3] You have to say nin-nin!”"
+msgstr "“Hepsi bu kadar değil.[shock vmax=20 time=300 count=3] “Nin-nin” demen lazım!”"
+
+#. ses: -  (Saber)
+#: 絵馬037.ks:40
+msgctxt "page7.0"
+msgid "“I ask of you, are you my Nin-nin[line len=3]?”"
+msgstr "“Sana soruyorum, sen benim Nin-nin'im misin[line len=3]?”"
+
+#. ses: -  (Rin)
+#: 絵馬037.ks:45
+msgctxt "page8.0"
+msgid "“Yup. I fooled you! I fooled you!”"
+msgstr "“Hıhı. Kandırdım seni! Kandırdım seni!”"
+

@@ -1,0 +1,167 @@
+# Fate/hollow ataraxia - 街編・3日目-22.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 街編・3日目-22.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 街編・3日目-22.ks:5
+msgctxt "page0.0"
+msgid "Oh."
+msgstr "Aa."
+
+#: 街編・3日目-22.ks:6
+msgctxt "page0.1"
+msgid "I spy a delinquent Heroic Spirit squatting in front of the church."
+msgstr "Kilisenin önünde çömelmiş bir serseri Kahraman Ruh gözüme çarpıyor."
+
+#. ses: CTY0322_SHI_02c5a  (Shirou)
+#: 街編・3日目-22.ks:10
+msgctxt "page1.0"
+msgid "“What's up, Lancer? Enjoying the sunshine?”"
+msgstr "“N'aber Lancer? Güneşin tadını mı çıkarıyorsun?”"
+
+#. ses: CTY0322_RAN_02c5b  (Lancer)
+#: 街編・3日目-22.ks:13
+msgctxt "page1.1"
+msgid "“Like hell I would."
+msgstr "“Ne münasebet."
+
+#. ses: CTY0322_RAN_02c5c  (Lancer)
+#: 街編・3日目-22.ks:15
+msgctxt "page1.2"
+msgid "I got kicked out, so I watered the flowers and sprinkled water on the road, and now I got nothing better to do than just sit here and stare into space.”"
+msgstr "Kovuldum, ben de çiçekleri suladım, yola su serptim, şimdi burada oturup boş boş bakmaktan başka yapacak işim yok.”"
+
+#: 街編・3日目-22.ks:20
+msgctxt "page2.0"
+msgid "...Uh, that's what people mean when they say \"enjoying the sunshine.\""
+msgstr "...Şey, insanlar “güneşin tadını çıkarmak” derken bunu kastediyor zaten."
+
+#: 街編・3日目-22.ks:21
+msgctxt "page2.1"
+msgid "Then again, maybe this guy doesn't consider it enjoying the sunshine unless he's burning to a crisp on some beach somewhere. A tan so dark that it would devalue Archer's stock."
+msgstr "Gerçi belki bu herif, bir kumsalda kıtır kıtır kavrulmadıkça güneşlenmek saymıyordur. Archer'ın değerini düşürecek kadar koyu bir bronzluk."
+
+#: 街編・3日目-22.ks:23
+msgctxt "page2.2"
+msgid "Moving on."
+msgstr "Neyse."
+
+#. ses: CTY0322_SHI_02c5d  (Shirou)
+#: 街編・3日目-22.ks:27
+msgctxt "page3.0"
+msgid "“What do you mean \"kicked out\"? Is there someone inside?”"
+msgstr "““Kovuldum” derken ne demek istiyorsun? İçeride biri mi var?”"
+
+#. ses: CTY0322_RAN_02c5e  (Lancer)
+#: 街編・3日目-22.ks:30
+msgctxt "page3.1"
+msgid "“Yeah, somebody came. Maybe a guest, maybe Kotomine's replacement. Gotta be someone from the Church, judging by the shabby robes.”"
+msgstr "“Evet, biri geldi. Belki misafir, belki Kotomine'nin yerine gelen. Üstündeki hırpani cübbeye bakılırsa Kilise'den biri olmalı.”"
+
+#. ses: CTY0322_SHI_02c5f  (Shirou)
+#: 街編・3日目-22.ks:34
+msgctxt "page4.0"
+msgid "“...From the Church, huh. So you got kicked out by that somebody?”"
+msgstr "“...Kilise'den, ha. Demek o biri seni kovdu?”"
+
+#. ses: CTY0322_RAN_02c60  (Lancer)
+#: 街編・3日目-22.ks:37
+msgctxt "page4.1"
+msgid "“That's right. Had something to check up on, so I was told to step out for a while... Not the type of person I can handle. Anyway, figure they'll go back soon enough, so here I am, just wasting time.”"
+msgstr "“Aynen. Bir şeyi kontrol etmesi gerekiyormuş, bana bir süreliğine dışarı çıkmam söylendi... Benim baş edebileceğim tiplerden değil. Neyse, birazdan döner gider diye burada vakit öldürüyorum işte.”"
+
+#: 街編・3日目-22.ks:41
+msgctxt "page5.0"
+msgid "Lancer sounds pretty disgruntled."
+msgstr "Lancer'ın sesi epey keyifsiz."
+
+#: 街編・3日目-22.ks:42
+msgctxt "page5.1"
+msgid "...Which is rather unusual."
+msgstr "...Ki bu oldukça alışılmadık."
+
+#: 街編・3日目-22.ks:43
+msgctxt "page5.2"
+msgid "So there's actually somebody that this guy, who can have a friendly chat even with the likes of Saber or Rider, \"can't handle.\""
+msgstr "Demek Saber ya da Rider gibileriyle bile dostça muhabbet edebilen bu herifin “baş edemediği” biri gerçekten var."
+
+#. ses: CTY0322_SHI_02c61  (Shirou)
+#: 街編・3日目-22.ks:47
+msgctxt "page6.0"
+msgid "“Lancer, can I go inside?”"
+msgstr "“Lancer, içeri girebilir miyim?”"
+
+#. ses: CTY0322_RAN_02c62  (Lancer)
+#: 街編・3日目-22.ks:50
+msgctxt "page6.1"
+msgid "“Be my guest. Gatekeeping ain't my job.”"
+msgstr "“Buyur gir. Kapıcılık benim işim değil.”"
+
+#: 街編・3日目-22.ks:52
+msgctxt "page6.2"
+msgid "Careless as usual."
+msgstr "Her zamanki gibi umursamaz."
+
+#: 街編・3日目-22.ks:53
+msgctxt "page6.3"
+msgid "Tired of sunbathing, he takes the can in one hand and starts sprinkling water again. With a quick wave, I open the door and go inside."
+msgstr "Güneşlenmekten sıkılmış olacak, bir eline kovayı alıp yine su serpmeye başlıyor. Şöyle bir el sallayıp kapıyı açıyor ve içeri giriyorum."
+
+#: 街編・3日目-22.ks:67
+msgctxt "page7.0"
+msgid "There is nobody at the altar."
+msgstr "Sunakta kimse yok."
+
+#: 街編・3日目-22.ks:68
+msgctxt "page7.1"
+msgid "The priest that greeted me here half a year ago is still gone, just like he was at the end of that battle."
+msgstr "Altı ay önce beni burada karşılayan rahip, o savaşın sonunda olduğu gibi hala ortada yok."
+
+#. ses: CTY0322_SHI_02c63  (Shirou)
+#: 街編・3日目-22.ks:72
+msgctxt "page7.2"
+msgid "“Hey, there's nobody here.”"
+msgstr "“Hey, burada kimse yok.”"
+
+#: 街編・3日目-22.ks:76
+msgctxt "page7.3"
+msgid "I look around the inner garden, the stairs to the basement, the second floor, and Kotomine's private room, but the church is completely empty."
+msgstr "İç bahçeye, bodruma inen merdivene, ikinci kata ve Kotomine'nin özel odasına bakıyorum ama kilise bomboş."
+
+#. ses: CTY0322_SHI_02c64  (Shirou)
+#: 街編・3日目-22.ks:85
+msgctxt "page8.0"
+msgid "“Hey Lancer. There's nobody inside. Did they go out through the ba...”"
+msgstr "“Hey Lancer. İçeride kimse yok. Arkadan mı çıktı...”"
+
+#: 街編・3日目-22.ks:87
+msgctxt "page8.1"
+msgid "...Hey. Lancer's gone too."
+msgstr "...Hey. Lancer da gitmiş."
+
+#: 街編・3日目-22.ks:88
+msgctxt "page8.2"
+msgid "I guess he realized the futility of his watering endeavor and went to the park in front of the station again."
+msgstr "Herhalde sulama girişiminin boşuna olduğunu anlayıp yine istasyonun önündeki parka gitti."
+
+#: 街編・3日目-22.ks:89
+msgctxt "page8.3"
+msgid "Only the watering can remains at the plaza."
+msgstr "Meydanda sadece sulama kovası kalmış."
+
+#: 街編・3日目-22.ks:90
+msgctxt "page8.4"
+msgid "Oh well."
+msgstr "Neyse ne."
+
+#: 街編・3日目-22.ks:91
+msgctxt "page8.5"
+msgid "Since the can was left for me, I make sure to sprinkle the remaining water onto the flower bed before departing."
+msgstr "Kova bana bırakıldığına göre, gitmeden önce kalan suyu mutlaka çiçek tarhına serpiyorum."
+

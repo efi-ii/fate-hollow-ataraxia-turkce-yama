@@ -1,0 +1,155 @@
+# Fate/hollow ataraxia - 花札-normal言峰6.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal言峰6.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HKOT6_RAN_0571  (Lancer)
+#: 花札-normal言峰6.ks:10
+msgctxt "page0.0"
+msgid "「[line len=2]And where are we now? Ain't looking far from some monk's hangout.」"
+msgstr "「[line len=2]Eee, şimdi neredeyiz? Bir keşiş mekanından pek uzak görünmüyor.」"
+
+#. ses: HKOT6_KOT_0568  (Kotomine)
+#: 花札-normal言峰6.ks:15
+msgctxt "page0.1"
+msgid "「I messed up... This is a Reality Marble.」"
+msgstr "「Hata yaptım... Bu bir Gerçeklik Küresi.」"
+
+#. ses: HKOT6_RAN_0572  (Lancer)
+#: 花札-normal言峰6.ks:18
+msgctxt "page0.2"
+msgid "「...Huh?」"
+msgstr "「...Ha?」"
+
+#. ses: HKOT6_DTG_0578  (Taiga (Dojo))
+#: 花札-normal言峰6.ks:22
+msgctxt "page0.3"
+msgid "「Hello, how do you do? ...Although that's just a greeting, gentlemen, you'll soon be doing nothing but being crushed under our heels. [hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg char=藤ねえ face=怒 time=200][hfangry layer=0][hfsay storage=HKOT6_DTG_0580 splitpart=2]Especially that blue guy!」"
+msgstr "「Merhaba, nasılsınız? ...Gerçi bu sadece selam sabah, beyler; az sonra ayaklarımızın altında ezilmekten başka bir şey yapmayacaksınız. [hfwaitvoice canskip=1][wait canskip=0 time=400][hffacechg char=藤ねえ face=怒 time=200][hfangry layer=0][hfsay storage=HKOT6_DTG_0580 splitpart=2]Bilhassa o mavili herif!」"
+
+#. ses: HKOT6_RAN_0573  (Lancer)
+#: 花札-normal言峰6.ks:25
+msgctxt "page0.4"
+msgid "「Eh, me?」"
+msgstr "「Ha, ben mi?」"
+
+#. ses: HKOT6_DTG_0582  (Taiga (Dojo))
+#: 花札-normal言峰6.ks:29
+msgctxt "page0.5"
+msgid "「Yes, you! Throughout the whole thing, you haven't been able to send Shirou here even once. What a good-for-nothing guy you are!」"
+msgstr "「Evet, sen! Baştan sona Shirou'yu buraya bir kez bile gönderemedin. Ne işe yaramaz herifsin!」"
+
+#. ses: HKOT6_DIR_0559  (Illya (Dojo))
+#: 花札-normal言峰6.ks:32
+msgctxt "page0.6"
+msgid "「You're right, there isn't a single bad end where Shirou gets killed by Lancer.」"
+msgstr "「Haklısın, Shirou'nun Lancer tarafından öldürüldüğü tek bir kötü son bile yok.」"
+
+#. ses: HKOT6_RAN_0574  (Lancer)
+#: 花札-normal言峰6.ks:36
+msgctxt "page0.7"
+msgid "「...What the hell are these weirdos talking about?」"
+msgstr "「...Bu manyaklar neyden bahsediyor yahu?」"
+
+#. ses: HKOT6_KOT_0569  (Kotomine)
+#: 花札-normal言峰6.ks:39
+msgctxt "page0.8"
+msgid "「It's the language of the other world. Pay it no mind.」"
+msgstr "「Öteki dünyanın dili bu. Aldırma.」"
+
+#. ses: HKOT6_DTG_0583  (Taiga (Dojo))
+#: 花札-normal言峰6.ks:43
+msgctxt "page0.9"
+msgid "「Anyhow! You were fools to think you could just ignore us and continue on to obtain the hot springs!」"
+msgstr "「Neyse! Bizi yok sayıp kaplıcayı ele geçirmeye devam edebileceğinizi sanmanız aptallıktı!」"
+
+#. ses: HKOT6_DIR_0560  (Illya (Dojo))
+#: 花札-normal言峰6.ks:46
+msgctxt "page0.10"
+msgid "「They originally belonged to me anyway, you know, so I think it's quite rude of you to try and take them for yourself like that.」"
+msgstr "「Zaten aslında benimdi, biliyorsun; onu öyle kendinize almaya çalışmanız bence epey ayıp.」"
+
+#. ses: HKOT6_GIL_0565  (Gilgamesh)
+#: 花札-normal言峰6.ks:50
+msgctxt "page0.11"
+msgid "「Oho, so what you're saying is that all we need to do in order to obtain them is to force you into submission?」"
+msgstr "「Oho, yani onu elde etmek için yapmamız gereken tek şey sizi boyun eğmeye zorlamak mı diyorsunuz?」"
+
+#. ses: HKOT6_DTG_0585  (Taiga (Dojo))
+#: 花札-normal言峰6.ks:53
+msgctxt "page0.12"
+msgid "「S-Submission? [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=うーん2 time=200][hfsay storage=HKOT6_DTG_0586 splitpart=2]Hey, disciple Number One, didn't that blond guy say something really dangerous and just a little naughty just now?」"
+msgstr "「B-Boyun eğmek mi? [hfwaitvoice canskip=1][hffacechg chara=藤ねえ face=うーん2 time=200][hfsay storage=HKOT6_DTG_0586 splitpart=2]Hey, Bir Numaralı Çömez, o sarışın herif az önce cidden tehlikeli ve azıcık edepsiz bir şey demedi mi?」"
+
+#. ses: HKOT6_DIR_0561  (Illya (Dojo))
+#: 花札-normal言峰6.ks:56
+msgctxt "page0.13"
+msgid "「It's okay, he's all talk. He couldn't even manage to take Saber away from Shirou in the end, you know.」"
+msgstr "「Sorun yok, hepsi laf. Sonunda Saber'ı Shirou'dan almayı bile beceremedi, biliyorsun.」"
+
+#. ses: HKOT6_GIL_0566  (Gilgamesh)
+#: 花札-normal言峰6.ks:59
+msgctxt "page0.14"
+msgid "「Fu[line len=3]fufufufufu."
+msgstr "「Fu[line len=3]fufufufufu."
+
+#. ses: HKOT6_GIL_0567  (Gilgamesh)
+#: 花札-normal言峰6.ks:61
+msgctxt "page0.15"
+msgid "I'll kill you. I'll kill you both. Hey, let's kill them right now.」"
+msgstr "Öldüreceğim sizi. İkinizi de öldüreceğim. Hey, hemen şimdi öldürelim şunları.」"
+
+#. ses: HKOT6_RAN_0575  (Lancer)
+#: 花札-normal言峰6.ks:64
+msgctxt "page0.16"
+msgid "「Fer chrissake... In principle, I don't like to get violent with women and children, but...」"
+msgstr "「Hay Allah... İlke olarak kadınlara ve çocuklara şiddet uygulamayı sevmem ama...」"
+
+#. ses: HKOT6_RAN_0576  (Lancer)
+#: 花札-normal言峰6.ks:68
+msgctxt "page1.0"
+msgid "「Don't hold it against me, okay? We'll just kick yer asses and then be on our way.」"
+msgstr "「Bana kin gütmeyin, tamam mı? Kıçınızı tekmeleyip yolumuza devam edeceğiz.」"
+
+#. ses: HKOT6_KOT_0570  (Kotomine)
+#: 花札-normal言峰6.ks:71
+msgctxt "page1.1"
+msgid "「In any case, in order to continue forward we must dispose of these two first.」"
+msgstr "「Her halükarda ilerlemek için önce bu ikisini ortadan kaldırmalıyız.」"
+
+#. ses: HKOT6_DIR_0562  (Illya (Dojo))
+#: 花札-normal言峰6.ks:75
+msgctxt "page1.2"
+msgid "「No, that's okay. This is my teacher's Reality Marble, so she's the only one you need to dispose of, really.」"
+msgstr "「Yok, gerek yok. Bu benim hocamın Gerçeklik Küresi, o yüzden aslında yalnız onu ortadan kaldırmanız yeter.」"
+
+#. ses: HKOT6_DTG_0587  (Taiga (Dojo))
+#: 花札-normal言峰6.ks:79
+msgctxt "page1.3"
+msgid "「Why do you always tell them that at the most critical moment!?」"
+msgstr "「Neden bunu hep en kritik anda onlara söylüyorsun!?」"
+
+#. ses: HKOT6_DIR_0563  (Illya (Dojo))
+#: 花札-normal言峰6.ks:82
+msgctxt "page1.4"
+msgid "「Fufu. Because Reality Marbles can be inherited after their wielder's defeat. Didn't you know?」"
+msgstr "「Fufu. Çünkü Gerçeklik Küreleri, sahibi yenildikten sonra miras alınabiliyor. Bilmiyor muydunuz?」"
+
+#. ses: HKOT6_DTG_0588  (Taiga (Dojo))
+#: 花札-normal言峰6.ks:86
+msgctxt "page1.5"
+msgid "「[line len=2]T-That's what you're really after!?」"
+msgstr "「[line len=2]A-Asıl peşinde olduğun bu muydu!?」"
+
+#. ses: HKOT6_DIR_0564  (Illya (Dojo))
+#: 花札-normal言峰6.ks:90
+msgctxt "page1.6"
+msgid "「Yaaay! So then, let's have a go!」"
+msgstr "「Yaşasııın! Hadi o zaman, başlayalım!」"
+

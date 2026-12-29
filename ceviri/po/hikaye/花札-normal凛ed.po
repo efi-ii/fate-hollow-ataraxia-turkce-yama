@@ -1,0 +1,167 @@
+# Fate/hollow ataraxia - 花札-normal凛ed.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal凛ed.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HRINE_ARC_0927  (Archer)
+#: 花札-normal凛ed.ks:9
+msgctxt "page0.0"
+msgid "「Well, well. That was quite the farce, wasn't it?」"
+msgstr "「Eh, eh. Tam bir tuluat oldu, değil mi?」"
+
+#. ses: HRINE_RIN_0941  (Rin)
+#: 花札-normal凛ed.ks:13
+msgctxt "page0.1"
+msgid "「No kidding. Kotomine is still the same, but it was kind of satisfying to see how much Lancer resented being there.」"
+msgstr "「Ya, sorma. Kotomine hala aynı ama Lancer'ın orada olmaktan ne kadar nefret ettiğini görmek bir bakıma keyifliydi.」"
+
+#. ses: HRINE_ARC_0928  (Archer)
+#: 花札-normal凛ed.ks:16
+msgctxt "page0.2"
+msgid "「That guy, as long as he can be witness to suffering, he doesn't care whose it is.」"
+msgstr "「O herif, acıya tanıklık edebildiği sürece kimin acısı olduğunu umursamaz.」"
+
+#. ses: HRINE_RIN_0942  (Rin)
+#: 花札-normal凛ed.ks:20
+msgctxt "page0.3"
+msgid "「[line len=3]He really is a pain, honestly.」"
+msgstr "「[line len=3]Cidden tam bir baş belası.」"
+
+#. ses: HRINE_ARC_0929  (Archer)
+#: 花札-normal凛ed.ks:23
+msgctxt "page0.4"
+msgid "「Hmph. But before that, Rin, what made you decide to get in the bath with me after all this time?」"
+msgstr "「Hıh. Ama ondan önce, Rin, bunca zaman sonra benimle banyoya girmeye nasıl karar verdin?」"
+
+#. ses: HRINE_RIN_0943  (Rin)
+#: 花札-normal凛ed.ks:27
+msgctxt "page0.5"
+msgid "「Y-You be quiet! I'd like to have good fortune, and I can't just overlook your embarrassingly low LCK, can I?」"
+msgstr "「S-Sus sen! Şansım yaver gitsin istiyorum, senin utanç verici derecede düşük Şans değerini de görmezden gelemem, değil mi?」"
+
+#. ses: HRINE_RIN_0944  (Rin)
+#: 花札-normal凛ed.ks:30
+msgctxt "page0.6"
+msgid "「This place had only one use left in it, so what other choice did I have?」"
+msgstr "「Burasının yalnızca bir kullanımlık hakkı kalmıştı, başka ne seçeneğim vardı ki?」"
+
+#. ses: HRINE_ARC_0930  (Archer)
+#: 花札-normal凛ed.ks:33
+msgctxt "page0.7"
+msgid "「...Oh, is that how it is."
+msgstr "「...Ha, demek öyle."
+
+#. ses: HRINE_ARC_0931  (Archer)
+#: 花札-normal凛ed.ks:35
+msgctxt "page0.8"
+msgid "Well, if that's what you want, then I'm fine with it.」"
+msgstr "Eh, istediğin buysa bence sorun yok.」"
+
+#. ses: HRINE_RIN_0945  (Rin)
+#: 花札-normal凛ed.ks:38
+msgctxt "page0.9"
+msgid "「What about you? If you were really as much of an erotic guy as you pretend to be, why didn't you just stay in spirit form so you could peep in the baths?」"
+msgstr "「Ya sen? Gerçekten rol yaptığın kadar azgın bir herif olsaydın, hamamda röntgencilik yapmak için neden ruh formunda kalmadın?」"
+
+#. ses: HRINE_ARC_0932  (Archer)
+#: 花札-normal凛ed.ks:42
+msgctxt "page0.10"
+msgid "「...Is that what you think of me, your Servant?」"
+msgstr "「...Hizmetkarın olarak benim hakkımda böyle mi düşünüyorsun?」"
+
+#. ses: HRINE_RIN_0946  (Rin)
+#: 花札-normal凛ed.ks:46
+msgctxt "page0.11"
+msgid "「Of course not. Regardless of how you became one, you are a Heroic Spirit, even if a twisted one. I trust you'd never do anything of the sort.」"
+msgstr "「Tabii ki hayır. Nasıl olmuş olursan ol, çarpık da olsa bir Kahraman Ruhsun. Böyle bir şeyi asla yapmayacağına güveniyorum.」"
+
+#. ses: HRINE_ARC_0933  (Archer)
+#: 花札-normal凛ed.ks:49
+msgctxt "page0.12"
+msgid "「There seemed to be a few thorns concealed in what you just said now, but...」"
+msgstr "「Az önce söylediklerinde birkaç diken saklı gibiydi ama...」"
+
+#. ses: HRINE_RIN_0947  (Rin)
+#: 花札-normal凛ed.ks:52
+msgctxt "page0.13"
+msgid "「Wouldn't that mean that you have a guilty conscience, for some reason?」"
+msgstr "「Bu, nedense vicdanının rahat olmadığı anlamına gelmez mi?」"
+
+#. ses: HRINE_ARC_0934  (Archer)
+#: 花札-normal凛ed.ks:55
+msgctxt "page0.14"
+msgid "「[line len=2]Let me make one thing perfectly clear: I've never done it.」"
+msgstr "「[line len=2]Bir şeyi açıkça belirteyim: Hiç yapmadım.」"
+
+#. ses: HRINE_RIN_0948  (Rin)
+#: 花札-normal凛ed.ks:58
+msgctxt "page0.15"
+msgid "「I know that. If I really thought you had, I'd have launched you into outer space with a Command Spell by now.」"
+msgstr "「Biliyorum. Yaptığını gerçekten düşünseydim, çoktan bir Komut Büyüsüyle seni uzaya fırlatmıştım.」"
+
+#. ses: HRINE_ARC_0935  (Archer)
+#: 花札-normal凛ed.ks:62
+msgctxt "page0.16"
+msgid "「...Well, well, what a strangely unenjoyable mixed-sex bath this has become.」"
+msgstr "「...Eh, eh, bu karma banyo ne tuhaf bir şekilde keyifsiz bir hal aldı.」"
+
+#. ses: HRINE_ARC_0936  (Archer)
+#: 花札-normal凛ed.ks:66
+msgctxt "page1.0"
+msgid "「Though I realize I was mistaken to expect any womanly sensuality from you in the first place.」"
+msgstr "「Gerçi senden en başta kadınsı bir cazibe beklemekle hata ettiğimin farkındayım.」"
+
+#. ses: HRINE_RIN_0949  (Rin)
+#: 花札-normal凛ed.ks:69
+msgctxt "page1.1"
+msgid "「[line len=2]What's this? Are you trying to provoke me?」"
+msgstr "「[line len=2]Bu da ne? Beni kışkırtmaya mı çalışıyorsun?」"
+
+#. ses: HRINE_ARC_0937  (Archer)
+#: 花札-normal凛ed.ks:72
+msgctxt "page1.2"
+msgid "「Haha[line len=2]Oh look, Rin, the cherry blossoms are falling.」"
+msgstr "「Haha[line len=2]Aa bak, Rin, kiraz çiçekleri dökülüyor.」"
+
+#. ses: HRINE_RIN_0950  (Rin)
+#: 花札-normal凛ed.ks:75
+msgctxt "page1.3"
+msgid "「You're right... How beautiful.」"
+msgstr "「Haklısın... Ne güzel.」"
+
+#. ses: HRINE_ARC_0938  (Archer)
+#: 花札-normal凛ed.ks:78
+msgctxt "page1.4"
+msgid "「......Well. I suppose a little recreation isn't a bad thing now and again. Soaking in the water like this is certainly enjoyable.」"
+msgstr "「......Eh. Arada bir biraz dinlenmek fena değilmiş. Böyle suda keyif yapmak gerçekten hoş.」"
+
+#. ses: HRINE_RIN_0951  (Rin)
+#: 花札-normal凛ed.ks:82
+msgctxt "page1.5"
+msgid "「...Yeah. Since I was treated to such a nice view, I'll even ignore your ill-chosen remarks just now.」"
+msgstr "「...Evet. Bu güzel manzarayı gördüğüme göre, az önceki yersiz laflarını bile görmezden geleceğim.」"
+
+#. ses: HRINE_ARC_0939  (Archer)
+#: 花札-normal凛ed.ks:85
+msgctxt "page1.6"
+msgid "「Lucky me[line len=2]Well then. After all the pains we took getting here, let's settle in and enjoy it a while longer.」"
+msgstr "「Şansıma bak[line len=2]Pekala. Buraya gelmek için onca zahmete girdikten sonra, yerleşip biraz daha tadını çıkaralım.」"
+
+#. ses: HRINE_ARC_0940  (Archer)
+#: 花札-normal凛ed.ks:89
+msgctxt "page2.0"
+msgid "「I agree... We should at least stay until we can't hear Lancer howling outside any more.」"
+msgstr "「Katılıyorum... En azından dışarıda Lancer'ın uluması duyulmaz olana kadar kalmalıyız.」"
+
+#. ses: HRINE_RIN_0952  (Rin)
+#: 花札-normal凛ed.ks:92
+msgctxt "page2.1"
+msgid "「[line len=4]Sounds good to me.」"
+msgstr "「[line len=4]Bana uyar.」"
+

@@ -1,0 +1,831 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-14.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-14.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜マップ-14.ks:5
+msgctxt "page0.0"
+msgid "I'll go talk about the current situation."
+msgstr "Gidip mevcut durumu konuşayım."
+
+#: 衛宮邸・夜マップ-14.ks:7
+msgctxt "page0.1"
+msgid "Seeing as Tohsaka came back right after hearing about the abnormality, I should ask for her take on things."
+msgstr "Tohsaka anormalliği duyar duymaz döndüğüne göre, olaylara nasıl baktığını sormalıyım."
+
+#. ses: EMIMP14_RIN_03e0c  (Rin)
+#: 衛宮邸・夜マップ-14.ks:16
+msgctxt "page1.0"
+msgid "“Yes, I had a quick look around the city. And as far as I can tell, there are no easy ways to deal with this."
+msgstr "“Evet, şehre hızlıca bir göz attım. Ve gördüğüm kadarıyla bununla başa çıkmanın kolay bir yolu yok."
+
+#. ses: EMIMP14_RIN_03e0d  (Rin)
+#: 衛宮邸・夜マップ-14.ks:18
+msgctxt "page1.1"
+msgid "So, tell me what you know, Emiya-kun.”"
+msgstr "Ee, bildiklerini anlat Emiya-kun.”"
+
+#: 衛宮邸・夜マップ-14.ks:20
+msgctxt "page1.2"
+msgid "As if she was prepared well in advance, Tohsaka cuts right to the chase."
+msgstr "Önceden iyice hazırlanmış gibi Tohsaka doğrudan konuya giriyor."
+
+#: 衛宮邸・夜マップ-14.ks:21
+msgctxt "page1.3"
+msgid "While that sure makes it easier for me, I do have one question first."
+msgstr "Bu işimi epey kolaylaştırıyor, ama önce bir sorum var."
+
+#. ses: EMIMP14_SHI_03e0e  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:25
+msgctxt "page2.0"
+msgid "“Say, Tohsaka, what about Archer? Now that you're back, is he on standby around here?”"
+msgstr "“Baksana Tohsaka, Archer ne oldu? Sen döndüğüne göre buralarda hazırda mı bekliyor?”"
+
+#. ses: EMIMP14_RIN_03e0f  (Rin)
+#: 衛宮邸・夜マップ-14.ks:28
+msgctxt "page2.1"
+msgid "“I've cut ties with Archer. We were no longer Master and Servant anymore in the first place.”"
+msgstr "“Archer'la bağımı kopardım. Zaten artık Efendi ve Hizmetkar değildik.”"
+
+#. ses: EMIMP14_SHI_03e10  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:30
+msgctxt "page2.2"
+msgid "“Huh? What do you mean? You revoked the contract?”"
+msgstr "“Ha? Nasıl yani? Sözleşmeyi mi feshettin?”"
+
+#. ses: EMIMP14_RIN_03e11  (Rin)
+#: 衛宮邸・夜マップ-14.ks:36
+msgctxt "page3.0"
+msgid "“More like it got revoked. After the Holy Grail War ends, the contract is normally canceled. By the Servant, that is.”"
+msgstr "“Daha doğrusu feshedildi. Kutsal Kase Savaşı bittikten sonra sözleşme normalde iptal olur. Yani Hizmetkar tarafından."
+
+#. ses: EMIMP14_RIN_03e12  (Rin)
+#: 衛宮邸・夜マップ-14.ks:41
+msgctxt "page4.0"
+msgid "“While Rider and Saber seem to be content as they are, that guy had other things on his mind."
+msgstr "Rider'la Saber hallerinden memnun görünse de o herifin aklında başka şeyler vardı."
+
+#. ses: EMIMP14_RIN_03e13  (Rin)
+#: 衛宮邸・夜マップ-14.ks:43
+msgctxt "page4.1"
+msgid "So we're no longer cooperating 24/7. Instead we help each other out when it's needed and reciprocate, kind of a \"give-and-take\" type of situation."
+msgstr "Yani artık 7/24 iş birliği yapmıyoruz. Onun yerine gerektiğinde birbirimize yardım edip karşılığını veriyoruz, bir tür “al gülüm ver gülüm” durumu."
+
+#. ses: EMIMP14_RIN_03e14  (Rin)
+#: 衛宮邸・夜マップ-14.ks:45
+msgctxt "page4.2"
+msgid "I'm still acting as the catalyst needed for him to stay in this world, but I've cut off the magical energy supply.”"
+msgstr "Hala bu dünyada kalması için gereken katalizör görevini görüyorum, ama büyü enerjisi akışını kestim.”"
+
+#. ses: EMIMP14_RIN_03e15  (Rin)
+#: 衛宮邸・夜マップ-14.ks:51
+msgctxt "page5.0"
+msgid "“Wait, but you already knew that since long ago, didn't you? Why are you asking about that again?”"
+msgstr "“Dur, ama bunu zaten çoktandır biliyordun, değil mi? Neden bunu yine soruyorsun?”"
+
+#. ses: EMIMP14_SHI_03e16  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:56
+msgctxt "page6.0"
+msgid "That's right."
+msgstr "Doğru."
+
+#: 衛宮邸・夜マップ-14.ks:57
+msgctxt "page6.1"
+msgid "That's the way things are with Tohsaka and Archer right now."
+msgstr "Tohsaka'yla Archer arasında şu an işler böyle."
+
+#: 衛宮邸・夜マップ-14.ks:58
+msgctxt "page6.2"
+msgid "While he isn't staying nearby, he'll help her when she needs it. Under certain conditions."
+msgstr "Yakınlarda kalmasa da ihtiyaç duyduğunda ona yardım edecek. Belli şartlar altında."
+
+#: 衛宮邸・夜マップ-14.ks:59
+msgctxt "page6.3"
+msgid "...I don't know what Archer was thinking when he chose to establish this kind of relationship, but I guess it wouldn't have worked out any other way."
+msgstr "...Archer böyle bir ilişki kurmayı seçerken ne düşünüyordu bilmiyorum, ama başka türlü yürümezdi sanırım."
+
+#: 衛宮邸・夜マップ-14.ks:60
+msgctxt "page6.4"
+msgid "Continuing as Tohsaka's Servant is likely to produce some sort of definite contradiction."
+msgstr "Tohsaka'nın Hizmetkarı olarak devam etmek büyük ihtimalle belli bir çelişki doğurur."
+
+#. ses: EMIMP14_RIN_03e17  (Rin)
+#: 衛宮邸・夜マップ-14.ks:69
+msgctxt "page7.0"
+msgid "“Emiya-kun? What's wrong? Your face turned kind of scary there."
+msgstr "“Emiya-kun? Ne oldu? Yüzün bir anda korkunç bir hal aldı."
+
+#. ses: EMIMP14_RIN_03e18  (Rin)
+#: 衛宮邸・夜マップ-14.ks:71
+msgctxt "page7.1"
+msgid "I understand that you dislike Archer, but is it upsetting just to talk about him?”"
+msgstr "Archer'dan hoşlanmadığını anlıyorum, ama ondan söz etmek bile seni bu kadar mı bozuyor?”"
+
+#. ses: EMIMP14_SHI_03e19  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:75
+msgctxt "page8.0"
+msgid "“Ah, no, just a little dizzy. Sorry, I got sidetracked, so let's get to the main point."
+msgstr "“Ah, yok, sadece biraz başım döndü. Kusura bakma, konudan saptım, asıl meseleye gelelim."
+
+#. ses: EMIMP14_SHI_03e1a  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:77
+msgctxt "page8.1"
+msgid "Tohsaka, have you sensed anything strange while patrolling around town? Any uneasiness, or places that feel weird?”"
+msgstr "Tohsaka, şehirde devriye gezerken tuhaf bir şey sezdin mi? Bir huzursuzluk ya da garip hissettiren yerler?”"
+
+#. ses: EMIMP14_RIN_03e1b  (Rin)
+#: 衛宮邸・夜マップ-14.ks:83
+msgctxt "page9.0"
+msgid "“Hmmm, I can't say for sure. While I did think that something was off, I haven't really found anything."
+msgstr "“Hmmm, kesin bir şey diyemem. Bir şeylerin ters olduğunu düşündüm, ama aslında bir şey bulamadım."
+
+#. ses: EMIMP14_RIN_03e1c  (Rin)
+#: 衛宮邸・夜マップ-14.ks:86
+msgctxt "page9.1"
+msgid "If you'll forgive me for using an abstract explanation, it's like every time I get the feeling that something is off, there's some sort of contrivance that kicks in and prevents me from being able to tell what that something is.”"
+msgstr "Soyut bir açıklama kullanmamı bağışlarsan, ne zaman bir terslik olduğu hissine kapılsam devreye bir tür düzenek giriyor ve o şeyin ne olduğunu anlamamı engelliyor gibi.”"
+
+#. ses: EMIMP14_SHI_03e1d  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:91
+msgctxt "page10.0"
+msgid "The moment you become aware of the abnormality, it changes into something normal... Is that it?"
+msgstr "Anormalliğin farkına vardığın anda normal bir şeye dönüşüyor... Bu mu yani?"
+
+#: 衛宮邸・夜マップ-14.ks:92
+msgctxt "page10.1"
+msgid "In other words, what looks to be \"normal\" really isn't."
+msgstr "Başka bir deyişle, “normal” görünen aslında normal değil."
+
+#: 衛宮邸・夜マップ-14.ks:93
+msgctxt "page10.2"
+msgid "So then[line len=3][move textoff=0 time=100 path=(0,0,0)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,0) storage=fd07(背景) accel=0][move textoff=0 time=100 path=(0,0,0)(0,0,255)(0,0,200)(0,0,155)(0,0,100)(0,0,55)(0,0,0)(0,0,255)(0,0,100)(0,0,0)(0,0,0) storage=white accel=0]if I were to assume that abnormal events that never took place in the original Fuyuki were the norm[line len=3]"
+msgstr "O halde[line len=3][move textoff=0 time=100 path=(0,0,0)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,0) storage=fd07(背景) accel=0][move textoff=0 time=100 path=(0,0,0)(0,0,255)(0,0,200)(0,0,155)(0,0,100)(0,0,55)(0,0,0)(0,0,255)(0,0,100)(0,0,0)(0,0,0) storage=white accel=0]asıl Fuyuki'de hiç yaşanmamış anormal olayların norm olduğunu varsayarsam[line len=3]"
+
+#. ses: EMIMP14_RIN_03e1e  (Rin)
+#: 衛宮邸・夜マップ-14.ks:101
+msgctxt "page11.0"
+msgid "“...It seems like you know something, Emiya-kun. What happened while I was away?”"
+msgstr "“...Bir şeyler biliyor gibisin Emiya-kun. Ben yokken ne oldu?”"
+
+#. ses: EMIMP14_SHI_03e1f  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:103
+msgctxt "page11.1"
+msgid "“Nothing. Nothing at all, but[line len=3]”"
+msgstr "“Hiçbir şey. Hiçbir şey olmadı, ama[line len=3]”"
+
+#: 衛宮邸・夜マップ-14.ks:107
+msgctxt "page11.2"
+msgid "Where did I acquire all this extra knowledge?"
+msgstr "Bütün bu fazladan bilgiyi nereden edindim ben?"
+
+#. ses: EMIMP14_SHI_03e20  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:111
+msgctxt "page12.0"
+msgid "“[line len=3]There is something I want to ask."
+msgstr "“[line len=3]Sormak istediğim bir şey var."
+
+#. ses: EMIMP14_SHI_03e21  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:113
+msgctxt "page12.1"
+msgid "I'm not even sure why I brought this up, but now that I have...”"
+msgstr "Bunu neden açtığımı bile bilmiyorum, ama madem açtım...”"
+
+#: 衛宮邸・夜マップ-14.ks:116
+msgctxt "page12.2"
+msgid "After collecting myself as much as I can, I start explaining."
+msgstr "Elimden geldiğince kendimi toparladıktan sonra anlatmaya başlıyorum."
+
+#: 衛宮邸・夜マップ-14.ks:118
+msgctxt "page12.3"
+msgid "The fight with Archer that hasn't happened yet."
+msgstr "Henüz gerçekleşmemiş olan Archer'la dövüşü."
+
+#: 衛宮邸・夜マップ-14.ks:119
+msgctxt "page12.4"
+msgid "Saber's defeat at the hands of a Master I've never seen."
+msgstr "Saber'ın hiç görmediğim bir Efendinin elinde yenilgisini."
+
+#: 衛宮邸・夜マップ-14.ks:120
+msgctxt "page12.5"
+msgid "A story of Fuyuki City, drawing to a close with the end of each fourth day."
+msgstr "Her dördüncü günün bitişiyle sona yaklaşan bir Fuyuki şehrinin hikayesini."
+
+#. ses: EMIMP14_RIN_03e22  (Rin)
+#: 衛宮邸・夜マップ-14.ks:129
+msgctxt "page13.0"
+msgid "“[line len=3]Let me make sure I've got this straight. Emiya-kun, you know about these incidents? Though you haven't seen them firsthand, nor personally experienced that fourth day?”"
+msgstr "“[line len=3]Doğru anladığımdan emin olayım. Emiya-kun, sen bu olayları biliyor musun? Üstelik onları kendi gözlerinle görmemiş, o dördüncü günü bizzat yaşamamışken?”"
+
+#. ses: EMIMP14_SHI_03e23  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:131
+msgctxt "page13.1"
+msgid "“Yeah. I just know about them. And I know I didn't dream about them or hear of them somewhere, either.”"
+msgstr "“Evet. Sadece biliyorum. Ayrıca rüyamda görmediğimi ya da bir yerden duymadığımı da biliyorum.”"
+
+#. ses: EMIMP14_RIN_03e24  (Rin)
+#: 衛宮邸・夜マップ-14.ks:137
+msgctxt "page14.0"
+msgid "“And yet you know. For some reason, you somehow understand the incidents occurring in the town."
+msgstr "“Ama yine de biliyorsun. Nedense şehirde yaşanan olayları bir şekilde anlıyorsun."
+
+#. ses: EMIMP14_RIN_03e25  (Rin)
+#: 衛宮邸・夜マップ-14.ks:139
+msgctxt "page14.1"
+msgid "But because the current Emiya-kun doesn't know about them yet, you can't remember any of them.”"
+msgstr "Ama şimdiki Emiya-kun henüz onları bilmediği için hiçbirini hatırlayamıyorsun.”"
+
+#. ses: EMIMP14_RIN_03e26  (Rin)
+#: 衛宮邸・夜マップ-14.ks:144
+msgctxt "page15.0"
+msgid "“...You're not \"starting over\" at the point, either, are you. And since it only applies to you and not me, Sakura, or others, it also doesn't appear to be a Fuyuki-wide incident."
+msgstr "“...O noktada “baştan başlamıyorsun” da, değil mi? Üstelik bu sadece sana özgü, bana, Sakura'ya ya da diğerlerine değil; demek ki Fuyuki çapında bir olay da değil gibi."
+
+#. ses: EMIMP14_RIN_03e27  (Rin)
+#: 衛宮邸・夜マップ-14.ks:147
+msgctxt "page15.1"
+msgid "...No, is it that Fuyuki is only in that state for these four days, and you're the only one who can see the ones beside you...?”"
+msgstr "...Yoksa Fuyuki yalnızca bu dört gün mü bu halde ve yanındakileri gören tek kişi sen misin...?”"
+
+#: 衛宮邸・夜マップ-14.ks:152
+msgctxt "page16.0"
+msgid "...All I told her was the end of the four days that I somehow know about."
+msgstr "...Ona yalnızca, nedense bildiğim o dört günün sonunu anlattım."
+
+#: 衛宮邸・夜マップ-14.ks:153
+msgctxt "page16.1"
+msgid "The story of Emiya Shirou who cannot move beyond the four days."
+msgstr "Dört günün ötesine geçemeyen Emiya Shirou'nun hikayesini."
+
+#: 衛宮邸・夜マップ-14.ks:154
+msgctxt "page16.2"
+msgid "As if realizing something from just that, Tohsaka's muttering to herself."
+msgstr "Sanki sırf bundan bir şey fark etmiş gibi Tohsaka kendi kendine mırıldanıyor."
+
+#. ses: EMIMP14_RIN_03e28  (Rin)
+#: 衛宮邸・夜マップ-14.ks:161
+msgctxt "page17.0"
+msgid "“...I see. It's not a restart, it's a reappearance. That would also explain why all of the Servants have gathered. In that case, hmmm... It's not that everything is a lie, it's that there's one liar...”"
+msgstr "“...Anlıyorum. Yeniden başlama değil, yeniden ortaya çıkış. Bütün Hizmetkarların neden toplandığını da açıklar. O durumda, hmmm... Her şey yalan değil, ortada tek bir yalancı var...”"
+
+#: 衛宮邸・夜マップ-14.ks:163
+msgctxt "page17.1"
+msgid "Tohsaka's stare is becoming sharper."
+msgstr "Tohsaka'nın bakışı giderek keskinleşiyor."
+
+#: 衛宮邸・夜マップ-14.ks:164
+msgctxt "page17.2"
+msgid "Whatever she's thinking about, it can't be good."
+msgstr "Aklından ne geçiyorsa iyi bir şey olamaz."
+
+#. ses: EMIMP14_SHI_03e29  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:168
+msgctxt "page18.0"
+msgid "“Tohsaka...? Did you figure something out from all that nonsense?”"
+msgstr "“Tohsaka...? Onca saçmalıktan bir şey mi çıkardın?”"
+
+#. ses: EMIMP14_RIN_03e2a  (Rin)
+#: 衛宮邸・夜マップ-14.ks:171
+msgctxt "page18.1"
+msgid "“...That's right. If I were to take about a trillion steps back and look at your story, and assume that it did, in fact, happen, then yes, I did figure out the trick here.”"
+msgstr "“...Aynen. Yaklaşık bir trilyon adım geri çekilip hikayene baksam ve gerçekten yaşandığını varsaysam, evet, buradaki numarayı çözdüm.”"
+
+#: 衛宮邸・夜マップ-14.ks:172
+msgctxt "page18.2"
+msgid "So very reliable."
+msgstr "Ne kadar da güvenilir."
+
+#: 衛宮邸・夜マップ-14.ks:173
+msgctxt "page18.3"
+msgid "The fact that she wouldn't believe it does hurt me a little, though."
+msgstr "Gerçi inanmayacak olması biraz kırıyor beni."
+
+#. ses: EMIMP14_RIN_03e2b  (Rin)
+#: 衛宮邸・夜マップ-14.ks:179
+msgctxt "page19.0"
+msgid "“Listen. What I'm about to say is based entirely on the gossip that I have just heard from you.[waitvoice time=7657] It is [waitvoice time=8212][wait canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服12a(中)]absolutely, [waitvoice time=9154][wait canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服14b(中)]utterly, [waitvoice time=10182][wait canskip=0 time=500][chgfg textoff=0 time=300 storage=凛私服06a(中)]not even remotely related to the town's abnormality. Got that?”"
+msgstr "“Dinle. Birazdan söyleyeceklerim tamamen az önce senden duyduğum dedikodulara dayanıyor.[waitvoice time=7657] Şehirdeki anormallikle [waitvoice time=8212][wait canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服12a(中)]kesinlikle, [waitvoice time=9154][wait canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服14b(中)]katiyen, [waitvoice time=10182][wait canskip=0 time=500][chgfg textoff=0 time=300 storage=凛私服06a(中)]uzaktan yakından bile ilgisi yok. Anlaşıldı mı?”"
+
+#. ses: EMIMP14_SHI_03e2c  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:181
+msgctxt "page19.1"
+msgid "“Gotcha. So it's no more than an empty, abstract theory.”"
+msgstr "“Anlaşıldı. Yani boş, soyut bir teoriden ibaret.”"
+
+#. ses: EMIMP14_RIN_03e2d  (Rin)
+#: 衛宮邸・夜マップ-14.ks:187
+msgctxt "page20.0"
+msgid "“Before that. It's what we'd have if we tried to put some consistency into the nonsense that you're saying."
+msgstr "“Ondan da önce. Söylediğin saçmalıklara bir tutarlılık katmaya çalışsak elimize geçecek şey bu."
+
+#. ses: EMIMP14_RIN_03e2e  (Rin)
+#: 衛宮邸・夜マップ-14.ks:190
+msgctxt "page20.1"
+msgid "Well, never mind. Now, where did I put my glasses?”"
+msgstr "Neyse, boş ver. Şimdi, gözlüğümü nereye koymuştum?”"
+
+#: 衛宮邸・夜マップ-14.ks:193
+msgctxt "page20.2"
+msgid "Tohsaka-sensei retrieves a pair of glasses from her bag."
+msgstr "Tohsaka-sensei çantasından bir gözlük çıkarıyor."
+
+#: 衛宮邸・夜マップ-14.ks:194
+msgctxt "page20.3"
+msgid "It's been a while since I've seen her go into All-Knowing Tohsaka mode."
+msgstr "Her Şeyi Bilen Tohsaka moduna geçtiğini görmeyeli epey olmuştu."
+
+#. ses: EMIMP14_RIN_03e2f  (Rin)
+#: 衛宮邸・夜マップ-14.ks:201
+msgctxt "page21.0"
+msgid "“Now then. Based on what you've told me, Emiya-kun, it would seem that in the course of these four days... from October 8th to October 11th, there is something very wrong going on."
+msgstr "“Peki öyleyse. Anlattıklarına dayanarak Emiya-kun, bu dört gün boyunca... 8 Ekim'den 11 Ekim'e kadar, fena halde yanlış bir şeyler dönüyor gibi görünüyor."
+
+#. ses: EMIMP14_RIN_03e30  (Rin)
+#: 衛宮邸・夜マップ-14.ks:203
+msgctxt "page21.1"
+msgid "Saber and Rider have both stated that the Holy Grail War was restarted; there's a problem, however."
+msgstr "Saber da Rider da Kutsal Kase Savaşı'nın yeniden başladığını söylüyor; ancak bir sorun var."
+
+#. ses: EMIMP14_RIN_03e31  (Rin)
+#: 衛宮邸・夜マップ-14.ks:206
+msgctxt "page21.2"
+msgid "...Do you see what I'm getting at? If the fighting has been resumed, someone has to be missing.”"
+msgstr "...Nereye varmaya çalıştığımı anlıyor musun? Çarpışmalar kaldığı yerden devam ettiyse, birilerinin eksik olması gerekir.”"
+
+#: 衛宮邸・夜マップ-14.ks:210
+msgctxt "page22.0"
+msgid "That's right."
+msgstr "Doğru."
+
+#: 衛宮邸・夜マップ-14.ks:211
+msgctxt "page22.1"
+msgid "If this were really a restart, then the participants who dropped out half a year ago shouldn't be here now."
+msgstr "Bu gerçekten bir yeniden başlama olsaydı, yarım yıl önce elenen katılımcılar şimdi burada olmamalıydı."
+
+#. ses: EMIMP14_RIN_03e32  (Rin)
+#: 衛宮邸・夜マップ-14.ks:217
+msgctxt "page23.0"
+msgid "“It may be odd, but it's also the part that explains itself."
+msgstr "“Tuhaf olabilir, ama işte kendi kendini açıklayan kısım da bu."
+
+#. ses: EMIMP14_RIN_03e33  (Rin)
+#: 衛宮邸・夜マップ-14.ks:219
+msgctxt "page23.1"
+msgid "It must be that in this situation... During just these four days, even if someone was here who shouldn't be, we'd be unable to determine who that was."
+msgstr "Demek ki bu durumda... Yalnızca bu dört gün boyunca, burada olmaması gereken biri olsa bile kim olduğunu belirleyemiyoruz."
+
+#. ses: EMIMP14_RIN_03e34  (Rin)
+#: 衛宮邸・夜マップ-14.ks:222
+msgctxt "page23.2"
+msgid "That's why there's nothing wrong with the fact that everyone has gathered."
+msgstr "İşte bu yüzden herkesin toplanmış olmasında yanlış bir şey yok."
+
+#. ses: EMIMP14_RIN_03e35  (Rin)
+#: 衛宮邸・夜マップ-14.ks:224
+msgctxt "page23.3"
+msgid "No, not having everyone present would be odd. After all, this is the result of \"someone\" trying to reproduce the Holy Grail War that occurred in the past.”"
+msgstr "Hayır, herkesin burada olmaması tuhaf olurdu. Ne de olsa bu, “birinin” geçmişte yaşanan Kutsal Kase Savaşı'nı yeniden canlandırmaya çalışmasının sonucu.”"
+
+#. ses: EMIMP14_SHI_03e36  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:228
+msgctxt "page24.0"
+msgid "“? Someone's trying to reproduce the Holy Grail War... No, I mean, that much I understood from the start."
+msgstr "“? Birileri Kutsal Kase Savaşı'nı yeniden canlandırmaya çalışıyor... Yok, yani, bu kadarını en başta anlamıştım."
+
+#. ses: EMIMP14_SHI_03e37  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:230
+msgctxt "page24.1"
+msgid "So the guy who wants the Holy Grail is still trying to start the Holy Grail War?”"
+msgstr "Yani Kutsal Kaseyi isteyen herif hala Kutsal Kase Savaşı'nı başlatmaya mı çalışıyor?”"
+
+#. ses: EMIMP14_RIN_03e38  (Rin)
+#: 衛宮邸・夜マップ-14.ks:236
+msgctxt "page25.0"
+msgid "“That would be \"restarting.\" What I'm describing is \"reproducing.\""
+msgstr "“O “yeniden başlatmak” olurdu. Benim anlattığım “yeniden canlandırmak”."
+
+#. ses: EMIMP14_RIN_03e39  (Rin)
+#: 衛宮邸・夜マップ-14.ks:238
+msgctxt "page25.1"
+msgid "...Let's say you want to restart. You'd prefer the Servants that were defeated to stay that way, wouldn't you? And yet, we have all of the Servants present in town.”"
+msgstr "...Diyelim yeniden başlatmak istiyorsun. Yenilen Hizmetkarların öyle kalmasını tercih ederdin, değil mi? Oysa bütün Hizmetkarlar şehirde."
+
+#. ses: EMIMP14_RIN_03e3a  (Rin)
+#: 衛宮邸・夜マップ-14.ks:243
+msgctxt "page26.0"
+msgid "“That's why, like it or not, this person wants to just reproduce the Holy Grail War. Just to fight. Just to continue fighting forever."
+msgstr "“İşte bu yüzden, ister istemez, bu kişi Kutsal Kase Savaşı'nı yalnızca yeniden canlandırmak istiyor. Sırf dövüşmek için. Sırf sonsuza dek dövüşmeye devam etmek için."
+
+#. ses: EMIMP14_RIN_03e3b  (Rin)
+#: 衛宮邸・夜マップ-14.ks:245
+msgctxt "page26.1"
+msgid "And in order for it to happen, these four days include every possible scenario that could unfold."
+msgstr "Ve bunun gerçekleşmesi için bu dört gün, yaşanabilecek her senaryoyu içinde barındırıyor."
+
+#. ses: EMIMP14_RIN_03e3c  (Rin)
+#: 衛宮邸・夜マップ-14.ks:248
+msgctxt "page26.2"
+msgid "To keep it enjoyable no matter how many times it happens, to keep it feeling fresh every time.”"
+msgstr "Kaç kez yaşanırsa yaşansın keyifli kalsın, her seferinde taze hissettirsin diye.”"
+
+#: 衛宮邸・夜マップ-14.ks:254
+msgctxt "page27.0"
+msgid "Ah, is that why[line len=3]"
+msgstr "Ah, demek o yüzden mi[line len=3]"
+
+#: 衛宮邸・夜マップ-14.ks:257
+msgctxt "page27.1"
+msgid "[line len=3]Come, [hearttonecombo]let's continue the Holy Grail War[line len=3][rf]"
+msgstr "[line len=3]Gel, [hearttonecombo]Kutsal Kase Savaşı'na devam edelim[line len=3][rf]"
+
+#: 衛宮邸・夜マップ-14.ks:259
+msgctxt "page27.2"
+msgid "those words were spoken...?"
+msgstr "o sözler söylenmişti...?"
+
+#. ses: EMIMP14_SHI_03e3d  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:265
+msgctxt "page28.0"
+msgid "“...Hold on. Once the four days pass, the town goes back to normal, doesn't it? So why do I know about what's going to happen?"
+msgstr "“...Dur bir. Dört gün geçince şehir normale dönüyor, değil mi? O zaman ben neden olacakları biliyorum?"
+
+#. ses: EMIMP14_SHI_03e3e  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:267
+msgctxt "page28.1"
+msgid "Doesn't it seem like it's just me who returns to the first day?”"
+msgstr "Sanki yalnız ben ilk güne dönüyormuşum gibi görünmüyor mu?”"
+
+#. ses: EMIMP14_RIN_03e3f  (Rin)
+#: 衛宮邸・夜マップ-14.ks:272
+msgctxt "page29.0"
+msgid "“If you were returning, you would have clear memories of it happening. I'm sure you're catching glimpses of yourself, Emiya-kun. Um, if I were to draw it, here's how it'd look like.”"
+msgstr "“Geri dönüyor olsaydın, yaşananlara dair net anıların olurdu. Eminim kendinden görüntüler yakalıyorsun Emiya-kun. Şey, çizecek olsam şöyle görünürdü.”"
+
+#. ses: EMIMP14_RIN_03e40  (Rin)
+#: 衛宮邸・夜マップ-14.ks:282
+msgctxt "page30.0"
+msgid "“It's no parallel world, for sure. Since all possibilities have equal weight during the four days, you go like this."
+msgstr "“Paralel dünya olmadığı kesin. Dört gün boyunca bütün ihtimallerin ağırlığı eşit olduğundan, şöyle gidiyorsun."
+
+#. ses: EMIMP14_RIN_03e41  (Rin)
+#: 衛宮邸・夜マップ-14.ks:284
+msgctxt "page30.1"
+msgid "Assuming that an infinite number of mirror-like images of the participant known as Emiya Shirou exist, they're all running the same track, but at different times... Do you see it now?”"
+msgstr "Emiya Shirou adlı katılımcının aynadaki yansımaları gibi sonsuz sayıda görüntüsü olduğunu varsayarsak, hepsi aynı pistte koşuyor, ama farklı zamanlarda... Şimdi anladın mı?”"
+
+#. ses: EMIMP14_RIN_03e42  (Rin)
+#: 衛宮邸・夜マップ-14.ks:288
+msgctxt "page31.0"
+msgid "“Um, I played one of those video game things while I was away. It's the same."
+msgstr "“Şey, uzaktayken şu video oyunu zımbırtılarından birini oynadım. Aynı şey."
+
+#. ses: EMIMP14_RIN_03e43  (Rin)
+#: 衛宮邸・夜マップ-14.ks:290
+msgctxt "page31.1"
+msgid "A \"shooter,\" is it? The one with a third-person view, where you start over from the beginning when you die."
+msgstr "“Shooter” mıydı neydi? Üçüncü şahıs bakışlı olanlardan, ölünce baştan başladığın."
+
+#. ses: EMIMP14_RIN_03e44  (Rin)
+#: 衛宮邸・夜マップ-14.ks:292
+msgctxt "page31.2"
+msgid "The way the character sees it, there's no connection, but from the player's point of view, those \"lives\" all happen one after another.”"
+msgstr "Karakterin gözünden hiçbir bağlantı yok, ama oyuncunun bakış açısından o “canlar” birbiri ardına yaşanıyor.”"
+
+#. ses: EMIMP14_RIN_03e45  (Rin)
+#: 衛宮邸・夜マップ-14.ks:296
+msgctxt "page32.0"
+msgid "“It's the same here. As long as the character exists, you get to start over even if you die. Totally new character, but the exact same traits and appearance, wouldn't you agree?"
+msgstr "“Burada da aynı. Karakter var olduğu sürece ölsen bile baştan başlayabiliyorsun. Yepyeni bir karakter, ama özellikleri ve görünüşü tıpatıp aynı, öyle değil mi?"
+
+#. ses: EMIMP14_RIN_03e46  (Rin)
+#: 衛宮邸・夜マップ-14.ks:298
+msgctxt "page32.1"
+msgid "That is precisely what's happening with you, Emiya-kun.”"
+msgstr "Sana olan tam olarak bu Emiya-kun.”"
+
+#. ses: EMIMP14_SHI_03e47  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:303
+msgctxt "page33.0"
+msgid "Tohsaka's metaphor is awfully impolite, but I get what she's trying to say."
+msgstr "Tohsaka'nın benzetmesi fena halde kaba, ama ne demek istediğini anlıyorum."
+
+#: 衛宮邸・夜マップ-14.ks:308
+msgctxt "page33.1"
+msgid "I guess by the \"seeing the ones beside me\" thing she was muttering, she actually meant seeing the Player B that went ahead of me."
+msgstr "Demin mırıldandığı “yanındakileri görmek” derken benden önde giden Oyuncu B'yi görmeyi kastetmiş sanırım."
+
+#: 衛宮邸・夜マップ-14.ks:316
+msgctxt "page34.0"
+msgid "It's the conclusion of a different playthrough that I know about."
+msgstr "Benim bildiğim, başka bir oynanışın sonucu."
+
+#: 衛宮邸・夜マップ-14.ks:317
+msgctxt "page34.1"
+msgid "I haven't experienced it myself yet, but I can go, \"Oh, Player A got beaten by a boss here.\" I guess that's how you could put it...?"
+msgstr "Henüz kendim yaşamadım, ama “Ha, Oyuncu A burada bir boss'a yenilmiş,” diyebiliyorum. Herhalde böyle anlatılabilir...?"
+
+#. ses: EMIMP14_SHI_03e48  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:326
+msgctxt "page35.0"
+msgid "“Hmm... There's a lot I don't agree with, but as far as making sense of it goes, I can live with that. So, does it mean that if I take it easy, I should be able to get past the four days?”"
+msgstr "“Hmm... Katılmadığım çok şey var, ama mantık kurmak açısından bununla yaşayabilirim. Yani ağırdan alırsam dört günü atlatabilmem gerekiyor, öyle mi?”"
+
+#. ses: EMIMP14_RIN_03e49  (Rin)
+#: 衛宮邸・夜マップ-14.ks:330
+msgctxt "page36.0"
+msgid "“I don't think there's an Emiya Shirou that didn't get past. Even if you're a corpse by that time, the fifth day would still come."
+msgstr "“Atlatamayan bir Emiya Shirou olduğunu sanmıyorum. O zamana kadar cesede dönsen bile beşinci gün yine gelir."
+
+#. ses: EMIMP14_RIN_03e4a  (Rin)
+#: 衛宮邸・夜マップ-14.ks:332
+msgctxt "page36.1"
+msgid "Neither Sakura nor I have the dreams that you do, Emiya-kun, and it's quite clear that the town itself does not go back, either."
+msgstr "Ne Sakura ne de ben senin gördüğün rüyaları görüyoruz Emiya-kun, şehrin kendisinin de geri dönmediği gayet açık."
+
+#. ses: EMIMP14_RIN_03e4b  (Rin)
+#: 衛宮邸・夜マップ-14.ks:334
+msgctxt "page36.2"
+msgid "However, it's possible that... As an exception, should you fail to do something about this Holy Grail War yourself in four days, you will, in fact, end up dead.”"
+msgstr "Ancak şu mümkün olabilir... İstisna olarak, bu Kutsal Kase Savaşı konusunda dört gün içinde kendin bir şey yapamazsan sonunda gerçekten ölürsün.”"
+
+#: 衛宮邸・夜マップ-14.ks:342
+msgctxt "page37.0"
+msgid "This might be what you'd call an ill omen."
+msgstr "Kötü alamet dedikleri bu olsa gerek."
+
+#: 衛宮邸・夜マップ-14.ks:343
+msgctxt "page37.1"
+msgid "My situation went from bad to downright scary."
+msgstr "Durumum kötüden düpedüz korkutucuya döndü."
+
+#. ses: EMIMP14_SHI_03e4c  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:347
+msgctxt "page38.0"
+msgid "“[line len=3]Whew. I understand why I know weird things now."
+msgstr "“[line len=3]Off. Tuhaf şeyleri neden bildiğimi şimdi anlıyorum."
+
+#. ses: EMIMP14_SHI_03e4d  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:349
+msgctxt "page38.1"
+msgid "But how does one reproduce the Holy Grail War? Can this one \"guy\" that wants the Holy Grail really do sorcery like that?"
+msgstr "Peki insan Kutsal Kase Savaşı'nı nasıl yeniden canlandırır? Kutsal Kaseyi isteyen şu “herif” gerçekten böyle bir Gerçek Büyü yapabiliyor mu?"
+
+#. ses: EMIMP14_SHI_03e4e  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:351
+msgctxt "page38.2"
+msgid "...If you have the ability to do something like that, you could probably just make your wish happen in the first place.”"
+msgstr "...Böyle bir şey yapacak gücün varsa dileğini en başta kendin gerçekleştirebilirdin herhalde.”"
+
+#. ses: EMIMP14_RIN_03e4f  (Rin)
+#: 衛宮邸・夜マップ-14.ks:355
+msgctxt "page39.0"
+msgid "“Oh, come on, I told you. Their wish has come true already."
+msgstr "“Yapma ama, söyledim ya. Dileği çoktan gerçekleşti."
+
+#. ses: EMIMP14_RIN_03e50  (Rin)
+#: 衛宮邸・夜マップ-14.ks:357
+msgctxt "page39.1"
+msgid "They aren't reproducing it because they want the Holy Grail."
+msgstr "Kutsal Kaseyi istediği için yeniden canlandırmıyor."
+
+#. ses: EMIMP14_RIN_03e51  (Rin)
+#: 衛宮邸・夜マップ-14.ks:359
+msgctxt "page39.2"
+msgid "They're doing it because they want to continue killing."
+msgstr "Öldürmeye devam etmek istediği için yapıyor."
+
+#. ses: EMIMP14_RIN_03e52  (Rin)
+#: 衛宮邸・夜マップ-14.ks:361
+msgctxt "page39.3"
+msgid "In other words[line len=3]”"
+msgstr "Başka bir deyişle[line len=3]”"
+
+#. ses: EMIMP14_SHI_03e53  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:363
+msgctxt "page39.4"
+msgid "“...Ah.”"
+msgstr "“...Ah.”"
+
+#: 衛宮邸・夜マップ-14.ks:367
+msgctxt "page40.0"
+msgid "I see[line len=3]It's the other way around."
+msgstr "Anlıyorum[line len=3]Tam tersiymiş."
+
+#. ses: EMIMP14_SHI_03e54  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:371
+msgctxt "page41.0"
+msgid "“...That was the wish."
+msgstr "“...Dilek buymuş."
+
+#. ses: EMIMP14_SHI_03e55  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:373
+msgctxt "page41.1"
+msgid "Assuming they have the Grail and that their wish to reproduce the Holy Grail War has been granted already[line len=3]”"
+msgstr "Kaseye sahip olduğunu ve Kutsal Kase Savaşı'nı yeniden canlandırma dileğinin çoktan yerine geldiğini varsayarsak[line len=3]”"
+
+#. ses: EMIMP14_RIN_03e56  (Rin)
+#: 衛宮邸・夜マップ-14.ks:377
+msgctxt "page42.0"
+msgid "“Exactly. If we assume that this was someone's wish, the only way to stop it is to find and defeat the owner of the Grail."
+msgstr "“Aynen. Bunun birinin dileği olduğunu varsayarsak, durdurmanın tek yolu Kasenin sahibini bulup yenmek."
+
+#. ses: EMIMP14_RIN_03e57  (Rin)
+#: 衛宮邸・夜マップ-14.ks:379
+msgctxt "page42.1"
+msgid "Well, if we do have any suspects at all, it'd be [font italic=1]the people that did not participate in the previous Holy Grail War[rf] to begin with.”"
+msgstr "Eh, şüphelimiz varsa, o da en başta [font italic=1]önceki Kutsal Kase Savaşı'na katılmamış kişiler[rf] olurdu.”"
+
+#: 衛宮邸・夜マップ-14.ks:385
+msgctxt "page42.2"
+msgid "That's a pretty simple conclusion."
+msgstr "Epey basit bir sonuç."
+
+#: 衛宮邸・夜マップ-14.ks:386
+msgctxt "page42.3"
+msgid "Anyone that has recently popped up on the scene is under suspicion."
+msgstr "Son zamanlarda ortaya çıkan herkes şüpheli."
+
+#. ses: EMIMP14_RIN_03e58  (Rin)
+#: 衛宮邸・夜マップ-14.ks:391
+msgctxt "page43.0"
+msgid "“As for me[line len=3]I was not around until now, but I am part of this town to begin with and thus can be excluded."
+msgstr "“Bana gelince[line len=3]şimdiye kadar ortalarda yoktum, ama zaten bu şehrin parçasıyım, o yüzden beni listeden çıkarabilirsin."
+
+#. ses: EMIMP14_RIN_03e59  (Rin)
+#: 衛宮邸・夜マップ-14.ks:393
+msgctxt "page43.1"
+msgid "Were there anyone that was not here half a year ago, they'd be the culprit behind this whole incident.”"
+msgstr "Yarım yıl önce burada olmayan biri varsa, bütün bu olayın arkasındaki suçlu odur.”"
+
+#. ses: EMIMP14_SHI_03e5b  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:406
+msgctxt "page44.0"
+msgid "Say, Tohsaka. I do actually know one such character that'd fit the bill... I think. Problem is, it looks like I die every time I meet her."
+msgstr "Baksana Tohsaka. Aslında bu tarife uyan birini tanıyorum... galiba. Sorun şu ki, onunla her karşılaştığımda ölüyormuşum gibi görünüyor."
+
+#. ses: EMIMP14_SHI_03e5c  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:408
+msgctxt "page44.1"
+msgid "...Seems like we still don't have a way to solve it.”"
+msgstr "...Görünüşe göre hala çözecek bir yolumuz yok.”"
+
+#. ses: EMIMP14_RIN_03e5d  (Rin)
+#: 衛宮邸・夜マップ-14.ks:414
+msgctxt "page45.0"
+msgid "“...I'm getting tired of unrelated questions."
+msgstr "“...Alakasız sorulardan yorulmaya başlıyorum."
+
+#. ses: EMIMP14_RIN_03e5e  (Rin)
+#: 衛宮邸・夜マップ-14.ks:416
+msgctxt "page45.1"
+msgid "Well, if you're getting killed every time, doesn't that mean that the way you meet her is, in itself, wrong?”"
+msgstr "Eh, her seferinde öldürülüyorsan, onunla karşılaşma biçiminin kendisi yanlış demek değil mi?”"
+
+#. ses: EMIMP14_RIN_03e5f  (Rin)
+#: 衛宮邸・夜マップ-14.ks:421
+msgctxt "page46.0"
+msgid "“Listen. If you already know the best way to meet her and the first place it happened, then make it happen again with your own hands. I'm sure you can manage that, Emiya-kun.”"
+msgstr "“Dinle. Onunla karşılaşmanın en iyi yolunu ve ilk nerede olduğunu zaten biliyorsan, kendi ellerinle tekrar yaşat. Eminim bunu becerirsin Emiya-kun.”"
+
+#: 衛宮邸・夜マップ-14.ks:423
+msgctxt "page46.1"
+msgid "\"What a fake,\" she keeps mumbling. Guess she doesn't believe any of it after all."
+msgstr "“Ne düzmece,” diye mırıldanıp duruyor. Sanırım hiçbirine inanmıyor yine de."
+
+#: 衛宮邸・夜マップ-14.ks:429
+msgctxt "page47.0"
+msgid "...Well, what do you know."
+msgstr "...Vay, bak sen."
+
+#: 衛宮邸・夜マップ-14.ks:430
+msgctxt "page47.1"
+msgid "There actually is another place I could meet that girl at."
+msgstr "Aslında o kızla karşılaşabileceğim bir yer daha var."
+
+#: 衛宮邸・夜マップ-14.ks:431
+msgctxt "page47.2"
+msgid "That time, if I remember right[line len=3]"
+msgstr "O sefer, doğru hatırlıyorsam[line len=3]"
+
+#: 衛宮邸・夜マップ-14.ks:436
+msgctxt "page47.3"
+msgid "Tohsaka and the track and field and archery clubs were all at the Ryuudou Temple[line len=3]"
+msgstr "Tohsaka ile atletizm ve okçuluk kulüpleri hep birlikte Ryuudou Tapınağı'ndaydı[line len=3]"
+
+#. ses: EMIMP14_SHI_03e60  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:445
+msgctxt "page48.0"
+msgid "“[line len=3]I'll keep that in mind."
+msgstr "“[line len=3]Aklımda tutarım."
+
+#. ses: EMIMP14_SHI_03e61  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:447
+msgctxt "page48.1"
+msgid "My next objective is clear, for the time being.”"
+msgstr "Şimdilik bir sonraki hedefim belli.”"
+
+#. ses: EMIMP14_RIN_03e62  (Rin)
+#: 衛宮邸・夜マップ-14.ks:450
+msgctxt "page48.2"
+msgid "“Glad to be of help."
+msgstr "“Yardımım dokunduysa ne mutlu."
+
+#. ses: EMIMP14_RIN_03e63  (Rin)
+#: 衛宮邸・夜マップ-14.ks:452
+msgctxt "page48.3"
+msgid "So, what will you do, Emiya-kun? Are you going to go look for the Grail's owner?”"
+msgstr "Ee, ne yapacaksın Emiya-kun? Kasenin sahibini aramaya mı çıkacaksın?”"
+
+#. ses: EMIMP14_SHI_03e64  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:454
+msgctxt "page48.4"
+msgid "“Well, to the extent of my abilities."
+msgstr "“Eh, gücüm yettiği kadar."
+
+#. ses: EMIMP14_SHI_03e65  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:456
+msgctxt "page48.5"
+msgid "For now, there's no real damage done, and it'll go back to normal once the four days pass, right? I'll deal with it somehow.”"
+msgstr "Şimdilik gerçek bir zarar yok, dört gün geçince de normale dönecek, değil mi? Bir şekilde hallederim.”"
+
+#: 衛宮邸・夜マップ-14.ks:460
+msgctxt "page49.0"
+msgid "\"Sorry to bother you,\" I get up from my seat."
+msgstr "“Rahatsız ettiğim için kusura bakma,” deyip yerimden kalkıyorum."
+
+#: 衛宮邸・夜マップ-14.ks:461
+msgctxt "page49.1"
+msgid "This has become a much longer conversation than I expected."
+msgstr "Bu konuşma beklediğimden çok daha uzun sürdü."
+
+#. ses: EMIMP14_RIN_03e66  (Rin)
+#: 衛宮邸・夜マップ-14.ks:467
+msgctxt "page50.0"
+msgid "“...For goodness' sake."
+msgstr "“...Allah aşkına."
+
+#. ses: EMIMP14_RIN_03e67  (Rin)
+#: 衛宮邸・夜マップ-14.ks:469
+msgctxt "page50.1"
+msgid "None of us ever had such dreams, so I can't really verify any of this. For now, I played along and gave you a serious answer.”"
+msgstr "Hiçbirimiz böyle rüyalar görmediğimiz için bunların hiçbirini gerçekten doğrulayamıyorum. Şimdilik oyuna eşlik edip sana ciddi bir cevap verdim.”"
+
+#. ses: EMIMP14_RIN_03e68  (Rin)
+#: 衛宮邸・夜マップ-14.ks:474
+msgctxt "page51.0"
+msgid "“But really, if you have the time to be retelling such wild delusions, you could use it to invite me to the pool or something instead."
+msgstr "“Ama cidden, böyle akıl almaz kuruntuları yeniden anlatacak vaktin varsa onu beni havuza falan davet etmeye harcayabilirsin."
+
+#. ses: EMIMP14_RIN_03e69  (Rin)
+#: 衛宮邸・夜マップ-14.ks:476
+msgctxt "page51.1"
+msgid "If you just keep using me whenever it's convenient for you, two can play at that game, you know?”"
+msgstr "İşine geldiği her an beni kullanmaya devam edersen, o oyunu iki kişi oynar, biliyorsun, değil mi?”"
+
+#: 衛宮邸・夜マップ-14.ks:481
+msgctxt "page52.0"
+msgid "\"Hehehe,\" she proceeds to give me a frightening bit of info with an equally frightening smile."
+msgstr "“Hehehe,” diye aynı ürkütücülükte bir gülümsemeyle bana ürkütücü bir bilgi daha veriyor."
+
+#: 衛宮邸・夜マップ-14.ks:482
+msgctxt "page52.1"
+msgid "...Pool, the pool, huh? Okay."
+msgstr "...Havuz, havuz, ha? Peki."
+
+#: 衛宮邸・夜マップ-14.ks:483
+msgctxt "page52.2"
+msgid "I'll repay this favor in a non-material way soon enough, so please do wait for it, just don't expect too much."
+msgstr "Bu iyiliğe yakında manevi bir yolla karşılık veririm, lütfen bekle, yalnız pek büyük beklentiye girme."
+
+#. ses: EMIMP14_SHI_03e6a  (Shirou)
+#: 衛宮邸・夜マップ-14.ks:487
+msgctxt "page53.0"
+msgid "“Much obliged. See you tomorrow, Tohsaka.”"
+msgstr "“Çok sağ ol. Yarın görüşürüz Tohsaka.”"
+
+#: 衛宮邸・夜マップ-14.ks:490
+msgctxt "page53.1"
+msgid "I leave the guest room behind."
+msgstr "Misafir odasından çıkıyorum."
+
+#: 衛宮邸・夜マップ-14.ks:491
+msgctxt "page53.2"
+msgid "She does not answer right away. Instead, she sighs secretly, and..."
+msgstr "Hemen cevap vermiyor. Onun yerine gizlice iç çekiyor ve..."
+
+#. ses: EMIMP14_RIN_03e6b  (Rin)
+#: 衛宮邸・夜マップ-14.ks:494
+msgctxt "page53.3"
+msgid "“Hey. [waitvoice time=1557][wait canskip=false time=800]It's great to have everyone together, isn't it?”"
+msgstr "“Hey. [waitvoice time=1557][wait canskip=false time=800]Herkesin bir arada olması harika, değil mi?”"
+
+#: 衛宮邸・夜マップ-14.ks:496
+msgctxt "page53.4"
+msgid "Her faint smile is a mirror image of my own mood, too."
+msgstr "Hafif gülümsemesi benim ruh halimin de aynadaki yansıması."
+

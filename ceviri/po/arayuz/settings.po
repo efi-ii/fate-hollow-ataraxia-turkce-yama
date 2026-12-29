@@ -1,0 +1,326 @@
+# Fate/hollow ataraxia - arayuz
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha arayuz\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. anahtar: history_font_face
+#. ja: ＭＳ Ｐ明朝
+#: PatchLanguage.tjs:364 init.tjs:60
+msgctxt "history_font_face|ＭＳ Ｐ明朝"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: history_font_bold
+#. ja: 1
+#: PatchLanguage.tjs:365 init.tjs:61
+msgctxt "history_font_bold|1"
+msgid "0"
+msgstr ""
+
+#. anahtar: window_font_face
+#. ja: ＭＳ ゴシック
+#: config.tjs:532 init.tjs:125
+msgctxt "window_font_face|ＭＳ ゴシック"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: history_font_face
+#. ja: ＭＳ 明朝
+#: config.tjs:723
+msgctxt "history_font_face|ＭＳ 明朝"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: flag_list_max_comment_lines
+#. ja: 3
+#: flaglistmenulayer.tjs:31
+msgctxt "flag_list_max_comment_lines|3"
+msgid "3"
+msgstr ""
+
+#. anahtar: flag_list_font_face
+#. ja: MS Shell Dlg
+#: flaglistmenulayer.tjs:78
+msgctxt "flag_list_font_face|MS Shell Dlg"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: space
+#. ja: 　
+#: flaglistmenulayer.tjs:126
+msgctxt "space|　"
+msgid " "
+msgstr ""
+
+#. anahtar: flag_popup_font_face
+#. ja: MS Shell Dlg
+#: flowtrackerplugin.ks:1202 flowtrackerplugin.ks:1252
+msgctxt "flag_popup_font_face|MS Shell Dlg"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: ui_font_face
+#. ja: MS UI Gothic
+#: fontselectlayer.tjs:549
+msgctxt "ui_font_face|MS UI Gothic"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: hanafuda_gameover_ccnt
+#. ja: 7
+#: hanafuda.ks:1117
+msgctxt "hanafuda_gameover_ccnt|7"
+msgid "9"
+msgstr ""
+
+#. anahtar: hanafuda_gameover_pitch
+#. ja: 10
+#: hanafuda.ks:1118
+msgctxt "hanafuda_gameover_pitch|10"
+msgid "0"
+msgstr ""
+
+#. anahtar: gae_bolg_pitch
+#. ja: -5
+#: hanafudaplugin.tjs:809
+msgctxt "gae_bolg_pitch|-5"
+msgid "0"
+msgstr ""
+
+#. anahtar: bloodfort_andromeda_pitch
+#. ja: -8
+#: hanafudaplugin.tjs:812
+msgctxt "bloodfort_andromeda_pitch|-8"
+msgid "0"
+msgstr ""
+
+#. anahtar: breaker_gorgon_pitch
+#. ja: -8
+#: hanafudaplugin.tjs:813
+msgctxt "breaker_gorgon_pitch|-8"
+msgid "0"
+msgstr ""
+
+#. anahtar: hecatic_graiae_ccnt
+#. ja: 10
+#: hanafudaplugin.tjs:815
+msgctxt "hecatic_graiae_ccnt|10"
+msgid "15"
+msgstr ""
+
+#. anahtar: enuma_elish_pitch
+#. ja: -3
+#: hanafudaplugin.tjs:820
+msgctxt "enuma_elish_pitch|-3"
+msgid "0"
+msgstr ""
+
+#. anahtar: fragarach_pitch
+#. ja: -5
+#: hanafudaplugin.tjs:824
+msgctxt "fragarach_pitch|-5"
+msgid "0"
+msgstr ""
+
+#. anahtar: verg_avesta_pitch
+#. ja: -6
+#: hanafudaplugin.tjs:825
+msgctxt "verg_avesta_pitch|-6"
+msgid "0"
+msgstr ""
+
+#. anahtar: hanafuda_story_linespacing
+#. ja: 13
+#: hanafudaplugin.tjs:6760
+msgctxt "hanafuda_story_linespacing|13"
+msgid "7"
+msgstr ""
+
+#. anahtar: hanafuda_story_marginb
+#. ja: 12
+#: hanafudaplugin.tjs:6766 hanafudaplugin.tjs:6770
+msgctxt "hanafuda_story_marginb|12"
+msgid "8"
+msgstr ""
+
+#. anahtar: hanafuda_story_margint
+#. ja: 12
+#: hanafudaplugin.tjs:6766 hanafudaplugin.tjs:6770
+msgctxt "hanafuda_story_margint|12"
+msgid "3"
+msgstr ""
+
+#. anahtar: hf_koikoi_confirm_font_face
+#. ja: MS Shell Dlg
+#: hfmessagelayer.tjs:587
+msgctxt "hf_koikoi_confirm_font_face|MS Shell Dlg"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: hf_balloon_font_face
+#. ja: MS Shell Dlg
+#: hfmessagelayer.tjs:1551
+msgctxt "hf_balloon_font_face|MS Shell Dlg"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: hf_related_yaku_font_face
+#. ja: MS Shell Dlg
+#: hfmessagelayer.tjs:1912
+msgctxt "hf_related_yaku_font_face|MS Shell Dlg"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: hf_treasure_menu_font_face
+#. ja: MS Shell Dlg
+#: hfmessagelayer.tjs:2074
+msgctxt "hf_treasure_menu_font_face|MS Shell Dlg"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: history_layer_font_name
+#. ja: ＭＳ Ｐ明朝
+#: historylayer.tjs:63
+msgctxt "history_layer_font_name|ＭＳ Ｐ明朝"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: jinja_linespacing
+#. ja: 13
+#: init.tjs:175
+msgctxt "jinja_linespacing|13"
+msgid "4"
+msgstr ""
+
+#. anahtar: speaker_font_face
+#. ja: MS Shell Dlg
+#: init.tjs:3400
+msgctxt "speaker_font_face|MS Shell Dlg"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: ir_layer_info_font_face
+#. ja: ＭＳ ゴシック
+#: ir_objects.tjs:1204
+msgctxt "ir_layer_info_font_face|ＭＳ ゴシック"
+msgid "ＭＳ ゴシック"
+msgstr ""
+
+#. anahtar: ir_textbox_font_face
+#. ja: ＭＳ ゴシック
+#: ir_objects.tjs:4982
+msgctxt "ir_textbox_font_face|ＭＳ ゴシック"
+msgid "ＭＳ ゴシック"
+msgstr ""
+
+#. anahtar: ir_item_prompt_font_height
+#. ja: 28
+#: ir_objects.tjs:5442
+msgctxt "ir_item_prompt_font_height|28"
+msgid "25"
+msgstr ""
+
+#. anahtar: ir_item_prompt_font_face
+#. ja: ＭＳ Ｐゴシック
+#: ir_objects.tjs:5443
+msgctxt "ir_item_prompt_font_face|ＭＳ Ｐゴシック"
+msgid "ＭＳ Ｐゴシック"
+msgstr ""
+
+#. anahtar: ir_hint_font_face
+#. ja: MS Shell Dlg
+#: ir_stage2.tjs:440
+msgctxt "ir_hint_font_face|MS Shell Dlg"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: IR_TITLE_LOGO_SUB_PRN_Y
+#. ja: 48
+#: ir_title.tjs:42
+msgctxt "IR_TITLE_LOGO_SUB_PRN_Y|48"
+msgid "48"
+msgstr ""
+
+#. anahtar: omikuji_horizontal
+#. ja: 0
+#: jinjaplugin.tjs:259
+msgctxt "omikuji_horizontal|0"
+msgid "1"
+msgstr ""
+
+#. anahtar: jinja_font_face
+#. ja: ＭＳ 明朝
+#: jinjaplugin.tjs:261
+msgctxt "jinja_font_face|ＭＳ 明朝"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: jinja_ch_speed
+#. ja: 140
+#: mainwindow.tjs:3562
+msgctxt "jinja_ch_speed|140"
+msgid "60"
+msgstr ""
+
+#. anahtar: message_layer_user_face
+#. ja: ＭＳ Ｐ明朝
+#: messagelayer.tjs:308
+msgctxt "message_layer_user_face|ＭＳ Ｐ明朝"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: music_font_face
+#. ja: ＭＳ Ｐ明朝
+#: musiclistlayer.tjs:28
+msgctxt "music_font_face|ＭＳ Ｐ明朝"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: popup_font_face
+#. ja: MS Shell Dlg
+#: popuplayer.tjs:57 popupplugin.tjs:61
+msgctxt "popup_font_face|MS Shell Dlg"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: voice_config_font_face
+#. ja: ＭＳ Ｐ明朝
+#: voiceconfiglayer.tjs:221
+msgctxt "voice_config_font_face|ＭＳ Ｐ明朝"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: wallpaper_name_font_face
+#. ja: ＭＳ Ｐ明朝
+#: wallpapermenulayer.tjs:131
+msgctxt "wallpaper_name_font_face|ＭＳ Ｐ明朝"
+msgid ",Calibri"
+msgstr ""
+
+#. anahtar: wallpaper_text
+#. ja: 0
+#: wallpapermenulayer.tjs:386
+msgctxt "wallpaper_text|0"
+msgid "1"
+msgstr ""
+
+#. anahtar: yesno_font_face
+#. ja: ＭＳ ゴシック
+#: yesnodialog.tjs:49 yesnolayer.tjs:65
+msgctxt "yesno_font_face|ＭＳ ゴシック"
+msgid "ＭＳ ゴシック"
+msgstr ""
+
+#. anahtar: yesno_font_bold
+#. ja: 0
+#: yesnodialog.tjs:50 yesnolayer.tjs:66
+msgctxt "yesno_font_bold|0"
+msgid "0"
+msgstr ""
+

@@ -1,0 +1,143 @@
+# Fate/hollow ataraxia - 花札-normal葛木3.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal葛木3.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HKUZ3_ARC_0648  (Archer)
+#: 花札-normal葛木3.ks:10
+msgctxt "page0.0"
+msgid "「Rin, she's here! It's Caster!」"
+msgstr "「Rin, burada! Caster bu!」"
+
+#. ses: HKUZ3_RIN_0663  (Rin)
+#: 花札-normal葛木3.ks:14
+msgctxt "page0.1"
+msgid "「Wonderful, Archer! As expected of your senses!」"
+msgstr "「Harika, Archer! Duyularından beklediğim buydu!」"
+
+#. ses: HKUZ3_KOJ_0653  (Assassin (Kojirou))
+#: 花札-normal葛木3.ks:17
+msgctxt "page0.2"
+msgid "「Someone noisy is here.」"
+msgstr "「Gürültücü biri gelmiş.」"
+
+#. ses: HKUZ3_KUZ_0662  (Kuzuki)
+#: 花札-normal葛木3.ks:20
+msgctxt "page0.3"
+msgid "「So it's you, Tohsaka.」"
+msgstr "「Demek sendin, Tohsaka.」"
+
+#. ses: HKUZ3_RIN_0664  (Rin)
+#: 花札-normal葛木3.ks:23
+msgctxt "page0.4"
+msgid "「Okay, Caster! Nothing personal, but you'll be coming with me!」"
+msgstr "「Tamam, Caster! Kişisel bir şey değil ama benimle geliyorsun!」"
+
+#. ses: HKUZ3_CAS_0657  (Caster)
+#: 花札-normal葛木3.ks:26
+msgctxt "page0.5"
+msgid "「Would you do me the favor of at least telling me WHY first?」"
+msgstr "「Bana bir iyilik yapıp en azından önce NEDENİNİ söyler misin?」"
+
+#. ses: HKUZ3_RIN_0665  (Rin)
+#: 花札-normal葛木3.ks:30
+msgctxt "page0.6"
+msgid "「How should I know?」"
+msgstr "「Ben nereden bileyim?」"
+
+#. ses: HKUZ3_RIN_0666  (Rin)
+#: 花札-normal葛木3.ks:34
+msgctxt "page1.0"
+msgid "「But if I don't, then Saber might show up and do God knows what to me, so it's not like I have any other choice.」"
+msgstr "「Ama yapmazsam Saber ortaya çıkıp bana kim bilir neler yapar, o yüzden başka çarem yok yani.」"
+
+#. ses: HKUZ3_ARC_0649  (Archer)
+#: 花札-normal葛木3.ks:37
+msgctxt "page1.1"
+msgid "「Just what was it that you did to her, Caster?"
+msgstr "「Ona tam olarak ne yaptın, Caster?"
+
+#. ses: HKUZ3_ARC_0650  (Archer)
+#: 花札-normal葛木3.ks:39
+msgctxt "page1.2"
+msgid "Saber was in quite the rarified state of anger.」"
+msgstr "Saber nadir görülen bir öfke halindeydi.」"
+
+#. ses: HKUZ3_RIN_0667  (Rin)
+#: 花札-normal葛木3.ks:42
+msgctxt "page1.3"
+msgid "「Really... If you don't obey, she'll Excalibur you right in the house. And since it's inside that barrier, nobody will ever find out what happened to you...」"
+msgstr "「Sahiden... Uymazsan seni evin içinde Excalibur'lar. Hem o bariyerin içinde olduğundan sana ne olduğunu kimse öğrenemez...」"
+
+#. ses: HKUZ3_ARC_0651  (Archer)
+#: 花札-normal葛木3.ks:45
+msgctxt "page1.4"
+msgid "「Come to think of it, she was also on the hunt for Sakura and Rider, huh... So this means I need to watch out for them, too?」"
+msgstr "「Aklıma gelmişken, Sakura'yla Rider'ın da peşindeydi, ha... Yani onlara da dikkat etmem mi gerekiyor?」"
+
+#. ses: HKUZ3_KOJ_0654  (Assassin (Kojirou))
+#: 花札-normal葛木3.ks:48
+msgctxt "page1.5"
+msgid "「Just what you'd expect from the King of Knights. The lengths she'll go to achieve her goals... How impressive.」"
+msgstr "「Şövalyeler Kralı'ndan beklenen de bu. Amacına ulaşmak için göze aldıkları... Ne etkileyici.」"
+
+#. ses: HKUZ3_RIN_0668  (Rin)
+#: 花札-normal葛木3.ks:51
+msgctxt "page1.6"
+msgid "「Now then, Caster, just what was it that you did to Saber?」"
+msgstr "「Peki Caster, Saber'a tam olarak ne yaptın?」"
+
+#. ses: HKUZ3_CAS_0658  (Caster)
+#: 花札-normal葛木3.ks:54
+msgctxt "page1.7"
+msgid "「If you want to know so badly, why don't you ask her yourself?」"
+msgstr "「Bu kadar merak ediyorsan neden kendisine sormuyorsun?」"
+
+#. ses: HKUZ3_RIN_0669  (Rin)
+#: 花札-normal葛木3.ks:58
+msgctxt "page1.8"
+msgid "「You think I haven't tried that already!? All she did was glare at me with crazed eyes. I couldn't even ask Shirou, he was cowering on the floor next to her with his teeth chattering too much to speak.」"
+msgstr "「Bunu denemediğimi mi sanıyorsun!? Tek yaptığı bana çılgın gözlerle dik dik bakmaktı. Shirou'ya bile soramadım, yanında yerde büzülmüş, dişleri konuşamayacak kadar takırdıyordu.」"
+
+#. ses: HKUZ3_ARC_0652  (Archer)
+#: 花札-normal葛木3.ks:61
+msgctxt "page1.9"
+msgid "「From exhaustion, or simply as a result of his poor judgment.」"
+msgstr "「Yorgunluktan mı, yoksa sırf kötü muhakemesinin bir sonucu mu?」"
+
+#. ses: HKUZ3_CAS_0659  (Caster)
+#: 花札-normal葛木3.ks:64
+msgctxt "page1.10"
+msgid "「Kuh, isn't that just what you'd expect from Saber? To what lengths she'll go to avenge herself...」"
+msgstr "「Kuh, Saber'dan beklenen de bu değil mi? İntikamını almak için göze aldıklarına bak...」"
+
+#. ses: HKUZ3_KOJ_0655  (Assassin (Kojirou))
+#: 花札-normal葛木3.ks:67
+msgctxt "page1.11"
+msgid "「...I knew it. It's your fault.」"
+msgstr "「...Biliyordum. Suç senin.」"
+
+#. ses: HKUZ3_CAS_0660  (Caster)
+#: 花札-normal葛木3.ks:71
+msgctxt "page1.12"
+msgid "「Ooooh, I don't care about that!"
+msgstr "「Uuuuf, umurumda değil!"
+
+#. ses: HKUZ3_CAS_0661  (Caster)
+#: 花札-normal葛木3.ks:73
+msgctxt "page1.13"
+msgid "Get them, Assassin!」"
+msgstr "Haklarından gel, Assassin!」"
+
+#. ses: HKUZ3_KOJ_0656  (Assassin (Kojirou))
+#: 花札-normal葛木3.ks:76
+msgctxt "page1.14"
+msgid "「...Dear me.」"
+msgstr "「...Aman yarabbi.」"
+

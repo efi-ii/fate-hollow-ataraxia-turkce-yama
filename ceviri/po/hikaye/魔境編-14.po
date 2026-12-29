@@ -1,0 +1,250 @@
+# Fate/hollow ataraxia - 魔境編-14.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 魔境編-14.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 魔境編-14.ks:5
+msgctxt "page0.0"
+msgid "This is a bit sudden, but let's go to the forest ruins!"
+msgstr "Biraz ani olacak ama ormandaki harabelere gidelim!"
+
+#: 魔境編-14.ks:6
+msgctxt "page0.1"
+msgid "I have a definitively bad feeling about this, but I also feel that a wonderful encounter awaits me...!"
+msgstr "İçimde kesinlikle kötü bir his var ama harika bir karşılaşmanın beni beklediğini de hissediyorum...!"
+
+#. ses: MAKYO14_TIG_04dcb  (Taiga)
+#: 魔境編-14.ks:27
+msgctxt "page1.0"
+msgid "“Good evening! Thanks for coming!"
+msgstr "“İyi akşamlar! Geldiğin için sağ ol!"
+
+#. ses: MAKYO14_TIG_04dcc  (Taiga)
+#: 魔境編-14.ks:29
+msgctxt "page1.1"
+msgid "Geez, you're a night owl, aren't you?”[rf]"
+msgstr "Vay be, amma da gece kuşusun, ha?”[rf]"
+
+#. ses: MAKYO14_SHI_04dcd  (Shirou)
+#: 魔境編-14.ks:34
+msgctxt "page2.0"
+msgid "So you were here, after all."
+msgstr "Demek sonuçta buradaymışsın."
+
+#: 魔境編-14.ks:35
+msgctxt "page2.1"
+msgid "For those of you who have no idea who this character is, try visiting the ruins before sunset."
+msgstr "Bu karakterin kim olduğuna dair en ufak fikri olmayanlar, gün batmadan harabeleri ziyaret etmeyi denesin."
+
+#. ses: MAKYO14_TIG_04dce  (Taiga)
+#: 魔境編-14.ks:41
+msgctxt "page3.0"
+msgid "“Um, then it is time!"
+msgstr "“Şey, öyleyse vakit geldi!"
+
+#. ses: MAKYO14_TIG_04dcf  (Taiga)
+#: 魔境編-14.ks:43
+msgctxt "page3.1"
+msgid "The seventh element that evolves the human race, everyone's favorite, Quiz Dojo the Advanced Edition!”"
+msgstr "İnsan ırkını evrimleştiren yedinci element, herkesin gözdesi, Bilgi Yarışması Dojo'su İleri Seviye!”"
+
+#. ses: MAKYO14_TIG_04dd0  (Taiga)
+#: 魔境編-14.ks:48
+msgctxt "page4.0"
+msgid "“The prize this time is one heck of a hot spring!"
+msgstr "“Bu seferki ödül efsane bir kaplıca!"
+
+#. ses: MAKYO14_TIG_04dd1  (Taiga)
+#: 魔境編-14.ks:50
+msgctxt "page4.1"
+msgid "You must be sick and tired of that prefab bath already! A nice wide bath that you can fully stretch out in is such a heartfelt present!"
+msgstr "Şu prefabrik banyodan bıkıp usanmışsındır artık! İçinde boylu boyunca uzanabileceğin kocaman bir banyo ne içten bir hediye!"
+
+#. ses: MAKYO14_TIG_04dd2  (Taiga)
+#: 魔境編-14.ks:53
+msgctxt "page4.2"
+msgid "By the way, it also improves your health, household well-being, and, like a fairy in a tactical bombing maneuver, increases your economic fortune! Take your pick!”"
+msgstr "Bu arada sağlığını, ev huzurunu da iyileştiriyor, üstelik taktik bombardımana çıkmış bir peri gibi para şansını da artırıyor! Beğen beğen al!”"
+
+#. ses: MAKYO14_SHI_04dd3  (Shirou)
+#: 魔境編-14.ks:60
+msgctxt "page5.0"
+msgid "“Wow! Sounds fake!”"
+msgstr "“Vay! Kulağa sahte geliyor!”"
+
+#: 魔境編-14.ks:61
+msgctxt "page5.1"
+msgid "Applause."
+msgstr "Alkış."
+
+#: 魔境編-14.ks:62
+msgctxt "page5.2"
+msgid "Hot springs, riiight. A renovated bathroom is the most you could possibly expect from this Quiz Ogre."
+msgstr "Kaplıca, ha, taabii. Bu Yarışma Canavarı'ndan bekleyebileceğin en fazla şey yenilenmiş bir banyo."
+
+#: 魔境編-14.ks:63
+msgctxt "page5.3"
+msgid "Nevertheless, the very sound of the words \"hot spring\" feels wonderful."
+msgstr "Yine de “kaplıca” kelimesinin sadece sesi bile harika geliyor."
+
+#: 魔境編-14.ks:64
+msgctxt "page5.4"
+msgid "Lured in by that feeling, I end up responding with applause as well."
+msgstr "O hisse kapılıp ben de alkışla karşılık veriyorum."
+
+#. ses: MAKYO14_TIG_04dd4  (Taiga)
+#: 魔境編-14.ks:70
+msgctxt "page6.0"
+msgid "“Indeed. I wish you the best of luck, faithful one. Should you be able to answer all questions from this quiz correctly, a happy and embarrassing event awaits your enjoyment."
+msgstr "“Aynen öyle. Sana bol şans dilerim, sadık kulum. Bu yarışmadaki bütün soruları doğru cevaplarsan mutlu ve utandırıcı bir olay keyfini bekliyor."
+
+#. ses: MAKYO14_TIG_04dd5  (Taiga)
+#: 魔境編-14.ks:73
+msgctxt "page6.1"
+msgid "The bath is the essence of Japan."
+msgstr "Banyo Japonya'nın özüdür."
+
+#. ses: MAKYO14_TIG_04dd6  (Taiga)
+#: 魔境編-14.ks:76
+msgctxt "page6.2"
+msgid "The bath is naked and sexy."
+msgstr "Banyo çıplak ve seksidir."
+
+#. ses: MAKYO14_TIG_04dd7  (Taiga)
+#: 魔境編-14.ks:80
+msgctxt "page6.3"
+msgid "And bad things happen if you go into one with a girl already in it, woo-hoo!”"
+msgstr "Ve içinde zaten bir kız varken banyoya girersen başına kötü şeyler gelir, yaşasın!”"
+
+#. ses: MAKYO14_TIG_04dd8  (Taiga)
+#: 魔境編-14.ks:93
+msgctxt "page7.0"
+msgid "“But I will not permit this utopia to take place!"
+msgstr "“Ama bu ütopyanın gerçekleşmesine izin vermeyeceğim!"
+
+#. ses: MAKYO14_TIG_04dd9  (Taiga)
+#: 魔境編-14.ks:95
+msgctxt "page7.1"
+msgid "Here I come, this is the final battle, uwahhhh!"
+msgstr "İşte geliyorum, bu son savaş, uvaaaah!"
+
+#. ses: MAKYO14_TIG_04dda  (Taiga)
+#: 魔境編-14.ks:117
+msgctxt "page7.2"
+msgid "Come on, you ero-kappa! If you want to say good-bye to your bleary life, you shall have to deal with me first!”"
+msgstr "Hadi bakalım, seni sapık kappa! Sönük hayatına veda etmek istiyorsan önce benimle hesaplaşman gerekecek!”"
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:137
+msgctxt "page8.q0"
+msgid "Fate's main heroine is Fujimura Taiga."
+msgstr "Fate'in ana kadın kahramanı Fujimura Taiga'dır."
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:139
+msgctxt "page8.q1"
+msgid "Of course. And Taiga's route ending is the true one."
+msgstr "Elbette. Ve Taiga rotasının sonu gerçek sondur."
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:140
+msgctxt "page8.q2"
+msgid "You sure it's the same Fate we're talking about?"
+msgstr "Aynı Fate'ten bahsettiğimize emin misin?"
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:144
+msgctxt "page8.q3"
+msgid "Fate has a hidden 4th route, \"Fuji-nee's heart-throbbing 7th period Honey class.\""
+msgstr "Fate'in gizli bir 4. rotası var: “Fuji-nee'nin yürek hoplatan 7. saat Bal dersi.”"
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:146
+msgctxt "page8.q4"
+msgid "And it's not just the 7th period, either."
+msgstr "Üstelik sadece 7. saat de değil."
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:147
+msgctxt "page8.q5"
+msgid "There's a hidden 8th period Syrup class, too."
+msgstr "Gizli bir 8. saat Şurup dersi de var."
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:148
+msgctxt "page8.q6"
+msgid "There isn't even a 7th period anywhere nowadays."
+msgstr "Artık hiçbir yerde 7. saat bile yok ki."
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:152
+msgctxt "page8.q7"
+msgid "Fujimura Taiga got the 1st place on the Fate popularity poll. By a wide margin, too."
+msgstr "Fujimura Taiga Fate popülerlik anketinde 1. oldu. Hem de açık farkla."
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:154
+msgctxt "page8.q8"
+msgid "Yep. And the commemorative illustration is still on display in Fuyuki's art gallery."
+msgstr "Evet. Hatıra illüstrasyonu da hala Fuyuki'nin sanat galerisinde sergileniyor."
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:155
+msgctxt "page8.q9"
+msgid "Actually, didn't she fill the entire top ten?"
+msgstr "Aslında ilk onun tamamını o doldurmamış mıydı?"
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:156
+msgctxt "page8.q10"
+msgid "Don't you mean the 9th place?"
+msgstr "9. sırayı demek istemiyor musun?"
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:160
+msgctxt "page8.q11"
+msgid "The main heroine of this fandisk is Fujimura Taiga."
+msgstr "Bu fan diskinin ana kadın kahramanı Fujimura Taiga'dır."
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:162
+msgctxt "page8.q12"
+msgid "Couldn't have it any other way."
+msgstr "Başka türlüsü olamazdı."
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:163
+msgctxt "page8.q13"
+msgid "Let it go, Fujimura."
+msgstr "Boş ver artık, Fujimura."
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:167
+msgctxt "page8.q14"
+msgid "This is the era of Fujimura Taiga."
+msgstr "Bu, Fujimura Taiga'nın çağıdır."
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:169
+msgctxt "page8.q15"
+msgid "Of course. No doubt about it."
+msgstr "Elbette. Hiç şüphe yok."
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:170
+msgctxt "page8.q16"
+msgid "No. Rather, this era has finally caught up to you."
+msgstr "Hayır. Daha doğrusu çağ nihayet sana yetişti."
+
+#. bilgi yarismasi
+#: 魔境編-14.ks:171
+msgctxt "page8.q17"
+msgid "Well, you're free to dream whatever you like."
+msgstr "Eh, istediğini hayal etmekte özgürsün."
+

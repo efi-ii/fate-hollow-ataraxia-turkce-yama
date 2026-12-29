@@ -1,0 +1,108 @@
+# Fate/hollow ataraxia - 夜編1-00.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編1-00.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編1-00.ks:4
+msgctxt "page0.0"
+msgid "I'll go check the situation in town."
+msgstr "Şehirdeki duruma bir bakmaya gidiyorum."
+
+#: 夜編1-00.ks:5
+msgctxt "page0.1"
+msgid "Saber may have said otherwise, but if you're not alone, there will probably be things that you'll miss."
+msgstr "Saber aksini söylemiş olabilir, ama yalnız değilsen muhtemelen gözünden kaçacak şeyler olur."
+
+#: 夜編1-00.ks:14
+msgctxt "page1.0"
+msgid "I do my best to sneak outside."
+msgstr "Elimden geldiğince sessizce dışarı süzülüyorum."
+
+#: 夜編1-00.ks:15
+msgctxt "page1.1"
+msgid "The Emiya residence surroundings are peaceful and quiet. Nothing is out of the ordinary."
+msgstr "Emiya evinin çevresi huzurlu ve sessiz. Olağandışı hiçbir şey yok."
+
+#. ses: NGH0100_SHI_00744  (Shirou)
+#: 夜編1-00.ks:19
+msgctxt "page2.0"
+msgid "“...I see, this really is the same as half a year ago.”"
+msgstr "“...Anlıyorum, gerçekten yarım yıl öncesiyle aynıymış.”"
+
+#: 夜編1-00.ks:20
+msgctxt "page2.1"
+msgid "Why did I go outside alone?"
+msgstr "Neden tek başıma dışarı çıktım?"
+
+#: 夜編1-00.ks:21
+msgctxt "page2.2"
+msgid "Why am I not bringing Saber along?"
+msgstr "Neden Saber'ı yanıma almıyorum?"
+
+#: 夜編1-00.ks:22
+msgctxt "page2.3"
+msgid "It all makes sense once I look at it from a stranger's perspective."
+msgstr "Bir yabancının gözünden bakınca her şey yerine oturuyor."
+
+#: 夜編1-00.ks:26
+msgctxt "page3.0"
+msgid "No matter how harmless it may seem, if I were to exercise proper judgment, I would not be walking out alone."
+msgstr "Ne kadar zararsız görünürse görünsün, sağduyulu davransam tek başıma dışarıda dolaşmazdım."
+
+#: 夜編1-00.ks:27
+msgctxt "page3.1"
+msgid "Even though there are no enemies, the reality is that there is something odd happening to this town."
+msgstr "Düşman olmasa da gerçek şu ki bu şehirde tuhaf bir şeyler oluyor."
+
+#: 夜編1-00.ks:28
+msgctxt "page3.2"
+msgid "So the reason I'm out here on my own nonetheless must be that I planned to use myself as live bait to draw out anything abnormal."
+msgstr "O halde buna rağmen tek başıma burada olmamın sebebi, anormal bir şeyi ortaya çekmek için kendimi canlı yem olarak kullanmayı planlamış olmam herhalde."
+
+#: 夜編1-00.ks:30
+msgctxt "page3.3"
+msgid "...It's pretty tough not knowing what I intend to do until I've done it, if I do say so myself."
+msgstr "...Yapana kadar ne yapmaya niyetlendiğini bilmemek bayağı zor, kendi adıma söylemem gerekirse."
+
+#. ses: NGH0100_SHI_00745  (Shirou)
+#: 夜編1-00.ks:37
+msgctxt "page4.0"
+msgid "“I just decided on a whim, though[line len=3]Well, whatever happens...”"
+msgstr "“Gerçi öylesine karar verdim[line len=3]Eh, ne olacaksa olsun...”"
+
+#: 夜編1-00.ks:39
+msgctxt "page4.1"
+msgid "Gazing at the night sky, I start walking."
+msgstr "Gece göğüne bakarak yürümeye başlıyorum."
+
+#: 夜編1-00.ks:40
+msgctxt "page4.2"
+msgid "If I feel danger, I'll just go back to the house right away. Then I'll quietly return to my room and wait until tomorrow."
+msgstr "Tehlike sezersem hemen eve dönerim. Sonra sessizce odama çekilip yarını beklerim."
+
+#: 夜編1-00.ks:45
+msgctxt "page5.0"
+msgid "I look up at the moon."
+msgstr "Aya bakıyorum."
+
+#: 夜編1-00.ks:50
+msgctxt "page5.1"
+msgid "The sky has cleared, and white moonlight is cutting through the darkness."
+msgstr "Gökyüzü açılmış, beyaz ay ışığı karanlığı yarıp geçiyor."
+
+#: 夜編1-00.ks:51
+msgctxt "page5.2"
+msgid "Well then."
+msgstr "Pekala."
+
+#: 夜編1-00.ks:52
+msgctxt "page5.3"
+msgid "Hopefully I'll find some clear evidence of abnormality that even someone as thickheaded as me can recognize."
+msgstr "Umarım benim gibi kalın kafalı birinin bile fark edebileceği, anormalliğe dair net bir kanıt bulurum."
+

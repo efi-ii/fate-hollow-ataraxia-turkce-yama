@@ -1,0 +1,155 @@
+# Fate/hollow ataraxia - 花札-normalメイド3.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normalメイド3.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HMAID3_SER_0751  (Sella)
+#: 花札-normalメイド3.ks:9
+msgctxt "page0.0"
+msgid "「According to the invitation, the inn should be somewhere close by, but...」"
+msgstr "「Davetiyeye göre han buralarda bir yerde olmalı, ama...」"
+
+#. ses: HMAID3_RIZ_0746  (Leysritt)
+#: 花札-normalメイド3.ks:15
+msgctxt "page0.1"
+msgid "Sella, something weird."
+msgstr "Sella, tuhaf bir şey var."
+
+#. ses: HMAID3_RIZ_0747  (Leysritt)
+#: 花札-normalメイド3.ks:17
+msgctxt "page0.2"
+msgid "I feel magic power like Illya's nearb[line len=3]」"
+msgstr "Yakınlarda Illya'nınki gibi büyü gücü hisse[line len=3]」"
+
+#. ses: HMAID3_SIN_0758  (Shinji)
+#: 花札-normalメイド3.ks:20
+msgctxt "page0.3"
+msgid "「Hehe. Would you two lovely young ladies happen to be looking for something?"
+msgstr "「Hehe. Siz iki güzel genç hanım bir şey mi arıyordunuz acaba?"
+
+#. ses: HMAID3_SIN_0759  (Shinji)
+#: 花札-normalメイド3.ks:22
+msgctxt "page0.4"
+msgid "Oh, and my stomach hurts.」"
+msgstr "Ha, bir de karnım ağrıyor.」"
+
+#. ses: HMAID3_SER_0752  (Sella)
+#: 花札-normalメイド3.ks:26
+msgctxt "page0.5"
+msgid "「Who is it...!?」"
+msgstr "「Kim o...!?」"
+
+#. ses: HMAID3_SER_0753  (Sella)
+#: 花札-normalメイド3.ks:29
+msgctxt "page0.6"
+msgid "「...Unless I am mistaken, you are the Makiri family's young master, are you not?」"
+msgstr "「...Yanılmıyorsam, siz Makiri ailesinin küçük beyisiniz, değil mi?」"
+
+#. ses: HMAID3_SER_0754  (Sella)
+#: 花札-normalメイド3.ks:33
+msgctxt "page1.0"
+msgid "「Leysritt and I must make haste. We have neither the time nor inclination to entertain you at present.」"
+msgstr "「Leysritt'le benim acelemiz var. Şu an sizinle oyalanacak ne vaktimiz ne de niyetimiz var.」"
+
+#. ses: HMAID3_RIZ_0748  (Leysritt)
+#: 花札-normalメイド3.ks:37
+msgctxt "page1.1"
+msgid "「Yep. Gotta hurry to hot spring.」"
+msgstr "「Evet. Kaplıcaya yetişmemiz lazım.」"
+
+#. ses: HMAID3_SIN_0760  (Shinji)
+#: 花札-normalメイド3.ks:41
+msgctxt "page1.2"
+msgid "「Ha, ha, ha! Hot spring, you say? Of all the foolish nonsense!」"
+msgstr "「Ha, ha, ha! Kaplıca ha? Ne saçma sapan laf!」"
+
+#. ses: HMAID3_SIN_0761  (Shinji)
+#: 花札-normalメイド3.ks:44
+msgctxt "page1.3"
+msgid "「So that's who you are, is it?"
+msgstr "「Demek siz böyle tiplersiniz, öyle mi?"
+
+#. ses: HMAID3_SIN_0762  (Shinji)
+#: 花札-normalメイド3.ks:46
+msgctxt "page1.4"
+msgid "Just a pair of idiots in maid costumes?"
+msgstr "Hizmetçi kostümü giymiş iki salak, o kadar mı?"
+
+#. ses: HMAID3_SIN_0763  (Shinji)
+#: 花札-normalメイド3.ks:50
+msgctxt "page1.5"
+msgid "Or maybe you're filming a travel show?」"
+msgstr "Yoksa gezi programı falan mı çekiyorsunuz?」"
+
+#. ses: HMAID3_SIN_0764  (Shinji)
+#: 花札-normalメイド3.ks:54
+msgctxt "page1.6"
+msgid "「Ahh, I can't take it! My stomach hurts so much from laughing that I can barely breathe! To think anyone would believe this impassable mountain could have a hot spring on it!」"
+msgstr "「Ahh, dayanamıyorum! Gülmekten karnım öyle ağrıyor ki zor nefes alıyorum! Bu geçit vermez dağda bir kaplıca olabileceğine birilerinin inanacağı kimin aklına gelirdi!」"
+
+#. ses: HMAID3_SIN_0766  (Shinji)
+#: 花札-normalメイド3.ks:58
+msgctxt "page2.0"
+msgid "「I'm afraid the two of you have been deceived,[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HMAID3_SIN_0767 splitpart=2] just as I was!」"
+msgstr "「Korkarım ikiniz de kandırıldınız,[hfwaitvoice canskip=1][hfchance layer=0][hfsay storage=HMAID3_SIN_0767 splitpart=2] tıpkı benim gibi!」"
+
+#. ses: HMAID3_RIZ_0749  (Leysritt)
+#: 花札-normalメイド3.ks:62
+msgctxt "page2.1"
+msgid "「......Sella. This thing... Can I kill it?」"
+msgstr "「......Sella. Bu şeyi... öldürebilir miyim?」"
+
+#. ses: HMAID3_SER_0755  (Sella)
+#: 花札-normalメイド3.ks:65
+msgctxt "page2.2"
+msgid "「Not just yet."
+msgstr "「Henüz değil."
+
+#. ses: HMAID3_SER_0756  (Sella)
+#: 花札-normalメイド3.ks:67
+msgctxt "page2.3"
+msgid "...Profligate son of the Makiri. Just what did you mean when you spoke of being deceived?」"
+msgstr "...Makirilerin hovarda oğlu. Kandırıldığınızdan bahsederken tam olarak ne demek istediniz?」"
+
+#. ses: HMAID3_SIN_0770  (Shinji)
+#: 花札-normalメイド3.ks:71
+msgctxt "page2.4"
+msgid "「You moron, I'm saying that THERE IS NO HOT SPRIIIINNG!」"
+msgstr "「Seni geri zekalı, KAPLICA FALAN YOOOOK diyorum!」"
+
+#. ses: HMAID3_SIN_0771  (Shinji)
+#: 花札-normalメイド3.ks:74
+msgctxt "page2.5"
+msgid "「What bullshit! There never was any fantasy two-day, one-night hot spring trip in the first place! And what's more, my promised harem is nowhere to be found!」"
+msgstr "「Ne saçmalık! Hayaldeki iki gün bir gecelik kaplıca gezisi falan en baştan yokmuş! Üstelik vaat edilen haremim de ortalıkta yok!」"
+
+#. ses: HMAID3_SIN_0772  (Shinji)
+#: 花札-normalメイド3.ks:79
+msgctxt "page2.6"
+msgid "「Ahhh, my sides, they're killing me! Please have mercy!"
+msgstr "「Ahhh, böğrüm, beni öldürüyor! Ne olur merhamet edin!"
+
+#. ses: HMAID3_SIN_0773  (Shinji)
+#: 花札-normalメイド3.ks:81
+msgctxt "page2.7"
+msgid "I'm lost! I wanna go hooooome!!」"
+msgstr "Kayboldum! Eve gitmek istiyoooruuum!!」"
+
+#. ses: HMAID3_SER_0757  (Sella)
+#: 花札-normalメイド3.ks:85
+msgctxt "page2.8"
+msgid "「......Leysritt.」"
+msgstr "「......Leysritt.」"
+
+#. ses: HMAID3_RIZ_0750  (Leysritt)
+#: 花札-normalメイド3.ks:89
+msgctxt "page2.9"
+msgid "「Yeah. Let's punish him, lots.」"
+msgstr "「Evet. Onu bir güzel cezalandıralım.」"
+

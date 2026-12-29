@@ -1,0 +1,450 @@
+# Fate/hollow ataraxia - 学校・2日目-23.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 学校・2日目-23.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 学校・2日目-23.ks:5
+msgctxt "page0.0"
+msgid "[line len=3]It's a holiday, and there are few people at school."
+msgstr "[line len=3]Tatil günü, okulda pek kimse yok."
+
+#: 学校・2日目-23.ks:6
+msgctxt "page0.1"
+msgid "A \"Fa\" from the wind music club, mixing with the other wind instruments, vaguely reaches my ears..."
+msgstr "Bando kulübünden gelen bir “Fa” sesi, diğer üflemelilere karışarak belli belirsiz kulağıma çalınıyor..."
+
+#. ses: SCH0223_SHI_00d05  (Shirou)
+#: 学校・2日目-23.ks:13
+msgctxt "page1.0"
+msgid "“[line len=3]What the heck?”"
+msgstr "“[line len=3]Ne oluyor be?”"
+
+#: 学校・2日目-23.ks:15
+msgctxt "page1.1"
+msgid "This rough, almost beastlike way of running[line len=3]"
+msgstr "Bu kaba, neredeyse hayvani koşu tarzı[line len=3]"
+
+#. ses: SCH0223_MAK_00d06  (Makidera)
+#: 学校・2日目-23.ks:30
+msgctxt "page2.0"
+msgid "“Ouch! Hey you, watch where you're going!”"
+msgstr "“Ay! Hey sen, önüne bak!”"
+
+#. ses: SCH0223_SHI_00d07  (Shirou)
+#: 学校・2日目-23.ks:32
+msgctxt "page2.1"
+msgid "“That's my line. Is that what you say after jumping out at me all of a sudden!?”"
+msgstr "“Onu ben söyleyeceğim. Birden üstüme atlayan sensin, bir de böyle mi diyorsun!?”"
+
+#. ses: SCH0223_MAK_00d08  (Makidera)
+#: 学校・2日目-23.ks:35
+msgctxt "page2.2"
+msgid "“Well you shouldn't be spacing out like that, Emiya![line len=3][waitvoice time=3600][chgfg time=200 storage=蒔寺制服02a(近) textoff=0]Geh.”"
+msgstr "“O zaman sen de öyle dalgın dalgın durmasaydın, Emiya![line len=3][waitvoice time=3600][chgfg time=200 storage=蒔寺制服02a(近) textoff=0]Ööğ.”"
+
+#: 学校・2日目-23.ks:39
+msgctxt "page2.3"
+msgid "The self-proclaimed \"Fuyuki's black panther\" stood up ahead of me."
+msgstr "Kendini “Fuyuki'nin kara panteri” ilan eden kişi karşımda dikiliyordu."
+
+#: 学校・2日目-23.ks:40
+msgctxt "page2.4"
+msgid "It was an abrupt greeting from Makidera Kaede of the track and field club."
+msgstr "Atletizm kulübünden Makidera Kaede'den beklenen ani bir selamlamaydı."
+
+#. ses: SCH0223_SHI_00d09  (Shirou)
+#: 学校・2日目-23.ks:46
+msgctxt "page3.0"
+msgid "“Oh, it's just you, Makidera. Look ahead in life... I mean, running.”"
+msgstr "“Ha, sen miydin Makidera. Hayatta önüne bak... yani koşarken demek istedim.”"
+
+#. ses: SCH0223_MAK_00d0a  (Makidera)
+#: 学校・2日目-23.ks:49
+msgctxt "page3.1"
+msgid "“Sure, looking ahead is what I always do. But had you been looking too, wouldn't you have been able to dodge that one?”"
+msgstr "“Tabii, ben hep önüme bakarım. Ama sen de bakıyor olsaydın, bunu savuşturabilirdin, öyle değil mi?”"
+
+#. ses: SCH0223_SHI_00d0b  (Shirou)
+#: 学校・2日目-23.ks:51
+msgctxt "page3.2"
+msgid "“What do you think people are, anyway[line len=3]ow...”"
+msgstr "“Sen insanı ne sanıyorsun[line len=3]ah...”"
+
+#: 学校・2日目-23.ks:52
+msgctxt "page3.3"
+msgid "My body shamefully falls back to the ground."
+msgstr "Bedenim utanç içinde yeniden yere seriliyor."
+
+#: 学校・2日目-23.ks:53
+msgctxt "page3.4"
+msgid "Being looked down on by Makidera, there's no end to my humiliation."
+msgstr "Makidera'nın bana tepeden bakması... rezilliğimin sonu yok."
+
+#. ses: SCH0223_MAK_00d0c  (Makidera)
+#: 学校・2日目-23.ks:59
+msgctxt "page4.0"
+msgid "“Geez, Emiya. What if I fell in love with you like this?”"
+msgstr "“Of ya, Emiya. Bu halinle sana aşık olursam ne yapacaksın?”"
+
+#. ses: SCH0223_SHI_00d0d  (Shirou)
+#: 学校・2日目-23.ks:61
+msgctxt "page4.1"
+msgid "“Say what?”"
+msgstr "“Ne dedin?”"
+
+#. ses: SCH0223_MAK_00d0e  (Makidera)
+#: 学校・2日目-23.ks:64
+msgctxt "page4.2"
+msgid "“...Just kidding. Well, it's not like you'd get hurt.”"
+msgstr "“...Şaka yaptım. Neyse, sen kolay kolay sakatlanmazsın zaten.”"
+
+#: 学校・2日目-23.ks:65
+msgctxt "page4.3"
+msgid "Makidera, the track and field ace, is even tougher than me."
+msgstr "Atletizm takımının yıldızı Makidera benden bile dayanıklı."
+
+#: 学校・2日目-23.ks:66
+msgctxt "page4.4"
+msgid "At first glance, she looks like she's lively as ever, but... she's the type who'd try to hide her injuries anyway."
+msgstr "İlk bakışta her zamanki gibi enerjik görünüyor ama... yaralansa bile saklamaya çalışacak tiplerden o."
+
+#. ses: SCH0223_SHI_00d0f  (Shirou)
+#: 学校・2日目-23.ks:70
+msgctxt "page5.0"
+msgid "“Did you hit or twist anything? It's an important season...”"
+msgstr "“Bir yerini vurdun mu, burktun mu? Kritik bir mevsimdesin...”"
+
+#. ses: SCH0223_MAK_00d10  (Makidera)
+#: 学校・2日目-23.ks:73
+msgctxt "page5.1"
+msgid "“Uh-oh, Emiya's worried about me... I'm totally fine.[waitvoice time=7500][chgfg storage=蒔寺制服03a(中) time=300 textoff=0] Come on[line len=3]”"
+msgstr "“Vay, Emiya benim için endişeleniyor... Ben gayet iyiyim.[waitvoice time=7500][chgfg storage=蒔寺制服03a(中) time=300 textoff=0] Hadi[line len=3]”"
+
+#: 学校・2日目-23.ks:74
+msgctxt "page5.2"
+msgid "I guess she felt bad for me lying on the floor like this, so she offers me a hand."
+msgstr "Böyle yerde yatmama acımış olacak ki bana elini uzatıyor."
+
+#: 学校・2日目-23.ks:78
+msgctxt "page6.0"
+msgid "As I try to get up on my own[se storage=se370.wav][line len=3]my finger catches on a thin chain."
+msgstr "Kendi başıma kalkmaya çalışırken[se storage=se370.wav][line len=3]parmağım ince bir zincire takılıyor."
+
+#. ses: SCH0223_SHI_00d11  (Shirou)
+#: 学校・2日目-23.ks:80
+msgctxt "page6.1"
+msgid "“Huh?”"
+msgstr "“Ha?”"
+
+#: 学校・2日目-23.ks:85
+msgctxt "page7.0"
+msgid "It's Tohsaka's pendant that I've been keeping in my pocket."
+msgstr "Cebimde taşıdığım Tohsaka'nın kolyesi."
+
+#: 学校・2日目-23.ks:86
+msgctxt "page7.1"
+msgid "I try to put it away quickly, but still receive an odd stare."
+msgstr "Hemen saklamaya çalışıyorum ama yine de tuhaf bir bakışa maruz kalıyorum."
+
+#. ses: SCH0223_SHI_00d12  (Shirou)
+#: 学校・2日目-23.ks:92
+msgctxt "page8.0"
+msgid "“Makidera, this is...”"
+msgstr "“Makidera, bu...”"
+
+#: 学校・2日目-23.ks:93
+msgctxt "page8.1"
+msgid "I bet this kind of jewelry doesn't fit my image."
+msgstr "Eminim bu tür bir takı benim imajıma hiç uymuyordur."
+
+#: 学校・2日目-23.ks:94
+msgctxt "page8.2"
+msgid "However, she isn't looking at it in an ordinary way."
+msgstr "Ama ona sıradan bir bakışla bakmıyor."
+
+#. ses: SCH0223_MAK_00d13  (Makidera)
+#: 学校・2日目-23.ks:100
+msgctxt "page9.0"
+msgid "“That's the same one Tohsaka has."
+msgstr "“Bu Tohsaka'dakinin aynısı."
+
+#. ses: SCH0223_MAK_00d14  (Makidera)
+#: 学校・2日目-23.ks:102
+msgctxt "page9.1"
+msgid "[line len=3]Why do you have it?”"
+msgstr "[line len=3]Sende ne işi var?”"
+
+#. ses: SCH0223_SHI_00d15  (Shirou)
+#: 学校・2日目-23.ks:104
+msgctxt "page9.2"
+msgid "“Uh... Oh, this? It's a long story.”"
+msgstr "“Şey... Ha, bu mu? Uzun hikaye.”"
+
+#: 学校・2日目-23.ks:105
+msgctxt "page9.3"
+msgid "Not as long as it is absurd, and I can't talk about the details."
+msgstr "Uzun olmasından çok saçma, üstelik ayrıntılarını da anlatamam."
+
+#: 学校・2日目-23.ks:106
+msgctxt "page9.4"
+msgid "\"It's my dad's memento that's been passed to me. The design is just a coincidence\"[line len=3]Maybe I should make up some story like that right now?"
+msgstr "“Babamın bana kalan hatırası. Tasarımı da tesadüf”[line len=3]diye o anda bir hikaye mi uydursam?"
+
+#. ses: SCH0223_MAK_00d16  (Makidera)
+#: 学校・2日目-23.ks:112
+msgctxt "page10.0"
+msgid "“Could it be that... Emiya, you...”"
+msgstr "“Yoksa... Emiya, sen...”"
+
+#. ses: SCH0223_SHI_00d17  (Shirou)
+#: 学校・2日目-23.ks:114
+msgctxt "page10.1"
+msgid "“It's not like I stole it, she has the same one with her right now.”"
+msgstr "“Çalmış falan değilim, aynısı şu anda onda da var.”"
+
+#. ses: SCH0223_MAK_00d18  (Makidera)
+#: 学校・2日目-23.ks:117
+msgctxt "page10.2"
+msgid "“Oh, so it's a pair... I see... hmmm...”"
+msgstr "“Haa, demek çift takımı... Anladım... hımmm...”"
+
+#: 学校・2日目-23.ks:118
+msgctxt "page10.3"
+msgid "Makidera's laughing in a oddly excited way."
+msgstr "Makidera tuhaf bir heyecanla gülüyor."
+
+#: 学校・2日目-23.ks:119
+msgctxt "page10.4"
+msgid "Rather, it's as if she's about to say how incredibly suspicious it is that Tohsaka and I have matching pendants."
+msgstr "Daha doğrusu, Tohsaka'yla benim aynı kolyeden takmamızın ne kadar inanılmaz şüpheli olduğunu söyleyecekmiş gibi bir hali var."
+
+#. ses: SCH0223_MAK_00d19  (Makidera)
+#: 学校・2日目-23.ks:125
+msgctxt "page11.0"
+msgid "“Heh, I shouldn't underestimate you.”"
+msgstr "“Heh, seni hafife almamalıymışım.”"
+
+#. ses: SCH0223_SHI_00d1a  (Shirou)
+#: 学校・2日目-23.ks:127
+msgctxt "page11.1"
+msgid "“...Hey, what are you scheming?”"
+msgstr "“...Hey, ne tezgahlıyorsun?”"
+
+#. ses: SCH0223_MAK_00d1b  (Makidera)
+#: 学校・2日目-23.ks:130
+msgctxt "page11.2"
+msgid "“I see, Emiya and Tohsaka, matching jewelry... hehehe.”"
+msgstr "“Anlıyorum, Emiya'yla Tohsaka, takım takı... hehehe.”"
+
+#: 学校・2日目-23.ks:134
+msgctxt "page12.0"
+msgid "A violent scheme is brewing inside the Black Panther."
+msgstr "Kara Panter'in içinde vahşi bir plan kaynıyor."
+
+#: 学校・2日目-23.ks:135
+msgctxt "page12.1"
+msgid "Emiya and Tohsaka have matching pendants."
+msgstr "Emiya'yla Tohsaka'nın aynı kolyeleri var."
+
+#: 学校・2日目-23.ks:136
+msgctxt "page12.2"
+msgid "If this rumor were to spread, who knows what kind of disaster it could cause among Homurahara's male population!"
+msgstr "Bu dedikodu yayılırsa Homurahara'nın erkek nüfusu arasında nasıl bir felakete yol açacağı belli olmaz!"
+
+#: 学校・2日目-23.ks:138
+msgctxt "page12.3"
+msgid "A drop of cold sweat runs down my forehead."
+msgstr "Alnımdan bir damla soğuk ter süzülüyor."
+
+#: 学校・2日目-23.ks:139
+msgctxt "page12.4"
+msgid "There's a heavy feeling in my stomach."
+msgstr "Mideme bir ağırlık çöküyor."
+
+#. ses: SCH0223_MAK_00d1c  (Makidera)
+#: 学校・2日目-23.ks:145
+msgctxt "page13.0"
+msgid "“Come on, Emiya. With a strong fighting spirit, you can take down all your enemies! Um, hey, I know! If you want, I can just pretend I never saw it!”"
+msgstr "“Hadi ama Emiya. Güçlü bir dövüş ruhuyla bütün düşmanlarını yere serebilirsin! Aa, buldum! İstersen hiç görmemiş gibi yaparım!”"
+
+#. ses: SCH0223_SHI_00d1d  (Shirou)
+#: 学校・2日目-23.ks:147
+msgctxt "page13.1"
+msgid "“...Makidera... What's the bribe going to be? A crepe? Or will it be a sundae?”"
+msgstr "“...Makidera... Rüşvet ne olacak? Krep mi? Yoksa sundae mi?”"
+
+#. ses: SCH0223_MAK_00d1e  (Makidera)
+#: 学校・2日目-23.ks:152
+msgctxt "page14.0"
+msgid "“Na～h, nothing like that."
+msgstr "“Yok～ be, öyle bir şey değil."
+
+#. ses: SCH0223_MAK_00d1f  (Makidera)
+#: 学校・2日目-23.ks:154
+msgctxt "page14.1"
+msgid "Could you tell me where you bought that pendant?”"
+msgstr "O kolyeyi nereden aldığını söyleyebilir misin?”"
+
+#. ses: SCH0223_SHI_00d20  (Shirou)
+#: 学校・2日目-23.ks:156
+msgctxt "page14.2"
+msgid "“Huh? And what would you do if I did?”"
+msgstr "“Ha? Söylersem ne yapacaksın?”"
+
+#. ses: SCH0223_MAK_00d21  (Makidera)
+#: 学校・2日目-23.ks:162
+msgctxt "page15.0"
+msgid "“I-It's no big deal, is it?"
+msgstr "“Ç-Çok da büyük bir şey değil, di mi?"
+
+#. ses: SCH0223_MAK_00d22  (Makidera)
+#: 学校・2日目-23.ks:165
+msgctxt "page15.1"
+msgid "See, that unfashionable design is actually kinda cool, so you know, I kind of want one too and stuff～"
+msgstr "Bak, o modası geçmiş tasarım aslında biraz havalı duruyor, o yüzden hani, ben de bir tane istiyorum falan～"
+
+#. ses: SCH0223_MAK_00d23  (Makidera)
+#: 学校・2日目-23.ks:167
+msgctxt "page15.2"
+msgid "So, what shop did you buy it from? Tell me.”"
+msgstr "Eee, hangi dükkandan aldın? Söylesene.”"
+
+#. ses: SCH0223_SHI_00d24  (Shirou)
+#: 学校・2日目-23.ks:171
+msgctxt "page16.0"
+msgid "“...Sorry, I don't know either.”"
+msgstr "“...Üzgünüm, ben de bilmiyorum.”"
+
+#: 学校・2日目-23.ks:173
+msgctxt "page16.1"
+msgid "It's not like I'm lying this time, that's just all I can answer."
+msgstr "Bu sefer yalan söylemiyorum, verebileceğim tek cevap bu."
+
+#: 学校・2日目-23.ks:174
+msgctxt "page16.2"
+msgid "Tohsaka didn't buy hers as well. It was passed down to her through generations of ancestors after all."
+msgstr "Tohsaka da kendininkini satın almadı. Sonuçta ona atalarından nesilden nesile miras kaldı."
+
+#: 学校・2日目-23.ks:175
+msgctxt "page16.3"
+msgid "It's probably not the kind of thing you can just buy somewhere."
+msgstr "Bir yerden öylece alınabilecek türden bir şey değildir herhalde."
+
+#. ses: SCH0223_MAK_00d25  (Makidera)
+#: 学校・2日目-23.ks:181
+msgctxt "page17.0"
+msgid "“...Could it be, Emiya...”"
+msgstr "“...Yoksa Emiya...”"
+
+#. ses: SCH0223_SHI_00d26  (Shirou)
+#: 学校・2日目-23.ks:183
+msgctxt "page17.1"
+msgid "“Yes?”"
+msgstr "“Efendim?”"
+
+#. ses: SCH0223_MAK_00d27  (Makidera)
+#: 学校・2日目-23.ks:186
+msgctxt "page17.2"
+msgid "“It's not that you gave a gift, rather, you received one?”"
+msgstr "“Sen hediye vermedin de, hediye sen mi aldın?”"
+
+#. ses: SCH0223_SHI_00d28  (Shirou)
+#: 学校・2日目-23.ks:188
+msgctxt "page17.3"
+msgid "“Yeah, so please leave it at that.”"
+msgstr "“Evet, o yüzden lütfen bu kadarında bırak.”"
+
+#: 学校・2日目-23.ks:189
+msgctxt "page17.4"
+msgid "\"And before I realized it, there were two of them.\" Doesn't this story seem even stranger in reality[line len=3]?"
+msgstr "“Bir de fark etmeden iki tane olmuştu.” Bu hikaye gerçekte daha da tuhaf gelmiyor mu[line len=3]?"
+
+#: 学校・2日目-23.ks:198
+msgctxt "page18.0"
+msgid "Ouch!"
+msgstr "Ah!"
+
+#: 学校・2日目-23.ks:199
+msgctxt "page18.1"
+msgid "This time, it's no accident. That's an attack!"
+msgstr "Bu sefer kaza değil. Bu bir saldırı!"
+
+#. ses: SCH0223_SHI_00d29  (Shirou)
+#: 学校・2日目-23.ks:206
+msgctxt "page19.0"
+msgid "“H-Hey, what was that for!”"
+msgstr "“H-Hey, o ne içindi!”"
+
+#. ses: SCH0223_MAK_00d2a  (Makidera)
+#: 学校・2日目-23.ks:209
+msgctxt "page19.1"
+msgid "“T-This guy! I'll kill,[waitvoice time=3100][shock vmax=20 time=300 count=-3] definitely kill you!”"
+msgstr "“B-Bu herif! Öldüreceğim,[waitvoice time=3100][shock vmax=20 time=300 count=-3] seni kesin öldüreceğim!”"
+
+#. ses: SCH0223_SHI_00d2b  (Shirou)
+#: 学校・2日目-23.ks:211
+msgctxt "page19.2"
+msgid "“What do you mean, \"kill\"!? Don't think a guy would just quietly let himself be killed for a second or third time!”"
+msgstr "“Ne demek “öldüreceğim”!? Bir adamın ikinci ya da üçüncü kez uslu uslu öldürülmeyi bekleyeceğini sanma!”"
+
+#. ses: SCH0223_MAK_00d2c  (Makidera)
+#: 学校・2日目-23.ks:214
+msgctxt "page19.3"
+msgid "“Shut[shock vmax=20 time=300 count=-4] up!"
+msgstr "“Kes[shock vmax=20 time=300 count=-4] sesini!"
+
+#. ses: SCH0223_MAK_00d2d  (Makidera)
+#: 学校・2日目-23.ks:216
+msgctxt "page19.4"
+msgid "You unworthy man, getting such a precious gift from Tohsaka! I will hereby carry out the punishment in heaven's stead! DIE～!”"
+msgstr "Seni değersiz herif, Tohsaka'dan böyle kıymetli bir hediye almışsın! Gökler adına cezanı ben keseceğim! GEBER～!”"
+
+#: 学校・2日目-23.ks:221
+msgctxt "page20.0"
+msgid "Getting a challenge like this in the hallway on a day off, what the...!"
+msgstr "Tatil günü koridorda böyle bir meydan okumayla karşılaşmak, ne alaka ya...!"
+
+#: 学校・2日目-23.ks:222
+msgctxt "page20.1"
+msgid "Why on Earth would she get so mad about Tohsaka's pendant!?"
+msgstr "Allah aşkına, Tohsaka'nın kolyesine neden bu kadar kızsın ki!?"
+
+#: 学校・2日目-23.ks:225
+msgctxt "page20.2"
+msgid "I've no idea, but I need a defense plan, quick[line len=3]"
+msgstr "Hiçbir fikrim yok ama acilen bir savunma planı lazım[line len=3]"
+
+#. ses: SCH0223_MAK_00d2e  (Makidera)
+#: 学校・2日目-23.ks:229
+msgctxt "page21.0"
+msgid "“You won't get away, Emiyaaaaa!!”"
+msgstr "“Kaçamazsın, Emiyaaaaa!!”"
+
+#. ses: SCH0223_SHI_00d2f  (Shirou)
+#: 学校・2日目-23.ks:231
+msgctxt "page21.1"
+msgid "“Gah![waitvoice time=900][shock vmax=20 time=800 count=-12] Stop screwing arooooound!! Ah, I get it, just a minute ago it was your head you hit instead of your foot, right!?”"
+msgstr "“Gah![waitvoice time=900][shock vmax=20 time=800 count=-12] Saçmalamayı keeees!! Ha, anladım, az önce ayağını değil kafanı çarptın, değil mi!?”"
+
+#. ses: SCH0223_MAK_00d30  (Makidera)
+#: 学校・2日目-23.ks:233
+msgctxt "page21.2"
+msgid "“Grrrr! Soon you'll be beaten, and I'll get XP and a rare artifact!”"
+msgstr "“Grrrr! Birazdan haklanacaksın, ben de XP ile nadir bir eser kazanacağım!”"
+
+#: 学校・2日目-23.ks:237
+msgctxt "page22.0"
+msgid "The Black Panther of Homurahara is gaining ground."
+msgstr "Homurahara'nın Kara Panteri arayı kapatıyor."
+
+#: 学校・2日目-23.ks:238
+msgctxt "page22.1"
+msgid "...Ugh... Let's get out of here at full speed before I find out the origin of that nickname..."
+msgstr "...Ugh... O lakabın nereden geldiğini öğrenmeden tabanları yağlayalım..."
+

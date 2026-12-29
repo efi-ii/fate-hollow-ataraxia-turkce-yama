@@ -1,0 +1,477 @@
+# Fate/hollow ataraxia - 衛宮邸・3日目-17.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・3日目-17.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・3日目-17.ks:5
+msgctxt "page0.0"
+msgid "As I casually look around the courtyard, I notice that there are quite a lot of tree leaves scattered around."
+msgstr "Avluya şöyle bir göz atarken etrafa epey ağaç yaprağı saçılmış olduğunu fark ediyorum."
+
+#: 衛宮邸・3日目-17.ks:6
+msgctxt "page0.1"
+msgid "I've got some time, I guess I'll clean up a bit."
+msgstr "Biraz vaktim var, biraz temizleyeyim bari."
+
+#: 衛宮邸・3日目-17.ks:7
+msgctxt "page0.2"
+msgid "There's no wind or anything to scatter the pile, so it should go quickly."
+msgstr "Yığını dağıtacak rüzgar falan yok, o yüzden çabuk biter."
+
+#. ses: EMI0317_SAV_0394b  (Saber)
+#: 衛宮邸・3日目-17.ks:10
+msgctxt "page0.3"
+msgid "“Shirou, what are you doing?”"
+msgstr "“Shirou, ne yapıyorsun?”"
+
+#: 衛宮邸・3日目-17.ks:17
+msgctxt "page1.0"
+msgid "I look over my shoulder towards the voice, and see Saber, who must have come around from the entranceway."
+msgstr "Sesin geldiği yöne omzumun üstünden bakınca, giriş tarafından dolanıp gelmiş olması gereken Saber'ı görüyorum."
+
+#. ses: EMI0317_SHI_0394c  (Shirou)
+#: 衛宮邸・3日目-17.ks:19
+msgctxt "page1.1"
+msgid "“Saber? As you can see, I'm just cleaning the yard.”"
+msgstr "“Saber? Gördüğün gibi bahçeyi temizliyorum.”"
+
+#: 衛宮邸・3日目-17.ks:20
+msgctxt "page1.2"
+msgid "I lift the broom to reinforce my point."
+msgstr "Sözümü pekiştirmek için süpürgeyi kaldırıyorum."
+
+#: 衛宮邸・3日目-17.ks:21
+msgctxt "page1.3"
+msgid "She looks at the leaves piling up and breathes out a sigh."
+msgstr "Biriken yapraklara bakıp iç çekiyor."
+
+#. ses: EMI0317_SAV_0394d  (Saber)
+#: 衛宮邸・3日目-17.ks:27
+msgctxt "page2.0"
+msgid "“This looks to be a lot of work for one person. Why could you not ask someone for help?”"
+msgstr "“Tek kişi için epey iş gibi görünüyor. Neden birinden yardım istemedin?”"
+
+#. ses: EMI0317_SHI_0394e  (Shirou)
+#: 衛宮邸・3日目-17.ks:29
+msgctxt "page2.1"
+msgid "“Eh...? Uh, well. I thought I'd just clean it up by myself.”"
+msgstr "“Ha...? Şey, kendim temizleyiveririm dedim.”"
+
+#. ses: EMI0317_SAV_0394f  (Saber)
+#: 衛宮邸・3日目-17.ks:35
+msgctxt "page3.0"
+msgid "“Shirou. When there are two people, the job gets done faster and the amount of effort needed from each person decreases. We all live under the same roof, all you need to do is ask.”"
+msgstr "“Shirou. İki kişi olunca iş daha çabuk biter ve her birinin harcaması gereken emek azalır. Hepimiz aynı çatı altında yaşıyoruz, tek yapman gereken istemek.”"
+
+#: 衛宮邸・3日目-17.ks:36
+msgctxt "page3.1"
+msgid "While I'm still standing there in a daze, Saber snatches the broom out of my hands."
+msgstr "Ben hala orada afallamış dururken Saber süpürgeyi elimden kapıyor."
+
+#. ses: EMI0317_SHI_03950  (Shirou)
+#: 衛宮邸・3日目-17.ks:38
+msgctxt "page3.2"
+msgid "“Well, that's true, but...”"
+msgstr "“Doğru ama...”"
+
+#. ses: EMI0317_SAV_03951  (Saber)
+#: 衛宮邸・3日目-17.ks:44
+msgctxt "page4.0"
+msgid "“Listen, Shirou, it is not a bad thing to ask for help. If you have a pair of hands available, is it not natural to use them?”"
+msgstr "“Dinle Shirou, yardım istemek kötü bir şey değildir. Elde bir çift boş el varsa onları kullanmak doğal değil midir?”"
+
+#: 衛宮邸・3日目-17.ks:45
+msgctxt "page4.1"
+msgid "She thrusts the broom's handle right at my face."
+msgstr "Süpürge sapını doğrudan yüzüme uzatıyor."
+
+#. ses: EMI0317_SHI_03952  (Shirou)
+#: 衛宮邸・3日目-17.ks:49
+msgctxt "page5.0"
+msgid "“Uh, okay. I'll keep that in mind.”"
+msgstr "“Şey, peki. Bunu aklımda tutarım.”"
+
+#. ses: EMI0317_SAV_03953  (Saber)
+#: 衛宮邸・3日目-17.ks:55
+msgctxt "page6.0"
+msgid "“[line len=3]Mmph... Very well, let us be positive and get right to it.”"
+msgstr "“[line len=3]Mmf... Pekala, olumlu düşünelim ve hemen işe koyulalım.”"
+
+#: 衛宮邸・3日目-17.ks:56
+msgctxt "page6.1"
+msgid "Saying that, she helped me as if it was the natural thing to do."
+msgstr "Bunu söyleyip sanki dünyanın en doğal şeyiymiş gibi bana yardım etti."
+
+#: 衛宮邸・3日目-17.ks:59
+msgctxt "page7.0"
+msgid "...Saber sure is a hard worker."
+msgstr "...Saber cidden çalışkanmış."
+
+#: 衛宮邸・3日目-17.ks:60
+msgctxt "page7.1"
+msgid "The plan was to just quickly go through the yard,[sestop time=1000 nowait=true] drag out the bike trailer, then pile up all the leaves and dead wood on top of it."
+msgstr "Plan bahçeyi çabucak bir dolaşmak,[sestop time=1000 nowait=true] bisiklet römorkunu çıkarmak, sonra da bütün yaprakları ve kuru dalları üstüne yığmaktı."
+
+#: 衛宮邸・3日目-17.ks:61
+msgctxt "page7.2"
+msgid "As we went around the yard, the trailer soon filled up."
+msgstr "Bahçeyi dolaştıkça römork kısa sürede doldu."
+
+#. ses: EMI0317_SAV_03954  (Saber)
+#: 衛宮邸・3日目-17.ks:68
+msgctxt "page8.0"
+msgid "“Shirou, what shall we do with all these leaves?”"
+msgstr "“Shirou, bütün bu yaprakları ne yapacağız?”"
+
+#. ses: EMI0317_SHI_03955  (Shirou)
+#: 衛宮邸・3日目-17.ks:70
+msgctxt "page8.1"
+msgid "“Usually, we'd take them out with the burnable waste.”"
+msgstr "“Normalde yanabilir çöple birlikte atardık.”"
+
+#: 衛宮邸・3日目-17.ks:71
+msgctxt "page8.2"
+msgid "But since there's so many of them this time, there's something I want to try instead."
+msgstr "Ama bu sefer o kadar çok ki onun yerine denemek istediğim bir şey var."
+
+#. ses: EMI0317_SAV_03956  (Saber)
+#: 衛宮邸・3日目-17.ks:75
+msgctxt "page9.0"
+msgid "“What do you mean, usually?”"
+msgstr "“Normalde mi? Ne demek istiyorsun?”"
+
+#. ses: EMI0317_SHI_03957  (Shirou)
+#: 衛宮邸・3日目-17.ks:77
+msgctxt "page9.1"
+msgid "“Oh, we still have time, so let's make a bonfire or something.”"
+msgstr "“Vaktimiz var, bir ateş falan yakalım.”"
+
+#. ses: EMI0317_SAV_03958  (Saber)
+#: 衛宮邸・3日目-17.ks:79
+msgctxt "page9.2"
+msgid "“Bonfire, you say?”"
+msgstr "“Ateş mi diyorsun?”"
+
+#. ses: EMI0317_SHI_03959  (Shirou)
+#: 衛宮邸・3日目-17.ks:81
+msgctxt "page9.3"
+msgid "“Yeah. Seeing how much effort went into collecting them, we might as well put them to good use."
+msgstr "“Evet. Bunları toplamak için bu kadar emek harcadık, bari iyi bir işe yarasınlar."
+
+#. ses: EMI0317_SHI_0395a  (Shirou)
+#: 衛宮邸・3日目-17.ks:83
+msgctxt "page9.4"
+msgid "And I have an idea how to do just that.”"
+msgstr "Bunu nasıl yapacağıma dair de bir fikrim var.”"
+
+#: 衛宮邸・3日目-17.ks:84
+msgctxt "page9.5"
+msgid "I show her the bag I brought from the kitchen."
+msgstr "Mutfaktan getirdiğim torbayı ona gösteriyorum."
+
+#. ses: EMI0317_SAV_0395b  (Saber)
+#: 衛宮邸・3日目-17.ks:90
+msgctxt "page10.0"
+msgid "“? What would that be...?”"
+msgstr "“? Bu da ne...?”"
+
+#. ses: EMI0317_SHI_0395c  (Shirou)
+#: 衛宮邸・3日目-17.ks:92
+msgctxt "page10.1"
+msgid "“Sweet potatoes. Baking them in a bonfire and then eating them is a national tradition.”"
+msgstr "“Tatlı patates. Ateşte pişirip yemek milli bir gelenektir.”"
+
+#. ses: EMI0317_SAV_0395d  (Saber)
+#: 衛宮邸・3日目-17.ks:96
+msgctxt "page10.2"
+msgid "“Tradition?”"
+msgstr "“Gelenek mi?”"
+
+#: 衛宮邸・3日目-17.ks:97
+msgctxt "page10.3"
+msgid "Well, that's probably an exaggeration, but you could say it's part of the culture, at least."
+msgstr "Neyse, herhalde biraz abartı ama en azından kültürün bir parçası denebilir."
+
+#: 衛宮邸・3日目-17.ks:102
+msgctxt "page11.0"
+msgid "Wrapping the potatoes in aluminum foil, I bury them under the leaves and ignite the whole pile."
+msgstr "Patatesleri alüminyum folyoya sarıp yaprakların altına gömüyorum ve bütün yığını ateşe veriyorum."
+
+#: 衛宮邸・3日目-17.ks:104
+msgctxt "page11.1"
+msgid "It hasn't rained recently, the wood is dry, and the fire grows nicely."
+msgstr "Son zamanlarda yağmur yağmadı, odun kuru, ateş güzelce büyüyor."
+
+#. ses: EMI0317_SAV_0395e  (Saber)
+#: 衛宮邸・3日目-17.ks:110
+msgctxt "page12.0"
+msgid "“You seem to be quite adept at this. Is this something you do often?”"
+msgstr "“Bu işte epey maharetli görünüyorsun. Sık sık yaptığın bir şey mi?”"
+
+#. ses: EMI0317_SHI_0395f  (Shirou)
+#: 衛宮邸・3日目-17.ks:112
+msgctxt "page12.1"
+msgid "“Nah. I make a bonfire maybe once or twice a year.”"
+msgstr "“Yok. Yılda bir iki kez ateş yakarım.”"
+
+#: 衛宮邸・3日目-17.ks:116
+msgctxt "page13.0"
+msgid "Listening to the fire pop and crack, I look to my side and see Saber, her face far more gentle than usual."
+msgstr "Ateşin çıtır çıtır seslerini dinlerken yana bakıyorum ve Saber'ı görüyorum; yüzü her zamankinden çok daha yumuşak."
+
+#. ses: EMI0317_SAV_03960  (Saber)
+#: 衛宮邸・3日目-17.ks:122
+msgctxt "page14.0"
+msgid "“...This sure brings back memories.”"
+msgstr "“...Bu gerçekten anıları geri getiriyor.”"
+
+#. ses: EMI0317_SHI_03961  (Shirou)
+#: 衛宮邸・3日目-17.ks:124
+msgctxt "page14.1"
+msgid "“The bonfire?”"
+msgstr "“Ateş mi?”"
+
+#. ses: EMI0317_SAV_03962  (Saber)
+#: 衛宮邸・3日目-17.ks:130
+msgctxt "page15.0"
+msgid "“Yes. Whether one needed to warm up, cook, or just have some light, the fire was always there."
+msgstr "“Evet. Isınmak, yemek pişirmek ya da sadece ışık almak için olsun, ateş hep oradaydı."
+
+#. ses: EMI0317_SAV_03963  (Saber)
+#: 衛宮邸・3日目-17.ks:132
+msgctxt "page15.1"
+msgid "I do not see it that often here, and thus the nostalgic feeling.”"
+msgstr "Burada o kadar sık görmüyorum, o yüzden bu özlem duygusu.”"
+
+#: 衛宮邸・3日目-17.ks:136
+msgctxt "page16.0"
+msgid "...That's right. Gas and electricity have only been around for about a hundred years and out of all Servants, there's only one that would be used to it that I can think of."
+msgstr "...Doğru ya. Havagazı ve elektrik yaklaşık yüz yıldır var ve bütün Hizmetkarlar arasında ona alışkın olacak tek bir kişi aklıma geliyor."
+
+#. ses: EMI0317_SAV_03964  (Saber)
+#: 衛宮邸・3日目-17.ks:142
+msgctxt "page17.0"
+msgid "“Watching a fire like this is greatly relaxing.”"
+msgstr "“Böyle bir ateşi seyretmek insanı çok rahatlatıyor.”"
+
+#: 衛宮邸・3日目-17.ks:143
+msgctxt "page17.1"
+msgid "What does Saber see on the other side of the flame?"
+msgstr "Saber alevlerin ötesinde ne görüyor?"
+
+#: 衛宮邸・3日目-17.ks:144
+msgctxt "page17.2"
+msgid "Flames are not something that brings pleasant memories to my mind. The image that she sees will be different."
+msgstr "Alevler benim aklıma hoş anılar getiren bir şey değil. Onun gördüğü görüntü farklı olmalı."
+
+#: 衛宮邸・3日目-17.ks:153
+msgctxt "page18.0"
+msgid "The leaves are almost all burned off, and the fire finally subsides."
+msgstr "Yapraklar neredeyse tamamen yandı ve ateş nihayet sönüyor."
+
+#: 衛宮邸・3日目-17.ks:156
+msgctxt "page18.1"
+msgid "Being careful not to disturb the dancing black ash, I dig out the baked potatoes with a stick."
+msgstr "Havada dans eden kara külü karıştırmamaya özen göstererek pişmiş patatesleri bir çubukla çıkarıyorum."
+
+#. ses: EMI0317_SHI_03965  (Shirou)
+#: 衛宮邸・3日目-17.ks:158
+msgctxt "page18.2"
+msgid "“Alright. Should be done by now.”"
+msgstr "“Tamam. Şimdiye pişmiş olmalı.”"
+
+#: 衛宮邸・3日目-17.ks:160
+msgctxt "page18.3"
+msgid "Work gloves on, I brush the soot off and wrap one in a newspaper."
+msgstr "İş eldivenlerim elimde, isleri silkeleyip birini gazeteye sarıyorum."
+
+#: 衛宮邸・3日目-17.ks:161
+msgctxt "page18.4"
+msgid "It hasn't been torn open yet, but the smell already floats up in the air."
+msgstr "Henüz açılmadı ama kokusu çoktan havaya yayılıyor."
+
+#. ses: EMI0317_SHI_03966  (Shirou)
+#: 衛宮邸・3日目-17.ks:165
+msgctxt "page19.0"
+msgid "“Here, Saber, pass. It's hot, be careful.”"
+msgstr "“Al Saber, tut. Sıcak, dikkat et.”"
+
+#: 衛宮邸・3日目-17.ks:166
+msgctxt "page19.1"
+msgid "I toss the first potato to Saber, then dig out the remainder out of the ashes."
+msgstr "İlk patatesi Saber'a atıyorum, sonra kalanları küllerden çıkarıyorum."
+
+#. ses: EMI0317_SAV_03967  (Saber)
+#: 衛宮邸・3日目-17.ks:172
+msgctxt "page20.0"
+msgid "“What about you, Shirou?”"
+msgstr "“Ya sen, Shirou?”"
+
+#. ses: EMI0317_SHI_03968  (Shirou)
+#: 衛宮邸・3日目-17.ks:174
+msgctxt "page20.1"
+msgid "“I need to take the rest out first, then I'll have some. Go ahead, they're best when still hot.”"
+msgstr "“Önce kalanları çıkarmam lazım, sonra ben de yerim. Sen ye, en iyisi sıcakken.”"
+
+#. ses: EMI0317_SAV_03969  (Saber)
+#: 衛宮邸・3日目-17.ks:178
+msgctxt "page20.2"
+msgid "“Right, then...”"
+msgstr "“Peki o halde...”"
+
+#. ses: -  (Saber)
+#: 衛宮邸・3日目-17.ks:185
+msgctxt "page21.0"
+msgid "She takes one bite, and a look of surprise appears on her face.[chgfg time=300 storage=セイバーfd特殊03_焼き芋a頬(中) textoff=0] As she stuffs the rest into her mouth, she nods with satisfaction."
+msgstr "Bir ısırık alıyor ve yüzünde bir şaşkınlık ifadesi beliriyor.[chgfg time=300 storage=セイバーfd特殊03_焼き芋a頬(中) textoff=0] Kalanını ağzına tıkarken memnuniyetle başını sallıyor."
+
+#. ses: EMI0317_SHI_0396a  (Shirou)
+#: 衛宮邸・3日目-17.ks:187
+msgctxt "page21.1"
+msgid "“Is it good?”"
+msgstr "“Güzel mi?”"
+
+#. ses: EMI0317_SAV_0396b  (Saber)
+#: 衛宮邸・3日目-17.ks:197
+msgctxt "page22.0"
+msgid "“Yes, very.”"
+msgstr "“Evet, çok.”"
+
+#: 衛宮邸・3日目-17.ks:199
+msgctxt "page22.1"
+msgid "She looks extremely pleased with it."
+msgstr "Müthiş memnun görünüyor."
+
+#: 衛宮邸・3日目-17.ks:200
+msgctxt "page22.2"
+msgid "Great. She was a lot of help, so let this be a little reward for all the hard work."
+msgstr "Harika. Çok yardımı dokundu, bu da bütün o emeğin küçük bir ödülü olsun."
+
+#. ses: EMI0317_SAV_0396c  (Saber)
+#: 衛宮邸・3日目-17.ks:206
+msgctxt "page23.0"
+msgid "“[line len=3]By the way, Shirou. How did you prepare these potatoes before you baked them?”"
+msgstr "“[line len=3]Bu arada Shirou. Bu patatesleri pişirmeden önce nasıl hazırladın?”"
+
+#. ses: EMI0317_SHI_0396d  (Shirou)
+#: 衛宮邸・3日目-17.ks:210
+msgctxt "page23.1"
+msgid "“Prepare? I just baked them as they were.”"
+msgstr "“Hazırlamak mı? Olduğu gibi pişirdim.”"
+
+#: 衛宮邸・3日目-17.ks:212
+msgctxt "page23.2"
+msgid "I dig the second and third one out before wrapping them in leaflets."
+msgstr "İkinci ve üçüncüyü de çıkarıp el ilanlarına sarıyorum."
+
+#: 衛宮邸・3日目-17.ks:216
+msgctxt "page24.0"
+msgid "When I look up, Saber looks even more mystified than before."
+msgstr "Başımı kaldırdığımda Saber eskisinden de şaşkın görünüyor."
+
+#. ses: EMI0317_SHI_0396e  (Shirou)
+#: 衛宮邸・3日目-17.ks:218
+msgctxt "page24.1"
+msgid "“...What's wrong?”"
+msgstr "“...Ne oldu?”"
+
+#. ses: EMI0317_SAV_0396f  (Saber)
+#: 衛宮邸・3日目-17.ks:224
+msgctxt "page25.0"
+msgid "“Nothing, just that this \"sweet potato\" is so naturally delicious when you simply bake it[line len=3]”"
+msgstr "“Bir şey yok, sadece bu “tatlı patates” öylece pişirince kendiliğinden bu kadar lezzetli oluyor da[line len=3]”"
+
+#. ses: EMI0317_SHI_03970  (Shirou)
+#: 衛宮邸・3日目-17.ks:226
+msgctxt "page25.1"
+msgid "“Well, they do say that a simple recipe brings out the true flavor of the ingredients.”"
+msgstr "“Ee, sade tarif malzemenin asıl tadını ortaya çıkarır derler.”"
+
+#: 衛宮邸・3日目-17.ks:227
+msgctxt "page25.2"
+msgid "The really delicious ones are made with just fire and salt, nothing else."
+msgstr "Asıl lezzetli olanlar sadece ateş ve tuzla yapılır, başka bir şey olmadan."
+
+#. ses: EMI0317_SAV_03971  (Saber)
+#: 衛宮邸・3日目-17.ks:233
+msgctxt "page26.0"
+msgid "“But then... These baked potatoes and that crude cookery... Just what is it that makes them different?”"
+msgstr "“Ama o zaman... Bu fırınlanmış patateslerle o kaba aşçılık... Onları farklı kılan tam olarak nedir?”"
+
+#: 衛宮邸・3日目-17.ks:234
+msgctxt "page26.1"
+msgid "By \"crude cookery,\" I guess she means the dishes of her time."
+msgstr "“Kaba aşçılık” derken sanırım kendi devrinin yemeklerini kastediyor."
+
+#. ses: EMI0317_SHI_03972  (Shirou)
+#: 衛宮邸・3日目-17.ks:236
+msgctxt "page26.2"
+msgid "“If baking them was all you did, which should be just the same, then the difference might be in the ingredients?”"
+msgstr "“Yaptığın sadece pişirmekse, bu da aynı olmalı, o zaman fark belki malzemededir?”"
+
+#. ses: EMI0317_SAV_03973  (Saber)
+#: 衛宮邸・3日目-17.ks:242
+msgctxt "page27.0"
+msgid "“...There's just no logic here."
+msgstr "“...Burada mantık yok."
+
+#. ses: EMI0317_SAV_03974  (Saber)
+#: 衛宮邸・3日目-17.ks:244
+msgctxt "page27.1"
+msgid "If we could only taste it back then, we could have still fought[line len=3]”"
+msgstr "Keşke o zamanlar bunu tadabilseydik, hala savaşabilirdik[line len=3]”"
+
+#: 衛宮邸・3日目-17.ks:245
+msgctxt "page27.2"
+msgid "What is it that she sees on the other side of the potato? Greater than the emotions that the flames have stirred, could it be regret[line len=3]?"
+msgstr "Patatesin ötesinde ne görüyor acaba? Alevlerin uyandırdığı duygulardan daha büyük olarak, bu pişmanlık olabilir mi[line len=3]?"
+
+#: 衛宮邸・3日目-17.ks:250
+msgctxt "page27.3"
+msgid "Well, continuing to eat that sweet potato in the meantime is very much like Saber."
+msgstr "Neyse, bu arada o tatlı patatesi yemeye devam etmesi tam Saber'lık."
+
+#. ses: EMI0317_SHI_03975  (Shirou)
+#: 衛宮邸・3日目-17.ks:254
+msgctxt "page28.0"
+msgid "“Food grudges sure are scary.”"
+msgstr "“Yemek konusundaki kinler cidden korkutucuymuş.”"
+
+#. ses: EMI0317_SAV_03976  (Saber)
+#: 衛宮邸・3日目-17.ks:258
+msgctxt "page28.1"
+msgid "“Did you say something, Shirou?”"
+msgstr "“Bir şey mi dedin, Shirou?”"
+
+#. ses: EMI0317_SHI_03977  (Shirou)
+#: 衛宮邸・3日目-17.ks:260
+msgctxt "page28.2"
+msgid "“Nope, not a thing.”"
+msgstr "“Yok, hiçbir şey.”"
+
+#: 衛宮邸・3日目-17.ks:265
+msgctxt "page29.0"
+msgid "And so, we stayed there until sunset."
+msgstr "Böylece gün batana kadar orada kaldık."
+
+#: 衛宮邸・3日目-17.ks:267
+msgctxt "page29.1"
+msgid "...A thin column of smoke rises steadily into the autumn sky."
+msgstr "...İnce bir duman sütunu sonbahar göğüne durmadan yükseliyor."
+
+#: 衛宮邸・3日目-17.ks:268
+msgctxt "page29.2"
+msgid "Nothing to disturb the two of us, just a plain campfire snack."
+msgstr "İkimizi rahatsız edecek hiçbir şey yok, sadece sade bir ateş başı atıştırması."
+
+#: 衛宮邸・3日目-17.ks:269
+msgctxt "page29.3"
+msgid "This scene, gentle in its simplicity, brighter than the strongest summer sunlight, will remain shining in my heart."
+msgstr "Sadeliğiyle yumuşacık, en güçlü yaz güneşinden bile parlak olan bu sahne kalbimde ışıldamaya devam edecek."
+

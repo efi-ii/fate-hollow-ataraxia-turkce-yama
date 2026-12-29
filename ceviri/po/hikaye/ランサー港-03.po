@@ -1,0 +1,384 @@
+# Fate/hollow ataraxia - ランサー港-03.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha ランサー港-03.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ランサー港-03.ks:5
+msgctxt "page0.0"
+msgid "I should really ask for that guy's take on things, after all."
+msgstr "Sonuçta o herifin bu işe nasıl baktığını gerçekten sormam lazım."
+
+#: ランサー港-03.ks:6
+msgctxt "page0.1"
+msgid "He's one of the more warlike Servants."
+msgstr "O, savaşmaya daha düşkün Hizmetkarlardan biri."
+
+#: ランサー港-03.ks:8
+msgctxt "page0.2"
+msgid "He might gladly adapt to this current situation as long as it means he gets to fight."
+msgstr "Dövüşebildiği sürece bu duruma seve seve ayak uydurabilir."
+
+#. ses: LANCR03_RAN_003d0  (Lancer)
+#: ランサー港-03.ks:16
+msgctxt "page1.0"
+msgid "“Huh? Well, if it ain't Saber's master."
+msgstr "“Ha? Vay, Saber'ın efendisi değil mi bu?"
+
+#. ses: LANCR03_RAN_003d1  (Lancer)
+#: ランサー港-03.ks:18
+msgctxt "page1.1"
+msgid "Guess I must've been really out of it. I was wondering who it was for a moment there.”"
+msgstr "Sanırım bayağı dalmışım. Bir an kim olduğunu çıkaramadım.”"
+
+#: ランサー港-03.ks:21
+msgctxt "page1.2"
+msgid "How the hell can he call that \"being out of it\"?"
+msgstr "Buna nasıl “dalmak” diyebiliyor ki?"
+
+#: ランサー港-03.ks:22
+msgctxt "page1.3"
+msgid "I was approaching him stealthily from behind, but he noticed me from ten meters away as if it was nothing."
+msgstr "Arkasından sinsice yaklaşıyordum, ama beni on metre öteden hiçbir şey yokmuş gibi fark etti."
+
+#. ses: LANCR03_RAN_003d2  (Lancer)
+#: ランサー港-03.ks:31
+msgctxt "page2.0"
+msgid "“Don't bother trying to impersonate Assassin, it doesn't suit you. And besides, I ain't got nothing to steal. Haven't caught a single one yet.”"
+msgstr "“Assassin taklidi yapmaya hiç kalkma, sana yakışmıyor. Hem çalacak bir şeyim de yok. Daha tek bir tane bile tutmadım.”"
+
+#. ses: LANCR03_RAN_003d3  (Lancer)
+#: ランサー港-03.ks:36
+msgctxt "page3.0"
+msgid "“...No matter what I do, today's catch is gonna be small. Go somewhere else if you're looking for dinner.”"
+msgstr "“...Ne yaparsam yapayım bugünkü av az olacak. Akşam yemeği arıyorsan başka kapıya git.”"
+
+#: ランサー港-03.ks:38
+msgctxt "page3.1"
+msgid "Hmm. His whole body is built for surviving, be it land, sea, or mountains, he'll live as he pleases anywhere. It's unusual to see him come up broke."
+msgstr "Hmm. Bütün vücudu hayatta kalmak için yaratılmış; karada, denizde, dağda, nerede olursa olsun canının istediği gibi yaşar. Eli boş görmek alışılmadık bir şey."
+
+#: ランサー港-03.ks:39
+msgctxt "page3.2"
+msgid "But that's not the issue here."
+msgstr "Ama mesele bu değil."
+
+#. ses: LANCR03_SHI_003d4  (Shirou)
+#: ランサー港-03.ks:43
+msgctxt "page4.0"
+msgid "“Wait, what's this about dinner?”"
+msgstr "“Dur, akşam yemeği de nereden çıktı?”"
+
+#. ses: LANCR03_RAN_003d5  (Lancer)
+#: ランサー港-03.ks:46
+msgctxt "page4.1"
+msgid "“I'm the one stocking your place, that's what. This energetic lady comes by in the evening, asks for some fresh catch, and carries away a bucketful, just like that.”"
+msgstr "“Sizin evin erzakını ben dolduruyorum, ondan. Akşamları enerjik bir hanım uğruyor, taze balık istiyor, koca bir kovayı alıp gidiyor, o kadar.”"
+
+#. ses: LANCR03_SHI_003d6  (Shirou)
+#: ランサー港-03.ks:50
+msgctxt "page5.0"
+msgid "“Urk. S-Sorry for the trouble."
+msgstr "“Urk. Z-Zahmet verdiğimiz için kusura bakma."
+
+#. ses: LANCR03_SHI_003d7  (Shirou)
+#: ランサー港-03.ks:52
+msgctxt "page5.1"
+msgid "...So the cause behind the recent abundance of fish in Fuji-nee's presents was right here all along. It truly is a small world.”"
+msgstr "...Demek Fuji-nee'nin getirdiklerinde son zamanlarda balığın bol olmasının sebebi başından beri buradaymış. Dünya gerçekten küçük.”"
+
+#. ses: LANCR03_RAN_003d8  (Lancer)
+#: ランサー港-03.ks:58
+msgctxt "page6.0"
+msgid "“Mystery of the human world, sure is. Well, that lady is a bundle of mysteries herself."
+msgstr "“İnsan dünyasının sırrı, gerçekten öyle. Gerçi o hanım da baştan aşağı bir sır küpü."
+
+#. ses: LANCR03_RAN_003d9  (Lancer)
+#: ランサー港-03.ks:64
+msgctxt "page6.1"
+msgid "So, if food ain't the reason, what did ya come here for, kid?”"
+msgstr "Ee, mesele yemek değilse niye geldin buraya, evlat?”"
+
+#: ランサー港-03.ks:67
+msgctxt "page7.0"
+msgid "Just as I thought, he's still a Servant no matter what."
+msgstr "Tahmin ettiğim gibi, ne olursa olsun yine bir Hizmetkar."
+
+#: ランサー港-03.ks:68
+msgctxt "page7.1"
+msgid "Seeing that he adapted to the town's life even better than Saber and others, I thought he'd gotten complacent, but I guess not."
+msgstr "Kasaba hayatına Saber ve diğerlerinden bile daha iyi uyum sağladığını görünce gevşediğini sanmıştım, ama galiba öyle değil."
+
+#. ses: LANCR03_SHI_003da  (Shirou)
+#: ランサー港-03.ks:75
+msgctxt "page8.0"
+msgid "“A serious talk, actually, that's what. There's not much point in chatting with you, so I'll keep it short."
+msgstr "“Aslında ciddi bir konuşma için. Seninle gevezelik etmenin pek anlamı yok, o yüzden kısa keseceğim."
+
+#. ses: LANCR03_SHI_003db  (Shirou)
+#: ランサー港-03.ks:77
+msgctxt "page8.1"
+msgid "Lancer. What do you think about the situation right now?”"
+msgstr "Lancer. Şu anki durum hakkında ne düşünüyorsun?”"
+
+#: ランサー港-03.ks:78
+msgctxt "page8.2"
+msgid "Or, to begin with..."
+msgstr "Ya da en baştan sormak gerekirse..."
+
+#. ses: LANCR03_SHI_003dc  (Shirou)
+#: ランサー港-03.ks:80
+msgctxt "page8.3"
+msgid "“Why are you still in this world?”"
+msgstr "“Sen niye hala bu dünyadasın?”"
+
+#: ランサー港-03.ks:88
+msgctxt "page9.0"
+msgid "Lancer is Kotomine's servant."
+msgstr "Lancer, Kotomine'nin hizmetkarı."
+
+#: ランサー港-03.ks:89
+msgctxt "page9.1"
+msgid "But Kotomine Kirei has been dead for over half a year."
+msgstr "Ama Kotomine Kirei yarım yılı aşkın süredir ölü."
+
+#: ランサー港-03.ks:90
+msgctxt "page9.2"
+msgid "Servants cannot exist after losing their Masters. Therefore, just the fact that Lancer is still here is highly unusual."
+msgstr "Hizmetkarlar Efendilerini kaybettikten sonra var olamaz. Dolayısıyla Lancer'ın hala burada olması bile başlı başına çok tuhaf."
+
+#. ses: LANCR03_RAN_003dd  (Lancer)
+#: ランサー港-03.ks:99
+msgctxt "page10.0"
+msgid "“Well, because I've got a contract with a Master, of course."
+msgstr "“E, bir Efendiyle sözleşmem olduğu için tabii."
+
+#. ses: LANCR03_RAN_003de  (Lancer)
+#: ランサー港-03.ks:101
+msgctxt "page10.1"
+msgid "That bastard Gilgamesh is another story, but I don't have the means to exist in this world without a Master, ya know.”"
+msgstr "Şu Gilgamesh piçi ayrı hikaye, ama benim Efendisiz bu dünyada var olacak imkanım yok, bilirsin.”"
+
+#. ses: LANCR03_SHI_003df  (Shirou)
+#: ランサー港-03.ks:103
+msgctxt "page10.2"
+msgid "“??? A contract? But Kotomine is...”"
+msgstr "“??? Sözleşme mi? Ama Kotomine...”"
+
+#. ses: LANCR03_RAN_003e0  (Lancer)
+#: ランサー港-03.ks:109
+msgctxt "page10.3"
+msgid "“Busy being dead. Yep, he sure did kick the bucket. But, for some reason, the contract is in force, still."
+msgstr "“Ölü olmakla meşgul. Evet, nalları dikti gerçekten. Ama nedense sözleşme hala yürürlükte."
+
+#. ses: LANCR03_RAN_003e1  (Lancer)
+#: ランサー港-03.ks:114
+msgctxt "page10.4"
+msgid "That bothers me as well, but[line len=3]”"
+msgstr "O benim de kafama takılıyor, ama[line len=3]”"
+
+#. ses: LANCR03_RAN_003e2  (Lancer)
+#: ランサー港-03.ks:120
+msgctxt "page11.0"
+msgid "“Well, I'm still here, so what's the problem? Ain't much point in worrying about why you're alive."
+msgstr "“Neyse, hala buradayım, sorun ne? Niye yaşadığını dert etmenin pek anlamı yok."
+
+#. ses: LANCR03_RAN_003e3  (Lancer)
+#: ランサー港-03.ks:122
+msgctxt "page11.1"
+msgid "Do what comes naturally, and all that. Never mind the details. Worry about the how, not the why.”"
+msgstr "İçinden geleni yap, falan filan. Ayrıntılara boş ver. Nedeni değil, nasılı dert et.”"
+
+#. ses: LANCR03_SHI_003e4  (Shirou)
+#: ランサー港-03.ks:132
+msgctxt "page12.0"
+msgid "...Geez, the scales sure have fallen from my eyes."
+msgstr "...Vay be, gözümdeki perde sahiden kalktı."
+
+#: ランサー港-03.ks:133
+msgctxt "page12.1"
+msgid "He's already aware the situation isn't normal, but he is who he is, so he'll just keep doing as he pleases. That's the kind of spirit he has."
+msgstr "Durumun normal olmadığının zaten farkında, ama o neyse o, o yüzden canının istediğini yapmaya devam edecek. Onda böyle bir ruh var."
+
+#: ランサー港-03.ks:134
+msgctxt "page12.2"
+msgid "Talk about \"Let It Be\". That's so manly that I feel pathetic for being anxious."
+msgstr "Tam bir “Let It Be” hali. Öyle erkekçe ki endişelendiğim için kendimi acınası hissediyorum."
+
+#. ses: LANCR03_SHI_003e5  (Shirou)
+#: ランサー港-03.ks:138
+msgctxt "page13.0"
+msgid "“Huh. Alright, but don't you think that the fact that the contract is still in effect, even though Kotomine isn't around, needs some investigation?”"
+msgstr "“Hım. Tamam, ama Kotomine ortada olmadığı halde sözleşmenin hala geçerli olmasının araştırılması gerekmiyor mu sence?”"
+
+#. ses: LANCR03_RAN_003e6  (Lancer)
+#: ランサー港-03.ks:143
+msgctxt "page14.0"
+msgid "“Hm? Yeah, I have no intention of pushing it though."
+msgstr "“Hm? Evet, gerçi üstüne gitmeye niyetim yok."
+
+#. ses: LANCR03_RAN_003e7  (Lancer)
+#: ランサー港-03.ks:145
+msgctxt "page14.1"
+msgid "As long as I don't hear back from him, I'll just live my life my own way.”"
+msgstr "Ondan bir haber almadığım sürece hayatımı kendi bildiğim gibi yaşarım.”"
+
+#. ses: LANCR03_SHI_003e8  (Shirou)
+#: ランサー港-03.ks:149
+msgctxt "page15.0"
+msgid "“Does that also apply to the Holy Grail War? You feel the war starting again too, don't you?”"
+msgstr "“Bu Kutsal Kase Savaşı için de geçerli mi? Savaşın yeniden başladığını sen de hissediyorsun, değil mi?”"
+
+#. ses: LANCR03_RAN_003e9  (Lancer)
+#: ランサー港-03.ks:155
+msgctxt "page16.0"
+msgid "“Ah, that. Yeah, got the urge to \"beat all Servants\" all of a sudden, but that's 'bout it."
+msgstr "“Ha, o mesele. Evet, birden “bütün Hizmetkarları yen” diye bir dürtü geldi, ama o kadar."
+
+#. ses: LANCR03_RAN_003ea  (Lancer)
+#: ランサー港-03.ks:157
+msgctxt "page16.1"
+msgid "I'll be staying neutral, though."
+msgstr "Yine de tarafsız kalacağım."
+
+#. ses: LANCR03_RAN_003eb  (Lancer)
+#: ランサー港-03.ks:160
+msgctxt "page16.2"
+msgid "I ain't eager to participate, but hey, if anyone wants a challenge...”"
+msgstr "Katılmaya hevesli değilim, ama hani, meydan okumak isteyen olursa...”"
+
+#: ランサー港-03.ks:166
+msgctxt "page17.0"
+msgid "Lancer isn't lying."
+msgstr "Lancer yalan söylemiyor."
+
+#: ランサー港-03.ks:167
+msgctxt "page17.1"
+msgid "As aggressive as I thought he was, he seems downright negative about these circumstances."
+msgstr "Sandığım kadar saldırgan olsa da bu koşullara karşı düpedüz olumsuz görünüyor."
+
+#: ランサー港-03.ks:168
+msgctxt "page17.2"
+msgid "...Come to think of it."
+msgstr "...Düşününce."
+
+#: ランサー港-03.ks:169
+msgctxt "page17.3"
+msgid "I even said it myself. Lancer, even more so than Saber, has already adapted to life in this town. In other words, he's enjoying his life here."
+msgstr "Bunu ben de söylemiştim. Lancer, Saber'dan bile daha fazla, bu kasabadaki hayata çoktan uyum sağlamış durumda. Yani buradaki hayatının tadını çıkarıyor."
+
+#. ses: LANCR03_SHI_003ec  (Shirou)
+#: ランサー港-03.ks:173
+msgctxt "page18.0"
+msgid "“I see. You'd even consider Rider and Saber as friends now..."
+msgstr "“Anlıyorum. Artık Rider ile Saber'ı bile arkadaş sayacaksın..."
+
+#. ses: LANCR03_SHI_003ed  (Shirou)
+#: ランサー港-03.ks:175
+msgctxt "page18.1"
+msgid "You wouldn't start a fight yourself.”"
+msgstr "Kendin kavga başlatmazsın.”"
+
+#. ses: LANCR03_RAN_003ee  (Lancer)
+#: ランサー港-03.ks:186
+msgctxt "page19.0"
+msgid "“Nope, that ain't it. Servants are all enemies.”"
+msgstr "“Yo, o iş öyle değil. Hizmetkarların hepsi düşman.”"
+
+#: ランサー港-03.ks:187
+msgctxt "page19.1"
+msgid "He replies right away."
+msgstr "Hiç düşünmeden cevap veriyor."
+
+#: ランサー港-03.ks:188
+msgctxt "page19.2"
+msgid "It's the same cool-headedness I saw when he killed me half a year back."
+msgstr "Yarım yıl önce beni öldürdüğünde gördüğüm soğukkanlılığın aynısı."
+
+#. ses: LANCR03_SHI_003ef  (Shirou)
+#: ランサー港-03.ks:192
+msgctxt "page20.0"
+msgid "“...Why is that? You're on good terms with everyone, aren't you? Yet you still say that everyone's an enemy?”"
+msgstr "“...Neden öyle? Herkesle aran iyi, değil mi? Yine de herkesin düşman olduğunu mu söylüyorsun?”"
+
+#. ses: LANCR03_RAN_003f0  (Lancer)
+#: ランサー港-03.ks:197
+msgctxt "page21.0"
+msgid "“It ain't the same thing, dumbass."
+msgstr "“Aynı şey değil, salak."
+
+#. ses: LANCR03_RAN_003f1  (Lancer)
+#: ランサー港-03.ks:199
+msgctxt "page21.1"
+msgid "You like who you like. No need to hate them just because they're an enemy.”"
+msgstr "Sevdiğini seversin. Sırf düşmanın diye ondan nefret etmene gerek yok.”"
+
+#: ランサー港-03.ks:202
+msgctxt "page22.0"
+msgid "[line len=3]My jaw drops."
+msgstr "[line len=3]Ağzım açık kalıyor."
+
+#: ランサー港-03.ks:203
+msgctxt "page22.1"
+msgid "Every time, I'm astonished by this man's piercing attitude, but when he takes it this far, I can't help but feel that his tolerance is on a whole different level."
+msgstr "Bu adamın keskin tavrı her seferinde beni şaşırtıyor, ama işi bu noktaya vardırınca hoşgörüsünün bambaşka bir seviyede olduğunu hissetmeden edemiyorum."
+
+#. ses: LANCR03_SHI_003f2  (Shirou)
+#: ランサー港-03.ks:207
+msgctxt "page23.0"
+msgid "“[line len=3]I give up. You amaze me.”"
+msgstr "“[line len=3]Pes ediyorum. Beni şaşırtıyorsun.”"
+
+#. ses: LANCR03_RAN_003f3  (Lancer)
+#: ランサー港-03.ks:210
+msgctxt "page23.1"
+msgid "“Praise from a youngster ain't gonna cut it."
+msgstr "“Bir veletten övgü duymak bir işe yaramaz."
+
+#. ses: LANCR03_RAN_003f4  (Lancer)
+#: ランサー港-03.ks:213
+msgctxt "page23.2"
+msgid "Is this all you wanted to chat about? Then I'll go back to fishing. I got a feeling I've a big catch coming up.”"
+msgstr "Konuşmak istediğin bu kadar mıydı? O zaman ben balığıma döneyim. İçime büyük bir av geleceği doğuyor.”"
+
+#: ランサー港-03.ks:215
+msgctxt "page23.3"
+msgid "With that, Lancer went back to fishing, as if nothing happened."
+msgstr "Lancer bunu deyip hiçbir şey olmamış gibi balığına döndü."
+
+#: ランサー港-03.ks:224
+msgctxt "page24.0"
+msgid "Satisfied with the information acquired, I leave the harbor."
+msgstr "Edindiğim bilgiden memnun, limandan ayrılıyorum."
+
+#. ses: LANCR03_SHI_003f5  (Shirou)
+#: ランサー港-03.ks:227
+msgctxt "page24.1"
+msgid "“[line len=3]Oh, but...”"
+msgstr "“[line len=3]Ah, ama...”"
+
+#: ランサー港-03.ks:229
+msgctxt "page24.2"
+msgid "Lancer said there was no need to hate an enemy."
+msgstr "Lancer düşmandan nefret etmeye gerek olmadığını söyledi."
+
+#: ランサー港-03.ks:230
+msgctxt "page24.3"
+msgid "That battle and emotion are separate from each other."
+msgstr "Savaşla duygunun birbirinden ayrı olduğunu."
+
+#: ランサー港-03.ks:231
+msgctxt "page24.4"
+msgid "But, if you look at it from the other way around..."
+msgstr "Ama bir de tersinden bakarsan..."
+
+#: ランサー港-03.ks:232
+msgctxt "page24.5"
+msgid "He was saying that it doesn't matter if the enemy is a relative or a lover. As long as they're an enemy, they will be killed indiscriminately."
+msgstr "Düşmanın akraban ya da sevgilin olmasının fark etmediğini söylüyordu. Düşman olduğu sürece ayrım yapılmadan öldürülür."
+

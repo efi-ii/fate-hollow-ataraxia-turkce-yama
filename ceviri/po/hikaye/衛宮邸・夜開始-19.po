@@ -1,0 +1,42 @@
+# Fate/hollow ataraxia - 衛宮邸・夜開始-19.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜開始-19.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜開始-19.ks:4
+msgctxt "page0.0"
+msgid "...I don't think there was anything special arranged."
+msgstr "...Özel bir şey ayarlandığını sanmıyorum."
+
+#: 衛宮邸・夜開始-19.ks:5
+msgctxt "page0.1"
+msgid "Sprawling on the bed, I let fatigue take over my body."
+msgstr "Yatağa serilip yorgunluğun bedenimi ele geçirmesine izin veriyorum."
+
+#: 衛宮邸・夜開始-19.ks:7
+msgctxt "page0.2"
+msgid "Mild drowsiness is numbing out my mind."
+msgstr "Hafif bir uyku sersemliği zihnimi uyuşturuyor."
+
+#. ses: EMING19_SHI_046a5  (Shirou)
+#: 衛宮邸・夜開始-19.ks:12
+msgctxt "page1.0"
+msgid "“Well then. I wonder what should I do tomorrow...”"
+msgstr "“Peki o zaman. Yarın ne yapsam acaba...”"
+
+#: 衛宮邸・夜開始-19.ks:13
+msgctxt "page1.1"
+msgid "There are all sorts of things to think about and things that have to be done, but all of that can be decided once tomorrow comes."
+msgstr "Düşünülecek türlü türlü şey, yapılması gereken işler var ama hepsine yarın gelince karar verilebilir."
+
+#: 衛宮邸・夜開始-19.ks:15
+msgctxt "page1.2"
+msgid "For the time being, let's just call it a day[line len=3]"
+msgstr "Şimdilik bugünlük bu kadar diyelim[line len=3]"
+

@@ -1,0 +1,3294 @@
+# Fate/hollow ataraxia - 柳洞寺・2日目-20.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 柳洞寺・2日目-20.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 柳洞寺・2日目-20.ks:4
+msgctxt "page0.0"
+msgid "I see Caster."
+msgstr "Caster'ı görüyorum."
+
+#: 柳洞寺・2日目-20.ks:5
+msgctxt "page0.1"
+msgid "...Come to think of it, it's not unusual to find her meditating here... I wonder if there's something she's thinking about?"
+msgstr "...Düşününce, onu burada meditasyon yaparken bulmak pek de nadir değil... Acaba kafasını kurcalayan bir şey mi var?"
+
+#. ses: RUY0220_SHI_011c7  (Shirou)
+#: 柳洞寺・2日目-20.ks:9
+msgctxt "page1.0"
+msgid "“...She did turn me down when I tried asking about the Holy Grail War last time...”"
+msgstr "“...Geçen sefer Kutsal Kase Savaşı'nı sormaya kalktığımda beni geri çevirmişti...”"
+
+#: 柳洞寺・2日目-20.ks:11
+msgctxt "page1.1"
+msgid "...Maybe now's the right time."
+msgstr "...Belki şimdi tam sırasıdır."
+
+#: 柳洞寺・2日目-20.ks:12
+msgctxt "page1.2"
+msgid "Perhaps I would be able to hear the real story from her."
+msgstr "Belki de gerçek hikayeyi ondan dinleyebilirim."
+
+#: 柳洞寺・2日目-20.ks:27
+msgctxt "page2.0"
+msgid "Bah... Asking for the real story...?"
+msgstr "Hah... Gerçek hikayeyi sormak mı...?"
+
+#: 柳洞寺・2日目-20.ks:28
+msgctxt "page2.1"
+msgid "What am I saying?"
+msgstr "Ne diyorum ben?"
+
+#: 柳洞寺・2日目-20.ks:29
+msgctxt "page2.2"
+msgid "I have already asked Caster everything I needed to ask."
+msgstr "Caster'a sormam gereken her şeyi zaten sordum."
+
+#: 柳洞寺・2日目-20.ks:30
+msgctxt "page2.3"
+msgid "If I question her any further, I might end up touching upon the truth."
+msgstr "Onu daha fazla sorguya çekersem sonunda gerçeğe dokunabilirim."
+
+#: 柳洞寺・2日目-20.ks:31
+msgctxt "page2.4"
+msgid "That's too reckless. No matter how much she prefers living a peaceful life, she's still a natural-born witch."
+msgstr "Bu fazlasıyla pervasızca. Huzurlu bir hayatı ne kadar tercih ederse etsin, o hala doğuştan bir cadı."
+
+#: 柳洞寺・2日目-20.ks:32
+msgctxt "page2.5"
+msgid "She will eliminate mercilessly anything that does not serve her interests."
+msgstr "Çıkarına hizmet etmeyen her şeyi acımadan ortadan kaldırır."
+
+#: 柳洞寺・2日目-20.ks:33
+msgctxt "page2.6"
+msgid "As if sweeping away the dust before her, without hesitation."
+msgstr "Önündeki tozu süpürür gibi, hiç tereddüt etmeden."
+
+#. ses: RUY0220_SHI_011c8  (Shirou)
+#: 柳洞寺・2日目-20.ks:38
+msgctxt "page3.0"
+msgid "I can't let my guard down."
+msgstr "Gardımı indiremem."
+
+#: 柳洞寺・2日目-20.ks:39
+msgctxt "page3.1"
+msgid "Whilst living amongst someone whose very existence is \"something that hurts others,\" showing any weakness at all is fatal."
+msgstr "Varlığının ta kendisi “başkalarına zarar veren bir şey” olan biriyle yaşarken en ufak bir zaaf göstermek bile ölümcüldür."
+
+#. ses: RUY0220_SHI_011c9  (Shirou)
+#: 柳洞寺・2日目-20.ks:46
+msgctxt "page4.0"
+msgid "“...Yes. She is the witch of betrayal, Medea."
+msgstr "“...Evet. O ihanetin cadısı, Medea."
+
+#. ses: RUY0220_SHI_011ca  (Shirou)
+#: 柳洞寺・2日目-20.ks:48
+msgctxt "page4.1"
+msgid "An anti-hero revered as the enemy of humanity[line len=3]”"
+msgstr "İnsanlığın düşmanı diye saygı görüp anılan bir anti-kahraman[line len=3]”"
+
+#: 柳洞寺・2日目-20.ks:51
+msgctxt "page4.2"
+msgid "I recall the myth."
+msgstr "Efsaneyi hatırlıyorum."
+
+#: 柳洞寺・2日目-20.ks:52
+msgctxt "page4.3"
+msgid "The princess of sorcery who received the teachings of the great witch."
+msgstr "Büyük cadının öğretilerini almış büyücülük prensesi."
+
+#: 柳洞寺・2日目-20.ks:53
+msgctxt "page4.4"
+msgid "The cunning witch behind the demise of many countries in the Age of Gods,"
+msgstr "Tanrılar Çağı'nda nice ülkenin yıkımının ardındaki kurnaz cadı,"
+
+#: 柳洞寺・2日目-20.ks:68
+msgctxt "page5.0"
+msgid "Princess Medea."
+msgstr "Prenses Medea."
+
+#: 柳洞寺・2日目-20.ks:69
+msgctxt "page5.1"
+msgid "The daughter of Aeëtes, the King of Colchis, the \"edge of the east\" of the Greek world on the eastern coast of the Black sea."
+msgstr "Karadeniz'in doğu kıyısında, Yunan dünyasının “doğunun ucu” sayılan Kolhis'in Kralı Aietes'in kızı."
+
+#: 柳洞寺・2日目-20.ks:70
+msgctxt "page5.2"
+msgid "A sorceress who received the teachings of Hecate, goddess of magic, a princess who led a sheltered life as a king's daughter."
+msgstr "Büyü tanrıçası Hekate'nin öğretilerini almış bir büyücü, kral kızı olarak el bebek gül bebek büyümüş bir prenses."
+
+#: 柳洞寺・2日目-20.ks:77
+msgctxt "page5.3"
+msgid "The innocent princess who was raised unbeknownst of the outside world, was plenty content with just that."
+msgstr "Dış dünyadan habersiz yetiştirilen o masum prenses bununla pek de mutluydu."
+
+#: 柳洞寺・2日目-20.ks:78
+msgctxt "page5.4"
+msgid "She neither wanted wings to set herself free, nor did she long for the vast outside world."
+msgstr "Ne özgürlüğe uçmak için kanat istiyordu ne de uçsuz bucaksız dış dünyanın hasretini çekiyordu."
+
+#: 柳洞寺・2日目-20.ks:79
+msgctxt "page5.5"
+msgid "She loved the country she was raised in, and was satisfied with living her whole life in the mountains."
+msgstr "Büyüdüğü ülkeyi seviyor, ömrünün tamamını dağlarda geçirmeye razı oluyordu."
+
+#: 柳洞寺・2日目-20.ks:88
+msgctxt "page6.0"
+msgid "[line len=3]However."
+msgstr "[line len=3]Ancak."
+
+#: 柳洞寺・2日目-20.ks:89
+msgctxt "page6.1"
+msgid "With the arrival of heroes seeking glory, the girl's hopes were shattered."
+msgstr "Şan peşindeki kahramanların gelişiyle kızın umutları paramparça oldu."
+
+#: 柳洞寺・2日目-20.ks:90
+msgctxt "page6.2"
+msgid "The captain of the Argo appeared from the outside world."
+msgstr "Dış dünyadan Argo'nun kaptanı çıkageldi."
+
+#: 柳洞寺・2日目-20.ks:91
+msgctxt "page6.3"
+msgid "Jason, the hero who arrived seeking the treasure of Colchis, the Golden Fleece, would cause Medea to betray her country."
+msgstr "Kolhis'in hazinesi Altın Post'u aramaya gelen kahraman İason, Medea'nın ülkesine ihanet etmesine yol açacaktı."
+
+#: 柳洞寺・2日目-20.ks:92
+msgctxt "page6.4"
+msgid "It was because the goddess aiding Jason, Aphrodite, put a curse on Medea which caused her to fall blindly in love with him."
+msgstr "Çünkü İason'a yardım eden tanrıça Afrodit, Medea'yı ona körkütük aşık eden bir lanetle büyülemişti."
+
+#: 柳洞寺・2日目-20.ks:97
+msgctxt "page7.0"
+msgid "Medea betrayed her father, gave the Golden Fleece to Jason, and escaped Colchis with Jason, now her husband."
+msgstr "Medea babasına ihanet etti, Altın Post'u İason'a verdi ve artık kocası olan İason ile Kolhis'ten kaçtı."
+
+#: 柳洞寺・2日目-20.ks:98
+msgctxt "page7.1"
+msgid "Even as the King of Colchis pursued the Argo to reclaim his daughter, the cursed Medea used magic to tear apart her brother who accompanied them into pieces and scatter them across the sea."
+msgstr "Kolhis Kralı kızını geri almak için Argo'nun peşine düştüğünde bile lanetli Medea, onlara katılan erkek kardeşini büyüyle parça parça edip denize saçtı."
+
+#: 柳洞寺・2日目-20.ks:99
+msgctxt "page7.2"
+msgid "Grieving, the king collected his dead son's remains, and Jason and company used the opportunity to put Colchis behind them."
+msgstr "Yasa boğulan kral ölen oğlunun parçalarını toplarken İason ve adamları bunu fırsat bilip Kolhis'i geride bıraktı."
+
+#: 柳洞寺・2日目-20.ks:106
+msgctxt "page8.0"
+msgid "Like this, the foreign invaders shook off their pursuers."
+msgstr "Yabancı istilacılar peşlerindekileri böyle atlattı."
+
+#: 柳洞寺・2日目-20.ks:107
+msgctxt "page8.1"
+msgid "However, it is said the disquieting atmosphere on the Argo did not fade."
+msgstr "Ancak Argo'daki o huzursuz hava bir türlü dağılmadığı söylenir."
+
+#: 柳洞寺・2日目-20.ks:109
+msgctxt "page8.2"
+msgid "The princess who presented her homeland's treasure to the man."
+msgstr "Vatanının hazinesini adama sunan prenses."
+
+#: 柳洞寺・2日目-20.ks:110
+msgctxt "page8.3"
+msgid "The woman who went as far as to kill her own brother for the man she loved."
+msgstr "Sevdiği adam uğruna kendi kardeşini öldürecek kadar ileri giden kadın."
+
+#: 柳洞寺・2日目-20.ks:111
+msgctxt "page8.4"
+msgid "The heroes on the boat unanimously castigated the girl who was the princess of Colchis."
+msgstr "Gemideki kahramanlar, Kolhis prensesi olan kızı ağız birliğiyle yerden yere vurdu."
+
+#: 柳洞寺・2日目-20.ks:116
+msgctxt "page9.0"
+msgid "As if regarding something disgusting and filthy, the heroes avoided the girl."
+msgstr "Kahramanlar, iğrenç ve pis bir şeye bakar gibi kızdan uzak durdu."
+
+#: 柳洞寺・2日目-20.ks:117
+msgctxt "page9.1"
+msgid "Fortunately for Medea, whose heart was bound by the goddess' curse, she saw their condemning gaze as no different than a mere sea breeze."
+msgstr "Medea'nın şansına, tanrıçanın lanetiyle bağlanmış kalbi onların kınayan bakışlarını deniz melteminden farksız görüyordu."
+
+#: 柳洞寺・2日目-20.ks:118
+msgctxt "page9.2"
+msgid "She was content with hearing only Jason's words."
+msgstr "İason'un sözlerinden başkasını duymasa da olurdu."
+
+#: 柳洞寺・2日目-20.ks:125
+msgctxt "page10.0"
+msgid "\"I'm sorry. But you've done well, Medea[line len=3]\""
+msgstr "“Üzgünüm. Ama iyi iş çıkardın, Medea[line len=3]”"
+
+#: 柳洞寺・2日目-20.ks:129
+msgctxt "page10.1"
+msgid "That's right."
+msgstr "Aynen öyle."
+
+#: 柳洞寺・2日目-20.ks:130
+msgctxt "page10.2"
+msgid "So long as she could hear such words from the man she loved, she could endure the heroes' disdain."
+msgstr "Sevdiği adamdan böyle sözler duyabildiği sürece kahramanların aşağılamasına dayanabilirdi."
+
+#: 柳洞寺・2日目-20.ks:131
+msgctxt "page10.3"
+msgid "The regret of abandoning her country, the sinful betrayal towards her father, the punishment of murdering her own brother were all things she could withstand, and yet..."
+msgstr "Ülkesini terk etmenin pişmanlığı, babasına ettiği günahkar ihanet, öz kardeşini öldürmenin cezası, hepsine katlanabilirdi, ama..."
+
+#: 柳洞寺・2日目-20.ks:133
+msgctxt "page10.4"
+msgid "Not once did she hear such warm words from her husband."
+msgstr "Kocasından bir kez bile böyle sıcak sözler duymadı."
+
+#: 柳洞寺・2日目-20.ks:143
+msgctxt "page11.0"
+msgid "The return voyage ended without the slightest problem."
+msgstr "Dönüş yolculuğu en ufak bir aksilik olmadan sona erdi."
+
+#: 柳洞寺・2日目-20.ks:144
+msgctxt "page11.1"
+msgid "Jason made the foreign princess his wife, and returned triumphantly to his own country of Iolcos with the promised Golden Fleece in hand."
+msgstr "İason yabancı prensesi karısı yaptı ve elinde vaat edilen Altın Post'la kendi ülkesi Iolkos'a muzaffer döndü."
+
+#: 柳洞寺・2日目-20.ks:146
+msgctxt "page11.2"
+msgid "But what awaited there was the death of his parents, and the annulment of the promise."
+msgstr "Ama orada onu anne babasının ölümü ve verilen sözün bozulması bekliyordu."
+
+#: 柳洞寺・2日目-20.ks:150
+msgctxt "page12.0"
+msgid "\"Once the Golden Fleece is returned, thy throne shall be recognized[line len=3]\""
+msgstr "“Altın Post geri getirildiğinde tahtın tanınacaktır[line len=3]”"
+
+#: 柳洞寺・2日目-20.ks:152
+msgctxt "page12.1"
+msgid "Pelias, the King of Iolcos who promised this to Jason, cowardly laughed it off as a simple play of words."
+msgstr "İason'a bu sözü veren Iolkos Kralı Pelias, bunu basit bir söz oyunu diye alçakça gülüp geçiştirdi."
+
+#: 柳洞寺・2日目-20.ks:153
+msgctxt "page12.2"
+msgid "Fueled by rage, Jason commanded his betrothed,"
+msgstr "Öfkeden köpüren İason, nişanlısına emretti:"
+
+#: 柳洞寺・2日目-20.ks:156
+msgctxt "page12.3"
+msgid "[line len=3]\"He's a cowardly usurper."
+msgstr "[line len=3]“O korkak bir gaspçı."
+
+#: 柳洞寺・2日目-20.ks:157
+msgctxt "page12.4"
+msgid "Kill King Pelias.\""
+msgstr "Kral Pelias'ı öldür.”"
+
+#: 柳洞寺・2日目-20.ks:168
+msgctxt "page13.0"
+msgid "Though seized by her love towards Jason, Medea was still but a young girl."
+msgstr "İason'a olan aşkının pençesinde olsa da Medea hala genç bir kızdı."
+
+#: 柳洞寺・2日目-20.ks:169
+msgctxt "page13.1"
+msgid "To the girl who had been shattered by her deed against her brother, Jason repeated insistently."
+msgstr "Kardeşine yaptığıyla paramparça olmuş kıza İason ısrarla aynı şeyi tekrarladı."
+
+#: 柳洞寺・2日目-20.ks:170
+msgctxt "page13.2"
+msgid "Kill."
+msgstr "Öldür."
+
+#: 柳洞寺・2日目-20.ks:171
+msgctxt "page13.3"
+msgid "Kill."
+msgstr "Öldür."
+
+#: 柳洞寺・2日目-20.ks:172
+msgctxt "page13.4"
+msgid "Kill King Pelias who broke his vow."
+msgstr "Sözünden dönen Kral Pelias'ı öldür."
+
+#: 柳洞寺・2日目-20.ks:173
+msgctxt "page13.5"
+msgid "Kill the king's relatives."
+msgstr "Kralın akrabalarını öldür."
+
+#: 柳洞寺・2日目-20.ks:174
+msgctxt "page13.6"
+msgid "That's right. The king alone will not suffice."
+msgstr "Evet. Yalnız kral yetmez."
+
+#: 柳洞寺・2日目-20.ks:175
+msgctxt "page13.7"
+msgid "Kill that unsightly successor, and the three princesses too[line len=3]"
+msgstr "O çirkin varisi de, üç prensesi de öldür[line len=3]"
+
+#: 柳洞寺・2日目-20.ks:185
+msgctxt "page14.0"
+msgid "It did not take long for Jason to prepare the assassination."
+msgstr "İason'un suikastı hazırlaması uzun sürmedi."
+
+#: 柳洞寺・2日目-20.ks:186
+msgctxt "page14.1"
+msgid "The king and his daughters were invited to Jason's house."
+msgstr "Kral ve kızları İason'un evine davet edildi."
+
+#: 柳洞寺・2日目-20.ks:187
+msgctxt "page14.2"
+msgid "In the center was the witch's cauldron."
+msgstr "Ortada cadının kazanı duruyordu."
+
+#: 柳洞寺・2日目-20.ks:188
+msgctxt "page14.3"
+msgid "The girl had been bestowed it by the great witch Hecate, a crystallization of secrets in a foundation of mysteries."
+msgstr "Kazanı kıza büyük cadı Hekate bahşetmişti; gizemlerin temeline oturmuş sırların billurlaşmış haliydi."
+
+#: 柳洞寺・2日目-20.ks:193
+msgctxt "page15.0"
+msgid "\"[line len=3]My good king, we welcome you to our humble abode.\""
+msgstr "“[line len=3]Yüce kralım, mütevazı hanemize hoş geldiniz.”"
+
+#: 柳洞寺・2日目-20.ks:195
+msgctxt "page15.1"
+msgid "Before anyone realized, the end had already begun to draw near."
+msgstr "Kimse farkına varmadan son yaklaşmaya başlamıştı bile."
+
+#: 柳洞寺・2日目-20.ks:196
+msgctxt "page15.2"
+msgid "Unable to resist the man she loved and the curse of the goddess, Medea would use her own magic for the murder of the king."
+msgstr "Sevdiği adama da tanrıçanın lanetine de karşı koyamayan Medea, kendi büyüsünü kralı öldürmek için kullanacaktı."
+
+#: 柳洞寺・2日目-20.ks:202
+msgctxt "page16.0"
+msgid "\"King Pelias. Let us feast our eyes on my wife's secret arts.\""
+msgstr "“Kral Pelias. Karımın gizli sanatlarıyla gözümüz gönlümüz şenlensin.”"
+
+#: 柳洞寺・2日目-20.ks:204
+msgctxt "page16.1"
+msgid "The man she loved said proudly."
+msgstr "Sevdiği adam gururla böyle dedi."
+
+#: 柳洞寺・2日目-20.ks:205
+msgctxt "page16.2"
+msgid "The girl stirred the cauldron with eyes weary from crying."
+msgstr "Kız, ağlamaktan bitkin gözlerle kazanı karıştırdı."
+
+#: 柳洞寺・2日目-20.ks:210
+msgctxt "page17.0"
+msgid "\"This would be the Secret Art of Rejuvenation."
+msgstr "“Bu, Gençleştirmenin Gizli Sanatı."
+
+#: 柳洞寺・2日目-20.ks:211
+msgctxt "page17.1"
+msgid "The magic in which my wife 　　　　　 is particularly skilled.\""
+msgstr "Karım 　　　　　 bu büyüde pek ustadır.”"
+
+#: 柳洞寺・2日目-20.ks:213
+msgctxt "page17.2"
+msgid "Thus spoke the man whom she unknowingly came to love."
+msgstr "Farkında olmadan sevdiği adam böyle konuştu."
+
+#: 柳洞寺・2日目-20.ks:214
+msgctxt "page17.3"
+msgid "Unable to oppose, the girl continued the ritual."
+msgstr "Karşı çıkamayan kız ayine devam etti."
+
+#: 柳洞寺・2日目-20.ks:222
+msgctxt "page18.0"
+msgid "The hand stirring the cauldron grew ever so tired, feeling like lead."
+msgstr "Kazanı karıştıran el öyle yorulmuştu ki kurşun gibiydi."
+
+#: 柳洞寺・2日目-20.ks:223
+msgctxt "page18.1"
+msgid "...Come to think of it, from the moment she had put her country behind her, had she ever been able to sleep peacefully?"
+msgstr "...Düşününce, ülkesini geride bıraktığı andan beri hiç huzurla uyuyabilmiş miydi?"
+
+#: 柳洞寺・2日目-20.ks:224
+msgctxt "page18.2"
+msgid "Her mind and body exhausted, she continued on as if surrounded by thick fog."
+msgstr "Zihni ve bedeni tükenmiş, koyu bir sisle çevriliymiş gibi devam etti."
+
+#: 柳洞寺・2日目-20.ks:225
+msgctxt "page18.3"
+msgid "Being this tired made her forget."
+msgstr "Bu kadar yorgun olmak ona unutturuyordu."
+
+#: 柳洞寺・2日目-20.ks:226
+msgctxt "page18.4"
+msgid "Being this sad made her dull."
+msgstr "Bu kadar kederli olmak onu uyuşturuyordu."
+
+#: 柳洞寺・2日目-20.ks:228
+msgctxt "page18.5"
+msgid "...Oh."
+msgstr "...Ah."
+
+#: 柳洞寺・2日目-20.ks:229
+msgctxt "page18.6"
+msgid "Had she learned magic to do such things...?"
+msgstr "Büyüyü böyle şeyler yapmak için mi öğrenmişti...?"
+
+#: 柳洞寺・2日目-20.ks:244
+msgctxt "page19.0"
+msgid "She cut up an aged sheep and placed it into the cauldron."
+msgstr "Yaşlı bir koyunu parçalayıp kazana koydu."
+
+#: 柳洞寺・2日目-20.ks:245
+msgctxt "page19.1"
+msgid "Stir, stir, splash, splash. It melted and disappeared."
+msgstr "Karıştırdı, karıştırdı, şap, şup. Koyun eridi, kayboldu."
+
+#: 柳洞寺・2日目-20.ks:246
+msgctxt "page19.2"
+msgid "And then, the aged sheep that had lost all shape and figure revived at the hands of Medea."
+msgstr "Sonra, bütün şeklini şemailini yitirmiş yaşlı koyun Medea'nın elleriyle canlandı."
+
+#: 柳洞寺・2日目-20.ks:247
+msgctxt "page19.3"
+msgid "Its skin brilliant, and its eyes full of life."
+msgstr "Postu ışıl ışıl, gözleri hayat doluydu."
+
+#: 柳洞寺・2日目-20.ks:249
+msgctxt "page19.4"
+msgid "The aged sheep was reborn a lamb."
+msgstr "Yaşlı koyun bir kuzu olarak yeniden doğmuştu."
+
+#: 柳洞寺・2日目-20.ks:255
+msgctxt "page20.0"
+msgid "The king, impressed, requested that he be rejuvenated as well."
+msgstr "Etkilenen kral, kendisinin de gençleştirilmesini istedi."
+
+#: 柳洞寺・2日目-20.ks:256
+msgctxt "page20.1"
+msgid "Then the girl spoke."
+msgstr "O zaman kız konuştu."
+
+#: 柳洞寺・2日目-20.ks:257
+msgctxt "page20.2"
+msgid "Just as instructed by the man she loved,"
+msgstr "Tıpkı sevdiği adamın tembihlediği gibi:"
+
+#: 柳洞寺・2日目-20.ks:259
+msgctxt "page20.3"
+msgid "\"For that purpose, the body must first be cut apart. This art requires that you die once.\""
+msgstr "“Bunun için bedenin önce parçalanması gerekir. Bu sanat, bir kez ölmenizi şart koşar.”"
+
+#: 柳洞寺・2日目-20.ks:261
+msgctxt "page20.4"
+msgid "The king, fearless, ordered the three daughters he loved so to perform the dire deed."
+msgstr "Korkusuz kral, o çok sevdiği üç kızına bu dehşet verici işi yapmalarını emretti."
+
+#: 柳洞寺・2日目-20.ks:267
+msgctxt "page20.5"
+msgid "The three princesses cut their father to pieces."
+msgstr "Üç prenses babalarını parça parça etti."
+
+#: 柳洞寺・2日目-20.ks:268
+msgctxt "page20.6"
+msgid "The king was thrown into the cauldron, and then[line len=3]"
+msgstr "Kral kazana atıldı ve sonra[line len=3]"
+
+#: 柳洞寺・2日目-20.ks:276
+msgctxt "page21.0"
+msgid "\"I saw it! I saw it! Those fiendish daughters, carving up their own father!\""
+msgstr "“Gördüm! Gördüm! O iblis kızlar kendi babalarını doğruyor!”"
+
+#: 柳洞寺・2日目-20.ks:278
+msgctxt "page21.1"
+msgid "Their father did not revive."
+msgstr "Babaları canlanmadı."
+
+#: 柳洞寺・2日目-20.ks:279
+msgctxt "page21.2"
+msgid "The three princesses cried and screamed."
+msgstr "Üç prenses ağlayıp çığlıklar attı."
+
+#: 柳洞寺・2日目-20.ks:280
+msgctxt "page21.3"
+msgid "The man she loved then bound the women,"
+msgstr "Sevdiği adam bunun üzerine kadınları bağladı."
+
+#: 柳洞寺・2日目-20.ks:287
+msgctxt "page22.0"
+msgid "\"The Gods will never forgive the sin of patricide!"
+msgstr "“Tanrılar baba katlinin günahını asla affetmez!"
+
+#: 柳洞寺・2日目-20.ks:288
+msgctxt "page22.1"
+msgid "Daughters of King Pelias, take up your own lives[line len=3]\""
+msgstr "Kral Pelias'ın kızları, canınıza kıyın[line len=3]”"
+
+#: 柳洞寺・2日目-20.ks:290
+msgctxt "page22.2"
+msgid "The three daughters cried and shouted."
+msgstr "Üç kız ağlayıp bağırdı."
+
+#: 柳洞寺・2日目-20.ks:291
+msgctxt "page22.3"
+msgid "\"Why has this happened?\", they cried out."
+msgstr "“Bu neden başımıza geldi?” diye haykırdılar."
+
+#: 柳洞寺・2日目-20.ks:292
+msgctxt "page22.4"
+msgid "They pleaded for forgiveness not from the gods, but from their father, the king who they had killed."
+msgstr "Af dilediler; tanrılardan değil, öldürdükleri babaları olan kraldan."
+
+#: 柳洞寺・2日目-20.ks:294
+msgctxt "page22.5"
+msgid "The unfamiliar man called Jason did not forgive even one of them."
+msgstr "İason denen o yabancı adam hiçbirini affetmedi."
+
+#: 柳洞寺・2日目-20.ks:306
+msgctxt "page23.0"
+msgid "The goddess' curse vanished at that moment."
+msgstr "Tanrıçanın laneti işte o an yok oldu."
+
+#: 柳洞寺・2日目-20.ks:307
+msgctxt "page23.1"
+msgid "Her clouded heart finally cleared up."
+msgstr "Bulanan kalbi nihayet duruldu."
+
+#: 柳洞寺・2日目-20.ks:308
+msgctxt "page23.2"
+msgid "But it was too late."
+msgstr "Ama artık çok geçti."
+
+#: 柳洞寺・2日目-20.ks:309
+msgctxt "page23.3"
+msgid "Betraying her country, killing her brother."
+msgstr "Ülkesine ihanet etmiş, kardeşini öldürmüştü."
+
+#: 柳洞寺・2日目-20.ks:310
+msgctxt "page23.4"
+msgid "Killing the king through trickery, going as far as to let the three innocent princesses die."
+msgstr "Kralı hileyle öldürmüş, üç masum prensesin ölmesine kadar göz yummuştu."
+
+#: 柳洞寺・2日目-20.ks:324
+msgctxt "page23.5"
+msgid "That day..."
+msgstr "O gün..."
+
+#: 柳洞寺・2日目-20.ks:325
+msgctxt "page23.6"
+msgid "The girl had undoubtedly transformed into a witch."
+msgstr "Kız hiç şüphesiz bir cadıya dönüşmüştü."
+
+#: 柳洞寺・2日目-20.ks:336
+msgctxt "page24.0"
+msgid "The splendor of Jason's ascent to the throne lasted but an instant."
+msgstr "İason'un tahta çıkışının ihtişamı yalnız bir an sürdü."
+
+#: 柳洞寺・2日目-20.ks:337
+msgctxt "page24.1"
+msgid "The people learned of the king's murder, and they drove Jason and the foreign witch out of Iolcos."
+msgstr "Halk kralın öldürüldüğünü öğrendi ve İason ile yabancı cadıyı Iolkos'tan kovdu."
+
+#: 柳洞寺・2日目-20.ks:338
+msgctxt "page24.2"
+msgid "Jason, who had no place to return to, took the witch and roamed Greece, wandering at last to Corinth."
+msgstr "Döneceği bir yeri kalmayan İason, cadıyı yanına alıp Yunanistan'da dolandı, sonunda Korinthos'a vardı."
+
+#: 柳洞寺・2日目-20.ks:345
+msgctxt "page25.0"
+msgid "The King of Corinth welcomed Jason, and before long proposed matrimony with his daughter Glauce."
+msgstr "Korinthos Kralı İason'u hoş karşıladı ve çok geçmeden kızı Glauke ile evlenmesini teklif etti."
+
+#: 柳洞寺・2日目-20.ks:347
+msgctxt "page25.1"
+msgid "Marry Glauce and obtain the kingship of Corinth?"
+msgstr "Glauke ile evlenip Korinthos krallığını mı almalı?"
+
+#: 柳洞寺・2日目-20.ks:348
+msgctxt "page25.2"
+msgid "Or keep the witch as wife and continue to receive the king's protection?"
+msgstr "Yoksa cadıyı eş tutup kralın himayesinde yaşamayı mı sürdürmeli?"
+
+#: 柳洞寺・2日目-20.ks:350
+msgctxt "page25.3"
+msgid "Jason did not hesitate."
+msgstr "İason tereddüt etmedi."
+
+#: 柳洞寺・2日目-20.ks:351
+msgctxt "page25.4"
+msgid "Even though he had begotten two children from the witch, their bond was not enough to keep him near."
+msgstr "Cadıdan iki çocuk sahibi olmuş olsa da aralarındaki bağ onu yanında tutmaya yetmedi."
+
+#: 柳洞寺・2日目-20.ks:360
+msgctxt "page26.0"
+msgid "Jason abandoned the witch and ran to Glauce's side."
+msgstr "İason cadıyı terk edip Glauke'nin yanına koştu."
+
+#: 柳洞寺・2日目-20.ks:362
+msgctxt "page26.1"
+msgid "\"Please don't go!\" \"Please don't go!\""
+msgstr "“Ne olur gitme!” “Ne olur gitme!”"
+
+#: 柳洞寺・2日目-20.ks:364
+msgctxt "page26.2"
+msgid "\"I threw aside my home and country for you.\" \"I gave up everything for you.\""
+msgstr "“Senin için evimi de ülkemi de bir kenara attım.” “Senin için her şeyimden vazgeçtim.”"
+
+#: 柳洞寺・2日目-20.ks:366
+msgctxt "page26.3"
+msgid "\"Have pity, if not for me then for the children, I beg of you.\""
+msgstr "“Bana acımıyorsan bile çocuklara acı, yalvarırım.”"
+
+#: 柳洞寺・2日目-20.ks:368
+msgctxt "page26.4"
+msgid "To the witch who clung tearfully, the man said,"
+msgstr "Gözyaşları içinde yakasına yapışan cadıya adam şöyle dedi:"
+
+#: 柳洞寺・2日目-20.ks:373
+msgctxt "page27.0"
+msgid "\"What are you trying to say? Was it not your fault that I lost my country? You terrible foreign witch. I never loved you even once.\""
+msgstr "“Ne demeye çalışıyorsun? Ülkemi yitirmem senin suçun değil miydi? Seni korkunç yabancı cadı. Seni bir kez bile sevmedim.”"
+
+#: 柳洞寺・2日目-20.ks:376
+msgctxt "page27.1"
+msgid "\"Aa[line len=10]aaah, ha...\""
+msgstr "“Aa[line len=10]aaah, ha...”"
+
+#: 柳洞寺・2日目-20.ks:379
+msgctxt "page27.2"
+msgid "...Before she knew it, home was too far."
+msgstr "...Farkına bile varmadan evi çok uzakta kalmıştı."
+
+#: 柳洞寺・2日目-20.ks:380
+msgctxt "page27.3"
+msgid "All hopes lost, she stepped onto foreign soil."
+msgstr "Bütün umutları tükenmiş halde yabancı topraklara ayak bastı."
+
+#: 柳洞寺・2日目-20.ks:387
+msgctxt "page28.0"
+msgid "...And so."
+msgstr "...Ve işte."
+
+#: 柳洞寺・2日目-20.ks:388
+msgctxt "page28.1"
+msgid "At the end of a long journey, her only desire was born."
+msgstr "Uzun bir yolculuğun sonunda tek arzusu doğdu."
+
+#: 柳洞寺・2日目-20.ks:389
+msgctxt "page28.2"
+msgid "But how could it be granted?"
+msgstr "Ama bu nasıl gerçek olacaktı?"
+
+#: 柳洞寺・2日目-20.ks:390
+msgctxt "page28.3"
+msgid "Everything was but a dream of paradise."
+msgstr "Her şey bir cennet rüyasından ibaretti."
+
+#: 柳洞寺・2日目-20.ks:393
+msgctxt "page28.4"
+msgid "The girl became a hideous witch, and even upon returning home, not a single soul would believe her to be the young princess."
+msgstr "Kız iğrenç bir cadıya dönmüştü; evine dönse bile tek bir kişi onun o genç prenses olduğuna inanmazdı."
+
+#: 柳洞寺・2日目-20.ks:395
+msgctxt "page28.5"
+msgid "...She had changed too much."
+msgstr "...Fazla değişmişti."
+
+#: 柳洞寺・2日目-20.ks:396
+msgctxt "page28.6"
+msgid "Even as the castle she lived out her childhood in remained unchanged, surrounded by the same greenery."
+msgstr "Çocukluğunu geçirdiği kale, aynı yeşillikle çevrili, hiç değişmeden dursa bile."
+
+#: 柳洞寺・2日目-20.ks:403
+msgctxt "page29.0"
+msgid "And then, on the day of the marriage of the man named Jason..."
+msgstr "Sonra, İason denen adamın düğün günü..."
+
+#: 柳洞寺・2日目-20.ks:404
+msgctxt "page29.1"
+msgid "In the midst of country-wide celebration, Corinth fell."
+msgstr "Bütün ülkenin kutlamaları arasında Korinthos yıkıldı."
+
+#: 柳洞寺・2日目-20.ks:405
+msgctxt "page29.2"
+msgid "Glauce, the bride, was engulfed in flames, and the hero who was to become the new king was forced again to a life of wandering."
+msgstr "Gelin Glauke alevlere büründü, yeni kral olacak kahraman da yine serseri bir hayata mahkum oldu."
+
+#: 柳洞寺・2日目-20.ks:410
+msgctxt "page30.0"
+msgid "The tale that follows is no longer a part of the legend."
+msgstr "Bundan sonrası artık efsanenin bir parçası değil."
+
+#: 柳洞寺・2日目-20.ks:412
+msgctxt "page30.1"
+msgid "It is said the young man who lead the heroes as the captain of the Argo, while pondering the wreckage of the ship, was crushed to death by its fallen stem post."
+msgstr "Argo'nun kaptanı olarak kahramanlara önderlik eden genç adamın, geminin enkazı üstünde düşüncelere dalmışken devrilen baş bodoslaması altında ezilerek öldüğü söylenir."
+
+#: 柳洞寺・2日目-20.ks:413
+msgctxt "page30.2"
+msgid "And that the girl he brought home with him became a witch and continued to wander the lands of Greece."
+msgstr "Yanında evine getirdiği kızın da cadı olup Yunan topraklarında dolaşmayı sürdürdüğü."
+
+#: 柳洞寺・2日目-20.ks:431
+msgctxt "page31.0"
+msgid "...Even now, she gazes over yonder from the ashen shore."
+msgstr "...Hala bile, külrengi kıyıdan uzaklara bakıyor."
+
+#: 柳洞寺・2日目-20.ks:433
+msgctxt "page31.1"
+msgid "The many sins she had accumulated,"
+msgstr "Biriktirdiği nice günaha,"
+
+#: 柳洞寺・2日目-20.ks:437
+msgctxt "page31.2"
+msgid "and the many dreams she had left behind."
+msgstr "ve geride bıraktığı nice hayale."
+
+#: 柳洞寺・2日目-20.ks:442
+msgctxt "page31.3"
+msgid "Though she knew those wishes would never be granted,"
+msgstr "O dileklerin asla gerçek olmayacağını bildiği halde,"
+
+#: 柳洞寺・2日目-20.ks:447
+msgctxt "page31.4"
+msgid "as though in atonement, the woman continued to hope."
+msgstr "sanki kefaret öder gibi, kadın umut etmeyi sürdürdü."
+
+#: 柳洞寺・2日目-20.ks:469
+msgctxt "page32.0"
+msgid "[line len=4]Dizziness overcame me."
+msgstr "[line len=4]Başım döndü."
+
+#: 柳洞寺・2日目-20.ks:470
+msgctxt "page32.1"
+msgid "As if having seen a fragmented dream."
+msgstr "Paramparça bir rüya görmüş gibiyim."
+
+#. ses: RUY0220_SHI_011cb  (Shirou)
+#: 柳洞寺・2日目-20.ks:476
+msgctxt "page33.0"
+msgid "“...Oh, that's right. Wasn't I going to ask something?”"
+msgstr "“...Ha, doğru. Bir şey soracaktım, değil mi?”"
+
+#: 柳洞寺・2日目-20.ks:478
+msgctxt "page33.1"
+msgid "I'll be all right. So long as I'm careful a conversation should be fine."
+msgstr "Bir şey olmaz. Dikkatli davrandıktan sonra konuşmak sorun olmaz herhalde."
+
+#: 柳洞寺・2日目-20.ks:479
+msgctxt "page33.2"
+msgid "It's akin to jumping into a lion's den out of curiosity, but this time the witch seems sated."
+msgstr "Merakına yenilip aslan inine atlamak gibi bir şey bu ama bu sefer cadının karnı tok görünüyor."
+
+#: 柳洞寺・2日目-20.ks:480
+msgctxt "page33.3"
+msgid "Surely she'd overlook an unpleasant question or two to kill some time."
+msgstr "Vakit öldürmek için tatsız bir iki soruyu görmezden gelir elbet."
+
+#. ses: RUY0220_CAS_011cc  (Caster)
+#: 柳洞寺・2日目-20.ks:488
+msgctxt "page34.0"
+msgid "“Back again so soon? I don't know what you intend upon, but you sure have guts."
+msgstr "“Yine mi geldin? Niyetin nedir bilmem ama cesaretin varmış doğrusu."
+
+#. ses: RUY0220_CAS_011cd  (Caster)
+#: 柳洞寺・2日目-20.ks:490
+msgctxt "page34.1"
+msgid "I'm sure you know how dangerous it is to approach me when I'm alone.”"
+msgstr "Yalnızken bana yaklaşmanın ne kadar tehlikeli olduğunu biliyorsundur eminim.”"
+
+#: 柳洞寺・2日目-20.ks:494
+msgctxt "page35.0"
+msgid "Just as she says herself, being near Caster when there is no one else around is unquestionably dangerous."
+msgstr "Kendi dediği gibi, etrafta kimse yokken Caster'ın yanında bulunmak tartışmasız tehlikelidir."
+
+#: 柳洞寺・2日目-20.ks:495
+msgctxt "page35.1"
+msgid "The real hazard is not the fact that she can use magic without the concern of prying eyes, but the fact that she cannot control her emotions while not under the scrutiny of others."
+msgstr "Asıl tehlike, meraklı gözlerden çekinmeden büyü kullanabilmesi değil, başkalarının bakışı altında olmadığında duygularını dizginleyememesi."
+
+#: 柳洞寺・2日目-20.ks:499
+msgctxt "page36.0"
+msgid "Once Caster snaps, there's no way to stop her."
+msgstr "Caster bir kez koptu mu onu durdurmanın yolu yoktur."
+
+#: 柳洞寺・2日目-20.ks:500
+msgctxt "page36.1"
+msgid "She may act like a calm witch if an outsider were present, but when left alone, her feelings run wild."
+msgstr "Yanında bir yabancı varsa sakin bir cadı gibi davranır ama yalnız kalınca duyguları zıvanadan çıkar."
+
+#: 柳洞寺・2日目-20.ks:502
+msgctxt "page36.2"
+msgid "...Well, uh..."
+msgstr "...Şey, hani..."
+
+#: 柳洞寺・2日目-20.ks:503
+msgctxt "page36.3"
+msgid "People do call that being emotionally unstable or delusional."
+msgstr "Buna duygusal dengesizlik ya da hayal görme diyorlar."
+
+#. ses: RUY0220_SHI_011ce  (Shirou)
+#: 柳洞寺・2日目-20.ks:507
+msgctxt "page37.0"
+msgid "“Oh no, there's just something I've been curious about."
+msgstr "“Yok canım, sadece merak ettiğim bir şey vardı."
+
+#. ses: RUY0220_SHI_011cf  (Shirou)
+#: 柳洞寺・2日目-20.ks:509
+msgctxt "page37.1"
+msgid "You looked like you were in a good mood, so I thought I would take the chance to ask you.”"
+msgstr "Keyfin yerinde görünüyordu, fırsat bu fırsat sana sorayım dedim.”"
+
+#: 柳洞寺・2日目-20.ks:511
+msgctxt "page37.2"
+msgid "The atmosphere grows ever so slightly heavier."
+msgstr "Hava belli belirsiz ağırlaşıyor."
+
+#: 柳洞寺・2日目-20.ks:512
+msgctxt "page37.3"
+msgid "I guess she's already figured out what it might be about."
+msgstr "Galiba meselenin ne olabileceğini çoktan anladı."
+
+#. ses: RUY0220_CAS_011d0  (Caster)
+#: 柳洞寺・2日目-20.ks:516
+msgctxt "page38.0"
+msgid "“Whatever could that be? I don't suppose it would be anything pleasant.”"
+msgstr "“Ne olabilir ki? Hoş bir şey olacağını sanmam.”"
+
+#. ses: RUY0220_SHI_011d1  (Shirou)
+#: 柳洞寺・2日目-20.ks:520
+msgctxt "page39.0"
+msgid "“It's just a question. I definitely don't want to overstay my welcome so I'll just get to the point. I know you have no intention of doing anything about the current situation. I've got nothing to say about that."
+msgstr "“Sadece bir soru. Kesinlikle fazla kalıp sıkmak istemem, o yüzden lafı uzatmayacağım. Mevcut duruma karşı bir şey yapmaya niyetin olmadığını biliyorum. Ona bir diyeceğim yok."
+
+#. ses: RUY0220_SHI_011d2  (Shirou)
+#: 柳洞寺・2日目-20.ks:522
+msgctxt "page39.1"
+msgid "But there's just one thing I'd like to know."
+msgstr "Ama bilmek istediğim tek bir şey var."
+
+#. ses: RUY0220_SHI_011d3  (Shirou)
+#: 柳洞寺・2日目-20.ks:524
+msgctxt "page39.2"
+msgid "For someone as skilled a sorceress as you, figuring out something like these four days should be a cinch. So be honest[line len=3]don't you know the [font italic=1]truth[rf] behind what's happening already?”"
+msgstr "Senin gibi usta bir büyücü için bu dört gün gibi bir şeyi çözmek çocuk oyuncağıdır. O yüzden dürüst ol[line len=3]olup bitenin ardındaki [font italic=1]gerçeği[rf] çoktan bilmiyor musun?”"
+
+#. ses: RUY0220_CAS_011d4  (Caster)
+#: 柳洞寺・2日目-20.ks:530
+msgctxt "page40.0"
+msgid "“How very interesting."
+msgstr "“Ne kadar ilginç."
+
+#. ses: RUY0220_CAS_011d5  (Caster)
+#: 柳洞寺・2日目-20.ks:532
+msgctxt "page40.1"
+msgid "I should know all of the workings behind this, you say?”"
+msgstr "Bütün bu işin iç yüzünü bilmem gerektiğini mi söylüyorsun?”"
+
+#: 柳洞寺・2日目-20.ks:533
+msgctxt "page40.2"
+msgid "A broad grin spreads across her face."
+msgstr "Yüzüne kocaman bir sırıtış yayılıyor."
+
+#: 柳洞寺・2日目-20.ks:534
+msgctxt "page40.3"
+msgid "It's the polar opposite of her smile from before, a smile that carries an unmistakable omen of death."
+msgstr "Deminki gülümsemesinin tam zıddı; içinde apaçık ölüm habercisi taşıyan bir gülümseme."
+
+#. ses: RUY0220_CAS_011d6  (Caster)
+#: 柳洞寺・2日目-20.ks:538
+msgctxt "page41.0"
+msgid "“[line len=3]Fufu. Unfortunately, you're way off, boy."
+msgstr "“[line len=3]Fufu. Ne yazık ki çok yanılıyorsun, çocuk."
+
+#. ses: RUY0220_CAS_011d7  (Caster)
+#: 柳洞寺・2日目-20.ks:541
+msgctxt "page41.1"
+msgid "It is true that, at first, I had tried all possible means and seemingly almost grasped the root of it. But my current self is still one step away from that."
+msgstr "Doğru, başta aklıma gelen her yolu denemiş, kökünü neredeyse kavramıştım. Ama şimdiki halim ondan hala bir adım geride."
+
+#. ses: RUY0220_CAS_011d8  (Caster)
+#: 柳洞寺・2日目-20.ks:543
+msgctxt "page41.2"
+msgid "The play ends when all is known, doesn't it? That is why I ceased the search and just let it be.”"
+msgstr "Her şey bilinince oyun biter, değil mi? Bu yüzden aramayı bırakıp akışına bıraktım.”"
+
+#. ses: RUY0220_SHI_011d9  (Shirou)
+#: 柳洞寺・2日目-20.ks:547
+msgctxt "page42.0"
+msgid "“......Hmmm, so you stopped there."
+msgstr "“......Hımm, demek orada durdun."
+
+#. ses: RUY0220_SHI_011da  (Shirou)
+#: 柳洞寺・2日目-20.ks:549
+msgctxt "page42.1"
+msgid "Isn't that the same thing? It means that you pretty much know already, doesn't it?”"
+msgstr "Aynı şey değil mi? Yani neredeyse biliyorsun, öyle mi?”"
+
+#. ses: RUY0220_CAS_011db  (Caster)
+#: 柳洞寺・2日目-20.ks:552
+msgctxt "page42.2"
+msgid "“Indeed. But I have not told anyone yet."
+msgstr "“Aynen. Ama henüz kimseye söylemedim."
+
+#. ses: RUY0220_CAS_011dc  (Caster)
+#: 柳洞寺・2日目-20.ks:554
+msgctxt "page42.3"
+msgid "Because if the culprit is found then the whole affair would end. And since the culprit can't do anything, we have no obligation to forcefully capture them, either.”"
+msgstr "Çünkü suçlu bulunursa bütün mesele sona erer. Suçlu da bir şey yapamayacağına göre onu zorla yakalamak gibi bir yükümlülüğümüz de yok.”"
+
+#. ses: RUY0220_SHI_011dd  (Shirou)
+#: 柳洞寺・2日目-20.ks:558
+msgctxt "page43.0"
+msgid "“I see. There are no victims, so you're just spectating... You're quite the passive character, aren't you?"
+msgstr "“Anladım. Kurban olmadığı için sadece seyrediyorsun... Epey edilgen bir karaktersin, değil mi?"
+
+#. ses: RUY0220_SHI_011de  (Shirou)
+#: 柳洞寺・2日目-20.ks:560
+msgctxt "page43.1"
+msgid "Then, will you stay a spectator from now on as well?”"
+msgstr "O halde bundan sonra da seyirci mi kalacaksın?”"
+
+#. ses: RUY0220_CAS_011df  (Caster)
+#: 柳洞寺・2日目-20.ks:565
+msgctxt "page43.2"
+msgid "“...I believe I have already told you that I have no intention of getting involved."
+msgstr "“...Karışmaya niyetim olmadığını sana söylemiştim sanırım."
+
+#. ses: RUY0220_CAS_011e0  (Caster)
+#: 柳洞寺・2日目-20.ks:567
+msgctxt "page43.3"
+msgid "But when the end comes, I cannot say that will be the case."
+msgstr "Ama sonu geldiğinde böyle kalacak diyemem."
+
+#. ses: RUY0220_CAS_011e1  (Caster)
+#: 柳洞寺・2日目-20.ks:569
+msgctxt "page43.4"
+msgid "If it were to end, then I won't be silent... [waitvoice time=4200][chgfg textoff=0 time=200 storage=キャスターローブ無し02d(中)]Rather, it's not me, but my Master who won't.”"
+msgstr "Eğer bitecek olursa susmam... [waitvoice time=4200][chgfg textoff=0 time=200 storage=キャスターローブ無し02d(中)]Daha doğrusu ben değil, Efendim susmaz.”"
+
+#: 柳洞寺・2日目-20.ks:573
+msgctxt "page44.0"
+msgid "\"Well, it's the same thing in the end,\" sighs Caster."
+msgstr "“Eh, sonunda aynı kapıya çıkar.” diye iç geçiriyor Caster."
+
+#: 柳洞寺・2日目-20.ks:574
+msgctxt "page44.1"
+msgid "She may be known as a treacherous witch, but her obedience to her Master, Kuzuki Souichirou, is absolute and unwavering."
+msgstr "Hain bir cadı diye nam salmış olabilir ama Efendisine, Kuzuki Souichirou'ya itaati mutlaktır, sarsılmaz."
+
+#: 柳洞寺・2日目-20.ks:581
+msgctxt "page45.0"
+msgid "...Well, you could also say she's head over heels for him."
+msgstr "...Eh, ona sırılsıklam aşık da denebilir."
+
+#: 柳洞寺・2日目-20.ks:582
+msgctxt "page45.1"
+msgid "She seems to think she's not been found out yet, but it's a well known fact to everyone aside from Kuzuki and Caster."
+msgstr "Hala fark edilmediğini sanıyor gibi ama Kuzuki ile Caster dışında herkesin bildiği bir gerçek bu."
+
+#: 柳洞寺・2日目-20.ks:583
+msgctxt "page45.2"
+msgid "The moment Kuzuki Souichirou says \"assist me\" to Caster, she would obey regardless of what it was."
+msgstr "Kuzuki Souichirou, Caster'a “Bana yardım et” dediği anda, iş ne olursa olsun emre uyar."
+
+#. ses: RUY0220_SHI_011e3  (Shirou)
+#: 柳洞寺・2日目-20.ks:589
+msgctxt "page46.0"
+msgid "You said you wanted it to continue like this, but should Kuzuki-sensei tell you to settle it, you would still help?”"
+msgstr "Böyle sürsün istediğini söylemiştin ama Kuzuki-sensei bunu halletmeni söylerse yine de yardım eder misin?”"
+
+#. ses: RUY0220_CAS_011e4  (Caster)
+#: 柳洞寺・2日目-20.ks:595
+msgctxt "page47.0"
+msgid "“That's right. I won't interfere with the culprit, but I won't cooperate either."
+msgstr "“Aynen öyle. Suçluya karışmam ama işbirliği de etmem."
+
+#. ses: RUY0220_CAS_011e5  (Caster)
+#: 柳洞寺・2日目-20.ks:597
+msgctxt "page47.1"
+msgid "No, I can't do that. Whether it ends or does not, there's nothing for me to do about it.”"
+msgstr "Yok, bunu yapamam. Bitse de bitmese de bu konuda yapabileceğim bir şey yok.”"
+
+#. ses: RUY0220_CAS_011e6  (Caster)
+#: 柳洞寺・2日目-20.ks:602
+msgctxt "page48.0"
+msgid "“Do you get it? That's why you're an eyesore. If you want to continue, then you should let it continue until you grow tired, yet you yourself are trying to interfere."
+msgstr "“Anlıyor musun? Gözüme diken gibi batman bu yüzden. Devam etsin istiyorsan bıkana kadar sürmesine izin vermelisin ama sen kendin araya girmeye çalışıyorsun."
+
+#. ses: RUY0220_CAS_011e7  (Caster)
+#: 柳洞寺・2日目-20.ks:604
+msgctxt "page48.1"
+msgid "[line len=3]Seriously. How many times have I thought of killing you...”"
+msgstr "[line len=3]Sahiden. Seni öldürmeyi kaç kez düşündüm...”"
+
+#. ses: RUY0220_SHI_011e8  (Shirou)
+#: 柳洞寺・2日目-20.ks:608
+msgctxt "page49.0"
+msgid "“...Gah. Just for the record, was that a joke?”"
+msgstr "“...Gah. Kayda geçsin diye soruyorum, bu şaka mıydı?”"
+
+#. ses: RUY0220_CAS_011e9  (Caster)
+#: 柳洞寺・2日目-20.ks:611
+msgctxt "page49.1"
+msgid "“Oh my. You ought to know whether I am capable of making jokes already, don't you?”"
+msgstr "“Aman aman. Şaka yapabilir miyim yapamaz mıyım, artık bilmen gerekmez mi?”"
+
+#. ses: RUY0220_SHI_011ea  (Shirou)
+#: 柳洞寺・2日目-20.ks:615
+msgctxt "page49.2"
+msgid "My back freezes twice over."
+msgstr "Sırtım bir kat daha buz kesiyor."
+
+#: 柳洞寺・2日目-20.ks:616
+msgctxt "page49.3"
+msgid "I knew it wasn't a good idea to stay here for long."
+msgstr "Burada fazla kalmanın iyi fikir olmadığını biliyordum."
+
+#. ses: RUY0220_SHI_011eb  (Shirou)
+#: 柳洞寺・2日目-20.ks:623
+msgctxt "page50.0"
+msgid "“...Hmm. I do understand that you're nothing but a bystander. I just want to end this talk here, but... Say, why didn't you kill me? Just once would have been fine.”"
+msgstr "“...Hımm. Senin sadece bir seyirci olduğunu anlıyorum. Bu konuşmayı burada bitirmek istiyorum ama... Söylesene, beni neden öldürmedin? Bir defacık yetmez miydi?”"
+
+#: 柳洞寺・2日目-20.ks:624
+msgctxt "page50.1"
+msgid "Well, no, not really."
+msgstr "Yok, aslında yetmezdi."
+
+#: 柳洞寺・2日目-20.ks:625
+msgctxt "page50.2"
+msgid "Since it's Caster we're talking about, you'd think she'd lose it and skewer me at least once already."
+msgstr "Söz konusu Caster olunca, çoktan bir kez olsun cinnet geçirip beni şişlemiş olmasını beklerdi insan."
+
+#. ses: RUY0220_CAS_011ec  (Caster)
+#: 柳洞寺・2日目-20.ks:631
+msgctxt "page51.0"
+msgid "“No reason in particular."
+msgstr "“Özel bir sebebi yok."
+
+#. ses: RUY0220_CAS_011ed  (Caster)
+#: 柳洞寺・2日目-20.ks:633
+msgctxt "page51.1"
+msgid "My Master never wished that to happen, that's all.”"
+msgstr "Efendim bunu hiç istemedi, hepsi bu.”"
+
+#: 柳洞寺・2日目-20.ks:635
+msgctxt "page51.2"
+msgid "She declares flatly."
+msgstr "Düpedüz böyle söylüyor."
+
+#: 柳洞寺・2日目-20.ks:636
+msgctxt "page51.3"
+msgid "I smile at her graciousness."
+msgstr "Cömertliğine gülümsüyorum."
+
+#. ses: RUY0220_SHI_011ee  (Shirou)
+#: 柳洞寺・2日目-20.ks:640
+msgctxt "page52.0"
+msgid "“I see. I guess so."
+msgstr "“Anladım. Öyle sanırım."
+
+#. ses: RUY0220_SHI_011ef  (Shirou)
+#: 柳洞寺・2日目-20.ks:642
+msgctxt "page52.1"
+msgid "...One last thing I'd like to ask."
+msgstr "...Soracağım son bir şey var."
+
+#. ses: RUY0220_SHI_011f0  (Shirou)
+#: 柳洞寺・2日目-20.ks:644
+msgctxt "page52.2"
+msgid "Suppose that Kuzuki Souichirou notices this abnormality. What do you think he'd do? Will he try to solve it, or will he leave it as it is?"
+msgstr "Diyelim ki Kuzuki Souichirou bu anormalliği fark etti. Sence ne yapar? Çözmeye mi çalışır, yoksa olduğu gibi mi bırakır?"
+
+#. ses: RUY0220_SHI_011f1  (Shirou)
+#: 柳洞寺・2日目-20.ks:646
+msgctxt "page52.3"
+msgid "[line len=3]Say. What [font italic=1]really[rf] happened to the two of you?”"
+msgstr "[line len=3]Söylesene. İkinize [font italic=1]gerçekte[rf] ne oldu?”"
+
+#: 柳洞寺・2日目-20.ks:650
+msgctxt "page53.0"
+msgid "For an instant, the air is completely frozen."
+msgstr "Bir an hava tamamen donuyor."
+
+#: 柳洞寺・2日目-20.ks:651
+msgctxt "page53.1"
+msgid "I could have died four times within three seconds."
+msgstr "Üç saniyede dört kez ölebilirdim."
+
+#: 柳洞寺・2日目-20.ks:652
+msgctxt "page53.2"
+msgid "Caster, restraining the magical energy that could kill me with just a glance,"
+msgstr "Beni tek bakışıyla öldürebilecek büyü enerjisini dizginleyen Caster:"
+
+#. ses: RUY0220_CAS_011f2  (Caster)
+#: 柳洞寺・2日目-20.ks:661
+msgctxt "page54.0"
+msgid "“[line len=3]He would resolve it."
+msgstr "“[line len=3]Çözerdi."
+
+#. ses: RUY0220_CAS_011f3  (Caster)
+#: 柳洞寺・2日目-20.ks:663
+msgctxt "page54.1"
+msgid "Souichirou's conscience is different from yours, boy, but he's still someone who will correct what he feels is wrong.”"
+msgstr "Souichirou'nun vicdanı seninkinden farklı, çocuk, ama yine de yanlış bulduğu şeyi düzeltecek bir adamdır.”"
+
+#: 柳洞寺・2日目-20.ks:665
+msgctxt "page54.2"
+msgid "Her answer has a shadow of sadness in it."
+msgstr "Cevabında bir hüzün gölgesi var."
+
+#. ses: RUY0220_SHI_011f4  (Shirou)
+#: 柳洞寺・2日目-20.ks:672
+msgctxt "page55.0"
+msgid "“I see. So your Master is like me.”"
+msgstr "“Anladım. Demek Efendin bana benziyor.”"
+
+#: 柳洞寺・2日目-20.ks:674
+msgctxt "page55.1"
+msgid "I say that to myself in reverence, as I let out the melancholy that had built up in my chest."
+msgstr "İçimde birikmiş kasveti boşaltırken kendi kendime saygıyla böyle diyorum."
+
+#. ses: RUY0220_CAS_011f5  (Caster)
+#: 柳洞寺・2日目-20.ks:680
+msgctxt "page56.0"
+msgid "“That is wrong. It is you who is like Souichirou.”"
+msgstr "“Yanlış. Souichirou'ya benzeyen sensin.”"
+
+#: 柳洞寺・2日目-20.ks:682
+msgctxt "page56.1"
+msgid "Her reply echoes with pride."
+msgstr "Cevabı gururla çınlıyor."
+
+#. ses: RUY0220_SHI_011f6  (Shirou)
+#: 柳洞寺・2日目-20.ks:686
+msgctxt "page57.0"
+msgid "“Ah, then we'll leave it at that."
+msgstr "“Ah, o halde öyle olsun."
+
+#. ses: RUY0220_SHI_011f7  (Shirou)
+#: 柳洞寺・2日目-20.ks:688
+msgctxt "page57.1"
+msgid "Sorry for bringing up something so trivial. Please feel free to just stay here and be as indifferent as you want.”"
+msgstr "Böyle ufacık bir şeyi açtığım için kusura bakma. İstediğin kadar burada oturup umursamaz takılabilirsin.”"
+
+#. ses: RUY0220_CAS_011f8  (Caster)
+#: 柳洞寺・2日目-20.ks:694
+msgctxt "page58.0"
+msgid "“You don't have to tell me that."
+msgstr "“Bunu bana söylemene gerek yok."
+
+#. ses: RUY0220_CAS_011f9  (Caster)
+#: 柳洞寺・2日目-20.ks:696
+msgctxt "page58.1"
+msgid "...But, oh well. To show respect for all the hard work you're doing alone, I'll see you off when everything is about to end.”"
+msgstr "...Neyse. Tek başına gösterdiğin onca emeğe saygımdan, her şey bitmek üzereyken seni uğurlayacağım.”"
+
+#. ses: RUY0220_SHI_011fa  (Shirou)
+#: 柳洞寺・2日目-20.ks:699
+msgctxt "page58.2"
+msgid "I'm dumbfounded."
+msgstr "Ağzım açık kalıyor."
+
+#: 柳洞寺・2日目-20.ks:700
+msgctxt "page58.3"
+msgid "Her words leave me speechless."
+msgstr "Sözleri dilimi bağlıyor."
+
+#. ses: RUY0220_CAS_011fb  (Caster)
+#: 柳洞寺・2日目-20.ks:708
+msgctxt "page59.0"
+msgid "“What's with that face? Do you not understand what I'm saying? When the final moment comes, I'll...”"
+msgstr "“O surat da ne? Ne dediğimi anlamıyor musun? Son an geldiğinde sana...”"
+
+#. ses: RUY0220_SHI_011fc  (Shirou)
+#: 柳洞寺・2日目-20.ks:710
+msgctxt "page59.1"
+msgid "“I got it. You mean you'll give me a hand."
+msgstr "“Anladım. El uzatacaksın demek istiyorsun."
+
+#. ses: RUY0220_SHI_011fd  (Shirou)
+#: 柳洞寺・2日目-20.ks:712
+msgctxt "page59.2"
+msgid "......I will no doubt be relying on you."
+msgstr "......Sana güveneceğimden hiç şüphen olmasın."
+
+#. ses: RUY0220_SHI_011fe  (Shirou)
+#: 柳洞寺・2日目-20.ks:714
+msgctxt "page59.3"
+msgid "Frankly, having you two helping me might just become my best encouragement.”"
+msgstr "Açıkçası ikinizin bana yardım etmesi belki de en büyük moralim olur.”"
+
+#: 柳洞寺・2日目-20.ks:719
+msgctxt "page60.0"
+msgid "I leave Caster's garden."
+msgstr "Caster'ın bahçesinden ayrılıyorum."
+
+#: 柳洞寺・2日目-20.ks:721
+msgctxt "page60.1"
+msgid "She fixes her robe and sees me off."
+msgstr "Cüppesini düzeltip beni uğurluyor."
+
+#: 柳洞寺・2日目-20.ks:722
+msgctxt "page60.2"
+msgid "What an unpleasant subject."
+msgstr "Ne tatsız bir konu."
+
+#: 柳洞寺・2日目-20.ks:723
+msgctxt "page60.3"
+msgid "Even though she was in such a good mood,"
+msgstr "Keyfi ne kadar yerinde olsa da,"
+
+#: 柳洞寺・2日目-20.ks:727
+msgctxt "page60.4"
+msgid "there was just one moment where she looked like her past ominous self."
+msgstr "bir anlığına eski uğursuz haline benzedi."
+
+#. ses: RUY0220_SHI_011ff  (Shirou)
+#: 柳洞寺・2日目-20.ks:739
+msgctxt "page61.0"
+msgid "[font color=0xDCDCDC]\"[line len=3]What [font italic=1]really[rf][font color=0xDCDCDC] happened to the two of you?\"[rf]"
+msgstr "[font color=0xDCDCDC]“[line len=3]İkinize [font italic=1]gerçekte[rf][font color=0xDCDCDC] ne oldu?”[rf]"
+
+#: 柳洞寺・2日目-20.ks:744
+msgctxt "page62.0"
+msgid "The boy who said that is already leaving."
+msgstr "Bunu söyleyen çocuk çoktan gidiyor."
+
+#: 柳洞寺・2日目-20.ks:745
+msgctxt "page62.1"
+msgid "The witch conceals her body with a black robe and, rather than disappearing, stands completely still."
+msgstr "Cadı, bedenini siyah cüppeyle örtüyor ve kaybolmak yerine olduğu yerde kıpırdamadan duruyor."
+
+#: 柳洞寺・2日目-20.ks:751
+msgctxt "page63.0"
+msgid "Someone who is like someone."
+msgstr "Birine benzeyen biri."
+
+#: 柳洞寺・2日目-20.ks:752
+msgctxt "page63.1"
+msgid "Someone who is alike to someone."
+msgstr "Birini andıran biri."
+
+#: 柳洞寺・2日目-20.ks:754
+msgctxt "page63.2"
+msgid "[font color=0xDCDCDC]\"I see. Your master is like me[line len=3]\"[rf]"
+msgstr "[font color=0xDCDCDC]“Anladım. Efendin bana benziyor[line len=3]”[rf]"
+
+#: 柳洞寺・2日目-20.ks:756
+msgctxt "page63.3"
+msgid "The present that is like reality."
+msgstr "Gerçek gibi duran şimdi."
+
+#: 柳洞寺・2日目-20.ks:757
+msgctxt "page63.4"
+msgid "The illusion that resembles reality."
+msgstr "Gerçeğe benzeyen yanılsama."
+
+#: 柳洞寺・2日目-20.ks:759
+msgctxt "page63.5"
+msgid "[font color=0xDCDCDC]\"That is wrong. It is you who are like my Master[line len=3]\"[rf]"
+msgstr "[font color=0xDCDCDC]“Yanlış. Efendime benzeyen sensin[line len=3]”[rf]"
+
+#: 柳洞寺・2日目-20.ks:761
+msgctxt "page63.6"
+msgid "The disjointed thoughts swirl together and dissolve."
+msgstr "Kopuk düşünceler birbirine dolanıp eriyor."
+
+#: 柳洞寺・2日目-20.ks:767
+msgctxt "page64.0"
+msgid "A muddy mess."
+msgstr "Çamurlu bir karmaşa."
+
+#: 柳洞寺・2日目-20.ks:768
+msgctxt "page64.1"
+msgid "Scenes of the present world that have already become the memory of another."
+msgstr "Çoktan başkasının anısı olmuş, bugünkü dünyanın sahneleri."
+
+#: 柳洞寺・2日目-20.ks:769
+msgctxt "page64.2"
+msgid "Memories from when she still lived as a human and,"
+msgstr "Henüz bir insan olarak yaşadığı günlerin anıları,"
+
+#: 柳洞寺・2日目-20.ks:770
+msgctxt "page64.3"
+msgid "a bad dream she had just seen a little earlier."
+msgstr "ve az önce gördüğü kötü bir rüya."
+
+#: 柳洞寺・2日目-20.ks:772
+msgctxt "page64.4"
+msgid "Like the cauldron where the old sheep was boiled, the dead and living are mingled together."
+msgstr "Yaşlı koyunun kaynatıldığı kazandaki gibi ölüler ile diriler birbirine karışıyor."
+
+#. ses: RUY0220_CAS_01200  (Caster)
+#: 柳洞寺・2日目-20.ks:778
+msgctxt "page65.0"
+msgid "“[line len=3]What really happened, you ask[line len=3]?”"
+msgstr "“[line len=3]Gerçekte ne oldu, diyorsun ha[line len=3]?”"
+
+#: 柳洞寺・2日目-20.ks:780
+msgctxt "page65.1"
+msgid "The witch bites her lip ominously."
+msgstr "Cadı uğursuzca dudağını ısırıyor."
+
+#: 柳洞寺・2日目-20.ks:782
+msgctxt "page65.2"
+msgid "Perhaps an evening shower."
+msgstr "Belki de akşam sağanağı."
+
+#: 柳洞寺・2日目-20.ks:783
+msgctxt "page65.3"
+msgid "Thunder can be heard in the distance."
+msgstr "Uzaktan gök gürültüsü duyuluyor."
+
+#: 柳洞寺・2日目-20.ks:784
+msgctxt "page65.4"
+msgid "The sound of rain hitting the trees evokes a vision of the scene where they first met."
+msgstr "Ağaçlara vuran yağmurun sesi, ilk karşılaştıkları sahnenin görüntüsünü canlandırıyor."
+
+#: 柳洞寺・2日目-20.ks:785
+msgctxt "page65.5"
+msgid "...Even if she gives into frustration, only one thing comes to her mind."
+msgstr "...Ne kadar hayıflanırsa hayıflansın, aklına tek bir şey geliyor."
+
+#: 柳洞寺・2日目-20.ks:787
+msgctxt "page65.6"
+msgid "[line len=3]That day."
+msgstr "[line len=3]O gün."
+
+#: 柳洞寺・2日目-20.ks:788
+msgctxt "page65.7"
+msgid "The dried out palms of the man that grasped the hand of the foolish woman who had never been chosen by anyone."
+msgstr "Hiç kimse tarafından seçilmemiş o aptal kadının elini kavrayan adamın kurumuş avuçları."
+
+#: 柳洞寺・2日目-20.ks:796
+msgctxt "page66.0"
+msgid "“Rain. Rain is falling[line len=3]”"
+msgstr "“Yağmur. Yağmur yağıyor[line len=3]”"
+
+#: 柳洞寺・2日目-20.ks:798
+msgctxt "page66.1"
+msgid "She looks down briefly, only to see that the hand is covered in blood."
+msgstr "Bir an başını eğiyor; el kana bulanmış."
+
+#: 柳洞寺・2日目-20.ks:799
+msgctxt "page66.2"
+msgid "Straining her ears, she could hear ragged breathing."
+msgstr "Kulak kesilince hırıltılı nefesler duyuluyor."
+
+#: 柳洞寺・2日目-20.ks:800
+msgctxt "page66.3"
+msgid "A body frozen like ice, and her head frighteningly blank."
+msgstr "Buz gibi donmuş bir beden, ürkütücü derecede boş bir kafa."
+
+#: 柳洞寺・2日目-20.ks:807
+msgctxt "page67.0"
+msgid "“Rain...? Rain, it's rain.”"
+msgstr "“Yağmur mu...? Yağmur, yağmur bu.”"
+
+#: 柳洞寺・2日目-20.ks:809
+msgctxt "page67.1"
+msgid "A body threatening to vanish, her reason threatening to collapse."
+msgstr "Yok olmak üzere bir beden, çökmek üzere bir akıl."
+
+#: 柳洞寺・2日目-20.ks:810
+msgctxt "page67.2"
+msgid "The sky she looks up at is high. She calls for help and receives none, and the fading body grows ever colder."
+msgstr "Başını kaldırıp baktığı gök yüksek. İmdat diliyor, kimse gelmiyor; sönen beden gitgide soğuyor."
+
+#: 柳洞寺・2日目-20.ks:814
+msgctxt "page68.0"
+msgid "“Oh[line len=3]But, tonight, is different.”"
+msgstr "“Ah[line len=3]Ama bu gece farklı.”"
+
+#: 柳洞寺・2日目-20.ks:816
+msgctxt "page68.1"
+msgid "Her magical energy is running out."
+msgstr "Büyü enerjisi tükeniyor."
+
+#: 柳洞寺・2日目-20.ks:817
+msgctxt "page68.2"
+msgid "There are few spells at her disposal, and none to secure a vanishing life with."
+msgstr "Elinde çok az büyü kalmış, sönen bir hayatı tutacak tek bir tanesi bile yok."
+
+#: 柳洞寺・2日目-20.ks:818
+msgctxt "page68.3"
+msgid "No, to begin with[line len=3]"
+msgstr "Hayır, her şeyden önce[line len=3]"
+
+#: 柳洞寺・2日目-20.ks:820
+msgctxt "page68.4"
+msgid "“Because the night when the cold rain fell was warmer and filled with light[line len=3]”"
+msgstr "“Çünkü soğuk yağmurun yağdığı o gece daha sıcak ve ışıkla doluydu[line len=3]”"
+
+#: 柳洞寺・2日目-20.ks:822
+msgctxt "page68.5"
+msgid "His death was nearly instant."
+msgstr "Ölümü neredeyse anlık oldu."
+
+#: 柳洞寺・2日目-20.ks:832
+msgctxt "page69.0"
+msgid "This is the story of one man."
+msgstr "Bu, bir adamın hikayesi."
+
+#: 柳洞寺・2日目-20.ks:833
+msgctxt "page69.1"
+msgid "It begins about twenty-five years back."
+msgstr "Yaklaşık yirmi beş yıl önce başlıyor."
+
+#: 柳洞寺・2日目-20.ks:834
+msgctxt "page69.2"
+msgid "The story of a \"lethal weapon\" that was tempered for nearly as long as he lived."
+msgstr "Neredeyse ömrü boyunca bilenmiş bir “ölümcül silah”ın hikayesi."
+
+#: 柳洞寺・2日目-20.ks:840
+msgctxt "page70.0"
+msgid "He did not know what that group was right until the very end."
+msgstr "O topluluğun ne olduğunu sonuna kadar öğrenemedi."
+
+#: 柳洞寺・2日目-20.ks:842
+msgctxt "page70.1"
+msgid "In the middle of secluded mountains. Amidst a community that gathered and lived together like mountain ascetics, he came into existence."
+msgstr "Issız dağların ortasında. Dağ keşişleri gibi bir araya gelip yaşayan bir toplulukta var oldu."
+
+#: 柳洞寺・2日目-20.ks:843
+msgctxt "page70.2"
+msgid "Without parents or siblings, he was born as a child with no connections whatsoever. It might be more accurate to call it an emergence rather than a birth."
+msgstr "Ana babasız, kardeşsiz, hiçbir bağı olmayan bir çocuk olarak doğdu. Doğumdan çok bir zuhur demek daha yerinde olur."
+
+#: 柳洞寺・2日目-20.ks:848
+msgctxt "page71.0"
+msgid "The baby grew up in the midst of that gathering."
+msgstr "Bebek o topluluğun içinde büyüdü."
+
+#: 柳洞寺・2日目-20.ks:849
+msgctxt "page71.1"
+msgid "Fortunately, he was pure."
+msgstr "Şansına, saftı."
+
+#: 柳洞寺・2日目-20.ks:850
+msgctxt "page71.2"
+msgid "Even though that wasn't much of a place for living,"
+msgstr "Orası pek yaşanacak bir yer olmasa da,"
+
+#: 柳洞寺・2日目-20.ks:851
+msgctxt "page71.3"
+msgid "even though that probably wasn't how people lived,"
+msgstr "insanlar herhalde öyle yaşamasa da,"
+
+#: 柳洞寺・2日目-20.ks:852
+msgctxt "page71.4"
+msgid "he who knew not of the outside world, accepted that gathering."
+msgstr "dış dünyadan habersiz olan o, topluluğu kabullendi."
+
+#: 柳洞寺・2日目-20.ks:854
+msgctxt "page71.5"
+msgid "Twenty years since then."
+msgstr "O günden bu yana yirmi yıl."
+
+#: 柳洞寺・2日目-20.ks:855
+msgctxt "page71.6"
+msgid "He did not leave his allotted ten square meters of forest, and continued to temper the one technique he was bestowed with."
+msgstr "Ormanda kendisine ayrılan on metrekareden hiç çıkmadı, bahşedilen tek tekniği bilemeyi sürdürdü."
+
+#: 柳洞寺・2日目-20.ks:860
+msgctxt "page72.0"
+msgid "Around the age of ten, he was told that the community was a factory."
+msgstr "On yaşlarında, topluluğun bir fabrika olduğu söylendi ona."
+
+#: 柳洞寺・2日目-20.ks:861
+msgctxt "page72.1"
+msgid "A place where the necessities of daily life are mass produced through the work of many."
+msgstr "Günlük hayatın gereçlerinin nice insanın emeğiyle seri halde üretildiği bir yer."
+
+#: 柳洞寺・2日目-20.ks:862
+msgctxt "page72.2"
+msgid "Since he had no experience in creating things, he didn't have to wonder which side he was on."
+msgstr "Bir şey yaratma tecrübesi olmadığından hangi tarafta olduğunu merak etmesine gerek kalmadı."
+
+#: 柳洞寺・2日目-20.ks:867
+msgctxt "page73.0"
+msgid "He had no objection to the fact that he was a daily necessity. Instead, you could probably say he was relieved."
+msgstr "Günlük bir gereç olmasına itirazı yoktu. Hatta içi rahatladı denebilir."
+
+#: 柳洞寺・2日目-20.ks:868
+msgctxt "page73.1"
+msgid "It would have been strange otherwise."
+msgstr "Aksi tuhaf olurdu."
+
+#: 柳洞寺・2日目-20.ks:869
+msgctxt "page73.2"
+msgid "All day long, he single-mindedly repeated the same steps."
+msgstr "Bütün gün aynı hareketleri yılmadan tekrarladı."
+
+#: 柳洞寺・2日目-20.ks:870
+msgctxt "page73.3"
+msgid "No need for variety. Just perfect this one action, said the ＊＊."
+msgstr "Çeşide gerek yok. Sadece bu tek hareketi mükemmelleştir, dedi ＊＊."
+
+#: 柳洞寺・2日目-20.ks:871
+msgctxt "page73.4"
+msgid "That's the same as being a tool."
+msgstr "Bu, bir alet olmakla aynı şey."
+
+#: 柳洞寺・2日目-20.ks:872
+msgctxt "page73.5"
+msgid "They consented to the fact they were tools being used by total strangers, and further polished their \"function.\""
+msgstr "Tamamen yabancıların kullandığı aletler oldukları gerçeğine razı geldiler ve “işlev”lerini daha da cilaladılar."
+
+#: 柳洞寺・2日目-20.ks:878
+msgctxt "page74.0"
+msgid "To put it another way..."
+msgstr "Başka türlü söylersek..."
+
+#: 柳洞寺・2日目-20.ks:879
+msgctxt "page74.1"
+msgid "Those unable to come to terms were grief-stricken, became unable to keep up with with their daily work, and disappeared even from the memories of the tools."
+msgstr "Bunu hazmedemeyenler kedere boğuldu, günlük işlerine ayak uyduramaz oldu ve aletlerin hafızasından bile silinip gitti."
+
+#: 柳洞寺・2日目-20.ks:885
+msgctxt "page75.0"
+msgid "It was shortly after that when he guessed his own \"function.\""
+msgstr "Kendi “işlev”ini tahmin etmesi bundan kısa süre sonraydı."
+
+#: 柳洞寺・2日目-20.ks:886
+msgctxt "page75.1"
+msgid "Extra knowledge was driven into them for when the time came."
+msgstr "Vakti geldiğinde diye onlara fazladan bilgi tıkıştırıldı."
+
+#: 柳洞寺・2日目-20.ks:887
+msgctxt "page75.2"
+msgid "Daily necessities though they may be, they had to become pseudo-humans to manifest their function."
+msgstr "Günlük gereç de olsalar, işlevlerini ortaya koyabilmek için sahte insanlar olmaları gerekiyordu."
+
+#: 柳洞寺・2日目-20.ks:889
+msgctxt "page75.3"
+msgid "The knowledge necessary to function as a human."
+msgstr "İnsan gibi işlev görmek için gereken bilgi."
+
+#: 柳洞寺・2日目-20.ks:890
+msgctxt "page75.4"
+msgid "While considered an excess, it was rare for them to be \"used\" without that knowledge."
+msgstr "Fazlalık sayılsa da bu bilgi olmadan “kullanılmaları” pek nadirdi."
+
+#: 柳洞寺・2日目-20.ks:891
+msgctxt "page75.5"
+msgid "Although it would seem the ＊＊ were against including extra functions, it was something unavoidable."
+msgstr "＊＊ fazladan işlev eklemeye karşı görünse de bu kaçınılmaz bir şeydi."
+
+#: 柳洞寺・2日目-20.ks:892
+msgctxt "page75.6"
+msgid "To him and to the ＊＊, it was no doubt an agonizing decision."
+msgstr "Hem onun hem de ＊＊ için bu şüphesiz sancılı bir karardı."
+
+#: 柳洞寺・2日目-20.ks:897
+msgctxt "page76.0"
+msgid "Knowledge that he hadn't been taught until then."
+msgstr "O güne dek öğretilmemiş bilgiler."
+
+#: 柳洞寺・2日目-20.ks:898
+msgctxt "page76.1"
+msgid "Things that are common knowledge for a human, things that would make him inconsistent if learned. It was only dead weight to slow him down."
+msgstr "Bir insan için sıradan olan, ama öğrenilirse onu tutarsız hale getirecek şeyler. Onu yavaşlatacak bir ölü yükten ibaretti."
+
+#: 柳洞寺・2日目-20.ks:899
+msgctxt "page76.2"
+msgid "However, thanks to that knowledge, he learned the name of his \"function.\""
+msgstr "Ne var ki bu bilgi sayesinde kendi “işlev”inin adını öğrendi."
+
+#: 柳洞寺・2日目-20.ks:904
+msgctxt "page76.3"
+msgid "Murderer.[rf]"
+msgstr "Katil.[rf]"
+
+#: 柳洞寺・2日目-20.ks:906
+msgctxt "page76.4"
+msgid "To be detected by no one, to kill the victim before they are even aware of it, that was the \"function\" expected of him."
+msgstr "Kimseye sezdirmeden, kurbanı daha farkına varmadan öldürmek; ondan beklenen “işlev” buydu."
+
+#: 柳洞寺・2日目-20.ks:911
+msgctxt "page77.0"
+msgid "Being a fast learner, he left his ten square meters of forest, and came to serve more frequently at the ＊＊'s court."
+msgstr "Çabuk öğrenen biri olarak ormandaki on metrekaresinden ayrılıp ＊＊ sarayında daha sık hizmet etmeye başladı."
+
+#: 柳洞寺・2日目-20.ks:912
+msgctxt "page77.1"
+msgid "But even that happened only once a month or so."
+msgstr "Ama bu bile ayda bir gibi bir şeydi."
+
+#: 柳洞寺・2日目-20.ks:913
+msgctxt "page77.2"
+msgid "There he learned of the cost of perfection,"
+msgstr "Orada mükemmelliğin bedelini öğrendi,"
+
+#: 柳洞寺・2日目-20.ks:914
+msgctxt "page77.3"
+msgid "and the appearance of the ＊＊ who were using him."
+msgstr "ve onu kullanan ＊＊'in suretini gördü."
+
+#: 柳洞寺・2日目-20.ks:925
+msgctxt "page78.0"
+msgid "The court was an immaculately clean place."
+msgstr "Saray tertemiz bir yerdi."
+
+#: 柳洞寺・2日目-20.ks:926
+msgctxt "page78.1"
+msgid "The building where demons were said to live, the place rumored to be a hellish pandemonium, was in fact a spotless white world."
+msgstr "İblislerin yaşadığı söylenen, cehennem kargaşası diye dillendirilen o bina aslında lekesiz beyaz bir dünyaydı."
+
+#: 柳洞寺・2日目-20.ks:928
+msgctxt "page78.2"
+msgid "The scraps of tools that didn't listen to the ＊＊ and were disassembled while alive,"
+msgstr "＊＊'i dinlemeyip diri diri parçalara ayrılan alet artıkları,"
+
+#: 柳洞寺・2日目-20.ks:929
+msgctxt "page78.3"
+msgid "and the remnants of those who brought shame to ＊＊ and had their brains transplanted into animals as punishment,"
+msgstr "＊＊'i utandırıp ceza olarak beyni hayvanlara nakledilenlerin kalıntıları,"
+
+#: 柳洞寺・2日目-20.ks:930
+msgctxt "page78.4"
+msgid "and the fish tanks packed with flesh of the children who were gathered for the comfort of ＊＊..."
+msgstr "ve ＊＊'in keyfi için toplanan çocukların etleriyle tıka basa dolu akvaryumlar..."
+
+#: 柳洞寺・2日目-20.ks:932
+msgctxt "page78.5"
+msgid "Nothing, none of it was there."
+msgstr "Hiçbiri, hiçbiri orada yoktu."
+
+#: 柳洞寺・2日目-20.ks:939
+msgctxt "page79.0"
+msgid "Those were all things that certainly happened, but they had nothing to do with this place."
+msgstr "Bunların hepsi elbette yaşanmış şeylerdi ama bu yerle bir ilgileri yoktu."
+
+#: 柳洞寺・2日目-20.ks:940
+msgctxt "page79.1"
+msgid "In this pure space, ＊＊,"
+msgstr "Bu saf mekanda ＊＊,"
+
+#: 柳洞寺・2日目-20.ks:941
+msgctxt "page79.2"
+msgid "having known not one speck of guilt,"
+msgstr "suçluluğun zerresini tanımadan,"
+
+#: 柳洞寺・2日目-20.ks:942
+msgctxt "page79.3"
+msgid "as an ineffective form of staving off boredom,"
+msgstr "can sıkıntısını savuşturmanın etkisiz bir yolu olarak,"
+
+#: 柳洞寺・2日目-20.ks:943
+msgctxt "page79.4"
+msgid "aiming for nothing but the expansion of tonight's menu by a mouthful..."
+msgstr "bu akşamki menüyü bir lokma daha genişletmekten başka bir şey gözetmeden..."
+
+#: 柳洞寺・2日目-20.ks:945
+msgctxt "page79.5"
+msgid "Exchanged completely unrelated human lives for money."
+msgstr "Tamamen ilgisiz insan hayatlarını parayla takas ediyorlardı."
+
+#: 柳洞寺・2日目-20.ks:960
+msgctxt "page80.0"
+msgid "[line len=3]Please save me."
+msgstr "[line len=3]Lütfen kurtarın beni."
+
+#: 柳洞寺・2日目-20.ks:962
+msgctxt "page80.1"
+msgid "\"I don't want to die.\" \"Please let me go.\" Those pleas were to be all laughed off as filthy, and silenced."
+msgstr "“Ölmek istemiyorum.” “Lütfen bırakın beni.” Bu yalvarışların hepsi pislik diye gülünüp susturulacaktı."
+
+#: 柳洞寺・2日目-20.ks:967
+msgctxt "page81.0"
+msgid "And so, without the ＊＊ even noticing, the ones exploited realized something in their final moments."
+msgstr "Ve böylece ＊＊ fark bile etmeden, sömürülenler son anlarında bir şeyi kavradı."
+
+#: 柳洞寺・2日目-20.ks:969
+msgctxt "page81.1"
+msgid "These \"humans\" were speaking a different language all along. They were both living beings, yet their hearts were created differently."
+msgstr "Bu “insanlar” en başından beri başka bir dil konuşuyordu. İkisi de canlıydı ama kalpleri farklı yaratılmıştı."
+
+#: 柳洞寺・2日目-20.ks:971
+msgctxt "page81.2"
+msgid "Things like the voice of the dishes lined up along the dinner table did not exist to them."
+msgstr "Sofraya dizilmiş yemeklerin sesi diye bir şey onlar için yoktu."
+
+#: 柳洞寺・2日目-20.ks:972
+msgctxt "page81.3"
+msgid "To the ＊＊, the voice of other humans would never in a lifetime reach them."
+msgstr "＊＊'e başka insanların sesi ömür boyu asla ulaşmazdı."
+
+#: 柳洞寺・2日目-20.ks:977
+msgctxt "page82.0"
+msgid "This is not a matter limited to just their court."
+msgstr "Bu, yalnız onların sarayına özgü bir mesele değildi."
+
+#: 柳洞寺・2日目-20.ks:978
+msgctxt "page82.1"
+msgid "Thus said the ones who oversaw him."
+msgstr "Onu denetleyenler böyle söylemişti."
+
+#: 柳洞寺・2日目-20.ks:979
+msgctxt "page82.2"
+msgid "Those are the privileged few who use us tools."
+msgstr "Onlar biz aletleri kullanan ayrıcalıklı azınlık."
+
+#: 柳洞寺・2日目-20.ks:983
+msgctxt "page82.3"
+msgid "This world is governed by humans who are not humans.[rf]"
+msgstr "Bu dünyayı insan olmayan insanlar yönetiyor.[rf]"
+
+#: 柳洞寺・2日目-20.ks:986
+msgctxt "page82.4"
+msgid "He was told his \"function\" was to kill just one person for them."
+msgstr "Ona “işlev”inin onlar için yalnız tek bir kişiyi öldürmek olduğu söylendi."
+
+#: 柳洞寺・2日目-20.ks:992
+msgctxt "page83.0"
+msgid "He didn't think that was \"evil.\""
+msgstr "Bunu “kötülük” saymadı."
+
+#: 柳洞寺・2日目-20.ks:993
+msgctxt "page83.1"
+msgid "Mentally, he was already perfect."
+msgstr "Zihnen çoktan mükemmeldi."
+
+#: 柳洞寺・2日目-20.ks:994
+msgctxt "page83.2"
+msgid "His morality was bred for the convenience of the ＊＊."
+msgstr "Ahlakı ＊＊'in işine geldiği gibi yetiştirilmişti."
+
+#: 柳洞寺・2日目-20.ks:995
+msgctxt "page83.3"
+msgid "To him, murder was not evil."
+msgstr "Ona göre cinayet kötülük değildi."
+
+#: 柳洞寺・2日目-20.ks:996
+msgctxt "page83.4"
+msgid "If anything was evil, then it was actions that were not logical."
+msgstr "Kötü olan bir şey varsa o da mantıksız hareketlerdi."
+
+#: 柳洞寺・2日目-20.ks:997
+msgctxt "page83.5"
+msgid "The logic of a tool."
+msgstr "Aletin mantığı."
+
+#: 柳洞寺・2日目-20.ks:998
+msgctxt "page83.6"
+msgid "The logic of existence."
+msgstr "Varoluşun mantığı."
+
+#: 柳洞寺・2日目-20.ks:999
+msgctxt "page83.7"
+msgid "Simply put, if an ink brush loses its use, then that is evil. If something made for killing people overlooks its target, that is injustice."
+msgstr "Basitçe, bir mürekkep fırçası işe yaramaz hale gelirse bu kötülüktür. İnsan öldürmek için yapılmış bir şey hedefini ıskalarsa bu haksızlıktır."
+
+#: 柳洞寺・2日目-20.ks:1004
+msgctxt "page84.0"
+msgid "If you put it this way, ＊＊ were not doing anything wrong."
+msgstr "Böyle bakarsan ＊＊ yanlış bir şey yapmıyordu."
+
+#: 柳洞寺・2日目-20.ks:1005
+msgctxt "page84.1"
+msgid "They were creatures that had been given such preferences and privileges to begin with."
+msgstr "En başından bu tür imtiyaz ve ayrıcalıklar verilmiş yaratıklardı."
+
+#: 柳洞寺・2日目-20.ks:1006
+msgctxt "page84.2"
+msgid "If they cared about their slaves, then the reasoning by which the world was managed would not stand."
+msgstr "Kölelerine değer verselerdi dünyanın yönetildiği mantık ayakta durmazdı."
+
+#: 柳洞寺・2日目-20.ks:1007
+msgctxt "page84.3"
+msgid "And that is how he was taught. While he witnessed the ＊＊'s cruelty, he did not detest them."
+msgstr "Ona da böyle öğretildi. ＊＊'in zulmüne tanık olduğu halde onlardan nefret etmedi."
+
+#: 柳洞寺・2日目-20.ks:1012
+msgctxt "page85.0"
+msgid "...If there was something evil, it was just one thing."
+msgstr "...Kötü bir şey varsa o da tek bir şeydi."
+
+#: 柳洞寺・2日目-20.ks:1013
+msgctxt "page85.1"
+msgid "Do not doubt one's own function."
+msgstr "Kendi işlevinden şüphe etme."
+
+#: 柳洞寺・2日目-20.ks:1014
+msgctxt "page85.2"
+msgid "That should have been what was correct for him, yet for some reason he still thought about it."
+msgstr "Onun için doğru olan bu olmalıydı, yine de her nasılsa bunu düşündü."
+
+#: 柳洞寺・2日目-20.ks:1016
+msgctxt "page85.3"
+msgid "What if he were to be given a \"function\" altogether different from this one?"
+msgstr "Ya kendisine bundan bambaşka bir “işlev” verilseydi?"
+
+#: 柳洞寺・2日目-20.ks:1017
+msgctxt "page85.4"
+msgid "He thought of things that could be nothing but evil, like what kind of tool he would then have become."
+msgstr "O zaman nasıl bir alete dönüşeceği gibi, kötülükten başka bir şey olamayacak şeyler düşündü."
+
+#: 柳洞寺・2日目-20.ks:1024
+msgctxt "page86.0"
+msgid "Towards his function, his daily routine continued."
+msgstr "İşlevine yönelik günlük düzeni sürüp gitti."
+
+#: 柳洞寺・2日目-20.ks:1025
+msgctxt "page86.1"
+msgid "The art bestowed upon him was a fighting style called \"snake,\" but he perfected it many years ago."
+msgstr "Ona bahşedilen sanat “yılan” denen bir dövüş üslubuydu ama onu yıllar önce mükemmelleştirmişti."
+
+#: 柳洞寺・2日目-20.ks:1026
+msgctxt "page86.2"
+msgid "Nevertheless, his daily routine did not change."
+msgstr "Buna rağmen günlük düzeni değişmedi."
+
+#: 柳洞寺・2日目-20.ks:1027
+msgctxt "page86.3"
+msgid "No new techniques would be given to him."
+msgstr "Ona yeni teknik verilmeyecekti."
+
+#: 柳洞寺・2日目-20.ks:1028
+msgctxt "page86.4"
+msgid "He was simply created as a \"snake\" tool. However much capacity he had, there would be no meaning in adding other functions."
+msgstr "O yalnızca bir “yılan” aleti olarak yaratılmıştı. Kapasitesi ne olursa olsun başka işlev eklemenin anlamı yoktu."
+
+#: 柳洞寺・2日目-20.ks:1030
+msgctxt "page86.5"
+msgid "And like that, another ten years passed, and he reached the twentieth."
+msgstr "Böylece on yıl daha geçti ve yirmisine geldi."
+
+#: 柳洞寺・2日目-20.ks:1031
+msgctxt "page86.6"
+msgid "Finally, nearing his expiration date as a tool, he was given a \"chance\" to exert his potential."
+msgstr "Sonunda, alet olarak son kullanma tarihi yaklaşırken, potansiyelini ortaya koyması için ona bir “şans” verildi."
+
+#. ses: RUY0220_OTX_01201  (OTX)
+#: 柳洞寺・2日目-20.ks:1038
+msgctxt "page87.0"
+msgid "\"Your perfection cost twenty million in time and money.\""
+msgstr "“Mükemmelliğin zaman ve parayla yirmi milyona mal oldu.”"
+
+#: 柳洞寺・2日目-20.ks:1040
+msgctxt "page87.1"
+msgid "If there was anything different there from other organizations, that would be it."
+msgstr "Orada öteki örgütlerden farklı bir şey varsa o da buydu."
+
+#: 柳洞寺・2日目-20.ks:1041
+msgctxt "page87.2"
+msgid "No matter what type of tool they were, no matter what kind of function they had, a \"one man, one kill\" rule was strictly observed."
+msgstr "Ne tür alet olursa olsunlar, ne tür işlevleri olursa olsun, “bir adam, bir ölüm” kuralı sıkı sıkıya uygulanırdı."
+
+#: 柳洞寺・2日目-20.ks:1042
+msgctxt "page87.3"
+msgid "The exact same end awaited both outstanding talent and average junk."
+msgstr "Seçkin yetenekleri de sıradan hurdaları da aynı son bekliyordu."
+
+#. ses: RUY0220_OTX_01202  (OTX)
+#: 柳洞寺・2日目-20.ks:1048
+msgctxt "page88.0"
+msgid "\"A tool that cost twenty million should do work worth twenty million.\""
+msgstr "“Yirmi milyonluk bir alet yirmi milyonluk iş yapmalı.”"
+
+#: 柳洞寺・2日目-20.ks:1050
+msgctxt "page88.1"
+msgid "Profits will be taken. You will not be used twice. Kill yourself after fulfilling your duty[line len=3]"
+msgstr "Kar alınacak. İki kez kullanılmayacaksın. Görevini yerine getirince kendini öldür[line len=3]"
+
+#: 柳洞寺・2日目-20.ks:1051
+msgctxt "page88.2"
+msgid "Those were their absolute rules."
+msgstr "Bunlar onların mutlak kurallarıydı."
+
+#: 柳洞寺・2日目-20.ks:1052
+msgctxt "page88.3"
+msgid "Ordered to kill this person, he underwent training beyond human comprehension. And then, having finally perfected the technique after tens of years of practice, he will display it only once before putting an end to everything."
+msgstr "Bu kişiyi öldürmesi emredildi, insan aklının alamayacağı bir eğitimden geçti. Onlarca yıllık çalışmadan sonra nihayet mükemmelleştirdiği tekniği yalnız bir kez gösterecek, sonra her şeye son verecekti."
+
+#: 柳洞寺・2日目-20.ks:1057
+msgctxt "page89.0"
+msgid "He obeyed in silence."
+msgstr "Sessizce itaat etti."
+
+#: 柳洞寺・2日目-20.ks:1058
+msgctxt "page89.1"
+msgid "It was said the target laid out layer upon layer of defenses."
+msgstr "Hedefin kat kat savunma kurduğu söylendi."
+
+#: 柳洞寺・2日目-20.ks:1059
+msgctxt "page89.2"
+msgid "The social position necessary for smoothly making contact would be provided by the ＊＊."
+msgstr "Pürüzsüz temas kurmak için gereken toplumsal konumu ＊＊ sağlayacaktı."
+
+#: 柳洞寺・2日目-20.ks:1060
+msgctxt "page89.3"
+msgid "After that, he just had to proceed with his body alone."
+msgstr "Bundan sonrasında yalnız bedeniyle ilerlemesi yetiyordu."
+
+#: 柳洞寺・2日目-20.ks:1061
+msgctxt "page89.4"
+msgid "Proceeding empty-handed was done solely to make it easier to make contact with the key individual."
+msgstr "Eli boş gitmesi sırf kilit kişiyle teması kolaylaştırmak içindi."
+
+#: 柳洞寺・2日目-20.ks:1072
+msgctxt "page90.0"
+msgid "When they leave the forest, they are promised death."
+msgstr "Ormandan çıktıklarında onlara ölüm vaat edilir."
+
+#: 柳洞寺・2日目-20.ks:1073
+msgctxt "page90.1"
+msgid "A journey to die, regardless of their success or failure."
+msgstr "Başarsalar da başaramasalar da sonu ölüm olan bir yolculuk."
+
+#: 柳洞寺・2日目-20.ks:1074
+msgctxt "page90.2"
+msgid "Feelings of happiness[line len=3]frankly, they were likely there, however faint."
+msgstr "Mutluluk[line len=3]doğrusu, silik de olsa orada olması muhtemeldi."
+
+#: 柳洞寺・2日目-20.ks:1076
+msgctxt "page90.3"
+msgid "Settling a balance of twenty years."
+msgstr "Yirmi yıllık bir hesabı kapatmak."
+
+#: 柳洞寺・2日目-20.ks:1077
+msgctxt "page90.4"
+msgid "Finding out the extent of his function."
+msgstr "İşlevinin sınırını öğrenmek."
+
+#: 柳洞寺・2日目-20.ks:1078
+msgctxt "page90.5"
+msgid "Even if the outcome was death, that was still plenty to look forward to."
+msgstr "Sonuç ölüm de olsa, bunlar yine de sabırsızlıkla beklenecek şeylerdi."
+
+#: 柳洞寺・2日目-20.ks:1092
+msgctxt "page91.0"
+msgid "The work ended all too quickly."
+msgstr "İş pek çabuk bitti."
+
+#: 柳洞寺・2日目-20.ks:1093
+msgctxt "page91.1"
+msgid "There were none of the expected guards or barriers."
+msgstr "Beklenen korumaların ve engellerin hiçbiri yoktu."
+
+#: 柳洞寺・2日目-20.ks:1094
+msgctxt "page91.2"
+msgid "When he visited the building to do preliminary inspections for the real thing, he ended up finishing his job."
+msgstr "Asıl iş için ön keşif yapmak üzere binaya gittiğinde işini de bitirmiş oldu."
+
+#. ses: RUY0220_KUZ_01203  (Kuzuki)
+#: 柳洞寺・2日目-20.ks:1104
+msgctxt "page92.0"
+msgid "The emotions of that moment were not easy to put into words."
+msgstr "O anki duyguları kelimelere dökmek kolay değildi."
+
+#: 柳洞寺・2日目-20.ks:1105
+msgctxt "page92.1"
+msgid "What came flying into his chest was \"nothing.\""
+msgstr "Göğsüne çarpan şey “hiçlik”ti."
+
+#: 柳洞寺・2日目-20.ks:1106
+msgctxt "page92.2"
+msgid "Neither joy nor sadness."
+msgstr "Ne sevinç ne keder."
+
+#: 柳洞寺・2日目-20.ks:1107
+msgctxt "page92.3"
+msgid "Neither disgust nor happiness."
+msgstr "Ne tiksinti ne mutluluk."
+
+#: 柳洞寺・2日目-20.ks:1108
+msgctxt "page92.4"
+msgid "Shouldn't there be something?"
+msgstr "Bir şey olması gerekmez miydi?"
+
+#: 柳洞寺・2日目-20.ks:1109
+msgctxt "page92.5"
+msgid "He thought his function would be accompanied by some emotion, but not a single ripple disturbed his mind."
+msgstr "İşlevine bir duygunun eşlik edeceğini sanmıştı ama zihninde tek bir dalgacık bile oluşmadı."
+
+#: 柳洞寺・2日目-20.ks:1114
+msgctxt "page93.0"
+msgid "If only..."
+msgstr "Keşke..."
+
+#: 柳洞寺・2日目-20.ks:1115
+msgctxt "page93.1"
+msgid "Suppose something did move within him at that moment. Wouldn't that make him a different being altogether?"
+msgstr "Diyelim o an içinde gerçekten bir şey kıpırdasaydı. O zaman bambaşka bir varlık olmaz mıydı?"
+
+#: 柳洞寺・2日目-20.ks:1116
+msgctxt "page93.2"
+msgid "If there was happiness, then on to the suicide."
+msgstr "Mutluluk olsaydı, sıra intihardaydı."
+
+#: 柳洞寺・2日目-20.ks:1117
+msgctxt "page93.3"
+msgid "If there was sadness, then on to being a natural-born killer."
+msgstr "Keder olsaydı, sıra doğuştan katil olmaktaydı."
+
+#: 柳洞寺・2日目-20.ks:1125
+msgctxt "page94.0"
+msgid "But there had been nothing."
+msgstr "Ama hiçbir şey olmadı."
+
+#: 柳洞寺・2日目-20.ks:1127
+msgctxt "page94.1"
+msgid "Feelings and so forth[line len=3]there were none whatsoever in the fruits of the technique he spent twenty years tempering."
+msgstr "Duygu falan[line len=3]yirmi yıl bilediği tekniğin meyvesinde zerre yoktu."
+
+#: 柳洞寺・2日目-20.ks:1132
+msgctxt "page95.0"
+msgid "There was neither pleasure nor discomfort when he killed."
+msgstr "Öldürürken ne haz vardı ne rahatsızlık."
+
+#: 柳洞寺・2日目-20.ks:1133
+msgctxt "page95.1"
+msgid "Only the feeling of the puppet-like target's neck breaking was left in the palm of his hand."
+msgstr "Avucunda yalnız kukla gibi hedefin boynunun kırılma hissi kaldı."
+
+#: 柳洞寺・2日目-20.ks:1135
+msgctxt "page95.2"
+msgid "There was no reward."
+msgstr "Ödül yoktu."
+
+#: 柳洞寺・2日目-20.ks:1137
+msgctxt "page95.3"
+msgid "Nor was there compensation."
+msgstr "Karşılık da yoktu."
+
+#: 柳洞寺・2日目-20.ks:1139
+msgctxt "page95.4"
+msgid "The shock of taking a person's life was nowhere to be found."
+msgstr "Bir insanın canını almanın şoku hiçbir yerde değildi."
+
+#: 柳洞寺・2日目-20.ks:1144
+msgctxt "page96.0"
+msgid "Even his \"function\" itself seemed strange."
+msgstr "“İşlev”inin kendisi bile tuhaf görünüyordu."
+
+#: 柳洞寺・2日目-20.ks:1145
+msgctxt "page96.1"
+msgid "Didn't need it."
+msgstr "Ona gerek yoktu."
+
+#: 柳洞寺・2日目-20.ks:1146
+msgctxt "page96.2"
+msgid "It was completely unnecessary."
+msgstr "Tamamen gereksizdi."
+
+#: 柳洞寺・2日目-20.ks:1147
+msgctxt "page96.3"
+msgid "The murder of this target required no technique whatsoever."
+msgstr "Bu hedefi öldürmek hiçbir teknik istemiyordu."
+
+#: 柳洞寺・2日目-20.ks:1148
+msgctxt "page96.4"
+msgid "It was more like an accident."
+msgstr "Daha çok kazaya benziyordu."
+
+#: 柳洞寺・2日目-20.ks:1149
+msgctxt "page96.5"
+msgid "A level of difficulty that needed no training, an assassination that kids in the neighborhood could have performed."
+msgstr "Eğitim bile istemeyen bir zorluk, mahalledeki çocukların bile yapabileceği bir suikast."
+
+#: 柳洞寺・2日目-20.ks:1151
+msgctxt "page96.6"
+msgid "[line len=4]It was all excessive."
+msgstr "[line len=4]Hepsi fazlalıktı."
+
+#: 柳洞寺・2日目-20.ks:1163
+msgctxt "page97.0"
+msgid "How on Earth could something like twenty years of training have been needed?"
+msgstr "Yirmi yıllık bir eğitime nasıl olur da gerek duyulmuştu?"
+
+#: 柳洞寺・2日目-20.ks:1164
+msgctxt "page97.1"
+msgid "His function that was left with nothing."
+msgstr "Geride hiçbir şeyi kalmayan işlevi."
+
+#: 柳洞寺・2日目-20.ks:1165
+msgctxt "page97.2"
+msgid "The pilgrimage that was of no meaning to begin with."
+msgstr "En başından anlamsız bir hac yolculuğu."
+
+#: 柳洞寺・2日目-20.ks:1172
+msgctxt "page98.0"
+msgid "It's not that doubts had surfaced."
+msgstr "İçinde şüpheler baş göstermiş değildi."
+
+#: 柳洞寺・2日目-20.ks:1173
+msgctxt "page98.1"
+msgid "There was probably no reason. There was no reason in anything."
+msgstr "Herhalde bir sebebi yoktu. Hiçbir şeyin sebebi yoktu."
+
+#: 柳洞寺・2日目-20.ks:1174
+msgctxt "page98.2"
+msgid "Before the corpse that he only knew the name of, he became aware of his usual apathetic self."
+msgstr "Yalnız adını bildiği cesedin karşısında, her zamanki duyarsız halini fark etti."
+
+#. ses: RUY0220_KUZ_01204  (Kuzuki)
+#: 柳洞寺・2日目-20.ks:1181
+msgctxt "page98.3"
+msgid "“[line len=6], I'm dull.”"
+msgstr "“[line len=6], ne kadar donuğum.”"
+
+#: 柳洞寺・2日目-20.ks:1183
+msgctxt "page98.4"
+msgid "Drawing that conclusion himself, he then decided to liquidate the person he was up until then."
+msgstr "Bu sonuca kendisi vardı ve o güne kadar olduğu kişiyi tasfiye etmeye karar verdi."
+
+#: 柳洞寺・2日目-20.ks:1195
+msgctxt "page99.0"
+msgid "He did not commit suicide, but instead withdrew from the gathering and became independent."
+msgstr "İntihar etmedi; topluluktan ayrılıp bağımsız oldu."
+
+#: 柳洞寺・2日目-20.ks:1196
+msgctxt "page99.1"
+msgid "He did not even think about the option of going underground and hiding himself."
+msgstr "Yeraltına inip saklanma seçeneğini aklından bile geçirmedi."
+
+#: 柳洞寺・2日目-20.ks:1197
+msgctxt "page99.2"
+msgid "He quite naturally moved to a faraway town and used the social position that was given to him for fulfilling his function."
+msgstr "Gayet doğal biçimde uzak bir kasabaya taşındı ve işlevini yerine getirsin diye verilen toplumsal konumu kullandı."
+
+#: 柳洞寺・2日目-20.ks:1198
+msgctxt "page99.3"
+msgid "The personality prepared for him was one of a teacher, but he was able to master the basic knowledge and skills somehow."
+msgstr "Ona hazırlanan kimlik bir öğretmeninkiydi ama temel bilgi ve becerileri bir şekilde edindi."
+
+#: 柳洞寺・2日目-20.ks:1203
+msgctxt "page100.0"
+msgid "He had no difficulty adjusting to his new role, his completely different life."
+msgstr "Yeni rolüne, bambaşka hayatına alışmakta hiç zorlanmadı."
+
+#: 柳洞寺・2日目-20.ks:1205
+msgctxt "page100.1"
+msgid "But there was just one trivial matter bothering him."
+msgstr "Ama kafasını kurcalayan tek bir ufak şey vardı."
+
+#: 柳洞寺・2日目-20.ks:1206
+msgctxt "page100.2"
+msgid "Like a small thorn stuck in the recesses of his mind."
+msgstr "Zihninin derinliklerine saplanmış küçük bir diken gibi."
+
+#: 柳洞寺・2日目-20.ks:1207
+msgctxt "page100.3"
+msgid "He did not realize what that strange feeling was until the very end."
+msgstr "O tuhaf hissin ne olduğunu sonuna kadar anlayamadı."
+
+#: 柳洞寺・2日目-20.ks:1216
+msgctxt "page101.0"
+msgid "The life that he did not assume would continue for more than half a year, in fact has continued for five years."
+msgstr "Yarım yıldan fazla süreceğini düşünmediği hayat, gerçekte beş yıl sürdü."
+
+#: 柳洞寺・2日目-20.ks:1217
+msgctxt "page101.1"
+msgid "There were none that searched for him, and he himself decided that he would live without regard for his pursuers."
+msgstr "Onu arayan olmadı; o da peşindekileri umursamadan yaşamaya karar verdi."
+
+#: 柳洞寺・2日目-20.ks:1221
+msgctxt "page101.2"
+msgid "It was not that he yearned for a normal life."
+msgstr "Normal bir hayatın hasretini çektiğinden değildi."
+
+#: 柳洞寺・2日目-20.ks:1222
+msgctxt "page101.3"
+msgid "In the twenty years he lived, he only polished his technique for killing."
+msgstr "Yaşadığı yirmi yıl boyunca yalnız öldürme tekniğini cilalamıştı."
+
+#: 柳洞寺・2日目-20.ks:1223
+msgctxt "page101.4"
+msgid "If the result were something like that, then all that remained was to disappear without accomplishing anything more, he concluded."
+msgstr "Sonuç böyle bir şey olacaksa, geriye daha fazlasını başarmadan yok olmaktan başka bir şey kalmıyordu; vardığı sonuç buydu."
+
+#: 柳洞寺・2日目-20.ks:1230
+msgctxt "page102.0"
+msgid "In short."
+msgstr "Kısacası."
+
+#: 柳洞寺・2日目-20.ks:1231
+msgctxt "page102.1"
+msgid "He had lost the opportunity to find joy in life."
+msgstr "Hayattan keyif alma fırsatını yitirmişti."
+
+#: 柳洞寺・2日目-20.ks:1232
+msgctxt "page102.2"
+msgid "Humans spend the rest of their lives fulfilling the hopes they've accumulated up until adulthood."
+msgstr "İnsanlar ömürlerinin geri kalanını yetişkinliğe kadar biriktirdikleri umutları gerçekleştirmeye harcar."
+
+#: 柳洞寺・2日目-20.ks:1233
+msgctxt "page102.3"
+msgid "Whether or not they are fulfilled is not the issue. They are, in fact, an anesthesia that can expend time originally filled with nothing but agony."
+msgstr "Gerçekleşip gerçekleşmediği mesele değil. Aslında bunlar, başlangıçta yalnız ıstırapla dolu zamanı harcayabilen bir anesteziktir."
+
+#: 柳洞寺・2日目-20.ks:1240
+msgctxt "page103.0"
+msgid "He who had none of this could only continue on meaninglessly."
+msgstr "Bunların hiçbirine sahip olmayan o, ancak anlamsızca sürüp gidebilirdi."
+
+#: 柳洞寺・2日目-20.ks:1241
+msgctxt "page103.1"
+msgid "He had neither ideals nor illusions."
+msgstr "Ne ideali vardı ne de hayali."
+
+#: 柳洞寺・2日目-20.ks:1242
+msgctxt "page103.2"
+msgid "He decided he would fulfill the duty of \"living\" until his own flesh would rot away, until the tool known as himself ceased to work."
+msgstr "Kendi bedeni çürüyene, kendisi denen alet çalışmayı bırakana kadar “yaşamak” görevini yerine getirmeye karar verdi."
+
+#: 柳洞寺・2日目-20.ks:1251
+msgctxt "page104.0"
+msgid "That would seem to make him a cold-hearted machine, but he was a human no different from those around him."
+msgstr "Bu onu soğuk kalpli bir makine gibi gösterebilir ama o, etrafındakilerden farksız bir insandı."
+
+#: 柳洞寺・2日目-20.ks:1253
+msgctxt "page104.1"
+msgid "It's just that his \"inspiration\" had died."
+msgstr "Yalnız “coşkusu” ölmüştü."
+
+#: 柳洞寺・2日目-20.ks:1258
+msgctxt "page105.0"
+msgid "What is dead does not revive."
+msgstr "Ölen dirilmez."
+
+#: 柳洞寺・2日目-20.ks:1259
+msgctxt "page105.1"
+msgid "It is not that it's sleeping in the depths of his heart or that it's regressed or anything."
+msgstr "Kalbinin derinliklerinde uyuyor ya da geriye gidiyor falan değil."
+
+#: 柳洞寺・2日目-20.ks:1260
+msgctxt "page105.2"
+msgid "It just doesn't [font italic=1]exist[rf] anymore."
+msgstr "Artık sadece [font italic=1]yok[rf]."
+
+#: 柳洞寺・2日目-20.ks:1261
+msgctxt "page105.3"
+msgid "No matter how human-like a life he tries to live, he will never in his life feel inspiration."
+msgstr "Ne kadar insan gibi yaşamaya çalışırsa çalışsın, ömründe bir daha coşku duymayacak."
+
+#: 柳洞寺・2日目-20.ks:1266
+msgctxt "page106.0"
+msgid "He never thought it to be painful, and the people around him assumed he was strong, too."
+msgstr "Bunu hiç acı verici bulmadı; etrafındakiler de onu güçlü sandı."
+
+#: 柳洞寺・2日目-20.ks:1267
+msgctxt "page106.1"
+msgid "There is nothing wrong with that assumption."
+msgstr "Bu varsayımda yanlış bir şey yok."
+
+#: 柳洞寺・2日目-20.ks:1269
+msgctxt "page106.2"
+msgid "...But, he did make an effort."
+msgstr "...Ama yine de çabaladı."
+
+#: 柳洞寺・2日目-20.ks:1271
+msgctxt "page106.3"
+msgid "To rot away meaninglessly like this."
+msgstr "Böylece anlamsızca çürüyüp gitmek için."
+
+#: 柳洞寺・2日目-20.ks:1272
+msgctxt "page106.4"
+msgid "With his dead heart, he walked the path of hell and endeavored to live among humans."
+msgstr "Ölü kalbiyle cehennem yolunda yürüdü, insanların arasında yaşamaya gayret etti."
+
+#: 柳洞寺・2日目-20.ks:1279
+msgctxt "page107.0"
+msgid "[line len=3]And then, he met that pale woman."
+msgstr "[line len=3]Sonra o solgun kadınla karşılaştı."
+
+#: 柳洞寺・2日目-20.ks:1281
+msgctxt "page107.1"
+msgid "He was returning home after finishing the day's work."
+msgstr "Günün işini bitirmiş, eve dönüyordu."
+
+#: 柳洞寺・2日目-20.ks:1282
+msgctxt "page107.2"
+msgid "As he was heading towards the temple gate, he caught sounds coming from the forest."
+msgstr "Tapınak kapısına doğru giderken ormandan sesler geldi."
+
+#: 柳洞寺・2日目-20.ks:1283
+msgctxt "page107.3"
+msgid "Having been indebted to the temple, he took it as his obligation to see what was going on, and he found a woman covered in blood."
+msgstr "Tapınağa borçlu olduğundan neler olduğuna bakmayı görevi saydı ve kana bulanmış bir kadın buldu."
+
+#: 柳洞寺・2日目-20.ks:1285
+msgctxt "page107.4"
+msgid "The woman wrapped in the black cloak was so weak that it seemed she would disappear at any moment."
+msgstr "Siyah cüppeye sarınmış kadın o kadar bitkindi ki her an kaybolacak gibiydi."
+
+#: 柳洞寺・2日目-20.ks:1286
+msgctxt "page107.5"
+msgid "She seemed so frail that the word \"vanish,\" rather than \"die,\" would be more fitting to describe her appearance."
+msgstr "O kadar narin görünüyordu ki görünüşünü anlatmak için “ölmek”ten çok “yok olmak” sözü uyardı."
+
+#: 柳洞寺・2日目-20.ks:1296
+msgctxt "page108.0"
+msgid "[line len=3]Later on, the witch would think."
+msgstr "[line len=3]Cadı sonradan şöyle düşünecekti:"
+
+#: 柳洞寺・2日目-20.ks:1297
+msgctxt "page108.1"
+msgid "This meeting was a miracle."
+msgstr "Bu karşılaşma bir mucizeydi."
+
+#: 柳洞寺・2日目-20.ks:1298
+msgctxt "page108.2"
+msgid "But the thought was not hers alone."
+msgstr "Ama bunu düşünen yalnız o değildi."
+
+#: 柳洞寺・2日目-20.ks:1299
+msgctxt "page108.3"
+msgid "Even if it were an illusion, the impossible happened."
+msgstr "Bir yanılsama olsa bile imkansız gerçekleşmişti."
+
+#. ses: RUY0220_KUZ_01205  (Kuzuki)
+#: 柳洞寺・2日目-20.ks:1303
+msgctxt "page108.4"
+msgid "The heart that had beat at the same rhythm for tens of years had stopped for just an instant."
+msgstr "Onlarca yıldır aynı ritimle atan kalp bir anlığına durmuştu."
+
+#: 柳洞寺・2日目-20.ks:1304
+msgctxt "page108.5"
+msgid "The interruption had but a minor effect, but it did change the beat. Something that should have been dead trembled as if to stir."
+msgstr "Bu kesintinin etkisi küçüktü ama ritmi değiştirdi. Ölü olması gereken bir şey uyanır gibi titredi."
+
+#. ses: RUY0220_KUZ_01206  (Kuzuki)
+#: 柳洞寺・2日目-20.ks:1314
+msgctxt "page109.0"
+msgid "“What are you doing there?”"
+msgstr "“Orada ne yapıyorsun?”"
+
+#: 柳洞寺・2日目-20.ks:1318
+msgctxt "page109.1"
+msgid "The woman collapsed without responding to his call."
+msgstr "Kadın onun seslenişine karşılık vermeden yığıldı."
+
+#: 柳洞寺・2日目-20.ks:1319
+msgctxt "page109.2"
+msgid "Forest in the night. Rain. A weakened body. Clearly not a decent person."
+msgstr "Gece vakti orman. Yağmur. Zayıflamış bir beden. Belli ki pek iyi bir insan değil."
+
+#: 柳洞寺・2日目-20.ks:1320
+msgctxt "page109.3"
+msgid "Trivial matters, including a cloak covered in blood."
+msgstr "Kana bulanmış cüppe dahil, ufak tefek ayrıntılar."
+
+#: 柳洞寺・2日目-20.ks:1321
+msgctxt "page109.4"
+msgid "This woman is dangerous."
+msgstr "Bu kadın tehlikeli."
+
+#: 柳洞寺・2日目-20.ks:1322
+msgctxt "page109.5"
+msgid "Even if he tried to distance himself from it, he was out of place as well. There was no way he couldn't pick up the scent of one who was the same as him."
+msgstr "Ondan uzak durmaya çalışsa bile kendisi de buraya ait değildi. Kendisiyle aynı soydan birinin kokusunu almaması mümkün değildi."
+
+#: 柳洞寺・2日目-20.ks:1332
+msgctxt "page110.0"
+msgid "But still, he looked after the woman."
+msgstr "Yine de kadına baktı."
+
+#: 柳洞寺・2日目-20.ks:1333
+msgctxt "page110.1"
+msgid "It was not out of sympathy for someone similar, a fellow murderer that he saved."
+msgstr "Kurtardığı, kendisine benzeyen bir katil yoldaşına acıdığından değildi."
+
+#: 柳洞寺・2日目-20.ks:1335
+msgctxt "page110.2"
+msgid "He helped because a person had collapsed before him."
+msgstr "Önünde bir insan yığılıp kaldığı için yardım etti."
+
+#: 柳洞寺・2日目-20.ks:1337
+msgctxt "page110.3"
+msgid "The reason why he saved her was simply that."
+msgstr "Kadını kurtarmasının sebebi bundan ibaretti."
+
+#: 柳洞寺・2日目-20.ks:1342
+msgctxt "page111.0"
+msgid "The woman awoke in about an hour."
+msgstr "Kadın yaklaşık bir saat sonra uyandı."
+
+#. ses: RUY0220_KUZ_01207  (Kuzuki)
+#: 柳洞寺・2日目-20.ks:1345
+msgctxt "page111.1"
+msgid "“So you've woken up. Can you tell me about your situation?”"
+msgstr "“Demek uyandın. Durumunu anlatabilir misin?”"
+
+#: 柳洞寺・2日目-20.ks:1347
+msgctxt "page111.2"
+msgid "The woman stared at him, dazed."
+msgstr "Kadın sersemlemiş halde ona baktı."
+
+#: 柳洞寺・2日目-20.ks:1348
+msgctxt "page111.3"
+msgid "There was neither bewilderment nor delight."
+msgstr "Ne şaşkınlık vardı ne sevinç."
+
+#: 柳洞寺・2日目-20.ks:1349
+msgctxt "page111.4"
+msgid "She looked as if her despair of being alive had turned to tears and were about to spill forth."
+msgstr "Yaşıyor olmanın çaresizliği gözyaşına dönüşmüş de taşmak üzereymiş gibi görünüyordu."
+
+#. ses: RUY0220_KUZ_01208  (Kuzuki)
+#: 柳洞寺・2日目-20.ks:1360
+msgctxt "page112.0"
+msgid "“If what I did was an inconvenience, then you can leave. If you tell me to forget about it, then I will.”"
+msgstr "“Yaptığım sana zahmet olduysa gidebilirsin. Unut gitsin dersen unuturum.”"
+
+#: 柳洞寺・2日目-20.ks:1362
+msgctxt "page112.1"
+msgid "How did the woman take his words?"
+msgstr "Kadın onun sözlerini nasıl karşıladı?"
+
+#: 柳洞寺・2日目-20.ks:1363
+msgctxt "page112.2"
+msgid "Did she think she could use him, or did she let her guard down at his kindness?"
+msgstr "Onu kullanabileceğini mi düşündü, yoksa iyiliği karşısında gardını mı indirdi?"
+
+#: 柳洞寺・2日目-20.ks:1364
+msgctxt "page112.3"
+msgid "The woman divulged her background, and he all too quickly accepted her rather peculiar identity."
+msgstr "Kadın geçmişini açıkladı; o da kadının hayli acayip kimliğini hiç vakit kaybetmeden kabullendi."
+
+#: 柳洞寺・2日目-20.ks:1365
+msgctxt "page112.4"
+msgid "He embraced the woman, and also acknowledged participation in the killings known as the Holy Grail War."
+msgstr "Kadını kucakladı; Kutsal Kase Savaşı denen cinayetlere katılmayı da kabul etti."
+
+#: 柳洞寺・2日目-20.ks:1366
+msgctxt "page112.5"
+msgid "Of course, the witch was probably surprised too."
+msgstr "Elbette cadı da şaşırmıştır herhalde."
+
+#: 柳洞寺・2日目-20.ks:1367
+msgctxt "page112.6"
+msgid "The woman's condition was, although slightly, improving."
+msgstr "Kadının durumu, az da olsa, düzeliyordu."
+
+#: 柳洞寺・2日目-20.ks:1368
+msgctxt "page112.7"
+msgid "Because while she gloated that she could have, the moment she were rejected, used magic to control his heart[line len=3]her vile schemes were undone with just a single statement."
+msgstr "Çünkü reddedilir edilmez büyüyle kalbini ele geçirebileceğine dair böbürlenmesine rağmen[line len=3]iğrenç planları tek bir sözle bozuldu."
+
+#: 柳洞寺・2日目-20.ks:1378
+msgctxt "page113.0"
+msgid "It's not that he consented to her out of fear, or that he was interested in the Holy Grail."
+msgstr "Ona korkudan razı olmuş da değildi, Kutsal Kaseye ilgi duyduğundan da."
+
+#: 柳洞寺・2日目-20.ks:1379
+msgctxt "page113.1"
+msgid "He cooperated with the woman because she had asked for his help."
+msgstr "Kadınla iş birliği yaptı, çünkü kadın ondan yardım istemişti."
+
+#: 柳洞寺・2日目-20.ks:1380
+msgctxt "page113.2"
+msgid "He was a man who saw no evil in murder to begin with. He had no reluctance to becoming a Master."
+msgstr "Zaten cinayette kötülük görmeyen bir adamdı. Efendi olmaktan çekinmedi."
+
+#: 柳洞寺・2日目-20.ks:1382
+msgctxt "page113.3"
+msgid "However[line len=3]The truth is that he cooperated to distance himself from the past."
+msgstr "Ancak[line len=3]gerçek şu ki, geçmişten uzaklaşmak için iş birliği yaptı."
+
+#: 柳洞寺・2日目-20.ks:1384
+msgctxt "page113.4"
+msgid "...If you assume there was a moment of disconnection then this would be it."
+msgstr "...Bir kopuş anı olduğunu varsayacaksan, o işte budur."
+
+#: 柳洞寺・2日目-20.ks:1385
+msgctxt "page113.5"
+msgid "He did not realize why he had abandoned the life he had worked for until now and taken up the woman's cause."
+msgstr "Bugüne dek uğruna çalıştığı hayatı neden bırakıp kadının davasını üstlendiğini anlayamadı."
+
+#. ses: RUY0220_KUZ_01209  (Kuzuki)
+#: 柳洞寺・2日目-20.ks:1393
+msgctxt "page114.0"
+msgid "“Do your utmost to keep our lives this way. Tell me when you need me.”"
+msgstr "“Hayatımızın böyle sürmesi için elinden geleni yap. Bana ihtiyacın olunca söyle.”"
+
+#: 柳洞寺・2日目-20.ks:1395
+msgctxt "page114.1"
+msgid "This was his policy."
+msgstr "Onun ilkesi buydu."
+
+#: 柳洞寺・2日目-20.ks:1396
+msgctxt "page114.2"
+msgid "He has no desires. It was just that the woman he saved wants something called the Holy Grail."
+msgstr "Arzusu yoktu. Yalnız, kurtardığı kadın Kutsal Kase denen bir şey istiyordu."
+
+#: 柳洞寺・2日目-20.ks:1397
+msgctxt "page114.3"
+msgid "If he fights, then it is not for the Holy Grail, but for the woman."
+msgstr "Savaşacaksa Kutsal Kase için değil, kadın için savaşacaktı."
+
+#: 柳洞寺・2日目-20.ks:1398
+msgctxt "page114.4"
+msgid "Since he promised to aid and cooperate, lending his strength to the woman is a natural obligation."
+msgstr "Yardım edip iş birliği yapacağına söz verdiğine göre, gücünü kadına ödünç vermesi doğal bir yükümlülüktü."
+
+#: 柳洞寺・2日目-20.ks:1399
+msgctxt "page114.5"
+msgid "To him, the Holy Grail War was an abnormality, but it was not a wrongdoing."
+msgstr "Onun için Kutsal Kase Savaşı bir anormallikti ama bir kabahat değildi."
+
+#: 柳洞寺・2日目-20.ks:1400
+msgctxt "page114.6"
+msgid "Because to him, \"evil\" is defined as something that negates his established \"function.\""
+msgstr "Çünkü onun gözünde “kötülük”, yerleşmiş “işlev”ini yok sayan şeydi."
+
+#: 柳洞寺・2日目-20.ks:1408
+msgctxt "page115.0"
+msgid "And so he became the Master of Caster."
+msgstr "Böylece Caster'ın Efendisi oldu."
+
+#: 柳洞寺・2日目-20.ks:1409
+msgctxt "page115.1"
+msgid "He was a Master without Command Spells, but she obeyed his words."
+msgstr "Komut Büyüsü olmayan bir Efendiydi ama Caster onun sözüne uydu."
+
+#: 柳洞寺・2日目-20.ks:1410
+msgctxt "page115.2"
+msgid "He knew nothing like magic to begin with. She only used him to stay in this world, and planned to treat him as a puppet."
+msgstr "Zaten büyü gibi bir şey bilmiyordu. Caster onu yalnız bu dünyada kalmak için kullanıyor, bir kukla gibi davranmayı planlıyordu."
+
+#: 柳洞寺・2日目-20.ks:1411
+msgctxt "page115.3"
+msgid "And he himself did not participate in the Holy Grail War. Rather, he left the fighting to the woman."
+msgstr "Kendisi de Kutsal Kase Savaşı'na katılmadı. Dövüşü daha çok kadına bıraktı."
+
+#: 柳洞寺・2日目-20.ks:1412
+msgctxt "page115.4"
+msgid "If there ever was a chance that he would reject her, it would only happen if she denied the Holy Grail War to begin with."
+msgstr "Kadını reddetme ihtimali varsa, bu ancak en baştan Kutsal Kase Savaşı'nı yok sayması halinde olabilirdi."
+
+#: 柳洞寺・2日目-20.ks:1414
+msgctxt "page115.5"
+msgid "As the user and the used, their relationship was perfect."
+msgstr "Kullanan ve kullanılan olarak ilişkileri kusursuzdu."
+
+#: 柳洞寺・2日目-20.ks:1421
+msgctxt "page116.0"
+msgid "Yet, for the same reason, they did not mesh together as human beings."
+msgstr "Ama aynı sebeple insan olarak birbirlerine uymuyorlardı."
+
+#: 柳洞寺・2日目-20.ks:1422
+msgctxt "page116.1"
+msgid "The more the woman began to change her mind, the more of a reason he had to abandon being a Master,"
+msgstr "Kadın fikrini değiştirmeye başladıkça onun Efendiliği bırakması için daha çok sebep oluyordu,"
+
+#: 柳洞寺・2日目-20.ks:1424
+msgctxt "page116.2"
+msgid "and the more he experienced her character, the more he broke down as a tool."
+msgstr "kadının karakterini tanıdıkça da bir alet olarak daha çok bozuluyordu."
+
+#: 柳洞寺・2日目-20.ks:1430
+msgctxt "page116.3"
+msgid "...That sense of nostalgia..."
+msgstr "...O nostalji hissi..."
+
+#: 柳洞寺・2日目-20.ks:1431
+msgctxt "page116.4"
+msgid "He, who had no place to return to begin with, could not possibly understand it. No, it was an emotion he should not have understood."
+msgstr "Zaten dönecek bir yeri olmayan o, bunu anlayamazdı. Hayır, anlamaması gereken bir duyguydu."
+
+#: 柳洞寺・2日目-20.ks:1524
+msgctxt "page117.0"
+msgid "The battle ended quickly."
+msgstr "Savaş çabuk bitti."
+
+#: 柳洞寺・2日目-20.ks:1525
+msgctxt "page117.1"
+msgid "The gatekeeper, Assassin, was defeated by the enemy Servant, and the Master who went out to face him, too, was defeated by the rain of swords."
+msgstr "Kapı bekçisi Assassin düşman Hizmetkara yenildi, onu karşılamaya çıkan Efendi de kılıç yağmuruna yenik düştü."
+
+#: 柳洞寺・2日目-20.ks:1526
+msgctxt "page117.2"
+msgid "His abdomen was cruelly torn apart."
+msgstr "Karnı vahşice yarıldı."
+
+#: 柳洞寺・2日目-20.ks:1527
+msgctxt "page117.3"
+msgid "The arms he spent over twenty years tempering vanished below his shoulders."
+msgstr "Yirmi yıldan uzun süre bilediği kolları omuzlarının altından yok oldu."
+
+#. ses: RUY0220_CAS_0120a  (Caster)
+#: 柳洞寺・2日目-20.ks:1536
+msgctxt "page118.0"
+msgid "“Master, Master[line len=6]!!!!!”"
+msgstr "“Efendim, Efendim[line len=6]!!!!!”"
+
+#: 柳洞寺・2日目-20.ks:1538
+msgctxt "page118.1"
+msgid "The woman's voice echoed in the temple grounds."
+msgstr "Kadının sesi tapınak avlusunda yankılandı."
+
+#: 柳洞寺・2日目-20.ks:1539
+msgctxt "page118.2"
+msgid "The enemy Servant seemed to have left, having finished with the Servant and Master of the temple gate."
+msgstr "Düşman Hizmetkar, tapınak kapısındaki Hizmetkar ile Efendiyi halletmiş, gitmiş gibiydi."
+
+#: 柳洞寺・2日目-20.ks:1540
+msgctxt "page118.3"
+msgid "Only the woman was left, clinging to the remains of her pallid contractor."
+msgstr "Geriye yalnız solgun anlaşmalısının kalıntılarına sarılan kadın kalmıştı."
+
+#: 柳洞寺・2日目-20.ks:1549
+msgctxt "page119.0"
+msgid "With eyes that had lost focus, barely able to discern silhouettes, he looked at her."
+msgstr "Odağını yitirmiş, siluetleri güçlükle seçen gözlerle kadına baktı."
+
+#: 柳洞寺・2日目-20.ks:1550
+msgctxt "page119.1"
+msgid "Seeing that crying face, he found himself lamenting over having done something inexcusable."
+msgstr "O ağlayan yüzü görünce affedilmez bir şey yapmış olmasına hayıflandı."
+
+#: 柳洞寺・2日目-20.ks:1551
+msgctxt "page119.2"
+msgid "It was not an illusion that his fading consciousness was showing him."
+msgstr "Sönen bilincinin gösterdiği şey bir yanılsama değildi."
+
+#: 柳洞寺・2日目-20.ks:1552
+msgctxt "page119.3"
+msgid "His heart that should not have existed, shed blood on the verge of death."
+msgstr "Var olmaması gereken kalbi ölümün eşiğinde kan döktü."
+
+#: 柳洞寺・2日目-20.ks:1559
+msgctxt "page120.0"
+msgid "The woman wished to return home."
+msgstr "Kadın eve dönmek istiyordu."
+
+#: 柳洞寺・2日目-20.ks:1560
+msgctxt "page120.1"
+msgid "The idea of a place to return to did not exist for him."
+msgstr "Onun için dönülecek bir yer fikri diye bir şey yoktu."
+
+#: 柳洞寺・2日目-20.ks:1561
+msgctxt "page120.2"
+msgid "A repeated sense of nostalgia."
+msgstr "Tekrar tekrar uyanan bir nostalji hissi."
+
+#: 柳洞寺・2日目-20.ks:1562
+msgctxt "page120.3"
+msgid "A place he'd never seen nor heard of, a dream of a paradise that he did not even have an impression of to begin with."
+msgstr "Ne gördüğü ne duyduğu bir yer, başta izlenimi bile olmayan bir cennet rüyası."
+
+#: 柳洞寺・2日目-20.ks:1564
+msgctxt "page120.4"
+msgid "That[line len=3]he did not know how to take in even in his last moments."
+msgstr "Bunu[line len=3]son anlarında bile nasıl kabulleneceğini bilemedi."
+
+#. ses: RUY0220_KUZ_0120b  (Kuzuki)
+#: 柳洞寺・2日目-20.ks:1570
+msgctxt "page121.0"
+msgid "“Caster, get away from here. If he senses your presence, the Servant just now will return.”"
+msgstr "“Caster, buradan uzaklaş. Seni sezerse deminki Hizmetkar geri döner.”"
+
+#: 柳洞寺・2日目-20.ks:1572
+msgctxt "page121.1"
+msgid "He said indifferently."
+msgstr "Kayıtsızca böyle dedi."
+
+#: 柳洞寺・2日目-20.ks:1573
+msgctxt "page121.2"
+msgid "Condition of his body aside, it was a miracle that his spirit was still in good health."
+msgstr "Bedeninin durumu bir yana, ruhunun hala sağlam kalması bir mucizeydi."
+
+#: 柳洞寺・2日目-20.ks:1574
+msgctxt "page121.3"
+msgid "Perhaps it was the result of his long days of training."
+msgstr "Belki de uzun eğitim günlerinin sonucuydu."
+
+#: 柳洞寺・2日目-20.ks:1575
+msgctxt "page121.4"
+msgid "Until the moment his brain stopped working, his mind was clear."
+msgstr "Beyni durana kadar zihni berraktı."
+
+#. ses: RUY0220_CAS_0120c  (Caster)
+#: 柳洞寺・2日目-20.ks:1581
+msgctxt "page122.0"
+msgid "“What are you saying...!? Get a hold of yourself, I will definitely heal you, I will not let you die, Master...!”"
+msgstr "“Ne diyorsun sen...!? Kendine gel, seni mutlaka iyileştireceğim, ölmene izin vermem Efendim...!”"
+
+#: 柳洞寺・2日目-20.ks:1583
+msgctxt "page122.1"
+msgid "The woman didn't leave."
+msgstr "Kadın gitmedi."
+
+#: 柳洞寺・2日目-20.ks:1584
+msgctxt "page122.2"
+msgid "It was a bit illogical."
+msgstr "Bu biraz mantıksızdı."
+
+#: 柳洞寺・2日目-20.ks:1585
+msgctxt "page122.3"
+msgid "Of course, losing a Master to anchor to is a serious blow, but not to the extent that it would result in death."
+msgstr "Elbette tutunacağı bir Efendiyi kaybetmek ağır bir darbeydi ama ölümle sonuçlanacak kadar değil."
+
+#: 柳洞寺・2日目-20.ks:1586
+msgctxt "page122.4"
+msgid "In fact, she had already lost one before."
+msgstr "Aslında daha önce de birini kaybetmişti."
+
+#: 柳洞寺・2日目-20.ks:1587
+msgctxt "page122.5"
+msgid "Considering the possibility of being attacked by the same Servant again, it would have been best to leave as quickly as possible and search for another Master."
+msgstr "Aynı Hizmetkarın yine saldırma ihtimali düşünülünce, en doğrusu olabildiğince çabuk ayrılıp yeni bir Efendi aramaktı."
+
+#. ses: RUY0220_CAS_0120d  (Caster)
+#: 柳洞寺・2日目-20.ks:1591
+msgctxt "page123.0"
+msgid "“Do not underestimate me, I am a witch...! Patching up a dying man or two is not a problem...!”"
+msgstr "“Beni küçümseme, ben bir cadıyım...! Can çekişen bir iki adamı yamamak sorun değil...!”"
+
+#: 柳洞寺・2日目-20.ks:1593
+msgctxt "page123.1"
+msgid "A miracle would not happen."
+msgstr "Mucize olmayacaktı."
+
+#: 柳洞寺・2日目-20.ks:1594
+msgctxt "page123.2"
+msgid "The magical energy stockpiled in Ryuudou Temple had been destroyed by the enemy Servant, and the injuries were inflicted with a mortality curse by their noble phantasm."
+msgstr "Ryuudou Tapınağı'nda biriken büyü enerjisi düşman Hizmetkar tarafından yok edilmişti; yaraları da onun Asil İmgesinin ölüm lanetiyle açılmıştı."
+
+#. ses: RUY0220_CAS_0120e  (Caster)
+#: 柳洞寺・2日目-20.ks:1608
+msgctxt "page124.0"
+msgid "“...It's easy, [waitvoice time=1400][move textoff=0 spread=1 mx=264 magnify=1 time=80 my=459 path=(264,459,255,0.7)(264,459,255,1) storage=063_血a accel=0]I've done this many times... [waitvoice time=5000][move textoff=0 spread=1 mx=646 magnify=1.3 time=60 my=380 path=(646,380,255,0.8)(646,380,255,1) storage=063_血d accel=0]I will not fail, I will not fail, I will not fail...! [waitvoice time=9000][wait canskip=0 time=400][move textoff=0 spread=1 mx=257 magnify=1.3 time=80 my=349 path=(257,349,255,0.9)(257,349,255,1) storage=063_血b accel=0] I've never had any trouble with such a simple treatment...!”"
+msgstr "“...Kolay, [waitvoice time=1400][move textoff=0 spread=1 mx=264 magnify=1 time=80 my=459 path=(264,459,255,0.7)(264,459,255,1) storage=063_血a accel=0]bunu çok kez yaptım... [waitvoice time=5000][move textoff=0 spread=1 mx=646 magnify=1.3 time=60 my=380 path=(646,380,255,0.8)(646,380,255,1) storage=063_血d accel=0]Başaracağım, başaracağım, başaracağım...! [waitvoice time=9000][wait canskip=0 time=400][move textoff=0 spread=1 mx=257 magnify=1.3 time=80 my=349 path=(257,349,255,0.9)(257,349,255,1) storage=063_血b accel=0] Böyle basit bir tedavide hiç zorlanmadım...!”"
+
+#: 柳洞寺・2日目-20.ks:1610
+msgctxt "page124.1"
+msgid "Whilst crying, the woman recited magic as if apologizing."
+msgstr "Kadın ağlayarak, özür diler gibi büyü sözleri okudu."
+
+#: 柳洞寺・2日目-20.ks:1611
+msgctxt "page124.2"
+msgid "But it was no use, even the Divine Words she spoke had lost their usual power."
+msgstr "Ama nafileydi; söylediği İlahi Sözler bile alışılmış gücünü yitirmişti."
+
+#: 柳洞寺・2日目-20.ks:1612
+msgctxt "page124.3"
+msgid "The woman's face filled with more sadness with each passing moment."
+msgstr "Kadının yüzü her geçen an daha büyük bir kederle doldu."
+
+#. ses: RUY0220_CAS_0120f  (Caster)
+#: 柳洞寺・2日目-20.ks:1623
+msgctxt "page125.0"
+msgid "“Hya....ah, aah, ah[line len=3][waitvoice time=3600][se volume=50 storage=se023.wav]N-No, please help, someone, please, pleeeease...!"
+msgstr "“Hya....ah, aah, ah[line len=3][waitvoice time=3600][se volume=50 storage=se023.wav]H-Hayır, lütfen yardım edin, biri, lütfen, lütfennn...!"
+
+#. ses: RUY0220_CAS_01210  (Caster)
+#: 柳洞寺・2日目-20.ks:1625
+msgctxt "page125.1"
+msgid "Please help, please help...!"
+msgstr "Lütfen yardım edin, lütfen yardım edin...!"
+
+#. ses: RUY0220_CAS_01211  (Caster)
+#: 柳洞寺・2日目-20.ks:1627
+msgctxt "page125.2"
+msgid "This cannot be, up until now, up until now I've never failed, not even once...!!!!”"
+msgstr "Olamaz, bugüne kadar, bugüne kadar bir kere bile başarısız olmadım...!!!!”"
+
+#: 柳洞寺・2日目-20.ks:1636
+msgctxt "page126.0"
+msgid "Neither healing the wounds, nor regenerating his body was fast enough."
+msgstr "Ne yaraları iyileştirmek ne bedenini yeniden oluşturmak yetişiyordu."
+
+#: 柳洞寺・2日目-20.ks:1637
+msgctxt "page126.1"
+msgid "She could not save anything."
+msgstr "Hiçbir şeyi kurtaramıyordu."
+
+#: 柳洞寺・2日目-20.ks:1638
+msgctxt "page126.2"
+msgid "A witch's role is only to cripple humans."
+msgstr "Bir cadının işi ancak insanları sakatlamaktır."
+
+#: 柳洞寺・2日目-20.ks:1639
+msgctxt "page126.3"
+msgid "Even if she could cure people and animate the dead, [font italic=1]genuinely saving a person[rf] was simply not possible."
+msgstr "İnsanları iyileştirse, ölüleri hareket ettirse bile, [font italic=1]bir insanı gerçekten kurtarmak[rf] düpedüz mümkün değildi."
+
+#: 柳洞寺・2日目-20.ks:1642
+msgctxt "page126.4"
+msgid "...Perhaps it was because she hadn't really tried to save anyone up until now."
+msgstr "...Belki de bugüne dek kimseyi gerçekten kurtarmaya çalışmadığındandı."
+
+#: 柳洞寺・2日目-20.ks:1643
+msgctxt "page126.5"
+msgid "She had not known of that rule until this very moment."
+msgstr "Bu kuralı tam o ana kadar bilmiyordu."
+
+#. ses: RUY0220_CAS_01212  (Caster)
+#: 柳洞寺・2日目-20.ks:1650
+msgctxt "page127.0"
+msgid "“Ah[line len=3]Aah, [waitvoice time=2400][se volume=40 storage=se023.wav]aaaaah......!”"
+msgstr "“Ah[line len=3]Aah, [waitvoice time=2400][se volume=40 storage=se023.wav]aaaaah......!”"
+
+#: 柳洞寺・2日目-20.ks:1652
+msgctxt "page127.1"
+msgid "Magic did not work."
+msgstr "Büyü işe yaramadı."
+
+#: 柳洞寺・2日目-20.ks:1653
+msgctxt "page127.2"
+msgid "She called for help, but no aid ever came."
+msgstr "İmdat diledi ama hiç yardım gelmedi."
+
+#: 柳洞寺・2日目-20.ks:1654
+msgctxt "page127.3"
+msgid "The sky she looked up at was high, and she could not stop his falling body temperature."
+msgstr "Başını kaldırıp baktığı gök yüksekti ve adamın düşen beden ısısını durduramıyordu."
+
+#. ses: RUY0220_CAS_01213  (Caster)
+#: 柳洞寺・2日目-20.ks:1658
+msgctxt "page128.0"
+msgid "“No[line len=6]Please, don't die... Please don't die, please don't die, please don't die, Souichirou......!!!!”"
+msgstr "“Hayır[line len=6]Ne olur ölme... Ne olur ölme, ne olur ölme, ne olur ölme, Souichirou......!!!!”"
+
+#: 柳洞寺・2日目-20.ks:1660
+msgctxt "page128.1"
+msgid "He hears wailing."
+msgstr "Feryadını duyuyor."
+
+#: 柳洞寺・2日目-20.ks:1661
+msgctxt "page128.2"
+msgid "Looking at her crying face gives him a headache."
+msgstr "Ağlayan yüzüne bakmak başını ağrıtıyor."
+
+#: 柳洞寺・2日目-20.ks:1662
+msgctxt "page128.3"
+msgid "He realizes that this is because of \"sadness,\" and finally, accepted that he could not become a tool."
+msgstr "Bunun “keder”den olduğunu fark ediyor ve nihayet bir alet olamadığını kabul ediyor."
+
+#: 柳洞寺・2日目-20.ks:1670
+msgctxt "page129.0"
+msgid "...He just thought to live normally."
+msgstr "...Yalnızca normal yaşamayı düşünmüştü."
+
+#: 柳洞寺・2日目-20.ks:1671
+msgctxt "page129.1"
+msgid "When he murdered a person and became free, he accordingly took up the view that the rest of his life could only be spent away."
+msgstr "Bir insan öldürüp özgür kaldığında, buna uygun olarak ömrünün geri kalanının boşa harcanacağı görüşünü benimsemişti."
+
+#: 柳洞寺・2日目-20.ks:1673
+msgctxt "page129.2"
+msgid "[line len=3]What a blatant lie."
+msgstr "[line len=3]Ne apaçık bir yalan."
+
+#: 柳洞寺・2日目-20.ks:1677
+msgctxt "page129.3"
+msgid "He dared not admit it, but he actually regretted that."
+msgstr "Kabul etmeye cesaret edemedi ama aslında bundan pişmandı."
+
+#: 柳洞寺・2日目-20.ks:1678
+msgctxt "page129.4"
+msgid "He always kept in his heart, those meaningless twenty years and the person he'd killed whom he had only known by name."
+msgstr "O anlamsız yirmi yılı ve yalnız adını bildiği, öldürdüğü o adamı hep kalbinde taşıdı."
+
+#: 柳洞寺・2日目-20.ks:1679
+msgctxt "page129.5"
+msgid "He always thought it was wrong to kill someone who he knew only the name of."
+msgstr "Yalnız adını bildiği birini öldürmenin yanlış olduğunu hep düşündü."
+
+#: 柳洞寺・2日目-20.ks:1690
+msgctxt "page130.0"
+msgid "...That was not a killing born from his own motives."
+msgstr "...O, kendi saiklerinden doğan bir cinayet değildi."
+
+#: 柳洞寺・2日目-20.ks:1691
+msgctxt "page130.1"
+msgid "...He was not an adult born from his own will."
+msgstr "...Kendi iradesinden doğan bir yetişkin değildi."
+
+#: 柳洞寺・2日目-20.ks:1700
+msgctxt "page131.0"
+msgid "...How should he have atoned for his mistake...?"
+msgstr "...Hatasının kefaretini nasıl ödemeliydi...?"
+
+#: 柳洞寺・2日目-20.ks:1701
+msgctxt "page131.1"
+msgid "It had been fun."
+msgstr "Eğlenceliydi."
+
+#: 柳洞寺・2日目-20.ks:1702
+msgctxt "page131.2"
+msgid "It was easy to do nothing but hone one single technique, to forget about thinking and be a tool."
+msgstr "Tek bir tekniği bilemekten başka bir şey yapmamak, düşünmeyi unutup alet olmak kolaydı."
+
+#: 柳洞寺・2日目-20.ks:1703
+msgctxt "page131.3"
+msgid "Being preoccupied with that, he erased two lives without a single consideration."
+msgstr "Buna dalıp giderek hiç düşünmeden iki hayatı sildi."
+
+#: 柳洞寺・2日目-20.ks:1704
+msgctxt "page131.4"
+msgid "Is there any evil greater than this?"
+msgstr "Bundan büyük bir kötülük var mı?"
+
+#: 柳洞寺・2日目-20.ks:1705
+msgctxt "page131.5"
+msgid "Even if those who raised him were to shoulder a part of his crime..."
+msgstr "Onu büyütenler suçunun bir kısmını omuzlayacak olsa bile..."
+
+#: 柳洞寺・2日目-20.ks:1706
+msgctxt "page131.6"
+msgid "Even if he didn't know a thing..."
+msgstr "Hiçbir şey bilmese bile..."
+
+#: 柳洞寺・2日目-20.ks:1707
+msgctxt "page131.7"
+msgid "What killed another person was, inevitably, his own hands."
+msgstr "Bir insanı öldüren, kaçınılmaz olarak kendi elleriydi."
+
+#: 柳洞寺・2日目-20.ks:1712
+msgctxt "page132.0"
+msgid "The reason why he went on to live was because he didn't know how to atone."
+msgstr "Yaşamayı sürdürmesinin sebebi nasıl kefaret ödeyeceğini bilmemesiydi."
+
+#: 柳洞寺・2日目-20.ks:1713
+msgctxt "page132.1"
+msgid "He stopped practicing the technique that he could call his one and only purpose, and slowly buried it within his daily life."
+msgstr "Tek gayesi diyebileceği tekniği çalışmayı bıraktı ve onu ağır ağır gündelik hayatına gömdü."
+
+#: 柳洞寺・2日目-20.ks:1715
+msgctxt "page132.2"
+msgid "Wishing for nothing, gaining nothing."
+msgstr "Hiçbir şey dilemeden, hiçbir şey elde etmeden."
+
+#: 柳洞寺・2日目-20.ks:1717
+msgctxt "page132.3"
+msgid "That was the best form of atonement he could conceive in his mind."
+msgstr "Aklının alabildiği en iyi kefaret buydu."
+
+#: 柳洞寺・2日目-20.ks:1727
+msgctxt "page133.0"
+msgid "...That way of living crumbled after meeting this woman."
+msgstr "...Bu yaşam biçimi o kadınla tanışınca yıkıldı."
+
+#: 柳洞寺・2日目-20.ks:1728
+msgctxt "page133.1"
+msgid "A pale-looking lady wandering about in the cold rain."
+msgstr "Soğuk yağmurda dolaşan solgun bir hanımefendi."
+
+#: 柳洞寺・2日目-20.ks:1729
+msgctxt "page133.2"
+msgid "She was simply beautiful."
+msgstr "Sadece güzeldi."
+
+#: 柳洞寺・2日目-20.ks:1730
+msgctxt "page133.3"
+msgid "More beautiful than any woman he had seen before."
+msgstr "O güne dek gördüğü bütün kadınlardan daha güzel."
+
+#: 柳洞寺・2日目-20.ks:1731
+msgctxt "page133.4"
+msgid "That was the only reason."
+msgstr "Tek sebep buydu."
+
+#: 柳洞寺・2日目-20.ks:1732
+msgctxt "page133.5"
+msgid "To that beautiful creature, he reached out his hand."
+msgstr "O güzel varlığa elini uzattı."
+
+#: 柳洞寺・2日目-20.ks:1734
+msgctxt "page133.6"
+msgid "...Looking back on it..."
+msgstr "...Dönüp bakınca..."
+
+#: 柳洞寺・2日目-20.ks:1735
+msgctxt "page133.7"
+msgid "Throwing away all those days of atonement he had accumulated and lending her a hand was surely[line len=3]"
+msgstr "Biriktirdiği bütün o kefaret günlerini bir kenara atıp ona el uzatmak herhalde[line len=3]"
+
+#. ses: RUY0220_CAS_01214  (Caster)
+#: 柳洞寺・2日目-20.ks:1746
+msgctxt "page134.0"
+msgid "“I'm sorry, I'm sorry, I'm sorry[line len=3]”"
+msgstr "“Özür dilerim, özür dilerim, özür dilerim[line len=3]”"
+
+#: 柳洞寺・2日目-20.ks:1749
+msgctxt "page134.1"
+msgid "The woman's voice had turned into a cry."
+msgstr "Kadının sesi bir ağlayışa dönüşmüştü."
+
+#: 柳洞寺・2日目-20.ks:1750
+msgctxt "page134.2"
+msgid "What he thought was rain, was something much warmer."
+msgstr "Yağmur sandığı şey çok daha sıcak bir şeydi."
+
+#: 柳洞寺・2日目-20.ks:1751
+msgctxt "page134.3"
+msgid "The woman did not leave."
+msgstr "Kadın gitmedi."
+
+#: 柳洞寺・2日目-20.ks:1752
+msgctxt "page134.4"
+msgid "Just as that night, arms covered in blood clung to his chest."
+msgstr "Tıpkı o geceki gibi, kana bulanmış kollar göğsüne sarıldı."
+
+#: 柳洞寺・2日目-20.ks:1754
+msgctxt "page134.5"
+msgid "It is truly sad[line len=3]that he could not see her face anymore, he thought."
+msgstr "Artık yüzünü görememesi gerçekten hazin[line len=3]diye düşündü."
+
+#. ses: RUY0220_KUZ_01215  (Kuzuki)
+#: 柳洞寺・2日目-20.ks:1760
+msgctxt "page135.0"
+msgid "“[line len=4]I see. I finally realized.”"
+msgstr "“[line len=4]Anladım. Sonunda fark ettim.”"
+
+#: 柳洞寺・2日目-20.ks:1762
+msgctxt "page135.1"
+msgid "It took too long, but still, there was some time."
+msgstr "Çok uzun sürmüştü ama yine de biraz vakit vardı."
+
+#: 柳洞寺・2日目-20.ks:1763
+msgctxt "page135.2"
+msgid "...He had for a long time wanted to apologize to something."
+msgstr "...Uzun zamandır bir şeyden özür dilemek istiyordu."
+
+#: 柳洞寺・2日目-20.ks:1764
+msgctxt "page135.3"
+msgid "Things he had regretted."
+msgstr "Pişman olduğu şeylerden."
+
+#: 柳洞寺・2日目-20.ks:1765
+msgctxt "page135.4"
+msgid "Something he had to beg for forgiveness."
+msgstr "Affını dilemesi gereken bir şeyden."
+
+#: 柳洞寺・2日目-20.ks:1772
+msgctxt "page136.0"
+msgid "[line len=3]Since long ago,"
+msgstr "[line len=3]Çok eskiden beri,"
+
+#: 柳洞寺・2日目-20.ks:1774
+msgctxt "page136.1"
+msgid "To that which he had vaguely carried until now..."
+msgstr "Bugüne dek belli belirsiz taşıdığı o şeye..."
+
+#: 柳洞寺・2日目-20.ks:1776
+msgctxt "page136.2"
+msgid "[line len=3]He had wanted to live \"for someone's sake\"[line len=3]"
+msgstr "[line len=3]“Biri için” yaşamak istemişti[line len=3]"
+
+#: 柳洞寺・2日目-20.ks:1778
+msgctxt "page136.3"
+msgid "To that pure longing."
+msgstr "O saf özleme."
+
+#. ses: RUY0220_KUZ_01216  (Kuzuki)
+#: 柳洞寺・2日目-20.ks:1786
+msgctxt "page137.0"
+msgid "“Caster.”"
+msgstr "“Caster.”"
+
+#: 柳洞寺・2日目-20.ks:1789
+msgctxt "page137.1"
+msgid "The woman would not leave."
+msgstr "Kadın gitmiyordu."
+
+#: 柳洞寺・2日目-20.ks:1790
+msgctxt "page137.2"
+msgid "Even though the footsteps of death may have already gotten close."
+msgstr "Ölümün ayak sesleri belki de çoktan yaklaşmış olduğu halde."
+
+#. ses: RUY0220_CAS_01217  (Caster)
+#: 柳洞寺・2日目-20.ks:1794
+msgctxt "page138.0"
+msgid "“[line len=3]I'm sorry, I'm sorry, I'm sorry[line len=3]”"
+msgstr "“[line len=3]Özür dilerim, özür dilerim, özür dilerim[line len=3]”"
+
+#: 柳洞寺・2日目-20.ks:1796
+msgctxt "page138.1"
+msgid "It seems the apology was directed at himself."
+msgstr "Özür sanki ona, kendisine yöneltilmişti."
+
+#: 柳洞寺・2日目-20.ks:1797
+msgctxt "page138.2"
+msgid "...That is enough."
+msgstr "...Bu yeter."
+
+#: 柳洞寺・2日目-20.ks:1798
+msgctxt "page138.3"
+msgid "He could no longer apologize, but in exchange, this woman had done it for him."
+msgstr "Artık özür dileyemiyordu ama karşılığında bu kadın onun yerine dilemişti."
+
+#: 柳洞寺・2日目-20.ks:1800
+msgctxt "page138.4"
+msgid "Only one concern remained."
+msgstr "Geriye yalnız tek bir kaygı kalmıştı."
+
+#: 柳洞寺・2日目-20.ks:1803
+msgctxt "page138.5"
+msgid "He had to release this beautiful bird back to where it came from."
+msgstr "Bu güzel kuşu geldiği yere salıvermeliydi."
+
+#. ses: RUY0220_KUZ_01218  (Kuzuki)
+#: 柳洞寺・2日目-20.ks:1810
+msgctxt "page139.0"
+msgid "“Caster.”"
+msgstr "“Caster.”"
+
+#: 柳洞寺・2日目-20.ks:1812
+msgctxt "page139.1"
+msgid "The woman would by no means leave him."
+msgstr "Kadın onu asla bırakmayacaktı."
+
+#: 柳洞寺・2日目-20.ks:1813
+msgctxt "page139.2"
+msgid "When he could no longer see anything, in the interval when he would allow for everything..."
+msgstr "Artık hiçbir şey göremediği, her şeye göz yumacağı o aralıkta..."
+
+#. ses: RUY0220_KUZ_01219  (Kuzuki)
+#: 柳洞寺・2日目-20.ks:1817
+msgctxt "page139.3"
+msgid "“...It's alright, just go already."
+msgstr "“...Tamam, artık git."
+
+#. ses: RUY0220_KUZ_0121a  (Kuzuki)
+#: 柳洞寺・2日目-20.ks:1819
+msgctxt "page139.4"
+msgid "You cannot stay here.”"
+msgstr "Burada kalamazsın.”"
+
+#: 柳洞寺・2日目-20.ks:1821
+msgctxt "page139.5"
+msgid "Feeling more peaceful than he ever had, he told the woman who clung to his remains."
+msgstr "Hiç olmadığı kadar huzurlu hissederek, kalıntılarına sarılan kadına böyle dedi."
+
+#: 柳洞寺・2日目-20.ks:1846
+msgctxt "page140.0"
+msgid "...Where the woman who was left took off to, is already a distant story."
+msgstr "...Geride kalan kadının nereye gittiği artık uzak bir hikaye."
+
+#: 柳洞寺・2日目-20.ks:1847
+msgctxt "page140.1"
+msgid "The woman was not what he thought her to be,"
+msgstr "Kadın onun sandığı gibi biri değildi,"
+
+#: 柳洞寺・2日目-20.ks:1848
+msgctxt "page140.2"
+msgid "the conclusion was not one he had hoped for."
+msgstr "sonuç onun umduğu gibi olmadı."
+
+#: 柳洞寺・2日目-20.ks:1853
+msgctxt "page141.0"
+msgid "The story of the fallen killer and the witch ends here."
+msgstr "Düşmüş katil ile cadının hikayesi burada bitiyor."
+
+#: 柳洞寺・2日目-20.ks:1855
+msgctxt "page141.1"
+msgid "...If there was any salvation..."
+msgstr "...Bir kurtuluş varsa eğer..."
+
+#: 柳洞寺・2日目-20.ks:1856
+msgctxt "page141.2"
+msgid "It was in the brief instant after they had met."
+msgstr "O, ikisinin karşılaşmasından sonraki kısacık andaydı."
+
+#: 柳洞寺・2日目-20.ks:1857
+msgctxt "page141.3"
+msgid "The life that lasted less than a month was filled with many times more humanity and tranquility than what had existed up until then."
+msgstr "Bir ay bile sürmeyen o hayat, o güne dek var olan her şeyden kat kat fazla insanlık ve huzurla doluydu."
+
+#: 柳洞寺・2日目-20.ks:1877
+msgctxt "page142.0"
+msgid "[line len=4]Dizziness overcame her."
+msgstr "[line len=4]Kadının başı döndü."
+
+#: 柳洞寺・2日目-20.ks:1878
+msgctxt "page142.1"
+msgid "As if having seen a fragmented dream."
+msgstr "Paramparça bir rüya görmüş gibiydi."
+
+#. ses: RUY0220_CAS_0121b  (Caster)
+#: 柳洞寺・2日目-20.ks:1887
+msgctxt "page143.0"
+msgid "The witch in the black cloak is liberated from the evening rain."
+msgstr "Siyah cüppeli cadı akşam yağmurundan kurtuluyor."
+
+#: 柳洞寺・2日目-20.ks:1888
+msgctxt "page143.1"
+msgid "She narrowed her eyes at the slight vertigo, and looked up at the gloomy sky."
+msgstr "Hafif baş dönmesiyle gözlerini kısıp kasvetli göğe baktı."
+
+#. ses: RUY0220_CAS_0121c  (Caster)
+#: 柳洞寺・2日目-20.ks:1903
+msgctxt "page144.0"
+msgid "“No point in being told something I could never do."
+msgstr "“Asla yapamayacağım bir şeyi bana söylemenin anlamı yok."
+
+#. ses: RUY0220_CAS_0121d  (Caster)
+#: 柳洞寺・2日目-20.ks:1905
+msgctxt "page144.1"
+msgid "I didn't even have wings to begin with.”"
+msgstr "Zaten kanatlarım bile yoktu.”"
+
+#: 柳洞寺・2日目-20.ks:1907
+msgctxt "page144.2"
+msgid "But surely, he saw her that way until the end."
+msgstr "Ama o, onu sonuna kadar öyle görmüştür herhalde."
+
+#: 柳洞寺・2日目-20.ks:1908
+msgctxt "page144.3"
+msgid "Even if she had fallen to the ground, her wings were light."
+msgstr "Yere düşmüş olsa da kanatları hafifti."
+
+#: 柳洞寺・2日目-20.ks:1909
+msgctxt "page144.4"
+msgid "Someday, they would slough off the dirt and return to the skies."
+msgstr "Bir gün kirden silkinip göklere dönecekti."
+
+#. ses: RUY0220_CAS_0121e  (Caster)
+#: 柳洞寺・2日目-20.ks:1913
+msgctxt "page145.0"
+msgid "“...Really, he just doesn't stop to think. Surely, there is an occasional migratory bird that takes a liking to the place she landed at and forgets about the skies."
+msgstr "“...Sahiden, hiç durup düşünmüyor. Konduğu yeri sevip gökleri unutan tek tük göçmen kuş da olur elbet."
+
+#. ses: RUY0220_CAS_0121f  (Caster)
+#: 柳洞寺・2日目-20.ks:1915
+msgctxt "page145.1"
+msgid "To not even consider something so convenient.”"
+msgstr "Bu kadar uygun bir ihtimali bile hesaba katmamak.”"
+
+#: 柳洞寺・2日目-20.ks:1917
+msgctxt "page145.2"
+msgid "She smiles ever so slightly at the monologue."
+msgstr "Kendi kendine söylediklerine belli belirsiz gülümsüyor."
+
+#: 柳洞寺・2日目-20.ks:1918
+msgctxt "page145.3"
+msgid "As if drifting off to sleep, the witch slowly closes her eyelids."
+msgstr "Uykuya dalar gibi cadı gözkapaklarını yavaşça kapatıyor."
+
+#: 柳洞寺・2日目-20.ks:1920
+msgctxt "page145.4"
+msgid "As if to bury herself in the short-lived dream..."
+msgstr "Kısa ömürlü rüyaya gömülmek ister gibi..."
+
+#: 柳洞寺・2日目-20.ks:1921
+msgctxt "page145.5"
+msgid "She held tightly onto this moment from which she will eventually awaken."
+msgstr "Sonunda uyanacağı bu ana sımsıkı sarıldı."
+
+#: 柳洞寺・2日目-20.ks:1928
+msgctxt "page145.6"
+msgid "[line len=3]This is yet another fragment."
+msgstr "[line len=3]Bu da bir başka parça."
+
+#: 柳洞寺・2日目-20.ks:1930
+msgctxt "page145.7"
+msgid "A fragment that has already passed on, broken into pieces, and, after faltering for a brief moment within the heart of the bearer, ceases to resist and simply flows away."
+msgstr "Çoktan geçip gitmiş, kırılıp parçalanmış ve taşıyanın kalbinde kısacık bir an duraksadıktan sonra direnmeyi bırakıp öylece akıp giden bir parça."
+
+#: 柳洞寺・2日目-20.ks:1931
+msgctxt "page145.8"
+msgid "So that with only the mind, she could not exist,"
+msgstr "Ki yalnız zihinle var olamasın,"
+
+#: 柳洞寺・2日目-20.ks:1932
+msgctxt "page145.9"
+msgid "and with only the body, she could not leave footprints."
+msgstr "yalnız bedenle de iz bırakamasın."
+
+#: 柳洞寺・2日目-20.ks:1934
+msgctxt "page145.10"
+msgid "At the very least, the spring that did not come could be admired, unbeknownst to others, at this paradise of a town."
+msgstr "En azından gelmeyen o bahar, kimse bilmeden, bu cennet misali kasabada seyredilebilsin."
+

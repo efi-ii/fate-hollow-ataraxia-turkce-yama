@@ -1,0 +1,161 @@
+# Fate/hollow ataraxia - 花札-normal凛6.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal凛6.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HRIN6_KOT_0901  (Kotomine)
+#: 花札-normal凛6.ks:10
+msgctxt "page0.0"
+msgid "「Welcome."
+msgstr "「Hoş geldin."
+
+#. ses: HRIN6_KOT_0902  (Kotomine)
+#: 花札-normal凛6.ks:12
+msgctxt "page0.1"
+msgid "You did well to make it this far, Rin.」"
+msgstr "Buraya kadar gelmeyi iyi başardın, Rin.」"
+
+#. ses: HRIN6_RIN_0913  (Rin)
+#: 花札-normal凛6.ks:16
+msgctxt "page0.2"
+msgid "「Geh... [hfwaitvoice canskip=1][wait canskip=0 time=400][hfsay storage=HRIN6_RIN_0914 splitpart=2]You're the last person I expected to run into here, Kirei...」"
+msgstr "「Geh... [hfwaitvoice canskip=1][wait canskip=0 time=400][hfsay storage=HRIN6_RIN_0914 splitpart=2]Burada karşıma çıkmasını en son beklediğim kişi sensin, Kirei...」"
+
+#. ses: HRIN6_KOT_0903  (Kotomine)
+#: 花札-normal凛6.ks:19
+msgctxt "page0.3"
+msgid "「Now then, I'm afraid I have some bad news for you."
+msgstr "「Şimdi, korkarım sana kötü bir haberim var."
+
+#. ses: HRIN6_KOT_0904  (Kotomine)
+#: 花札-normal凛6.ks:21
+msgctxt "page0.4"
+msgid "The effects of this hot spring will work only one more time.」"
+msgstr "Bu kaplıcanın etkisi yalnızca bir kez daha işleyecek.」"
+
+#. ses: HRIN6_RIN_0915  (Rin)
+#: 花札-normal凛6.ks:25
+msgctxt "page0.5"
+msgid "「[line len=2]Hah? W-Wait a minute, how does a Church agent like you know about this spring?」"
+msgstr "「[line len=2]Hah? B-Bir dakika, senin gibi bir Kilise adamı bu kaplıcayı nereden biliyor?」"
+
+#. ses: HRIN6_KOT_0905  (Kotomine)
+#: 花札-normal凛6.ks:28
+msgctxt "page0.6"
+msgid "「Hm, now what could you mean by that, Rin?」"
+msgstr "「Hm, bununla ne kastediyor olabilirsin, Rin?」"
+
+#. ses: HRIN6_RIN_0917  (Rin)
+#: 花札-normal凛6.ks:31
+msgctxt "page0.7"
+msgid "「What I mean is[line len=2][hfwaitvoice canskip=1 time=2368][wait canskip=0 time=400][hffacechg chara=凛 face=楽 time=200][hfsay storage=HRIN6_RIN_0918 splitpart=2]Hey, Archer! Just what are you smiling about over there?」"
+msgstr "「Kastettiğim şu[line len=2][hfwaitvoice canskip=1 time=2368][wait canskip=0 time=400][hffacechg chara=凛 face=楽 time=200][hfsay storage=HRIN6_RIN_0918 splitpart=2]Hey, Archer! Sen orada neye sırıtıp duruyorsun?」"
+
+#. ses: HRIN6_ARC_0896  (Archer)
+#: 花札-normal凛6.ks:34
+msgctxt "page0.8"
+msgid "「So you still haven't realized it, have you? The sender of that letter is that guy standing right in front of you.」"
+msgstr "「Hala anlamadın demek? O mektubu gönderen, tam karşında duran şu herif.」"
+
+#. ses: HRIN6_RIN_0920  (Rin)
+#: 花札-normal凛6.ks:37
+msgctxt "page0.9"
+msgid "「Eh...? [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HRIN6_RIN_0921 splitpart=2]No way[line len=4]」"
+msgstr "「Ha...? [hfwaitvoice canskip=1][hfchance layer=1][hfsay storage=HRIN6_RIN_0921 splitpart=2]Olamaz[line len=4]」"
+
+#. ses: HRIN6_ARC_0897  (Archer)
+#: 花札-normal凛6.ks:40
+msgctxt "page0.10"
+msgid "「Look, his signature's right there on the second page. No doubt he's the reason why Shirou ended up with the same letter too.」"
+msgstr "「Bak, imzası ikinci sayfada duruyor işte. Shirou'ya da aynı mektubun gelmesinin sebebi de şüphesiz o.」"
+
+#. ses: HRIN6_RIN_0922  (Rin)
+#: 花札-normal凛6.ks:43
+msgctxt "page0.11"
+msgid "「...Oh.」"
+msgstr "「...Aa.」"
+
+#. ses: HRIN6_ARC_0898  (Archer)
+#: 花札-normal凛6.ks:46
+msgctxt "page0.12"
+msgid "「Sheesh[line len=2]You never change, do you?」"
+msgstr "「Off[line len=2]Hiç değişmiyorsun, değil mi?」"
+
+#. ses: HRIN6_RAN_0910  (Lancer)
+#: 花札-normal凛6.ks:50
+msgctxt "page0.13"
+msgid "「Oooh, here you are. I was expecting you to be the first one here, young lady.」"
+msgstr "「Oooh, işte buradasın. Buraya ilk senin geleceğini tahmin ediyordum, küçük hanım.」"
+
+#. ses: HRIN6_GIL_0900  (Gilgamesh)
+#: 花札-normal凛6.ks:53
+msgctxt "page0.14"
+msgid "「Oho, and you've arrived even sooner than we'd thought at that.」"
+msgstr "「Oho, üstelik sandığımızdan bile erken gelmişsin.」"
+
+#. ses: HRIN6_RIN_0923  (Rin)
+#: 花札-normal凛6.ks:57
+msgctxt "page0.15"
+msgid "「...What were you two doing in that hot spring?」"
+msgstr "「...Siz ikiniz o kaplıcada ne yapıyordunuz?」"
+
+#. ses: HRIN6_KOT_0906  (Kotomine)
+#: 花札-normal凛6.ks:60
+msgctxt "page0.16"
+msgid "「Isn't it obvious? It is under my control. Now to get in and reap the benefits of its effects for the final time[line len=2]But first, let's enjoy this as a light diversion.」"
+msgstr "「Belli değil mi? Burası benim denetimimde. Şimdi içine girip etkisinden son bir kez yararlanacağım[line len=2]Ama önce bunun tadını hafif bir eğlence olarak çıkaralım.」"
+
+#. ses: HRIN6_RIN_0924  (Rin)
+#: 花札-normal凛6.ks:64
+msgctxt "page0.17"
+msgid "「And what do you mean by that?」"
+msgstr "「Ne demek istiyorsun?」"
+
+#. ses: HRIN6_KOT_0907  (Kotomine)
+#: 花札-normal凛6.ks:67
+msgctxt "page0.18"
+msgid "「Once I've defeated the two of you, the bitter agony of your defeat will be like the finest appetizer to compliment the main course that is these waters. Ah, how pleasant that resentment of yours will surely feel...」"
+msgstr "「İkinizi yendiğimde, yenilginizin acı ızdırabı, ana yemek olan bu sulara eşlik eden en nefis meze gibi olacak. Ah, o hıncınız kim bilir ne kadar hoş gelecek...」"
+
+#. ses: HRIN6_RIN_0925  (Rin)
+#: 花札-normal凛6.ks:71
+msgctxt "page0.19"
+msgid "「Wow... Just as ever, you're quite a wonderful person.」"
+msgstr "「Vay... Her zamanki gibi ne harika bir insansın.」"
+
+#. ses: HRIN6_RAN_0911  (Lancer)
+#: 花札-normal凛6.ks:74
+msgctxt "page0.20"
+msgid "「You said it.」"
+msgstr "「Ağzına sağlık.」"
+
+#. ses: HRIN6_ARC_0899  (Archer)
+#: 花札-normal凛6.ks:78
+msgctxt "page0.21"
+msgid "「Now that everyone understands...」"
+msgstr "「Madem artık herkes anladı...」"
+
+#. ses: HRIN6_KOT_0908  (Kotomine)
+#: 花札-normal凛6.ks:81
+msgctxt "page0.22"
+msgid "「Hoho, what sweet nectar this is."
+msgstr "「Hoho, bu ne tatlı bir nektar."
+
+#. ses: HRIN6_KOT_0909  (Kotomine)
+#: 花札-normal凛6.ks:83
+msgctxt "page0.23"
+msgid "Now then, backed by the LCK buff of the springs, wouldn't you say our victory is assured, Rin?」"
+msgstr "Şimdi, kaplıcanın verdiği şans takviyesi de arkamdayken, zaferimiz garanti sayılmaz mı, Rin?」"
+
+#. ses: HRIN6_RIN_0926  (Rin)
+#: 花札-normal凛6.ks:87
+msgctxt "page0.24"
+msgid "「Hah, I'm afraid not. If you really believe that'll stop me, you've got another thing coming!」"
+msgstr "「Hah, maalesef değil. Bunun beni durduracağına sahiden inanıyorsan daha çok beklersin!」"
+

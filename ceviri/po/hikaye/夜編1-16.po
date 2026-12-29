@@ -1,0 +1,175 @@
+# Fate/hollow ataraxia - 夜編1-16.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 夜編1-16.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 夜編1-16.ks:9
+msgctxt "page0.0"
+msgid "[line len=3]It's not too late."
+msgstr "[line len=3]Henüz geç değil."
+
+#: 夜編1-16.ks:10
+msgctxt "page0.1"
+msgid "Should I go back?"
+msgstr "Geri mi dönsem?"
+
+#: 夜編1-16.ks:15
+msgctxt "page1.0"
+msgid "There is no point in coming here.[rf]"
+msgstr "Buraya gelmenin bir anlamı yok.[rf]"
+
+#: 夜編1-16.ks:17
+msgctxt "page1.1"
+msgid "I never knew about a Western house like this in the first place.[rf]"
+msgstr "Böyle Batı tarzı bir evden haberim bile yoktu zaten.[rf]"
+
+#: 夜編1-16.ks:19
+msgctxt "page1.2"
+msgid "I have absolutely nothing to do with it.[rf]"
+msgstr "Onunla hiçbir ilgim yok.[rf]"
+
+#: 夜編1-16.ks:21
+msgctxt "page1.3"
+msgid "It's just...[wm canskip=0][wm canskip=0][rf]"
+msgstr "Sadece...[wm canskip=0][wm canskip=0][rf]"
+
+#: 夜編1-16.ks:23
+msgctxt "page1.4"
+msgid "A story I thought I had heard somewhere.[wm canskip=0][rf]"
+msgstr "Bir yerlerde duyduğumu sandığım bir hikaye.[wm canskip=0][rf]"
+
+#. ses: NGH0116_SHI_0077e  (Shirou)
+#: 夜編1-16.ks:35
+msgctxt "page2.0"
+msgid "“Kh...”"
+msgstr "“Kh...”"
+
+#: 夜編1-16.ks:36
+msgctxt "page2.1"
+msgid "It feels as if I am dreaming about a movie I saw before going to bed."
+msgstr "Uyumadan önce izlediğim bir filmi rüyamda görüyormuşum gibi."
+
+#: 夜編1-16.ks:37
+msgctxt "page2.2"
+msgid "Of course, the original film has been rewritten as they saw fit and remade in a contemporary style, rather than simply revived."
+msgstr "Elbette asıl film öylece yeniden canlandırılmamış; keyiflerine göre yeniden yazılıp çağdaş bir tarzda baştan çekilmiş."
+
+#: 夜編1-16.ks:38
+msgctxt "page2.3"
+msgid "And yet, if there is one scene that hasn't changed one bit from the original,"
+msgstr "Yine de aslından zerre değişmemiş bir sahne varsa,"
+
+#: 夜編1-16.ks:41
+msgctxt "page2.4"
+msgid "[line len=3]Those two people in a Western house at night.[rf]"
+msgstr "[line len=3]o da gece Batı tarzı bir evdeki o iki kişi.[rf]"
+
+#: 夜編1-16.ks:43
+msgctxt "page2.5"
+msgid "I'm now trying to go back inside the film, inside the dream."
+msgstr "Şimdi filmin içine, rüyanın içine geri girmeye çalışıyorum."
+
+#: 夜編1-16.ks:49
+msgctxt "page3.0"
+msgid "Feeling a chill, I start running."
+msgstr "Ürperip koşmaya başlıyorum."
+
+#: 夜編1-16.ks:50
+msgctxt "page3.1"
+msgid "I've already gone this far. I can't turn back."
+msgstr "Bu kadar gelmişim. Geri dönemem."
+
+#: 夜編1-16.ks:51
+msgctxt "page3.2"
+msgid "I need to make sure."
+msgstr "Emin olmam lazım."
+
+#: 夜編1-16.ks:52
+msgctxt "page3.3"
+msgid "Whatever there is, whatever awaits me, it's the source of this uneasy feeling that covers all of the town."
+msgstr "Orada ne varsa, beni ne bekliyorsa, tüm kasabayı kaplayan bu huzursuzluğun kaynağı o."
+
+#: 夜編1-16.ks:60
+msgctxt "page4.0"
+msgid "I enter a large room on the second floor."
+msgstr "İkinci kattaki büyük bir odaya giriyorum."
+
+#: 夜編1-16.ks:61
+msgctxt "page4.1"
+msgid "I see a scene I have seen so many times before."
+msgstr "Daha önce defalarca gördüğüm bir manzarayla karşılaşıyorum."
+
+#: 夜編1-16.ks:62
+msgctxt "page4.2"
+msgid "There is[line len=3][rf]"
+msgstr "Orada[line len=3]olan[rf]"
+
+#. ses: NGH0116_SHI_0077f  (Shirou)
+#: 夜編1-16.ks:66
+msgctxt "page4.3"
+msgid "“[line len=6]What???”"
+msgstr "“[line len=6]Ne???”"
+
+#: 夜編1-16.ks:68
+msgctxt "page4.4"
+msgid "[line len=3]naturally, nobody here."
+msgstr "[line len=3]doğal olarak, burada kimse yok."
+
+#: 夜編1-16.ks:73
+msgctxt "page5.0"
+msgid "There's no woman sleeping on the sofa."
+msgstr "Kanepede uyuyan bir kadın yok."
+
+#: 夜編1-16.ks:75
+msgctxt "page5.1"
+msgid "No rotten man sitting in a chair."
+msgstr "Sandalyede oturan çürümüş bir adam yok."
+
+#: 夜編1-16.ks:77
+msgctxt "page5.2"
+msgid "Well, of course."
+msgstr "Tabii ki."
+
+#: 夜編1-16.ks:78
+msgctxt "page5.3"
+msgid "Because during daytime, the conclusion is that it's nothing more than just a deserted old house."
+msgstr "Çünkü gündüz vakti varılan sonuç, buranın terk edilmiş eski bir evden ibaret olduğu."
+
+#. ses: NGH0116_SHI_00780  (Shirou)
+#: 夜編1-16.ks:82
+msgctxt "page5.4"
+msgid "“So, in the end...”"
+msgstr "“Yani sonuçta...”"
+
+#: 夜編1-16.ks:83
+msgctxt "page5.5"
+msgid "Those two don't even exist."
+msgstr "O ikisi hiç var bile değil."
+
+#: 夜編1-16.ks:84
+msgctxt "page5.6"
+msgid "That story is nothing but a dream. A mere fairy tale."
+msgstr "O hikaye bir rüyadan ibaret. Sıradan bir masal."
+
+#. ses: NGH0116_SHI_00781  (Shirou)
+#: 夜編1-16.ks:88
+msgctxt "page6.0"
+msgid "“Let's go back. I went a little too far tonight.”"
+msgstr "“Dönelim. Bu gece biraz fazla ileri gittim.”"
+
+#: 夜編1-16.ks:96
+msgctxt "page6.1"
+msgid "I leave the haunted house behind."
+msgstr "Perili Konak'ı geride bırakıyorum."
+
+#: 夜編1-16.ks:98
+msgctxt "page6.2"
+msgid "...Just in case, I look up at the window on the second floor. Nothing abnormal. Why would I do this? Still puzzled, I start walking down the hill."
+msgstr "...Ne olur ne olmaz diye ikinci kattaki pencereye bakıyorum. Anormal bir şey yok. Bunu neden yaptım ki? Hala kafam karışık, tepeden aşağı yürümeye başlıyorum."
+

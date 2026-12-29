@@ -1,0 +1,304 @@
+# Fate/hollow ataraxia - 衛宮邸・夜開始-26.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜開始-26.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜開始-26.ks:12
+msgctxt "page0.0"
+msgid "As I start preparing dinner, I glance outside and notice that the sun has already set."
+msgstr "Akşam yemeğini hazırlamaya başlarken dışarıya bir göz atıyorum ve güneşin çoktan battığını fark ediyorum."
+
+#: 衛宮邸・夜開始-26.ks:13
+msgctxt "page0.1"
+msgid "\"Dropped like a rock\" is an apt expression. Looks like the sunset waits for no man."
+msgstr "“Taş gibi düştü” yerinde bir ifade. Gün batımı kimseyi beklemiyor anlaşılan."
+
+#. ses: EMING26_TIG_046a6  (Taiga)
+#: 衛宮邸・夜開始-26.ks:17
+msgctxt "page1.0"
+msgid "“Shirou, I finished cleaning the bath. Where are the fresh towels?”"
+msgstr "“Shirou, banyoyu temizlemeyi bitirdim. Temiz havlular nerede?”"
+
+#. ses: EMING26_SHI_046a7  (Shirou)
+#: 衛宮邸・夜開始-26.ks:19
+msgctxt "page1.1"
+msgid "“Go ask Saber. Putting away the laundry is her job.”"
+msgstr "“Git Saber'a sor. Çamaşırları kaldırmak onun işi.”"
+
+#: 衛宮邸・夜開始-26.ks:20
+msgctxt "page1.2"
+msgid "I reply while pounding out a steady rhythm with the kitchen knife."
+msgstr "Mutfak bıçağıyla düzenli bir ritim tuttururken cevap veriyorum."
+
+#: 衛宮邸・夜開始-26.ks:21
+msgctxt "page1.3"
+msgid "There's a lot of clattering in the living room behind me."
+msgstr "Arkamdaki oturma odasında bir sürü tıkırtı var."
+
+#. ses: EMING26_SAK_046a8  (Sakura)
+#: 衛宮邸・夜開始-26.ks:25
+msgctxt "page2.0"
+msgid "“Senpai, we're out of soy sauce. I'll go down to the shopping district to get some.”"
+msgstr "“Senpai, soya sosumuz bitmiş. Biraz almak için çarşıya ineceğim.”"
+
+#. ses: EMING26_SHI_046a9  (Shirou)
+#: 衛宮邸・夜開始-26.ks:27
+msgctxt "page2.1"
+msgid "“It's pretty late already, let's wait until tomorrow. You can borrow some from Fuji-nee's house."
+msgstr "“Zaten epey geç oldu, yarını bekleyelim. Fuji-nee'nin evinden biraz ödünç alabilirsin."
+
+#. ses: EMING26_SHI_046aa  (Shirou)
+#: 衛宮邸・夜開始-26.ks:29
+msgctxt "page2.2"
+msgid "Illya, go together with Sakura[line len=3]”"
+msgstr "Illya, Sakura ile birlikte git[line len=3]”"
+
+#: 衛宮邸・夜開始-26.ks:34
+msgctxt "page3.0"
+msgid "[line len=3]Wait, Illya's not here."
+msgstr "[line len=3]Bir dakika, Illya burada değil."
+
+#: 衛宮邸・夜開始-26.ks:35
+msgctxt "page3.1"
+msgid "Though she leads the assault with Fuji-nee in the morning, she often isn't here during dinner."
+msgstr "Sabahları Fuji-nee ile birlikte hücuma önderlik etse de akşam yemeğinde çoğu zaman burada olmuyor."
+
+#: 衛宮邸・夜開始-26.ks:36
+msgctxt "page3.2"
+msgid "When she does come, it's usually when everyone's relaxing after having already finished dinner."
+msgstr "Geldiğinde de genellikle herkes yemeği bitirip keyif yaparken geliyor."
+
+#. ses: EMING26_SAV_046ab  (Saber)
+#: 衛宮邸・夜開始-26.ks:40
+msgctxt "page4.0"
+msgid "“I will accompany her. As I said in the morning, it is dangerous to be walking around alone at night.”"
+msgstr "“Ona ben eşlik ederim. Sabah da söylediğim gibi, gece tek başına dolaşmak tehlikelidir.”"
+
+#. ses: EMING26_SHI_046ac  (Shirou)
+#: 衛宮邸・夜開始-26.ks:42
+msgctxt "page4.1"
+msgid "“Saber? Ah, thank you very much."
+msgstr "“Saber? Ah, çok teşekkür ederim."
+
+#. ses: EMING26_SHI_046ad  (Shirou)
+#: 衛宮邸・夜開始-26.ks:44
+msgctxt "page4.2"
+msgid "If Rider went, she'd frighten the underlings at Fuji-nee's house. Anyway, come back soon.”"
+msgstr "Rider gitse Fuji-nee'nin evindeki adamları korkuturdu. Neyse, çabuk dönün.”"
+
+#: 衛宮邸・夜開始-26.ks:47
+msgctxt "page4.3"
+msgid "I sense a quick nod from the two of them."
+msgstr "İkisinin hızlıca başını salladığını seziyorum."
+
+#: 衛宮邸・夜開始-26.ks:48
+msgctxt "page4.4"
+msgid "They grab a large empty bottle and merrily head for the Fujimura Group."
+msgstr "Koca bir boş şişeyi kaptıkları gibi neşeyle Fujimura Grubu'na yollanıyorlar."
+
+#. ses: EMING26_RAD_046ae  (Rider)
+#: 衛宮邸・夜開始-26.ks:56
+msgctxt "page5.0"
+msgid "“Shirou, I'm sorry to disturb your cooking...”"
+msgstr "“Shirou, yemek yaparken rahatsız ettiğim için özür dilerim...”"
+
+#: 衛宮邸・夜開始-26.ks:58
+msgctxt "page5.1"
+msgid "Rider appears as if to replace the two who just left."
+msgstr "Az önce giden ikisinin yerini alırcasına Rider beliriyor."
+
+#: 衛宮邸・夜開始-26.ks:59
+msgctxt "page5.2"
+msgid "The punctual Rider won't show her face in the living room before seven o'clock. Until then, she stays in her room, immersed in reading."
+msgstr "Dakik Rider saat yediden önce oturma odasında yüzünü göstermez. O vakte kadar odasında kalıp kitaba gömülür."
+
+#. ses: EMING26_SHI_046af  (Shirou)
+#: 衛宮邸・夜開始-26.ks:63
+msgctxt "page6.0"
+msgid "“No problem, what is it?”"
+msgstr "“Sorun değil, ne oldu?”"
+
+#. ses: EMING26_RAD_046b0  (Rider)
+#: 衛宮邸・夜開始-26.ks:67
+msgctxt "page6.1"
+msgid "“While you were away, an unknown character came by, suggesting that we purchase a tabloid subscription. I refused, but he would not give up. He will come back every day until we buy one, a type of a persistent burning passion, it seems."
+msgstr "“Siz yokken tanımadığım biri uğrayıp bir gazete aboneliği satın almamızı önerdi. Reddettim ama vazgeçmedi. Biz bir tane alana kadar her gün gelecekmiş; bir tür dinmek bilmez yakıcı bir tutku, anlaşılan."
+
+#. ses: EMING26_RAD_046b1  (Rider)
+#: 衛宮邸・夜開始-26.ks:70
+msgctxt "page6.2"
+msgid "...Frankly speaking, would it be acceptable to regard him as an enemy?”"
+msgstr "...Açıkçası, onu düşman saymam kabul edilebilir mi?”"
+
+#. ses: EMING26_SHI_046b2  (Shirou)
+#: 衛宮邸・夜開始-26.ks:74
+msgctxt "page6.3"
+msgid "“No. Absolutely not.”"
+msgstr "“Hayır. Kesinlikle hayır.”"
+
+#: 衛宮邸・夜開始-26.ks:79
+msgctxt "page7.0"
+msgid "Why? Because it would cause fatalities."
+msgstr "Neden mi? Çünkü can kaybına yol açar."
+
+#: 衛宮邸・夜開始-26.ks:80
+msgctxt "page7.1"
+msgid "Treat others kindly, treat yourself kindly."
+msgstr "Başkalarına iyi davran, kendine iyi davran."
+
+#: 衛宮邸・夜開始-26.ks:81
+msgctxt "page7.2"
+msgid "...Rider seems patient, but she has zero tolerance towards enemies."
+msgstr "...Rider sabırlı görünür ama düşmanlara karşı sıfır toleransı vardır."
+
+#: 衛宮邸・夜開始-26.ks:84
+msgctxt "page7.3"
+msgid "Her classification of someone as \"friend\" or \"enemy\" happens amazingly quick."
+msgstr "Birini “dost” ya da “düşman” diye sınıflandırması şaşılacak kadar hızlı olur."
+
+#: 衛宮邸・夜開始-26.ks:85
+msgctxt "page7.4"
+msgid "Saber is also rather similar in this aspect."
+msgstr "Saber de bu bakımdan epey benziyor."
+
+#: 衛宮邸・夜開始-26.ks:86
+msgctxt "page7.5"
+msgid "Despite having some leeway in her definition of \"enemy,\" once acknowledged, Saber won't show any mercy, either."
+msgstr "“Düşman” tanımında biraz esneklik payı olsa da, bir kere kabul ettikten sonra Saber de hiç merhamet göstermez."
+
+#. ses: EMING26_RAD_046b3  (Rider)
+#: 衛宮邸・夜開始-26.ks:92
+msgctxt "page8.0"
+msgid "“...I understand. Even though I am not confident, tomorrow I will properly listen to what he has to say.”"
+msgstr "“...Anlıyorum. Kendime güvenmesem de yarın söyleyeceklerini düzgünce dinleyeceğim.”"
+
+#. ses: EMING26_SHI_046b4  (Shirou)
+#: 衛宮邸・夜開始-26.ks:94
+msgctxt "page8.1"
+msgid "“There's no need to force yourself to listen. If you say that we already have a subscription, he won't appear for another three months. Or just call Sakura and she'll settle it in no time.”"
+msgstr "“Kendini dinlemeye zorlamana gerek yok. Zaten aboneliğimiz var dersen üç ay daha ortaya çıkmaz. Ya da Sakura'yı çağır, o işi anında halleder.”"
+
+#. ses: EMING26_RAD_046b5  (Rider)
+#: 衛宮邸・夜開始-26.ks:100
+msgctxt "page9.0"
+msgid "“Sakura...? But I do not think that Sakura has the skills to deal with such a person either...”"
+msgstr "“Sakura mı...? Ama Sakura'da da böyle biriyle başa çıkacak beceri olduğunu sanmıyorum...”"
+
+#. ses: EMING26_SHI_046b6  (Shirou)
+#: 衛宮邸・夜開始-26.ks:102
+msgctxt "page9.1"
+msgid "“It seems she's good at overcoming her weaknesses. Sakura's great at turning away subscription sellers. In fact, just watching it frightens me.”"
+msgstr "“Zayıflıklarının üstesinden gelmede iyiymiş anlaşılan. Sakura abonelik satıcılarını geri çevirmekte harikadır. Hatta izlemesi bile beni korkutuyor.”"
+
+#: 衛宮邸・夜開始-26.ks:108
+msgctxt "page10.0"
+msgid "In her suggestive-passive manner, she grabs the weed by the very roots, and then, at the very last moment, cuts it thoroughly with a smile on her face."
+msgstr "İmalı-pasif tavrıyla yabani otu tam kökünden kavrar, sonra en son anda yüzünde bir gülümsemeyle tertemiz keser."
+
+#: 衛宮邸・夜開始-26.ks:118
+msgctxt "page10.1"
+msgid "No man can withstand the shock of hearing, \"You should be going soon, before I call the police, okay?\" with that smile of hers."
+msgstr "O gülümsemesiyle söylediği “Ben polisi aramadan gitsen iyi olur, tamam mı?” lafının şokuna hiçbir adam dayanamaz."
+
+#: 衛宮邸・夜開始-26.ks:119
+msgctxt "page10.2"
+msgid "A passive-aggressive style of defense, along the lines of a Kyoto native offering a guest some bubuzuke as a sign that they've overstayed their welcome."
+msgstr "Pasif-agresif bir savunma tarzı; fazla kaldığını belli etmek için misafire bubuzuke ikram eden bir Kyotolununki gibi."
+
+#. ses: EMING26_RAD_046b7  (Rider)
+#: 衛宮邸・夜開始-26.ks:130
+msgctxt "page11.0"
+msgid "“I see. She is normally calm and gentle, but it is dangerous to anger her. I understand."
+msgstr "“Anlıyorum. Normalde sakin ve yumuşaktır ama onu kızdırmak tehlikelidir. Anladım."
+
+#. ses: EMING26_RAD_046b8  (Rider)
+#: 衛宮邸・夜開始-26.ks:133
+msgctxt "page11.1"
+msgid "...By the way, where did Sakura go?”"
+msgstr "...Bu arada, Sakura nereye gitti?”"
+
+#. ses: EMING26_SHI_046b9  (Shirou)
+#: 衛宮邸・夜開始-26.ks:135
+msgctxt "page11.2"
+msgid "“She went with Saber to the Fujimura Group. They'll be back soon. You can just watch TV with Fuji-nee in the meantime.”"
+msgstr "“Saber ile Fujimura Grubu'na gitti. Birazdan dönerler. Sen de o sırada Fuji-nee ile televizyon izleyebilirsin.”"
+
+#. ses: EMING26_RAD_046ba  (Rider)
+#: 衛宮邸・夜開始-26.ks:141
+msgctxt "page12.0"
+msgid "“Do you not need help serving the food?”"
+msgstr "“Yemeği servis etmek için yardıma ihtiyacınız yok mu?”"
+
+#. ses: EMING26_SHI_046bb  (Shirou)
+#: 衛宮邸・夜開始-26.ks:144
+msgctxt "page12.1"
+msgid "“Nah, though I appreciate the concern. Today I only need one big plate for everything.”"
+msgstr "“Yok, yine de düşünmene sevindim. Bugün her şey için tek bir büyük tabak yeter.”"
+
+#: 衛宮邸・夜開始-26.ks:148
+msgctxt "page12.2"
+msgid "Lightly bowing, Rider returns to the living room."
+msgstr "Rider hafifçe eğilip oturma odasına dönüyor."
+
+#. ses: EMING26_TIG_046bc  (Taiga)
+#: 衛宮邸・夜開始-26.ks:152
+msgctxt "page13.0"
+msgid "“Ack!? R-Rider-san, what are you doing, it's the debut of the legendary Racket-Rainbow-Goddamn!”"
+msgstr "“Aah!? R-Rider-san, ne yapıyorsun, efsanevi Raket-Gökkuşağı-Kahrolası'nın ilk bölümü bu!”"
+
+#. ses: EMING26_RAD_046bd  (Rider)
+#: 衛宮邸・夜開始-26.ks:158
+msgctxt "page13.1"
+msgid "“Sorry. I wanted to watch the news.”"
+msgstr "“Özür dilerim. Haberleri izlemek istemiştim.”"
+
+#. ses: EMING26_TIG_046be  (Taiga)
+#: 衛宮邸・夜開始-26.ks:165
+msgctxt "page14.0"
+msgid "“Gah!? T-That's so obvious it ain't even an excuse!"
+msgstr "“Gah!? O-O kadar apaçık ki bahane bile sayılmaz!"
+
+#. ses: EMING26_TIG_046bf  (Taiga)
+#: 衛宮邸・夜開始-26.ks:167
+msgctxt "page14.1"
+msgid "Why, oh why!? It's the anime that will never bore you out!"
+msgstr "Neden, ah neden!? Seni asla sıkmayacak anime bu!"
+
+#. ses: EMING26_TIG_046c0  (Taiga)
+#: 衛宮邸・夜開始-26.ks:169
+msgctxt "page14.2"
+msgid "It's Racket, yet there are mad weapons like Floppy, Pizza, even laser guns! It is a masterpiece that has already transcended the \"interesting\" or \"boring\" dimension!”"
+msgstr "Raket diyor ama Disket, Pizza, hatta lazer tabancası gibi manyak silahlar var! “İlginç” ya da “sıkıcı” boyutunu çoktan aşmış bir başyapıt bu!”"
+
+#: 衛宮邸・夜開始-26.ks:172
+msgctxt "page15.0"
+msgid "Quietly nodding in response to Fuji-nee's explanation, Rider still ruthlessly changes the channel."
+msgstr "Fuji-nee'nin açıklamasına sessizce başını sallayan Rider yine de acımasızca kanalı değiştiriyor."
+
+#: 衛宮邸・夜開始-26.ks:173
+msgctxt "page15.1"
+msgid "She has said that reading is a part of her life, and watching TV is just a simple hobby of hers."
+msgstr "Okumanın hayatının bir parçası olduğunu, televizyon izlemenin ise onun için sıradan bir hobi olduğunu söylemişti."
+
+#. ses: EMING26_SHI_046c1  (Shirou)
+#: 衛宮邸・夜開始-26.ks:180
+msgctxt "page16.0"
+msgid "“......Yet, how should I put it...”"
+msgstr "“......Yine de, nasıl desem...”"
+
+#: 衛宮邸・夜開始-26.ks:182
+msgctxt "page16.1"
+msgid "It's gotten really lively in here."
+msgstr "Burası iyiden iyiye canlandı."
+
+#: 衛宮邸・夜開始-26.ks:183
+msgctxt "page16.2"
+msgid "Food hasn't even been served, and it's this noisy already. How much worse will it get once dinner starts?"
+msgstr "Daha yemek servis bile edilmedi, ortalık bu kadar gürültülü. Akşam yemeği başlayınca kim bilir ne kadar beter olacak?"
+

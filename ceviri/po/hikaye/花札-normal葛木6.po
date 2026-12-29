@@ -1,0 +1,143 @@
+# Fate/hollow ataraxia - 花札-normal葛木6.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 花札-normal葛木6.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. ses: HKUZ6_SAV_0684  (Saber)
+#: 花札-normal葛木6.ks:12
+msgctxt "page0.0"
+msgid "「I have found you at last, Caster. Have you prepared yourself?」"
+msgstr "「Nihayet seni buldum, Caster. Hazırlandın mı?」"
+
+#. ses: HKUZ6_SAV_0685  (Saber)
+#: 花札-normal葛木6.ks:16
+msgctxt "page1.0"
+msgid "「Though really, I don't care whether you have or not. Listen well to what I shall tell you now.」"
+msgstr "「Gerçi hazırlanmış olup olmadığın umurumda değil. Şimdi sana söyleyeceklerimi iyi dinle.」"
+
+#. ses: HKUZ6_KOJ_0670  (Assassin (Kojirou))
+#: 花札-normal葛木6.ks:19
+msgctxt "page1.1"
+msgid "「My my, if you don't appear much more driven than usual today, King of Knights.」"
+msgstr "「Vay vay, bugün her zamankinden çok daha hırslı görünüyorsun, Şövalyeler Kralı.」"
+
+#. ses: HKUZ6_CAS_0673  (Caster)
+#: 花札-normal葛木6.ks:23
+msgctxt "page1.2"
+msgid "「Kuh, if only we hadn't wasted so much time on Archer and the other one back there[line len=2]」"
+msgstr "「Kuh, keşke demin Archer'la ötekine bu kadar vakit harcamasaydık[line len=2]」"
+
+#. ses: HKUZ6_KUZ_0680  (Kuzuki)
+#: 花札-normal葛木6.ks:26
+msgctxt "page1.3"
+msgid "「...Emiya. Can you tell us what happened now?」"
+msgstr "「...Emiya. Ne olduğunu anlatabilir misin?」"
+
+#. ses: HKUZ6_SHI_0693  (Shirou)
+#: 花札-normal葛木6.ks:29
+msgctxt "page1.4"
+msgid "「Y-Yeah. About that... The other day, I got captured by Caster[line len=3]So Saber...」"
+msgstr "「E-Evet. O konu... Geçen gün Caster beni yakaladı[line len=3]Saber da...」"
+
+#. ses: HKUZ6_KOJ_0671  (Assassin (Kojirou))
+#: 花札-normal葛木6.ks:32
+msgctxt "page1.5"
+msgid "「Hm. After which this vixen pushed down the King of Knights and violated her, perchance? For a married woman, you certainly do let your hands stray quite often.」"
+msgstr "「Hm. Ardından bu fettan kadın Şövalyeler Kralı'nı yere yatırıp ona zorla sahip mi oldu yoksa? Evli bir kadın için ellerin pek sık rahat durmuyor doğrusu.」"
+
+#. ses: HKUZ6_CAS_0675  (Caster)
+#: 花札-normal葛木6.ks:36
+msgctxt "page1.6"
+msgid "「T-That's not what happened! [hfwaitvoice canskip=1][wait canskip=0 time=500][hffacechg chara=キャスター face=哀 layer=1 time=200][hfsay storage=HKUZ6_CAS_0676 splitpart=2]It's just I had these cute clothes I bought, and, [hfwaitvoice canskip=1][wait canskip=0 time=500][hffacechg chara=キャスター face=照 layer=1 time=200][hffeelgood layer=1][hfsay storage=HKUZ6_CAS_0677 splitpart=3]well...」"
+msgstr "「Ö-Öyle olmadı! [hfwaitvoice canskip=1][wait canskip=0 time=500][hffacechg chara=キャスター face=哀 layer=1 time=200][hfsay storage=HKUZ6_CAS_0676 splitpart=2]Sadece aldığım tatlı kıyafetler vardı ve, [hfwaitvoice canskip=1][wait canskip=0 time=500][hffacechg chara=キャスター face=照 layer=1 time=200][hffeelgood layer=1][hfsay storage=HKUZ6_CAS_0677 splitpart=3]şey...」"
+
+#. ses: HKUZ6_SHI_0694  (Shirou)
+#: 花札-normal葛木6.ks:40
+msgctxt "page1.7"
+msgid "「She took me hostage so Saber couldn't fight back, then took her away and played dress-up...」"
+msgstr "「Saber karşılık veremesin diye beni rehin aldı, sonra da onu götürüp giydirme oyunu oynadı...」"
+
+#. ses: HKUZ6_SAV_0687  (Saber)
+#: 花札-normal葛木6.ks:43
+msgctxt "page1.8"
+msgid "「[line len=2]Knowing that she held Shirou captive, I could not lay a hand on her, but... [hfwaitvoice canskip=1][wait canskip=0 time=300][hffacechg chara=セイバー face=怒 time=200][hfchance layer=0][hfsay storage=HKUZ6_SAV_0688 splitpart=2]did you really think I would let you get away unscathed after subjecting me to such humiliation?」"
+msgstr "「[line len=2]Shirou'yu esir tuttuğunu bildiğimden sana el süremedim ama... [hfwaitvoice canskip=1][wait canskip=0 time=300][hffacechg chara=セイバー face=怒 time=200][hfchance layer=0][hfsay storage=HKUZ6_SAV_0688 splitpart=2]bana böyle bir aşağılama yaşattıktan sonra elini kolunu sallayarak gitmene izin vereceğimi mi sandın?」"
+
+#. ses: HKUZ6_CAS_0678  (Caster)
+#: 花札-normal葛木6.ks:47
+msgctxt "page1.9"
+msgid "「W-What for?! You're so cute, but you don't do anything to accent it! It's just such a waste!」"
+msgstr "「N-Neden ki?! O kadar tatlısın ama bunu öne çıkaracak hiçbir şey yapmıyorsun! Resmen ziyan!」"
+
+#. ses: HKUZ6_KUZ_0681  (Kuzuki)
+#: 花札-normal葛木6.ks:50
+msgctxt "page1.10"
+msgid "「Hm. Now I understand. By the way, Emiya.」"
+msgstr "「Hm. Şimdi anladım. Bu arada Emiya.」"
+
+#. ses: HKUZ6_SHI_0695  (Shirou)
+#: 花札-normal葛木6.ks:53
+msgctxt "page1.11"
+msgid "「W-What?」"
+msgstr "「N-Ne?」"
+
+#. ses: HKUZ6_KUZ_0682  (Kuzuki)
+#: 花札-normal葛木6.ks:56
+msgctxt "page1.12"
+msgid "「Be honest. How did you feel when you saw Saber dressed up?」"
+msgstr "「Dürüst ol. Saber'ı süslenmiş görünce ne hissettin?」"
+
+#. ses: HKUZ6_SHI_0696  (Shirou)
+#: 花札-normal葛木6.ks:60
+msgctxt "page1.13"
+msgid "「She looked so fancy and cute. I felt joy from the bottom of my heart. That much is certain.」"
+msgstr "「Öyle şık ve tatlı görünüyordu ki. Yüreğimin derinliklerinden sevinç duydum. O kadarı kesin.」"
+
+#. ses: HKUZ6_SAV_0691  (Saber)
+#: 花札-normal葛木6.ks:64
+msgctxt "page1.14"
+msgid "「[line len=2]Shirou?」"
+msgstr "「[line len=2]Shirou?」"
+
+#. ses: HKUZ6_SHI_0697  (Shirou)
+#: 花札-normal葛木6.ks:68
+msgctxt "page1.15"
+msgid "「Ah, no, no! That is, err... This is all Caster's fault. Yes.」"
+msgstr "「Ah, yok, yok! Yani, şey... Bunların hepsi Caster'ın suçu. Evet.」"
+
+#. ses: HKUZ6_SAV_0692  (Saber)
+#: 花札-normal葛木6.ks:71
+msgctxt "page1.16"
+msgid "「Fufu, I suppose it was. I have spent the whole night lecturing Shirou about it... Now it's your turn, Caster!」"
+msgstr "「Fufu, sanırım öyleydi. Bütün gece bunun üstüne Shirou'ya nutuk çektim... Şimdi sıra sende, Caster!」"
+
+#. ses: HKUZ6_KOJ_0672  (Assassin (Kojirou))
+#: 花札-normal葛木6.ks:74
+msgctxt "page1.17"
+msgid "「...My my. So this is what they call getting your just deserts.」"
+msgstr "「...Vay vay. Demek hak ettiğini bulmak dedikleri bu.」"
+
+#. ses: HKUZ6_KUZ_0683  (Kuzuki)
+#: 花札-normal葛木6.ks:77
+msgctxt "page1.18"
+msgid "「...Very well. I won't be lenient now that you've shown aggression towards us.」"
+msgstr "「...Pekala. Bize saldırganlık gösterdiğine göre hoşgörülü olmayacağım.」"
+
+#. ses: HKUZ6_CAS_0679  (Caster)
+#: 花札-normal葛木6.ks:81
+msgctxt "page1.19"
+msgid "「Ahhh, Souichirou-sama, you would take up arms for my sake...」"
+msgstr "「Aaah, Souichirou-sama, benim uğruma silaha sarılacaksınız...」"
+
+#. ses: HKUZ6_SHI_0698  (Shirou)
+#: 花札-normal葛木6.ks:85
+msgctxt "page1.20"
+msgid "「...I don't think that's what's happening here, Caster...」"
+msgstr "「...Bence burada olan o değil, Caster...」"
+

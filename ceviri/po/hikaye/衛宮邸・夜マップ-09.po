@@ -1,0 +1,624 @@
+# Fate/hollow ataraxia - 衛宮邸・夜マップ-09.ks
+# Kaynak dil: english  ->  Hedef: turkish
+msgid ""
+msgstr ""
+"Project-Id-Version: fha 衛宮邸・夜マップ-09.ks\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: 衛宮邸・夜マップ-09.ks:5
+msgctxt "page0.0"
+msgid "I'm taking care of preparations for tomorrow's breakfast and the dishes that I've been putting off."
+msgstr "Yarınki kahvaltının hazırlığıyla ve ertelediğim bulaşıklarla ilgileniyorum."
+
+#: 衛宮邸・夜マップ-09.ks:6
+msgctxt "page0.1"
+msgid "The breakfast stuff is done, and while I'm making sure the oily frying pans are sparkling clean, everyone's relaxing after the meal and playing cards in the living room behind me."
+msgstr "Kahvaltılık işler bitti; ben yağlı tavaların pırıl pırıl olduğundan emin olmaya çalışırken, arkamdaki oturma odasında herkes yemek sonrası keyif çatıp iskambil oynuyor."
+
+#: 衛宮邸・夜マップ-09.ks:10
+msgctxt "page1.0"
+msgid "They've probably been at it for an hour already."
+msgstr "Herhalde bir saattir oynuyorlar."
+
+#: 衛宮邸・夜マップ-09.ks:11
+msgctxt "page1.1"
+msgid "At first, both Saber and Rider were just learning the rules and it was pretty quiet... But now, far from that, the atmosphere has become completely different."
+msgstr "Başta Saber de Rider da kuralları yeni öğreniyordu, ortalık epey sessizdi... Ama şimdi bırak sessizliği, hava bambaşka bir hal aldı."
+
+#: 衛宮邸・夜マップ-09.ks:18
+msgctxt "page2.0"
+msgid "Rider[chgfg time=300 storage=藤08d(中) textoff=0] reaches for the card on the right."
+msgstr "Rider[chgfg time=300 storage=藤08d(中) textoff=0] sağdaki karta uzanıyor."
+
+#: 衛宮邸・夜マップ-09.ks:20
+msgctxt "page2.1"
+msgid "Rider[chgfg time=300 storage=藤08e(中) textoff=0] reaches for the card on the left."
+msgstr "Rider[chgfg time=300 storage=藤08e(中) textoff=0] soldaki karta uzanıyor."
+
+#: 衛宮邸・夜マップ-09.ks:22
+msgctxt "page2.2"
+msgid "Rider draws the one on the left, as if it was only natural."
+msgstr "Rider sanki dünyanın en doğal şeyiymiş gibi soldakini çekiyor."
+
+#. ses: EMIMP09_TIG_03d59  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:28
+msgctxt "page3.0"
+msgid "“Gah, she saw right through me!?"
+msgstr "“Ghh, içimi okudu!?"
+
+#. ses: EMIMP09_TIG_03d5a  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:30
+msgctxt "page3.1"
+msgid "How, why, by what means!?”"
+msgstr "Nasıl, neden, hangi yolla!?”"
+
+#: 衛宮邸・夜マップ-09.ks:35
+msgctxt "page3.2"
+msgid "There isn't much to it."
+msgstr "Pek bir numarası yok."
+
+#: 衛宮邸・夜マップ-09.ks:37
+msgctxt "page3.3"
+msgid "Minor details aside, they're playing Old Maid. Whenever Fuji-nee makes a face like that, the game definitely isn't going her way."
+msgstr "Ufak ayrıntılar bir yana, Papaz Kaçtı oynuyorlar. Fuji-nee ne zaman böyle bir surat yapsa, oyun kesinlikle onun istediği gibi gitmiyor demektir."
+
+#. ses: EMIMP09_TIG_03d5b  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:47
+msgctxt "page4.0"
+msgid "“Geez, Rider-san's really just too good."
+msgstr "“Yaa, Rider-san gerçekten fazla iyi."
+
+#. ses: EMIMP09_TIG_03d5c  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:50
+msgctxt "page4.1"
+msgid "It must be mind reading, no, you must have a partner![waitvoice time=5475][chgfg textoff=0 time=300 storage=藤fd特殊02e(中) last=藤02c腕c(中)] For instance, you there, housekeeper! Why are you spending an endless 30 minutes washing that frying pan!?”"
+msgstr "Bu kesin zihin okuma, hayır, bir suç ortağın olmalı![waitvoice time=5475][chgfg textoff=0 time=300 storage=藤fd特殊02e(中) last=藤02c腕c(中)] Mesela sen oradaki, hizmetçi! Neden o tavayı bitmek bilmez bir 30 dakikadır yıkıyorsun!?”"
+
+#: 衛宮邸・夜マップ-09.ks:57
+msgctxt "page5.0"
+msgid "Fuji-nee points her finger towards the kitchen."
+msgstr "Fuji-nee parmağıyla mutfağı gösteriyor."
+
+#: 衛宮邸・夜マップ-09.ks:58
+msgctxt "page5.1"
+msgid "However, Rider's sitting with her back towards me."
+msgstr "Ne var ki Rider sırtı bana dönük oturuyor."
+
+#: 衛宮邸・夜マップ-09.ks:59
+msgctxt "page5.2"
+msgid "If anything, I could be helping Fuji-nee cheat by watching Rider's hand."
+msgstr "Olsa olsa Rider'ın elini gözetleyip Fuji-nee'ye hile yapmasında yardım edebilirdim."
+
+#. ses: EMIMP09_SHI_03d5d  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:63
+msgctxt "page6.0"
+msgid "“Yeah, whatever. Stop with the boring talk and enjoy the game. If you keep losing until the end and become the Grand Loser, you could just retreat back to the Fujimura Group.”"
+msgstr "“Aynen, tabii. Sıkıcı laflarını bırak da oyunun tadını çıkar. Sonuna kadar kaybedip Büyük Kaybeden olursan Fujimura Grubu'na geri çekilirsin artık.”"
+
+#: 衛宮邸・夜マップ-09.ks:64
+msgctxt "page6.1"
+msgid "*squeak* *squeak* I'm rubbing the underside of the pan."
+msgstr "*gıcır* *gıcır* Tavanın altını ovuyorum."
+
+#. ses: EMIMP09_TIG_03d5e  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:71
+msgctxt "page7.0"
+msgid "“Gu, guuuuuuuuh...!"
+msgstr "“Ghh, ghhhhhhh...!"
+
+#. ses: EMIMP09_TIG_03d5f  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:73
+msgctxt "page7.1"
+msgid "Grrr. You're almost my younger brother, what are you saying? No way I'll be defeated. I'll keep going until victory is mine!"
+msgstr "Grrr. Kardeşim sayılırsın, o nasıl laf? Yenilmem mümkün değil. Zafer benim olana dek devam edeceğim!"
+
+#. ses: EMIMP09_TIG_03d60  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:75
+msgctxt "page7.2"
+msgid "It's still a game of chance, play it a hundred times and the wins and losses got to even out!”"
+msgstr "Sonuçta şans oyunu bu; yüz kere oynarsan kazanmalarla kaybetmeler mutlaka dengelenir!”"
+
+#: 衛宮邸・夜マップ-09.ks:82
+msgctxt "page8.0"
+msgid "A howl echoes in the distance."
+msgstr "Uzaklarda bir uluma yankılanıyor."
+
+#: 衛宮邸・夜マップ-09.ks:83
+msgctxt "page8.1"
+msgid "...Compare this and this, repeat a hundred times to determine whichever one is greater, what kind of game is that?"
+msgstr "...Şunu şununla karşılaştır, hangisinin büyük olduğunu belirlemek için yüz kez tekrarla; bu nasıl bir oyun ki?"
+
+#: 衛宮邸・夜マップ-09.ks:84
+msgctxt "page8.2"
+msgid "That is, in a game that balances both luck and skill, you can't judge skill with just one or even ten rounds."
+msgstr "Yani hem şansı hem beceriyi dengeleyen bir oyunda tek bir elle, hatta on elle bile beceriyi ölçemezsin."
+
+#: 衛宮邸・夜マップ-09.ks:85
+msgctxt "page8.3"
+msgid "Skill is something that will be revealed over a long period of time, not a single match."
+msgstr "Beceri, tek bir maçta değil, uzun bir süre içinde ortaya çıkan bir şeydir."
+
+#: 衛宮邸・夜マップ-09.ks:88
+msgctxt "page9.0"
+msgid "That said, Fuji-nee's line of thought will destroy her."
+msgstr "Dolayısıyla Fuji-nee'nin bu düşünce tarzı onu mahvedecek."
+
+#: 衛宮邸・夜マップ-09.ks:89
+msgctxt "page9.1"
+msgid "Playing a hundred rounds won't result in a tie, it'll just make their respective abilities painfully clear."
+msgstr "Yüz el oynamak beraberlikle sonuçlanmaz; yalnızca herkesin yeteneğini acı bir biçimde gözler önüne serer."
+
+#: 衛宮邸・夜マップ-09.ks:90
+msgctxt "page9.2"
+msgid "Well, she seems to be an expert at deceiving herself with something like \"I... Let's see, I guess about three more times would be enough.\""
+msgstr "Gerçi “Şey... Bakalım, üç el daha yeter herhalde” gibi bir şeyle kendini kandırmakta usta görünüyor."
+
+#: 衛宮邸・夜マップ-09.ks:94
+msgctxt "page9.3"
+msgid "Well, in any case..."
+msgstr "Neyse, her halükarda..."
+
+#: 衛宮邸・夜マップ-09.ks:101
+msgctxt "page10.0"
+msgid "Fuji-nee, her face as easy to read as ever,[chgfg time=300 storage=桜私服08d(中),藤08e(中) textoff=0] has another card drawn by a very apologetic-looking Sakura, sitting to her side."
+msgstr "Suratı her zamanki gibi açık bir kitap olan Fuji-nee'nin[chgfg time=300 storage=桜私服08d(中),藤08e(中) textoff=0] elinden, yanında oturan ve pek mahcup görünen Sakura bir kart daha çekiyor."
+
+#: 衛宮邸・夜マップ-09.ks:102
+msgctxt "page10.1"
+msgid "Needless to say, the game ends with Fuji-nee in the last place."
+msgstr "Söylemeye gerek yok, oyun Fuji-nee'nin sonuncu olmasıyla bitiyor."
+
+#. ses: EMIMP09_TIG_03d61  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:108
+msgctxt "page11.0"
+msgid "“S-S-Something's fishy! Could Sakura-chan be a psychic, too?[waitvoice time=5690][chgfg time=300 storage=桜私服07d(中),藤fd特殊02b(中) last=,藤02c腕b(中) textoff=0][shock vmax=20 time=300 count=-3] That's awful, why'd you hide it until now!?”"
+msgstr "“B-B-Bu işte bir bit yeniği var! Yoksa Sakura-chan da mı medyum?[waitvoice time=5690][chgfg time=300 storage=桜私服07d(中),藤fd特殊02b(中) last=,藤02c腕b(中) textoff=0][shock vmax=20 time=300 count=-3] Çok fena, neden şimdiye kadar sakladın!?”"
+
+#: 衛宮邸・夜マップ-09.ks:110
+msgctxt "page11.1"
+msgid "Now that's just funny."
+msgstr "Bak bu gerçekten komik."
+
+#. ses: EMIMP09_SAK_03d62  (Sakura)
+#: 衛宮邸・夜マップ-09.ks:116
+msgctxt "page12.0"
+msgid "“...Ahaha. Um, Fujimura-sensei, how about we try something else, instead of Old Maid?”"
+msgstr "“...Ahaha. Iı, Fujimura-sensei, Papaz Kaçtı yerine başka bir şey denesek nasıl olur?”"
+
+#. ses: EMIMP09_TIG_03d63  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:120
+msgctxt "page12.1"
+msgid "“......For example?”"
+msgstr "“......Mesela?”"
+
+#. ses: EMIMP09_SAK_03d64  (Sakura)
+#: 衛宮邸・夜マップ-09.ks:124
+msgctxt "page12.2"
+msgid "“Umm[line len=4]”"
+msgstr "“Şeyy[line len=4]”"
+
+#: 衛宮邸・夜マップ-09.ks:131
+msgctxt "page13.0"
+msgid "She's probably trying to come up with something where revealing your hand through facial expressions doesn't matter as much."
+msgstr "Herhalde yüz ifadesiyle elini belli etmenin pek önem taşımadığı bir şey bulmaya çalışıyor."
+
+#: 衛宮邸・夜マップ-09.ks:133
+msgctxt "page13.1"
+msgid "Bluff and President are the first ones out."
+msgstr "İlk elenenler Blöf ile Başkan."
+
+#: 衛宮邸・夜マップ-09.ks:134
+msgctxt "page13.2"
+msgid "That said, after a nervous breakdown, going feral and messing up the whole place, the remaining difficulty is explaining the rules to the other two."
+msgstr "Gerçi eşleştirme oyununda sinir krizi geçirip vahşileşerek ortalığı birbirine kattıktan sonra geriye kalan zorluk, kuralları diğer ikisine anlatmak."
+
+#. ses: EMIMP09_SAK_03d65  (Sakura)
+#: 衛宮邸・夜マップ-09.ks:142
+msgctxt "page14.0"
+msgid "“Umm... How about Blackjack?”"
+msgstr "“Şey... Yirmi Bir'e ne dersiniz?”"
+
+#. ses: EMIMP09_TIG_03d66  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:146
+msgctxt "page14.1"
+msgid "“Oh? Very well, I accept your challenge.”"
+msgstr "“Oh? Pekala, meydan okumanı kabul ediyorum.”"
+
+#. ses: EMIMP09_SAV_03d67  (Saber)
+#: 衛宮邸・夜マップ-09.ks:155
+msgctxt "page15.0"
+msgid "“And how do you play that?”"
+msgstr "“Peki bu nasıl oynanıyor?”"
+
+#: 衛宮邸・夜マップ-09.ks:164
+msgctxt "page16.0"
+msgid "Sakura proceeds to explain the rules while pretty much just playing with Fuji-nee."
+msgstr "Sakura bir yandan kuralları anlatırken bir yandan da Fuji-nee ile oyun oynayıp duruyor."
+
+#: 衛宮邸・夜マップ-09.ks:168
+msgctxt "page16.1"
+msgid "There are fewer hands than in poker, and the game itself is just a slow accumulation of points, almost like a sword fight."
+msgstr "Pokere göre el çeşidi daha az; oyunun kendisi de neredeyse bir kılıç dövüşü gibi, yavaş yavaş puan biriktirmekten ibaret."
+
+#: 衛宮邸・夜マップ-09.ks:169
+msgctxt "page16.2"
+msgid "Even letting your emotions show shouldn't make you lose, but..."
+msgstr "Duygularını belli etsen bile kaybetmemen lazım ama..."
+
+#. ses: EMIMP09_TIG_03d68  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:176
+msgctxt "page17.0"
+msgid "“Kyaaah, I'm going bust, going bust! T-This is the gambling bankruptcy stuff that people talk about, isn't it...!?”"
+msgstr "“Kyaaah, patlayacağım, patlayacağım! B-Bu herkesin bahsettiği kumar iflası dedikleri şey, değil mi...!?”"
+
+#: 衛宮邸・夜マップ-09.ks:178
+msgctxt "page17.1"
+msgid "Well, it's true that Blackjack isn't a great choice for people who don't know when to stop."
+msgstr "Eh, ne zaman duracağını bilmeyenler için Yirmi Bir'in pek iyi bir seçim olmadığı doğru."
+
+#: 衛宮邸・夜マップ-09.ks:188
+msgctxt "page18.0"
+msgid "...Alright then."
+msgstr "...Pekala o zaman."
+
+#: 衛宮邸・夜マップ-09.ks:189
+msgctxt "page18.1"
+msgid "The Blackjack round started with the score being reset to zero, yet the result is even more prominent than with Old Maid."
+msgstr "Yirmi Bir turu skorlar sıfırlanarak başladı, yine de sonuç Papaz Kaçtı'dakinden bile daha çarpıcı."
+
+#. ses: EMIMP09_SAV_03d69  (Saber)
+#: 衛宮邸・夜マップ-09.ks:195
+msgctxt "page19.0"
+msgid "“Ace of Spades[line len=3]I mean, Blackjack.”"
+msgstr "“Maça Ası[line len=3]Yani, Yirmi Bir.”"
+
+#: 衛宮邸・夜マップ-09.ks:198
+msgctxt "page19.1"
+msgid "That's right."
+msgstr "Aynen öyle."
+
+#: 衛宮邸・夜マップ-09.ks:200
+msgctxt "page19.2"
+msgid "Fuji-nee, her hand full of face cards, and Rider, making use of her own intelligence, both have managed to hold on. But in the end, Saber emerged victorious."
+msgstr "Eli resimli kartlarla dolu Fuji-nee ile kendi zekasını kullanan Rider dayanmayı başardı. Ama sonunda galip çıkan Saber oldu."
+
+#: 衛宮邸・夜マップ-09.ks:207
+msgctxt "page20.0"
+msgid "It's frighteningly addictive. Have a score higher than your opponent and you'll definitely win the round, crazed instinct tells you."
+msgstr "Ürkütücü derecede bağımlılık yapıyor. Rakibinden yüksek bir sayın varsa turu kesin kazanırsın, diye fısıldıyor çılgın içgüdü."
+
+#: 衛宮邸・夜マップ-09.ks:208
+msgctxt "page20.1"
+msgid "...Gradually, the rules shifted, but basically, Saber ended up facing the other three as the dealer."
+msgstr "...Kurallar giderek değişti ama sonuçta Saber dağıtıcı olarak diğer üçünün karşısına geçti."
+
+#: 衛宮邸・夜マップ-09.ks:212
+msgctxt "page21.0"
+msgid "...However."
+msgstr "...Ne var ki."
+
+#: 衛宮邸・夜マップ-09.ks:213
+msgctxt "page21.1"
+msgid "In a fight with Saber, the Great Dragon, all three of them had a weakness."
+msgstr "Büyük Ejderha Saber'a karşı savaşta üçünün de birer zayıf noktası vardı."
+
+#: 衛宮邸・夜マップ-09.ks:218
+msgctxt "page22.0"
+msgid "I guess Sakura and Rider are two of a kind, they both have essentially zero luck. They keep drawing inferior cards, and never quite get enough points to be competitive."
+msgstr "Sanırım Sakura ile Rider aynı kumaştan, ikisinin de şansı neredeyse sıfır. Sürekli kötü kart çekiyor, rekabet edecek kadar puana bir türlü ulaşamıyorlar."
+
+#. ses: EMIMP09_TIG_03d6a  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:238
+msgctxt "page23.0"
+msgid "“Wahh! I went over 21 again!”"
+msgstr "“Vaaah! Yine 21'i geçtim!”"
+
+#: 衛宮邸・夜マップ-09.ks:241
+msgctxt "page23.1"
+msgid "It goes without saying that Fuji-nee draws too many cards and destroys herself before she gets a chance to participate."
+msgstr "Fuji-nee'nin fazla kart çekip daha işe karışma fırsatı bulamadan kendini mahvettiğini söylemeye gerek yok."
+
+#: 衛宮邸・夜マップ-09.ks:255
+msgctxt "page24.0"
+msgid "And yet, come to think of it, she is the only one to sometimes win against Saber."
+msgstr "Yine de düşününce, Saber'a karşı ara sıra kazanabilen tek kişi o."
+
+#. ses: EMIMP09_SHI_03d6b  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:262
+msgctxt "page25.0"
+msgid "“...She's up against naturally high luck after all...”"
+msgstr "“...Ne de olsa doğuştan yüksek bir şansla karşı karşıya...”"
+
+#: 衛宮邸・夜マップ-09.ks:263
+msgctxt "page25.1"
+msgid "And then there's her wild nature."
+msgstr "Bir de vahşi tabiatı var."
+
+#: 衛宮邸・夜マップ-09.ks:264
+msgctxt "page25.2"
+msgid "Just like a battle between a dragon and a tiger."
+msgstr "Tıpkı ejderha ile kaplan arasında bir savaş gibi."
+
+#. ses: EMIMP09_TIG_03d6c  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:281
+msgctxt "page26.0"
+msgid "“Feh... Let's up the stakes then, Saber-chan![sestop time=1000 nowait=1] You and me, one-on-one!"
+msgstr "“Peh... O halde bahsi yükseltelim, Saber-chan![sestop time=1000 nowait=1] Sen ve ben, bire bir!"
+
+#. ses: EMIMP09_TIG_03d6d  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:283
+msgctxt "page26.1"
+msgid "Total after ten games, the loser gives up dinner's main dish. What do you say?”"
+msgstr "On oyun sonunda toplama bakılır, kaybeden akşam yemeğindeki ana yemeğinden vazgeçer. Ne dersin?”"
+
+#. ses: EMIMP09_SAV_03d6e  (Saber)
+#: 衛宮邸・夜マップ-09.ks:295
+msgctxt "page27.0"
+msgid "“...Hm. You sure went all out, Taiga."
+msgstr "“...Hm. Epey ileri gittin, Taiga."
+
+#. ses: EMIMP09_SAV_03d6f  (Saber)
+#: 衛宮邸・夜マップ-09.ks:297
+msgctxt "page27.1"
+msgid "In other words, the person that loses will have to remain hungry, constantly searching for food, is that it?”"
+msgstr "Yani kaybeden aç kalmak zorunda, durmadan yiyecek arayacak, öyle mi?”"
+
+#. ses: EMIMP09_TIG_03d70  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:302
+msgctxt "page28.0"
+msgid "“That's right. Hehehe, I wonder if it isn't too much risk for Saber-chan?"
+msgstr "“Aynen. Hehehe, yoksa Saber-chan için fazla mı riskli?"
+
+#. ses: EMIMP09_TIG_03d71  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:304
+msgctxt "page28.1"
+msgid "So, are you brave enough to accept this challenge?”"
+msgstr "Eee, bu meydan okumayı kabul edecek kadar cesur musun?”"
+
+#. ses: EMIMP09_SAV_03d72  (Saber)
+#: 衛宮邸・夜マップ-09.ks:314
+msgctxt "page29.0"
+msgid "“...Hmm. The certainty of an after-meal game victory has already been sealed in my heart, yet..."
+msgstr "“...Hmm. Yemek sonrası oyun zaferinin kesinliği yüreğime çoktan mühürlendi, yine de..."
+
+#. ses: EMIMP09_SAV_03d73  (Saber)
+#: 衛宮邸・夜マップ-09.ks:317
+msgctxt "page29.1"
+msgid "[line len=3]Very well. For a challenge of this caliber, I will start playing seriously. My deepest apologies, but the one going on an empty stomach will be you, Taiga.”"
+msgstr "[line len=3]Pekala. Bu çapta bir meydan okuma için ciddi oynamaya başlayacağım. En derin özürlerimi sunarım ama aç karnına yatacak olan sen olacaksın, Taiga.”"
+
+#: 衛宮邸・夜マップ-09.ks:325
+msgctxt "page29.2"
+msgid "Saber smiles with confidence."
+msgstr "Saber özgüvenle gülümsüyor."
+
+#. ses: EMIMP09_TIG_03d74  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:330
+msgctxt "page29.3"
+msgid "“Huh!? You mean you've been taking it easy until now!?”"
+msgstr "“Ha!? Yani şimdiye kadar kendini mi tutuyordun!?”"
+
+#. ses: EMIMP09_SAV_03d75  (Saber)
+#: 衛宮邸・夜マップ-09.ks:334
+msgctxt "page29.4"
+msgid "“Well, if I did not, I would have burned a lot of calories.”"
+msgstr "“Eh, tutmasaydım çok kalori yakardım.”"
+
+#: 衛宮邸・夜マップ-09.ks:342
+msgctxt "page30.0"
+msgid "But the thing is..."
+msgstr "Ama mesele şu ki..."
+
+#: 衛宮邸・夜マップ-09.ks:343
+msgctxt "page30.1"
+msgid "No matter who wins, I will likely have to bear the damage. Whichever one will be gaining weight, and whichever losing, it's inevitable that the one being starved will eventually revolt."
+msgstr "Kim kazanırsa kazansın, zararı büyük ihtimalle ben çekeceğim. Hangisi kilo alır, hangisi verirse versin, aç bırakılanın eninde sonunda isyan etmesi kaçınılmaz."
+
+#: 衛宮邸・夜マップ-09.ks:344
+msgctxt "page30.2"
+msgid "In the end, it will simply come down to one more main dish portion for dinner. As the household treasurer, I will not permit such an outcome."
+msgstr "Sonunda iş, akşam yemeğine bir porsiyon fazla ana yemeğe varacak. Evin haznedarı olarak böyle bir sonuca izin veremem."
+
+#. ses: EMIMP09_SHI_03d76  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:352
+msgctxt "page31.0"
+msgid "“Alright, that's it for dangerous games."
+msgstr "“Pekala, tehlikeli oyunlar buraya kadar."
+
+#. ses: EMIMP09_SHI_03d77  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:354
+msgctxt "page31.1"
+msgid "Tea is ready, it's time for a break.”"
+msgstr "Çay hazır, mola vakti.”"
+
+#: 衛宮邸・夜マップ-09.ks:356
+msgctxt "page31.2"
+msgid "Tea and tea cakes in hand, I make my way through."
+msgstr "Elimde çay ve çay tatlılarıyla aralarından geçiyorum."
+
+#: 衛宮邸・夜マップ-09.ks:357
+msgctxt "page31.3"
+msgid "Feeling the strength of Saber's assault, Fuji-nee reluctantly stepped down. Thankfully, Saber promptly withdrew, as well."
+msgstr "Saber'ın saldırısının şiddetini hisseden Fuji-nee istemeye istemeye geri çekildi. Neyse ki Saber de hemen çekildi."
+
+#. ses: EMIMP09_SHI_03d78  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:361
+msgctxt "page32.0"
+msgid "“So, did Saber dominate the game after all?”"
+msgstr "“Ee, sonuçta Saber oyunu silip süpürdü mü?”"
+
+#. ses: EMIMP09_SAK_03d79  (Sakura)
+#: 衛宮邸・夜マップ-09.ks:365
+msgctxt "page32.1"
+msgid "“Yes... Obliterated without a trace of competition.”"
+msgstr "“Evet... Rekabetten eser bırakmadan yok etti.”"
+
+#: 衛宮邸・夜マップ-09.ks:367
+msgctxt "page32.2"
+msgid "We chat while sipping tea."
+msgstr "Çaylarımızı yudumlarken sohbet ediyoruz."
+
+#: 衛宮邸・夜マップ-09.ks:368
+msgctxt "page32.3"
+msgid "Wait... Why is everyone but Saber ignoring the teacakes?"
+msgstr "Dur bir... Neden Saber dışında herkes çay tatlılarını görmezden geliyor?"
+
+#. ses: EMIMP09_SHI_03d7a  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:372
+msgctxt "page33.0"
+msgid "“Hm? What's wrong?”"
+msgstr "“Hm? Ne oldu?”"
+
+#. ses: EMIMP09_SAK_03d7b  (Sakura)
+#: 衛宮邸・夜マップ-09.ks:376
+msgctxt "page33.1"
+msgid "“Err, to the victor go the spoils.”"
+msgstr "“Şey, ganimet galibindir.”"
+
+#. ses: EMIMP09_SAV_03d7c  (Saber)
+#: 衛宮邸・夜マップ-09.ks:379
+msgctxt "page33.2"
+msgid "“I don't buy that excuse, Sakura. And it was Taiga who started gambling to begin with.”"
+msgstr "“O bahaneyi yemem, Sakura. Hem kumarı ilk başlatan Taiga'ydı.”"
+
+#. ses: EMIMP09_SHI_03d7d  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:381
+msgctxt "page33.3"
+msgid "“......Huh. So it wasn't just at the end, she was gambling from the start?”"
+msgstr "“......Ha. Yani yalnızca sonda değil, en başından beri mi kumar oynuyormuş?”"
+
+#. ses: EMIMP09_RAD_03d7e  (Rider)
+#: 衛宮邸・夜マップ-09.ks:387
+msgctxt "page34.0"
+msgid "“Yes. She said it will make a difference in the fighting spirit, that it isn't a true game if you don't wager something valuable.”"
+msgstr "“Evet. Mücadele ruhunda fark yaratacağını, değerli bir şey ortaya koymazsan gerçek oyun sayılmayacağını söyledi.”"
+
+#. ses: EMIMP09_SHI_03d7f  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:389
+msgctxt "page34.1"
+msgid "“...Fuji-nee.”"
+msgstr "“...Fuji-nee.”"
+
+#: 衛宮邸・夜マップ-09.ks:394
+msgctxt "page34.2"
+msgid "As I glance to my side, she is lying down with her back towards me, totally innocent."
+msgstr "Yan tarafıma bakınca, sırtı bana dönük, büsbütün masum bir halde yattığını görüyorum."
+
+#. ses: EMIMP09_SHI_03d80  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:398
+msgctxt "page35.0"
+msgid "“By the power of a landlord, I declare gambling illegal. It's communal property, and you aren't allowed to privatize it."
+msgstr "“Ev sahibinin yetkisine dayanarak kumarı yasa dışı ilan ediyorum. Bu ortak mal, onu özelleştirmene izin yok."
+
+#. ses: EMIMP09_SHI_03d81  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:400
+msgctxt "page35.1"
+msgid "However[line len=3]”"
+msgstr "Ancak[line len=3]”"
+
+#: 衛宮邸・夜マップ-09.ks:406
+msgctxt "page35.2"
+msgid "I stop her as she leaps up in joy."
+msgstr "Sevinçle yerinden fırlarken onu durduruyorum."
+
+#. ses: EMIMP09_SHI_03d82  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:410
+msgctxt "page36.0"
+msgid "“In order to teach you a lesson, you're being kicked out for saying stupid things.”"
+msgstr "“Sana ders olsun diye saçma sapan konuştuğun için kapı dışarı ediliyorsun.”"
+
+#. ses: EMIMP09_TIG_03d83  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:416
+msgctxt "page37.0"
+msgid "“H-How could you say that, Shirou![waitvoice time=3746][chgfg time=200 storage=藤02f腕a(中) textoff=0] Big Sis did not raise a child to be like this!”"
+msgstr "“B-Bunu nasıl söylersin, Shirou![waitvoice time=3746][chgfg time=200 storage=藤02f腕a(中) textoff=0] Ablan böyle bir çocuk yetiştirmedi!”"
+
+#. ses: EMIMP09_SHI_03d84  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:418
+msgctxt "page37.1"
+msgid "“Oh, be quiet. Some teacher you are, coercing people into gambling. Have some regret for your actions.”"
+msgstr "“Ay, sus. Ne biçim öğretmensin, milleti kumara zorluyorsun. Yaptığından biraz pişman ol.”"
+
+#. ses: EMIMP09_TIG_03d85  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:424
+msgctxt "page37.2"
+msgid "“Waahh, Shirou, you idiot!”"
+msgstr "“Vaaah, Shirou, seni aptal!”"
+
+#: 衛宮邸・夜マップ-09.ks:427
+msgctxt "page37.3"
+msgid "Fuji-nee is stomping her feet like a child."
+msgstr "Fuji-nee çocuk gibi ayaklarını yere vuruyor."
+
+#. ses: EMIMP09_SHI_03d86  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:431
+msgctxt "page38.0"
+msgid "“That's enough. If you need something in your mouth, have some tea or whatnot and leave already.”"
+msgstr "“Yeter artık. Ağzına bir şey atman gerekiyorsa biraz çay falan iç ve git.”"
+
+#: 衛宮邸・夜マップ-09.ks:433
+msgctxt "page38.1"
+msgid "To reinforce my point, I take a teacake and put it in front of Saber."
+msgstr "Ne demek istediğimi pekiştirmek için bir çay tatlısı alıp Saber'ın önüne koyuyorum."
+
+#. ses: EMIMP09_SHI_03d87  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:437
+msgctxt "page39.0"
+msgid "“Also, I don't care about the details, but a promise is a promise. Fuji-nee's dessert is now Saber's."
+msgstr "“Ayrıca ayrıntılar umurumda değil ama söz sözdür. Fuji-nee'nin tatlısı artık Saber'ın."
+
+#. ses: EMIMP09_SHI_03d88  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:439
+msgctxt "page39.1"
+msgid "...And if this happens again, make sure to put the brakes on Fuji-nee at that time.”"
+msgstr "...Ve bu bir daha olursa, o an Fuji-nee'ye fren yaptırmayı unutma.”"
+
+#. ses: EMIMP09_SAV_03d89  (Saber)
+#: 衛宮邸・夜マップ-09.ks:444
+msgctxt "page40.0"
+msgid "“R-Right, I will watch out from now on."
+msgstr "“P-Peki, bundan sonra dikkat edeceğim."
+
+#. ses: EMIMP09_SAV_03d8a  (Saber)
+#: 衛宮邸・夜マップ-09.ks:446
+msgctxt "page40.1"
+msgid "I apologize, I got carried away by gambling without realizing it.”"
+msgstr "Özür dilerim, farkına varmadan kumarın heyecanına kapılmışım.”"
+
+#: 衛宮邸・夜マップ-09.ks:447
+msgctxt "page40.2"
+msgid "Saber reflects on monopolizing the supply of confectioneries. I wonder if she did regain her calm."
+msgstr "Saber tatlı stokunu tekeline almasının muhasebesini yapıyor. Acaba gerçekten sakinliğine kavuştu mu?"
+
+#. ses: EMIMP09_TIG_03d8b  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:453
+msgctxt "page41.0"
+msgid "“Naive, too naive! Fujimura Raiga pampers Illya-chan like you could not imagine, Shirou! Saber-chan is also at fault! There were other people caught gambling as well!"
+msgstr "“Safsın, fazla safsın! Fujimura Raiga, Illya-chan'ı hayal bile edemeyeceğin kadar şımartıyor, Shirou! Saber-chan'ın da kabahati var! Kumar oynarken yakalanan başkaları da vardı!"
+
+#. ses: EMIMP09_TIG_03d8c  (Taiga)
+#: 衛宮邸・夜マップ-09.ks:456
+msgctxt "page41.1"
+msgid "Yep, and that's why I get a rice cracker.”"
+msgstr "Aynen, o yüzden bana da bir pirinç krakeri düşüyor.”"
+
+#: 衛宮邸・夜マップ-09.ks:458
+msgctxt "page41.2"
+msgid "Munch, munch, down goes the cracker."
+msgstr "Kıtır kıtır, kraker mideye iniyor."
+
+#. ses: EMIMP09_SHI_03d8d  (Shirou)
+#: 衛宮邸・夜マップ-09.ks:463
+msgctxt "page42.0"
+msgid "It's another common outrageous spectacle, but I did establish a new fact today."
+msgstr "Bu da sık rastlanan akıl almaz manzaralardan biri, ama bugün yeni bir gerçeği kesinleştirdim."
+
+#: 衛宮邸・夜マップ-09.ks:464
+msgctxt "page42.1"
+msgid "In a gambling game of a hundred rounds, it takes merely ten for Saber to establish herself as a master."
+msgstr "Yüz el süren bir kumar oyununda Saber'ın ustalığını kanıtlaması için yalnızca on el yetiyor."
+
