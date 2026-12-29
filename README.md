@@ -142,7 +142,6 @@ Ek bir SDK gerekmez; Windows'taki .NET Framework 4 C# derleyicisi (`csc.exe`) ku
 
 `tool/` altındaki kaynak kod [MIT lisansı](LICENSE) ile dağıtılır.
 Çeviri metinleri hayranlar tarafından hazırlanmış, ücretsiz ve ticari olmayan bir çalışmadır.
-Discord desteği: [krdiscordrpc](https://github.com/uyjulian/krdiscordrpc) (MIT).
 
 ## Hakkında
 
