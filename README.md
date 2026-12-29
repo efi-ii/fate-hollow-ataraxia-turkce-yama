@@ -36,6 +36,8 @@ Zip'in içinde:
 
 ## ⚠️ Gerekenler
 
+> **Bu yama oyunun Steam sürümüyle çalışmaz.** Yalnızca İngilizce yama kurulabilen orijinal PC sürümü içindir.
+
 - **Fate/hollow ataraxia** ve üzerine kurulu **İngilizce yama** (`patch_lang_english.xp3`).
   Oyun bu pakette yoktur; kendi kopyanızın olması gerekir.
 - Windows ya da Android 10+ (Kirikiroid2 ile).
