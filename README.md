@@ -14,12 +14,12 @@ Tohsaka Tapınağı) Türkçedir.
 
 Fate/stay night'ın Türkçe yaması: [fate-stay-night-turkce-yama](https://github.com/efi-ii/fate-stay-night-turkce-yama)
 
-<!-- Ekran görüntüleri buraya: docs/ekran/ klasörüne koyup aşağıdaki satırları açın
 <p align="center">
-  <img src="docs/ekran/1.webp" width="49%" alt="">
-  <img src="docs/ekran/2.webp" width="49%" alt="">
+  <img src="docs/ekran/1.webp" width="49%" alt="Bazett">
+  <img src="docs/ekran/2.webp" width="49%" alt="Dolunay">
+  <img src="docs/ekran/3.webp" width="49%" alt="Rin, Sakura ve Mitsuzuri">
+  <img src="docs/ekran/4.webp" width="49%" alt="Şiir ekranı">
 </p>
--->
 
 ## ⬇️ İndir
 
