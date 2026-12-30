@@ -448,7 +448,7 @@ msgstr "Akış Şeması"
 #: flowchartlayer.tjs:585
 msgctxt "フラグリスト"
 msgid "FLAGS"
-msgstr "BAYRAKLAR"
+msgstr "İLERLEME"
 
 #. ja: ○無条件
 #: flowchartlayer.tjs:821
@@ -1275,7 +1275,7 @@ msgstr "Sonraki seçime/okunmamış metne atla."
 #: gamemenu.ks:29
 msgctxt "取得済みのフラグ一覧を表示します。"
 msgid "Display acquired flags."
-msgstr "Edinilen bayrakları göster."
+msgstr "İlerlemeni göster."
 
 #. ja: タイトルへ戻ります。
 #: gamemenu.ks:30
@@ -2187,103 +2187,103 @@ msgstr "「Ahmaklar. O küçük hanım fazla kendini beğenmiş, gençlik taşk�
 #: hanafuda.tjs:112
 msgctxt "カス"
 msgid "dregs"
-msgstr "dregs"
+msgstr "Posa"
 
 #. ja: コウ
 #: hanafuda.tjs:112
 msgctxt "コウ"
 msgid "lights"
-msgstr "lights"
+msgstr "Işık"
 
 #. ja: タネ
 #: hanafuda.tjs:112
 msgctxt "タネ"
 msgid "animals"
-msgstr "animals"
+msgstr "Hayvan"
 
 #. ja: タン
 #: hanafuda.tjs:112
 msgctxt "タン"
 msgid "ribbons"
-msgstr "ribbons"
+msgstr "Kurdele"
 
 #. ja: くっつき
 #: hanafuda.tjs:115
 msgctxt "くっつき"
 msgid "joinedhand"
-msgstr "joinedhand"
+msgstr "Yapışık El"
 
 #. ja: 手四
 #: hanafuda.tjs:116
 msgctxt "手四"
 msgid "handof4"
-msgstr "handof4"
+msgstr "Dörtlü El"
 
 #. ja: 三光
 #: hanafuda.tjs:119
 msgctxt "三光"
 msgid "3lights"
-msgstr "3lights"
+msgstr "Üç Işık"
 
 #. ja: 五光
 #: hanafuda.tjs:119
 msgctxt "五光"
 msgid "5lights"
-msgstr "5lights"
+msgstr "Beş Işık"
 
 #. ja: 四光
 #: hanafuda.tjs:119
 msgctxt "四光"
 msgid "4lights"
-msgstr "4lights"
+msgstr "Dört Işık"
 
 #. ja: 雨四光
 #: hanafuda.tjs:119
 msgctxt "雨四光"
 msgid "rain4lights"
-msgstr "rain4lights"
+msgstr "Yağmur Dört Işık"
 
 #. ja: 猪鹿蝶
 #: hanafuda.tjs:120
 msgctxt "猪鹿蝶"
 msgid "inoshikacho"
-msgstr "inoshikacho"
+msgstr "Inoshikacho"
 
 #. ja: 赤短
 #: hanafuda.tjs:121
 msgctxt "赤短"
 msgid "redpoems"
-msgstr "redpoems"
+msgstr "Kırmızı Şiirler"
 
 #. ja: 赤短青短の重複
 #: hanafuda.tjs:121
 msgctxt "赤短青短の重複"
 msgid "redbluepoems"
-msgstr "redbluepoems"
+msgstr "İki Renk Şiirler"
 
 #. ja: 青短
 #: hanafuda.tjs:121
 msgctxt "青短"
 msgid "bluepoems"
-msgstr "bluepoems"
+msgstr "Mavi Şiirler"
 
 #. ja: 月見酒
 #: hanafuda.tjs:123
 msgctxt "月見酒"
 msgid "moonview"
-msgstr "moonview"
+msgstr "Ay Seyri"
 
 #. ja: 花見酒
 #: hanafuda.tjs:123
 msgctxt "花見酒"
 msgid "flowerview"
-msgstr "flowerview"
+msgstr "Çiçek Seyri"
 
 #. ja: インヴィジブルエア
 #: hanafuda.tjs:236
 msgctxt "インヴィジブルエア"
 msgid "Invisible Air"
-msgstr "Invisible Air"
+msgstr "Görünmez Hava"
 
 #. ja: エクスカリバー
 #: hanafuda.tjs:237
@@ -2325,13 +2325,13 @@ msgstr "Sonsuz Kılıç Zanaatkarlığı"
 #: hanafuda.tjs:243
 msgctxt "ブラッドフォート・アンドロメダ"
 msgid "Bloodfort Andromeda"
-msgstr "Bloodfort Andromeda"
+msgstr "Kan Kalesi"
 
 #. ja: ブレーカー・ゴルゴーン
 #: hanafuda.tjs:244
 msgctxt "ブレーカー・ゴルゴーン"
 msgid "Breaker Gorgon"
-msgstr "Breaker Gorgon"
+msgstr "Gorgon Mührü"
 
 #. ja: ベルレフォーン
 #: hanafuda.tjs:245
@@ -2349,13 +2349,13 @@ msgstr "Hecatic Graiae"
 #: hanafuda.tjs:247
 msgctxt "ルールブレイカー"
 msgid "Rule Breaker"
-msgstr "Rule Breaker"
+msgstr "Kural Bozan"
 
 #. ja: ゴッドハンド
 #: hanafuda.tjs:248
 msgctxt "ゴッドハンド"
 msgid "God Hand"
-msgstr "God Hand"
+msgstr "Tanrı Eli"
 
 #. ja: 燕返し
 #: hanafuda.tjs:249
@@ -2367,7 +2367,7 @@ msgstr "Tsubame Gaeshi"
 #: hanafuda.tjs:250
 msgctxt "ゲートオブバビロン"
 msgid "Gate of Babylon"
-msgstr "Gate of Babylon"
+msgstr "Babil Kapısı"
 
 #. ja: エヌマ・エリシュ
 #: hanafuda.tjs:251
@@ -2379,13 +2379,13 @@ msgstr "Enuma Elish"
 #: hanafuda.tjs:252
 msgctxt "メイド・ドラグーン"
 msgid "Maid Dragoon"
-msgstr "Maid Dragoon"
+msgstr "Hizmetçi Süvari"
 
 #. ja: グラス・オリジン
 #: hanafuda.tjs:253
 msgctxt "グラス・オリジン"
 msgid "Glass Origin"
-msgstr "Glass Origin"
+msgstr "Cam Köken"
 
 #. ja: フラガ・ラック
 #: hanafuda.tjs:254
@@ -2403,7 +2403,7 @@ msgstr "Verg Avesta"
 #: hanafuda.tjs:256
 msgctxt "アンリミテッド・レイズ／デッド"
 msgid "Unlimited Raise/Dead"
-msgstr "Unlimited Raise/Dead"
+msgstr "Ya Artır Ya Öl"
 
 #. ja: ザバーニーヤ
 #: hanafuda.tjs:257
@@ -2451,7 +2451,7 @@ msgstr "Kralın Armağanı"
 #: hanafuda.tjs:265
 msgctxt "グラス・ギャマン"
 msgid "Glass Diamant"
-msgstr "Glass Diamant"
+msgstr "Cam Elmas"
 
 #. ja: いぬライフ・いぬデス
 #: hanafuda.tjs:266
@@ -14468,7 +14468,7 @@ msgid ""
 "(Flags are kept)"
 msgstr ""
 "Oyuna baştan başlar.\n"
-"(Bayraklar korunur)"
+"(İlerleme korunur)"
 
 #. ja: 前回中断した時点からゲームを始めます。
 #: titlemenulayer.tjs:17 titlemenulayer.tjs:32
@@ -14528,7 +14528,7 @@ msgid ""
 "(Flags are saved)"
 msgstr ""
 "Oyunu kapatır.\n"
-"(Bayraklar kaydedilir)"
+"(İlerleme kaydedilir)"
 
 #. ja: 入り口へ戻ります。
 #: titlemenulayer.tjs:38

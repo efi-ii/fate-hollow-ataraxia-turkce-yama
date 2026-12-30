@@ -133,5 +133,509 @@ try
 }
 catch (e) { global.Debug.message("Türkçe yama Discord: " + e.message); }
 
+// Ana menüdeki telif satırına "Türkçe yama: efi" eklendiği için resim uzadı; oyun resmi sabit noktadan başlattığından
+// satır ortalansın diye sola alınır. Yalnızca bu resme dokunur, başka dilde kayma olmaz. Hata olursa satır ortalanmaz, oyun etkilenmez.
+try
+{
+ if (typeof(global.trTelif) === "undefined")
+ {
+  global.trTelif = %["bas" => 0];
+  global.trTelif.x = function(genislik) { return genislik > 270 ? 400 - genislik / 2 : 270; };
+  global.trTelif.kur = function()
+  {
+   try
+   {
+    if (global.trTelif.bas == 0 && typeof(global.FadeLayer) === "Object")
+    {
+     // Menü ilk açılırken: resim belirerek gelir
+     global.trTelif.bas = 1;
+     global.trTelif.move = global.FadeLayer.move;
+     global.FadeLayer.move = function(l, t, kalan*)
+     {
+      if (this.name === "tl_typemoon" && +l == 270) this.left = l = global.trTelif.x(this.width);
+      return (global.trTelif.move incontextof this)(l, t, kalan*);
+     };
+    }
+    if (typeof(global.TitleMenuLayer) === "Object")
+    {
+     // Oyundan menüye dönüşte resim doğrudan yerine konur
+     global.trTelif.zaman.enabled = false;
+     global.trTelif.show = global.TitleMenuLayer.show;
+     global.TitleMenuLayer.show = function(kalan*)
+     {
+      try
+      {
+       var v = this.createdata[this.mode][4];
+       for (var i = 0; i < v.count; i++) if (v[i][0] === "tl_typemoon") v[i][2][0] = this.others[i].left = global.trTelif.x(this.others[i].width);
+      }
+      catch (e) { global.Debug.message("Türkçe yama telif: " + e.message); }
+      return (global.trTelif.show incontextof this)(kalan*);
+     };
+    }
+   }
+   catch (e) { global.trTelif.zaman.enabled = false; global.Debug.message("Türkçe yama telif: " + e.message); }
+  };
+  global.trTelif.zaman = new global.Timer(global.trTelif.kur, "");
+  global.trTelif.zaman.interval = 100;
+  global.trTelif.zaman.enabled = true;
+ }
+}
+catch (e) { global.Debug.message("Türkçe yama telif: " + e.message); }
+
+
+// Hanafuda mini oyunu 4:3 için yazılmış; geniş ekranda parçalar birbirinden kopup üst üste biniyor ve altta kalan kısım görünmüyordu.
+// Arka plan ekranı doldurur, oyun alanı bozulmadan ortalanır. 4:3 ekranda hiçbir şey değişmez. Beklenen kod bulunamazsa o parça atlanır.
+try
+{
+ if (typeof(global.trGenis) === "undefined")
+ {
+  global.trGenis = true;
+  global.trOlayAd = %[];
+  { var g = ["", "10破壊される塀(04破片)|16フラガラック(オブジェクトa)|16フラガラック(オブジェクトb)|32形の無い島・石像b(オブジェクト)|32形の無い島・石像c(オブジェクト)|43セイバー切り＠(オブジェクトa)|43セイバー切り＠(オブジェクトb)|43セイバー切り＠(オブジェクトc)|43セイバー切り＠(オブジェクトf)|43セイバー切り＠(オブジェクトh)|49カレン聖骸布による捕縛(オブジェクト1)|49カレン聖骸布による捕縛(オブジェクト2)|49カレン聖骸布による捕縛(オブジェクト3)|49カレン聖骸布による捕縛(オブジェクト4)|@voice_01(object)|@voice_02(object)|@voice_03(object)|@voice_04(object)|@voice_05(object)|@voice_06(object)|@voice_07(object)|@voice_08(object)|a16d_1|a16d_2|a21saber|ed_パズルh360|fd04(赤抜up)|fd05(セイバーのみa)|fd05(セイバーのみb)|fd05(赤セイバーのみa)|fd05(赤セイバーのみb)|fd06(a煙)|fd06(a煙・最前)|fd06(bセイバー)|fd06(b煙・最前)|fd06(b煙・最奧)|fd06(b瓦礫奧)|fd06(b瓦礫最前)|fd06(b背景)|fd06(cd煙・最前)|fd06(cアーチャー)|fd06(火の粉)|fd06(火の粉・近)|fd14a|fd14a2|fd14b2|fd14b3|fd14h300|fd32_up01|fd32_up02|fd33_w400a|fd33_w400b|fd33_ガイドa|fd33_ガイドc|fd33_斉射a|fd33_斉射b|fd33_赤キャス|fd33_赤照2|fd33_魔奥上|fd33_魔奥下|fd33_魔手前上|fd33_魔手前下|fd33b_大魔スパークa|fd33b_大魔スパークb|fd33b_大魔スパークc|fd33b_大魔スパークd|fd33b_大魔奥|fd33b_青大キャス|fd34_@手前a|fd34_@手前b|fd34_ef01|fd34_upライダー|fd34_up桜|fd35_h1200b|fd35_w1200|fd35_w1400|fd35_瓦礫a|fd35_瓦礫b|fd36_反魂|fd36_右@|fd36d(オブジェクト)|fd37_@a|fd37_@b|fd37_eq01|fd37_eq02|fd37_ギルa|fd37_炎a|fd37a(オブジェクト火の粉a)|fd37a(オブジェクト火の粉b)|fd37b(オブジェクト火の粉c)|fd39(オブジェクト02・屋上)|fd39(オブジェクト03・ビル群手前)|fd39(オブジェクト05・ビル群中)|fd39(オブジェクト06・ビル群奧)|fd39(オブジェクト07・ゲイボルク)|fd39_階段リバース|fd43(3_セイバー)|fd43(4_フレアb)|fd43(5_フレアa)|fd_カレンh05|fd_ライダー桜h03a|fd_ライダー桜h03b|fgtext01|fgtext02|fgtext03|fgtext04|fgtext05|fgtext06|fgtext07|fgtext08|fgさつき01a|fgイリガー01a|fgイリガー02a|fgイリガー03a|fgイリガー03b|fgイリヤ01a|fgゲットマネー号_06|fgサクラ01a|fgサクラ02a|fgサクラ03a|fgサクラ04a|fgサクラ05a|fgサクラ06a|fgタイガ01a|fgリン02a|fgリン03a|fgレン01a|fg琥珀01a|fg翡翠01a|fk016台詞a|fk025台詞b|fk026覗き窓|fk026覗き窓b|fk029台詞d|fk033絶叫|l_saber01b|rinn02a|rinn02b|saber02a|saber02b|saber03b|sakura01a|sakura01b|sakura01d|sakura03a|tiger_a|ぬいぐるみ(後)|はてなa|はてなb|アンリフィルター_1|アンリフィルター_2|アンリフィルター_3|アンリフィルター_4|アンリフィルター_5|アンリフィルター_6a|オブジェクト_アチャ弾(正球)|オブジェクト_アチャ弾(正球・エフェクト)|オブジェクト_アチャ弾(歪・エフェクト)|オルガン01(光輪)|オルガン02(光芒)|カレイドステッキ|カレイドステッキ(あおり)|カレイドステッキ(マイルド)01a|カレイドステッキ(マイルド)01b|カレイドステッキ(マイルド)02|カレイドステッキ(マイルド)03|カレイドステッキ(マイルド)04|カレイドステッキ(リアル)01b|ガーンa|クイズ鬼吹き出し|クイズ鬼正解_taiga|シロウc|ステンドグラス_parts01|ステンドグラス_parts02|ダガー|ドベネックの桶|ヒビw_a|ヒビw_b|ヒビw_c|ヒビ黒|ブロードカリバー02(衝撃波)|ブロードカリバー03a|ブロードカリバー03b|ブロードカリバー03c|ライダーのうねる髪(オブジェクトa泡)|ライダーのうねる髪(オブジェクトb泡)|ライダー影絵0(枠)|ライダー影絵2(オブジェクト)|ライダー影絵3(オブジェクト)|ライダー風呂2|ライト|凛メモ|子供凛_後姿|怒a|怨嗟02|怨嗟03|怨嗟04|怨嗟05|怨嗟07|携帯電話01a|携帯電話01b|携帯電話01c|携帯電話01d|携帯電話01e|携帯電話01f|携帯電話01i|星大|橋決戦04(素材・瓦礫a)|橋決戦04(素材・瓦礫aブラー)|橋決戦04(素材・瓦礫b)|橋決戦04(素材・瓦礫bブラー)|橋決戦07(素材・ガラスa)|橋決戦07(素材・ガラスb)|橋決戦07(素材・ガラスc)|橋決戦07(素材・ビル照明あり)|橋決戦07(素材・ビル窓抜き)|汗b|涙a|特殊白2a|特殊白2b|白光b|白光c|白光d|白光e|逆月06(崩壊)パーツ_03デカイパーツa|逆月06(崩壊)パーツ_04デカイパーツb|逆月07(オブジェクト_センター)|逆月07(オブジェクト_周辺)|逆月07改(オブジェクト_センター)|逆月07改(オブジェクト_ハイライト)|逆月07改(オブジェクト_周辺)|逆月12(02_小破片)|逆月12(03_大パーツa)|逆月12(破片01)", "01ステンドグラス_1|01ステンドグラス_2|01ステンドグラス_3|01ステンドグラス_4|01ステンドグラス_5|01ステンドグラス_6|01星空|01曇りb|01月夜|01月夜d|01月夜e|01月夜f|01空・夕方b|01空・明け方|01空・雨(夜)|01空・青空|01空・青空b|01縦切り|01縦切りc|01縦切りe|02全面＠|02横切り|02汎用セイバー01右|02汎用セイバー01右(決戦)_c|02汎用セイバー01右(決戦)_e|02汎用セイバー01右(聖剣)|02汎用セイバー01右(聖剣)_d|02汎用セイバー01右_c|02汎用セイバー01右_d|02汎用セイバー01右_e|02汎用セイバー01右b|02汎用セイバー01右b_d|03夕立ち後の空|03汎用セイバー02(fd)_a|03汎用セイバー02(fd)_b|03汎用セイバー02(fd)_b2|03汎用セイバー02(決戦)_g|03汎用セイバー02_d|03汎用セイバー02_e|03汎用セイバー02_f|03汎用セイバー02_h|03火災あと曇り|03連撃b|04突き|05天の逆月|05暴撃|05暴撃b|05暴撃c|05黄金の草原|05黄金の草原b|06汎用ランサー01e(赤)|06火花|06火花b|06青空03|07衝撃|07青空04|08魔力回路|08魔力回路(4本)|08魔力回路(8本)|08魔力回路(縁取り)|08魔力回路b|08魔力回路c|08魔力回路d|08魔力回路e|08魔術・攻撃b|08魔術・氷の雨|08魔術・重圧b|08魔術・電撃|08魔術・電撃b|09魔術・キャンセル|09魔術・召還b|09魔術・塊|09魔術・神秘|09魔術・神秘b|09魔術・解呪|10ダメージ|10ダメージ(血)|10ダメージ(血)b|10ダメージ(血)c|10ダメージ(血)d|10ダメージc|10剣の丘|10汎用バーサーカー03|10破壊される塀|11悪意|11悪意b|11悪意c|11汎用バーサーカー04|11爆発|11葛木の過去01|12打ち合いb|12汎用バーサーカー06|12葛木の過去02|12葛木の過去02(血無)|13月を目指す階段01|13月を目指す階段01b|13月を目指す階段01c|13汎用ライダー01|13汎用ライダー01mono|14凛ペンダント|14月を目指す階段02c|14風圧|15月を目指す階段03|15汎用小次郎01|15病室|16アンリマユ|16アンリマユb|16アンリマユc|16アンリマユe|16アンリマユeh600|16フラガラックa|16フラガラックb|16フラガラックc|16汎用小次郎02|17死の呪詛(呪)|17死の呪詛・全画面d(呪)|18アヴェスタ発動a|18アヴェスタ発動a(ブラー)|18アヴェスタ発動b|18アヴェスタ発動b(ブラー)|18アヴェスタ発動c(ブラー)|18アヴェスタ発動d|18アヴェスタ発動d(ブラー)|19瞑想時の剣|20アーチャー・戦場跡|21イリア回想・冬の森|22イヤリング|23スライドパズル|23スライドパズルb|23スライドパズルf2|23スライドパズルg3|23士郎令呪発動|24フラガラックケース|24汎用葛木01|24汎用葛木01b|25若き日の葛木|26若き日のメディア|27＠単a|27＠単a2|27＠単b|27＠単c|27＠単d|27＠単d2|28＠複a|28＠複b|29アンリマユ壁画|29空虚螺旋|30光の逆風|30光の逆風b|30光の逆風c|30光の逆風d|30吹き飛ぶ腹|31絡めとられるカリバー|32切継b|32形の無い島・石像b|33アヴァロン|33プールの空|34カレン悪魔憑き|34タイガー|34タイガーb|35アンリマユ荒野に一輪白い花|35希望|36凛の魔術講座|36凛の魔術講座b|36凛の魔術講座c|36凛の魔術講座d|36凛の魔術講座e|38聖骸布|39巨人を両断1a|39巨人を両断3a|40天の杯|41アーチャーが倒されたイメージ|42死のイメージ|43セイバー切り＠a|43セイバー切り＠a(エフェクト)|43セイバー切り＠a(エフェクトb)|43セイバー切り＠a(エフェクト無し)|43セイバー切り＠b|43セイバー切り＠b(エフェクトb)|43セイバー切り＠b(エフェクト無し)|43セイバー切り＠c|43魔方陣|44召喚|44＠残骸(少)|44＠残骸(最多)|44＠残骸(無)|44＠残骸ネガ(無)|45砕かれる＠|45砕かれる＠b|46＠化するアヴェンジャー01|46＠化するアヴェンジャー02|46＠化するアヴェンジャー03|46＠化するアヴェンジャー04|47怪談_蝋燭a|47怪談_蝋燭b|47怪談_蝋燭c|47森|47＠に変じたアヴェンジャー|49カレン聖骸布による捕縛|50海面に立つ犬|50海面に立つ犬b|51黒い月|53バゼット過去回想_野営02|54カレン過去回想01始まり|54昔の桜|55カレン過去回想02流転|56カレン過去回想03神の家|57カレン過去回想04祈りと働き|58アンリ池|58ランサー過去回想01旅立ち|59ランサー過去回想02影の国|60ランサー過去回想03アルスター|61ランサー過去回想04英雄の黄昏|62バゼット過去回想_野営|63アンリマユ過去回想01生まれた村|64アンリマユ過去回想02目|65ランサーvsバゼット00|65ランサーvsバゼット01|65ランサーvsバゼット02|65ランサーvsバゼット03|65ランサーvsバゼット04|65ランサーvsバゼット05|65ランサーvsバゼット06|65ランサーvsバゼット07|65ランサーvsバゼット08|65ランサーvsバゼット09|65ランサーvsバゼット10|66edパズルとイヤリング|67ライダー過去回想_花畑|67血溜まり|68edイメージ02・窓辺|70キャスター過去回想_魔力の鍋|71キャスター過去回想_浜辺|71ルールブレイカー|74暗闇に開く扉|77真紅深山町|77紅山w1200|78バゼット令呪|81ランサー(槍)|a01エクスカリバー|a02光|a03|a05b|a05b(ぼやけ)|a05s|a06|a08c|a11(fd)|a11(fd)b|a13|a14|a17|a20|a20b|a21|a22|a27|a29|a29(fd)_背景のみ(湯気多)|a29(fd)_背景のみ(湯気少)|a29(fd)d|a29(fd)e|a33|a40c|a40e|a40mono|a43b|b01なぎ払い|b03ゲイボルク2|b04グングニル|b13|b15|b15_@a|b15_@b|b16|b20(fd)|b21(カレイド内面世界)a|b21(カレイド内面世界)b|b21(カレイド内面世界)c|b21(カレイド内面世界)d|bad_end|bh02|bh03(fd)|bh03(fd)b|bh03(fd)ブラー|bh04(fd)a_a|bh04(fd)a_b|bh04(fd)a_c|bh04(fd)a_d|bh04(fd)a_e|bh04(fd)a_f|bh04(fd)a_g|bh04(fd)a_h|bh04(fd)a_i|bh04(fd)a_j|bh04(fd)a_k|bh04(fd)a_l|bh04(fd)b_a|bh04(fd)b_b|bh04(fd)b_c|bh04(fd)b_d|bh04(fd)b_e|bh04(fd)b_f|bh04(fd)b_g|bh04(fd)b_h|bh04(fd)c_a|bh04(fd)c_b|bh04(fd)c_c|bh04(fd)c_d|bh04(fd)c_f|bh04(fd)d_a|bh04(fd)d_b|bh04(fd)d_c|bh04(fd)d_d|bh04(fd)d_e|bh04(fd)d_f|bh04(fd)d_g|bh06(fd)a|bh06(fd)b|bh06(fd)c|bh07(fd)a|bh07(fd)b|bh08|bh09|bh09b|c06一斉掃射(ギル)|c07|c32|ch02|ch02b|ch03|ch04|ch06|ch07(fd)ライダーアップ|ch07(fd)ライダー＆桜|ch07(fd)桜のみa|ch07(fd)桜のみb|ch07(fd)桜のみc|ch07(fd)桜アップ|ch09(fd)|d02鎖による捕縛-夜|d02鎖による捕縛-無色|d03ベルレフォーン|d04ライダーダガー|d04ライダーダガー(4鎖)|d04ライダーダガー(補足素材2)|dead_end|exit_end|f01旋風|f02連続攻撃|fd01(背景)|fd01a|fd01b|fd01c|fd01d|fd01激しい弾き|fd02|fd03|fd03(被弾直前a)|fd03(被弾直前b)|fd03b|fd04|fd04(撃)|fd04b|fd04c|fd04d|fd04e|fd05|fd05(bg)|fd05(白)|fd05(赤)|fd05(赤bg)|fd05b|fd05ex|fd05ex_b|fd06a|fd06b|fd06c|fd06c_ts|fd06c_ts(火の粉なし)|fd06d|fd06d_ts|fd06e|fd06e_ts|fd06f|fd06f_ts|fd06f_ts(火の粉なし)|fd07|fd07(背景)|fd08|fd10|fd10_ts|fd10b|fd10c|fd10c_ts|fd10射出|fd11b|fd11b(表情無し)|fd11c|fd11c(表情無し)|fd11d|fd11e|fd11f|fd12|fd13|fd13b|fd13背景|fd14|fd14w1200|fd16|fd16(背景)|fd16ex_サッカー寸劇|fd16ex_サッカー寸劇a|fd16ex_サッカー寸劇b|fd16ex_サッカー寸劇c|fd16ex_サッカー寸劇c2|fd17_u1|fd17a|fd17a(エフェクト多)|fd17b|fd17b(エフェクト多)|fd17c|fd17c(エフェクト多)|fd17d|fd17d(エフェクト多)|fd17e|fd17e(エフェクト多)|fd17f|fd17f(エフェクト多)|fd18|fd18(箱)|fd18(箱)b|fd18b|fd19|fd19(背景)|fd19b|fd19c|fd19d|fd19e|fd19f|fd20|fd20b|fd21|fd21b|fd21c|fd21d|fd21e|fd21f|fd21g|fd21h|fd21i|fd22|fd22b|fd22c|fd22d|fd25(背景のみ)|fd25_01a|fd25_01a(アーチャー)|fd25_01a(アーチャーとギルa)|fd25_01a(アーチャーとギルb)|fd25_01a(タバコ)|fd25_01b|fd25_01c|fd25_01d|fd25_01e|fd25_01g|fd25_01h|fd25_01i|fd25_01j|fd25_01k|fd25_01l|fd25_01m|fd25_01n|fd25_02b|fd25_03|fd25_ts|fd25_ts2|fd26|fd26_b|fd26b|fd26c|fd26d|fd26e|fd26f|fd27|fd27b|fd27c|fd27d|fd27d(頬)|fd27e|fd27f|fd27g|fd27h|fd27i|fd27j|fd27k|fd27l|fd28|fd28b|fd28c|fd28d|fd28e|fd29|fd29b(多)|fd30|fd30(背景)|fd30(背景・階段無し)|fd30_up01|fd31|fd32|fd32_up03|fd33(03正面斉射)|fd33(05狙え)|fd33(06斉射)|fd33(07各個撃破b)|fd33(09特大魔術)|fd33(09特大魔術b)|fd33_up01|fd33_up02|fd33_斉射c|fd33_背景|fd34(01統合)|fd34_up01|fd34_up02|fd34_up03|fd34_up04|fd34_up05|fd34_込背景|fd35a(ブラー)|fd35b(ブラー)|fd35c(ブラー)|fd36|fd36b|fd36b_w1300|fd36c|fd36c(ブラー)|fd37_h1000|fd37_乖離起動|fd37_背景a|fd37_背景b|fd37a(@あり)|fd37a(@なし)|fd37b(火の粉あり)|fd38(フレア、ワッカあり)|fd38(フレア、ワッカあり・明)|fd38(フレアあり)|fd38_back01|fd38_u1600|fd38_u350(フレア、ワッカあり・明)|fd38_up01|fd38_up02|fd38_up03|fd38_up04|fd38_up05|fd38b(フレアあり)|fd39|fd39(背景)|fd39(背景2)|fd39_fordash|fd39_fordash2|fd40_01|fd40_02|fd40_03(雨)|fd40_03b|fd40_04|fd40_05|fd42|fd43|fd43(1_背景)|fd43_nof|fd_カレンh01|fd_カレンh02|fd_カレンh03|fd_カレンh04|fd_セイバーh01|fd_セイバーh02|fd_セイバーh03|fd_セイバーh04|fd_セイバーh05|fd_ライダー桜h04|fd_ライダー桜h08a|fd_ライダー桜h08c|fd_ライダー桜h08d|fd_ライダー桜h08e|fd_ライダー桜h08f|fd_ライダー桜h08g|fd_凛h01|fd_凛h02|fd_凛h03|fd_凛h04|fd_凛h05|fd_凛h06|fd_凛h07|fd_凛h08|fd_凛h09|fd_凛h10|fd_凛h11|fd_凛h12|fd_凛h13|fd_凛h14|fd_凛h15|fd_凛h16|fd_凛h17|fd_凛h18|fd_凛h19|fd_凛h20|fd_凛h22|fd_凛h24|fd_凛h25|fd_凛h26|fd_凛h27|fd_凛h28|fd_凛h29|fd_凛h30|fd_夜杯タイトル01|fd_夜杯タイトル02|fd_夜杯タイトル03|fd_夜杯タイトル04|fd_夜杯タイトル05|fd_夜杯タイトル06|fd_夜杯タイトル07|fd_夜杯タイトルex|fd_桜h02|fdh01_セイバーお風呂01a|fdh01_セイバーお風呂01b|fdh01_セイバーお風呂01c|fdh01_セイバーお風呂01d|fdh02_セイバーお風呂02a|fdh02_セイバーお風呂02a(ブラー)|fdh02_セイバーお風呂02b|fdh02_セイバーお風呂02b(ブラー)|fdh02_セイバーお風呂02c|fdh02_セイバーお風呂02c(ブラー)|fdh03_セイバーお風呂03|fdh03_セイバーお風呂03(ブラー)|fdh04(大)a_a(履き)|fdh04(大)a_b(履き)|fdh04(大)a_d(半脱ぎ)|fdh04(大)a_f2(脱ぎ)|fdh04(大)b(半脱ぎ)|fdh04(大)b(履き)|fdh04(大)c(半脱ぎ)|fdh04ex|fdh04ex_b|fdh04ex_c|fdh04ex_d|fdh05(大)a|fdh05(大)b|fdh05(大)c|fdh05(大)d|fdh05(大)e|fdh05a|fdh05b|fdh05c|fdh05d|fdh06_桜ライダー01_aa|fdh06_桜ライダー01_bb|fdh06_桜ライダー01_背景|fdh07_桜ライダー02_背景b|fdh07_桜ライダー02アップa|fdh07_桜ライダー02アップc|fdh07_桜ライダー02アップd|fdh07_桜ライダー02アップe|fdh07_桜ライダー02横_a-b|fdh07_桜ライダー02横_aaa|fdh07_桜ライダー02横_aab|fdh07_桜ライダー02横_aba|fdh07_桜ライダー02横_caa|fdh07_桜ライダー02横_daa|fdh07_桜ライダー02横_eaa|fdh07_桜ライダー02縦_aba|fdh07_桜ライダー02縦_daa|fdh08_桜ライダー03a|fdh08_桜ライダー03a(ブラー)|fdh08_桜ライダー03a(ブラー)_b|fdh08_桜ライダー03a_b|fdh08_桜ライダー03b|fdh08_桜ライダー03b(ブラー)|fdh08_桜ライダー03b(ブラー)_b|fdh08_桜ライダー03b_b|fdh09_桜01|fdh09_桜01b|fdh09_桜01c|fdh10_桜02a|fdh10_桜02b|fdh10_桜02b2|fdh10_桜02c|fdh10_桜02d|fdh10_桜02e|fdh10b_桜ライダー04a|fdh10b_桜ライダー04b|fdh10b_桜ライダー04b2|fdh10b_桜ライダー04c|fdh10b_桜ライダー04d|fdh10b_桜ライダー04d2|fdh10b_桜ライダー04e(涙)|fdh11|fdh11b|fdh11c|fdh11d|fdh12a|fdh12a(ブラーa)|fdh12a(ブラーb)|fdh12a(ブラーb)_@|fdh12b|fdh12b(ブラーa)|fdh12b(ブラーa)_@|fdh12b(ブラーb)|fdh12b(ブラーb)_@|fdh12c|fdh12c(ブラーa)|fdh12c(ブラーa)_@|fdh12ex|fdh12ex(ブラー)|fdh12ex_@|fdh13a|fdh13b|fdh13c|fdh13d|fdh_exセイバーお風呂04a|fdh_exセイバーお風呂04b|fdh_exセイバーお風呂04c|fdh_exセイバーお風呂04d|fdh_exセイバーお風呂04e|fgほたる_01|fgほたる_02|fgほたる_03|fgほたる_04|fgほたる_05|fgほたる_06|fgイラネ|fgゲットマネー号_01|fgゲットマネー号_02|fgゲットマネー号_03|fgゲットマネー号_04|fgゲットマネー号_05|fgゲットマネー号_07|fgタワー_01|fgタワー_02|fgタワー_03|fgタワー_04|fgタワー_05|fgタワー_06|fgヘリ_01|fgヘリ_02|fgヘリ_03|fgヘリ_04|fgヘリ_05|fgヘリ_06|fg丘_01|fg同衾_01|fg感動_01|fg感動_02|fg晩餐_01|fg晩餐_02|fg晩餐_03|fg晩餐_04|fg桜_01|fg桜_02|fg露天_02|fg露天_03|fg露天_04|fk001月a|fk002マンション外観a|fk003ドアa|fk004ポスト|fk005部屋a|fk006マンション内装a|fk007ブラインドa|fk008廊下a|fk009廊下b|fk010マンション外観b|fk011月b|fk012ボタンa|fk013エレベーターa|fk014マンション内装b|fk015エレベーターb|fk017ボタンb|fk018マンション外観c|fk019ブラインドb|fk020部屋b|fk021テレビ画面|fk022ドアb|fk023ドアc|fk024ドアd|fk027マンション内装c|fk030マンション内装d|fk031廊下c|fk032赤a|hf_taitle夜|hf_ぞうけんくん星|hf_アインツベルン談話室|hf_冬木大橋袂の公園1|hf_地下大空洞全景|hf_小次郎イベント02|hf_小次郎イベント03|hf_星神イベント01|hf_星神イベント02|hf_星神イベント03|hf_星神イベント04|hf_柳洞寺_裏山広場|hf_柳洞寺の森|hf_無限の道場|hf_言峰教会地下聖堂|hf_間桐邸居間|i01投影1|i02アイアス(4枚)|j01ぱんち|j03ガントe|j03ガントf|k02黒い槍|l01通常攻撃b|l02通常攻撃2|l02通常攻撃2b|l03変化|l03変化b|last|m01タイガー竹刀|m02タイガーぱんち|m02タイガーぱんちb|m02タイガーぱんちc|n03言峰退魔法陣|next02|next03|next04|next05|next06|next07|next08|p01通常軌跡|q01エア|q02エアver2|r01ジャブ|r01ジャブb|r01ストレート|r01ボディーブロウ|r01ボディーブロウb|r01ボディーブロウc|r02ハイキック|r02ハイキックb|r02膝蹴り|r02膝蹴りb|r03フラガラック01|r03フラガラック02|r03フラガラック02b|re01シャーマニック・アンリ|re02宝石剣爆発|re02宝石剣爆発c|re02宝石剣爆発d|re03爆発イリヤ|re04_バゼットとランサー|re05_バゼット|re06_ランサー|re06_ランサーb|re07_ペルセウスvsメドゥーサa|re07_ペルセウスvsメドゥーサb|re07_ペルセウスvsメドゥーサc|re07b_ゴルゴン姉とメドゥーサ|re07c_メドゥーサ単体a|re07c_メドゥーサ単体c|re08_少女漫画一成|s01爪|s01爪b|s01爪c|t01アンリナイフ|t01アンリナイフb|t02アンリ乱舞|t02アンリ乱舞b|t03砕ける剣|t04無数に投擲された短剣a|t04無数に投擲された短剣b|t04無数に投擲された短剣c|u01聖骸布a|u01聖骸布b|v01リズ縦切り|v02リズ突き|v03リズ暴撃|w01桜版影爪|z未定007|z未定008|z未定009|いい背景|こぼれる血|こぼれる血b|ぴんく逆風a|ぴんく逆風b|ぴんく逆風c|アンリフィルター_6b(最期の輝き)|アンリマユ過去回想|アンリマユ過去回想b|オルガン01_600|オルガン01_600(明)|オルガン03|オルガン03(背景)|オルガン04|オルガン04up|オルガン05|オルガン06|クイズ鬼不正解|クイズ鬼不正解_bg|クイズ鬼正解|クイズ鬼正解_bg|ステンドグラス_2up01|ステンドグラス_4up01|ステンドグラスcenter-(夜)|タロットアヴェンジャー|バゼットじゃんけん|ブルマ光臨|ブロードカリバー01a|ブロードカリバー01b|ブロードカリバー02a(光芒)|ブロードカリバー02b(衝撃波無し)|ブロードカリバー02c|メドゥーサ怪物化|メドゥーサ怪物化b|ライダーのうねる髪(背景)|ライダーのうねる髪a|ライダーのうねる髪b|ライダー影絵1|ライダー影絵1枠無|ライダー影絵2|ライダー影絵2枠無|ライダー影絵3|ライダー影絵3枠無|ライダー影絵4|ライダー影絵4枠無|ライダー影絵5|ライダー影絵5枠無|ライダー影絵6|ライダー影絵6枠無|ライダー風呂|ルビーちゃん感激です|冒頭導入部分|劇場前|双子館妹long|双子館妹up|吹き出す血|吹き出す血b|大火|宇宙|戦闘汎用アンリa|戦闘汎用アンリb|戦闘汎用アンリb(砂目)|戦闘汎用アンリc(砂目)|改造a|改造b|柳洞寺の森深夜fordash|桜ホラー|橋決戦01b|橋決戦01c|橋決戦02|橋決戦02(背景)|橋決戦02_d|橋決戦02b|橋決戦02c|橋決戦02c_b|橋決戦03|橋決戦03(アーチャーのみ)|橋決戦03(セイバーのみ)|橋決戦03b|橋決戦03b(アーチャーのみ)|橋決戦03b(セイバーのみ)|橋決戦03b(素通り)|橋決戦04|橋決戦04_b(瓦礫ブラーa)|橋決戦04_b(瓦礫無し)|橋決戦04c(星あり)|橋決戦05(衝撃波なし)|橋決戦05(跳弾・衝撃波なし)|橋決戦05(跳弾無し)|橋決戦05_b|橋決戦06|橋決戦06_c|橋決戦06_d|橋決戦06_e|橋決戦07|橋決戦07(背景のみ)|橋決戦07_b|氷室恋愛探偵01|氷室恋愛探偵02|氷室恋愛探偵03|汎用戦闘カレンa|汎用戦闘カレンa(ブラー)|汎用戦闘カレンb|汎用戦闘バゼット_腕a_a|汎用戦闘バゼット_腕a_a(紫)|汎用戦闘バゼット_腕a_c(紫)|汎用戦闘バゼット_腕b_a|汎用戦闘バゼット_腕b_a(紫)|汎用戦闘バゼット_腕c_a|温泉b_a|爆発a|爆発b|爆発c|覆い尽くされる街a|覆い尽くされる街b|覆い尽くされる街c|覆い尽くされる街d|覆い尽くされる街e|覆い尽くされる街f|謎の絵札|逆月01|逆月02(崩壊)a|逆月02(崩壊)a_03背景|逆月02(崩壊)b|逆月02(崩壊)c|逆月02a|逆月02b|逆月03(真ん中無し)|逆月03(背景のみ)|逆月03b|逆月04(崩壊)a|逆月04(崩壊)b|逆月04b|逆月06(崩壊)a|逆月06(崩壊)c|逆月06(崩壊)e|逆月06_背景のみ|逆月07|逆月08(トリミング無)a|逆月08b|逆月10_1a|逆月10_1b|逆月10_2a|逆月10_2b|逆月11|逆月11_4(ズレ)|逆月12|逆月12(01_背景)|逆月14|逆月15|逆月16", "17死の呪詛・全画面c|black|fd_ライダー桜h02|fd_凛h23|fd_桜h01|iblack-(月明)|next01|red|red2|white|z未定006|氷室恋愛探偵01end|氷室恋愛探偵02end|氷室恋愛探偵03end|特殊白|特殊黒"];
+    for (var i = 1; i < 4; i++) { var a = g[i].split("|"); for (var j = 0; j < a.count; j++) global.trOlayAd[a[j]] = i; } }
+  // Olay resimleri geniş ekranda büyütülüp kesilmez: sahnenin tamamı özgün 4:3 yerleşimiyle ortada durur, iki yanı görüntünün bulanık devamı doldurur
+  global.trSinifi = function(ad)
+  {
+   // 1: olay parçası, 2: ekranı kaplayan olay resmi, 3: düz renk, 4: mekân, 0: bilinmiyor
+   if (ad === void || ad == "") return 0;
+   ad = ad.toLowerCase();
+   var s = global.trOlayAd[ad];
+   if (s !== void) return s;
+   return (ad[0] == "o" || ad[0] == "i") && ad.length > 1 && #ad[1] > 0x2E80 ? 4 : 0;
+  };
+  global.trTaban = function(l)
+  {
+   l.trPisik = false;
+   if (!l.window.wideScreen || global.wideFactor <= 1) { l.trOlay = false; return; }
+   var s = global.trSinifi(l.imageStorage);
+   l.trSinif = s;
+   if (s != 1 && s != 2) { if (s != 3) l.trOlay = false; return; }
+   var k = global.wideFactor, r = new global.Layer(l.window, l), tip = l.type, yuz = l.face;
+   r.isMask = true; r.isbg = false; r.horizontalAlignment = 0;
+   r.loadImages(l.imageStorage); r.setSizeToImageSize();
+   l.setImageSize(800, 600); l.setSize(800, 600);
+   l.type = ltOpaque; l.face = dfOpaque;
+   l.fillRect(0, 0, 800, 600, 0);
+   l.operateStretch((800 - 800 / k) / 2, 0, r.imageWidth / k, r.imageHeight / k, r, 0, 0, r.imageWidth, r.imageHeight, omOpaque, 255, stLinear);
+   l.type = tip; l.face = yuz;
+   invalidate r;
+   l.trOlay = l.trPisik = true;
+  };
+  // Sahnenin düzenine karar verir, düzeni değişen katmanları yeniden yerleştirir, yan perdeleri çizer
+  global.trSahne = function(yeni)
+  {
+   if (typeof(global.kag) !== "Object" || global.kag === null || !isvalid(global.kag)) return;
+   var k = global.kag, sayfa = [k.fore, k.back];
+   if (sayfa[0] === void || sayfa[1] === void || sayfa[1] === null) return;
+   if (!k.wideScreen || global.wideFactor <= 1) return;
+   if (k.fore.base.inTransition || k.back.base.inTransition) return;
+   if (typeof(global.dash_object) === "Object" && global.dash_object !== null && isvalid(global.dash_object) && typeof(global.dash_object.trIlk) === "undefined") global.trDash(global.dash_object);
+   for (var p = 0; p < 2; p++)
+   {
+    var b = sayfa[p].base, ls = sayfa[p].layers, olay = b.trOlay, en = -1000000, parca = false, esik = -1000000;
+    if (b.trSinif != 3) olay = b.trSinif == 1 || b.trSinif == 2;
+    for (var i = 0; i < ls.count; i++)
+    {
+     var l = ls[i];
+     if (!l.visible || l.Anim_loadParams === void || (l.opacity <= 0 && l.moveObject === void && l !== yeni)) continue;
+     var s =
+ global.trSinifi(l.imageStorage);
+     if (s == 1 || s == 2) parca = true;
+     if ((s == 2 || s == 4) && l.absolute >= en && l.imageWidth > 798 && l.imageHeight > 598) { en = l.absolute; if (s == 2 && !olay) esik = en; olay = s == 2; }
+    }
+    if (en == -1000000 && b.trSinif == 3) olay = parca;
+    b.trOlay = olay; b.trEsik = esik;
+    for (var i = 0; i < ls.count; i++)
+    {
+     var l = ls[i], olay = b.trOlay && l.absolute >= esik;
+     if (l.Anim_loadParams === void || !l.visible || l.moveObject !== void) continue;
+     var eski = l.trOlcek != l.widthScale && l.orglayer === void && !l.shouldStretch;
+     if (l.trDogal === olay && !eski) continue;
+     if (eski || olay ? eski || l.isbg :
+ (global.trSinifi(l.imageStorage) != 0 || Math.abs(l.imageWidth - 800) < 1.5)) l.restore(l.store());
+     else l.setPos(l.left, l.top);
+     l.trDogal = olay;
+    }
+    global.trPerdeCiz(b, p == 0);
+   }
+  };
+  global.trPerdeCiz = function(b, on)
+  {
+   var P = b.trPerde;
+   if (!b.trOlay) { if (P !== void && P[0].visible) { P[0].visible = P[1].visible = false; P[4] = ""; } return; }
+   var s = global.scaleFactor, bos = int(400 * (global.wideFactor - 1) * s), gen = int(800 * s), boy = int(600 * s), tam = int(800 * global.wideFactor * s) + 1, B = 8;
+   if (P === void)
+   {
+    P = [];
+    for (var i = 0; i < 4; i++) { P[i] = new global.Layer(b.window, i < 2 ? b : P[0]); P[i].isMask = true; P[i].name = "Yan perde"; }
+    for (var i = 0; i < 2; i++) { P[i].absolute = 999000; P[i].hitType = htMask; P[i].hitThreshold = 256; }
+    P[4] = ""; P[5] = 0; P[6] = 0;
+    b.trPerde = P;
+   }
+   var H = global.Layer_patch_hd_layer_original, sg = bos + 1, kg = sg \ B + 1, kh = boy \ B;
+   if (P[6] != s * 10 + global.wideFactor)
+   {
+    P[6] = s * 10 + global.wideFactor;
+    for (var i = 0; i < 4; i++)
+    {
+     P[i].hasImage = true; P[i].type = ltOpaque; P[i].face = dfOpaque;
+     P[i].setImageSize((i < 2 ? sg + 3 : i == 2 ? gen \ B : kg) / s, (i < 2 ? boy + int(60 * s) : kh) / s);
+     P[i].setSizeToImageSize();
+    }
+    for (var i = 0; i < 2; i++) { P[i].horizontalAlignment = 0; P[i].setPos(i * (bos + gen - 2) / P[i].leftScale(), 0); }
+    P[4] = "";
+   }
+   // Hiçbir şey değişmediyse yeniden çizme
+   var c = b.children, imza = b.imageStorage + b.trSira, liste = [], simdi = System.getTickCount();
+   for (var i = 0; i < c.count; i++)
+   {
+    var l = c[i];
+    if (!l.visible || l.opacity <= 0 || l === P[0] || l === P[1] || l.absolute >= 999000 || l instanceof "MessageLayer") continue;
+    liste.add(l);
+    imza += "|" + l.imageStorage + "," + l.leftOriginal + "," + l.topOriginal + "," + l.widthOriginal + "," + l.heightOriginal + "," + l.opacity + "," + l.type + "," + l.absolute;
+   }
+   if (imza == P[4] && simdi - P[5] < 400 && !(on && typeof(global.dash_object) === "Object" && isvalid(global.dash_object) && global.dash_object.moving)) return;
+   P[4] = imza; P[5] = simdi;
+   var T = P[2], S = P[3];
+   var koy = function(l, x, y)
+   {
+    var w = l.imageWidthOriginal, h = l.imageHeightOriginal;
+    T.absoluteMode += 1; l.absoluteMode += 1;
+    try { (H.operateStretch incontextof T)(x / B, y / B, w / B, h / B, l, 0, 0, w, h, l === b ? omOpaque : omAuto, l === b ? 255 : l.opacity, stFastLinear); } catch (e) {}
+    T.absoluteMode -= 1; l.absoluteMode -= 1;
+   } incontextof %[T:T, B:B, H:H, b:b];
+   koy(b, -bos, 0);
+   for (var i = 0; i < liste.count; i++) if (liste[i].hasImage) koy(liste[i], liste[i].leftOriginal - bos, liste[i].topOriginal);
+   for (var i = 0; i < 2; i++)
+   {
+    S.absoluteMode += 1; T.absoluteMode += 1; P[i].absoluteMode += 1;
+    try
+    {
+     (H.stretchCopy incontextof S)(0, 0, kg, kh, T, i == 0 ? 0 : gen \ B - kg, 0, kg, kh - 3, stNearest);
+
+     (H.flipLR incontextof S)();
+     (H.doBoxBlur incontextof S)(2, 2); (H.doBoxBlur incontextof S)(2, 2);
+     (H.stretchCopy incontextof P[i])(0, 0, sg + 3, boy, S, 0, 0, kg, kh, stLinear);
+     (H.stretchCopy incontextof P[i])(0, boy, sg + 3, int(60 * s), S, 0, kh - 1, kg, 1, stNearest);
+
+    }
+    catch (e) { global.Debug.message("Türkçe yama perde: " + e.message); }
+    S.absoluteMode -= 1; T.absoluteMode -= 1; P[i].absoluteMode -= 1;
+    P[i].opacity = 255; P[i].visible = true;
+   }
+  };
+  // Hızlı yakınlaşma/dönme efekti doğrudan arka plana çizer; aynı düzene uydurulur
+  global.trDash = function(o)
+  {
+   o.trIlk = o.initLayer; o.trHam = false;
+   o.initLayer = function(page, layer, storage, fliplr, flipud, srcpage, srclayer, hidefg = true)
+   {
+    var b = window[page].base, olay = b.trOlay, ham = true;
+    var r = trIlk(page, layer, storage, fliplr, flipud, srcpage, srclayer, hidefg);
+    if (!window.wideScreen || global.wideFactor <= 1) return r;
+    if (layer == "all" || layer === "") ham = false;
+    else if (storage != "")
+    {
+     var s = global.trSinifi(Storages.chopStorageExt(storage));
+     if (s == 2 || (s == 1 && layer == "base")) olay = true;
+     else if (s == 4 && layer == "base") olay = false;
+    }
+    else if (srclayer != "")
+    {
+     var sb = window[srcpage !== void ? srcpage : "back"].base;
+     if (srclayer == "base") { ham = false; olay = sb.trOlay; }
+     else olay = olay || sb.trOlay;
+    }
+    else if (layer == "base") ham = false;
+    trHam = ham; b.trOlay = olay; b.trEsik = -1000000;
+ b.trSinif = olay ? 2 : 4;
+    global.trSahne();
+    return r;
+   } incontextof o;
+   o.trCiz = function(tx, ty, mag)
+   {
+    var w = tmplayer.width, h = tmplayer.height, bl = tx - tx * mag + px, bt = ty - ty * mag + py, bw = w * mag, bh = h * mag;
+    if (!base.trOlay) { bl = int(bl + 0.5); bt = int(bt + 0.5); bw = int(bw + 0.5); bh = int(bh + 0.5); }
+    else
+    {
+     var k = 1 / global.wideFactor, bos = 400 * (1 - k);
+     if (trHam) { bl = bos + bl * k - tmplayer.leftPivot(base); bt *= k; bw *= k; bh *= k; }
+     else { tx = bos + tx * k; ty *= k; bl = tx - tx * mag + px * k; bt = ty - ty * mag + py * k; }
+    }
+    base.face = dfOpaque; base.holdAlpha = false;
+    base.operateStretch(bl, bt, bw, bh, tmplayer, 0, 0, w, h, allscreen ? omOpaque : omAlpha, opacity, window.currentInterpolationMode);
+    global.trPerdeCiz(base, true);
+   } incontextof o;
+   o.noRotateBlend = function(per) { trCiz(cx + mx * per, cy + my * per, (mag - imag) * per + imag); } incontextof o;
+   o.drawMoving = function(cl, ct, mag) { trCiz(cl, ct, mag); } incontextof o;
+   o.moveCenter2Rotate2Magnify2restoreCenter2Blend = function(per)
+   {
+    var a = (rot - irot) * per + irot, m = (mag - imag) * per + imag, sin = Math.sin(a), cos = Math.cos(a), tx = cx + mx * per, ty = cy + my * per;
+    var k = 1 / global.wideFactor, bos = 400 * (1 - k), X = px, Y = py;
+    if (base.trOlay && !trHam) { tx = bos + tx * k; ty *= k; X *= k; Y *= k; }
+    X = tx - (tx * cos + ty * sin) * m + X; Y = ty + (tx * sin - ty * cos) * m + Y;
+    if (base.trOlay && trHam) { X = bos + X * k; Y *= k; if (tmplayer.isbg) m *= k; }
+    base.face = dfOpaque; base.holdAlpha = false;
+    base.operateAffine(tmplayer, 0, 0, tmplayer.imageWidth, tmplayer.imageHeight, true, cos * m, -sin * m, sin * m, cos * m, X, Y, allscreen ? omOpaque : omAlpha, opacity, window.currentInterpolationMode);
+    global.trPerdeCiz(base, true);
+
+   } incontextof o;
+  };
+  // Bekçi: tam ekran bir resim yine de dar kalırsa saniyenin onda biri içinde aynı resmi doğru ölçüyle yeniden yükler
+  global.trBekciIs = function()
+  {
+   try
+   {
+    global.trSahne();
+    if (typeof(global.kag) !== "Object" || global.kag === null || !isvalid(global.kag) || !global.kag.wideScreen || global.wideFactor <= 1) return;
+    var k = global.kag, sayfa = [k.fore, k.back];
+    if (k.fore.base.inTransition || k.back.base.inTransition) return;
+    for (var p = 0; p < 2; p++)
+    {
+     var ls = sayfa[p].layers;
+     for (var i = 0; i < ls.count; i++)
+     {
+      var l = ls[i];
+      if (!l.visible || l.trOl || l.Anim_loadParams === void || l.shouldStretch || l.isMask) continue;
+      if ((l.magnify !== void && l.magnify != 1) || (l.rotate !== void && l.rotate != 0)) continue;
+      if (Math.abs(l.imageWidth - 800) > 1.5 || Math.abs(l.imageHeight - 600) > 1.5) continue;
+      if (l.isbg && l.widthOriginal > 800 * global.wideScaleFactor - 6) continue;
+      var d = l.store(), n = l.imageStorage + p + i;
+      if (global.trBekciSon[n] !== void && System.getTickCount() - global.trBekciSon[n] < 2000) continue;
+      global.trBekciSon[n] = System.getTickCount();
+      d.imageWidth = d.width = 800; d.imageHeight = d.height = 600; d.imageLeft = d.imageTop = 0;
+      l.restore(d);
+      global.Debug.message("Türkçe yama geniş ekran: onarıldı " + l.imageStorage);
+     }
+    }
+   }
+   catch (e) { if (++global.trBekciHata > 20) global.trBekci.enabled = false; global.Debug.message("Türkçe yama bekçi: " + e.message + " " + e.trace); }
+  };
+  global.trBekciSon = %[];
+  global.trBekci = new Timer(global.trBekciIs, "");
+  global.trBekciHata = 0; global.trBekci.interval = 33; global.trBekci.enabled = true;
+  var kod = global.tjsamalg_90ecb3e24ec0544947ad623805ca50d9029f6c58;
+  if (typeof(kod) === "Object")
+  {
+   var sinif = "class TrHfLayer extends Layer\n{\n"
+    // trKok: arka planı tüm ekranı kaplayan ana katman. trCocuk/trYer: c ortalı, L sola, R sağa yaslı, s enine uzatılır, y oyunun kendi dağıtması
+    + " var trKok = false, trCocuk = 'c', trYer;\n"
+    + " function TrHfLayer() { super.Layer(...); }\n"
+    + " function Layer() { super.Layer(...); }\n"
+    + " property trGenisMi { getter { return this.window.wideScreen && global.wideFactor > 1; } }\n"
+    + " property trIc { getter { var p = this.parent; return this.trGenisMi && p !== null && typeof(p.trKok) !== 'undefined'; } }\n"
+    // Fareye göre açılan menüler imlecin yanında çıksın
+    + " property cursorX\n {\n  getter { var x = super.cursorX; return this.trKok && this.trGenisMi ? x * this.cursorXScale / global.scaleFactor - global.originalResWidth * (global.wideFactor - 1) / 2 : x; }\n  setter(v) { super.cursorX = v; }\n }\n"
+    + " function updateBg(w, h, f = false)\n {\n"
+    + "  if (this.trKok || !this.trIc) return super.updateBg(w, h, f);\n"
+    + "  this.isbg = this.fullScreenBg = this.fixedbg = this.movingbg = this.bottomImage = false;\n"
+    + "  if (this.trYer === 's') this.stretch = true;\n"
+    + "  (global.Layer.setPos incontextof this)(this._originalLeft, this.originalTop);\n }\n"
+    + " function transformLeft(left, parent = this.parent)\n {\n"
+    + "  if (this.trKok && this.trGenisMi) return left * this.widthScale;\n"
+    + "  if (!this.trKok && parent === this.parent && this.trIc && parent.trKok)\n  {\n"
+    + "   var y = this.trYer === void ? parent.trCocuk : this.trYer, bos = global.originalResWidth * (global.wideFactor - 1);\n"
+    + "   if (y === 'c') return (left + bos / 2) * global.scaleFactor;\n"
+    + "   if (y === 'L') return left * global.scaleFactor;\n"
+    + "   if (y === 'R') return (left + bos) * global.scaleFactor;\n  }\n"
+    + "  return super.transformLeft(left, parent);\n }\n"
+    // Tam ekran sayfa resmi: resim ortada bozulmadan durur, yanlar kenar rengiyle dolar
+    + " function trSayfa(dosya)\n {\n  loadImages(dosya); setSizeToImageSize();\n  if (!this.trGenisMi) return;\n"
+    + "  var g = new global.TrHfLayer(this.window, this), k = global.wideFactor, w = 800 / k, h = 600 / k, x = (800 - w) / 2;\n"
+    + "  g.trKok = true; g.loadImages(dosya); g.setSizeToImageSize();\n"
+    + "  fillRect(0, 0, 800, 600, 0);\n"
+    + "  operateStretch(0, 0, x + 1, h, g, 0, 0, 1, 600, omOpaque, 255, stNearest);\n"
+    + "  operateStretch(x + w - 1, 0, x + 1, h, g, 799, 0, 1, 600, omOpaque, 255, stNearest);\n"
+    + "  operateStretch(x, 0, w, h, g, 0, 0, 800, 600, omOpaque, 255, stNearest);\n"
+    + "  invalidate g; setPos(0, 0);\n }\n"
+    // Arka planın altı görünsün (karakterler altta)
+    + " function trAlt(dosya)\n {\n  loadImages(dosya); setSizeToImageSize();\n  if (!this.trGenisMi) return;\n"
+    + "  var g = new global.TrHfLayer(this.window, this), h = 600 / global.wideFactor;\n"
+    + "  g.trKok = true; g.loadImages(dosya); g.setSizeToImageSize();\n  copyRect(0, 0, g, 0, 600 - h, 800, h);\n  invalidate g;\n }\n}\n";
+   var degis = function(kod, dosya, liste)
+   {
+    var s = kod[dosya];
+    if (typeof(s) !== "String") { global.Debug.message("Türkçe yama geniş ekran: yok " + dosya); return; }
+    for (var i = 0; i < liste.count; i += 3)
+    {
+     // [eski, yeni, kaç kez] (0: hepsi)
+     var p = 0, n = 0, q, c = "";
+     while ((q = s.indexOf(liste[i], p)) >= 0) { c += s.substring(p, q - p) + liste[i + 1]; p = q + liste[i].length; n++; }
+     if (n == 0 || (liste[i + 2] > 0 && n != liste[i + 2])) { global.Debug.message("Türkçe yama geniş ekran: uymadı " + dosya + " " + i / 3 + " " + n); continue; }
+     s = c + s.substring(p);
+    }
+    kod[dosya] = s;
+   };
+   var L = ["new global.Layer(", "new global.TrHfLayer(", 0], K = "extends Layer\n", KY = "extends TrHfLayer\n";
+   degis(kod, "hfchiplayer.tjs", [L[0], L[1], 0, "class ChipLayer extends Layer\n", sinif + "class ChipLayer extends TrHfLayer\n", 1]);
+   degis(kod, "hanafudalayer.tjs", L);
+   degis(kod, "hficonlayer.tjs", L);
+   degis(kod, "hfmessagelayer.tjs", L);
+   degis(kod, "hanafudacontinueplugin.tjs", L);
+   degis(kod, "hfparticlelayer.tjs", [L[0], L[1], 0,
+    "\t\tthis.imgs\t= imgs;\n\t\tvar layer = new", "\t\tthis.imgs\t= imgs; this.trYer = flip ? 'R' : 'L';\n\t\tvar layer = new", 1,
+    "layers[i] = new global.TrHfLayer(win, par);\n", "layers[i] = new global.TrHfLayer(win, par);\n\t\t\t\tlayers[i].trYer = flip ? 'R' : 'L';\n", 1,
+    "\t\tvar st = \"hf_char-\"+moji;\n", "\t\tvar trB = \"IİÇĞÖŞÜ\".indexOf(moji); if (trB >= 0) moji = \"ıiçğöşü\"[trB]; if (moji == \" \") moji = \"bosluk\";\n\t\tvar st = \"hf_char-\"+moji.toLowerCase();\n", 1]);
+
+   degis(kod, "hfmenulayer.tjs", [L[0], L[1], 0,
+    "\t\tabsolute\t+= 1;\t//\t設定メニューより前に位置させる\n\t}\n\n\t//\tメニュー作成\n", "\t\tabsolute\t+= 1; this.trKok = true;\n\t}\n\n", 1,
+    "\t\tloadImages(storages[curmode]);\n\t\tsetSizeToImageSize();\n", "\t\ttrSayfa(storages[curmode]);\n", 1,
+    "\t\tloadImages(storages[mode]);\n", "\t\ttrSayfa(storages[mode]);\n", 1,
+    "\t\tloadImages(\"hf_rule背景\");\n\t\tsetSizeToImageSize();\n", "\t\tthis.trKok = true; trSayfa(\"hf_rule背景\");\n", 1]);
+   degis(kod, "hanafudatitleplugin.tjs", ["class HanafudaTitleLayer " + K, "class HanafudaTitleLayer " + KY, 1, L[0], L[1], 0,
+    "\t\tthis.plugin\t= plugin;\n\t\tsuper.Layer(...);\n", "\t\tthis.plugin\t= plugin;\n\t\tsuper.Layer(...); this.trKok = true;\n", 1,
+    "\t\tloadImages(bgimage[tf.hanafuda_storyclear ? 1 : 0]);\n\t\tsetSizeToImageSize();\n", "\t\ttrAlt(bgimage[tf.hanafuda_storyclear ? 1 : 0]);\n", 1,
+    "\t\t\t\t.name\t= bd[0];\n", "\t\t\t\t.name\t= bd[0]; .trYer = 'y';\n\t\t\t\t.setPos(bd[1], bd[2]);\n", 1,
+    "\t\t\t\t\t.loadImages(tigerdata[0]);\n", "\t\t\t\t\t.trYer = 'y'; .loadImages(tigerdata[0]);\n", 1,
+    "\t\t\t.loadImages(titledata[0]);\n", "\t\t\t.trYer = 'y'; .loadImages(titledata[0]);\n", 1]);
+   degis(kod, "hanafudaselectplugin.tjs", ["new .Layer(", L[1], 0, L[0], L[1], 0,
+    "\t\tloadImages(bgimage);\t//\t指定背景を読み込む\n", "\t\tthis.trKok = true; loadImages(bgimage);\n", 1,
+    "\t\t\t.loadImages(\"hf_psアンダー\");\n", "\t\t\t.trYer = 's'; .loadImages(\"hf_psアンダー\");\n", 1,
+    "\t\t\t\t\t\t.loadImages(\"hf_psコーナー\");\n", "\t\t\t\t\t\t.trYer = j ? 'R' : 'L'; .loadImages(\"hf_psコーナー\");\n", 1,
+    "\t\t\t\t\t\t.name\t= \"プレイヤー選択: 枠\";\n", "\t\t\t\t\t\t.name\t= \"プレイヤー選択: 枠\"; .trYer = j ? 's' : i ? 'L' : 'R';\n", 1,
+    "\t\t\t.loadImages(\"hf_psチーム名-\"+icondata[teamno][0]);\n", "\t\t\t.trYer = 'y'; .loadImages(\"hf_psチーム名-\"+icondata[teamno][0]);\n", 1,
+    "\t\t\t\t.loadImages(\"hf_ps名前-\"+charas[i]);\n", "\t\t\t\t.trYer = 'y'; .loadImages(\"hf_ps名前-\"+charas[i]);\n", 1,
+    "\t\t\t.loadImages(\"hf_ps立ち絵-\"+icondata[teamno][0]);\n", "\t\t\t.trYer = no ? 'R' : 'L'; .loadImages(\"hf_ps立ち絵-\"+icondata[teamno][0]);\n", 1]);
+   degis(kod, "hanafudaplugin.tjs", ["class HanafudaBaseLayer " + K, "class HanafudaBaseLayer " + KY, 1,
+    "\t\t//\t場\n\t\tsuper.Layer(...);\n", "\t\t//\t場\n\t\tsuper.Layer(...); this.trKok = true;\n", 1,
+    "new global.Layer(window, this)", "new global.TrHfLayer(window, this)", 0,
+    "\t\t\t.setSize(width, height);\n", "\t\t\t.trYer = 's'; .setSize(width, height);\n", 0,
+    "\t\t\t\t.setSize(width, 186);\n", "\t\t\t\t.trYer = 's'; .setSize(width, 186);\n", 1]);
+   // Illya'nın Şatosu: 800x600 oyun alanı bozulmadan ve altı kesilmeden ortada durur, yanlar siyahtır
+   var sinifIr = "class TrIrLayer extends Layer\n{\n"
+    + " var trOrta = false;\n"
+    + " function TrIrLayer() { super.Layer(...); }\n"
+    + " function Layer() { super.Layer(...); }\n"
+    + " property trGenisMi { getter { return this.window.wideScreen && global.wideFactor > 1; } }\n"
+    + " property cursorXScale { getter { return this.trGenisMi ? global.scaleFactor : super.cursorXScale; } }\n"
+    + " function updateBg(w, h, f = false)\n {\n"
+    + "  if (!this.trGenisMi) return super.updateBg(w, h, f);\n"
+    + "  this.isbg = this.fullScreenBg = this.fixedbg = this.movingbg = this.bottomImage = false;\n"
+    + "  (global.Layer.setPos incontextof this)(this._originalLeft, this.originalTop);\n }\n"
+    + " function transformLeft(left, parent = this.parent)\n {\n"
+    + "  if (!this.trGenisMi) return super.transformLeft(left, parent);\n"
+    + "  if (this.trOrta && parent === this.parent) left += global.originalResWidth * (global.wideFactor - 1) / 2;\n"
+    + "  return left * global.scaleFactor;\n }\n}\n";
+   degis(kod, "iriya.tjs", ["class CSpriteLayer " + K, sinifIr + "class CSpriteLayer extends TrIrLayer\n", 1, "class CIriyaLayer " + K, "class CIriyaLayer extends TrIrLayer\n", 1,
+    "\t\tsuper.Layer( window, parent );\n", "\t\tif (window.wideScreen && global.wideFactor > 1)\n\t\t{\n\t\t\tthis.trArka = new global.Layer(window, parent);\n\t\t\tthis.trArka.setSize(800, 600); this.trArka.fillRect(0, 0, 800, 600, 0xFF000000); this.trArka.visible = true;\n\t\t}\n\t\tsuper.Layer( window, parent ); this.trOrta = true;\n", 1,
+    "\tvar scene;\t\t\t// シーンオブジェクト\n", "\tvar scene, trArka;\n", 1,
+    "\t\tinvalidate scene if( CheckValid(scene) );\n\t\tsuper.finalize( ... );\n", "\t\tinvalidate scene if( CheckValid(scene) );\n\t\tif (this.trArka !== void) invalidate this.trArka;\n\t\tsuper.finalize( ... );\n", 1]);
+   // Başlıkta "Harekat" ve TM yazıları adın üstüne binmesin
+   degis(kod, "ir_title.tjs", ["IR_TITLE_LOGO_SUB_PRN_X\t\t=56;", "IR_TITLE_LOGO_SUB_PRN_X\t\t=20;", 1, "IR_TITLE_LOGO_TM_PRN_X\t\t=600;", "IR_TITLE_LOGO_TM_PRN_X\t\t=714;", 1,
+    "logo.setPos( CalcCenterPosX(parLayer, logo), ", "logo.setPos( CalcCenterPosX(parLayer, logo) + 60, ", 1]);
+   // Müzik ve sahne menüleri: arka plan ekranı doldurur, çerçeve ve düğmeler ortada bozulmadan durur
+   var sinifMn = "class TrMenuLayer extends ExtendMenuLayer\n{\n"
+    + " var trOrta = false, trArka;\n"
+    + " function TrMenuLayer() { super.ExtendMenuLayer(...); }\n"
+    + " function ExtendMenuLayer() { super.ExtendMenuLayer(...); }\n"
+    + " function finalize() { if (this.trArka !== void) invalidate this.trArka; super.finalize(...); }\n"
+    + " property cursorXScale { getter { return this.trOrta ? global.scaleFactor : super.cursorXScale; } }\n"
+    + " property opacity { getter { return super.opacity; } setter(v) { super.opacity = v; if (this.trArka !== void) this.trArka.opacity = v; } }\n"
+    + " property visible { getter { return super.visible; } setter(v) { super.visible = v; if (this.trArka !== void) this.trArka.visible = v; } }\n"
+    + " function updateBg(w, h, f = false)\n {\n"
+    + "  if (!this.trOrta) return super.updateBg(w, h, f);\n"
+    + "  this.isbg = this.fullScreenBg = this.fixedbg = this.movingbg = this.bottomImage = false;\n"
+    + "  (global.Layer.setPos incontextof this)(this._originalLeft, this.originalTop);\n }\n"
+    + " function transformLeft(left, parent = this.parent)\n {\n"
+    + "  if (!this.trOrta) return super.transformLeft(left, parent);\n"
+    + "  if (parent === this.parent) left += global.originalResWidth * (global.wideFactor - 1) / 2;\n"
+    + "  return left * global.scaleFactor;\n }\n"
+    + " function trCerceve(dosya, genis)\n {\n"
+    + "  if (!this.window.wideScreen || global.wideFactor <= 1 || !isExistentImage(genis)) return loadImages(dosya);\n"
+    + "  this.trOrta = true;\n"
+    + "  this.trArka = new global.Layer(this.window, this.parent);\n"
+    + "  this.trArka.loadImages('tl_bg'); this.trArka.setSizeToImageSize(); this.trArka.setPos(0, 0);\n"
+    + "  this.trArka.absolute = this.absolute; this.absolute = this.absolute + 1;\n"
+    + "  this.trArka.opacity = this.opacity; this.trArka.visible = this.visible;\n"
+    + "  loadImages(genis);\n }\n}\n";
+   degis(kod, "musicmenulayer.tjs", ["class MusicMenuLayer extends ExtendMenuLayer\n", sinifMn + "class MusicMenuLayer extends TrMenuLayer\n", 1, "\t\tloadImages(\"music_bg\");\n", "\t\ttrCerceve(\"music_bg\", \"music_bg_genis\");\n", 1]);
+   degis(kod, "sceneplaymenulayer.tjs", ["class ScenePlayMenuLayer extends ExtendMenuLayer\n", sinifMn + "class ScenePlayMenuLayer extends TrMenuLayer\n", 1, "\t\tloadImages(\"rp_回想bg\");\n", "\t\ttrCerceve(\"rp_回想bg\", \"rp_bg_genis\");\n", 1]);
+   degis(kod, "wallpapermenulayer.tjs", ["\t\tloadImages(bgimage);\n", "\t\tloadImages(win.wideScreen && isExistentImage(\"wp_bg_genis\") ? \"wp_bg_genis\" : bgimage); setSizeToImageSize();\n", 1]);
+   // Gün başlığındaki siyah şeritler ve haritadaki üst şerit ekranın iki kenarına kadar uzanır
+   degis(kod, "mapmenumanager.tjs", ["\t\t\tif(res.count > 0)\n\t\t\t{\n", "\t\t\tif(res.count > 0)\n\t\t\t{\n\t\t\t\t.stretch = true;\n", 1, "\t\t\t.name\t= name;\n\t\t\t.loadImages(storage);\n", "\t\t\t.name\t= name; if (storage == \"mp_namebase\") .stretch = true;\n\t\t\t.loadImages(storage);\n", 1]);
+   // Galeri: sayfa zemini tam genişlikte çizilir, pano sağ kenara kadar uzanır
+   degis(kod, "gallerymenulayer.tjs", ["\t\twith (maskLayer = new global.Layer(win, this)) {\n\t\t\t.loadImages(bgImage);\n", "\t\tvar trGenis = win.wideScreen && global.wideFactor > 1 && isExistentImage(\"gallery_bg\"+tail+\"_genis\");\n\t\twith (maskLayer = new global.Layer(win, this)) {\n\t\t\t.isbg = .fullScreenBg = .fixedbg = .movingbg = false;\n\t\t\t.loadImages(trGenis ? \"gallery_bg\"+tail+\"_genis\" : bgImage);\n", 1, "addMaskOverlay(maskLayer, \"gallery_bg\"+tail,,,false);", "if (!trGenis) addMaskOverlay(maskLayer, \"gallery_bg\"+tail,,,false);", 1, ".copyRect(0, 0, this, l, t, tw, th);", ".copyRect(0, 0, trGenis ? maskLayer : this, l, t, tw, th);", 1, "new global.ExButtonLayer(win, maskLayer, dbd[0], dbd[1], dbd[2],", "new global.ExButtonLayer(win, maskLayer, dbd[0], dbd[1] + (trGenis ? int(global.originalResWidth * (global.wideFactor - 1)) + 1 : 0), dbd[2],", 1]);
+   // Hanafuda jeneriği: başlık kartı sağ kenara yaslanır
+   degis(kod, "override.tjs", ["\t\t\t\t//\t単色表示\n", "\t\t\t\tif (window.wideScreen && typeof elm.storage == \"String\" && elm.storage.substr(0, 10) == \"hf_srtitle\") left += int(166 * (1 - 1 / global.wideFactor) + 0.5);\n\t\t\t\t//\t単色表示\n", 1]);
+   // Galeri başlığı sayfa zemininin üstüne çizilir (altında kalıp görünmüyordu)
+   degis(kod, "gallerymenulayer.tjs", ["\t\t\toperateRect(15, 15, layer,", "\t\t\tmaskLayer.operateRect(15, 15, layer,", 1, "\t\t\toperateRect(250, 36, layer,", "\t\t\tmaskLayer.operateRect(250, 36, layer,", 1]);
+   // Hanafuda hikâyesi: üst ve alttaki siyah şerit ekranın iki kenarına kadar uzanır
+   degis(kod, "hanafudaplugin.tjs", ["\t\t\tlayer.loadImages(\"hf_黒枠\");\n", "\t\t\tlayer.stretch = true; layer.loadImages(\"hf_黒枠\");\n", 1]);
+   // Duvar kağıtları: resmin tamamı görünür, 4:3 resimlerin yanları aynı resmin bulanık haliyle dolar
+   degis(kod, "galleryimagelayer.tjs", ["\tfunction show(fname, time=defaulttime, mode)\n\t{\n", "\tfunction trSigdir(l)\n\t{\n"
+    + "\t\tif (!wallpapermode || !kag.wideScreen || global.wideFactor <= 1) return;\n"
+    + "\t\tvar r = new global.Layer(window, parent); r.isMask = true; r.isbg = false; r.horizontalAlignment = 0;\n"
+    + "\t\tr.loadImages(guest_extension + storage); r.setSizeToImageSize();\n"
+    + "\t\tvar w = r.imageWidth, h = r.imageHeight, k = global.wideFactor, en = w / k, boy = 600 / k;\n"
+    + "\t\tl.setImageSize(800, 600); l.setSize(800, 600); l.setImagePos(0, 0);\n"
+    + "\t\tif (en < 798)\n\t\t{\n"
+    + "\t\t\tl.operateStretch(0, 0, 800, 600, r, 0, 0, w, h, omOpaque, 255, stFastLinear);\n"
+    + "\t\t\tl.doBoxBlur(16, 16); l.doBoxBlur(16, 16);\n"
+    + "\t\t\tl.colorRect(0, 0, 800, 600, 0x000000, 110);\n\t\t}\n"
+    + "\t\tif (en > 800) { boy *= 800 / en; en = 800; }\n"
+    + "\t\tl.operateStretch(en < 798 ? (800 - en) / 2 : 0, 0, en < 798 ? en : 800, boy, r, 0, 0, w, h, omOpaque, 255, stLinear);\n"
+    + "\t\tinvalidate r;\n\t}\n\n\tfunction show(fname, time=defaulttime, mode)\n\t{\n", 1,
+    "\t\t\t.imageLeft\t= 0;\n\t\t\t.imageTop\t= 0;\n", "\t\t\t.imageLeft\t= 0;\n\t\t\t.imageTop\t= 0;\n\t\t\ttrSigdir(layers[curlayer]);\n", 1,
+    "\t\twith(layers[cur])\n\t\t{\n", "\t\ttrSigdir(layers[nl]);\n\t\twith(layers[cur])\n\t\t{\n", 1,
+    // Kayan resim durunca zamanlayıcı kendi olayı içinde silinip oyunu çökertiyordu
+    "\t\t\tif(stop==2)\n\t\t\t\trelease(timer);\n", "\t\t\tif(stop==2)\n\t\t\t\ttimer.enabled = false;\n", 1]);
+   // Duvar kağıdı küçük resimleri geniş ekranda ortalanır ve kenardan kenara dizilir; fare ve isim kartı da doğru resme denk gelir
+   degis(kod, "wallpaperthumbnailslayer.tjs", ["super.VerticalShrinkLayer(win, par, win.scWidth, ThumbnailDispHeight, win.scHeight\\2);\n", "this.trK = win.wideScreen ? global.wideFactor : 1;\n\t\tsuper.VerticalShrinkLayer(win, par, int(win.scWidth * trK), ThumbnailDispHeight, win.scHeight\\2);\n\t\thorizontalAlignment = 0; left = 0;\n\t\tThumbnailDefaultPosition -= int(400 * (trK - 1));\n", 1,
+    "\tvar thumbnails;\n", "\tvar thumbnails, trK = 1;\n", 1,
+    "\t\tmaskLayer.loadImages(maskimage);\n\t\tmaskLayer.setSizeToImageSize();\n", "\t\tmaskLayer.loadImages(maskimage);\n\t\tif (trK > 1)\n\t\t{\n\t\t\tvar m = new global.Layer(win, this); m.loadImages(maskimage);\n\t\t\tmaskLayer.setImageSize(width, m.imageHeight);\n\t\t\tmaskLayer.stretchCopy(0, 0, width, m.imageHeight, m, 0, 0, m.imageWidth, m.imageHeight, stLinear);\n\t\t\tinvalidate m;\n\t\t}\n\t\tmaskLayer.setSizeToImageSize();\n", 1,
+    "\tfunction checkPosition(x, y)\n\t{\n", "\tfunction checkPosition(x, y)\n\t{\n\t\tx *= trK;\n", 1,
+    "baseleft-(movevariation-lastmovevariation),", "baseleft-(movevariation-lastmovevariation)/trK,", 1]);
+   degis(kod, "wallpapermenulayer.tjs", ["namecard.setBasePosition(l+thumbnails.left-whisker,", "namecard.horizontalAlignment = 0; namecard.setBasePosition((l+thumbnails.left-whisker)/thumbnails.trK,", 1]);
+   // Hikâyede ekranı boydan boya kaplayan görseller geniş ekranda yanlardan açık kalmasın: arka plan gibi büyütülür
+   var trTam = ["010_水面下部", "025_ビルc", "026_fd03a", "026_fd03b", "039_vアチャ", "046_atred04", "046_atred06", "047_treeleft", "047_treeright", "054_02セイバーupr", "057_草a", "057_草b", "057_草c", "063_血c", "063_血c_mono", "071_white", "071_white2", "079_アンリ壁画a", "079_アンリ壁画b", "081_汎用バゼットw1000_a", "099_ミミックday1", "099_ミミックday2", "099_ミミックday3", "099_ミミックday4", "103_階段フルc", "111_fd07a1", "111_fd07a2", "111_fd07b1", "111_fd07b2", "116_姉妹中華", "117_箱裏", "118_ゴバッチネンbase", "131_テーブル", "138_プールサイド", "145_フラガ01"];
+   // Altın kapılar (fusuma) geniş ekranda aralık bırakmadan kapanır
+   degis(kod, "fusumaplugin.tjs", ["\t\t\t\t\t.loadImages(st[i]);\n", "\t\t\t\t\t.stretch = true; .loadImages(st[i]);\n", 0]);
+   // Yukarıdan aşağı kayan ikisi hareket boyunca zıplamasın
+   // Oyun bu resimleri dosya yolundan "arka plan" diye tanıyordu; HD paket PNG olunca yol değişti ve geniş ekranda yanlarda boşluk kaldı. Adıyla tanıtılır
+   var trArka = "01ステンドグラス_1|01ステンドグラス_6|01月夜d|01月夜e|01空・雨(夜)|01空・青空|01縦切りc|02横切り|02汎用セイバー01右|02汎用セイバー01右(決戦)_c|02汎用セイバー01右(決戦)_e|02汎用セイバー01右(聖剣)_d|02汎用セイバー01右_c|02汎用セイバー01右_d|02汎用セイバー01右_e|02汎用セイバー01右b|02汎用セイバー01右b_d|03夕立ち後の空|03汎用セイバー02(fd)_a|03汎用セイバー02(fd)_b|03汎用セイバー02(fd)_b2|03汎用セイバー02(決戦)_g|03汎用セイバー02_d|03汎用セイバー02_e|03汎用セイバー02_f|03汎用セイバー02_h|03火災あと曇り|03連撃b|05暴撃|05暴撃b|05暴撃c|05黄金の草原|05黄金の草原b|06汎用ランサー01e(赤)|06火花b|06青空03|07衝撃|08魔力回路|08魔力回路(4本)|08魔力回路(8本)|08魔力回路b|08魔力回路e|09魔術・キャンセル|09魔術・召還b|09魔術・解呪|10ダメージ|10ダメージ(血)|10ダメージ(血)c|10ダメージ(血)d|10ダメージc|10剣の丘|10破壊される塀|11悪意c|11汎用バーサーカー04|12汎用バーサーカー06|12葛木の過去02|12葛木の過去02(血無)|13月を目指す階段01c|13汎用ライダー01|13汎用ライダー01mono|14月を目指す階段02c|15汎用小次郎01|15病室|16アンリマユ|16アンリマユe|16フラガラック(オブジェクトb)|16フラガラックa|16フラガラックb|16フラガラックc|16汎用小次郎02|17死の呪詛(呪)|17死の呪詛・全画面c|17死の呪詛・全画面d(呪)|18アヴェスタ発動a|18アヴェスタ発動a(ブラー)|18アヴェスタ発動b|18アヴェスタ発動b(ブラー)|18アヴェスタ発動c(ブラー)|18アヴェスタ発動d|18アヴェスタ発動d(ブラー)|20アーチャー・戦場跡|21イリア回想・冬の森|22イヤリング|23スライドパズル|23スライドパズルb|23士郎令呪発動|24汎用葛木01|24汎用葛木01b|25若き日の葛木|26若き日のメディア|27＠単a2|27＠単c|27＠単d|27＠単d2|28＠複a|28＠複b|29空虚螺旋|30光の逆風|30光の逆風b|30光の逆風c|30光の逆風d|30吹き飛ぶ腹|31絡めとられるカリバー|32形の無い島・石像b|33アヴァロン|34カレン悪魔憑き|35アンリマユ荒野に一輪白い花|35希望|36凛の魔術講座|36凛の魔術講座b|36凛の魔術講座c|36凛の魔術講座d|36凛の魔術講座e|38聖骸布|39巨人を両断1a|43セイバー切り＠a|43セイバー切り＠a(エフェクト)|43セイバー切り＠a(エフェクトb)|43セイバー切り＠a(エフェクト無し)|43セイバー切り＠b|43セイバー切り＠b(エフェクト無し)|43セイバー切り＠c|44＠残骸(少)|44＠残骸ネガ(無)|45砕かれる＠|45砕かれる＠b|46＠化するアヴェンジャー01|46＠化するアヴェンジャー02|46＠化するアヴェンジャー03|46＠化するアヴェンジャー04|47怪談_蝋燭a|47怪談_蝋燭b|47怪談_蝋燭c|47＠に変じたアヴェンジャー|49カレン聖骸布による捕縛(オブジェクト1)|49カレン聖骸布による捕縛(オブジェクト2)|49カレン聖骸布による捕縛(オブジェクト3)|49カレン聖骸布による捕縛(オブジェクト4)|50海面に立つ犬|50海面に立つ犬b|53バゼット過去回想_野営02|54昔の桜|56カレン過去回想03神の家|58アンリ池|61ランサー過去回想04英雄の黄昏|62バゼット過去回想_野営|65ランサーvsバゼット00|65ランサーvsバゼット10|66edパズルとイヤリング|67血溜まり|68edイメージ02・窓辺|71キャスター過去回想_浜辺|71ルールブレイカー|74暗闇に開く扉|77真紅深山町|77紅山w1200|78バゼット令呪|a01エクスカリバー|a02光|a05b|a05s|a06|a11(fd)|a11(fd)b|a16d_1|a16d_2|a17|a20|a20b|a21|a21saber|a22|a29(fd)_背景のみ(湯気少)|a29(fd)d|a29(fd)e|a33|a40c|a40e|a40mono|a43b|b03ゲイボルク2|b04グングニル|b13|b15_@a|b15_@b|b16|b20(fd)|b21(カレイド内面世界)a|b21(カレイド内面世界)b|b21(カレイド内面世界)d|bad_end|bh02|bh03(fd)|bh03(fd)b|bh03(fd)ブラー|bh04(fd)a_a|bh04(fd)a_b|bh04(fd)a_c|bh04(fd)a_d|bh04(fd)a_e|bh04(fd)a_f|bh04(fd)a_g|bh04(fd)a_h|bh04(fd)a_i|bh04(fd)a_j|bh04(fd)a_k|bh04(fd)a_l|bh04(fd)b_a|bh04(fd)b_b|bh04(fd)b_c|bh04(fd)b_d|bh04(fd)b_e|bh04(fd)b_f|bh04(fd)b_g|bh04(fd)b_h|bh04(fd)c_a|bh04(fd)c_b|bh04(fd)c_c|bh04(fd)c_d|bh04(fd)c_f|bh04(fd)d_a|bh04(fd)d_b|bh04(fd)d_c|bh04(fd)d_d|bh04(fd)d_e|bh04(fd)d_f|bh04(fd)d_g|bh06(fd)a|bh06(fd)b|bh06(fd)c|bh07(fd)a|bh07(fd)b|bh08|bh09|bh09b|c06一斉掃射(ギル)|c07|c32|ch02|ch04|ch06|ch07(fd)ライダー＆桜|ch07(fd)桜アップ|ch09(fd)|d02鎖による捕縛-夜|d03ベルレフォーン|d04ライダーダガー|d04ライダーダガー(4鎖)|d04ライダーダガー(補足素材2)|dead_end|ed_パズルh360|exit_end|f01旋風|f02連続攻撃|fd01激しい弾き|fd03(被弾直前a)|fd03(被弾直前b)|fd04(撃)|fd04b|fd05|fd05(bg)|fd05(白)|fd05(赤)|fd05ex|fd05ex_b|fd06(a煙)|fd06(a煙・最前)|fd06(bセイバー)|fd06(b煙・最前)|fd06(b煙・最奧)|fd06(b瓦礫奧)|fd06(b瓦礫最前)|fd06(b背景)|fd06(cd煙・最前)|fd06(cアーチャー)|fd06(火の粉)|fd06(火の粉・近)|fd06a|fd06b|fd06c|fd06d|fd06e|fd06f|fd10|fd10c|fd10c_ts|fd10射出|fd11b|fd11b(表情無し)|fd11c|fd11f|fd13|fd13b|fd13背景|fd14a|fd14a2|fd14b2|fd14b3|fd14h300|fd14w1200|fd16(背景)|fd16ex_サッカー寸劇|fd16ex_サッカー寸劇a|fd16ex_サッカー寸劇b|fd16ex_サッカー寸劇c|fd16ex_サッカー寸劇c2|fd17_u1|fd17a|fd17b|fd17c|fd17d|fd17e|fd17f|fd17f(エフェクト多)|fd18|fd18(箱)b|fd18b|fd19|fd19(背景)|fd19b|fd19c|fd19d|fd19e|fd19f|fd20|fd20b|fd22|fd22b|fd22c|fd22d|fd25(背景のみ)|fd25_01a|fd25_01a(アーチャー)|fd25_01a(アーチャーとギルa)|fd25_01a(アーチャーとギルb)|fd25_01a(タバコ)|fd25_01b|fd25_01c|fd25_01d|fd25_01e|fd25_01g|fd25_01h|fd25_01i|fd25_01j|fd25_01k|fd25_01l|fd25_01m|fd25_01n|fd25_02b|fd25_03|fd25_ts|fd25_ts2|fd26|fd26_b|fd26b|fd26c|fd26d|fd26e|fd26f|fd27|fd27b|fd27c|fd27d|fd27d(頬)|fd27e|fd27f|fd27g|fd27h|fd27i|fd27j|fd27k|fd27l|fd28|fd28b|fd28c|fd28d|fd28e|fd29|fd29b(多)|fd30|fd30(背景)|fd30(背景・階段無し)|fd30_up01|fd31|fd32_up01|fd32_up02|fd32_up03|fd33(06斉射)|fd33(07各個撃破b)|fd33(09特大魔術)|fd33(09特大魔術b)|fd33_up01|fd33_up02|fd33_w400a|fd33_w400b|fd33_ガイドa|fd33_ガイドc|fd33_斉射a|fd33_背景|fd33_赤キャス|fd33_魔奥上|fd33_魔奥下|fd33_魔手前上|fd33_魔手前下|fd33b_大魔スパークa|fd33b_大魔スパークd|fd33b_大魔奥|fd33b_青大キャス|fd34(01統合)|fd34_@手前a|fd34_@手前b|fd34_ef01|fd34_up01|fd34_up02|fd34_up03|fd34_up04|fd34_up05|fd34_upライダー|fd34_up桜|fd34_込背景|fd35_h1200b|fd35_w1200|fd35_w1400|fd35_瓦礫a|fd35_瓦礫b|fd35a(ブラー)|fd35b(ブラー)|fd35c(ブラー)|fd36|fd36_反魂|fd36_右@|fd36b|fd36b_w1300|fd36c|fd36c(ブラー)|fd36d(オブジェクト)|fd37_@a|fd37_@b|fd37_eq01|fd37_eq02|fd37_h1000|fd37_ギルa|fd37_乖離起動|fd37_炎a|fd37_背景a|fd37_背景b|fd37a(@あり)|fd37a(@なし)|fd37a(オブジェクト火の粉a)|fd37a(オブジェクト火の粉b)|fd37b(オブジェクト火の粉c)|fd38(フレア、ワッカあり)|fd38(フレア、ワッカあり・明)|fd38(フレアあり)|fd38_back01|fd38_u1600|fd38_u350(フレア、ワッカあり・明)|fd38_up04|fd38_up05|fd38b(フレアあり)|fd39|fd39(オブジェクト02・屋上)|fd39(オブジェクト03・ビル群手前)|fd39(オブジェクト05・ビル群中)|fd39(オブジェクト06・ビル群奧)|fd39(オブジェクト07・ゲイボルク)|fd39(背景)|fd39(背景2)|fd39_fordash|fd39_階段リバース|fd40_01|fd40_02|fd40_03(雨)|fd40_03b|fd40_04|fd40_05|fd43|fd43(1_背景)|fd43(3_セイバー)|fd43(4_フレアb)|fd43(5_フレアa)|fd43_nof|fgdrinn02a|fgdrinn03a|fgdrinn05a|fgdrinn06a|fgdrinn07a|fgdrinn08a|fgdrinn09a|fgdsaber01a|fgdsaber02a|fgdsaber03a|fgdsaber04a|fgdsaber05a|fgtext01|fgtext02|fgtext03|fgtext04|fgtext05|fgtext06|fgtext07|fgtext08|fgさつき01a|fgほたる_01|fgほたる_02|fgほたる_03|fgほたる_04|fgほたる_05|fgほたる_06|fgイラネ|fgイリガー01a|fgイリガー02a|fgイリガー03a|fgイリガー03b|fgイリヤ01a|fgゲットマネー号_01|fgゲットマネー号_02|fgゲットマネー号_03|fgゲットマネー号_04|fgゲットマネー号_05|fgゲットマネー号_06|fgゲットマネー号_07|fgサクラ01a|fgサクラ02a|fgサクラ03a|fgサクラ04a|fgサクラ05a|fgサクラ06a|fgタイガ01a|fgタワー_01|fgタワー_02|fgタワー_03|fgタワー_04|fgタワー_05|fgタワー_06|fgヘリ_01|fgヘリ_02|fgヘリ_03|fgヘリ_04|fgヘリ_05|fgヘリ_06|fgリン02a|fgリン03a|fgレン01a|fg丘_01|fg同衾_01|fg感動_01|fg感動_02|fg晩餐_01|fg晩餐_02|fg晩餐_03|fg晩餐_04|fg桜_01|fg桜_02|fg琥珀01a|fg翡翠01a|fg露天_02|fg露天_03|fg露天_04|fk002マンション外観a|fk003ドアa|fk004ポスト|fk005部屋a|fk006マンション内装a|fk007ブラインドa|fk008廊下a|fk009廊下b|fk010マンション外観b|fk012ボタンa|fk013エレベーターa|fk014マンション内装b|fk015エレベーターb|fk016台詞a|fk017ボタンb|fk018マンション外観c|fk019ブラインドb|fk020部屋b|fk021テレビ画面|fk022ドアb|fk023ドアc|fk025台詞b|fk027マンション内装c|fk029台詞d|fk030マンション内装d|fk031廊下c|fk032赤a|fk033絶叫|hf_taitle夜|hf_アインツベルン談話室|hf_冬木大橋袂の公園1|hf_地下大空洞全景|hf_小次郎イベント02|hf_小次郎イベント03|hf_星神イベント01|hf_星神イベント02|hf_星神イベント03|hf_星神イベント04|hf_柳洞寺_裏山広場|hf_柳洞寺の森|hf_無限の道場|hf_間桐邸居間|i02アイアス(4枚)|iblack-(月明)|iお堂通路(秋)|iお堂通路(秋)-(朝)|iお堂通路(秋)-(深夜)|iアインツベルン談話室|iアインツベルン談話室-(夜)|iアインツベルン談話室-(深夜)|iアインツロビー(fd)-(紫)|iアインツロビー-(アンバー)|iアインツロビー-(夕2)|iアインツ洋館廊下-(深夜)|iアインツ洋館廊下-(薄明)|iアインツ監禁部屋(寝袋a)(入)-(深夜)|iアインツ監禁部屋(寝袋a)-(深夜)|iアインツ監禁部屋(寝袋b)(入)-(深夜)|iアインツ監禁部屋(寝袋b)-(深夜)|iイリヤの部屋|iカレンの部屋-(曇)|iバゼットの隠れ家_内部|iバゼットの隠れ家_内部(夢現)(血痕)-(白)|iファンシー-(アンバー)|i凛の寝室-(夜)|i凛の寝室-(曇)|i剣道場(09)-(夜)|i剣道場(一生なか)|i剣道場-(夕)|i剣道場02|i士郎部屋-(夜)|i士郎部屋-(深夜)|i士郎部屋開き|i学園会議室|i学園廊下|i学園階段|i廃虚内部-(月明)|i弓道場内|i教室|i教室-(夕2)|i新都_ショッピングモール|i柳洞寺_大部屋|i柳洞寺_大部屋-(深夜)|i柳洞寺_葛木部屋-(夜)|i柳洞寺_葛木部屋-(深夜)|i柳洞寺_調理場-(夕2)|i桜の部屋(桜)|i空港|i縁側(秋)-(夜)|i縁側(窓開)(秋)|i脱衣所-(夜)|i衛宮邸_セイバー部屋-(夜)|i衛宮邸_渡り廊下|i衛宮邸_渡り廊下-(夜)|i衛宮邸客間(凛)-(夜)|i衛宮邸居間|i衛宮邸居間(fd)-(深夜)|i衛宮邸廊下|i衛宮邸廊下-(夕2)|i衛宮邸廊下-(夜)|i衛宮邸廊下-(深夜)|i衛宮邸玄関(fd)-(夕)|i言峰教会中庭|i言峰教会礼拝堂|i言峰教会礼拝堂-(夜)|i言峰教会礼拝堂-(曇)|i言峰教会礼拝堂-(深夜)|i遠坂邸地下室(fd)-(曇)|i遠坂邸居間-(夜)|i間桐邸地下修練所-(緑)|i間桐邸居間-(曇3)|j01ぱんち|j03ガントe|j03ガントf|k02黒い槍|l01通常攻撃b|l02通常攻撃2|l02通常攻撃2b|l03変化|l_saber01b|last|m01タイガー竹刀|m02タイガーぱんちc|n03言峰退魔法陣|next01|next02|next03|next04|next05|next06|next07|next08|oアインツベルンの中庭-(曇)|oアインツベルンの中庭-(深夜)|oアインツ森内部(逆風b)-(夜)|oアインツ洋館-(夜)|oアインツ洋館-(曇)|oバゼットの隠れ家(妹)-(昼)|oバゼットの隠れ家(妹)-(深夜)|oバゼットの隠れ家(姉)|oバゼットの隠れ家(姉)-(深夜)|oビル屋上(@)-(深夜)|oビル屋上(fd)(階段)-(深夜)|oビル屋上(崩壊)-(深夜)|oビル屋上-(夜)|oビル屋上-(深夜)|oビル街(窓まばら)-(夜)|oビル街-(夕)|oビル街-(夜)|oビル街-(昼)|oビル街-(深夜)|o交差点(秋)-(夕)|o交差点(秋)-(夜)|o交差点(秋)-(昼)|o交差点-(深夜)|o冬木大橋袂の公園1(秋)-(夜)|o冬木大橋袂の公園1(秋)-(昼)|o冬木大橋袂の公園1(秋)-(深夜)|o冬木大橋袂の公園2(秋)-(昼)|o冬木市俯瞰(秋)-(昼)|o冬樹大橋の上(帰り)(闇)-(深夜)|o冬樹大橋の上(帰り)(＠近)-(深夜)|o冬樹大橋の上(帰り)(＠遠)-(深夜)|o冬樹大橋の上(行き)(光点)-(深夜)|o冬樹大橋の上(行き)-(昼)|o冬樹大橋の上(行き)-(深夜)|o冬樹大橋の上(行き)-(赤)|o凛の寝室h-(夜)|o凛の寝室h2-(夜)|o厩舎-(曇2)|o商店街の花屋-(昼)|o土蔵前(秋)-(朝)|o土蔵前(秋)-(深夜)|o地下大空洞全景(過去)-(夜)|o地下大空洞全景-(深夜)|o地下洞くつ通路(魔)-(蒼緑)|o境内(セ決戦)-(紅)|o境内(秋)-(昼)|o境内(秋)-(深夜)|o境内-(深夜)|o大火災跡-(夜)|o大空洞祭壇-(真紅)|o学園校庭(秋)-(夕)|o学園校庭-(昼)|o学園正門(秋)-(夕)|o学園正門-(昼)|o小さな公園(秋)-(夜)|o小さな公園(秋)-(昼)|o小さな公園-(曇)|o屋上-(昼)|o山門階段(アップ)(秋)-(夕2)|o山門階段(アップ)(秋)-(曇2)|o山門階段(アップ)(秋)-(深夜)|o山門階段(アップ)(雷)|o山門階段(遠景)(秋)(@)-(深夜)|o山門階段(遠景)(秋)-(曇2)|o山門階段(遠景)(秋)-(深夜)|o山門階段(遠景)(雷)|o山門階段(遠景)-(曇2)|o山門階段(遠景)-(深夜)|o庭(秋)-(夕)|o庭(秋)-(夜)|o庭(秋)-(昼)|o庭(秋)-(朝)|o庭(秋)-(深夜)|o庭(黒)-(曇)|o廃墟外観-(朝靄)|o廃墟外観-(深夜)|o弓道場前-(夕)|o弓道場前-(昼)|o形の無い島-(真紅)|o教会付近の街並(秋)-(夜)|o教会付近の街並-(曇)|o新都_釣り場(嵐)a-(曇2)|o新都_釣り場(嵐)b|o新都_釣り場(慎二居る)-(昼)|o新都_釣り場-(夕)|o新都_釣り場-(夜)|o新都_釣り場-(昼)|o新都_釣り場-(曇2)|o柳洞寺_裏(秋)-(夕)|o柳洞寺_裏(秋)-(昼)|o柳洞寺_裏山広場-(昼)|o柳洞寺の森(秋)|o柳洞寺の森(秋)-(夕2)|o柳洞寺の森(秋)-(深夜)|o校舎に続く道(秋)-(夕)|o校舎に続く道(秋)-(昼)|o校舎に続く道(秋)-(朝)|o校舎に続く道-(夕)|o校舎に続く道-(昼)|o桜ホラー背景-(真紅)|o森の広場-(夜)|o森の広場-(曇2)|o橋が見える川べり-(夜)|o橋が見える川べり-(昼)|o歩道橋(帰り)(秋)-(夕)|o歩道橋(帰り)(秋)-(昼)|o歩道橋(行き)(fd)-(夜)|o歩道橋(行き)-(夜)|o歩道橋(行き)-(昼)|o演劇01_農村01|o演劇02_農村02|o演劇03_都01|o演劇04_都02|o演劇05_磯|o演劇06_海上01a-(曇2)|o演劇06_海上01b-(曇2)|o演劇08_海上の鬼ヶ島-(曇2)|o演劇10_鬼ヶ島内部01-(真紅)|o衛宮邸付近の街並(秋)(@)-(夜)|o衛宮邸付近の街並(秋)-(夕)|o衛宮邸付近の街並(秋)-(夜)|o衛宮邸付近の街並(秋)-(深夜)|o衛宮邸外観(秋)-(夕)|o衛宮邸外観(秋)-(夜)|o衛宮邸外観(秋)-(深夜)|o言峰教会前(秋)(灯り無し)-(夜)|o言峰教会前(秋)(＠)-(夜)|o言峰教会前(秋)-(昼)|o言峰教会前-(夜)|o言峰教会前-(昼)|o遠坂神社(桜)-(昼)|o遠坂邸付近の街並(秋)-(夜)|o遠坂邸付近の街並(秋)-(昼)|o遠坂邸付近の街並(秋)-(深夜)|o遠坂邸外観(秋)-(夕)|o遠坂邸外観(秋)-(昼)|o遠坂邸外観(秋)-(深夜)|o遠坂邸外観-(昼)|o間桐邸外観(桜)-(夕)|o間桐邸外観(桜)-(昼)|o間桐邸外観(秋)-(昼)|o間桐邸外観(秋)-(深夜)|o駅前パーク(秋)-(夕)|o駅前パーク(秋)-(夜)|p01通常軌跡|q01エア|r01ジャブ|r01ジャブb|r01ストレート|r01ボディーブロウ|r01ボディーブロウb|r01ボディーブロウc|r02膝蹴り|r02膝蹴りb|r03フラガラック01|r03フラガラック02|r03フラガラック02b|re02宝石剣爆発|re03爆発イリヤ|re04_バゼットとランサー|re05_バゼット|re06_ランサー|re06_ランサーb|re07_ペルセウスvsメドゥーサa|re07_ペルセウスvsメドゥーサb|re07_ペルセウスvsメドゥーサc|re07b_ゴルゴン姉とメドゥーサ|re07c_メドゥーサ単体a|re07c_メドゥーサ単体c|re08_少女漫画一成|rinn02a|rinn02b|saber02a|saber02b|saber03b|sakura01a|sakura01b|sakura01d|sakura03a|t02アンリ乱舞|t02アンリ乱舞b|t03砕ける剣|t04無数に投擲された短剣a|t04無数に投擲された短剣b|t04無数に投擲された短剣c|u01聖骸布a|u01聖骸布b|v01リズ縦切り|v02リズ突き|v03リズ暴撃|w01桜版影爪|z未定006|z未定007|z未定009|いい背景|こぼれる血|ぬいぐるみ(後)|はてなa|はてなb|ぴんく逆風a|アンリフィルター_6b(最期の輝き)|オルガン01(光輪)|オルガン01_600|オルガン01_600(明)|オルガン02(光芒)|オルガン03|オルガン03(背景)|オルガン04|オルガン04up|オルガン05|オルガン06|カレイドステッキ|カレイドステッキ(あおり)|カレイドステッキ(マイルド)01a|カレイドステッキ(マイルド)01b|カレイドステッキ(マイルド)02|カレイドステッキ(マイルド)03|カレイドステッキ(マイルド)04|カレイドステッキ(リアル)01b|ガーンa|クイズ鬼不正解|クイズ鬼不正解_bg|クイズ鬼吹き出し|クイズ鬼正解|シネスコw1000|シネスコw1000a|シネスコw1000b|シネスコw400|シネスコw400a|シネスコw400b|シネスコwhite_d|シネスコwhite_u|シロウc|ステンドグラス_2up01|ステンドグラス_4up01|ステンドグラス_parts01|ステンドグラス_parts02|ダガー|バゼットじゃんけん|ブルマ光臨|ブロードカリバー01a|ブロードカリバー01b|ブロードカリバー02(衝撃波)|ブロードカリバー02a(光芒)|ブロードカリバー02c|ブロードカリバー03a|ブロードカリバー03b|ブロードカリバー03c|メドゥーサ怪物化|メドゥーサ怪物化b|ライダーのうねる髪(背景)|ライダーのうねる髪a|ライダーのうねる髪b|ライダー影絵1|ライダー影絵2|ライダー影絵3|ライダー影絵4|ライダー影絵5|ライダー影絵6|ライダー影絵6枠無|ライダー風呂|ライト|冒頭導入部分|凛メモ|劇場前|双子館妹long|双子館妹up|吹き出す血|宇宙|寸劇_セイバー01a(特殊_元気)|寸劇_セイバー01a(通常_右)|寸劇_セイバー01a(通常_左)|寸劇_セイバー02a(特殊_叫び)|寸劇_セイバー02a(通常_中央)|寸劇_セイバー02a(通常_右)|寸劇_セイバー02a(通常_左)|寸劇_セイバー03a(特殊_弱気)|寸劇_セイバー03a(通常_中央)|寸劇_セイバー03a(通常_右)|寸劇_セイバー03a(通常_左)|寸劇_セイバー04a(通常_中央)|寸劇_セイバー04a(通常_右)|寸劇_セイバー04a(通常_左)|寸劇_セイバー05a(通常_中央)|寸劇_セイバー05a(通常_右)|寸劇_セイバー05a(通常_左)|寸劇_セイバー06a(通常_中央)|寸劇_セイバー06a(通常_右)|寸劇_眼鏡少年01a(通常_中央)|寸劇_眼鏡少年01a(通常_右)|寸劇_絆創膏少年02a(通常_中央)|寸劇_絆創膏少年02a(通常_右)|寸劇_絆創膏少年02a(通常_左)|寸劇_絆創膏少年03a(特殊_弱気)|寸劇_絆創膏少年03a(通常_中央)|寸劇_絆創膏少年03a(通常_左)|寸劇_絆創膏少年04a(通常_中央)|寸劇_絆創膏少年04a(通常_右)|寸劇_絆創膏少年04a(通常_左)|寸劇_茶髪少年01a(通常_中央)|寸劇_茶髪少年01a(通常_右)|寸劇_茶髪少年01a(通常_左)|怒a|戦闘汎用アンリa|戦闘汎用アンリb|戦闘汎用アンリb(砂目)|戦闘汎用アンリc(砂目)|携帯電話01a|携帯電話01b|携帯電話01c|携帯電話01d|携帯電話01e|携帯電話01f|携帯電話01i|改造a|星大|柳洞寺の森深夜fordash|桜ホラー|橋決戦01c|橋決戦02(背景)|橋決戦02b|橋決戦02c_b|橋決戦03|橋決戦03(アーチャーのみ)|橋決戦03(セイバーのみ)|橋決戦03b|橋決戦03b(アーチャーのみ)|橋決戦03b(セイバーのみ)|橋決戦04|橋決戦04_b(瓦礫ブラーa)|橋決戦04_b(瓦礫無し)|橋決戦04c(星あり)|橋決戦05(跳弾・衝撃波なし)|橋決戦05(跳弾無し)|橋決戦05_b|橋決戦06|橋決戦06_c|橋決戦06_d|橋決戦06_e|橋決戦07|橋決戦07(素材・ガラスa)|橋決戦07(素材・ガラスb)|橋決戦07(素材・ガラスc)|橋決戦07(素材・ビル照明あり)|橋決戦07(素材・ビル窓抜き)|橋決戦07(背景のみ)|橋決戦07_b|氷室恋愛探偵01|氷室恋愛探偵01end|氷室恋愛探偵02|氷室恋愛探偵02end|氷室恋愛探偵03|氷室恋愛探偵03end|汎用戦闘カレンa|汎用戦闘カレンa(ブラー)|汎用戦闘カレンb|汎用戦闘バゼット_腕a_a|汎用戦闘バゼット_腕a_a(紫)|汎用戦闘バゼット_腕a_c(紫)|汎用戦闘バゼット_腕b_a|汎用戦闘バゼット_腕b_a(紫)|汎用戦闘バゼット_腕c_a|汗b|涙a|温泉b_a|爆発b|特殊白2a|特殊白2b|白光b|白光c|白光d|白光e|覆い尽くされる街a|覆い尽くされる街b|覆い尽くされる街c|覆い尽くされる街d|覆い尽くされる街e|覆い尽くされる街f|逆月01|逆月02(崩壊)a|逆月02(崩壊)a_03背景|逆月02(崩壊)b|逆月02(崩壊)c|逆月02a|逆月02b|逆月03(真ん中無し)|逆月03(背景のみ)|逆月03b|逆月04(崩壊)a|逆月04(崩壊)b|逆月06(崩壊)a|逆月06(崩壊)c|逆月06(崩壊)e|逆月06(崩壊)パーツ_03デカイパーツa|逆月06(崩壊)パーツ_04デカイパーツb|逆月06_背景のみ|逆月07|逆月08(トリミング無)a|逆月08b|逆月10_1a|逆月10_1b|逆月10_2a|逆月10_2b|逆月11|逆月11_4(ズレ)|逆月12|逆月12(01_背景)|逆月12(02_小破片)|逆月12(03_大パーツa)|逆月12(破片01)|逆月14|逆月15|008a-士郎部屋分割上|008b-士郎部屋分割下|011_凛水着all|038_xセイバー|038_xセイバー2|044_オルガン管a|044_オルガン管b|044_オルガン管c|044_オルガンセンター".split("|"), trKayan = ("039_vアチャ|081_汎用バゼットw1000_a" + "|16フラガラック(オブジェクトb)|49カレン聖骸布による捕縛(オブジェクト1)|49カレン聖骸布による捕縛(オブジェクト4)|a21saber|fd06(bセイバー)|fd06(b煙・最前)|fd06(b瓦礫奧)|fd06(b瓦礫最前)|fd06(cアーチャー)|fd06(火の粉)|fd06(火の粉・近)|fd10c|fd14a2|fd14b3|fd30_up01|fd33_w400a|fd33_w400b|fd33_背景|fd33_魔手前上|fd34_@手前a|fd34_@手前b|fd34_upライダー|fd34_up桜|fd35_h1200b|fd35_w1200|fd35_w1400|fd35_瓦礫a|fd35_瓦礫b|fd36b_w1300|fd37_eq02|fd37b(オブジェクト火の粉c)|fd38(フレア、ワッカあり・明)|fd38_back01|fd38_u1600|fd39_階段リバース|fgイリガー01a|fgイリガー03a|fgイリガー03b|fgイリヤ01a|fgタイガ01a|rinn02b|オルガン01(光輪)|オルガン04|オルガン05|オルガン06|カレイドステッキ(あおり)|カレイドステッキ(マイルド)01b|カレイドステッキ(マイルド)02|カレイドステッキ(マイルド)03|カレイドステッキ(マイルド)04|ステンドグラス_parts01|ブロードカリバー03c|ライト|双子館妹long|寸劇_茶髪少年01a(通常_中央)|星大|橋決戦07(素材・ガラスb)|橋決戦07(素材・ガラスc)|橋決戦07(素材・ビル照明あり)|逆月01|逆月06(崩壊)パーツ_03デカイパーツa|逆月06(崩壊)パーツ_04デカイパーツb|逆月12(02_小破片)|逆月12(03_大パーツa)|011_凛水着all|038_xセイバー").split("|");
+   for (var i = 0; i < trArka.count; i++) trTam.add(trArka[i]);
+   if (typeof(global.movingBgImages) === "Object") { for (var i = 0; i < trKayan.count; i++) global.movingBgImages.add(trKayan[i]); }
+   else degis(kod, "patch_hd_layer.tjs", ["global.movingBgImages = [\n", "global.movingBgImages = [\n\t\"" + trKayan.join("\", \"") + "\",\n", 1]);
+   if (typeof(global.ps2BgImages) === "Object") { for (var i = 0; i < trTam.count; i++) global.ps2BgImages.add(trTam[i]); }
+   else degis(kod, "patch_hd_layer.tjs", ["global.ps2BgImages = [", "global.ps2BgImages = [\"" + trTam.join("\", \"") + "\", ", 1]);
+   // Tam ekran resimler: ölçü yuvarlama yüzünden 799,9 x 600 gibi çıkınca resim "tam ekran değil" sayılıp sağdan kesiliyordu. Geri almada ve kayıt yüklemede de geçerli
+   degis(kod, "override.tjs", ["\t//\t本来の位置からずらす\n\tfunction offsetPos(x, y)\n", "\tfunction updateBg(w, h, f = false)\n\t{\n"
+    + "\t\tif (window.wideScreen && !isBaseLayer && !isMessageLayer && Math.abs(w - global.originalResWidth) < 1.5 && Math.abs(h - global.originalResHeight) < 1.5) { w = global.originalResWidth; h = global.originalResHeight; }\n"
+    + "\t\treturn super.updateBg(w, h, f);\n\t}\n\n\t//\t本来の位置からずらす\n\tfunction offsetPos(x, y)\n", 1,
+    // Sarsıntı: yuvarlama farkı "resim taşındı" sanılıyor, resim sarsıntı bitince kaymış kalıyordu
+    "\t\t\tlastCenter	= center	= reservedCenter + x;\n\t\t\tlastBottom	= basePos	= reservedBottom + y;\n", "\t\t\tcenter = reservedCenter + x; lastCenter = center;\n\t\t\tbasePos = reservedBottom + y; lastBottom = basePos;\n", 1]);
+   degis(kod, "override.tjs", ["\tvar noerase;\t//\t元画像を終了時に削除しないか？\n", "\tvar noerase, trOlay = false, trPisik = false, trSinif = 3, trDogal = false, trOlcek = 0, trEsik = -1000000, trPerde, trSira = 0;\n"
+    + "\tproperty trOl { getter { if (isBaseLayer || !(this instanceof \"AnimationLayer\")) return false; var p = this.parent; return p !== null && p instanceof \"BaseLayer\" && p.trOlay && this.absolute >= p.trEsik && window.wideScreen; } }\n"
+    + "\tfunction updateBg(w, h, f = false)\n\t{\n\t\tif (!trOl) { trDogal = false; return super.updateBg(w, h, f); }\n"
+    + "\t\ttrDogal = true; this.isbg = this.fullScreenBg = this.fixedbg = this.movingbg = this.bottomImage = false;\n"
+    + "\t\t(global.Layer.setPos incontextof this)(this._originalLeft, this.originalTop);\n\t}\n"
+    + "\tfunction transformLeft(left, parent = this.parent)\n\t{\n"
+    + "\t\tif (parent === this.parent && trOl) return (left + 400 * (global.wideFactor - 1)) * global.scaleFactor;\n"
+    + "\t\treturn super.transformLeft(left, parent);\n\t}\n"
+    + "\tfunction assignImages(src)\n\t{\n\t\tsuper.assignImages(src);\n\t\tif (!(src instanceof \"KAGLayer\")) { trOlcek = widthScale; return; }\n\t\ttrOlcek = src.trOlcek;\n"
+    + "\t\tif (isBaseLayer && src.isBaseLayer) { trOlay = src.trOlay; trEsik = src.trEsik; trPisik = src.trPisik; trSinif = src.trSinif; trSira++; }\n\t}\n"
+    // Alt üst çevrilen olay resmi görünen alanda kalsın
+    + "\tfunction flipUD()\n\t{\n\t\tsuper.flipUD(...);\n\t\tif (!trPisik) return;\n"
+    + "\t\tvar r = new global.Layer(window, this), h = 600 / global.wideFactor;\n\t\tr.assignImages(this); copyRect(0, 0, r, 0, 600 - h, 800, h);\n\t\tinvalidate r;\n\t}\n", 1,
+    "\t\timagefilename\t= storage;\n\t}\n\tvar\timagefilename;\n", "\t\timagefilename\t= storage; trOlcek = widthScale;\n\t\tif (isBaseLayer && this instanceof \"BaseLayer\") { trSira++; global.trTaban(this); }\n\t}\n\tvar\timagefilename;\n", 1,
+    "//\t\tdmt(name+\".beginMove()\");\n@endif\n\t\tstopMove();\n", "@endif\n\t\tstopMove(); global.trSahne(this);\n"
+, 1,
+    "\t\tsuper.assign(...);\n\t\twith(src)\n\t\t{\n\t\t\tlastCenter\t\t= .lastCenter;\n", "\t\ttrOlay = src.trOlay; trEsik = src.trEsik; trPisik
+ = src.trPisik; trSinif = src.trSinif;\n\t\tsuper.assign(...);
+\n\t\twith(src)\n\t\t{\n\t\t\tlastCenter\t\t= .lastCenter;\n", 1]);
+   degis(kod, "mainwindow.tjs", ["\t\tgetLayerPageFromElm(elm, false).beginTransition(elm);\n", "\t\tglobal.trSahne();\n"
+    // Geçiş maskeleri 4:3 olduğu için geniş ekranın sağı geride kalıyordu; geniş sürümü varsa o kullanılır
+    + "\t\tif (wideScreen && global.wideFactor > 1 && elm.rule !== void && elm.rule != \"\")\n\t\t{\n\t\t\tvar g = fore.base.widthOriginal, a = g > 1602 && g <= 2136 ? \"gw2_\" : g > 802 && g <= 1068 ? \"gw1_\" : \"\";\n"
+    + "\t\t\tif (a != \"\" && Storages.isExistentStorage(a + Storages.chopStorageExt(elm.rule) + \".png\")) { a = Storages.getPlacedPath(a + Storages.chopStorageExt(elm.rule) + \".png\"); var e
+ = %[]; (Dictionary.assign incontextof e)(elm); e.rule = a; elm = e; }\n\t\t}\n"
+    + "\t\tgetLayerPageFromElm
+(elm, false).beginTransition(elm);\n", 1]);
+   // Satır sonu: kelime genişliği o anki yazı boyuyla ölçülür (hanafuda hikâyesinde kelime ortadan bölünüyordu)
+   degis(kod, "patch_wordwrap.tjs", ["\t\tvar currentWordWidth = elm.mllength;\n", "\t\tvar currentWordWidth = elm.mllength;\n\t\tif (typeof(elm.text) == \"String\" && elm.text != \"\" && typeof(this.lineLayer) === \"Object\") currentWordWidth = window.gtw_func(this.lineLayer.font, elm.text, true);\n", 1]);
+  }
+ }
+}
+catch (e) { global.Debug.message("Türkçe yama geniş ekran: " + e.message); }
+
 return d;
 })()
